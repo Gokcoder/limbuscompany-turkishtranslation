@@ -1,0 +1,740 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Anaokulu Mutfağı?",
+      "model": "유리만우",
+      "title": "Diyetisyen",
+      "content": "Ah! Bunlar 10. Bölge'den Bongy Muhafızları!"
+    },
+    {
+      "id": 1,
+      "model": "단테",
+      "content": "<Bunlar da neyin nesi böyle...? Neden patlayıp bir sürü... kumarhane fişine benzeyen şeye dönüşüyorlar?>"
+    },
+    {
+      "id": 2,
+      "model": "유리만우",
+      "title": "Diyetisyen",
+      "content": "Ooo... Hiç topladınız mı onlardan?"
+    },
+    {
+      "id": 3,
+      "model": "이스마엘만우",
+      "content": "Eveet! Buuu kadar çok fiş!"
+    },
+    {
+      "id": 4,
+      "content": "Ishmael gururla koca bir çanta dolusu kumarhane fişini masaya boşalttı."
+    },
+    {
+      "id": 5,
+      "model": "히스클리프만우",
+      "content": "Oooo... Paylak!"
+    },
+    {
+      "id": 6,
+      "model": "이스마엘만우",
+      "content": "İyi yaptım mı, Bayan Yuri? Kaptan benim yarımın yarısını bile toplayamadı!"
+    },
+    {
+      "id": 7,
+      "model": "이상만우",
+      "content": "Hımm... Utanıyorum, Yur—Bayan Yuri."
+    },
+    {
+      "id": 8,
+      "model": "이스마엘만우",
+      "content": "Di mi? Di mi?"
+    },
+    {
+      "id": 9,
+      "model": "이스마엘만우",
+      "content": "Yani Neşeli Civcivler'in geyçek kaptanı olmaya ondan daha çok yakışıyoyum, di mi~?"
+    },
+    {
+      "id": 10,
+      "model": "이스마엘만우",
+      "content": "Di mi di mi? Sinclair, sen de bana katıy."
+    },
+    {
+      "id": 11,
+      "model": "싱클레어만우",
+      "content": "Şey... Bu... Ha?!"
+    },
+    {
+      "id": 12,
+      "model": "히스클리프만우",
+      "content": "Heh heh! Benim oldu!"
+    },
+    {
+      "id": 13,
+      "place": "Anaokulu Mutfağı?",
+      "content": "Tam o sırada Heathcliff birden ortaya çıktı ve masadaki fişleri kendi çantasına doldurup kaçtı."
+    },
+    {
+      "id": 14,
+      "model": "이스마엘만우",
+      "content": "Ha!? Hey, duuuy!"
+    },
+    {
+      "id": 15,
+      "content": "... Ben daha aralarını bulmaya bile çalışamadan Ishmael yerinden fırlayıp Heathcliff'in peşinden koştu ve o kargaşada sağdaki soldaki ıvır zıvırları devirdi."
+    },
+    {
+      "id": 16,
+      "place": "Anaokulu Mutfağı?",
+      "model": "이상만우",
+      "content": "... Hâlâ... utanıyorum, Dant—Büyük Öğwetmen."
+    },
+    {
+      "id": 17,
+      "model": "단테",
+      "content": "<Üzülme, elinden gelenin en iyisini yapıyorsun...>"
+    },
+    {
+      "id": 18,
+      "model": "단테",
+      "content": "<Sahi, bütün bu fişleri toplamanın amacı ne? Bunlar yemek malzemesi değil, öyle değil mi?>"
+    },
+    {
+      "id": 19,
+      "model": "유리만우",
+      "title": "Diyetisyen",
+      "content": "Aa, bilmiyor musunuz? Bakın, bu fişlerin paketini açınca..."
+    },
+    {
+      "id": 20,
+      "content": "Bayan Yuri fişi bir o yana bir bu yana çevirdi ve ucundan tutup ambalajı sıyırdı—içinden küçük, ince bir çikolata madeni para çıktı."
+    },
+    {
+      "id": 21,
+      "model": "싱클레어만우",
+      "content": "Vay! Vaaay!"
+    },
+    {
+      "id": 22,
+      "model": "싱클레어만우",
+      "content": "Abi, bunu daha önce biliyoy muydun?"
+    },
+    {
+      "id": 23,
+      "model": "이상만우",
+      "content": "Ha ha. Elbette. Yani, evet."
+    },
+    {
+      "id": 24,
+      "model": "유리만우",
+      "title": "Diyetisyen",
+      "content": "Harika iş çıkardınız, Neşeli Civcivler! 10. Bölge'nin Bongy'leri hakkında her şeyi biliyorsunuz, ha?"
+    },
+    {
+      "id": 25,
+      "model": "유리만우",
+      "title": "Diyetisyen",
+      "content": "Hımm... Görünüşe göre yemek yapacak sadece iki takım arkadaşın kalmış. Sorun olmayacak mı?"
+    },
+    {
+      "id": 26,
+      "model": "이상만우",
+      "content": "Elb— Şey, evet."
+    },
+    {
+      "id": 27,
+      "model": "이상만우",
+      "content": "Çünkü süpey gizli bi tayifim vay."
+    },
+    {
+      "id": 28,
+      "content": "Süper gizli bir tarif mi...?"
+    },
+    {
+      "id": 29,
+      "model": "이상만우",
+      "content": "Küçük Genç, evvela Bongy'yi şöyle..."
+    },
+    {
+      "id": 30,
+      "content": "Sonra da..."
+    },
+    {
+      "id": 31,
+      "model": "이상만우",
+      "content": "Ah, tamamlandı... işte."
+    },
+    {
+      "id": 32,
+      "model": "싱클레어만우",
+      "content": "... Oh be!"
+    },
+    {
+      "id": 33,
+      "model": "단테",
+      "content": "<Bu da ne...?>"
+    },
+    {
+      "id": 34,
+      "model": "이상만우",
+      "content": "Bongy'yi payçala, su ekle, havuç, patates... taze soğan ve saymısak kayıştıyy..."
+    },
+    {
+      "id": 35,
+      "model": "이상만우",
+      "content": "Üstünü bolca kumayhane fişiyle süsle—sonya yemeye hazıyy."
+    },
+    {
+      "id": 36,
+      "model": "이상만우",
+      "content": "Heh. Bak—bakın işte, \"Bütün Bongy Yahni.\""
+    },
+    {
+      "id": 37,
+      "content": "Koyu kıvamlı, fokurdayarak kaynayan erimiş çikolata yüzeyinin altında bir Bongy'nin kederli öfkesini görür gibi oldum..."
+    },
+    {
+      "id": 38,
+      "model": "단테",
+      "content": "<Bunun yenilebilir olduğundan emin misiniz?>"
+    },
+    {
+      "id": 39,
+      "model": "이상만우",
+      "content": "Şey... İdeal... değil mi...?"
+    },
+    {
+      "id": 40,
+      "content": "... Bu dobra yorumum üzerine Yi Sang'ın gözleri sanki her an ağlayacakmış gibi titremeye başladı."
+    },
+    {
+      "id": 41,
+      "model": "단테",
+      "content": "<H-hayır, şey... Yani...>"
+    },
+    {
+      "id": 42,
+      "model": "유리만우",
+      "title": "Diyetisyen",
+      "content": "Mmmm~ Çok lezzetli görünüyor, Yi Sang!"
+    },
+    {
+      "id": 43,
+      "model": "이상만우",
+      "content": "Geyçekten mi...?"
+    },
+    {
+      "id": 44,
+      "model": "유리만우",
+      "title": "Diyetisyen",
+      "content": "Evet ya. Suyu çok kıvamlı ve aromalı duruyor, tüm malzemeler de tam kararında pişmiş!"
+    },
+    {
+      "id": 45,
+      "model": "유리만우",
+      "title": "Diyetisyen",
+      "content": "Sadece ikiniz için kolay olmamıştır ama harika bir iş çıkarmışsınız!"
+    },
+    {
+      "id": 46,
+      "model": "싱클레어만우",
+      "content": "Heh... Hehe..."
+    },
+    {
+      "id": 47,
+      "model": "이상만우",
+      "content": "Bu ideal..."
+    },
+    {
+      "id": 48,
+      "content": "İki çocuğun mutfaktaki başarılarını neşeyle kutlamasını izlerken Bayan Yuri sessizce yanıma yaklaştı."
+    },
+    {
+      "id": 49,
+      "model": "유리만우",
+      "title": "Diyetisyen",
+      "content": "Müdür Dante, asıl önemli olan yemeğin tadı değil, bu çocukların ortak bir hedef için birlikte çalışabilmiş olması."
+    },
+    {
+      "id": 50,
+      "model": "유리만우",
+      "title": "Diyetisyen",
+      "content": "Açıkçası bunu hiç yaralanmadan başardıkları için rahatladım ve mutlu oldum."
+    },
+    {
+      "id": 51,
+      "model": "단테",
+      "content": "<Vay canına, hiç böyle düşünmemiştim... Hâlâ öğrenecek çok şeyim var.>"
+    },
+    {
+      "id": 52,
+      "model": "유리만우",
+      "title": "Diyetisyen",
+      "content": "Tabii çikolataya bu kadar bulanmış bir Bongy'nin lezzetli <i>olmaması</i> da mümkün değil!"
+    },
+    {
+      "id": 53,
+      "model": "단테",
+      "content": "<Ha, tamam.>"
+    },
+    {
+      "id": 54,
+      "model": "유리만우",
+      "title": "Diyetisyen",
+      "content": "Derler ki çikolataya bulanan her şeyin tadı güzelleşir. Ayakkabı köselesinin bile, iddiasına girerim."
+    },
+    {
+      "id": 55,
+      "model": "단테",
+      "content": "<Bunu duymuştum ama sanki kızartmakla ilgiliydi...>"
+    },
+    {
+      "id": 56,
+      "content": "Neyse, sadece hayal meyal hatırladığım sözler ve kime ait oldukları hakkında tartışmanın bir anlamı yok."
+    },
+    {
+      "id": 57,
+      "content": "Bu kurumdaki işleyişi sorgulamak için biraz geç kaldık zaten."
+    },
+    {
+      "id": 58,
+      "content": "Her hâlükârda, Bayan Yuri sonunda tadına bakabil—"
+    },
+    {
+      "id": 59,
+      "model": "이스마엘만우",
+      "content": "Hey! Koşmayı kes!"
+    },
+    {
+      "id": 60,
+      "model": "히스클리프만우",
+      "content": "Hehehe! *kıkırdar*"
+    },
+    {
+      "id": 61,
+      "content": "Tam o anda uzaktan aceleci ayak sesleri yaklaşmaya başladı..."
+    },
+    {
+      "id": 62,
+      "content": "... ve Heathcliff karşı koridordan yemekhaneye daldı."
+    },
+    {
+      "id": 63,
+      "content": "Arkasından ise öfkeden köpürmüş bir Ishmael, kızgın bağırışları ortalığı çınlatarak geliyordu."
+    },
+    {
+      "id": 64,
+      "model": "이스마엘만우",
+      "content": "Off... Duuuy dedim sana!"
+    },
+    {
+      "id": 65,
+      "content": "Hiçbir uyarı olmadan karanlıktan bir terlik fırlayıp hâlâ koşmakta olan Heathcliff'e doğru uçtu."
+    },
+    {
+      "id": 66,
+      "content": "Ve söz konusu terlik tam olarak..."
+    },
+    {
+      "id": 67,
+      "content": "*şangır* *çatır*"
+    },
+    {
+      "id": 68,
+      "model": "이상만우",
+      "content": "……."
+    },
+    {
+      "id": 69,
+      "model": "싱클레어만우",
+      "content": "... A."
+    },
+    {
+      "id": 70,
+      "model": "히스클리프만우",
+      "content": "Heheh! Iskaladın! Iskaladın!"
+    },
+    {
+      "id": 71,
+      "content": "... Neşeli Civcivler'in \"Bütün Bongy Yahni\"sinin tam ortasına kondu."
+    },
+    {
+      "id": 72,
+      "model": "이상만우",
+      "content": "... Büyük Öğwetmen Dante..."
+    },
+    {
+      "id": 73,
+      "content": "Yi Sang'ın gözlerine taşmak üzere olan yaşlar doldu."
+    },
+    {
+      "id": 74,
+      "model": "이스마엘만우",
+      "content": "*puf* *puf* Sen... Haaa?!"
+    },
+    {
+      "id": 75,
+      "model": "이상만우",
+      "content": "Hayıy-hayıy... bu... hiç ideal değil...!"
+    },
+    {
+      "id": 76,
+      "model": "싱클레어만우",
+      "content": "... Bu hiç hoş değildi, Ishmael!"
+    },
+    {
+      "id": 77,
+      "model": "싱클레어만우",
+      "content": "Abiylen ben bunun için çok uğyaştık! Çok ama çok..."
+    },
+    {
+      "id": 78,
+      "model": "이상만우",
+      "content": "... Yütfen... onu azayla..."
+    },
+    {
+      "id": 79,
+      "content": "Bakışlarımı bir karmaşadan diğerine gezdirdim. Her yere yemek parçaları saçılmıştı ve Yi Sang gözyaşlarına boğulmak üzereydi."
+    },
+    {
+      "id": 80,
+      "content": "Sinclair ayaklarını yere vurarak fevkalade telaşlanmış Ishmael'e doğru yürürken Heathcliff ise kapının arkasından sırıtarak ve kıkırdayarak içeri bakıyordu."
+    },
+    {
+      "id": 81,
+      "model": "유리만우",
+      "title": "Diyetisyen",
+      "content": "Ahaha..."
+    },
+    {
+      "id": 82,
+      "content": "Görüş alanımın en ucunda ise bir şekilde tatlı ve hoş gülümsemesini korumayı başaran Bayan Yuri duruyordu—gerçi alnında seğiren o uğursuz damar biraz endişe vericiydi."
+    },
+    {
+      "id": 83,
+      "content": "Söylenecek tek bir şey kalmıştı:"
+    },
+    {
+      "id": 84,
+      "model": "단테",
+      "content": "<Ceza sandalyesine!>"
+    },
+    {
+      "id": 85,
+      "content": "Bir süre sonra..."
+    },
+    {
+      "id": 86,
+      "place": "Limbus Anaokulu?",
+      "model": "단테",
+      "content": "<Bu yemek yarışmasına hâlâ devam etmek istiyor musunuz?>"
+    },
+    {
+      "id": 87,
+      "model": "단테",
+      "content": "<Diğer sınıflar neredeyse bitirdi. İyi anlamda söylemiyorum tabii. Şu noktada, açıkçası, çiğ ve baharatsız tavuk bile servis etseniz kazanırsınız.>"
+    },
+    {
+      "id": 88,
+      "model": "파우스트만우",
+      "content": "Paus, Büyük Öğwetmen'in yoyumunun hiç de uygun olmadığını düşüyüyoy."
+    },
+    {
+      "id": 89,
+      "model": "파우스트만우",
+      "content": "Bu, çocuklayda temel beceri gelişimi için çok önemli bir an—"
+    },
+    {
+      "id": 90,
+      "model": "파우스트만우",
+      "content": "... Şey, çocuklay... daha iyi büyümek... büyümek zoyunda, ve..."
+    },
+    {
+      "id": 91,
+      "model": "단테",
+      "content": "<... Pardon ama neden birden konuşma tarzını değiştirdin?>"
+    },
+    {
+      "id": 92,
+      "model": "파우스트만우",
+      "content": "Paus, Paus'un diksiyonunun diğer—yani, başka insanlayla sohbet etmek için fazlasıyla sofistike kaldığını fayk etti."
+    },
+    {
+      "id": 93,
+      "model": "단테",
+      "content": "<Ş-şey, söylediklerini hâlâ anlayabildiğimi düşünüyorum... o yüzden... her zamanki gibi konuşabilirsin.>"
+    },
+    {
+      "id": 94,
+      "model": "파우스트만우",
+      "content": "Söz konusu bile olamaz. Paus, Erkenci Filler'in Sınıf Kaptanı'dır."
+    },
+    {
+      "id": 95,
+      "model": "파우스트만우",
+      "content": "Sınıf Kaptanı, kayıtlı her üyenin—şey, çocuklayıyn..."
+    },
+    {
+      "id": 96,
+      "model": "파우스트만우",
+      "content": "... verilen her bilgiyi sorunsuzca özümsemesini ve hiçbir engel olmadan deneyime dayalı bir eğitim almasını sağlamaktan sorumluduy—şey..."
+    },
+    {
+      "id": 97,
+      "model": "단테",
+      "content": "<Yani diğer çocuklar seni daha kolay anlayabilsin diye daha basit kelimeler kullanmak istiyorsun, öyle mi?>"
+    },
+    {
+      "id": 98,
+      "model": "파우스트만우",
+      "content": "Bu doyğu bir özet."
+    },
+    {
+      "id": 99,
+      "model": "단테",
+      "content": "<... Anladım. Erkenci Filler'in Sınıf Kaptanı'nın bu kadar olgun ve güvenilir olduğunu bilmek güzel.>"
+    },
+    {
+      "id": 100,
+      "model": "파우스트만우",
+      "content": "Hımm."
+    },
+    {
+      "id": 101,
+      "content": "Faust duygularını açıkça gösteren biri değildi ama yüzünde beliren o ince memnuniyet izini hissedebiliyordum—ve bu benim için yeterliydi."
+    },
+    {
+      "id": 102,
+      "model": "카론만우",
+      "title": "Şoför",
+      "content": "Özür. Charon geç kaldı."
+    },
+    {
+      "id": 103,
+      "model": "단테",
+      "content": "<Merhaba, Bayan Charon.>"
+    },
+    {
+      "id": 104,
+      "content": "Bayan Charon, çocukları alıp bırakmanın yanı sıra iki sınıftan daha sorumlu olduğu için çoğu gün kendisini göremiyorum."
+    },
+    {
+      "id": 105,
+      "model": "단테",
+      "content": "<Dehşet T-Rex'ler bugünkü derse katılmıyor mu?>"
+    },
+    {
+      "id": 106,
+      "model": "카론만우",
+      "title": "Şoför",
+      "content": "Hayır. Bugün T-Rex'ler için dışarıda öğrenme programı var."
+    },
+    {
+      "id": 107,
+      "model": "카론만우",
+      "title": "Şoför",
+      "content": "Sınıfı bırakıp yeni döndüm."
+    },
+    {
+      "id": 108,
+      "model": "단테",
+      "content": "<Anlaşılan başın hep kalabalık.>"
+    },
+    {
+      "id": 109,
+      "content": "Dehşet T-Rex'ler sınıfında hangi Minik Sinner'lar vardı sahi...? Umarım dışarıda takılıp kendilerini incitmezler."
+    },
+    {
+      "id": 110,
+      "model": "카론만우",
+      "title": "Şoför",
+      "content": "Endişeye gerek yok, Müdür."
+    },
+    {
+      "id": 111,
+      "model": "카론만우",
+      "title": "Şoför",
+      "content": "T-Rex süper-düper güçlü."
+    },
+    {
+      "id": 112,
+      "model": "단테",
+      "content": "<Ah, haklısın. Dinozorlar gerçekten çok güçlüdür.>"
+    },
+    {
+      "id": 113,
+      "content": "Bayan Charon ile sohbetimizin tam ortasındayken, fil şeklindeki çantasını tembelce sallayarak yavaşça geri dönen bir Minik Sinner gördüm."
+    },
+    {
+      "id": 114,
+      "model": "료슈만우",
+      "content": "Hey, Kaptın."
+    },
+    {
+      "id": 115,
+      "model": "료슈만우",
+      "content": "D.G.Y. Şu 11. Bölge şeyleri sürüyle geliyo."
+    },
+    {
+      "id": 116,
+      "model": "파우스트만우",
+      "content": "Hımm. İyi iş çıkardın."
+    },
+    {
+      "id": 117,
+      "model": "홍루만우",
+      "content": "Vay canına! Bu geyçekten çok havalı, Kaptan~ Ninecik, Bongy Güvenlik Göyevlileyinin yerleyinden bir adım bile kıpıydamadığını söylemişti!"
+    },
+    {
+      "id": 118,
+      "model": "파우스트만우",
+      "content": "Normalde öyle olması gerekirdi, evet."
+    },
+    {
+      "id": 119,
+      "model": "파우스트만우",
+      "content": "Ama Paus her şeyi bilir."
+    },
+    {
+      "id": 120,
+      "model": "파우스트만우",
+      "content": "Paus, onları harekete geçirecek tek bir modus olduğunu biliyor."
+    },
+    {
+      "id": 121,
+      "model": "료슈만우",
+      "content": "M.O.D.U.S. ne demek, Kaptın?"
+    },
+    {
+      "id": 122,
+      "model": "홍루만우",
+      "content": "Bunun bir kısaltma olduğunu sanmıyoyum, Ryōshū~"
+    },
+    {
+      "id": 123,
+      "model": "파우스트만우",
+      "content": "... \"tek ve yegâne yol.\""
+    },
+    {
+      "id": 124,
+      "model": "료슈만우",
+      "content": "En başta N.D.İ. diye sordurtma bana o zaman, Kaptın."
+    },
+    {
+      "id": 125,
+      "model": "단테",
+      "content": "<... Peki o yol neymiş?>"
+    },
+    {
+      "id": 126,
+      "model": "파우스트만우",
+      "content": "... Bir Tab—hayır, şey..."
+    },
+    {
+      "id": 127,
+      "model": "파우스트만우",
+      "content": "... Kötü şeyley yapıp sözleyi bozmak."
+    },
+    {
+      "id": 128,
+      "model": "단테",
+      "content": "<Ha. Yani bir Tabu'yu bozmak.>"
+    },
+    {
+      "id": 129,
+      "model": "단테",
+      "content": "<Ama... Tabu'lar zaten bozulmaması gereken şeyler değil midir...?>"
+    },
+    {
+      "id": 130,
+      "model": "료슈만우",
+      "content": "Hayır. Tabii S.B. değilsen."
+    },
+    {
+      "id": 131,
+      "model": "파우스트만우",
+      "content": "Ryōshū. Müdürle böyle konuşmamalısın. Tekyay dene."
+    },
+    {
+      "id": 132,
+      "model": "료슈만우",
+      "content": "... *iç çeker* Hayır, <i>Müdüy Bey.</i>"
+    },
+    {
+      "id": 133,
+      "model": "단테",
+      "content": "<B-beni dert etmeyin, iyiyim...>"
+    },
+    {
+      "id": 134,
+      "content": "Sanırım bana ilk kez gerçek unvanımla hitap etti..."
+    },
+    {
+      "id": 135,
+      "model": "단테",
+      "content": "<N-neyse... Peki bir Tabu'yu nasıl bozmayı düşünüyorsunuz...?>"
+    },
+    {
+      "id": 136,
+      "model": "파우스트만우",
+      "content": "Buraya gel, Büyük Öğretmen."
+    },
+    {
+      "id": 137,
+      "content": "Faust sünger kılıcını biraz daha sıkı kavradı ve bakışlarını tek bir noktaya dikti."
+    },
+    {
+      "id": 138,
+      "content": "Doğal olarak benim gözlerim de onunkileri takip etti..."
+    },
+    {
+      "id": 139,
+      "model": "단테",
+      "content": "<Ha...?>"
+    },
+    {
+      "id": 140,
+      "content": "... ve havaya yükselen toz bulutunun arasından,"
+    },
+    {
+      "id": 141,
+      "model": "단테",
+      "content": "<Ah. Sanırım şimdi anladım.>"
+    },
+    {
+      "id": 142,
+      "model": "돈키호테만우",
+      "content": "Adawet!!!"
+    },
+    {
+      "id": 143,
+      "content": "Don Quixote'yi, balon mızrağını havaya kaldırmış bize doğru koşarken gördüm,"
+    },
+    {
+      "id": 144,
+      "content": "mızrağın ucunda da yırtık pırtık bir paçavraya benzeyen bir şey dalgalanıyordu."
+    },
+    {
+      "id": 145,
+      "model": "파우스트만우",
+      "content": "Bongy yaşam alanı olarak—yani, yaşadıkları çadırı söküp almak bir Tab... şey, kötü bir şey yapmaktır."
+    },
+    {
+      "id": 146,
+      "model": "파우스트만우",
+      "content": "Don Quixote, Paus başaracağını biliyordu."
+    },
+    {
+      "id": 147,
+      "model": "돈키호테만우",
+      "content": "Adawet!! Adawet!!"
+    },
+    {
+      "id": 148,
+      "model": "단테",
+      "content": "<Hay Allah...>"
+    },
+    {
+      "id": 149,
+      "content": "Tüm mantığımın beni terk ettiğini hissederken elimi \"alnıma\" götürdüm—ama bu, yaklaşan kaosun üzerimize çökmesini engellemeye hiç yetmedi."
+    }
+  ]
+}

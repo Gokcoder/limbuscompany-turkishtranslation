@@ -1,0 +1,307 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Çarklar Kilisesi Toplantı Evi",
+      "model": "그레고르",
+      "content": "Oldukça ürkütücü ama... bize pek de sorun çıkarmadılar, değil mi?"
+    },
+    {
+      "id": 1,
+      "model": "로쟈",
+      "content": "Öyle mi...? Kusmamak için kendimi tutmaktan silahım elimden kayıp duruyordu."
+    },
+    {
+      "id": 2,
+      "model": "싱클레어",
+      "content": "B-beyinler, ve... tüm o kan ve... çarklar her döndüğünde ezdiği et parçaları... ööğh..."
+    },
+    {
+      "id": 3,
+      "model": "이상",
+      "content": "Sana yalnızca hoşnutsuzluk veren şeyleri dile getirmek pek akıl kârı değildir, Sinclair..."
+    },
+    {
+      "id": 4,
+      "content": "Yorgunlukla ilgisi olmayan birtakım sebeplerden ötürü hayli bitkin düşmüş görünen Sinner'ların ötesinde, tir tir titreyen bir silüet gördüm."
+    },
+    {
+      "id": 5,
+      "model": "오티스",
+      "content": "Şu kişi bu Kilisenin... 'lideri' olmalı."
+    },
+    {
+      "id": 6,
+      "model": "단테",
+      "content": "<Outis, unutma. Bu bir <i>yakalama</i> görevi.>"
+    },
+    {
+      "id": 7,
+      "model": "오티스",
+      "content": "Elbette, Baş Yönetici."
+    },
+    {
+      "id": 8,
+      "model": "오티스",
+      "content": "Savunma esnasında oluşabilecek yaralar hariç tutulursa, hedefin hayatta kalmasını yüzde yüz garanti edebileceğim olağanüstü bir teknik biliyorum."
+    },
+    {
+      "id": 9,
+      "teller": "Lider",
+      "title": "Çarklar Kilisesi",
+      "content": "Lütfen... bizi rahat bırakın... uzak durun...!"
+    },
+    {
+      "id": 10,
+      "content": "Tam Outis yüzü korkunç bir ifadeyle çarpılarak lidere yaklaşmaya başlamıştı ki..."
+    },
+    {
+      "id": 11,
+      "teller": "???",
+      "title": "???",
+      "content": "Ooo, vay canına. On üç kişi misiniz, hı?"
+    },
+    {
+      "id": 12,
+      "teller": "???",
+      "title": "???",
+      "content": "Vay be, o arkadaşlar hepinizi tutmak için epey bir servet harcamış olmalı."
+    },
+    {
+      "id": 13,
+      "model": "오티스",
+      "content": "Ghh...!"
+    },
+    {
+      "id": 14,
+      "content": "Bir ışık parladı ve göz açıp kapayıncaya kadar biri Outis'i kenara tekmeleyip lideri kollarına almıştı."
+    },
+    {
+      "id": 15,
+      "teller": "Lider",
+      "title": "Çarklar Kilisesi",
+      "content": "Ah, yoksa babamın hep bahsettiği o kişi siz misiniz…?"
+    },
+    {
+      "id": 16,
+      "teller": "???",
+      "title": "???",
+      "content": "Hım... Sanırım öyle."
+    },
+    {
+      "id": 17,
+      "model": "돈키호테",
+      "content": "L-lanet olsun, bu şahsın kim olduğunu pek seçemiyorum... Lakin... böylesi bir kudret ancak..."
+    },
+    {
+      "id": 18,
+      "teller": "???",
+      "title": "???",
+      "content": "Kusura bakmayın, dostlar. Karşılamanızı gerçekten takdir ediyorum ama..."
+    },
+    {
+      "id": 19,
+      "teller": "???",
+      "title": "???",
+      "content": "... bunun yerine buradaki şu dostumla birlikte ayrılmak zorundayım. Bize yol açar mısınız, ha?"
+    },
+    {
+      "id": 20,
+      "model": "오티스",
+      "content": "Kesinlikle... olmaz!"
+    },
+    {
+      "id": 21,
+      "content": "Outis hışımla gölgeli davetsiz misafire doğru yürüdü. Ayrıntılar bulanık ve gölgeliydi ama bu kişinin devasa bir tırpan tuttuğundan oldukça emindim."
+    },
+    {
+      "id": 22,
+      "teller": "???",
+      "title": "???",
+      "content": "Ne muazzam bir karşılama... Vay be, neredeyse gözümden yaş gelecek."
+    },
+    {
+      "id": 23,
+      "teller": "???",
+      "title": "???",
+      "content": "Pekâlâ, o halde..."
+    },
+    {
+      "id": 24,
+      "content": "Davetsiz misafir, sesinde en ufak bir çatışma endişesi kırıntısı bile olmadan tırpanını kaldırmaya başladı..."
+    },
+    {
+      "id": 25,
+      "model": "오티스",
+      "content": "... Hım?!"
+    },
+    {
+      "id": 26,
+      "place": "Otobüsün Arka Kapısı",
+      "content": "... Ve kendimizi yeniden koridorlarda bulduk."
+    },
+    {
+      "id": 27,
+      "model": "파우스트",
+      "content": "... Görünüşe göre bu 'senaryonun' sonu burası."
+    },
+    {
+      "id": 28,
+      "model": "오티스",
+      "content": "Kahretsin... Ne büyük bir aşağılama...!"
+    },
+    {
+      "id": 29,
+      "model": "돈키호테",
+      "content": "Hayır, genç Outis; bunda utanılacak hiçbir şey yoktur."
+    },
+    {
+      "id": 30,
+      "model": "돈키호테",
+      "content": "Silüetinden gayrı hiçbir şeye vakıf olamadığım için bu tahminimden büsbütün emin değilim lakin... o kudret, o soğukkanlılık..."
+    },
+    {
+      "id": 31,
+      "model": "돈키호테",
+      "content": "S-s-s-sahi, bu hasmın sil-ü-eti... Geçmişte dergilerde bu ihtişama şahitlik etmiştim... Bir R-r-r-r-r-renkli...!"
+    },
+    {
+      "id": 32,
+      "model": "돈키호테",
+      "content": "Az kalsın... <i>bir Renkli Fixer</i> ile düelloya tutuşacaktın!"
+    },
+    {
+      "id": 33,
+      "model": "오티스",
+      "content": "……."
+    },
+    {
+      "id": 34,
+      "model": "이스마엘",
+      "content": "Anılarını geri kazanman, Fixer sevgini zerre azaltmamış belli ki, ha...?"
+    },
+    {
+      "id": 35,
+      "model": "돈키호테",
+      "content": "S-susun! Konumuzla alakası yoktur!"
+    },
+    {
+      "id": 36,
+      "model": "돈키호테",
+      "content": "H-her neyse! Fau— genç Faust! Geçmişte bu Gece sürdüğü müddetçe tekrar ziyaret etmenin faydamıza olacağını söylemiştin, değil mi?! Değil mi?!"
+    },
+    {
+      "id": 37,
+      "model": "파우스트",
+      "content": "Öyledir."
+    },
+    {
+      "id": 38,
+      "model": "돈키호테",
+      "content": "Ş-şey, eğer o şahsın çehresini görme şerefine nail olursam, bu kişinin o şanlı Renkli Fixer'lardan hangisi olduğunu daha büyük bir katiyetle tayin etmem hiç zor olmayacaktır...!"
+    },
+    {
+      "id": 39,
+      "model": "돈키호테",
+      "content": "Acaba genç Outis'in yerine o şahsa yaklaşma fırsatı bana bahşedilebilir mi...?!"
+    },
+    {
+      "id": 40,
+      "model": "파우스트",
+      "content": "... Bu talebi reddetmek için bir sebep yok; gerçi bu senaryoda ne tür seçimler yaparsak yapalım o şahsın kimliğinin açığa çıkmayacağı kanaatindeyim."
+    },
+    {
+      "id": 41,
+      "model": "돈키호테",
+      "content": "YUHUUUUUUU!!!"
+    },
+    {
+      "id": 42,
+      "content": "... Don Quixote her zamanki gibi tutkulu, ha."
+    },
+    {
+      "id": 43,
+      "content": "Fakat Faust'un ifadesi taş gibi soğukluğunu koruyarak bu tezatı daha da belirginleştiriyor."
+    },
+    {
+      "id": 44,
+      "content": "Derin düşüncelere dalmış gibi görünüyordu."
+    },
+    {
+      "id": 45,
+      "content": "Ben de sormaya karar verdim."
+    },
+    {
+      "id": 46,
+      "model": "단테",
+      "content": "<Aklına takılan bir şey mi var, Faust?>"
+    },
+    {
+      "id": 47,
+      "model": "파우스트",
+      "content": "... Eğer 'senaryo' hipotezi doğruysa, az önce gördüğümüz 'sonuç' bir nevi ipucu olabilir."
+    },
+    {
+      "id": 48,
+      "content": "Bir ipucu mu...?"
+    },
+    {
+      "id": 49,
+      "model": "파우스트",
+      "content": "Belki de bu sonucun apaçık kurgulanmışlığı, kendi eylemlerimizden bağımsız olarak hikâyenin devam etmeye zorlanabileceğine dair bize yöneltilmiş örtük bir tehdit ya da uyarı anlamı taşıyordur."
+    },
+    {
+      "id": 50,
+      "model": "파우스트",
+      "content": "Gelecekte, bir Walpurgis Gecesi etkinliğinde 'sonucu' bulamamamız sebebiyle LCB'nin yolculuğunun zamansız bir şekilde durduğu bir olay yaşanabilir... hm. Görünüşe göre o bilgiye erişim hâlâ kilitli."
+    },
+    {
+      "id": 51,
+      "model": "단테",
+      "content": "<Düşünce akışını takip etmekte biraz zorlanıyorum...>"
+    },
+    {
+      "id": 52,
+      "model": "파우스트",
+      "content": "Sorun değil."
+    },
+    {
+      "id": 53,
+      "model": "파우스트",
+      "content": "Zamanı geldiğinde, Dante, sezgilerin bu hipotezleri kanıtlayabilir."
+    },
+    {
+      "id": 54,
+      "model": "파우스트",
+      "content": "Bugün olduğu gibi."
+    },
+    {
+      "id": 55,
+      "model": "단테",
+      "content": "<... Evet.>"
+    },
+    {
+      "id": 56,
+      "model": "파우스트",
+      "content": "Ancak şu an için Don Quixote'nin hipotezini doğrulamak öncelik taşıyor gibi görünüyor."
+    },
+    {
+      "id": 57,
+      "model": "돈키호테",
+      "content": "Yönetici Hazretleri! Lütfen, tez davranın, hemen! Tez olun diyorum!"
+    },
+    {
+      "id": 58,
+      "model": "로쟈",
+      "content": "Öf... bir saniye soluklanabilir miyiz— öğk."
+    },
+    {
+      "id": 59,
+      "content": "Don Quixote'nin coşkusunu izlerken, her zaman yaptığım gibi daha karmaşık düşünceleri sonraya ertelemeye karar verdim."
+    },
+    {
+      "id": 60,
+      "content": "Faust haklı. Şimdilik kendi sezgilerime biraz daha fazla güvenmem bizim için iyi olabilir."
+    }
+  ]
+}

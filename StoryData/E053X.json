@@ -1,0 +1,461 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Mephistopheles'in Kamaraları",
+      "model": "카론",
+      "content": "Uyarı, uyarı. Kara göründü."
+    },
+    {
+      "id": 1,
+      "content": "Bir süredir sessizce dümeni tutan Charon, aniden konuştu. Sanki işaret almış gibi, kamaradaki herkes aynı anda yerinden fırladı. Mürettebatın bu uzun yolculuğun sonuna gelmiş olmaktan duyduğu sevinç elle tutulur cinstendi."
+    },
+    {
+      "id": 2,
+      "model": "로쟈",
+      "content": "Sonunda! Bitti mi?!"
+    },
+    {
+      "id": 3,
+      "model": "이상",
+      "content": "Rahatlamadan gözlerim doluyor..."
+    },
+    {
+      "id": 4,
+      "model": "그레고르",
+      "content": "Haah... Bizi bir gün tatile çıkarırlarsa, denizcilikle ilgili her türlü seçeneği elememi hatırlatın. Bir ömür için Büyük Göl'e doydum sanırım..."
+    },
+    {
+      "id": 5,
+      "content": "Bazı Sinner'lar, uzun Göl yolculuğunun nihayet sona erdiğini fark edince gözle görülür şekilde rahatlamaya başladı. Diğerleri ise sanki kıyıdan uzaktayken bir şeylerin değişmiş olmasını bekliyormuş gibi pencerelere koştu."
+    },
+    {
+      "id": 6,
+      "model": "이스마엘",
+      "content": "Çok abartıyorsunuz. Denizcilik yaptığım günlerde Büyük Göl'e açılmak demek, en az—"
+    },
+    {
+      "id": 7,
+      "model": "히스클리프",
+      "content": "—hiçbir karacının göremeyeceği o tekinsiz denizde en az üç yıl geçirmek demekti. Doğru. Bu cümlenin aynısını şimdiye kadar birkaç düzine kez duymuşumdur herhalde. Neyse..."
+    },
+    {
+      "id": 8,
+      "model": "오티스",
+      "content": "... Katılıyorum. Meramını anlattın, Ishmael. O hikâyeyi dördüncü kez paylaşmaya başladığında katlanmakta zorlanmıştım."
+    },
+    {
+      "id": 9,
+      "model": "이스마엘",
+      "content": "Öhöm... K-kimsenin anlatacak eğlenceli bir hikâyesi olmadığından şikâyet eden sizdiniz."
+    },
+    {
+      "id": 10,
+      "content": "Tam birbirimize birkaç anlamsız laf sokarken..."
+    },
+    {
+      "id": 11,
+      "content": "GÜM!"
+    },
+    {
+      "id": 12,
+      "content": "... Mephistopheles sanki bir şey patlamış gibi aniden şiddetle sarsıldı."
+    },
+    {
+      "id": 13,
+      "content": "Elbette hepimiz bir anda bez bebekler gibi otobüs-teknenin dört bir yanına savrulduk."
+    },
+    {
+      "id": 14,
+      "model": "로쟈",
+      "content": "Ağh..."
+    },
+    {
+      "id": 15,
+      "model": "단테",
+      "content": "<H-herkes iyi mi?!>"
+    },
+    {
+      "id": 16,
+      "place": "Mephistopheles'in İçi",
+      "model": "히스클리프",
+      "content": "Off... Şu lanet otobüs bir kez olsun sarsılmadan duramaz mı...?"
+    },
+    {
+      "id": 17,
+      "model": "히스클리프",
+      "content": "Bir dakika, otobüs mü?"
+    },
+    {
+      "id": 18,
+      "content": "Heathcliff haklıydı. Etrafa şöyle bir göz gezdirdim..."
+    },
+    {
+      "id": 19,
+      "content": "... ve kamaraların, çok alıştığımız o otobüs biçimine geri dönmüş olduğunu fark ettim."
+    },
+    {
+      "id": 20,
+      "model": "카론",
+      "content": "Charon dönüşüm düğmesine bastı. Tık tık."
+    },
+    {
+      "id": 21,
+      "model": "로쟈",
+      "content": "Charon... bir kez olsun bize uyarı verebilir misin? En azından bir sinyal ya da onun gibi bir şey? Lütfen!"
+    },
+    {
+      "id": 22,
+      "model": "그레고르",
+      "content": "Evet, Charon. Lütfen..."
+    },
+    {
+      "id": 23,
+      "model": "카론",
+      "content": "Otobüs-teknede sinyal lambası olmaz. Şansına küs, Böcek Adam."
+    },
+    {
+      "id": 24,
+      "model": "그레고르",
+      "content": "Haaaaah..."
+    },
+    {
+      "id": 25,
+      "model": "단테",
+      "content": "<Tekrar otobüse dönüştürmek için karmaşık bir prosedür gerekeceğini sanıyordum... Meğer tek bir düğmeye basmakla oluyormuş, ha.>"
+    },
+    {
+      "id": 26,
+      "model": "싱클레어",
+      "content": "Tekrar bir atölyeye veya tersaneye uğramamız gerekecek sanmıştım..."
+    },
+    {
+      "id": 27,
+      "model": "파우스트",
+      "content": "Mephistopheles'in pek çok işlevinden biri, bir zamanlar sahip olduğu her biçimi veya özelliği hatırlayabilmesidir."
+    },
+    {
+      "id": 28,
+      "model": "파우스트",
+      "content": "Dolayısıyla, bir kez belirli bir biçimi aldığında, istediği zaman o biçime veya önceki biçimlerinden herhangi birine geri dönebilir."
+    },
+    {
+      "id": 29,
+      "model": "싱클레어",
+      "content": "A-anladım..."
+    },
+    {
+      "id": 30,
+      "model": "홍루",
+      "content": "Neyse~ Nihayet karaya ayak bastık! Sevinmedin mi, Heathcliff? Bunu dört gözle bekliyordun!"
+    },
+    {
+      "id": 31,
+      "model": "히스클리프",
+      "content": "Ha? A! Aa..."
+    },
+    {
+      "id": 32,
+      "content": "Heathcliff'in yüzü bir anlığına aydınlandı, ancak hemen ardından karmaşık duygular girdabına kapıldı."
+    },
+    {
+      "id": 33,
+      "model": "히스클리프",
+      "content": "O zaman... Hey, vın-vın kız. T Corp.'ta mıyız...?"
+    },
+    {
+      "id": 34,
+      "content": "Heathcliff Charon'la konuşuyordu ama kız yanıt vermedi. Belki de ona adıyla seslenmediği içindi—ya da belki de nerede olduğumuzu o da gerçekten bilmiyordu. Sonuçta nereye eserse oraya sürüyor."
+    },
+    {
+      "id": 35,
+      "model": "이상",
+      "content": "Bu tekdüze, gri ton sahiden de orayı anımsatıyor. Lakin... bir farklılık mevcut."
+    },
+    {
+      "id": 36,
+      "model": "히스클리프",
+      "content": "Hm... Öyle mi? Sanırım burası neyse ondan farklı bir tekdüze tona sahipti."
+    },
+    {
+      "id": 37,
+      "content": "T Corp... 20. Bölge... Oraya bizzat hiç gitmedim ama Yi Sang'ın Fathoms of Ego'su aracılığıyla dolaylı olarak deneyimlemiştim."
+    },
+    {
+      "id": 38,
+      "content": "Evet... oranın renklerimizi alıp götürmesi gerekiyordu, değil mi?"
+    },
+    {
+      "id": 39,
+      "model": "베르길리우스",
+      "content": "Biraz sabret, Heathcliff. Hâlâ Arka Sokaklar'dayız."
+    },
+    {
+      "id": 40,
+      "model": "베르길리우스",
+      "content": "Çok iyi bildiğin o yere epey yaklaşıyoruz... öyle değil mi?"
+    },
+    {
+      "id": 41,
+      "model": "히스클리프",
+      "content": "……."
+    },
+    {
+      "id": 42,
+      "model": "단테",
+      "content": "<Vergilius, onu böyle kışkırtmana hiç gerek yoktu...>"
+    },
+    {
+      "id": 43,
+      "model": "이스마엘",
+      "content": "Doğrudan Yuva'ya gitmek yerine Arka Sokaklar'dan geçmemizin bir sebebi var mı?"
+    },
+    {
+      "id": 44,
+      "model": "단테",
+      "content": "<Ha, haklısın. Neden Arka Sokaklar'dan gidiyoruz ki?>"
+    },
+    {
+      "id": 45,
+      "model": "오티스",
+      "content": "Ben de merak ediyorum. Arka Sokaklar'ın yolları tehlikelerle ve dolambaçlı, uzun güzergâhlarla doludur. Bu gereksiz bir risk taşımıyor mu?"
+    },
+    {
+      "id": 46,
+      "model": "뫼르소",
+      "content": "Ayrıca, bir Yuva'dan başka bir Yuva'ya göç ederken uygulanan göçmenlik sürecinin, Arka Sokaklar'dan bir Yuva bölgesine göç ederken uygulanandan belirgin şekilde daha esnek olduğunu da vurgulamak isterim."
+    },
+    {
+      "id": 47,
+      "content": "Ishmael'in Vergilius'a yönelttiği soru, diğer Sinner'lardan gelen yepyeni bir soru sağanağının önünü açmıştı."
+    },
+    {
+      "id": 48,
+      "model": "베르길리우스",
+      "content": "Hm... Görünüşe göre ilk tanıştığımız zamandan beri hepiniz epey geveze olmuşsunuz."
+    },
+    {
+      "id": 49,
+      "model": "베르길리우스",
+      "content": "Bunun, sorularınızı yanıtlama şeklimi değiştirmeyeceğini bilmelisiniz. İstediğiniz kadar sorun, ama sizin rahatınız için anlaşılır bir açıklama yapmaya vakit ayırmayacağım."
+    },
+    {
+      "id": 50,
+      "model": "이스마엘",
+      "content": "Şüpheli bir yoldan götürülüyorsak biraz açıklama istemenin nesi yanlış?"
+    },
+    {
+      "id": 51,
+      "model": "이스마엘",
+      "content": "Rehberimiz olarak bize nereye gittiğimizi söylemek senin işin, değil mi?"
+    },
+    {
+      "id": 52,
+      "model": "베르길리우스",
+      "content": "... Hm."
+    },
+    {
+      "id": 53,
+      "model": "이스마엘",
+      "content": "Sakın bana T Corp.'un Yuvası'na girmek için henüz yetki almadığımızı söyleme? Ben de Limbus Company'nin düzgün bir şirket olduğunu sanıyordum."
+    },
+    {
+      "id": 54,
+      "model": "이스마엘",
+      "content": "Elbette görece yeni bir şirket. Ama oldukça 'sağlam bir arkamız' olduğunu sanıyordum?"
+    },
+    {
+      "id": 55,
+      "model": "파우스트",
+      "content": "Talep etmemiz halinde çoğu Yuva'ya giriş için gerekli yetkiyi alabiliriz."
+    },
+    {
+      "id": 56,
+      "model": "이스마엘",
+      "content": "O zaman neden—"
+    },
+    {
+      "id": 57,
+      "model": "베르길리우스",
+      "content": "Şirketin iradesi bu yönde."
+    },
+    {
+      "id": 58,
+      "content": "Vergilius, kısa ama boğuk bir hırıltıyla otobüsteki tüm uğultuyu bastırdı."
+    },
+    {
+      "id": 59,
+      "model": "베르길리우스",
+      "content": "Rehberiniz olarak görevim, şirketin talep ettiği şekilde hedefe giden bir rota planlamaktır."
+    },
+    {
+      "id": 60,
+      "model": "베르길리우스",
+      "content": "Bu yolu seçmek de o talebi karşılamanın bir parçasıydı. O yüzden... lütfen haddinizi bilin ve çenenizi kapatın."
+    },
+    {
+      "id": 61,
+      "content": "Belki de bu kargaşa sinirine dokunmuştu. Vergilius'un bıkkınlıkla kulağını ovuşturduğunu görebiliyordum."
+    },
+    {
+      "id": 62,
+      "model": "이스마엘",
+      "content": "Peki, durum buysa..."
+    },
+    {
+      "id": 63,
+      "content": "Ishmael'in yüzünde şüphe hâlâ açıkça görülse de başını onaylarcasına salladı. Şirketin kendi emirleri konusunda elimizden pek bir şey gelmeyeceğini kabulleniyordu."
+    },
+    {
+      "id": 64,
+      "model": "단테",
+      "content": "<...! Alarmlar mı...?>"
+    },
+    {
+      "id": 65,
+      "model": "로쟈",
+      "content": "... Ha. Yine şu alarm... Bizi dinleyen biri falan mı var? Pek de tam zamanında çalan bir alarm oldu, sizce de öyle değil mi?"
+    },
+    {
+      "id": 66,
+      "model": "파우스트",
+      "content": "Bu pek olası değil."
+    },
+    {
+      "id": 67,
+      "model": "파우스트",
+      "content": "Dante."
+    },
+    {
+      "id": 68,
+      "content": "Her zamanki gibi Faust, otobüsün terminaline baktıktan sonra bana artık aşina olduğum o bakışı attı."
+    },
+    {
+      "id": 69,
+      "model": "단테",
+      "content": "<Evet... ilgilenmemiz gereken bir başka dalgalanma daha, ha?>"
+    },
+    {
+      "id": 70,
+      "model": "파우스트",
+      "content": "Evet, öyle."
+    },
+    {
+      "id": 71,
+      "model": "로쟈",
+      "content": "Bir tane daha mı? Bir Arka Kapı dalgalanmasını DAHA YENİ bitirmemiş miydik?"
+    },
+    {
+      "id": 72,
+      "model": "그레고르",
+      "content": "A... Sanırım bunun ne olduğunu biliyorum."
+    },
+    {
+      "id": 73,
+      "model": "그레고르",
+      "content": "İlki Mirror Dungeon'lar ve Luxcavation Dungeon'larıydı."
+    },
+    {
+      "id": 74,
+      "model": "그레고르",
+      "content": "O halde bu kesinlikle..."
+    },
+    {
+      "id": 75,
+      "model": "파우스트",
+      "content": "Faust, Herr Gregor'ın çıkarım yapma konusundaki artan yatkınlığını olumlu bir gelişme olarak değerlendiriyor."
+    },
+    {
+      "id": 76,
+      "model": "그레고르",
+      "content": "Haah... Refraction Railway, değil mi."
+    },
+    {
+      "id": 77,
+      "content": "Otobüs çok geçmeden Sinner'ların bezgin iç çekişleriyle dolar."
+    },
+    {
+      "id": 78,
+      "model": "히스클리프",
+      "content": "Kahretsin... yine o lanet olası metro rayları."
+    },
+    {
+      "id": 79,
+      "model": "로쟈",
+      "content": "Üff... Railway'ler her girdiğimizde beni gerçekten çok yoruyor."
+    },
+    {
+      "id": 80,
+      "model": "싱클레어",
+      "content": "Peki, bir öncekine 'Hat 2' dendiğine göre... bu 'Hat 3' mü olacak?"
+    },
+    {
+      "id": 81,
+      "model": "파우스트",
+      "content": "Muhtemelen, evet. Yine de bizzat gözlemlemeden kesin bir şey söyleyemeyiz."
+    },
+    {
+      "id": 82,
+      "model": "파우스트",
+      "content": "Dante."
+    },
+    {
+      "id": 83,
+      "model": "단테",
+      "content": "<Biliyorum, biliyorum...>"
+    },
+    {
+      "id": 84,
+      "content": "Refraction Railway'lerden geçmek beni de epey yıpratıyor."
+    },
+    {
+      "id": 85,
+      "content": "Şimdiye kadar her Refraction Railway'in yeni ve farklı örüntüleri oldu ve orada karşılaştığımız düşmanların hepsi daha önce yüzleştiklerimizden çok daha güçlüydü."
+    },
+    {
+      "id": 86,
+      "content": "... Ama..."
+    },
+    {
+      "id": 87,
+      "content": "... Railway'den bir kez geçtikten sonra çoğu Sinner'ın savaş becerisinde gözle görülür bir gelişme gördüğüm de bir gerçek."
+    },
+    {
+      "id": 88,
+      "content": "Bol miktarda ödülden bahsetmiyorum bile."
+    },
+    {
+      "id": 89,
+      "content": "Tam olarak ne zaman olduğunu hatırlamıyorum ama Faust bir keresinde bana Railway'lerdeki Abnormality'leri anlatmak için vakit ayırmıştı."
+    },
+    {
+      "id": 90,
+      "content": "Railway'lerde savaştığımız Abnormality'lerin muhtemelen yaşadığımız dünyada var olanlarla aynı olmadığını söylemişti."
+    },
+    {
+      "id": 91,
+      "content": "Yani... onları yakalayıp geri getiremeyeceğiz ama gerçek versiyonlarıyla karşılaşmamız ihtimaline karşı antrenman için mükemmeller."
+    },
+    {
+      "id": 92,
+      "content": "Eh, durum ne olursa olsun... Railway'den geçmek bizim için net bir kazanç olacak."
+    },
+    {
+      "id": 93,
+      "content": "O halde..."
+    },
+    {
+      "id": 94,
+      "model": "단테",
+      "content": "<Gidelim öyleyse.>"
+    },
+    {
+      "id": 95,
+      "content": "Sinner'lara şöyle bir göz attım..."
+    },
+    {
+      "id": 96,
+      "content": "... ve ardından Arka Kapı'nın kapısını açtım."
+    }
+  ]
+}

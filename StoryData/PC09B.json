@@ -1,0 +1,522 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Iberia'nın Gözü, Giriş",
+      "content": "Skadi'nin salıyla kıyı kayalıkları boyunca dikkatlice yol aldıktan bir süre sonra, yoğun sisin içinden devasa, örtülü bir deniz feneri belirdi."
+    },
+    {
+      "id": 1,
+      "model": "아미야",
+      "content": "… Iberia'nın Gözü."
+    },
+    {
+      "id": 2,
+      "model": "이상",
+      "content": "Harabe, yıkık dökük hâline rağmen deniz fenerinin dış yapısında hem anıtsal hem de zarif dokunuşlar göze çarpıyor."
+    },
+    {
+      "id": 3,
+      "model": "메이어스",
+      "content": "Bazıları bu deniz fenerlerine Iberia'nın muhafızları bile derdi. Altın çağında inşa edildiği için o dönemin ihtişamını hâlâ koruyor."
+    },
+    {
+      "id": 4,
+      "model": "아이린",
+      "content": "Gerçekten de her şeyi biliyorsun, değil mi…"
+    },
+    {
+      "id": 5,
+      "model": "아이린",
+      "content": "Dediği gibi. Ama artık… bu deniz fenerleri sayısız Engizisyoncu ve Ceza Taburu askerinin mezarlığından başka bir şey değil."
+    },
+    {
+      "id": 6,
+      "model": "아이린",
+      "content": "Bir deniz fenerini geri almaya çalışan hiç kimse seferden sağ çıkamadı."
+    },
+    {
+      "id": 7,
+      "model": "싱클레어",
+      "content": "B-böyle korkunç şeyler söylemeseniz olur mu, Bayan Irene? Az sonra kelimenin tam anlamıyla birinin içine gireceğiz!"
+    },
+    {
+      "id": 8,
+      "model": "아이린",
+      "content": "Öf, hiç ötüp durmayı kesmez misin sen?! Nesin sen, kümes hayvanı mı? Kulağımın dibinde ciyaklamayı kes! Diğer yabancılardan farklı olarak bu niye böyle ödlek?"
+    },
+    {
+      "id": 9,
+      "model": "싱클레어",
+      "content": "Ödlek değilim, sadece endişemi dile getiriyor—"
+    },
+    {
+      "id": 10,
+      "model": "단테",
+      "content": "<… Az önce gerçekten epey endişe verici şeyler söyledi.>"
+    },
+    {
+      "id": 11,
+      "model": "단테",
+      "content": "<Sence onarımlar ne kadar sürer?>"
+    },
+    {
+      "id": 12,
+      "model": "이상",
+      "content": "Dış cephesi epey ağır hasar almış. Ancak… dışarıdan görüldüğü kadarıyla iç kısmı hâlâ oldukça sağlam."
+    },
+    {
+      "id": 13,
+      "model": "이상",
+      "content": "Bayan Faust'un uzmanlığıyla… pek uzun sürmeyecektir."
+    },
+    {
+      "id": 14,
+      "model": "파우스트",
+      "content": "……."
+    },
+    {
+      "id": 15,
+      "content": "Yi Sang gülümseyerek bunu öne sürdü, ancak Faust deniz fenerine yaptığımız yolculuk boyunca sessizliğini korudu..."
+    },
+    {
+      "id": 16,
+      "content": "… ardından yanıt olarak epey endişe verici bir şey söyledi."
+    },
+    {
+      "id": 17,
+      "model": "파우스트",
+      "content": "Elbette. Böylesi belirsizlikler içinde bile zekâm lekesiz kalır."
+    },
+    {
+      "id": 18,
+      "model": "이스마엘",
+      "content": "Akıntılar epey sert… Birinin geride kalıp sala göz kulak olması gerekecek. Onu burada başıboş bırakamayız ama… yanımızda taşıyabileceğimizi de sanmıyorum…"
+    },
+    {
+      "id": 19,
+      "model": "스카디",
+      "content": "Ben burada kalıp gemiyi koruyacağım."
+    },
+    {
+      "id": 20,
+      "model": "그레고르",
+      "content": "Şey… bunu tek başına halledebileceğinden emin misin? Güçlü olduğunu biliyorum ama ne olur ne olmaz diye bir iki kişi daha geride kalsa iyi olur belki."
+    },
+    {
+      "id": 21,
+      "model": "스카디",
+      "content": "Hayır, onlara gerek yok."
+    },
+    {
+      "id": 22,
+      "model": "스카디",
+      "content": "Sizinle gelirsem Deniz Dehşetleri zaten adacığı basar."
+    },
+    {
+      "id": 23,
+      "model": "스카디",
+      "content": "Yani bunun sizinle bir ilgisi yok."
+    },
+    {
+      "id": 24,
+      "model": "아미야",
+      "content": "Yani söylemeye çalıştığı şey… burayı tek başına idare edebilecekken sizin deniz fenerini alacak kadar adamınız olmamasından endişe ediyor, bu yüzden geride tek başına kalmayı sorun etmiyor."
+    },
+    {
+      "id": 25,
+      "model": "그레고르",
+      "content": "Hımm... Açıkladığın için sağ ol. Bazı insanlar lafı dolandırmadan edemiyor anlaşılan."
+    },
+    {
+      "id": 26,
+      "model": "단테",
+      "content": "<Pekâlâ o zaman… ona güvenelim.>"
+    },
+    {
+      "id": 27,
+      "model": "아미야",
+      "content": "Döneceğiz, Skadi."
+    },
+    {
+      "id": 28,
+      "content": "Neyse ki deniz fenerinin kapılarına giderken hiç Deniz Dehşetiyle karşılaşmadık."
+    },
+    {
+      "id": 29,
+      "content": "Sorun şu ki… kapılar tuhaf, mavi dokularla sımsıkı mühürlenmişti."
+    },
+    {
+      "id": 30,
+      "model": "싱클레어",
+      "content": "Bana U Corp.'taki o L Corp. şubesini hatırlattı... gerçi oradaki beyazdı..."
+    },
+    {
+      "id": 31,
+      "content": "Kendi başıma zorlayıp açabileceğim bir şeye benzemiyor, o yüzden…"
+    },
+    {
+      "id": 32,
+      "model": "단테",
+      "content": "<Millet, şu kapıyı kanırtıp açabilir misiniz?>"
+    },
+    {
+      "id": 33,
+      "model": "히스클리프",
+      "content": "Hey, çekil kenara. Ben sağ taraftan çekeceğim, sen solu tut. Ve…"
+    },
+    {
+      "id": 34,
+      "model": "오티스",
+      "content": "Bir, iki, üç deyince hep beraber asılacağız!"
+    },
+    {
+      "id": 35,
+      "model": "이스마엘",
+      "content": "Bir... iki..."
+    },
+    {
+      "id": 36,
+      "model": "싱클레어",
+      "content": "Üç...! H-ha?"
+    },
+    {
+      "id": 37,
+      "model": "히스클리프",
+      "content": "... Burada bir tuhaflık var."
+    },
+    {
+      "id": 38,
+      "model": "아이린",
+      "content": "Ne yapıyorsunuz?"
+    },
+    {
+      "id": 39,
+      "model": "뫼르소",
+      "content": "Kapı yerine sıkıca sabitlenmiş durumda."
+    },
+    {
+      "id": 40,
+      "model": "료슈",
+      "content": "Bu et dokusu yırtıldığı anda neredeyse hemen yenileniyor."
+    },
+    {
+      "id": 41,
+      "model": "료슈",
+      "content": "Belki de burayı açmak için daha vahşi bir sanat biçimine başvurmanız gerekecektir."
+    },
+    {
+      "id": 42,
+      "model": "단테",
+      "content": "<... Eee, şimdi ne olacak?>"
+    },
+    {
+      "id": 43,
+      "model": "아이린",
+      "content": "Kapılarda büyüyen bu tuhaf et dokusu bir Deniz Dehşeti. Lambaya tepki veriyor ama… ondan anlamlı bir şekilde etkilenecek sınırı çoktan aşmış."
+    },
+    {
+      "id": 44,
+      "model": "아미야",
+      "content": "Skadi o inanılmaz gücüyle bu kapıyı açabilir belki ama…"
+    },
+    {
+      "id": 45,
+      "model": "싱클레어",
+      "content": "G-gidip onu çağırayım mı? Ama şey… sanırım salı batırmaya çalışan Deniz Dehşetleriyle çoktan savaşıyordur…"
+    },
+    {
+      "id": 46,
+      "content": "Demek... kendi başımızın çaresine bakacağız..."
+    },
+    {
+      "id": 47,
+      "content": "Hımm… belki buradan geçmek için kullanabileceğim bir Identity Kartı ya da E.G.O vardır."
+    },
+    {
+      "id": 48,
+      "content": "Peki hangisi...?"
+    },
+    {
+      "id": 49,
+      "model": "단테",
+      "content": "<... Ha?>"
+    },
+    {
+      "id": 50,
+      "place": -1,
+      "content": "Tam tanıdık bir soruyu düşünürken, görüş alanıma soluk, siyah bir parıltı girdi ve ardından bakışlarımı yuttu."
+    },
+    {
+      "id": 51,
+      "content": "Bu ne bir sezgi ne de bir ilham... O ani farkındalık parıltılarından farklı."
+    },
+    {
+      "id": 52,
+      "content": "Ve… zaman zaman aklıma gelen o günün yıldızı da değil."
+    },
+    {
+      "id": 53,
+      "content": "Saati her çevirdiğimde gördüğüm o korkunç kapı da değil."
+    },
+    {
+      "id": 54,
+      "content": "Görmeme izin verilmeyen o şekilsiz ve karanlık boşluk. Zayıf bir ses—bir fısıltı—onu yarıp geçiyor."
+    },
+    {
+      "id": 55,
+      "content": "Ve o yarıktan sızan bir ışık görüyorum."
+    },
+    {
+      "id": 56,
+      "content": "Yarığa doğru uzanıyorum ve gördüğüm şey…"
+    },
+    {
+      "id": 57,
+      "content": "… çok ama çok sıcak bir bakıştan doğmuş Skadi."
+    },
+    {
+      "id": 58,
+      "model": "단테",
+      "content": "<Skadi…?>"
+    },
+    {
+      "id": 59,
+      "content": "Güçlü imgeler dalgalar gibi üzerime çarpıyor."
+    },
+    {
+      "id": 60,
+      "content": "Kılıç kuşanan, sendeleyen dansçı Skadi."
+    },
+    {
+      "id": 61,
+      "content": "Dalgalanan saçlarını savuran Skadi."
+    },
+    {
+      "id": 62,
+      "content": "Ve alçak bir sesle mırıldanan şarkıcı Skadi."
+    },
+    {
+      "id": 63,
+      "content": "Algının sınırlarının ötesinde, Skadi'nin varlığı zihnime kazındı."
+    },
+    {
+      "id": 64,
+      "content": "Bu okyanusa özgü, gelgitli gücü zapt edip kontrol edebilecek Sinner ise..."
+    },
+    {
+      "id": 65,
+      "place": "Iberia'nın Gözü, Giriş",
+      "model": "아미야",
+      "content": "Dante, iyi misin?"
+    },
+    {
+      "id": 66,
+      "model": "단테",
+      "content": "<… İyiyim. Ve sanırım Skadi'ye haber göndermemize gerek kalmayacak.>"
+    },
+    {
+      "id": 67,
+      "model": "아미야",
+      "content": "Ha? Ne...?"
+    },
+    {
+      "id": 68,
+      "model": "단테",
+      "content": "<Hey, Ishmael. Bu E.G.O'yu daha önce hiç kullanmadım ama… bana güvenip onu kabul etmene ihtiyacım var.>"
+    },
+    {
+      "id": 69,
+      "model": "이스마엘",
+      "content": "Ne? Bir E.G.O mu?"
+    },
+    {
+      "id": 70,
+      "content": "Sessizce başımı sallıyorum."
+    },
+    {
+      "id": 71,
+      "model": "이스마엘",
+      "content": "Eh... o E.G.O'larla hiç deneme yapma şansımız olmuyor zaten. Her neyse... görünüşe göre yöneticimiz bir çözüm bulmuş."
+    },
+    {
+      "id": 72,
+      "content": "Şaşkınlığı kısa sürüyor."
+    },
+    {
+      "id": 73,
+      "content": "Öne doğru adım atmadan önce kaygısız bir kahkaha atıyor ve gürzünü cesurca bir kez çeviriyor."
+    },
+    {
+      "id": 74,
+      "model": "이스마엘",
+      "content": "Yani, olabilecek en kötü şey ne ki? Corrode olmak mı?"
+    },
+    {
+      "id": 75
+    },
+    {
+      "id": 76,
+      "model": "싱클레어",
+      "content": "Öhh, öhhh!? D-deniz fenerindeki çatlaklar büyüyor!"
+    },
+    {
+      "id": 77,
+      "model": "아이린",
+      "content": "Sanırım kapıyı açmak yerine yok etti…"
+    },
+    {
+      "id": 78,
+      "model": "단테",
+      "content": "<Ü-üzgünüm, bu kadar güçlü olacağını düşünmemiştim.>"
+    },
+    {
+      "id": 79,
+      "model": "이스마엘",
+      "content": "Eh, kapı açıldı işte. Ne bekliyoruz?"
+    },
+    {
+      "id": 80,
+      "model": "아이린",
+      "content": "Hayır, yani, ne… az önceki şey neydi—o senin—"
+    },
+    {
+      "id": 81,
+      "model": "이스마엘",
+      "content": "Ne, bir anda farklı bir kıyafete bürünüp farklı bir kişilik kuşandığım kısım mı?"
+    },
+    {
+      "id": 82,
+      "model": "아이린",
+      "content": "Evet, o!"
+    },
+    {
+      "id": 83,
+      "model": "돈키호테",
+      "content": "Öhöm, o şey…!"
+    },
+    {
+      "id": 84,
+      "model": "이상",
+      "content": "Bu… son derece büyüleyici. Mephistopheles'in aynası olmaksızın burada bir E.G.O'nun çekilebilmesi…"
+    },
+    {
+      "id": 85,
+      "model": "단테",
+      "content": "<Sanırım... Amiya'nın bilinçaltına bağlandım.>"
+    },
+    {
+      "id": 86,
+      "model": "단테",
+      "content": "<Tuhaf, yabancı bir ışık vardı ve Amiya'nın anılarına ve deneyimlerine bağlı duygularını gördüm. Ben de... onlara uzandım."
+    },
+    {
+      "id": 87,
+      "model": "아미야",
+      "content": "Benim… bilinçaltım mı?"
+    },
+    {
+      "id": 88,
+      "model": "단테",
+      "content": "<İşe yarayacağına dair bir his vardı içimde… önce sormadan içine baktığım için özür dilerim.>"
+    },
+    {
+      "id": 89,
+      "model": "단테",
+      "content": "<Ama Skadi ile ilgili şeyler dışında hiçbir şey görmedim. İhtiyacım olan tek şey, Skadi denen varlığı anlamak için kullanılabilecek anılar ve duygulardı.>"
+    },
+    {
+      "id": 90,
+      "model": "아미야",
+      "content": "Sorun değil. Zor durumların üstesinden gelmek için başkalarının anılarından ve duygularından güç alma konusunda benim de deneyimim var."
+    },
+    {
+      "id": 91,
+      "model": "아미야",
+      "content": "Belki de… benden de bir şeyler çekebilmenin sebebi buydu, Dante?"
+    },
+    {
+      "id": 92,
+      "model": "파우스트",
+      "content": "En uygun varsayım budur; özellikle de işleyiş ilkelerini incelemenin imkânsız olduğu bir durumda."
+    },
+    {
+      "id": 93,
+      "model": "메이어스",
+      "content": "……."
+    },
+    {
+      "id": 94,
+      "model": "메이어스",
+      "content": "Demek buna ‘E.G.O’ deniyor?"
+    },
+    {
+      "id": 95,
+      "model": "돈키호테",
+      "content": "Doğrudur! Elbette, Limbus Company'nin E.G.O'su, kişinin kendi içinden filizlenen diğer E.G.O türünden oldukça farklıdır—"
+    },
+    {
+      "id": 96,
+      "model": "파우스트",
+      "content": "Bu kadarı yeterli. Yabancılara daha fazla bilgi sızdırılmamalıdır."
+    },
+    {
+      "id": 97,
+      "model": "돈키호테",
+      "content": "Y-yine de genç Mayors ve genç Amiya'nın bunu öğrenmesinde bir sakınca yoktur…"
+    },
+    {
+      "id": 98,
+      "model": "오티스",
+      "content": "Bu kez şu aptala katılıyorum. Engizisyoncu bir binanın dış duvarını delen top mermileri kullandı—hatta birkaç tane—ve Baş bu tabu ihlalinin ardından peşine düşmedi. Burası açıkça… Şehir değil."
+    },
+    {
+      "id": 99,
+      "model": "히스클리프",
+      "content": "Hiçbir şey söyleyemediği için sızlanıp yakınmasını dinlemektense, bırakalım da içini döksün, daha iyi değil mi?"
+    },
+    {
+      "id": 100,
+      "model": "파우스트",
+      "content": "... İkna oldum."
+    },
+    {
+      "id": 101,
+      "model": "파우스트",
+      "content": "O hâlde istediğiniz gibi yapın."
+    },
+    {
+      "id": 102,
+      "content": "Faust'un yanıtı neredeyse küsmüş gibi geliyordu ama Don Quixote yine de hemen Irene ve Mayors'a E.G.O hakkında nutuk çekmeye başladı…"
+    },
+    {
+      "id": 103,
+      "content": "... Ancak uzaktan gelen ıslak, sürünme sesi herkesi diken üstünde tuttuğu için kimsenin ona kulak verecek hâli yoktu."
+    },
+    {
+      "id": 104,
+      "model": "아이린",
+      "content": "Bunu sonra yapsak olmaz mı? Temizlememiz gereken bir şeyler var."
+    },
+    {
+      "id": 105,
+      "model": "메이어스",
+      "content": "Demek kapının ardında daha fazla Deniz Dehşeti varmış…"
+    },
+    {
+      "id": 106,
+      "model": "단테",
+      "content": "<Sanırım denizdeki tüm Deniz Dehşetleri Skadi'nin etrafında toplanıyor.>"
+    },
+    {
+      "id": 107,
+      "model": "단테",
+      "content": "<Bu da önümüzdeki tek engelin hâlâ deniz feneri civarında oyalanan Deniz Dehşetleri olduğu anlamına geliyor.>"
+    },
+    {
+      "id": 108,
+      "model": "단테",
+      "content": "<Hadi gidelim. Bu deniz fenerini geri alalım.>"
+    }
+  ]
+}

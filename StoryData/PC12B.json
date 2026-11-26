@@ -1,0 +1,441 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Masas Gemisi Güverteleri",
+      "model": "아미야",
+      "content": "Bu, Rhodes Island araştırmacısı Doctor."
+    },
+    {
+      "id": 1,
+      "model": "단테",
+      "content": "<T-tanıştığımıza memnun oldum.>"
+    },
+    {
+      "id": 2,
+      "content": "Yaşadığımız bunca şeyden sonra nihayet Rhodes Island'lı Doctor ile tanışma fırsatı bulduğumda, yalnızca ismine bakarak zihnimde bambaşka bir imaj oluşturduğumu fark ettim."
+    },
+    {
+      "id": 3,
+      "content": "Yi Sang, Faust ya da… LCE'den Hohenheim gibi biri olacağını düşünüyordum."
+    },
+    {
+      "id": 4,
+      "content": "Ama… ilk izlenimim, bir K Corp. çalışanıyla tanıştığımda hissettiğime benziyordu."
+    },
+    {
+      "id": 5,
+      "model": "박사",
+      "content": "Saat az önce… tik-tak dedi…"
+    },
+    {
+      "id": 6,
+      "model": "아미야",
+      "content": "Bu da Limbus Company'de bir yönetici olan Dante. Az önceki tik-tak sesi “tanıştığımıza memnun oldum” demekti."
+    },
+    {
+      "id": 7,
+      "model": "박사",
+      "content": "P...peki."
+    },
+    {
+      "id": 8,
+      "model": "박사",
+      "content": "Amiya'ya eşlik ettiğiniz için teşekkürler. Dürüst olmak gerekirse sınırda ayrı düştüğümüzde epey endişelenmiştim."
+    },
+    {
+      "id": 9,
+      "model": "단테",
+      "content": "<Asıl ben size ve Amiya'ya teşekkür etmeliyim. O olmasaydı gerçekten başımız büyük belaya girerdi, yani...>"
+    },
+    {
+      "id": 10,
+      "model": "박사",
+      "content": "……."
+    },
+    {
+      "id": 11,
+      "model": "아미야",
+      "content": "B-bunu bizzat tekrarlamak biraz utandırıcı."
+    },
+    {
+      "id": 12,
+      "model": "홍루",
+      "content": "Dante, Bayan Amiya olmasaydı gerçekten başımızın büyük belaya gireceğini söylüyor~"
+    },
+    {
+      "id": 13,
+      "model": "그레고르",
+      "content": "Kusura bakma, Yönetici Dostum insan dili konuşamıyor da… kafana takma. Çeviriyi biz hallederiz."
+    },
+    {
+      "id": 14,
+      "model": "뫼르소",
+      "content": "Yöneticinin ‘insan dili konuşamadığını’ söylemek doğru değildir. Daha isabetli bir değerlendirme, yöneticinin sözlü iletişim de dahil olmak üzere sesli iletişim araçlarına erişemediğini; ancak bir saatin birden fazla ibresinin—saniye ibrelerinin, yelkovanların—tik-taklarına benzer bir ölçekte algılanabilecek çoklu ses tekrarları üretebildiğini belirtmek olacaktır."
+    },
+    {
+      "id": 15,
+      "model": "단테",
+      "content": "<Bilmiyorum, Meursault'nun bunu ifade etme biçimi kulağa… daha kötü geliyor sanki…>"
+    },
+    {
+      "id": 16,
+      "model": "켈시",
+      "content": "Endişelenmeyin. Yalnızca tek bir kişinin çevrilmesi gerektiğinde bu zor bir görev değildir."
+    },
+    {
+      "id": 17,
+      "model": "켈시",
+      "content": "Doctor, planın sonraki adımlarına geçelim."
+    },
+    {
+      "id": 18,
+      "model": "단테",
+      "content": "<Sonraki adımlar mı?>"
+    },
+    {
+      "id": 19,
+      "model": "박사",
+      "content": "Limbus Company'nin çabaları sayesinde Masas gemisinin tam koordinatlarını elde ettik ve güverteleri kolaylıkla ele geçirdik."
+    },
+    {
+      "id": 20,
+      "model": "박사",
+      "content": "Ancak, Derinlik Piskoposu olduğundan şüphelenilen Fabius ve müritleri, kendilerini köprünün kontrol odasına barikat kurup kapandılar."
+    },
+    {
+      "id": 21,
+      "model": "박사",
+      "content": "Saklanıyor gibi görünseler de bizi tuzağa çekmeye çalıştıklarına inanıyorum."
+    },
+    {
+      "id": 22,
+      "model": "오티스",
+      "content": "Yani başka bir yerden takviye çağırıp bizi kıskaç harekâtıyla tuzağa düşürmeden önce köprüye girmemizi mi bekliyorlar?"
+    },
+    {
+      "id": 23,
+      "model": "박사",
+      "content": "Onun gibi bir şey. ‘Başka bir yer’ büyük olasılıkla denizdir, zira takviye güçleri muhtemelen daha fazla Deniz Dehşeti olacaktır."
+    },
+    {
+      "id": 24,
+      "model": "아이린",
+      "content": "Fabius bir Seaborn. Ve okyanus, onun türünün çağrısına yanıt verecektir."
+    },
+    {
+      "id": 25,
+      "model": "박사",
+      "content": "Limbus Company ve Irene köprüye ilerleyip Fabius'u etkisiz hale getirecek. Amiya ve ben destek sağlamak ve köprü içindeki durumu tespit etmek için size eşlik edeceğiz."
+    },
+    {
+      "id": 26,
+      "model": "박사",
+      "content": "Bu sırada Kal’tsit ve diğer operatörler, geminin dış kısmında önceden belirlenmiş noktalarda bekleyecekler. Köprü içindeki Derinlik Kilisesi'ni alt etmeyi başaramadan Deniz Dehşetleri tarafından kuşatılmaktan kaçınmak istiyorum."
+    },
+    {
+      "id": 27,
+      "model": "오티스",
+      "content": "Gemiyi onarmaya çalışırken doğrudan köprüye çıkan birkaç giriş noktası gözlemledim."
+    },
+    {
+      "id": 28,
+      "model": "오티스",
+      "content": "Gücünüz tüm bu noktaları kapatmaya yetecek kadar kalabalık görünmüyor."
+    },
+    {
+      "id": 29,
+      "model": "박사",
+      "content": "Burada pek çok giriş noktası olduğu doğru, ancak her birini koruyan güçlere ihtiyacımız yok. Özellikle burada—koridor dar, uzun ve düz, bu yüzden…"
+    },
+    {
+      "id": 30,
+      "model": "오티스",
+      "content": "… Bana mantıklı geliyor. Peki ya burası? Güçlerinizi tek bir kontrol noktasına gereğinden fazla yoğunlaştırmadığınızdan emin misiniz?"
+    },
+    {
+      "id": 31,
+      "model": "박사",
+      "content": "Ah, bir bakalım. Ama yakından bakınca…"
+    },
+    {
+      "id": 32,
+      "model": "그레고르",
+      "content": "Görünüşe göre komutan Outis sonunda kendi ortamına kavuştu."
+    },
+    {
+      "id": 33,
+      "model": "그레고르",
+      "content": "Sorun var mı, Yönetici Dostum?"
+    },
+    {
+      "id": 34,
+      "model": "단테",
+      "content": "<Dürüst olmak gerekirse neden bahsettikleri hakkında hiçbir fikrim yok…>"
+    },
+    {
+      "id": 35,
+      "model": "아미야",
+      "content": "Gerçekten mi? Az önce Sinner'lara komuta ettiğinizi gördüm. Emir vermekte ve stratejik kararlar almakta oldukça usta görünüyordunuz…"
+    },
+    {
+      "id": 36,
+      "model": "켈시",
+      "content": "Doğrusu, anlık stratejik emirler vermekte ve düşmanlarındaki sömürülebilir zayıflıklar ile örüntüleri tespit etmekte oldukça ustalar."
+    },
+    {
+      "id": 37,
+      "model": "켈시",
+      "content": "Ancak Doctor ve bu yabancı, temelde farklı alanlarda faaliyet gösteriyorlar. Daha fazla açıklamaya gerek yok."
+    },
+    {
+      "id": 38,
+      "model": "파우스트",
+      "content": "Katılıyorum. Strateji geliştirmenin bu özel yönü Yönetici Dante'nin yükümlülüklerinden biri değildir; ve bu tür unsurlara dahil olma ihtimali olsa bile, bunu yapmak için henüz çok erken olabilir."
+    },
+    {
+      "id": 39,
+      "model": "켈시",
+      "content": "... Öyle mi."
+    },
+    {
+      "id": 40,
+      "model": "파우스트",
+      "content": "Öyledir. En azından Faust'un yargısı bu yöndedir."
+    },
+    {
+      "id": 41,
+      "model": "히스클리프",
+      "content": "… Ne saçmalıyor bunlar?"
+    },
+    {
+      "id": 42,
+      "model": "아이린",
+      "content": "Ben de tam onu soracaktım."
+    },
+    {
+      "id": 43,
+      "model": "단테",
+      "content": "<Bilmiyorum… Hiçbir fikrim yok.>"
+    },
+    {
+      "id": 44,
+      "content": "Doctor ile plan hakkındaki tartışmasını bitiren Outis, asık bir yüzle geri döndü."
+    },
+    {
+      "id": 45,
+      "model": "단테",
+      "content": "<Ha? Planda bir sorun mu var?>"
+    },
+    {
+      "id": 46,
+      "model": "오티스",
+      "content": "… Hayır. Planda hiçbir sorun yoktu."
+    },
+    {
+      "id": 47,
+      "model": "오티스",
+      "content": "Belli bir düzeyde yetkinlik bekliyordum ama beklentilerimin çok ötesinde, etkileyiciydiler."
+    },
+    {
+      "id": 48,
+      "model": "로쟈",
+      "content": "Cidden mi? O kadar iyi, ha?"
+    },
+    {
+      "id": 49,
+      "model": "오티스",
+      "content": "Görev başındaki günlerimi düşündüğümde bile… onun gibileri pek aklıma gelmiyor."
+    },
+    {
+      "id": 50,
+      "model": "히스클리프",
+      "content": "Tamam, demek ki güvenilirler. Benim için yeterli. Strateji kurmanız bittiyse, hadi işimize bakalım."
+    },
+    {
+      "id": 51,
+      "model": "이상",
+      "content": "Peki ya siz, Bayan Mayors? Bizi bekleyen şeyle yüzleşmek ağır gelecekse, peşimizden gelmenize gerek yok."
+    },
+    {
+      "id": 52,
+      "model": "메이어스",
+      "content": "Zaten burada kalmaya karar verdim."
+    },
+    {
+      "id": 53,
+      "model": "아미야",
+      "content": "Doctor güvenli bölgelerin nerede olduğu konusunda size gerçek zamanlı bilgi verecek. O yüzden... lütfen o iletişim cihazını yanınızdan ayırmayın."
+    },
+    {
+      "id": 54,
+      "model": "메이어스",
+      "content": "Ayırmam."
+    },
+    {
+      "id": 55,
+      "model": "메이어스",
+      "content": "Şey, eğer İhtiyar—"
+    },
+    {
+      "id": 56,
+      "model": "홍루",
+      "content": "Yapmamızı istediğiniz bir şey mi var?"
+    },
+    {
+      "id": 57,
+      "model": "메이어스",
+      "content": "Şey... yok, bir şey değil."
+    },
+    {
+      "id": 58,
+      "model": "박사",
+      "content": "... Ona söylemek istediğiniz bir şey olursa, iletişim cihazından bize istediğiniz zaman ulaşın."
+    },
+    {
+      "id": 59,
+      "model": "박사",
+      "content": "Bunu olabildiğince barışçıl bir şekilde çözmenin bir yolunu bulacağız, ama eğer müzakereler çökerse..."
+    },
+    {
+      "id": 60,
+      "model": "메이어스",
+      "content": "Evet. Ne demek istediğinizi anlıyorum, Doctor."
+    },
+    {
+      "id": 61,
+      "model": "메이어스",
+      "content": "Dikkatli olun, herkes."
+    },
+    {
+      "id": 62,
+      "model": "단테",
+      "content": "<…….>"
+    },
+    {
+      "id": 63,
+      "content": "Mayors'ı yarım kalan cümlesiyle geride bırakarak..."
+    },
+    {
+      "id": 64,
+      "content": "... Rhodes Island ekibini takip ederek köprüye girdik."
+    },
+    {
+      "id": 65,
+      "place": "Masas Gemisi Köprü İçi",
+      "content": "Köprü her zamanki gibi şatafatlı bir şekilde süslenmişti."
+    },
+    {
+      "id": 66,
+      "content": "İki yanında kapüşonlu müritleri ve Deniz Dehşetleri olan Fabius, bizi nazik bir gülümsemeyle karşıladı."
+    },
+    {
+      "id": 67,
+      "model": "파비우스",
+      "content": "Hoş geldiniz."
+    },
+    {
+      "id": 68,
+      "model": "돈키호테",
+      "content": "Nezaketini hakikaten takdir etmiştim… Lakin ne diye bize zarar vermeye cüret ettin?!"
+    },
+    {
+      "id": 69,
+      "model": "파비우스",
+      "content": "Şüpheleriniz elbette haklı. Ama sizden geriye dönüp düşünmenizi rica ediyorum."
+    },
+    {
+      "id": 70,
+      "model": "파비우스",
+      "content": "Eğer o zaman gerçekten size zarar vermek istediğimize inanıyorsanız... Faro Muerto'da geçirdiğiniz o tek huzurlu geceyi nasıl açıklardınız?"
+    },
+    {
+      "id": 71,
+      "model": "파비우스",
+      "content": "Ben—biz—size asla zarar vermek istemedik; ne o zaman ne de şimdi."
+    },
+    {
+      "id": 72,
+      "model": "그레고르",
+      "content": "Hıh. Bizi korkaklar gibi sırtımızdan bıçaklamanızın üzerinden bir gün bile geçmeden buna inanmamızı mı bekliyorsun?"
+    },
+    {
+      "id": 73,
+      "model": "파비우스",
+      "content": "Arzumuz her zaman aynıydı. Biz yalnızca denizlerde özgürce dolaşma hürriyetini yetkin, iyi kalpli ruhlara sunmak istedik."
+    },
+    {
+      "id": 74,
+      "model": "히스클리프",
+      "content": "Baksana ahbap, bizi bir çeşit deniz canavarına dönüştürmeye çalıştığını bal gibi biliyoruz!"
+    },
+    {
+      "id": 75,
+      "model": "파비우스",
+      "content": "\"Canavar\" yalnızca bir isimdir. Varlığın özü, ona takılan etiket ne olursa olsun değişmez."
+    },
+    {
+      "id": 76,
+      "model": "파비우스",
+      "content": "Denizle bir olun, yaşamın sonsuz döngüsüyle bir olun... ve bir gün yanlış anlamalarınız son bulacak, bizi anlayacaksınız."
+    },
+    {
+      "id": 77,
+      "model": "박사",
+      "content": "……."
+    },
+    {
+      "id": 78,
+      "model": "박사",
+      "content": "Görünüşe göre... aramızdaki bu çatışma... kaçınılmaz olacak."
+    },
+    {
+      "id": 79,
+      "content": "Fabius'un elini kaldırdığını gördüğüm an Identity Kartlarını çıkardım."
+    },
+    {
+      "id": 80,
+      "content": "Doctor da hazırlıklarını tamamlamış görünüyordu; Amiya ile birlikte Fabius'un karşısında yerlerini aldılar."
+    },
+    {
+      "id": 81,
+      "model": "아미야",
+      "content": "Geliyorlar! Herkes hazır olsun!"
+    },
+    {
+      "id": 82,
+      "model": "박사",
+      "content": "... Ne kadar sürerse sürsün, onları burada tamamen durduralım."
+    },
+    {
+      "id": 83,
+      "content": "Stratejik dizilişleri, kayıpları mutlak asgariye indirmeyi önceliklendiriyordu…"
+    },
+    {
+      "id": 84,
+      "content": "... Emirleri korumayı, savunmayı hedefliyordu ve birlikleri de bu emirlere hızla uyuyordu."
+    },
+    {
+      "id": 85,
+      "content": "Rhodes Island'ın operasyonu kesinlikle etkileyiciydi, ama... bizim tarzımız pek de bu değil."
+    },
+    {
+      "id": 86,
+      "content": "Tek yapabileceğim Sinner'lara güvenmek ve onları ileriye sürmek."
+    },
+    {
+      "id": 87,
+      "content": "Bizim tarzımız..."
+    },
+    {
+      "id": 88,
+      "model": "단테",
+      "content": "<... Sizi ne kadar biçerlerse biçsinler, geri getireceğime güvenin.>"
+    },
+    {
+      "id": 89,
+      "model": "단테",
+      "content": "<Silip süpürelim şunları.>"
+    }
+  ]
+}

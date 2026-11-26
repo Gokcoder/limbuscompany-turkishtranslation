@@ -1,0 +1,602 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Projeksiyon Odası, 14. Bölge",
+      "model": "에즈라먼지",
+      "content": "*hıh* Azıcık daha, şu lanet şeyi paramparça edebiliriz sanırım ama..."
+    },
+    {
+      "id": 1,
+      "model": "이스마엘다침",
+      "content": "Evet ama tam bir açık yakaladığımız anda o devasa savaşçı gerçekliğe girip çıkarken tek bir şeye odaklanmak gerçekten zor..."
+    },
+    {
+      "id": 2,
+      "model": "이스마엘다침",
+      "content": "*of* Şunlardan sadece <i>birinden</i> kurtulabilseydik işimiz çok daha kolay olurdu."
+    },
+    {
+      "id": 3,
+      "content": "Savaş, Sinners'ı her zamankinden daha fazla yıpratıyor gibiydi."
+    },
+    {
+      "id": 4,
+      "content": "Karşımızda aşılamaz bir düşman olduğundan değildi; yanından bile geçmezdi. Üstelik Ezra ve Aeng-du da bize yardım etmek için buradaydı."
+    },
+    {
+      "id": 5,
+      "content": "Ama..."
+    },
+    {
+      "id": 6,
+      "model": "히스클리프다침2",
+      "content": "Kahretsin! Hâlâ akıllanmadılar mı? Pes etme vakitleri gelmedi mi artık?!"
+    },
+    {
+      "id": 7,
+      "model": "히스클리프다침2",
+      "content": "Hey, sakın yine tabanları yağlayıp kaçmaya kalkma...!"
+    },
+    {
+      "id": 8,
+      "model": "그레고르다침",
+      "content": "Şu koca kılıçlı herif bizi fena benzetiyor ama... bu Distortion'ı çözmenin anahtarı o mu, bilmiyorum...!"
+    },
+    {
+      "id": 9,
+      "model": "히스클리프다침2",
+      "content": "Pek de seçeneğimiz yok, değil mi? Çıkışımız kapalı ve savaşın ortasında durup strateji de yapamayız..."
+    },
+    {
+      "id": 10,
+      "place": "Çarpık Butter Sokağı, 14. Bölge",
+      "content": "Savaş alanı sürekli N Şirketi ile S Şirketi arasında gidip gelip parlarken ne projektöre ne de o devasa kılıcı korkutucu bir güçle savuran Im Gyeong-eop'a odaklanacak nefes alma alanımız vardı."
+    },
+    {
+      "id": 11,
+      "place": "Projeksiyon Odası, 14. Bölge",
+      "content": "Üstelik..."
+    },
+    {
+      "id": 12,
+      "model": "뉴김삿갓",
+      "content": "... Hıh!"
+    },
+    {
+      "id": 13,
+      "model": "에즈라먼지",
+      "content": "Aeng-du! Git, onun arkasını da kolla!"
+    },
+    {
+      "id": 14,
+      "model": "뉴앵두",
+      "content": "Emredersiniz!"
+    },
+    {
+      "id": 15,
+      "content": "... N Şirketi üzerimize çok fazla adam gönderiyordu."
+    },
+    {
+      "id": 16,
+      "content": "Başta bu kadar kalabalık değillerdi ama Yuva'ya bu kadar yakın bir bölgede çalışan kayıplarının aniden artması, N Şirketi'ne konumumuzu belli etmiş gibiydi."
+    },
+    {
+      "id": 17,
+      "content": "... Bundan nasıl kurtulacağız?"
+    },
+    {
+      "id": 18,
+      "model": "단테",
+      "content": "<... Faust, Outis? Bana bir akıl verin.>"
+    },
+    {
+      "id": 19,
+      "content": "Hakkında bu kadar az şey bildiğim bir durumu çözmek için kafa patlatmayı bırakıp, sahada muhtemelen daha deneyimli olan Sinners'a güvenmeye karar verdim."
+    },
+    {
+      "id": 20,
+      "model": "단테",
+      "content": "<Öncelikle, N Şirketi'nin peşimize taktığı bu bitmek bilmeyen takviyelerle başa çıkmanın bir yolu olup olmadığını bilmem gerek.>"
+    },
+    {
+      "id": 21,
+      "model": "단테",
+      "content": "<İkincisi... Im Gyeong-eop'u yenmek ya da şu projektörü yok etmek bu Distortion olgusunu sona erdirecek mi?>"
+    },
+    {
+      "id": 22,
+      "model": "오티스다침",
+      "content": "Açık konuşmama izin verirseniz, Baş Yönetici... Mevcut gücümüzün, düşman takviyelerinin şu anki hızına yetişmesi pek olası değil."
+    },
+    {
+      "id": 23,
+      "model": "오티스다침",
+      "content": "Bu savaş alanı yalnızca düşman kalesinin hemen dibinde olmakla kalmıyor, aynı zamanda tek bir düşman dalgasını bile etkisiz hale getirmeyi zorlaştıran o tuhaf makine gibi öngörülemez bir değişken de var."
+    },
+    {
+      "id": 24,
+      "model": "오티스다침",
+      "content": "... Kötü haber getirmekten nefret ederim ama tek çıkışı olan bir savaş alanında sıkışıp kaldık ve düşman o çıkışı çoktan kapattı; kendi takviyelerimiz olmadan bu çıkmazdan galip çıkmamız pek mümkün görünmüyor."
+    },
+    {
+      "id": 25,
+      "model": "단테",
+      "content": "<... Evet. Bana da öyle geliyor.>"
+    },
+    {
+      "id": 26,
+      "model": "단테",
+      "content": "<Ama belki en azından Distortion olgusunu etkisiz hale getirebilirsek...>"
+    },
+    {
+      "id": 27,
+      "model": "파우스트다침",
+      "content": "... Faust..."
+    },
+    {
+      "id": 28,
+      "model": "파우스트다침",
+      "content": "... çıkış yolumuz olarak Derinlikler Zindanı'na girmeyi öneriyor."
+    },
+    {
+      "id": 29,
+      "model": "단테",
+      "content": "<Derinlikler Zindanı mı...? Ama Distortion ile konuşamıyorken bile içeri nasıl girebilirim ki—>"
+    },
+    {
+      "id": 30,
+      "model": "단테",
+      "content": "<... Bir dakika, belki...>"
+    },
+    {
+      "id": 31,
+      "content": "LCE'deki LCB Düzenli Kontrolü sırasında..."
+    },
+    {
+      "id": 32,
+      "place": "LCE Araştırma Ekibi\\nLab. Bölümü, Geçmiş",
+      "model": "알리사",
+      "content": "<i>Tek yapman gerekenin, Distortion'ının önündeki o notta yazanları okumak olduğunu söylüyor. Görünüşe göre bir tür... şifreymiş.</i>"
+    },
+    {
+      "id": 33,
+      "place": "Projeksiyon Odası, 14. Bölge",
+      "model": "단테",
+      "content": "<Doğru ya... Anahtar kelimeler!>"
+    },
+    {
+      "id": 34,
+      "content": "Bu, Mekân-tipi bir Distortion gibi görünüyor... Yani o parlak ışıklar bizi nereye götürürse götürsün, ister N Şirketi ister S Şirketi'nin çarpık bir karikatürü olsun, hâlâ onun menzili içindeyiz."
+    },
+    {
+      "id": 35,
+      "content": "Başka bir deyişle... doğru anahtar kelimelere sahip olduğum sürece, menzilinin herhangi bir yerinden onun Derinlikler Zindanı'na bir giriş açabilirim."
+    },
+    {
+      "id": 36,
+      "model": "단테",
+      "content": "<P-peki, bu Distortion için anahtar kelimeler neler o zaman?>"
+    },
+    {
+      "id": 37,
+      "content": "O zamanlar Hohenheim kendi Distortion'ı için gerekli anahtar kelimeleri bize vermişti ama bu sefer... onları kendimiz bulmak zorundaydık."
+    },
+    {
+      "id": 38,
+      "model": "단테",
+      "content": "<İlk olarak, bunlardan biri \"fotoğraf\" olmalı. Tüm bu olgu boyunca açıkça mevcuttu.>"
+    },
+    {
+      "id": 39,
+      "model": "이상다침",
+      "content": "Müsaadenizle... Belki \"Deneyim\" bunlardan biri olabilir."
+    },
+    {
+      "id": 40,
+      "content": "Yi Sang, savaştan kısaca arka saflara çekilerek kendi fikrini ortaya attı."
+    },
+    {
+      "id": 41,
+      "model": "이상다침",
+      "content": "Bıraktığı her izi lekeleyen, deneyimlere yönelik alttan alta bir saplantı mevcut; bu, onun Distortion'ına yol açan şeyle mutlaka bir bağa sahip olmalı."
+    },
+    {
+      "id": 42,
+      "model": "파우스트다침",
+      "content": "Deneyim... Kavram tek başına... somutluktan yoksun."
+    },
+    {
+      "id": 43,
+      "model": "파우스트다침",
+      "content": "Daha somut bir şey olmalı... Hem \"deneyim\" ile eş anlamlı olup hem de saplantısının çekirdeğini oluşturan N Şirketi teknolojisiyle bağını koruyan bir şey."
+    },
+    {
+      "id": 44,
+      "model": "단테",
+      "content": "<Konserve Deneyim mi?>"
+    },
+    {
+      "id": 45,
+      "model": "파우스트다침",
+      "content": "... Büyük olasılıkla, diye düşünüyor Faust."
+    },
+    {
+      "id": 46,
+      "model": "단테",
+      "content": "<Tamam, o zaman... Fotoğraf, Konserve Deneyim...?>"
+    },
+    {
+      "id": 47,
+      "model": "이상다침",
+      "content": "... Henüz bir şey vuku bulmuş gibi görünmüyor."
+    },
+    {
+      "id": 48,
+      "content": "... Gerçekten de bir şey olmamıştı ama hissedebiliyordum."
+    },
+    {
+      "id": 49,
+      "place": "Karanlık Oda, 14. Bölge, Geçmiş",
+      "model": "단테",
+      "content": "<i><Konserve Deneyim yapmak için kullandıkları fotoğraflar bunlar mı?></i>"
+    },
+    {
+      "id": 50,
+      "model": "단테",
+      "content": "<Demek o tuhaf his buymuş... O kelimeyi söylemek Distortion'ı sarstı ve o dalgalanma etkisine neden oldu.>"
+    },
+    {
+      "id": 51,
+      "content": "Ama Derinlikler Zindanı'nı zorla açmak için açıkça yeterli değildi... Başka kaç anahtar kelime olabilirdi?"
+    },
+    {
+      "id": 52,
+      "place": "Projeksiyon Odası, 14. Bölge",
+      "model": "뉴김삿갓",
+      "content": "... Karalamalar."
+    },
+    {
+      "id": 53,
+      "model": "싱클레어다침",
+      "content": "Efendim?"
+    },
+    {
+      "id": 54,
+      "model": "뉴김삿갓",
+      "content": "Ah, ben hepimiz sırayla onun Distortion'a uğramasına neyin sebep olabileceğini paylaşıyoruz sanmıştım."
+    },
+    {
+      "id": 55,
+      "model": "뉴김삿갓",
+      "content": "Sizlerin birbiri ardına kendi payınıza düşeni söyleme şeklinize bakınca, bunun bir tür Zen bilmecesi olduğunu düşündüm."
+    },
+    {
+      "id": 56,
+      "model": "싱클레어다침",
+      "content": "Şey... Zen bilmecesi değil, hayır... Peki \"karalamalar\" nereden çıktı?"
+    },
+    {
+      "id": 57,
+      "model": "뉴김삿갓",
+      "content": "Bakın, işte kaytarmanın nimetlerinden yararlanırken her türlü sıradan şey çok daha ilginç niteliklere bürünür, hatta bazen başka yere odaklanmış gözlere görünmeyen sırları bile açığa çıkarır."
+    },
+    {
+      "id": 58,
+      "model": "뉴김삿갓",
+      "content": "Söz gelimi bizim ilgi odağımızdaki kişiyi ele alalım: kasabanın bu bölgesinde elinde dudak uçuklatacak kadar pahalı bir fotoğraf makinesiyle öyle dikkat çekici bir şekilde dolaşıyormuş ki, bilgi almak için hafifçe yokladığım her dükkân sahibinin onun hakkında anlatacak hikâyeleri vardı."
+    },
+    {
+      "id": 59,
+      "model": "뉴김삿갓",
+      "content": "Her hikâye, bir zamanlar azimli olan bu adamın uzun destanına yeni bir yön ekledi: yapabilirim tavrına, kendi ayakları üzerinde durma konusunda tekinsiz bir yeteneğe ve Yuva'da ikamet etmeye giden açık bir yola sahip bir adam; fotoğrafçılığa öylesine büyülenmiş ki sonunda tüm servetini, nihayetinde bir hevesten başka bir şey olmayan uğraşa çarçur etmiş."
+    },
+    {
+      "id": 60,
+      "model": "뉴김삿갓",
+      "content": "Ve bu, kendini döküntü bir dairenin kirasını zar zor ödeyebilen bir yoksul olarak bulana dek sürmüş."
+    },
+    {
+      "id": 61,
+      "model": "이상다침",
+      "content": "İdealinin peşinde koşarken adam hem servetini hem de gerçeklikle bağını yitirmiş."
+    },
+    {
+      "id": 62,
+      "model": "뉴김삿갓",
+      "content": "Dairesini arayıp buldum ve yazılarından birkaç karalama kâğıt parçası ele geçirdim."
+    },
+    {
+      "id": 63,
+      "model": "뉴김삿갓",
+      "content": "Çatıdan soğuk yağmur damladığında, küf ve ılık nem yerden birlikte sızdığında, zihin kaybolup gezinmeye başlar."
+    },
+    {
+      "id": 64,
+      "model": "뉴김삿갓",
+      "content": "Nihayetinde, sarhoşluktan ayırt edilemeyen bir biçimde delilik uyanır. Yoksul, kendini kaybeder."
+    },
+    {
+      "id": 65,
+      "content": "Kim'in yüzünde daha önce gördüklerimden çok daha karanlık bir gölge, gözlerinin altındaki karartıya süzüldü."
+    },
+    {
+      "id": 66,
+      "content": "Hayır—o bakışı geçmişte bir kez görmüştüm..."
+    },
+    {
+      "id": 67,
+      "content": "... Gerçi onu, suçluluk ve pişmanlıkla çarpılmış derinliklerinde yankılanan sesinde <i>duymuş</i> olduğumu söylemek daha doğru olurdu."
+    },
+    {
+      "id": 68,
+      "content": "Belki de bu Distortion'ın, buradaki sayısız insan arasından özellikle Bamboo-hatted Kim'e ilgi duymasına şaşırmamalıydım."
+    },
+    {
+      "id": 69,
+      "model": "단테",
+      "content": "<Fotoğraf, Konserve Deneyim ve... Karalamalar.>"
+    },
+    {
+      "id": 70,
+      "content": "Yapbozun son parçasını yerleştirir gibi, önümüzdeki mekân bir anlığına bükülüp parladı..."
+    },
+    {
+      "id": 71,
+      "content": "... ve Distortion'ın derinliklerine giden bir geçit açıldı."
+    },
+    {
+      "id": 72,
+      "model": "단테",
+      "content": "<Pekâlâ, o zaman...>"
+    },
+    {
+      "id": 73,
+      "model": "오티스다침",
+      "content": "Hemen arkanızda olacağız, Baş Yönetici."
+    },
+    {
+      "id": 74,
+      "model": "뉴앵두",
+      "content": "Bayan Ezra, o zaman gördüğüm şey buydu: kişinin Derinliklerine açılan kapı."
+    },
+    {
+      "id": 75,
+      "model": "에즈라먼지",
+      "content": "Vay... Bu o demek, ha? Havalı şeymiş."
+    },
+    {
+      "id": 76,
+      "model": "에즈라먼지",
+      "content": "Ama şey..."
+    },
+    {
+      "id": 77,
+      "content": "Ezra sözünü bitiremeden dikkatini tartışmamızdan tekrar savaşa yöneltmek zorunda kaldı."
+    },
+    {
+      "id": 78,
+      "content": "Sinners'ın çoğu aynı çıkmazın içindeydi. Bazıları savaştan sıyrılıp Derinlikler Zindanı'na girmeye hazırlanmayı başardı ama Hong Lu, Gregor ve diğer birkaç kişi hâlâ N Şirketi çalışanlarını oyalamakla meşguldü."
+    },
+    {
+      "id": 79,
+      "model": "그레고르다침",
+      "content": "Ngh... Şimdi kaçarsak doğrudan peşimizden içeri dalacaklar, değil mi?"
+    },
+    {
+      "id": 80,
+      "model": "홍루다침",
+      "content": "Haha... Muhtemelen?"
+    },
+    {
+      "id": 81,
+      "model": "홍루다침",
+      "content": "Bizim gibi Dante'ye zincirlenmemiş olanlar bile geçit bir kez açıldı mı oradan geçebilir, o yüzden..."
+    },
+    {
+      "id": 82,
+      "model": "그레고르다침",
+      "content": "Evet... Kendimizi daha da dar bir köşeye sıkıştırmayalım."
+    },
+    {
+      "id": 83,
+      "model": "뉴김삿갓",
+      "content": "... Onları ben oyalarım."
+    },
+    {
+      "id": 84,
+      "content": "Bunu duyan Bamboo-hatted Kim öne çıktı."
+    },
+    {
+      "id": 85,
+      "model": "뉴김삿갓",
+      "content": "Kılıç tutan kolum eskisi gibi değil ama bunun için yeterli olacaktır."
+    },
+    {
+      "id": 86,
+      "model": "뉴김삿갓",
+      "content": "Hem, uğursuz bir yere adım atıp böylesi... tuhaf bir karmaşanın içine çekilmek gibi bir niyetim pek yok. *iç çekiş*"
+    },
+    {
+      "id": 87,
+      "content": "... Gerçekten böyle mi düşünüyor?"
+    },
+    {
+      "id": 88,
+      "content": "Gözlerinde, bunun sadece arkamızı korumak için geride kalmaktan ibaret olmadığına inanmama yol açan bir şey vardı. O..."
+    },
+    {
+      "id": 89,
+      "model": "뉴료슈담배다침",
+      "content": "N.B.N."
+    },
+    {
+      "id": 90,
+      "model": "뉴김삿갓",
+      "content": "Ha?"
+    },
+    {
+      "id": 91,
+      "model": "뉴료슈담배다침",
+      "content": "Ne Berbat Numara."
+    },
+    {
+      "id": 92,
+      "model": "뉴료슈담배다침",
+      "content": "En azından samimiymiş gibi davranmaya çalış da sana inanmamız kolaylaşsın. O berbat bahanenin işe yarayacağını mı sandın?"
+    },
+    {
+      "id": 93,
+      "model": "뉴김삿갓",
+      "content": "……."
+    },
+    {
+      "id": 94,
+      "model": "뉴료슈담배다침",
+      "content": "Neyden kaçmaya çalışıyorsun, kılıç sallayan? Ödevini yapmaktan kaytarmaya çalışan bir çocuk değilsin sen."
+    },
+    {
+      "id": 95,
+      "model": "뉴김삿갓",
+      "content": "Bir Derinlikler Zindanı'na girmenin... kişiyi, Distortion'ın içine baktığı ruhsal Derinliklere götüreceğini duyduğumu hatırlıyorum."
+    },
+    {
+      "id": 96,
+      "model": "뉴김삿갓",
+      "content": "Öyleyse içeride yatan şey bizzat benimki olmalı, zira o ucubenin baktığı şey bu."
+    },
+    {
+      "id": 97,
+      "model": "히스클리프다침2",
+      "content": "Karar verilmiştir o zaman. Bizimle geliyorsun."
+    },
+    {
+      "id": 98,
+      "model": "히스클리프다침2",
+      "content": "Hakkında zırnık bilmediğimiz bir yere körlemesine dalacak değiliz, ahbap. Bize orada rehberlik et, tamam mı?"
+    },
+    {
+      "id": 99,
+      "model": "뉴김삿갓",
+      "content": "Ah, bu..."
+    },
+    {
+      "id": 100,
+      "model": "뉴료슈반담다침",
+      "content": "O işi basit tutuyor. Sen de öyle yapmayı dene."
+    },
+    {
+      "id": 101,
+      "model": "뉴료슈반담다침",
+      "content": "Yaz okumaları gibi \"ödevlerin\" sırf sen görmezden geliyorsun diye ortadan kalkmadığını zor yoldan öğrendim. Yaz tatili sona ererken bile hâlâ orada durur—tatilinin son gününü sabahlamalı bir kâbusa çevirir."
+    },
+    {
+      "id": 102,
+      "content": "Arayashiki'nin kını onaylarcasına neşeyle titreşti."
+    },
+    {
+      "id": 103,
+      "model": "뉴료슈반담다침",
+      "content": "Ertelemeyi bırak. Git \"yaz okumanı\" yap."
+    },
+    {
+      "id": 104,
+      "model": "뉴료슈반담다침",
+      "content": "Neydi o dediğin? Ödevle yüzleş, ortalamayı kurtar mıydı?"
+    },
+    {
+      "id": 105,
+      "model": "파우스트다침",
+      "content": "... \"Günahla yüzleş, E.G.O'yu kurtar.\""
+    },
+    {
+      "id": 106,
+      "model": "파우스트다침",
+      "content": "Ne de olsa şirketin çalışanlarından beklediği tavır budur."
+    },
+    {
+      "id": 107,
+      "model": "뉴김삿갓",
+      "content": "......."
+    },
+    {
+      "id": 108,
+      "model": "에즈라먼지",
+      "content": "... Git, Çömez."
+    },
+    {
+      "id": 109,
+      "model": "에즈라먼지",
+      "content": "Siz de, LCB. Hepsiyle tek başıma başa çıkabilirim."
+    },
+    {
+      "id": 110,
+      "model": "뉴김삿갓",
+      "content": "... Tek başına mı direneceksin?"
+    },
+    {
+      "id": 111,
+      "model": "에즈라먼지",
+      "content": "Hey, beni ne sanıyorsun sen? Heh, Ekip Lideri Moses'ın beni neden sizinle tek başıma göndermekte sakınca görmediğini göstereceğim."
+    },
+    {
+      "id": 112,
+      "model": "에즈라먼지",
+      "content": "İkili çalıştığımız günlerde Ekip Lideri ile benim için bu, sıradan bir haftalık canavar vakasıydı~ Onlarla tek başıma sorunsuz başa çıkabilirim."
+    },
+    {
+      "id": 113,
+      "model": "에즈라먼지",
+      "content": "Kırılma Noktası'nı nasıl halledeceğinizi görmek isterdim ama sanırım insan her şeye aynı anda sahip olamıyor."
+    },
+    {
+      "id": 114,
+      "model": "에즈라먼지",
+      "content": "Neyse~ Sanırım bunu halletmek için bizim iki OSIR Ekibi acemisine güvenmem gerekecek!"
+    },
+    {
+      "id": 115,
+      "model": "에즈라먼지",
+      "content": "Şimdi düşününce, kıdemli ekip arkadaşınız olarak bayağı sağlam bir örnek teşkil ediyorum, değil mi? Hehe."
+    },
+    {
+      "id": 116,
+      "model": "뉴김삿갓",
+      "content": "... Bundan hoşlanmadım ama..."
+    },
+    {
+      "id": 117,
+      "model": "뉴김삿갓",
+      "content": "... bu çalışan kartı göğsümden sarktığı sürece pek bir seçeneğim yok gibi görünüyor..."
+    },
+    {
+      "id": 118,
+      "content": "Kim bir iç çekişle başını salladı ve ayaklarını sürüyerek bize katıldı."
+    },
+    {
+      "id": 119,
+      "model": "뉴앵두",
+      "content": "Öncü olarak ben gideceğim."
+    },
+    {
+      "id": 120,
+      "model": "뉴앵두",
+      "content": "Ah, Akıl Hocam—dikkat edin, giriş havada süzülüyor. Adımınızı yüksekten atın, yoksa takılıp düşebilirsiniz."
+    },
+    {
+      "id": 121,
+      "model": "뉴김삿갓",
+      "content": "Bunu açıkça görebiliyorum, Aeng-du. Bu kadar endişeliysen bana bir merdiven getir bari, ne dersin?"
+    },
+    {
+      "id": 122,
+      "model": "뉴앵두",
+      "content": "... Bir tanesine ihtiyacınız var mı?"
+    },
+    {
+      "id": 123,
+      "model": "뉴김삿갓",
+      "content": "... S-sadece bir şakaydı, endişelenmene gerek yok."
+    }
+  ]
+}

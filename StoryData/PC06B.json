@@ -1,0 +1,750 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Faro Muerto, Açıklık",
+      "model": "아미야",
+      "content": "Köyde bir şeyler oluyor."
+    },
+    {
+      "id": 1,
+      "model": "싱클레어",
+      "content": "Evet, ben de duyuyorum. İnsanların bağırıp çağırdığını işitiyorum…"
+    },
+    {
+      "id": 2,
+      "content": "Gemi tamiratını bitirip köye döndüğümüzde, oldukça düşmanca bir gerginlikle karşılaştık."
+    },
+    {
+      "id": 3,
+      "content": "Hızlıca saydığımda köy meydanında yaklaşık yirmi kişinin toplandığını gördüm…"
+    },
+    {
+      "id": 4,
+      "content": "Nüfusuna bakılırsa, neredeyse tüm köy oradaydı."
+    },
+    {
+      "id": 5,
+      "model": "단테",
+      "content": "<Oradaki… oradaki de kim?>"
+    },
+    {
+      "id": 6,
+      "model": "메이어스",
+      "content": "… Engizisyoncu."
+    },
+    {
+      "id": 7,
+      "model": "메이어스",
+      "content": "Sanırım… bulunduk."
+    },
+    {
+      "id": 8,
+      "content": "Düzgün bir üniforma giymiş olan Engizisyoncu, aşağı yukarı Don Quixote ile aynı boydaydı. Belinden sarkan kılıç ve fener, bu bakımsız ve dökülen köyle keskin bir tezat oluşturuyordu."
+    },
+    {
+      "id": 9,
+      "content": "Neredeyse… Şehir'den bir Fixer gibi görünüyordu."
+    },
+    {
+      "id": 10,
+      "model": "파비우스",
+      "title": "Faro Muerto",
+      "content": "… Demek Engizisyon köyümüzü keşfetti."
+    },
+    {
+      "id": 11,
+      "model": "아이린",
+      "teller": "Engizisyoncu",
+      "content": "Engizisyon'un gözünden sonsuza dek uzak kalabileceğini mi sandın gerçekten, vatandaş? Bu naif bir hayal."
+    },
+    {
+      "id": 12,
+      "model": "아이린",
+      "teller": "Engizisyoncu",
+      "content": "Fabius. Derinlerin Kilisesi üyeliği şüphesi suçlamasıyla sorgu ortasında Engizisyon'dan ortadan kayboldu."
+    },
+    {
+      "id": 13,
+      "model": "파비우스",
+      "title": "Faro Muerto",
+      "content": "……."
+    },
+    {
+      "id": 14,
+      "model": "아이린",
+      "teller": "Engizisyoncu",
+      "content": "Bilinen son konum: Tuz Düzlüğü. Diğer Engizisyoncular, kıyılarında korsanların yanında tespit edildiğini bildirdi."
+    },
+    {
+      "id": 15,
+      "model": "아이린",
+      "teller": "Engizisyoncu",
+      "content": "Bir suçludan kanun kaçağına… Kariyerinde ne dramatik bir yükseliş."
+    },
+    {
+      "id": 16,
+      "model": "아이린",
+      "teller": "Engizisyoncu",
+      "content": "Ama burada, şimdi sona eriyor."
+    },
+    {
+      "id": 17,
+      "model": "아이린",
+      "teller": "Engizisyoncu",
+      "content": "Sen de dahil olmak üzere buradaki her vatandaş, benimle birlikte Engizisyon'a gelecek."
+    },
+    {
+      "id": 18,
+      "model": "파비우스",
+      "title": "Faro Muerto",
+      "content": "… Onlar tek bir yasayı bile çiğnemediler, herhangi bir kanun kaçağı da değiller. Benim gibi değiller."
+    },
+    {
+      "id": 19,
+      "model": "아이린",
+      "teller": "Engizisyoncu",
+      "content": "Engizisyon'un otoritesini hiçe saydılar, Iberia'nın gözünden kaçtılar ve saklanmak için bu bataklık kıyıyı buldular."
+    },
+    {
+      "id": 20,
+      "model": "아이린",
+      "teller": "Engizisyoncu",
+      "content": "Bunu şüpheli bulmamam gerektiğini söyle bana."
+    },
+    {
+      "id": 21,
+      "model": "싱클레어",
+      "content": "Neden bahsediyorsun sen?"
+    },
+    {
+      "id": 22,
+      "model": "싱클레어",
+      "content": "Böyle dayanaksız bir şüpheyle önüne geleni tutuklayamazsın! … Tutuklamamalısın!"
+    },
+    {
+      "id": 23,
+      "model": "이베리아주민2",
+      "title": "Faro Muerto",
+      "content": "B-biz sadece sakin bir hayat sürmek istiyoruz, hanımefendi!"
+    },
+    {
+      "id": 24,
+      "model": "아이린",
+      "teller": "Engizisyoncu",
+      "content": "Öyle mi? O halde doğruyu söylüyorsanız, bir gün bu köye geri dönebilirsiniz."
+    },
+    {
+      "id": 25,
+      "model": "아이린",
+      "teller": "Engizisyoncu",
+      "content": "Ki bu senin için geçerli değil, Fabius."
+    },
+    {
+      "id": 26,
+      "model": "싱클레어",
+      "content": "… Mayors, şef gerçekten… bir korsan mıydı?"
+    },
+    {
+      "id": 27,
+      "model": "메이어스",
+      "content": "Şey… evet, ama bildiğim kadarıyla bir süredir o işleri bırakmıştı."
+    },
+    {
+      "id": 28,
+      "model": "메이어스",
+      "content": "Ü-üstelik korsanlarla takılırken bile yaptığı tek şey köylere yüzgeçcanavarı kurusu dağıtmaktı…"
+    },
+    {
+      "id": 29,
+      "model": "메이어스",
+      "content": "ya da aralarında Ægir'lileri taşımaktı."
+    },
+    {
+      "id": 30,
+      "model": "아미야",
+      "content": "Doğruyu söylüyor olsan bile, Mayors, Engizisyon'un hoşgörülü olacağından şüpheliyim."
+    },
+    {
+      "id": 31,
+      "model": "단테",
+      "content": "<… Peki, şimdi ne yapacağız?>"
+    },
+    {
+      "id": 32,
+      "model": "오티스",
+      "content": "Soracak tek bir sorum var."
+    },
+    {
+      "id": 33,
+      "model": "오티스",
+      "content": "Şu ‘Engizisyoncu’… usulüne uygun yasal prosedürleri mi izliyor?"
+    },
+    {
+      "id": 34,
+      "model": "아미야",
+      "content": "Iberia yasaları hakkında pek bilgim yok ama… Dr. Kal'tsit bize burada Engizisyoncuların sözünün neredeyse yasa olduğunu söylemişti."
+    },
+    {
+      "id": 35,
+      "model": "파우스트",
+      "content": "Usulüne uygun yasal prosedürleri izliyor olması muhtemel. Zira köylülerin kaçtığı şey tam da o ‘prosedürler’."
+    },
+    {
+      "id": 36,
+      "model": "오티스",
+      "content": "… O halde karar verilmiştir."
+    },
+    {
+      "id": 37,
+      "content": "Outis sessizce beni kenara çekip Mayors'ın duyamayacağı bir sesle fısıldadı."
+    },
+    {
+      "id": 38,
+      "content": "Gerçi hemen yanımdaki Sinners bunu duymuş gibi görünüyordu…"
+    },
+    {
+      "id": 39,
+      "model": "오티스",
+      "content": "Baş Yönetici. Derhal gemiye dönüp komutayı ele almalı ve kendi başımıza denize açılmalıyız. Bu çatışmaya dahil olmak akıllıca değil."
+    },
+    {
+      "id": 40,
+      "model": "히스클리프",
+      "content": "Ne!? Cidden köylüleri tutuklamalarına göz yummamızı mı öneriyorsun?"
+    },
+    {
+      "id": 41,
+      "model": "오티스",
+      "content": "Engizisyoncu'nun dediklerini duymadın mı? Bana oldukça net görünüyor—eğer yerel yasalar çiğnenmeden standart prosedür uygulanıyorsa, müdahale etmek bize düşmez. En iyi şansımız, ona da el koymadan önce gemiyi alıp gitmek."
+    },
+    {
+      "id": 42,
+      "model": "싱클레어",
+      "content": "B-bunu yapamayız. Standart prosedür olsa bile, yasalara uygun hareket etseler bile, bu— Sen de Mayors'ın hikayesini dinlemek için uyanık kalmıştın, değil mi?"
+    },
+    {
+      "id": 43,
+      "model": "싱클레어",
+      "content": "……."
+    },
+    {
+      "id": 44,
+      "model": "싱클레어",
+      "content": "Biliyorsun, N Şirketi Engizisyoncuları köye geldiğinde onlar da yasalara uygun hareket ediyordu. O da standart prosedürdü."
+    },
+    {
+      "id": 45,
+      "model": "싱클레어",
+      "content": "O zaman birisi, herhangi birisi araya girseydi—"
+    },
+    {
+      "id": 46,
+      "model": "오티스",
+      "content": "… Neler yaşadığını biliyorum ama yine de böyle yabancı bir ortamda riske girmemeyi tercih ederim."
+    },
+    {
+      "id": 47,
+      "model": "오티스",
+      "content": "O gemiyi nasıl kullanacağımızı çözmek için elimden geleni yapacağım. Beceremezsem, Ishmael'in kontrolleri hızla öğreneceğine inancım tam."
+    },
+    {
+      "id": 48,
+      "model": "이스마엘",
+      "content": "Haksızsın diyemem ama… bilmiyorum. Ne sen ne de ben buradaki okyanus akıntıları hakkında hiçbir şey bilmiyoruz, Outis."
+    },
+    {
+      "id": 49,
+      "model": "이스마엘",
+      "content": "Gemiyi hareket ettirebiliriz ama boyut kapısına sorunsuz ulaşacağımızın garantisini veremem."
+    },
+    {
+      "id": 50,
+      "model": "메이어스",
+      "content": "……."
+    },
+    {
+      "id": 51,
+      "model": "오티스",
+      "content": "… Sen. Bu bölgedeki deniz akıntıları hakkında bir şey biliyor musun?"
+    },
+    {
+      "id": 52,
+      "model": "메이어스",
+      "content": "Pek değil ama… kıyı denizini biraz bilirim."
+    },
+    {
+      "id": 53,
+      "model": "메이어스",
+      "content": "Ve… burada, Iberia'da Engizisyoncularla doğrudan savaşamazsınız. Gemiyle kaçmak daha iyi bir seçenek olabilir."
+    },
+    {
+      "id": 54,
+      "model": "이스마엘",
+      "content": "Hm… ne yapmalıyız, Dante?"
+    },
+    {
+      "id": 55,
+      "model": "단테",
+      "content": "<Evet, sanırım gemiyi alıp öylece gitmek bizim için biraz tuhaf olur, değil mi…>"
+    },
+    {
+      "id": 56,
+      "model": "홍루",
+      "content": "O zaman Engizisyoncu ile konuşmayı denesek nasıl olur?"
+    },
+    {
+      "id": 57,
+      "model": "홍루",
+      "content": "En azından önce onları dinlemeyi denemeliyiz bence. Hem Engizisyoncu'yu hem de şefi."
+    },
+    {
+      "id": 58,
+      "model": "아미야",
+      "content": "… Görüşme iyi giderse, Engizisyon'un desteğini bile alabiliriz belki…"
+    },
+    {
+      "id": 59,
+      "model": "아미야",
+      "content": "Bay Hong Lu'nun dediği gibi, önce onları dinlemeliyiz… sonra ikna etmeye çalışırız."
+    },
+    {
+      "id": 60,
+      "content": "İkisine de katılıyordum. Önce şu Engizisyoncu'nun ne diyeceğine bir bakalım…"
+    },
+    {
+      "id": 61,
+      "model": "료슈",
+      "content": "T.H."
+    },
+    {
+      "id": 62,
+      "model": "싱클레어",
+      "content": "“Tavşan haklı”… mı diyor…?"
+    },
+    {
+      "id": 63,
+      "model": "이상",
+      "content": "Çevirinin doğru olduğundan emin misin, Sinclair?"
+    },
+    {
+      "id": 64,
+      "model": "로쟈",
+      "content": "Değil mi? Ryōshū'nun şiddet dışında bir şey seçmesine imkan yok, değil mi?"
+    },
+    {
+      "id": 65,
+      "model": "료슈",
+      "content": "Tch… Aptallar, diğer seçenekler anlamsız da ondan."
+    },
+    {
+      "id": 66,
+      "model": "료슈2",
+      "content": "Engizisyoncu bizi gördü. Şimdiden şüphe altındayız."
+    },
+    {
+      "id": 67,
+      "model": "료슈",
+      "content": "Şimdi kaçarsak bizi durdurmaya çalışacağından şüphe yok."
+    },
+    {
+      "id": 68,
+      "model": "료슈",
+      "content": "O yüzden önce konuş, gardını düşür, sonra saldır."
+    },
+    {
+      "id": 69,
+      "model": "단테",
+      "content": "<Amiya'nın kastettiğinin bu olduğundan pek emin değilim…>"
+    },
+    {
+      "id": 70,
+      "model": "단테",
+      "content": "<Neyse, eğer şimdiden peşimize düştüyse, kaçarak ona bize saldırması için bahane vermemeliyiz.>"
+    },
+    {
+      "id": 71,
+      "model": "아이린",
+      "teller": "Engizisyoncu",
+      "content": "……."
+    },
+    {
+      "id": 72,
+      "model": "아이린",
+      "teller": "Engizisyoncu",
+      "content": "Ben de orada, arka planda gizlenip ne yapıyorsunuz diye merak ediyordum…"
+    },
+    {
+      "id": 73,
+      "model": "아이린",
+      "teller": "Engizisyoncu",
+      "content": "Saat şeklinde bir kafa mı…? Columbia Birliği'nden misiniz?"
+    },
+    {
+      "id": 74,
+      "model": "아미야",
+      "content": "Bazı… sebeplerden ötürü başlarında saat taşıyorlar ama Columbia Birliği ile hiçbir ilgileri yok."
+    },
+    {
+      "id": 75,
+      "model": "단테",
+      "content": "<… Columbia Birliği de ne?>"
+    },
+    {
+      "id": 76,
+      "model": "아이린",
+      "teller": "Engizisyoncu",
+      "content": "Tik-tak… ne? Hangi dili konuşuyor bu?"
+    },
+    {
+      "id": 77,
+      "model": "아이린",
+      "teller": "Engizisyoncu",
+      "content": "Columbia'dan olsanız da olmasanız da… Iberia'dan olmadığınız apaçık, bu köyden hiç değilsiniz."
+    },
+    {
+      "id": 78,
+      "model": "싱클레어",
+      "content": "Y-yanlışınız yok ama… sanırım ufak bir yanlış anlaşılma oldu."
+    },
+    {
+      "id": 79,
+      "model": "아이린",
+      "teller": "Engizisyoncu",
+      "content": "Bir Engizisyoncu ile bu köylülerin arasına girecek kadar onları tanımadığınızdan oldukça eminim. Ne zamandır burada kalıyorsunuz?"
+    },
+    {
+      "id": 80,
+      "model": "싱클레어",
+      "content": "……."
+    },
+    {
+      "id": 81,
+      "model": "싱클레어",
+      "content": "İki… gün?"
+    },
+    {
+      "id": 82,
+      "model": "그레고르",
+      "content": "Dostum, bunu öylece söylemeseydin bari—"
+    },
+    {
+      "id": 83,
+      "model": "아이린",
+      "teller": "Engizisyoncu",
+      "content": "<i>İki gün</i> mü? Pekala, bu saçmalık yeter. Çekil yolumdan, yabancı."
+    },
+    {
+      "id": 84,
+      "model": "이상",
+      "content": "… Girişimin pek de… sağlam olmayan bir zeminde yapıldığı anlaşılıyor."
+    },
+    {
+      "id": 85,
+      "model": "아미야",
+      "content": "Lütfen bir dakikalığına bize kulak verin, Engizisyoncu."
+    },
+    {
+      "id": 86,
+      "model": "아미야",
+      "content": "Ben Amiya, Rhodes Island'ın lideriyim. Evet, Iberia'nın kapalı sınır durumunun farkındayım—"
+    },
+    {
+      "id": 87,
+      "content": "Sinclair'in aksine Amiya söze özgüvenle başlayınca içimde bir umut yeşerdi. Ne yazık ki kısa sürdü…"
+    },
+    {
+      "id": 88,
+      "content": "… Engizisyoncu'nun hızlı cevabı sağ olsun. Ardından gelen diyalogda elimi alnıma koymaktan kendimi alamadım."
+    },
+    {
+      "id": 89,
+      "model": "아이린",
+      "teller": "Engizisyoncu",
+      "content": "Oh, demek sadece kökeni belirsiz yabancılarla değil, aynı zamanda yasa dışı girişle de karşı karşıyayız?"
+    },
+    {
+      "id": 90,
+      "model": "아미야",
+      "content": "Şey… Mecburduk, çünkü mesele aciliyet gerektiriyor ve…"
+    },
+    {
+      "id": 91,
+      "model": "아이린",
+      "teller": "Engizisyoncu",
+      "content": "Bana bilgi verildi. Sınırı pervasızca geçtiniz, değil mi?"
+    },
+    {
+      "id": 92,
+      "model": "아이린",
+      "teller": "Engizisyoncu",
+      "content": "Bu meselenin ne kadar acil olabileceğini bilmiyorum ama Iberia ve Engizisyonu için şu anki durumdan daha önemli bir şey olduğundan şüpheliyim."
+    },
+    {
+      "id": 93,
+      "model": "아이린",
+      "teller": "Engizisyoncu",
+      "content": "Baş Engizisyoncu, Rhodes Island meselesiyle ilgileniyor. Yerinizde kalın ve o geveze tıp doktorunuzla konuyu görüşürlerken sonuçları bekleyin. Muamelenizin onun müzakere becerilerine bağlı olabileceğini bilin."
+    },
+    {
+      "id": 94,
+      "model": "아미야",
+      "content": "Köy şefine gelince… onu tutuklama hakkınız olduğunu anlıyorum,"
+    },
+    {
+      "id": 95,
+      "model": "아미야",
+      "content": "çünkü sorgu ortasında kaçmış bir firari ve korsanlarla denize açılmış."
+    },
+    {
+      "id": 96,
+      "model": "아미야",
+      "content": "Ancak köylülerin geri kalanını da tutuklamak insanlık dışı bir muameledir."
+    },
+    {
+      "id": 97,
+      "model": "아이린",
+      "teller": "Engizisyoncu",
+      "content": "İnsanlık dışı mı? Bu karar, Engizisyon'a bahşedilen hakların tamamen dahilindedir."
+    },
+    {
+      "id": 98,
+      "model": "아이린",
+      "teller": "Engizisyoncu",
+      "content": "Yıllardır o son derece şüpheli Ægir'linin hemen yanında yaşadılar. Engizisyon, yasalarımıza karşı herhangi bir ihanet eylemi işleyip işlemediklerini doğrulamak için onların da geri kalanını soruşturmak zorundadır."
+    },
+    {
+      "id": 99,
+      "model": "그레고르",
+      "content": "… Bu bir yere varmıyor, değil mi…"
+    },
+    {
+      "id": 100,
+      "model": "아이린",
+      "teller": "Engizisyoncu",
+      "content": "Dinleyin. Engizisyon'un koruması olmadan kıyıda yıllar yılı hayatta kalmışlar. Bunun hiçbir mantıklı açıklaması olamaz."
+    },
+    {
+      "id": 101,
+      "model": "히스클리프",
+      "content": "Hey, senden yeterince zırva dinledim."
+    },
+    {
+      "id": 102,
+      "model": "히스클리프",
+      "content": "Aslında kendi sorumluluğunu yerine getirememenin suçunu onlara atman ne komik, değil mi?"
+    },
+    {
+      "id": 103,
+      "model": "히스클리프",
+      "content": "Şimdi de buraya damlayıp \"hayatta olmamalıydılar\", \"hepsini tutukluyorum\" mu diyorsun?"
+    },
+    {
+      "id": 104,
+      "model": "히스클리프",
+      "content": "Ne yani, bu insanların hepsinin ölmüş olması gerektiğini falan mı söylüyorsun?"
+    },
+    {
+      "id": 105,
+      "model": "아이린",
+      "teller": "Engizisyoncu",
+      "content": "… Evet. Başka türlü izahı yok—insanlar böyle bir yerde bu kadar uzun süre hayatta kalamamalıydı."
+    },
+    {
+      "id": 106,
+      "content": "Engizisyoncu'nun cevabı Heathcliff'in öfkesini daha da körüklemiş gibiydi; sopasını kaldırıp ileri doğru yürümeye başladı…"
+    },
+    {
+      "id": 107,
+      "model": "히스클리프",
+      "content": "Hah… buraya kadarmış."
+    },
+    {
+      "id": 108,
+      "model": "히스클리프",
+      "content": "Kızım, eğer tek bir köylünün kılının ucuna bile dokunursan—"
+    },
+    {
+      "id": 109,
+      "model": "홍루",
+      "content": "Lütfen sakinleş, Heathcliff."
+    },
+    {
+      "id": 110,
+      "content": "Fakat Hong Lu aralarına girdi."
+    },
+    {
+      "id": 111,
+      "model": "히스클리프",
+      "content": "Çek o lanet ellerini üzerimden! Yetti artık bu kadın!"
+    },
+    {
+      "id": 112,
+      "model": "홍루",
+      "content": "Onu tehdit etmeye devam etmek, geri dönüşü olmayan kötü bir şeyin yaşanmasına sebep olacak. Bunu… kendin de biliyorsun, Heathcliff."
+    },
+    {
+      "id": 113,
+      "model": "히스클리프",
+      "content": "… Ne öneriyorsun o zaman? Konuşarak çözmeye çalışmakla hiçbir ilerleme kaydetmediğimiz ortada."
+    },
+    {
+      "id": 114,
+      "model": "홍루",
+      "content": "……."
+    },
+    {
+      "id": 115,
+      "model": "홍루",
+      "content": "Affedersiniz, Bayan Engizisyoncu. İnsanların böyle bir yerde hayatta kalamaması gerekir derken neyi kastediyorsunuz?"
+    },
+    {
+      "id": 116,
+      "model": "아이린",
+      "teller": "Engizisyoncu",
+      "content": "Kelimenin tam anlamını kastediyorum."
+    },
+    {
+      "id": 117,
+      "model": "아이린",
+      "teller": "Engizisyoncu",
+      "content": "Bir mucize eseri gerçekten hayatta kalsalar bile, en azından bitmek bilmeyen bir açlıktan kıvranıyor, felaketin kaçınılmazlığı karşısında çaresizce çırpınıyor olmaları gerekirdi."
+    },
+    {
+      "id": 118,
+      "model": "아이린",
+      "teller": "Engizisyoncu",
+      "content": "Ama onlar… fazla sağlıklı görünüyorlar."
+    },
+    {
+      "id": 119,
+      "model": "로쟈",
+      "content": "Ne alaka? O kadar zorluğa rağmen hayatta kalmayı başardıkları için onları alkışlaman gerekmez mi?"
+    },
+    {
+      "id": 120,
+      "model": "아이린",
+      "teller": "Engizisyoncu",
+      "content": "Ben bir Engizisyoncu'yum."
+    },
+    {
+      "id": 121,
+      "model": "아이린",
+      "teller": "Engizisyoncu",
+      "content": "Güç sarhoşu olup etrafta Iberia sivillerinin yolunu kesen, onları doğrudan darağacına tutuklayan deli biri değilim, tamam mı?"
+    },
+    {
+      "id": 122,
+      "model": "아이린",
+      "teller": "Engizisyoncu",
+      "content": "Onları sorguya almak için fazlasıyla makul sebebim var—sadece her birini tek tek siz yabancılara açıklayacak vaktim ve enerjim yok. Uygun bir soruşturmanın ardından, ne yönde olursa olsun, adil bir yargılama sözü veriyorum."
+    },
+    {
+      "id": 123,
+      "model": "아이린",
+      "teller": "Engizisyoncu",
+      "content": "O yüzden, adaleti engellemekten vazgeçin."
+    },
+    {
+      "id": 124,
+      "content": "Engizisyoncu meçini tehditkar bir şekilde savurdu, sesi öfkeden titriyordu."
+    },
+    {
+      "id": 125,
+      "model": "파우스트",
+      "content": "… Dante."
+    },
+    {
+      "id": 126,
+      "model": "파우스트",
+      "content": "Koşulların tam resmine sahip olmadan, Faust yerel bir siyasi otoriteyi daha fazla kışkırtmaktan kaçınılmasını tavsiye eder."
+    },
+    {
+      "id": 127,
+      "model": "홍루",
+      "content": "Faust'a katılıyorum."
+    },
+    {
+      "id": 128,
+      "model": "홍루",
+      "content": "Bayan Mayors'ın daha önce bize anlattığı gibi, masumları ayrım gözetmeksizin idam eden o kalpsiz Engizisyonculardan biri olmadığı hissiyatındayım."
+    },
+    {
+      "id": 129,
+      "model": "홍루",
+      "content": "Calw'da gördüğümüz N Şirketi Engizisyoncularına hiç benzediğini sanmıyorum."
+    },
+    {
+      "id": 130,
+      "content": "Haklılardı… koşulların tam resmine sahip değildik. Bölgede oldukça önemli bir siyasi figür olduğu açık olan bir Engizisyoncu'nun yoluna çıkmak büyük ihtimalle kötü bir fikirdi."
+    },
+    {
+      "id": 131,
+      "model": "아이린",
+      "teller": "Engizisyoncu",
+      "content": "Sizin sorularınızı yanıtlamak Engizisyoncu'nun işi değil."
+    },
+    {
+      "id": 132,
+      "model": "아이린",
+      "teller": "Engizisyoncu",
+      "content": "Beni engellemeye devam edin de görün—"
+    },
+    {
+      "id": 133,
+      "content": "Gerginlik sona erecek gibi görünmezken…"
+    },
+    {
+      "id": 134,
+      "model": "아미야",
+      "content": "Bayan Mayors?"
+    },
+    {
+      "id": 135,
+      "model": "메이어스",
+      "content": "… Sorularınızı ben yanıtlayabilirim. O yüzden şimdilik Engizisyoncu'nun dediğini yapalım."
+    },
+    {
+      "id": 136,
+      "content": "Köye döndüğümüzden beri arkamızda saklanan Mayors, aniden öne çıktı."
+    },
+    {
+      "id": 137,
+      "model": "돈키호테",
+      "content": "A-ama… peki ya büyükbaban ve köylüler…?"
+    },
+    {
+      "id": 138,
+      "model": "메이어스",
+      "content": "Sorun değil. Eminim tüm bunlar sadece Engizisyoncu bilmediği için yaşanıyordur."
+    },
+    {
+      "id": 139,
+      "model": "오티스",
+      "content": "Soruları yanıtlayacağım derken ne demek istiyorsun?"
+    },
+    {
+      "id": 140,
+      "model": "메이어스",
+      "content": "……."
+    },
+    {
+      "id": 141,
+      "model": "메이어스",
+      "content": "\"Derin Sessizlik\" hakkında."
+    },
+    {
+      "id": 142,
+      "content": "Mayors'ın Outis'e verdiği yanıt tek bir kavramdan ibaretti."
+    },
+    {
+      "id": 143,
+      "content": "Önemini tam olarak kavrayamadım ama Engizisyoncu'yu şaşırtmış gibi görünüyordu."
+    },
+    {
+      "id": 144,
+      "model": "메이어스",
+      "content": "Iberia'yı yok eden felakete verdikleri isim bu."
+    }
+  ]
+}

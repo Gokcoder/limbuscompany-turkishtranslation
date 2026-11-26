@@ -1,0 +1,847 @@
+{
+  "dataList": [
+    {
+      "id": 1,
+      "place": "Otobüsün Arka Kapısı",
+      "content": "Karanlık, sessiz bir gece. Herkes derin uykuda."
+    },
+    {
+      "id": 2,
+      "model": "돈키호테",
+      "content": "Böylece toplanmış bulunuyoruz..."
+    },
+    {
+      "id": 3,
+      "model": "히스클리프",
+      "content": "Umarım bütün bu zahmete değer..."
+    },
+    {
+      "id": 4,
+      "model": "돈키호테",
+      "content": "Elbette her zahmete değecek! Haydi, buraya gelin..."
+    },
+    {
+      "id": 5,
+      "content": "Ses çıkarmamaya özen göstererek sessizce ve gizlice Don Quixote'yi takip ettik."
+    },
+    {
+      "id": 6,
+      "model": "단테",
+      "content": "<Gerçekten bu sınırı geçiyor muyuz...?>"
+    },
+    {
+      "id": 7,
+      "model": "히스클리프",
+      "content": "Lanet olsun, kızım! Geçen sefer geçtiğimde başıma ne geldiğini bilmiyor musun?"
+    },
+    {
+      "id": 8,
+      "model": "돈키호테",
+      "content": "Heyhat, bu sefer farklı olacak! Tek yapmamız gereken... bu çizginin hemen sağındaki koridoru takip edip buradaki kapıyı açmak..."
+    },
+    {
+      "id": 9,
+      "model": "단테",
+      "content": "<Demek bahsettiği semboller bunlarmış.>"
+    },
+    {
+      "id": 10,
+      "content": "Kapının ötesinde, pencerenin ardında Don Quixote'nin sözünü ettiği semboller parıldıyordu. Bir çuvalı, paketlenmiş bir hediyeyi ve... şık kıyafetleri temsil ediyor gibi görünen semboller."
+    },
+    {
+      "id": 11,
+      "model": "단테",
+      "content": "<Yani... bunlar Kırmızı Çuval ve Ren Geyiği Adam'ın sembolleri mi?>"
+    },
+    {
+      "id": 12,
+      "model": "돈키호테",
+      "content": "Aynen öyle!"
+    },
+    {
+      "id": 13,
+      "model": "히스클리프",
+      "content": "Pekâlâ. Bu işlerin uzmanı sensin herhalde. Ben giriyorum!"
+    },
+    {
+      "id": 14,
+      "model": "단테",
+      "content": "<Ha? D-dur bir dakika!>"
+    },
+    {
+      "id": 15,
+      "content": "Ben daha onu durdurmaya fırsat bulamadan Heathcliff kapıdan içeri daldı..."
+    },
+    {
+      "id": 16,
+      "place": "???",
+      "content": "Ve onun bu dinmek bilmez coşkusu yüzünden kendimizi neredeyse içeri sürüklenirken bulduk."
+    },
+    {
+      "id": 17,
+      "model": "히스클리프",
+      "content": "Oho..."
+    },
+    {
+      "id": 18,
+      "content": "Kendimizi oldukça geniş bir odada bulduk."
+    },
+    {
+      "id": 19,
+      "content": "Burası sayısız Noel temalı süsle dekore edilmişti. Sıcak, samimi bir ışık ahşap zeminden yansıyor ve odanın dört bir yanını bir taşıma bandı labirenti sarıyordu. Burası..."
+    },
+    {
+      "id": 20,
+      "place": "Hediye Fabrikası",
+      "model": "단테",
+      "content": "<... bir fabrika mı?>"
+    },
+    {
+      "id": 21,
+      "model": "돈키호테",
+      "content": "Kesinlikle!"
+    },
+    {
+      "id": 22,
+      "model": "히스클리프",
+      "content": "Peki şu şeyler de ne? Şu küçük çocuklara benzeyen..."
+    },
+    {
+      "id": 23,
+      "model": "돈키호테",
+      "content": "Öhöm! Öhöm!"
+    },
+    {
+      "id": 24,
+      "model": "돈키호테",
+      "content": "Dinleyin!!! Karşınızda ben, Don Quixote!!!"
+    },
+    {
+      "id": 25,
+      "model": "히스클리프",
+      "content": "Ne halt ediyor bu?!"
+    },
+    {
+      "id": 26,
+      "content": "Heathcliff'in işaret ettiği küçük figürler pek de çocuğa benzemiyordu. Hepsi bir anlığına donakaldıktan sonra bizim yönümüze doğru döndüler."
+    },
+    {
+      "id": 27,
+      "content": "... İnsan olmadıkları kesindi."
+    },
+    {
+      "id": 28,
+      "model": "돈키호테",
+      "content": "Bana bir an müsaade edin. Ben bu dostlarla daha önce görüşmüştüm!"
+    },
+    {
+      "id": 29,
+      "model": "단테",
+      "content": "<'En gizlisinden bir bakış atmaya' ne oldu?!!>"
+    },
+    {
+      "id": 30,
+      "model": "히스클리프",
+      "content": "... Hey, Saat Kafa. Bu tarafa doğru bir şey geliyor."
+    },
+    {
+      "id": 31,
+      "content": "Küçük (ama etrafındakilerden daha büyük) bir figür koşturarak yanımıza gelip önümüzde durdu."
+    },
+    {
+      "id": 32,
+      "model": "도도루",
+      "teller": "???",
+      "title": "???",
+      "content": "Ahh~ Leydi Don Quixote! Nihayet bizi bir kez daha varlığınızla onurlandırıyorsunuz-om!!!"
+    },
+    {
+      "id": 33,
+      "model": "도도루",
+      "teller": "???",
+      "title": "???",
+      "content": "Ve tıpkı daha önce olduğu gibi... puf!! Yine en beklenmedik yerlerden çıkageliyorsunuz-om!!"
+    },
+    {
+      "id": 34,
+      "model": "단테",
+      "content": "<Bu da kim, Don Quixote?>"
+    },
+    {
+      "id": 35,
+      "model": "돈키호테",
+      "content": "Hıh! Bize o harika hediyeleri bahşedecek olan kişi elbette!"
+    },
+    {
+      "id": 36,
+      "content": "Ellerini (ya da el olduğunu varsaydığım uzuvlarını) birbirine sürttü, başını kaldırıp bize baktı ve konuşmaya başladı."
+    },
+    {
+      "id": 37,
+      "model": "도도루",
+      "teller": "???",
+      "title": "???",
+      "content": "Tanıştığımıza memnun oldum-om! Sizler de Leydi Don Quixote'nin dostları olmalısınız-om!"
+    },
+    {
+      "id": 38,
+      "model": "도도루",
+      "content": "Benim g'adım Dodoru. Bu hediye fabrikasında çalışan bir gnomum-om. Ve tabii ki burada hediyeler yapıyorum-om."
+    },
+    {
+      "id": 39,
+      "model": "단테",
+      "content": "<Bir gnom mu...?>"
+    },
+    {
+      "id": 40,
+      "model": "돈키호테",
+      "content": "Doğrudur, bir gnom!"
+    },
+    {
+      "id": 41,
+      "content": "... Bunun aşikâr olması mı gerekiyordu?"
+    },
+    {
+      "id": 42,
+      "content": "Hem gnom ne demek ki zaten...?"
+    },
+    {
+      "id": 43,
+      "model": "단테",
+      "content": "<Yani insan değiller, değil mi...?>"
+    },
+    {
+      "id": 44,
+      "model": "돈키호테",
+      "content": "Evet! Bu dostlar insan değil, onlar birer gnom!"
+    },
+    {
+      "id": 45,
+      "model": "도도루",
+      "content": "Evet, g'elbette. İnsan... değiliz-om. Hum hum."
+    },
+    {
+      "id": 46,
+      "model": "히스클리프",
+      "content": "Şehir'de insan olmayanlara izin verildiğini sanmıyordum..."
+    },
+    {
+      "id": 47,
+      "model": "단테",
+      "content": "<... Abnormality ya da Distortion da değiller. Başka bir şey bunlar.>"
+    },
+    {
+      "id": 48,
+      "model": "도도루",
+      "content": "Ş-Şehir... Biliyordum..."
+    },
+    {
+      "id": 49,
+      "model": "돈키호테",
+      "content": "Amaniiin, insan olmamalarının ne önemi var! Asıl önemli olan işlerine kendilerini adadıkları o yürektir, işte o kadar!"
+    },
+    {
+      "id": 50,
+      "model": "도도루",
+      "content": "G'elbette, elbette~ Kesinlikle haklısınız, hanımefendi-om!"
+    },
+    {
+      "id": 51,
+      "model": "단테",
+      "content": "<Şu Dodoru denen gnom az önce Şehir hakkında tuhaf bir şey söylemedi mi?>"
+    },
+    {
+      "id": 52,
+      "model": "히스클리프",
+      "content": "Yani sadece bana öyle gelmemiş, ha?"
+    },
+    {
+      "id": 53,
+      "model": "도도루",
+      "content": "PEKÂLÂ-OM!"
+    },
+    {
+      "id": 54,
+      "content": "Bu 'Dodoru' konuşmamızı böldü."
+    },
+    {
+      "id": 55,
+      "model": "도도루",
+      "content": "Leydi Don Quixote'nin dostları herhangi bir hediye isterler mi-om?"
+    },
+    {
+      "id": 56,
+      "model": "도도루",
+      "content": "Mesela şık kıyafetlerimiz ve güçlü silahlarımız var-om! Ya da lezzetli kurabiyelerimiz-om."
+    },
+    {
+      "id": 57,
+      "model": "히스클리프",
+      "content": "Şık... kıyafetler mi? Yani gerçekten var mı?"
+    },
+    {
+      "id": 58,
+      "model": "도도루",
+      "content": "Görünüşe göre bir kazananımız var-om!"
+    },
+    {
+      "id": 59,
+      "model": "도도루",
+      "content": "Pekâlâ, pekâlâ. O hâlde lütfen, bu taraftan..."
+    },
+    {
+      "id": 60,
+      "content": "Gnom bizi kabul salonuna götürmekten bahseden bir şeyler mırıldandı ve pıtı pıtı adımlarıyla bizi belirli bir odaya yönlendirdi."
+    },
+    {
+      "id": 61,
+      "model": "단테",
+      "content": "<Burası...>"
+    },
+    {
+      "id": 62,
+      "place": "Hediye Fabrikası Kabul Salonu",
+      "model": "단테",
+      "content": "<... bir kabul salonundan çok depoya benziyor.>"
+    },
+    {
+      "id": 63,
+      "model": "돈키호테",
+      "content": "Oho! Bakınız, bu sıcacık yerde yanan bir şömine ve bir masa var. Daha ne isteyebilirsiniz ki?!!!"
+    },
+    {
+      "id": 64,
+      "model": "도도루",
+      "content": "Ayrıca sizler için hazırladığımız lezzetli ikramlarımız da var-om."
+    },
+    {
+      "id": 65,
+      "model": "도도루",
+      "content": "Lütfen bir dakika bekleyin, istediğiniz hediyelerle hemen döneceğim-om."
+    },
+    {
+      "id": 66,
+      "content": "Gnom eğilip selam verdi, kapıyı açtı ve hızla odadan dışarı fırladı."
+    },
+    {
+      "id": 67,
+      "model": "단테",
+      "content": "<Kabul salonları genelde bu kadar... boş mu olur?>"
+    },
+    {
+      "id": 68,
+      "content": "Daha önce hiç birinde bulunmamıştım, o yüzden nasıl görünmeleri gerektiği hakkında hiçbir fikrim yoktu. Sormak zorundaydım."
+    },
+    {
+      "id": 69,
+      "content": "Özellikle de benim gibi kısıtlı deneyime sahip biri için bile bu işte bir tuhaflık olduğu iyice aşikâr hâle gelmeye başlamıştı."
+    },
+    {
+      "id": 70,
+      "model": "돈키호테",
+      "content": "Son yıllarda bu tarz bir dekorasyonun moda olmaya başladığına dair bir söylenti duymuştum!"
+    },
+    {
+      "id": 71,
+      "model": "히스클리프",
+      "content": "Evet. Ben de duymuştum. Görünüşe göre bazı tipler arasında yarım yamalak kalmış gibi duran binalara eşyalarını bilerek öylece bırakıvermek popülermiş."
+    },
+    {
+      "id": 72,
+      "model": "단테",
+      "content": "<Bu o tarz bir şey mi yani...? Hım.>"
+    },
+    {
+      "id": 73,
+      "model": "돈키호테",
+      "content": "Yüreğini ferah tut, Yönetici Efendi! Bu seferin sorumluluğunu bizzat ben üstleneceğim ve kendimize pırıl pırıl hediyeler alacağız!"
+    },
+    {
+      "id": 74,
+      "model": "히스클리프",
+      "content": "Hım... İşler sarpa sararsa şuradakilerden birkaçını araklayabilirim... Orada pırıl pırıl, pahalıya benzeyen bir şeyler paketlediklerini gördüm."
+    },
+    {
+      "id": 75,
+      "model": "돈키호테",
+      "content": "Bu sefer hırsızlık yok, Heathcliff! Saç kuponları vakası şimdiden aklından uçup gitti mi?!"
+    },
+    {
+      "id": 76,
+      "model": "히스클리프",
+      "content": "Ah, lanet olsun... Tsk, tamam."
+    },
+    {
+      "id": 77,
+      "content": "Heathcliff her zamanki gibi ağzı bozuktu ama gevşeyen yüz ifadesinden endişesinin dinmeye başladığı belli oluyordu."
+    },
+    {
+      "id": 78,
+      "content": "Belki de burada olmamız, aradığımız şeyi bulmak üzere olmamız... ona teselli veriyordu."
+    },
+    {
+      "id": 79,
+      "model": "단테",
+      "content": "<Heathcliff, bu... özel gün için iyi giyinmen bu kadar önemli mi?>"
+    },
+    {
+      "id": 80,
+      "model": "히스클리프",
+      "content": "... Ha? Ah, evet..."
+    },
+    {
+      "id": 81,
+      "content": "Hafifçe ama usulca tüten bir şömine. Sakin, sessiz bir hava. Rahatsız edici konuları açıp içten bir dertleşme yapmak için kusursuz bir atmosfer."
+    },
+    {
+      "id": 82,
+      "model": "단테",
+      "content": "<Yoksa orada seni bekleyen biri mi var... Onun için süslenmek istediğin biri?>"
+    },
+    {
+      "id": 83,
+      "model": "히스클리프",
+      "content": "Şey... Tamamen yanılıyor sayılmazsın..."
+    },
+    {
+      "id": 84,
+      "model": "돈키호테",
+      "content": "Oho, oho! Bir sır mı yoksa?!"
+    },
+    {
+      "id": 85,
+      "content": "Don Quixote heyecanla ve gürültüyle sandalyesini Heathcliff'in yanına çekti."
+    },
+    {
+      "id": 86,
+      "model": "히스클리프",
+      "content": "Ben... başarılı bir adam olarak geri dönmek zorundayım. Büyük değeri olan biri olarak."
+    },
+    {
+      "id": 87,
+      "model": "히스클리프",
+      "content": "Ki değiştiğimi bilsinler. Artık 'o akılsız serseri' Heathcliff olmadığımı..."
+    },
+    {
+      "id": 88,
+      "model": "히스클리프",
+      "content": "Bu yüzden döndüğümde şık giyinmek zorundayım. Nitelikli... bir adam gibi görünmek için."
+    },
+    {
+      "id": 89,
+      "model": "돈키호테",
+      "content": "Huuh... Birileri karnındaki kıskançlık ateşini mi körükledi yoksa?"
+    },
+    {
+      "id": 90,
+      "model": "단테",
+      "content": "<... Bu intikamla mı ilgili? Tıpkı Ishmael gibi?>"
+    },
+    {
+      "id": 91,
+      "model": "히스클리프",
+      "content": "İntikam..."
+    },
+    {
+      "id": 92,
+      "content": "Heathcliff sandalyesinde arkasına yaslandı. İleri geri hafifçe sallandıkça sandalye gıcırdadı."
+    },
+    {
+      "id": 93,
+      "content": "Yüzünde derin bir iç hesaplaşma ifadesi vardı. Hafızam beni yanıltmıyorsa, bu bir ilkti."
+    },
+    {
+      "id": 94,
+      "model": "히스클리프",
+      "content": "Şey, buna intikam diyebilirsin sanırım. Ama... asıl yapmak istediğim şey..."
+    },
+    {
+      "id": 95,
+      "model": "히스클리프",
+      "content": "... onu pişman etmek. Evet. Mesele bu."
+    },
+    {
+      "id": 96,
+      "model": "히스클리프",
+      "content": "Onlara göstereceğim. Beni beş para etmez sanan o şerefsizleri ezip geçeceğim."
+    },
+    {
+      "id": 97,
+      "model": "히스클리프",
+      "content": "... Ki beni seçmediğine pişman olsun. O pişmanlığı yüreğinin en derinlerinde hissetsin."
+    },
+    {
+      "id": 98,
+      "model": "히스클리프",
+      "content": "Cathy'ye kendisi için benden daha iyi bir adam olmadığını kanıtlayacağım."
+    },
+    {
+      "id": 99,
+      "content": "Cathy."
+    },
+    {
+      "id": 100,
+      "content": "Heathcliff'in gözleri onun adını söylerken hafifçe titredi."
+    },
+    {
+      "id": 101,
+      "content": "Bu adı daha önce de anmıştı."
+    },
+    {
+      "id": 102,
+      "content": "O zaman da gözleri titremişti."
+    },
+    {
+      "id": 103,
+      "model": "단테",
+      "content": "<Bu Cathy... senin için oldukça önemli biri olmalı.>"
+    },
+    {
+      "id": 104,
+      "model": "히스클리프",
+      "content": "Elbette. Kahrolası derecede önemli."
+    },
+    {
+      "id": 105,
+      "model": "단테",
+      "content": "<Peki... aranızda ne oldu? Seninle Cathy arasında?>"
+    },
+    {
+      "id": 106,
+      "model": "히스클리프",
+      "content": "Tam olarak Catherine. Ben ona Cathy derim."
+    },
+    {
+      "id": 107,
+      "model": "히스클리프",
+      "content": "Uzun ve karmaşık bir hikâye."
+    },
+    {
+      "id": 108,
+      "model": "돈키호테",
+      "content": "Aha! İzin ver de önsezilerim senin yerine konuşsun! Bu 'Cathy' senin sevgilin olmalı, öyle değil mi?!"
+    },
+    {
+      "id": 109,
+      "model": "단테",
+      "content": "<B-bir dakika, senin için o mu yani?!>"
+    },
+    {
+      "id": 110,
+      "model": "히스클리프",
+      "content": "Ha?! Y-yok! Ö-öyle bir şey değil...!"
+    },
+    {
+      "id": 111,
+      "model": "히스클리프",
+      "content": "T-tamam. Belki biraz... azıcık... Hım."
+    },
+    {
+      "id": 112,
+      "content": "Kötü bir günündeki Sinclair gibi kekeliyor."
+    },
+    {
+      "id": 113,
+      "content": "Tavırları her zamanki gibi sert olsa da, sırf adının geçmesiyle bile gülümsemekten kendini alamadığını açıkça görebiliyordum. Ve bu da bana fazlasıyla cevap veriyordu."
+    },
+    {
+      "id": 114,
+      "content": "Her Sinner'ın Limbus Company'ye katılmak için bir sebebi vardı, o yüzden..."
+    },
+    {
+      "id": 115,
+      "content": "... belki de Heathcliff, Limbus Company'ye bu 'Cathy' yüzünden katılmıştır."
+    },
+    {
+      "id": 116,
+      "model": "단테",
+      "content": "<Nasıl biri olduğunu merak ettim doğrusu. Heathcliff için bu kadar özel, bu kadar değerli biri...>"
+    },
+    {
+      "id": 117,
+      "model": "히스클리프",
+      "content": "Bu kadar abartma. Benim tarzım değil."
+    },
+    {
+      "id": 118,
+      "model": "단테",
+      "content": "<Şimdi bunu Yönetici olma sorumluluğumdan değil de... sana yardım etmek istediğim için yapıyorum. Onun için olabileceğin en iyi adam olabilmen için.>"
+    },
+    {
+      "id": 119,
+      "model": "돈키호테",
+      "content": "Kesinlikle! Hepimiz! Olacağız!"
+    },
+    {
+      "id": 120,
+      "model": "돈키호테",
+      "content": "Nitelikli insan—"
+    },
+    {
+      "id": 121,
+      "content": "Tak-güm."
+    },
+    {
+      "id": 122,
+      "content": "Tam o anda bir kapının açıldığını duydum."
+    },
+    {
+      "id": 123,
+      "content": "Bu kabul salonunun kapısı değildi. O ahşaptandı ve az önce duyduğum sesi çıkarmazdı."
+    },
+    {
+      "id": 124,
+      "content": "Bu ses öteden, bizden uzaktan, odanın karanlık bir köşesinden gelmişti."
+    },
+    {
+      "id": 125,
+      "content": "Ardından ahşaba sürtünen metal sesleri duyduk. Ona uğuldayan bir kar fırtınası eşlik ediyordu."
+    },
+    {
+      "id": 126,
+      "model": "단테",
+      "content": "<Demek o izler kızak izleriymiş, ha...>"
+    },
+    {
+      "id": 127,
+      "content": "Devasa kızak, döşeme tahtalarının üzerinde halihazırda bulunan izlerin üzerinden geçerek ilerledi. Yanında birkaç gnom yürüyordu."
+    },
+    {
+      "id": 128,
+      "content": "Kızak kırmızıydı, üzerindeki çuvallar ise ya siyah ya da kırmızıydı."
+    },
+    {
+      "id": 129,
+      "content": "Ama hepsinin üzeri..."
+    },
+    {
+      "id": 130,
+      "content": "... et ve kanla kaplıydı."
+    },
+    {
+      "id": 131,
+      "model": "빨간노움",
+      "teller": "Kiraz Gnom",
+      "title": "Hediye Fabrikası",
+      "content": "Dodoru! Sıradaki malzeme partini getirdik işte-om!"
+    },
+    {
+      "id": 132,
+      "model": "초록노움",
+      "teller": "Yapraklı Gnom",
+      "title": "Hediye Fabrikası",
+      "content": "Oh... belim-om..."
+    },
+    {
+      "id": 133,
+      "model": "검은노움",
+      "teller": "Gölgeli Gnom",
+      "title": "Hediye Fabrikası",
+      "content": "Hadi ama dost-om~ Dostlarımızın hediyelerini açtıklarında yüzlerindeki ifadeyi bir düşünsene-om! Her şeye g'değer elbette. Fazlasıyla g'değer."
+    },
+    {
+      "id": 134,
+      "model": "초록노움",
+      "teller": "Yapraklı Gnom",
+      "title": "Hediye Fabrikası",
+      "content": "Aynen-om, aynen-om!"
+    },
+    {
+      "id": 135,
+      "content": "Laklak edip dedikodu yaparak bizim yönümüze doğru yürüyen gnom sürüsü, bizi fark edince oldukları yerde donakaldı."
+    },
+    {
+      "id": 136,
+      "model": "빨간노움",
+      "teller": "Kiraz Gnom",
+      "title": "Hediye Fabrikası",
+      "content": "Aylaklığı bırakın-om!"
+    },
+    {
+      "id": 137,
+      "model": "초록노움",
+      "teller": "Yapraklı Gnom",
+      "title": "Hediye Fabrikası",
+      "content": "Çene çalmayı bırakın da yardım edin-om! İşlenecek çok şey var-om... Hem bu sefer canlılarından da getirdik-om!"
+    },
+    {
+      "id": 138,
+      "content": "Kızaktaki bazı çuvalların hareket ettiğini gördüm sanırım."
+    },
+    {
+      "id": 139,
+      "content": "Hayır, çırpınıyorlardı. Sanki... bir şey kaçmaya çalışıyormuş gibi..."
+    },
+    {
+      "id": 140,
+      "model": "단테",
+      "content": "<... O da ne...?>"
+    },
+    {
+      "id": 141,
+      "model": "히스클리프",
+      "content": "Silahını kap, kızım..."
+    },
+    {
+      "id": 142,
+      "model": "돈키호테",
+      "content": "Neyin var senin? Bu dostlar yalnızca çalışkan—"
+    },
+    {
+      "id": 143,
+      "teller": "???",
+      "title": "???",
+      "content": "K-kimse var mı?! Orada biri var mı? Lütfen, yardım edin! Çıkarın beni buradan!!!"
+    },
+    {
+      "id": 144,
+      "model": "빨간노움",
+      "teller": "Kiraz Gnom",
+      "title": "Hediye Fabrikası",
+      "content": "Om!!! Ne mutlu bir gün-om! Bu taze-om!"
+    },
+    {
+      "id": 145,
+      "model": "돈키호테",
+      "content": "H-hayır..."
+    },
+    {
+      "id": 146,
+      "model": "검은노움",
+      "teller": "Gölgeli Gnom",
+      "title": "Hediye Fabrikası",
+      "content": "Ama onlar... onlar insan-om!"
+    },
+    {
+      "id": 147,
+      "model": "초록노움",
+      "teller": "Yapraklı Gnom",
+      "title": "Hediye Fabrikası",
+      "content": "Onları müdür Dodoru mu getirdi-om...? Bu kadar taze insanları nasıl bulmayı başarmış-om?"
+    },
+    {
+      "id": 148,
+      "model": "돈키호테",
+      "content": "Yani... başından beri... fabrikanız aslında..."
+    },
+    {
+      "id": 149,
+      "model": "도도루",
+      "content": "Eyvahlar olsun…!"
+    },
+    {
+      "id": 150,
+      "content": "Don Quixote orada şaşkına dönmüş hâlde dikilirken odanın diğer kapısından tanıdık bir ses geldiğini duydum."
+    },
+    {
+      "id": 151,
+      "model": "도도루",
+      "content": "Dodoru büyük bir hata yaptı-om... O kızağın buraya gelmemesi gerekiyordu-om!"
+    },
+    {
+      "id": 152,
+      "model": "도도루",
+      "content": "Endişelenmeyin-om. Biz gnomlar arasında küçük bir oyun sadece!"
+    },
+    {
+      "id": 153,
+      "model": "단테",
+      "content": "<Bahanen bu mu yani...?>"
+    },
+    {
+      "id": 154,
+      "model": "돈키호테",
+      "content": "Efendi Dodoru."
+    },
+    {
+      "id": 155,
+      "model": "도도루",
+      "content": "Dodoru dinliyor-om."
+    },
+    {
+      "id": 156,
+      "model": "돈키호테",
+      "content": "O çuvalların içindekilerin ne olduğunu söyle bana."
+    },
+    {
+      "id": 157,
+      "model": "도도루",
+      "content": "H-hediyeler için hammadde tabii ki-om!! Hem Leydi Don Quixote-om? Dodoru sizin ve dostlarınızın giymesi için o şık kıyafetleri hazırladı-om! Neden hemen dışarı çıkıp giy—"
+    },
+    {
+      "id": 158,
+      "model": "돈키호테",
+      "content": "Ne! Ham! Maddesi! Bunlar?!"
+    },
+    {
+      "id": 159,
+      "model": "화난도도루",
+      "content": "Om!!! Dodoru yalanlardan bıktı-om! İnsanlar-om! İnsan! Sizin gibi!"
+    },
+    {
+      "id": 160,
+      "model": "화난도도루",
+      "content": "Sizi gidi! Bu depoyu kullanmak hakkında ne demiştim-om?! Size burası yasak demedim mi-om!"
+    },
+    {
+      "id": 161,
+      "model": "화난도도루",
+      "content": "Ne yani, komşularımıza hayal kırıklığından başka bir şey götürmeyecek misiniz-om?! Şu anda bile fabrikamızdan gelecek hediyeleri bekliyorlar-om!"
+    },
+    {
+      "id": 162,
+      "model": "초록노움",
+      "teller": "Yapraklı Gnom",
+      "title": "Hediye Fabrikası",
+      "content": "Ah... benim hatam-om..."
+    },
+    {
+      "id": 163,
+      "model": "화난도도루",
+      "content": "Öff-om…! Ben de fabrika müdürüne bu parti için heyecanlanmasını söylemiştim-om!"
+    },
+    {
+      "id": 164,
+      "model": "단테",
+      "content": "<Haah...>"
+    },
+    {
+      "id": 165,
+      "content": "Aklım neredeydi ki?"
+    },
+    {
+      "id": 166,
+      "content": "Buna kesinlikle değmedi."
+    },
+    {
+      "id": 167,
+      "model": "히스클리프",
+      "content": "Ne düşündüğünü biliyorum, Saat Kafa..."
+    },
+    {
+      "id": 168,
+      "model": "히스클리프",
+      "content": "O yüzden iç çekmeyi bırak da strateji kurmaya başla. Buradan çıkmamız lazım, değil mi?"
+    },
+    {
+      "id": 169,
+      "content": "... Evet. Burada oturup kendime acımak hiçbir işe yaramayacak. Hiçbir zaman yaramadı."
+    },
+    {
+      "id": 170,
+      "model": "단테",
+      "content": "<... Anlaşıldı.>"
+    },
+    {
+      "id": 171,
+      "model": "화난도도루",
+      "content": "Aletlerinizi kapın-om! Taze, yerli üretim malzemeler geliyor-om!!!"
+    },
+    {
+      "id": 172,
+      "model": "히스클리프",
+      "content": "Pekâlâ! Başlayalım o zaman, sizi küçük pislik torbaları!"
+    }
+  ]
+}

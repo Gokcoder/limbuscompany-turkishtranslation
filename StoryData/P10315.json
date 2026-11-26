@@ -1,0 +1,485 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "model": "돈키호테",
+      "title": "Le Noir Marka Müdürü",
+      "content": "Dördüncü kattaki geri çağırma işlemi ne âlemde?"
+    },
+    {
+      "id": 1,
+      "teller": "Satış Danışmanı",
+      "title": "Maison du Noir",
+      "content": "Ayakkabı Reyonu toplu geri çağırmayı tamamladı ve denetimlere başladı. Ancak Çanta Reyonu... biraz daha zamana ihtiyacı olduğunu söylüyor."
+    },
+    {
+      "id": 2,
+      "model": "돈키호테",
+      "title": "Le Noir Marka Müdürü",
+      "content": "Çanta Reyonu'na birkaç satış danışmanı sevk edin. Daha fazla oyalanırsak Rouge'lar bizi dördüncü kattan da sürecektir."
+    },
+    {
+      "id": 3,
+      "model": "돈키호테",
+      "title": "Le Noir Marka Müdürü",
+      "content": "Üçüncü kata gelince... Koridoru tutması için Two-piece tutulmamış mıydı? Buna rağmen düşmanlarımız yine de yarıp geçmiş."
+    },
+    {
+      "id": 4,
+      "teller": "Satış Danışmanı",
+      "title": "Maison du Noir",
+      "content": "Rouge'lara yardım eden bir yabancının karıştığı bir olay yaşandı, ancak sorunun büyük kısmı Anons Odası rotasından sızanlardan kaynaklandı."
+    },
+    {
+      "id": 5,
+      "model": "돈키호테",
+      "title": "Le Noir Marka Müdürü",
+      "content": "... Bu yeni Ses, Rouge'ların kulaklarını yayınlardan çevirmiş. Üçüncü katın Kat Müdürü'ne şunu iletin: Le Noir'a biat etmelerini ve o davetsiz misafirleri mağazalarımızdan uzak tutmalarını istiyorum."
+    },
+    {
+      "id": 6,
+      "teller": "Satış Danışmanı",
+      "title": "Maison du Noir",
+      "content": "Anlaşıldı."
+    },
+    {
+      "id": 7,
+      "model": "돈키호테",
+      "title": "Le Noir Marka Müdürü",
+      "content": "Hmm. Peki birinci kattan ne haber var?"
+    },
+    {
+      "id": 8,
+      "content": "Her mağazayı yönetme planları, Lüks Reyonu'nu geri alma planları..."
+    },
+    {
+      "id": 9,
+      "content": "Yanımdaki konuşma durmaksızın devam ediyor, kulaklarımı hepsi de benim boyumu aşan türlü türlü söylentilerle dolduruyordu."
+    },
+    {
+      "id": 10,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "Şey... Bayağı meşgul görünüyorsunuz. Ben önden tek başıma gitsem olur mu acaba?"
+    },
+    {
+      "id": 11,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "Aslında sadece Tadilatçı Hanım'dan duyduğum o söylentiyi iletmeye gelmiştim. Hepsi bu..."
+    },
+    {
+      "id": 12,
+      "model": "돈키호테",
+      "title": "Le Noir Marka Müdürü",
+      "content": "... Evet. Ses bunu bana çoktan bildirdi."
+    },
+    {
+      "id": 13,
+      "content": "Birinci kata inip ardından bodrum katlarına geçebilmek için sezonun değişmesini beklemiştim..."
+    },
+    {
+      "id": 14,
+      "content": "... ama Le Noir'ın Marka Müdürü tarafından durduruldum. Şimdi onun peşine takılıp kalmıştım."
+    },
+    {
+      "id": 15,
+      "model": "돈키호테",
+      "title": "Le Noir Marka Müdürü",
+      "content": "Lakin sen bir Kaki'sin, değil mi? Yoluna rehberlik edecek yüce Obsidyen Tanrı'ya bağlılıktan yoksun, başıboş biri."
+    },
+    {
+      "id": 16,
+      "model": "돈키호테",
+      "title": "Le Noir Marka Müdürü",
+      "content": "Bu kattan ayrılana dek gözümün önünde, yanı başımda kalacaksın; zira senin adalet tanımının ne olduğunu bilmem."
+    },
+    {
+      "id": 17,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "Benim... adalet tanımım mı?"
+    },
+    {
+      "id": 18,
+      "model": "돈키호테",
+      "title": "Le Noir Marka Müdürü",
+      "content": "Grand Magasin'de insanın emin olabileceği hiçbir şey yoktur."
+    },
+    {
+      "id": 19,
+      "model": "돈키호테",
+      "title": "Le Noir Marka Müdürü",
+      "content": "Bir zamanlar Le Noir ve Le Rouge isimleri kendi değerlerini ayakta tutardı. Fakat bunlar bile Le Néant diye bilinen o kâfir ruhlar tarafından paramparça edildi."
+    },
+    {
+      "id": 20,
+      "model": "돈키호테",
+      "title": "Le Noir Marka Müdürü",
+      "content": "Le Kaki'nin düzensizliğini kendi düzenin belleyip ona göre yaşasan dahi, kaosun üzerinde denge kurduğu o terazi dengesizdir.\n"
+    },
+    {
+      "id": 21,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "Yani... Tadilatçı Hanım'ın Noir'lara yardım etmesi gibi mi?"
+    },
+    {
+      "id": 22,
+      "content": "Rouge'ların yeni bir tanrısı olduğu söylentisi yayıldığından beri..."
+    },
+    {
+      "id": 23,
+      "content": "... bu alışveriş merkezindeki insanlar en son trendleri takip etmeyi giderek daha az umursamaya başlamıştı. Bunun yerine ya Le Rouge'u ya da Le Noir'ı seçiyor, ardından kendilerini o markanın—ve yalnızca o markanın—modasına kaptırıyorlardı."
+    },
+    {
+      "id": 24,
+      "content": "Ama... benim istediğim bu değildi."
+    },
+    {
+      "id": 25,
+      "content": "Kırmızı ya da siyah. Kendimi sadece biriyle sınırlayarak aklımdaki kıyafetleri asla yapamazdım."
+    },
+    {
+      "id": 26,
+      "content": "İki renk aynı kıyafette çatışabilirdi. Birbirine pek uymayabilirdi ama yine de şansımı dener, ikisini harmanlayıp ortaya yeni bir şey çıkarırdım."
+    },
+    {
+      "id": 27,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "Ben..."
+    },
+    {
+      "id": 28,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "Ben sadece burada var olan her türlü şeyi görmek, haklarında bir şeyler duymak, kendi başıma denemek... ve tüm bunları kullanarak güzel kıyafetler yapmak istiyorum."
+    },
+    {
+      "id": 29,
+      "model": "돈키호테",
+      "title": "Le Noir Marka Müdürü",
+      "content": "Tıpkı şu anki kıyafetinin Noir ile Rouge arasında hiçbir ayrım gözetmemesi gibi mi?"
+    },
+    {
+      "id": 30,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "... Evet."
+    },
+    {
+      "id": 31,
+      "model": "돈키호테",
+      "title": "Le Noir Marka Müdürü",
+      "content": "......."
+    },
+    {
+      "id": 32,
+      "model": "돈키호테",
+      "title": "Le Noir Marka Müdürü",
+      "content": "Grand Magasin'de sonsuza dek alışveriş yapıp durdukça, daha da maharetli bir tasarımcı olacaksın."
+    },
+    {
+      "id": 33,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "Ben... Ben de öyle düşünüyorum. Bir gün gerçekten çok iyi bir tasarımcı olabilirim."
+    },
+    {
+      "id": 34,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "Hatta yani... 6. kattaki modellerin bile benim markamı isteyeceği kadar iyi!"
+    },
+    {
+      "id": 35,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "Biliyor musunuz, dışarıdayken bir nevi sanatçıydım."
+    },
+    {
+      "id": 36,
+      "model": "돈키호테",
+      "title": "Le Noir Marka Müdürü",
+      "content": "... \"Dışarısı\" mı? Ne kadar da uzak bir kelime olup çıktı."
+    },
+    {
+      "id": 37,
+      "model": "돈키호테",
+      "title": "Le Noir Marka Müdürü",
+      "content": "Söyle bana, o dünyada nasıl biriydin?"
+    },
+    {
+      "id": 38,
+      "content": "Güneş ışığının bilhassa yakıcı olduğu bir koridorda yürürken Marka Müdürü bana dönüp bakma gereği bile duymadan bu soruyu sordu."
+    },
+    {
+      "id": 39,
+      "content": "\"Dışarısı.\" Nasıl bir yer olduğunu artık zar zor hatırlayabiliyordum."
+    },
+    {
+      "id": 40,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "... Oldukça zavallı biriydim sanırım."
+    },
+    {
+      "id": 41,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "Orada üretebildiğim tek şey... sahte işlerdi."
+    },
+    {
+      "id": 42,
+      "model": "돈키호테",
+      "title": "Le Noir Marka Müdürü",
+      "content": "Sana teselli edici sözler sunamam, zira ben kendim böylesine sefil bir hayatı hiç sürmedim."
+    },
+    {
+      "id": 43,
+      "model": "돈키호테",
+      "title": "Le Noir Marka Müdürü",
+      "content": "Obsidyen Tanrı'nın sözlerine kulak verip Efendimiz'in ilan ettiği düzene—bu alışveriş merkezinin tek gerçek düzenine—riayet ettiğim sürece de böyle bir hayatı asla tanımayacağım."
+    },
+    {
+      "id": 44,
+      "model": "돈키호테",
+      "title": "Le Noir Marka Müdürü",
+      "content": "Lakin... burada sana daha iyi bir kader dilerim."
+    },
+    {
+      "id": 45,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "Bu, şey, \"Obsidyen Tanrı\"... Nasıl biri? Noir mağazalarında Ses'ini birkaç kez duydum ama..."
+    },
+    {
+      "id": 46,
+      "model": "돈키호테",
+      "title": "Le Noir Marka Müdürü",
+      "content": "Şşş."
+    },
+    {
+      "id": 47,
+      "content": "Yürüyen merdivene doğru ilerlerken Müdür, Le Rouge Çağdaş Giyim Reyonu'nun vitrini önünde aniden durdu."
+    },
+    {
+      "id": 48,
+      "model": "돈키호테",
+      "title": "Le Noir Marka Müdürü",
+      "content": "Sessizlik içinde şahit olun,"
+    },
+    {
+      "id": 49,
+      "model": "돈키호테",
+      "title": "Le Noir Marka Müdürü",
+      "content": "zira Obsidyen Tanrı benimle konuşmakta."
+    },
+    {
+      "id": 50,
+      "content": "Müdür tam gözlerini kapatıp dua edercesine diz çöktüğü sırada..."
+    },
+    {
+      "id": 51,
+      "content": "... koridora saçılmış hareketsiz cüzdanların ötesinde tanıdık bir silüet belirdi."
+    },
+    {
+      "id": 52,
+      "model": "싱클레어",
+      "teller": "???",
+      "title": "???",
+      "content": "......."
+    },
+    {
+      "id": 53,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "...!"
+    },
+    {
+      "id": 54,
+      "content": "Geçen sezon onun kim olduğuna dair hiçbir fikrim yoktu ama o zamandan beri hakkında daha fazla şey öğrenecek vaktim oldu."
+    },
+    {
+      "id": 55,
+      "content": "Le Rouge'un sahte tanrısı, yeni \"Ses\"leri."
+    },
+    {
+      "id": 56,
+      "content": "O zaman fark etmemiştim ama Tadilat Dükkanı'nda onun ortaya çıkması, Rouge'ların saldırısının an meselesi olduğunun işaretiydi."
+    },
+    {
+      "id": 57,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "Müdür Hanım...! Gözlerinizi açın! Geldiler...!"
+    },
+    {
+      "id": 58,
+      "content": "Ve tahmin ettiğim gibi—kıskaç benzeri bilezikler takmış Le Rouge satış danışmanları koridor boyunca üzerimize doğru yürümeye başladı..."
+    },
+    {
+      "id": 59,
+      "content": "... ama Müdür'ün gözleri hâlâ kapalıydı, tüm dikkatiyle Ses'i dinlemeye odaklanmıştı."
+    },
+    {
+      "id": 60,
+      "content": "İçimden küfrettim. Bunu burada kullanmayı hiç istemiyordum ama yapacak pek başka bir şey de yoktu... Bu yüzden gözyaşlarımı yutup üçüncü katta bulduğum kumaşı çıkardım."
+    },
+    {
+      "id": 61,
+      "model": "돈키호테",
+      "title": "Le Noir Marka Müdürü",
+      "content": "......."
+    },
+    {
+      "id": 62,
+      "content": "Kumaşım Rouge'ların ilk dalgasını kısa süreliğine püskürtmeyi başarırken..."
+    },
+    {
+      "id": 63,
+      "content": "Marka Müdürü, Ses ile olan huzurunu tamamlayıp yavaşça gözlerini açtı ve büyük çekicini kaldırdı."
+    },
+    {
+      "id": 64,
+      "model": "돈키호테",
+      "title": "Le Noir Marka Müdürü",
+      "content": "Bu toprakları kutsal bir mabet ilan ediyorum."
+    },
+    {
+      "id": 65,
+      "content": "Bir ışık patlamasıyla anlık bir şaşkınlık yaşayıp gözlerimi yumdum. Bu alışveriş merkezinin güneş ışığından farklıydı ama yine de göz kamaştırıcıydı."
+    },
+    {
+      "id": 66,
+      "content": "Kıyafetlerimin üzerinde—daha doğrusu Le Noir kumaşından dokunmuş kısımlarında—tuhaf semboller belirmeye başladı."
+    },
+    {
+      "id": 67,
+      "model": "돈키호테",
+      "title": "Le Noir Marka Müdürü",
+      "content": "... Obsidyen Tanrı bana sonsuzluğu ve korunmayı çoktan vadetti."
+    },
+    {
+      "id": 68,
+      "model": "돈키호테",
+      "title": "Le Noir Marka Müdürü",
+      "content": "Beni savunmak için öne atılmana hacet yoktu. Gelgelelim..."
+    },
+    {
+      "id": 69,
+      "model": "돈키호테",
+      "title": "Le Noir Marka Müdürü",
+      "content": "Şu... şey de neyin nesi?"
+    },
+    {
+      "id": 70,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "B-bu depomdaki bir Manken."
+    },
+    {
+      "id": 71,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "Kumaştan yapıldığı için onu kendi tasarladığım kıyafetlerle giydirmiştim de..."
+    },
+    {
+      "id": 72,
+      "model": "돈키호테",
+      "title": "Le Noir Marka Müdürü",
+      "content": "... Tasarımının pek zevkime hitap ettiğini söyleyemem, lakin kalitesi gayet yerinde."
+    },
+    {
+      "id": 73,
+      "content": "Müdür elini her salladığında havadan parlak ışık çivileri beliriyor."
+    },
+    {
+      "id": 74,
+      "content": "Oluşma biçimleri sanki ışık ipliklerinin onları dokuyup var ettiği, her bir zerrenin düzenli bir çözgü ve atkı örüntüsüne oturduğu izlenimini veriyordu. Ve tam her bir çivi ucunun farklı bir Rouge saldırganına doğrultulduğunu fark ettiğim anda..."
+    },
+    {
+      "id": 75,
+      "content": "... bir bulanıklık oldu, ardından güçlü bir rüzgâr esti ve çekiç sanki bir çekim kuvvetine kapılmışçasına her bir çivinin başına indi."
+    },
+    {
+      "id": 76,
+      "content": "Çivilerden ve çekiçlerden oluşan tam bir fırtına, Rouge saldırısını kızıl bir pelteye çevirdikten sonra... sahte tanrı ortalıkta görünmüyordu."
+    },
+    {
+      "id": 77,
+      "model": "돈키호테",
+      "title": "Le Noir Marka Müdürü",
+      "content": "... Derhal ikinci katı kuşatmalıyız."
+    },
+    {
+      "id": 78,
+      "model": "돈키호테",
+      "title": "Le Noir Marka Müdürü",
+      "content": "Her ne kadar seninle, bir Le Kaki ile yan yana B2. Kata inmeyi niyet etmiş olsam da..."
+    },
+    {
+      "id": 79,
+      "model": "돈키호테",
+      "title": "Le Noir Marka Müdürü",
+      "content": "Artık yükselme vaktinin geldiği aşikârdır."
+    },
+    {
+      "id": 80,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "Obsidyen Tanrı size... yukarı çıkmanızı mı söyledi?"
+    },
+    {
+      "id": 81,
+      "model": "돈키호테",
+      "title": "Le Noir Marka Müdürü",
+      "content": "... Hayır."
+    },
+    {
+      "id": 82,
+      "model": "돈키호테",
+      "title": "Le Noir Marka Müdürü",
+      "content": "Sahte tanrı hakkında... Efendimiz dedi ki..."
+    },
+    {
+      "id": 83,
+      "model": "돈키호테",
+      "title": "Le Noir Marka Müdürü",
+      "content": "... Tüh, şüphenin dudaklarımı kirletmesine izin vermeyeceğim, zira bu çile yalnızca inancımın bir sınanışıdır."
+    },
+    {
+      "id": 84,
+      "model": "돈키호테",
+      "title": "Le Noir Marka Müdürü",
+      "content": "Rica ederim, bu söylenti dört bir yana yayılsın."
+    },
+    {
+      "id": 85,
+      "content": "Pekâlâ, Marka Müdürü'nü yürüyen merdivenden yukarı uğurladığıma göre..."
+    },
+    {
+      "id": 86,
+      "content": "... artık aşağı inme vak—"
+    },
+    {
+      "id": 87,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "... Hah, bu hep burada mıydı?"
+    },
+    {
+      "id": 88,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "\"İnsan suretleri... tekrar tekrar... bir... ağaç... yapısına doğru yakınsıyor...\""
+    },
+    {
+      "id": 89,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "\"Geçmiş yaşam.\" Geçmiş yaşam, geçmiş bir yaşamda ben..."
+    }
+  ]
+}

@@ -1,0 +1,509 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Limbus Anaokulu?",
+      "model": "단테",
+      "content": "<Ha, bunlardan et dışında başka şeyler de mi çıkıyor?>"
+    },
+    {
+      "id": 1,
+      "model": "유리만우",
+      "title": "Diyetisyen",
+      "content": "Elbette. Bongy'lerin yuvalarının yakınında buldukları malzemeleri alt gövdelerinde toplama ve saklama huyu vardır."
+    },
+    {
+      "id": 2,
+      "content": "<i>Hangi</i> alt gövde...? Uzuvları mı?"
+    },
+    {
+      "id": 3,
+      "content": "Şen Penguenler'e doğru bakıp bu Bongy denen şeylerin bir alt gövdesi olup olmadığını hatırlamak için bir kez daha anılarımın derinliklerine daldım..."
+    },
+    {
+      "id": 4,
+      "model": "그레고르만우",
+      "content": "*iç çeker* Çocuklar..."
+    },
+    {
+      "id": 5,
+      "content": "...ve etleri sıyrılmış bir Bongy leşini dürtükleyen Gregor'u gördüm."
+    },
+    {
+      "id": 6,
+      "content": "İlk bakışta sıradan bir çocuk merakından ibaret gibi görünebilirdi ama çocuğun yüzündeki o ciddi ifade beni duraksattı."
+    },
+    {
+      "id": 7,
+      "model": "로쟈만우",
+      "content": "Hey, Greg~ Dokunma ona! Iyy, pis o, pis."
+    },
+    {
+      "id": 8,
+      "model": "단테",
+      "content": "<\"Pis\" mi? Az sonra ondan yemek yapacaksın, farkındasın değil mi...?>"
+    },
+    {
+      "id": 9,
+      "model": "로쟈만우",
+      "content": "Ha? Şey, ımm... Bongy tombul ve sulu görünüyor ama..."
+    },
+    {
+      "id": 10,
+      "model": "로쟈만우",
+      "content": "...bütün etini sıyırınca şeye benziyor... iyyy, böceğe benziyor! Öğğ!"
+    },
+    {
+      "id": 11,
+      "model": "그레고르만우",
+      "content": "<i>Büüüeee!!!</i>"
+    },
+    {
+      "id": 12,
+      "content": "Ve böylece Gregor hüngür hüngür ağlamaya başladı."
+    },
+    {
+      "id": 13,
+      "model": "단테",
+      "content": "<Rodya! Çok kabasın! Hemen Gregor'dan özür dile!>"
+    },
+    {
+      "id": 14,
+      "content": "...Böcekler ve Gregor'un ağlaması... Bu ikisinin birbiriyle ne ilgisi olduğundan emin değildim ama içimden bir ses Rodya'dan Gregor'a özür dilemesini istemem gerektiğini söylüyordu."
+    },
+    {
+      "id": 15,
+      "model": "로쟈만우",
+      "content": "Haa? A-ama ben ne yaptım ki...?"
+    },
+    {
+      "id": 16,
+      "model": "그레고르만우",
+      "content": "*hıçkırık* Özü—özüw dile!"
+    },
+    {
+      "id": 17,
+      "model": "로쟈만우",
+      "content": "Of. Tamam, tamam... özüw. Özüw dilewim, tamam mı?"
+    },
+    {
+      "id": 18,
+      "model": "로쟈만우",
+      "content": "Kocaman, etli kıskaçlarına \"böceksi\" dediğim için özüw, tamam mı~? Hadi ağlamayı kes—"
+    },
+    {
+      "id": 19,
+      "model": "그레고르만우",
+      "content": "Üüüüüüü!!! B-bö*hıçk*böcek değil o, böceksi değil...!"
+    },
+    {
+      "id": 20,
+      "model": "로쟈만우",
+      "content": "Allah'ım... niye susmuyor bu...? A-acıktın mı yoksa? Lezzetli yemek istew misin?"
+    },
+    {
+      "id": 21,
+      "model": "단테",
+      "content": "<Nedenini <i>gerçekten</i> anlamıyor musun...?>"
+    },
+    {
+      "id": 22,
+      "content": "Rodya, Gregor'u sakinleştirmeye çalışırken arkamdan hafif ve düzenli ayak sesleri yaklaştı."
+    },
+    {
+      "id": 23,
+      "model": "뫼르소만우",
+      "content": "Müdür."
+    },
+    {
+      "id": 24,
+      "model": "단테",
+      "content": "<E-efendim?>"
+    },
+    {
+      "id": 25,
+      "content": "Bu alçak ve tekdüze sesin konuşma tarzında garip bir tanıdıklık vardı, bu yüzden kimin konuştuğunu görmek için hızla arkamı döndüm."
+    },
+    {
+      "id": 26,
+      "content": "Evet, burayı sadece <i>iki</i> öğretmenle idare etmemize imkan yok. Bu, diğer sınıflardan birini yöneten üçüncü öğretmen olmalı—"
+    },
+    {
+      "id": 27,
+      "content": "...Ama kimseyi göremedim."
+    },
+    {
+      "id": 28,
+      "model": "뫼르소만우",
+      "content": "Aşağıda."
+    },
+    {
+      "id": 29,
+      "content": "Ses alçaktı. Yani boy hizası olarak."
+    },
+    {
+      "id": 30,
+      "model": "단테",
+      "content": "<Ah. Selam, Meursault.>"
+    },
+    {
+      "id": 31,
+      "model": "뫼르소만우",
+      "content": "Benim. Yemek hazırlandı. Sizi almaya geldim, Müdür."
+    },
+    {
+      "id": 32,
+      "model": "단테",
+      "content": "<Şey, ha ha. Bir çocuğa göre sesin bayağı kalınmış...>"
+    },
+    {
+      "id": 33,
+      "content": "Bu çocuk hiç bebek gibi bile konuşmuyor..."
+    },
+    {
+      "id": 34,
+      "model": "뫼르소만우",
+      "content": "İltifatınız için teşekkür ederim."
+    },
+    {
+      "id": 35,
+      "model": "단테",
+      "content": "<.......>"
+    },
+    {
+      "id": 36,
+      "model": "뫼르소만우",
+      "content": "Şen Penguenler'i alana götüreceğim. Mutfaktaki gözetmen koltuğuna oturup süreci denetleyin."
+    },
+    {
+      "id": 37,
+      "model": "뫼르소만우",
+      "content": "Sınıf Kaptanı Minik Sinner Outis zaten alanda."
+    },
+    {
+      "id": 38,
+      "model": "단테",
+      "content": "<T-tamam... Teşekkürler.>"
+    },
+    {
+      "id": 39,
+      "content": "...Şaşkınlık içinde, o ağırbaşlı ve düzenli adımlarla Rodya ve Gregor'a doğru yürüyen Meursault'ya baktıktan sonra mutfağa yöneldim."
+    },
+    {
+      "id": 40,
+      "place": "Anaokulu Mutfağı?",
+      "model": "단테",
+      "content": "<Mutfak bayağı dağılmış, ha...>"
+    },
+    {
+      "id": 41,
+      "model": "오티스만우",
+      "content": "Dağılmış mı?! Yönetici Öğretmen, hew şey olması gewen yewde!"
+    },
+    {
+      "id": 42,
+      "content": "Öyle mi...?"
+    },
+    {
+      "id": 43,
+      "content": "Hmm, burası da garip bir şekilde tanıdık geliyor... Sanırım burası hep böyle görünüyordu?"
+    },
+    {
+      "id": 44,
+      "model": "단테",
+      "content": "<Öhöm. Peki... ne tür bir yemek hazırlıyorsunuz bakalım, sınıf?>"
+    },
+    {
+      "id": 45,
+      "model": "뫼르소만우",
+      "content": "Bongy Kızawtması hazırladık."
+    },
+    {
+      "id": 46,
+      "content": "Ah, demek ki telaffuzu zor kelimelere hâlâ alışmaya çalışıyor."
+    },
+    {
+      "id": 47,
+      "content": "Bir dakika, bunu neden geçmiş zamanda söyledi?"
+    },
+    {
+      "id": 48,
+      "model": "단테",
+      "content": "<Durun, Rodya ve Gregor <i>az önce</i> gelmedi mi? Onlar da sizin takımda değil miydi? Gerçi Gregor yemek yapmak için biraz küçük olabilir ama...>"
+    },
+    {
+      "id": 49,
+      "model": "뫼르소만우",
+      "content": "Açıklamama izin verin, Müdür. Minik Sinner Rodya, malzemelerin tekrar tekrar kaybolmasına yol açtığı şüphesiyle pişirme sürecinden kasıtlı olarak dışlandı."
+    },
+    {
+      "id": 50,
+      "model": "로쟈만우",
+      "content": "Nee?! Beni ne sanıyowsun sen?!"
+    },
+    {
+      "id": 51,
+      "model": "로쟈만우",
+      "content": "Büyük Öğretmen! Mer'in poposuna tekme at!"
+    },
+    {
+      "id": 52,
+      "model": "뫼르소만우",
+      "content": "Az önce Bongy butlarından birini daha tüketti."
+    },
+    {
+      "id": 53,
+      "model": "오티스만우",
+      "content": "Ona dewsini wewin, Yönetici Öğretmen!"
+    },
+    {
+      "id": 54,
+      "model": "단테",
+      "content": "<... Bu kadar yeter. Rodya, git şu köşeye otur. Cezalı koltuğuna geçiyorsun.>"
+    },
+    {
+      "id": 55,
+      "model": "로쟈만우",
+      "content": "Nee?! Neden?! Ama... ama owada yemek vawsa ağzıma atmam lazım, yoksa... hepsi bitecek! Ve açlıktan öleceğim!"
+    },
+    {
+      "id": 56,
+      "content": "...Bu gerçekten onun yaşındaki bir çocuğun söylemesi gereken bir şey mi? Nasıl korkunç şartlarda yaşamış böyle?"
+    },
+    {
+      "id": 57,
+      "model": "단테",
+      "content": "<Üzgünüm ama az önce gizlice bir but götürdüğünü <i>kendi gözlerimle</i> görmüşken bunu görmezden gelemem. Hadi köşeye, hemen.>"
+    },
+    {
+      "id": 58,
+      "model": "로쟈만우",
+      "content": "Hıııı... Ama ben kwabiye dağıttım! Uslu biw kızdım!!!"
+    },
+    {
+      "id": 59,
+      "model": "오티스만우",
+      "content": "Yönetici Öğretmen'in doğwudan emwidir! Hemen köşeye, Şen Penguenler'i w-wezil ettin!"
+    },
+    {
+      "id": 60,
+      "content": "Outis biraz abartıyor olabilir..."
+    },
+    {
+      "id": 61,
+      "model": "유리만우",
+      "title": "Diyetisyen",
+      "content": "Ha ha. Çocuklar işte, değil mi? Hepsi öğrenme sürecinin bir parçası."
+    },
+    {
+      "id": 62,
+      "content": "...Yuri Hanım'a baktım ama yüzünde yalnızca çocukların saçma oyunlarını izleyen birinin takınacağı masum, şefkatli bir gülümseme vardı."
+    },
+    {
+      "id": 63,
+      "model": "유리만우",
+      "title": "Diyetisyen",
+      "content": "Pekâlâ o zaman... Meursault? Bize bu yemeği anlatma şerefini bahşeder misin?"
+    },
+    {
+      "id": 64,
+      "model": "뫼르소만우",
+      "content": "Evet. Bugünün owdövwü olarak..."
+    },
+    {
+      "id": 65,
+      "content": "Açıklama bir süre daha benzer bir anlaşılmazlık seviyesinde devam etti. Acaba ordövr mü demek istemişti...?"
+    },
+    {
+      "id": 66,
+      "content": "Dinledikçe, bu kelime dağarcığının ve konuşkanlığın gerçekten bir yürümeye yeni başlamış çocuğa ait olup olmadığından giderek daha çok şüphe duymaya başladım ama..."
+    },
+    {
+      "id": 67,
+      "content": "\"Suçlu\" Rodya'yı usulüne uygun şekilde \"etkisiz hale getirip\" \"tutukladıktan\" sonra kendini beğenmiş bir memnuniyetle geri dönen Outis'i görünce..."
+    },
+    {
+      "id": 68,
+      "content": "...ardından nereden çıktığı belirsiz bir pastel boya ve devasa bir resim defteri çıkarıp bu yemeğin nasıl ortaya çıktığına dair koca bir konferans vermeye başladığında, şey..."
+    },
+    {
+      "id": 69,
+      "content": "Sonunda düşünmeyi bıraktım."
+    },
+    {
+      "id": 70,
+      "content": "Sanırım yaşadığım dünya tam olarak böyle bir yer."
+    },
+    {
+      "id": 71,
+      "model": "유리만우",
+      "title": "Diyetisyen",
+      "content": "Tamamdır~ Açıklamanız için çok teşekkürler, çocuklar!"
+    },
+    {
+      "id": 72,
+      "model": "유리만우",
+      "title": "Diyetisyen",
+      "content": "Şimdi Yuri Hanım bir lokma tadına bakacak—"
+    },
+    {
+      "id": 73,
+      "model": "유리만우",
+      "title": "Diyetisyen",
+      "content": "Hm? Ah, görünüşe göre henüz açıklamadığın bir şey var, Meursault."
+    },
+    {
+      "id": 74,
+      "model": "유리만우",
+      "title": "Diyetisyen",
+      "content": "Yemeğinizin üstündeki bu... şey de ne?"
+    },
+    {
+      "id": 75,
+      "content": "Yuri Hanım, yemeğin tepesinde tıpkı bir doğum günü mumu gibi dimdik duran tanıdık olmayan bir nesneyi işaret etti."
+    },
+    {
+      "id": 76,
+      "content": "Bir dakika, az önce Gregor'un eline aldığı şey değil mi o...?"
+    },
+    {
+      "id": 77,
+      "model": "그레고르만우",
+      "content": "Şimdi... Heh... Unutulmayacaklaw."
+    },
+    {
+      "id": 78,
+      "model": "단테",
+      "content": "<O bir Bongy böceğinin alt uzvu—>"
+    },
+    {
+      "id": 79,
+      "content": "<i>GÜM!</i>"
+    },
+    {
+      "id": 80,
+      "content": "Göz açıp kapayıncaya kadar Meursault'nun yumruğu o nefis kızarmış Bongy'nin üzerine indi ve onu o tuhaf nesneyle birlikte şekilsiz bir lapaya çevirdi..."
+    },
+    {
+      "id": 81,
+      "model": "단테",
+      "content": "<M-Meursault!?>"
+    },
+    {
+      "id": 82,
+      "model": "오티스만우",
+      "content": "Yönetici Öğretmen! B-bunu açıklayabiliwim! Bu şey, ımm—!"
+    },
+    {
+      "id": 83,
+      "model": "오티스만우",
+      "content": "Minik Sinner Meursault! Açıkla! Bu yıkıcı pewformans, bu gastwonomik deneyimin biw pawçası mıydı?"
+    },
+    {
+      "id": 84,
+      "model": "오티스만우",
+      "content": "Konuş! Bu yemeğin adı ne!?"
+    },
+    {
+      "id": 85,
+      "model": "뫼르소만우",
+      "content": "Le Plat-dü-jur."
+    },
+    {
+      "id": 86,
+      "model": "뫼르소만우",
+      "content": "...Püre Kızarmış Bongy."
+    },
+    {
+      "id": 87,
+      "model": "단테",
+      "content": "<…….>"
+    },
+    {
+      "id": 88,
+      "model": "단테",
+      "content": "<Hepiniz cezalı koltuğuna geçiyorsunuz! Gidip oturun!>"
+    },
+    {
+      "id": 89,
+      "content": "İlk yarışmacıların yemeği tamamen mahvolmuştu..."
+    },
+    {
+      "id": 90,
+      "place": "Limbus Anaokulu?",
+      "model": "단테",
+      "content": "<Oh be...>"
+    },
+    {
+      "id": 91,
+      "content": "Biraz temiz hava alıp kafamı toplamak için mutfaktan çıkmıştım ki biri pantolonumdan çekiştirdi."
+    },
+    {
+      "id": 92,
+      "content": "Aşağı baktığımda gördüğüm kişi..."
+    },
+    {
+      "id": 93,
+      "model": "단테",
+      "content": "<Ah selam, Yi Sang.>"
+    },
+    {
+      "id": 94,
+      "model": "이상만우",
+      "content": "Ewvet, benim, Yi Sang. Dante. Büyük Ööwetmen."
+    },
+    {
+      "id": 95,
+      "model": "단테",
+      "content": "<... Doğru. Bana unvanımla hitap etmeye hâlâ alışamadın, ha?>"
+    },
+    {
+      "id": 96,
+      "model": "이상만우",
+      "content": "Gawip mi?"
+    },
+    {
+      "id": 97,
+      "model": "단테",
+      "content": "<Yok... sorun değil. Ne oldu?>"
+    },
+    {
+      "id": 98,
+      "model": "이상만우",
+      "content": "Neşeli Civcivlew uygulamalı dews için hazıw. Yawdım edew misin, Dante? Şey, Büyük Ööwetmen?"
+    },
+    {
+      "id": 99,
+      "content": "Uzakta, sırtlarında sarı \"Neşeli Civcivler\" çantalarıyla duran diğer Minik Sinner'ları görebiliyorum."
+    },
+    {
+      "id": 100,
+      "model": "히스클리프만우",
+      "content": "Hi hi hi! Bacaklı gaga! Hi hi hi!"
+    },
+    {
+      "id": 101,
+      "model": "이스마엘만우",
+      "content": "Büyük Ö! Büyük Ö! Heathcliff—Heathcliff şey yapıyor—! İiii! Hey, sallamayı kes! Hew yewe tavuk suyu sıçwatıyowsun!"
+    },
+    {
+      "id": 102,
+      "model": "싱클레어만우",
+      "content": "Abi! Kaptan! Ishmael ile Heathcliff yine kavga ediyow!"
+    },
+    {
+      "id": 103,
+      "model": "단테",
+      "content": "<... Hazırlar, <i>değil mi</i>?>"
+    },
+    {
+      "id": 104,
+      "model": "이상만우",
+      "content": "...Bundan daha ideali olamaz, Büyük Ööwetmen Dante."
+    },
+    {
+      "id": 105,
+      "content": "Başım alev alacakmış gibi hissediyorum... Yani, her zamankinden daha fazla."
+    }
+  ]
+}

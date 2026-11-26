@@ -1,0 +1,624 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "LCE Araştırma Ekibi\nLab. Sektörü",
+      "model": "이스마엘",
+      "content": "7 tane 3 numara cıvata alabilir miyim?"
+    },
+    {
+      "id": 1,
+      "model": "싱클레어",
+      "content": "Şey... 3 numara cıvatalar... hah, buldum. Hemen getiriyorum!"
+    },
+    {
+      "id": 2,
+      "model": "돈키호테",
+      "content": "Hmm... Hmmmmm..."
+    },
+    {
+      "id": 3,
+      "model": "히스클리프",
+      "content": "Oyalanmayı bırak da işe koyul, kızım! Burada başımızdan aşkın iş var!"
+    },
+    {
+      "id": 4,
+      "model": "돈키호테",
+      "content": "Şuraya bakınız! Bir Fixer'ın mührünü pek andıran bir çatlak dizilimi keşfettim!"
+    },
+    {
+      "id": 5,
+      "model": "히스클리프",
+      "content": "Ah, senden de bu beklenirdi zaten, seni küçük— Ne?! Az önce şaplağımdan mı sıyrıldın?!"
+    },
+    {
+      "id": 6,
+      "model": "돈키호테",
+      "content": "Hıh! Saldırı düzenin artık fazlasıyla öngörülebilir oldu!"
+    },
+    {
+      "id": 7,
+      "model": "단테",
+      "content": "<…….>"
+    },
+    {
+      "id": 8,
+      "content": "Örümcek Ateşi Operasyonu'nu bitireli yaklaşık 2 gün oldu."
+    },
+    {
+      "id": 9,
+      "content": "LCE Departmanı hâlâ saldırının ardından toparlanmaya çalışıyordu ve biz de elimizden geldiğince onarım çalışmalarına yardım ediyorduk."
+    },
+    {
+      "id": 10,
+      "content": "Gerçi... Tesis Yönetim Ekibi ile birlikte burada tam olarak ne yaptığımızdan emin değildim."
+    },
+    {
+      "id": 11,
+      "place": "LCE Araştırma Ekibi\nLab. Sektörü, Geçmiş",
+      "model": "호엔하임",
+      "content": "Bundan sonra sizi bu kadar çabuk tekrar görmeyi hiç beklemiyordum— ne vedaydı ama."
+    },
+    {
+      "id": 12,
+      "model": "호엔하임",
+      "content": "Eh, tüm Tesis Yönetim Ekibi'nin şu anda ücretli izinde olması elden gelen bir şey değil. Onarım projesi için bize birkaç LCCA personeli ödünç verildi, o yüzden onlarla idare edelim."
+    },
+    {
+      "id": 13,
+      "model": "로쟈",
+      "content": "Olan bunca şeyden sonra hepsinin çoktan ofise geri çağrılmamış olmasına şaşırdım."
+    },
+    {
+      "id": 14,
+      "model": "호엔하임",
+      "content": "Ücretli izin onların hakkıdır ve bu yüzden saygı gösterilmelidir. Taleplerini imzalayıp onayladıktan sonra izinlerini öylece iptal edemezsiniz."
+    },
+    {
+      "id": 15,
+      "model": "로쟈",
+      "content": "O zaman tatilden dönene kadar beklesek olmaz mı~? Hadi ama, birkaç gün önce orada canımız çıkana kadar çalıştık. Bize de biraz izin versenize?"
+    },
+    {
+      "id": 16,
+      "model": "호엔하임",
+      "content": "Birden fazla muhafaza ünitesi hâlâ ardına kadar patlamış hâldeyken olmaz. Yumurta formuna dönmüş Abnormality'lerin ne zaman geri döneceği belli olmaz, anlıyorsunuz ya."
+    },
+    {
+      "id": 17,
+      "model": "호엔하임",
+      "content": "Muhafaza üniteleri çalışmaya hazır olmadan böyle bir durumla karşılaşırsak, varlıklar tesisimizde bir kez daha yıkıma yol açar ve istesek de istemesek de hepimiz işe geri sürükleniriz."
+    },
+    {
+      "id": 18,
+      "model": "호엔하임",
+      "content": "Bu kadar kısa sürede başka bir muhafaza ihlali vakasıyla uğraşmayı hiç istemem... Özellikle de dönüşünüz için özel olarak hazırladığımız atıştırmalık kutularını yerle bir edecekleri neredeyse kesin olduğundan."
+    },
+    {
+      "id": 19,
+      "model": "로쟈",
+      "content": "... Kaç kutunuz var?"
+    },
+    {
+      "id": 20,
+      "model": "호엔하임",
+      "content": "3. Hepsi de elimizdeki en büyük standart boyutlu kutu olan 48'e 38'e 34 santimetre boyutlarında."
+    },
+    {
+      "id": 21,
+      "model": "로쟈",
+      "content": "... Varız."
+    },
+    {
+      "id": 22,
+      "model": "히스클리프",
+      "content": "Hey, sen kendini ne sanıyorsun da bize ne yapacağımızı söylüyorsun?"
+    },
+    {
+      "id": 23,
+      "place": "LCE Araştırma Ekibi\nLab. Sektörü",
+      "content": "Yine de haklıyken Hohenheim'la tartışmanın bir anlamı yoktu. Tesisi onarmayı gereksiz yere uzatıp o Abnormality'lerin tekrar serbest kalmasına izin vermeye gerek yok."
+    },
+    {
+      "id": 24,
+      "content": "Üstelik Gregor hâlâ... nakavt durumdaydı."
+    },
+    {
+      "id": 25,
+      "model": "로쟈",
+      "content": "Pekâlâ, beyler ve hanımlar! Size soğuk içecekler getirdim, hadi kısa bir mola verin~"
+    },
+    {
+      "id": 26,
+      "model": "히스클리프",
+      "content": "Bugün pek bir neşelisin, değil mi?"
+    },
+    {
+      "id": 27,
+      "model": "로쟈",
+      "content": "Hey, neşelenmeyip ne yapayım? Daha önce gözümün bile görmediği atıştırmalıklar var burada! Ooh! Hem buraya gelin, şuna bakın..."
+    },
+    {
+      "id": 28,
+      "model": "로쟈",
+      "content": "Ta-da! Bakın ne buldum, millet!"
+    },
+    {
+      "id": 29,
+      "content": "Rodya, küçük bir kutuyu zaferle havaya kaldırırken ilan etti."
+    },
+    {
+      "id": 30,
+      "model": "홍루",
+      "content": "O ne?"
+    },
+    {
+      "id": 31,
+      "model": "싱클레어",
+      "content": "Ben... Sanırım bunu daha önce hiç görmemiştim."
+    },
+    {
+      "id": 32,
+      "model": "로쟈",
+      "content": "Cidden mi? Küçükken bunlardan hiç içmediniz mi? Ah, durun, Nest'lerde bunlardan satmıyorlar mı?"
+    },
+    {
+      "id": 33,
+      "model": "히스클리프",
+      "content": "... Ha? Ah! Ben bunu biliyorum!"
+    },
+    {
+      "id": 34,
+      "model": "히스클리프",
+      "content": "Bu o— Bu o çalkalayıp içilen şey, değil mi...?"
+    },
+    {
+      "id": 35,
+      "model": "로쟈",
+      "content": "Evet! Bunu tanıyacağını biliyordum, Heath!"
+    },
+    {
+      "id": 36,
+      "model": "히스클리프",
+      "content": "Hah, hepiniz el bebek gül bebek büyümüş kasabalılar gibisiniz, biliyor musunuz? Pekâlâ, şuna bir göz atın!"
+    },
+    {
+      "id": 37,
+      "model": "이스마엘",
+      "content": "Şey, biliyorsun, o kutuyu böyle çalkalamaya devam edersen suratında patlayacak—"
+    },
+    {
+      "id": 38,
+      "model": "히스클리프",
+      "content": "Ne yaptığımı biliyorum, tekneci! Bak, şunun kapağını açıyorum ve... aha! Bir yudum al bakalım!"
+    },
+    {
+      "id": 39,
+      "model": "이스마엘",
+      "content": "... Eee? Jöleye dönüşmüş!"
+    },
+    {
+      "id": 40,
+      "content": "Heathcliff Sinner'dan Sinner'a geçerek her birine iyice çalkalanmış içecek kutusundan birer tane uzattı..."
+    },
+    {
+      "id": 41,
+      "content": "... ve Sinner'ların hepsi farklı derecelerde şaşkınlıkla tepki verdi; hatta bazıları kutuya dönüp bir kez daha baktı."
+    },
+    {
+      "id": 42,
+      "model": "이상",
+      "content": "Bu... karbonasyonun bizzat kendisinin yoğunlaşması, yapısı puding benzeri bir forma sıkıştırılmış."
+    },
+    {
+      "id": 43,
+      "model": "홍루",
+      "content": "Vay canına, sanki meyvenin suyunu alıp minik baloncukların içine hapsetmişler! Biraz fazla tatlı ama yine de çok lezzetli!"
+    },
+    {
+      "id": 44,
+      "model": "로쟈",
+      "content": "Hyah~ İşte <i>buna</i> içecek derim! Söylesene, bunları nereden buldun? Son zamanlarda hiçbir yerde bulamıyordum."
+    },
+    {
+      "id": 45,
+      "model": "호엔하임",
+      "content": "Biz araştırmacılar yeni teknolojilere oldukça olumlu anlamda takıntılı olduğumuz için... bu saplantı doğrudan bunun gibi eşsiz ürünlere bağımlılığa dönüşüyor."
+    },
+    {
+      "id": 46,
+      "model": "호엔하임",
+      "content": "Hoş aroması elbette bize fazladan bir motivasyon dozu veriyor. Bazen gelecekte canımız çeker diye onları pahalı staz koruma kutularında saklayacak kadar hem de."
+    },
+    {
+      "id": 47,
+      "model": "호엔하임",
+      "content": "Bulgularımıza göre, bu ürünün seri pazardaki ani kıtlığı temel olarak üretim tesisindeki ciddi üretim kesintilerinden kaynaklandı. Sürekli talebe rağmen, büyük ölçekli bir operasyon olarak sürdürmek için bakım maliyetlerinin fazlasıyla pahalı olduğu anlaşılıyor."
+    },
+    {
+      "id": 48,
+      "model": "히스클리프",
+      "content": "Ve sen bu nadide şeyleri bize öylece veriyor musun?! Vay canına, bir süredir birinin bize yaptığı en nazik şey bu!"
+    },
+    {
+      "id": 49,
+      "model": "히스클리프",
+      "content": "Hey, fena adam değilsin, gözlüklü... Gözüme girmeye başladın."
+    },
+    {
+      "id": 50,
+      "model": "호엔하임",
+      "content": "Benim yüzümden karakterimin cana yakınlığını yeniden değerlendirmeye gerek yok, Asistan. Zaten Marton'un zulasıydı bunlar."
+    },
+    {
+      "id": 51,
+      "model": "히스클리프",
+      "content": "... *öksürük* *tıksırık* *hırıltı*"
+    },
+    {
+      "id": 52,
+      "model": "호엔하임",
+      "content": "Onları sahiplenecek bir sahibi olmadan bir kayıp eşya kutusunun köşesinde tozlanmaya mahkûmdular. Eğer ruhlar gerçekten varsa ve Marton gerçekten bu noktaya musallat olmayı seçmiş olsaydı, eminim söze girip \"Mantıklı olan bu gibi görünüyor, patron,\" derdi."
+    },
+    {
+      "id": 53,
+      "content": "... Bir kez daha haksız değildi ama etrafındakilerin duygularına karşı bariz ilgisizliği, kişiliğini yeniden gözden geçirmemiz için gerçekten hiçbir neden olmadığını gösteriyor gibiydi."
+    },
+    {
+      "id": 54,
+      "model": "히스클리프",
+      "content": "Lanet olsun, dostum, bunu baştan söyleyebilirdin... *öksürük* Ah, sanırım birazı nefes boruma kaçtı."
+    },
+    {
+      "id": 55,
+      "model": "홍루",
+      "content": "Elbette, yemekler öylece güzel dursun diye yapılmaz~ Hohenheim'a katılıyorum. Sonuçta bu kadar lezzeti bekletip bozulmaya bırakırsak ne anlamı kalır?"
+    },
+    {
+      "id": 56,
+      "model": "로쟈",
+      "content": "Kesinlikle~ *yutkunma* Bu nefis şeylerin, yani *yutkunma* bozulmasına izin veremeyiz, değil mi? *yutkunma*"
+    },
+    {
+      "id": 57,
+      "model": "단테",
+      "content": "<... O kadar güzel mi?>"
+    },
+    {
+      "id": 58,
+      "model": "오티스",
+      "content": "Güzel ama <i>o kadar</i> da değil, Sayın Yönetici. Kendisi sadece lezzete aldırış etmeyen bir obur."
+    },
+    {
+      "id": 59,
+      "model": "이스마엘",
+      "content": "Biliyorsunuz, ne zaman güzel bir şey yeme şansı bulsak Dante için gerçekten üzülüyorum... Yemek yiyememesi ve diğer her şey yüzünden."
+    },
+    {
+      "id": 60,
+      "model": "단테",
+      "content": "<Bunun <i>üzülecek</i> bir şey olduğunu sanmıyorum. ... Yine de merak etmediğimi söylesem yalan olur.>"
+    },
+    {
+      "id": 61,
+      "content": "Mırıldanarak Rodya'ya bakmak için başımı kaldırdım..."
+    },
+    {
+      "id": 62,
+      "model": "로쟈",
+      "content": "Ohh be... Tam yerine oturdu. Biri beni durdursun, çünkü ben duramıyorum~"
+    },
+    {
+      "id": 63,
+      "content": "... üçüncü kutu içeceğini de kafasına dikerken."
+    },
+    {
+      "id": 64,
+      "model": "호엔하임",
+      "content": "Hm, bu bana hatırlattı. Bir zamanlar hobi projesi olarak bir Tat Simülatörü uydurmuştum."
+    },
+    {
+      "id": 65,
+      "model": "이스마엘",
+      "content": "Tat Simülatörü mü?"
+    },
+    {
+      "id": 66,
+      "model": "호엔하임",
+      "content": "Eh, hepimizin bildiği üzere, enerji jeli en verimli beslenme biçimidir. Küçüktür, kalorisi yüksektir... ama ne yazık ki... oldukça tatsız bir damak deneyimi sunar."
+    },
+    {
+      "id": 67,
+      "model": "호엔하임",
+      "content": "Bu yüzden, bir yiyecek öğesi lezzet analizörüne yerleştirilip tarandığında, onun birebir tat profilini doğrudan takan kişiye aktaran bir cihaz tasarladım."
+    },
+    {
+      "id": 68,
+      "model": "호엔하임",
+      "content": "Takması ve çalıştırması da oldukça basittir. Sadece bileğinize takmanız tat bilgisini kullanıcıya aktaracaktır ama... Hm, nereye koyduğumu kaybetmiş olmalıyım."
+    },
+    {
+      "id": 69,
+      "model": "이스마엘",
+      "content": "Söylemem gerek, sanki alelacele bir araya getirdiğin bir oyuncakmış gibi küçümsemene rağmen... kulağa bayağı devrimci geliyor."
+    },
+    {
+      "id": 70,
+      "model": "이상",
+      "content": "Keyif, teknolojinin bizzat icadından ve sergilenmesinden gelmeli; nitekim dostlarım da düzenli aydınlatıcılar konferanslarının ardından bir zamanlarki en gözde icatlarını ıvır zıvır kutularına atarlardı."
+    },
+    {
+      "id": 71,
+      "model": "호엔하임",
+      "content": "Fena tahmin değil ama yarı yarıya yanılıyorsun. O tek kusur olmasaydı onu gerçekten ekibime dağıtmayı planlamıştım."
+    },
+    {
+      "id": 72,
+      "model": "호엔하임",
+      "content": "O tek kusur nedir diye soracak olursanız: Çok uzun süre takıldığında cihaz sadece nefes alma eylemini bile \"yemek yemek\" olarak algılamaya başlıyordu."
+    },
+    {
+      "id": 73,
+      "model": "호엔하임",
+      "content": "Aldığım her nefes dilime yoğun, baygınlık verici bir Bask cheesecake tadı akını getiriyordu. Normalde oldukça nefis bir lezzet olurdu ama soluduğum havayı bile kirlettiğinde ağzımda mide bulantısından başka bir şey uyandırmıyordu—ve bu yüzden kontrolsüzce midemdekileri yere boşaltmak zorunda kaldım."
+    },
+    {
+      "id": 74,
+      "model": "이스마엘",
+      "content": "Iyy..."
+    },
+    {
+      "id": 75,
+      "model": "호엔하임",
+      "content": "Ama belki de otonom sinir sistemleri tarafından nefes almaya zorlanmayan denekler için bu bir sorun olmamalıdır... örneğin yöneticiniz gibi."
+    },
+    {
+      "id": 76,
+      "model": "단테",
+      "content": "<Ooh... Bu, bir sonraki ekip yemeğimizde nihayet Rodya'nın yemek eleştirisi seansına katılabileceğim anlamına mı geliyor?>"
+    },
+    {
+      "id": 77,
+      "model": "호엔하임",
+      "content": "Görünüşe bakılırsa bu ihtimalden oldukça heyecanlanmış gibiler. Pekâlâ, bundan sonra aramaya başlayacağım. O zaman—"
+    },
+    {
+      "id": 78,
+      "content": "<i>BİİP— BİİP—</i>"
+    },
+    {
+      "id": 79,
+      "model": "오티스",
+      "content": "... Bu alarmlar bu tesise de mi bağlıydı?"
+    },
+    {
+      "id": 80,
+      "model": "파우스트",
+      "content": "Elbette. Limbus Company ile ilgili her konum, Walpurgis Gecelerinin gelişini tespit etmek için ilgili cihazlarla donatılmıştır."
+    },
+    {
+      "id": 81,
+      "content": "Tanıdık yeşil ışık ve ona eşlik eden alarm çalmaya başlar başlamaz, kollarını kavuşturmuş bir hâlde sessizce duvara yaslanan Faust yavaşça bize doğru yürüdü."
+    },
+    {
+      "id": 82,
+      "content": "Alışılmadık derecede bitkin görünüyordu, bu yüzden her şeyin yolunda olup olmadığını sormayı düşündüm ama..."
+    },
+    {
+      "id": 83,
+      "model": "파우스트",
+      "content": "Koridor onarımları bu senaryoyu keşfetmemiz için yeterince ilerledi mi, Hohenheim?"
+    },
+    {
+      "id": 84,
+      "model": "호엔하임",
+      "content": "Elbette. Sıklığının güvenilir bir şekilde tahmin edilemeyeceğinde ısrar eden <i>birinin</i> aksine, yeşil aydınlatmalara düşkün bu tuhaf fenomenin yakında geleceğini sezmiş ve Koridor onarımlarını yüksek öncelikli hedeflerimizden biri hâline getirmiştim."
+    },
+    {
+      "id": 85,
+      "model": "파우스트",
+      "content": "... Anlıyorum. Teşekkür ederim."
+    },
+    {
+      "id": 86,
+      "model": "호엔하임",
+      "content": "…?"
+    },
+    {
+      "id": 87,
+      "content": "... belki de şimdi kötü bir zamandır."
+    },
+    {
+      "id": 88,
+      "model": "호엔하임",
+      "content": "Bu tepki... gerçekten de son derece beklenmedikti. Beklenen davranış kalıplarını tamamen bozuyor."
+    },
+    {
+      "id": 89,
+      "model": "파우스트",
+      "content": "Dante, gecikmeden girelim."
+    },
+    {
+      "id": 90,
+      "model": "단테",
+      "content": "<Ha? Ş-şey, tamam...>"
+    },
+    {
+      "id": 91,
+      "place": -1,
+      "content": "Hohenheim son saniyede bize doğru bir şeyler mırıldanmış gibi geldi ama sesi çok geçmeden Sinner'ların gürültülü gevezelikleri ve mideye indirilen içeceklerin höpürtü sesleri arasında yutuldu."
+    },
+    {
+      "id": 92,
+      "place": "L Corp. Merkez Koridoru",
+      "model": "료슈",
+      "content": "S.B. İç karartıcı."
+    },
+    {
+      "id": 93,
+      "place": "L Corp. Merkez Refah Ekibi Koridoru",
+      "model": "싱클레어",
+      "content": "Hmmm, evet. Bakalım... \"Refah Ekibi\" bölümündeyiz. Her yerin mavi olmasının sebebi ana renklerinin bu olması mı acaba?"
+    },
+    {
+      "id": 94,
+      "model": "단테",
+      "content": "<Burası da bayağı büyükmüş... Merkez Komuta kadar büyük değil ama buranın tavanı epey yüksekmiş.>"
+    },
+    {
+      "id": 95,
+      "model": "히스클리프",
+      "content": "Bu deliğin asıl renklerini veya iç tasarımını değiştiremezler miydi...? Işıklar farklı, tamam ama tüm bu koridorlar birbirinin aynısı görünmüyor mu? Benim için biraz bayatlamaya başladı."
+    },
+    {
+      "id": 96,
+      "model": "싱클레어",
+      "content": "Aslında bence tutarlılık iyi bir şey! Kütüphane her ziyaretimizde karşımıza yeni bir şey çıkarıyor ve daha neler olduğunu bile anlamadan öldüğümüz zamanlar oldu..."
+    },
+    {
+      "id": 97,
+      "model": "돈키호테",
+      "content": "Doğrudur! Eğer canlarımız her hâlükârda feda edilecekse, bunları yeni deneyimlere harcamak en iyisi değil midir?! Kendi gözlerimizle bir R-Renk'e tanıklık etmek gibi yeni deneyimlere~"
+    },
+    {
+      "id": 98,
+      "model": "히스클리프",
+      "content": "O herifin mavi tırpanı seni bir düzineden fazla kez doğrayıp dilimlemedi mi, kızım? Her birinden keyif aldığını söyleme bana..."
+    },
+    {
+      "id": 99,
+      "model": "단테",
+      "content": "<Hey... Canlarınızı \"her hâlükârda feda edilecek\" olarak görmezseniz sevinirim... Daha fazla ölüm benim için daha fazla acı demek, biliyorsunuz...?>"
+    },
+    {
+      "id": 100,
+      "model": "돈키호테",
+      "content": "Ş-şey—"
+    },
+    {
+      "id": 101,
+      "model": "파우스트",
+      "content": "Göreceli öngörülebilirliklerine rağmen, eski L Corp.'un Sınavlarını hafife almak akıllıca değildir, zira bunlar aynı zamanda giderek artan tehlike seviyeleriyle de karakterize edilir."
+    },
+    {
+      "id": 102,
+      "model": "단테",
+      "content": "<Tehlike seviyeleri mi?>"
+    },
+    {
+      "id": 103,
+      "model": "파우스트",
+      "content": "Evet. Senaryolar ilk olarak Şafak ile başladı, ardından Öğle geldi ve bunu bir WAW Tehlike Seviyesi Abnormality'sinin bastırılması izledi."
+    },
+    {
+      "id": 104,
+      "model": "파우스트",
+      "content": "Önceki karşılaşmamızı takip eden Sınavın, Öğle Sınavından daha yüksek bir tehlike seviyesi arz edeceği aşikârdır."
+    },
+    {
+      "id": 105,
+      "model": "이상",
+      "content": "Ah, daha önce tartıştığımız o kademeli olarak artan baskıdan bahsediyor olmalısınız, Bayan Faust."
+    },
+    {
+      "id": 106,
+      "model": "파우스트",
+      "content": "Evet. Bu tümdengelimci düşünce tarzını takip edersek, bu Sınav şu olmalı..."
+    },
+    {
+      "id": 107,
+      "model": "파우스트",
+      "content": "... Bir Alacakaranlık Sınavı."
+    },
+    {
+      "id": 108,
+      "model": "히스클리프",
+      "content": "Vay canına... Gösteriş konusunda kesinlikle yeteneğin var. Söylesene, önemli bilgileri vermek için dramatik anları bekleyip işi ağırdan alma alışkanlığın yok, değil mi?"
+    },
+    {
+      "id": 109,
+      "model": "파우스트",
+      "content": "Faust böylesi yararsız, boş tiyatral gösterilerle ilgilenmez."
+    },
+    {
+      "id": 110,
+      "model": "히스클리프",
+      "content": "Ne— *öksürük* Açıkça şaka yapıyordum, kızım. Bu kadar terslenmene gerek yoktu."
+    },
+    {
+      "id": 111,
+      "model": "파우스트",
+      "content": "……."
+    },
+    {
+      "id": 112,
+      "content": "... Sanırım bir sonraki danışma seansımızda Faust'un gözden geçirmesi için birkaç şüphemi sıraya koymalıyım."
+    },
+    {
+      "id": 113,
+      "model": "단테",
+      "content": "<Önce elimizdeki Sınava odaklansak iyi olur... F-Faust? Bu konuda bizi biraz daha aydınlatabilir misin?>"
+    },
+    {
+      "id": 114,
+      "model": "파우스트",
+      "content": "Zaman Alacakaranlık olacak ve rengi Kehribar."
+    },
+    {
+      "id": 115,
+      "model": "파우스트",
+      "content": "Bu Sınavda Besin Zinciri ortaya çıkacak."
+    },
+    {
+      "id": 116,
+      "content": "Besin Zinciri mi? Şu bildiğimiz doğal ye-ve-yenil döngüsü gibi mi?"
+    },
+    {
+      "id": 117,
+      "model": "로쟈",
+      "content": "Öff... Neden...?"
+    },
+    {
+      "id": 118,
+      "model": "로쟈",
+      "content": "Neden yine böcekler olmak zorunda?!!"
+    },
+    {
+      "id": 119,
+      "content": "Ben hâlâ Faust'un az önce söyledikleri üzerinde kafa yorarken, uzakta kıpırdanan bir şey fark etmiş görünen Rodya, tiksinmiş ve sinirlenmiş bir sızlanmaya başladı..."
+    },
+    {
+      "id": 120,
+      "model": "로쟈",
+      "content": "Geçen seferden beri beni iğrendirmeye çalışan bir şeyin ardından diğeri geliyor... Bu da sözde \"senaryonun\" belirlediği hedeflerden biri mi sayılıyor?"
+    },
+    {
+      "id": 121,
+      "content": "... hâlâ elinde jöle içecek kutusunu tutarken."
+    },
+    {
+      "id": 122,
+      "model": "로쟈",
+      "content": "Öff, işte gitti. İştahım tamamen kaçtı."
+    },
+    {
+      "id": 123,
+      "model": "오티스",
+      "content": "Ya konuşmadan önce ağzındakini çiğnemeyi bitir ya da yaratığın görüntüsüne rağmen o jöleyi midene indirmeye devam etmekte ısrar ediyorsan yüzündeki o tiksinti dolu buruşukluğu sil... Bir seferde tek bir görgü kuralı ihlali."
+    },
+    {
+      "id": 124,
+      "model": "오티스",
+      "content": "Neyse ki, Sayın Yönetici, varlığın hareket hızı dikkate değer ölçüde yavaş görünüyor. Titiz bir mesafe ölçümü ve metodik bir strateji ile hedefi sorunsuzca etkisiz hâle getirmemize olanak tanıyacaktır."
+    },
+    {
+      "id": 125,
+      "model": "단테",
+      "content": "<... Haklısın. Acele etmeye gerek yok.>"
+    },
+    {
+      "id": 126,
+      "content": "Yeter ki o şeylerden daha hızlı hareket ettiğimizden emin olalım... İyi olacağız."
+    }
+  ]
+}

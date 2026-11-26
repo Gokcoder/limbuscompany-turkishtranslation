@@ -1,0 +1,305 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Zwei 4. Şube",
+      "content": "...Evet, görsel teyit alındı."
+    },
+    {
+      "id": 1,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Zwei 4. Şube",
+      "content": "Rapor: Yakın korumadaki Gregor, düşman unsurları başarıyla etkisiz hale getirdi."
+    },
+    {
+      "id": 2,
+      "content": "Çocuk, hattın diğer ucundaki biriyle iletişim kurmakla meşguldü."
+    },
+    {
+      "id": 3,
+      "content": "Elbette bunu yaparken çevresini özenle gözlemlemeyi de ihmal etmiyordu."
+    },
+    {
+      "id": 4,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Zwei 4. Şube",
+      "content": "Rodion ve Heathcliff'e aktarılıyor. Yakın korumadan durum raporu iletildi. Lütfen düşman takviyelerine karşı tetikte olmaya devam edin."
+    },
+    {
+      "id": 5,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Zwei 5. Şube",
+      "content": "Burası görevli-kişi koruma birimi. Anlaşıldı~"
+    },
+    {
+      "id": 6,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Zwei 5. Şube",
+      "content": "Of, hey! Bütün donutları yeme, bana da biraz bırak!"
+    },
+    {
+      "id": 7,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Zwei 4. Şube",
+      "content": "...Ek erzağa ihtiyacınız varsa, masrafları ek gider olarak bildirebilirsiniz."
+    },
+    {
+      "id": 8,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Zwei 5. Şube",
+      "content": "Ooo! Ciddi misin? Tamamdır~ İletişim kesiliyor!"
+    },
+    {
+      "id": 9,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Zwei 4. Şube",
+      "content": "……."
+    },
+    {
+      "id": 10,
+      "model": "이스마엘",
+      "teller": "Ishmael",
+      "title": "Zwei 4. Şube",
+      "content": "Az önce iç mi çektin, Faust?"
+    },
+    {
+      "id": 11,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Zwei 4. Şube",
+      "content": "Hayır. Faust yalnızca bir anlığına nefesini daha kuvvetli verdi."
+    },
+    {
+      "id": 12,
+      "model": "이스마엘",
+      "teller": "Ishmael",
+      "title": "Zwei 4. Şube",
+      "content": "Bunda yanlış bir şey var demiyorum ama... bir şeye karşı gerçek bir tepki göstermeyeli epey olmuştu."
+    },
+    {
+      "id": 13,
+      "content": "Diğer çocuk bir not defteri çıkarmadan önce kıs kıs güldü."
+    },
+    {
+      "id": 14,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Zwei 4. Şube",
+      "content": "...Böyle bir şeyi kaydetmeye gerek yok, Ishmael."
+    },
+    {
+      "id": 15,
+      "model": "이스마엘",
+      "teller": "Ishmael",
+      "title": "Zwei 4. Şube",
+      "content": "Bir bölge koruma sözleşmesi sırasında her olayı gözlemlemek ve kaydetmek bizim işimiz değil mi?"
+    },
+    {
+      "id": 16,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Zwei 4. Şube",
+      "content": "Ben bir gözlem hedefi değilim."
+    },
+    {
+      "id": 17,
+      "model": "이스마엘",
+      "teller": "Ishmael",
+      "title": "Zwei 4. Şube",
+      "content": "Hey, Don Quixote harekete geçti."
+    },
+    {
+      "id": 18,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Zwei 4. Şube",
+      "content": "...Hım."
+    },
+    {
+      "id": 19,
+      "content": "Diğer çocuk not defterine karalama yaparken, bu çocuk temkinli bir nefes alıp elindeki panelle uğraşmaya başladı."
+    },
+    {
+      "id": 20,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Zwei 4. Şube",
+      "content": "Sinclair'e. Bölgeye giren şüpheli şahıslar fark ettiniz mi?"
+    },
+    {
+      "id": 21,
+      "model": "싱클레어",
+      "teller": "Sinclair",
+      "title": "Zwei 6. Şube",
+      "content": "Şey... Yani, şey..."
+    },
+    {
+      "id": 22,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Zwei 4. Şube",
+      "content": "Don Quixote ilerliyor... bir yere doğru."
+    },
+    {
+      "id": 23,
+      "model": "싱클레어",
+      "teller": "Sinclair",
+      "title": "Zwei 6. Şube",
+      "content": "Ş–şey, o birilerinin müvekkilimizi takip ettiğini düşündü, bu yüzden onları izlememiz gerektiğini söyledi."
+    },
+    {
+      "id": 24,
+      "model": "싱클레어",
+      "teller": "Sinclair",
+      "title": "Zwei 6. Şube",
+      "content": "Ve ben de... ona katılıyorum. Biz Zwei'yiz, müvekkilimizin kalkanıyız."
+    },
+    {
+      "id": 25,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Zwei 4. Şube",
+      "content": "Müvekkil şimdiden düşmanlarla temas kurmuş. Bölge dışından gelen kuvvetler gibi görünüyorlar..."
+    },
+    {
+      "id": 26,
+      "model": "이스마엘",
+      "teller": "Ishmael",
+      "title": "Zwei 4. Şube",
+      "content": "Ah, birileri Don Quixote'nin konumuna doğru yaklaşıyor."
+    },
+    {
+      "id": 27,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Zwei 4. Şube",
+      "content": "...Sinclair, derhal Don Quixote'nin konumuna geç ve destek sağla. 6. Şube, planı takip edin ve tüm harici kuvvetleri etkisiz hale getirmeye odaklanın."
+    },
+    {
+      "id": 28,
+      "model": "싱클레어",
+      "teller": "Sinclair",
+      "title": "Zwei 6. Şube",
+      "content": "Ah! Bu kadar çabuk... Anlaşıldı!"
+    },
+    {
+      "id": 29,
+      "model": "이스마엘",
+      "teller": "Ishmael",
+      "title": "Zwei 4. Şube",
+      "content": "...Bu epey büyük bir operasyon çıktı, ha?"
+    },
+    {
+      "id": 30,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Zwei 4. Şube",
+      "content": "Ortak bir operasyon kesinlikle nadir olmasa da, gündelik bir durum da değildir."
+    },
+    {
+      "id": 31,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Zwei 4. Şube",
+      "content": "Eğer 4., 5. ve 6. şubelerin hepsi birden konuşlandırılıyorsa, bunun nedeni büyük olasılıkla aynı ölçekte bir çatışma yaşanacak olmasıdır."
+    },
+    {
+      "id": 32,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Zwei 4. Şube",
+      "content": "Örneğin..."
+    },
+    {
+      "id": 33,
+      "model": "이스마엘",
+      "teller": "Ishmael",
+      "title": "Zwei 4. Şube",
+      "content": "Hah, iyi insan lafının üstüne gelirmiş."
+    },
+    {
+      "id": 34,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Zwei 4. Şube",
+      "content": "Kesinlikle. Bu tür vakalar bunu gerektirir."
+    },
+    {
+      "id": 35,
+      "content": "İki çocuk ne görmüş olabilirdi?"
+    },
+    {
+      "id": 36,
+      "content": "Gördükleri, müşterinin—ya da onların deyimiyle \"müvekkilin\"—üzerine çullanan düşman kuvvetleri sürüsü olmalıydı."
+    },
+    {
+      "id": 37,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Zwei 4. Şube",
+      "content": "Bölgede toplanan ezici düşman kuvvetleriyle görsel temas sağlandı. Faust, sahada korumaya başlıyor."
+    },
+    {
+      "id": 38,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Zwei 4. Şube",
+      "content": "Anlaşıldı. Lütfen sonraki raporları Ishmael'in tarafına yönlendirin."
+    },
+    {
+      "id": 39,
+      "content": "Telsiz bağlantısını kesen çocuk, Zwei paltosunu sırtına attı."
+    },
+    {
+      "id": 40,
+      "content": "Oraya vardığında, ara sokağın her köşesi şimdiden düşmanlarla dolmuştu."
+    },
+    {
+      "id": 41,
+      "content": "*Bip*"
+    },
+    {
+      "id": 42,
+      "teller": "Şüpheli Satıcı",
+      "title": "???",
+      "content": "Sen... Zwei'den misin?"
+    },
+    {
+      "id": 43,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Zwei 4. Şube",
+      "content": "Doğru. Biz müvekkilimizin kalkanıyız."
+    },
+    {
+      "id": 44,
+      "teller": "Şüpheli Satıcı",
+      "title": "???",
+      "content": "Siz Zwei piçleri nereden çıkıyorsunuz böyle... Benzetin şunu!"
+    },
+    {
+      "id": 45,
+      "content": "Çocuk, Zweihänder'ını sanki kolunun bir uzantısıymış gibi ustalıkla kavradı..."
+    },
+    {
+      "id": 46,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Zwei 4. Şube",
+      "content": "Faust, korumak için harekete geçiyor."
+    },
+    {
+      "id": 47,
+      "content": "...ve ileri atılmadan önce duygusuzca mırıldandı."
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "dataList": [
+    {
+      "id": "announcer_cheer_26_1",
+      "dlg": "Savaşınız için hayırlı haberler dilerim."
+    },
+    {
+      "id": "announcer_cheer_26_2",
+      "dlg": "Geri çekilmek artık bir seçenek değil. İleriye giden tek yol kılıcınızı çekmenizle açılacak. Bırakın o alçak düşmanlar soğuk çeliğinizin onları kemiklerine kadar yardığını hissetsin!"
+    },
+    {
+      "id": "announcer_specialcheer_26_1",
+      "dlg": "Belki kısa bir geri çekilme yardımcı olabilir. Akıl Hocamız ileri atılmadan önce her zaman yoldaşlarımızın yaralarıyla ilgilenmek için bir an dururdu."
+    },
+    {
+      "id": "announcer_specialcheer_26_2",
+      "dlg": "Savaşta dezavantajlı duruma düşmek bir Salsu'nun hayatında gayet olağandır; bu nedenle bu durum aşılmaz olmaktan çok uzaktır. Kalplerinizi sakinleştirin ve düşmanlarınızı okuyun, bu mücadeleyi çoktan geride bıraktığınızı göreceksiniz."
+    },
+    {
+      "id": "announcer_enemy_break_26_1",
+      "dlg": "Dökülen çiçekler havaya saçılıyor. Bir çiçeğin en güzel halinin, yapraklarının savrulup düştüğü an olduğu söylenir."
+    },
+    {
+      "id": "announcer_ally_break_26_1",
+      "dlg": "Henüz uyku vakti değil, zira gece hala çok uzakta..."
+    },
+    {
+      "id": "announcer_killenemy_26_1",
+      "dlg": "Alçakları bozguna uğratıyorsunuz. Bu gidişle hepsi parçalara ayrılacak. Kılıç ustalığının güzel bir sergisi."
+    },
+    {
+      "id": "announcer_ally_dead_26_1",
+      "dlg": "Bir yoldaşın kaybı üzerine bu kadar kederlenmek bir Salsu'ya yakışmaz, ancak... içimde hala bir insan kalbi yatıyor. Bu biraz... acı verici."
+    },
+    {
+      "id": "announcer_enemy_adv_26_1",
+      "dlg": "Belki kişi koşullarını yeniden değerlendirip kendini korumayı seçebilir... ya da belki daha sonra geri dönme sözüyle kaçabilir..."
+    },
+    {
+      "id": "announcer_ally_advex_26_1",
+      "dlg": "Yoldaşların döktüğü kanın yükü hafife alınamaz. Hayatta kalan Salsu'lar bu ağırlığın farkındadır; bu nedenle bu zorluk gereğince aşılacaktır."
+    },
+    {
+      "id": "announcer_danger_26_1",
+      "dlg": "İşte aciliyet anı geldi çattı; tek bir Clash kaderinizi belirleyebilir. Tedbirli ama cesur olun; Akıl Hocamız bize böyle öğretti."
+    },
+    {
+      "id": "announcer_enemy_specialskill_26_1",
+      "dlg": "... Yaklaşan bir infaz duruşuna geçtiler. Uygun bir karşı önlem hazırlayın, yoksa... haah."
+    },
+    {
+      "id": "announcer_enemy_specialgimmick_26_1",
+      "dlg": "Ne tuhaf bir strateji uyguluyorlar... Soyumuz arasında baduk oyunlarında böyle tuhaflıklar gözlemlemiştim."
+    },
+    {
+      "id": "announcer_advatk_physical_26_1",
+      "dlg": "Enfes bir vuruş açısı."
+    },
+    {
+      "id": "announcer_disadvatk_physical_26_1",
+      "dlg": "Ne— Şe... Orada ayağınız kaymış olmalı, sanırım?"
+    },
+    {
+      "id": "announcer_advatk_attr_26_1",
+      "dlg": "Elbette... O düşmana karşı en uygun saldırı biçimi buydu. Aferin."
+    },
+    {
+      "id": "announcer_disadvatk_attr_26_1",
+      "dlg": "Eh, bazıları strateji söyleminde asla tek bir doğru cevap olmadığını söyler. ... Öhöm. Yine de ben bir doğruluk ölçeğinin var olduğuna inanıyorum."
+    },
+    {
+      "id": "announcer_enemy_specialbuff_26_1",
+      "dlg": "Alçaklar oldukça neşeli görünüyor. ... Belki birlikte bir şişe cheongju şarabı paylaşmışlardır?"
+    },
+    {
+      "id": "announcer_enemy_specialdebuff_26_1",
+      "dlg": "Korku onları ele geçirmiş olmalı; iradelerini kırdınız."
+    },
+    {
+      "id": "announcer_ally_specialbuff_26_1",
+      "dlg": "Kuvvetleriniz arasında moralin yükseldiğini görüyorum. Tıpkı yoldaşlarla parlak bir ayın altında serin bir esintinin tadını çıkarmak gibi."
+    },
+    {
+      "id": "announcer_ally_specialdebuff_26_1",
+      "dlg": "Sizi yoran bitkinlik mi? Mm... benzininiz oldukça solgun görünüyor."
+    },
+    {
+      "id": "announcer_enemy_destroy_26_1",
+      "dlg": "Temiz bir kesik. Başlangıçta tek bir parça olduklarını söylemek neredeyse imkansız."
+    },
+    {
+      "id": "announcer_enemy_destroy_26_2",
+      "dlg": "Sorunlu bir parçayı kesip attınız; bundan sonraki savaşın üstesinden gelmek oldukça kolaylaşacak."
+    },
+    {
+      "id": "announcer_round_takebigdmg_26_1",
+      "dlg": "Öngörülemeyen bir zarar...! Kılıcınızı aceleyle geri çekin!"
+    },
+    {
+      "id": "announcer_round_takebigdmg_26_2",
+      "dlg": "Normalde geri çekilmenin akıllıca bir seçenek olabileceği yer burasıdır, ancak görünüşe göre böyle bir lüksünüz yok.\nHm... Yoldaşlarınızı koruyun ve savaşmaya devam edin."
+    },
+    {
+      "id": "announcer_round_givebigdmg_26_1",
+      "dlg": "Ay ışığını bile ikiye bölebilecek kadar kusursuz bir kesik... mükemmel. Bugün sizden çok şey öğrendim."
+    },
+    {
+      "id": "announcer_round_givebigdmg_26_2",
+      "dlg": "Birçok Salsu bu savaştan ders çıkarabilir. İyi iş çıkardınız."
+    },
+    {
+      "id": "announcer_multikillenemy_26_1",
+      "dlg": "Korunması gerekeni korudunuz, öldürülmesi gerekeni öldürdünüz. Yaptığınız şey buydu. Bu yorumun tuhaf gelebileceğinden endişeleniyorum ama... bu tıpkı bir kılıç iblisi gibiydi."
+    },
+    {
+      "id": "announcer_equip_26_1",
+      "dlg": "Ne... tuhaf bir görev bu. Sesimi kaydetmenin ne amacı var ki— Mm. Koşullar göz önüne alındığında seçme şansım olmadığını sanıyorum.\nBana Aeng-du deyin. Kılıçlarla uğraşan Soy'dan bir Salsu'yum."
+    }
+  ]
+}

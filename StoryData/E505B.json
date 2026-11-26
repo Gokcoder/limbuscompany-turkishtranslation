@@ -1,0 +1,271 @@
+{
+  "dataList": [
+    {
+      "id": 1,
+      "place": "Hediye Fabrikası Kabul Salonu",
+      "model": "단테",
+      "content": "<Teşekkürler millet... Beni nasıl buldunuz?>"
+    },
+    {
+      "id": 2,
+      "model": "이상",
+      "content": "Arka Kapı'dan girdik."
+    },
+    {
+      "id": 3,
+      "model": "파우스트",
+      "content": "Sinyalleriniz artık otobüsün sınırları içerisinden algılanmıyordu."
+    },
+    {
+      "id": 4,
+      "model": "이상",
+      "content": "Ardından tüm Sinner'lar, arama için derhal kendi odalarından çağrıldı."
+    },
+    {
+      "id": 5,
+      "model": "로쟈",
+      "content": "Hem de molamız başlayalı henüz bu kadar az olmuşken... Dante, bir daha böyle bir şey yapmamaya çalışalım, hımm~?"
+    },
+    {
+      "id": 6,
+      "model": "오티스",
+      "content": "İdari Yönetici olsanız bile... bunun gibi başıboş davranışlar çok büyük bir risk oluşturuyor. Lütfen buna dikkat edin."
+    },
+    {
+      "id": 7,
+      "model": "단테",
+      "content": "<Özür dilerim... P-peki bizi nasıl buldunuz?>"
+    },
+    {
+      "id": 8,
+      "model": "이상",
+      "content": "... Bunu ben çıkarsadım."
+    },
+    {
+      "id": 9,
+      "model": "이상",
+      "content": "Son zamanlarda Heathcliff sürekli bir huzursuzluk hâlindeydi. İçinde bulunduğumuz şartların doğasını göz önüne alarak, T Corp.'a varmadan evvel yapması gereken bir şey olduğu kanaatine vardım."
+    },
+    {
+      "id": 10,
+      "model": "이상",
+      "content": "Arka Kapı'nın dengesizlik sireninin yankılandığı gün, Don Quixote Arka Kapı'ya nispeten geç bir dönüş yaptı."
+    },
+    {
+      "id": 11,
+      "model": "이상",
+      "content": "Ve ertesi gün geldiğinde, benden ve Bayan Faust'tan Şehir'de yaygın olarak kullanılan sembollere dair bir ansiklopedi rica etti."
+    },
+    {
+      "id": 12,
+      "model": "파우스트",
+      "content": "Evet. Bu yüzden Faust ona birkaç cilt ödünç verdi."
+    },
+    {
+      "id": 13,
+      "model": "이상",
+      "content": "Ciltleri teslim aldıktan sonra Bayan Don Quixote yanıma oturdu ve çehresinde oldukça hevesli bir ifadeyle sayfaları incelemeye koyuldu. Gerçi benim... hâlim sebebiyle kendisiyle sohbet edemedim ama..."
+    },
+    {
+      "id": 14,
+      "model": "이상",
+      "content": "... şu kelimelerin tekrar tekrar telaffuz edildiğini gayet iyi hatırlıyorum: Cosplay, kostümler, çuval..."
+    },
+    {
+      "id": 15,
+      "model": "이상",
+      "content": "Özetle, siren çaldığı esnada Bayan Don Quixote'nin dikkatini çeken bir dizi sembole tanık olduğunu tahmin ettim..."
+    },
+    {
+      "id": 16,
+      "model": "파우스트",
+      "content": "... ve Faust o sembollerin çizili olduğu kapının farkındaydı. Bu bilgiye dayanarak Sinner'lar buraya giden yolu bulabildi."
+    },
+    {
+      "id": 17,
+      "model": "뫼르소",
+      "content": "Bu kapıya giden yolda koridordaki çeşitli varlıklarla çarpıştık."
+    },
+    {
+      "id": 18,
+      "model": "로쟈",
+      "content": "Neyse ki sadece zayıf tiplere denk geldik ama~"
+    },
+    {
+      "id": 19,
+      "model": "파우스트",
+      "content": "Bu süreçte bir Sinner'ın geri döndürülemez ölümü gerçekleşebilirdi."
+    },
+    {
+      "id": 20,
+      "model": "단테",
+      "content": "<Şey...>"
+    },
+    {
+      "id": 21,
+      "model": "파우스트",
+      "content": "Anlıyor musunuz? Sizin yokluğunuzda düşman kuvvetlerle çatışmaya girmek son derece yüksek düzeyde risk taşır."
+    },
+    {
+      "id": 22,
+      "model": "뫼르소",
+      "content": "Koridorların bir köşesinde bir daha asla diriltilemeyecek ve geri alınamayacak cesetler olarak sonsuza dek kaybolabilirdik."
+    },
+    {
+      "id": 23,
+      "model": "오티스",
+      "content": "Lütfen sorumluluklarınızın ağırlığını ve bağımsız hareket etmenizin taşıdığı riskleri idrak edin."
+    },
+    {
+      "id": 24,
+      "model": "오티스",
+      "content": "Hayatta kalmalısınız, İdari Yönetici. Ne olursa olsun."
+    },
+    {
+      "id": 25,
+      "model": "오티스",
+      "content": "... Kendimi yeterince açık ifade edebildim mi?"
+    },
+    {
+      "id": 26,
+      "content": "Outis'in bana daha önce hiç böyle baktığını görmemiştim. Bakışları soğuk ve acımasızdı."
+    },
+    {
+      "id": 27,
+      "model": "파우스트",
+      "content": "Hayatta kalmanız şans eseri bir tesadüftü, Dante. O sembollerin dizilimi... bu kadar gelişigüzel bir şekilde yorumlanmamalıdır."
+    },
+    {
+      "id": 28,
+      "model": "단테",
+      "content": "<Gerçekten çok üzgünüm... Başka ne diyeceğimi bilmiyorum.>"
+    },
+    {
+      "id": 29,
+      "model": "파우스트",
+      "content": "... Sanırım bu kadarı yeterli. Fakat..."
+    },
+    {
+      "id": 30,
+      "model": "료슈",
+      "content": "N.D.Q."
+    },
+    {
+      "id": 31,
+      "model": "이스마엘",
+      "content": "Evet. Don Quixote ile Heathcliff... bu ikili nereye sıvıştı?"
+    },
+    {
+      "id": 32,
+      "model": "단테",
+      "content": "<Ah, şey...>"
+    },
+    {
+      "id": 33,
+      "content": "Olayların tam olarak nasıl geliştiğini onlara anlattım."
+    },
+    {
+      "id": 34,
+      "model": "그레고르",
+      "content": "Cidden, siz üçünüz buraya kadar nasıl sağ kalmayı başardınız?"
+    },
+    {
+      "id": 35,
+      "model": "그레고르",
+      "content": "Pekâlâ, Yönetici Dostum. Diğerlerinden yeterince laf işittiğine eminim, o yüzden daha fazla uzatmayacağım. Ama tam olarak neredeyiz biz?"
+    },
+    {
+      "id": 36,
+      "model": "오티스",
+      "content": "Hey, burası hangi Bölge? Bu soğuk... Şehir'in kuzey bölgelerinden birinde olmalıyız. Yoksa..."
+    },
+    {
+      "id": 37,
+      "model": "파우스트",
+      "content": "Şehir'de değiliz."
+    },
+    {
+      "id": 38,
+      "model": "그레고르",
+      "content": "... Ne demek istiyorsun?"
+    },
+    {
+      "id": 39,
+      "model": "파우스트",
+      "content": "Şehir'de olmadığımızı kastediyorum. Gnom olarak adlandırılan o zeki organizmalar, Dış Mahalleler'de hayatta kalmayı başaran bir türün parçası."
+    },
+    {
+      "id": 40,
+      "model": "파우스트",
+      "content": "Genellikle Dış Mahalleler'in canavarları olarak bilinirler."
+    },
+    {
+      "id": 41,
+      "model": "로쟈",
+      "content": "Öf... Yine mi canavarlar? Göl'de karşılaştığımız onca şeyden sonra bir de bu mu?"
+    },
+    {
+      "id": 42,
+      "model": "단테",
+      "content": "<Gerçi tam olarak Balinalar gibi değillerdi. Gnomlarla iletişim kurabildik. Tıpkı insanlar gibilerdi... sadece daha küçüklerdi.>"
+    },
+    {
+      "id": 43,
+      "model": "이스마엘",
+      "content": "Demek Dış Mahalleler'in tamamen farklı bir bölgesindeyiz... Şartlar elverseydi etrafı keşfetmek isterdim. Baksana, buradaki her şeyin ne kadar küçük olduğunu düşünürsek bu yapı gnomlar için özel olarak inşa edilmiş gibi görünüyor."
+    },
+    {
+      "id": 44,
+      "model": "홍루",
+      "content": "Eğer burası Dış Mahalleler ise... Geri dönebiliriz, değil mi?"
+    },
+    {
+      "id": 45,
+      "model": "파우스트",
+      "content": "İçeri girdiğimiz kapı açık kaldığı sürece, evet."
+    },
+    {
+      "id": 46,
+      "model": "뫼르소",
+      "content": "Açık. Şimdilik."
+    },
+    {
+      "id": 47,
+      "model": "싱클레어",
+      "content": "Peki ya... kapanırsa?"
+    },
+    {
+      "id": 48,
+      "model": "파우스트",
+      "content": "O zaman beklenmedik bir yolculuk başlar. Dış Mahalleler'den Şehir'e kadar olan mesafeyi yürüyerek katetmemiz gerekir ki bu da hem zaman hem de efor açısından oldukça zahmetli bir iş olacaktır."
+    },
+    {
+      "id": 49,
+      "model": "단테",
+      "content": "<Bu biraz tehlikeli değ—>"
+    },
+    {
+      "id": 50,
+      "model": "검은노움",
+      "teller": "Gölgeli Gnom",
+      "title": "Hediye Fabrikası",
+      "content": "Bu ses de nereden geliyor-om... Ha?"
+    },
+    {
+      "id": 51,
+      "model": "빨간노움",
+      "teller": "Kiraz Gnom",
+      "title": "Hediye Fabrikası",
+      "content": "Gnom!! Altın buldum-om! Aletlerinizi kapın-om!!!"
+    },
+    {
+      "id": 52,
+      "model": "이상",
+      "content": "Dante, buraya, sıranın arkasına geliniz."
+    },
+    {
+      "id": 53,
+      "content": "Kapı gürültüyle ardına kadar açıldı ve gnomlar odaya doluşmaya başladı. Savaşa hazırlandık."
+    }
+  ]
+}

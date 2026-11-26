@@ -1,0 +1,168 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "model": "이상",
+      "teller": "Yi Sang",
+      "title": "Pequod",
+      "content": "Bakın! Bu yaklaşım çok daha elverişli değil mi?"
+    },
+    {
+      "id": 1,
+      "model": "선원들",
+      "teller": "Denizciler",
+      "title": "Pequod",
+      "content": "Oo, ooh..."
+    },
+    {
+      "id": 2,
+      "content": "Çocuk, yüzünde nazik bir gülümsemeyle bir şeyi işaret ediyordu."
+    },
+    {
+      "id": 3,
+      "content": "Bu tahta parçası bir zamanlar yelkenleri direğe bağlamak için kullanılırdı; ancak şimdiki asıl işlevi, denizcilerin talim hedefi olarak darbe almaktı."
+    },
+    {
+      "id": 4,
+      "content": "Tahta, çeşitli silahlardan kalma yüzlerce izle delik deşikti..."
+    },
+    {
+      "id": 5,
+      "content": "Fakat en derin izler en yenileriydi ve bizzat çocuğun kendisi tarafından açılmıştı."
+    },
+    {
+      "id": 6,
+      "model": "이상",
+      "teller": "Yi Sang",
+      "title": "Pequod",
+      "content": "Sır, aziz dostlarım, çevikliktedir. Bu, silahlarınızı tüm ağırlığınızla savurmamanız gerektiği anlamına gelmez elbet. Lakin..."
+    },
+    {
+      "id": 7,
+      "content": "Çocuk, mızrağını kavrayıp duruşunu bir kez daha düzeltti."
+    },
+    {
+      "id": 8,
+      "content": "Mızrak uzun ve inceydi, lakin ustaca bilenmişti. Hem savurma hem de saplama hareketleri için mükemmeldi."
+    },
+    {
+      "id": 9,
+      "model": "이상",
+      "teller": "Yi Sang",
+      "title": "Pequod",
+      "content": "Silah düşmanınızın etine saplandığında, ağırlık merkezinizi tıpkı böyle değiştirin. Bu manevrayı ise şu takip etmelidir..."
+    },
+    {
+      "id": 10,
+      "model": "당황하는 선원",
+      "teller": "Şaşkın Denizci",
+      "title": "Pequod",
+      "content": "B-bekle. Bekle. O hareket bizim için fazlasıyla ileri seviye görünüyor."
+    },
+    {
+      "id": 11,
+      "model": "어이없는 선원",
+      "teller": "Hayrete Düşmüş Denizci",
+      "title": "Pequod",
+      "content": "Evet. Bu nasıl bir anlatım böyle, şef? Resim dersinde bizden iki daireden koca bir baykuş çizmemizi istemek gibi bir şey bu."
+    },
+    {
+      "id": 12,
+      "model": "이상",
+      "teller": "Yi Sang",
+      "title": "Pequod",
+      "content": "... Öyle midir?"
+    },
+    {
+      "id": 13,
+      "content": "Çocuk çenesini ovuştururken tuhaf bir ifadeye büründü."
+    },
+    {
+      "id": 14,
+      "content": "Muhtemelen talimatlarının acemi denizcilere ulaşıp ulaşmadığını merak etmeye başlamıştı."
+    },
+    {
+      "id": 15,
+      "content": "Bu talimler sayesinde denizcileri daha güçlü kılabileceğini umuyordu. Öyle ki, kaçınılmaz Dalgalarla yüzleştiklerinde daha fazlası hayatta kalabilsin..."
+    },
+    {
+      "id": 16,
+      "content": "... ama bu hiç de kolay bir iş değildi."
+    },
+    {
+      "id": 17,
+      "content": "Dalgalarla yüzleşmek, Balinalara meydan okumak... her zaman kayıplarla sonuçlanıyordu."
+    },
+    {
+      "id": 18,
+      "content": "Şanslı denizciler hızlı bir ölümle buluşuyor ya da Dalgalar tarafından denize sürükleniyordu."
+    },
+    {
+      "id": 19,
+      "content": "Bazı şanssız, yaralı denizciler ise Balinalarla olan karşılaşmalardan sağ çıkıyordu. Bu da kendi bedenlerinin ve zihinlerinin yavaş yavaş Deniz Kızları tarafından ele geçirilmesini izlemek zorunda kalmaları demekti."
+    },
+    {
+      "id": 20,
+      "content": "\"... Sandalı indirin.\""
+    },
+    {
+      "id": 21,
+      "content": "Kaptan sık sık çocuğa sandalı indirmesini emrederdi."
+    },
+    {
+      "id": 22,
+      "content": "Çocuk da bunun nedenini gayet iyi biliyordu. Pequod'da kimsenin ölmesine izin yoktu. Kaptan'ın açık emri olmadan asla."
+    },
+    {
+      "id": 23,
+      "content": "Fakat ortadan kayboluşlarının başka bir açıklaması olmalıydı ve sandal da tam olarak bunun içindi."
+    },
+    {
+      "id": 24,
+      "content": "Çocuk eskiden Kaptan'ın emirlerine karşı çıkardı."
+    },
+    {
+      "id": 25,
+      "content": "\"En azından onları kurtarmayı deneyebilirdik.\"\n\"Gemi neden doğrudan Dalgaların içine yelken açmak zorundaydı? Neden şimdi?\""
+    },
+    {
+      "id": 26,
+      "content": "... Fakat şimdi çocuk biliyordu."
+    },
+    {
+      "id": 27,
+      "content": "İkinci kaptan hâlâ doğrudan Kaptan'a karşı sorumluydu. Ve Kaptan'a karşı gelinemezdi."
+    },
+    {
+      "id": 28,
+      "content": "Çocuk bu yüzden denizcilerin kendisine saçma şakalar yapmasına izin veriyordu."
+    },
+    {
+      "id": 29,
+      "content": "Çocuk bu yüzden bu talimlerle acemi denizcilere nasıl dövüşeceklerini öğretmeye bu kadar çok zaman harcıyordu."
+    },
+    {
+      "id": 30,
+      "content": "Ama gemiden birer birer kayboluşlarını izlemek çocuğun bir şeyi fark etmesini sağladı.\nNihayetinde, yaptığı hiçbir şeyin bir önemi yoktu."
+    },
+    {
+      "id": 31,
+      "model": "이상",
+      "teller": "Yi Sang",
+      "title": "Pequod",
+      "content": "\"... Bu sefer sona erdiğinde.\""
+    },
+    {
+      "id": 32,
+      "content": "Geriye tek bir dileğinden başka hiçbir şeyi kalmamıştı."
+    },
+    {
+      "id": 33,
+      "content": "Ve seferi bir nebze olsun hızlandırmak için elinden gelen en iyi şey... Pequod'un Kaptanı'na sorgusuz sualsiz itaat etmekti."
+    },
+    {
+      "id": 34,
+      "content": "Kaptan Ishmael'e itaat etmek."
+    }
+  ]
+}

@@ -1,0 +1,532 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Refah Ekibi Kaptanı",
+      "content": "Şimdiden 4. kurban."
+    },
+    {
+      "id": 1,
+      "teller": "???",
+      "title": "Refah Ekibi Memuru",
+      "content": "Hnnngh..."
+    },
+    {
+      "id": 2,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Refah Ekibi Kaptanı",
+      "content": "İlgili tüm personele, varlığın salgıladığı biyolojik tehlike içeren maddenin bariyerden sızabileceği gerekçesiyle Çalışma devam ederken Abnormality'nin muhafaza ünitesinden uzak durmaları yönünde net bir uyarı göndermiştim."
+    },
+    {
+      "id": 3,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Refah Ekibi Kaptanı",
+      "content": "... Tesisin bir bölümünü fiziksel olarak karantinaya alma yetkisi yöneticide olduğu için belki de kaçınılmazdı."
+    },
+    {
+      "id": 4,
+      "teller": "???",
+      "title": "Refah Ekibi Memuru",
+      "content": "Kaşınıyor... Kaptan, çok kaşınıyor..."
+    },
+    {
+      "id": 5,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Refah Ekibi Kaptanı",
+      "content": "Denek, ensesindeki kaşıntıdan 27. kez şikâyet etti."
+    },
+    {
+      "id": 6,
+      "teller": "???",
+      "title": "Refah Ekibi Memuru",
+      "content": "Kaşınan yeri kaşımamalıyım, değil mi...? Kaptan...?"
+    },
+    {
+      "id": 7,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Refah Ekibi Kaptanı",
+      "content": "Kaşıntıyı gidermek için derini kaşımanda bir sakınca olmayacaktır."
+    },
+    {
+      "id": 8,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Refah Ekibi Kaptanı",
+      "content": "Derinin kanaması veya soyulması konusunda endişelenmene gerek yok."
+    },
+    {
+      "id": 9,
+      "teller": "???",
+      "title": "Refah Ekibi Memuru",
+      "content": "Ah... Agh..."
+    },
+    {
+      "id": 10,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Refah Ekibi Kaptanı",
+      "content": "Memur personelinden \"Amber\". Bu sensin, doğru mu?"
+    },
+    {
+      "id": 11,
+      "teller": "Amber",
+      "title": "Refah Ekibi Memuru",
+      "content": "Do-doğrudur... Agh..."
+    },
+    {
+      "id": 12,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Refah Ekibi Kaptanı",
+      "content": "Denek, bu görüşmenin başlangıcından bu yana 28. kez kaşıntıdan şikâyet etti. Birincil hafıza tutma yetisi hâlâ iyi durumda."
+    },
+    {
+      "id": 13,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Refah Ekibi Kaptanı",
+      "content": "Bununla birlikte, spor solunmasından sonraki 23 saat, 06 dakika ve 21 saniyelik süreçte 10 veya daha fazla kaybın beyin aktivitesinde herhangi bir değişiklik göstermediğini kayda geçiriyorum."
+    },
+    {
+      "id": 14,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Refah Ekibi Kaptanı",
+      "content": "Çıkarım: Spor enfeksiyonunun geç evrelerinde —bundan böyle \"kuluçka öncesi\" durum olarak anılacaktır— gözlemlenen oksipital lob hipertrofisi, ilk temastan sonraki belirsiz bir anda hızla ivmelenmektedir. Bu bulgu, \"erken yumurta tespiti ve imhası\" protokolü araştırmasının değerini %7,1409 oranında artırmaktadır."
+    },
+    {
+      "id": 15,
+      "teller": "Amber",
+      "title": "Refah Ekibi Memuru",
+      "content": "Affedersiniz, ne... diyorsunuz...?"
+    },
+    {
+      "id": 16,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Refah Ekibi Kaptanı",
+      "content": "Anlamanı gerektiren bir şey değil."
+    },
+    {
+      "id": 17,
+      "teller": "Amber",
+      "title": "Refah Ekibi Memuru",
+      "content": "Hayır, yani... Sizi net... duyamıyor gibiyim..."
+    },
+    {
+      "id": 18,
+      "teller": "Amber",
+      "title": "Refah Ekibi Memuru",
+      "content": "Ngh... Ah... Ah, karnım ağrıyor...!"
+    },
+    {
+      "id": 19,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Refah Ekibi Kaptanı",
+      "content": "İşitme kaybı tespit edildi. Bu, kayıplar arasında böyle bir semptomun kayda geçen ilk örneğidir."
+    },
+    {
+      "id": 20,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Refah Ekibi Kaptanı",
+      "content": "Kıpırdama. Karnında biyotarama cihazı kullanacağım."
+    },
+    {
+      "id": 21,
+      "teller": "Amber",
+      "title": "Refah Ekibi Memuru",
+      "content": "Bu... ngh... Bu, içimdeki her neyse... onu geçirecek mi?"
+    },
+    {
+      "id": 22,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Refah Ekibi Kaptanı",
+      "content": "Geçirmeyecek. Ellerini karnından çek."
+    },
+    {
+      "id": 23,
+      "teller": "Amber",
+      "title": "Refah Ekibi Memuru",
+      "content": "Agh..."
+    },
+    {
+      "id": 24,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Refah Ekibi Kaptanı",
+      "content": "Spor solunmasından sonraki 23 saat, 07 dakika ve 01 saniyelik süreçte larva aktivitesi gözlemlendi. Bu vaka, mevcut verilerin standart normal dağılımından çıkarılan ortalamaya kıyasla %33 daha erken meydana geldi."
+    },
+    {
+      "id": 25,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Refah Ekibi Kaptanı",
+      "content": "Eş zamanlı olarak oksipital lob bölgesinde hafif çarpıntılar gözlemlendi. Çarpıntı şu anda deneğin işitme organına doğru ilerlemekte; bu da kurbanın işitme kaybıyla ilişkili olduğu yönünde bir tahmine yol açmaktadır."
+    },
+    {
+      "id": 26,
+      "teller": "Amber",
+      "title": "Refah Ekibi Memuru",
+      "content": "Orada... Orada bir şey kıpır kıpır dolaşıyor..."
+    },
+    {
+      "id": 27,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Refah Ekibi Kaptanı",
+      "content": "2. evreden 3. evreye deri değiştirme sürecinin aralığı hata payı dahilinde aynı kalmaktadır."
+    },
+    {
+      "id": 28,
+      "teller": "Amber",
+      "title": "Refah Ekibi Memuru",
+      "content": "K-Kaptan, sürekli takıldığım bir arkadaşım var... Jacob. Olay olduğunda yanımdaydı... O... iyi mi?"
+    },
+    {
+      "id": 29,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Refah Ekibi Kaptanı",
+      "content": "... Ne anlamda \"iyi\"?"
+    },
+    {
+      "id": 30,
+      "teller": "Amber",
+      "title": "Refah Ekibi Memuru",
+      "content": "Hı...? Affedersiniz, sizi... duyamıyorum. Ah, böylesi daha iyi. Eskisi kadar acımıyor..."
+    },
+    {
+      "id": 31,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Refah Ekibi Kaptanı",
+      "content": "Ağrı reseptörlerinin işlevsizleşmesi tespit edildi. Bundan sonraki soruları yazılı olarak ileteceğim."
+    },
+    {
+      "id": 32,
+      "teller": "Amber",
+      "title": "Refah Ekibi Memuru",
+      "content": "Ah... \"HASTA DEĞİL\" anlamında \"iyi\", DEĞİL Mİ?!"
+    },
+    {
+      "id": 33,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Refah Ekibi Kaptanı",
+      "content": "... Kurbana Jacob'ın gerçekten de hasta olmadığını iletmek için kâğıda bir \"X\" çizdim."
+    },
+    {
+      "id": 34,
+      "teller": "Amber",
+      "title": "Refah Ekibi Memuru",
+      "content": "Oh, bu... iyi... Hı, tuhaf hissediyorum. Sanki şişmişim—"
+    },
+    {
+      "id": 35,
+      "teller": "Amber",
+      "title": "Refah Ekibi Memuru",
+      "content": "Şey, Kaptan Meursault, o E.G.O Silahı da ne—"
+    },
+    {
+      "id": 36,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Refah Ekibi Kaptanı",
+      "content": "Acil çıkış öncesi semptomlar tespit edildi. Çatışmaya hazırlanılıyor."
+    },
+    {
+      "id": 37,
+      "teller": "Amber",
+      "title": "Refah Ekibi Memuru",
+      "content": "Ah, doğru... ya... O çok yakında..."
+    },
+    {
+      "id": 38,
+      "teller": "Amber",
+      "title": "Refah Ekibi Memuru",
+      "content": "... Kraliçem."
+    },
+    {
+      "id": 39,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Refah Ekibi Kaptanı",
+      "content": "Yumurtadan çıkıyor."
+    },
+    {
+      "id": 40,
+      "teller": "Amber",
+      "title": "Refah Ekibi Memuru",
+      "content": "......."
+    },
+    {
+      "id": 41,
+      "content": "...!"
+    },
+    {
+      "id": 42,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Refah Ekibi Kaptanı",
+      "content": "… T-04-50-2 varlığının çıkışı tespit edildi ve ortadan kaldırıldı."
+    },
+    {
+      "id": 43,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Refah Ekibi Kaptanı",
+      "content": "Ve ardından Kehribar İmtihanı'nın ortaya çıkışı da tespit edildi."
+    },
+    {
+      "id": 44,
+      "content": "…! ……. …!"
+    },
+    {
+      "id": 45,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Refah Ekibi Kaptanı",
+      "content": "... Ortadan kaldırıldı."
+    },
+    {
+      "id": 46,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Refah Ekibi Kaptanı",
+      "content": "T-04-50'nin muhafaza ünitesi yakınında yürütülen görüşmenin test sonuçları raporlanıyor. Bulaşma ile enfeksiyonun geç evresi arasındaki sürede herhangi bir sapma gözlemlenmemiş olsa da, deneğin \"Kraliçe\"yi nispeten daha erken bir noktada algıladığı söylenebilir."
+    },
+    {
+      "id": 47,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Refah Ekibi Kaptanı",
+      "content": "Kayda değer bir gözlem not ediliyor: Varlık, çıkıştan hemen önce kurban aracılığıyla konuştu; bu da kurbanın sinir sistemini ele geçirme kabiliyetine sahip olduğunu düşündürmektedir."
+    },
+    {
+      "id": 48,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Refah Ekibi Kaptanı",
+      "content": "Ve..."
+    },
+    {
+      "id": 49,
+      "model": "료슈",
+      "teller": "Ryōshū",
+      "title": "Refah Ekibi Ajanı",
+      "content": "Hey, Kaptan."
+    },
+    {
+      "id": 50,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Refah Ekibi Kaptanı",
+      "content": "Hı."
+    },
+    {
+      "id": 51,
+      "model": "료슈",
+      "teller": "Ryōshū",
+      "title": "Refah Ekibi Ajanı",
+      "content": "N.O. biliyorsun."
+    },
+    {
+      "id": 52,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Refah Ekibi Kaptanı",
+      "content": "Bir muhafaza ihlali daha."
+    },
+    {
+      "id": 53,
+      "model": "료슈",
+      "teller": "Ryōshū",
+      "title": "Refah Ekibi Ajanı",
+      "content": "Beni suçlama, Kaptan."
+    },
+    {
+      "id": 54,
+      "model": "료슈",
+      "teller": "Ryōshū",
+      "title": "Refah Ekibi Ajanı",
+      "content": "Ne yaparsam yapayım, ister iyi ister kötü, çıldırıp duruyor. Boktan şans, hepsi bu."
+    },
+    {
+      "id": 55,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Refah Ekibi Kaptanı",
+      "content": "Abnormality'yi yönetmenin zorluğu kabul edilmektedir. Ancak, bastırma sorumluluğundan sürekli kaçınman ve bunu diğer çalışanlara yıkman uygunsuz."
+    },
+    {
+      "id": 56,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Refah Ekibi Kaptanı",
+      "content": "Eski Kaptanların daha yüksek bir hesap verebilirlik düzeyine tabi tutulması gerektiğine inanıyorum."
+    },
+    {
+      "id": 57,
+      "model": "료슈",
+      "teller": "Ryōshū",
+      "title": "Refah Ekibi Ajanı",
+      "content": "O aptal yöneticinin bana verdiği şu silahlara iyi bak da öyle konuş."
+    },
+    {
+      "id": 58,
+      "model": "료슈",
+      "teller": "Ryōshū",
+      "title": "Refah Ekibi Ajanı",
+      "content": "İçine kaç mermi sıkarsam sıkayım o ürkütücü suratı zerre değişmedi."
+    },
+    {
+      "id": 59,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Refah Ekibi Kaptanı",
+      "content": "... Silah atamanın saçmalığını Bay Chesed ile paylaştım, ancak görünüşe göre henüz yöneticiyi ziyaret edecek vakti bulamamış."
+    },
+    {
+      "id": 60,
+      "model": "료슈",
+      "teller": "Ryōshū",
+      "title": "Refah Ekibi Ajanı",
+      "content": "Yönetici... Şu T.S.... Hepsi kaytarıcı sürüsü."
+    },
+    {
+      "id": 61,
+      "model": "료슈",
+      "teller": "Ryōshū",
+      "title": "Refah Ekibi Ajanı",
+      "content": "Neyse... dert ettiğimden değil. Onlar ne kadar aylaklık ederse, sanatın tadını çıkarmak için o kadar çok fırsatım oluyor."
+    },
+    {
+      "id": 62,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Refah Ekibi Kaptanı",
+      "content": "... Alacakaranlık İmtihanı hâlâ devam ediyor. Yardım etmek için diğer koridorları ara."
+    },
+    {
+      "id": 63,
+      "model": "료슈",
+      "teller": "Ryōshū",
+      "title": "Refah Ekibi Ajanı",
+      "content": "Her zamanki gibi B.S.'sin, Kaptan."
+    },
+    {
+      "id": 64,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Refah Ekibi Kaptanı",
+      "content": "Hı."
+    },
+    {
+      "id": 65,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Refah Ekibi Kaptanı",
+      "content": "... Refah Ekibi koridorları temiz."
+    },
+    {
+      "id": 66,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Refah Ekibi Kaptanı",
+      "content": "Görüşülen deneğin cesedine gelince— Hım."
+    },
+    {
+      "id": 67,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Refah Ekibi Kaptanı",
+      "content": "... Kurban Jacob'ın kadavrasıyla birlikte yakılacak."
+    },
+    {
+      "id": 68,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Refah Ekibi Kaptanı",
+      "content": "Görüşme sonlandırılıyor."
+    },
+    {
+      "id": 69,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Refah Ekibi Kaptanı",
+      "content": "......."
+    },
+    {
+      "id": 70,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Refah Ekibi Kaptanı",
+      "content": "... Bakışlarının anlamı ne?"
+    },
+    {
+      "id": 71,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Refah Ekibi Kaptanı",
+      "content": "T-04-50."
+    },
+    {
+      "id": 72,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Refah Ekibi Kaptanı",
+      "content": "Öfke mi? İşçi arını tam da senin özünden çıkarılmış silahla öldürdüğüm için mi?"
+    },
+    {
+      "id": 73,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Refah Ekibi Kaptanı",
+      "content": "Yoksa... senin durduğun yerden bakınca bu da başka bir \"kefaret\" veya \"sevgi\" gibi mi görünüyor?"
+    },
+    {
+      "id": 74,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Refah Ekibi Kaptanı",
+      "content": "Merak ediyorum. Tüm bunlar senin gözünde nasıl görünüyor?"
+    },
+    {
+      "id": 75,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Refah Ekibi Kaptanı",
+      "content": "Benim bakışlarımın sana göründüğü kadar anlaşılmaz mı görünüyor?"
+    },
+    {
+      "id": 76,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Refah Ekibi Kaptanı",
+      "content": "... Duygusallaşmayı beklemiyordum. Aşınma oranımı kontrol etmem gerekecek."
+    },
+    {
+      "id": 77,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Refah Ekibi Kaptanı",
+      "content": "Ancak ilk öncelik, bastırma çalışmasını tamamlamak."
+    },
+    {
+      "id": 78,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Refah Ekibi Kaptanı",
+      "content": "Kayıt sonu."
+    }
+  ]
+}

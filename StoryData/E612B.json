@@ -1,0 +1,389 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "T Corp.'ta Bir Ara Sokak",
+      "model": "탐정료슈",
+      "content": "Geç kaldın, Saat."
+    },
+    {
+      "id": 1,
+      "content": "İki Sinner önden gitmişti ama onlara yetişip bir siperin arkasına sessizce çömelmiş olduklarını görmemiz pek uzun sürmedi."
+    },
+    {
+      "id": 2,
+      "model": "탐정홍루",
+      "content": "Biz önden gidip dikkatlerini çekeceğiz! Onları bu tarafa doğru köşeye sıkıştırabiliriz."
+    },
+    {
+      "id": 3,
+      "model": "단테",
+      "content": "<Ryōshū ve Hong Lu suçluyu buraya çekmek için dışarıda olduğuna göre... bize düşen sadece üzerimize düşeni yapıp onu yakalamak.>"
+    },
+    {
+      "id": 4,
+      "model": "탐정로쟈",
+      "content": "Evet..."
+    },
+    {
+      "id": 5,
+      "model": "단테",
+      "content": "<Sorun ne, Rodya?>"
+    },
+    {
+      "id": 6,
+      "model": "탐정로쟈",
+      "content": "Sadece... ne zaman Sonya'yı düşünsem..."
+    },
+    {
+      "id": 7,
+      "model": "탐정로쟈",
+      "content": "... yapamadığım her şey aklıma geliyor. Hepsi bu."
+    },
+    {
+      "id": 8,
+      "model": "단테",
+      "content": "<Rodya...>"
+    },
+    {
+      "id": 9,
+      "model": "탐정로쟈",
+      "content": "Of, yok ya! Bunun beni aşağı çekmesine izin vermeyeceğim. Şu anda elimden ne geliyorsa onu yapmalıyım, değil mi? Suçlu tam şimdi ortaya çıksa da ensesinden yakalayıp şu işi bitirsek ne güzel olurdu, ha?"
+    },
+    {
+      "id": 10,
+      "model": "탐정로쟈",
+      "content": "Öf, bu kadar beklemek iyice sıkıcı olmaya başladı. Umarım onu tutuklarken acayip havalı görünürüm."
+    },
+    {
+      "id": 11,
+      "model": "T사대표",
+      "teller": "Asistan",
+      "title": "T Corp.",
+      "content": "Gerçekten çabuk toparlanıyorsun. İşte bu iyi bir tavır."
+    },
+    {
+      "id": 12,
+      "model": "탐정로쟈",
+      "content": "Eh, bilirsin işte~ Duyguların da böyle olması gerekmiyor mu zaten? Zamanla sürekli değişen şeyler, anlarsın ya?"
+    },
+    {
+      "id": 13,
+      "model": "T사대표",
+      "teller": "Asistan",
+      "title": "T Corp.",
+      "content": "Öyle mi dersin? Pek katılmıyorum. Duygular zamanla değişmez."
+    },
+    {
+      "id": 14,
+      "model": "T사대표",
+      "teller": "Asistan",
+      "title": "T Corp.",
+      "content": "Bence zamanın akışını yönlendiren şey, değişen duygulardır."
+    },
+    {
+      "id": 15,
+      "model": "탐정로쟈",
+      "content": "Hmm~ Bayağı karmaşık işlermiş."
+    },
+    {
+      "id": 16,
+      "model": "탐정로쟈",
+      "content": "Şu Yurodivy serserisini kıskıvrak yakaladığımda hakkımda düzülecek övgüleri duymak için sabırsızlanıyorum, hepsi bu~"
+    },
+    {
+      "id": 17,
+      "model": "탐정로쟈",
+      "content": "Biliyor musun, ben... usta bir dedektif olmak istiyorum."
+    },
+    {
+      "id": 18,
+      "model": "시간살인마",
+      "teller": "???",
+      "title": "???",
+      "content": "O halde şansın ayağına geldi."
+    },
+    {
+      "id": 19,
+      "model": "탐정로쟈",
+      "content": "…!"
+    },
+    {
+      "id": 20,
+      "model": "시간살인마",
+      "teller": "???",
+      "title": "???",
+      "content": "İlgi odağı olma şansın. Övgülerin hedefi olma şansın."
+    },
+    {
+      "id": 21,
+      "model": "단테",
+      "content": "<…!>"
+    },
+    {
+      "id": 22,
+      "model": "탐정로쟈",
+      "content": "O uzun palto... o şapka..."
+    },
+    {
+      "id": 23,
+      "model": "탐정로쟈",
+      "content": "Sen..."
+    },
+    {
+      "id": 24,
+      "model": "탐정홍루",
+      "content": "Rodya~ Dante~ Suçlu o tarafa kaçtı!"
+    },
+    {
+      "id": 25,
+      "model": "탐정로쟈",
+      "content": "Sen... Zaman Yırtıcısı'sın."
+    },
+    {
+      "id": 26,
+      "model": "시간살인마",
+      "content": "Doğru."
+    },
+    {
+      "id": 27,
+      "model": "탐정로쟈",
+      "content": "…!"
+    },
+    {
+      "id": 28,
+      "model": "단테",
+      "content": "<Bu hiç iyi değil... Hong Lu ve Ryōshū'nun buraya gelmesi biraz zaman alacak...!>"
+    },
+    {
+      "id": 29,
+      "model": "시간살인마",
+      "content": "Ama asıl meseleye geçmeden önce birkaç düzeltme yapmama izin verin."
+    },
+    {
+      "id": 30,
+      "model": "시간살인마",
+      "content": "Bir. Artık Yurodiviye gibi bir örgüte bağlı değilim."
+    },
+    {
+      "id": 31,
+      "model": "시간살인마",
+      "content": "Aslında ikiyüzlülüklerini tiksindirici buldum. Yurodiviye üyelerinin bile saatlerini kendi aralarında eşit kullanmadığını biliyor muydunuz? İşte bu yüzden harekete geçmeyi seçtim."
+    },
+    {
+      "id": 32,
+      "model": "시간살인마",
+      "content": "İki. Ben 'zaman öldürmüyorum'. Benim bu kutsal davamı böylesine içi boş bir şeyle kıyaslamayacaksınız."
+    },
+    {
+      "id": 33,
+      "model": "시간살인마",
+      "content": "Ben yalnızca ölmekte olan saatleri biçiyorum... onları en çok ihtiyacı olanlarla paylaşmak için."
+    },
+    {
+      "id": 34,
+      "model": "시간살인마",
+      "content": "Bunun yerine bana Zaman Azizi diyebilirsiniz."
+    },
+    {
+      "id": 35,
+      "model": "탐정로쟈",
+      "content": "Ne... ne saçmalıyorsun sen? Kapa çeneni ve—"
+    },
+    {
+      "id": 36,
+      "model": "시간살인마",
+      "content": "Tüm bunlar kafanın üstünden uçup gidiyor, değil mi? Bir kırıntı övgüye bile aç kalmış zavallı küçük şey..."
+    },
+    {
+      "id": 37,
+      "model": "시간살인마",
+      "content": "Bu hem cahilliğine bir düzeltme hem de son uyarımız."
+    },
+    {
+      "id": 38,
+      "model": "시간살인마",
+      "content": "Eğer beni... hayır, bizi yakalamak istiyorsanız... o zaman bedelini zamanla ödemeye hazır olmalısınız."
+    },
+    {
+      "id": 39,
+      "model": "탐정로쟈",
+      "content": "Bu tehdit girişimi miydi şimdi? Ha, cidden beni böyle korkutabileceğini mi sanıyorsun?"
+    },
+    {
+      "id": 40,
+      "model": "탐정로쟈",
+      "content": "Tabii, sen o büyük, korkutucu 'Zaman Yırtıcısı'sın ama ben seni tamamen çözdüm. Yöntemlerini biliyorum. Elini tutan bir şey var, değil mi? İster inancın olsun, ister teknolojindeki bir tasarım hatası... benim zamanıma dokunamazsın."
+    },
+    {
+      "id": 41,
+      "model": "탐정로쟈",
+      "content": "Bu usta dedektifin çıkarımlarını nasıl buldun, ha? Fuhu."
+    },
+    {
+      "id": 42,
+      "model": "시간살인마",
+      "content": "Yarı yarıya doğru. Ama bana yapmam gereken iki düzeltme daha verdin."
+    },
+    {
+      "id": 43,
+      "model": "시간살인마",
+      "content": "Bir. Zaman öldüren kişi ben değilim. Zamanı öldüren sensin ve senin gibi olan herkes."
+    },
+    {
+      "id": 44,
+      "model": "시간살인마",
+      "content": "İki. Doğru, zamanı öyle herkesin elinden söküp alamayız, hayır. Ama... seninkini alabilirim."
+    },
+    {
+      "id": 45,
+      "model": "시간살인마",
+      "content": "Çünkü sen, tam şu anda..."
+    },
+    {
+      "id": 46,
+      "model": "시간살인마",
+      "content": "... sıkıntının bataklığına saplanmış durumdasın."
+    },
+    {
+      "id": 47,
+      "model": "탐정로쟈",
+      "content": "… Ne?"
+    },
+    {
+      "id": 48,
+      "model": "시간살인마",
+      "content": "Sadece vakit geçiriyorsun, öyle değil mi? Bir şeylerin olmasını bekliyorsun. Zaman öldürüyorsun."
+    },
+    {
+      "id": 49,
+      "model": "시간살인마",
+      "content": "Biz sadece zaten öldüreceğin zamanı geri alıyoruz."
+    },
+    {
+      "id": 50,
+      "model": "탐정로쟈",
+      "content": "Hah, ha... haha..."
+    },
+    {
+      "id": 51,
+      "model": "시간살인마",
+      "content": "O baltayı savurursan etimizden küçük bir parça koparabilirsin. Ama..."
+    },
+    {
+      "id": 52,
+      "model": "시간살인마",
+      "content": "... Biz... senin varlığından bir parça koparacağız."
+    },
+    {
+      "id": 53,
+      "model": "시간살인마",
+      "content": "Elli yıl sonra saat dördü vurduğunda uyanacaksın; hiçbir şey yapmamış, hiçbir şey yaşamamış olarak, hepsi bir göz açıp kapayıncaya kadar."
+    },
+    {
+      "id": 54,
+      "model": "시간살인마",
+      "content": "İşte o zaman dank edecek sana, o çaresizlik. Bir sel gibi akın edecek; öldürdüğün bütün o zamanın yarattığı o uçurum, o yabancılık..."
+    },
+    {
+      "id": 55,
+      "model": "시간살인마",
+      "content": "... Her bir acı, her şeyin ne kadar sıkıcı olduğunu düşünerek öldürdüğün her bir saniyenin hatırlatıcısı olacak."
+    },
+    {
+      "id": 56,
+      "model": "탐정로쟈",
+      "content": "……."
+    },
+    {
+      "id": 57,
+      "model": "시간살인마",
+      "content": "Korkmuş görünüyorsun. Gözlerindeki o bakışı sevdim—sevdik."
+    },
+    {
+      "id": 58,
+      "content": "Rodya olduğu yerde tamamen donakalmıştı. Zaman Yırtıcısı yanımızdan yürüyüp uzaklaşırken kimse onu durduramadı. Ne ben, ne de Rodya."
+    },
+    {
+      "id": 59,
+      "model": "탐정료슈",
+      "content": "Suçlu. Nerede?"
+    },
+    {
+      "id": 60,
+      "model": "탐정로쟈",
+      "content": "Ben... Onunla başa çıkabileceğimi sanmıştım. Ama... Yırtıcı'yla yüz yüze geldiğimde..."
+    },
+    {
+      "id": 61,
+      "model": "탐정료슈",
+      "content": "Tch, nasıl elinden kaçırdın?"
+    },
+    {
+      "id": 62,
+      "model": "단테",
+      "content": "<Onu tehdit etti. Zamanını söküp alacağını söyledi...>"
+    },
+    {
+      "id": 63,
+      "model": "탐정홍루",
+      "content": "Olamaz..."
+    },
+    {
+      "id": 64,
+      "model": "탐정로쟈",
+      "content": "Ve Yırtıcı biliyordu. Nasıl... kendimi ne kadar... hissettiğimi biliyordu..."
+    },
+    {
+      "id": 65,
+      "model": "탐정로쟈",
+      "content": "... Boş ver."
+    },
+    {
+      "id": 66,
+      "content": "Görünüşe göre Rodya bunu yüksek sesle söylememeye karar vermişti ama söylemek istediği kelimenin 'sıkıcı' olduğunu biliyordum."
+    },
+    {
+      "id": 67,
+      "model": "탐정료슈",
+      "content": "Acınası."
+    },
+    {
+      "id": 68,
+      "model": "탐정로쟈",
+      "content": "Senin aksine, Ryōshū, benim zamanım… önemli."
+    },
+    {
+      "id": 69,
+      "model": "탐정로쟈",
+      "content": "Buraya sadece vaka hakkında o aptalca, anlamsız gözlemleri yapmak için gelmedim. Tuhaf bir zorunluluktan dolayı da gönüllü olmadım, tamam mı? Gerçekten vakayı çözmek istediğim için gönüllü oldum. Sizin gibi değilim. İkiniz gibi de."
+    },
+    {
+      "id": 70,
+      "content": "Bir an Ryōshū'nun kınını Rodya'ya savuracağından endişelendim ama... sanırım zaten dinlemiyordu."
+    },
+    {
+      "id": 71,
+      "model": "탐정료슈",
+      "content": "… Ne kadar da bayağı."
+    },
+    {
+      "id": 72,
+      "content": "Bunun yerine, sigarası yavaşça dudaklarına doğru yanarken sessizce Saat Kulesi'ne doğru baktı."
+    },
+    {
+      "id": 73,
+      "content": "Sanırım bu... bir rahatlama..."
+    },
+    {
+      "id": 74,
+      "model": "탐정홍루",
+      "content": "Rodya, ben..."
+    },
+    {
+      "id": 75,
+      "model": "탐정로쟈",
+      "content": "Üzgünüm. Sanırım aptalca bir gülümseme takınmaktan yorulmaya başladım."
+    }
+  ]
+}

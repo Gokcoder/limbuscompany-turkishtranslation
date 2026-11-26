@@ -1,0 +1,505 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Mephistopheles Kabinleri",
+      "model": "단테",
+      "content": "<Bu da...>"
+    },
+    {
+      "id": 1,
+      "content": "Gözlerimizi kör eden yeşil ışıklar ve kulak zarlarımızı patlatan yüksek alarmlar. Artık buna alıştım."
+    },
+    {
+      "id": 2,
+      "model": "이상",
+      "content": "Agh!"
+    },
+    {
+      "id": 3,
+      "model": "이상",
+      "content": "Ah... Uyku sığınağımdan bir kez daha koparıldım..."
+    },
+    {
+      "id": 4,
+      "content": "Alarm sayesinde Sinner'lar birer birer şekerlemelerinden uyanmaya başlıyor."
+    },
+    {
+      "id": 5,
+      "model": "파우스트",
+      "content": "Walpurgis Night bir kez daha indi."
+    },
+    {
+      "id": 6,
+      "content": "O kargaşanın ortasında bile Faust her zamanki gibi sakindi. Dümene doğru yürüdü ve alarmı kapattı."
+    },
+    {
+      "id": 7,
+      "model": "단테",
+      "content": "<Şimdiden mi...? Bunun gerçekten çok nadir gerçekleşen bir olay olduğunu sanıyordum.>"
+    },
+    {
+      "id": 8,
+      "model": "파우스트",
+      "content": "Evet, nadir görülen bir olaydır. Ancak sıklığı güvenilir bir şekilde tahmin edebileceğimiz bir şey değil."
+    },
+    {
+      "id": 9,
+      "model": "로쟈",
+      "content": "Off... Anlaşılan tekrar uyumak artık imkânsız. Yani gelecek hafta da çalma ihtimali var mı?"
+    },
+    {
+      "id": 10,
+      "model": "파우스트",
+      "content": "Bu ihtimal mevcut, evet. Yine de bu kadar kısa sürede tekrarlanacağını sanmıyorum; Mephistopheles'in motorunun rezonansa girmesi biraz zaman alır."
+    },
+    {
+      "id": 11,
+      "model": "파우스트",
+      "content": "Ah..."
+    },
+    {
+      "id": 12,
+      "content": "Rodya'nın sorusunu yanıtlarken bir yandan da cihazla meşgul olan Faust, aniden duraksadı."
+    },
+    {
+      "id": 13,
+      "model": "단테",
+      "content": "<... Ne oldu? Bir sorun mu var?>"
+    },
+    {
+      "id": 14,
+      "model": "파우스트",
+      "content": "... Hayır, her şey kontrol altında. Bu, böylesi bir dalgalanma için öngörülebilir değişken aralığı içinde."
+    },
+    {
+      "id": 15,
+      "model": "파우스트",
+      "content": "Sadece bunu sana ve diğer Sinner'lara nasıl açıklamam gerektiğini düşünmek için duraksadım, Dante. Hepiniz için yeni bir ortam olacağını göz önünde bulundurursak, tabii."
+    },
+    {
+      "id": 16,
+      "content": "Yeni bir ortam mı...?"
+    },
+    {
+      "id": 17,
+      "content": "Ona merakla baktım... ama endişelerimi dile getirmedim."
+    },
+    {
+      "id": 18,
+      "content": "Zaten çoktan Arka Kapı'ya doğru yürümeye başlamıştı. Faust soruma zaten cevap vermeyecekti."
+    },
+    {
+      "id": 19,
+      "model": "파우스트",
+      "content": "Bir resmin bin kelimeye bedel olduğu söylenir. Bu durumda ise... bizzat deneyimlemenin."
+    },
+    {
+      "id": 20,
+      "model": "단테",
+      "content": "<Evet, biliyordum...>"
+    },
+    {
+      "id": 21,
+      "model": "돈키호테",
+      "content": "Ooh! Böylece tekdüze günlük hayatımız bir kez daha şenleniyor!"
+    },
+    {
+      "id": 22,
+      "model": "이스마엘",
+      "content": "Biliyorsun, kabinin dört bir yanında koşturup her yere garip süsler asalı o kadar da uzun zaman olmadı. Şimdiden sıkıldığını söyleme bana...?"
+    },
+    {
+      "id": 23,
+      "model": "돈키호테",
+      "content": "Hakikaten de, o vesile için gereğinden fazla kutlama yaptığımıza inanıyorum!"
+    },
+    {
+      "id": 24,
+      "model": "파우스트",
+      "content": "Dante, lütfen yolu göster."
+    },
+    {
+      "id": 25,
+      "content": "Sıkılmış olan Sinner'lar bu yeni macera ihtimalini biraz heyecan verici bulmuş gibiydi. Yavaşça, hevesle koltuklarından kalktılar."
+    },
+    {
+      "id": 26,
+      "content": "... Tekrar Arka Kapı'ya doğru yol aldık."
+    },
+    {
+      "id": 27,
+      "place": "Otobüsün Arka Kapısı",
+      "model": "파우스트",
+      "content": "Dante, bu dalgalanmanın meydana geldiği kapı, zindanlar yönünde."
+    },
+    {
+      "id": 28,
+      "model": "단테",
+      "content": "<Oh, yani benim odama doğru gitmemiz gerekiyor...>"
+    },
+    {
+      "id": 29,
+      "model": "파우스트",
+      "content": "Evet. Lütfen kapıyı aç."
+    },
+    {
+      "id": 30,
+      "content": "Koridorun, kapıyı kimin açtığına bağlı olarak değiştiği hakkında bir şeyler söylemişti..."
+    },
+    {
+      "id": 31,
+      "content": "Faust'un bir zamanlar bana söylediklerini hatırlamaya çalışarak koridor boyunca yürüdüm."
+    },
+    {
+      "id": 32,
+      "model": "이스마엘",
+      "content": "Güzel, bu sefer yasaklı bölgeye gitmiyoruz."
+    },
+    {
+      "id": 33,
+      "model": "이스마엘",
+      "content": "Görev dışı olduğumuz halde, defalarca yapılan uyarılara rağmen oraya elini kolunu sallaya sallaya girmeye karar veren bazı aptalları kurtarmak için atılmak zorunda kaldığımız o diğer seferin aksine..."
+    },
+    {
+      "id": 34,
+      "model": "히스클리프",
+      "content": "Agh... Bir daha yapmayacağım, tamam mı?"
+    },
+    {
+      "id": 35,
+      "model": "오티스",
+      "content": "Uyarıya şimdiden iki kez karşı geldin. Aramızdaki en güvenilir Sinner olmaktan çok uzaksın."
+    },
+    {
+      "id": 36,
+      "model": "이스마엘",
+      "content": "Heh, katılıyorum."
+    },
+    {
+      "id": 37,
+      "model": "히스클리프",
+      "content": "Haaaah..."
+    },
+    {
+      "id": 38,
+      "model": "돈키호테",
+      "content": "Bilgin olsun diye söylüyorum, bunu yalnızca bir kez yaptım..."
+    },
+    {
+      "id": 39,
+      "model": "히스클리프",
+      "content": "Kes sesini!"
+    },
+    {
+      "id": 40,
+      "content": "Sinner'lar arasındaki bu gürültülü şamatadan keyif almaya başlıyorum."
+    },
+    {
+      "id": 41,
+      "content": "Bu yoldaşlığın uzun, çok uzun bir süre devam etmesini umarak kapı kolunu çevirdim ve kapıyı açtım."
+    },
+    {
+      "id": 42,
+      "model": "홍루",
+      "content": "Oho...?"
+    },
+    {
+      "id": 43,
+      "model": "그레고르",
+      "content": "Şu... kapı..."
+    },
+    {
+      "id": 44,
+      "content": "Doğru, kapı dönüşmüştü..."
+    },
+    {
+      "id": 45,
+      "content": "... garip bir şekilde tanıdık bir biçime."
+    },
+    {
+      "id": 46,
+      "model": "단테",
+      "content": "<Bu, daha önce... Lobotomy Corp. şubelerinden birinde gördüğümüz o kapılardan birine benziyor."
+    },
+    {
+      "id": 47,
+      "model": "뫼르소",
+      "content": "Birebir aynısı."
+    },
+    {
+      "id": 48,
+      "model": "뫼르소",
+      "content": "Kapının üzerinde farklı şekillerin üst üste bindiği görülüyor, ancak hepsi aynı tasarıma sahip."
+    },
+    {
+      "id": 49,
+      "model": "파우스트",
+      "content": "Doğru. Üst üste binen şekiller, Walpurgis Night'ın geri döndüğünün daha net bir kanıtıdır."
+    },
+    {
+      "id": 50,
+      "model": "단테",
+      "content": "<... Şimdi açıyorum.>"
+    },
+    {
+      "id": 51,
+      "content": "Kapı gıcırdayarak açılıyor ve önümüzde başka bir koridor beliriyor."
+    },
+    {
+      "id": 52,
+      "place": "L Corp. Şubesi?",
+      "model": "히스클리프",
+      "content": "Yani burası başka bir Lobotomy Corp. şubesi, değil mi?"
+    },
+    {
+      "id": 53,
+      "content": "Baktıkça daha da tanıdık geliyor. Burası kesinlikle daha önce gittiğimiz o Lobotomy Corp. şubelerine çok benziyor."
+    },
+    {
+      "id": 54,
+      "model": "히스클리프",
+      "content": "Hey, ukala. Eğer doğrudan o şubelerden birine açılan bir kapıyı öylece açıverebiliyorsak, neden bütün bu tur otobüsü işiyle uğraşıyoruz? Burada boşuna zaman ve çaba harcamıyor muyuz?"
+    },
+    {
+      "id": 55,
+      "model": "파우스트",
+      "content": "... İfadende düzeltilmesi gereken çok sayıda yanlışlık var. Bunları senin sunum sıranın tersine göre ele alacağım."
+    },
+    {
+      "id": 56,
+      "model": "파우스트",
+      "content": "İlk olarak. Walpurgis Night, benim bile öngöremediğim, tahmin edilemez bir olaydır."
+    },
+    {
+      "id": 57,
+      "model": "오티스",
+      "content": "Tüm operasyonumuzu böylesine istikrarsız bir unsura dayandırmak son derece aptalca bir plan olurdu."
+    },
+    {
+      "id": 58,
+      "model": "히스클리프",
+      "content": "Tsk... Sanırım bu doğru."
+    },
+    {
+      "id": 59,
+      "model": "로쟈",
+      "content": "Heath, konuşmadan önce biraz düşünmeye çalışalım, tamam mı~?"
+    },
+    {
+      "id": 60,
+      "content": "Heathcliff, Rodya'nın sözüne kaşlarını çattı ama diğer Sinner'ların da onaylayarak başlarını salladığını görünce hemen morali bozuldu."
+    },
+    {
+      "id": 61,
+      "model": "파우스트",
+      "content": "Hm. Pekâlâ. Bu yöntemi izleme ihtimalini tamamen reddetmeyeceğim."
+    },
+    {
+      "id": 62,
+      "model": "파우스트",
+      "content": "Ancak, buranın Şehir'deki gerçek bir Lobotomy Corp. şubesi olmadığını açıklığa kavuşturmalıyım. Yalnızca Walpurgis Night'ın koridorda yarattığı bir mutasyonun sonucu."
+    },
+    {
+      "id": 63,
+      "model": "파우스트",
+      "content": "Dolayısıyla, bunun mevcut gerçekliğimizde var olan şubelerden Golden Bough'ları geri almak olan şu anki görevimizle örtüşmediğini oldukça kesin bir şekilde söyleyebilirim."
+    },
+    {
+      "id": 64,
+      "model": "히스클리프",
+      "content": "Tamam, tamam... Düşünmeden konuştuğum için özür dileyince şu nutkunu kesecek misin?"
+    },
+    {
+      "id": 65,
+      "model": "파우스트",
+      "content": "Daha önce de söylediğim gibi, bu yöntemi izleme ihtimalini tamamen reddetmeyeceğim. Ayrıca..."
+    },
+    {
+      "id": 66,
+      "model": "파우스트",
+      "content": "Ele alınması gereken başka yanlışlıklar da var."
+    },
+    {
+      "id": 67,
+      "model": "단테",
+      "content": "<... Başka mı?>"
+    },
+    {
+      "id": 68,
+      "content": "Düzeltecek başka bir şey kaldığını sanmıyordum. Ama Faust, Heathcliff'in sözlerinde başka bir kritik hata daha olduğunu düşünüyor gibiydi."
+    },
+    {
+      "id": 69,
+      "content": "Ve hiç istifini bozmadan, o ciddi ifadesiyle uzaklara baktı."
+    },
+    {
+      "id": 70,
+      "model": "파우스트",
+      "content": "Burası Lobotomy Corp. şubelerinden biri değil."
+    },
+    {
+      "id": 71,
+      "content": "diye mırıldandı Faust."
+    },
+    {
+      "id": 72,
+      "model": "단테",
+      "content": "<Biri... değil mi? Yani burası bir Lobotomy Corp. tesisi değil mi?>"
+    },
+    {
+      "id": 73,
+      "model": "파우스트",
+      "content": "Burası bir şube değil. Geçmişteki bir Lobotomy Corp. Genel Merkezi'ndeyiz—zaman dilimi ve olasılık dalı belirsiz."
+    },
+    {
+      "id": 74,
+      "model": "이스마엘",
+      "content": "...!"
+    },
+    {
+      "id": 75,
+      "model": "이스마엘",
+      "content": "Yani burası..."
+    },
+    {
+      "id": 76,
+      "model": "싱클레어",
+      "content": "Kırık Wing...!"
+    },
+    {
+      "id": 77,
+      "place": "L Corp. Genel Merkezi Kontrol Ekibi Koridoru",
+      "model": "파우스트",
+      "content": "Elbette. Kendimizi eski L Corp. Genel Merkezi'nin bir 'Kontrol Ekibi' koridorunda buluyoruz."
+    },
+    {
+      "id": 78,
+      "content": "Sinner'lar arasında yükselen endişeyi hissedebiliyorum."
+    },
+    {
+      "id": 79,
+      "content": "Demek her şey burada oldu. Hafıza kaybımdan önce yaşandığı için hatırlamıyorum... ama Şehir'deki herkes o olayı biliyor."
+    },
+    {
+      "id": 80,
+      "content": "Günlerce Şehir'i saran ve ardından herkesi bir sonraki günler boyunca mutlak karanlığa gömen o kör edici ışığın kaynağı."
+    },
+    {
+      "id": 81,
+      "model": "파우스트",
+      "content": "......"
+    },
+    {
+      "id": 82,
+      "content": "Ama Faust, etrafındakilerin genel kaygı havasından etkilenmemiş görünüyor. Bunun yerine, Sinner'lardan uzağa, derinlere bakmaya devam ediyor."
+    },
+    {
+      "id": 83,
+      "content": "Belki umursamadığındandır... ya da belki zaten bildiği şeyler onu sarsmıyordur."
+    },
+    {
+      "id": 84,
+      "model": "단테",
+      "content": "<... Bir şey mi bekliyorsun, Faust?>"
+    },
+    {
+      "id": 85,
+      "model": "파우스트",
+      "content": "Evet. Bu dalgalanmada, geçmişte deneyimlediğimiz dalgalanma fenomenlerinden daha fazlası var."
+    },
+    {
+      "id": 86,
+      "model": "파우스트",
+      "content": "Yakında..."
+    },
+    {
+      "id": 87,
+      "content": "Faust sözünü bitirmeden, koridorun ışıkları aniden renk değiştirdi."
+    },
+    {
+      "id": 88,
+      "model": "파우스트",
+      "content": "Başladı."
+    },
+    {
+      "id": 89,
+      "model": "돈키호테",
+      "content": "B-bu ne ihanet böyle? Bu... bu 'Tesis Gömülmesi' dedikleri şey mi...?!"
+    },
+    {
+      "id": 90,
+      "model": "파우스트",
+      "content": "O düzeyde bir müdahale gerektiren büyüklükte bir olay gerçekleşmiş olsaydı farklı bir siren çalardı."
+    },
+    {
+      "id": 91,
+      "model": "그레고르",
+      "content": "O-o zaman bu lanet şey de ne...? Şu kırmızı ışığın görünüşü hiç hoşuma gitmiyor...!"
+    },
+    {
+      "id": 92,
+      "model": "파우스트",
+      "content": "Geldiler. İleride."
+    },
+    {
+      "id": 93,
+      "content": "Faust'un bütün bu süre boyunca baktığı yöne doğru işaret eden parmağının ucunu takip ettim."
+    },
+    {
+      "id": 94,
+      "content": "Orada kaynağı belirsiz bir buhar birleşmeye başladı..."
+    },
+    {
+      "id": 95,
+      "model": "그레고르",
+      "content": "... Bu bir makine mi...?"
+    },
+    {
+      "id": 96,
+      "content": "... ve orada tuhaf bir tür makine belirdi."
+    },
+    {
+      "id": 97,
+      "model": "파우스트",
+      "content": "Bu bir Ordeal. Renk: Yeşil. Zaman: Şafak."
+    },
+    {
+      "id": 98,
+      "model": "오티스",
+      "content": "... Tüm birimler!"
+    },
+    {
+      "id": 99,
+      "model": "그레고르",
+      "content": "Bize söylemene gerek yok! O tehditkâr hurda yığını bu tarafa geliyor...!"
+    },
+    {
+      "id": 100,
+      "content": "Herkes böyle bir şeyin olacağını biliyor gibiydi. Gizemli makineyi ihtiyatla süzerek savaşa hazırlandılar."
+    },
+    {
+      "id": 101,
+      "model": "히스클리프",
+      "content": "Bu da bir Abnormality mi...?"
+    },
+    {
+      "id": 102,
+      "model": "단테",
+      "content": "<Hayır, durun... Daha çok bir... peccatulum gibi hissettiriyor?>"
+    },
+    {
+      "id": 103,
+      "content": "Verdikleri o ani hissi içgüdüsel olarak ağzımdan kaçırdım ve Faust'a baktım. O ne diyeceğini bilecektir."
+    },
+    {
+      "id": 104,
+      "content": "Ancak Faust bana cevap vermek yerine Zweihander'ını savurdu ve öne çıktı."
+    },
+    {
+      "id": 105,
+      "model": "파우스트",
+      "content": "... Önce varlıkları bastırmalıyız. Dante, Identity Kartlarını hazırla."
+    }
+  ]
+}

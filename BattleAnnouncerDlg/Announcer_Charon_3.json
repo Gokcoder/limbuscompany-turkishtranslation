@@ -1,0 +1,120 @@
+{
+  "dataList": [
+    {
+      "id": "announcer_cheer_3_1",
+      "dlg": "Charon beklemeyi hiç sevmez. 100 saniyeniz var."
+    },
+    {
+      "id": "announcer_cheer_3_2",
+      "dlg": "Geç kalırsanız Mephi ile giderim."
+    },
+    {
+      "id": "announcer_specialcheer_3_1",
+      "dlg": "Yolcular yaralandı. Ağlamayın."
+    },
+    {
+      "id": "announcer_specialcheer_3_2",
+      "dlg": "Neden Mephi'nin atıştırmalığına dönüştüler ki? Charon şimdi üzüldü."
+    },
+    {
+      "id": "announcer_enemy_break_3_1",
+      "dlg": "Düşmanlar zangır zangır titriyor. Fırsat bu fırsat, değil mi?"
+    },
+    {
+      "id": "announcer_ally_break_3_1",
+      "dlg": "Charon size emniyet kemerlerinizi bağlayın demişti."
+    },
+    {
+      "id": "announcer_killenemy_3_1",
+      "dlg": "Mephi'nin de karnı acıkmıştı. Aferin, değil mi?"
+    },
+    {
+      "id": "announcer_ally_dead_3_1",
+      "dlg": "Bir yolcu tamamen sustu. Sonra tik-tak yapmayı unutma."
+    },
+    {
+      "id": "announcer_enemy_adv_3_1",
+      "dlg": "Kötü adamlar kazanıyor. Charon çekip gidebilir."
+    },
+    {
+      "id": "announcer_ally_adv_3_1",
+      "dlg": "Vuhu. Bu taraf; kazananların tarafı."
+    },
+    {
+      "id": "announcer_danger_3_1",
+      "dlg": "...Ölümcül tehlike mi? Bu lafı yeni öğrendim."
+    },
+    {
+      "id": "announcer_enemy_specialskill_3_1",
+      "dlg": "Yer sallanıyor. Charon'un karnı da gurulduyor."
+    },
+    {
+      "id": "announcer_enemy_specialgimmick_3_1",
+      "dlg": "Bir gizem. Ne çıkacağı belli olmaz."
+    },
+    {
+      "id": "announcer_advatk_physical_3_1",
+      "dlg": "Yolculardan biri onlara dank diye vurdu."
+    },
+    {
+      "id": "announcer_disadvatk_physical_3_1",
+      "dlg": "Bu hiçbir işe yaramadı. Şapşal."
+    },
+    {
+      "id": "announcer_advatk_attr_3_1",
+      "dlg": "Hatanı bilmek ilk adımdır derler."
+    },
+    {
+      "id": "announcer_disadvatk_attr_3_1",
+      "dlg": "Ne yanlış yaptığından haberin bile var mı senin? ...Bir diziden öğrendim."
+    },
+    {
+      "id": "announcer_enemy_specialbuff_3_1",
+      "dlg": "Şu düşmanların keyfi yerinde görünüyor. Bu Charon'u sinir ediyor."
+    },
+    {
+      "id": "announcer_enemy_specialdebuff_3_1",
+      "dlg": "Şunlara bak. Mideleri bulanmış."
+    },
+    {
+      "id": "announcer_ally_specialbuff_3_1",
+      "dlg": "Yolculara iyi bir şey mi oldu?"
+    },
+    {
+      "id": "announcer_ally_specialdebuff_3_1",
+      "dlg": "...Koltuklarınızın altında kusmuk torbası var. Mephi'nin içine kusmak yok."
+    },
+    {
+      "id": "announcer_enemy_destroy_3_1",
+      "dlg": "Küt. Bir yeri kırıldı. İleri devam."
+    },
+    {
+      "id": "announcer_enemy_destroy_3_2",
+      "dlg": "Yolcular az önce şunu kırdı. Kimse bizden hasar parası istemeyecek, o yüzden devam edin."
+    },
+    {
+      "id": "announcer_round_takebigdmg_3_1",
+      "dlg": "Charon'un başı döndü."
+    },
+    {
+      "id": "announcer_round_takebigdmg_3_2",
+      "dlg": "İyk, o çok acımış olmalı."
+    },
+    {
+      "id": "announcer_round_givebigdmg_3_1",
+      "dlg": "Büyük başarı. Charon heyecanlandı. Şarkı söylemeye izin var mı?"
+    },
+    {
+      "id": "announcer_round_givebigdmg_3_2",
+      "dlg": "Vay! Charon da şaşırdı."
+    },
+    {
+      "id": "announcer_multikillenemy_3_1",
+      "dlg": "\"Bir taşla iki fare\", değil mi? Charon sizi başınızı okşayarak ödüllendirecek."
+    },
+    {
+      "id": "announcer_equip_3_1",
+      "dlg": "Charon sahnede. Herkes sevinsin."
+    }
+  ]
+}

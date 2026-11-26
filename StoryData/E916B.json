@@ -1,0 +1,358 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Butter Sokağı, 14. Bölge",
+      "model": "이스마엘",
+      "content": "*iç çeker* Durum gerçekten gittikçe kötüleşiyor. Dante de diğer gruplara yardım etmekle meşgul görünüyor..."
+    },
+    {
+      "id": 1,
+      "model": "이스마엘",
+      "content": "Outis'in komuta çağrıları şimdilik fena işlemiyor, hakkını vermek lazım. Hattı beklenenden iyi tuttuk ama artık iyice zorlanmaya başladık..."
+    },
+    {
+      "id": 2,
+      "model": "오티스",
+      "content": "...!"
+    },
+    {
+      "id": 3,
+      "model": "이스마엘",
+      "content": "Neden birdenbire elini sallamaya— ah. El ve kol işaretleri mi?"
+    },
+    {
+      "id": 4,
+      "model": "싱클레어",
+      "content": "Ha?! N-ne işareti? Kolunu yana doğru sallamak ne anlama geliyor ki?!"
+    },
+    {
+      "id": 5,
+      "model": "오티스",
+      "content": "Bilmiyor musunuz?!"
+    },
+    {
+      "id": 6,
+      "model": "이스마엘",
+      "content": "\"Dağılın\" demek, lanet olsun! O yüzden <i>dağılın!!!</i>"
+    },
+    {
+      "id": 7,
+      "content": "*çatırt*"
+    },
+    {
+      "id": 8,
+      "model": "싱클레어",
+      "content": "K-kıl payı kurtulduk. Az kalsın dümdüz oluyorduk..."
+    },
+    {
+      "id": 9,
+      "model": "오티스",
+      "content": "Lanet olsun... En temel askeri eğitimi almış çaylaklar bile bu kadar basit bir el işaretini anlardı—"
+    },
+    {
+      "id": 10,
+      "model": "싱클레어",
+      "content": "Eh, burada hepimiz eğitimli asker değiliz, öyle değil mi?!"
+    },
+    {
+      "id": 11,
+      "model": "돈키호테",
+      "content": "Hakikaten, tek bir elin o zarif savruluşu şövalyece bir asalet sergilemektedir! Lakin kolunu aniden savurup elini o esrarengiz biçimde sıkıp açtığında, ardından da bir anda arkanı döndüğünde... Doğrusu ne demek istediğini anlamaktan aciz kalmaktayım!"
+    },
+    {
+      "id": 12,
+      "model": "오티스",
+      "content": "Ekipteki tüm personel arasında, temel bir saha işaretini yorumlayabilecek disipline sahip tek kişinin şu miço olması akıl alır gibi değil..."
+    },
+    {
+      "id": 13,
+      "model": "이스마엘",
+      "content": "Bunu sadece denizcilik günlerimden kaptım. Hem gerçekçi olalım, diğerleri gibi sıradan insanların profesyonel askeri işaretleri anlamasını gerçekten bekliyor muydun?"
+    },
+    {
+      "id": 14,
+      "model": "오티스",
+      "content": "Tsk... Bu kabul edilemez! Benim komutam altında çıktığınız onca operasyondan sonra hâlâ sözsüz işaretler konusunda cahilsiniz!"
+    },
+    {
+      "id": 15,
+      "model": "싱클레어",
+      "content": "B-bence Dante bile o işaretleri bilmiyordur!"
+    },
+    {
+      "id": 16,
+      "model": "이스마엘",
+      "content": "Evet, resmen kılı kırk yarmak olur. Kelimenin tam anlamıyla."
+    },
+    {
+      "id": 17,
+      "model": "이상",
+      "content": "Coşmuş yüreklerimizi yatıştıralım ve Outis Hanım'ın talimatına uyalım. Dağılıp geri çekilmeliyiz—"
+    },
+    {
+      "id": 18,
+      "model": "에즈라",
+      "content": "<i>Megaton İnişi!!!</i>"
+    },
+    {
+      "id": 19,
+      "content": "*güm*"
+    },
+    {
+      "id": 20,
+      "model": "에즈라",
+      "content": "Eyyy! Bayağı havalıydı, değil mi? Kabul edin—nasıl sağlam giriş yapılacağını biliyorum."
+    },
+    {
+      "id": 21,
+      "model": "싱클레어",
+      "content": "V-vay canına! Senin yukarıdaki Distortion'ları temizliyor olman gerekmiyor muydu?"
+    },
+    {
+      "id": 22,
+      "model": "에즈라",
+      "content": "Hmm? Ha, asırlar önce halloldu o iş."
+    },
+    {
+      "id": 23,
+      "model": "에즈라",
+      "content": "Siz çok oyalandınız, ben de bir göz atıp el atayım dedim! Rica ederim!"
+    },
+    {
+      "id": 24,
+      "model": "이상",
+      "content": "Gürleyen inişinle yarılan zeminin şekli ve sureti artık onarılamayacak denli ezilmiş; adeta bir pınarın başlangıcını andıracak kadar derine çökmüş..."
+    },
+    {
+      "id": 25,
+      "model": "에즈라",
+      "content": "Aman, kafana takma orasını. Oraları Artçı Ekip halleder!"
+    },
+    {
+      "id": 26,
+      "model": "에즈라",
+      "content": "Neeeyse... Hepsi bu kadardı, değil mi?"
+    },
+    {
+      "id": 27,
+      "model": "뫼르소",
+      "content": "Mm. İnişinin kuvveti bina dışındaki son Distortion'ları da etkisiz hale getirdi."
+    },
+    {
+      "id": 28,
+      "model": "에즈라",
+      "content": "Harika! Distortion'a uğramış tiplerin yüzlerine ve kıyafetlerine bir bakabilir misiniz?"
+    },
+    {
+      "id": 29,
+      "model": "이스마엘",
+      "content": "Şey... Yüzleri hep... bölünmüş gibi. Tüylerimi ürpertiyor—pek hoş bir manzara değil. Kıyafetlerine gelince..."
+    },
+    {
+      "id": 30,
+      "model": "돈키호테",
+      "content": "Hmm... Bu bir Sweeper'a benzemekte! Ötedeki ise sıradan bir Fixer'ın kıyafetini taşımakta!"
+    },
+    {
+      "id": 31,
+      "model": "에즈라",
+      "content": "Üstüne indiğim şu Distortion da... Kıyafetlerine bakılırsa muhtemelen buralı bir sakin!"
+    },
+    {
+      "id": 32,
+      "model": "에즈라",
+      "content": "Aranızda yakınlarda büyük bir patlama ve ışıkla infilak eden bir şey gören oldu mu?"
+    },
+    {
+      "id": 33,
+      "model": "이상",
+      "content": "Hayır, bir kez bile."
+    },
+    {
+      "id": 34,
+      "model": "에즈라",
+      "content": "Tamamdır. O zaman hadi hep beraber yukarı çıkalım. Bu bastırma talebi biraz baş ağrıtıcı—fazla kurcalamadan önce güzel, derli toplu bir plan yapmamız gerekecek."
+    },
+    {
+      "id": 35,
+      "model": "돈키호테",
+      "content": "Bir plan mı dedin...? Nasıl, nasıl... Bu iş yalnızca Distortion'ları oldukları yerde biçmekten ibaret değil miydi?"
+    },
+    {
+      "id": 36,
+      "model": "에즈라",
+      "content": "Ha? Bir dakika, kimse size brifing vermedi mi?"
+    },
+    {
+      "id": 37,
+      "model": "이상",
+      "content": "Görevlerimizin yapısı çoğu zaman böyledir. Bize talimatlar verilir, biz onları yerine getiririz ve ancak sonrasında ellerimizi adadığımız işin mahiyetini ve sınırlarını idrak etmeye başlarız."
+    },
+    {
+      "id": 38,
+      "model": "에즈라",
+      "content": "Gerçekten mi? Hm... Neyse, demek her departmanın kendi çalışma tarzı var~ Sorun değil. Yukarı çıkınca her şeyi anlatırım."
+    },
+    {
+      "id": 39,
+      "model": "에즈라",
+      "content": "Ha, bu arada... geçen sefer tüm ekiple tanışamamıştınız, değil mi? Sadece yeni kızla tanışmıştınız. Bu sefer o adam—yani Bay Bamboo-hatted Kim de burada, o yüzden..."
+    },
+    {
+      "id": 40,
+      "model": "싱클레어",
+      "content": "Ha? O-o artık iyi mi?"
+    },
+    {
+      "id": 41,
+      "model": "에즈라",
+      "content": "Hm? Tabii ki iyi! Şimdi <i>ne kadar iyi</i> olduğunu görünce çok şaşıracaksınız."
+    },
+    {
+      "id": 42,
+      "model": "싱클레어",
+      "content": "Ama geçen sefer hâlâ tedavi altında olduğunu söylemiştin..."
+    },
+    {
+      "id": 43,
+      "model": "이상",
+      "content": "Mm... Tam olarak ifade etmek gerekirse, Aeng-du Hanım zihninin henüz eski sükunetine kavuşamadığını belirtmişti sanırım."
+    },
+    {
+      "id": 44,
+      "model": "에즈라",
+      "content": "Aha~ o mesele mi?"
+    },
+    {
+      "id": 45,
+      "model": "오티스",
+      "content": "...?"
+    },
+    {
+      "id": 46,
+      "model": "에즈라",
+      "content": "*iç çeker* Onu görünce anlayacaksınız. Şimdi bir şey söylersem aynı konuşmayı iki kez yapmış olacağız gibi hissediyorum."
+    },
+    {
+      "id": 47,
+      "content": "*gıcııırt….*"
+    },
+    {
+      "id": 48,
+      "place": "Distortion Sözleşme Alanı - Yıkım Kararlı Bina, 14. Bölge",
+      "model": "뉴앵두",
+      "content": "Ah, gelmişsiniz."
+    },
+    {
+      "id": 49,
+      "model": "싱클레어",
+      "content": "Öf... Gözlerimi kamaştırıyor..."
+    },
+    {
+      "id": 50,
+      "model": "싱클레어",
+      "content": "Çok parlak... Öğle güneşi delice içeri vuruyor."
+    },
+    {
+      "id": 51,
+      "model": "이상",
+      "content": "Mm. Yine de güneş ışığının bu ılık dokunuşu oldukça hoş."
+    },
+    {
+      "id": 52,
+      "model": "뫼르소",
+      "content": "... Hayır, bu güneş ışığı değil."
+    },
+    {
+      "id": 53,
+      "model": "뫼르소",
+      "content": "Zira bunun aksine, gün ışığında sıcaklığından fazlası vardır."
+    },
+    {
+      "id": 54,
+      "model": "이스마엘",
+      "content": "O halde bu ışık tam olarak nedir?"
+    },
+    {
+      "id": 55,
+      "model": "에즈라",
+      "content": "*iç çeker* Bu şey neden yine açık? Göz bebeklerimi kızartacak kadar parlak."
+    },
+    {
+      "id": 56,
+      "model": "뉴앵두",
+      "content": "Özür dilerim, Ezra Hanım. Bu makineye henüz alışabilmiş değilim. Böyle bir düzeneğin karmaşık işleyişine ilk kez el sürüyorum..."
+    },
+    {
+      "id": 57,
+      "model": "뉴앵두",
+      "content": "Kendi kendine çalıştı ve nasıl susturulacağının yolunu henüz keşfedemedim."
+    },
+    {
+      "id": 58,
+      "model": "뉴김삿갓",
+      "teller": "???",
+      "title": "???",
+      "content": "İşte bu yüzden ona dokunma demiştim. Anlamadığın şeylerle kurcalamak genelde bir şeyin—ya da <i>senin</i>—bozulmasıyla son bulur. Bundan hayır gelmez, benden söylemesi."
+    },
+    {
+      "id": 59,
+      "model": "뉴앵두",
+      "content": "Fakat, Hocam... Moses Hanım bana her anda ve her olayda, ipuçlarının çevrenin perdesi ardına gizlendiğini ve özenle incelenmesi gerektiğini öğütlemişti."
+    },
+    {
+      "id": 60,
+      "model": "뉴김삿갓",
+      "teller": "???",
+      "title": "???",
+      "content": "Evet, ama bu yalnızca işin püf noktasından anlıyorsan işe yarar..."
+    },
+    {
+      "id": 61,
+      "model": "이스마엘",
+      "content": "Bir dakika. Az önce \"Hocam\" mı dedin?"
+    },
+    {
+      "id": 62,
+      "model": "뉴앵두",
+      "content": "Ah, onu size layıkıyla tanıtma fırsatım henüz olmamıştı. Kendisi Blade Lineage'ın saygıdeğer lideridir; yanında çıraklık ettiğim bir üstat sayılır..."
+    },
+    {
+      "id": 63,
+      "model": "뉴김삿갓",
+      "teller": "???",
+      "title": "???",
+      "content": "Bunu gerçekten böyle süslemek zorunda mısın...? Sana bu görevi sadece ortalıkta işi üstlenecek başka kimse olmadığı için kabul ettiğimi söylemiştim."
+    },
+    {
+      "id": 64,
+      "model": "에즈라",
+      "content": "Şalter, şalter, nerede şu şalter... Aha! Buldum seni."
+    },
+    {
+      "id": 65,
+      "content": "*tık*"
+    },
+    {
+      "id": 66,
+      "model": "오티스",
+      "content": "...?"
+    },
+    {
+      "id": 67,
+      "model": "이상",
+      "content": "Aman tanrım..."
+    },
+    {
+      "id": 68,
+      "model": "뉴앵두",
+      "content": "... Bamboo-hatted Kim olarak bilinir."
+    },
+    {
+      "id": 69,
+      "model": "뉴김삿갓",
+      "content": "Şey... Evet, benim. Tanıştığımıza memnun oldum demem gerek sanırım...? Arkadaşlar?"
+    }
+  ]
+}

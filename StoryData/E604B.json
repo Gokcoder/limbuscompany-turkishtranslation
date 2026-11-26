@@ -1,0 +1,868 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Yerel Zaman Tahsilat Ofisi",
+      "model": "단테",
+      "content": "<Tamam... İkinizin de beni Sinners'ı yine başıboş bırakmakla suçladığınızı açıkça görebiliyorum ama bizim de sebeplerimiz vardı—>"
+    },
+    {
+      "id": 1,
+      "model": "베르길리우스",
+      "content": "... Bir anlaşmaya vardık."
+    },
+    {
+      "id": 2,
+      "model": "이스마엘",
+      "content": "Ee? Onlara durumu açıkladın, değil mi? Lütfen bana bu anlaşmanın hepimizin şu aptal darağacında sallanmasını içermediğini söyle."
+    },
+    {
+      "id": 3,
+      "model": "베르길리우스",
+      "content": "On milyar Ahn... kesinlikle akıl almaz bir miktar. Ancak bu, hâlâ bundan sorumlu olduğumuz gerçeğini değiştirmiyor. Bize sağladığı ek süreden faydalandık ve kullanımı, tek taraflı etkinleştirmemizden önce karşılıklı olarak mutabık kalınmış bir şey değildi."
+    },
+    {
+      "id": 4,
+      "model": "파우스트",
+      "content": "Beklenmedik bir olay olduğu için herhangi bir önlem de alınamadı."
+    },
+    {
+      "id": 5,
+      "model": "단테",
+      "content": "<Evet ama zamanı yavaşlatmama izin olup olmadığını tartışacak pek vaktimiz de yoktu hani.>"
+    },
+    {
+      "id": 6,
+      "content": "O an gerçekten hızlı düşünmek zorundaydık. Sanki bunda bir suçum varmış gibi davranılması beni biraz bozdu doğrusu."
+    },
+    {
+      "id": 7,
+      "model": "오티스",
+      "content": "Eğer borcu kapatmak için aramızdan birini feda etmeyi planlıyorsanız, değerimizi bireysel liyakate göre değerlendirmenizi talep ediyorum."
+    },
+    {
+      "id": 8,
+      "model": "오티스",
+      "content": "Tam da böyle bir durum için her bir Sinner adına performans değerlendirme formları hazırladım. O değerlendirme formlarının son sayfalarında ise ek görüşler yer alıyor, şöyle ki—"
+    },
+    {
+      "id": 9,
+      "model": "베르길리우스",
+      "content": "... Grubun suçunu üstlenmesi için hiçbirinizi geride bırakmayı planlamıyorum. Ayrıca on milyar Ahn, tek bir kişiyi feda ederek kapatabileceğiniz türden bir para değil."
+    },
+    {
+      "id": 10,
+      "model": "단테",
+      "content": "<…….>"
+    },
+    {
+      "id": 11,
+      "model": "베르길리우스",
+      "content": "Ama siz darağacının önünde oyalanıp boş yere vakit kaybederken biz nihayet makul bir uzlaşma bulduk."
+    },
+    {
+      "id": 12,
+      "model": "단테",
+      "content": "<Ve o uzlaşma nedir...?>"
+    },
+    {
+      "id": 13,
+      "model": "파우스트",
+      "content": "Bir Distortion ile ilgilenmek üzere sözleşme yaptık."
+    },
+    {
+      "id": 14,
+      "model": "그레고르",
+      "content": "Hımm... Bu Distortion ile ilgilenmek için özellikle bizi arayıp bulduklarına göre adımızı gerçekten duyurmaya başlıyoruz sanırım."
+    },
+    {
+      "id": 15,
+      "model": "파우스트",
+      "content": "Bu meseleyi halletmek için önce başka Fixer'lara ve şirketlere başvurdular. İlk beşi kayda değer bir sonuç çıkaramayınca altıncı tercihleri biz olduk."
+    },
+    {
+      "id": 16,
+      "model": "그레고르",
+      "content": "Öhöm, hımm... anlaşıldı..."
+    },
+    {
+      "id": 17,
+      "model": "베르길리우스",
+      "content": "Eh, hikâyelerimiz kulaktan kulağa yayılmaya başladı. Bunu inkâr etmeyeceğim."
+    },
+    {
+      "id": 18,
+      "model": "단테",
+      "content": "<Peki bu sefer ne tür bir Distortion ile karşı karşıyayız?>"
+    },
+    {
+      "id": 19,
+      "model": "파우스트",
+      "content": "Bu, T Corp. sınırları içindeki bir dizi benzer, çözülmemiş vakaya dair bir talep. Bazıları buna..."
+    },
+    {
+      "id": 20,
+      "model": "파우스트",
+      "content": "... 'Zaman Öldürme Zamanı Vakası' diyor. Şimdiden birkaç kişi failin kurbanı oldu."
+    },
+    {
+      "id": 21,
+      "model": "단테",
+      "content": "<Zaman Öldürme Zamanı Vakası...>"
+    },
+    {
+      "id": 22,
+      "model": "T사4등급",
+      "teller": "4. Sınıf Tahsilat Görevlisi",
+      "title": "T Corp.",
+      "content": "Tam olarak adının söylediği şey."
+    },
+    {
+      "id": 23,
+      "model": "T사4등급",
+      "teller": "4. Sınıf Tahsilat Görevlisi",
+      "title": "T Corp.",
+      "content": "Bir Distortion ortalıkta kol geziyor, zamanımızı öldürüyor."
+    },
+    {
+      "id": 24,
+      "model": "T사4등급",
+      "teller": "4. Sınıf Tahsilat Görevlisi",
+      "title": "T Corp.",
+      "content": "T Corp.'da 'Zaman' bir varlıktır. Ara sıra yaşanan zaman hırsızlıklarının izini sürerek failleri yakalamak bizim için o kadar da zor değil; ancak Zaman Öldürme Zamanı Vakası'nda katil arkasında hiçbir iz bırakmıyor. Basitçe yok oluyor, tamamen ortadan kaldırılıyor ve izi sürülemiyor. Burada daha önce hiç böyle bir şey yaşanmamıştı; bu nedenle bu vakanın önemi ne kadar vurgulansa azdır."
+    },
+    {
+      "id": 25,
+      "model": "T사4등급",
+      "teller": "4. Sınıf Tahsilat Görevlisi",
+      "title": "T Corp.",
+      "content": "Bu yüzden sizden bu vakayı bizim için çözmenizi resmen talep ediyoruz. Karşılığında Zaman Vergisi borcunuzdan muaf tutulacaksınız."
+    },
+    {
+      "id": 26,
+      "model": "돈키호테",
+      "content": "Hooah... işte bir kez daha parlayacağım an geldi çattı."
+    },
+    {
+      "id": 27,
+      "model": "돈키호테",
+      "content": "Son günlerde mütalaa ettiğim bir kitaba göre, Şehir Kabusu veya üzeri vakaları çözmek için çalışan tüm dedektiflere görev süreleri boyunca şu 'Özel Müfettiş Rozeti'nden verilirmiş! Bu öyle bir rozetmiş ki soruşturmaya dair her türlü yardımı emretmek için âdeta evrensel bir geçiş biletiymiş—"
+    },
+    {
+      "id": 28,
+      "model": "로쟈",
+      "content": "Dedektifler mi?"
+    },
+    {
+      "id": 29,
+      "model": "돈키호테",
+      "content": "FIXER'LAR!!"
+    },
+    {
+      "id": 30,
+      "model": "T사4등급",
+      "teller": "4. Sınıf Tahsilat Görevlisi",
+      "title": "T Corp.",
+      "content": "... Evet, size o rozetlerden vermeyi planlıyoruz."
+    },
+    {
+      "id": 31,
+      "model": "돈키호테",
+      "content": "VAY CANINA! Koleksiyonuma böyle bir rozet eklemeyi ne çok arzulamıştım! Acaba bu vaka hallolduktan sonra rozetleri bizde bırakmamıza müsaade eder misiniz? Yok hayır, en az üç rozetle ödüllendirilmeyi talep ediyorum; biri özel koleksiyonum için, biri sergilemek için, biri de iş için, böylece—"
+    },
+    {
+      "id": 32,
+      "model": "히스클리프2",
+      "content": "Kes sesini, kızım! Pekâlâ, neyi bekliyoruz? Hadi işimize bakalım, şu Distortion'ın icabına bakıp defolup gidelim buradan. Para meseleleriyle uğraşmaktan nefret ediyorum."
+    },
+    {
+      "id": 33,
+      "model": "T사4등급",
+      "teller": "4. Sınıf Tahsilat Görevlisi",
+      "title": "T Corp.",
+      "content": "……."
+    },
+    {
+      "id": 34,
+      "model": "베르길리우스",
+      "content": "Coşkunuza değer veriyorum. Ama başkalarının sözünü kesip kendi uzun nutuklarınıza dalmadan önce cümlelerini bitirmelerine izin verirseniz çok sevinirim."
+    },
+    {
+      "id": 35,
+      "model": "베르길리우스",
+      "content": "Sorun şu ki... vakayı çözmek için on üçünüzün birden ortalıkta başıboş dolaşmasını istemiyorlar."
+    },
+    {
+      "id": 36,
+      "model": "T사4등급",
+      "teller": "4. Sınıf Tahsilat Görevlisi",
+      "title": "T Corp.",
+      "content": "Doğrudur. Tüm grubunuzun sokaklarda başıboş koşturup vatandaşlarımızın değerli zamanını boşa harcama ihtimalini göze alamam."
+    },
+    {
+      "id": 37,
+      "model": "T사4등급",
+      "teller": "4. Sınıf Tahsilat Görevlisi",
+      "title": "T Corp.",
+      "content": "Ayrıca 'Özel Müfettiş Rozeti', T Corp.'un şeker dağıtır gibi dağıttığı bir şey değil. On üçüne birden koca bir kutu rozet veremeyiz."
+    },
+    {
+      "id": 38,
+      "model": "오티스",
+      "content": "Mm, katılıyorum. Bir dereceye kadar."
+    },
+    {
+      "id": 39,
+      "content": "Sinners'ın sayısını azaltmamızı sürekli ve tutarlı bir şekilde öneren Outis, bu teklifi ilk memnuniyetle karşılayan kişi oldu."
+    },
+    {
+      "id": 40,
+      "model": "오티스",
+      "content": "Böyle bir şeyi çoktan yapmalıydık. Bu ölü ağırlıkları yanımızda sürüklemenin ne anlamı var?"
+    },
+    {
+      "id": 41,
+      "model": "오티스",
+      "content": "Yüksek performanslı bireylerden oluşan seçkin ekip işi hallederken işe yaramaz piyonları otobüste beklemeye bırakırız."
+    },
+    {
+      "id": 42,
+      "model": "베르길리우스",
+      "content": "O 'yüksek performanslı bireylerden oluşan seçkin ekibin' bir parçası olacağından pek emin gibisin, Outis."
+    },
+    {
+      "id": 43,
+      "model": "오티스",
+      "content": "Aksini ima etmek bile gülünç—"
+    },
+    {
+      "id": 44,
+      "model": "이스마엘",
+      "content": "Tamam, tamam, saçmalamayı kesin. Ee... bu davada kaçımızın çalışmasına izin var ki?"
+    },
+    {
+      "id": 45,
+      "model": "베르길리우스",
+      "content": "Hm..."
+    },
+    {
+      "id": 46,
+      "content": "Vergilius'un sesi alçaldı; bu sonuçtan hiç memnun olmadığı belliydi."
+    },
+    {
+      "id": 47,
+      "model": "베르길리우스",
+      "content": "Yönetici de dahil olmak üzere üç... hayır, dört kişinin bu soruşturmaya katılmasının uygun olacağına karar verdiler."
+    },
+    {
+      "id": 48,
+      "model": "이스마엘",
+      "content": "Pek fazla değilmiş..."
+    },
+    {
+      "id": 49,
+      "model": "베르길리우스",
+      "content": "Kabullenin. Uzun tartışmaların ardından dört kişi için izni zor kopardık."
+    },
+    {
+      "id": 50,
+      "model": "오티스",
+      "content": "Hıh. O hâlde nefesinizi boşuna tüketmişsiniz. İdari Yönetici ve benim ikili takımımız bu görevi kolaylıkla tamamlamaya fazlasıyla yetecektir."
+    },
+    {
+      "id": 51,
+      "model": "단테",
+      "content": "<Anlaşılan... her şey benim seçimime kalıyor, ha. Üç Sinner...>"
+    },
+    {
+      "id": 52,
+      "content": "Üzerimde o kadar çok göz var ki. Hepsinin aynı anda bana bakmasına alışık değilim değil ama... iş böyle kritik kararlar vermeye gelince baskı bambaşka bir seviyeye çıkıyor."
+    },
+    {
+      "id": 53,
+      "model": "베르길리우스",
+      "content": "Görünüşe göre yönetici derin düşüncelere dalmış. ... Ama böyle bir şey üzerinde boş yere kafa yormak zaman kaybı."
+    },
+    {
+      "id": 54,
+      "model": "베르길리우스",
+      "content": "Önce gönüllüleri alıyorum, o yüzden elleri görelim. Çabuk olun."
+    },
+    {
+      "id": 55,
+      "model": "돈키호테",
+      "content": "ELBETTE, BÖYLESİNE HARİKULADE BİR FIRSAT KARŞISINDA TEREDDÜT ETMEYECEĞİM!"
+    },
+    {
+      "id": 56,
+      "model": "로쟈",
+      "content": "Hm, belki de sonunda parlama sırası bendedir?"
+    },
+    {
+      "id": 57,
+      "model": "히스클리프2",
+      "content": "Hey, bana sormana bile gerek yok, tamam mı? Hadi başlayalım!"
+    },
+    {
+      "id": 58,
+      "model": "뫼르소",
+      "content": "Mm..."
+    },
+    {
+      "id": 59,
+      "model": "그레고르",
+      "content": "Yo, hayır. O... Elimi kaldırmıyorum. Sadece gözlüğümü siliyorum."
+    },
+    {
+      "id": 60,
+      "content": "Bu basit bir mesele değil. Daha önce hiç bu kadar az Sinner ile birlikte olmamıştım—Arka Kapı'dan yanlışlıkla Sınır Dışı'na çıktığımız o sefer hariç—bu yüzden işi ağırdan alıp tüm olasılıkları gerçekten etraflıca düşünmeliyim."
+    },
+    {
+      "id": 61,
+      "model": "베르길리우스",
+      "content": "Ne karmaşa ama... haah."
+    },
+    {
+      "id": 62,
+      "model": "베르길리우스",
+      "content": "Koydukları tüm keyfi kısıtlamaları tek tek sıralayıp tartışmak benim için fazla zahmetli olur, o yüzden bu sefer seçimleri senin yerine ben yapayım, Dante."
+    },
+    {
+      "id": 63,
+      "content": "Yetenekleri söz konusu olduğunda aralarında çok büyük bir uçurum olduğunu sanmıyorum. Ama her biri farklı durumlarda öne çıkıyor."
+    },
+    {
+      "id": 64,
+      "model": "베르길리우스",
+      "content": "Dante? Dinliyor musun? Az önce yoldaşlarını benim seçeceğimi söyledim."
+    },
+    {
+      "id": 65,
+      "content": "Hayır, bireysel yeteneklerinden fazlasını hesaba katmalıyım. Bazıları birlikte eşleştirildiğinde daha iyi çalışıyor ama onları gelişigüzel eşleştirmenin, parçalarının toplamından daha zayıf bir ekip ortaya çıkarması da mümkün. Her şey ekip sinerjisi kurmakla ilgili. Bekle, Rodya aralık ve ağustos ayında doğanların pek anlaşamadığına dair bir şey söylememiş miydi? Ve, ve..."
+    },
+    {
+      "id": 66,
+      "model": "베르길리우스",
+      "content": "Bu vakayı çözmek için Dante'ye eşlik edecek Sinners..."
+    },
+    {
+      "id": 67,
+      "content": "Beni destekleyebilecek, durumu sakince değerlendirebilecek ve anlık akıllı, mantıklı kararlar alırken önyargılı yargılardan uzak kalabilecek birini seçmeliyim. Bu tanıma uyan Sinners..."
+    },
+    {
+      "id": 68,
+      "content": "Şunlar..."
+    },
+    {
+      "id": 69,
+      "content": "... Bizde öyle biri var mı ki?"
+    },
+    {
+      "id": 70,
+      "content": "Yine de <i>birilerini</i> seçmem gerekiyor..."
+    },
+    {
+      "id": 71,
+      "content": "Ah, aaaahhh..."
+    },
+    {
+      "id": 72,
+      "model": "단테",
+      "content": "<Lanet olsun, buldum! Faust, Meursault ve Yi Sang'ı seçiyorum!>"
+    },
+    {
+      "id": 73,
+      "model": "베르길리우스",
+      "content": "... Rodion, Ryōshū ve Hong Lu."
+    },
+    {
+      "id": 74,
+      "model": "단테",
+      "content": "<…?>"
+    },
+    {
+      "id": 75,
+      "content": "Ha? Bekle. Ha?"
+    },
+    {
+      "id": 76,
+      "model": "파우스트",
+      "content": "Dante beni, Meursault'yu ve Yi Sang'ı seçti."
+    },
+    {
+      "id": 77,
+      "model": "베르길리우스",
+      "content": "Dinlemiyor muydun, Dante?"
+    },
+    {
+      "id": 78,
+      "model": "베르길리우스",
+      "content": "Önümüzdeki yolculuğumuzla ilgili Bayan Faust ile görüşmem gereken bazı meseleler var, bu yüzden o bir seçenek değildi. Yi Sang ise T Corp.'da izinsiz bir icat geliştirme geçmişi nedeniyle toplantı dağılmadan hemen önce elendi."
+    },
+    {
+      "id": 79,
+      "model": "베르길리우스",
+      "content": "Meursault gönüllü olmadı."
+    },
+    {
+      "id": 80,
+      "model": "뫼르소",
+      "content": "Gönüllü olmak için bir sebep yoktu."
+    },
+    {
+      "id": 81,
+      "model": "이상",
+      "content": "Bu soruşturmaya katılmama izin verilmese de takdiriniz için gerçekten minnettarım, Dante. Bunu kolay kolay unutmayacağım."
+    },
+    {
+      "id": 82,
+      "model": "단테",
+      "content": "<B-bekle. O, şey...>"
+    },
+    {
+      "id": 83,
+      "model": "오티스",
+      "content": "……."
+    },
+    {
+      "id": 84,
+      "model": "단테",
+      "content": "<H-hey, Outis... kastettiğimin hiç de o olmadığını biliyorsun. Sadece biz yokken kalan Sinners'ı etkili bir şekilde yönetecek, senin gibi yetenekli ve deneyimli birine ihtiyacımız olabileceğini düşündüm—>"
+    },
+    {
+      "id": 85,
+      "model": "오티스",
+      "content": "Şey, ımm. Tamam."
+    },
+    {
+      "id": 86,
+      "content": "Ortamın havasını gerçekten bozdum, değil mi."
+    },
+    {
+      "id": 87,
+      "content": "En çılgın hayallerimde bile bir arada takılacaklarını düşünmediğim o üçlü, hep birlikte benim yönüme döndü."
+    },
+    {
+      "id": 88,
+      "model": "로쟈",
+      "content": "Vay, sadece üçümüz müyüz? Üçlü ekip ne kadar da göz alıcı bir sayı, değil mi~?"
+    },
+    {
+      "id": 89,
+      "model": "단테",
+      "content": "<Rodya'yı anladım da... ikiniz neden gönüllü oldunuz ki...?>"
+    },
+    {
+      "id": 90,
+      "model": "료슈",
+      "content": "C.G.E. gibi geldi."
+    },
+    {
+      "id": 91,
+      "model": "홍루",
+      "content": "Deneyimin niceliği ve çeşitliliği ne kadar fazlaysa o kadar iyidir."
+    },
+    {
+      "id": 92,
+      "model": "돈키호테",
+      "content": "Gyah!"
+    },
+    {
+      "id": 93,
+      "content": "Don Quixote, keder içinde başını trajik bir şekilde yere eğdi."
+    },
+    {
+      "id": 94,
+      "model": "돈키호테",
+      "content": "Bu dünyadaki hafifçe alçak dikey konumumdan başka suçlayacak kimsem yok... Elbette, Sör Vergilius'un o tutkulu elimi fark edememesinin sebebi bu olsa gerek..."
+    },
+    {
+      "id": 95,
+      "content": "Don Quixote, elini ilk kaldıran kişi olmasına rağmen Vergilius'un kendi yönüne göz ucuyla bile bakmayışına dramatik bir şekilde ağıt yakarak hıçkırdı."
+    },
+    {
+      "id": 96,
+      "content": "Onu seçmemesinin tek sebebinin bu olmadığından oldukça eminim gerçi..."
+    },
+    {
+      "id": 97,
+      "model": "돈키호테",
+      "content": "Hup... Sana bahşettiğim son mirasım budur..."
+    },
+    {
+      "id": 98,
+      "model": "로쟈",
+      "content": "Bunlar da ne? Bir kitap, bir büyüteç ve... bunlar kıyafet mi?"
+    },
+    {
+      "id": 99,
+      "model": "돈키호테",
+      "content": "Benim hazinem, benim colección'um... Lütfen, onlara nazik davran..."
+    },
+    {
+      "id": 100,
+      "model": "홍루",
+      "content": "Ooo~ Ama neden üç takım kıyafet taşıyorsun?"
+    },
+    {
+      "id": 101,
+      "model": "돈키호테",
+      "content": "Biri özel koleksiyonum için, biri sergilemek için, biri de iş için elbette. Bu senin için aşikâr değil mi...?"
+    },
+    {
+      "id": 102,
+      "model": "로쟈",
+      "content": "'Soruşturma Kayıtları: On Üç Problemin Çözümleri', yazan Agatha... Hımm, biri imzalamış."
+    },
+    {
+      "id": 103,
+      "model": "로쟈",
+      "content": "Bu Agatha da kim?"
+    },
+    {
+      "id": 104,
+      "model": "돈키호테",
+      "content": "Yazıklar olsun! Fixer'ların irfanından nasıl bu kadar bihabersiniz?! Vaktiyle o, Seven Derneği'nin yüzü sayılabilecek kadar üretken bir 1. Seviye Fixer'dı... Gerçekten mi, kimse bilmiyor mu?"
+    },
+    {
+      "id": 105,
+      "model": "그레고르",
+      "content": "Çoğu insan o... hikâyeleri bilmez, Don Quixote..."
+    },
+    {
+      "id": 106,
+      "model": "료슈",
+      "content": "Hantal kıyafetler."
+    },
+    {
+      "id": 107,
+      "model": "돈키호테",
+      "content": "Duruma uygun giyinmeden kendine nasıl baş dedektif dersin?!!! Duyduk duymadık demeyin! Önde gelen bir baş dedektifin yüzünü bu özel bıyıkla süslemesi tek doğru olandır!"
+    },
+    {
+      "id": 108,
+      "model": "홍루",
+      "content": "Bak, Leydi Agatha bu kitabın önsözünde kendine saygısı olan her baş dedektifin her zaman kusursuz bir şıklıkla giyinmesi gerektiğini söylüyor."
+    },
+    {
+      "id": 109,
+      "model": "그레고르",
+      "content": "Don Quixote, sadece... sadece bırak artık..."
+    },
+    {
+      "id": 110,
+      "model": "그레고르",
+      "content": "Ee... yani, herkesin kendine göre sebepleri vardır eminim ama sen nasıl oldu da seçilmedin, Ishmael?"
+    },
+    {
+      "id": 111,
+      "model": "이스마엘",
+      "content": "Seçilmedim mi? Ben hiç gönüllü olmadım ki."
+    },
+    {
+      "id": 112,
+      "model": "이스마엘",
+      "content": "Hey, şirket kurallarını çiğnemeden bedavadan ücretli izin kapma şansı her gün ayağına gelmiyor. Ve ben de bu fırsatı kaçıracak değildim."
+    },
+    {
+      "id": 113,
+      "model": "이스마엘",
+      "content": "Vergilius'un kimleri seçtiğini görünce son dakikada biraz pişman olmadım değil ama... Biraz kafa dinleyip gerektiğinde onlara yardım etmek için araya girerim artık."
+    },
+    {
+      "id": 114,
+      "model": "이스마엘",
+      "content": "Eh, iyi şanslar. Bu sırada..."
+    },
+    {
+      "id": 115,
+      "model": "로쟈",
+      "content": "Heh, bize 'Seçkin Dörtlü' deyin! ... Nasıl?"
+    },
+    {
+      "id": 116,
+      "model": "이스마엘",
+      "content": "... 'Kendi Kendini İlan Eden Seçkin Dörtlü' T Corp.'da koştururken biz de stres atıp rahatlayacak bir yer bulsak nasıl olur?"
+    },
+    {
+      "id": 117,
+      "model": "베르길리우스",
+      "content": "Ne talihsizlik."
+    },
+    {
+      "id": 118,
+      "model": "베르길리우스",
+      "content": "T Corp., geri kalan Sinners'ın gözetimsiz bir şekilde ortalıkta dolaşmasına izin vermedi."
+    },
+    {
+      "id": 119,
+      "model": "T사4등급",
+      "teller": "4. Sınıf Tahsilat Görevlisi",
+      "title": "T Corp.",
+      "content": "On milyar Ahn değerindeki Zaman Vergisi'nden sorumlu bireylerin uygun bir teminat olmadan serbestçe dolaşmasına izin veremeyeceğimizi anlamalısınız."
+    },
+    {
+      "id": 120,
+      "model": "베르길리우스",
+      "content": "... Görünüşe göre Zaman Vergisi'ni ödeyemeyenler için geçici konaklama yerleri varmış."
+    },
+    {
+      "id": 121,
+      "content": "... Vergilius, açıkça bir hapishane hücresi olan yeri işaret ediyordu."
+    },
+    {
+      "id": 122,
+      "model": "오티스",
+      "content": "……."
+    },
+    {
+      "id": 123,
+      "model": "오티스",
+      "content": "... Bunun 'konaklama yeri' olduğundan emin misiniz, Rehber?"
+    },
+    {
+      "id": 124,
+      "model": "이스마엘",
+      "content": "Ben... beni... Hapse mi gireceğim...?"
+    },
+    {
+      "id": 125,
+      "model": "싱클레어",
+      "content": "Evet... görünüşe göre canlı teminat olarak..."
+    },
+    {
+      "id": 126,
+      "model": "로쟈",
+      "content": "Eğlenceli olacak! Hey, bahse girerim her şey olup bittiğinde bu anıyı gülümseyerek hatırlayacaksınız, tamam mı? Hemen döneceğiz, o yüzden uslu durun ve yerinizde kalın~"
+    },
+    {
+      "id": 127,
+      "model": "히스클리프2",
+      "content": "Güzel, bu hücrede en azından biraz ısıtma var. ... Bekle."
+    },
+    {
+      "id": 128,
+      "model": "히스클리프2",
+      "content": "Ya öylece... çekip giderler ve geri dönmezlerse ne olacak?"
+    },
+    {
+      "id": 129,
+      "model": "그레고르",
+      "content": "Sanırım on milyar Ahn değerinde zaman geçtikten sonra onları tekrar görürüz..."
+    },
+    {
+      "id": 130,
+      "model": "오티스",
+      "content": "... NE?!?!?!"
+    },
+    {
+      "id": 131,
+      "model": "오티스",
+      "content": "Hey! Bekle, geri gelin buraya! Bu, dokuma tezgâhında dokumayı bitirmek için fazlasıyla yeterli bir zaman!"
+    },
+    {
+      "id": 132,
+      "model": "단테",
+      "content": "<Sakin olun, tamam mı? Siz daha farkına bile varmadan döneceğiz—>"
+    },
+    {
+      "id": 133,
+      "model": "돈키호테",
+      "content": "ŞANLI BİR BAŞ DEDEKTİFLER TOPLULUĞU OLARAK ZAFERLE GERİ DÖNECEKSİNİZ! SÖZLERİMİ UNUTMAYIN!!!!!"
+    },
+    {
+      "id": 134,
+      "content": "Bahsi geçen 'Özel Müfettiş Rozetleri'ni aldıktan sonra, geride kalan Sinners'ın kaotik çığlıklarını ve haykırışlarını arkamızda bırakarak yolculuğumuza çıktık."
+    },
+    {
+      "id": 135,
+      "content": "Bir süre sonra duyabildiğimiz tek şey, birinin demir parmaklıkları şiddetle sarsarken çıkardığı o hüzünlü, kesik kesik metal şangırtısıydı."
+    },
+    {
+      "id": 136,
+      "model": "T사대표",
+      "teller": "Çalışan?",
+      "title": "T Corp.",
+      "content": "Pekâlâ! Görünüşe göre herkes hazır. Hadi harekete geçip üçüncü kurbanla biraz sohbet edelim! Bakalım... vaka kayıtlarında diyor ki... aha, işte burada. Bir taş atımı mesafedeymiş."
+    },
+    {
+      "id": 137,
+      "model": "탐정로쟈",
+      "content": "... Ha?"
+    },
+    {
+      "id": 138,
+      "model": "T사대표",
+      "teller": "Çalışan?",
+      "title": "T Corp.",
+      "content": "Ha? 'Ha' derken neyi kastediyorsun? Kayıtlara baksana; ilk iki kurbanın da iletişim kurabilecek durumda olmadığını açıkça belirtiyor. Mm, ne talihsizlik."
+    },
+    {
+      "id": 139,
+      "model": "탐정로쟈",
+      "content": "Hayır, yani... sen neden bizimle geliyorsun? Kusura bakma ama şu an yancı başvurusu almıyoruz. Git buradan, kış."
+    },
+    {
+      "id": 140,
+      "model": "T사4등급",
+      "teller": "4. Sınıf Tahsilat Görevlisi",
+      "title": "T Corp.",
+      "content": "Yanlış. Bizden biri ekibinize katılacak."
+    },
+    {
+      "id": 141,
+      "model": "T사4등급",
+      "teller": "4. Sınıf Tahsilat Görevlisi",
+      "title": "T Corp.",
+      "content": "Soruşturma ilerlemenizle ilgili anlık güncellemeler alabilmek için yanınıza bir çalışan gönderecektik."
+    },
+    {
+      "id": 142,
+      "model": "탐정료슈",
+      "content": "Götündeki o kazığı çıkar."
+    },
+    {
+      "id": 143,
+      "model": "T사4등급",
+      "teller": "4. Sınıf Tahsilat Görevlisi",
+      "title": "T Corp.",
+      "content": "... Yanınıza 2. Sınıf bir Görevli göndermeyi planlıyorduk. Ama siz..."
+    },
+    {
+      "id": 144,
+      "model": "T사대표",
+      "teller": "Çalışan?",
+      "title": "T Corp.",
+      "content": "Ben mi? 5. Sınıf. Rozeti görüyor musun?"
+    },
+    {
+      "id": 145,
+      "content": "Geveze çalışan, kıyafetlerinin içinden parıldayan bir rozet çıkarırken neşeyle yanıtladı."
+    },
+    {
+      "id": 146,
+      "model": "T사4등급",
+      "teller": "4. Sınıf Tahsilat Görevlisi",
+      "title": "T Corp.",
+      "content": "... S-sizi tanıyamadığım için özür dilerim efendim. Buralara kadar inmiş bir 5. Sınıf Denetçi görmeyi hiç beklemiyordum."
+    },
+    {
+      "id": 147,
+      "model": "탐정로쟈",
+      "content": "Şu adam 5. Sınıf Görevli miymiş...? Cidden mi?"
+    },
+    {
+      "id": 148,
+      "model": "탐정홍루",
+      "content": "5. Sınıf... bir Wing çalışanının ulaşabileceği en yüksek rütbe, değil mi?"
+    },
+    {
+      "id": 149,
+      "model": "탐정로쟈",
+      "content": "Şey... Evet, bildiğim kadarıyla."
+    },
+    {
+      "id": 150,
+      "model": "T사대표",
+      "teller": "5. Sınıf Denetim Görevlisi?",
+      "title": "T Corp.",
+      "content": "Eh~ o kadar emin olma. Hangi Wing'den bahsettiğine göre değişir. Kim bilir, belki oralarda 12. Sınıf, hatta 20. Sınıf çalışanlar bile vardır!"
+    },
+    {
+      "id": 151,
+      "model": "T사대표",
+      "teller": "5. Sınıf Denetim Görevlisi?",
+      "title": "T Corp.",
+      "content": "Anladın mı? Anlaşıldı mı? Güzel. O hâlde hadi yola koyulalım!"
+    },
+    {
+      "id": 152,
+      "content": "Çalışanın binadan fırtına gibi çıkışını sessiz bir şaşkınlıkla izledik, ardından aceleyle peşinden kapıdan çıktık."
+    },
+    {
+      "id": 153,
+      "place": "T Corp. Ara Sokakları",
+      "model": "T사대표",
+      "teller": "5. Sınıf Denetim Görevlisi?",
+      "title": "T Corp.",
+      "content": "Kesinlikle dahiyane değil mi? Şu 'zaman öldürme' kavramının ta kendisi. Zamanı yavaşlatmıyorlar ya da hızlandırmıyorlar; onu tamamen ortadan kaldırıyorlar, tedavülden çekip alıyorlar."
+    },
+    {
+      "id": 154,
+      "model": "탐정로쟈",
+      "content": "Şey, adın..."
+    },
+    {
+      "id": 155,
+      "model": "탐정로쟈",
+      "content": "Mai mi?"
+    },
+    {
+      "id": 156,
+      "model": "T사대표",
+      "teller": "Mai",
+      "title": "T Corp.",
+      "content": "Rahat olun ve bana istediğiniz gibi hitap edin~ İsimler ne kadar da önemsiz şeyler, değil mi?"
+    },
+    {
+      "id": 157,
+      "model": "탐정료슈",
+      "content": "Hayır. İsimler önemlidir."
+    },
+    {
+      "id": 158,
+      "model": "단테",
+      "content": "<Gerçekten mi? Ama sen kimseye adıyla hitap etmiyorsun ki.>"
+    },
+    {
+      "id": 159,
+      "model": "탐정로쟈",
+      "content": "Rahat olun ve sana istediğimiz gibi hitap edelim mi? Ama belli ki buraya bizim gözetmenimiz olmaya gelmişsin."
+    },
+    {
+      "id": 160,
+      "model": "T사대표",
+      "teller": "Mai",
+      "title": "T Corp.",
+      "content": "Hm, bu doğru. Bu da işleri biraz garip bir hâle getiriyor, değil mi? Bir düşüneyim."
+    },
+    {
+      "id": 161,
+      "model": "T사대표",
+      "teller": "Mai",
+      "title": "T Corp.",
+      "content": "Aha, buldum! Hepiniz dedektif gibi giyinmişsiniz; beni maceralarınızda peşinizden gelen, her zaman yardımsever asistanınız olarak görmeye ne dersiniz?"
+    },
+    {
+      "id": 162,
+      "model": "탐정로쟈",
+      "content": "Tamam ama... yine de..."
+    },
+    {
+      "id": 163,
+      "content": "Sigarasını tüttürerek uzaklara dalmış olan Ryōshū, tam Rodya karşılık vermek üzereyken aniden konuştu."
+    },
+    {
+      "id": 164,
+      "model": "탐정료슈",
+      "content": "Asistan. Önden git."
+    },
+    {
+      "id": 165,
+      "model": "T사대표",
+      "teller": "Asistan",
+      "title": "T Corp.",
+      "content": "Derhâl, hanımefendi!"
+    },
+    {
+      "id": 166,
+      "model": "탐정홍루",
+      "content": "Hımm, 'asistan' ile 'hizmetkâr' arasındaki fark nedir? Biliyor musunuz, benim ailem eskiden..."
+    },
+    {
+      "id": 167,
+      "model": "단테",
+      "content": "<Ona ne kadar da çabuk ısındılar...>"
+    }
+  ]
+}

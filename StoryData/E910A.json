@@ -1,0 +1,88 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Rien'in Zindanı, Geçmiş",
+      "model": "소지아비",
+      "teller": "Araya",
+      "title": "Örümceklerin Evi",
+      "content": "Yukarıda... ne var?"
+    },
+    {
+      "id": 1,
+      "model": "검지아비",
+      "content": "... Benimle rahat konuşabilirsin, Araya. Fakat..."
+    },
+    {
+      "id": 2,
+      "model": "검지아비",
+      "content": "... diğer Çırakların yanında, Dihui Yıldızı'nın üslubunu takınman daha yerinde olabilir."
+    },
+    {
+      "id": 3,
+      "model": "소지아비",
+      "teller": "Araya",
+      "title": "Örümceklerin Evi",
+      "content": "... Hadi ama. Dihui Yıldızı olmayı ben istemedim ki. Bırak da buradayken canımın istediğini yapayım."
+    },
+    {
+      "id": 4,
+      "model": "검지아비",
+      "content": "Elbette. Haklısın."
+    },
+    {
+      "id": 5,
+      "model": "소지아비",
+      "teller": "Araya",
+      "title": "Örümceklerin Evi",
+      "content": "Peki, merdivenlerin yukarısında... ne var?"
+    },
+    {
+      "id": 6,
+      "model": "검지아비",
+      "content": "Hm. Ben de pek emin değilim."
+    },
+    {
+      "id": 7,
+      "model": "검지아비",
+      "content": "Yukarıya hiç çıkmadım."
+    },
+    {
+      "id": 8,
+      "model": "소지아비",
+      "teller": "Araya",
+      "title": "Örümceklerin Evi",
+      "content": "Azıcık bile merak etmiyor musun?"
+    },
+    {
+      "id": 9,
+      "model": "검지아비",
+      "content": "... Ötesinde ne olduğunu görmek için gökleri aralamaya ne hacet?"
+    },
+    {
+      "id": 10,
+      "model": "검지아비",
+      "content": "Özlemden yoksun olanların başlarını göğe kaldırmasına gerek yoktur."
+    },
+    {
+      "id": 11,
+      "model": "단테",
+      "content": "<Araya'nın anılarını mı... görüyorum?>"
+    },
+    {
+      "id": 12,
+      "model": "료슈",
+      "content": "Saat, ne gördün?"
+    },
+    {
+      "id": 13,
+      "model": "단테",
+      "content": "<Emin değilim. Ama...>"
+    },
+    {
+      "id": 14,
+      "model": "단테",
+      "content": "<... artık yukarıda ne olduğuna bakmak için bir sebebimiz daha var.>"
+    }
+  ]
+}

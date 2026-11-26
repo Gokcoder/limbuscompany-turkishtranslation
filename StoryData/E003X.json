@@ -1,0 +1,351 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "content": "Sakin kalmalıyım."
+    },
+    {
+      "id": 1,
+      "content": "Ne olursa olsun, gözlerimin önünde nasıl bir dehşet belirirse belirsin, metanetimi korumalıyım."
+    },
+    {
+      "id": 2,
+      "content": "Çünkü ben..."
+    },
+    {
+      "id": 3,
+      "teller": "???",
+      "title": "???",
+      "content": "Tamaaam, yaniii..."
+    },
+    {
+      "id": 4,
+      "teller": "???",
+      "title": "???",
+      "content": "Yaniii, şu şuna yumwuk attı! Tamam mı?"
+    },
+    {
+      "id": 5,
+      "content": "... insan aklının almayacağı olayların sıradan kazalarmış gibi yaşandığı bir yerdeyim."
+    },
+    {
+      "id": 6,
+      "place": "Limbus Anaokulu?",
+      "model": "단테",
+      "content": "<Hı-hı... Pekala çocuklar, bunu tek tek yapmaya ne dersiniz? İlk sen başlamak ister misin?>"
+    },
+    {
+      "id": 7,
+      "teller": "???",
+      "title": "???",
+      "content": "B-biz asla ispiyonlamayız dedik! İspiyoncu musun sen? İspiyonlayacak mısın?"
+    },
+    {
+      "id": 8,
+      "teller": "???",
+      "title": "???",
+      "content": "Değilim!"
+    },
+    {
+      "id": 9,
+      "content": "Hayatımın beni bu mesleğe nasıl sürüklediğini pek hatırlamıyorum ama..."
+    },
+    {
+      "id": 10,
+      "teller": "???",
+      "title": "???",
+      "content": "Hıh. Tam bir S.B."
+    },
+    {
+      "id": 11,
+      "teller": "???",
+      "title": "???",
+      "content": "Eyvaah...! Ama Büyük Öğretmen kötü söz yok dedi!"
+    },
+    {
+      "id": 12,
+      "teller": "???",
+      "title": "???",
+      "content": "Ya, ya! Büyük Öğretmen, onun da poposuna tekme at!"
+    },
+    {
+      "id": 13,
+      "model": "단테",
+      "content": "<Doğruuu... Ben bir anaokulunun müdürüyüm...>"
+    },
+    {
+      "id": 14,
+      "content": "Olan biten her şeyden bağımsız olarak, kesin bildiğim tek bir şey var ki..."
+    },
+    {
+      "id": 15,
+      "content": "... cehennemdeyim. Galiba. Büyük ihtimalle. En azından her işaret bunu gösteriyor."
+    },
+    {
+      "id": 16,
+      "content": "Bir süre sonra..."
+    },
+    {
+      "id": 17,
+      "content": "Sinnerciklerin \"özetine\" göre, kavga etmelerinin ana sebebi şuymuş:"
+    },
+    {
+      "id": 18,
+      "content": "(... <i>Sinnercikler</i> mi? Öyle bir kelime var mı ki...? Neyse, her halükarda...)"
+    },
+    {
+      "id": 19,
+      "content": "Aynı zamanda anaokulunun diyetisyeni olan öğretmen, Sinnerciklerle uygulamalı bir yemek dersi yapacağını duyurunca; üç sınıf —Şen Civcivler, Erkenci Filler ve Cıvıl Penguenler— hangi yemeği pişirecekleri konusunda anlaşamamış ve bir nevi \"savaş\" başlatmışlar."
+    },
+    {
+      "id": 20,
+      "content": "Ana malzemesi \"Bongy\" olan tariflerin en iyi ve en lezzetli yemekler olduğu konusunda anlaşabilmiş olsalar da, çatışmanın özü bunun tam olarak <i>ne tür</i> bir yemek olacağı konusunda hiçbirinin uzlaşamamasıymış."
+    },
+    {
+      "id": 21,
+      "content": "Bir şey diğerini tetiklemiş ve iş, anaokulu diyetisyeninin nihai lezzet jürisi olarak başkanlık ettiği bu saçma sapan sınıflar arası yemek yarışmasına kadar varmış..."
+    },
+    {
+      "id": 22,
+      "content": "... Garip, tüm bu olaylar silsilesi tuhaf bir şekilde tanıdık geliyor."
+    },
+    {
+      "id": 23,
+      "model": "유리만우",
+      "title": "Diyetisyen",
+      "content": "*iç çeker* İşiniz zor, Müdür Bey."
+    },
+    {
+      "id": 24,
+      "model": "카론만우",
+      "title": "Şoför",
+      "content": "Çocuklar, tam bir dağınıklık. Charon, aşırı hayal kırıklığına uğradı."
+    },
+    {
+      "id": 25,
+      "model": "단테",
+      "content": "<Ah! Yuri Hanım, Charon Hanım.>"
+    },
+    {
+      "id": 26,
+      "model": "유리만우",
+      "title": "Diyetisyen",
+      "content": "Mizaçları birbirinden bu kadar farklı 12 çocuğa göz kulak olmak kolay olmasa gerek, değil mi?"
+    },
+    {
+      "id": 27,
+      "model": "단테",
+      "content": "<Oh, şikâyet edemem. Sonuçta tüm bunları tek başıma yapmıyorum, değil mi? Özellikle de ikiniz ikişer sınıfla ilgilenirken...>"
+    },
+    {
+      "id": 28,
+      "model": "카론만우",
+      "title": "Şoför",
+      "content": "İkisinden biri bütün gün yok. Charon'un işi çocuk oyuncağı."
+    },
+    {
+      "id": 29,
+      "model": "유리만우",
+      "title": "Diyetisyen",
+      "content": "Ahahaha... Sanırım Charon Hanım'ın eğitim tarzı biraz serbest."
+    },
+    {
+      "id": 30,
+      "model": "카론만우",
+      "title": "Şoför",
+      "content": "Erkenci Filler de sessiz çocuklar. Diğer çocuklar gibi hiperaktif değiller. Değiller."
+    },
+    {
+      "id": 31,
+      "model": "유리만우",
+      "title": "Diyetisyen",
+      "content": "Ha ha..."
+    },
+    {
+      "id": 32,
+      "model": "단테",
+      "content": "<B-bir dakika, ikinizle bir şey konuşmam lazım! Dinleyin, çocuklar bugün yine bir sürü bela çıkardı.>"
+    },
+    {
+      "id": 33,
+      "model": "유리만우",
+      "title": "Diyetisyen",
+      "content": "Bela mı? Hehe."
+    },
+    {
+      "id": 34,
+      "model": "유리만우",
+      "title": "Diyetisyen",
+      "content": "Başta bu uygulamalı dersi hepimizin aynı yemek üzerinde çalışacağı ortak bir deneyim olarak planlamıştım ama..."
+    },
+    {
+      "id": 35,
+      "model": "유리만우",
+      "title": "Diyetisyen",
+      "content": "... Eminim birbirinden farklı tarifler pişirmek de çocuklar için çok eğitici bir deneyim olacaktır!"
+    },
+    {
+      "id": 36,
+      "content": "Yuri Hanım... Bulanık da olsa hafızamdaki halinden biraz farklı görünüyor."
+    },
+    {
+      "id": 37,
+      "content": "Ah, yoksa her zaman bu kadar tutkulu muydu?"
+    },
+    {
+      "id": 38,
+      "model": "유리만우",
+      "title": "Diyetisyen",
+      "content": "Tam kararında bir rekabet ruhuyla, eminim bu çocuklar için başarma duygusunu tatmaları adına güzel bir fırsat olacaktır!"
+    },
+    {
+      "id": 39,
+      "model": "오티스만우",
+      "content": "Dinleyin, Erkenci Filler!! Biz Cıvıl Penguenler sizi fena halde ezeceğiz ve Yönetici Öğretmen'in gözüne gileceğiz!!!"
+    },
+    {
+      "id": 40,
+      "model": "료슈만우",
+      "content": "... Hıh. İyi şanslar."
+    },
+    {
+      "id": 41,
+      "model": "유리만우",
+      "title": "Diyetisyen",
+      "content": "Ah, ayrıca kazanmak için birlikte çalışırken kafa kafaya verip iş birliği yapmayı da öğrenecekler."
+    },
+    {
+      "id": 42,
+      "model": "로쟈만우",
+      "content": "Selam, bugünkü Yaparak Öğrenme dersi için eşyaları taşımama yardım edebilir misin...?"
+    },
+    {
+      "id": 43,
+      "model": "오티스만우",
+      "content": "Stwateji yapmalıyım. Yardım için başka bir Sinnercik bul."
+    },
+    {
+      "id": 44,
+      "content": "Bu hiç de güvenli dozda bir rekabet ruhu gibi görünmüyor... Üstelik aralarında zerrece iş birliği de göremiyorum."
+    },
+    {
+      "id": 45,
+      "model": "유리만우",
+      "title": "Diyetisyen",
+      "content": "Malzemeleri temin ederken yapacakları fiziksel egzersizi de unutmamak gerek!"
+    },
+    {
+      "id": 46,
+      "content": "Ha? Neyi temin etmek dediniz?"
+    },
+    {
+      "id": 47,
+      "model": "단테",
+      "content": "<Çocukların... kendi malzemelerini toplamaya çıkacağını mı söylüyorsunuz?>"
+    },
+    {
+      "id": 48,
+      "model": "유리만우",
+      "title": "Diyetisyen",
+      "content": "Ah, evet."
+    },
+    {
+      "id": 49,
+      "model": "유리만우",
+      "title": "Diyetisyen",
+      "content": "Şuraya bakın—Cıvıl Penguenler çoktan yola çıkmaya hazır bile!"
+    },
+    {
+      "id": 50,
+      "model": "단테",
+      "content": "<Hazır mı, ha...?>"
+    },
+    {
+      "id": 51,
+      "content": "Bakışlarım Yuri Hanım'ınkileri takip etti ve doğal olarak, minik ellerinde birer eşyayla uygun adım yürüyen Sinnercik sırasına takıldı."
+    },
+    {
+      "id": 52,
+      "content": "... Oyuncak mı? Ben oyuncak bir baltaya mı bakıyorum?"
+    },
+    {
+      "id": 53,
+      "model": "유리만우",
+      "title": "Diyetisyen",
+      "content": "Günümüz teknolojisi işte, değil mi?"
+    },
+    {
+      "id": 54,
+      "model": "유리만우",
+      "title": "Diyetisyen",
+      "content": "Bu güvenlik modelleri uygulamalı dersler için üretildi, böylece çocuklar kazara kendilerini yaralamadan kullanabiliyor."
+    },
+    {
+      "id": 55,
+      "content": "Ahh... Şimdi anladım. Malzemeleri \"avlamak\" için bunları kullanacaklar."
+    },
+    {
+      "id": 56,
+      "content": "Yok ya, bunda yanlış bir şey göremiyorum."
+    },
+    {
+      "id": 57,
+      "content": "Uzaktan bize doğru yaklaşan şu şeylere gelince... Bunlar da malzeme mi oluyor?"
+    },
+    {
+      "id": 58,
+      "content": "Kafalarında, şey, Bongy var..."
+    },
+    {
+      "id": 59,
+      "model": "유리만우",
+      "title": "Diyetisyen",
+      "content": "Ah! Bunlar 4. Bölge'den Bongyböcekleri! Çıtır çıtır kabukları vardır, bu da onları ızgara ve derin yağda kızartma için mükemmel kılar."
+    },
+    {
+      "id": 60,
+      "content": "Bongy... böcekleri mi...? Bu iki kelimenin yan yana gelişinden pek hoşlandığım söylenemez. Dur bir saniye, onu geçtim de. Bongy'lerin aslında—"
+    },
+    {
+      "id": 61,
+      "model": "오티스만우",
+      "content": "Yönetici Öğretmen! İlewleme wapowu!"
+    },
+    {
+      "id": 62,
+      "content": "Bulanık anılarımı kurcalayarak şaşkınlık içinde dikilirken, minik Sinnerciklerden biri uygun adım yanıma geldi ve beni dalgınlığımdan uyandırdı."
+    },
+    {
+      "id": 63,
+      "model": "단테",
+      "content": "<O-Outis, merhaba.>"
+    },
+    {
+      "id": 64,
+      "content": "Bilmem, onda sanki bir yetişkinin nedensizce bir yürümeye yeni başlamış çocuğun konuşma kalıplarını takındığı bir hal var."
+    },
+    {
+      "id": 65,
+      "model": "오티스만우",
+      "content": "Evet, Yönetici Öğretmen! Cıvıl Penguenler'in dört askewi, uygulamalı ders için hazıw!"
+    },
+    {
+      "id": 66,
+      "content": "Outis beklentiyle başını kaldırıp bana baktı; elinde gökkuşağının tüm renklerinde parlayan ve türlü sinir bozucu sesler çıkararak vızıldayan bir \"silah\" vardı."
+    },
+    {
+      "id": 67,
+      "content": "Ah, doğru ya. Benim görevim Sinnercikleri gözlemlemek ve bugünkü uygulamalı dersin güvenli bir şekilde sona ermesini sağlamaktı."
+    },
+    {
+      "id": 68,
+      "model": "단테",
+      "content": "<Kulağa hoş geliyor. O zaman başlayalım mı?>"
+    },
+    {
+      "id": 69,
+      "model": "오티스만우",
+      "content": "İlewi marş! Wehberliğinizi dört gözle bekliyoruz!"
+    }
+  ]
+}

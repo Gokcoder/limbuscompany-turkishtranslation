@@ -1,0 +1,132 @@
+{
+  "dataList": [
+    {
+      "id": "announcer_cheer_53_1",
+      "dlg": "- Şimdi estetik anlayışının derinliğini gözlemleyeceğiz.\n- Bana onu gösterecek misin? Kendi tarzındaki o dış görünüş sanatını."
+    },
+    {
+      "id": "announcer_cheer_53_2",
+      "dlg": "- Zanaatın gerçek bir ustası, aletlerini ne zaman sorgulaması gerektiğini tam olarak bilir. Bıçağın ağzı yeterince keskin mi? Pas, bıçağın tınısını köreltmiş mi? Aletlerini her zaman titiz bir gözle incelediğinden emin ol.\n- Çünkü değerli bir malzeme, kötü kullanım yüzünden mahvolmamalıdır."
+    },
+    {
+      "id": "announcer_specialcheer_53_1",
+      "dlg": "Yerde yuvarlanan o şey bir bulbus oculi miydi yoksa? Sanırım şu an \"gözünüzü dört açın\" demek biraz fazla yersiz kaçardı."
+    },
+    {
+      "id": "announcer_specialcheer_53_2",
+      "dlg": "- O son dokunuş tüm oranları altüst etti.\n- Malzemeyi sanatçıdan ayırt etmenin zorlaştığı o noktaya ulaştık."
+    },
+    {
+      "id": "announcer_enemy_break_53_1",
+      "dlg": "- Gözlerine nasıl görünüyor, Albina? Dışarı doğru açılan tendon buketine dönüşmüş, bükülmüş beden tablosu.\n- Rastlantısallık içinde kendine benzerlik. Tam isabetle yakalanmış, Maestro."
+    },
+    {
+      "id": "announcer_ally_break_53_1",
+      "dlg": "- Soyut sanat mı? Savaşın gidişatı üzerinden bir kriz draması mı sahnelemeye çalışıyorsun?\n- Hiç de cesurca değil; yalnızca kaba bir dramaturji girişimi. Bakalım bu eseri kurtarmak için nasıl bir son dokunuş yapacaksın."
+    },
+    {
+      "id": "announcer_killenemy_53_1",
+      "dlg": "- Üzerinde çalışacağın yapısal bir kompozisyona karar verdiğini görüyorum.\n- Detayları doldurmaya başlama vakti."
+    },
+    {
+      "id": "announcer_ally_dead_53_1",
+      "dlg": "Hah. Ölümün bir sanat eserine ölüm sonrası değer kattığına dair o bayat kibre bel bağlamıyorsun herhalde, değil mi?"
+    },
+    {
+      "id": "announcer_enemy_adv_53_1",
+      "dlg": "- Mesafe koyma ve yabancılaştırma yoluyla nesnel bir bakış açısı kazanmaya çalışalım, ne dersin?\n- Detaylarına gömüldüğünde sanatın bazı yönleri görünmez olur. Bir adım geri çekil ve tekrar bak."
+    },
+    {
+      "id": "announcer_ally_adv_53_1",
+      "dlg": "- Bu sanat eseri fazla geleneksel. İzleyiciyi içine çekmeyi umamazsın.\n- Albina, gerçekten incelikli bir eleştiri, sanatın samimi takdiriyle başlar.\n- Aptallık ettim, Maestro. Hiçbir şeyi atlamadan tekrar bakacağım."
+    },
+    {
+      "id": "announcer_ally_advex_53_1",
+      "dlg": "Zorlama bir asimetri, ardından merkezi eksenin tersine çevrilmesi... Bak, zayıfın kazandığı hikayelere özgü o sözde \"geri dönüşlerden\" kolay kolay etkilenmem. Ancak bu belirli yorumun izleyiciye sunduğu katarsis... fazlasıyla yeterli."
+    },
+    {
+      "id": "announcer_danger_53_1",
+      "dlg": "- Teslim tarihi yaklaşıyor. Lütfen eserinin perdelerini açmadan önce odak noktanı son dokunuşa yönelt. Tedbirli ol, zarif ol.\n- Tıpkı Noktacılar gibi; duyduğuma göre en çok zamanı son noktayı nereye ve nasıl koyacaklarını düşünmeye harcarlarmış."
+    },
+    {
+      "id": "announcer_enemy_specialskill_53_1",
+      "dlg": "- Yoğun uyaranlar bazen aydınlatıcı bir ilham perisi olabilir.\n- Bu sayede yaklaşan acı, gerçek bir sanata yüceltilebilir."
+    },
+    {
+      "id": "announcer_enemy_specialgimmick_53_1",
+      "dlg": "- Bu benim için tamamen yeni, Maestro. Fovist tekniğin bir uygulaması olabilir mi?\n- Hmm... Klasik bir yapı, ancak gösterişli, aşırı edebi bir cila altına gizlenmiş. Bunun yerine kemik iskeletini incelemeye odaklanalım."
+    },
+    {
+      "id": "announcer_advatk_physical_53_1",
+      "dlg": "Denenmiş ve onaylanmış bir yaklaşım. Göğüs omurlarına tutundukları yerden erector spinae boyunca ilerle. Burada cerrahi bir hassasiyet gerekir."
+    },
+    {
+      "id": "announcer_disadvatk_physical_53_1",
+      "dlg": "...? Saf insan bedeninde yalnızca körelmiş halde bulunurken neden kuyruk omurlarını arıyorsun ki? Ah, Fascia da aynı soruyu soruyor."
+    },
+    {
+      "id": "announcer_advatk_attr_53_1",
+      "dlg": "Yumuşatıcı maddeyi uygulayışın etkili olduğu kadar ilham verici de. Her gün yeni şeyler öğreniyorum."
+    },
+    {
+      "id": "announcer_disadvatk_attr_53_1",
+      "dlg": "Farklı bir tür çözücü seçmeni önerebilir miyim? Bedeni daha uygun bir teknikle budamayı dene."
+    },
+    {
+      "id": "announcer_enemy_specialbuff_53_1",
+      "dlg": "- Malzemedeki o ince değişikliği fark etmiş olmanı bekliyorum. Umarım estetik anlayışın bu ufak farklılıkları algılayacak kadar gelişmiştir.\n- Tam olarak neyin değiştiğini onlara söyleyebilir miyim, Maestro? Dostlar birbirine yardım etmelidir."
+    },
+    {
+      "id": "announcer_enemy_specialdebuff_53_1",
+      "dlg": "- Gevşeticilerin neden devreye girmesi gerektiğini şimdi anlıyor musun, sevgili Albina?\n- Ah. Gevşemiş kas dokusu neştere karşı direnci azaltır, bu da sanatçının dokuyu daha pürüzsüz ifade etmesini sağlar."
+    },
+    {
+      "id": "announcer_ally_specialbuff_53_1",
+      "dlg": "Görünüşe göre senin durumunda nesnel bir eleştiriden vazgeçmem gerekecek. Bu, malzemeye \"özen gösterme\" cilası altında sanata yapılmış bir hakaret, bir alaydan başka bir şey değil."
+    },
+    {
+      "id": "announcer_ally_specialdebuff_53_1",
+      "dlg": "- Sanırım gözüne bir parça et kaçtı. Çok yakıyor, değil mi?\n- Kesinlikle hoş olmayan bir his. Ancak sanatın her zaman kusursuzca düzenlenmiş bir süreç olmadığını kabul etmek gerekir; çoğu zaman etrafa boya ve kan sıçrar. Yanılmıyorsam bazıları bu açmazı \"Impasto\" gibi gereksiz bir jargonla ifade etmeyi sever... Belki daha önce duymuşsundur."
+    },
+    {
+      "id": "announcer_enemy_destroy_53_1",
+      "dlg": "Katliam ile anatomi incelemesi arasında, ayrımın bıçak sırtında özenle dengelenmiş bir özgünlük. Gerçekten görülmeye değer bir manzara."
+    },
+    {
+      "id": "announcer_enemy_destroy_53_2",
+      "dlg": "Doğru yaklaşım bu. İşe yaramayacak malzemeyi biçerek başla. Zamanla daha iyilerini de biçeceksin."
+    },
+    {
+      "id": "announcer_round_takebigdmg_53_1",
+      "dlg": "Ah, yazık. Gösterişe duyduğun takıntılı vurgu uğruna temelleri ihmal etmişsin. Yapısal tutarlılık nerede? Denge nerede?"
+    },
+    {
+      "id": "announcer_round_takebigdmg_53_2",
+      "dlg": "- Bu his... *iç çeker* Sanki amigdalam sarsılıyor. Az önceki şeyin zevklerimiz arasındaki farklılıkla hiçbir ilgisi yoktu. Bu, senin tarafındaki tam ve mutlak estetik okuryazarlık eksikliğinden ibaretti.\n- Bu kasıtlı olamaz. Elin kaymış olmalı, değil mi...?"
+    },
+    {
+      "id": "announcer_round_givebigdmg_53_1",
+      "dlg": "Che bello. Kürek kemiği o kadar temiz ayrılmış ki, kıkırdak esnekliğini kaybetmeden hala üzerinde duruyor... Bir ilham kıvılcımı."
+    },
+    {
+      "id": "announcer_round_givebigdmg_53_2",
+      "dlg": "- İşte <i>bu</i> keskin bir gözlem; temanın özünü yakalamayı başardın. Hizası bozulmuş eklemlerin açısını düzelt ve bükülen organları onar, belki o zaman zevkime hitap edebilirsin.\n- Nihayet çalışmanın ardındaki sanatsal niyeti görebiliyorum. Gerçi gerekenden biraz uzun sürdü."
+    },
+    {
+      "id": "announcer_multikillenemy_53_1",
+      "dlg": "- Incredibile! Maddeselliklerin evliliği ve bireyselliklerin alegorik boşanması! Aah... gerçekten anıtsal bir eser!\n- Bu, VIP bir müzayedede onlarca teklif alır. Fascia'nın kalp atışlarının nasıl hızlandığını duyuyor musun? O da heyecanlandı."
+    },
+    {
+      "id": "announcer_battle_win_53_1",
+      "dlg": "- Eccellente. Bugünkü eleştiri için bu kadar yeterli.\n- Bir dahaki sefere ortak bir sanat eseri yapalım. Daha fazlasını göremediğimiz için Fascia biraz bozuldu.\n- Hoşça kal.\n- Hoşça kal."
+    },
+    {
+      "id": "announcer_battle_defeat_53_1",
+      "dlg": "- Geçer not almadan önce esere biraz daha zaman tanımak isteyebilirsin. Ya da belki de sahip olduğunu sandığın yeteneği yeniden değerlendirmelisin.\n- Dürüst olmak gerekirse, Fascia ve ben hayal kırıklığına uğradık. Umarım bir dahaki sefere arkadaş olmaya değer biri haline gelebilirsin."
+    },
+    {
+      "id": "announcer_equip_53_1",
+      "dlg": "- Hoş geldiniz, hoş geldiniz; Maestro Callisto hizmetinizde. Bugün performans sanatınızın estetiğini eleştirmekten memnuniyet duyuyorum.\n- Merhaba. Benim adım Albina, bu da Fascia. Eleştiri seansı bittiğinde arkadaş olabilmemiz için birbirimizi tanıyalım."
+    }
+  ]
+}

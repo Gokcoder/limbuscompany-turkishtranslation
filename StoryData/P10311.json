@@ -1,0 +1,446 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Doğu Cinq\\n3. Kısım",
+      "content": "Mm~ Rica etsem, bu durumun gerçekten makul olduğunu düşünüyor musun? Zira tam da yemeğimin ortasındayım..."
+    },
+    {
+      "id": 1,
+      "teller": "Muhabir",
+      "title": "???",
+      "content": "Eh, Birlik Fixer'larının ne kadar meşgul olduğunu ikimiz de biliyoruz. Aslında öğle yemeği vaktinden çok çalmıyorumdur umarım."
+    },
+    {
+      "id": 2,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Doğu Cinq\\n3. Kısım",
+      "content": "Pöh, hiç tasalanma! Nezaketine rağmen seni geri çevirecek kadar taş kalpli pek az kişi vardır!"
+    },
+    {
+      "id": 3,
+      "content": "Çocuk, muhabire güvence verirken yemek çubuklarını daha sıkı kavradı."
+    },
+    {
+      "id": 4,
+      "content": "Ardından yemek çubuklarıyla kocaman bir tutam erişte ve sebze alıp heyecanlı gözlerinin önüne kaldırdı..."
+    },
+    {
+      "id": 5,
+      "teller": "???",
+      "title": "???",
+      "content": "Nereye kaçıyorsun lan, buraya gel!"
+    },
+    {
+      "id": 6,
+      "content": "... bu sırada arka planda sandalyeler, mutfak gereçleri ve akla gelebilecek her türlü ıvır zıvır havada uçuşuyordu."
+    },
+    {
+      "id": 7,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Doğu Cinq\\n3. Kısım",
+      "content": "Hm. Yemek yemek mühimdir elbette, lakin bu kezhan'da—yani meyhanede—kendini lüzumsuz bir tehlikeye atmandan endişe ederim."
+    },
+    {
+      "id": 8,
+      "teller": "Muhabir",
+      "title": "???",
+      "content": "Eh, dert etmeyin. Benim gibi muhabirler için pek nadir görülen bir manzara değil."
+    },
+    {
+      "id": 9,
+      "teller": "Muhabir",
+      "title": "???",
+      "content": "Büyürken Birlik spor salonunda çok çalıştım, o yüzden bu tür şeylere pek yabancı sayılmam."
+    },
+    {
+      "id": 10,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Doğu Cinq\\n3. Kısım",
+      "content": "Oho... pek de cesurmuşsun. Ah! Kafana mukayyet ol!"
+    },
+    {
+      "id": 11,
+      "teller": "Muhabir",
+      "title": "???",
+      "content": "Hop. Oh, uyarı için teşekkürler."
+    },
+    {
+      "id": 12,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Doğu Cinq\\n3. Kısım",
+      "content": "Güzel, güzel... Pek güzel! Sormak istediğin her suale tüm samimiyetimle yanıt vereceğim. Buyur başla!"
+    },
+    {
+      "id": 13,
+      "content": "Çocuğun muhabirle yürüttüğü bu sakin sohbete bir anlığına göz ucuyla bakan yoldan geçici biri, bunu öğle yemeği eşliğinde yapılan huzurlu bir röportajdan ibaret sanabilirdi..."
+    },
+    {
+      "id": 14,
+      "content": "... ancak ikisi de, görünüşteki ilgisizliklerine rağmen devam eden bir meyhane kavgasının yol açtığı mutlak yıkımın ortasındaydı."
+    },
+    {
+      "id": 15,
+      "content": "... Talihsizce fırlatılan nesnelerden kaçınmak için kenara çekilmeseler, tüm kezhan'ın şiddetli bir yumruklaşmaya tutuştuğunu neredeyse unutabilirdi insan."
+    },
+    {
+      "id": 16,
+      "teller": "Muhabir",
+      "title": "???",
+      "content": "Şimdi, dergimiz Cinq Birliği hakkında özel bir sayı hazırlamaya çalışıyor..."
+    },
+    {
+      "id": 17,
+      "teller": "Muhabir",
+      "title": "???",
+      "content": "... ve Cinq Birliği şubelerini birbiriyle karşılaştırmaya odaklanmayı planlıyoruz."
+    },
+    {
+      "id": 18,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Doğu Cinq\\n3. Kısım",
+      "content": "Hmhm! Doğrudur, batı ve güneydeki Cinq şubelerinin basın nezdinde belli bir şöhret kazandığı doğrudur."
+    },
+    {
+      "id": 19,
+      "teller": "Muhabir",
+      "title": "???",
+      "content": "Ah, görüyorum da haberleri her zaman yakından takip etmeye çalışıyorsunuz?"
+    },
+    {
+      "id": 20,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Doğu Cinq\\n3. Kısım",
+      "content": "Elbette! Dünyada olup bitenlerden ziyadesiyle haberdar kalmak, hakiki bir Fixer'ın vazgeçilmez vasfıdır."
+    },
+    {
+      "id": 21,
+      "content": "Çocuk bir anlığına yalnızca Fixer işlerini konu alan bölümleri okuduğundan bahsetmeyi düşündü ama... bunu dile getirmeye lüzum görmedi."
+    },
+    {
+      "id": 22,
+      "content": "Bazen bazı şeylerin söylenmeden bırakılmasının daha hayırlı olduğunu bilecek kadar dünya tecrübesine sahipti."
+    },
+    {
+      "id": 23,
+      "teller": "Muhabir",
+      "title": "???",
+      "content": "Çok havalı... Hadi sorulara geçelim, ne dersiniz?"
+    },
+    {
+      "id": 24,
+      "teller": "Muhabir",
+      "title": "???",
+      "content": "Duyduğuma göre merkez karargâhınızın bulunduğu batı Cinq ile sizin çalıştığınız doğu Cinq birbirinden çok farklı işliyormuş. Arada ne gibi farklar var?"
+    },
+    {
+      "id": 25,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Doğu Cinq\\n3. Kısım",
+      "content": "Hm~ Birlik merkezini ziyaret etme fırsatına hiç nail olamadıysam da pek çok şey işittim doğrusu."
+    },
+    {
+      "id": 26,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Doğu Cinq\\n3. Kısım",
+      "content": "Daima yanlarında bir kılıç taşıdıkları söylenir. Hakikaten de kesici aletlerini nasıl savurmaları gerektiğine dair gelenekler gibi sayısız kaideye bağlı görünüyorlardı."
+    },
+    {
+      "id": 27,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Doğu Cinq\\n3. Kısım",
+      "content": "Buna mukabil, doğu şubemizin dilediğince hareket etmekte nispeten özgür olduğunu söyleyebilirim. Arzu edersek silah kuşanabiliriz elbette; lakin kuşanmamakta da aynı ölçüde hürüz. Ah, tabii kılıçların sağladığından çok daha yakın bir mesafeyi tercih ettiğimiz de doğrudur."
+    },
+    {
+      "id": 28,
+      "content": "Bunun üzerine çocuk bileğini kaldırdı."
+    },
+    {
+      "id": 29,
+      "content": "Orada kalın, parıldayan bir bilezik ya da halhal benzeri bir şey takıyordu; sanki doğrudan saf yeşimden oyulmuş gibi görünüyordu."
+    },
+    {
+      "id": 30,
+      "teller": "Muhabir",
+      "title": "???",
+      "content": "Ahh...! İşte sizinkilerin... yeşilimsi piroyeşim dediği şey bu, değil mi?"
+    },
+    {
+      "id": 31,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Doğu Cinq\\n3. Kısım",
+      "content": "Ah, demek irfan sahibi birisin! Doğrudur, eldivenlerimi aşırı ısıtan işte bu bileziktir; çoğu madde bu ısının karşısında eriyip gider."
+    },
+    {
+      "id": 32,
+      "teller": "Muhabir",
+      "title": "???",
+      "content": "Demek bu yüzden eldivenlerinizi fırlatmıyorsunuz..."
+    },
+    {
+      "id": 33,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Doğu Cinq\\n3. Kısım",
+      "content": "Aha, merkezdeki meslektaşlarımın düello niyetini beyan etme geleneğinden söz ediyor olmalısın?"
+    },
+    {
+      "id": 34,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Doğu Cinq\\n3. Kısım",
+      "content": "Hakikaten de doğu bu hususta da farklı işler. Bir nesne fırlatmak yerine, çarpışmaya girişmeden evvel kişinin adını ve mensubiyetini kibarca beyan etmesini yeğleriz."
+    },
+    {
+      "id": 35,
+      "teller": "Muhabir",
+      "title": "???",
+      "content": "Hm, evet. Şimdi düşününce buralarda bundan çok daha fazla gördüm."
+    },
+    {
+      "id": 36,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Doğu Cinq\\n3. Kısım",
+      "content": "Yine de doğrusu, batı veya güneyin usullerinde de ayrı bir cazibe bulmuyor değilim..."
+    },
+    {
+      "id": 37,
+      "teller": "Muhabir",
+      "title": "???",
+      "content": "... Şey, bunun konuyla pek ilgisi yok ama..."
+    },
+    {
+      "id": 38,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Doğu Cinq\\n3. Kısım",
+      "content": "Hyaah... Ne eşsiz bir lezzet bu böyle... Hm? Aklındakini çekinmeden söyle."
+    },
+    {
+      "id": 39,
+      "teller": "Muhabir",
+      "title": "???",
+      "content": "Bütün bu süre boyunca bacağınızı bayağı bir sallayıp durdunuz... Bir sorun mu var?"
+    },
+    {
+      "id": 40,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Doğu Cinq\\n3. Kısım",
+      "content": "Bir sorun olup olmadığını mı soruyorsun? Y-yok, asla! Ha ha, bu sadece vazgeçemediğim bir huyumdur!"
+    },
+    {
+      "id": 41,
+      "teller": "Muhabir",
+      "title": "???",
+      "content": "Biraz... gergin görünüyorsunuz..."
+    },
+    {
+      "id": 42,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Doğu Cinq\\n3. Kısım",
+      "content": "Ah... ahaha, öhöm..."
+    },
+    {
+      "id": 43,
+      "content": "Çocuk gerçekten de gergindi."
+    },
+    {
+      "id": 44,
+      "content": "Belki de bu gerginlik değil, hüsrandı."
+    },
+    {
+      "id": 45,
+      "content": "Elini kolunu bağlayıp izlemekten başka çaresi olmadığı kavga epey tek taraflıydı..."
+    },
+    {
+      "id": 46,
+      "content": "... Kalbinin emrettiği gibi davranmakta özgür olsaydı, kendi 'adalet' anlayışını icra etmek ve yenilen tarafı savunmak üzere bir an bile tereddüt etmeden arbedeye atılırdı."
+    },
+    {
+      "id": 47,
+      "content": "Ancak Cinq Birliği'nin özü düellolarda vekil olmaktan ibaretti, fazlası değil."
+    },
+    {
+      "id": 48,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Doğu Cinq\\n3. Kısım",
+      "content": "Ş-şey... Şu ana kadar onların yerine düello yapmak üzere tutulmuş olmam icap eder diye düşünmüştüm..."
+    },
+    {
+      "id": 49,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Doğu Cinq\\n3. Kısım",
+      "content": "Bu... ıh. Bu müvekkil talepte bulunmakta epey gecikmiş görünüyor..."
+    },
+    {
+      "id": 50,
+      "teller": "Muhabir",
+      "title": "???",
+      "content": "... Ne?"
+    },
+    {
+      "id": 51,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Doğu Cinq\\n3. Kısım",
+      "content": "Ah, şöyle izah edeyim. Böylesine haksız ve tek taraflı bir çarpışmaya seyirci kalmak insanın kanını kaynatıyor, öyle değil mi?"
+    },
+    {
+      "id": 52,
+      "teller": "Muhabir",
+      "title": "???",
+      "content": "Ohh... Şu adamla kozlarınızı paylaşmak için sabırsızlanıyorsunuz, ha?"
+    },
+    {
+      "id": 53,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Doğu Cinq\\n3. Kısım",
+      "content": "Ayıp! Bu meseleden böyle hafife alarak bahsetmemelisin; dengesi olmayan çarpışmalarda adalet bulunmaz."
+    },
+    {
+      "id": 54,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Doğu Cinq\\n3. Kısım",
+      "content": "Lakin... Birlik'in bir mensubu olarak bir sözleşme olmaksızın harekete geçemem..."
+    },
+    {
+      "id": 55,
+      "content": "Çocuğun sesi giderek kısılarak durdu."
+    },
+    {
+      "id": 56,
+      "content": "Ve sözlerinde muhabir, çok eskilerden kalma tanıdık bir hikâyenin izini hissetti."
+    },
+    {
+      "id": 57,
+      "teller": "Muhabir",
+      "title": "???",
+      "content": "Hah, bana birkaç yıl öncesinden başka bir hikâyeyi hatırlattınız; Cinq Birliği'ne henüz katılmış tamamen acemi birinin kendi adaletini dağıtan bir kanunsuzmuş gibi etrafta ortalığı birbirine kattığı..."
+    },
+    {
+      "id": 58,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Doğu Cinq\\n3. Kısım",
+      "content": "Öhöm, öhömm! Öhhöm! S-sakın ha şu anki halimi o toy geçmişle kıyaslamayasın!"
+    },
+    {
+      "id": 59,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Doğu Cinq\\n3. Kısım",
+      "content": "Zira ben değişmiş bir insanım! Adaletsizliği gördüğüm ilk anda kavgaya atılmıyorum artık ve sa-sabır sanatını öğrendim!"
+    },
+    {
+      "id": 60,
+      "content": "Çın!"
+    },
+    {
+      "id": 61,
+      "content": "Bu, kavgacının yanlışlıkla onun yönüne bir ev eşyası fırlatmasından hiç de farklı olmayan bir hataydı."
+    },
+    {
+      "id": 62,
+      "content": "Zaferinden artık emin olan kavgacı kılıcını kınından çekmiş... ve yerdeki başıboş bir odun parçasına takılmıştı."
+    },
+    {
+      "id": 63,
+      "content": "Onun şanssızlığına, tam da çocuğun üzerine doğru düşmeye başladı..."
+    },
+    {
+      "id": 64,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Doğu Cinq\\n3. Kısım",
+      "content": "Aha, şimdi şu her bakımdan pek <i>sivri</i> vaziyet karşısındaki kusursuz vakarımı ve soğukkanlılığımı temaşa et!"
+    },
+    {
+      "id": 65,
+      "content": "... ve çocuk alışkın bir hareketle kılıcı yakaladı."
+    },
+    {
+      "id": 66,
+      "teller": "???",
+      "title": "???",
+      "content": "Ne oluyor— Ha?! B-bir Cinq Fixer'ı...!"
+    },
+    {
+      "id": 67,
+      "content": "Yeşilimsi piroyeşim parlak bir ışık yaydı ve kılıç sıcak bir gündeki şeker gibi eriyip gitti."
+    },
+    {
+      "id": 68,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Doğu Cinq\\n3. Kısım",
+      "content": "Artık dikkatini çektiğime göre— elbette öyleyim!"
+    },
+    {
+      "id": 69,
+      "content": "Bu gösteri tüm müşterilerin onun varlığını fark etmesi için fazlasıyla yeterliydi; bu feci şekilde dengesiz kavganın yenilen tarafındaki adam hızla çocuğun yanına koşup yalvardı."
+    },
+    {
+      "id": 70,
+      "teller": "???",
+      "title": "???",
+      "content": "C-Cinq hanımefendisi! Lütfen sözleşmemi kabul edin!"
+    },
+    {
+      "id": 71,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Doğu Cinq\\n3. Kısım",
+      "content": "Mhm! Pekâlâ. Lakin seni uyarmalıyım—şimdi benden talep ettiğin türden 'acil durum sözleşmeleri' için iki katı ücret almamız icap eder."
+    },
+    {
+      "id": 72,
+      "teller": "???",
+      "title": "???",
+      "content": "Şu herifin icabına bakabildiğiniz sürece üç katını öderim—"
+    },
+    {
+      "id": 73,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Doğu Cinq\\n3. Kısım",
+      "content": "TEK KELİME DAHA ETME!! Oldu bil! Akçe meselesini sonra konuşuruz."
+    },
+    {
+      "id": 74,
+      "content": "Çocuk, az önce Noel hediyesi alacağını öğrenmiş biri gibi bir ifadeyle yerinden fırladı."
+    },
+    {
+      "id": 75,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Doğu Cinq\\n3. Kısım",
+      "content": "Doğudaki Cinq Birliği'nin üçüncü Kısmından geliyorum!"
+    },
+    {
+      "id": 76,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Doğu Cinq\\n3. Kısım",
+      "content": "Ben, Don Quixote, bu düelloyu işbu anda devralıyorum!"
+    }
+  ]
+}

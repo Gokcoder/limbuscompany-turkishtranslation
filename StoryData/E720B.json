@@ -1,0 +1,532 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "8. Bölge Arka Sokakları, Giriş",
+      "model": "그레고르",
+      "content": "S-Saude?!"
+    },
+    {
+      "id": 1,
+      "model": "이스마엘",
+      "content": "Ve hey, Pilot… değil mi? Siz..."
+    },
+    {
+      "id": 2,
+      "model": "뉴소드",
+      "content": "Ne oldu? Hepiniz hayalet görmüş gibi bakıyorsunuz. Pilot, geçen sefer haberlerimi onlara ilettiğini söylememiş miydin?"
+    },
+    {
+      "id": 3,
+      "model": "뉴파일럿",
+      "content": "İ-ilettim! Kesinlikle ilettim, efendim!"
+    },
+    {
+      "id": 4,
+      "model": "그레고르",
+      "content": "Ah…! Evet! İletti!"
+    },
+    {
+      "id": 5,
+      "content": "Sinners, onları tekrar görmenin ilk şokunu üzerlerinden attılar..."
+    },
+    {
+      "id": 6,
+      "content": "... ve çok geçmeden yüzlerinde rahatlamış gülümsemeler belirmeye başladı."
+    },
+    {
+      "id": 7,
+      "model": "뉴소드",
+      "content": "Eh, buralarda pek bir şeyin değişmediğini görmek güzel."
+    },
+    {
+      "id": 8,
+      "model": "단테",
+      "content": "<Saude… İyi olduğunu gördüğümüze çok sevindik.>"
+    },
+    {
+      "id": 9,
+      "model": "뉴소드",
+      "content": "Sana da tik-tak. Çarklarının gayet iyi döndüğünü görmek güzel."
+    },
+    {
+      "id": 10,
+      "content": "Saude tanıdık bir sırıtışla gülümsedi. Birkaç küçük fark dışında, son görüşmemizden bu yana pek değişmemiş gibiydi."
+    },
+    {
+      "id": 11,
+      "content": "Örneğin kıyafeti ve rozeti."
+    },
+    {
+      "id": 12,
+      "model": "오티스",
+      "content": "En son hatırladığıma göre terfi almıştın, değil mi? Seni tebrik etmeme izin ver."
+    },
+    {
+      "id": 13,
+      "model": "뉴소드",
+      "content": "Şey... evet, ha ha."
+    },
+    {
+      "id": 14,
+      "content": "Ya da gülümsemesinin ucunda asılı duran ve gözlerinde titreşen o hüzün kırıntıları."
+    },
+    {
+      "id": 15,
+      "model": "그레고르",
+      "content": "Hey...!"
+    },
+    {
+      "id": 16,
+      "model": "오티스",
+      "content": "Ben yalnızca terfisini kutluyor ve üstün başarılarını takdir ediyorum. Burada sorun ettiğin şeyin ne olduğunu anlayamıyorum."
+    },
+    {
+      "id": 17,
+      "model": "그레고르",
+      "content": "Ama hepimiz o terfinin ne anlama geldiğini biliyoruz..."
+    },
+    {
+      "id": 18,
+      "model": "오티스",
+      "content": "Elbette, ve bu çok derin bir anlam taşır. Ne de olsa, biraz kan dökülmeden elde edilen bir terfinin ne anlamı vardır ki?"
+    },
+    {
+      "id": 19,
+      "model": "그레고르",
+      "content": "Sen… gerçekten inanılmaz birisin…"
+    },
+    {
+      "id": 20,
+      "model": "오티스",
+      "content": "O hâlde sana bir şey sorayım. Eğer herkes onun etrafında senin gibi davranıp gerçeklerin etrafından dolaşsa, olan biteni hasıraltı etse, hak ettiği en temel takdiri ve teselliyi nereden bulacak?"
+    },
+    {
+      "id": 21,
+      "model": "그레고르",
+      "content": "……."
+    },
+    {
+      "id": 22,
+      "model": "뉴소드",
+      "content": "Hasıraltı edilse iyi olurdu aslında. Bazılarının sırf terfi kapmak için ortağımın ölmesine göz yumduğumu fısıldadığını bile duydum."
+    },
+    {
+      "id": 23,
+      "model": "뉴소드",
+      "content": "O yüzden bu konuda… minnettarım, Outis."
+    },
+    {
+      "id": 24,
+      "model": "오티스",
+      "content": "… Hm."
+    },
+    {
+      "id": 25,
+      "model": "뉴소드",
+      "content": "Teknik olarak konuşmak gerekirse, öldüm sayılır... ama beynim sağlam kalmıştı. Sağlam olmasaydı K Corp.'un yenileyici ampulleri bile beni hayata döndüremezdi."
+    },
+    {
+      "id": 26,
+      "model": "싱클레어",
+      "content": "...! Öyleyse Effie de—"
+    },
+    {
+      "id": 27,
+      "model": "뉴소드",
+      "content": "Görünüşe göre Effie'yi bir protezle bıçakladıklarında doğrudan kafasını hedef almışlar."
+    },
+    {
+      "id": 28,
+      "model": "뉴소드",
+      "content": "... Adli tabibin otopsisine göre."
+    },
+    {
+      "id": 29,
+      "model": "싱클레어",
+      "content": "……."
+    },
+    {
+      "id": 30,
+      "model": "이스마엘",
+      "content": "K Corp. ampulleri... Hayat Sigortası... ikisi de beyni hasar görmüş birini diriltemez."
+    },
+    {
+      "id": 31,
+      "model": "뉴소드",
+      "content": "... Olan oldu artık."
+    },
+    {
+      "id": 32,
+      "model": "뉴소드",
+      "content": "Neyse, neyse. İç karartıcı şeylere takılıp kalmayalım."
+    },
+    {
+      "id": 33,
+      "model": "뉴소드",
+      "content": "Buraya iş için geldik, hadi biraz iş yapalım. O hâlde işten konuşalım, tamam mı? Pilot?"
+    },
+    {
+      "id": 34,
+      "model": "뉴파일럿",
+      "content": "Ah! Emredersiniz, efendim!"
+    },
+    {
+      "id": 35,
+      "model": "뉴파일럿",
+      "content": "Ş-şey, bakalım. Tesadüf eseri, Jia ailesiyle bağlantısı olan bir adamla ahbap oldum! Ben de onu buraya getirdim!"
+    },
+    {
+      "id": 36,
+      "model": "뉴소드",
+      "content": "……."
+    },
+    {
+      "id": 37,
+      "model": "그레고르",
+      "content": "Hey, … h-hepsi bu kadar mı?"
+    },
+    {
+      "id": 38,
+      "model": "뉴파일럿",
+      "content": "E-evet efendim. Brifing bitti."
+    },
+    {
+      "id": 39,
+      "content": "Herkes, şimdiye kadar dinlemek zorunda kaldığımız en bilgisiz, en faydasız brifing karşısında şaşkın bir sessizliğe gömülmüşken..."
+    },
+    {
+      "id": 40,
+      "content": "... ilk toparlanan Ishmael oldu. Başını kaldırıp Saude'ye baktı."
+    },
+    {
+      "id": 41,
+      "model": "이스마엘",
+      "content": "... Saude, bu konuda biraz daha ayrıntı vermene güvenebilir miyiz?"
+    },
+    {
+      "id": 42,
+      "model": "뫼르소",
+      "content": "Bu brifing, '5N1K' ilkesini öğretmenin gerekliliğinin güzel bir göstergesi oldu."
+    },
+    {
+      "id": 43,
+      "model": "뉴소드",
+      "content": "Haha. Geri döndüğümüzde konuşacak <i>çok</i> şeyimiz olacak gibi görünüyor, Pilot."
+    },
+    {
+      "id": 44,
+      "model": "뉴파일럿",
+      "content": "Şey… Yanlış bir şey mi yaptım?!"
+    },
+    {
+      "id": 45,
+      "model": "그레고르",
+      "content": "Şşt. Şşt! Pilot, dostum, sus artık. Ağzından çıkan her kelimeyle kendi kuyunu biraz daha kazıyorsun."
+    },
+    {
+      "id": 46,
+      "content": "Gregor hızla eğilip Pilot'u uyardı ama muhtemelen çok geçti. Saude'nin kaşlarının arasında neredeyse fark edilmeyen bir kırışıklık çoktan belirmişti."
+    },
+    {
+      "id": 47,
+      "model": "뉴소드",
+      "content": "... Bu yüksek öncelikli operasyona başlamadan önce, H Corp. ile bağlantısı olan kişiler bulmamız gerekiyordu."
+    },
+    {
+      "id": 48,
+      "model": "뉴소드",
+      "content": "Bu yüzden Ön Gözlem Birimi olarak görevlendirildik ve... bir kişiyle bağlantı kurmayı başardık."
+    },
+    {
+      "id": 49,
+      "model": "홍루",
+      "content": "Ooh~ Benim ailemden biri mi?"
+    },
+    {
+      "id": 50,
+      "model": "뉴소드",
+      "content": "Hayır. Denedik ama ailenin cevizi kırması biraz zor çıktı. Ancak biz elimizdeki tüm ipuçlarıyla değerli vaktimizi harcarken, Pilot bu bağlantıyı kurmak için alışılmışın dışında bir yöntem izledi."
+    },
+    {
+      "id": 51,
+      "model": "뉴소드",
+      "content": "O zamanlar iltifatlarımı hiç esirgememiştim ama sen..."
+    },
+    {
+      "id": 52,
+      "model": "뉴파일럿",
+      "content": "Hıh..."
+    },
+    {
+      "id": 53,
+      "model": "뉴소드",
+      "content": "Hm. İşbirlikçimiz, Jia ailesinin eski bir çalışanı. Aileden ayrıldıktan sonra şimdi bir konaklama işletmesi yürütüyor."
+    },
+    {
+      "id": 54,
+      "model": "오티스",
+      "content": "Öyleyse aile içi siyasetten oldukça uzak olması muhtemel; çıkar çatışması yüzünden bize saldırmak için daha az nedeni vardır."
+    },
+    {
+      "id": 55,
+      "model": "뉴소드",
+      "content": "Evet. Ve Pilot'un raporuna göre, Jia ailesine karşı hâlâ olumlu duygular besliyor."
+    },
+    {
+      "id": 56,
+      "teller": "???",
+      "title": "???",
+      "content": "Bana bahşettikleri bunca lütfu düşününce nasıl beslemeyeyim ki?"
+    },
+    {
+      "id": 57,
+      "content": "Saude'nin açıklamalarını sürdürür gibi yabancı bir ses sohbete dahil oldu."
+    },
+    {
+      "id": 58,
+      "model": "경도",
+      "content": "Genç efendi Baoyu'nun yoldaşlarının huzuruna acizane çıkıyorum. Lütfen bana Qingtao deyin."
+    },
+    {
+      "id": 59,
+      "content": "Son derece kibar bir şekilde selam verdikten sonra ellerini tuhaf bir hareketle birleştirdi."
+    },
+    {
+      "id": 60,
+      "model": "단테",
+      "content": "<... Ah, burada insanlar birbirini böyle mi selamlıyor?>"
+    },
+    {
+      "id": 61,
+      "model": "홍루",
+      "content": "Evet, buna 'baoquan selamı' deniyor. Karşıdaki kişiye saygı ve barış ifade etmek için yumrukla avuç içini birleştiriyorlar."
+    },
+    {
+      "id": 62,
+      "model": "돈키호테",
+      "content": "Aha! Şövalyeler de aynı maksatla birbirlerinin elini sıkarak selamlaşır! Hakikaten, sen şövalye ruhuna sahip birisin!"
+    },
+    {
+      "id": 63,
+      "model": "경도",
+      "content": "Ah, elbette! Genç efendinin etrafını sardığı kimselerin niteliğinden çok endişe etmiştim, lakin görüyorum ki batının adetlerine vakıf bilge kişilerin arasındaymış."
+    },
+    {
+      "id": 64,
+      "model": "경도",
+      "content": "Bilginizin enginliği karşısında yere kapanırım! Çorak topraklarıma can vermek için hikmet kanallarını aralamanız ne büyük bir cömertliktir."
+    },
+    {
+      "id": 65,
+      "model": "단테",
+      "content": "<…….>"
+    },
+    {
+      "id": 66,
+      "model": "단테",
+      "content": "<... Bunda tanıdık gelen bir şey var.>"
+    },
+    {
+      "id": 67,
+      "model": "로쟈",
+      "content": "Yok canım, o son zamanlarda yağcılıkta eskisi kadar gevezelik etmiyor... kesinlikle bu adam gibi değil."
+    },
+    {
+      "id": 68,
+      "model": "단테",
+      "content": "<Doğru. Bu adam biraz... nasıl desem, şey... biraz fazla.>"
+    },
+    {
+      "id": 69,
+      "model": "싱클레어",
+      "content": "Siz neden bahsediyorsunuz...?"
+    },
+    {
+      "id": 70,
+      "model": "경도",
+      "content": "Yalnızca tik-tak eden bir saatin sesiyle iletişim kurmak... Bunu önceden biliyordum ama..."
+    },
+    {
+      "id": 71,
+      "model": "경도",
+      "content": "... yine de buna bizzat şahit olmak ne tuhaf bir etkileşim! Bu yolculuk kısa olabilir ama başından sonuna kadar fazlasıyla eğleneceğim! Ha ha!"
+    },
+    {
+      "id": 72,
+      "model": "로쟈",
+      "content": "Belki de alışıldık tadı hatırlatan şey, o ince saygısızlık serpintisidir..."
+    },
+    {
+      "id": 73,
+      "model": "오티스",
+      "content": "... Bir dakika, bu benimle mi ilgili? Ne cüretle...!?"
+    },
+    {
+      "id": 74,
+      "model": "뉴소드",
+      "content": "Öhöm..."
+    },
+    {
+      "id": 75,
+      "content": "Yaptığı bunca yağcılık onun için bir gurur kaynağı falan mıymış...?"
+    },
+    {
+      "id": 76,
+      "content": "Outis açık bir tiksintiyle başını iki yana salladı ve bana doğru yürüdü."
+    },
+    {
+      "id": 77,
+      "model": "오티스",
+      "content": "Bizim hiçbir benzerliğimiz yok, Baş Yönetici!"
+    },
+    {
+      "id": 78,
+      "model": "오티스",
+      "content": "Huzurunuzda asla içi boş, kuru gürültüden ve abartılı övgülerden ibaret böylesi boş laflar etmedim—!"
+    },
+    {
+      "id": 79,
+      "model": "뉴소드",
+      "content": "Bu Arka Sokaklar'da rehberlik etmeyi ona bırakıyorum. Eh, sanırım burası—"
+    },
+    {
+      "id": 80,
+      "content": "Saude sustu; bakışları bizden biraz uzakta duran Vergilius'un üzerinde takılı kaldı."
+    },
+    {
+      "id": 81,
+      "model": "뉴소드",
+      "content": "Demek sonunda Kızıl Bakış ile kanlı canlı tanışıyorum. Bu günü uzun zamandır bekliyordum."
+    },
+    {
+      "id": 82,
+      "model": "뉴소드",
+      "content": "... Effie de burada olmayı çok isterdi."
+    },
+    {
+      "id": 83,
+      "model": "뉴파일럿",
+      "content": "M-müdürüm..."
+    },
+    {
+      "id": 84,
+      "model": "베르길리우스",
+      "content": "……."
+    },
+    {
+      "id": 85,
+      "content": "Vergilius, Saude'nin üzerinde gezinen bakışlarını hissetmiş gibi ona doğru hafifçe başını salladıktan sonra bize doğru yürüdü."
+    },
+    {
+      "id": 86,
+      "model": "베르길리우스",
+      "content": "Müdür Saude."
+    },
+    {
+      "id": 87,
+      "model": "베르길리우스",
+      "content": "Bunu gereğinden fazla uzatmayalım. İşlerinizde size yardım etmekten memnun değilim—bunu bir an önce arkamda bırakmayı tercih ederim."
+    },
+    {
+      "id": 88,
+      "model": "뉴소드",
+      "content": "Ah, lütfen! Bu bizim tarihi ilk ortak operasyonumuz, değil mi? Bize biraz daha vakit ayıramaz mısınız~?"
+    },
+    {
+      "id": 89,
+      "model": "그레고르",
+      "content": "Rehber herif... gerçekten bir işin ucundan mı tutuyor? O adam mı?"
+    },
+    {
+      "id": 90,
+      "model": "뉴소드",
+      "content": "Evet. Ne yazık ki LCC'nin bugün halletmesi gereken kendi işleri var, bu yüzden bu sefer LCB'ye eşlik edemeyeceğim. Kızıl Bakış da işimizi halletmemizde bize yardımcı olacak."
+    },
+    {
+      "id": 91,
+      "model": "카론",
+      "content": "Mephi'yi oraya götürüyorum. Vroom-vroom."
+    },
+    {
+      "id": 92,
+      "model": "뉴소드",
+      "content": "Hm... düşününce belki de o kadar talihsiz bir durum değildir. LCB ile yapılan her görevde bir şeyleri başarmak hep yokuş yukarı çıkmak gibi gelmiştir..."
+    },
+    {
+      "id": 93,
+      "model": "로쟈",
+      "content": "Ş-şey, yani... o zamanlar biz..."
+    },
+    {
+      "id": 94,
+      "model": "뉴소드",
+      "content": "Ha ha, şaka yapıyorum. Eminim tekrar birlikte çalışma şansımız olacaktır."
+    },
+    {
+      "id": 95,
+      "model": "뉴파일럿",
+      "content": "Patron, pek vaktimiz yok...!"
+    },
+    {
+      "id": 96,
+      "model": "이스마엘",
+      "content": "Durun, gitmeden önce... Sanırım bize bir açıklama borçlusun, Vergilius."
+    },
+    {
+      "id": 97,
+      "model": "베르길리우스",
+      "content": "... Ayrıntıları Bayan Faust'a bırakıyorum. Oldukça meşgulüm."
+    },
+    {
+      "id": 98,
+      "model": "파우스트",
+      "content": "Pekâlâ."
+    },
+    {
+      "id": 99,
+      "content": "Vergilius arkasını döndü ve tuhaf bir şekilde hoşnutsuz bir ifadeyle Mephistopheles'e doğru uzaklaştı."
+    },
+    {
+      "id": 100,
+      "model": "뉴소드",
+      "content": "Pekâlâ, o zaman. Görüşürüz."
+    },
+    {
+      "id": 101,
+      "model": "뉴파일럿",
+      "content": "B-bir dahaki sefere hepinize göstereceğim! Kendi yükümü taşıyabildiğimi göstereceğim!"
+    },
+    {
+      "id": 102,
+      "model": "뉴파일럿",
+      "content": "B-bilirsin, aman Tanrım, son görüşmemizde gerçekten çok acınası hâldeydim..."
+    },
+    {
+      "id": 103,
+      "model": "뉴소드",
+      "content": "Pilot. Yetkinlik sözlerle değil, eylemlerle gösterilir."
+    },
+    {
+      "id": 104,
+      "content": "Saude ve Pilot, Vergilius'un peşinden gitmeden önce bize hafifçe başlarını salladılar."
+    },
+    {
+      "id": 105,
+      "content": "Bazı Sinners konuşmak için ağızlarını açtı, tereddüt etti, sonra tekrar kapattı. Tek kelime etmeden gitmelerine izin verdik."
+    },
+    {
+      "id": 106,
+      "content": "Belki de bunun tuhaf bir veda olmaması için ne söyleyebileceğimizi bilemedik."
+    },
+    {
+      "id": 107,
+      "model": "경도",
+      "content": "Pekâlâ. Lütfen, bu taraftan."
+    },
+    {
+      "id": 108,
+      "content": "Ya da belki sadece konaklamamızın kalitesinden sorumlu olan bu adama karşı düşünceli davranıyorduk."
+    }
+  ]
+}

@@ -1,0 +1,495 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Faro Muerto, Açıklık",
+      "model": "히스클리프",
+      "content": "Lanet olsun, peşinden gitmek için herhangi bir gemiye binemez miyiz?"
+    },
+    {
+      "id": 1,
+      "model": "이스마엘",
+      "content": "O bir araştırma gemisi. Çok hızlı olması mümkün değil…"
+    },
+    {
+      "id": 2,
+      "model": "아이린",
+      "content": "Bu zor olacak."
+    },
+    {
+      "id": 3,
+      "model": "아이린",
+      "content": "Bir araştırma gemisi olsa bile, Iberia'nın altın çağında inşa edildiğine eminim. Sıradan hiçbir gemi ona yetişemez."
+    },
+    {
+      "id": 4,
+      "model": "아이린",
+      "content": "Haah… asıl sorun da bu, çünkü aynı hızda seyredebilecek bir gemimiz olduğundan şüpheliyim. Elimizde sadece birkaç küçük tekne kaldı… ve hepsi de makul birer seçenek olamayacak kadar uzağa demirlemiş durumda."
+    },
+    {
+      "id": 5,
+      "model": "아미야",
+      "content": "Başka bir çaremiz var mı?"
+    },
+    {
+      "id": 6,
+      "model": "켈시",
+      "content": "Hayır, geminin tam konumunu tespit edemediğimiz sürece yok."
+    },
+    {
+      "id": 7,
+      "model": "아이린",
+      "content": "Asıl mesele de bu zaten. Peşlerinden gidecek bir gemi bulabiliriz, evet… ama deniz fenerleri, yani Iberia'nın Gözleri'nin çoğu Derin Sessizlik sırasında kaybedildi."
+    },
+    {
+      "id": 8,
+      "model": "이스마엘",
+      "content": "Dur bir dakika, çoğu derken hâlâ ayakta kalanlar olduğunu mu kastediyorsun?"
+    },
+    {
+      "id": 9,
+      "model": "아이린",
+      "content": "Bildiğim kadarıyla sadece bir tane. Gran Faro'daki, ama…"
+    },
+    {
+      "id": 10,
+      "model": "켈시",
+      "content": "O deniz feneri şu anda kullanılamaz."
+    },
+    {
+      "id": 11,
+      "model": "메이어스",
+      "content": "… Bir tane daha var."
+    },
+    {
+      "id": 12,
+      "model": "메이어스",
+      "content": "Kullanabileceğiniz bir deniz feneri var."
+    },
+    {
+      "id": 13,
+      "model": "단테",
+      "content": "<…!>"
+    },
+    {
+      "id": 14,
+      "model": "아미야",
+      "content": "Gerçekten mi?"
+    },
+    {
+      "id": 15,
+      "model": "아이린",
+      "content": "Haah... Gerçekten köylülerden birine güvenme riskini mi alacaksınız?"
+    },
+    {
+      "id": 16,
+      "model": "돈키호테",
+      "content": "L-lakin genç Skadi onun tehlikesiz olduğunu çoktan teyit eylemiştir."
+    },
+    {
+      "id": 17,
+      "model": "스카디",
+      "content": "Tek doğruladığım şey bir Seaborn olup olmadığı. Tarikatçı olup olmadığını bilemem."
+    },
+    {
+      "id": 18,
+      "model": "돈키호테",
+      "content": "Bu… doğru. Lakin…"
+    },
+    {
+      "id": 19,
+      "content": "Mayors'un tek başına kaldığını görünce, her daim bizimle gelmesine ve Irene'in görüş alanı içinde kalmasına karar verdik."
+    },
+    {
+      "id": 20,
+      "content": "Skadi onun o deniz canavarlarıyla hiçbir ilgisi olmadığını doğrulamışken, olanlar için onu suçlayamazdık. Üstelik hepsi onu geride bırakıp gitmişti."
+    },
+    {
+      "id": 21,
+      "content": "Ama Irene hâlâ biraz şüphe duyuyor gibiydi."
+    },
+    {
+      "id": 22,
+      "model": "아이린",
+      "content": "Bu Ægir ile ilgili sorun, basitçe çok fazla şey biliyor olması. Bütün bu bilgilere nereden erişmiş olabilir ki?"
+    },
+    {
+      "id": 23,
+      "model": "메이어스",
+      "content": "……."
+    },
+    {
+      "id": 24,
+      "model": "아이린",
+      "content": "Gördünüz mü? Bu soruya cevap bile veremiyor."
+    },
+    {
+      "id": 25,
+      "model": "단테",
+      "content": "<… Ama bir de şu açıdan düşünelim. Ya ona bilmediğimiz şeyi sorsak?>"
+    },
+    {
+      "id": 26,
+      "model": "단테",
+      "content": "<Örneğin o deniz fenerinin konumunu.>"
+    },
+    {
+      "id": 27,
+      "model": "켈시",
+      "content": "Hızlıca tik tak ediyor... ne dediler?"
+    },
+    {
+      "id": 28,
+      "model": "아미야",
+      "content": "Dante diyor ki… meseleye farklı yaklaşmalı ve ona bilmediğimiz şeyi, mesela deniz fenerinin konumunu sormalıymışız…"
+    },
+    {
+      "id": 29,
+      "model": "켈시",
+      "content": "Bana makul bir öneri gibi görünüyor. Yoksa… Engizitör'ün bu çıkmaza alternatif bir çözümü mü var?"
+    },
+    {
+      "id": 30,
+      "model": "아이린",
+      "content": "Ngh, hayır, ama…"
+    },
+    {
+      "id": 31,
+      "model": "아이린",
+      "content": "Pekâlâ, dinleyelim. Biz Engizitörlerin bile bilmediği şeylere nasıl eriştiğin konusunda seni sorguya çekmeyeceğim. En azından şimdilik."
+    },
+    {
+      "id": 32,
+      "model": "메이어스",
+      "content": "Faro Muerto, 'ölü deniz feneri'. Köyümüzün adı bu."
+    },
+    {
+      "id": 33,
+      "model": "메이어스",
+      "content": "Kıyı şeridinden biraz açıkta, denizde sağlam kalmış bir Iberia'nın Gözü var—Derin Sessizlik vurduğunda neredeyse yıkılacakmış ama."
+    },
+    {
+      "id": 34,
+      "model": "이스마엘",
+      "content": "Kıyıdan açıkta mı…? Karayla bağlantısı yok mu?"
+    },
+    {
+      "id": 35,
+      "model": "메이어스",
+      "content": "Sanırım batana kadar varmış."
+    },
+    {
+      "id": 36,
+      "model": "켈시",
+      "content": "Köyden bir sal inşa etmeye yetecek kadar ahşap malzeme temin edebiliriz."
+    },
+    {
+      "id": 37,
+      "model": "켈시",
+      "content": "Salla ulaşılabilecek kadar yakın mı?"
+    },
+    {
+      "id": 38,
+      "model": "메이어스",
+      "content": "… Bugün hava pek iyi değil ama idare edecektir. Kıyıdan çok uzak değil."
+    },
+    {
+      "id": 39,
+      "model": "아이린",
+      "content": "Sen bile mi? Bu Ægir'e güvenecek misin?"
+    },
+    {
+      "id": 40,
+      "model": "켈시",
+      "content": "Güvenmemem için bir sebep göremiyorum. Iberialıların Ægir'e duyduğu güvensizliğin oldukça derin olduğunu anlıyorum, ancak geri kalanımız için bu his hiçbir anlam ifade etmiyor."
+    },
+    {
+      "id": 41,
+      "model": "켈시",
+      "content": "Engizitör Irene. Rhodes Island Operatörünü gördüğünüzde ne hissettiniz?"
+    },
+    {
+      "id": 42,
+      "model": "아이린",
+      "content": "Cautus'tan bahsediyorsan, özel bir şey hissetmedim. Beni insanlık dışı olmakla suçladığında duyduğum hafif rahatsızlık dışında."
+    },
+    {
+      "id": 43,
+      "model": "켈시",
+      "content": "Yani ne bir düşmanlık ne de tiksinti beslediniz. Gerçi herhangi bir sempati ya da empati de duymuş değilsiniz."
+    },
+    {
+      "id": 44,
+      "model": "아이린",
+      "content": "Ben sandım ki..."
+    },
+    {
+      "id": 45,
+      "model": "켈시",
+      "content": "Ægir'e karşı ya da onlardan yana hiçbir geçmiş duygum yok. Dışarıdan gelenler için de durum aynı olmalı."
+    },
+    {
+      "id": 46,
+      "model": "히스클리프",
+      "content": "… Ne anlatıyor bu?"
+    },
+    {
+      "id": 47,
+      "model": "파우스트",
+      "content": "Mayors ile ilgili meselelerde bizim görüşlerimizin Irene'inkinden daha nesnel olduğunu ifade ediyor."
+    },
+    {
+      "id": 48,
+      "model": "켈시",
+      "content": "Fabius'un el koyduğu gemiyi bulmak hepimizin yararına olacaktır."
+    },
+    {
+      "id": 49,
+      "model": "켈시",
+      "content": "Limbus Company boyut kapısı aracılığıyla Şehir'e dönme fırsatı elde edecek, Rhodes Island ise kapıyı daha yakından inceleme şansı bulacak."
+    },
+    {
+      "id": 50,
+      "model": "켈시",
+      "content": "Engizisyon da Iberia'nın altın çağına ait teknolojiyi barındıran gemiyi ele geçirmiş olacak."
+    },
+    {
+      "id": 51,
+      "model": "아이린",
+      "content": "… Ne? Onu öylece Engizisyon'a mı teslim edeceksiniz?"
+    },
+    {
+      "id": 52,
+      "model": "켈시",
+      "content": "Bir zamanlar Iberia'ya ait olana neden göz dikelim ki?"
+    },
+    {
+      "id": 53,
+      "model": "파우스트",
+      "content": "... O geminin ilgi çekici yanları olduğu kesin, ancak benim elimde zaten Mephistopheles adında son teknoloji bir şaheser var."
+    },
+    {
+      "id": 54,
+      "model": "아이린",
+      "content": "... Bunun garantisi verildiği sürece, reddetmek için bir sebep göremiyorum."
+    },
+    {
+      "id": 55,
+      "content": "Irene sonunda Mayors'a güvenmeyi kabul etti."
+    },
+    {
+      "id": 56,
+      "model": "오티스",
+      "content": "Şansımız yaver gitti, İdari Yönetici. Yabancı bir diyarda karşılaştığımız ilk yabancıların çıkarlarının bizimkilerle birebir örtüşmesi büyük bir talih."
+    },
+    {
+      "id": 57,
+      "model": "단테",
+      "content": "<Kesinlikle şanslıyız. Şehir'de olsaydık, bu anlaşmaya varmak için bizden bedavaya üç dört tane falan Distortion avlamamızı isterlerdi.>"
+    },
+    {
+      "id": 58,
+      "model": "아미야",
+      "content": "Bu yükü sana yıkmak zorunda kaldığımız için üzgünüm, Mayors. Lütfen bize deniz fenerine kadar yol göster."
+    },
+    {
+      "id": 59,
+      "model": "메이어스",
+      "content": "Tamam, memnuniyetle."
+    },
+    {
+      "id": 60,
+      "model": "로쟈",
+      "content": "Peki 'neredeyse yıkılmış' derken... ne kadar 'neredeyse yıkılmış'?"
+    },
+    {
+      "id": 61,
+      "model": "메이어스",
+      "content": "Deniz fenerinin ışığının çok uzun zaman önce söndüğünü duymuştum ama yapısı hâlâ ayakta. En azından birkaç ay önce gördüğümde öyleydi."
+    },
+    {
+      "id": 62,
+      "model": "아이린",
+      "content": "Eğer deniz feneri çalışmaz durumdaysa… onu tekrar işler hale getirmek için uzman bir teknisyene ihtiyacımız olacak."
+    },
+    {
+      "id": 63,
+      "model": "아이린",
+      "content": "Dayandığı teknoloji, yaygın Originium teknolojisi uygulamalarından tamamen farklı; bu yüzden artık onu çalıştırabilecek birinin kaldığından şüpheliyim. O halde…"
+    },
+    {
+      "id": 64,
+      "model": "오티스",
+      "content": "Bu konuda endişelenmenize gerek yok."
+    },
+    {
+      "id": 65,
+      "model": "오티스",
+      "content": "Burada, Şehir'dekiler arasında bile dahi sayılan bir mühendisimiz ve bir araştırmacımız var; bu yüzden çoğu mekanik arızanın üstesinden gelebiliriz."
+    },
+    {
+      "id": 66,
+      "model": "아이린",
+      "content": "… Bugün de sürpriz üstüne sürpriz yaşanıyor, ha."
+    },
+    {
+      "id": 67,
+      "model": "아미야",
+      "content": "Limbus Company'nin becerilerine kefil olabilirim."
+    },
+    {
+      "id": 68,
+      "model": "메이어스",
+      "content": "Ben de… daha basit işlerle ilgilenebilirim. Dedeme yardım ederken bir iki şey öğrendim. Deniz feneriyle ilgili şeyler ya da çeşitli teknik işler."
+    },
+    {
+      "id": 69,
+      "model": "싱클레어",
+      "content": "P-peki, o zaman hep birlikte deniz fenerine doğru yola çıkalım mı?"
+    },
+    {
+      "id": 70,
+      "model": "켈시",
+      "content": "Hayır. Ben bir süreliğine gruptan ayrılacağım. Onun yerine size Amiya eşlik edecek."
+    },
+    {
+      "id": 71,
+      "model": "아이린",
+      "content": "Ne!? Bunca şeyden sonra tek başına çekip gidiyor musun?"
+    },
+    {
+      "id": 72,
+      "model": "켈시",
+      "content": "Evet, Doktor'un yanına gitmek için. Bu görevin başarıyla yürütülmesi adına bu elzem."
+    },
+    {
+      "id": 73,
+      "model": "켈시",
+      "content": "Elbette bu, Amiya ve Skadi'nin burada kalıp geri kalanınıza yardım etmesine bağlı."
+    },
+    {
+      "id": 74,
+      "model": "켈시",
+      "content": "Dolayısıyla, Iberia'nın Gözü'nü—yani deniz fenerini—geri almayı geri kalanınıza bırakıyorum."
+    },
+    {
+      "id": 75,
+      "model": "단테",
+      "content": "<… Dur bir dakika, deniz fenerini <i>geri almak</i> derken neyi kastediyorsun?>"
+    },
+    {
+      "id": 76,
+      "model": "단테",
+      "content": "<Iberia'nın Gözü denen o deniz fenerini ele geçirmiş biri veya bir şey mi var?>"
+    },
+    {
+      "id": 77,
+      "model": "파우스트",
+      "content": "Muhtemel bir varsayım."
+    },
+    {
+      "id": 78,
+      "model": "켈시",
+      "content": "Amiya. Limbus Company'nin yöneticisi ne dedi?"
+    },
+    {
+      "id": 79,
+      "model": "아미야",
+      "content": "Deniz fenerinin bir şey tarafından ele geçirilip geçirilmediğini soruyorlar."
+    },
+    {
+      "id": 80,
+      "model": "켈시",
+      "content": "Fena bir sezgi değil."
+    },
+    {
+      "id": 81,
+      "model": "켈시",
+      "content": "Evet, yapının çoktan Deniz Terörleri tarafından istila edilmiş olma ihtimali yüksek."
+    },
+    {
+      "id": 82,
+      "model": "메이어스",
+      "content": "'İstila' kısmını bilmem ama… çok yaklaştığımızda onlarla birkaç kez karşılaşmıştım."
+    },
+    {
+      "id": 83,
+      "model": "켈시",
+      "content": "Normalde bu sayı deniz fenerine bir baskın düzenlemek için pek yeterli değil, ama…"
+    },
+    {
+      "id": 84,
+      "model": "켈시",
+      "content": "Şunu yanıtla. Dirilmelerinin herhangi bir sınırı var mı?"
+    },
+    {
+      "id": 85,
+      "model": "파우스트",
+      "content": "Yönetici Dante hayatta kaldığı sürece herhangi bir kısıtlama yok. Ancak, yönetici üzerindeki zihinsel stres arttıkça uzayan çatışmalarda savaş verimliliğinin düştüğünü belirtmek gerekir."
+    },
+    {
+      "id": 86,
+      "model": "켈시",
+      "content": "O halde planı değiştirmeye gerek yok."
+    },
+    {
+      "id": 87,
+      "model": "켈시",
+      "content": "Amiya. Deniz fenerinden geminin koordinatlarını tespit eder etmez bana haber vermek için bu iletişim cihazını kullan."
+    },
+    {
+      "id": 88,
+      "model": "켈시",
+      "content": "Şansımız yaver giderse, geri alma görevini tamamlamak için gereken süreyi kısaltabiliriz."
+    },
+    {
+      "id": 89,
+      "model": "아이린",
+      "content": "… Tamam, herkesi yanında götürmediğin sürece sorun yok. Sadece o gidiyorsa, buyursun gitsin."
+    },
+    {
+      "id": 90,
+      "model": "단테",
+      "content": "<Bence bizim için de sorun olmayacaktır.>"
+    },
+    {
+      "id": 91,
+      "model": "아미야",
+      "content": "O halde… 'Vessel Masas'ı geri alma' görevini başlatalım."
+    },
+    {
+      "id": 92,
+      "model": "히스클리프",
+      "content": "Pekâlâ. Planın ilk adımı saldı, değil mi? Hadi işimize bakalım."
+    },
+    {
+      "id": 93,
+      "model": "스카디",
+      "content": "Tamamdır. Gidelim."
+    },
+    {
+      "id": 94,
+      "model": "오티스",
+      "content": "Hmm…"
+    },
+    {
+      "id": 95,
+      "model": "싱클레어",
+      "content": "Ne? Neden bize öyle bakıyorsun? Seni rahatsız eden bir şey mi var?"
+    },
+    {
+      "id": 96,
+      "model": "오티스",
+      "content": "Sorman bile hata. Ne kadar proaktif olduğuna ve hemen harekete geçtiğine baksana. Büyük bir şirkette çalışan bir personelin imajına kesinlikle yaraşır bir davranış."
+    },
+    {
+      "id": 97,
+      "model": "아미야",
+      "content": "T-teşekkürler Outis, bu cömert değerlendirmen için, sanırım."
+    },
+    {
+      "id": 98,
+      "content": "Planın ilk adımını çoktan tamamlamış olan Skadi sayesinde, hemen ikinci adıma geçebildik."
+    }
+  ]
+}

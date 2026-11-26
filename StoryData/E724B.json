@@ -1,0 +1,439 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Kezhan Lobisi",
+      "content": "Sinners ile sohbet ederek vakit geçirirken Hong Lu'nun ortalıkta olmadığını fark ettim."
+    },
+    {
+      "id": 1,
+      "content": "Odasına girdiğini görmemiştim..."
+    },
+    {
+      "id": 2,
+      "content": "Ben de dışarıda Hong Lu'yu aramak için çıkışa doğru yürüdüm ve kapıya yakın bir odada kalmayı seçen Jia Xichun ile Wei'ye rastladım."
+    },
+    {
+      "id": 3,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Saat geç oluyor. Yanında bir muhafız olmadan tek başına nereye gidiyorsun?"
+    },
+    {
+      "id": 4,
+      "model": "단테",
+      "content": "<Ah... sadece Hong Lu'yu arıyorum.>"
+    },
+    {
+      "id": 5,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "……."
+    },
+    {
+      "id": 6,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Doğru ya. Ne dediğini anlayamıyorum."
+    },
+    {
+      "id": 7,
+      "model": "단테",
+      "content": "<Ah, doğru...>"
+    },
+    {
+      "id": 8,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Hmm..."
+    },
+    {
+      "id": 9,
+      "content": "Sinners olmadan biriyle konuşmaya gelince, iki tür insan olduğunu fark ettim."
+    },
+    {
+      "id": 10,
+      "content": "İlk tür, genellikle durup cevabımı duymayı beklemeden veya umursamadan aklına geleni söyler."
+    },
+    {
+      "id": 11,
+      "content": "Bu tür insanlar aslında benimle iletişim kurmaya çalışmadığı için bu benim açımdan işleri biraz kolaylaştırıyor. Ancak beni bir insan olarak değil de bir duvar... ya da duvardaki bir saat olarak görüyorlarmış gibi hissettirdiği için garip bir şekilde aşağılayıcı da."
+    },
+    {
+      "id": 12,
+      "content": "Diğer tür ise beni o kadar iyi okur ki neredeyse ne dediğimi duyabiliyor gibidir."
+    },
+    {
+      "id": 13,
+      "content": "Vergilius ikinci kategoriye giriyor. Tik-taklarımın tonunu tanıyor, beden dilimi okuyor, hatta bazen tıpkı Don Quixote'nin yaptığı gibi 'ifadelerimi' gördüğünü bile iddia ediyor..."
+    },
+    {
+      "id": 14,
+      "content": "Ve o kısa konuşmada beni çözen Jia Xichun..."
+    },
+    {
+      "id": 15,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Pekâlâ, şey, bakalım... Sadece sabahın erken saatlerinde biraz hava almak mı istiyorsun? Ah, hm... protez kafanın solunum işlevi bile var mı? Dış görünüşüne bakınca pek öyle durmuyor."
+    },
+    {
+      "id": 16,
+      "content": "... bu iki kategoriden hiçbirine girmiyordu."
+    },
+    {
+      "id": 17,
+      "model": "단테",
+      "content": "<Y-yok, pek sayılmaz. Sadece bir süredir görmediğim için Hong Lu'yu arıyorum.>"
+    },
+    {
+      "id": 18,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "... Başını iki yana sallıyorsun, yani hayır. O zaman yiyecek bir şey mi arıyorsun?"
+    },
+    {
+      "id": 19,
+      "content": "Bu yeni bir tür. Yardım istemeden ne dediğimi kendi başına çözmeye çalışan türden..."
+    },
+    {
+      "id": 20,
+      "model": "웨이",
+      "title": "Jia Ailesi",
+      "content": "Hanımım, tercüme edebilecek birini uyandırmak ya da bulmak daha akıllıca olmaz mı...?"
+    },
+    {
+      "id": 21,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Önemli bir şey olsaydı bunu kendileri yaparlardı. Yine de biraz merak ettim. İlk sorduğumda yaptığın o el hareketi neydi? Şey... işaret parmaklarını... yanaklarına götürdün."
+    },
+    {
+      "id": 22,
+      "content": "Şey, Hong Lu her zaman gülümsüyor ya..."
+    },
+    {
+      "id": 23,
+      "content": "... Ben de onu aradığımı anlatmak için gülümsemesini taklit edebilirim diye düşündüm."
+    },
+    {
+      "id": 24,
+      "model": "웨이",
+      "title": "Jia Ailesi",
+      "content": "Hm. Belki de... sevimliliği ya da güzelliği ifade etme çabasıydı..."
+    },
+    {
+      "id": 25,
+      "model": "단테",
+      "content": "<N-ne...?>"
+    },
+    {
+      "id": 26,
+      "model": "단테",
+      "content": "<Hayır, sadece gülen bir yüz ifade etmeye çalışıyordum... Eyvah, bu hiç kolay olmayacak, değil mi...?>"
+    },
+    {
+      "id": 27,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Ha, tik-takları çok daha hararetli çıkmaya başladı. Hey, galiba doğru yoldasın."
+    },
+    {
+      "id": 28,
+      "content": "Bu sohbet tamamen istenmeyen bir yöne doğru sapmaya başlamıştı..."
+    },
+    {
+      "id": 29,
+      "content": "Biraz deneme yanılmanın ardından..."
+    },
+    {
+      "id": 30,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Anladım. Ağabeyimi arıyorsun, ha?"
+    },
+    {
+      "id": 31,
+      "content": "Epey dolambaçlı yollardan geçtik ama sonunda ne demeye çalıştığımı ona anlatmayı başardım."
+    },
+    {
+      "id": 32,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Şey... aradığın kişi oysa, bu kolay. Onu şu arkadaki dinlenme salonunun oralarda bulabilmen lazım."
+    },
+    {
+      "id": 33,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Oradan pek uzaklaştığını sanmıyorum. Tabii çıktıysa."
+    },
+    {
+      "id": 34,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Demek bu kadar anlatmaya çalıştığın şey buydu...? Cık."
+    },
+    {
+      "id": 35,
+      "content": "Jia Xichun, garip bir şekilde cevabım yüzünden hayal kırıklığına uğramış ve morali bozulmuştu."
+    },
+    {
+      "id": 36,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Aslında benim de sana söyleyecek bir şeyim vardı ama... boş ver. Ortamın havası kaçtı gibi hissediyorum. Bunu başka bir zaman konuşuruz."
+    },
+    {
+      "id": 37,
+      "content": "Merak etmiştim ama nasıl hissettiğini sormam da saatler sürerdi. Bu yüzden arka girişe yönelmeden önce minnettarlığımı göstermek için başımla selam verdim..."
+    },
+    {
+      "id": 38,
+      "place": "Kezhan Dinlenme Salonu",
+      "content": "... ve mat pencereden dışarıdaki puslu manzarayı seyreden Hong Lu'yu buldum."
+    },
+    {
+      "id": 39,
+      "model": "단테",
+      "content": "<Burada ne yapıyorsun?>"
+    },
+    {
+      "id": 40,
+      "model": "홍루",
+      "content": "Hehe. İnsanları izliyorum."
+    },
+    {
+      "id": 41,
+      "content": "Dışarıdaki sokaklarda sendeleyerek yürüyen birkaç kişi vardı."
+    },
+    {
+      "id": 42,
+      "content": "Ben pencereden dışarıdaki manzaraya bakarken, Hong Lu ne düşündüğümü sezmiş gibi konuşmaya başladı."
+    },
+    {
+      "id": 43,
+      "model": "홍루",
+      "content": "Benim için endişeleniyor musun, Dante?"
+    },
+    {
+      "id": 44,
+      "model": "단테",
+      "content": "<Şey, evet. Sıra sende, Hong Lu.>"
+    },
+    {
+      "id": 45,
+      "model": "홍루",
+      "content": "Hehe, gerçekten de öyle. H Corp.'a geri döndüm ve herkes Aile Reisi seçiminden bahsediyor..."
+    },
+    {
+      "id": 46,
+      "model": "홍루",
+      "content": "Ama... benim için hiç endişelenmene gerek yok."
+    },
+    {
+      "id": 47,
+      "model": "홍루",
+      "content": "Çünkü ben Limbus Company'den hiçbir şey dilemedim."
+    },
+    {
+      "id": 48,
+      "model": "단테",
+      "content": "<G-gerçekten mi?!>"
+    },
+    {
+      "id": 49,
+      "model": "홍루",
+      "content": "Ben Yi Sang gibi değilim. Gerçek duygularımı saklamıyorum."
+    },
+    {
+      "id": 50,
+      "model": "홍루",
+      "content": "Kimse bana yırtılmış ve kırılmış kanatlarımı geri kazanmama yardım edeceği gibi harika bir söz vermedi."
+    },
+    {
+      "id": 51,
+      "model": "홍루",
+      "content": "Ben sadece biraz yeni deneyim yaşamak için katıldım, hepsi bu."
+    },
+    {
+      "id": 52,
+      "model": "단테",
+      "content": "<Ama... ne olursa olsun kesinlikle bir şeyler olacağını biliyoruz. Seni ta derinden sarsacak bir şey. Hiçbir şey dilememiş olsan bile, böyle bir şeyden geçmek...>"
+    },
+    {
+      "id": 53,
+      "model": "홍루",
+      "content": "Muhtemelen, evet. Ama sorun değil. Zaten başkalarının iradesiyle yönlendirilmeye alışkınım."
+    },
+    {
+      "id": 54,
+      "model": "홍루",
+      "content": "Burada ne olursa olsun... Ben... bunu herkes gibi yapamam."
+    },
+    {
+      "id": 55,
+      "model": "홍루",
+      "content": "Çünkü hep böyle olmuştur. Bana ya da etrafımdakilere ne olursa olsun... Ben sadece—"
+    },
+    {
+      "id": 56,
+      "content": "Yüksek, gürültülü bir kükreme Hong Lu'nun sözünü daha cümlesini bitiremeden aniden kesti."
+    },
+    {
+      "id": 57,
+      "model": "히스클리프",
+      "content": "Hey! Bırak beni! Şu herifin söylediklerini dinle de buna sinirlenmemem gerektiğini söyle bana!"
+    },
+    {
+      "id": 58,
+      "model": "그레고르",
+      "content": "Kahretsin, sesini alçalt!"
+    },
+    {
+      "id": 59,
+      "model": "단테",
+      "content": "<... Siz orada ne yapıyorsunuz?>"
+    },
+    {
+      "id": 60,
+      "content": "Muhtemelen giriş kapısının arkasına saklanmış olan Gregor ve Heathcliff yuvarlanarak içeri düştüler."
+    },
+    {
+      "id": 61,
+      "model": "그레고르",
+      "content": "Bu adamla buraya gelmemem gerektiğini biliyordum. Buradan fırlamadan önce birkaç dakika bile sabredemez miydin...?"
+    },
+    {
+      "id": 62,
+      "model": "단테",
+      "content": "<İkiniz ne zamandır...?>"
+    },
+    {
+      "id": 63,
+      "model": "히스클리프",
+      "content": "Dinliyor muyduk? Tabii ki en başından beri! Başta sonunda mantıklı bir şeyler söylüyor sanmıştım ama o da ne? Başkalarının iradesine uymaya alışkınmışsın, öyle mi?!"
+    },
+    {
+      "id": 64,
+      "model": "홍루",
+      "content": "Ha ha... Seni kızdırmak istememiştim, Heathcliff. Sadece gerçeği söylüyorum."
+    },
+    {
+      "id": 65,
+      "model": "히스클리프",
+      "content": "Lanet olsun, sinirden damarım çatlayacak. Hey, böcek herif. Şu saçmalıkları dinledikten sonra sabır göstermem mi gerekiyor?"
+    },
+    {
+      "id": 66,
+      "model": "그레고르",
+      "content": "Durup dururken bana 'böcek herif' demene rağmen gayet sabır gösterdiğimi düşünüyorum, yani evet. Gerekiyor."
+    },
+    {
+      "id": 67,
+      "model": "히스클리프",
+      "content": "Ş-şey, onu kastetme—"
+    },
+    {
+      "id": 68,
+      "model": "그레고르",
+      "content": "Sonunda biraz sessizlik. Neyse... gizlice dinlediğimiz için kusura bakmayın millet. Ama bunu görmezden gelirseniz size büyük bir sır veririm."
+    },
+    {
+      "id": 69,
+      "model": "단테",
+      "content": "<... Neymiş o sır?>"
+    },
+    {
+      "id": 70,
+      "content": "Ben ona sessizce bakarken Gregor mahcup bir şekilde kolunu ovuşturdu, ardından abartılı bir hareketle bir sütunu işaret etti."
+    },
+    {
+      "id": 71,
+      "model": "그레고르",
+      "content": "Tahmin et o sütunun arkasına kim saklanmış, yönetici dostum."
+    },
+    {
+      "id": 72,
+      "content": "Bunun üzerine iki tanıdık siluet sütunun arkasından sendeleyerek ortaya çıktı."
+    },
+    {
+      "id": 73,
+      "model": "싱클레어",
+      "content": "N-nasıl bize böyle ihanet edersin, Gregor?!"
+    },
+    {
+      "id": 74,
+      "model": "료슈",
+      "content": "K.Z.A.S."
+    },
+    {
+      "id": 75,
+      "model": "싱클레어",
+      "content": "... \"Kötü, zayıf, aşırı sinir bozucu. İyi geceler, uyuşuklar\", diyor."
+    },
+    {
+      "id": 76,
+      "model": "료슈",
+      "content": "…?"
+    },
+    {
+      "id": 77,
+      "model": "싱클레어",
+      "content": "Ha? Y-yanlış mı anladım?"
+    },
+    {
+      "id": 78,
+      "model": "료슈",
+      "content": "Ben hiç İ.G.U. demedim... Ne ara E.K. koydun?"
+    },
+    {
+      "id": 79,
+      "content": "Ryōshū, girişin üzerindeki tavanı kesip açmadan önce Sinclair'e biraz ilgiyle baktı."
+    },
+    {
+      "id": 80,
+      "content": "Ve bir duvarı kesen bir şeye göre alışılmadık derecede ıslak bir sesle, yere siyah, mürekkep benzeri bir madde damladı… ardından Rodya ve Outis onun peşinden gürültüyle aşağı düştüler."
+    },
+    {
+      "id": 81,
+      "model": "료슈",
+      "content": "S.G."
+    },
+    {
+      "id": 82,
+      "model": "홍루",
+      "content": "Vay~ Hikâyem için bu kadar dinleyici topladığımı fark etmemiştim!"
+    },
+    {
+      "id": 83,
+      "model": "오티스",
+      "content": "... Baş Yönetici, sizi buraya kadar takip etmemin tek sebebi, güvenliğinizden endişe duyduğum için sizi korumaktı. Ben, yalnızca meraklarını gidermek için peşinizden gelen diğerleri gibi değilim!"
+    },
+    {
+      "id": 84,
+      "model": "로쟈",
+      "content": "Ben mi? Sadece canım sıkılmıştı~"
+    },
+    {
+      "id": 85,
+      "model": "단테",
+      "content": "<…….>"
+    },
+    {
+      "id": 86,
+      "model": "홍루",
+      "content": "Hm. O zaman, sohbete devam edelim mi, Dante?"
+    },
+    {
+      "id": 87,
+      "model": "단테",
+      "content": "<…….>"
+    },
+    {
+      "id": 88,
+      "model": "단테",
+      "content": "<Herkes odasına dönsün, hemen!>"
+    }
+  ]
+}

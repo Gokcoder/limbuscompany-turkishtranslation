@@ -1,0 +1,200 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Tarih Katı, Kütüphane",
+      "model": "뫼르소",
+      "content": "Yönetici, kitaplarını aldım."
+    },
+    {
+      "id": 1,
+      "content": "Savaştan sonra Meursault, bir zamanlar Fixer olan iki kitabı toplayıp bana uzattı."
+    },
+    {
+      "id": 2,
+      "model": "뫼르소",
+      "content": "Göründüklerinden daha ağırlar."
+    },
+    {
+      "id": 3,
+      "model": "단테",
+      "content": "<Vay canına, şaka gibi. Bunların içinde ne olabilir ki...?>"
+    },
+    {
+      "id": 4,
+      "model": "이상",
+      "content": "Hakikaten... Sanki her bir yaşam, tek bir satırı dahi eksiltilmeden sayfalara nakşedilmiş gibi bir kalınlık."
+    },
+    {
+      "id": 5,
+      "content": "Ağır kapağı kaldırdım ve tam ilk sayfaya doğru çevirmeye başlamıştım ki—"
+    },
+    {
+      "id": 6,
+      "place": -1,
+      "model": "단테",
+      "content": "<...!>"
+    },
+    {
+      "id": 7,
+      "content": "Ellerimdeki kitap, sanki hiç var olmamış gibi bir anda kayboldu."
+    },
+    {
+      "id": 8,
+      "content": "Ve ardından—"
+    },
+    {
+      "id": 9,
+      "place": "Tarih Katı, Kütüphane",
+      "model": "료슈9장이후담배",
+      "content": "... Tsk."
+    },
+    {
+      "id": 10,
+      "content": "—başıma doğru hızla fırlayan siyah bir mızrak ucu. Ryōshū onu kıl payı bir farkla savuşturdu..."
+    },
+    {
+      "id": 11,
+      "content": "Aynı anda Outis bize doğru uçan iki mızrak ucunu daha saptırdı ve ardından hızla bana döndü."
+    },
+    {
+      "id": 12,
+      "model": "오티스",
+      "content": "Baş Yönetici! Bir yaranız yok ya?!"
+    },
+    {
+      "id": 13,
+      "model": "단테",
+      "content": "<Evet... sadece omzumu sıyırdı.>"
+    },
+    {
+      "id": 14,
+      "content": "Ama neden—"
+    },
+    {
+      "id": 15,
+      "model": "파우스트",
+      "content": "Dante. Bu durumdaki sayısız tutarsızlığın kafanızı karıştırması anlaşılabilir. Ancak şimdilik önümüzdeki senaryoya odaklanmalıyız."
+    },
+    {
+      "id": 16,
+      "model": "단테",
+      "content": "<... Haklısın.>"
+    },
+    {
+      "id": 17,
+      "model": "오스카",
+      "content": "Yerinde bir karar."
+    },
+    {
+      "id": 18,
+      "model": "료슈9장이후담배",
+      "content": "Doğrudan S.K.'ye mi?"
+    },
+    {
+      "id": 19,
+      "model": "오스카",
+      "content": "\"S.K.\" mı? Liderinizin adı bu mu?"
+    },
+    {
+      "id": 20,
+      "model": "오스카",
+      "content": "Her halükârda... evet, öyle yapıyordum. Tecrübelerime dayanarak, önce lideri indirmenin buradan sağ çıkabilmek için en iyi şansımız olduğunu düşünmüştüm. Yazık oldu."
+    },
+    {
+      "id": 21,
+      "content": "Tekrar baktığımda adam çoktan yoldaşlarının yanına dönmüş, mızrağının ucundaki kanımı umursamazca silkeliyordu."
+    },
+    {
+      "id": 22,
+      "model": "오스카",
+      "content": "Pamela. Pameli. İlk planımıza göre ilerliyoruz."
+    },
+    {
+      "id": 23,
+      "model": "파멜라",
+      "content": "Sen \"ideallerini\" gerçekleştireceksin diye hepimiz ölemeyiz."
+    },
+    {
+      "id": 24,
+      "model": "파멜리",
+      "content": "Aşağıda da sana söylendiği gibi: yolumuza çıkarsan seni bizzat biz deşeriz."
+    },
+    {
+      "id": 25,
+      "model": "필립",
+      "content": "......."
+    },
+    {
+      "id": 26,
+      "model": "싱클레어",
+      "content": "Ha...? Yönetici, az önce kaçan adam değil mi bu...?"
+    },
+    {
+      "id": 27,
+      "model": "로쟈",
+      "content": "Ne oluyor be...? Diğer ikisi onun kıçını kurtarmak için o kadar uğraştıktan sonra, paşamız koşa koşa geri mi geliyor? Ne diye?"
+    },
+    {
+      "id": 28,
+      "model": "히스클리프",
+      "content": "İntikam içindir elbet, görmüyor musun? Şu tipe bak. Tepesi attı mı gözü hiçbir şeyi görmeden dalan heriflerden biri işte."
+    },
+    {
+      "id": 29,
+      "model": "필립",
+      "content": "... Khh..."
+    },
+    {
+      "id": 30,
+      "content": "İki taraf da olduğu yerde donakalmıştı; aramızdaki gerilim kopma noktasındaydı, herkes ilk kimin hamle yapacağını bekliyordu."
+    },
+    {
+      "id": 31,
+      "model": "오스카",
+      "content": "Nasıl olsa birazdan birbirimizin boğazına yapışacağız..."
+    },
+    {
+      "id": 32,
+      "model": "오스카",
+      "content": "O yüzden ondan önce, şu merakımı gider."
+    },
+    {
+      "id": 33,
+      "content": "Bana mızrak fırlatmaya çalışan yaşlı Fixer bir adım öne çıktı."
+    },
+    {
+      "id": 34,
+      "model": "오스카",
+      "content": "Onun kitabı nasıldı?"
+    },
+    {
+      "id": 35,
+      "model": "단테",
+      "content": "<Onun kitabı mı...?>"
+    },
+    {
+      "id": 36,
+      "content": "Nasıl karşılık vereceğimi bilemedim. Kafamda kelimeleri tartıp duraksadığım sırada..."
+    },
+    {
+      "id": 37,
+      "content": "Yi Sang öne çıktı ve soruyu sakin bir sesle yanıtladı."
+    },
+    {
+      "id": 38,
+      "model": "이상",
+      "content": "... Oldukça kalın bir ciltti."
+    },
+    {
+      "id": 39,
+      "model": "오스카",
+      "content": "......."
+    },
+    {
+      "id": 40,
+      "model": "오스카",
+      "content": "... Duymam gereken tek şey buydu."
+    }
+  ]
+}

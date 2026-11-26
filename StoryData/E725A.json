@@ -1,0 +1,344 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Erimiş Kezhan Odası",
+      "model": "오티스",
+      "content": "Sanırım şimdilik güvendeyiz..."
+    },
+    {
+      "id": 1,
+      "model": "단테",
+      "content": "<İçimden bir ses bizimle tam güçle savaşmadıklarını söylüyor... En azından onları bozguna uğrattık, umarım bunun bir anlamı vardır...>"
+    },
+    {
+      "id": 2,
+      "model": "단테",
+      "content": "<Ah! Don Quixote nereye gitti?!>"
+    },
+    {
+      "id": 3,
+      "model": "돈키호테",
+      "content": "İşitin! Zira buradayım!"
+    },
+    {
+      "id": 4,
+      "content": "Don Quixote dışarıdaki koridordan hızla odama daldı."
+    },
+    {
+      "id": 5,
+      "model": "돈키호테",
+      "content": "Diğer Sinner'ların da bizim gibi saldırıya uğrayıp uğramadığını gözetlemeye gitmiştim... hakikaten onlar da hedef alınmış."
+    },
+    {
+      "id": 6,
+      "model": "돈키호테",
+      "content": "Çoğu o alçaklara karşı kendilerini pekâlâ savundu ve tez zamanda burada olacaklardır. Lakin..."
+    },
+    {
+      "id": 7,
+      "model": "그레고르",
+      "content": "... Herkes sağ kalamadı, ha."
+    },
+    {
+      "id": 8,
+      "model": "돈키호테",
+      "content": "Mm... genç Sinclair ile Yi Sang ayağa kalkıp savaşmış gibi görünseler de düşmanlarımızca gafil avlanmışlar; muhtemelen birbirlerinin ayağına takıldıktan hemen sonra can vermişler..."
+    },
+    {
+      "id": 9,
+      "model": "오티스",
+      "content": "Ne utanç verici..."
+    },
+    {
+      "id": 10,
+      "model": "돈키호테",
+      "content": "Ve genç Heathcliff, o..."
+    },
+    {
+      "id": 11,
+      "model": "그레고르",
+      "content": "O eleman bizim kalabalık dövüşü uzmanımız değil miydi...? Onu nasıl haklamışlar ki?"
+    },
+    {
+      "id": 12,
+      "model": "히스클리프",
+      "content": "Beni 'hakladıkları' falan yok, ahbap. Turp gibiyim."
+    },
+    {
+      "id": 13,
+      "model": "단테",
+      "content": "<Heathcliff...!>"
+    },
+    {
+      "id": 14,
+      "model": "돈키호테",
+      "content": "Hı? H-hımm?"
+    },
+    {
+      "id": 15,
+      "model": "히스클리프",
+      "content": "Ne diye öyle şaşakaldın, kızım?"
+    },
+    {
+      "id": 16,
+      "model": "돈키호테",
+      "content": "Genç Heathcliff'in başının arkasına bir kılıç saplandığını hatırlarım... Yoksa onun için saati çoktan çevirdin mi, Yönetici Hazretleri?"
+    },
+    {
+      "id": 17,
+      "model": "단테",
+      "content": "<Hayır...? En azından henüz değil.>"
+    },
+    {
+      "id": 18,
+      "model": "히스클리프",
+      "content": "……."
+    },
+    {
+      "id": 19,
+      "model": "히스클리프",
+      "content": "Vay anasını, demek başımın arkasındaki şu tuhaf kaşıntı bu yüz—"
+    },
+    {
+      "id": 20,
+      "content": "Heathcliff elini uzatıp başının arkasını kaşımaya çalıştı, ardından cümlesinin ortasında yere yığıldı."
+    },
+    {
+      "id": 21,
+      "content": "... Heathcliff artık nefes almıyor. Ölmüş. Kafasında bir delikle ta buraya kadar nasıl yürüyebildi ki...?"
+    },
+    {
+      "id": 22,
+      "model": "돈키호테",
+      "content": "Genç Heathclifffffff!!!!!"
+    },
+    {
+      "id": 23,
+      "model": "뫼르소",
+      "content": "Diğer Sinner'lar toplanmaya başlıyor, yönetici."
+    },
+    {
+      "id": 24,
+      "model": "오티스",
+      "content": "... Bu güç ne kadar acınası olursa olsun, şu anda tek bir kişiyi bile gözden çıkaramayız, Baş Yönetici."
+    },
+    {
+      "id": 25,
+      "model": "오티스",
+      "content": "Bir an önce diğerlerine katılıp onlara destek olmalıyız. Lobiden arbede sesleri geliyor."
+    },
+    {
+      "id": 26,
+      "model": "단테",
+      "content": "<... Anlaşıldı.>"
+    },
+    {
+      "id": 27,
+      "content": "Saat her zamanki gibi dönüyor."
+    },
+    {
+      "id": 28,
+      "content": "Bir süre sonra..."
+    },
+    {
+      "id": 29,
+      "place": "Erimiş Kezhan Lobisi",
+      "model": "경도",
+      "content": "Hop, hop. Lütfen bir dakika durun."
+    },
+    {
+      "id": 30,
+      "model": "오티스",
+      "content": "... Sen?!"
+    },
+    {
+      "id": 31,
+      "content": "O da tuhaf bir şekilde erimekte olan lobinin içinde hâlâ bazı insanlar görebiliyorum."
+    },
+    {
+      "id": 32,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Huu..."
+    },
+    {
+      "id": 33,
+      "content": "Aralarında, bambu şapkalı bir figürle çarpışan Jia Xichun'u fark ediyorum."
+    },
+    {
+      "id": 34,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "... Şimdiden saldırıya geçiyorsunuz, ha? Bir Heishou Sürüsü'nü yöneten kodamanın teki ne diye bizim gibi küçük balıkların peşine düşmeye karar verdi?"
+    },
+    {
+      "id": 35,
+      "content": "Ve siyah bambu şapkalı suikastçının arkasında duranlar..."
+    },
+    {
+      "id": 36,
+      "model": "경도",
+      "content": "Kendi güvenliğinizden pek emin bir şekilde izimi sürdüğünüzü görüyorum... ancak efendim çoktan karşı önlemleri hazırladı."
+    },
+    {
+      "id": 37,
+      "content": "Orada, bizi buraya getiren sözde 'işbirlikçimiz' Qingtao ve onu kılıçla tehdit eden Wei duruyordu."
+    },
+    {
+      "id": 38,
+      "model": "오티스",
+      "content": "... Demek bunun arkasında <i>sen</i> vardın."
+    },
+    {
+      "id": 39,
+      "model": "경도",
+      "content": "Ah, sensin."
+    },
+    {
+      "id": 40,
+      "model": "오티스",
+      "content": "Böyle bir şey planladığını sezmiştim... ama bunu başaracak sabrın yokmuş."
+    },
+    {
+      "id": 41,
+      "model": "경도",
+      "content": "Oldukça dikkatlisiniz. Sizi tamamen kendi tarafıma çektiğimi sanmıştım."
+    },
+    {
+      "id": 42,
+      "model": "오티스",
+      "content": "……."
+    },
+    {
+      "id": 43,
+      "model": "경도",
+      "content": "H Şirketi'nde hayatta kalmanın ve zenginliğe ulaşmanın tek bir yolu olduğunu biliyor olmalısınız."
+    },
+    {
+      "id": 44,
+      "model": "경도",
+      "content": "Bir Aile Reisi adayı seç ve ona mutlak bir sadakatle hizmet et. Fakat aklı başında kim genç efendi Baoyu'ya hizmet eder ki? Hiç zorluk görmeden büyümüş, zerre kadar hırsı olmayan birine?"
+    },
+    {
+      "id": 45,
+      "model": "히스클리프",
+      "content": "Kapa şu lanet çeneni, tamam mı?! Ve sen, zengin züppe! Hey! Öylece oturup bu herifin suratına karşı saçmalamasına izin mi vereceksin?!"
+    },
+    {
+      "id": 46,
+      "model": "홍루",
+      "content": "Hım~ Ama hiçbir hırsım olmadığı konusunda haklı!"
+    },
+    {
+      "id": 47,
+      "model": "히스클리프",
+      "content": "Hiç mi özsaygın yok...? Senin neyin <i>var</i> ki zaten?"
+    },
+    {
+      "id": 48,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Tamam... Herkes bir saniye sussun. Sizi kışkırttığı besbelli, ona yüz vermeyi bırakın."
+    },
+    {
+      "id": 49,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Wei, konuş."
+    },
+    {
+      "id": 50,
+      "model": "웨이",
+      "title": "Jia Ailesi",
+      "content": "Bir Heishou Sürüsü'ne hükmedecek gücün olmadığını biliyorum."
+    },
+    {
+      "id": 51,
+      "model": "웨이",
+      "title": "Jia Ailesi",
+      "content": "Öyleyse konuş—hangi efendiye hizmet etmeyi seçtin? Onları kim kontrol ediyor?"
+    },
+    {
+      "id": 52,
+      "model": "경도",
+      "content": "……."
+    },
+    {
+      "id": 53,
+      "teller": "???",
+      "title": "???",
+      "content": "Ah, demek merak ediyorlar."
+    },
+    {
+      "id": 54,
+      "teller": "???",
+      "title": "???",
+      "content": "Kılıcını indir, Zilu."
+    },
+    {
+      "id": 55,
+      "content": "Gölgelerden gelen yabancı bir ses daha."
+    },
+    {
+      "id": 56,
+      "model": "자로",
+      "teller": "???",
+      "title": "???",
+      "content": "... Haah."
+    },
+    {
+      "id": 57,
+      "model": "경도",
+      "content": "Genç efendi...? Bunun akıllıca olduğundan emin misiniz...?"
+    },
+    {
+      "id": 58,
+      "model": "사이화",
+      "teller": "???",
+      "title": "???",
+      "content": "Endişelenme. Nasıl olsa sabah çiğiyle birlikte <i>süpürülüp</i> gitmeleri mukadder."
+    },
+    {
+      "id": 59,
+      "model": "사이화",
+      "teller": "???",
+      "title": "???",
+      "content": "Beni görseler bile kaderlerinin seyri değişmeyecektir."
+    },
+    {
+      "id": 60,
+      "content": "Sesin sahibi çok geçmeden gölgelerden sıyrılıp rahat, kendinden emin adımlarla ışığa doğru yürüyerek kendini gösterir."
+    },
+    {
+      "id": 61,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Ha, ciddi misin? Sen mi?"
+    },
+    {
+      "id": 62,
+      "model": "홍루",
+      "content": "Anlıyorum, sen..."
+    },
+    {
+      "id": 63,
+      "model": "사이화",
+      "teller": "???",
+      "title": "???",
+      "content": "Siz cahilleri yüce adımla şereflendirmeme izin verin."
+    },
+    {
+      "id": 64,
+      "model": "사이화",
+      "title": "Shi Ailesi",
+      "content": "Ben Shi ailesinden Yihua."
+    },
+    {
+      "id": 65,
+      "model": "사이화",
+      "title": "Shi Ailesi",
+      "content": "Beni Aile Reisi tahtının son derece önde gelen bir adayı olarak tanıyor olabilirsiniz."
+    }
+  ]
+}

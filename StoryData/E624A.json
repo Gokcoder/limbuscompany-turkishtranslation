@@ -1,0 +1,335 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "WARP Treni Ekonomi Sınıfı Vagonu",
+      "content": "Vahşi bir çarpışmanın daha ardından göz ucumla bir şey fark ettim."
+    },
+    {
+      "id": 1,
+      "model": "그레고르",
+      "content": "Hımm...? Bu da neyin nesi?"
+    },
+    {
+      "id": 2,
+      "content": "Yük vagonuna bitişik son vagondayken üzerinde T Corp. logosu bulunan o tuhaf kutuyu keşfettik."
+    },
+    {
+      "id": 3,
+      "model": "돈키호테",
+      "content": "Ah, bu T Corp.'un amblemidir!"
+    },
+    {
+      "id": 4,
+      "model": "이상",
+      "content": "Görünüşe göre onu örten duvar, çarpışmamızın şiddetiyle parçalanmış."
+    },
+    {
+      "id": 5,
+      "model": "로쟈",
+      "content": "Şu İcra Kurulu Başkanı herif... Herbert'tı, değil mi? Diğer Wing'lerle ortaklık kurmaktan falan laf arasında bahsetmemiş miydi?"
+    },
+    {
+      "id": 6,
+      "model": "로쟈",
+      "content": "Demek W Corp. ile de iş birliği içindelermiş..."
+    },
+    {
+      "id": 7,
+      "model": "이상",
+      "content": "Bu tür iş birlikleri T Corp. ile sınırlı değildir; bir Wing'in bir başka Wing ile çalışması sıkça rastlanan bir durumdur."
+    },
+    {
+      "id": 8,
+      "model": "이상",
+      "content": "Ancak bizim Limbus Company gibi daha önemsiz, daha az bilinen şirketlerden acil yardım talep etmeleri nadir görülür... Seçimleri oldukça sıra dışı görünüyor."
+    },
+    {
+      "id": 9,
+      "model": "로쟈",
+      "content": "Görünüşe göre W Corp.'un parlak günleri çoktan geride kalmış."
+    },
+    {
+      "id": 10,
+      "model": "로쟈",
+      "content": "Tıpkı dökülüp arkasındakini ortaya çıkaran şu duvar gibi..."
+    },
+    {
+      "id": 11,
+      "model": "로쟈",
+      "content": "... Ah! Dökülmekten bahsetmişken, burası da fena dağılmış, değil mi?"
+    },
+    {
+      "id": 12,
+      "content": "Rodya'nın sanki bir hata yapmış gibi aceleyle konuyu değiştirmesini görmezden gelmek zordu. Ses tonu bile kendini toparlamaya çalışıyormuş gibi değişmişti."
+    },
+    {
+      "id": 13,
+      "model": "뫼르소",
+      "content": "İnsan kalıntılarıyla kaplı çeşitli parçalanmış protez parçaları, bu vagona protez donanımlı birkaç Fixer'ın bindiğini göstermektedir."
+    },
+    {
+      "id": 14,
+      "content": "... Şu an bunu düşünemem. Önce elimizdeki işle ilgilenelim."
+    },
+    {
+      "id": 15,
+      "model": "이스마엘",
+      "content": "Belki bu insanlar, peronda karşılaştığımız o adamla aynı Ofis'tendir. Hatırlıyor musunuz? Bir keşif görevi için T Corp.'a ışınlandığını söylemişti."
+    },
+    {
+      "id": 16,
+      "model": "이스마엘",
+      "content": "Baksanıza, neredeyse hepsi standart protez setleri takmış gibi. Aynı marka, aynı model, her şey aynı."
+    },
+    {
+      "id": 17,
+      "model": "돈키호테",
+      "content": "Hım... Bazı Ofislerin yalnızca protezli Fixer'ları işe aldığına dair makaleler okumuştum sanırım."
+    },
+    {
+      "id": 18,
+      "model": "싱클레어",
+      "content": "Hım...? Bir dakika, o..."
+    },
+    {
+      "id": 19,
+      "content": "Kanlar içindeki vagonda yürürken, birden Sinclair'in korkunç bir şey görmüş gibi sesinin çatladığını duyduk."
+    },
+    {
+      "id": 20,
+      "model": "돈키호테",
+      "content": "Vahlar olsun...! Peronda karşılaştığımız kişi bu...!"
+    },
+    {
+      "id": 21,
+      "model": "오티스",
+      "content": "Bu, bize birdenbire içini dökmeye başlayan o Fixer."
+    },
+    {
+      "id": 22,
+      "model": "그레고르",
+      "content": "Evet, T Corp.'a bir keşif görevine gidip başarısız olduklarından falan bahsetmişti... Bu sözleşme için bir vagon dolusu Fixer mı getirmişler? Keşif seferi derken abartmıyormuş demek."
+    },
+    {
+      "id": 23,
+      "model": "돈키호테",
+      "content": "Etrafa saçılmış bir düzineden fazla kırık kol var... Acaba kırılan kollarını yedek kollarla değiştirerek yiğitçe savaşmış olabilirler mi?"
+    },
+    {
+      "id": 24,
+      "model": "단테",
+      "content": "<Mantıklı... Bu vagondaki tüm o kırık protez kolları ve bacakları açıklıyor.>"
+    },
+    {
+      "id": 25,
+      "model": "오티스",
+      "content": "Baş Yönetici, bu muhtemelen Fixer'lar ile Kan Torbaları arasındaki bir savaşın kalıntısıdır."
+    },
+    {
+      "id": 26,
+      "model": "오티스",
+      "content": "Savaş sırasında buna benzer pek çok vaka vardı. Protez kullananlar, cüzdanları elverdiği sürece bedenlerini gözden çıkarılabilir gördükleri için savaşta parçalanmalarına aldırmazlardı."
+    },
+    {
+      "id": 27,
+      "model": "오티스",
+      "content": "Elbette kendini koruma içgüdüsünün bu denli yoksun olması, onları sık sık erken mezara gönderirdi."
+    },
+    {
+      "id": 28,
+      "model": "단테",
+      "content": "<Hım, belki de öyledir...>"
+    },
+    {
+      "id": 29,
+      "model": "파우스트",
+      "content": "Anlıyorum. Ortada tek bir sahne olmasına rağmen kişinin bakış açısına göre birden fazla yorum yapmak mümkün. İkinizin de görüşlerini aklımda tutacağım."
+    },
+    {
+      "id": 30,
+      "model": "오티스",
+      "content": "Hım, bu güzel bir tutum. Senin gibi bir tutuma sahip çalışanlar genelde savaşın sonunu görürdü."
+    },
+    {
+      "id": 31,
+      "model": "파우스트",
+      "content": "Evet, pekâlâ. Ne mutlu onlara."
+    },
+    {
+      "id": 32,
+      "content": "Faust, Outis'e kendisinden beklenmeyecek kadar ters bir şekilde yanıt verdi. Dalgın ifadesine yorgunluk belirtileri sızmaya başlamıştı."
+    },
+    {
+      "id": 33,
+      "model": "단테",
+      "content": "<İyi misin, Faust...?>"
+    },
+    {
+      "id": 34,
+      "content": "Onda gerçek bir ifade görmek nadirdi... Endişelenmeye başlıyordum."
+    },
+    {
+      "id": 35,
+      "model": "파우스트",
+      "content": "Fiziksel olarak bir zararım yok ama... Hım. Evet, iyiyim."
+    },
+    {
+      "id": 36,
+      "model": "파우스트",
+      "content": "Ancak içinde bulunduğumuz bu durumdan pek hoşnut değilim. Sanki kör bir denizde kaybolmuş ve yapayalnız kalmışım da hiçliğe ağ atıyormuşum gibi hissediyorum."
+    },
+    {
+      "id": 37,
+      "model": "파우스트",
+      "content": "... Normalde bu tür çıkarımlar, eriştiğim bilgilerle birkaç temel çapraz referans kurduktan birkaç saniye sonra tamamlanırdı."
+    },
+    {
+      "id": 38,
+      "content": "Cümlesinin ikinci kısmında sesi öylesine bir fısıltıya dönüşmüştü ki, ne dediğini ben bile zar zor duyabildim."
+    },
+    {
+      "id": 39,
+      "model": "이스마엘",
+      "content": "Ah, ne demek istediğini biliyorum."
+    },
+    {
+      "id": 40,
+      "model": "이스마엘",
+      "content": "Tamamen kaybolmuş gibi hissetmek; o kapkara, dalgasız Göl'ün üzerine, içlerinden birinin yiyebileceğimiz bir şey çıkarması umuduyla umutsuzca ve takıntılı bir şekilde art arda ağ atmak..."
+    },
+    {
+      "id": 41,
+      "model": "이스마엘",
+      "content": "Nerede olduğumuzu bilmenin yolu yok, o camsı su yüzeyinin altında yiyecek bir şey olup olmadığını bilmenin yolu yok... Denize düşüp yılana sarılmak gibi, anlarsın ya?"
+    },
+    {
+      "id": 42,
+      "model": "이상",
+      "content": "İçine saplandığım bu his seninkinden pek farklı değil; gözlerime vuran ışıltının yansıması ve koku alma duyumun ucunda asılı duran kan kokusu önümdeki yola dair bana hiçbir şey söylemediğinden, görünmez bir mezarın üzerine sırtüstü uzanmışım gibi."
+    },
+    {
+      "id": 43,
+      "content": "Görünüşe göre Ishmael ve Yi Sang cümlesinin ilk kısmını duymuş olacaklar ki, yanına yürüyüp birkaç teselli sözü paylaştılar."
+    },
+    {
+      "id": 44,
+      "model": "이스마엘",
+      "content": "Bu arada... Senin daha önce hiç böyle konuştuğunu hatırlamıyorum, Faust."
+    },
+    {
+      "id": 45,
+      "model": "이스마엘",
+      "content": "Nedir bilmem ama bugün sende... farklı bir şey var gibi?"
+    },
+    {
+      "id": 46,
+      "model": "파우스트",
+      "content": "O şey..."
+    },
+    {
+      "id": 47,
+      "model": "이스마엘",
+      "content": "Ah, yani bundan şikayetçi değilim. Aslında daha yumuşak bir yanının da olduğunu öğrenmek beni sevindirdi."
+    },
+    {
+      "id": 48,
+      "model": "이상",
+      "content": "Bu daha önce görülmemiş yanın... alışılmadık ama oldukça taze."
+    },
+    {
+      "id": 49,
+      "model": "파우스트",
+      "content": "... Öyle mi."
+    },
+    {
+      "id": 50,
+      "content": "Faust'un yanıtı kısa ve keskindi. Gözlerini kapattı."
+    },
+    {
+      "id": 51,
+      "model": "뫼르소",
+      "content": "Perondaki broşürde yer alan bilgilere göre, bu trenin on iki yolcu vagonu ve bir yük vagonundan oluşması muhtemeldir."
+    },
+    {
+      "id": 52,
+      "model": "뫼르소",
+      "content": "Şu anda on birinci vagonda olduğumuza göre, Mephistopheles'in sabitlendiği yük vagonuyla aramızda yalnızca tek bir vagon kalıyor."
+    },
+    {
+      "id": 53,
+      "model": "단테",
+      "content": "<Bu da demek oluyor ki...>"
+    },
+    {
+      "id": 54,
+      "model": "뫼르소",
+      "content": "Bu da, yakında bu trendeki Kan Torbalarının yaratılmasından sorumlu olan Kan İblisi ile karşılaşma ihtimalimizin yüksek olduğu anlamına geliyor."
+    },
+    {
+      "id": 55,
+      "content": "Hemen şu kapının ardında..."
+    },
+    {
+      "id": 56,
+      "model": "히스클리프",
+      "content": "Eh, bu tarz yemlerin lideri ne kadar etkileyici olabilir ki?"
+    },
+    {
+      "id": 57,
+      "model": "뫼르소",
+      "content": "Daha farklı ve daha doğru bir yorumla, yendiğimiz Kan Torbaları kadar büyük bir güce komuta edebilen bir varlığın yüksek riskli bir tehdit olarak değerlendirilmesi gerekir."
+    },
+    {
+      "id": 58,
+      "model": "파우스트",
+      "content": "Yaygın olarak bilinmese de, Kan İblisi Avcıları adı verilen ve... evet, Kan İblisi avlamada uzmanlaşmış bir Fixer alt kategorisi vardır."
+    },
+    {
+      "id": 59,
+      "model": "파우스트",
+      "content": "Bu bilginin doğru olduğu varsayılırsa, Kan İblislerinin yenmek için belirli bir uzmanlık gerektiren zorlu düşmanlar olduğu sonucuna varılabilir."
+    },
+    {
+      "id": 60,
+      "model": "홍루",
+      "content": "Şimdi düşününce... Eğer Kan Torbaları, Kan İblislerinin akılsız köleleri gibiyse, o zaman bir nevi ordu sayılırlar, değil mi?"
+    },
+    {
+      "id": 61,
+      "model": "오티스",
+      "content": "Moral bozukluğu ya da firar endişesi duymadan kendi gücünü yaratabilen kudretli bir varlık... Savaş zamanı olsun ya da olmasın, her zaman çetin birer düşman olacaklardır."
+    },
+    {
+      "id": 62,
+      "content": "Sinners kendi aralarında çeşitli fikir alışverişlerinde bulunuyor. Olası stratejiler, Kan İblisi'nin gücüne dair tahminler..."
+    },
+    {
+      "id": 63,
+      "content": "Ve birdenbire..."
+    },
+    {
+      "id": 64,
+      "model": "돈키호테",
+      "content": "Lanet olsun bu kararsız atalete!! Görevimiz bu trene böylesi acı ve sefalet getiren o alçağı alt etmek değil midir?! Belki de biz burada konuşurken masumların can kanını kurutuyordur!"
+    },
+    {
+      "id": 65,
+      "model": "돈키호테",
+      "content": "Güçlü ya da zayıf, umurumda değil! Onurum üzerine yemin ederim ki bu düşmanı yere sereceğim ve adalet elimin onun kaderine hükmetmesini sağlayacağım! Haydi, tez davranalım!"
+    },
+    {
+      "id": 66,
+      "content": "Don Quixote'un ani patlaması, uğultuyu anında kesti."
+    },
+    {
+      "id": 67,
+      "model": "단테",
+      "content": "<... Haksız değil. Üstelik Kan İblisi'ni halletmek sözleşmemizi tamamlamanın anahtarı.>"
+    },
+    {
+      "id": 68,
+      "content": "Bununla birlikte, bu trenin son vagonuna açılan kapıyı açtım."
+    }
+  ]
+}

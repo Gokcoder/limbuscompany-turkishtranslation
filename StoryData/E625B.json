@@ -1,0 +1,550 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "WARP Treni Ekonomi Sınıfı Kabini",
+      "model": "단테",
+      "content": "<Bu oda...>"
+    },
+    {
+      "id": 1,
+      "model": "카세티",
+      "teller": "???",
+      "title": "???",
+      "content": "Yüzünüzdeki o ifade de... neyin nesi?"
+    },
+    {
+      "id": 2,
+      "model": "카세티",
+      "teller": "???",
+      "title": "???",
+      "content": "Prens'in huzurunda duruyorsunuz. Tebessümleriniz nerede?"
+    },
+    {
+      "id": 3,
+      "model": "파우스트",
+      "content": "Bu salgına yol açan Kan İblisi... o olmalı. Hedefimiz o."
+    },
+    {
+      "id": 4,
+      "model": "카세티",
+      "teller": "???",
+      "title": "???",
+      "content": "Diz çökün ve asaletin önünde yerlere kapanın!"
+    },
+    {
+      "id": 5,
+      "model": "그레고르",
+      "content": "... Sen kim oluyorsun da böyle taleplerde bulunuyorsun?"
+    },
+    {
+      "id": 6,
+      "model": "카세티",
+      "teller": "???",
+      "title": "???",
+      "content": "Bunu size yalnızca bir kez lütfedeceğim, o yüzden iyi dinleyin."
+    },
+    {
+      "id": 7,
+      "model": "카세티",
+      "teller": "Cassetti",
+      "title": "Kan İblisi",
+      "content": "Bana Ailesi'nden kaçıp sığınmış Altıncı Soydaş, Prens Cassetti ve üzerinizde hüküm sürecek meşru prens diye hitap edebilirsiniz!"
+    },
+    {
+      "id": 8,
+      "model": "돈키호테",
+      "content": "Bu gemiye böylesi bir yıkım ve katliam getiren... o alçak sen misin?"
+    },
+    {
+      "id": 9,
+      "model": "카세티",
+      "teller": "Cassetti",
+      "title": "Kan İblisi",
+      "content": "Prensinizin huzurunda pek de geveze ve küstahsınız. Yine de bu hoş doyumluluk beni oldukça cömert bir ruh hâline soktu."
+    },
+    {
+      "id": 10,
+      "model": "카세티",
+      "teller": "Cassetti",
+      "title": "Kan İblisi",
+      "content": "Buraya gelirken yolculuğunuzda görmüş olmalısınız... burası en görkemli ziyafet için hazırlanmış bir şölen salonudur."
+    },
+    {
+      "id": 11,
+      "model": "카세티",
+      "teller": "Cassetti",
+      "title": "Kan İblisi",
+      "content": "Ne kadar çok Kan Torbası yaratırsam yaratayım, ne kadarını yutarsam yutayım... insanların ardı arkası kesilmiyor! Ben sadece ağzıma kendi elleriyle atılanların tadını çıkarıyorum!"
+    },
+    {
+      "id": 12,
+      "model": "이상",
+      "content": "... Eğlence maksadıyla bir maske takıyor."
+    },
+    {
+      "id": 13,
+      "model": "오티스",
+      "content": "Eğer gerçekten nezaket kuralları gereği selamlaşacaksak, şu maskeyi çıkarsana. Yoksa temel görgü kurallarından bihaber misin?"
+    },
+    {
+      "id": 14,
+      "model": "카세티",
+      "teller": "Cassetti",
+      "title": "Kan İblisi",
+      "content": "Ah, bu... bu maske!"
+    },
+    {
+      "id": 15,
+      "model": "카세티",
+      "teller": "Cassetti",
+      "title": "Kan İblisi",
+      "content": "Çıkmıyor. Çıkaramıyorum. Çıkarmamalıyım! Maske olmadan Prens de olmaz!"
+    },
+    {
+      "id": 16,
+      "model": "카세티",
+      "teller": "Cassetti",
+      "title": "Kan İblisi",
+      "content": "Maskenin ardında o kadar, o kadar çirkiniz ki; ne kadar iğrenç bir hâle geldiğimizi gizlemeye karar verdik. Ama kanınızı kana kana içtiğimde, her şey eskisi gibi olacak. Ancak o zaman maskemi çıkarabilirim..."
+    },
+    {
+      "id": 17,
+      "model": "료슈",
+      "content": "O maskeyi yüzüne kim dikti? Fena iş çıkarmamış."
+    },
+    {
+      "id": 18,
+      "model": "카세티",
+      "teller": "Cassetti",
+      "title": "Kan İblisi",
+      "content": "Elbette mükemmel! Ha ha! Çünkü bu maske, adını anmaya bile cesaret edemediğim o yüce ve seçkin Berber'den başkası tarafından yapılmadı! Ama... ama çok acıyor...!"
+    },
+    {
+      "id": 19,
+      "model": "카세티",
+      "teller": "Cassetti",
+      "title": "Kan İblisi",
+      "content": "Hayır, hayır! Gülümsüyorum! Bakın, bakın ne kadar da içten gülümsüyor ve kahkaha atıyorum! HAHAHA! HA! HAAA... EVET, BEN PRENSİM, BEN BUYUM!"
+    },
+    {
+      "id": 20,
+      "model": "히스클리프",
+      "content": "Zırdelinin teki bu, değil mi?"
+    },
+    {
+      "id": 21,
+      "model": "히스클리프",
+      "content": "Pekâlâ, kıkırdaman bitti mi o zaman? Hayatının dayağını yemeye hazırlan."
+    },
+    {
+      "id": 22,
+      "model": "카세티",
+      "teller": "Cassetti",
+      "title": "Kan İblisi",
+      "content": "Ben... ben senin ve arkadaşların gibi şeylerden hoşlanıyorum."
+    },
+    {
+      "id": 23,
+      "model": "카세티",
+      "teller": "Cassetti",
+      "title": "Kan İblisi",
+      "content": "Canınız için yerde ağlayıp zırlayarak, yerlere kapanıp sızlanarak yalvarmayın..."
+    },
+    {
+      "id": 24,
+      "model": "카세티",
+      "teller": "Cassetti",
+      "title": "Kan İblisi",
+      "content": "Onun yerine üzerime atılın, ha?! O saldırganlık, o kaynayan kan, ah, bu hararete bayılıyorum!"
+    },
+    {
+      "id": 25,
+      "model": "히스클리프",
+      "content": "Aptal mısın nesin? Etrafına bak. Biz on üç kişiyiz, sen ise tek başınasın."
+    },
+    {
+      "id": 26,
+      "model": "파우스트",
+      "content": "Gardını indirme, Heathcliff. Bu varlık, bu trendeki sayısız yolcuyu kendi Kan Torbalarına dönüştürmeyi başardı."
+    },
+    {
+      "id": 27,
+      "model": "히스클리프",
+      "content": "Gardımı indirdiğim falan yok. Ama... sayısını bile tutamayacağımız kadar çok Kan Torbasını ezip geçmedik mi?"
+    },
+    {
+      "id": 28,
+      "model": "카세티",
+      "teller": "Cassetti",
+      "title": "Kan İblisi",
+      "content": "Sayısını bile tutamamak mı...? Ah hayır, hayır... ama sayı çok önemlidir! Ziyaretçilerimizin sayısını tutmam gerek! Ah evet, elbette! En sevgili ziyaretçilerimizin sayısını tutmayı unutmam! Evet efendim, kesinlikle!"
+    },
+    {
+      "id": 29,
+      "model": "카세티",
+      "teller": "Cassetti",
+      "title": "Kan İblisi",
+      "content": "Ne kadar güçlü olduğum hakkında hiçbir fikriniz yok. Ve bu filizlenen krallığın tahtını size bırakmayacağım!"
+    },
+    {
+      "id": 30,
+      "model": "카세티",
+      "teller": "Cassetti",
+      "title": "Kan İblisi",
+      "content": "Tek yapmam gereken burada oturup hiçbir şey yapmamak ve Kan Torbaları kendiliğinden huzuruma çıkıyor! Dışarıda bunun gibi bir cennet yok... burayı yaratmak için neler yaptığımı bilemezsiniz!"
+    },
+    {
+      "id": 31,
+      "model": "카세티",
+      "teller": "Cassetti",
+      "title": "Kan İblisi",
+      "content": "Ahh, atalarım burada olup eserime şahitlik edebilselerdi ne kadar da sevinirlerdi! Bu bereket pınarı... bu haz... ah, bu özgürlük...!"
+    },
+    {
+      "id": 32,
+      "model": "카세티",
+      "teller": "Cassetti",
+      "title": "Kan İblisi",
+      "content": "Ama bu krallık benim! Onu ben yaptım! Kimseye vermeyeceğim, asla!"
+    },
+    {
+      "id": 33,
+      "model": "파우스트",
+      "content": "Bu oldukça ilginç."
+    },
+    {
+      "id": 34,
+      "model": "파우스트",
+      "content": "Görünüşe göre bu Kan İblisi bu vagondan yalnızca nadir durumlarda ayrılıyor..."
+    },
+    {
+      "id": 35,
+      "model": "파우스트",
+      "content": "... Yine de şu ana kadar ziyaret ettiğimiz her vagonda onun sinsi etkisinin izlerini gördük."
+    },
+    {
+      "id": 36,
+      "model": "홍루",
+      "content": "O zaman \\\"Kan Torbalarının kendiliğinden huzuruna çıkması\\\" derken kastettiği şey..."
+    },
+    {
+      "id": 37,
+      "model": "북부대검",
+      "teller": "Sasha",
+      "title": "MultiCrack Ofisi",
+      "content": "BEKLEYİN BİR DAKİKA!"
+    },
+    {
+      "id": 38,
+      "model": "카세티",
+      "teller": "Cassetti",
+      "title": "Kan İblisi",
+      "content": "GYAH!!!"
+    },
+    {
+      "id": 39,
+      "content": "Birisi aniden ve telaşla bu vagona daldı."
+    },
+    {
+      "id": 40,
+      "content": "Önceki vagonlardan birinde karşılaştığımız Fixer, Sasha'ydı."
+    },
+    {
+      "id": 41,
+      "content": "Cassetti bu ani baskın karşısında tahtına siner; yüzündeki dehşet apaçık ortadadır."
+    },
+    {
+      "id": 42,
+      "model": "돈키호테",
+      "content": "Ah, bu sensin! Aman— Görevimizde bize yardımcı olmak için gerçekten buraya kadar mı geldin?!"
+    },
+    {
+      "id": 43,
+      "model": "돈키호테",
+      "content": "Bak! Bu trende yaşanan trajedilerin sorumlusu olan Kan İblisi işte şu alçaktır!"
+    },
+    {
+      "id": 44,
+      "model": "돈키호테",
+      "content": "Şu sefili katletmemize yardım et ve şu ana kadar koruduğun yolcuları sonunda bu trenden sağ salim çıkar!"
+    },
+    {
+      "id": 45,
+      "model": "파우스트",
+      "content": "Kan İblisleri..."
+    },
+    {
+      "id": 46,
+      "model": "파우스트",
+      "content": "... Ya gemide hâlâ mantıklı düşünebilen birden fazla Kan İblisi varsa...?"
+    },
+    {
+      "id": 47,
+      "model": "북부대검",
+      "teller": "Sasha",
+      "title": "MultiCrack Ofisi",
+      "content": "Vay canına, gerçekten ta buraya kadar gelebildiniz mi? Demek ki Wing'ler sözleşmeleri öyle önüne gelene vermiyormuş."
+    },
+    {
+      "id": 48,
+      "model": "북부대검",
+      "teller": "Sasha",
+      "title": "MultiCrack Ofisi",
+      "content": "Ben... ben de eskiden canımı dişime takıp savaşırdım. Ayakta kalan son kişi olana kadar..."
+    },
+    {
+      "id": 49,
+      "model": "로쟈",
+      "content": "Neden bahsediyor bu?"
+    },
+    {
+      "id": 50,
+      "model": "북부대검",
+      "teller": "Sasha",
+      "title": "MultiCrack Ofisi",
+      "content": "Ama bunun sonunda elime ne geçti? Tek başıma kaldım, dört kolumdan üçü vücudumdan koparılmıştı."
+    },
+    {
+      "id": 51,
+      "model": "북부대검",
+      "teller": "Sasha",
+      "title": "MultiCrack Ofisi",
+      "content": "Gerçekten ama gerçekten boku yediğinde hayata bakış açının nasıl tamamen değişebilmesi ne komik. Sanırım son düşüncelerim şunlardı..."
+    },
+    {
+      "id": 52,
+      "model": "북부대검",
+      "teller": "Sasha",
+      "title": "MultiCrack Ofisi",
+      "content": "\\\"Dostum... ben... ölmek istemiyorum...\\\""
+    },
+    {
+      "id": 53,
+      "model": "단테",
+      "content": "<…….>"
+    },
+    {
+      "id": 54,
+      "model": "북부대검",
+      "teller": "Sasha",
+      "title": "MultiCrack Ofisi",
+      "content": "Ben de dizlerimin üstüne çöküp yalvardım. Ona dedim ki..."
+    },
+    {
+      "id": 55,
+      "model": "파우스트",
+      "content": "Don Quixote, dikkat et!"
+    },
+    {
+      "id": 56,
+      "model": "북부대검",
+      "teller": "Sasha",
+      "title": "MultiCrack Ofisi",
+      "content": "... Yaşamak için her şeyi yaparım!"
+    },
+    {
+      "id": 57,
+      "content": "Faust'un telaşlı haykırışı henüz dinmemişken, kan hızla Sasha'nın etrafında bir zırh gibi kristalleşti ve Sasha büyük kılıcını Sinner'lara doğru savurdu."
+    },
+    {
+      "id": 58,
+      "model": "히스클리프",
+      "content": "... Ah!"
+    },
+    {
+      "id": 59,
+      "model": "카세티",
+      "teller": "Cassetti",
+      "title": "Kan İblisi",
+      "content": "Ne..."
+    },
+    {
+      "id": 60,
+      "model": "카세티",
+      "teller": "Cassetti",
+      "title": "Kan İblisi",
+      "content": "... Sana ne demiştim?! İçeri böyle dalmadan önce bana haber vermeni emretmiştim!"
+    },
+    {
+      "id": 61,
+      "model": "카세티",
+      "teller": "Cassetti",
+      "title": "Kan İblisi",
+      "content": "O aptal kollarının ne kadar gürültülü olduğunu bilmiyor musun? Aile beni almaya geldi sandım!"
+    },
+    {
+      "id": 62,
+      "model": "북부대검혈귀",
+      "teller": "Sasha",
+      "title": "Kan İblisi",
+      "content": "Özür dilerim, Lord Cassetti."
+    },
+    {
+      "id": 63,
+      "model": "카세티",
+      "teller": "Cassetti",
+      "title": "Kan İblisi",
+      "content": "Ah... kurmayı planladığım krallık için kaçışımdan bu yana yarattığım ilk Soydaş'ımı size takdim etmeme izin verin."
+    },
+    {
+      "id": 64,
+      "model": "카세티",
+      "teller": "Cassetti",
+      "title": "Kan İblisi",
+      "content": "Benim Soydaş'ım, benim sadık silahtarım... kendi hanedanlığımı, kendi Ailemi kurarken yanımda olacak kişi..."
+    },
+    {
+      "id": 65,
+      "model": "북부대검혈귀",
+      "teller": "Sasha",
+      "title": "Kan İblisi",
+      "content": "Lord Cassetti, emrettiğiniz gibi bu vagona göndermek için aralarından en güçlülerini seçmeyi amaçlamıştım ama... benim vagonumdaki insanların hepsi zayıftı. Bu yüzden huzurunuza birinci sınıf vagondan bu grubu getiriyorum."
+    },
+    {
+      "id": 66,
+      "model": "파우스트",
+      "content": "Soydaş..."
+    },
+    {
+      "id": 67,
+      "model": "파우스트",
+      "content": "Bir \\\"Soydaş\\\"ın tam olarak ne olduğunun farkında mısın bari?"
+    },
+    {
+      "id": 68,
+      "model": "북부대검혈귀",
+      "teller": "Sasha",
+      "title": "Kan İblisi",
+      "content": "Yok, ama sana şunu söyleyebilirim."
+    },
+    {
+      "id": 69,
+      "model": "북부대검혈귀",
+      "teller": "Sasha",
+      "title": "Kan İblisi",
+      "content": "Lordumun kanını damarlarıma kabul ettiğimde... yeniden doğmuş gibi hissettim. "
+    },
+    {
+      "id": 70,
+      "model": "파우스트",
+      "content": "Anlıyorum. Bir Kan İblisi'nin Soydaş'ı, Distortion'lar veya Abnormality'ler tarafından yaratılan alt varlıklar kavramına benzer şekilde, Kan İblisi'nin bir alt varlığı gibidir."
+    },
+    {
+      "id": 71,
+      "model": "파우스트",
+      "content": "Bilgi eksikliğine rağmen bu teklifi kabul etmene neden olan şey çaresizlik olmalı."
+    },
+    {
+      "id": 72,
+      "model": "북부대검혈귀",
+      "teller": "Sasha",
+      "title": "Kan İblisi",
+      "content": "Belki. Soydaş olmadan önce aklımdan geçen şey... muhtemelen buydu."
+    },
+    {
+      "id": 73,
+      "model": "돈키호테",
+      "content": "Demek bunca zamandır... bu alçakla iş birliği içindeydin? Onun uşağı olarak?"
+    },
+    {
+      "id": 74,
+      "model": "돈키호테",
+      "content": "Hatta gözlerimizin sana ilk iliştiği o anda bile mi...?"
+    },
+    {
+      "id": 75,
+      "model": "북부대검혈귀",
+      "teller": "Sasha",
+      "title": "Kan İblisi",
+      "content": "Hanımefendi, aranızdan biri bana \\\"kırmızı gözler\\\" hakkında bir şey sorduğunda ne kadar paniklediğimi tahmin bile edemezsiniz. Gerçi benden şüphelenseydiniz bile fark etmezdi, çünkü benimkiler sadece protez."
+    },
+    {
+      "id": 76,
+      "model": "돈키호테",
+      "content": "O-o zaman... koruman altındaki yolcular..."
+    },
+    {
+      "id": 77,
+      "model": "카세티",
+      "teller": "Cassetti",
+      "title": "Kan İblisi",
+      "content": "Sana sayının önemli olduğunu... söylememiş miydim?"
+    },
+    {
+      "id": 78,
+      "model": "카세티",
+      "teller": "Cassetti",
+      "title": "Kan İblisi",
+      "content": "Kafile ne kadar uzun olursa... o kadar iyidir."
+    },
+    {
+      "id": 79,
+      "teller": "Kan Torbaları",
+      "title": "Kan Torbası",
+      "content": "Ksshhh..."
+    },
+    {
+      "id": 80,
+      "content": "Sasha'nın arkasından düzinelerce Kan Torbası sendeleyerek odaya girmeye başladı.\\n... Aralarından daha küçük olan biri gözüme çarptı."
+    },
+    {
+      "id": 81,
+      "content": "... Aklım hemen Don Quixote'nin ceketinin eteklerine tutunan o çocuğa gitti."
+    },
+    {
+      "id": 82,
+      "model": "단테",
+      "content": "<…….>"
+    },
+    {
+      "id": 83,
+      "content": "Sasha'nın bir Kan İblisi olduğunu anladığımız an yolcuların öldüğünü biliyordum. Ama... bu manzarayı görmekten kurtulacağımızı ummuştum."
+    },
+    {
+      "id": 84,
+      "model": "돈키호테",
+      "content": "……."
+    },
+    {
+      "id": 85,
+      "model": "돈키호테",
+      "content": "Orada... bir çocuk vardı..."
+    },
+    {
+      "id": 86,
+      "model": "북부대검혈귀",
+      "teller": "Sasha",
+      "title": "Kan İblisi",
+      "content": "Evet. Küçük velet büyüyebilirse Fixer olmak istiyormuş."
+    },
+    {
+      "id": 87,
+      "model": "북부대검혈귀",
+      "teller": "Sasha",
+      "title": "Kan İblisi",
+      "content": "Neyse ki büyümeyecek. Bir Kan Torbası olarak \\\"yaşamanın\\\", Fixer hayatı denen o angaryadan çok daha iyi olduğunu bizzat tecrübeyle söyleyebilirim. İnan bana, biliyorum."
+    },
+    {
+      "id": 88,
+      "model": "돈키호테",
+      "content": "... O iğrenç dilini tut."
+    },
+    {
+      "id": 89,
+      "model": "북부대검혈귀",
+      "teller": "Sasha",
+      "title": "Kan İblisi",
+      "content": "Ünlü ve saygın bir Fixer olmayı hayal etmek mi? Bir adalet savunucusu olmayı mı? Hepsi her zaman acı bir hayal kırıklığıyla ya da çok, çok erken bir mezarla sonuçlanan aptalca birer ham hayalden ibaret."
+    },
+    {
+      "id": 90,
+      "model": "돈키호테",
+      "content": "Sus... SUS!"
+    },
+    {
+      "id": 91,
+      "content": "Don Quixote, Sasha'nın cümlesini bitirmesine fırsat bile vermedi; mızrağını çekmiş hâlde tüm hızıyla üzerine atılmıştı bile."
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "dataList": [
+    {
+      "id": "announcer_cheer_50_1",
+      "dlg": "Burası kimsenin olmadığı bir diyar. Sessizliğin yeri. Burayı ziyaret eden ve burada kalan çoğu çalışan aklını yitirir ve hiçliği kucaklar. Biriyle düzgün bir sohbet etmeyeli uzun zaman olmuştu."
+    },
+    {
+      "id": "announcer_cheer_50_2",
+      "dlg": "Sayısız yıldır onların tabutlarını koruyor, öbür dünyaya göçme ayrıcalığına bile sahip olmayanlar için kutsama törenleri düzenliyorum. Burada yaptığım birkaç şeyden biri bu."
+    },
+    {
+      "id": "announcer_specialcheer_50_1",
+      "dlg": "Hala o daracık odaya kilitli, ulaşılmaz bir ideale mi takılıp kaldın? Görüyorum ki bu değişmemiş."
+    },
+    {
+      "id": "announcer_specialcheer_50_2",
+      "dlg": "Yeteneklerinin izin verdiği ölçüde çırpın ve mücadele et. Tüm bu sefaletin içinde umut bulma konusunda büyüleyici bir hünerin var, değil mi?"
+    },
+    {
+      "id": "announcer_enemy_break_50_1",
+      "dlg": "Yeterli zaman verildiğinde, böylesi bir yıkımdan bile yeniden bütünlüğüne kavuşacaktır. Zira Abnormality'lerin doğası budur."
+    },
+    {
+      "id": "announcer_ally_break_50_1",
+      "dlg": "Sınırları çöktü; böylesi bir yıkımdan yola çıkmak tehlikeli olacaktır."
+    },
+    {
+      "id": "announcer_killenemy_50_1",
+      "dlg": "Düşmanlarının işini bitirme coşkusuna kapılıp fazla oyalanma. Amacını gözden kaçırma: Abnormality'ler sömürülmek içindir."
+    },
+    {
+      "id": "announcer_ally_dead_50_1",
+      "dlg": "Bir hayatın erken sonu... bu yerin sayısız mezar taşından bir diğeri olacak."
+    },
+    {
+      "id": "announcer_enemy_adv_50_1",
+      "dlg": "Bu acı döngüsünün asla bitmeyeceğini fark ettikten sonra umutsuzluğa kapılacağın anı sabırsızlıkla bekliyorum. Kaderin kudreti önünde diz çöküp boyun eğdiğini görmek istiyorum. Devam et, yavaşça; umutsuzluğa kapıl ve kaderine yenik düş. En sonuna kadar diren ve nihayetinde... kendini kır."
+    },
+    {
+      "id": "announcer_ally_adv_50_1",
+      "dlg": "Bir mahkum suretinde bile sebat ettin; bunu görebiliyorum. Ancak... Hala pınarın dibine bakmaya layık değilsin. Gözlerini kaçırdığın yola doğrudan bakabildiğinde geri dön."
+    },
+    {
+      "id": "announcer_ally_advex_50_1",
+      "dlg": "Bir şekilde döngüyü kırsan bile, bu tamamen beyhude bir çaba olurdu. Kırık Wing'ler yeniden gerilecek ve bu kısa direniş yakında unutulacak."
+    },
+    {
+      "id": "announcer_danger_50_1",
+      "dlg": "Ama ne kadar katlanılmaz olursa olsun, tüm bunlardan gözlerimi kaçırmaya veya gözlerimi kapatmaya asla cesaret edemem."
+    },
+    {
+      "id": "announcer_enemy_specialskill_50_1",
+      "dlg": "Onun yardımı olmadan o yüksek tepeli dalganın önünde durmak nasıl bir his? Hadi, kendi iki ayağının üzerinde, kendi gücünle onu durdurmaya çalış."
+    },
+    {
+      "id": "announcer_enemy_specialgimmick_50_1",
+      "dlg": "Her insanın içinde, insanların birbirinden farklı olduğu kadar apayrı bir dünya yattığını artık öğrenmiş olmalısın.\nSenin içinde nasıl bir nehir akıyor? İçinde nasıl bir dünya yatıyor? *kıkırdar* Onları gözlemlemek oldukça eğlenceli olacak."
+    },
+    {
+      "id": "announcer_advatk_physical_50_1",
+      "dlg": "Bu kadar kısa sürede onu kullanmakta oldukça ustalaşmışsın."
+    },
+    {
+      "id": "announcer_disadvatk_physical_50_1",
+      "dlg": "O E.G.O hakkında hiçbir bilgin olmaması şaşırtıcı değil. Ne de olsa onu hiç kendin kullanmadın."
+    },
+    {
+      "id": "announcer_advatk_attr_50_1",
+      "dlg": "Görünüşe göre o görüyü anlama arzunu bir nebze olsun gerçekleştirmişsin."
+    },
+    {
+      "id": "announcer_disadvatk_attr_50_1",
+      "dlg": "E.G.O kullanmak, yalnızca ödünç alınanı taklit etmektir. Görüldüğü üzere... *kıkırdar*"
+    },
+    {
+      "id": "announcer_enemy_specialbuff_50_1",
+      "dlg": "Varlık Muhafaza Ünitesini terk etti. Belki de alan onu tutmak için fazla dardı?"
+    },
+    {
+      "id": "announcer_enemy_specialdebuff_50_1",
+      "dlg": "Neyse ki Qliphoth Caydırıcılığına tepki veriyorlar. Onları hala uyutabiliriz."
+    },
+    {
+      "id": "announcer_ally_specialbuff_50_1",
+      "dlg": "Bir hediye aldığını görüyorum. Yine de dikkatli ol. Kendi renklerini bulandırıp soldurmasına izin verme."
+    },
+    {
+      "id": "announcer_ally_specialdebuff_50_1",
+      "dlg": "Unutma. Hepimiz hala umutsuzluğa batmış durumdayız."
+    },
+    {
+      "id": "announcer_enemy_destroy_50_1",
+      "dlg": "Aferin. Bir şeyi keserken, sanki bir et parçasını kesiyormuşsun gibi yeterli güçle doğra."
+    },
+    {
+      "id": "announcer_enemy_destroy_50_2",
+      "dlg": "*kıkırdar* Patlatıp açacağın başka şişe kaldı mı?"
+    },
+    {
+      "id": "announcer_round_takebigdmg_50_1",
+      "dlg": "Suç senin toyluğunda."
+    },
+    {
+      "id": "announcer_round_takebigdmg_50_2",
+      "dlg": "Yüzleşmesi ıstırap verici bir manzara ama senin için hiç önemli değil, öyle değil mi? Yoksa yanılıyor muyum? Ne de olsa anılarını silip hiçbir şey olmamış gibi onlardan kaçmak senin asırlık uzmanlık alanın."
+    },
+    {
+      "id": "announcer_round_givebigdmg_50_1",
+      "dlg": "Mükemmel."
+    },
+    {
+      "id": "announcer_round_givebigdmg_50_2",
+      "dlg": "Kişinin zihni ne kadar zayıfsa, bir başkasının kabuğunun arkasına sığınmayı o kadar çok arzular... Yine de bu oldukça eğlenceli bir gösteriydi."
+    },
+    {
+      "id": "announcer_multikillenemy_50_1",
+      "dlg": "Seni her öfke nöbetine kapıldığında gördüğümde E.G.O potansiyeline hayret etmekten kendimi alamıyorum."
+    },
+    {
+      "id": "announcer_battle_win_50_1",
+      "dlg": "Kendini kanıtladın. Gözlerimle sana tanıklık edeceğim."
+    },
+    {
+      "id": "announcer_battle_defeat_50_1",
+      "dlg": "Ah, sessizlik, yoldaşların en iyisi. Kimse kalmadı... Evet, kişinin son nefesinden sonra geriye yalnızca sessizlik kalır."
+    },
+    {
+      "id": "announcer_equip_50_1",
+      "dlg": "Adımı sorma. \"Binah\" bir insanın adı değil. Birçok mezarın bulunduğu yer için kullanılan hüzünlü bir isim.\nBen yalnızca suyu çeken kişiyim. Buraya neden geldin ve benim ne çekmemi istiyorsun?"
+    }
+  ]
+}

@@ -1,0 +1,402 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Kontrol Ekibi Kaptanı",
+      "content": "Ses Kaydı başlatılıyor."
+    },
+    {
+      "id": 1,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Kontrol Ekibi Kaptanı",
+      "content": "Ben Kontrol Ekibi Kaptanı Ajan Faust. Bugünkü Çalışma kayıtlarını tutuyorum."
+    },
+    {
+      "id": 2,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Kontrol Ekibi Kaptanı",
+      "content": "Şu anki konumum... Lobotomy Corporation Karargâhı. Üst Katman, Kontrol Ekibi Departmanı."
+    },
+    {
+      "id": 3,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Kontrol Ekibi Kaptanı",
+      "content": "Yönetici'nin işe başladığı ilk günden bu yana 9 gün geçti. Bilgi Ekibi Departmanı açılalı ise 3 gün oldu."
+    },
+    {
+      "id": 4,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Kontrol Ekibi Kaptanı",
+      "content": "Memurların neredeyse tamamı burada... Ortam oldukça yoğun."
+    },
+    {
+      "id": 5,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Kontrol Ekibi Kaptanı",
+      "content": "Bu ses kaydı, Yönetim Çalışması başladığında devam edecektir. Kayıt duraklatılıyor."
+    },
+    {
+      "id": 6,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Kontrol Ekibi Kaptanı",
+      "content": "... Ses Kaydı devam ediyor."
+    },
+    {
+      "id": 7,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Kontrol Ekibi Kaptanı",
+      "content": "Şu anda... yeni işe alınanları eğitmek üzere yola çıktım."
+    },
+    {
+      "id": 8,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Kontrol Ekibi Kaptanı",
+      "content": "Ayrıca Yönetici, dün teslim aldığımız yeni Abnormality'yi yönetmekle görevlendirilmemi talep etti. Görünüşe göre Kontrol Ekibi'ne yeni atanan personel hayatını kaybetmiş."
+    },
+    {
+      "id": 9,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Kontrol Ekibi Kaptanı",
+      "content": "Anlaşılan yeni bir çalışan işe almışız..."
+    },
+    {
+      "id": 10,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Kontrol Ekibi Kaptanı",
+      "content": "Ah, affedersiniz... (Hışırtı sesleri)"
+    },
+    {
+      "id": 11,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Kontrol Ekibi Kaptanı",
+      "content": "Merhaba, Jacob. Sorun nedir? Muhafaza ünitesinin dışında tereddüt ediyorsun."
+    },
+    {
+      "id": 12,
+      "model": "제이콥",
+      "teller": "Jacob",
+      "title": "1. Seviye Ajan",
+      "content": "Ah, Ekip Kaptanı Faust... B-bu benim ilk görevim ve ben... biraz korkuyorum...."
+    },
+    {
+      "id": 13,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Kontrol Ekibi Kaptanı",
+      "content": "Endişelenecek bir durum yok, Jacob. Sana atanan Abnormality, muhtemelen buradaki en güvenli Abnormality'dir."
+    },
+    {
+      "id": 14,
+      "model": "제이콥",
+      "teller": "Jacob",
+      "title": "1. Seviye Ajan",
+      "content": "Ama... Şuradaki adına bakın... Gerçekten çok ürkütücü..."
+    },
+    {
+      "id": 15,
+      "model": "제이콥",
+      "teller": "Jacob",
+      "title": "1. Seviye Ajan",
+      "content": "One Sin and Hundreds of Good Deeds..."
+    },
+    {
+      "id": 16,
+      "model": "제이콥",
+      "teller": "Jacob",
+      "title": "1. Seviye Ajan",
+      "content": "Ekip Kaptanı! Y-ya şanssızlık eseri o şey, o tek Sin'i bana karşı işlemeye karar verirse ne olur? B-ben... Hâlâ..."
+    },
+    {
+      "id": 17,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Kontrol Ekibi Kaptanı",
+      "content": "Rahatla. Bu Abnormality'nin davranış biçimi öyle değil."
+    },
+    {
+      "id": 18,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Kontrol Ekibi Kaptanı",
+      "content": "Abnormality Detayları'nı dikkatle incele ve İçgörü ya da Bağlılık Çalışmaları yürüt. O zaman hiçbir şey olmayacaktır."
+    },
+    {
+      "id": 19,
+      "model": "제이콥",
+      "teller": "Jacob",
+      "title": "1. Seviye Ajan",
+      "content": "G-gerçekten mi...?"
+    },
+    {
+      "id": 20,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Kontrol Ekibi Kaptanı",
+      "content": "Faust yalan söylemez."
+    },
+    {
+      "id": 21,
+      "model": "제이콥",
+      "teller": "Jacob",
+      "title": "1. Seviye Ajan",
+      "content": "T-tamam. Teşekkür ederim, Ekip Kaptanı."
+    },
+    {
+      "id": 22,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Kontrol Ekibi Kaptanı",
+      "content": "... Programın biraz gerisinde kalıyoruz. Jacob, Kontrol Ekibi'ne atanan en yeni çalışanlardan biri. Görünüşe göre Abnormality'nin kısa tanımından gereksiz yere korkmuş."
+    },
+    {
+      "id": 23,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Kontrol Ekibi Kaptanı",
+      "content": "Sanırım bu da bir Ekip Kaptanı'nın görevinin bir parçası. Yönetici'nin anlayışla karşılayacağından eminim."
+    },
+    {
+      "id": 24,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Kontrol Ekibi Kaptanı",
+      "content": "Öyleyse... Muhafaza ünitesine vardığımda bu kayda devam edeceğim."
+    },
+    {
+      "id": 25,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Kontrol Ekibi Kaptanı",
+      "content": "Deneme, deneme. Ses Kaydı devam ediyor."
+    },
+    {
+      "id": 26,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Kontrol Ekibi Kaptanı",
+      "content": "Varışım başlangıçtaki tahminlerimin ötesinde gecikti... Bayan Malkuth ile karşılaştım ve kendisiyle birkaç kelime etme şerefine nail oldum."
+    },
+    {
+      "id": 27,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Kontrol Ekibi Kaptanı",
+      "content": "Bugün için planladığımız Çalışma hakkında bilgi istedi, ben de doğaçlama bir rapor sundum."
+    },
+    {
+      "id": 28,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Kontrol Ekibi Kaptanı",
+      "content": "Tahmini tamamlanma süresini saniyesine kadar bilmek istemesi beklenmedik olsa da, kayıtların ona tatmin edici bir yanıt vermemde yardımcı olduğuna inanıyorum."
+    },
+    {
+      "id": 29,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Kontrol Ekibi Kaptanı",
+      "content": "Sonuçta kendisi bir Sephirah. Koca bir departmandan sorumlu. Talepleri tamamen mantıksız sayılmaz."
+    },
+    {
+      "id": 30,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Kontrol Ekibi Kaptanı",
+      "content": "Devam edelim... Burası, Forsaken Murderer olarak da bilinen T-01-54'ün muhafaza ünitesi."
+    },
+    {
+      "id": 31,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Kontrol Ekibi Kaptanı",
+      "content": "Önceki kayıtlara göre... Çalışma sonuçları iyi olduğu sürece bu Abnormality'yi yönetmekte herhangi bir zorluk yaşanmamalı."
+    },
+    {
+      "id": 32,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Kontrol Ekibi Kaptanı",
+      "content": "Hm... (Sayfa çevirme sesleri) Çalışma kayıtları, daha önce bu Abnormality'ye atanan çalışanın Bastırma Çalışmaları yürüttüğünü gösteriyor."
+    },
+    {
+      "id": 33,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Kontrol Ekibi Kaptanı",
+      "content": "... Bu da NE-Box'ın aşırı üretimine yol açmış. Abnormality'nin başı metalik bir maddeye benzer bir şeye dönüşmüş ve çalışanı ezerek öldürmüş... Hm."
+    },
+    {
+      "id": 34,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Kontrol Ekibi Kaptanı",
+      "content": "Bir insanın başının etten metale dönüşme sürecini pek az kişi anlayabilir. Ancak bu akıl sır ermezlik, Abnormality'lerin doğasının ta kendisidir."
+    },
+    {
+      "id": 35,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Kontrol Ekibi Kaptanı",
+      "content": "Bu kayıt en azından bana, bu Abnormality üzerinde Bastırma Çalışması yapmaktan kaçınmanın daha yerinde olacağını gösterdi."
+    },
+    {
+      "id": 36,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Kontrol Ekibi Kaptanı",
+      "content": "Bir şey olsa bile... RED hasarına karşı dirençli bir E.G.O Zırhım var, bu yüzden ileride pek bir sorun öngörmüyorum."
+    },
+    {
+      "id": 37,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Kontrol Ekibi Kaptanı",
+      "content": "Çalışma tamamlandığında bu belgelemeye devam edeceğim."
+    },
+    {
+      "id": 38,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Kontrol Ekibi Kaptanı",
+      "content": "... Ben Faust."
+    },
+    {
+      "id": 39,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Kontrol Ekibi Kaptanı",
+      "content": "Çalışma başarılıydı."
+    },
+    {
+      "id": 40,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Kontrol Ekibi Kaptanı",
+      "content": "Abnormality'nin kendi kendine bir şeyler mırıldandığı gözlemlendi. Kaygıyla titredi ve bakışlarını zeminden ayırmayı reddetti. Sağlıklı bir iletişim kurmanın zor olduğu değerlendirildi."
+    },
+    {
+      "id": 41,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Kontrol Ekibi Kaptanı",
+      "content": "Oldukça bir deri bir kemik kalmış görünüyordu, bu yüzden ona insanların faydalı bulduğu yiyecekler vererek bir İçgüdü Çalışması gerçekleştirmeyi denedim."
+    },
+    {
+      "id": 42,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Kontrol Ekibi Kaptanı",
+      "content": "Sonuçlar umut verici. Bu Abnormality için İçgüdü Çalışması'nın etkili olduğunu kaydedeceğim."
+    },
+    {
+      "id": 43,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Kontrol Ekibi Kaptanı",
+      "content": "Ancak... Başının metale dönüştüğüne dair hiçbir belirti gözlemlemedim ve bu olgunun ardındaki mekanizmayı öğrenmeye de hiç yaklaşamadım."
+    },
+    {
+      "id": 44,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Kontrol Ekibi Kaptanı",
+      "content": "Bu E.G.O silahının söz konusu Abnormality'den çıkarıldığı göz önüne alındığında, Abnormality'nin özelliklerinin en azından kısmen E.G.O silahının şekline ve niteliklerine aktarıldığı açıkça görülüyor."
+    },
+    {
+      "id": 45,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Kontrol Ekibi Kaptanı",
+      "content": "Ah, siren..."
+    },
+    {
+      "id": 46,
+      "teller": "Anons",
+      "title": "Lobotomy Corporation",
+      "content": "[UYARI. YEŞİL ŞAFAK İMTİHANI ALARMI. TÜM DEPARTMANLARDAN BASTIRMA PERSONELİ DERHAL ÜST KATMANIN SAĞ ALT ASANSÖRÜNDE TOPLANMALIDIR.]"
+    },
+    {
+      "id": 47,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Kontrol Ekibi Kaptanı",
+      "content": "Yönetici'nin emirleri cihazlar aracılığıyla ulaştı. ... Demek şimdiden İmtihanların vakti geldi."
+    },
+    {
+      "id": 48,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Kontrol Ekibi Kaptanı",
+      "content": "Her çalışan, Yönetici'den gelen emirleri metin olarak görüntüleyen bir cihazla donatılmıştır. Emirler oldukça sık geldiği için cihazlar sık sık kontrol edilmelidir."
+    },
+    {
+      "id": 49,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Kontrol Ekibi Kaptanı",
+      "content": "Gidip bu İmtihanı Bastırmada onlara yardımcı olmalıyım."
+    },
+    {
+      "id": 50,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Kontrol Ekibi Kaptanı",
+      "content": "Pek endişeli değilim. Belki de Faust oraya varmadan önce bu İmtihan Bastırılmış olur."
+    },
+    {
+      "id": 51,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Kontrol Ekibi Kaptanı",
+      "content": "Yönetici henüz bilmiyor... ancak Yeşil Şafak İmtihanı, gelecek olanların yanında oldukça önemsiz kalıyor."
+    },
+    {
+      "id": 52,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Kontrol Ekibi Kaptanı",
+      "content": "... Hm, hayır. Dilimi tutmalıyım; aksi takdirde bu kaydı dinleyecek başka birinin kafasını karıştırma riskine girerim."
+    },
+    {
+      "id": 53,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Kontrol Ekibi Kaptanı",
+      "content": "Faust... kalan 41 günlük Çalışmada hayatta kalmak için mücadele etmeye kararlı."
+    },
+    {
+      "id": 54,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Kontrol Ekibi Kaptanı",
+      "content": "Şimdilik burada bırakıyorum."
+    },
+    {
+      "id": 55,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Kontrol Ekibi Kaptanı",
+      "content": "Pekâlâ, o hâlde..."
+    },
+    {
+      "id": 56,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Kontrol Ekibi Kaptanı",
+      "content": "Faust, Ses Kaydı'nı sonlandırıyor."
+    }
+  ]
+}

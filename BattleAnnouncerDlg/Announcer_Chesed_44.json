@@ -1,0 +1,132 @@
+{
+  "dataList": [
+    {
+      "id": "announcer_cheer_44_1",
+      "dlg": "Sessiz, değil mi? Kaç kez şahit olursam olayım, burası kadar sessiz bir yerin birazdan tam bir kaosa gömüleceğine inanmak her zaman çok zor."
+    },
+    {
+      "id": "announcer_cheer_44_2",
+      "dlg": "Bu benim için oldukça zahmetli. Herkese ayak uydurabileceğimden oldukça eminim ama sen, Yönetici, sen bir istisnasın.\nSeninle böyle kaygısızca takılmak benim için bile fazla baskı yaratıyor."
+    },
+    {
+      "id": "announcer_specialcheer_44_1",
+      "dlg": "Refah Departmanı personeli pek iyi görünmüyor. Dikkatli ol ve gözünü onlardan ayırma."
+    },
+    {
+      "id": "announcer_specialcheer_44_2",
+      "dlg": "Onlar için acısız bir ölüm olmasını ummuştum... Ama sanırım bu fazla şey istemekti."
+    },
+    {
+      "id": "announcer_enemy_break_44_1",
+      "dlg": "Qliphoth Caydırıcılığı seviyesi şu anda olabilecek en yüksek düzeyde; acele edip onları bastırmayı bitirsen iyi olur, Yönetici."
+    },
+    {
+      "id": "announcer_ally_break_44_1",
+      "dlg": "Oldukça kalpsiz olabiliyorsun, Yönetici. Çalışanlarından birinin bu hale düştüğünü fark etmen için illa yüksek sesle dile mi getirmem gerekiyor?"
+    },
+    {
+      "id": "announcer_killenemy_44_1",
+      "dlg": "İşler korkunç derecede çirkinleşmeden onları bastırmayı başardın. Gerçekten iyi iş çıkardın, Yönetici."
+    },
+    {
+      "id": "announcer_ally_dead_44_1",
+      "dlg": "Bir çalışan öldürüldü.\n... Bir fincan kahve hiç fena olmazdı."
+    },
+    {
+      "id": "announcer_enemy_adv_44_1",
+      "dlg": "Onlara karşı fazla acımasız olma. Bu çalışanlar yakında ölüp gidecek zaten, o halde ufak tefek aksilikler yüzünden onları azarlayıp yerden yere vurmaya bu kadar çaba harcamanın ne anlamı var?"
+    },
+    {
+      "id": "announcer_ally_adv_44_1",
+      "dlg": "Bu, çalışanlarımızın ömrünü en azından bir miktar uzatacaktır.\nŞu anki gidişattan memnun kalsan bile kimse sana kötü bir söz söylemez."
+    },
+    {
+      "id": "announcer_ally_advex_44_1",
+      "dlg": "Eh, görünüşe göre fena iş çıkarmadın. Dedikleri kadar işe yaramaz değilmişsin.\nAh, işleri en sonuna kadar götürme kararlılığını anlamakta zorlanmıyorum. Sadece varsa bile, bunun anlamını sorguluyorum."
+    },
+    {
+      "id": "announcer_danger_44_1",
+      "dlg": "Bugünün mesaisi yakında bitecek. Gerçi bunun pek bir önemi yok. Evet, her şeyin bir sonu vardır ama beklediğim sonuç bu değil, Yönetici."
+    },
+    {
+      "id": "announcer_enemy_specialskill_44_1",
+      "dlg": "Caydırıcılık seviyesi zayıfladı. Bastırılmış kökenlerin güçleri yakında onları uyandıracak.\nKader başına ne getirmeye karar verirse versin, kendini buna hazırlaman gerekecek gibi görünüyor, Yönetici."
+    },
+    {
+      "id": "announcer_enemy_specialgimmick_44_1",
+      "dlg": "Herkesin bu kadar net çizilmiş görevlerinin olması ne kadar da kullanışlı, değil mi?\nBizi olayları etraflıca düşünme zahmetinden kurtarıyor; yalnızca elimizdeki işlere odaklanmamız yeterli."
+    },
+    {
+      "id": "announcer_advatk_physical_44_1",
+      "dlg": "Görünüşe göre Disiplin Ekibi <i>her şeyi</i> mahvetmemiş. Ekipmanların bir kısmı sağlam kalmış."
+    },
+    {
+      "id": "announcer_disadvatk_physical_44_1",
+      "dlg": "Sorun değil. Her ufak tefek şey için endişelenmen beklenemez."
+    },
+    {
+      "id": "announcer_advatk_attr_44_1",
+      "dlg": "En azından çalışanlarını kırmızı giysili malum hanımefendi gibi ölümün eşiğine getirmiyorsun, Yönetici."
+    },
+    {
+      "id": "announcer_disadvatk_attr_44_1",
+      "dlg": "Burada dikkat edilmesi gereken o kadar çok şey var ki. Sürekli böyle ufak hatalara kafa yormak insanı epey yorar."
+    },
+    {
+      "id": "announcer_enemy_specialbuff_44_1",
+      "dlg": "... Qliphoth Caydırıcılığını zayıflattım. Elimden bir şey gelmezdi, Yönetici. Sadece Leydi Angela'nın emirlerine uyuyorum.\nVe... elimden geldiğince onun öfkesini üzerime çekmekten kaçınmak isterim."
+    },
+    {
+      "id": "announcer_enemy_specialdebuff_44_1",
+      "dlg": "Qliphoth Caydırıcılığını biraz artırdım. Refah Ekibinin yoğun bir departman olduğunu söylemiştim."
+    },
+    {
+      "id": "announcer_ally_specialbuff_44_1",
+      "dlg": "Kalplerindeki o ateş uzun sürmeyecek. Gerçi o Bay ve Bayan Tutkuluların kendilerini yakıp tüketmelerine engel olmak için bir sebep göremiyorum."
+    },
+    {
+      "id": "announcer_ally_specialdebuff_44_1",
+      "dlg": "Hayatın arada bir acı bir tada ihtiyacı vardır."
+    },
+    {
+      "id": "announcer_enemy_destroy_44_1",
+      "dlg": "O varlığın bir parçasını kopardın. O şeyin 8 Refah Ekibi çalışanını öldürdüğünü biliyor muydun? Bedenlerini neredeyse paramparça etmişti; korkunç bir manzaraydı."
+    },
+    {
+      "id": "announcer_enemy_destroy_44_2",
+      "dlg": "Bununla birlikte, Yönetici, çalışanlar daha huzurlu bir ölümle karşılaşacak."
+    },
+    {
+      "id": "announcer_round_takebigdmg_44_1",
+      "dlg": "Eh, kahve ılımış. En iyisi hiç tereddüt etmeden lavaboya dökmek."
+    },
+    {
+      "id": "announcer_round_takebigdmg_44_2",
+      "dlg": "Burası da tıpkı saatler önce soğumuş bir kahve gibi. Benim hislerim ya da senin çabaların ne olursa olsun, Yönetici, hepimiz zaten Leydi Angela'nın kurallarına göre oynuyoruz. Demek istediğim, yaralı çalışanlar gibi can sıkıcı önemsiz ayrıntılara duygularını ve çabanı harcamana hiç gerek yok."
+    },
+    {
+      "id": "announcer_round_givebigdmg_44_1",
+      "dlg": "Bu bastırma planı... ölçeğinin biraz fazla büyük olduğunu düşünmüyor musun? Bu kadar hevesli olmana gerek yok."
+    },
+    {
+      "id": "announcer_round_givebigdmg_44_2",
+      "dlg": "Kayıpları görmezden gelirsen bu tür bir bastırma \"verimli\" görünebilir. Birkaç ölü çalışanı makul bir bedel olarak gören biri değilsen, bu kadar aşırı bir şevkle bastırma yapma. Abnormality'leri katletmenin önceliğimiz olmadığını bilmelisin, Yönetici."
+    },
+    {
+      "id": "announcer_multikillenemy_44_1",
+      "dlg": "Hm... Yönetici, o çalışanın becerileri için doğru Departmanda olup olmadığından emin değilim."
+    },
+    {
+      "id": "announcer_battle_win_44_1",
+      "dlg": "Yine başardın. Leydi Angela çalışman için seni övgüye boğmuş olmalı, değil mi? \"Çabaların burayı daha iyi bir yer haline getirmeye katkıda bulunacak...\" Bilirsin işte, o görkemli ama sıkıcı basmakalıp sözler."
+    },
+    {
+      "id": "announcer_battle_defeat_44_1",
+      "dlg": "Daha kaç kez başarısız olmamız gerekiyor? Nihayet ışıkla karşılaşmak için karanlığa daha ne kadar alışmalıyız? ... Hah. Seni kıskanıyorum, Yönetici. Bu utanç verici anları bile işine geldiği gibi unutabilmek ne güzel olmalı."
+    },
+    {
+      "id": "announcer_equip_44_1",
+      "dlg": "Beklediğin için teşekkürler. Umarım seninle konuşma tarzımdan alınmamışsındır, değil mi?\nSelam. Adım Chesed. Refah Departmanının başkanıyım. Leydi Angela şimdilik seninle işbirliği yapmamı söyledi."
+    }
+  ]
+}

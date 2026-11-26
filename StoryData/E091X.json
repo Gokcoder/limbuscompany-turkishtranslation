@@ -1,0 +1,362 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "L Corp. Merkez Binası Refah Ekibi Koridoru",
+      "model": "싱클레어",
+      "content": "Düşündüğüm kadar... karmaşık değilmiş."
+    },
+    {
+      "id": 1,
+      "model": "오티스",
+      "content": "Gözler ileri! En büyük düşman hâlâ ayakta. Ortadan kaldırılana kadar gardınızı düşürmeyin!"
+    },
+    {
+      "id": 2,
+      "model": "히스클리프",
+      "content": "Neyse... Şu ağır aksak ucube kaplumbağanın önünde durduk mu işimiz tamam. Sanki it herif kemiğine kadar eriten zehir tükürüyor..."
+    },
+    {
+      "id": 3,
+      "model": "히스클리프",
+      "content": "Hem o kadar tehlikeli olsaydı, Saat Kafa diğerlerini nefeslensinler diye lobiye postalamazdı, değil mi?"
+    },
+    {
+      "id": 4,
+      "model": "돈키호테",
+      "content": "Lakin tek bir darbe dahi indirmesine müsaade edilirse, korkunç bir süratle çenelerinin arasında un ufak edilirsin!"
+    },
+    {
+      "id": 5,
+      "model": "돈키호테",
+      "content": "Genç Meursault da aynı kadere mahkûm oldu... *hıçkırık*"
+    },
+    {
+      "id": 6,
+      "model": "단테",
+      "content": "<Ondan sadece daha güvenli ilerleyebilmemiz için yavaşlamasını istemiştim... İşin buraya varacağını düşünmemiştim. Kendimi çok kötü hissediyorum...>"
+    },
+    {
+      "id": 7,
+      "model": "이상",
+      "content": "Ben dahi ona yem olmanın eşiğine gelmiştim; lakin Meursault'nun tereddütsüz müdahalesi beni bu akıbetten kurtardı. Kendisine hakikaten minnettarım..."
+    },
+    {
+      "id": 8,
+      "model": "히스클리프",
+      "content": "Burayı yöneten şu Sephirah herifi de tam bir uyuz. Chesed miydi neydi? Biz kapışırken çenesi hiç durmadı, şimdi iş bitince de kendine kahve hazırlamak için telsizi kapattı."
+    },
+    {
+      "id": 9,
+      "model": "홍루",
+      "content": "Belki de çalışanlar için en iyi refah imkânının kendi hâline bırakılmak olduğunu böyle anlatıyordur. Haha."
+    },
+    {
+      "id": 10,
+      "model": "이스마엘",
+      "content": "Affedersiniz, biraz daha az konuşup daha çok yardım etseniz olur mu? Hepimizin kolay bir dövüş olduğunu düşündüğünü biliyorum ama şu şey inanılmaz dayanıklı ve onu öldürmek için daha ne kadar uğraşmamız gerekecek hiçbir fikrim—hııh?"
+    },
+    {
+      "id": 11,
+      "content": "Sinirli mırıldanmaları harekete dönüşen Ishmael, silahını havada savurup devasa böceğin kabuğuna sertçe indirdi."
+    },
+    {
+      "id": 12,
+      "content": "Ve sanki işini bitirmek için gereken tek darbe buymuş gibi, yaratık parçalara ayrıldı ve koca gövdesi yığınlar hâlinde yere çakıldı."
+    },
+    {
+      "id": 13,
+      "content": "Ve bununla birlikte..."
+    },
+    {
+      "id": 14,
+      "place": "L Corp. Merkez Binası Refah Ekibi Lobisi",
+      "model": "로쟈",
+      "content": "Öğh..."
+    },
+    {
+      "id": 15,
+      "content": "Böceğin sırtındaki şişkin, dopdolu turuncu kabarcık yapışkan, ıslak bir sesle patlayarak içindekileri Ishmael'in dört bir yanına saçtı."
+    },
+    {
+      "id": 16,
+      "model": "이스마엘",
+      "content": "……."
+    },
+    {
+      "id": 17,
+      "model": "료슈",
+      "content": "Önce yeşil, şimdi de turuncu. Üstüne bir şeyler fışkırtma konusunda bayağı yeteneklisin. Heh."
+    },
+    {
+      "id": 18,
+      "model": "로쟈",
+      "content": "İyi... İyi misin, Ishy? Öğh... Hayır hayır, sen orada kal."
+    },
+    {
+      "id": 19,
+      "model": "이스마엘",
+      "content": "... Tsk. Bu da bir şey mi? Denizdeyken üstüme bundan çok daha beterleri sıçradı."
+    },
+    {
+      "id": 20,
+      "model": "이스마엘",
+      "content": "Bir dakika. Bunun kokusu bir yerden tanıdık geliyor..."
+    },
+    {
+      "id": 21,
+      "model": "이스마엘",
+      "content": "...!"
+    },
+    {
+      "id": 22,
+      "content": "O bakış... neydi öyle? Bir anlığına yüzü aydınlandı... hemen ardından da ekşiyip buruştu."
+    },
+    {
+      "id": 23,
+      "model": "히스클리프",
+      "content": "Hey! Ne oldu?"
+    },
+    {
+      "id": 24,
+      "model": "로쟈",
+      "content": "Sakin ol, Heath... O şeyin bir kısmı ağzına bile girmiş. Ne kadar berbat bir his... yani tat olduğunu düşünsene. Muhtemelen kelimelere bile dökemezsin... *öğk*"
+    },
+    {
+      "id": 25,
+      "model": "이스마엘",
+      "content": "Hayır, hayır..."
+    },
+    {
+      "id": 26,
+      "model": "이스마엘",
+      "content": "Biri buraya gelip şunun tadına baksın."
+    },
+    {
+      "id": 27,
+      "model": "히스클리프",
+      "content": "O iğrenç yapışkanın tadına bakmaya meraklı olduğumuzu da nereden çıkardın?!"
+    },
+    {
+      "id": 28,
+      "model": "이스마엘",
+      "content": "Hayır, mesele o değil... Tuhaflık falan yapmıyorum. Sadece... şok edici."
+    },
+    {
+      "id": 29,
+      "model": "히스클리프",
+      "content": "Şok edici derecede iğrenç, öyle mi? Bundan geberip gideceksen, peşinden sıraya girecek kadar enayi değiliz, tamam mı?"
+    },
+    {
+      "id": 30,
+      "model": "싱클레어",
+      "content": "Şey... Onu böyle tekmelemeye devam edersen..."
+    },
+    {
+      "id": 31,
+      "model": "히스클리프",
+      "content": "Ah! Lanet olsun... Hmm?"
+    },
+    {
+      "id": 32,
+      "content": "Heathcliff de aniden susuverdi."
+    },
+    {
+      "id": 33,
+      "model": "히스클리프",
+      "content": "... Bunun tadına daha önce bakmıştım."
+    },
+    {
+      "id": 34,
+      "model": "로쟈",
+      "content": "Ne?"
+    },
+    {
+      "id": 35,
+      "model": "히스클리프",
+      "content": "Yaklaşık... yaklaşık bir saat kadar önce..."
+    },
+    {
+      "id": 36,
+      "model": "이스마엘",
+      "content": "……."
+    },
+    {
+      "id": 37,
+      "model": "이상",
+      "content": "Ah, ötede atılmış bir şey buldum da alıp getireyim dedim."
+    },
+    {
+      "id": 38,
+      "content": "Yi Sang, Heathcliff'in çatık kaşlı bakışları ile Ishmael'in kararlı baş sallayışı arasına usulca süzüldü."
+    },
+    {
+      "id": 39,
+      "content": "Ellerinin arasında... birkaç kâğıt parçası duruyordu."
+    },
+    {
+      "id": 40,
+      "content": "Biri, abartılı bir gülümsemeyle gazoz kutusu kaldıran bir maskotun yer aldığı göz alıcı bir el ilanıydı..."
+    },
+    {
+      "id": 41,
+      "content": "Diğeri ise bir tür cihaz için \"nasıl kullanılır\" ipuçlarını sıralıyor gibi görünen bir kitapçıktı."
+    },
+    {
+      "id": 42,
+      "model": "이상",
+      "content": "\"I-CC3-FL-O, BunBun Sulu Sıkacağı - Portakal Kullanım Kılavuzu\"..."
+    },
+    {
+      "id": 43,
+      "model": "이상",
+      "content": "\"İçindekiler: Yetiştirme ve Besleme, Dış Kabuk Keseciği Hasadı, Sıvı Çıkarma ve Depolama Prosedürleri\"..."
+    },
+    {
+      "id": 44,
+      "model": "히스클리프",
+      "content": "……."
+    },
+    {
+      "id": 45,
+      "model": "이스마엘",
+      "content": "Yani bu demek oluyor ki..."
+    },
+    {
+      "id": 46,
+      "model": "히스클리프",
+      "content": "Hayır... Yok. Olamaz... Mümkün değil."
+    },
+    {
+      "id": 47,
+      "model": "히스클리프",
+      "content": "E-el ilanı! Evet, el ilanında ne yazıyor?! Söyle!"
+    },
+    {
+      "id": 48,
+      "model": "이상",
+      "content": "... \"Çalkala-çalkala, cızır-cızır. Yeni çıkan: Dans Eden BunBun Portakal Aromalı,\" yazıyor."
+    },
+    {
+      "id": 49,
+      "content": "Biz..."
+    },
+    {
+      "id": 50,
+      "content": "O el ilanındaki kutuyu daha önce görmüştük."
+    },
+    {
+      "id": 51,
+      "content": "Hâlâ görüş alanımızda olan o kutunun aynısı..."
+    },
+    {
+      "id": 52,
+      "model": "로쟈",
+      "content": "……."
+    },
+    {
+      "id": 53,
+      "content": "Rodya'nın sağ elinde tuttuğu o kutunun aynısı."
+    },
+    {
+      "id": 54,
+      "content": "BunBun'ın sözde \"keseciklerinin\"... ya da posasının kabı."
+    },
+    {
+      "id": 55,
+      "model": "로쟈",
+      "content": "Hayır... Hayır, hayır, hayır, hayır...!"
+    },
+    {
+      "id": 56,
+      "model": "로쟈",
+      "content": "Bu doğru olamaz. Bu doğru olamaz. Olamaz..."
+    },
+    {
+      "id": 57,
+      "model": "단테",
+      "content": "<Rodya!!>"
+    },
+    {
+      "id": 58,
+      "content": "Rodya'nın gözleri titreyerek kendi kendine mırıldanıp çözülüşünü izledik; bir sonraki an ise yolumuzu aydınlatan mum söndürülmüşçesine dünya karardı."
+    },
+    {
+      "id": 59,
+      "place": "LCE Araştırma Ekibi\nLab. Sektörü",
+      "content": "Kendimizi yeniden tanıdık bir yerde bulduk."
+    },
+    {
+      "id": 60,
+      "model": "호엔하임",
+      "content": "Ah, dönmüşsünüz—tam zamanında. Yönetici, sizin için Tat Alma Simülatörünü buldum."
+    },
+    {
+      "id": 61,
+      "model": "호엔하임",
+      "content": "Çiğnemeyi fiziksel yeteneklerinizin dışına çıkaran anatomik kısıtınız göz önünde bulundurularak birkaç ufak modifikasyonla birlikte tam güce getirildi. Ama devam etmeden önce..."
+    },
+    {
+      "id": 62,
+      "model": "호엔하임",
+      "content": "... Bu toplu mide bulantısı gösterisinin sebebini açıklamak ister misiniz?"
+    },
+    {
+      "id": 63,
+      "model": "단테",
+      "content": "<…….>"
+    },
+    {
+      "id": 64,
+      "model": "로쟈",
+      "content": "Hayırhayırhayırdoğruolamazgerçekolamazbanabununbiryalanolduğunusöylemümkündeğil..."
+    },
+    {
+      "id": 65,
+      "model": "호엔하임",
+      "content": "Bu tamamen aklını yitirmiş gibi görünüyor. Sınama beklenenden daha mı zorluydu?"
+    },
+    {
+      "id": 66,
+      "model": "단테",
+      "content": "<Sınamanın kendisi fena değildi. Sadece katlanmamız gereken başka bir \"sınama\" daha vardı—>"
+    },
+    {
+      "id": 67,
+      "model": "호엔하임",
+      "content": "Vakit bulduğumda, şu saat tik-takları için bir çeviri cihazı araştırıp geliştirmem gerekecek. Bu iletişim biçimi kesinlikle verimsizliğin ötesinde."
+    },
+    {
+      "id": 68,
+      "model": "호엔하임",
+      "content": "Her neyse, istediğiniz Dans Eden BunBun içeceği aromasını simülatöre yükleme serbestisini kendimde gördüm. İşlevi etkinleştirmeyi deneyin ve tadını alıp alamadığınıza bakın."
+    },
+    {
+      "id": 69,
+      "model": "단테",
+      "content": "<Yok, sağ ol...>"
+    },
+    {
+      "id": 70,
+      "model": "호엔하임",
+      "content": "Hmm? Başınızı iki yana sallıyorsunuz. Bu bir ret işareti mi?"
+    },
+    {
+      "id": 71,
+      "model": "단테",
+      "content": "<Evet. Ben... Ben almayayım.>"
+    },
+    {
+      "id": 72,
+      "content": "Üzgünüm, millet."
+    },
+    {
+      "id": 73,
+      "content": "Belki de bu... tek sefer olacak..."
+    },
+    {
+      "id": 74,
+      "content": "Ağzımın olmayışı bir lütuf gibi hissettiriyor."
+    }
+  ]
+}

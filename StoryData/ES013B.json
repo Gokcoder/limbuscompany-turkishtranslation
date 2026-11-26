@@ -1,0 +1,260 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Daguanyuan - Özel Derslik",
+      "model": "돈키호테",
+      "content": "Hm hm..."
+    },
+    {
+      "id": 1,
+      "model": "돈키호테",
+      "content": "Öhöm, hm... Hakikaten de muallimlik makamı, kişiye bir tür... mahcubiyet hissi bahşetmeye meyilliymiş..."
+    },
+    {
+      "id": 2,
+      "content": "Sinclair ve Xichun da bir parça endişeyle yerlerinde oturuyorlardı."
+    },
+    {
+      "id": 3,
+      "content": "... Ders başlamadan bir süre önce Saude'nin onlara söylediklerini düşününce bu gayet anlaşılır bir durumdu."
+    },
+    {
+      "id": 4,
+      "content": "Bir süre önce..."
+    },
+    {
+      "id": 5,
+      "place": "Daguanyuan - Özel Derslik, Yakın Geçmiş",
+      "content": "Bir süredir Don Quixote'ye öfkeli bakışlar atan Outis, nihayet şüphelerini Saude'ye dile getirmeye karar verdi."
+    },
+    {
+      "id": 6,
+      "model": "오티스",
+      "content": "Peki, şu Don Quixote denen kadın tam olarak ne öğretecek?"
+    },
+    {
+      "id": 7,
+      "model": "오티스",
+      "content": "Her zamanki ciddiyetsizliğinin faydadan çok zarar getirebileceğini hiç hesaba katmadınız mı...?"
+    },
+    {
+      "id": 8,
+      "model": "뉴소드",
+      "content": "Çok fazla endişeleniyorsun, Outis."
+    },
+    {
+      "id": 9,
+      "model": "뉴소드",
+      "content": "Öyle görünmese de Don Quixote bu macera hikâyeleri konusunda son derece bilgilidir."
+    },
+    {
+      "id": 10,
+      "model": "오티스",
+      "content": "Peki bunun ne önemi var ki?"
+    },
+    {
+      "id": 11,
+      "model": "뉴소드",
+      "content": "Tarih yazılırken sahnede sıkça Fixer'ların yer aldığını hiç düşündün mü?"
+    },
+    {
+      "id": 12,
+      "model": "오티스",
+      "content": "…!"
+    },
+    {
+      "id": 13,
+      "place": "Daguanyuan - Özel Derslik",
+      "model": "돈키호테",
+      "content": "Şey... Bakalım burada neler varmış...!"
+    },
+    {
+      "id": 14,
+      "content": "Don Quixote, sanki bütün hayatını bu ana hazırlanarak geçirmiş gibi anın tadını çıkarmak için bir saniye duraksadı... ardından devam etti."
+    },
+    {
+      "id": 15,
+      "model": "돈키호테",
+      "content": "Şerefli isimleri tarihe kazınmış en yüce Fixer'lar arasında... ah, elbette! Bu derse Fixer Yue Fei'nin destanıyla başlayalım!"
+    },
+    {
+      "id": 16,
+      "model": "돈키호테",
+      "content": "Bu kıssa şu yılda başlar—"
+    },
+    {
+      "id": 17,
+      "content": "Bir süre sonra…"
+    },
+    {
+      "id": 18,
+      "model": "싱클레어",
+      "content": "Bitirdiniz... mi...?"
+    },
+    {
+      "id": 19,
+      "model": "가시춘",
+      "title": "Hongyuan Hiyerarkı",
+      "content": "Nasıl bu kadar uzun süre durmadan konuşabiliyor? Saatlerdir anlatıyor..."
+    },
+    {
+      "id": 20,
+      "model": "돈키호테",
+      "content": "Hm hm! İşte bu derse olan adanmışlığınızı ve beraberinde doğal olarak edinmiş olmanız gereken ilmi sınama vakti geldi çattı! Dilerseniz buna bir 'ani sınav' da diyebilirsiniz!"
+    },
+    {
+      "id": 21,
+      "model": "퀴즈시춘",
+      "content": "Bunu hazırlayacak vakti ne ara buldu ki...?"
+    },
+    {
+      "id": 22,
+      "model": "돈키호테",
+      "content": "Sizleri temin ederim ki dersi dikkatle dinlediyseniz bu tamamen makul zorlukta bir sınavdır! Hiç tasa etmeyiniz!"
+    },
+    {
+      "id": 23,
+      "model": "퀴즈싱클",
+      "content": "Bu 'ani sınavın'... ödülleri var mı?"
+    },
+    {
+      "id": 24,
+      "model": "돈키호테",
+      "content": "Aha! Elbette, bu tür suallere hazırlıklı geldim! Her doğru cevap için sizlere, bizzat kendi hazine sandığımdan..."
+    },
+    {
+      "id": 25,
+      "model": "돈키호테",
+      "content": "... şu kıymetli mi kıymetli Fixer rozetlerinden bahşedeceğim! Andolsun ki her birini günde en az üç ayrı vakitte parlatmadan geçirdiğim tek bir gün dahi olmamıştır!"
+    },
+    {
+      "id": 26,
+      "model": "퀴즈시춘",
+      "content": "Bilmem ki, pek de... ihtiyacım yok..."
+    },
+    {
+      "id": 27,
+      "model": "돈키호테",
+      "content": "Heh heh... Alkışlarınızı şimdilik saklayınız, zira bu müsabakanın sonunda en çok rozeti toplayan galip için ilave bir mükâfat daha mevcut..."
+    },
+    {
+      "id": 28,
+      "model": "돈키호테",
+      "content": "Bizzat kendi kaleme aldığım <i> <Fixer Günlükleri : Yue Fei></i> adlı bu tiyatro eserimde başrol oynama şerefine nail olacaksınız! Ömürde bir kez ele geçecek bir fırsattır bu!"
+    },
+    {
+      "id": 29,
+      "model": "퀴즈싱클",
+      "content": "Yine de pek... İkimiz için de bir anlamı yok ki..."
+    },
+    {
+      "id": 30,
+      "model": "퀴즈시춘",
+      "content": "Eh... hâlâ oldukça gereksiz bir ödül ama bunu bir yarışmaya çeviriyorsan, kaybetmeyeceğim."
+    },
+    {
+      "id": 31,
+      "model": "퀴즈싱클",
+      "content": "Cidden mi...?"
+    },
+    {
+      "id": 32,
+      "model": "퀴즈시춘",
+      "content": "Ne, kaybetmekten mi korkuyorsun? Tarih senin zayıf noktan falan mı?"
+    },
+    {
+      "id": 33,
+      "model": "퀴즈싱클",
+      "content": "Hah...! Bilmeni isterim ki aldığım her tarih dersinde öğretmenin gözdesiydim!"
+    },
+    {
+      "id": 34,
+      "model": "퀴즈시춘",
+      "content": "Heh, ben de şunu bilmeni isterim ki konu ne olursa olsun, şimdiye kadar ders aldığım her üstat beni övgüye boğmuştur."
+    },
+    {
+      "id": 35,
+      "model": "퀴즈싱클",
+      "content": "... Pekâlâ, madem öyle oynamak istiyorsun... Diğer derslerde de dahi olduğumu bilmeni isterim. Resim derslerinde harikaydım. Matematikte de oldukça iyiydim. Sadece rolünü çalmak istemediğim için mütevazı davranıyordum, Xichun."
+    },
+    {
+      "id": 36,
+      "model": "퀴즈시춘",
+      "content": "... Öyle mi, o halde sana her gün en az on farklı alanda ustalaşmak için eğitim aldığımı söyleyeyim. Ve o günlerden birinde, üstatlarımdan biri bana ne dedi biliyor musun? Dedi ki—"
+    },
+    {
+      "id": 37,
+      "model": "뉴소드",
+      "content": "Görünüşe göre Jia Xichun Hanım nihayet okulda yaşıtlar arasında nasıl arkadaşlıklar kurulduğunu tatmaya başlıyor."
+    },
+    {
+      "id": 38,
+      "model": "뉴소드",
+      "content": "Bu iyi. Üstatları ne kadar mükemmel olursa olsun, öğretmenlerden öğrenemeyeceğin bazı deneyimler vardır."
+    },
+    {
+      "id": 39,
+      "model": "단테",
+      "content": "<…….>"
+    },
+    {
+      "id": 40,
+      "content": "Yanıt olarak tik-takladım."
+    },
+    {
+      "id": 41,
+      "model": "돈키호테",
+      "content": "Yıl 505! Tarih camiasının, Fixer Yue Fei'nin iştirak ettiği rivayet olunan \"en şanlı\" muharebe hakkındaki ortak kanaati nedir?!"
+    },
+    {
+      "id": 42,
+      "model": "돈키호테",
+      "content": "Sizlere mühim bir ipucu bahşetmeme müsaade ediniz: Fixer Yue Fei'nin de adının geçtiği \"Beş Yağma\" üzerine nutuk çekerken dikkatle dinlediyseniz, yanıtlaması pek de zor bir sual olmayacaktır!"
+    },
+    {
+      "id": 43,
+      "model": "돈키호테",
+      "content": "465 yılında Gergedan Ağacı muharebesinde zafere ulaşan Muhterem \"Gök Mavisi Cennet'in Fixer'ı\", meslek hayatında göğüs germek zorunda kaldığı en çetin imtihanın <i>ne</i> olduğunu söylemiştir?"
+    },
+    {
+      "id": 44,
+      "model": "퀴즈시춘",
+      "content": "Buldum! Ona zaman kazandırmak için cepheyi tutan aziz yoldaşlarının birer birer düşüşünü izlemesine rağmen ileri atılmak zorunda kaldığı andı!"
+    },
+    {
+      "id": 45,
+      "model": "퀴즈싱클",
+      "content": "Ah, l-lanet olsun! Çok yavaş kaldım!!!"
+    },
+    {
+      "id": 46,
+      "model": "돈키호테",
+      "content": "Heyhat, genç Xichun! Yanlış cevap!!!"
+    },
+    {
+      "id": 47,
+      "model": "돈키호테",
+      "content": "Muhterem 'Gök Mavisi Cennet'in Fixer'ı'nın kayıtlı beyanına göre, meslek hayatındaki en çetin imtihan, ikmal hattının kesilmesi sebebiyle düzenli besin takviyesi teslimatının durması yüzünden düşmanlarının karşısına gür ve parlak olmayan saçlarla çıkmak zorunda kalmasıymış! Senin öne sürdüğün ise, genç Xichun, onun en zorlu on yedinci imtihanıydı!"
+    },
+    {
+      "id": 48,
+      "model": "단테",
+      "content": "<Sanki gerçekten oradaymış gibi konuşuyor...>"
+    },
+    {
+      "id": 49,
+      "model": "돈키호테",
+      "content": "Böyle düşünmeniz gayet tabiidir, zira bu kıssaları canlı bir şekilde nakletme hususunda talimliyimdir... Lakin bunların ekseriyeti kitaplardan öğrendiğim hikâyelerdir."
+    },
+    {
+      "id": 50,
+      "model": "돈키호테",
+      "content": "Bu kıssaları böylesi bir dinleyici kitlesine nakletme fırsatını pek çok beklemiştim... Hatta âşıkların usullerini dahi talim edecek kadar!"
+    },
+    {
+      "id": 51,
+      "content": "... Parıldayan gözlerinde belirgin bir gurur ifadesi vardı."
+    }
+  ]
+}

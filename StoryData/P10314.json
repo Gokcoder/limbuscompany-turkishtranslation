@@ -1,0 +1,683 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "model": "옛돈키",
+      "teller": "???",
+      "title": "???",
+      "content": "... Sen... de kimsin?"
+    },
+    {
+      "id": 1,
+      "model": "이상",
+      "teller": "???",
+      "title": "???",
+      "content": "Hm."
+    },
+    {
+      "id": 2,
+      "model": "이상",
+      "teller": "???",
+      "title": "İşaret Elçisi",
+      "content": "Kendimi, sizi ikamet edeceğiniz meskene götürecek olan bir İşaret Elçisi olarak tanıtmam emredildi."
+    },
+    {
+      "id": 3,
+      "model": "이상",
+      "title": "İşaret Elçisi",
+      "content": "Yahut tercihinize göre bendenize \"Yi Sang\" diye de hitap edebilirsiniz."
+    },
+    {
+      "id": 4,
+      "model": "이상",
+      "title": "İşaret Elçisi",
+      "content": "Hermes—hm, demek istediğim—Buyruk. Buyruğun kendi imasından, sözcüklerinden çıkarılan anlama göre... bir İkinci Soy olmalısınız."
+    },
+    {
+      "id": 5,
+      "model": "옛돈키",
+      "teller": "???",
+      "title": "???",
+      "content": "\"İkinci... Soy\" mu? Ne demek istersin sen? Hem... buradaki Fixer yoldaşlarım, buranın sınırlarından dışarı adım atmamam hususunda beni ikaz etmişti—"
+    },
+    {
+      "id": 6,
+      "model": "이상",
+      "title": "İşaret Elçisi",
+      "content": "Hm... Bu sözde Fixer'lara ve söyledikleri şeylere bu denli takılmanız için pek az sebep var."
+    },
+    {
+      "id": 7,
+      "model": "옛돈키",
+      "teller": "???",
+      "title": "???",
+      "content": "N-nedenmiş o?"
+    },
+    {
+      "id": 8,
+      "model": "이상",
+      "title": "İşaret Elçisi",
+      "content": "Zira onlarda cevaplar yok."
+    },
+    {
+      "id": 9,
+      "model": "이상",
+      "title": "İşaret Elçisi",
+      "content": "Oysa ben... size yegâne cevapları verebilirim—yalnızca gerçek cevapları."
+    },
+    {
+      "id": 10,
+      "model": "옛돈키",
+      "teller": "???",
+      "title": "???",
+      "content": "B-böyle bir şey nasıl mümkün olabilir ki?"
+    },
+    {
+      "id": 11,
+      "model": "이상",
+      "title": "İşaret Elçisi",
+      "content": "Hm... Siz, kanın o davetkâr kokusunu dahi sükûnete boğmaya gayret etmişsiniz. Öyleyse idrak edebileceğiniz bir düzlemde konuşmam gerekirse..."
+    },
+    {
+      "id": 12,
+      "model": "이상",
+      "title": "İşaret Elçisi",
+      "content": "Bunu şöyle düşünebilirsiniz: Hepsi şu cihaz—Büyük Büyülü Çağrı Cihazı sayesinde."
+    },
+    {
+      "id": 13,
+      "model": "이상",
+      "title": "İşaret Elçisi",
+      "content": "İşte... görüyor musunuz? Çıkardığı bip sesleri ve sinyaller, ekranda belirecek belirli sözcükleri taşır..."
+    },
+    {
+      "id": 14,
+      "model": "옛돈키",
+      "teller": "???",
+      "title": "???",
+      "content": "Ooo... Ooooh!!"
+    },
+    {
+      "id": 15,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "R-Rocinante... H-hakikaten, buranın doğru yol olmadığını düşünmekteyim..."
+    },
+    {
+      "id": 16,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "Derhal yola koyulup u-ustamın bana verdiği vazifeyi yerine getirmek i-isterim..."
+    },
+    {
+      "id": 17,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "Gelgelelim B-Büyük Büyülü Çağrı Cihazı hâlâ..."
+    },
+    {
+      "id": 18,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "……."
+    },
+    {
+      "id": 19,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "Ah!"
+    },
+    {
+      "id": 20,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "İ-işte bu!"
+    },
+    {
+      "id": 21,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "Ngh... Ustam, ş-şifreler hakikaten pek çetrefilli görünüyor..."
+    },
+    {
+      "id": 22,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "Şayet bir talihsizlik eseri onları hafızamdan yitirecek olursam, bu diyarda ebediyen kayıp mı olurum?"
+    },
+    {
+      "id": 23,
+      "model": "이상",
+      "title": "İşaret Bakıcısı",
+      "content": "Müsterih ol, zira burada endişe etmeni gerektirecek hiçbir şey yok."
+    },
+    {
+      "id": 24,
+      "model": "이상",
+      "title": "İşaret Bakıcısı",
+      "content": "Buyruğu yerine getirdiğinde, Büyük Büyülü Çağrı Cihazı seni yuvana geri götürecektir."
+    },
+    {
+      "id": 25,
+      "model": "이상",
+      "title": "İşaret Bakıcısı",
+      "content": "Tek yapman gereken, sadık Rocinante'nin eyerine kurulup Buyruğun işaret ettiği yere doğru dörtnala at sürmek."
+    },
+    {
+      "id": 26,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "……."
+    },
+    {
+      "id": 27,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "Rica etsem... b-bu kapıyı benim için açar mısın?"
+    },
+    {
+      "id": 28,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "Kilitli, geçmeme mâni oluyor."
+    },
+    {
+      "id": 29,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "Ngh... Hakikaten pek müşkül bir engel. İçeri adım atmayı n-ne çok isterdim..."
+    },
+    {
+      "id": 30,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "……."
+    },
+    {
+      "id": 31,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "Dinle, Rocinante. Tüm tedbiri bir kenara b-bırakıp pervasızca ileri a-atılmak... pek akıllıca bir iş değildir."
+    },
+    {
+      "id": 32,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "Ben... İkna etme s-sanatında pek mahir değilimdir, lâkin..."
+    },
+    {
+      "id": 33,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "Ö-öhöm."
+    },
+    {
+      "id": 34,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "Şey... İçeride bulunduğunun z-zaten farkındayım."
+    },
+    {
+      "id": 35,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "A-acaba şu cansız bedenler yüreğine korku mu saldı...?"
+    },
+    {
+      "id": 36,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "K-korkma, dostum. Böyle t-titremene lüzum yok. Bunlar sadece kaba s-soysuzlardı—pek kaba kimselerdi."
+    },
+    {
+      "id": 37,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "B-buraya gelirken gözlemlediğim kadarıyla... buradaki araştırmacıların... şey, nazik olduğunu fark ettim. Evet, hakikaten, her biri ayrı ayrı nazik kimselerdi."
+    },
+    {
+      "id": 38,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "Hakikaten, nazik olanları p-pek severim! R-rica ederim, kapıyı aç. Sana hiçbir z-zararım dokunmayacaktır..."
+    },
+    {
+      "id": 39,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "……."
+    },
+    {
+      "id": 40,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "……."
+    },
+    {
+      "id": 41,
+      "model": "이상",
+      "title": "İşaret Bakıcısı",
+      "content": "Ters giden bir şey mi var? Ağır bir kasvetin altına çökmüş gibi görünüyorsun."
+    },
+    {
+      "id": 42,
+      "model": "이상",
+      "title": "İşaret Bakıcısı",
+      "content": "Bu, birkaç ay önce bana sayfalara mürekkeple kazınmış o adil ve kahraman Fixer'ların karşılaştığın insanlar arasında can bulamadığını söylediğindeki hayal kırıklığının hatırasını yansıtıyor."
+    },
+    {
+      "id": 43,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "Ş-şey..."
+    },
+    {
+      "id": 44,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "Örümcekler Evi'ndeki d-diğer yoldaşlarım..."
+    },
+    {
+      "id": 45,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "S-sesime hiç kulak asmıyorlar... Tek yaptıkları bana zorbalık etmek."
+    },
+    {
+      "id": 46,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "K-kekeme dilimden ötürü hep öfkeleniyorlar ve ben daha s-sözümü bitirmeden lâfımı k-kesiyorlar..."
+    },
+    {
+      "id": 47,
+      "model": "이상",
+      "title": "İşaret Bakıcısı",
+      "content": "Kendini bu kadar üzüp kahretme."
+    },
+    {
+      "id": 48,
+      "model": "이상",
+      "title": "İşaret Bakıcısı",
+      "content": "Onların hepsi... mizaç olarak sert, kendilerine has bir tabiatı olan kimselerdir."
+    },
+    {
+      "id": 49,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "Ben yalnızca... onlarla biraz s-sohbet etmek istemiştim."
+    },
+    {
+      "id": 50,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "Keşke senin kadar nazik konuşabilselerdi, benim nazik ustam..."
+    },
+    {
+      "id": 51,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "Ben... Keskin sözleriyle b-beni yaralamaya neden bu kadar hevesli olduklarını bir türlü anlayamıyorum."
+    },
+    {
+      "id": 52,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "N-neden... Neden bana cevap vermezsin?"
+    },
+    {
+      "id": 53,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "... S-sen..."
+    },
+    {
+      "id": 54,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "Demek bu kapıyı... açmamaya karar verdin."
+    },
+    {
+      "id": 55,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "İ-inkâr etmenin sana hiçbir faydası olmayacaktır."
+    },
+    {
+      "id": 56,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "... Büyük Büyülü Çağrı Cihazı, tüm niyetlerini b-bana bildirdi."
+    },
+    {
+      "id": 57,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "Ah... e-elden bir şey gelmez."
+    },
+    {
+      "id": 58,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "G-görüşmem gereken biri var."
+    },
+    {
+      "id": 59,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "U-ustam böyle ister, ben de öyle arzu ederim. Bu, Büyük Büyülü Çağrı Cihazı tarafından ö-önceden tayin edilmiş bir kaderdir."
+    },
+    {
+      "id": 60,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "... Dolayısıyla, içeri girmeme m-mâni olduğun için... h-haksız olan sensin."
+    },
+    {
+      "id": 61,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "Karar ver. "
+    },
+    {
+      "id": 62,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "Kilidi aç. "
+    },
+    {
+      "id": 63,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "Aş kendini."
+    },
+    {
+      "id": 64,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "İ-inancın var mı?"
+    },
+    {
+      "id": 65,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "İyi ve Kötü'nün tanımlarına dair o mutlak, sarsılmaz i-inancın?"
+    },
+    {
+      "id": 66,
+      "model": "이상",
+      "title": "İşaret Bakıcısı",
+      "content": "Buyrukları <i>kabullenmeye</i> gelmiş olan pek çok kişi vardır."
+    },
+    {
+      "id": 67,
+      "model": "이상",
+      "title": "İşaret Bakıcısı",
+      "content": "Buyrukların hizmetinde inancın göz bağını memnuniyetle takanlar, İşaret saflarında sahiden de oldukça yaygındır."
+    },
+    {
+      "id": 68,
+      "model": "이상",
+      "title": "İşaret Bakıcısı",
+      "content": "Gelgelelim senin E.G.O'nun çiçeklenmesi, içinde son derece sıra dışı bir bakış açısının filizlendiğine işaret ediyor."
+    },
+    {
+      "id": 69,
+      "model": "이상",
+      "title": "İşaret Bakıcısı",
+      "content": "Senin inancın, Buyrukları salt <i>kabullenmenin</i> ve sıradan bir kaderciliğin ötesinde yer alıyor."
+    },
+    {
+      "id": 70,
+      "model": "이상",
+      "title": "İşaret Bakıcısı",
+      "content": "Kişinin kendi içkin arzusu ile Buyruk arasındaki o sonsuz benzerliğe erişildiğinde, birinin yerine getirilmesi diğerinin yerine getirilmesiyle bir olduğunda..."
+    },
+    {
+      "id": 71,
+      "model": "이상",
+      "title": "İşaret Bakıcısı",
+      "content": "... işte ancak o zaman Buyruğun iradesi kişinin kendi egosu hâline gelir."
+    },
+    {
+      "id": 72,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "Ö-öyleyse çabalarım nihayet meyvesini vermeye mi başladı?"
+    },
+    {
+      "id": 73,
+      "model": "이상",
+      "title": "İşaret Bakıcısı",
+      "content": "Hayır, bu tam olarak doğru değil; zira kişinin kendi zihnini şekillendirme çabaları çoğu zaman beyhude uğraşlardır."
+    },
+    {
+      "id": 74,
+      "model": "이상",
+      "title": "İşaret Bakıcısı",
+      "content": "Hm... Uygun bir izahla, böyle bir hâlin bilinçli olarak uğruna çabalanabilecek bir şey olmadığı söylenebilir."
+    },
+    {
+      "id": 75,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "Y-yine de bende var."
+    },
+    {
+      "id": 76,
+      "content": "Şayet kör, saplantılı bir inanç kişinin ruhuna şifa olsaydı... Şehir sakinlerinin hayatları, fark edilmesi güç bir derecede de olsa iyileşebilirdi."
+    },
+    {
+      "id": 77,
+      "content": "Kişi, yalnızca Buyruğa inanarak veya Buyruğun çizdiği İyi ve Kötü sınırlarına uyarak bir E.G.O çiçeklendiremez."
+    },
+    {
+      "id": 78,
+      "content": "Belirli bir çocuktan alıntılamak gerekirse... bu ancak kişinin kendi içkin arzusu ile Buyruklar arasındaki sonsuz benzerliğe erişildiğinde mümkündür."
+    },
+    {
+      "id": 79,
+      "content": "Döngüye giren bir yankı gibi..."
+    },
+    {
+      "id": 80,
+      "content": "... Buyruklar ile çocuğun bilinci, sonsuz küçük bir farkla birbirine kenetlenmelidir."
+    },
+    {
+      "id": 81,
+      "teller": "Araştırmacı",
+      "title": "LCE",
+      "content": "... Bu güvenlik duvarları acil durum savunma sistemleri olmadan işe yaramıyor demek... Dosdoğru yarıp geçti."
+    },
+    {
+      "id": 82,
+      "teller": "Araştırmacı",
+      "title": "LCE",
+      "content": "Ama bu E.G.O Ekipmanı elimde olduğu sürece..."
+    },
+    {
+      "id": 83,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "Ustam şöyle buyurdu:"
+    },
+    {
+      "id": 84,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "Göz kamaştırıcı renklerle dolu o yolda yürüyen kişinin kıyafetini getir... onu ezberlemeye yönelik tüm çabaları boşa çıkarmaya niyetli o yolun."
+    },
+    {
+      "id": 85,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "Onu vaktinde bulmuş olmam pek büyük bir talih."
+    },
+    {
+      "id": 86,
+      "teller": "Araştırmacı",
+      "title": "LCE",
+      "content": "Uyumlanma seviyesi %70'te... Bununla yapabilirim..."
+    },
+    {
+      "id": 87,
+      "content": "Çocuğun güvenlik duvarını yarıp geçtiğini gördüğü an tüm savaşma arzusunu yitiren araştırmacı, E.G.O ile olan Uyumlanma seviyesini yükseltti."
+    },
+    {
+      "id": 88,
+      "content": "Özellikle de o dik başlı çocuktan çıkarılmış bir E.G.O ile, hayatta kalma ve kaçma şansı konusunda epey iyimser olmalıydı."
+    },
+    {
+      "id": 89,
+      "content": "Ancak..."
+    },
+    {
+      "id": 90,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "……."
+    },
+    {
+      "id": 91,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "30 saniye."
+    },
+    {
+      "id": 92,
+      "teller": "Araştırmacı",
+      "title": "LCE",
+      "content": "Gah...!"
+    },
+    {
+      "id": 93,
+      "content": "Şehrin çarpıtılmış ve paramparça olmuş titreşimleri yalnızca şimdiki zamanı barındırmaz."
+    },
+    {
+      "id": 94,
+      "content": "Beklentinin çırpınışlarında gelecek... pişmanlığın uğultularında ise geçmiş yatar."
+    },
+    {
+      "id": 95,
+      "content": "Böylece, o sayısız titreşimin arasında..."
+    },
+    {
+      "id": 96,
+      "content": "... nedensellik yasalarından kaçmış cılız frekanslar bulunur; bunlar ardından Şehrin bir tanrısı tarafından yakalanır ve nedenlerle sonuçların kargaşa içinde birbirine dolandığı Buyruklara dökülür."
+    },
+    {
+      "id": 97,
+      "content": "Gerçekleşti-Gerçekleşebilir-Gerçekleşmiş olabilir-gerçekleşir-gerçekleşti..."
+    },
+    {
+      "id": 98,
+      "content": "Kaderin yankıları."
+    },
+    {
+      "id": 99,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "\"T-tavanın tüm kapılarını ö-öldür.\""
+    },
+    {
+      "id": 100,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "B-başımın üzerinden kaçıp gitmişsin."
+    },
+    {
+      "id": 101,
+      "content": "Çiçeklenmiş E.G.O::Vekâlet."
+    },
+    {
+      "id": 102,
+      "content": "Şehrin bir tanrısı olan ■■■'nin vekili niteliğindeki bu E.G.O, bir Distortion'a oldukça benzer."
+    },
+    {
+      "id": 103,
+      "content": "\"Buyruklar\" olarak algılanan bir kavram, ■—"
+    },
+    {
+      "id": 104,
+      "content": "<color=#dc3531>Ah. Bu henüz değil…</color>"
+    },
+    {
+      "id": 105,
+      "content": "Çiçeklenmiş E.G.O::Vekâlet."
+    },
+    {
+      "id": 106,
+      "content": "Tıpkı çocuğun \"Ustam...\" diyerek izinden gittiği İşaret Bakıcısı'nda olduğu gibi..."
+    },
+    {
+      "id": 107,
+      "content": "... kendi kalbinden çiçeklenen E.G.O'nun bile başka bir şeyin... taklidi olması ne ilginç."
+    },
+    {
+      "id": 108,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "U-ustam öldürdüğünde hiçbir bağlılık yahut h-hassasiyet duymaz."
+    },
+    {
+      "id": 109,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "R-rica ederim, seni öldürmemde de a-aynı şekilde hiçbir kötü niyet bulunmadığını anlayışla karşıla."
+    },
+    {
+      "id": 110,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "Pelerinime p-pek çok k-kan döküldü."
+    },
+    {
+      "id": 111,
+      "content": "Başı tanınmayacak bir lapaya dönen araştırmacı yere yığılır."
+    },
+    {
+      "id": 112,
+      "content": "Çocuk, etrafına çaresizce bakınmadan önce ölü araştırmacının üzerindeki E.G.O ekipmanını kendisi için alır."
+    },
+    {
+      "id": 113,
+      "content": "Bir yol ayrımına gelmiştir: bir seçim yapması gerekir."
+    },
+    {
+      "id": 114,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "Ş-şey. İleri mi atılsam, yoksa g-geri mi çekilsem..."
+    },
+    {
+      "id": 115,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "İ-ileri atılmayı çok daha fazla arzu ederdim, lâkin..."
+    },
+    {
+      "id": 116,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "...!"
+    },
+    {
+      "id": 117,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "B-Büyük Büyülü Çağrı Cihazı konuştu! İleri atılacakmışım!"
+    },
+    {
+      "id": 118,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "Hihi. B-buna şahitlik ettin mi, ey Rocinante?"
+    },
+    {
+      "id": 119,
+      "model": "돈키호테",
+      "title": "İşaret Çırağı",
+      "content": "Bir kez daha, B-Buyruğun İradesi benimkiyle örtüştü."
+    }
+  ]
+}

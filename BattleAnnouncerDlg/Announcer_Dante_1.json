@@ -1,0 +1,144 @@
+{
+  "dataList": [
+    {
+      "id": "announcer_cheer_1_1",
+      "dlg": "Saatim sorunlarınız için sihirli bir her derde deva değil... Öylece paldır küldür dalmayın, tamam mı?"
+    },
+    {
+      "id": "announcer_cheer_1_2",
+      "dlg": "Sağlığınıza biraz daha dikkat etmeye çalışın. Hayır, b-ben... yani... sadece sizin için endişeleniyorum, hepsi bu."
+    },
+    {
+      "id": "announcer_specialcheer_1_1",
+      "dlg": "Iıı... Oldukça kötü yaralanmadınız mı? Kendimi hazırlamaya başlasam iyi olur mu?"
+    },
+    {
+      "id": "announcer_specialcheer_1_2",
+      "dlg": "Sırf sizi iyileştirebiliyorum diye tehlikeye kafa üstü atlamıyorsunuz, değil mi? Fazla pervasız olmayın."
+    },
+    {
+      "id": "announcer_enemy_break_1_1",
+      "dlg": "Düşman Stagger oldu. Saldırmak için güvenli."
+    },
+    {
+      "id": "announcer_ally_break_1_1",
+      "dlg": "Olamaz, fena bir dayak yiyeceksiniz..."
+    },
+    {
+      "id": "announcer_killenemy_1_1",
+      "dlg": "Güzel, bir Sinner düşmanı indirdi. Böyle devam edelim."
+    },
+    {
+      "id": "announcer_ally_dead_1_1",
+      "dlg": "Bir Sinner az önce öldü. En azından onları daha sonra geri getirebilirim..."
+    },
+    {
+      "id": "announcer_enemy_adv_1_1",
+      "dlg": "Bu gidişle düşman kazanacak. Öyle olursa saatimi tekrar çevirmem gerekecek."
+    },
+    {
+      "id": "announcer_ally_adv_1_1",
+      "dlg": "İşler bizim lehimize görünüyor, değil mi? Böyle sürdürelim."
+    },
+    {
+      "id": "announcer_danger_1_1",
+      "dlg": "Kritik bir an gibi görünüyor, değil mi? Doğru hamleyi yapacağınıza güveniyorum."
+    },
+    {
+      "id": "announcer_enemy_specialskill_1_1",
+      "dlg": "Düşmanlarımızın çok kötü bir şey yapmak üzere olduğuna dair bir his var içimde. Kendinizi hazırlayın, tamam mı?"
+    },
+    {
+      "id": "announcer_enemy_specialgimmick_1_1",
+      "dlg": "Bana mı öyle geliyor, yoksa... uğursuz bir şey mi yaklaşıyor?"
+    },
+    {
+      "id": "announcer_advatk_physical_1_1",
+      "dlg": "İyi iş çıkardınız. Sert bir darbe indirdiğinizi anlayabiliyordum."
+    },
+    {
+      "id": "announcer_disadvatk_physical_1_1",
+      "dlg": "Yazık oldu. Saldırımız pek iyi isabet etmiş gibi görünmüyor."
+    },
+    {
+      "id": "announcer_advatk_attr_1_1",
+      "dlg": "Görünüşe göre o Sin epey etkili oldu. Bu iş bizde."
+    },
+    {
+      "id": "announcer_disadvatk_attr_1_1",
+      "dlg": "Oh... O Sin pek etkili olmadı. Bir dahaki sefere daha iyisini yaparız."
+    },
+    {
+      "id": "announcer_enemy_specialbuff_1_1",
+      "dlg": "Sanırım bir kurnazlık peşindeler, olabilir mi? Dikkatli olmalısınız."
+    },
+    {
+      "id": "announcer_enemy_specialdebuff_1_1",
+      "dlg": "Düşmanlarımızın keyfi kaçmış gibi görünüyor. Bundan faydalanmalıyız."
+    },
+    {
+      "id": "announcer_ally_specialbuff_1_1",
+      "dlg": "Her zamankinden daha iyi hissettiğinizi görüyorum. Bu ivmeyi yakalayalım."
+    },
+    {
+      "id": "announcer_ally_specialdebuff_1_1",
+      "dlg": "Görünüşe göre biraz sorun çıkmış. İyi misiniz? Gerçi yardım etmek için elimden pek bir şey gelmez ama..."
+    },
+    {
+      "id": "announcer_enemy_destroy_1_1",
+      "dlg": "Aferin, parçalardan birini hallettik. Geri kalanını da böyle halledelim."
+    },
+    {
+      "id": "announcer_enemy_destroy_1_2",
+      "dlg": "Düşmanın parçalarından birini kırdınız. Bunu başarabiliriz."
+    },
+    {
+      "id": "announcer_round_takebigdmg_1_1",
+      "dlg": "Birisi ciddi şekilde yaralandı, değil mi?"
+    },
+    {
+      "id": "announcer_round_takebigdmg_1_2",
+      "dlg": "Bir Identity ağır hasar aldı."
+    },
+    {
+      "id": "announcer_round_givebigdmg_1_1",
+      "dlg": "Orada harika bir iş çıkardınız. Devamını getirin, olur mu?"
+    },
+    {
+      "id": "announcer_round_givebigdmg_1_2",
+      "dlg": "Az önce yaptığınızı tekrar yapın. İçinizde ezici bir darbe daha var, değil mi?"
+    },
+    {
+      "id": "announcer_multikillenemy_1_1",
+      "dlg": "Bir Sinner tek seferde birden fazla düşmanı indirdi. Size bir övgü borçluyum."
+    },
+    {
+      "id": "announcer_equip_1_1",
+      "dlg": "Sizin için yine o aynı eski yüz olduğumu biliyorum... ama buradayım işte."
+    },
+    {
+      "id": "announcer_a1c5p3_ish_special_1_1",
+      "dlg": "Ishmael... Başka kimseyi dinleme. Kalbinin sana söylediklerini dinle."
+    },
+    {
+      "id": "announcer_a1c7p3_don_special_1_1",
+      "dlg": "GELİYOR! KENDİNİZİ SAVUNUN!"
+    },
+    {
+      "id": "announcer_special9999_1_1",
+      "dlg": "Yalan söylemeyeceğim, işler pek iyi görünmüyor. Ama daha önce hiç pes etmedik; odaklanalım ve denemeye devam edelim."
+    },
+    {
+      "id": "announcer_special9999_1_2",
+      "dlg": "Onlar... onlar sizi öldürse bile saati çevirmeyi asla bırakmayacağım. Lütfen dayanın."
+    },
+    {
+      "id": "announcer_special9999_1_3",
+      "dlg": "Bunların... bunların bir sonu var mı?"
+    },
+    {
+      "id": "announcer_special9999_1_4",
+      "dlg": "Daha fazlası... mı? Neler oluyor..."
+    }
+  ]
+}

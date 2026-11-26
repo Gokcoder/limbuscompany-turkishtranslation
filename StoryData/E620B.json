@@ -1,0 +1,637 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "WARP Treni Ekonomi Sınıfı Vagonu",
+      "content": "Faust'tan alınan bir dizi bilginin ardından..."
+    },
+    {
+      "id": 1,
+      "content": "Bir sonraki vagonun kapısını açtık ama bizi gürültülü bir kargaşa karşıladı."
+    },
+    {
+      "id": 2,
+      "model": "홍루",
+      "content": "Başka hayatta kalanlar da var gibi?"
+    },
+    {
+      "id": 3,
+      "model": "돈키호테",
+      "content": "Ah, tehlikede olan yolcular! Tasalanmayın, zira ben geldim ki— Ögh!"
+    },
+    {
+      "id": 4,
+      "model": "북부대검",
+      "teller": "???",
+      "title": "???",
+      "content": "Hop, hop! Daha fazla yaklaşmayın! Siz de kimsiniz be?"
+    },
+    {
+      "id": 5,
+      "content": "Dört kollu bir kadın aniden önümüze atladı."
+    },
+    {
+      "id": 6,
+      "model": "파우스트",
+      "content": "... Hiçbir uyarı vermeden çıkageldi."
+    },
+    {
+      "id": 7,
+      "content": "Faust, figürün bizi iterken savurduğu kollarının yanlışlıkla çarpmasıyla hafifçe sendeledi."
+    },
+    {
+      "id": 8,
+      "model": "북부대검",
+      "teller": "???",
+      "title": "???",
+      "content": "Tabii, sanki o kapıyı resmen tekmeleyip açmadan önce bana uyarı verdiniz de."
+    },
+    {
+      "id": 9,
+      "model": "그레고르",
+      "content": "Şey, o devasa kılıcı yüzümüzden çekmeniz mümkün mü acaba? Biraz tehditkâr duruyor da."
+    },
+    {
+      "id": 10,
+      "model": "북부대검",
+      "teller": "???",
+      "title": "???",
+      "content": "Tehditkâr mı? Ben sadece bu vagondaki sivilleri korumaya çalışıyorum."
+    },
+    {
+      "id": 11,
+      "model": "북부대검",
+      "teller": "???",
+      "title": "???",
+      "content": "Ayrıca şu biyo-protez mi? Eski toprak olmalısın, ha? Onların modası çoktan geçti sanıyordum."
+    },
+    {
+      "id": 12,
+      "model": "그레고르",
+      "content": "... Oh, bu eski toprakta hâlâ ne cevherler kaldığını görmek ister misin?"
+    },
+    {
+      "id": 13,
+      "model": "돈키호테",
+      "content": "Aha... sen kuzeydensin, hakikaten öyle değil mi?! Kıyafetin kuzeylilerin esvabına benziyor, haksız mıyım?"
+    },
+    {
+      "id": 14,
+      "model": "히스클리프",
+      "content": "Şimdi hiç sırası değil, ufaklık!"
+    },
+    {
+      "id": 15,
+      "model": "히스클리프",
+      "content": "Neyse, görünüşe göre aynı belanın içindeyiz. Yolumuzu aç da geçelim, ha?"
+    },
+    {
+      "id": 16,
+      "model": "북부대검",
+      "teller": "???",
+      "title": "???",
+      "content": "……."
+    },
+    {
+      "id": 17,
+      "content": "Bir an bizi tepeden tırnağa süzer gibi oldu."
+    },
+    {
+      "id": 18,
+      "model": "북부대검",
+      "teller": "???",
+      "title": "???",
+      "content": "Olmaz. Size nasıl güveneyim? Isırılmadığınıza dair bir kanıtınız var mı? Burayı korumak için harcadığım onca emeğin boşa gitmesine izin veremem..."
+    },
+    {
+      "id": 19,
+      "model": "히스클리프",
+      "content": "Isırılmak mı? Ne saçmalıyorsun sen Allah aşkına?"
+    },
+    {
+      "id": 20,
+      "model": "북부대검",
+      "teller": "???",
+      "title": "???",
+      "content": "Tuhaf, hiçbir şeyden haberiniz yok gibi duruyor. Ekonomi vagonlarından birindeyseniz mutlaka görmüşsünüzdür—"
+    },
+    {
+      "id": 21,
+      "model": "북부대검",
+      "teller": "???",
+      "title": "???",
+      "content": "... Bir dakika."
+    },
+    {
+      "id": 22,
+      "model": "북부대검",
+      "teller": "???",
+      "title": "???",
+      "content": "Yoksa siz birinci sınıf vagondan mısınız?"
+    },
+    {
+      "id": 23,
+      "model": "이스마엘",
+      "content": "Evet. Kapsüllerimizden daha yeni uyandık."
+    },
+    {
+      "id": 24,
+      "model": "북부대검",
+      "teller": "???",
+      "title": "???",
+      "content": "Hmm, ama hiçbiri pek... Yani, birinci sınıf koltukları normalde... Neyse, bunu baştan niye söylemediniz ki?"
+    },
+    {
+      "id": 25,
+      "model": "북부대검",
+      "teller": "Sasha",
+      "title": "MultiCrack Ofisi",
+      "content": "Adım Sasha. MultiCrack Ofisi Temsilcisiyim."
+    },
+    {
+      "id": 26,
+      "content": "Bununla birlikte silahlarını indirdi ve geçmemize izin verdi."
+    },
+    {
+      "id": 27,
+      "model": "파우스트",
+      "content": "Yolculuk boyunca bu vagondan hiç çıkmadın mı, Sasha?"
+    },
+    {
+      "id": 28,
+      "model": "북부대검",
+      "teller": "Sasha",
+      "title": "MultiCrack Ofisi",
+      "content": "Hm? Şey, hayır, çıkmadım..."
+    },
+    {
+      "id": 29,
+      "model": "북부대검",
+      "teller": "Sasha",
+      "title": "MultiCrack Ofisi",
+      "content": "T Corp.'un sözleşmelerinden birini aldıktan sonra oraya doğru yola çıktık ama... yuh artık, şu trenin bozulduğuna inanabiliyor musunuz? Kahretsin, buna \"bozulmak\" bile denir mi?"
+    },
+    {
+      "id": 30,
+      "model": "북부대검",
+      "teller": "Sasha",
+      "title": "MultiCrack Ofisi",
+      "content": "Ne açlık hissediyorum ne de uykum geliyor. Bana sorarsanız bu işte pis bir bit yeniği var."
+    },
+    {
+      "id": 31,
+      "model": "싱클레어",
+      "content": "Protez bir bedende bile bunların hepsini hissedebiliyor musun...?"
+    },
+    {
+      "id": 32,
+      "model": "북부대검",
+      "teller": "Sasha",
+      "title": "MultiCrack Ofisi",
+      "content": "Yahu, en sevdiğim hobim olan güzel bir yemeğin ardından tatlı bir şekerlemeye dalmadan nasıl yaşarım ben? O yüzden hepsini hâlâ hissedebileyim diye özellikle yüksek kaliteli parçalar taktırdım."
+    },
+    {
+      "id": 33,
+      "model": "파우스트",
+      "content": "Kayda değer başka bir şey daha yaşanmadı mı?"
+    },
+    {
+      "id": 34,
+      "model": "북부대검",
+      "teller": "Sasha",
+      "title": "MultiCrack Ofisi",
+      "content": "Hem de nasıl yaşandı, ne sandın!"
+    },
+    {
+      "id": 35,
+      "model": "오티스",
+      "content": "Ne kadar dikkat dağıtıcı... Bu kadar yerinde duramadan konuşmak senin için zor mu?"
+    },
+    {
+      "id": 36,
+      "model": "이스마엘",
+      "content": "Ya da en azından kollarını öyle sağa sola sallamayı kes..."
+    },
+    {
+      "id": 37,
+      "model": "북부대검",
+      "teller": "Sasha",
+      "title": "MultiCrack Ofisi",
+      "content": "Olmaz dostum... Bir kavgada bütün protez kollarımı kırdım, o yüzden yeni bir seti kalibre ediyorum. Diğer parçalarla bir an önce senkronize olmalarını istiyorsam sallamaya devam etmeliyim."
+    },
+    {
+      "id": 38,
+      "model": "북부대검",
+      "teller": "Sasha",
+      "title": "MultiCrack Ofisi",
+      "content": "Her neyse, neler döndüğünü hiç bilmiyorum ama insanlar bir anda tuhaf canavarlara dönüşmeye başladı."
+    },
+    {
+      "id": 39,
+      "model": "북부대검",
+      "teller": "Sasha",
+      "title": "MultiCrack Ofisi",
+      "content": "Kim olduklarına dair en ufak bir fikrim yok... Bizi anlayabiliyor gibi de durmuyorlar."
+    },
+    {
+      "id": 40,
+      "model": "북부대검",
+      "teller": "Sasha",
+      "title": "MultiCrack Ofisi",
+      "content": "İyi ki benim vagonumda o canavarlardan pek yoktu. Olanları da doğrayıp parçaladım, sivilleri de şu... boş vagona taşıdım."
+    },
+    {
+      "id": 41,
+      "teller": "Sarsılmış Yolcu",
+      "title": "???",
+      "content": "Hıçk..."
+    },
+    {
+      "id": 42,
+      "teller": "Aklını Kaçırmış Yolcu",
+      "title": "???",
+      "content": "3.201 kızıl renk... 3.202 kızıl renk..."
+    },
+    {
+      "id": 43,
+      "model": "파우스트",
+      "content": "... Onların da dönüşme ihtimaline rağmen onları korumaya karar verdin demek."
+    },
+    {
+      "id": 44,
+      "model": "돈키호테",
+      "content": "Elbette! Zayıfları korumak adına kötülüğe karşı ön saflarda nöbet tutmak, her yiğit Fixer'ın olağan vazifesidir!"
+    },
+    {
+      "id": 45,
+      "model": "북부대검",
+      "teller": "Sasha",
+      "title": "MultiCrack Ofisi",
+      "content": "Son üç gündür gözümü üzerlerinden ayırmıyorum ve şu ana kadar... sıfır dönüşüm."
+    },
+    {
+      "id": 46,
+      "model": "북부대검",
+      "teller": "Sasha",
+      "title": "MultiCrack Ofisi",
+      "content": "Bu vagonu geçin de yeryüzündeki cehennem neymiş görün. O canavarlar sürekli trenin önüne doğru tırmalayarak ilerlemeye çalışıyor... Bana sorarsanız arkadaki vagonların birinde bir haltlar döndü ve buraya kadar yangın gibi yayıldı."
+    },
+    {
+      "id": 47,
+      "model": "파우스트",
+      "content": "... Anlıyorum."
+    },
+    {
+      "id": 48,
+      "model": "북부대검",
+      "teller": "Sasha",
+      "title": "MultiCrack Ofisi",
+      "content": "Durum hakkında size anlatabileceğim her şey bu kadar. Ee... sizin hikâyeniz ne? Siz zengin birinci sınıf tayfası neden aniden biz garibanları varlığınızla şereflendirmeye karar verdiniz?"
+    },
+    {
+      "id": 49,
+      "model": "북부대검",
+      "teller": "Sasha",
+      "title": "MultiCrack Ofisi",
+      "content": "Burada olup bitenlerin hiçbiri sizin o havalı birinci sınıf vagonlarınıza ulaşmış olamaz, o hâlde burada işiniz ne?"
+    },
+    {
+      "id": 50,
+      "model": "파우스트",
+      "content": "W Corp. bu vakayı çözmemiz için bizi tuttu. Biz..."
+    },
+    {
+      "id": 51,
+      "model": "파우스트",
+      "content": "Şey..."
+    },
+    {
+      "id": 52,
+      "model": "돈키호테",
+      "content": "FIXER'LARIZ!"
+    },
+    {
+      "id": 53,
+      "model": "파우스트",
+      "content": "Doğrudur... Fixer'larız."
+    },
+    {
+      "id": 54,
+      "content": "Faust, Don Quixote'nin gürültülü beyanını onaylarken isteksizce başını salladı."
+    },
+    {
+      "id": 55,
+      "model": "북부대검",
+      "teller": "Sasha",
+      "title": "MultiCrack Ofisi",
+      "content": "Hıh. Her birinize birinci sınıf bilet mi aldılar? Sizin Ofis paraya para demiyor olmalı."
+    },
+    {
+      "id": 56,
+      "model": "북부대검",
+      "teller": "Sasha",
+      "title": "MultiCrack Ofisi",
+      "content": "... Bir dakika lanet olsun. Yani W Corp. bunun olacağını zaten biliyor muydu?"
+    },
+    {
+      "id": 57,
+      "model": "북부대검",
+      "teller": "Sasha",
+      "title": "MultiCrack Ofisi",
+      "content": "Ama... hm. Gerçekten bir Wing ile sözleşmeli misiniz? Size güvenebilir miyim emin değilim..."
+    },
+    {
+      "id": 58,
+      "model": "파우스트",
+      "content": "Senin de gayet iyi bildiğin üzere, sözleşmeler ve sözleşmelerin yerine getirilmesi Fixer'lar için azami önem taşır."
+    },
+    {
+      "id": 59,
+      "model": "파우스트",
+      "content": "Bunu akılda tutarak, W Corp.'un Şehir'in en ketum Wing'lerinden biri olduğunu lütfen hatırla."
+    },
+    {
+      "id": 60,
+      "model": "북부대검",
+      "teller": "Sasha",
+      "title": "MultiCrack Ofisi",
+      "content": "Ha, gizlilik sözleşmesi, öyle mi? Mantıklı. Ben de şu Öufi ekibiyle uğraşmak istemezdim... Neyse, yine de gerçekten W Corp. ile sözleşmeli olduğunuza dair kanıt istemek zorundayım."
+    },
+    {
+      "id": 61,
+      "model": "파우스트",
+      "content": "Bu, W Corp. tarafından bize verilen anahtar kart. Bu trendeki çoğu kapıyı açabileceğine inanıyorum."
+    },
+    {
+      "id": 62,
+      "content": "Faust cebinden bir anahtar kart çıkardı. Sanırım gerçekten W Corp. ile sözleşmeli olduğumuzu kanıtlamanın başka bir yolu yok..."
+    },
+    {
+      "id": 63,
+      "model": "북부대검",
+      "teller": "Sasha",
+      "title": "MultiCrack Ofisi",
+      "content": "Anahtar kart mı? Demek birinci sınıfla ekonomi sınıfı vagonu arasındaki yolu bununla açtınız... Bakalım... W Corp. logosu... Vay canına, kaliteli malzeme. Doğruyu söylüyorsunuz gibi."
+    },
+    {
+      "id": 64,
+      "model": "북부대검",
+      "teller": "Sasha",
+      "title": "MultiCrack Ofisi",
+      "content": "Tamam, kurcalamayacağım. Zaten bunun bana bir nakit getirisi de yok."
+    },
+    {
+      "id": 65,
+      "model": "북부대검",
+      "teller": "Sasha",
+      "title": "MultiCrack Ofisi",
+      "content": "Yani... sanırım işiniz için ta oralara kadar gitmeniz gerekiyor, ha?"
+    },
+    {
+      "id": 66,
+      "model": "파우스트",
+      "content": "Evet."
+    },
+    {
+      "id": 67,
+      "content": "Fixer nihayet yolumuzdan çekildi. Ardından boşta olan ellerinden biriyle karşıdaki kapıyı işaret etti."
+    },
+    {
+      "id": 68,
+      "model": "북부대검",
+      "teller": "Sasha",
+      "title": "MultiCrack Ofisi",
+      "content": "Eh~ Kendi cenazenize gidiyorsunuz, baylar ve bayanlar. Ya da gerçekten o kadar iyiyseniz zafer turunuza. Hepinize bol şans."
+    },
+    {
+      "id": 69,
+      "model": "돈키호테",
+      "content": "Cesaret verici sözlerin için sana minnettarım, Fixer Sasha!"
+    },
+    {
+      "id": 70,
+      "model": "돈키호테",
+      "content": "Bu kalenin müdafaasını sana emanet ediyorum; niyaz ederim, benim yerime masumları koru!"
+    },
+    {
+      "id": 71,
+      "model": "북부대검",
+      "teller": "Sasha",
+      "title": "MultiCrack Ofisi",
+      "content": "……."
+    },
+    {
+      "id": 72,
+      "model": "열차아이",
+      "teller": "Meraklı Çocuk",
+      "title": "???",
+      "content": "Şey... abla, sen bir Fixer mısın? Bizi arkadaki vagonlardaki canavarlardan kurtaracak mısın?"
+    },
+    {
+      "id": 73,
+      "model": "돈키호테",
+      "content": "Hoh?"
+    },
+    {
+      "id": 74,
+      "content": "Tam vagonun diğer ucuna ulaşmak üzereyken küçük bir yolcu Don Quixote'nin ceketinin eteğinden çekiştirdi."
+    },
+    {
+      "id": 75,
+      "model": "돈키호테",
+      "content": "Hı-hı! Evet, pek tabii!"
+    },
+    {
+      "id": 76,
+      "model": "열차아이",
+      "teller": "Meraklı Çocuk",
+      "title": "???",
+      "content": "Vay canına...! Sen ünlü bir Fixer mısın?"
+    },
+    {
+      "id": 77,
+      "model": "돈키호테",
+      "content": "Pek tabii bir kez daha! Beni son derece şanlı bir Fixer olarak bilebilirsin!"
+    },
+    {
+      "id": 78,
+      "model": "열차아이",
+      "teller": "Meraklı Çocuk",
+      "title": "???",
+      "content": "Vaaay... B-Ben de Fixer olmak istiyorum! Tıpkı s—"
+    },
+    {
+      "id": 79,
+      "teller": "Sarsılmış Yolcu",
+      "title": "???",
+      "content": "Hanımefendiyi rahatsız etme! Kusura bakmayın, kendisi kızım olur da—"
+    },
+    {
+      "id": 80,
+      "model": "돈키호테",
+      "content": "Muahaha, hiç tasalanma, zerre zahmet değil! Hiç zahmet değil~! Sen de bir Fixer olmanın hayalini kuruyor olmalısın, küçük silahtar~?"
+    },
+    {
+      "id": 81,
+      "model": "파우스트",
+      "content": "Senin gibi birinin trende bulunması büyük şans. Varlığın bu çocuğun hayatta kalmasını sağladı."
+    },
+    {
+      "id": 82,
+      "model": "북부대검",
+      "teller": "Sasha",
+      "title": "MultiCrack Ofisi",
+      "content": "Birdenbire neden bahsediyorsun sen? Hadi ama, aynı işi yapan insanlar arasında böyle rol kesmeye gerek yok."
+    },
+    {
+      "id": 83,
+      "model": "북부대검",
+      "teller": "Sasha",
+      "title": "MultiCrack Ofisi",
+      "content": "Ben sadece bunların her birinden o tatlı mı tatlı acil durum sözleşme ücretlerini toplamak için buradayım. İkiniz bir şey mi içtiniz, ne?"
+    },
+    {
+      "id": 84,
+      "model": "파우스트",
+      "content": "... Anlıyorum."
+    },
+    {
+      "id": 85,
+      "model": "단테",
+      "content": "<... Sanırım Don Quixote'nin az önce söylediklerini duymasına gerek yok.>"
+    },
+    {
+      "id": 86,
+      "model": "이스마엘",
+      "content": "... Böyle biri olabileceğini bilmiyordum, Faust."
+    },
+    {
+      "id": 87,
+      "model": "파우스트",
+      "content": "Nasıl... biri?"
+    },
+    {
+      "id": 88,
+      "model": "이스마엘",
+      "content": "O Fixer'ın onları sırf iyi niyetinden koruyor olmasının imkânsız olduğunu biliyordun ama yine de Don Quixote'nin hayallerine ayak uydurmaya karar verdin. Haklı mıyım?"
+    },
+    {
+      "id": 89,
+      "model": "파우스트",
+      "content": "……."
+    },
+    {
+      "id": 90,
+      "model": "이스마엘",
+      "content": "İyi hamle. Yine taşkınlık çıkarmaya başlarsa ne olur diye endişelenmeye başlamıştım."
+    },
+    {
+      "id": 91,
+      "model": "이스마엘",
+      "content": "Gözlerindeki o parıltıyı sen de gördün, değil mi...? Don Quixote hep enerjiktir ama bugün özellikle bir kıpır kıpır."
+    },
+    {
+      "id": 92,
+      "model": "파우스트",
+      "content": "Gözler..."
+    },
+    {
+      "id": 93,
+      "content": "Faust, bir soru sormak için adımlarını Sasha'ya doğru yöneltti."
+    },
+    {
+      "id": 94,
+      "model": "파우스트",
+      "content": "Soracağım son bir husus var."
+    },
+    {
+      "id": 95,
+      "model": "북부대검",
+      "teller": "Sasha",
+      "title": "MultiCrack Ofisi",
+      "content": "Soru başına 30 bin Ahn alırım."
+    },
+    {
+      "id": 96,
+      "model": "파우스트",
+      "content": "... Bizimle \"aynı işi yaptığını\" iddia eden biri için pek de akılcı bir karar değil."
+    },
+    {
+      "id": 97,
+      "model": "파우스트",
+      "content": "Sözleşmemiz başarıyla tamamlandığında, W Corp.'a sunacağımız raporda son derece iş birlikçi bir Ortak Ofis'ten övgüyle bahsetme ihtimalimizi hiç düşündün mü?"
+    },
+    {
+      "id": 98,
+      "model": "북부대검",
+      "teller": "Sasha",
+      "title": "MultiCrack Ofisi",
+      "content": "V-vay... Ciddi misin?"
+    },
+    {
+      "id": 99,
+      "model": "북부대검",
+      "teller": "Sasha",
+      "title": "MultiCrack Ofisi",
+      "content": "O hâlde söyle bakalım."
+    },
+    {
+      "id": 100,
+      "model": "파우스트",
+      "content": "Karşılaştığın canavarların gözleri kırmızı mıydı acaba?"
+    },
+    {
+      "id": 101,
+      "content": "Sasha bu soruyu duyunca salladığı kollarını bir anlığına durdurdu; ya düşünüyormuş ya da bir şeyi hatırlamaya çalışıyormuş gibi göründü... ardından yanıtladı."
+    },
+    {
+      "id": 102,
+      "model": "북부대검",
+      "teller": "Sasha",
+      "title": "MultiCrack Ofisi",
+      "content": "... Şey, bilmem ki? O canavarlar tepeden tırnağa kıpkırmızıydı ama... göz renklerinde özel bir şey mi var?"
+    },
+    {
+      "model": "북부대검",
+      "teller": "Sasha",
+      "title": "MultiCrack Ofisi",
+      "content": "Yani, mesela benim protez gözüm kırmızı. Şuradaki yolcunun da gözleri kırmızı, ve... Aa, sen oradaki. Şu büyük kılıçlı kadının da gözleri kırmızı."
+    },
+    {
+      "id": 103,
+      "model": "북부대검",
+      "teller": "Sasha",
+      "title": "MultiCrack Ofisi",
+      "content": "Ne o, birileri kırmızı gözlerle ilgili bilgiye para mı ödüyor yoksa?"
+    },
+    {
+      "id": 104,
+      "model": "파우스트",
+      "content": "Hayır, şey."
+    },
+    {
+      "id": 105,
+      "model": "파우스트",
+      "content": "Önemi olmayan bir soruydu."
+    },
+    {
+      "id": 106,
+      "content": "Faust ona doğru hafifçe başını salladı, ardından bir sonraki vagonun kapısını açtı."
+    },
+    {
+      "id": 107,
+      "teller": "???",
+      "title": "???",
+      "content": "Guuuuhhhh..."
+    },
+    {
+      "id": 108,
+      "model": "료슈",
+      "content": "*Islık*"
+    },
+    {
+      "id": 109,
+      "content": "Tam da korktuğumuz gibiydi. Önümüzde beliren manzara, sanki doğrudan bir cehennem tablosundan fırlamış gibiydi."
+    }
+  ]
+}

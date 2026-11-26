@@ -1,0 +1,458 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Butter Sokağı, 14. Bölge",
+      "model": "단테",
+      "content": "<Kahretsin...!>"
+    },
+    {
+      "id": 1,
+      "content": "Meursault'nun sözlerini idrak eder etmez elim refleks olarak filmi yere fırlattı."
+    },
+    {
+      "id": 2,
+      "model": "단테",
+      "content": "<İ-iyi olacak mıyız...? Az önce bir Tabu'yu çiğnemiş olabiliriz...!>"
+    },
+    {
+      "id": 3,
+      "content": "Zihnim hızla yarışmaya, yolculuğumuzda geriye doğru gitmeye başladı—özellikle de Don Quixote'nin K Corp.'taki o pencereyi kırıp Wing'in ekibimizi defalarca yok etmesine neden olduğu zamana. Bayılacak gibi hissettim."
+    },
+    {
+      "id": 4,
+      "content": "En azından o zaman yanımızda Vergilius vardı ve günün sonunda Sinner'ları diriltebildiğim için o kadar da büyük bir olay olmamıştı ama..."
+    },
+    {
+      "id": 5,
+      "model": "단테",
+      "content": "<Bazı Yuva Tabuları sadece onlarla ilgili bir şeyi <i>taşımakla</i> bile başımızı ciddi belaya sokabiliyor, öyle değil mi...?!>"
+    },
+    {
+      "id": 7,
+      "content": "Aceleyle Sinner'lara döndüm; birçoğu en az benim kadar endişeli görünüyordu."
+    },
+    {
+      "id": 8,
+      "content": "Yine de aralarından birkaçı, şimdiye kadar başımızdan geçen tüm o çılgın şeyleri öne sürerek rahat bir umursamazlık sergiledi..."
+    },
+    {
+      "id": 9,
+      "model": "싱클레어",
+      "content": "B-Bayan F-Faust...! Bu iş Yönetici'nin öldürülmesine yol açarsa bize n-ne olacak...?"
+    },
+    {
+      "id": 10,
+      "model": "파우스트",
+      "content": "……."
+    },
+    {
+      "id": 11,
+      "content": "Pekâlâ... Demek buraya kadarmış, ha?"
+    },
+    {
+      "id": 12,
+      "model": "에즈라",
+      "content": "Telaşlanmayı kesin millet. Ölmüyorlar, biz de iyi olacağız. N Corp. sırf bir film rulosu taşıyorsunuz diye sizi anında öldürmez."
+    },
+    {
+      "id": 13,
+      "model": "싱클레어",
+      "content": "G-gerçekten mi?"
+    },
+    {
+      "id": 14,
+      "model": "에즈라",
+      "content": "Şey, eğer film rulosunda gerçekten kaydedilmiş görüntüler varsa sorun <i>olabilir</i> ama... onu çeken siz değildiniz, değil mi?"
+    },
+    {
+      "id": 15,
+      "model": "에즈라",
+      "content": "N Corp. tipleri almaya geldiğinde emirlerine uyun, hizmetleri için teşekkür edin ve usulca yetkililere teslim edin! Her şey tıkırında gider."
+    },
+    {
+      "id": 16,
+      "model": "뫼르소",
+      "content": "Her şeyin yolunda gitmeme ihtimali mevcut."
+    },
+    {
+      "id": 17,
+      "model": "에즈라",
+      "content": "... Ha?"
+    },
+    {
+      "id": 18,
+      "model": "뫼르소",
+      "content": "Çünkü o karanlık odada bu film rulosunun içeriğini banyo ettim."
+    },
+    {
+      "id": 19,
+      "model": "에즈라",
+      "content": "Ah..."
+    },
+    {
+      "id": 20,
+      "model": "뫼르소",
+      "content": "Mahkeme kasıt unsurunun bulunmamasını göz önünde bulunduracaktır. Ancak eylemlerimin, Tabu'yu asıl ihlal eden kişiye \"yardım ve yataklık\" olarak değerlendirilmesi kuvvetle muhtemel."
+    },
+    {
+      "id": 21,
+      "model": "싱클레어",
+      "content": "G-gerçekten mi?"
+    },
+    {
+      "id": 22,
+      "model": "에즈라",
+      "content": "A-ama, ama..."
+    },
+    {
+      "id": 23,
+      "model": "에즈라",
+      "content": "Ekip Lideri, N Corp.'un Tabu ihlalinin ciddiyetini belirlemek için görüntü kalitesine dair kendi düzenleyici standartları olduğunu söylemişti."
+    },
+    {
+      "id": 24,
+      "model": "에즈라",
+      "content": "Eğer görüntünün kalitesi veya kare hızı düzenlemelere uygunsa, N Corp. Fixer'larını hemen peşimize takmaz. Bu da bize zaman kazandırabilir veya şirketimize ne kadar küçük olursa olsun bir anlaşma yapmak için koz verebilir."
+    },
+    {
+      "id": 25,
+      "model": "에즈라",
+      "content": "'Çünkü asıl peşine düştükleri şey videonun gerçekliğe ne kadar yakın olduğu... Ya da gerçek hayata ne kadar yakın bir deneyim sunduğu."
+    },
+    {
+      "id": 26,
+      "model": "에즈라",
+      "content": "Yani çok ama <i>çok</i> şanssız olsak ve gerçekten peşimize düşseler bile... görüntü kalitesi düşük olduğu sürece sorun olmayacaktır. Herhalde."
+    },
+    {
+      "id": 27,
+      "model": "뫼르소",
+      "content": "Hımm."
+    },
+    {
+      "id": 28,
+      "model": "오티스",
+      "content": "Peki, \"düzenlemelere uygun kare hızı\" tam olarak ne anlama geliyor?"
+    },
+    {
+      "id": 29,
+      "model": "에즈라",
+      "content": "Şey... Her kare arasındaki aralığın, yani, aşırı kısa olmaması gerektiği anlamına geliyor."
+    },
+    {
+      "id": 30,
+      "model": "에즈라",
+      "content": "Fotoğraf slayt gösterilerini düşünün. Size yalnızca birkaç saniyede bir tek bir görüntü gösterirler, bu yüzden \"gerçek\" ya da \"canlı\" hissettirmez, değil mi? Teknik olarak bunlara hareketli görüntü diyebilirsiniz ama Tabu'yu ihlal etmek için gereken \"canlılık\" yoktur."
+    },
+    {
+      "id": 31,
+      "model": "오티스",
+      "content": "O hâlde... bu film rulosunu analiz edip ne kadar \"canlı\" olduğunu görelim."
+    },
+    {
+      "id": 32,
+      "model": "오티스",
+      "content": "Meursault, N Corp. ile ilgili konularda bilgili olduğuna güveniyorum, değil mi? İş birliği yap."
+    },
+    {
+      "id": 33,
+      "model": "오티스",
+      "content": "Bu film rulosu Tabu ihlali sayılabilir mi?"
+    },
+    {
+      "id": 34,
+      "content": "Outis yerden filmi alıp Meursault'ya gösterdi."
+    },
+    {
+      "id": 35,
+      "model": "뫼르소",
+      "content": "Bu belirlenemez."
+    },
+    {
+      "id": 36,
+      "model": "뫼르소",
+      "content": "Her bir kare kapsamlı bir şekilde analiz edilip bitişiğindekilerle karşılaştırılmadığı—"
+    },
+    {
+      "id": 37,
+      "content": "Meursault'nun sözünü bitirmesini beklemeden Outis film rulosunu açıp gökyüzüne doğru kaldırdı."
+    },
+    {
+      "id": 38,
+      "model": "오티스",
+      "content": "Geri kalanınız, buraya gelin. Bu kareleri analiz etmeliyiz."
+    },
+    {
+      "id": 39,
+      "model": "오티스",
+      "content": "Film kutusunun üzerinde \"deney\" yazıyordu, bu yüzden suçlunun bunu bir tür deneme olarak hazırladığını varsayıyorum."
+    },
+    {
+      "id": 40,
+      "model": "오티스",
+      "content": "Bir Tabu'yu ihlal etmeye ne kadar yaklaşabileceklerini görmek... ve yasanın sınırlarını test etmek için yapılan bir deney. Hatta kaydedilmiş görüntü <i>taklidi yapan</i> bir dizi benzer fotoğraftan ibaret bile olabilir."
+    },
+    {
+      "id": 41,
+      "content": "Sinner'lar hep birlikte Outis'in etrafında toplanıp aynı anda açılmış filme doğru baktılar."
+    },
+    {
+      "id": 42,
+      "model": "오티스",
+      "content": "Bakın—saksı kareler arasında hareket ediyor, değil mi?"
+    },
+    {
+      "id": 43,
+      "model": "오티스",
+      "content": "Belgelemeci deklanşöre basılı tutarken aynı anda saksıyı hareket ettirmiş olamaz."
+    },
+    {
+      "id": 44,
+      "model": "싱클레어",
+      "content": "Şey... B-ben hiçbir fark göremiyorum..."
+    },
+    {
+      "id": 45,
+      "model": "이상",
+      "content": "Hımm... Şuraya bakınız, öznenin çehresinde beliren ifade hayli katı görünmekte."
+    },
+    {
+      "id": 46,
+      "model": "히스클리프",
+      "content": "Belki de sadece somurtkan bir tiptir."
+    },
+    {
+      "id": 47,
+      "model": "이상",
+      "content": "Olabilir, lakin daha yakından tetkik ediniz—bu katılık kederden değil, ifadeyi koruma çabasından ileri gelmekte."
+    },
+    {
+      "id": 48,
+      "model": "홍루",
+      "content": "Oooo~ Eğer öyleyse, belki de özne çok ama çok yavaş hareket ederek gerçekten de canlı bir görüntü taklidi yapmaya çalışıyordur!"
+    },
+    {
+      "id": 49,
+      "model": "이스마엘",
+      "content": "Oldukça ikna edici bir teori ama şimdilik temize çıktığımız sonucuna varmak için yeterli mi, emin değilim..."
+    },
+    {
+      "id": 50,
+      "content": "Tam o sırada, Ezra'nın yumruğunu yediğinden beri yerde serili yatan Bambu Şapkalı Kim sohbete dahil oldu."
+    },
+    {
+      "id": 51,
+      "model": "뉴김삿갓",
+      "content": "... Bakalım..."
+    },
+    {
+      "id": 52,
+      "model": "뉴김삿갓",
+      "content": "Pencere pervazına düşen gölgeye bakın."
+    },
+    {
+      "id": 53,
+      "model": "뉴김삿갓",
+      "content": "Her kare arasında nasıl da belirgin bir şekilde kaydığını görüyor musunuz?"
+    },
+    {
+      "id": 54,
+      "model": "뉴김삿갓",
+      "content": "Bunu her kim yaptıysa işini kesinlikle biliyor. Ama bir Arka Sokaklar sakininin güneşin yörüngesiyle oynayabileceğini pek sanmıyorum."
+    },
+    {
+      "id": 55,
+      "model": "오티스",
+      "content": "O hâlde muhtemel senaryo, bu film rulosunu hazırlayan kişinin özneyi kareden kareye kasten çok yavaş hareket ettirerek, art arda oynatıldığında Tabu'yu ihlal eden bir görüntü gibi görünecek bir dizi kopuk fotoğraf oluşturduğu yönünde..."
+    },
+    {
+      "id": 56,
+      "model": "오티스",
+      "content": "Bu durumda, bu film rulosu Yuva'nın Tabu'sunu ihlal etmiyor. Doğru mu?"
+    },
+    {
+      "id": 57,
+      "model": "뫼르소",
+      "content": "Hımm. Bu oldukça muhtemel."
+    },
+    {
+      "id": 58,
+      "model": "오티스",
+      "content": "... Öyle diyor, Baş Yönetici. En azından bir Wing'in Tabu'sunu ihlal etmeye yardım etme konusunda şimdilik temize çıkmış olmalıyız."
+    },
+    {
+      "id": 59,
+      "model": "단테",
+      "content": "<Oh be...>"
+    },
+    {
+      "id": 60,
+      "model": "오티스",
+      "content": "Ama sırf N Corp.'un sabrını sınamak için bu kadar zahmete girmeye razı olduysa, burada durduğuna inanmak zor."
+    },
+    {
+      "id": 61,
+      "model": "오티스",
+      "content": "Mevcut tüm kanıtlara dayanarak, Baş Yönetici, bu vakanın Kırılma Noktası'nın firari bir Tabu ihlalcisi olduğu sonucuna varmak makul görünüyor."
+    },
+    {
+      "id": 62,
+      "model": "그레고르",
+      "content": "Hımm... Peki bunu yapmak için nasıl bir motivasyonu olabilir ki?"
+    },
+    {
+      "id": 63,
+      "model": "그레고르",
+      "content": "Elbette bir Wing yan kuruluşunda çalışmak gerçek bir Wing çalışanı olmanın yanına bile yaklaşamaz ama Arka Sokaklar'daki mevcut kariyerler arasında yine de oldukça üst sıralarda."
+    },
+    {
+      "id": 64,
+      "model": "그레고르",
+      "content": "Bir yan kuruluşta yeterince uzun süre çalışırsan Yuva'daki bir fabrika işine bile transfer olabilirsin. Bu da sana daha iyi bir hayat için fena sayılmayacak bir şans verir, yani..."
+    },
+    {
+      "id": 65,
+      "model": "이스마엘",
+      "content": "... Belki de sadece o tür bir hayatı yaşamaktan bıkmıştır."
+    },
+    {
+      "id": 66,
+      "model": "이스마엘",
+      "content": "Herkesin böyle günleri olur, değil mi? Hayatının geri kalanını 9-5 cehenneminde yaşamaktan daha fazlasını yapabileceğin o ani his. Seni geçinmeye çalışmanın baskısından uzaklaştıracak <i>bir şeyler</i> yapma dürtüsü."
+    },
+    {
+      "id": 67,
+      "content": "Ishmael'in söylediği bir şey Bambu Şapkalı Kim'in ilgisini çekmiş olmalı ki aniden ona doğru dönüp başını iki yana salladı."
+    },
+    {
+      "id": 68,
+      "model": "뉴김삿갓",
+      "content": "Belki. Ama sence o insanlardan kaçı kurduğu her şeyi bir hevesle çöpe atabilecek güçtedir?"
+    },
+    {
+      "id": 69,
+      "model": "뉴김삿갓",
+      "content": "Gördüğüm kadarıyla... Belki de suçlumuz sadece ateşle oynamayı seviyordur."
+    },
+    {
+      "id": 70,
+      "model": "에즈라",
+      "content": "Ateşle oynamak mı?"
+    },
+    {
+      "id": 71,
+      "model": "뉴김삿갓",
+      "content": "Evet. <i>Teknik olarak</i> Tabu sayılmayan bir şey yaparak başlamış—ve heyecan verici bir şekilde bir tanesinin kıyısına sürtünene kadar azar azar ilerlemiş olmalı."
+    },
+    {
+      "id": 72,
+      "model": "뉴김삿갓",
+      "content": "Bu kamerayla heyecan verici bir kare, ardından diğeriyle bir başka kare..."
+    },
+    {
+      "id": 73,
+      "model": "뉴김삿갓",
+      "content": "... Ta ki sonunda gerçek \"görüntü\" kaydetmeyi başarana dek."
+    },
+    {
+      "id": 74,
+      "model": "에즈라",
+      "content": "Harika, o zaman geriye \"bununla ne halt yemeye çalışıyordu\" sorusu kalıyor."
+    },
+    {
+      "id": 75,
+      "model": "뉴김삿갓",
+      "content": "Bunu Arka Sokaklar'ın bu kısmındaki herkesin görmesi için bir projektörle yansıtmaya çalışıyor olabilir."
+    },
+    {
+      "id": 76,
+      "model": "싱클레어",
+      "content": "Neee? A-ama bu, buradaki herkesi, hatta tesadüfen yansımaya denk gelenleri bile..."
+    },
+    {
+      "id": 77,
+      "model": "뉴김삿갓",
+      "content": "... Aynen öyle. O kişileri de Tabu ihlalcisi yapmış olurdu."
+    },
+    {
+      "id": 78,
+      "model": "단테",
+      "content": "<Ama neden biri böyle bir şey...>"
+    },
+    {
+      "id": 79,
+      "model": "에즈라",
+      "content": "Ee, bunu nereden bildiğini anlatmak ister misin Bay Ekmek-kafa?"
+    },
+    {
+      "id": 80,
+      "model": "뉴김삿갓",
+      "content": "Karşı sokakta biraz soruşturdum, görünüşe göre bir adam Atölyeleri gezip ona bir projektör yapıp yapamayacaklarını soruyormuş."
+    },
+    {
+      "id": 81,
+      "model": "뉴김삿갓",
+      "content": "Çoğu onu geri çevirmiş gibi görünüyordu ama belli bir noktadan sonra gelmeyi bıraktığını da söylediler. Bir şekilde eline bir projektör geçirdiğini tahmin etmek zor değil."
+    },
+    {
+      "id": 82,
+      "model": "돈키호테",
+      "content": "Heyhat, kaydedilmiş videoları izlemek N Corp.'un bir Tabu'su değil midir? Söyleyiniz lütfen, aklı başında hangi insan..."
+    },
+    {
+      "id": 83,
+      "model": "히스클리프",
+      "content": "Eh... sadece bir <i>projektör</i> yaptıysan Tabu sayılmaz, değil mi? Arka Sokaklar herifleri işin ucunda para olduğu sürece her şeye var."
+    },
+    {
+      "id": 84,
+      "model": "단테",
+      "content": "<Hımm... Peki bu adamın izini nasıl süreceğiz...?>"
+    },
+    {
+      "id": 85,
+      "model": "뫼르소",
+      "content": "Pinframe Ekibi ile aynı kıyafetleri giyen birden fazla şahıs az önce civarda tespit edildi. Hepsi aynı evrak çantasını taşıyor."
+    },
+    {
+      "id": 86,
+      "model": "로쟈",
+      "content": "Oho~ Ne kadar da denk geldi, değil mi? Belki bunu bir festival ya da kongre gibi düşünüp aradığımız şeyle ilgisi varmış gibi görünen insanları takip edebiliriz, böylece bizi gitmemiz gereken yere götürürler?"
+    },
+    {
+      "id": 87,
+      "model": "이상",
+      "content": "Gerçekten de. Mimarlık kongrelerinde, resmi ekose gömlekler ve pantolon askıları giymiş kişiler etrafta dolaşırdı; beni kongre alanına götürmeleri konusunda onlara her zaman güvenebilirdim."
+    },
+    {
+      "id": 88,
+      "model": "그레고르",
+      "content": "... Hı-hı. Peki o ekose gömlekli tiplerin etrafı tarıyormuş gibi sağa sola bakınmaları da yaygın mıydı?"
+    },
+    {
+      "id": 89,
+      "model": "그레고르",
+      "content": "... Peki ya... etrafta dolaşıp insanları fotoğraflarla karşılaştırmaları?"
+    },
+    {
+      "id": 90,
+      "model": "N사해결사1",
+      "content": "...r. Kanıt... toplanı... Lütfen talimat..."
+    },
+    {
+      "id": 91,
+      "model": "그레고르",
+      "content": "Birbirleriyle telsizle de mi konuştular? İnsanlara sanki... Ha?"
+    },
+    {
+      "id": 92,
+      "model": "이상",
+      "content": "... Belki de bu sorular dizisini kendin yanıtlayabilirsin."
+    },
+    {
+      "id": 93,
+      "content": "... Yok. <i>Bu</i> kalabalık onları takip etmemize pek izin verecekmiş gibi durmuyor."
+    }
+  ]
+}

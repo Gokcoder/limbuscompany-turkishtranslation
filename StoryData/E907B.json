@@ -1,0 +1,1250 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Orta Sütbabanın Koridoru",
+      "model": "뉴키라",
+      "content": "... Ne iş, yere çivili olmayan her şeyi yürütmüşler resmen, ha?"
+    },
+    {
+      "id": 1,
+      "model": "돈키호테",
+      "content": "Telaşlanmayasın! Dünyevi varlığının yarısını şurada görmekteyim! Eklemli Fixer figürleri, video oyunu kasetleri—"
+    },
+    {
+      "id": 2,
+      "model": "뉴키라",
+      "content": "Oyuncak kutumdan bahsetmiyorum, tamam mı? Zaten onlardan bir sürü vardı bende."
+    },
+    {
+      "id": 3,
+      "model": "뉴키라",
+      "content": "... Televizyonum gitmiş. Koltuk da öyle."
+    },
+    {
+      "id": 4,
+      "content": "Kira'nın dediği gibi, eskiden televizyon ve aile koltuk takımının durduğu yerde göze batan bir boşluk kalmıştı sadece."
+    },
+    {
+      "id": 5,
+      "model": "앨런마스크",
+      "content": "Ha, onlar mı? LCE Araştırmacıları alıp götürdü. Duyduğuma göre kendi personel dinlenme odalarına kuracaklarmış."
+    },
+    {
+      "id": 6,
+      "model": "앨런마스크",
+      "content": "Deri eşyalara ve süslere gelince—onları da satacaklarını söylediler."
+    },
+    {
+      "id": 7,
+      "model": "뉴키라",
+      "content": "... Öyle mi?"
+    },
+    {
+      "id": 8,
+      "content": "Outis, Kira'nın hüzünlü bakışını yakaladığı an bir şeylerin farkına varmış gibiydi. Yapmacık bir umursamazlıkla konuşurken dudaklarının kenarı hafifçe kıvrıldı."
+    },
+    {
+      "id": 9,
+      "model": "오티스",
+      "content": "Kim bilir? Yeterli iş birliği gösterilirse, belki de o eşyaları geri verme fikrine daha sıcak bakabilirler."
+    },
+    {
+      "id": 10,
+      "model": "뉴키라",
+      "content": "... Çok mu varsayıyorsun? Onları geri istediğimi hiç söylemedim."
+    },
+    {
+      "id": 11,
+      "model": "뉴키라",
+      "content": "Neyse, bildiğim her şeyi anlatacağım size, öğrenmek istiyorsanız bu taraftan gelin."
+    },
+    {
+      "id": 12,
+      "model": "뉴키라",
+      "content": "Kâğıt ve ahşaptan yapılmış şu iki kapı var ya—onlar S Corp.'a bağlanıyor."
+    },
+    {
+      "id": 13,
+      "model": "뉴키라",
+      "content": "Şu çelikle güçlendirilmiş olan da V Corp. Arka Sokaklarına açılıyor, orada..."
+    },
+    {
+      "id": 14,
+      "content": "Burada yaşamış ve kapıları bizzat sıkça kullanmış olan Kira, Wayfarer Şirketi'nin keşfetmemizi istediği her kapının nereye açıldığını belirleme işi için biçilmiş kaftandı."
+    },
+    {
+      "id": 15,
+      "place": -1,
+      "content": "Kira'nın yönlendirmesiyle ve Alan'ın eşliğinde kapıları tek tek kontrol ettik..."
+    },
+    {
+      "id": 16,
+      "model": "앨런마스크",
+      "content": "Hm... İyi iş. Tüm veriler uyuşuyor gibi görünüyor—iş birliğiniz için teşekkürler."
+    },
+    {
+      "id": 17,
+      "place": "Orta Sütbabanın Koridoru",
+      "content": "... ta ki açılacak tek bir Arka Kapı kalana dek."
+    },
+    {
+      "id": 18,
+      "model": "히스클리프",
+      "content": "Yeni bir şey olmadığını biliyorum ama şunu söylemem lazım, bu Arka Kapılar fazlasıyla kullanışlı be. Şu portallar da öyle."
+    },
+    {
+      "id": 19,
+      "model": "히스클리프",
+      "content": "WARP trenleri gibi şaibeli bir şey de yapmıyor, değil mi? Sizinkisi kolu çevirip içeri girmek kadar basit. Bana kalırsa ticari rakibinizi kısa sürede sollarsınız."
+    },
+    {
+      "id": 20,
+      "model": "앨런마스크",
+      "content": "Arka Kapıları ve portalları kullanma konusunda \"fazlasıyla kullanışlı\" görüşüne katılmakta biraz zorlanıyorum ama..."
+    },
+    {
+      "id": 21,
+      "model": "앨런마스크",
+      "content": "... niyetin Wayfarer'ın şu anki W Corp.'a olan üstünlüğünü vurgulamak olduğuna göre, bunu bir iltifat olarak kabul edeceğim."
+    },
+    {
+      "id": 22,
+      "model": "히스클리프",
+      "content": "... Yanlış bir şey mi dedim?"
+    },
+    {
+      "id": 23,
+      "model": "파우스트",
+      "content": "Her teknolojinin bir bedeli vardır, Heathcliff."
+    },
+    {
+      "id": 24,
+      "model": "앨런마스크",
+      "content": "Yerinde bir söz. Sağladığınız kaliteli bilgiler sayesinde bugünkü mesaimiz nispeten kayıpsız geçmiş olsa da,"
+    },
+    {
+      "id": 25,
+      "model": "앨런마스크",
+      "content": "Wayfarer Şirketi'nin başlıca hizmetlerinin yol bulma, yol güvenliği ve yol bakımı olduğunu anlamanız gerekir."
+    },
+    {
+      "id": 26,
+      "model": "앨런마스크",
+      "content": "Bu hizmetlerin her biri çalışanlarımız için hayati tehlikelerle doludur. Bazıları yol bulma yolculuğuna çıktıktan sonra bir daha geri dönmez, bazıları ise yollar arasındaki ara boşlukta ortaya çıkan ve henüz tam doğası bile doğrulanmamış canavarca varlıklarla savaşırken ölür..."
+    },
+    {
+      "id": 27,
+      "model": "앨런마스크",
+      "content": "Güvenli hâle getirilmiş bir yolu, şey, güvenli tutmak da epey pahalıya patlıyor."
+    },
+    {
+      "id": 28,
+      "model": "앨런마스크",
+      "content": "Özellikle de rakiplerimizin pazarın bu köşesini ele geçirmesini engellemeye çalıştığımızı düşünürsek, işletme maliyetimizin oldukça yüksek olduğunu söyleyebilirim."
+    },
+    {
+      "id": 29,
+      "content": "Geriye dönüp düşününce, Alan'ın yeni bir konuma açılan bir kapıdan kaskını çıkarıp girdiğini hiç görmedim sanırım. Bu da onun önlemlerinden biri olmalı... ne olur ne olmaz diye."
+    },
+    {
+      "id": 30,
+      "content": "Belki de o kuru gülümsemesi ve hiçbir şeye tepki vermeyen rahatsız edici tavrı, çoğu dehşetten etkilenmeyecek kadar çok şey görmüş olmasının işaretidir."
+    },
+    {
+      "id": 31,
+      "model": "앨런마스크",
+      "content": "Yine de buradaki herkesin yardımı sayesinde bu işteki yükümüz epey hafifledi. Dürüst olmak gerekirse, bu ortaklık beklediğimden çok daha iyi işliyor."
+    },
+    {
+      "id": 32,
+      "model": "앨런마스크",
+      "content": "Pekâlâ, o zaman son kapıya bir göz atalım."
+    },
+    {
+      "id": 33,
+      "model": "뉴키라",
+      "content": "Ah, bu Babamın her zaman girip çıktığı kapı."
+    },
+    {
+      "id": 34,
+      "place": -1,
+      "content": "Kira'nın peşinden kapıdan içeri girdim ve eşiği geçtiğim saniye, tuhaf biçimde tanıdık, tuzlu bir koku taşıyan bir esinti burnumun ucunu—ıhım, saat kollarımdan birini gıdıkladı."
+    },
+    {
+      "id": 35,
+      "place": "Dev Vatoz Liman Gemisi",
+      "model": "오티스",
+      "content": "Görünüşe göre bu kapı Büyük Göl civarında bir yere bağlanıyor."
+    },
+    {
+      "id": 36,
+      "model": "뉴키라",
+      "content": "U Corp.'un Dev Vatoz Liman Gemisi'ne hoş geldiniz."
+    },
+    {
+      "id": 37,
+      "model": "단테",
+      "content": "<Vatoz mu... Bu bana neden tanıdık geliyor...?>"
+    },
+    {
+      "id": 38,
+      "model": "히스클리프",
+      "content": "Bir dakika durun, burası orası... Orası değil mi? Şu Salon du Moelleux'nün olduğu Liman Gemisi... hani şu özel kuaför salonu."
+    },
+    {
+      "id": 39,
+      "content": "Heathcliff, sanki sözlerinin taşıdığı ağırlık onu dehşete düşürüyormuş gibi ürpererek söze karıştı."
+    },
+    {
+      "id": 40,
+      "model": "돈키호테",
+      "content": "Ooooh! O hâlde bu, nihayet Genç Heathcliff'i ve onun pek <i>ipeksi</i> saç modelini görme şerefine nail olacağımız anlamına mı geliyor?!"
+    },
+    {
+      "id": 41,
+      "model": "히스클리프",
+      "content": "Öf... Kes şu <i>ipeksi</i> saçmalığını be kızım. Göl'deyken \"hain\" kıçımı patlatmakta bu kadar pervasız davranmışken şimdi niye beni gazlıyorsun?"
+    },
+    {
+      "id": 42,
+      "model": "돈키호테",
+      "content": "Hmm, hakikaten... Ne yazık ki neşeli grubumuza kesilen cezanın suçu fersah fersah aştığı doğrudur; Genç Heathcliff, kuponları kullanmanın acını bir nebze olsun dindireceğine katılmaz mısın...?"
+    },
+    {
+      "id": 43,
+      "model": "히스클리프",
+      "content": "Ah, kahretsin."
+    },
+    {
+      "id": 44,
+      "model": "히스클리프",
+      "content": "... Artık süslenip püslenecek kimsem bile kalmadı."
+    },
+    {
+      "id": 45,
+      "model": "뉴키라",
+      "content": "Harika, o zaman onları ben kullanabilir miyim?"
+    },
+    {
+      "id": 46,
+      "model": "뉴키라",
+      "content": "Babamla ben şu Moelleux denen yerin müdavimiydik."
+    },
+    {
+      "id": 47,
+      "model": "뉴키라",
+      "content": "Babam Orta ailesinden bir iyilik isterdi, eve de sürüyle kuponla dönerdi. Her 10 ziyarette bir saç kuponu veriyorlar, anlarsınız ya, ben de—"
+    },
+    {
+      "id": 48,
+      "model": "뉴키라",
+      "content": "... Öf. Ben niye böyle heyecanlı heyecanlı gevezelik ediyorum ki?"
+    },
+    {
+      "id": 49,
+      "content": "Neşeyle çenesi düşecekmiş gibi görünen Kira, bir tümseğe takılan bisiklet gibi aniden durdu. Bakışlarını yere indirip bir çakıl taşını tekmelerken yüzü düştü."
+    },
+    {
+      "id": 50,
+      "model": "뉴키라",
+      "content": "Geriye dönüp bakınca, sanırım babam... beni cidden çok önemsiyordu, o hâlde neden..."
+    },
+    {
+      "id": 51,
+      "model": "뉴키라",
+      "content": "... Ama bu tiplerin beni pek tanımadıkları hâlde oradan çıkarmak için bu kadar uğraştıkları da doğru..."
+    },
+    {
+      "id": 52,
+      "model": "뉴키라",
+      "content": "Öf, her şey neden bu kadar karmaşık olmak zorunda ki?"
+    },
+    {
+      "id": 53,
+      "model": "료슈",
+      "content": "O estetikten yoksun T.K.'yı sana Matthias mı yaptı?"
+    },
+    {
+      "id": 54,
+      "model": "뉴키라",
+      "content": "T.K. da neyin nesi?"
+    },
+    {
+      "id": 55,
+      "model": "료슈",
+      "content": "\"Tas Kesim.\""
+    },
+    {
+      "id": 56,
+      "model": "뉴키라",
+      "content": "Abi, dinle... Dediğim gibi, bu şeyler böyle kısaltılmıyor."
+    },
+    {
+      "id": 57,
+      "model": "료슈2",
+      "content": "*püf*"
+    },
+    {
+      "id": 58,
+      "content": "Nedense Ryōshū, Kira'nın kısaltmasını düzeltmesini duymaktan neredeyse keyif almış gibiydi."
+    },
+    {
+      "id": 59,
+      "content": "Bu, özellikle otobüs yolculuğumuzun ilk günlerinde, kısaltmalarıyla kafamızı karıştırdıktan sonra takındığı o kendinden memnun ifadeyi hatırlatıyordu."
+    },
+    {
+      "id": 60,
+      "content": "Geriye dönüp düşününce, Sinclair'in çevirileri yeterince güvenilir hâle geldiğinden beri..."
+    },
+    {
+      "id": 61,
+      "content": "... Sinners'ın Ryōshū'nun kısaltmalarına sinirlenmek için daha az sebebi vardı, bu da ona kıs kıs gülmek için daha az fırsat veriyordu."
+    },
+    {
+      "id": 62,
+      "model": "단테",
+      "content": "<Nedenini bilmiyorum ama...>"
+    },
+    {
+      "id": 63,
+      "model": "단테",
+      "content": "<... içimden bir ses kısaltmalarını bilerek akıl almaz derecede anlaşılmaz yaptığını söylüyor.>"
+    },
+    {
+      "id": 64,
+      "model": "오티스",
+      "content": "Tahmininiz doğruysa Baş Yönetici, oldukça tatsız bir mizah anlayışı varmış."
+    },
+    {
+      "id": 65,
+      "model": "료슈",
+      "content": "Hatırladığım kadarıyla sevdiği oyuncaklar ve oyunlar epey nostaljikti."
+    },
+    {
+      "id": 66,
+      "model": "료슈",
+      "content": "Ayak uydurmak sinir bozucu olmalıydı."
+    },
+    {
+      "id": 67,
+      "model": "뉴키라",
+      "content": "... Başta öyleydi. Ama ayak uydurdukça ben de kaptırdım kendimi."
+    },
+    {
+      "id": 68,
+      "model": "뉴키라",
+      "content": "Gerçi yine de bok gibi bayat ve çocukçaydı."
+    },
+    {
+      "id": 69,
+      "model": "돈키호테",
+      "content": "İçindeki o çatışmadan birazını bilirim."
+    },
+    {
+      "id": 70,
+      "model": "돈키호테",
+      "content": "Önemsiz ve uydurma olsalar da, hepimiz ailenin ilgi alanlarına dönüp bakmaya mecbur kalırız."
+    },
+    {
+      "id": 71,
+      "model": "뉴키라",
+      "content": "... Evet. Babamın nelerden hoşlandığını bilmek, neden bahsettiğini gerçekten \"anlamak\" istiyordum. Hem onunla sohbet edip ortak bir konu üzerinden konuşmak istiyorsam bunları bilmem gerekiyordu, yani..."
+    },
+    {
+      "id": 72,
+      "model": "료슈",
+      "content": "*püf*"
+    },
+    {
+      "id": 73,
+      "model": "뉴키라",
+      "content": "Bana sürekli senden bahsederdi, Yoshihide. Gururlu saçmalıklar işte."
+    },
+    {
+      "id": 74,
+      "model": "뉴키라",
+      "content": "\"Yoshihide şunu 2 günde öğrendi\" ya da \"Hey, bu Yoshihide'nin favorisiydi\" gibi şeyler söylemediği bir gün bile geçmezdi, anlıyor musun?"
+    },
+    {
+      "id": 75,
+      "model": "료슈",
+      "content": "Keşke sözlerinin beş para etmediğini sana söylemek için burada olsaydım."
+    },
+    {
+      "id": 76,
+      "model": "료슈",
+      "content": "Bir zamanlar ben de onun hakkında senin şimdi düşündüğün gibi düşünürdüm—en azından Sütbabalar arasında iyi bir adam olduğunu... Bana hediyeler getirecek kadar önemsediğini."
+    },
+    {
+      "id": 77,
+      "model": "료슈",
+      "content": "Ama bir gün anladım ki, hayatı buna bağlı olsa bile benim <i>gerçekten</i> önemsediğim şeyleri asla anlamayacaktı."
+    },
+    {
+      "id": 78,
+      "model": "돈키호테",
+      "content": "Bir gün mü dedin? Lütfet de anlat, o adama olan bakışını değiştiren bir şey mi oldu?"
+    },
+    {
+      "id": 79,
+      "model": "료슈",
+      "content": "Bunu... ne zaman veya neden olduğunu hatırlamıyorum. Sadece oldu."
+    },
+    {
+      "id": 80,
+      "model": "뉴키라",
+      "content": "Dur, bunu biliyor olabilirim. Okulda olan bir şey değil miydi?"
+    },
+    {
+      "id": 81,
+      "model": "뉴키라",
+      "content": "Babam, sen okulu bıraktığından beri aranızın bozulmaya başladığını söylemişti."
+    },
+    {
+      "id": 82,
+      "model": "료슈2",
+      "content": "... Saçmalık. Ben hiç okula gitmedim."
+    },
+    {
+      "id": 83,
+      "model": "료슈",
+      "content": "Okula gitmeyi istemeyi aklımdan bile geçirmedim."
+    },
+    {
+      "id": 84,
+      "model": "료슈",
+      "content": "Matthias yine kıçından uyduruyor olmalı—"
+    },
+    {
+      "id": 85,
+      "model": "뉴키라",
+      "content": "Ha? İmkanı yok abi. Videosunu bile gördüm ben."
+    },
+    {
+      "id": 86,
+      "model": "료슈",
+      "content": "Ne...?"
+    },
+    {
+      "id": 87,
+      "model": "뉴키라",
+      "content": "Babam bana bu kapıları nasıl kullanacağımı öğretirken o videoyu göstermişti. Hatta o videoda bebek hâlinin \"Ben okula gidiyorum, Baba!\" dediğini bile gördüm, yani bayağı eminim!"
+    },
+    {
+      "id": 88,
+      "model": "료슈2",
+      "content": "Ama ben—"
+    },
+    {
+      "id": 89,
+      "content": "Kira devam ettikçe, Ryōshū'nun ilk çıkışındaki özgüveni eriyip gidiyor gibiydi. Onu suçlayamazdım—hafızasının çok büyük bir kısmı parçalanmıştı."
+    },
+    {
+      "id": 90,
+      "content": "Yine de Ryōshū bunu öylesine inkâr ediyor gibi görünmüyordu. Hiç okula gitmediğini ve hiç istemediğini söylerken ciddi gibiydi."
+    },
+    {
+      "id": 91,
+      "content": "Ve onu bunu söylemeye iten o hafıza kırıntısına bir göz atmak istiyorum."
+    },
+    {
+      "id": 92,
+      "content": "Bunu dilediğim an, geçmişinden bir sahne ansızın gözlerimin önünden geçti."
+    },
+    {
+      "id": 93,
+      "place": "???",
+      "teller": "???",
+      "title": "???",
+      "content": "Pekâlâ, Yoshihide. Seni okuldan... tamamen farklı olmayan bir kuruma kaydettireceğim."
+    },
+    {
+      "id": 94,
+      "teller": "???",
+      "title": "???",
+      "content": "Yüzük'ün bir yan kuruluşu olan bir ■■■■■■■ ■■ ■■■ var."
+    },
+    {
+      "id": 95,
+      "place": "Dev Vatoz Liman Gemisi",
+      "model": "단테",
+      "content": "<... Akademi.>"
+    },
+    {
+      "id": 96,
+      "model": "단테",
+      "content": "<Okul olduğundan emin misin? Sanat akademisi ya da onun gibi bir şey olmasın?>"
+    },
+    {
+      "id": 97,
+      "model": "돈키호테",
+      "content": "Acaba okul değil de bir akademi olabilir mi?"
+    },
+    {
+      "id": 98,
+      "model": "뉴키라",
+      "content": "Dur, bu daha mantıklı geldi, evet! Okul değil akademi olmalıydı."
+    },
+    {
+      "id": 99,
+      "model": "료슈",
+      "content": "......."
+    },
+    {
+      "id": 100,
+      "model": "료슈",
+      "content": "Sanat akademisi."
+    },
+    {
+      "id": 101,
+      "model": "료슈9장",
+      "content": "Hah."
+    },
+    {
+      "id": 102,
+      "content": "Ryōshū, sanki bir yapbozun parçalarını birleştiriyormuş gibi birkaç kelime mırıldandı."
+    },
+    {
+      "id": 103,
+      "content": "Sonra, kısa bir anın ardından, şaşkın bir alayla ve hafif bir öfkeyle bana doğru döndü..."
+    },
+    {
+      "id": 104,
+      "model": "료슈",
+      "content": "Saat."
+    },
+    {
+      "id": 105,
+      "model": "료슈9장",
+      "content": "Bir şaplağı hak ettin."
+    },
+    {
+      "id": 106,
+      "model": "단테",
+      "content": "<...? Aaaah!?>"
+    },
+    {
+      "id": 107,
+      "content": "... ardından kınıyla kafamın tepesine hafifçe vurdu."
+    },
+    {
+      "id": 108,
+      "model": "단테",
+      "content": "<B-bu ne içindi şimdi?!>"
+    },
+    {
+      "id": 109,
+      "model": "료슈9장",
+      "content": "Bu anı berbat, Saat. Onsuz da gayet iyiydim."
+    },
+    {
+      "id": 110,
+      "model": "료슈",
+      "content": "Ama en azından Matthias'a olan bakış açımı değiştiren olayı hatırlamış oldum."
+    },
+    {
+      "id": 111,
+      "place": "Yüzük Sütbabanın Koridoru, Geçmiş",
+      "model": "과거료슈1",
+      "content": "Baba, nasıl... okula gidilir?"
+    },
+    {
+      "id": 112,
+      "model": "약지아비",
+      "content": "... Okul mu, Yoshihide? Şey, biz Sütbabalar sana ihtiyacın olan tüm eğitimi vermek için buradayken böyle bir kuruma gitmeyi neden isteyesin, hatta buna neden ihtiyaç duyasın ki?"
+    },
+    {
+      "id": 113,
+      "model": "약지아비",
+      "content": "Zamanla bizim özgün evde eğitim tarzımızın, Yuvaların o basmakalıp eğitim sistemlerinden herhangi birinde sürünmekten çok daha aydınlatıcı olduğunu göreceksin."
+    },
+    {
+      "id": 114,
+      "model": "과거료슈1",
+      "content": "Ama, ama Baba... Resimli bir kitapta gördüm onları."
+    },
+    {
+      "id": 115,
+      "model": "과거료슈1",
+      "content": "Ve... burada hiç arkadaşım yok..."
+    },
+    {
+      "id": 116,
+      "model": "약지아비",
+      "content": "Ah, Rien ve onun anlamsız—"
+    },
+    {
+      "id": 117,
+      "model": "약지아비",
+      "content": "Hm. Fakat rekabeti doğuran grup öğrenimi yoluyla kazanılabilecek nitelikler olduğu da <i>doğru</i>."
+    },
+    {
+      "id": 118,
+      "model": "약지아비",
+      "content": "Pekâlâ, Yoshihide. Seni okuldan... tamamen farklı olmayan bir kuruma kaydettireceğim."
+    },
+    {
+      "id": 119,
+      "model": "과거료슈1",
+      "content": "Gerçekten mi...?"
+    },
+    {
+      "id": 120,
+      "place": "İşaret Sütbabanın Koridoru, Geçmiş",
+      "model": "약지아비",
+      "content": "Eğitim müfredatımın bir parçası olarak Yoshihide'yi bir akademiye göndermeyi planlıyorum."
+    },
+    {
+      "id": 121,
+      "model": "약지아비",
+      "content": "Yüzük'ün yan kuruluşu olan bir sanat akademisi var. Kendi yaşlarındaki diğer yetenekli çocuklarla kuracağı arkadaşlık, Yoshihide'nin gelişimine rehberlik edecek ilham ruhunu besleyecektir."
+    },
+    {
+      "id": 122,
+      "model": "검지아비",
+      "content": "......."
+    },
+    {
+      "id": 123,
+      "model": "검지아비",
+      "content": "Buyruk onaylıyor."
+    },
+    {
+      "id": 124,
+      "model": "검지아비",
+      "content": "Ama Callisto, şimdiden söyleyeyim ki bir hata yapıyor olabilirsin."
+    },
+    {
+      "id": 125,
+      "model": "약지아비",
+      "content": "Hm. Bundan nasıl bu kadar emin olabiliyorsun?"
+    },
+    {
+      "id": 126,
+      "model": "약지아비",
+      "content": "Anlatabiliyorsan izah et bakalım, varoluşun her zerresini dikte eden Buyrukların el kuklası... Sen seçimden ne anlarsın? Neyin doğru neyin yanlış olduğundan ne anlarsın?"
+    },
+    {
+      "id": 127,
+      "model": "검지아비",
+      "content": "Ve çekip gittiler."
+    },
+    {
+      "id": 128,
+      "model": "검지아비",
+      "content": "Belki biraz daha durumsal farkındalık... gelecek olanları engelleyebilirdi."
+    },
+    {
+      "id": 129,
+      "place": "Dev Vatoz Liman Gemisi",
+      "model": "료슈",
+      "content": "Callisto bana oldukça düzgün bir akademi bulmuştu."
+    },
+    {
+      "id": 130,
+      "model": "료슈9장",
+      "content": "Yalnızken beni korkutan o \"sanat eserleri\", diğer çocuklarla birlikteyken o kadar da kötü gelmiyordu."
+    },
+    {
+      "id": 131,
+      "model": "료슈9장",
+      "content": "Hayır, tam olarak öyle değil... İnsanların \"güzellik\" algısını anlamaya başladığımı söylemek daha doğru olur."
+    },
+    {
+      "id": 132,
+      "model": "료슈",
+      "content": "Elbette anlardım; tek yaptığımız şey eğitmenlere başımızı sallayıp ağdalı laflar etmek ve bir yandan da hiç çekinmeden insanların bedenlerinden iğnedanlık yapmaktı."
+    },
+    {
+      "id": 133,
+      "place": "Yüzük'ün Yan Kuruluşu Sanat Akademisi",
+      "teller": "Eğitmen",
+      "title": "Yüzük",
+      "content": "Bugünkü dersimiz Korporist tekniklere odaklanacak."
+    },
+    {
+      "id": 134,
+      "teller": "Eğitmen",
+      "title": "Yüzük",
+      "content": "Şimdi, buradaki şemaya, ardından önünüzdeki mankenlere iyice bakın. Kan damarlarını şemadaki desenle aynı şekilde örün ve..."
+    },
+    {
+      "id": 135,
+      "model": "약지아이1",
+      "teller": "Somurtkan Çocuk",
+      "title": "Yüzük",
+      "content": "Bu devirde neden hâlâ Korporist şeyler öğreniyoruz anlamıyorum."
+    },
+    {
+      "id": 136,
+      "model": "약지아이2",
+      "teller": "Mızmız Çocuk",
+      "title": "Yüzük",
+      "content": "Değil mi? Bir damla mürekkebin daha iyisini yapabileceği bir rengi çıkarmak için kan damarlarını bağlayıp şekillendirmenin ne anlamı var ki? Bunu bir kitapta okudum."
+    },
+    {
+      "id": 137,
+      "model": "과거료슈1",
+      "content": "......."
+    },
+    {
+      "id": 138,
+      "model": "약지아이1",
+      "teller": "Somurtkan Çocuk",
+      "title": "Yüzük",
+      "content": "*iç çekiş* Bu saçmalıktansa Kübist tekniği öğrenmek için daha çok heyecanlanıyorum..."
+    },
+    {
+      "id": 139,
+      "model": "약지아이1",
+      "teller": "Somurtkan Çocuk",
+      "title": "Yüzük",
+      "content": "Dürüst olmak gerekirse, bu modası geçmiş akım neden hâlâ müfredatın bir parçası ki? Sadece sıkıcı, sığ vahşet işleri—"
+    },
+    {
+      "id": 140,
+      "model": "과거료슈1",
+      "content": "Hayır. Öyle... Evet, vahşice ama... Sıkıcı ve sığ olmasının tek sebebi sizin bu işte berbat olmanız."
+    },
+    {
+      "id": 141,
+      "model": "약지아이2",
+      "teller": "Mızmız Çocuk",
+      "title": "Yüzük",
+      "content": "Ne? Aa, baban ezik bir Korporist diye mi sinirlendin?"
+    },
+    {
+      "id": 142,
+      "model": "약지아이1",
+      "teller": "Somurtkan Çocuk",
+      "title": "Yüzük",
+      "content": "Aa, öyle mi? Onun işlerinin de aynı derecede—a-ah!"
+    },
+    {
+      "id": 143,
+      "model": "과거료슈1",
+      "content": "... Ailem hakkında kötü konuşanların kıçına tekmeyi yemeyi hak ettiği öğretilmişti bana."
+    },
+    {
+      "id": 144,
+      "place": "Dev Vatoz Liman Gemisi",
+      "model": "료슈9장",
+      "content": "... Aslında beni çileden çıkaran şey Callisto'ya laf etmeleri değildi."
+    },
+    {
+      "id": 145,
+      "model": "료슈",
+      "content": "Matthias gibi \"aileye\" karşı özel bir saygım ya da bağlılığım da yoktu."
+    },
+    {
+      "id": 146,
+      "model": "료슈",
+      "content": "Sadece, nefret etmem öğretilen şey buydu, hepsi bu."
+    },
+    {
+      "id": 147,
+      "model": "료슈",
+      "content": "O yaştaki çocukların geçirdiği öfke nöbetlerinden biri işte. Çocuklar çocukluğunu yapar, falan filan."
+    },
+    {
+      "id": 148,
+      "place": "Orta Sütbabanın Koridoru, Geçmiş",
+      "model": "과거료슈1",
+      "content": "Ben geldim, Baba."
+    },
+    {
+      "id": 149,
+      "model": "중지아비",
+      "content": "Hey, Dostum! Erken gelmişsin! Vay canına, bugün sert oynamışsınız galiba, ha? Her yerin toz toprak—"
+    },
+    {
+      "id": 150,
+      "model": "과거료슈1",
+      "content": "Kavgaya karıştım."
+    },
+    {
+      "id": 151,
+      "model": "중지아비",
+      "content": "Kavga mı?"
+    },
+    {
+      "id": 152,
+      "model": "과거료슈1",
+      "content": "Evet. Dersle ilgili aptalca şeyler söyleyip durdular, ben de patlattım onlara."
+    },
+    {
+      "id": 153,
+      "model": "중지아비",
+      "content": "... Peki ya sen? Sana bir yerine vurmadılar, değil mi, Dostum?"
+    },
+    {
+      "id": 154,
+      "model": "과거료슈1",
+      "content": "Yanağıma vurdular ama sorun değil. Çünkü ben onlara buuu kadar daha çok yumruk attım. İyi yapmış mıyım?"
+    },
+    {
+      "id": 155,
+      "model": "중지아비",
+      "content": "... Benim kızım işte."
+    },
+    {
+      "id": 156,
+      "model": "과거료슈1",
+      "content": "Baba?"
+    },
+    {
+      "id": 157,
+      "model": "과거료슈1",
+      "content": "Nereye gidiyorsun?"
+    },
+    {
+      "id": 158,
+      "model": "중지아비",
+      "content": "Ah, bilirsin işte. Halletmem gereken birkaç iş var."
+    },
+    {
+      "id": 159,
+      "model": "중지아비",
+      "content": "Sen uslu uslu oturup boyama kitabınla oyalansana? Baban ne olduğunu anlamadan eve döner."
+    },
+    {
+      "id": 160,
+      "model": "과거료슈1",
+      "content": "Hıhı... Tamam. Abi işi mi?"
+    },
+    {
+      "id": 161,
+      "model": "중지아비",
+      "content": "Hayır, bu..."
+    },
+    {
+      "id": 162,
+      "model": "중지아비",
+      "content": "... Aile işi."
+    },
+    {
+      "id": 163,
+      "place": "Dev Vatoz Liman Gemisi",
+      "model": "히스클리프",
+      "content": "Kendininkileri kollamanın nesi kötü anlamıyorum. O sümüklü herifler kafalarına vurmadan saygıyı öğrenmez."
+    },
+    {
+      "id": 164,
+      "model": "료슈9장",
+      "content": "... Hah."
+    },
+    {
+      "id": 165,
+      "model": "료슈",
+      "content": "Keşke senin gibi basit kafalı bir aptal olsaydı... o zaman hikâye tam orada, başımı okşamasıyla biterdi."
+    },
+    {
+      "id": 166,
+      "model": "히스클리프",
+      "content": "Ne?"
+    },
+    {
+      "id": 167,
+      "model": "뉴키라",
+      "content": "... Babam—yani Orta orada durmaz. Asla durmaz."
+    },
+    {
+      "id": 168,
+      "model": "뉴키라",
+      "content": "<i>Aileden</i> birini incitirsen... Bu otomatik olarak Kitap'a yazılmana sebep olur."
+    },
+    {
+      "id": 169,
+      "model": "료슈",
+      "content": "Evet. Ve sonunda yapacağını yaptı."
+    },
+    {
+      "id": 170,
+      "place": "Yüzük'ün Yan Kuruluşu Sanat Akademisi",
+      "model": "과거료슈1",
+      "content": "Ha...?"
+    },
+    {
+      "id": 171,
+      "model": "중지아비",
+      "content": "Ha ha, işte buradasın, Yoshihide! Ders çoktan başladı mı? Benim çalışkan küçük kızım—kime çekti acaba."
+    },
+    {
+      "id": 172,
+      "model": "과거료슈1",
+      "content": "B-baba...?"
+    },
+    {
+      "id": 173,
+      "model": "중지아비",
+      "content": "Biliyorum, biliyorum. Ne olduğunu anlamadan dönerim demiştim ama şu Yüzük pisliklerinin hileli labirentlerinde yolumu bulmaya çalışırken biraz kayboldum. Nasıl olduklarını bilirsin."
+    },
+    {
+      "id": 174,
+      "model": "중지아비",
+      "content": "Ha evet, burada o kadar, o kadar çok mızmızlanan velet var ki."
+    },
+    {
+      "id": 175,
+      "model": "중지아비",
+      "content": "Şey, suçlarına gelince... benim dostumun yüzüne iz bırakacak kadar sert tokat atmışlar. Bunun cezası bir koldur."
+    },
+    {
+      "id": 176,
+      "model": "중지아비",
+      "content": "Eğitmenlere gelince... eh, şu ufaklıkları kontrol altında tutmakta berbat bir iş çıkardıklarına herkes katılır."
+    },
+    {
+      "id": 177,
+      "model": "중지아비",
+      "content": "Bu durumda, Kitap'ın 2. Başlık, 52. Maddesi uyarınca... \"başını keserek infaz.\" Omuzlarının üstünde duran şeye pek ihtiyaçları olmadığı açık, ha?"
+    },
+    {
+      "id": 178,
+      "model": "과거료슈1",
+      "content": "Ah... ahh..."
+    },
+    {
+      "id": 179,
+      "model": "중지아비",
+      "content": "Nasıl buldun, dostum? Baban en iyisi, değil mi?"
+    },
+    {
+      "id": 180,
+      "place": "Yüzük Sütbabanın Koridoru, Geçmiş",
+      "model": "약지아비",
+      "content": "Nasıl cüret eder...! Böyle anlamsız, barbarca bir şiddet...!"
+    },
+    {
+      "id": 181,
+      "model": "약지아비",
+      "content": "Kültürsüz, medeniyetsiz hayvan...!"
+    },
+    {
+      "id": 182,
+      "model": "과거료슈1",
+      "content": "*hıçkırık*"
+    },
+    {
+      "id": 183,
+      "model": "약지아비",
+      "content": "Cesaretin kırılmasın, sevgili Yoshihide. Yeteneklerine layık başka bir akademi daha kestirdim gözüme—bu seferki çok daha önemli ve prestijli bir kurum."
+    },
+    {
+      "id": 184,
+      "model": "약지아비",
+      "content": "Sana temin ederim, Matthias gibi ölçüsüz bir vahşi bile önceki akademide yaptığı gibi böyle bir yere zorla girmeye cesaret edemeyecektir."
+    },
+    {
+      "id": 185,
+      "model": "과거료슈1",
+      "content": "... istemiyom."
+    },
+    {
+      "id": 186,
+      "model": "약지아비",
+      "content": "Yoshihide...?"
+    },
+    {
+      "id": 187,
+      "model": "과거료슈1",
+      "content": "Akademiye gitmek istemiyorum. Gitmek istemiyorum..."
+    },
+    {
+      "id": 188,
+      "model": "과거료슈1",
+      "content": "Zaten... arkadaşa ihtiyacım yok benim..."
+    },
+    {
+      "id": 189,
+      "place": "Dev Vatoz Liman Gemisi",
+      "model": "료슈",
+      "content": "Onca gösterişine rağmen, benim için önemli olan hiçbir şeyin Matthias için bir değeri yoktu."
+    },
+    {
+      "id": 190,
+      "model": "료슈",
+      "content": "Sırf kendini iyi hissetmek için benden çok şey aldı."
+    },
+    {
+      "id": 191,
+      "model": "료슈2",
+      "content": "*püf*"
+    },
+    {
+      "id": 192,
+      "model": "료슈",
+      "content": "Bu yüzden, herkesten çok onun değer verdiğim şeyleri asla öğrenmemesini umdum; çünkü diğerlerini aldığı gibi onları da benden alacağından korkuyordum."
+    },
+    {
+      "id": 193,
+      "model": "료슈",
+      "content": "Ama... o her zaman hakkı olandan çok daha hızlı çakardı durumu."
+    },
+    {
+      "id": 194,
+      "model": "료슈",
+      "content": "... Beni Örümcekler Evi'nden uzaklaştıran her sözleşme endişeyle titrememe neden olurdu."
+    },
+    {
+      "id": 195,
+      "model": "료슈",
+      "content": "Çünkü endişeleniyordum—neyi olduğunu hatırlamıyorum. Ama odamı düşünmeyi asla bırakamadığımı biliyorum."
+    },
+    {
+      "id": 196,
+      "model": "료슈",
+      "content": "Yani... ben yokken odamda bulunan her neyse, dünyadaki en değerli şeyim olmalıydı."
+    },
+    {
+      "id": 197,
+      "content": "Ryōshū geçmişini anlatırken hafifçe kıpırdanan kın, çok geçmeden duyulur şekilde tıkırdamaya başladı."
+    },
+    {
+      "id": 198,
+      "model": "료슈2",
+      "content": "... Yine o şeyi yapıyor."
+    },
+    {
+      "id": 199,
+      "content": "Ryōshū kını nazik, teskin edici bir elle okşadı."
+    },
+    {
+      "id": 200,
+      "content": "Bir zamanlar Araya olan kın. Bağlılığı olmayan bir anı."
+    },
+    {
+      "id": 201,
+      "content": "Bana neredeyse ağlayan bir çocuğu yatıştırıyormuş gibi göründü."
+    },
+    {
+      "id": 202,
+      "model": "히스클리프",
+      "content": "......."
+    },
+    {
+      "id": 203,
+      "content": "Bu hareketi gören Heathcliff, Ryōshū'nun kınıyla benim cihazım arasında kısa, somurtkan ama hafifçe beklenti dolu bir bakış attı."
+    },
+    {
+      "id": 204,
+      "content": "Catherine ile yaptığı son konuşmayı düşünüyor olmalı."
+    },
+    {
+      "id": 205,
+      "content": "Ama Catherine'in varlığı, Araya'nınkinin aksine, bizzat Golden Bough tarafından silinmişti."
+    },
+    {
+      "id": 206,
+      "content": "... Bu noktada bu cihazın Heathcliff için herhangi bir şey yapabileceğinden şüpheliyim."
+    },
+    {
+      "id": 207,
+      "model": "오티스",
+      "content": "Bildiklerimize bakılırsa, Yüzük Sütbaba çocukluğundaki... en az berbat olan ebeveyn figürü gibi görünüyor."
+    },
+    {
+      "id": 208,
+      "model": "뉴키라",
+      "content": "Ha, evet. O robot amcanın bu kadar havalı bir tip olduğunu bilmiyordum. İstediğin gibi seni akademiye göndermiş, hatta senin adına sinirlenmiş bile?"
+    },
+    {
+      "id": 209,
+      "model": "료슈",
+      "content": "Ah."
+    },
+    {
+      "id": 210,
+      "model": "료슈",
+      "content": "Bulanık anılar. Söylemeyi unutuyordum neredeyse."
+    },
+    {
+      "id": 211,
+      "model": "료슈",
+      "content": "Bundan birkaç gün sonra... Callisto yastığımın yanına hediye olarak bir \"kardan adam\" bıraktı. Kafalardan yapılmıştı."
+    },
+    {
+      "id": 212,
+      "model": "뉴키라",
+      "content": "... Kafalardan mı?"
+    },
+    {
+      "id": 213,
+      "model": "료슈",
+      "content": "Evet. Akademideki olaydan kalan kesilmiş kafalar, bir heykel hâlinde birbirine geçirilmişti."
+    },
+    {
+      "id": 214,
+      "model": "료슈",
+      "content": "Tsk. Geriye dönüp bakınca, zavallı bir sanat müsveddesiydi. Öyle baştan savma bir saçmalığın beni daha iyi hissettireceğini sandıysa çok yanılmış."
+    },
+    {
+      "id": 215,
+      "model": "오티스",
+      "content": "Şey..."
+    },
+    {
+      "id": 216,
+      "model": "히스클리프",
+      "content": "... Öf. Ayrıntıları kendine saklayabilirdin, kızım."
+    },
+    {
+      "id": 217,
+      "model": "단테",
+      "content": "<Pekâlâ, bunu da hallettiğimize göre, geri dönmek ister misiniz?>"
+    },
+    {
+      "id": 218,
+      "model": "히스클리프",
+      "content": "... Durun bir saniye."
+    },
+    {
+      "id": 219,
+      "model": "뉴키라",
+      "content": "Ne oldu? Geri dönmeden önce şu <i>ipeksi</i> bakımı yaptıracak mısın yoksa?"
+    },
+    {
+      "id": 220,
+      "model": "히스클리프",
+      "content": "Kapa çeneni, sen! Öyle bir şey değil! Şuraya bakın, salondan çıkan şu herifler—"
+    },
+    {
+      "id": 221,
+      "model": "야수파1",
+      "content": "......."
+    },
+    {
+      "id": 222,
+      "model": "히스클리프",
+      "content": "Fovistler, değil mi? Bizi bulmuşlar."
+    },
+    {
+      "id": 223,
+      "model": "파우스트",
+      "content": "Şehrin farklı Bölgelerinde, özellikle de Fovistlerin ölçeğindeki bir Yüzük sanat akımının saha şubesine rastlamak garip olmazdı. Ancak..."
+    },
+    {
+      "id": 224,
+      "model": "파우스트",
+      "content": "... maskeleri ve grubumuzun hemen dikkatlerini çekmiş olması gibi çeşitli kanıtlar, onların Örümcekler Evi'ne düzenli baskınlar yapan grupla aynı sürüden olduğunu gösteriyor."
+    },
+    {
+      "id": 225,
+      "model": "오티스",
+      "content": "Burası LCB, Takım Lideri Alan'a sesleniyorum. Karantina prosedürünün derhâl başlatılmasını talep ediyorum."
+    },
+    {
+      "id": 226,
+      "model": "앨런",
+      "content": "Anlaşıldı."
+    },
+    {
+      "id": 227,
+      "model": "단테",
+      "content": "<O zaman neden biz—>"
+    },
+    {
+      "id": 228,
+      "model": "뉴키라",
+      "content": "Siktir, millet! Durun!"
+    },
+    {
+      "id": 229,
+      "model": "히스클리프",
+      "content": "Lanet olsun! Ne var?!"
+    },
+    {
+      "id": 230,
+      "model": "뉴키라",
+      "content": "Nerede olduğunuzu bilmiyor musunuz? Tam... Orta'nın koruması altındaki bölgenin göbeğindesiniz."
+    },
+    {
+      "id": 231,
+      "model": "뉴키라",
+      "content": "Olay çıkarırsanız Orta'nın Abileri ve Ablaları her an buraya damlar."
+    },
+    {
+      "id": 232,
+      "model": "단테",
+      "content": "<Ha evet... Bu başımıza dert açacak.>"
+    },
+    {
+      "id": 233,
+      "content": "Zaten Yüzük'ün istenmeyen dikkatini üzerimize çektik—Orta'nın da peşimizden Örümcekler Evi'ne gelmesini kesinlikle istemeyiz."
+    },
+    {
+      "id": 234,
+      "model": "료슈",
+      "content": "Kulağa İ.F.'n var gibi geliyor."
+    },
+    {
+      "id": 235,
+      "model": "료슈",
+      "content": "Anlat."
+    },
+    {
+      "id": 236,
+      "model": "뉴키라",
+      "content": "Hiç köstebek vurmaca oynadınız mı?"
+    },
+    {
+      "id": 237,
+      "model": "뉴키라",
+      "content": "Yani, niye kendimize geri sayım koyalım ki? Şimdi kapıdan geri dönelim ve kapıdan içeri girmenin harika bir fikir olduğunu sanan kim varsa ağzını burnunu dağıtalım."
+    },
+    {
+      "id": 238,
+      "model": "오티스",
+      "content": "Mantıklı bir strateji öne sürüyor, Baş Yönetici. Aralarında yüksek rütbeli bir Subay olmadığı sürece bu bizim yararımıza olacaktır."
+    },
+    {
+      "id": 239,
+      "model": "단테",
+      "content": "<Pekâlâ, o zaman... Kira'nın dediği gibi yapalım.>"
+    },
+    {
+      "id": 240,
+      "place": "Orta Sütbabanın Koridoru",
+      "model": "앨런",
+      "content": "...? Bu çabuk oldu."
+    },
+    {
+      "id": 241,
+      "content": "Alan, daha karantina prosedürünü tamamlamadan tüm mangamız kapıdan içeri doluşunca gözlerini kırpıştırıp bize şaşkın bir bakış attı."
+    },
+    {
+      "id": 242,
+      "model": "파우스트",
+      "content": "... Kapının ötesinde yeni ortaya çıkan komplikasyonlar nedeniyle, Yüzük'ten gelen sızmacıları durdurup çatışmaya girmek için en uygun noktanın burası olduğuna karar verdik."
+    },
+    {
+      "id": 243,
+      "model": "앨런",
+      "content": "<i>Bu</i> konum mu, diyorsunuz?"
+    },
+    {
+      "id": 244,
+      "model": "앨런마스크",
+      "content": "Ah, bekleyin. O kapı bir Sendikanın ya da bir Wing'in koruması altındaki bir bölgeye açılıyor, değil mi? O zaman burada savaşmak daha iyi fikir."
+    },
+    {
+      "id": 245,
+      "model": "오티스",
+      "content": "... Kavrayışı hızlı biriyle çalışmak ne güzel."
+    },
+    {
+      "id": 246,
+      "content": "Çok geçmeden Fovistler açık kapıdan içeri akın etmeye başladılar..."
+    },
+    {
+      "id": 247,
+      "model": "단테",
+      "content": "<Dinlenirlerken onları çağırmak istemezdim ama... Eh, elden bir şey gelmez.>"
+    },
+    {
+      "id": 248,
+      "content": "... ve Sinners'ı tekrar iş başına çağırdım."
+    }
+  ]
+}

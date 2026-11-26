@@ -1,0 +1,245 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "WARP Treni Ekonomi Sınıfı Vagonu",
+      "model": "돈키호테",
+      "content": "Y-Yönetici Efendi, durun! Şu zavallı adama bakın, hâlâ hayatta!"
+    },
+    {
+      "id": 1,
+      "content": "Don Quixote, yuvarlak gözleri fal taşı gibi açılmış bir hâlde bir yere doğru koşmaya başladı."
+    },
+    {
+      "id": 2,
+      "model": "W사정리요원",
+      "teller": "Temizlik Ajanı",
+      "title": "W Corp.",
+      "content": "H-hayır, uzak durun benden, sizi canavarlar...!"
+    },
+    {
+      "id": 3,
+      "model": "그레고르",
+      "content": "H-hey, dostum. Biz o... canavarlardan değiliz. İyi misin?"
+    },
+    {
+      "id": 4,
+      "model": "W사정리요원",
+      "teller": "Temizlik Ajanı",
+      "title": "W Corp.",
+      "content": "... Ha?!"
+    },
+    {
+      "id": 5,
+      "model": "W사정리요원",
+      "teller": "Temizlik Ajanı",
+      "title": "W Corp.",
+      "content": "O kol... S-sen de mutasyona uğramaya başlıyorsun, değil mi...? Böceğimsi bir canavara dönüşüyor olmalı— Ah."
+    },
+    {
+      "id": 6,
+      "model": "그레고르",
+      "content": "Ne? Hayır, bu..."
+    },
+    {
+      "id": 7,
+      "content": "Gregor kelimeleri toparlayamayıp alaycı bir ses çıkardı, ardından inanamayarak bakışlarını yere çevirdi."
+    },
+    {
+      "id": 8,
+      "model": "그레고르",
+      "content": "Evet, yani... şaşılacak bir şey yok sanırım. Bu kolun bir canavar mı, protez mi, yoksa başka bir şey mi olduğunu ilk bakışta anlamanın bir yolu yok herhâlde."
+    },
+    {
+      "id": 9,
+      "model": "뫼르소",
+      "content": "Biyo-protezinin Şehir'de artık nadiren görülen eski, modası geçmiş bir üretim olması sebebiyle yanılıyor olmanız muhtemel."
+    },
+    {
+      "id": 10,
+      "model": "W사정리요원",
+      "teller": "Temizlik Ajanı",
+      "title": "W Corp.",
+      "content": "Ah, bir protez..."
+    },
+    {
+      "id": 11,
+      "model": "W사정리요원",
+      "teller": "Temizlik Ajanı",
+      "title": "W Corp.",
+      "content": "İçim rahatladı. O deli heriflerin yine içeri girmeye çalıştığını sandım. Gördüğünüz gibi bacaklarım mahvolmuş durumda... Buraya saklanmaktan başka çarem yoktu..."
+    },
+    {
+      "id": 12,
+      "model": "오티스",
+      "content": "Peki W Corp. çalışanları bu trenin içinde ne arıyor?"
+    },
+    {
+      "id": 13,
+      "model": "단테",
+      "content": "<Ha, haklısın... Identity'ler aracılığıyla WARP trenleri hakkında öğrendiklerimize bakılırsa, hiçbirinin bu trene kendi isteğiyle bineceğini hayal edemiyorum...>"
+    },
+    {
+      "id": 14,
+      "model": "W사정리요원",
+      "teller": "Temizlik Ajanı",
+      "title": "W Corp.",
+      "content": "Sözleşmeli Fixer'larsınız, değil mi...? Sözleşmenizde size yardım etmemiz emredilmişti."
+    },
+    {
+      "id": 15,
+      "model": "W사정리요원",
+      "teller": "Temizlik Ajanı",
+      "title": "W Corp.",
+      "content": "... \"Biz\" dedim ama... geriye bir tek ben kaldım. Şu taraftaki vagonda bütün meslektaşlarım aniden akıllarını kaybetmeye başladı ve..."
+    },
+    {
+      "id": 16,
+      "model": "돈키호테",
+      "content": "Olamaz... Faust! Kan Torbalarını iyileştirmenin gerçekten hiçbir yolu yok mu?"
+    },
+    {
+      "id": 17,
+      "model": "파우스트",
+      "content": "Özür dilerim. Bu bilgiye erişim şu anda da yasaklanmış durumda."
+    },
+    {
+      "id": 18,
+      "content": "Sesi de ifadesi de her zamanki gibi dingin olsa da bunu söyleyişinde kasvetli bir yan vardı."
+    },
+    {
+      "id": 19,
+      "model": "파우스트",
+      "content": "... Faust'a gereğinden fazla bel bağlamış olabilirim. Hem de pek çok konuda."
+    },
+    {
+      "id": 20,
+      "content": "Faust zar zor duyulabilecek bir ses tonuyla mırıldandı."
+    },
+    {
+      "id": 21,
+      "content": "... Böyle bir durumda Sinners'a yardım etmek için ne yapabileceğimi ben de bilmiyorum."
+    },
+    {
+      "id": 22,
+      "content": "Faust'un her şeyi bilişine de fazlasıyla alışmıştım çünkü her zaman yanımda olacağına güvenebiliyordum. Kendimi böyle bir çıkmazdan çıkaracak imkânlara sahip olmadığımı fark etmeye başlıyordum..."
+    },
+    {
+      "id": 23,
+      "content": "... Hayır, belki de bir bütün olarak Sinners'a gereğinden fazla bel bağlamıştım."
+    },
+    {
+      "id": 24,
+      "content": "Eğer... bana bel bağlamaları gereken zaman geldiğinde, artık kendi başlarına ayakta duramadıklarında, onları gerçekten yönetebilir miyim? Onları doğru seçimlere yönlendirebilir miyim?"
+    },
+    {
+      "id": 25,
+      "content": "Korkuyla renklenen şüphe, uğursuz bir duman bulutu gibi yükselmeye başlar."
+    },
+    {
+      "id": 26,
+      "model": "W사정리요원",
+      "teller": "Temizlik Ajanı",
+      "title": "W Corp.",
+      "content": "Neyse... Elimden ne gelir ki, değil mi? Ah..."
+    },
+    {
+      "id": 27,
+      "content": "Ajan yaralı bacağıyla odanın bir köşesine güçlükle ilerledi ve bir kolu çekti..."
+    },
+    {
+      "id": 28,
+      "model": "료슈",
+      "content": "Bu alanı iyi değerlendirmişler."
+    },
+    {
+      "id": 29,
+      "content": "... ve başlangıçta çalışanlar için katlanır bir sandalye gibi görünen şeyin arkasındaki duvar dönerek açıldı."
+    },
+    {
+      "id": 30,
+      "model": "돈키호테",
+      "content": "Ooh, Wing'ler aşkına bu da nedir?! Yoksa buraya pek kudretli bir silah, Kan İblislerinin pek korktuğu bir silah mı gizlediniz...?!"
+    },
+    {
+      "id": 31,
+      "model": "오티스",
+      "content": "Birinci sınıf vagonda gördüğümüz bir kapsüle biraz benziyor, lakin o şeyin burada ne işi var...?"
+    },
+    {
+      "id": 32,
+      "content": "Temizlik Ajanı, duvarda beliren kapsülün içine yığıldı."
+    },
+    {
+      "id": 33,
+      "model": "W사정리요원",
+      "teller": "Temizlik Ajanı",
+      "title": "W Corp.",
+      "content": "Oh be... sonunda."
+    },
+    {
+      "id": 34,
+      "model": "돈키호테",
+      "content": "Hm? Ne yapmayı murat ediyorsun?"
+    },
+    {
+      "id": 35,
+      "model": "W사정리요원",
+      "teller": "Temizlik Ajanı",
+      "title": "W Corp.",
+      "content": "W Corp., bu tür acil durumlar için çalışanlara küçük bir kış uykusu kapsülü hazırladı."
+    },
+    {
+      "id": 36,
+      "model": "돈키호테",
+      "content": "Hakikaten! Öyleyse... ha?"
+    },
+    {
+      "id": 37,
+      "model": "W사정리요원",
+      "teller": "Temizlik Ajanı",
+      "title": "W Corp.",
+      "content": "Görevin... geri kalanında bol şans..."
+    },
+    {
+      "id": 38,
+      "content": "Bununla birlikte kapsülün içine yerleşti ve kapağı arkasından kapattı."
+    },
+    {
+      "id": 39,
+      "content": "Kapsülü örten kapı kapandığında geriye yalnızca katlanır sandalye ve iç organlarla kaplı bir duvar kaldı."
+    },
+    {
+      "id": 40,
+      "model": "단테",
+      "content": "<Gitti...>"
+    },
+    {
+      "id": 41,
+      "model": "로쟈",
+      "content": "Gitti işte..."
+    },
+    {
+      "id": 42,
+      "model": "파우스트",
+      "content": "Olay yerinden ayrıldı."
+    },
+    {
+      "id": 43,
+      "content": "Ajanın içinde kaybolduğu duvara boş boş baktık."
+    },
+    {
+      "id": 44,
+      "content": "Pekâlâ o zaman. Sanırım..."
+    },
+    {
+      "id": 45,
+      "model": "단테",
+      "content": "<... Bir sonraki vagona geçelim.>"
+    },
+    {
+      "id": 46,
+      "content": "... yola devam etmemiz gerekecek."
+    }
+  ]
+}

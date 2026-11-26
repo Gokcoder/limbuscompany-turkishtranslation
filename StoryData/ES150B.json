@@ -1,0 +1,372 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Daguanyuan - Özel Ders Salonu",
+      "model": "로쟈",
+      "content": "Biliyor musun? Herkes daha konuşmaya başlamadan önce bile gözleriyle iletişim kurar."
+    },
+    {
+      "id": 1,
+      "model": "로쟈",
+      "content": "Bu yüzden... gözlerinin ne dediğine dikkat etsen iyi olur."
+    },
+    {
+      "id": 2,
+      "model": "싱클레어",
+      "content": "Harika, bu gerçekten harika ama... Bilmiyorum, özellikle de bir kumar masasının etrafında otururken konuşmak için biraz fazla spesifik bir konu gibi geliyor..."
+    },
+    {
+      "id": 3,
+      "model": "로쟈",
+      "content": "Sinclair."
+    },
+    {
+      "id": 4,
+      "model": "로쟈",
+      "content": "Zaman kısıtlı olduğu için, duygularını kontrol etme becerilerini göstermenin ve eğitmenin en hızlı ve en net yolu buydu. Yemin ederim başka bir art niyetim yoktu. Neredeyse bunu yapmaya zorlandım."
+    },
+    {
+      "id": 5,
+      "model": "로쟈",
+      "content": "Ah, Wei! Bize öyle ters ters bakmayı bırak da masaya katıl!"
+    },
+    {
+      "id": 6,
+      "model": "웨이",
+      "title": "Xichun'un Klanı",
+      "content": "Hanımımın yanına yalnızca birkaç evrak almak için kısaca uğradım... Hâlâ yapılacak çok iş olduğu için hemen ayrılacağım."
+    },
+    {
+      "id": 7,
+      "model": "로쟈",
+      "content": "Hadi ama dostum. Bu oyunun dört kişiyle oynandığını biliyorsun~"
+    },
+    {
+      "id": 8,
+      "model": "웨이",
+      "title": "Xichun'un Klanı",
+      "content": "Davetinizi reddediyorum. Hanımımı böylesine bayağı bir etkinliğe katılmaya zorlamanızın gülünç olduğunu söylemeliyim; üstelik beni de davet etmek ne cüret!"
+    },
+    {
+      "id": 9,
+      "model": "로쟈",
+      "content": "Ohhh~ Demek hiç şansın olmadığını düşünüyorsun, ha? Vay be, ben de bu oyunda en azından benden iyi olduğunu sanmıştım..."
+    },
+    {
+      "id": 10,
+      "model": "로쟈",
+      "content": "Tamam, tamaaam. Anladım. Kazanma ihtimalinin sıfır olduğu bir oyunu oynama. İyi bir felsefe, ben de katılıyorum."
+    },
+    {
+      "id": 11,
+      "model": "웨이",
+      "title": "Xichun'un Klanı",
+      "content": "... Beni bu oyunu oynamaya kışkırtmak için yaptığınız bu sığ, bariz girişimlerin işe yarayacağını mı sanıyorsunuz gerçekten?"
+    },
+    {
+      "id": 12,
+      "model": "로쟈",
+      "content": "Ha? Ha? Ne? Pardon, ezik ne dedi?"
+    },
+    {
+      "id": 13,
+      "model": "웨이",
+      "title": "Xichun'un Klanı",
+      "content": "……."
+    },
+    {
+      "id": 14,
+      "content": "Böylece Wei masaya katıldı."
+    },
+    {
+      "id": 15,
+      "model": "로쟈",
+      "content": "Pekâlâ. Ders oldukça basit."
+    },
+    {
+      "id": 16,
+      "model": "로쟈",
+      "content": "Üçünüz birlikte çalışıp bu oyunu kazanmamamı sağlayacaksınız. Başka bir deyişle; oyun bittiğinde 1. olmadığımdan emin olun."
+    },
+    {
+      "id": 17,
+      "model": "싱클레어",
+      "content": "Şey, bu... yeterince kolay görünüyor..."
+    },
+    {
+      "id": 18,
+      "model": "로쟈",
+      "content": "Amaaaa... uyarayım! Ağzınızdan tek kelime bile duymadan zihninizi okuyabilen özel bir gücüm var."
+    },
+    {
+      "id": 19,
+      "model": "로쟈",
+      "content": "Size bir göstereyim. Bakalım... ah, Sinclair. Gözlerin şüpheli bir şekilde orada gezinirken dudaklarının kenarlarının seğirdiğini görebiliyorum..."
+    },
+    {
+      "id": 20,
+      "model": "로쟈",
+      "content": "... Bir Peng(碰) yapmaya çalışıyorsun, değil mi?"
+    },
+    {
+      "id": 21,
+      "model": "싱클레어",
+      "content": "Of...!"
+    },
+    {
+      "id": 22,
+      "model": "로쟈",
+      "content": "Ve Xichun, sen de..."
+    },
+    {
+      "id": 23,
+      "model": "가시춘",
+      "title": "Hongyuan Hiyerarkı",
+      "content": "……."
+    },
+    {
+      "id": 24,
+      "model": "가시춘",
+      "title": "Hongyuan Hiyerarkı",
+      "content": "…!"
+    },
+    {
+      "id": 25,
+      "model": "가시춘",
+      "title": "Hongyuan Hiyerarkı",
+      "content": "……."
+    },
+    {
+      "id": 26,
+      "model": "가시춘",
+      "title": "Hongyuan Hiyerarkı",
+      "content": "…!"
+    },
+    {
+      "id": 27,
+      "model": "로쟈",
+      "content": "……."
+    },
+    {
+      "id": 28,
+      "model": "로쟈",
+      "content": "Ve bendeki şu Dong(東) taşını istiyorsun. Artık bu taşı asla ama asla atmamam gerektiğini biliyorum."
+    },
+    {
+      "id": 29,
+      "model": "가시춘",
+      "title": "Hongyuan Hiyerarkı",
+      "content": "N-nasıl bildin?!"
+    },
+    {
+      "id": 30,
+      "model": "싱클레어",
+      "content": "... Açıkçası bilmememiz daha zor olurdu."
+    },
+    {
+      "id": 31,
+      "model": "로쟈",
+      "content": "Elbette endişelenebilirsin. Ama bunu asla ama asla dışarı vurma. Biri zayıflığının kokusunu aldığı an seni çiğ çiğ yer."
+    },
+    {
+      "id": 32,
+      "model": "로쟈",
+      "content": "Ve Wei, sen..."
+    },
+    {
+      "id": 33,
+      "model": "웨이",
+      "title": "Xichun'un Klanı",
+      "content": "……."
+    },
+    {
+      "id": 34,
+      "model": "로쟈",
+      "content": "Hıh, gözlerini saklamak için gözlüğünün parıltısını kullanıyorsun, ha... of... Bu hiç kolay olmayacak."
+    },
+    {
+      "id": 35,
+      "model": "웨이",
+      "title": "Xichun'un Klanı",
+      "content": "Bu geceki en büyük hatanız, bu masaya oturmama izin vermekti."
+    },
+    {
+      "id": 36,
+      "model": "웨이",
+      "title": "Xichun'un Klanı",
+      "content": "Oradaki hazır elinizi çoktan çözdüm bile."
+    },
+    {
+      "id": 37,
+      "model": "로쟈",
+      "content": "Öyle mi? Fena değil. Ama sen de en az benim kadar açık bir kitapsın, dostum."
+    },
+    {
+      "id": 38,
+      "model": "로쟈",
+      "content": "Sadece şu tek Zhong(中) taşına ihtiyacın var... öyle değil mi?"
+    },
+    {
+      "id": 39,
+      "model": "웨이",
+      "title": "Xichun'un Klanı",
+      "content": "... Hm."
+    },
+    {
+      "id": 40,
+      "model": "로쟈",
+      "content": "Hiç kusura bakma, o taşı alamayacaksın. Çünkü orada değil."
+    },
+    {
+      "id": 41,
+      "model": "로쟈",
+      "content": "... Gang(槓)."
+    },
+    {
+      "id": 42,
+      "model": "싱클레어",
+      "content": "Anladım... en arkadaki taş olan Zhong'u alabilmek için Gang seti çağırdın, değil mi?!"
+    },
+    {
+      "id": 43,
+      "model": "로쟈",
+      "content": "Heh."
+    },
+    {
+      "id": 44,
+      "model": "웨이",
+      "title": "Xichun'un Klanı",
+      "content": "Bu, bir şekilde bu oyundaki her taşın yerini bildiğiniz anlamına mı geliyor yoksa?"
+    },
+    {
+      "id": 45,
+      "model": "로쟈",
+      "content": "Yoo, ne münasebet. Sadece kötü hislere karşı altıncı hissim kuvvetlidir."
+    },
+    {
+      "id": 46,
+      "model": "웨이",
+      "title": "Xichun'un Klanı",
+      "content": "Hmmh... pekâlâ."
+    },
+    {
+      "id": 47,
+      "model": "웨이",
+      "title": "Xichun'un Klanı",
+      "content": "Bu karanlık gölgeler dünyasına bir daha adım atacağımı hiç düşünmezdim ama..."
+    },
+    {
+      "id": 48,
+      "model": "웨이",
+      "title": "Xichun'un Klanı",
+      "content": "Hop...! Pekâlâ, o zaman şu Hua(花) taşını kenara koyuyorum ve...!"
+    },
+    {
+      "id": 49,
+      "model": "로쟈",
+      "content": "Vay be... Etkilendim."
+    },
+    {
+      "id": 50,
+      "model": "싱클레어",
+      "content": "Ç-çok fena kapıştılar... Araya bile giremiyorum..."
+    },
+    {
+      "id": 51,
+      "model": "가시춘",
+      "title": "Hongyuan Hiyerarkı",
+      "content": "Arkadaşlar, bunun... bunun bizim için bir ders olması gerekmiyor muydu...?"
+    },
+    {
+      "id": 52,
+      "model": "웨이",
+      "title": "Xichun'un Klanı",
+      "content": "Şşt, hanımım... Bu anın önemi ne kadar vurgulansa azdır."
+    },
+    {
+      "id": 53,
+      "model": "가시춘",
+      "title": "Hongyuan Hiyerarkı",
+      "content": "……."
+    },
+    {
+      "id": 54,
+      "model": "로쟈",
+      "content": "Anladım... hazır elini değiştirdin, değil mi?"
+    },
+    {
+      "id": 55,
+      "model": "웨이",
+      "title": "Xichun'un Klanı",
+      "content": "... Sizce?"
+    },
+    {
+      "id": 56,
+      "model": "로쟈",
+      "content": "Üst üste üç Hua(花) taşı, ha...? Bakıyorum da doğuştan gelen bir şansın da varmış."
+    },
+    {
+      "id": 57,
+      "model": "로쟈",
+      "content": "Pekâlâ o zaman... Her şeyimi şu Wan(萬) serisine yatırmam gerekecek...!"
+    },
+    {
+      "id": 58,
+      "model": "웨이",
+      "title": "Xichun'un Klanı",
+      "content": "…!"
+    },
+    {
+      "id": 59,
+      "model": "웨이",
+      "title": "Xichun'un Klanı",
+      "content": "Hu... Kazandım...!"
+    },
+    {
+      "id": 60,
+      "model": "웨이",
+      "title": "Xichun'un Klanı",
+      "content": "HU(胡), HU(胡), HU(胡)!!!!!"
+    },
+    {
+      "id": 61,
+      "model": "웨이",
+      "title": "Xichun'un Klanı",
+      "content": "BU BİR Qing Yao Jiu(清幺九) ELİ! Beni Zhong(中) atmaya zorladığınız an sonunuz yazılmıştı!"
+    },
+    {
+      "id": 62,
+      "model": "로쟈",
+      "content": "Ah, tüh... Kaybettim, ha? İyi oyundu!"
+    },
+    {
+      "id": 63,
+      "model": "웨이",
+      "title": "Xichun'un Klanı",
+      "content": "BUNU GÖRDÜNÜZ MÜ HANIMIM?!!!! HU! HU!! HU!!!!"
+    },
+    {
+      "id": 64,
+      "model": "가시춘",
+      "title": "Hongyuan Hiyerarkı",
+      "content": "……. "
+    },
+    {
+      "id": 65,
+      "model": "웨이",
+      "title": "Xichun'un Klanı",
+      "content": "Öhöm... Bu kaba gösteri için özür dilerim hanımım..."
+    },
+    {
+      "id": 66,
+      "model": "웨이",
+      "title": "Xichun'un Klanı",
+      "content": "Ben... biraz çay getireyim."
+    },
+    {
+      "id": 67,
+      "content": "Zafer kazanmış olan Wei, omuzları çökmüş bir hâlde sendeleyerek odadan çıkar."
+    }
+  ]
+}

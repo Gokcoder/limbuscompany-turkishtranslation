@@ -1,0 +1,315 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "WARP Treni Ekonomi Sınıfı Kabini",
+      "model": "단테",
+      "content": "<Bekle, bir Kan İblisi mi...?>"
+    },
+    {
+      "id": 1,
+      "content": "Kan İblisi... nedir ki...?"
+    },
+    {
+      "id": 2,
+      "model": "돈키호테",
+      "content": "Kan İblisi mi...? Wing'ler aşkına, o da neyin nesi?"
+    },
+    {
+      "id": 3,
+      "model": "그레고르",
+      "content": "Hı... Herkesi anlarım da sen nasıl Kan İblislerini duymamış olursun? Takımımızın kuytu köşe hikâyeler uzmanı sensin sanıyordum."
+    },
+    {
+      "id": 4,
+      "model": "돈키호테",
+      "content": "Doğrusu, bu \"Kan İblisleri\"nden bahsedildiğini ne okudum ne de duydum! Yoksa bir dergi makalesini hafızamdan kaçırmış olabilir miyim?"
+    },
+    {
+      "id": 5,
+      "content": "Don Quixote gerçekten şaşkına dönmüş bir hâlde kaşlarını çattı. Sanki bu kelime ona tamamen yabancıymış gibiydi."
+    },
+    {
+      "id": 6,
+      "model": "싱클레어",
+      "content": "Onların sadece geceleri çocukları korkutmak için anlatılan hikâyelerdeki canavarlar olduğunu sanıyordum... Sarımsaktan ve güneş ışığından korkmaları gerekmiyor mu...?"
+    },
+    {
+      "id": 7,
+      "model": "홍루",
+      "content": "Oooo~ Bu benim duyduğumdan biraz farklıymış. Ben sarımsak ve güneş ışığından korktuklarının sadece bir söylenti olduğunu, asıl korktukları şeyin su olduğunu duymuştum!"
+    },
+    {
+      "id": 8,
+      "model": "파우스트",
+      "content": "…… ."
+    },
+    {
+      "id": 9,
+      "model": "오티스",
+      "content": "Geçmişte komutan olarak görev yaptığım dönemde Kan İblislerinin varlığı hakkında bilgilendirilmiştim."
+    },
+    {
+      "id": 10,
+      "model": "오티스",
+      "content": "Ve onların komuta ettiği... \"posaları\" da gördüm."
+    },
+    {
+      "id": 11,
+      "model": "오티스",
+      "content": "... Hafızam çok net olmasa da buradaki bu canavarların benim gördüklerime hiç benzemediğinden oldukça eminim."
+    },
+    {
+      "id": 12,
+      "model": "료슈",
+      "content": "Parmaklar'ın saflarında da bir \"Kan İblisi\" vardı. Ama o \"Kan İblisi\"nin komuta ettiği şeyler bunlar gibi lastik eldivene benzemiyordu."
+    },
+    {
+      "id": 13,
+      "model": "료슈",
+      "content": "Bunda bir tuhaflık var. O, bu posaları böyle pervasızca ortaya saçmazdı."
+    },
+    {
+      "id": 14,
+      "model": "료슈",
+      "content": "Ama sen bunu zaten bilmiyor musun?"
+    },
+    {
+      "id": 15,
+      "model": "파우스트",
+      "content": "... Evet. Bazı Sinner'ların geçmişte Kan İblisleriyle karşılaştığını görüyorum. Uzun uzadıya bir açıklama gereksiz görünüyor."
+    },
+    {
+      "id": 16,
+      "model": "파우스트",
+      "content": "Şu ana kadar çoğunuzun da belirttiği gibi, bu trende karşılaştığımız varlıklar \"Kan İblisi\" gibi görünmüyor."
+    },
+    {
+      "id": 17,
+      "model": "파우스트",
+      "content": "Bir bakıma, Kindred olmayı başaramamış posa benzeri varlıklar... Bildiğim bilgilere göre, ilgili çevrelerce \"Kan Torbası\" olarak adlandırılıyorlar."
+    },
+    {
+      "id": 18,
+      "model": "료슈",
+      "content": "Hıh, fena bir isim değil."
+    },
+    {
+      "id": 19,
+      "model": "단테",
+      "content": "<Neden birine \"Kan Torbası\" adını verirler ki...?>"
+    },
+    {
+      "id": 20,
+      "model": "파우스트",
+      "content": "Daha önce de söylendiği gibi, normal şartlar altında WARP trenlerindeki yolcuların ortadan kaybolması imkânsızdır."
+    },
+    {
+      "id": 21,
+      "model": "파우스트",
+      "content": "WARP trenleri veya W Corp. hakkındaki istihbarat arşivimiz eksik de olsa oldukça geniş olmasına rağmen, yukarıdaki kurala hiçbir istisna bulamadık."
+    },
+    {
+      "id": 22,
+      "model": "파우스트",
+      "content": "Ancak o istihbarat arşivinin içinde, denkleme daha önce görülmemiş bir değişken eklemenin yeni bir hipotez oluşturmaya imkân tanıdığını keşfettim."
+    },
+    {
+      "id": 23,
+      "model": "이스마엘",
+      "content": "Bir dakika, yani bu Kan İblislerinin insanları, daha doğrusu yolcuları varlıktan tamamen silebildiğini mi söylüyorsun?"
+    },
+    {
+      "id": 24,
+      "model": "파우스트",
+      "content": "Daha doğru bir tanımlama, ya çözündüklerini ya da buharlaştıklarını söylemek olur."
+    },
+    {
+      "id": 25,
+      "model": "이스마엘",
+      "content": "Çözünmek mi..."
+    },
+    {
+      "id": 26,
+      "model": "파우스트",
+      "content": "Yolcular ne kadar şiddete başvurursa vursun, yaraları ne kadar ağır olursa olsun, WARP trenleri onları yolculuğun başındaki ilk hâllerine döndürebilir."
+    },
+    {
+      "id": 27,
+      "model": "파우스트",
+      "content": "\"Şiddet\" kelimesi oldukça geniş bir şemsiye terim olsa da, muhtemelen yamyamlık gibi eylemleri de kapsıyordur."
+    },
+    {
+      "id": 28,
+      "model": "싱클레어",
+      "content": "Öğğ..."
+    },
+    {
+      "id": 29,
+      "model": "파우스트",
+      "content": "Ancak trenin çalışması boyunca yolcuların kolektif zamanı askıya alınmış durumda olduğundan, sindirim aktif olması gereken bir biyolojik süreç değildir. Başka bir deyişle, yenmiş olan yolcular bile yeniden inşa edilebilir."
+    },
+    {
+      "id": 30,
+      "model": "오티스",
+      "content": "Hım. Eğer sadece sindirim sistemine tıkılmışlarsa, sanırım yolcuların karnını yarıp çiğnenmiş parçaları çıkarabilir ve her bireyi birbirine bağlayan o damar benzeri şeylerle onları tekrar bir araya getirebilirler."
+    },
+    {
+      "id": 31,
+      "model": "파우스트",
+      "content": "Ancak bu durum \"Kan Torbaları\" için geçerli değildir. Kan Torbaları doğaları gereği kana takıntılıdır; varoluşları kurbanlarının kanını kendilerine sağlamaya bağlıdır."
+    },
+    {
+      "id": 32,
+      "model": "파우스트",
+      "content": "Ve formlarını korumak için az da olsa bir miktar kan tüketmeleri gerektiği söylenir."
+    },
+    {
+      "id": 33,
+      "model": "그레고르",
+      "content": "Dur, ne? Az önce burada sindirim diye bir şey olmadığını söylememiş miydin?"
+    },
+    {
+      "id": 34,
+      "model": "파우스트",
+      "content": "Çıkarımlarıma devam edecek olursam... belki de Kan İblisleri ve Kan Torbaları için \"kan tüketimi\", bizim enerji için yaptığımız \"besin tüketiminden\" temelden farklı bir süreçtir."
+    },
+    {
+      "id": 35,
+      "model": "파우스트",
+      "content": "Onlar için kan, benliği oluşturan şeylerin bir doruk noktası, bir sonucudur; bunlarla sınırlı olmamakla birlikte duygular, tutkular, servet, varoluş amaçları... Öyleyse kanlarını istedikleri gibi harcayabilmeleri gerekir ki bu da sindirim gibi diğer biyolojik süreçlerden bağımsız bir işlemdir."
+    },
+    {
+      "id": 36,
+      "model": "히스클리프",
+      "content": "Ne... ıh. Bunun yarısını bile anlamadım."
+    },
+    {
+      "id": 37,
+      "model": "이상",
+      "content": "... Şu anda zamanın askıya alındığı bir hâldesin, Heathcliff; yine de duyguların hâlâ sürüyor, öyle değil mi? Öfke, keder ve neşe... içinde kıvılcımlanmaya devam ediyorlar."
+    },
+    {
+      "id": 38,
+      "model": "히스클리프",
+      "content": "Ha? Şey, sanırım öyle."
+    },
+    {
+      "id": 39,
+      "model": "이상",
+      "content": "Değişim hâlinde olup olmadıklarını ya da yaratım ve yıkım çarkına sıkışıp kalmadıklarını bilemesek de, duyguların bir kez geçip gittikten sonra süreklilik içinde var olmadığı söylenebilir."
+    },
+    {
+      "id": 40,
+      "model": "이상",
+      "content": "Yolcuların yaşama iradesi, içinde serpilip geliştikleri şu varoluşun değeri—hepsi \"durmuş\" zamanın ortasında bile usulca yokluğa doğru eriyip gitmiyor mu? Faust Hanım, duyguların bizim için ne ifade ettiği ile kanın Kan İblisleri için ne ifade ettiği arasındaki benzerliği göstermeye çalışıyor."
+    },
+    {
+      "id": 41,
+      "model": "그레고르",
+      "content": "Anladım... demek bu yüzden kanlarının \"buharlaştığını\" söyledi, ha?"
+    },
+    {
+      "id": 42,
+      "model": "이스마엘",
+      "content": "Eğer durum buysa, o et parçalarını bir arada tutması gereken kanın kendisi de buharlaşacaktır, bu da tekrar bir araya getirilemeyecekleri anlamına gelir."
+    },
+    {
+      "id": 43,
+      "model": "뫼르소",
+      "content": "Bu mantıkta herhangi bir tutarsızlık yoktur."
+    },
+    {
+      "id": 44,
+      "content": "... Herkes bir anlığına sessizliğe gömüldü."
+    },
+    {
+      "id": 45,
+      "content": "Tek seferde sindirmek için fazla bilgiydi bu. Onlar hakkında ne düşüneceğimizi bile bilmiyorduk."
+    },
+    {
+      "id": 46,
+      "model": "이상",
+      "content": "İzin verirseniz birkaç soru sormak isterim."
+    },
+    {
+      "id": 47,
+      "content": "Sessizliği ilk bozan Yi Sang oldu."
+    },
+    {
+      "id": 48,
+      "model": "이상",
+      "content": "Kan Torbalarının doğrudan Kan İblislerinin yarattığı varlıklar olduğu söylenebilir mi? Eğer durum buysa, hangi yöntemle—"
+    },
+    {
+      "id": 49,
+      "model": "파우스트",
+      "content": "... Bu bilgiye şu anda erişilemiyor."
+    },
+    {
+      "id": 50,
+      "content": "Faust, Yi Sang'ın bakışlarından kaçınarak yanıt verdi."
+    },
+    {
+      "id": 51,
+      "content": "... Bu konuda yapabileceğim hiçbir şey yok. Sinner'lar Faust'a neler olduğunu öğrenirlerse daha da strese girecekler, bu da ikimizin de kaçınmak istediği bir şey."
+    },
+    {
+      "id": 52,
+      "model": "이상",
+      "content": "Erişilemiyor... Ah, sahiden. Geçmişte söylediklerini şimdi hatırladım."
+    },
+    {
+      "id": 53,
+      "model": "파우스트",
+      "content": "Bu sadece bir tahmin ancak... Bir bireyi Kan Torbasına dönüştürmek için doğrudan fiziksel temas gerektiğini varsayıyorum. Aksi takdirde, şu anda bu varlığın amacının önündeki muhtemelen en büyük engeller olan bizler, ilk dönüştürülenler olurduk."
+    },
+    {
+      "id": 54,
+      "model": "이상",
+      "content": "Hım, elbette."
+    },
+    {
+      "id": 55,
+      "model": "돈키호테",
+      "content": "O hâlde! O alçak Kan İblisi bu trenin içinde bir yerlerde saklanıyor olmalı!"
+    },
+    {
+      "id": 56,
+      "model": "파우스트",
+      "content": "Doğru. Az önceki Fixer'ın sözlerine inanacak olursak, sürünün trenin arka kısmından bu yöne doğru ilerliyor olması kuvvetle muhtemel..."
+    },
+    {
+      "id": 57,
+      "model": "파우스트",
+      "content": "Başka bir deyişle, tren vagonları boyunca ilerlemek bizi doğrudan Kan İblisine götürecektir."
+    },
+    {
+      "id": 58,
+      "model": "돈키호테",
+      "content": "Pekâlâ! O alçağın ellerinde can veren masum yolcuların ruhlarına huzur getirme fırsatını asla tepmeyeceğim!"
+    },
+    {
+      "id": 59,
+      "model": "파우스트",
+      "content": "... Dante."
+    },
+    {
+      "id": 60,
+      "content": "Görünüşe göre Don Quixote yeniden canlanmıştı; diğer Sinner'lar da hedefimizi daha net gördüğümüz için oldukça tatmin olmuş görünüyorlardı. Onların arasında duran Faust bana doğru başını salladı."
+    },
+    {
+      "id": 61,
+      "model": "단테",
+      "content": "<... Pekâlâ, o zaman. Gidelim.>"
+    },
+    {
+      "id": 62,
+      "content": "Şu anda elimizdeki imkânlardan en iyi şekilde yararlanıyoruz."
+    },
+    {
+      "id": 63,
+      "content": "Şimdilik... ilerleyelim."
+    }
+  ]
+}

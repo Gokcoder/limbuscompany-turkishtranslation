@@ -1,0 +1,150 @@
+{
+  "dataList": [
+    {
+      "id": "announcer_cheer_43_1",
+      "dlg": "İkimiz de onun tarafından kullanıldık ve bir kenara atıldık, değil mi? Siz Yardımcı Kütüphaneciler bu anlamda tıpkı benim gibisiniz. ... Yaşamak istiyorum ve eminim siz de istiyorsunuz; bu yüzden o tek mutlak kitabın arayışında işbirliğinizi rica ediyorum."
+    },
+    {
+      "id": "announcer_cheer_43_2",
+      "dlg": "Sephirot, istese de istemese de sonunda benim yanımda durmak zorunda kalacak. Hepimiz Işık tarafından kör edildik."
+    },
+    {
+      "id": "announcer_specialcheer_43_1",
+      "dlg": "Duygu seviyeleri yükseliyor. Görünüşe göre onlardan değerli kitaplar yapabileceğim."
+    },
+    {
+      "id": "announcer_specialcheer_43_2",
+      "dlg": "Yeni hikayeler, yeni yüzler ve yeni olaylar. Güzel. İşleri, bitmek bilmeyen bir döngüde izlemek zorunda kaldığım milyon yıllık tekrar yayınlardan çok daha ilginç kılıyor."
+    },
+    {
+      "id": "announcer_enemy_break_43_1",
+      "dlg": "Korku ve dehşete kapılmış bir halde yerde sürünmek; nereye bakarsam bakayım insanlar birbirine çok benziyor."
+    },
+    {
+      "id": "announcer_ally_break_43_1",
+      "dlg": "Korkman çok doğal. Sonuçta bir kabul başladığında kütüphaneciler diriltilebilecekleri gerçeğini unuturlar. Bu bilginin zihinlerinden silinmesi en iyisidir. Aksi takdirde, misafirlerin hissettiği türden bir çaresizlik ve dehşet hissetmezler... ve bu pek adil olmazdı, değil mi?"
+    },
+    {
+      "id": "announcer_killenemy_43_1",
+      "dlg": "Ellerimizi zaten çok fazla kana buladık. Birkaç can daha hiçbir şeyi değiştirmez."
+    },
+    {
+      "id": "announcer_ally_dead_43_1",
+      "dlg": "Misafirleri ağırlarken bunu hatırlayamayacaksınız ama burada iznim olmadan kimse dinlenemez.\nYakında hayata geri çağrılacaksınız; o zamana kadar gözlerinizi dinlendirin."
+    },
+    {
+      "id": "announcer_enemy_adv_43_1",
+      "dlg": "Görünüşe göre bu kitabın elde edilmesi azımsanmayacak kadar zaman alacak. Ah, bu kadar acele etmenize gerek yok; sizi azarlamıyordum. Bu, katlanmak zorunda kaldığım çağların süresiyle kıyaslandığında geçici bir andan ibaret."
+    },
+    {
+      "id": "announcer_ally_adv_43_1",
+      "dlg": "Sanırım şikayetlerinizle ilgilenmeye değdi. Kabulleri başarıyla sonuçlandırmaya devam edin, böylece daha fazla katın yanı sıra daha fazla Yardımcı Kütüphanecinin desteğini ve yardımını da açabileceksiniz."
+    },
+    {
+      "id": "announcer_ally_advex_43_1",
+      "dlg": "Yöntem ne kadar dağınık olursa olsun hiç umurumda değil. Tek ihtiyacım olan tatmin edici bir sonuç."
+    },
+    {
+      "id": "announcer_danger_43_1",
+      "dlg": "Duygu Seviyeleri yeterince yükseldi. Hem kendi iyiliğiniz hem de misafirlerin iyiliği için bu kabulü burada sonlandırmak daha iyi olmaz mı?"
+    },
+    {
+      "id": "announcer_enemy_specialskill_43_1",
+      "dlg": "City'nin daha önce ne gördüğüm ne de duyduğum pek çok teknolojisi var. Evet, bir zamanlar Lobotomy Corporation'da bunlardan payıma düşeni gördüğüme inanırdım ama sonuçta kafese kapatılmış bir kuştan başka bir şey değildim."
+    },
+    {
+      "id": "announcer_enemy_specialgimmick_43_1",
+      "dlg": "Kütüphane misafirlerine katlanmaları gereken çileler verir, misafirler de kütüphanecilerine sınavlarla karşılık verir.\nVerecek hiçbir tavsiyem yok; sadece gözlemlemek için buradayım. Bu sıkışıklıktan kurtulmak için kendi çözümünüzü bulmaya çalışın."
+    },
+    {
+      "id": "announcer_advatk_physical_43_1",
+      "dlg": "Bir kılavuz hazırladığıma sevindim. Böyle devam edin."
+    },
+    {
+      "id": "announcer_disadvatk_physical_43_1",
+      "dlg": "Titizlikle hazırlanmış kılavuzun işe yaramaz bir kağıt yığınına dönüşmesi bir dakikadan az sürdü."
+    },
+    {
+      "id": "announcer_advatk_attr_43_1",
+      "dlg": "Söylemeye gerek yok ama oldukça iyisiniz. Hiç fena değil."
+    },
+    {
+      "id": "announcer_disadvatk_attr_43_1",
+      "dlg": "Eh, en azından yöneticinin ilk denemesinden daha iyi gitti. Siz bilmezsiniz ama o tam anlamıyla berbattı."
+    },
+    {
+      "id": "announcer_enemy_specialbuff_43_1",
+      "dlg": "Sanırım bu City'de mevcut olan güçlendirmelerden biri?"
+    },
+    {
+      "id": "announcer_enemy_specialdebuff_43_1",
+      "dlg": "City'de kimse gerçekten özgür değildir. Bu misafir de bir istisna değil."
+    },
+    {
+      "id": "announcer_ally_specialbuff_43_1",
+      "dlg": "Neyi amaçladıklarından emin değilim ama bu şartları eşitliyor."
+    },
+    {
+      "id": "announcer_ally_specialdebuff_43_1",
+      "dlg": "City insanları, kendileri düzgün insanlar olmaktansa başkalarını kötü adam haline getirmeyi çok daha fazla tercih ediyor, hm?"
+    },
+    {
+      "id": "announcer_enemy_destroy_43_1",
+      "dlg": "Hepimizin bastırma formülüne aşina olduğunu görüyorum: rakiplerin zayıflıklarını belirlemek ve bunlardan faydalanmak."
+    },
+    {
+      "id": "announcer_enemy_destroy_43_2",
+      "dlg": "Biraz eskimeye başladı, değil mi? Lobotomy Corporation çalışanları olarak yaptığınız o aynı günlük angarya."
+    },
+    {
+      "id": "announcer_round_takebigdmg_43_1",
+      "dlg": "Daha önce bu tür bir saçmalık görmemiştim. Misafirlerin benim sabrımı ve cömertliğimi paylaşacağını gerçekten düşünmediniz, değil mi?"
+    },
+    {
+      "id": "announcer_round_takebigdmg_43_2",
+      "dlg": "Hala beklenen deneme-yanılma aralığında. Sonuçta duygular—bir dakika. Darbe üstüne darbe almalarına izin verin demiyordum..."
+    },
+    {
+      "id": "announcer_round_takebigdmg_43_3",
+      "dlg": "*iç çeker* İstediğinizi yapın. Ölümün getirdiği acıya ve korkuya katlanmak zorunda olan ben değilim. Sizsiniz."
+    },
+    {
+      "id": "announcer_round_givebigdmg_43_1",
+      "dlg": "İlginç. Hepinizin biraz daha sakar olacağını düşünmüştüm."
+    },
+    {
+      "id": "announcer_round_givebigdmg_43_2",
+      "dlg": "Buraya kadar gelmişken şimdi tereddüt etmeyin. İnsanları öldürmek istemiyorduysanız, siz ve Sephirot en başında bu anlaşmayı kabul etmemeliydiniz."
+    },
+    {
+      "id": "announcer_multikillenemy_43_1",
+      "dlg": "Bu sıkıcı olmaya başladı. İnsanların birbirini öldürmesi... Bundan etkilenecek kadar çok gördüm.\nAh, sanırım bu durumda insanları öldürenler insan olmayanlar ama yine de; aynı eski manzara. İlgilenecek kadar benzerini fazlasıyla gördüm."
+    },
+    {
+      "id": "announcer_battle_win_43_1",
+      "dlg": "Her zamanki gibi harika iş. Kataloğumuza faydalı bir kitap daha ekledik. City hakkında öğreneceğim çok şey var. Bilgisinin parçalarını birer birer topladıkça... sonunda dünya hakkındaki her şeyi içeren o tek mutlak kitaba ulaşacağız."
+    },
+    {
+      "id": "announcer_battle_defeat_43_1",
+      "dlg": "Çileyi aşan misafirler kitaplarını kazanmaya layık görülecektir.\nAncak bu niyetle oldukça çeliştiği için... burada duracağız. En azından o misafiri bir kitaba dönüştürüp ilerleyene kadar."
+    },
+    {
+      "id": "announcer_battle_defeat_43_2",
+      "dlg": "Bir makine gibi davranmam gerekseydi, senaryoyu körü körüne takip edip o başarılı, kaderdeki sonuca ulaşmam gerekseydi, onun planını mahvetmezdim.\nBaşarısızlık olur. Başarısız olmak insani bir şeydir, değil mi?"
+    },
+    {
+      "id": "announcer_neglect_43_1",
+      "dlg": "Doğum günü, öyle mi? Bu dünyaya doğduğum saniye beni terk etti. Hayatımda kendi doğum günüm kadar lanet okuduğum başka bir gün yok.",
+      "isHide": true
+    },
+    {
+      "id": "announcer_neglect_43_2",
+      "dlg": "Demek boşuna 9. Derece Fixer değilsin... Etkileyiciydi. Ah, sormayı düşünüyordum da; 9. Derece Fixer'lar 1. Derecelerden çok daha mı güçlüdür? Aralarındaki fark 5. Seviye ile 1. Seviye çalışanlar arasındaki farkla kıyaslanabilir mi— Ne? 9. Derece Fixer'lar en zayıfı mı?",
+      "isHide": true
+    },
+    {
+      "id": "announcer_equip_43_1",
+      "dlg": "Eminim artık kim olduğumu herkes biliyordur ama kendimi tekrar tanıtmama izin verin.\nBenim adım Angela. Bu yepyeni kütüphanenin baş kütüphanecisi ve yöneticisiyim."
+    }
+  ]
+}

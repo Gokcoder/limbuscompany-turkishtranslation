@@ -1,0 +1,379 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "L Corp. Karargâhı?",
+      "model": "단테",
+      "content": "<Pekâlâ... İstediğin gibi yaptım, Faust.>"
+    },
+    {
+      "id": 1,
+      "content": "Elimdeki PDA'dan başımı kaldırıp Faust'a baktım; cihaz tıkırdayarak Identity Kartlarını her bir yuvaya yerleştiriyordu."
+    },
+    {
+      "id": 2,
+      "content": "... Bugün Dördüncü Walpurgis Gecesi."
+    },
+    {
+      "id": 3,
+      "content": "Konum... daha önce ziyaret ettiğimiz o aynı geçmişteki Lobotomy Corp. Karargâhı; zamanı ve olasılık dalı belirsiz."
+    },
+    {
+      "id": 4,
+      "model": "파우스트",
+      "content": "Teşekkür ederim. Yaklaşan Sınavı bastırmak için lütfen yerleştirilen Identity'lerle ilerleyin."
+    },
+    {
+      "id": 5,
+      "model": "단테",
+      "content": "<Oh be...>"
+    },
+    {
+      "id": 6,
+      "content": "Önceki Walpurgis Gecelerinde çektiğim Lobotomy Corp. Identity'lerini yerleştirdim."
+    },
+    {
+      "id": 7,
+      "content": "... Faust muhtemelen Walpurgis Gecesi'nin kendisi ile yalnızca her Walpurgis Gecesi sırasında çekilebilen Identity'ler arasındaki ilişkiyi incelemek istiyor."
+    },
+    {
+      "id": 8,
+      "model": "히스클리프",
+      "content": "Eh, hangi Identity'yi giyeceğimiz pek umurumda değil ama..."
+    },
+    {
+      "id": 9,
+      "model": "히스클리프",
+      "content": "... en azından nerede olduğumuzu zahmet edip söyleyemez misiniz? Yemin ederim, her seferinde ikiniz—"
+    },
+    {
+      "id": 10,
+      "model": "싱클레어",
+      "content": "Evet, katılıyorum. Önemli şeyleri sadece ikinizin arasında tutarsanız ne yapacağımızı bilemeyiz, değil mi...?"
+    },
+    {
+      "id": 11,
+      "model": "히스클리프",
+      "content": "Şey... evet, onun dediği gibi. Sinirli görünmemenin bir yolunu bulmaya çalışıyordum."
+    },
+    {
+      "id": 12,
+      "model": "히스클리프",
+      "content": "Lafı dolandırmayı iyi biliyorsun, ha? Sağ ol, delikanlı."
+    },
+    {
+      "id": 13,
+      "model": "싱클레어",
+      "content": "Ha? Şey... sanırım, ha ha."
+    },
+    {
+      "id": 14,
+      "model": "료슈",
+      "content": "S.G."
+    },
+    {
+      "id": 15,
+      "model": "싱클레어",
+      "content": "Sistem Güncellemesi...? Hadi ama, benden bir makineymişim gibi bahsetme..."
+    },
+    {
+      "id": 16,
+      "model": "파우스트",
+      "content": "Öhö."
+    },
+    {
+      "id": 17,
+      "content": "Faust havayı yumuşatmak ve sohbetin konudan sapmasını engellemek için boğazını temizledi."
+    },
+    {
+      "id": 18,
+      "place": "L Corp. Karargâhı Bilgi Ekibi Koridoru",
+      "model": "파우스트",
+      "content": "Şu anda... eski L Corp. Karargâhı'nın \"Bilgi Ekibi\" departmanındayız."
+    },
+    {
+      "id": 19,
+      "model": "이상",
+      "content": "\"Bilgi Ekibi\" mi...? Hım, daha önce ziyaret ettiğimiz yerin adının \"Kontrol Ekibi\" departmanı olduğunu pekâlâ hatırlıyorum!"
+    },
+    {
+      "id": 20,
+      "model": "이스마엘",
+      "content": "Belki de her Walpurgis Gecesi'nde yeni bir departman ekliyorlardır?"
+    },
+    {
+      "id": 21,
+      "model": "파우스트",
+      "content": "Bu departmana bitişik olan Eğitim Ekibi ve Güvenlik Ekibi'ne şu anda erişilebiliyor. Dolayısıyla değerlendirmeniz doğru değil."
+    },
+    {
+      "id": 22,
+      "model": "파우스트",
+      "content": "Ancak... kapının ilk olarak bu konuma bağlanmasının bir sebebi olması mümkündür. Belki de daha fazla analiz daha somut bilgiler ortaya çıkarabilir."
+    },
+    {
+      "id": 23,
+      "content": "... Kendisi bir şeyler öğrenmek konusunda daha aktif bir rol almaya çalışıyor. Görünüşe göre WARP Treni'ndeki olaylar onu düşündüğümden daha fazla sarsmış."
+    },
+    {
+      "id": 24,
+      "content": "Muhtemelen Faust'ların bilgi havuzuna olan bağlantının benzer şekilde yeniden kopmasından endişe ediyor."
+    },
+    {
+      "id": 25,
+      "model": "홍루",
+      "content": "Hım... burası bayağı ıssızmış, değil mi? Etrafa ne kadar çok bakarsam, gördüğüm tek şey... mor."
+    },
+    {
+      "id": 26,
+      "model": "그레고르",
+      "content": "Heh... orası öyle. Bana sorarsan bunu sadece bir şirket ofisi olmasına bağlayamayız. Pek de harika bir çalışma ortamına benzemiyor."
+    },
+    {
+      "id": 27,
+      "model": "오티스",
+      "content": "İyi bir komutan, kendi zevklerine ters düşse bile astlarının yaşam alanlarını morallerini göz önünde bulundurarak düzenler. Bu departmanın başındaki kişi kimse, liderlik etmeye pek de uygun değilmiş."
+    },
+    {
+      "id": 28,
+      "model": "이스마엘",
+      "content": "Eminim liderlik etmeye uygun olmayan tek kişi onlar değildir~"
+    },
+    {
+      "id": 29,
+      "content": "Outis tavana dalmış düşünürken, ıvır zıvır yığınını karıştıran Ishmael uzaktan mırıldandı."
+    },
+    {
+      "id": 30,
+      "model": "이스마엘",
+      "content": "Burada arkada bazı çalışan karalamaları ve notları buldum."
+    },
+    {
+      "id": 31,
+      "model": "이스마엘",
+      "content": "Ah, sanırım departman liderlerine 'Sephirah' deniyormuş. Sephirah'ları hakkında bir şeyler söylüyorlar... vay canına, bayağı ağır küfürler var."
+    },
+    {
+      "id": 32,
+      "model": "뫼르소",
+      "content": "Onları okuyacağım."
+    },
+    {
+      "id": 33,
+      "model": "단테",
+      "content": "<M-Meursault, hakaretleri ve küfürleri okumana gerek yok!>"
+    },
+    {
+      "id": 34,
+      "model": "뫼르소",
+      "content": "... Anlaşıldı. Bu durumda, önce belgeyi inceleyip kapsamlı bir özet çıkaracağım."
+    },
+    {
+      "id": 35,
+      "content": "Bir süre sonra..."
+    },
+    {
+      "id": 36,
+      "model": "뫼르소",
+      "content": "Bu kadar."
+    },
+    {
+      "id": 37,
+      "model": "그레고르",
+      "content": "Tamam. Yani... öncelikle, tüm o küfürleri atladığın için teşekkürler. Ama..."
+    },
+    {
+      "id": 38,
+      "model": "로쟈",
+      "content": "Vay... bu kendimi kötü hissetmeme neden oldu. Üstelik burayla hiçbir alakam da yok."
+    },
+    {
+      "id": 39,
+      "model": "오티스",
+      "content": "Departman liderlerinin bağırıp tartışması nadir görülen bir şey değildir ama..."
+    },
+    {
+      "id": 40,
+      "model": "오티스",
+      "content": "... böylesine acı bir düşmanlığın içten içe çürümesine izin vermektense fiziksel bir arbede belki de daha yeğ olurdu."
+    },
+    {
+      "id": 41,
+      "content": "... Sephirot'un birbirleriyle pek de sağlıklı bir iş ilişkisi paylaşmadığı bizim için açıktı."
+    },
+    {
+      "id": 42,
+      "content": "Üstelik çalışanların pek çoğu da Sephirot'larına gerçekten güvenmiyordu."
+    },
+    {
+      "id": 43,
+      "model": "로쟈",
+      "content": "Hey, şu 'Malkuth' dedikleri Sephirah... geçen sefer Sınav ile savaştığımız Kontrol Ekibi departmanının Sephirah'ı olmalı..."
+    },
+    {
+      "id": 44,
+      "model": "로쟈",
+      "content": "Konuşma tarzından çalışanlarına bir makinenin parçaları gibi davrandığını anlayabiliyorum. Onları ölüme sürükleyip kaçınılmaz olarak parçalandıklarında yerlerine yenilerini koyuyor... Sonuçta bir Wing her zaman Wing'dir."
+    },
+    {
+      "id": 45,
+      "model": "싱클레어",
+      "content": "Evet... Bakın, burada Eğitim Ekibi'nin Sephirah'ı 'Hod' ile yapılmış bir konuşma kaydı var. Görünüşe göre başlangıcı epey zorlu olmuş ama ofiste ortamın düşmanca bir hale gelmesini önlemeyi başarmış..."
+    },
+    {
+      "id": 46,
+      "model": "로쟈",
+      "content": "Hım, anlaşılan çalışanlarını gerçekten önemsiyormuş... Neyse~ O da bambaşka bir sinir bozuculuk türü ama, bilirsin işte?"
+    },
+    {
+      "id": 47,
+      "model": "이상",
+      "content": "Öyleyse... burada olduğu sürece yüreği asla huzur bulamamıştır; çalışanların yakınmaları yine de kulağına ulaşmıştır."
+    },
+    {
+      "id": 48,
+      "model": "이상",
+      "content": "Her şeye rağmen onları gerçekten önemsediğine dair, özveri kılıfı altına gizlediği ağrı kesicilerle kendi kendini avutup durmuş olabilir."
+    },
+    {
+      "id": 49,
+      "model": "오티스",
+      "content": "Ve bu 'Yesod' da... anlıyorum, buradaki Bilgi Ekibi departmanının Sephirah'ı olmalı. Belli ki kurallara sıkı sıkıya bağlı biri."
+    },
+    {
+      "id": 50,
+      "model": "돈키호테",
+      "content": "Kendisine \"Engerek\" derlermiş. Acaba dişlerini çalışanlarına geçirmek gibi nahoş bir âdeti mi vardı?"
+    },
+    {
+      "id": 51,
+      "model": "오티스",
+      "content": "Bu sadece bir deyim. Hım... sinir bozucu bir tipe benziyor ama iyi bir stratejist olarak iş görürdü."
+    },
+    {
+      "id": 52,
+      "model": "오티스",
+      "content": "Ah, bu çalışma programlarının titizlikle tutulmuş bir kaydı gibi görünüyor. Şu dijital takvime göre, yaklaşan program..."
+    },
+    {
+      "id": 53,
+      "model": "파우스트",
+      "content": "... hızla yaklaşıyor. Sınavla ilgili ayrıntıları paylaşacak vaktimiz yok."
+    },
+    {
+      "id": 54,
+      "model": "오티스",
+      "content": "Sanırım önce belgeleri kontrol etmeliydik."
+    },
+    {
+      "id": 55,
+      "content": "Outis'in derin iç çekişinin ardından ışıklardan ağır bir gümbürtü yükseldi. Lobi ışıkları aniden değişti ve zemin titremeye başladı."
+    },
+    {
+      "id": 56,
+      "model": "단테",
+      "content": "<Pekâlâ... şaşırdığımı söyleyemem. Ne de olsa bir Sınavın yaklaştığını biliyorduk.>"
+    },
+    {
+      "id": 57,
+      "model": "이스마엘",
+      "content": "Yine de bu sefer düşmanlarımız hakkında önceden biraz bilgimiz olmasını dilerdim..."
+    },
+    {
+      "id": 58,
+      "model": "돈키호테",
+      "content": "Gyaaaah...! Wing'ler aşkına o yaratık da neyin nesi?! Haşere mi yoksa...? Pek uzakta duruyor ama boyutu ne kadar da devasa görünüyor...!"
+    },
+    {
+      "id": 59,
+      "content": "Doğal olarak dönüp Don Quixote'ye baktık, o da dikkatimizi uzakta kıvranan bir şeye yöneltti..."
+    },
+    {
+      "id": 60,
+      "content": "... tuhaf şekilli, sürünüp kıvrılan bir şeye."
+    },
+    {
+      "id": 61,
+      "model": "파우스트",
+      "content": "Eğer Güvenlik Ekibi'nin koridorlarında da ortaya çıktılarsa, o zaman..."
+    },
+    {
+      "id": 62,
+      "model": "로쟈",
+      "content": "Daha fazlası var— daha fazlası var...!"
+    },
+    {
+      "id": 63,
+      "model": "단테",
+      "content": "<Faust...! Bize saldırmaya başlamadan önce onlar hakkında söyleyebileceğin bir şey var mı?!>"
+    },
+    {
+      "id": 64,
+      "content": "Tuhaf bir şekilde mor renkli, kurtçuğu andıran yaratığın koridorda yoktan var oluşunu dehşet içinde izleyerek bağırdım."
+    },
+    {
+      "id": 65,
+      "content": "Gerçi muhtemelen onun da onlar hakkında bana anlatabileceği pek bir şey yoktu."
+    },
+    {
+      "id": 66,
+      "model": "파우스트",
+      "content": "Bize doğru... atılmayacaklar. Bu varlıkların oldukça yavaş olduğuna dair raporlar mevcut."
+    },
+    {
+      "id": 67,
+      "model": "파우스트",
+      "content": "Aslında bunlar... bir Mor Sınavı. Zaman: Şafak..."
+    },
+    {
+      "id": 68,
+      "model": "파우스트",
+      "content": "Eğer gerçekten Mor iseler, bunu daha fazla tartışmak için pek vaktimiz olmayacaktır."
+    },
+    {
+      "id": 69,
+      "model": "파우스트",
+      "content": "Güvenlik Ekibi koridorundan başlayarak onlarla derhal çatışmaya girmeliyiz. Bilgi Ekibi ve Eğitim Ekibi koridorlarında da benzer bir durumun yaşanması çok yakın."
+    },
+    {
+      "id": 70,
+      "model": "히스클리프",
+      "content": "Ha... ha? Yani ne, sanki süre işliyormuş gibi onları ezmemiz mi gerekiyor?"
+    },
+    {
+      "id": 71,
+      "model": "파우스트",
+      "content": "Bu yerinde bir yaklaşım olur, evet; varlıklar yakında her departmanda belirecek. Eğer bu bölgeyi hızla temizleyip diğer departmanlardakileri bulup yok etmeyi başaramazsak..."
+    },
+    {
+      "id": 72,
+      "model": "히스클리프",
+      "content": "... Başaramazsak...?"
+    },
+    {
+      "id": 73,
+      "model": "파우스트",
+      "content": "... o zaman deneyimlemek istemeyeceğimiz türden bir kargaşayla yüz yüze gelebiliriz."
+    },
+    {
+      "id": 74,
+      "model": "파우스트",
+      "content": "Her departmandaki tüm Qliphoth Sayaçları derhal sıfıra düşecek..."
+    },
+    {
+      "id": 75,
+      "model": "이상",
+      "content": "... ve böylece içeride tutulan Abnormality'ler serbest kalacaktır."
+    },
+    {
+      "id": 76,
+      "model": "히스클리프",
+      "content": "Hassiktir, hadi ama! O lanet olası WARP treninden DAHA YENİ indik! Artık uğraşacak kadar Wing saçmalığı gördüğümüzü sanıyordum?!"
+    },
+    {
+      "id": 77,
+      "model": "이스마엘",
+      "content": "He, he. Çeneni kapa da silahını kap. Ben dalıyorum!"
+    }
+  ]
+}

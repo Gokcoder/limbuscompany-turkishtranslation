@@ -1,0 +1,211 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "model": "화난 직원",
+      "teller": "Öfkeli Çalışan",
+      "title": "Rosespanner Atölyesi",
+      "content": "...Hey! Hâlâ bitmedi mi?!"
+    },
+    {
+      "id": 1,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Rosespanner Atölyesi",
+      "content": "İşlem devam ediyor. Yaklaşık üç saat içinde tamamlanacak."
+    },
+    {
+      "id": 2,
+      "model": "빌붙는 직원",
+      "teller": "Otlakçı Çalışan",
+      "title": "Rosespanner Atölyesi",
+      "content": "Hey... Bana bir iyilik daha yapabilir misin? Haha, bundan sonra sana bir içki ısmarlarım."
+    },
+    {
+      "id": 3,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Rosespanner Atölyesi",
+      "content": "Sağdan üçüncü belge yığınının üzerine bırakın."
+    },
+    {
+      "id": 4,
+      "content": "Bu Fixer Ofisi her zaman hareketli görünüyor."
+    },
+    {
+      "id": 5,
+      "content": "Özellikle bu çocuğun masası seslerle dolup taşıyordu."
+    },
+    {
+      "id": 6,
+      "content": "...Bakıldığında, klavye tıkırtılarının çoğunun kaynağı da burası gibi görünüyor."
+    },
+    {
+      "id": 7,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Rosespanner Atölyesi",
+      "content": "Merhaba. Ben Rosespanner Atölye Ofisi'nden Meursault. Sizinle görüşmem gereken bir konu var..."
+    },
+    {
+      "id": 8,
+      "content": "Bir elinde telefon tutarken diğer eliyle de bir o kadar hızlı yazıyor."
+    },
+    {
+      "id": 9,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Rosespanner Atölyesi",
+      "content": "Evet, doğru. Her zamanki gibi, yeni geliştirdiğimiz aletin Tres Birliği tarafından test edilmesini istiyoruz..."
+    },
+    {
+      "id": 10,
+      "content": "Tüm bunlar olurken zaman zaman kalemle not almayı da ihmal etmiyor."
+    },
+    {
+      "id": 11,
+      "content": "<Sayın Tres Birliği Yetkilileri. 1. Atölyemizin ürünü hakkında bilgi almak için yazıyorum.>"
+    },
+    {
+      "id": 12,
+      "content": "Çocuk, Atölye Ofisi tarafından geliştirilen yeni bir cihazın satışa çıkarılması için gereken prosedürleri hallediyor olmalı."
+    },
+    {
+      "id": 13,
+      "content": "Genellikle \"atölye Birliği\" olarak anılan Tres Birliği, Şehir'deki atölye yapımı tüm ürünleri değerlendirmekten sorumludur."
+    },
+    {
+      "id": 14,
+      "content": "Aslında küçük kişisel icatların peşine düşecek kadar katı değillerdir ama... Ürününüzü satmak istiyorsanız değerlendirmelerinden geçmeniz ve tescil ettirmeniz gerekir."
+    },
+    {
+      "id": 15,
+      "content": "İzinsiz dağıtım... yasaktır."
+    },
+    {
+      "id": 16,
+      "model": "부탁이 많은 직원",
+      "teller": "Yalvaran Çalışan",
+      "title": "Rosespanner Atölyesi",
+      "content": "Ah... Görüşmen bitti mi? Ne dediler, iyi geçti mi?"
+    },
+    {
+      "id": 17,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Rosespanner Atölyesi",
+      "content": "Evet, söylendiği üzere. Basit bir cihaz olduğu için şu anda tescil sürecinde."
+    },
+    {
+      "id": 18,
+      "model": "부탁이 많은 직원",
+      "teller": "Yalvaran Çalışan",
+      "title": "Rosespanner Atölyesi",
+      "content": "Harika! Her zamanki gibi iyi iş çıkardın, dostum~!"
+    },
+    {
+      "id": 19,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Rosespanner Atölyesi",
+      "content": "Ek onay için doldurulması gereken belgeler var. İkinci belge yığınının en üstünden..."
+    },
+    {
+      "id": 20,
+      "model": "부탁이 많은 직원",
+      "teller": "Yalvaran Çalışan",
+      "title": "Rosespanner Atölyesi",
+      "content": "Ahaha... Dedim ya, onları istediğin gibi halletmekte özgürsün."
+    },
+    {
+      "id": 21,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Rosespanner Atölyesi",
+      "content": "...Anlaşıldı."
+    },
+    {
+      "id": 22,
+      "content": "Bu çocuk, başkalarının kendisinden istediği iyilikleri asla geri çevirmezdi."
+    },
+    {
+      "id": 23,
+      "content": "Doğrusunu söylemek gerekirse, bunun için bir nedeni de yoktu."
+    },
+    {
+      "id": 24,
+      "content": "Bu Ofis'teki en yetkin kişi olduğu gibi, işleri en hızlı halleden de oydu."
+    },
+    {
+      "id": 25,
+      "content": "Çocuk bunu gayet iyi biliyordu..."
+    },
+    {
+      "id": 26,
+      "content": "Ve ağır yükü sırtlanmasının doğal olduğuna inanıyordu."
+    },
+    {
+      "id": 27,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Rosespanner Atölyesi",
+      "content": "Mm!"
+    },
+    {
+      "id": 28,
+      "content": "Dışarıdan ziyade içeride daha sık çalışsa da, her iki iş türünde de üstündü."
+    },
+    {
+      "id": 29,
+      "content": "Haftalardır iş yerinde kalıyor, bir kez bile eve uğramadan ofis ile çalışma sahaları arasında gidip geliyordu."
+    },
+    {
+      "id": 30,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Rosespanner Atölyesi",
+      "content": "...Bu yorucu."
+    },
+    {
+      "id": 31,
+      "content": "Çocuk elini şakağına koyarak hafifçe iç çekti."
+    },
+    {
+      "id": 32,
+      "content": "Monitörde şu yazı belirdi: <Posta adresi mevcut değil.>"
+    },
+    {
+      "id": 33,
+      "content": "Doğru, Şehir'in her yeri birbirine bir ağ ile bağlı değil. Yalnızca yazılı mektuplarla ulaşılabilen bazı müşterilerin olması doğal."
+    },
+    {
+      "id": 34,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Rosespanner Atölyesi",
+      "content": "Tekrar... yazmam gerekecek. Bu durum tahmini tamamlanma süresini 2 saat 17 dakika erteledi."
+    },
+    {
+      "id": 35,
+      "content": "Kendi kendine mırıldanan çocuk eline bir kalem aldı."
+    },
+    {
+      "id": 36,
+      "content": "Normalde bir atölye Fixer'ı bir demirci gibidir; çekiçleri ve çelik plakaları kalem veya kâğıttan daha yakın tutar."
+    },
+    {
+      "id": 37,
+      "content": "Ancak bu çocuk için yapılan iş, sıradan bir masa başı işinden farksız görünüyor; birikmiş... yığınla evrak işiyle uğraşmaktan ibaret."
+    },
+    {
+      "id": 38,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Rosespanner Atölyesi",
+      "content": "...Evet, ben Rosespanner Atölye Ofisi'nden Meursault. Lütfen işinizi belirtin."
+    },
+    {
+      "content": "Yine de bu atölyenin sorunsuz işleyebilmesi, belki de masa başı işlerin çoğunu onun üstlenmesi sayesindedir."
+    }
+  ]
+}

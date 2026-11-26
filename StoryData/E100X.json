@@ -1,0 +1,649 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Mephistopheles'in İçi",
+      "model": "단테",
+      "content": "<... Faust?>"
+    },
+    {
+      "id": 1,
+      "model": "파우스트",
+      "content": "... Ah, Dante."
+    },
+    {
+      "id": 2,
+      "model": "단테",
+      "content": "<Hâlâ çalışıyor musun? Herkes odasına çekileli epey oldu.>"
+    },
+    {
+      "id": 3,
+      "model": "파우스트",
+      "content": "... Evet. Biriken işler oldukça fazla."
+    },
+    {
+      "id": 4,
+      "model": "파우스트",
+      "content": "Grand Magasin'deki görevimizin ardından yaşanan... o talihsiz yan olay sonrasında, eksik kalan 3 aylık planlı raporları sunmam ve olay sonrası önlemlere ilişkin toplantılara katılmam gerekiyor."
+    },
+    {
+      "id": 5,
+      "content": "Sisyphe Tower'dan daha yeni dönmüştük ve otobüs sonunda gerçek bir dinlenme vaktini andıran bir sessizliğe bürünmüştü..."
+    },
+    {
+      "id": 6,
+      "content": "Ama herkes odasına çekildikten sonra bile Faust, tek başına koltuğunda oturmuş, cihazında harıl harıl yazmaya devam ediyordu."
+    },
+    {
+      "id": 7,
+      "model": "단테",
+      "content": "<... Bunların hepsi... bildirim mi?>"
+    },
+    {
+      "id": 8,
+      "model": "파우스트",
+      "content": "Evet. Çeşitli kanallardan iletişim talepleri iletildi."
+    },
+    {
+      "id": 9,
+      "content": "Kısa konuşmamız sırasında bile ekranında durmaksızın küçük pencereler açılıyor, hemen ardından kaybolup yerini yanıp sönen bir başka kareye bırakıyordu."
+    },
+    {
+      "id": 10,
+      "content": "Gerçi pek de şaşırmamak gerek... Görevimizle tetiklediğimiz olaylar zinciri düşünüldüğünde."
+    },
+    {
+      "id": 11,
+      "model": "단테",
+      "content": "<... Bu herhâlde bir görevden sonra arkamızda bıraktığımız en büyük enkaz, değil mi...?>"
+    },
+    {
+      "id": 12,
+      "model": "파우스트",
+      "content": "Faust, Merkez Karargâh'ın böyle bir sonuca hazırlıklı olduğu kanaatinde olsa da..."
+    },
+    {
+      "id": 13,
+      "model": "파우스트",
+      "content": "Bir Wing'in Singularity üretim hattındaki en önemli tesisi felç ettiğimiz bir gerçek. Teleolojik açıdan konuşmak gerekirse."
+    },
+    {
+      "id": 14,
+      "content": "Sözlerinin taşıdığı ürkütücü anlamlara rağmen Faust sakinlikle yazmayı sürdürdü; ses tonu her zamanki gibi tekdüze ve kuruydu."
+    },
+    {
+      "id": 15,
+      "content": "... Zaten benim yardım edebileceğim bir şey de değildir muhtemelen."
+    },
+    {
+      "id": 16,
+      "model": "단테",
+      "content": "<.......>"
+    },
+    {
+      "id": 17,
+      "content": "Faust, saat kafamın arkasını mahcupça kaşıyarak hâlâ arkasında dikildiğimi fark edince konuşmadan önce kısa bir an duraksadı."
+    },
+    {
+      "id": 18,
+      "model": "파우스트",
+      "content": "... Yersiz bir endişe olması temenni edilse de..."
+    },
+    {
+      "id": 19,
+      "model": "파우스트",
+      "content": "Endişelenmenize gerek yok, Dante. Henüz yolculuğunuzdan sapmış değilsiniz."
+    },
+    {
+      "id": 20,
+      "model": "단테",
+      "content": "<Eh, sen öyle diyorsan...>"
+    },
+    {
+      "id": 21,
+      "content": "... Durduk yere kendime dert edecek bir şey aramama gerek yok sanırım."
+    },
+    {
+      "id": 22,
+      "model": "파우스트",
+      "content": "Daha da önemlisi, Dante; artık hazırlıklara başlamamızın vakti gelmedi mi?"
+    },
+    {
+      "id": 23,
+      "model": "단테",
+      "content": "<Ah, yeni bir Walpurgis Night için mi?>"
+    },
+    {
+      "id": 24,
+      "model": "단테",
+      "content": "<Şey... Vakti yaklaşıyor gibi bir his var içimde, evet... Hey, sen de hissetmeye başladın mı?>"
+    },
+    {
+      "id": 25,
+      "model": "파우스트",
+      "content": "Hayır. Yalnızca Walpurgis Night olaylarının belirli bir periyodiklik sergilediğine dair kişisel hipotezimi doğrulamak istiyorum."
+    },
+    {
+      "id": 26,
+      "model": "단테",
+      "content": "<Aa bak, Hohenheim da aynı fik—>"
+    },
+    {
+      "id": 27,
+      "model": "파우스트",
+      "content": "O adamın akıl sınırlarını zorlayan, mantık dışı ve istatistik biliminin kendisine hakaret niteliğindeki \"tahmininin\" aksine; bu kuram, Faust'un ezoterik olduğu kadar somut olan tümdengelimli akıl yürütme ve düşünce deneyi metodolojilerinin bir çıkarımıdır."
+    },
+    {
+      "id": 28,
+      "model": "단테",
+      "content": "<... D-doğru, kusura bakma.>"
+    },
+    {
+      "id": 29,
+      "model": "단테",
+      "content": "<Yine de bir süre önce Walpurgis Night'ların ne zaman gerçekleşeceğini yalnızca saf şansın belirlediğini söylememiş miydin...?>"
+    },
+    {
+      "id": 30,
+      "model": "파우스트",
+      "content": "Ve o değerlendirmemin hâlâ arkasındayım. Ancak yeterince makroskobik bir ölçekte bakıldığında, görünüşte saf şansa dayalı olan olayların nihayetinde belirli bir düzenlilik sergilediği bakış açısını benimsemeye karar verdim."
+    },
+    {
+      "id": 31,
+      "model": "파우스트",
+      "content": "Elbette doğrusal bir zaman ekseni boyunca gözlem yapıldığında olayı \"saf şansa\" havale etmekten başka çare kalmayabilir. Ancak zamanın kendisinin gözlemlendiği bakış açısı değiştirilirse... başka bir deyişle, söz konusu \"eksen\" döndürülürse—"
+    },
+    {
+      "id": 32,
+      "model": "파우스트",
+      "content": "—kesin anı saptamak hâlâ güç olsa da, ortaya çıkma potansiyelinin gözlemlenebileceği zaman aralığını belirlemenin mümkün olduğu kanaatine vardım."
+    },
+    {
+      "id": 33,
+      "model": "단테",
+      "content": "<... Şey, ne?>"
+    },
+    {
+      "id": 34,
+      "model": "파우스트",
+      "content": "O hâlde daha anlaşılır bir izah gerekiyor. Benzetme yapmak adına, çeşitli senaryolardan oluşan bir kümenin \"A\" adlı maddi bir nesneye, periyodikliğinin rezonansının ise \"B\"ye eş değer olduğunu varsayalım; şimdi \"A\"yı yüzeyi düzensiz bir yansıtma katsayısına sahip varsayımsal bir ayna görüntüsüne yansıttığımızı düşünün. Buradan B'nin göreceli—"
+    },
+    {
+      "id": 35,
+      "model": "단테",
+      "content": "<Mola.>"
+    },
+    {
+      "id": 36,
+      "model": "파우스트",
+      "content": "...?"
+    },
+    {
+      "id": 37,
+      "model": "단테",
+      "content": "<Yani... \"A\" kütlesine sahip maddi nesne aslında bir sürü senaryoysa, \"A\"yı bir aynaya yansıtıp değeri hesaplamak için \"B\" döngü rezonansını kullanıyorsun. Doğru anlamış mıyım?>"
+    },
+    {
+      "id": 38,
+      "model": "파우스트",
+      "content": "... Dante."
+    },
+    {
+      "id": 39,
+      "model": "단테",
+      "content": "<Efendim?>"
+    },
+    {
+      "id": 40,
+      "model": "파우스트",
+      "content": "Faust'un söylediklerini yalnızca farklı kelimelerle bana tekrar etmeniz, konuyu gerçekten kavradığınız iddiasına herhangi bir geçerlilik kazandırmaz."
+    },
+    {
+      "id": 41,
+      "content": "... Keşke en azından bir eş anlamlılar sözlüğüne göz atsaydım."
+    },
+    {
+      "id": 42,
+      "model": "단테",
+      "content": "<Bak, sadece ne dediğini anlamaya çalışıyorum, tamam mı...?>"
+    },
+    {
+      "id": 43,
+      "model": "파우스트",
+      "content": "Basitçe ifade etmek gerekirse, önceki Walpurgis Night olaylarından toplanan verilerden çıkarılmış tümevarımsal bir çıkarım bu."
+    },
+    {
+      "id": 44,
+      "model": "단테",
+      "content": "<Peki bu akıl yürütmeye göre sence ne zaman gerçekleşecek?>"
+    },
+    {
+      "id": 45,
+      "model": "파우스트",
+      "content": "Hesaplamalarıma göre yaklaşık bir saat önce gerçekleşmiş olması gerekiyordu; bu da şu an hatalı bir öngörüde bulunduğumu gösteriyor. Odama dönmek yerine burada çalışmaya devam etmeyi seçmemin nedenlerinden biri de buydu."
+    },
+    {
+      "id": 46,
+      "model": "파우스트",
+      "content": "Ancak sizin sezginizin de Gece'nin gelişini çok yakında işaret ediyor olması, Dante, hata payımın son derece küçük olduğu ihtimalini destekliyor. Bu Walpurgis Night turu da veri setine eklendiğinde—"
+    },
+    {
+      "id": 47,
+      "model": "단테",
+      "content": "<Oo...?>"
+    },
+    {
+      "id": 48,
+      "model": "파우스트",
+      "content": "—bu hipotezin doğru çıkma olasılığını %0,552 oranında artıracak."
+    },
+    {
+      "id": 49,
+      "model": "단테",
+      "content": "<Hımm, beklediğim kadar çok değilmiş.>"
+    },
+    {
+      "id": 50,
+      "model": "파우스트",
+      "content": "Ne kadar küçük olursa olsun, yaklaşımımın olumlu yönde ilerlediğine dair yeterli bir kanıt bu. Ne de olsa bir hipotezin adım adım bir kurama olgunlaşma süreci her zaman oldukça keyif vericidir."
+    },
+    {
+      "id": 51,
+      "model": "파우스트",
+      "content": "Pekâlâ... Önden buyurun, Dante."
+    },
+    {
+      "id": 52,
+      "content": "... Söylediklerinin çoğu yine aklımın üzerinden uçup gitti ama..."
+    },
+    {
+      "id": 53,
+      "place": -1,
+      "content": "... her zaman yaptığımız gibi senaryoyu sonuna kadar takip ettikçe öğreneceğime eminim."
+    },
+    {
+      "id": 54,
+      "place": "???",
+      "model": "홍루",
+      "content": "Vay canına, burası... önceki seferlerimizde gördüklerimizden çok daha farklı görünüyor!"
+    },
+    {
+      "id": 55,
+      "model": "이상",
+      "content": "Zemin yapısı ses yalıtımlı panellerden oluşuyor... İç mekân yolları da bölmeler ile koridorlar arasında kesintisiz geçiş sağlayacak şekilde verimli ulaşım için tasarlanmış..."
+    },
+    {
+      "id": 56,
+      "model": "이상",
+      "content": "Oo, belli ki mimar, ses frekanslarını en etkili biçimde dağıtmak için yüksek tavanlı bir yapı tercih etmiş; ortam ışıklarının yerleşimi ise özellikle göz yorgunluğunu en aza indirmeye odaklanan bir tasarım anlayışına işaret ediyor."
+    },
+    {
+      "id": 57,
+      "model": "이상",
+      "content": "Ses yalıtımını, verimli yaya akışı yönlendirmesini ve genel mimariyi önceliklendiren bu yapıya dayanarak, adımımızı attığımız yerin şu mekândan başkası olmadığı sonucuna varabiliriz...!"
+    },
+    {
+      "id": 58,
+      "model": "싱클레어",
+      "content": "Bir sürü kitap var. Kütüphane olmalı."
+    },
+    {
+      "id": 59,
+      "model": "이상",
+      "content": "Kütüp— *öhöm* Doğrusu Sinclair haklı. Bir kütüphane olmalı."
+    },
+    {
+      "id": 60,
+      "content": "Geçmişteki Walpurgis Night'lardan birinde bir \"Kitap\"ın içinde savaşmıştık..."
+    },
+    {
+      "id": 61,
+      "content": "Öyleyse burası sıradan bir kütüphane değil, o \"Kitaplar\"la ağzına kadar dolu olan <i>o</i> Kütüphane..."
+    },
+    {
+      "id": 62,
+      "model": "카르멘진짜",
+      "content": "<i>Ah, dur bir saniye! Gitmeden önce, Dante... Kütüphane'yi de gezi planına eklemelisin.</i>"
+    },
+    {
+      "id": 63,
+      "content": "... Hangi kütüphaneden bahsettiği epey açık görünüyor."
+    },
+    {
+      "id": 64,
+      "model": "단테",
+      "content": "<Faust, Gesellschaft'a bağlanabiliyor musun?>"
+    },
+    {
+      "id": 65,
+      "model": "파우스트",
+      "content": "Evet. Herhangi bir bağlantı sorunu tespit edilmedi. Ancak..."
+    },
+    {
+      "id": 66,
+      "model": "파우스트",
+      "content": "... İleride benzer bağlantı sorunlarının yaşanması ihtimaline karşı son günlerde bağımlılığımı azaltmaya çabalıyorum. Zaten talep edeceğiniz herhangi bir bilginin pek fayda sağlaması da olası değil."
+    },
+    {
+      "id": 67,
+      "content": "... Ryōshū'nun sırası geldiğinden beri Faust ile Gesellschaft arasında bir tuhaflık olduğu bariz. Üstelik bize epey işe yaramaz bilgiler verdikleri de bir gerçek..."
+    },
+    {
+      "id": 68,
+      "content": "Pekâlâ, öyleyse..."
+    },
+    {
+      "id": 69,
+      "model": "단테",
+      "content": "<O hâlde... bunun yerine kendi düşüncelerini paylaşmak ister misin?>"
+    },
+    {
+      "id": 70,
+      "model": "파우스트",
+      "content": "......."
+    },
+    {
+      "id": 71,
+      "place": "Tarih Katı, Kütüphane",
+      "model": "파우스트",
+      "content": "Daha önce gözlemlenen bilgilerden ve önümüzdeki görsel kanıtlardan yola çıkarak, daha önce Impuritas Civitatis olarak sınıflandırılmış bir varlığın en derin katına girdiğimiz varsayılabilir: Kütüphane. Daha kesin olmak gerekirse, şu anda \"Tarih Katı\" olarak adlandırılan en alt kattayız."
+    },
+    {
+      "id": 72,
+      "model": "이상",
+      "content": "Hımm... Demek en sonunda Kütüphane'ye vardık."
+    },
+    {
+      "id": 73,
+      "model": "이상",
+      "content": "Bu da, daha önce tartıştığımız giderek artan baskı hipotezini destekleyen uzayıp giden kanıtlar listesine eklenen bir yenisi bana kalırsa."
+    },
+    {
+      "id": 74,
+      "model": "파우스트",
+      "content": "Öyle. İlk olarak hepimizin oldukça aşina olduğu bir Abnormality karşılaşmasıyla başladı, ardından Kütüphane'nin dışındaki bir olaya ilerledi ve şimdi kendimizi doğrudan binanın içindeki Tarih Katı'nda buluyoruz."
+    },
+    {
+      "id": 75,
+      "model": "파우스트",
+      "content": "Eski L Corp. senaryolarında gözlemlediğimiz yükselen risk eğrisiyle birebir aynı doğrultuda; bu eğilimin devam edeceğini rahatlıkla öngörebiliriz."
+    },
+    {
+      "id": 76,
+      "model": "단테",
+      "content": "<O zaman nasıl bir senaryonun içine girmek üzereyiz...?>"
+    },
+    {
+      "id": 77,
+      "model": "파우스트",
+      "content": "Kütüphane'nin duvarları içinde geçtiğine göre, bir \"Kabul\"e katılacağımızı kesin olarak söyleyebiliriz."
+    },
+    {
+      "id": 78,
+      "model": "파우스트",
+      "content": "Ancak Kütüphane'nin davetini kabul eden konukları mı yoksa kütüphanecilerini mi oynayacağımıza dair... iki yöne de işaret eden bir kanıt yok."
+    },
+    {
+      "id": 79,
+      "model": "???",
+      "content": "......."
+    },
+    {
+      "id": 80,
+      "model": "???",
+      "content": "Ah, ah. Ses deneme. Herkes beni duyabiliyor mu?"
+    },
+    {
+      "id": 81,
+      "model": "단테",
+      "content": "<...? Bu ses... Daha önce duymuş gibiyim.>"
+    },
+    {
+      "id": 82,
+      "model": "뫼르소",
+      "content": "Görünüşe göre bu ses, eski L Corp. senaryolarımızdan birinde savaş performansımız hakkında yorum yapanlardan birine ait."
+    },
+    {
+      "id": 83,
+      "model": "뫼르소",
+      "content": "Yanılmıyorsam bu ses kendini \"Malkuth\" olarak tanıtmıştı."
+    },
+    {
+      "id": 84,
+      "model": "단테",
+      "content": "<Oo... bu o mu? Bu sefer sesi bir tık daha farklı geliyor sanki...>"
+    },
+    {
+      "id": 85,
+      "model": "말쿠트",
+      "title": "Tarih Katı Baş Kütüphanecisi",
+      "content": "Kusura bakmayın millet. Normalde Baş Kütüphaneci olarak ön saflarda benim olmam gerekirdi ama..."
+    },
+    {
+      "id": 86,
+      "model": "말쿠트",
+      "title": "Tarih Katı Baş Kütüphanecisi",
+      "content": "Ama @#$%!, o yüzden şu an bizzat orada bulunamıyorum. Ben müsait olana dek aranızdan birinin Baş Kütüphaneci rolünü üstlenmesi gerekecek."
+    },
+    {
+      "id": 87,
+      "content": "Birdenbire yüksek, kulak tırmalayıcı bir uğultu cümlenin tam ortasında Malkuth'un sesini kesti ve mesajın bir kısmını bozdu."
+    },
+    {
+      "id": 88,
+      "content": "Gerçekliğin böyle teklemesini artık yeterince sık duymuştuk. Kendimi pek de şaşırmış bulmadım."
+    },
+    {
+      "id": 89,
+      "model": "파우스트",
+      "content": "... Belirli bilgilerin bizden gizlenmesinde kasıtlı bir yön var gibi görünüyor. Belki de bir şey, bu senaryoya \"dahil edilmemizi\" açıklamak adına söz konusu hatayı silmeye çalışmıştır."
+    },
+    {
+      "id": 90,
+      "model": "단테",
+      "content": "<Evet, muhtemelen öyle.>"
+    },
+    {
+      "id": 91,
+      "model": "돈키호테",
+      "content": "Lakin merakımız dinmek bilmez; içimizden birinin onun yerine bayrağını devralacağı bu \"Baş Kütüphaneci\" makamı da neyin nesidir?"
+    },
+    {
+      "id": 92,
+      "model": "파우스트",
+      "content": "Denebilir ki... Baş Kütüphaneci, Kütüphane içinde kendisine atanan katın çeşitli işlerini yönetmekle sorumlu kişidir."
+    },
+    {
+      "id": 93,
+      "model": "그레고르",
+      "content": "Aa, tıpkı şu... Yemek Alanı'nda karşılaştığımız çok kollu herif gibi mi?"
+    },
+    {
+      "id": 94,
+      "model": "파우스트",
+      "content": "Evet, <i>Kat Müdürü</i> yerinde bir benzetme olur."
+    },
+    {
+      "id": 95,
+      "model": "말쿠트",
+      "title": "Tarih Katı Baş Kütüphanecisi",
+      "content": "Ama hey, artık hepiniz Kabul işlerinin tam birer ustası oldunuz, değil mi? Bu işin üstesinden geleceğinizi biliyorum!"
+    },
+    {
+      "id": 96,
+      "model": "돈키호테",
+      "content": "D-durun hele! Bu bahsettiğiniz \"Kabul\" da ne ola ki?"
+    },
+    {
+      "id": 97,
+      "model": "파우스트",
+      "content": "Kütüphanecilerin, Kütüphane'ye davet edilen konukları karşıladığı süreçtir."
+    },
+    {
+      "id": 98,
+      "model": "히스클리프",
+      "content": "İnsan gibi konuşsana b—"
+    },
+    {
+      "id": 99,
+      "model": "파우스트",
+      "content": "... Onlarla fiziksel yollarla çarpışarak."
+    },
+    {
+      "id": 100,
+      "model": "히스클리프",
+      "content": "... Öhöm."
+    },
+    {
+      "id": 101,
+      "model": "이스마엘",
+      "content": "Yani özetle yakasına müşteri hizmetleri isimliği takılmış ölümüne bir dövüş...\\n"
+    },
+    {
+      "id": 102,
+      "model": "로쟈",
+      "content": "Peki bugünkü konuklarımız kimlermiş bakalım~?"
+    },
+    {
+      "id": 103,
+      "model": "말쿠트",
+      "title": "Tarih Katı Baş Kütüphanecisi",
+      "content": "Şey... Angela bana pek bir şey anlatmaz ki. Sadece adını duydum. \"Dawn Office\" idi sanırım?"
+    },
+    {
+      "id": 104,
+      "model": "돈키호테",
+      "content": "D-Dawn Office mi?! Stigma Workshop'ın himayesindeki o meşhur Büro mu?! <i>O</i> Dawn Office'ten mi bahsediyorsun?!"
+    },
+    {
+      "id": 105,
+      "model": "돈키호테",
+      "content": "Ghh...! Böylesi kutlu bir karşılaşmayı önceden sezmiş olsaydım, yola çıkmadan evvel başka bir rozet koleksiyonu takardım! Bilhassa Dawn Office rozeti, yalnızca bir Fixer dergisi röportajının yanında sınırlı sayıda hediye olarak verilmişti ve bendeniz de ona sahip olan o nadir koleksiyonculardan biriyim! Ah, göğsümde hayranlığımın bundan daha hakiki hangi nişanını taşıyabilirdim ki...!"
+    },
+    {
+      "id": 106,
+      "model": "말쿠트",
+      "title": "Tarih Katı Baş Kütüphanecisi",
+      "content": "Demek onları duymuş <i>bir</i> Kütüphaneci varmış! İçim rahatladı."
+    },
+    {
+      "id": 107,
+      "model": "말쿠트",
+      "title": "Tarih Katı Baş Kütüphanecisi",
+      "content": "Tıpkı... eskiden olduğu gibi yine destek görevinde kalmaya bayılıyor değilim ama her şey bitene kadar yanınızda olacağım. O yüzden..."
+    },
+    {
+      "id": 108,
+      "model": "말쿠트",
+      "title": "Tarih Katı Baş Kütüphanecisi",
+      "content": "Lütfen ölmeyin, millet. Her zamanki gibi elimizden geleni yapalım, bunu da hep birlikte atlatacağız."
+    },
+    {
+      "id": 109,
+      "model": "단테",
+      "content": "<.......>"
+    },
+    {
+      "id": 110,
+      "content": "Sesi tıpkı hatırladığım kadar enerjikti. Tek farkla; artık konuşma biçiminde yerine oturmuş bir şeyler var gibiydi—daha oturaklı bir hâl."
+    },
+    {
+      "id": 111,
+      "model": "오티스",
+      "content": "... Yaklaşıyorlar, Baş Yönetici."
+    },
+    {
+      "id": 112,
+      "model": "료슈",
+      "content": "Oho."
+    },
+    {
+      "id": 113,
+      "model": "돈키호테",
+      "content": "Sonunda...!"
+    },
+    {
+      "id": 114,
+      "model": "살바도르",
+      "content": "Ah. Bu insanlar Angela'nın aksine bizi karşılamaktan epey memnun görünüyor."
+    },
+    {
+      "id": 115,
+      "model": "필립",
+      "content": "Usta...! Belki biraz daha mesafe koysak—"
+    },
+    {
+      "id": 116,
+      "model": "오티스",
+      "content": "... Hımm?"
+    },
+    {
+      "id": 117,
+      "model": "돈키호테",
+      "content": "Oho! Genç Outis, görüyorum ki böylesi namlı Fixer'ları kanlı canlı karşında görmenin ihtişamı senin de dilini tutmuş!"
+    },
+    {
+      "id": 118,
+      "model": "오티스",
+      "content": "... Hayır, mesele o değil."
+    },
+    {
+      "id": 119,
+      "model": "유나",
+      "content": "Bu lüzumsuz çene çalmalar bütün heyecanımı öldürüyor, moruk. Şu işi bitirelim, Zwei Association Kitabı'nı alalım ve defolup gidelim buradan."
+    },
+    {
+      "id": 120,
+      "model": "필립",
+      "content": "Seonbae... önce onlarla ilgili biraz fikir edinsek daha iyi olmaz mı...?"
+    },
+    {
+      "id": 121,
+      "model": "살바도르",
+      "content": "*kıkırdar* Philip. Kendini bu kadar kasarsan ortadan ikiye ayrılacaksın."
+    },
+    {
+      "id": 122,
+      "model": "단테",
+      "content": "<Görünüşe göre şuradaki yaşlı adam Büro temsilcisi.>"
+    },
+    {
+      "id": 123,
+      "model": "돈키호테",
+      "content": "Aynen öyle! Bakınız, karşınızda duran zat Dawn Office'in Temsilcisi—"
+    },
+    {
+      "id": 124,
+      "model": "오티스",
+      "content": "... Salvador."
+    },
+    {
+      "id": 125,
+      "model": "돈키호테",
+      "content": "Ha? Genç Outis, Sör Salvador ile tanışıklığın mı vardır?"
+    },
+    {
+      "id": 126,
+      "model": "오티스",
+      "content": "Hayır, kendisiyle hiç yüz yüze gelmedim. Ancak..."
+    },
+    {
+      "id": 127,
+      "model": "돈키호테",
+      "content": "Öyleyse... Nasıl oluyor da..."
+    },
+    {
+      "id": 128,
+      "model": "단테",
+      "content": "<... Ah.>"
+    },
+    {
+      "id": 129,
+      "content": "Nasıl bildiğini sormaya aslında hiç gerek yoktu."
+    },
+    {
+      "id": 130,
+      "content": "Outis'in yüzündeki o ifade sorunun cevabını yeterince açık veriyordu."
+    }
+  ]
+}

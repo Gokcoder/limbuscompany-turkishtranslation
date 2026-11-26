@@ -1,0 +1,379 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "content": "... Hım. Hayır, dur—bunda şöyle ilerlemeliyiz..."
+    },
+    {
+      "id": 1,
+      "model": "파우스트",
+      "content": "... te."
+    },
+    {
+      "id": 2,
+      "content": "Hayır, Heathcliff çok uzun süredir ön safta. Onu geri çekip biraz—"
+    },
+    {
+      "id": 3,
+      "place": "Dante'nin Odası",
+      "model": "파우스트",
+      "content": "Dante."
+    },
+    {
+      "id": 4,
+      "model": "단테",
+      "content": "<... Ha? Ah, kusura bakma. Bir şey mi dedin?>"
+    },
+    {
+      "id": 5,
+      "model": "파우스트",
+      "content": "Soruna bir yanıt verdim... ancak gözlemlenebilir bir tepki göstermedin."
+    },
+    {
+      "id": 6,
+      "model": "파우스트",
+      "content": "Sinner'ların savaş performansı yönetilebilir parametrelerin ötesinde mi bozuluyor?"
+    },
+    {
+      "id": 7,
+      "model": "단테",
+      "content": "<Hayır, durum <i>o kadar</i> da kötü değil ama...>"
+    },
+    {
+      "id": 8,
+      "model": "단테",
+      "content": "<Aynı anda tamamen farklı yerlerde gerçekleşen çatışmalara destek olmaya çalışırken tek bir sohbete odaklanmak zor oluyor sadece.>"
+    },
+    {
+      "id": 9,
+      "model": "단테",
+      "content": "<Üstüne üstlük, Rodya'nın alışveriş gevezeliği de biraz dikkat dağıtmaya başladı...>"
+    },
+    {
+      "id": 10,
+      "content": "N Corp.'un Bölgesi'ne girdikten birkaç gün sonra,"
+    },
+    {
+      "id": 11,
+      "content": "Otobüs, bir Distortion vakasıyla ilgilenmek için N Corp.'un Arka Sokakları'nda kenara çekti."
+    },
+    {
+      "id": 12,
+      "content": "Bu sözleşmenin LCD ekibiyle ortaklaşa yürütülmesi gerekiyordu ama..."
+    },
+    {
+      "id": 13,
+      "content": "Distortion'lar, Arka Sokaklar'ın Butter Sokağı denilen bölgesinin her yerinde hiçbir tutarlı örüntü olmadan aniden ortaya çıkmaya başladı. Ne belirgin bir çıkış noktası ne de bir yayılma rotası—öyle kolaylaştırıcı hiçbir şey yoktu ve benim de Sinner'ları birkaç gruba ayırıp göndermekten başka çarem kalmadı."
+    },
+    {
+      "id": 14,
+      "place": -1,
+      "content": "Outis, Ishmael, Sinclair, Don Quixote, Yi Sang ve Meursault, LCD ekibiyle buluşmak üzere yoldaydı."
+    },
+    {
+      "id": 15,
+      "content": "Heathcliff, Gregor ve Hong Lu ise diğer yönlerden beliren Distortion'ları bastırıyordu."
+    },
+    {
+      "id": 16,
+      "content": "Otobüsteki stoklarımız da dibi gördüğü için, bastırma işindeki paylarını tamamlayan Rodya ve Ryōshū'ya Otobüs için erzak alma görevi verildi."
+    },
+    {
+      "id": 17,
+      "content": "Faust'a gelince..."
+    },
+    {
+      "id": 18,
+      "place": "Dante'nin Odası",
+      "content": "Otobüste benimle kalmayı seçti. Erteleyip durduğum danışma seanslarını aradan çıkarmak istiyordum, hem de yeni edindiğim Golden Bough gücünü kullanma konusunda çok ihtiyacım olan pratiği yapmış olurum diye düşündüm."
+    },
+    {
+      "id": 19,
+      "model": "파우스트",
+      "content": "Tekrarlamak gerekirse: Faust konusunda özel bir endişe gerektiren herhangi bir sorun bulunmamaktadır."
+    },
+    {
+      "id": 20,
+      "model": "파우스트",
+      "content": "Faust'un son zamanlarda birkaç kez belirli bir Faust'tan duyduğu hoşnutsuzluğu dile getirdiği doğrudur. Ancak bu durumlar yalnızca kişisel bir yakınma olarak sınıflandırılmalıdır."
+    },
+    {
+      "id": 21,
+      "model": "단테",
+      "content": "<Yani, mesele bundan ibaretse iyi tabii ama...>"
+    },
+    {
+      "id": 22,
+      "content": "Faust'un... kendisi gibi görünmediği ilk sefer değildi bu."
+    },
+    {
+      "id": 23,
+      "content": "Daha önce de düşüncelere dalıp normalden çok daha uzun süre yalnız kaldığı zamanlar olmuştu—diğer Sinner'ların veya benim sorduğum sorulara anında yanıt veremediği anlar."
+    },
+    {
+      "id": 24,
+      "model": "단테",
+      "content": "<Yoksa...>"
+    },
+    {
+      "id": 25,
+      "model": "단테",
+      "content": "<Gesellschaft'a erişemiyor musun?>"
+    },
+    {
+      "id": 26,
+      "model": "파우스트",
+      "content": "... Bu çıkarımının dayanağını sorabilir miyim?"
+    },
+    {
+      "id": 27,
+      "model": "단테",
+      "content": "<Çünkü tıpkı WARP Treni'ndeki gibi davranıyorsun.>"
+    },
+    {
+      "id": 28,
+      "model": "파우스트",
+      "content": "... Görünüşe göre hâlâ Faust'u şaşırtabildiğin durumlar mevcut, Dante."
+    },
+    {
+      "id": 29,
+      "model": "단테",
+      "content": "<Yani haklıymışım? Gesellschaft'la bağlantın gerçekten kesildi mi?!>"
+    },
+    {
+      "id": 30,
+      "model": "파우스트",
+      "content": "Bu söz, varsayımını doğrulamak amacıyla söylenmemiştir."
+    },
+    {
+      "id": 31,
+      "content": "Belki de teknik olarak Gesellschaft'a <i>erişebildiğini</i>... ama erişemiyor sayılmasının da pek fark etmeyeceğini söylüyordur?"
+    },
+    {
+      "id": 32,
+      "content": "Daha fazlasını sorup işin aslını öğrenmeyi isterdim ama konuyu geçiştirme biçimi, üstelemenin bana daha fazla bilgi sağlamayacağını gösteriyordu."
+    },
+    {
+      "id": 33,
+      "model": "단테",
+      "content": "<... Pekâlâ. Konuşmak istemiyorsan seni zorlamayacağım.>"
+    },
+    {
+      "id": 34,
+      "model": "파우스트",
+      "content": "... Ölçülülüğün takdir edilmektedir."
+    },
+    {
+      "id": 35,
+      "model": "단테",
+      "content": "<Devam edelim mi?>"
+    },
+    {
+      "id": 36,
+      "model": "파우스트",
+      "content": "Evet. Sıradaki gündem maddesi senin danışmanlığın."
+    },
+    {
+      "id": 37,
+      "model": "파우스트",
+      "content": "Örümcek Evi'ndeki son olaylara ilişkin kayıtlar çapraz kontrol edildiğinde, \"Sora\" ve \"Ren\" olarak tanımlanan bireylere dair anıların... şu anda yalnızca sende kaldığı anlaşılmaktadır, Dante."
+    },
+    {
+      "id": 38,
+      "model": "파우스트",
+      "content": "Dolayısıyla, Ryōshū ve kılıcının etkisi resmî kayıtlarda başka eksikliklere yol açarsa, gerekli bilgileri tamamlamaktan Yönetici sorumlu olacaktır."
+    },
+    {
+      "id": 39,
+      "model": "단테",
+      "content": "<... Evet. Anıları bozulmadan kalan tek kişi olduğum ilk sefer değil sonuçta.>"
+    },
+    {
+      "id": 40,
+      "content": "Doğru. K Corp.'un Hafıza Silme Prosedürü'ne, Catherine'in Golden Bough'un gücüyle \"silinmesine\" ve Arayashiki'nin insanları varoluştan koparmasına rağmen..."
+    },
+    {
+      "id": 41,
+      "content": "Olan biteni hatırlayan tek kişi bendim."
+    },
+    {
+      "id": 42,
+      "content": "Ama işin ironik yanı, kafamı bu saatle değiştirmeden önceki anılarımın geri döneceğine dair hâlâ hiçbir belirti yoktu."
+    },
+    {
+      "id": 43,
+      "model": "단테",
+      "content": "<Peki eski anılarım neden geri gelmiyor? Şu \"Saat Kafa\" yüzünden mi?>"
+    },
+    {
+      "id": 44,
+      "model": "파우스트",
+      "content": "Otobüs Ekibi ile bugüne kadar edindiğin deneyimlere dayalı spekülasyonlar, eski anılarının geri kazanılmasına anlamlı bir katkı sağlamayacaktır, Yönetici."
+    },
+    {
+      "id": 45,
+      "model": "파우스트",
+      "content": "Boşluklar içeren anılardan yapılan tümevarımsal akıl yürütme, nihayetinde yapısal sınırlamalara mahkûmdur. Bongy bunun için yeterli bir benzetme olacaktır."
+    },
+    {
+      "id": 46,
+      "model": "단테",
+      "content": "<Bongy....?!>"
+    },
+    {
+      "id": 47,
+      "model": "파우스트",
+      "content": "Evet, Bongy. Yalnızca yem alıp vücut kütlesini artırması, yetiştirilme amacını tespit etmesi için ona anlamlı bir dayanak sunmaz. Nihai aşamada, mutfak gereçlerine ve ocağın ısısına maruz kaldığında bile, sınırlı deneyimi nihai kaderini ve amacını kavramasına yetmeyecektir."
+    },
+    {
+      "id": 48,
+      "model": "파우스트",
+      "content": "... Benzer şekilde, kuşkularının nihai yanıtı da yalnızca tüm yolculuğunun—yani sana tevdi edilen görevin—sonunda biriktirmiş olacağın deneyimlerin bütününden elde edilebilir."
+    },
+    {
+      "id": 49,
+      "model": "단테",
+      "content": "<... Çünkü yolun sonunda hazine bekliyor. Cehennemin sonunda.>"
+    },
+    {
+      "id": 50,
+      "model": "단테",
+      "content": "<Ve o hazine bana anılarımı ve kafamı geri verecek. Ayrıca...>"
+    },
+    {
+      "id": 51,
+      "model": "파우스트",
+      "content": "Öyledir. Yolun sonunda Aspect'ini kazıyabileceksin."
+    },
+    {
+      "id": 52,
+      "content": "\"Aspect\"in tam olarak ne anlama geldiğini, hatta bir nesne olup olmadığını bile hâlâ bilmiyorum ama bildiğim bir şey varsa..."
+    },
+    {
+      "id": 53,
+      "place": -1,
+      "content": "O da tüm bunlar başlamadan önceki \"ben\"in onu çok istediği. Takıntılı bir şekilde, çaresizce."
+    },
+    {
+      "id": 54,
+      "content": "Daha çok içgüdüsel bir bilgi gibi... Ama anılarım yokken o his ne kadar güçlü olursa olsun, zihinde belirgin bir karşılığı olmayan sıradan bir kelimeden ibaret olduğu gerçeğini değiştirmiyor."
+    },
+    {
+      "id": 55,
+      "place": "Dante'nin Odası",
+      "model": "단테",
+      "content": "<... Ve bana onun aslında ne olduğunu söylemeyeceksin, değil mi? Aspect'in.>"
+    },
+    {
+      "id": 56,
+      "model": "단테",
+      "content": "<Ne anlama geldiğini... ya da onu neden bu kadar çok istediğimi.>"
+    },
+    {
+      "id": 57,
+      "model": "파우스트",
+      "content": "Eğer sana açıklanması gereken bir bilgi olarak kalıyorsa, hayır,"
+    },
+    {
+      "id": 58,
+      "model": "파우스트",
+      "content": "bunu sana söyleyemem."
+    },
+    {
+      "id": 59,
+      "model": "단테",
+      "content": "<Hım...?>"
+    },
+    {
+      "id": 60,
+      "model": "파우스트",
+      "content": "Buna takılma. Yıldız'ını hâlâ kabul edilebilir düzeyde takip ediyorsun. Lütfen yolculuğa odaklan."
+    },
+    {
+      "id": 61,
+      "model": "파우스트",
+      "content": "Daha da önemlisi... O tamamlanmamış güce alıştın mı? Mevcut gözlemler, henüz o seviyeye ulaşamadığını göstermektedir."
+    },
+    {
+      "id": 62,
+      "model": "단테",
+      "content": "<Şey, tek seferde bir yere odaklanmaya epey alıştım... ama aynı anda birkaç yeri birden takip etmek hâlâ biraz zorluyor.>"
+    },
+    {
+      "id": 63,
+      "content": "Outis'in ekibi benim doğrudan gözetimim olmadan da çatışmada gayet iyi gidiyor, Rodya'nın ekibi ise şu an alışverişte ve savaşmıyor. Aklımı onlardan uzaklaştırmak çok daha kolay olurdu..."
+    },
+    {
+      "id": 64,
+      "content": "Ama o zaman çok ihtiyacım olan pratiği yapamazdım, bu yüzden her Sinner'ın durumunu gözlemlemek için elimden geleni yapıyorum."
+    },
+    {
+      "id": 65,
+      "model": "파우스트",
+      "content": "Yeterli aşinalık önemli bir taktiksel değer sağlayacaktır. Bilgi toplarken daha geniş bir ağ kurabilir ve daha önce mümkün olmayan taktiksel örüntüler uygulayabilirsin."
+    },
+    {
+      "id": 66,
+      "model": "단테",
+      "content": "<Doğru. Ayrıca birini çağırmak için ne zaman uygun olmadığını da anlayabilirdim...>"
+    },
+    {
+      "id": 67,
+      "content": "Faust ile konuşmaya devam ederken bile her grubun bulunduğu yerleri ve ne yaptıklarını gözlemlemeyi bırakmamaya özen gösteriyorum."
+    },
+    {
+      "id": 68,
+      "content": "Evet, Heathcliff'i geriye çekmek doğru kararmış. Hiçbir yaralanma görmüyorum—ekibi benim yönlendirmelerim olmadan da gayet iyi idare ediyor."
+    },
+    {
+      "id": 69,
+      "content": "Rodya'ya gelince... Dur. Az önce aldığı hamur işlerinin ve ekmeklerin <i>hepsini</i> ceplerine mi tıktı? O kocaman baget ekmeğini oraya nasıl sığdırdı...?"
+    },
+    {
+      "id": 70,
+      "content": "Outis'in grubu ise... Bakalım. Ah, görünüşe göre LCD ekibiyle sorunsuz bir şekilde buluşmuşlar."
+    },
+    {
+      "id": 71,
+      "content": "LCD... O hâlde oradaki adam da..."
+    },
+    {
+      "id": 72,
+      "content": "Bir saniye."
+    },
+    {
+      "id": 73,
+      "model": "단테",
+      "content": "<Faust. Daha önce gördüğüm bir adam var ama... hatırladığımdan biraz... şey, farklı görünüyor.>"
+    },
+    {
+      "id": 74,
+      "model": "파우스트",
+      "content": "... Sorunu detaylandırabilir misin?"
+    },
+    {
+      "id": 75,
+      "model": "단테",
+      "content": "<Durumu şu an izliyorum. Bizim de onlara katılmamız iyi olacak galiba.>"
+    },
+    {
+      "id": 76,
+      "model": "단테",
+      "content": "<Danışmanlığı burada sonlandıralım.>"
+    },
+    {
+      "id": 77,
+      "model": "파우스트",
+      "content": "Bu oldukça ani oldu, Dante. Olay ciddi nitelikteyse, belki LCC'den destek talebi—"
+    },
+    {
+      "id": 78,
+      "model": "단테",
+      "content": "<Hayır, bir olay değil.>"
+    },
+    {
+      "id": 79,
+      "content": "... Gerçi ciddi olmadığını da söyleyemem."
+    }
+  ]
+}

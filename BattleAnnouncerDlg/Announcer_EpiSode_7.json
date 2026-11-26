@@ -1,0 +1,120 @@
+{
+  "dataList": [
+    {
+      "id": "announcer_cheer_7_1",
+      "dlg": "- Tamam, operasyon bölgesindeler.\n- İletim onaylandı."
+    },
+    {
+      "id": "announcer_cheer_7_2",
+      "dlg": "- Bu operasyonu yaralanmasız atlatalım, tamam mı?\n- Ah, onlar için bu zaten kaçınılmaz bir son olabilir."
+    },
+    {
+      "id": "announcer_specialcheer_7_1",
+      "dlg": "- Kayıplarınız çok fazla. Yaralılarınıza ilk yardım uygulamayı düşünmelisiniz.\n- Ölümüne... savaşmıyorlar, değil mi?"
+    },
+    {
+      "id": "announcer_specialcheer_7_2",
+      "dlg": "- Ah, lütfen onaylayın. Ekibinizde çok fazla yaralı var...\n- Evet. Böyle devam ederlerse tam operasyonel kapasitelerini koruyamayacaklar."
+    },
+    {
+      "id": "announcer_enemy_break_7_1",
+      "dlg": "- Bak, şurada Stagger olmuş bir düşman var~ \n- İşlerini bitirelim. İnsani yöntemlere... gerek yok."
+    },
+    {
+      "id": "announcer_ally_break_7_1",
+      "dlg": "- Yaralı bir müttefikiniz var.\n- Düşmanların dikkatini dağıtmaya ve ilgilerini başka yöne çekmeye çalışalım."
+    },
+    {
+      "id": "announcer_killenemy_7_1",
+      "dlg": "- Hedef etkisiz hale getirildi.\n- Bu performansı İK departmanına rapor edeceğiz."
+    },
+    {
+      "id": "announcer_ally_dead_7_1",
+      "dlg": "- Çok fazla müttefik kaybı var. Bu hiç iyi değil...\n- Sırf geri dönebiliyorsunuz diye ölüp durmayı bırakın, tamam mı?"
+    },
+    {
+      "id": "announcer_enemy_adv_7_1",
+      "dlg": "- Belki de onlara karşı sadece vaktinizi boşa harcıyorsunuzdur...\n- Yeni bir tehdit değerlendirmesi gerekecek."
+    },
+    {
+      "id": "announcer_ally_advex_7_1",
+      "dlg": "- Tekrar taarruza geçtik.\n- Sanırım aciliyet gerçekten de iyi bir motivasyon kaynağıymış."
+    },
+    {
+      "id": "announcer_danger_7_1",
+      "dlg": "- Bu taarruz en büyük ve son şansımız olacak.\n- Odaklanın. Çok erken gevşedikleri için nalları diken çok insan gördüm."
+    },
+    {
+      "id": "announcer_enemy_specialskill_7_1",
+      "dlg": "- Tehdit yaklaşıyor! Tekrar ediyorum, tehdit yaklaşıyor!\n- Hatırlıyor musun, Saude? Bu bana bir keskin nişancının nişangahını tam alnıma doğrulttuğu zamanı hatırlattı."
+    },
+    {
+      "id": "announcer_enemy_specialgimmick_7_1",
+      "dlg": "- Bekle... Radarda bir şey yakaladık.\n- Evet, biraz tuhaf... Kara birimleri, gelişen duruma çok dikkat edin."
+    },
+    {
+      "id": "announcer_advatk_physical_7_1",
+      "dlg": "- Saldırı etkinliği değerlendirmesi... Olumlu!\n- Vay be, tam on ikiden!"
+    },
+    {
+      "id": "announcer_disadvatk_physical_7_1",
+      "dlg": "- Saldırı etkinliği değerlendirmesi... Olumsuz.\n- Hm, bunun için farklı bir strateji geliştirmemiz gerekecek."
+    },
+    {
+      "id": "announcer_advatk_attr_7_1",
+      "dlg": "- Taktiksel bir zafer.\n- Ah, oldukça iyi bir manevraydı. Nesin sen, Yönetici mi yoksa Komutan mı?"
+    },
+    {
+      "id": "announcer_disadvatk_attr_7_1",
+      "dlg": "- Bu... stratejik açıdan dezavantajlı görünüyor.\n- Eh, her zaman her şeyi doğru yapamazlar. Yani, bizim aksimize."
+    },
+    {
+      "id": "announcer_enemy_specialbuff_7_1",
+      "dlg": "- Bekle, güçleniyorlar...\n- Görünüşe göre bir şey morallerini yükseltmiş. İçeri dalmadan önce kapasitelerini değerlendirin."
+    },
+    {
+      "id": "announcer_enemy_specialdebuff_7_1",
+      "dlg": "- Onlar için bir şeyler ters gitti.\n- Görünüşe göre aldatmacamız işe yaradı. Böl ve fethet vakti."
+    },
+    {
+      "id": "announcer_ally_specialbuff_7_1",
+      "dlg": "- Oho, formunuzdasınız. Sıcaklığı mikrofondan hissedebiliyorum.\n- Evet. İsabet etmesi halinde bu saldırı etkili olacaktır."
+    },
+    {
+      "id": "announcer_ally_specialdebuff_7_1",
+      "dlg": "- Müttefiklerimize karşı... <i>bir şey</i> yaptılar.\n- Hm... Yönetici, bunu hafifletmek için bir şey yapsanız iyi olur."
+    },
+    {
+      "id": "announcer_enemy_destroy_7_1",
+      "dlg": "- Vay canına, resmen paramparça ettiniz!\n- Bir parçası koptu. Güzel atış."
+    },
+    {
+      "id": "announcer_enemy_destroy_7_2",
+      "dlg": "- Otopsi raporu. Kırık bir parça gözlemlendi.\n- Tamamen kırılmış, onu da ekleyeyim."
+    },
+    {
+      "id": "announcer_round_takebigdmg_7_1",
+      "dlg": "- Vay, birisi bölgeyi halı bombardımanına mı tuttu?\n- Müttefiklerimiz ezici bir darbe aldı! Siper alın, hemen!"
+    },
+    {
+      "id": "announcer_round_takebigdmg_7_2",
+      "dlg": "- O saldırı bizi fena sarstı...\n- Şimdilik geri çekilip yeniden toparlanalım."
+    },
+    {
+      "id": "announcer_round_givebigdmg_7_1",
+      "dlg": "- Tam isabet!\n- Bu savaş neredeyse bizim, değil mi?\n- Evet, darbenin sesini ta buradan duyabildik."
+    },
+    {
+      "id": "announcer_round_givebigdmg_7_2",
+      "dlg": "- Oh~ Yerin sarsıntısını ta buradan hissedebiliyorum.\n- Evet, kusursuz bir giriş."
+    },
+    {
+      "id": "announcer_multikillenemy_7_1",
+      "dlg": "- Birden fazla düşman kaybı tespit edildi.\n- Bu gerçekten de tam bir imhaydı~"
+    },
+    {
+      "id": "announcer_equip_7_1",
+      "dlg": "- Ah, onaylandı. Ben Saude. \n- Ben de Effie.\n- Görev komutasından biz sorumlu olacağız."
+    }
+  ]
+}

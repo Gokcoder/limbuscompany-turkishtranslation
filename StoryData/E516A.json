@@ -1,0 +1,310 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Yong-jin Binası 6. Kat",
+      "model": "앵두",
+      "teller": "Aeng-du",
+      "title": "Kılıç Soyu",
+      "content": "Haah... şimdi biraz konuşalım bakalım."
+    },
+    {
+      "id": 1,
+      "content": "Biz dövüşürken Aeng-du biraz toparlanmış gibiydi. Jun'u iple bağladıktan sonra yere fırlattı."
+    },
+    {
+      "id": 2,
+      "model": "쥰",
+      "teller": "Jun",
+      "title": "Kurokumo Klanı Kaptanı",
+      "content": "Agh..."
+    },
+    {
+      "id": 3,
+      "model": "앵두",
+      "teller": "Aeng-du",
+      "title": "Kılıç Soyu",
+      "content": "Sıradan bir Kaptanın, örgütünüzün neden başımıza ödül koyduğunu bilmesini beklemiyorum."
+    },
+    {
+      "id": 4,
+      "model": "앵두",
+      "teller": "Aeng-du",
+      "title": "Kılıç Soyu",
+      "content": "Ama... bu odanın önünde neden nöbet tuttuğunuza bir türlü anlam veremiyorum. Sanki herkesten çok bizden, kendi ustamızı koruyor gibiydiniz."
+    },
+    {
+      "id": 5,
+      "model": "앵두",
+      "teller": "Aeng-du",
+      "title": "Kılıç Soyu",
+      "content": "Durun, sadece siz değildiniz, değil mi? Bu kata çıkarken öldürdüğümüz her Kurokumo Klanı pisliği, sanki hayatları pahasına bir şeyi koruyormuş gibi yolumuza çıktı."
+    },
+    {
+      "id": 6,
+      "model": "쥰",
+      "teller": "Jun",
+      "title": "Kurokumo Klanı Kaptanı",
+      "content": "Pekâlâ. Alın size gerçek o zaman."
+    },
+    {
+      "id": 7,
+      "model": "쥰",
+      "teller": "Jun",
+      "title": "Kurokumo Klanı Kaptanı",
+      "content": "... Burada kurban olan biziz."
+    },
+    {
+      "id": 8,
+      "model": "앵두",
+      "teller": "Aeng-du",
+      "title": "Kılıç Soyu",
+      "content": "...? Ne demek istiyorsunuz?"
+    },
+    {
+      "id": 9,
+      "model": "쥰",
+      "teller": "Jun",
+      "title": "Kurokumo Klanı Kaptanı",
+      "content": "Sizinkiler gerçekten sinirlerimi bozmayı iyi biliyor, ha..."
+    },
+    {
+      "id": 10,
+      "model": "쥰",
+      "teller": "Jun",
+      "title": "Kurokumo Klanı Kaptanı",
+      "content": "Haah... sizin peşinize düşen ya da sizi doğrayan ekipten değildik. O benim işim değildi."
+    },
+    {
+      "id": 11,
+      "model": "쥰",
+      "teller": "Jun",
+      "title": "Kurokumo Klanı Kaptanı",
+      "content": "Siz sadece Başparmak'ın kara listesine girecek kadar şanssız olan sayısız Sendika veya örgütten birisiniz. Karşılaşmamız tamamen tesadüftü."
+    },
+    {
+      "id": 12,
+      "model": "쥰",
+      "teller": "Jun",
+      "title": "Kurokumo Klanı Kaptanı",
+      "content": "Başparmak tarafından buradaki siyah bir dikilitaşın yanında nöbet tutmamız emredildi, hepsi bu."
+    },
+    {
+      "id": 13,
+      "model": "쥰",
+      "teller": "Jun",
+      "title": "Kurokumo Klanı Kaptanı",
+      "content": "Yakında onu başka bir yere taşımamız gerektiği için herkes gergindi..."
+    },
+    {
+      "id": 14,
+      "model": "쥰",
+      "teller": "Jun",
+      "title": "Kurokumo Klanı Kaptanı",
+      "content": "... ve tam o sırada siz Kılıç Soyu piçleri yoktan var olup ortaya çıktınız."
+    },
+    {
+      "id": 15,
+      "model": "앵두",
+      "teller": "Aeng-du",
+      "title": "Kılıç Soyu",
+      "content": "... Yoktan var olup?"
+    },
+    {
+      "id": 16,
+      "model": "앵두",
+      "teller": "Aeng-du",
+      "title": "Kılıç Soyu",
+      "content": "Anlıyorum... Demek ustamızın uyandığı yer burasıymış."
+    },
+    {
+      "id": 17,
+      "model": "쥰",
+      "teller": "Jun",
+      "title": "Kurokumo Klanı Kaptanı",
+      "content": "Sen... Görünüşe göre benim bilmediğim bir şeyler biliyorsun..."
+    },
+    {
+      "id": 18,
+      "model": "쥰",
+      "teller": "Jun",
+      "title": "Kurokumo Klanı Kaptanı",
+      "content": "İnsanları öylece, bir anda ortaya çıkarabilen bir teknoloji hiç duymamıştım. Bir Tekillik falan kullandıklarını sandım, tüh."
+    },
+    {
+      "id": 19,
+      "model": "쥰",
+      "teller": "Jun",
+      "title": "Kurokumo Klanı Kaptanı",
+      "content": "Hem... Kılıç Soyu'nun zaten hiç şansı yoktu."
+    },
+    {
+      "id": 20,
+      "model": "쥰",
+      "teller": "Jun",
+      "title": "Kurokumo Klanı Kaptanı",
+      "content": "Sayı üstünlüğümüz aşılamayacak kadar büyüktü."
+    },
+    {
+      "id": 21,
+      "model": "앵두",
+      "teller": "Aeng-du",
+      "title": "Kılıç Soyu",
+      "content": "... Elbette."
+    },
+    {
+      "id": 22,
+      "model": "쥰",
+      "teller": "Jun",
+      "title": "Kurokumo Klanı Kaptanı",
+      "content": "Arkadaşlarını köşeye sıkıştırmıştık. Ayakta sadece üç kişi kalana kadar onları doğramakta hiç zorlanmadık."
+    },
+    {
+      "id": 23,
+      "model": "쥰",
+      "teller": "Jun",
+      "title": "Kurokumo Klanı Kaptanı",
+      "content": "Sonra, birdenbire, patronunuzun gözü parlamaya başladı ve..."
+    },
+    {
+      "id": 24,
+      "model": "쥰",
+      "teller": "Jun",
+      "title": "Kurokumo Klanı Kaptanı",
+      "content": "Haah, etrafındaki herkesi biçti. Tek taraflı bir katliamdı."
+    },
+    {
+      "id": 25,
+      "model": "앵두",
+      "teller": "Aeng-du",
+      "title": "Kılıç Soyu",
+      "content": "Ne...? O zaman..."
+    },
+    {
+      "id": 26,
+      "model": "쥰",
+      "teller": "Jun",
+      "title": "Kurokumo Klanı Kaptanı",
+      "content": "Doğru duydun. Kılıç Soyu, Kurokumo Klanı fark etmedi. *Herkesi* kılıçtan geçirdi."
+    },
+    {
+      "id": 27,
+      "model": "쥰",
+      "teller": "Jun",
+      "title": "Kurokumo Klanı Kaptanı",
+      "content": "Peki ne bok yemem gerekiyordu? Ne yapacaktık? Ben onların Kaptanı'yım—adamlarımın hayatı benim sorumluluğumda. Onları bir şekilde kurtarmak zorundaydım."
+    },
+    {
+      "id": 28,
+      "model": "쥰",
+      "teller": "Jun",
+      "title": "Kurokumo Klanı Kaptanı",
+      "content": "Bu yüzden adamlarım binanın girişini korurken ben de kapıyı tutmak için geride kaldım. Başka ne seçeneğim vardı ki?"
+    },
+    {
+      "id": 29,
+      "model": "시계쥰",
+      "teller": "Jun",
+      "title": "Kurokumo Klanı Kaptanı",
+      "content": "Haah... kahretsin. Teslimat süresi doluyor... Ben bittim."
+    },
+    {
+      "id": 30,
+      "model": "쥰",
+      "teller": "Jun",
+      "title": "Kurokumo Klanı Kaptanı",
+      "content": "Bu iş bir iki parmağımı kesmemle de bitmeyecek... Lanet olsun."
+    },
+    {
+      "id": 31,
+      "model": "앵두",
+      "teller": "Aeng-du",
+      "title": "Kılıç Soyu",
+      "content": "..."
+    },
+    {
+      "id": 32,
+      "model": "쥰",
+      "teller": "Jun",
+      "title": "Kurokumo Klanı Kaptanı",
+      "content": "Guh?!"
+    },
+    {
+      "id": 33,
+      "content": "Aeng-du, Jun'un ensesine seri ve keskin bir darbe indirip onu yere serdi."
+    },
+    {
+      "id": 34,
+      "model": "돈키호테",
+      "content": "Aeng-du?! O adam zaten etkisiz hale getirilmişti! Niçin böyle—"
+    },
+    {
+      "id": 35,
+      "model": "앵두",
+      "teller": "Aeng-du",
+      "title": "Kılıç Soyu",
+      "content": "Onu sadece uyuttum. Bilinci yerindeyken o odaya girmeye kalksaydık bize sorun çıkarırdı."
+    },
+    {
+      "id": 36,
+      "model": "앵두",
+      "teller": "Aeng-du",
+      "title": "Kılıç Soyu",
+      "content": "Ben... ustayla konuşmalıyım. Onu kendi gözlerimle görmeliyim."
+    },
+    {
+      "id": 37,
+      "model": "히스클리프",
+      "content": "Sağır mı oldun kızım? Patronun fazla yaklaşan herkesi doğrayacak."
+    },
+    {
+      "id": 38,
+      "model": "앵두",
+      "teller": "Aeng-du",
+      "title": "Kılıç Soyu",
+      "content": "Hayır. Bu... olamaz."
+    },
+    {
+      "id": 39,
+      "model": "파우스트",
+      "content": "Dante. Topladığımız bilgilerden şu sonuca varabiliriz ki..."
+    },
+    {
+      "id": 40,
+      "model": "단테",
+      "content": "<Evet, katılıyorum... O kapının arkasından güçlü bir aura geliyor. Hissedebiliyorum.>"
+    },
+    {
+      "id": 41,
+      "model": "앵두",
+      "teller": "Aeng-du",
+      "title": "Kılıç Soyu",
+      "content": "Ustamız..."
+    },
+    {
+      "id": 42,
+      "content": "Aeng-du'nun elleri kapı kolunu kavrarken titriyor."
+    },
+    {
+      "id": 43,
+      "model": "오티스",
+      "content": "... Savaşa hazırlanmalıyız."
+    },
+    {
+      "id": 44,
+      "model": "앵두",
+      "teller": "Aeng-du",
+      "title": "Kılıç Soyu",
+      "content": "Usta Bamboo-hatted Kim'in asla böyle bir şey yapmayacağını biliyorum!"
+    },
+    {
+      "id": 45,
+      "place": "Yong-jin Binası 6. Kat Ofis",
+      "content": "Kapıyı hızla itip açtı..."
+    },
+    {
+      "id": 46,
+      "content": "... ve karşısında bir Distortion ile burun buruna geldi."
+    }
+  ]
+}

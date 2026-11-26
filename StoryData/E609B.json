@@ -1,0 +1,96 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "T Şirketi'nin Bir Ara Sokağı",
+      "content": "Alt ettiğimiz Yurodiviye üyelerinden elde ettiğimiz çeşitli bilgileri bir araya getirip eşleştirdikten sonra..."
+    },
+    {
+      "id": 1,
+      "content": "... izlerini sürerek sığınakları gibi görünen harap bir binaya ulaşmayı başardık."
+    },
+    {
+      "id": 2,
+      "model": "유로지비대장",
+      "content": "Sonunda izimizi bulmayı başardınız, değil mi... T Şirketi'nin pis saat zincirleri! Ve sen... seni saat!"
+    },
+    {
+      "id": 3,
+      "model": "단테",
+      "content": "<\"'Seni saat' diyor...\">"
+    },
+    {
+      "id": 4,
+      "model": "탐정로쟈",
+      "content": "Basit bir çıkarım. Çünkü ben... usta bir dedektifim."
+    },
+    {
+      "id": 5,
+      "content": "Rodya saçlarını geriye savurarak zaferle haykırdı, ancak sesinde en ufak bir tereddüt kırıntısı sezdim."
+    },
+    {
+      "id": 6,
+      "model": "탐정홍루",
+      "content": "Aynen, hepimiz usta dedektifleriz."
+    },
+    {
+      "id": 7,
+      "model": "유로지비대장",
+      "content": "Tch... İtiraf ediyorum, izimizi bulmanıza izin vermemeliydik. ... Ama pek de güçlü görünmüyorsunuz."
+    },
+    {
+      "id": 8,
+      "model": "유로지비대장",
+      "content": "Aslanla kendi ininde dövüşmek aptalca bir hamledir... Umarım kendinizi hazırlamışsınızdır."
+    },
+    {
+      "id": 9,
+      "model": "탐정로쟈",
+      "content": "Sen bizim kıçımız için endişelenme. Yanımızda 5. Sınıf biri var, bilesin!"
+    },
+    {
+      "id": 10,
+      "model": "유로지비대장",
+      "content": "Hm, hakkınızda birkaç çıkarım yapabilirim. Bir. Şu adamın kıyafeti... yüzündeki o mesafeli ifade... Anlıyorum. Gerçekten bir 5. Sınıf Personel olduğu konusunda yalan söylemiyor olmanız muhtemel."
+    },
+    {
+      "id": 11,
+      "model": "유로지비대장",
+      "content": "İki. Böyle harap bir sığınağa 5. Sınıf bir saat zinciri getirecek kadar yüzsüzsünüz."
+    },
+    {
+      "id": 12,
+      "model": "탐정로쟈",
+      "content": "Bunun yüzsüzlükle ne alakası var ki...?"
+    },
+    {
+      "id": 13,
+      "model": "탐정홍루",
+      "content": "Yüzsüzlüğü bilmem ama burası cidden dökülüyor."
+    },
+    {
+      "id": 14,
+      "model": "T사대표",
+      "teller": "Asistan",
+      "title": "T Şirketi",
+      "content": "Pekâlâ, şöyle yapmaya ne dersiniz? Sırf adil olsun diye bu seferlik kenarda duracağım."
+    },
+    {
+      "id": 15,
+      "model": "T사대표",
+      "teller": "Asistan",
+      "title": "T Şirketi",
+      "content": "Bu dövüşe katılırsam hile yapmış gibi olurum, değil mi?"
+    },
+    {
+      "id": 16,
+      "model": "유로지비대장",
+      "content": "Bu... adil bir teklif. Pekâlâ, teklifini kabul ediyorum."
+    },
+    {
+      "id": 17,
+      "model": "단테",
+      "content": "<Bu konuda bizim hiç söz hakkımız yok mu yani...?>"
+    }
+  ]
+}

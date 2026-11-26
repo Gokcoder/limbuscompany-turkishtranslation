@@ -1,0 +1,451 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "LCE Araştırma Ekibi Lab. Birimi",
+      "model": "호엔하임",
+      "content": "Rutin kontrolü neredeyse bitirdik."
+    },
+    {
+      "id": 1,
+      "model": "호엔하임",
+      "content": "Nihayet, şimdiye kadar öğrendiklerinize dayanarak bir zorluğun üstesinden gelme şansınız olacak…"
+    },
+    {
+      "id": 2,
+      "model": "호엔하임",
+      "content": "… ve benim de hipotezimi kanıtlama şansım."
+    },
+    {
+      "id": 3,
+      "model": "단테",
+      "content": "<Hangi hipotezden bahsediyor bu?>"
+    },
+    {
+      "id": 4,
+      "model": "호엔하임",
+      "content": "Endişelenmeye gerek yok. Hipotezlerim hiç yanılmamıştır. Çoğu zaman."
+    },
+    {
+      "id": 5,
+      "model": "호엔하임",
+      "content": "Bu deney tamamen kendi tasarımım ve gözetimim altında."
+    },
+    {
+      "id": 6,
+      "model": "호엔하임",
+      "content": "Ve bir araştırmacı olarak kendi saf merakımı ve içgüdülerimi sadakatle takip edeceğim."
+    },
+    {
+      "id": 7,
+      "model": "로쟈",
+      "content": "Millet, içimde bu işin gideceği yerden hiç hoşlanmayacağımıza dair bir his var…"
+    },
+    {
+      "id": 8,
+      "model": "호엔하임",
+      "content": "Şimdi, buradaki şu Monolith'i görüyor musunuz?"
+    },
+    {
+      "id": 9,
+      "model": "이스마엘",
+      "content": "Evet, görüyorum. Bu düpedüz bir Monolith. Ama…"
+    },
+    {
+      "id": 10,
+      "model": "호엔하임",
+      "content": "Ah, hiç endişelenmeyin. Eseri etkinleştirecek olanlar benim araştırmacılarım olacak."
+    },
+    {
+      "id": 11,
+      "model": "그레고르",
+      "content": "E-eseri etkinleştirmek mi?"
+    },
+    {
+      "id": 12,
+      "model": "호엔하임",
+      "content": "<i>Sizin</i> üzerinizde değil, rahatlayın."
+    },
+    {
+      "id": 13,
+      "model": "호엔하임",
+      "content": "Hiçbirinizin bu deneye gönüllü olarak katılmak istemeyeceğini anlıyorum."
+    },
+    {
+      "id": 14,
+      "model": "이스마엘",
+      "content": "Yemin ederim, reddetme hakkımız yok falan deyip bizi Distort olmaya zorlayacaksan, seni…"
+    },
+    {
+      "id": 15,
+      "model": "후디히스",
+      "content": "Evet, bir dakika. Asistanınız olsam bile bunu yapmanıza izin veremem."
+    },
+    {
+      "id": 16,
+      "model": "오티스",
+      "content": "Evet. Ancak illa gerekiyorsa, aramızdaki en zayıf Sinner'ı göndermeye hazırız—"
+    },
+    {
+      "id": 17,
+      "model": "단테",
+      "content": "<…….>"
+    },
+    {
+      "id": 18,
+      "model": "오티스",
+      "content": "Şey, dediğimi unutun. Bunu söylemek aptalcaydı."
+    },
+    {
+      "id": 19,
+      "model": "호엔하임",
+      "content": "Deneyin deneği bizzat ben olacağım."
+    },
+    {
+      "id": 20,
+      "model": "오티스",
+      "content": "Kendini… Distort mu edeceksin? Doğru mu duyuyorum?"
+    },
+    {
+      "id": 21,
+      "model": "호엔하임",
+      "content": "Sonunda nasıl bir Distortion'a dönüşeceğinizi merak etmiyor musunuz? Eminim hepiniz bu soruyu en az bir kez aklınızdan geçirmişsinizdir."
+    },
+    {
+      "id": 22,
+      "model": "후디히스",
+      "content": "Hayır. Merak falan etmiyorum. Pek hoş bir deneyim olduğu da söylenemez zaten."
+    },
+    {
+      "id": 23,
+      "model": "호엔하임",
+      "content": "Dişlerini öyle gıcırdatmayı kes, asistan. Uzun vadede diş sağlığın üzerinde olumsuz bir etkisi olacaktır."
+    },
+    {
+      "id": 24,
+      "model": "이스마엘",
+      "content": "… Ya sonunda sadece bir Peccatulum'a dönüşürsen?"
+    },
+    {
+      "id": 25,
+      "model": "이스마엘",
+      "content": "Az önce 'testler' için biçip geçtiğimiz o yemlerden biri, sıradan bir Peccatulum olup çıkabilirsin. Bunu göze alıyor musun?"
+    },
+    {
+      "id": 26,
+      "model": "호엔하임",
+      "content": "Elbette bu da bir ihtimal."
+    },
+    {
+      "id": 27,
+      "model": "호엔하임",
+      "content": "Bu, yalnızca kendi sınırlarımı gösterir."
+    },
+    {
+      "id": 28,
+      "model": "호엔하임",
+      "content": "Sadece vasat bir kabuk."
+    },
+    {
+      "id": 29,
+      "model": "호엔하임",
+      "content": "Böyle bir durum yaşanırsa, bu çalışanlar beni bir muhafaza birimine nakledecek. Hatta ne tür bir Peccatulum'a dönüşeceğim üzerine bahse bile girdik."
+    },
+    {
+      "id": 30,
+      "model": "마튼",
+      "content": "O Gulae üzerine bahse girdi, ben Invidiae üzerine, o da Pigritiae üzerine."
+    },
+    {
+      "id": 31,
+      "model": "싱클레어",
+      "content": "Ama nasıl böyle…"
+    },
+    {
+      "id": 32,
+      "model": "호엔하임",
+      "content": "Şöyle düşünün. Eğer bir Peccatula'ya dönüşürsem, bu… bir şans oyununu kaybetmeye benzer."
+    },
+    {
+      "id": 34,
+      "model": "호엔하임",
+      "content": "Elbette, neyin 'kayıp' sayılacağı, tam o anda neyi kaybetmek olarak gördüğüme bağlı olabilir. Fakat bir Peccatulum'a dönüşmüş olmam gerçeği bile..."
+    },
+    {
+      "id": 35,
+      "model": "호엔하임",
+      "content": "... beni yaşamaya değer her şeyden yoksun bırakır."
+    },
+    {
+      "id": 36,
+      "content": "'Kendine fazla yükleniyor' derdim... ama ses tonunu tarif etmek için bu çok basit bir ifade gibi geldi."
+    },
+    {
+      "id": 37,
+      "model": "호엔하임",
+      "content": "Şirket büyük ihtimalle beni bir muhafaza birimine nakletmeye çalışacaktır, ancak ben bu karara katılmıyorum. Sizden beni oracıkta ortadan kaldırmanızı rica ediyorum."
+    },
+    {
+      "id": 38,
+      "model": "호엔하임",
+      "content": "İlk tanışmada, hatta genel olarak başkalarının sempatisini kazanan cana yakın biri olmadığımın gayet farkındayım. Kısa süren ilişkimizin de pek dostane olduğunu düşünmüyorum. Dolayısıyla, beni kesip atmaktan çekinmeniz için pek bir sebep göremiyorum."
+    },
+    {
+      "id": 39,
+      "model": "호엔하임",
+      "content": "Elbette, buradaki genç Sinclair gibi yumuşak kalpli Sinner'lar bu karara karşı hoşnutsuzluklarını dile getirebilirler…"
+    },
+    {
+      "id": 40,
+      "model": "호엔하임",
+      "content": "... ama bir kez Peccatulum'a dönüştüm mü, bu Hohenheim denen varlığın artık yok olduğu anlamına gelir. Bu yüzden umarım suçluluk gibi gereksiz duygular, sadece bir yan ürün olan o Peccatulum'u öldürürken muhakemenizi bulandırmaz."
+    },
+    {
+      "id": 41,
+      "model": "파우스트",
+      "content": "……."
+    },
+    {
+      "id": 42,
+      "model": "이스마엘",
+      "content": "Ama… ya beklenmedik bir şey olursa?"
+    },
+    {
+      "id": 43,
+      "model": "이스마엘",
+      "content": "Burada senin hayatından bahsediyoruz. Yedek planların olduğu el kitapların falan yok mu ya da…"
+    },
+    {
+      "id": 44,
+      "model": "호엔하임",
+      "content": "Bu çok basit bir mesele. Yazı tura atmaktan farksız. Yazı ya da tura."
+    },
+    {
+      "id": 45,
+      "model": "파우스트",
+      "content": "Görünüşe göre o saçma 50:50 teorinizde hâlâ ısrar ediyorsunuz."
+    },
+    {
+      "id": 46,
+      "model": "호엔하임",
+      "content": "Akademi dünyasının genelinin aksine, matematiksel istatistik alanını küçük düşürmek isteyen bir araştırmacıyım."
+    },
+    {
+      "id": 47,
+      "model": "호엔하임",
+      "content": "Araştırmanın kendine özgü bir romantizmi olduğuna inanıyorum. Gece gündüz kitaplara ve kâğıtlara gömülüp bir masanın arkasında tıkılı kalmaktansa, elimizden geldiğince çok test yapıp mümkün olduğunca fazla örnek toplamak çok daha heyecan verici, öyle değil mi?"
+    },
+    {
+      "id": 48,
+      "model": "호엔하임",
+      "content": "Tura gelirse beni hemen ortadan kaldırabilirsiniz, gerisini buradaki çalışanlar halleder. Mesela şu palto cebindeki anahtarı ve dolaplarımdaki dosyaları imha etmeyi unutmayın…"
+    },
+    {
+      "id": 49,
+      "model": "알리사",
+      "content": "Evet, unutmadık."
+    },
+    {
+      "id": 50,
+      "model": "호엔하임",
+      "content": "Başarıyla Distort olursam, başarının yarısına ulaşmış oluruz."
+    },
+    {
+      "id": 51,
+      "model": "호엔하임",
+      "content": "Vay canına, ilk kez hepinizi epey kıskanıyorum. Keşke kendi Distortion'ıma bizzat tanıklık edebilseydim…"
+    },
+    {
+      "id": 52,
+      "model": "이스마엘",
+      "content": "Hıh…"
+    },
+    {
+      "id": 53,
+      "model": "호엔하임",
+      "content": "Derslerimi dikkatle dinlediyseniz, daha önce tartıştığımız standartlara göre benim Distortion'ım için bile bir sınıflandırma kodu çıkarabilirsiniz belki."
+    },
+    {
+      "id": 54,
+      "model": "호엔하임",
+      "content": "Bunu yapacağınıza dair pek yüksek bir beklentim olduğundan değil. Yakın zamanda fark ettim ki insanların sözlerimi başlarıyla onaylaması anladıklarının göstergesi değil, yalnızca toplumsal nezaket gereğiymiş."
+    },
+    {
+      "id": 55,
+      "model": "마튼",
+      "content": "…. Başını sallar."
+    },
+    {
+      "id": 56,
+      "model": "호엔하임",
+      "content": "Ardından, buradaki yönetici benim Derinlikler Zindanımın girişini açacak…"
+    },
+    {
+      "id": 57,
+      "model": "호엔하임",
+      "content": "… ve bir Distortion ile yüzleşirken her zaman yaptığınız gibi Mirror Dungeon boyunca ilerleyip en derin noktalarına ulaşarak Distortion'ımla bir kez daha yüzleşeceksiniz."
+    },
+    {
+      "id": 58,
+      "model": "호엔하임",
+      "content": "Bastırma çabalarınızda hepinize bol şans dilerim."
+    },
+    {
+      "id": 59,
+      "model": "료슈",
+      "content": "Hımm. Altıya bölme."
+    },
+    {
+      "id": 60,
+      "model": "호엔하임",
+      "content": "Ve o noktaya ulaştığınızda, beni muhtemelen bilincim kapalı halde bulacaksınız. Ya da şansınız yaver giderse, bilincim açık halde."
+    },
+    {
+      "id": 61,
+      "model": "그레고르",
+      "content": "Bilinci kapalı mı? Bunun güvenli olduğundan emin misiniz?"
+    },
+    {
+      "id": 62,
+      "model": "호엔하임",
+      "content": "Vakadan vakaya bir miktar değişkenlik görülmesi doğaldır. Tamamen iyileşmem biraz zaman alabilir ama başarırsanız gerçekleşecektir."
+    },
+    {
+      "id": 63,
+      "model": "마튼",
+      "content": "Bu bana hatırlattı da, şu 'Bamboo-hatted Kim' de aynı şekilde geri getirilmişti."
+    },
+    {
+      "id": 64,
+      "model": "오티스",
+      "content": "Bamboo-hatted Kim… İyileşti mi?"
+    },
+    {
+      "id": 65,
+      "model": "알리사",
+      "content": "Tesislerimizde güvenli bir şekilde muhafaza altında."
+    },
+    {
+      "id": 66,
+      "model": "호엔하임",
+      "content": "Ah, görünüşe göre Monolith'i etkinleştirmeye hazırlar."
+    },
+    {
+      "id": 67,
+      "model": "호엔하임",
+      "content": "Bir Distortion olarak bile oldukça sıra dışı bir numune olacağımdan eminim."
+    },
+    {
+      "id": 68,
+      "model": "후디히스",
+      "content": "Dur bir dakika, öylece mi?"
+    },
+    {
+      "id": 69,
+      "model": "홍루",
+      "content": "Peccatulum değilsin."
+    },
+    {
+      "id": 70,
+      "model": "뒤틀린호엔하임",
+      "content": "Gerçekten de… ve ben…"
+    },
+    {
+      "id": 71,
+      "model": "뒤틀린호엔하임",
+      "content": "… Onları hâlâ duyabiliyorum…"
+    },
+    {
+      "id": 72,
+      "model": "뒤틀린호엔하임",
+      "content": "Evet, ben… hatırlıyorum. Hâlâ hatırlıyorum."
+    },
+    {
+      "id": 73,
+      "model": "마튼",
+      "content": "Geri döneceğini biliyorum ama… Vay canına, bu epey ürpertici."
+    },
+    {
+      "id": 74,
+      "model": "단테",
+      "content": "<…Merak etmeyin. Ne olursa olsun onu geri getireceğiz.>"
+    },
+    {
+      "id": 75,
+      "model": "파우스트",
+      "content": "Yönetici 'ne olursa olsun onu geri getireceğiz' diyor."
+    },
+    {
+      "id": 76,
+      "model": "알리사",
+      "content": "Şu yöneticiniz epey güvenilir birine benziyor doğrusu. Pekâlâ. Lütfen şuna bir göz atın."
+    },
+    {
+      "id": 77,
+      "model": "단테",
+      "content": "<Bu... bir not mu? Bunu nasıl yapacağımıza dair ipuçları falan mı yazmış bize?>"
+    },
+    {
+      "id": 78,
+      "model": "알리사",
+      "content": "Tek yapmanız gerekenin o notta yazanları Distortion'ının önünde okumak olduğunu söylüyor. Görünüşe göre bir tür... şifre gibi bir şeymiş."
+    },
+    {
+      "id": 79,
+      "model": "단테",
+      "content": "<Benden tik-tak seslerinden başka bir şey duyacağını sanmıyorum... Bunu okuyabilir misin, Meursault?>"
+    },
+    {
+      "id": 80,
+      "model": "뫼르소",
+      "content": "Emrettiğiniz gibi yapılacaktır."
+    },
+    {
+      "id": 81,
+      "content": "Meursault başıyla onayladı, ardından nottaki kelimeleri yüksek sesle okumaya başladı."
+    },
+    {
+      "id": 82,
+      "model": "뫼르소",
+      "content": "Lobotomy Corporation. Beş Dakika. Potansiyel. Beklenti. Sağ el."
+    },
+    {
+      "id": 83,
+      "content": "Meursault bu sözleri telaffuz ettiği anda..."
+    },
+    {
+      "id": 84,
+      "content": "Sanki bir kapının anahtarıymış gibi, o çok tanıdık geçit Hohenheim'ın Distortion'ının etrafında belirmeye başladı."
+    },
+    {
+      "id": 85,
+      "content": "Titreşen perdenin ardında, tanıdık ama bir o kadar da yabancı manzaraların dağılmış parçaları ara ara beliriyordu."
+    },
+    {
+      "id": 86,
+      "content": "Biz orada şaşkınlıkla bakakalırken Hohenheim çoktan geçide girmişti. Ama sesinin laboratuvarda yankılandığını hâlâ duyabiliyorduk."
+    },
+    {
+      "id": 87,
+      "model": "뒤틀린호엔하임",
+      "content": "Sanırım burada geçmişimi paylaşmak zorunda kalacağım. Asla paylaşmak istemediğim, kimsenin öğrenmeyi umursamadığı o geçmişi."
+    },
+    {
+      "id": 88,
+      "model": "뒤틀린호엔하임",
+      "content": "Bu deneyin hatırına katlanmam gereken bir şey bu. Ancak…"
+    },
+    {
+      "id": 89,
+      "place": -1,
+      "model": "뒤틀린호엔하임",
+      "content": "<color=#ffffa1>… Her ufak ayrıntısını gözler önüne sermeme gerek yok.</color>"
+    },
+    {
+      "id": 90,
+      "place": "Lobotomy Corp. Şubesi, Geçmiş?",
+      "model": "뒤틀린호엔하임",
+      "content": "<color=#ffffa1>Zaten… bunların hepsi geçmişte kaldı artık, öyle değil mi?</color>"
+    }
+  ]
+}

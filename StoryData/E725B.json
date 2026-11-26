@@ -1,0 +1,566 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Kezhan Odası",
+      "content": "O küçük kargaşanın ardından..."
+    },
+    {
+      "id": 1,
+      "content": "Tam herkes odalarına dağılırken Outis aniden beni tek başıma bırakmaya şiddetle karşı çıkmaya başladı."
+    },
+    {
+      "id": 2,
+      "model": "오티스",
+      "content": "Kesinlikle emin misiniz, Baş Yönetici...?!"
+    },
+    {
+      "id": 3,
+      "model": "단테",
+      "content": "<Cidden, dert etme. Zaten otobüste gece nöbetini genelde ben tutardım.>"
+    },
+    {
+      "id": 4,
+      "model": "오티스",
+      "content": "Bu doğru, ancak... Ekibimiz için şu anda bilinmeyen bir bölgedeyiz. Güvenliğimizin mutlak bir garanti altında olmadığı bir yerde uyuma konusunda pek deneyimimiz yok..."
+    },
+    {
+      "id": 5,
+      "model": "이스마엘",
+      "content": "Hey, kelimenin tam anlamıyla hemen yan odalarındayız. Bir şey olursa yanlarına gelmemiz 5 saniye bile sürmez."
+    },
+    {
+      "id": 6,
+      "model": "오티스",
+      "content": "Acil durumlarda her saniyenin hayati önem taşıdığını bilmiyor musun—"
+    },
+    {
+      "id": 7,
+      "model": "로쟈",
+      "content": "Tamam, tamam... babuşka yaver~ Hadi seni buradan çıkaralım~"
+    },
+    {
+      "id": 8,
+      "content": "Tuhaf bir şekilde tanıdık gelen bir olaylar ve sözler silsilesi yaşandı... ve sonunda arkalarından kapıyı nazikçe kapatarak odamdan ayrıldılar."
+    },
+    {
+      "id": 9,
+      "model": "단테",
+      "content": "<Nihayet biraz huzur ve sessizlik...>"
+    },
+    {
+      "id": 10,
+      "content": "Sessizlikle çevrili yatağın köşesine oturup omuzlarımın ilk kez gevşemesine izin veriyorum."
+    },
+    {
+      "id": 11,
+      "content": "Sinners gibi 'uyumaya' ihtiyacım yok ama yorgunluk kendiliğinden geçmiyor. Ara sıra gevşeyip zihnimi boşaltmak için biraz zamana ihtiyacım oluyordu."
+    },
+    {
+      "id": 12,
+      "content": "Acıya bir nebze alışmış olsam da, Sinners'ın zamanını geri sardığımda hâlâ cehennem gibi acıyor..."
+    },
+    {
+      "id": 13,
+      "content": "... ve bu yolculuk uzadıkça Sinners'ın yaralanmaları daha sık ve daha ağır hâle geldi. Güçlendikleri kesin ama düşmanlarımız da öyle... bu da saatimin bir an bile dinlenmeden durmadan dönüp durduğu anlamına geliyor."
+    },
+    {
+      "id": 14,
+      "place": -1,
+      "model": "단테",
+      "content": "<…….>"
+    },
+    {
+      "id": 15,
+      "content": "Bu yüzden yıldızı düşünüyorum."
+    },
+    {
+      "id": 16,
+      "content": "Her diriltmede yüzleştiğim o büyük kapıların önünde, karmaşık oymalarına tanıklık ediyor ve sessiz titreşimlerini hissediyorum."
+    },
+    {
+      "id": 17,
+      "content": "Koca bir yılın ardından bile neyi temsil ettiklerini anlamaya hâlâ yaklaşabilmiş değilim. Ama... düşüncelerimi boşaltıp sadece manzarayı seyrederek sakinleştiğimi hissediyorum."
+    },
+    {
+      "id": 18,
+      "content": "Ayrıca, bu gece rüzgâr oldukça serin ve ferah."
+    },
+    {
+      "id": 19,
+      "content": "Bekle, bu tuhaf. Rüzgâr mı...?"
+    },
+    {
+      "id": 20,
+      "model": "단테",
+      "content": "<Bu ani ürperti de ne...?>"
+    },
+    {
+      "id": 21,
+      "content": "Bir şey pencereyi açmış, ama bu hafif esintinin pencerenin mandalını açıp ardına kadar bırakmasına imkân yok. Açsaydı da epey yüksek bir ses çıkarırdı."
+    },
+    {
+      "id": 22,
+      "content": "Hem... bu ürperti önümden gelmiyor."
+    },
+    {
+      "id": 23,
+      "content": "Pencerenin olması gereken yere bakmak için yavaşça arkamı dönüyorum..."
+    },
+    {
+      "id": 24,
+      "place": "Erimiş Kezhan Odası",
+      "content": "... ve karşımda erimiş bir duvar ile bu yeni açılan boşluktan içeri süzülen bir davetsiz misafir görüyorum."
+    },
+    {
+      "id": 25,
+      "model": "단테",
+      "content": "<K-kimsin sen?!>"
+    },
+    {
+      "id": 26,
+      "model": "흑수묘",
+      "teller": "???",
+      "title": "???",
+      "content": "……."
+    },
+    {
+      "id": 27,
+      "content": "Bilinmeyen bir hayatta kalma içgüdüsüyle hareket etmiş gibi yataktan yuvarlandım..."
+    },
+    {
+      "id": 28,
+      "content": "Ama boynumla başımın birleştiği yerde çoktan bir bıçak vardı; çeliği keskin bir soğukluk saçıyordu."
+    },
+    {
+      "id": 29,
+      "content": "Ufacık bir dürtüşle, tek bir tik sesi bile çıkaramadan ölmüş olurdum."
+    },
+    {
+      "id": 30,
+      "content": "Outis'in beni yalnız bırakmaktan ne kadar endişe duyduğunu hatırladım. Sadece paranoyaklık yaptığını sanmıştım..."
+    },
+    {
+      "id": 31,
+      "content": "Ben... Onun muhakemesine güvenmeliydim."
+    },
+    {
+      "id": 32,
+      "content": "Outis'in tavsiyesini dinlemediğim için son anlarım pişmanlıkla dolmuş hâlde son mücadeleme hazırlanırken..."
+    },
+    {
+      "id": 33,
+      "model": "흑수묘",
+      "teller": "???",
+      "title": "???",
+      "content": "Hıh..."
+    },
+    {
+      "id": 34,
+      "model": "료슈",
+      "content": "Ne acınası derecede ince bir bıçak."
+    },
+    {
+      "id": 35,
+      "model": "료슈",
+      "content": "Saati İ.B. için fazla narin, sence de öyle değil mi?"
+    },
+    {
+      "id": 36,
+      "content": "Ryōshū tavandan aşağı atladı ve saldırganın hançerini benden uzağa savurdu."
+    },
+    {
+      "id": 37,
+      "model": "단테",
+      "content": "<R-Ryōshū...!>"
+    },
+    {
+      "id": 38,
+      "model": "료슈",
+      "content": "İlginç bir şey göreceğimi sanıp gizlice içeri süzülmüştüm ama... sadece çelik tutan bir hayvansın."
+    },
+    {
+      "id": 39,
+      "content": "Yukarı baktığımda tavanın yırtılarak açıldığını ve tıpkı daha önce Hong Lu ile konuşurken gördüğüm gibi yapışkan, boya benzeri bir sıvının damladığını gördüm…"
+    },
+    {
+      "id": 40,
+      "model": "오티스",
+      "content": "Baş Yönetici! İyi misiniz?!"
+    },
+    {
+      "id": 41,
+      "content": "... Ve aralıktan dışarı bakan Outis."
+    },
+    {
+      "id": 42,
+      "model": "오티스",
+      "content": "Ryōshū'ya tavanda saklanacak bir oda olduğunu söyleyen bendim, Outis! Bunu sakın unutmayın!"
+    },
+    {
+      "id": 43,
+      "model": "료슈",
+      "content": "Kapa... çeneni... ve yardım... et...! Ngh..."
+    },
+    {
+      "id": 44,
+      "model": "오티스",
+      "content": "Hoo, hani bu sadece 'çelik tutan bir hayvandı'?"
+    },
+    {
+      "id": 45,
+      "model": "료슈",
+      "content": "... Otobüste olmasaydım bu hayvanı kılıcıyla birlikte ikiye bölerdim."
+    },
+    {
+      "id": 46,
+      "place": "LCE Araştırma Ekibi Lab. Ünitesi",
+      "model": "호엔하임",
+      "content": "Bu şirket tarafından işe alındığınız an tüm yetenekleriniz zayıflatıldı. Eşit şekilde dişleriniz söküldü ve gücünüz azaltıldı, öyle diyelim."
+    },
+    {
+      "id": 47,
+      "content": "Aniden Hohenheim'ın LCE'deki sözlerini hatırladım."
+    },
+    {
+      "id": 48,
+      "content": "Ne demek istediğine dair belirsiz bir fikrim vardı ama... şimdi bunu gerçekten hissediyordum."
+    },
+    {
+      "id": 49,
+      "place": "Erimiş Kezhan Odası",
+      "model": "료슈",
+      "content": "S.O. Neler oluyor?"
+    },
+    {
+      "id": 50,
+      "content": "Ryōshū tam o tek bıçağı durdurmaya çalışırken..."
+    },
+    {
+      "id": 51,
+      "content": "... davetsiz misafir diğer koluyla bir hançer daha çekti ve Ryōshū'nun boynuna doğru savurdu."
+    },
+    {
+      "id": 52,
+      "model": "웨이",
+      "title": "Jia Ailesi",
+      "content": "Bir Heishou Sürüsü canavarı..."
+    },
+    {
+      "id": 53,
+      "content": "Wei kapımdan içeri dalmasaydı davetsiz misafir onun boğazını kesecekti."
+    },
+    {
+      "id": 54,
+      "model": "웨이",
+      "title": "Jia Ailesi",
+      "content": "Seni şimdi kim kullanıyor?"
+    },
+    {
+      "id": 55,
+      "model": "흑수묘",
+      "teller": "???",
+      "title": "???",
+      "content": "……."
+    },
+    {
+      "id": 56,
+      "model": "웨이",
+      "title": "Jia Ailesi",
+      "content": "... Konuşarak anlaşmak bir seçenek değil sanırım."
+    },
+    {
+      "id": 57,
+      "model": "흑수묘",
+      "teller": "???",
+      "title": "???",
+      "content": "<i><b>Işık girmez engin bahçeye... yine de düşer bir yıldız derinliklerine...</b></i>"
+    },
+    {
+      "id": 58,
+      "model": "웨이",
+      "title": "Jia Ailesi",
+      "content": "...! Ah, hayır..."
+    },
+    {
+      "id": 59,
+      "content": "Davetsiz misafir tuhaf bir yakarış mırıldanarak elini kıyafetinin içine attı..."
+    },
+    {
+      "id": 60,
+      "model": "료슈",
+      "content": "Küçük pislik...! Bir tılsım...!"
+    },
+    {
+      "id": 61,
+      "model": "흑수묘",
+      "teller": "???",
+      "title": "???",
+      "content": "... Kuh!"
+    },
+    {
+      "id": 62,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Wei! Kendine gel!"
+    },
+    {
+      "id": 63,
+      "model": "웨이",
+      "title": "Jia Ailesi",
+      "content": "Hanımım!"
+    },
+    {
+      "id": 64,
+      "content": "Davetsiz misafirin mırıltısı tam şiddetlenmeye başlamıştı ki Jia Xichun odama atlayıp yelpazesiyle yabancıya vurdu."
+    },
+    {
+      "id": 65,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "O pisliğin o aptal büyüyü tamamlamasına izin mi verecektin? Neredeyse Q Corp. tılsımını etkinleştiriyordu!"
+    },
+    {
+      "id": 66,
+      "model": "웨이",
+      "title": "Jia Ailesi",
+      "content": "Özür dilerim, hanımım... Ben... görünüşe göre hâlâ o büyünün etkisi altında kalmışım..."
+    },
+    {
+      "id": 67,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "... Dinle. Artık bir Heishou değilsin. Artık bana hizmet ediyorsun, anladın mı? O şeylerin seni kontrol etmesine bir daha izin vermek zorunda değilsin."
+    },
+    {
+      "id": 68,
+      "model": "웨이",
+      "title": "Jia Ailesi",
+      "content": "... Evet, hanımım. Özür dilerim."
+    },
+    {
+      "id": 69,
+      "model": "단테",
+      "content": "<Haaaah... Haaaah...>"
+    },
+    {
+      "id": 70,
+      "content": "Üzerimdeki stres ve baskının aniden kalkmasıyla yatağa yığıldım."
+    },
+    {
+      "id": 71,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Hey, iyi misin—! Ah, zaten dediklerini anlayamıyorum ki..."
+    },
+    {
+      "id": 72,
+      "model": "웨이",
+      "title": "Jia Ailesi",
+      "content": "Neyse ki suikastçıyı elini bile sürmeden durdurmayı başardım..."
+    },
+    {
+      "id": 73,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Tamam. Burada başka kimse yoktu sanırım... Işıkları açalım."
+    },
+    {
+      "id": 74,
+      "content": "<i>Tık.</i>"
+    },
+    {
+      "id": 75,
+      "content": "Işıklar açıldığında gördük ki..."
+    },
+    {
+      "id": 76,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Bu... bu 'Mao' kolundan, değil mi?"
+    },
+    {
+      "id": 77,
+      "content": "Yerde siyah bambu şapkalı bir suikastçı vardı..."
+    },
+    {
+      "id": 78,
+      "model": "단테",
+      "content": "<Duvarlar...?!>"
+    },
+    {
+      "id": 79,
+      "content": "Hepimiz uyumadan önce sapasağlam görünen duvarlar şimdi yapışkan bir sıvıymış gibi eriyip akıyordu."
+    },
+    {
+      "id": 80,
+      "model": "웨이",
+      "title": "Jia Ailesi",
+      "content": "Bu binada... bir tuhaflık var."
+    },
+    {
+      "id": 81,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Binaya bir şeyler yapmış olmaları gerektiğini biliyordum ama..."
+    },
+    {
+      "id": 82,
+      "model": "웨이",
+      "title": "Jia Ailesi",
+      "content": "Nasıl... bir Heishou burada olabilir?"
+    },
+    {
+      "id": 83,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "... Tüm bu operasyonun başında gerçek güce sahip biri olmalı. Bu sadece aşırı hevesli bir Aile Reisi adayının kurduğu bir pusu değil."
+    },
+    {
+      "id": 84,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Anlamadığım şey şu... neden Mao kolu? Tek istedikleri saatin kafasını kesmek olsaydı kullanılabilecek daha iyi Heishou kolları var."
+    },
+    {
+      "id": 85,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "... O hâlde başka bir amaçları olmalı, ha?"
+    },
+    {
+      "id": 86,
+      "model": "웨이",
+      "title": "Jia Ailesi",
+      "content": "Doğru. Bu kişi Heishou Sürüsü'nün Mao kolundan—bu da binaya daha fazlasının sızmış olması gerektiği anlamına geliyor. Zi kolu ölçeğinde olmasa da, Mao kolu her zaman gruplar hâlinde hareket eder."
+    },
+    {
+      "id": 87,
+      "model": "웨이",
+      "title": "Jia Ailesi",
+      "content": "Dolayısıyla amaçları... bu kezhana yerleşen her misafiri öldürmek olmalı. Sizi de dâhil, hanımım."
+    },
+    {
+      "id": 88,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "O zaman... cık. Harekete geçmeliyiz. Bundan sağ çıkma şansımız olsun istiyorsak etrafımızı sarmalarına izin veremeyiz."
+    },
+    {
+      "id": 89,
+      "model": "돈키호테",
+      "content": "DANTE!!"
+    },
+    {
+      "id": 90,
+      "content": "Sinners kapıyı tekrar sertçe açarak odama daldı."
+    },
+    {
+      "id": 91,
+      "model": "돈키호테",
+      "content": "S-sen..."
+    },
+    {
+      "id": 92,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Sonra teşekkür edersin. Kıçımızı kıpırdatmazsak ölmüşüz demektir. Wei!"
+    },
+    {
+      "id": 93,
+      "model": "웨이",
+      "title": "Jia Ailesi",
+      "content": "Evet."
+    },
+    {
+      "id": 94,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Aile konağındaki fraksiyonumuzun ana kuvvetleriyle iletişime geçecek vaktimiz yok. Sayıca dezavantajlı olduğumuzda ne yapacağımızı biliyorsun, değil mi?"
+    },
+    {
+      "id": 95,
+      "model": "웨이",
+      "title": "Jia Ailesi",
+      "content": "Emredersiniz, hanımım."
+    },
+    {
+      "id": 96,
+      "content": "Jia Xichun ve Wei, Sinners'ın içeri girdiğini görür görmez, sanki beni korumak için burada bekliyorlarmış gibi hemen odadan fırladılar..."
+    },
+    {
+      "id": 97,
+      "content": "Don Quixote ve Gregor yüzleri kızarmış ve gergin bir hâlde duruyordu, Meursault savaş yaralarıyla kaplıydı, Outis'in yüzünde ise anlaşılmaz bir ifade vardı."
+    },
+    {
+      "id": 98,
+      "model": "오티스",
+      "content": "... Huzurunuzda utanç içinde duruyorum. Baş Yönetici'yi korumak için bir başkasının eline muhtaç kalmak..."
+    },
+    {
+      "id": 99,
+      "model": "료슈",
+      "content": "Cık..."
+    },
+    {
+      "id": 100,
+      "model": "단테",
+      "content": "<Hayır, hayır. Senin dediğini dinlemeliydim...>"
+    },
+    {
+      "id": 101,
+      "model": "뫼르소",
+      "content": "Duvarların parçalanma örüntüsünden yola çıkıldığında, her Sinner için aynı sızma yöntemini kullanmış olmaları muhtemeldir."
+    },
+    {
+      "id": 102,
+      "model": "단테",
+      "content": "<... Ah, doğru. Size de bambu şapkalı saldırganlar saldırdı mı?>"
+    },
+    {
+      "id": 103,
+      "model": "돈키호테",
+      "content": "Sayıları pek çoktu, Yönetici Hazretleri. Lâkin... o kadar kalabalık olmalarına rağmen tedirgin edici derecede sessizdiler. Hakikaten, neredeyse—"
+    },
+    {
+      "id": 104,
+      "model": "그레고르",
+      "content": "Haah... 'neredeyse' değil. Buraya gelirken bazılarımızın gerçekten öldürüldüğünü gördüm—tam karınlarından şişlenmişlerdi."
+    },
+    {
+      "id": 105,
+      "model": "단테",
+      "content": "<Yani içeride dövüşmenin bir Tabu olduğu hakkında söyledikleri...>"
+    },
+    {
+      "id": 106,
+      "model": "오티스",
+      "content": "Evet. Bir yalandı."
+    },
+    {
+      "id": 107,
+      "model": "돈키호테",
+      "content": "Ne— Hooh."
+    },
+    {
+      "id": 108,
+      "model": "돈키호테",
+      "content": "Gölgelerden saldıran bu aşağılık sefillerin yaptığı ne denli korkakça ve haksızca... Heyhat, şimdi onların alçaklığı üzerine kafa yorma vakti değildir."
+    },
+    {
+      "id": 109,
+      "model": "오티스",
+      "content": "Doğru. Üstelik..."
+    },
+    {
+      "id": 110,
+      "model": "단테",
+      "content": "<…!>"
+    },
+    {
+      "id": 111,
+      "model": "오티스",
+      "content": "... bıçaklarını bize saplamayı bekleyen daha niceleri var."
+    }
+  ]
+}

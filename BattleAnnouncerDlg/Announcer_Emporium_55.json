@@ -1,0 +1,132 @@
+{
+  "dataList": [
+    {
+      "id": "announcer_cheer_55_1",
+      "dlg": "Bu sezonun Noir koleksiyonu, ağırbaşlı tonlar ve kusursuz terzilikle tanımlanıyor. Kalp sıkıştıran bir kesim arayan müşterilerimiz 1. Kattaki Le Noir Çağdaş Salonu'nu ziyaret etmeye davetlidir."
+    },
+    {
+      "id": "announcer_cheer_55_2",
+      "dlg": "Le Rouge'un sezona özel çizgili koleksiyonu, deri ve kemiğin esnek hatlarını keskin bir kabartmayla ortaya çıkarıyor. Kesişen eğriler kadar ayırt edici bir kesimle ilgilenen müşterilerimiz 1. Kattaki Le Rouge Çağdaş Salonu'nu ziyaret etmeye davetlidir."
+    },
+    {
+      "id": "announcer_specialcheer_55_1",
+      "dlg": "Yüksek müşteri yoğunluğu şu anda yürüyen merdivenlerde sıkışıklığa neden olmaktadır."
+    },
+    {
+      "id": "announcer_specialcheer_55_2",
+      "dlg": "Hizmetlerde gecikme yaşanabilir. Daha hızlı geçiş yapmak isteyen müşterilerimizin Mankenler ile dostane bir anlaşmaya varmaları önemle rica olunur."
+    },
+    {
+      "id": "announcer_enemy_break_55_1",
+      "dlg": "Sergilerimizin zarafetini artırmak amacıyla seçili Mankenlere yeni sezon görünümleri kazandırıyoruz. Tarzları yenilenirken hareketleri kısıtlı kalacaktır. Sabrınız için teşekkür ederiz."
+    },
+    {
+      "id": "announcer_ally_break_55_1",
+      "dlg": "Güvenli ve seçkin bir alışveriş deneyimini korumak için lütfen tüm altın aksesuarlarınızı kilitli bir dolaba veya güvenli değerli eşya kasasına bırakınız. Kayıp eşyalar yeni sahiplerine devredilebilir."
+    },
+    {
+      "id": "announcer_killenemy_55_1",
+      "dlg": "Yerden kıyafet malzemesi toplamak isteyen müşterilerimiz B1. Kattaki Yemek Alanını ziyaret etmeye davetlidir."
+    },
+    {
+      "id": "announcer_ally_dead_55_1",
+      "dlg": "4. Kattaki Kayıp Çocuk Merkezi'nden bir anons iletmek istiyoruz. Kayıp çocuklarını arayan müşterilerimizin evlerine dönmeleri teşvik edilmektedir."
+    },
+    {
+      "id": "announcer_enemy_adv_55_1",
+      "dlg": "Bu katta müşteri trafiği yoğundur, bu nedenle sık sık Mankenlerle karşılaşabilirsiniz. Akışı sorunsuz tutmak için lütfen koridorlarda oyalanmaktan kaçınınız."
+    },
+    {
+      "id": "announcer_ally_adv_55_1",
+      "dlg": "Geçmişe göre dikilmiş bir bugün. Bugünün şekline göre kesilmiş bir gelecek. Grand Magasin Sisyphe, müşterilerimizin değerli ve kıymetli tüketimleri sayesinde bu sezon da her zaman olduğu gibi gelişmeye devam ediyor."
+    },
+    {
+      "id": "announcer_ally_advex_55_1",
+      "dlg": "Tükenen ürünlerimizin yeniden stoklara girdiğini bildirmekten memnuniyet duyarız."
+    },
+    {
+      "id": "announcer_danger_55_1",
+      "dlg": "Dikkatinize. Piton Sezonu yakında sona erecektir. Gelecek sezon sizlere daha da olağanüstü bir deneyim sunmayı sabırsızlıkla bekliyoruz. Teşekkür ederiz."
+    },
+    {
+      "id": "announcer_enemy_specialskill_55_1",
+      "dlg": "Şu anda koridora yoğun güneş ışığı vurmaktadır. Şemsiyesi olmayan müşterilerimizin mağazaların içinde kalmaları tavsiye edilir. Ayrıca müşteriler ve Mankenler arasındaki fiziksel temasın karşılıklı olarak serbest olduğunu hatırlatırız."
+    },
+    {
+      "id": "announcer_enemy_specialgimmick_55_1",
+      "dlg": "Dikkatinize. Yeni bir markaya yer açmak amacıyla 3. Katta yerleşim düzenlemeleri yapılmaktadır. Bazı tesisler artık mevcut rehberde gösterilen yerde olmayabilir. Lütfen çevrenize karşı dikkatli olunuz."
+    },
+    {
+      "id": "announcer_advatk_physical_55_1",
+      "dlg": "Sizlerin rahatı için her mağazada Manken vitrinleri ve geçiş güzergahları yeniden düzenlenmektedir."
+    },
+    {
+      "id": "announcer_disadvatk_physical_55_1",
+      "dlg": "Seçili Mankenlerde ve vitrin takımlarında öngörülemeyen hasarlar gözlemlenmiştir. Görünümler onarılırken 3. Kattaki mağaza faaliyetleri askıya alınacaktır."
+    },
+    {
+      "id": "announcer_advatk_attr_55_1",
+      "dlg": "Grand Magasin Sisyphe'deki her ürün, bu sezon değerine en yakışan biçimde ve yerde sunulmaktadır."
+    },
+    {
+      "id": "announcer_disadvatk_attr_55_1",
+      "dlg": "Bu ürünün hazırlanan stoğu tamamen tükenmiştir."
+    },
+    {
+      "id": "announcer_enemy_specialbuff_55_1",
+      "dlg": "Yeni sezon her müşterinin bekleyişine son veriyor. Merdivenler artık hem çıkış hem de iniş için kullanılabilir. Kazara düşmeleri en iyi şekilde önlemek için lütfen merdivenleri yürüyen merdivenler, rampalar ve diğer yapılarla karıştırmamaya özen gösteriniz."
+    },
+    {
+      "id": "announcer_enemy_specialdebuff_55_1",
+      "dlg": "Kullanım ömrünü tamamlamış eşyalar 4. Kattaki Mobilya Salonu'na iade edilmelidir. Kaybolmamak için lütfen içeri süzülen güneş ışığını takip ediniz."
+    },
+    {
+      "id": "announcer_ally_specialbuff_55_1",
+      "dlg": "Yemek Alanında sezon kapanışı öncesinde sınırlı süreli bir indirim düzenlenmektedir. Nostaljik tatlar arayan müşterilerimiz B1. Katı ziyaret etmeye davetlidir."
+    },
+    {
+      "id": "announcer_ally_specialdebuff_55_1",
+      "dlg": "Yasak olan yerler hariç mağazanın her yerinde sigara içilmesine izin verilmektedir. Bu politika yangınları önlemek amacıyla yürürlüktedir. İşbirliğiniz için teşekkür ederiz."
+    },
+    {
+      "id": "announcer_enemy_destroy_55_1",
+      "dlg": "Üzerinde Altın Postu takılı halde orijinal satılabilir durumunda olmayan ürünlerin iadesi ve değişimi kabul edilmeyebilir."
+    },
+    {
+      "id": "announcer_enemy_destroy_55_2",
+      "dlg": "Dikkatinize. Bir ürünü iade etmek üzere mağazayı ziyaret ederken, lütfen orijinal ürüne eşdeğer miktarda ve saflıkta Altın Reçine veya Post getiriniz."
+    },
+    {
+      "id": "announcer_round_takebigdmg_55_1",
+      "dlg": "Güncel trendlerin gerisinde kalan müşterilerin belirli mağazalara girmesi ve katlar arasında seyahat etmesi kısıtlanabilir."
+    },
+    {
+      "id": "announcer_round_takebigdmg_55_2",
+      "dlg": "Grand Magasin Sisyphe'nin tadilat hizmeti sunduğunu bilgilerinize sunarız. Sınırlı bir göz küresi bütçeniz varsa veya en son moda trendlerinin gerisinde kaldıysanız, ürüne dönüştürülmek üzere lütfen uğrayınız."
+    },
+    {
+      "id": "announcer_round_givebigdmg_55_1",
+      "dlg": "Müşteriler ve Mankenler arasındaki tekrarlanan temas nedeniyle yakında belirli vitrinlerin üzerine geçici örtüler yerleştirilecektir. Alışveriş yaparken veya vitrinlerimizi incelerken lütfen bunu göz önünde bulundurunuz."
+    },
+    {
+      "id": "announcer_round_givebigdmg_55_2",
+      "dlg": "Alışveriş deneyiminizi iyileştirmek için seçili mağazalardaki Manken envanterini düzenliyoruz. Geri kazanılan Mankenler kıyafet malzemesi olarak yeniden değerlendirilecek veya yeraltı otoparkında ayrı olarak depolanacaktır."
+    },
+    {
+      "id": "announcer_multikillenemy_55_1",
+      "dlg": "Satın alma geçmişi gerekli seviyeye ulaşan müşteriler için Prestij Kademesi yeniden değerlendirmeleri şu anda devam etmektedir."
+    },
+    {
+      "id": "announcer_battle_win_55_1",
+      "dlg": "Gelecek sezon da bizimle alışveriş yapmaktan keyif almanızı dileriz."
+    },
+    {
+      "id": "announcer_battle_defeat_55_1",
+      "dlg": "Cömert himayenizle dolu bir sezon için daha teşekkür ederiz.\n*iç çeker* ... Size gelince, umarım bir gün yeniden ayağa kalkabilirsiniz."
+    },
+    {
+      "id": "announcer_equip_55_1",
+      "dlg": "Bugün Grand Magasin Sisyphe'yi ziyaret eden değerli konuklarımıza en içten hoş geldiniz dileklerimizi sunarız. Grand Magasin Sisyphe, müşterilerimizin içeride edindiği her deneyime değer vermeye her daim kararlıdır."
+    }
+  ]
+}

@@ -1,0 +1,754 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "model": "료슈",
+      "teller": "Yoshihide",
+      "title": "Örümcekler Evi'nin Kılıcı",
+      "content": "Kes ve kopar."
+    },
+    {
+      "id": 1,
+      "model": "료슈",
+      "teller": "Yoshihide",
+      "title": "Örümcekler Evi'nin Kılıcı",
+      "content": "Hepsi kesilip yakılsın, yıpranmış ipliklerinden tek bir tel bile kalmayana dek."
+    },
+    {
+      "id": 2,
+      "model": "료슈",
+      "teller": "Yoshihide",
+      "title": "Örümcekler Evi'nin Kılıcı",
+      "content": "Örümcekler Evi..."
+    },
+    {
+      "id": 3,
+      "model": "료슈",
+      "teller": "Yoshihide",
+      "title": "Örümcekler Evi'nin Kılıcı",
+      "content": "Hepiniz, siz Babalıklar..."
+    },
+    {
+      "id": 4,
+      "model": "료슈",
+      "teller": "Yoshihide",
+      "title": "Örümcekler Evi'nin Kılıcı",
+      "content": "Son izine kadar kazınıp atılacak."
+    },
+    {
+      "id": 5,
+      "content": "Bir iplik görüyorum."
+    },
+    {
+      "id": 6,
+      "content": "Kesmeyi başaramadığım bir iplik. Koparmam gereken bir tel. Korkunç bir berraklıkla parıldıyor."
+    },
+    {
+      "id": 7,
+      "content": "Ve o görüntüyle birlikte, keşke hiç hatırlamak zorunda kalmasaydım dediğim manzaralar dalga dalga üzerime çöküyor; geriye yalnızca bir daha hiç dönmemeye dair nafile bir arzu bırakarak..."
+    },
+    {
+      "id": 8,
+      "content": "Kıyıya vurmuş içi boş bir deniz kabuğu gibi."
+    },
+    {
+      "id": 9,
+      "content": "Zamanın dolaşmış yumağı bilincimi yutuyor."
+    },
+    {
+      "id": 10,
+      "content": "Burada takvim yok ama kaç gün geçtiğini biliyorum."
+    },
+    {
+      "id": 11,
+      "content": "Saat de yok, yine de gündüz mü gece mi anlayabiliyorum."
+    },
+    {
+      "id": 12,
+      "content": "Ama bazı şeyleri ne kadar uğraşsam da anlayamıyorum."
+    },
+    {
+      "id": 13,
+      "content": "Neden Mahzen'e kilitlenmek zorundayım? Annelerim ve babalarım beni neden hep burada tutmaya çalışıyor?"
+    },
+    {
+      "id": 14,
+      "content": "Cezalı mıyım? Yoksa... artık onlar için işe yaramaz mıyım?"
+    },
+    {
+      "id": 15,
+      "content": "Hepsi de yanıtsız kalan sorular."
+    },
+    {
+      "id": 16,
+      "content": "Zihnimin derinliklerine saplanmış o şüphelerle, ne zaman biteceğini bilmediğim güne bir kez daha katlanıyorum—sonunun geleceğinden emin olsam bile."
+    },
+    {
+      "id": 17,
+      "model": "료슈",
+      "teller": "Yoshihide",
+      "title": "Örümcekler Evi",
+      "content": "B-ben... Artık hiç ses çıkarmayacağım! Korktuğumda bile!"
+    },
+    {
+      "id": 18,
+      "model": "료슈",
+      "teller": "Yoshihide",
+      "title": "Örümcekler Evi",
+      "content": "Sevdiğiniz her şeyi de ezberleyeceğim."
+    },
+    {
+      "id": 19,
+      "model": "료슈",
+      "teller": "Yoshihide",
+      "title": "Örümcekler Evi",
+      "content": "Kılıç kullanmayı da... öğreneceğim. Hem de çok çabuk öğreneceğim."
+    },
+    {
+      "id": 20,
+      "model": "료슈",
+      "teller": "Yoshihide",
+      "title": "Örümcekler Evi",
+      "content": "Acısa bile kaçmayacağım."
+    },
+    {
+      "id": 21,
+      "model": "료슈",
+      "teller": "Yoshihide",
+      "title": "Örümcekler Evi",
+      "content": "O yüzden lütfen... Lütfen çıkarın beni..."
+    },
+    {
+      "id": 22,
+      "model": "료슈",
+      "teller": "Yoshihide",
+      "title": "Örümcekler Evi",
+      "content": "Baba... Anne..."
+    },
+    {
+      "id": 23,
+      "content": "Tam da beni boğan karanlığın her tonuna karşı hissizleşmeye başlamışken,"
+    },
+    {
+      "id": 24,
+      "content": "ne kadar yumruklayıp tırmalasam da yerinden oynamayan kapı, katlanmak zorunda kaldığım her şeyi gülünç derecede anlamsız kılacak kadar kolayca açıldı."
+    },
+    {
+      "id": 25,
+      "model": "료슈",
+      "teller": "Yoshihide",
+      "title": "Örümcekler Evi",
+      "content": "B-Baba... Söz veriyorum... Bundan sonra..."
+    },
+    {
+      "id": 26,
+      "content": "Hiçbir beklentim yoktu."
+    },
+    {
+      "id": 27,
+      "content": "Güzel bir söz ya da endişeli bakışlar bulmayı ummuyordum. Bunlar ne de olsa bir Koridor'un bir ucuyla diğer ucu kadar uzak bir dünyaya aitti."
+    },
+    {
+      "id": 28,
+      "content": "Ama cevaplar istiyordum, hepsi bu."
+    },
+    {
+      "id": 29,
+      "content": "Mahzen'i neden mühürlediler? Yanlış bir şey mi yapmıştım? Daha iyi olmak için yapabileceğim bir şey var mı? Bunun gibi sorular."
+    },
+    {
+      "id": 30,
+      "content": "Ancak... bu kadarı bile fazla bir istek gibi görünüyordu..."
+    },
+    {
+      "id": 31,
+      "teller": "???",
+      "title": "Örümcekler Evi'nin Babalığı",
+      "content": "... Henüz bir Dolanıklığa girmemişsin."
+    },
+    {
+      "id": 32,
+      "teller": "???",
+      "title": "Örümcekler Evi'nin Babalığı",
+      "content": "2 gün sonra tekrar kontrol edelim."
+    },
+    {
+      "id": 33,
+      "content": "... Babalıklar, geride toz kadar kuru, kayıtsız bir iki yorumdan başka bir şey bırakmadan kendi Koridorlarına döndüler."
+    },
+    {
+      "id": 34,
+      "content": "Hiçbir amacı olmaksızın sürüp giden dayak döngüsü."
+    },
+    {
+      "id": 35,
+      "content": "Beni keyfi zevklerin çerçevesine zorla sığdırmaya çalışan, durmadan değişen hevesler."
+    },
+    {
+      "id": 36,
+      "content": "Gözlemci bir tefekkürün eşlik ettiği o coşkulu alkışlar."
+    },
+    {
+      "id": 37,
+      "content": "Sırf \"malzeme\" muamelesi görmekten doğan dayanılmaz ıstırap."
+    },
+    {
+      "id": 38,
+      "content": "Bu dört iplik birbirine dolanıp boynuma geçirilmiş bir ilmeği sıkılaştıran bir halata dönüşüyor."
+    },
+    {
+      "id": 39,
+      "content": "Her biri kendi yönünden durmaksızın çekiyor,"
+    },
+    {
+      "id": 40,
+      "content": "Her biri varlığını küstahça belli ediyor."
+    },
+    {
+      "id": 41,
+      "content": "İşte bu yüzden bensiz yaşamaya asla devam edemeyecekler."
+    },
+    {
+      "id": 42,
+      "content": "Onlar terk edilmiş posalar. Tutunabilecekleri başka hiçbir iplik yok."
+    },
+    {
+      "id": 43,
+      "content": "Öyleyse, ellerinde kalan tek teli de ben keseceğim."
+    },
+    {
+      "id": 44,
+      "content": "Ve kendimi koparıp ayıracaksam, bunu başka şeyleri kesip kopararak yapmalıyım."
+    },
+    {
+      "id": 45,
+      "content": "Kılıcımı pervasızca savuruyor, görüş alanıma giren her şeyi biçip geçiyorum."
+    },
+    {
+      "id": 46,
+      "content": "İşte cehennem manzarasını kendi gözleriyle görmeden resmetmeyi umamayacak kadar boş bir baba."
+    },
+    {
+      "id": 47,
+      "content": "Fırçasının ucunun çoktan kuruduğunu hiç fark etmeden, çorak ilham ve buz kesmiş yaratıcılık için yanıp tutuşan bir ahmak."
+    },
+    {
+      "id": 48,
+      "content": "Gözlerimi ne zaman açsam, neredeyse ölümün eşiğinden adımımı atmak üzere, öte dünyanın karşı kıyısında duruyorum."
+    },
+    {
+      "id": 49,
+      "content": "Benden parçalar koparan her yontmada, resim kâğıdını cehennemin korkunç manzarasıyla boyayan her fırça darbesinde boğazım yırtılırcasına kısılıyor ve kalp atışlarım göğsümü yarıp çıkacakmış gibi hızlanıyor."
+    },
+    {
+      "id": 50,
+      "content": "En acımasız ihtişamı sahnelemek için kurgulanmış bir mizansen."
+    },
+    {
+      "id": 51,
+      "content": "Acı dayanılmaz. Beni bundan öleceğime inandırıyor ama Babalık bedenimin sınırlarını çok iyi biliyor."
+    },
+    {
+      "id": 52,
+      "content": "Olduğum malzeme, son nefesim için soluk soluğa kalana, akıl almaz bir acıyla avazım çıktığı kadar bağırana dek yontulup şekillendiriliyor—yine de bayılacak kadar değil."
+    },
+    {
+      "id": 53,
+      "content": "Ve böylece..."
+    },
+    {
+      "id": 54,
+      "content": "Ve böylece, vücudumdaki morlukların sızlayıp zonkladığını her hissettiğimde, parçalanmış anılarımın izini sürüyorum."
+    },
+    {
+      "id": 55,
+      "content": "Bu acı <i>ne zamandan</i> kalma? Şimdiden mi? Geçmişten mi? Yoksa henüz gelmemiş gelecekteki bir günden mi? Eğer \"şimdiden\" geliyorsa, çoktan bitmiş olmalıydı, çünkü \"şimdi\" fazlasıyla kısadır. Sözcük dile değdiği anda çoktan geçip geçmişe dönüşmüştür."
+    },
+    {
+      "id": 56,
+      "content": "Ama bu acı, bu yara, bu iz... Asla geçmiyorlar. Görülebilecekleri yerde kalıyor, bir sonraki anda ise görülemeyecekleri yere kök salıyorlar. Acı her zaman hemen az önceki geçmişe ya da hemen az sonraki geleceğe ait olmayı amaçlar ve acı içinde bile \"şimdi\"yi yaşama deneyiminden mahrum bırakılırım..."
+    },
+    {
+      "id": 57,
+      "content": "Bedeni paramparça edilirken bile çiçeğinin yasını tutan bir kelebek gibi."
+    },
+    {
+      "id": 58,
+      "content": "Ne kadar ezilirse ezilsin uçup gitmeyi reddeden bir kelebek gibi."
+    },
+    {
+      "id": 59,
+      "content": "Kelebeğin kaldığını söylemek yanlış olur. Hatta uçmayı unuttuğunu söylemek de. Mesele sadece en başından beri uçmayı hiç öğrenememiş olmasıdır. Kozasından çıktığı andan itibaren kanatları örümcek ağına takılmıştır. Çırpınmak uçmak değildir. Yalnızca çırpınmış kanatlar, sadece adı kanat olan şeylerdir."
+    },
+    {
+      "id": 60,
+      "content": "Bu kelebek benden başkası değil, ama kendim de olamıyor, uçmayı da bilmiyor. \"Şimdi\" gibi geçip gidemiyor. Öylece kalıyor—burada, bu yerde."
+    },
+    {
+      "id": 61,
+      "content": "Babalık bunu herkesten iyi biliyor. Muhtemelen bu yüzden yumruklar bir an bile tereddüt edilmeden üzerime kalkıyor."
+    },
+    {
+      "id": 62,
+      "content": "Tatmin olana kadar dövülüyorum. Öfke nöbetiyle elinin altındaki her şey üzerime fırlatılıyor."
+    },
+    {
+      "id": 63,
+      "content": "Ağzından dökülen küfürler kalbime saplanan iğnelere dönüşüyor, ama Babalık asla kaçamayacağımı biliyor."
+    },
+    {
+      "id": 64,
+      "content": "Yine de gün be gün yumrukların hedefi olurken, Babalık'ın öfkesinin dinmesini umarken... o köpüren hiddetin nereden kaynaklandığından ya da bütün bu dayağa neden katlanmak zorunda olduğumdan hâlâ emin olamıyorum."
+    },
+    {
+      "id": 65,
+      "content": "Beni yara bere içinde bırakan her kör öfke nöbeti..."
+    },
+    {
+      "id": 66,
+      "content": "... ardında bir ders de bırakıyor."
+    },
+    {
+      "id": 67,
+      "content": "Öte dünyada yaşamanın, tek bir lambadan başka güvenecek hiçbir şeyi olmadan gecenin karanlığını atlatmaya çalışmaktan farksız olduğu dersini."
+    },
+    {
+      "id": 68,
+      "content": "Zamanın hangi teline basarsam basayım, hiçbirinde bu Koridor'dan ayrılmayı başaramadım. Bu yüzden yaşamak için bir sebep bulmaya çalıştım. Bir şekilde katlanılabilir kılacak en ufak bir bağlılık, beni hayata bağlayacak bir pranga. Geceyi çıkarmama yardım edecek o lamba."
+    },
+    {
+      "id": 69,
+      "content": "Bazen onu Ev'e \"eğitmen\" olarak gelenlerde arardım. Başka zamanlarda ise yerlere saçılmış en önemsiz şeylerde."
+    },
+    {
+      "id": 70,
+      "content": "Ama bulmayı başardığım ne varsa benden uzaklaştırılır, hatta kırılıp parçalanırdı; sırf içlerinden birinin istediği gibi olmadığı için. Bana acıyan şeyler de benim acıdığım şeyler de Babalıkların tek bir hevesiyle aynı şekilde mahvolup yok edilirdi."
+    },
+    {
+      "id": 71,
+      "content": "Yontulmuş—hayır, doğranmış... hayır. Dilimlenip koparılmış. Vahşi bir vecd içinde dilimlenip koparılmış ve buna rağmen, o zaman bile... koparılamamış. Bağlanmamış gevşek uçlara bakmanın bıraktığı o kaygılı, nahoş tat."
+    },
+    {
+      "id": 72,
+      "content": "Bir de en ufak bir rahatsızlığa bile katlanamayan ve her bir sıkıntıyı derhâl yok etmeden rahatlayamayan o olgunlaşmamış, korkak zihin var. Sırf böyle bir varoluş yüzünden etrafımdaki iplikler birbirine dolaşıp düğümleniyor."
+    },
+    {
+      "id": 73,
+      "content": "O anlarda, Babalık'ın terk ettiği boş odada kalır, yüzümden süzülen gözyaşlarını tutamazdım."
+    },
+    {
+      "id": 74,
+      "model": "료슈",
+      "teller": "Yoshihide",
+      "title": "Örümcekler Evi'nin Kılıcı",
+      "content": "......."
+    },
+    {
+      "id": 75,
+      "content": "Belki de yarının beni, bana ayrılmış tüm keder stokunu kapıp sonuna kadar harcamıştı,"
+    },
+    {
+      "id": 76,
+      "content": "çünkü bugün, pınarı kurumuş gibi tek damla gözyaşı akmıyor."
+    },
+    {
+      "id": 77,
+      "content": "Duyuyorum—ağır ağır sürüklenen paslı prangaların sesini."
+    },
+    {
+      "id": 78,
+      "content": "Ayak bileklerimin altından gelmiyor,"
+    },
+    {
+      "id": 79,
+      "content": "aksine, hafızamın en derin kuytularından hışırdıyor."
+    },
+    {
+      "id": 80,
+      "content": "Etrafımı saran—katman katman üzerime yığılan—her şey yalanlarla dolu. Istırapla boyanmış, daha fazla ıstıraba bulanmış şeyler hayatımın içinde kıvrılıp dolanıyor, artık çözülemeyecek kadar karmaşık bir hâlde düğümleniyor. Öyle sıkış tepişler ki boğulduğumu hissedebiliyorum."
+    },
+    {
+      "id": 81,
+      "content": "Çıkmak istiyorum. Çıkmam <i>gerekiyor</i>..."
+    },
+    {
+      "id": 82,
+      "content": "Ama çaresizlik tek başına kapıyı açmıyor."
+    },
+    {
+      "id": 83,
+      "content": "Tek bir çatlağı bile olmayan karanlık, akıl almaz boyutlara şişmiş bir sessizlik. Bu Mahzen tam olarak böyle ve ben onun küçücük alanına sığamayacak kadar büyüdüm. Dışarı adım atabilirdim ama o dar odada bana yer olmayacaktı. Yine de o dar odada, Örümcekler Evi'nde yaşadığım için bu küçücük, ışıksız Mahzen'e düştüm."
+    },
+    {
+      "id": 84,
+      "content": "Küçük dünyam. Sıkışık odam. Asla kaçamayacağım kuş kafesi. Belki de özlemini çektiğim bir yer. Beni hoş karşılamayan bir yer. Neden çıkmaya çalışıyorum ki? Kapı açılmayacak, değil mi?"
+    },
+    {
+      "id": 85,
+      "content": "Ve dışarı çıksam bile, beni karşılayacak kim olacak ki?"
+    },
+    {
+      "id": 86,
+      "content": "Bu sorunun ardından gelen korkuyu gömmek istercesine, ıstırapla boyanmış, daha fazla ıstıraba bulanmış art görüntüler hayatımın içinde kıvrılıp dolanıyor, artık çözülemeyecek kadar karmaşık bir hâlde düğümleniyor. Ve hepsi üzerime çöküyor."
+    },
+    {
+      "id": 87,
+      "content": "Öyle sıkış tepişler ki boğulduğumu hissedebiliyorum. Katman katman art görüntüler, hayatlar, benlikler, hepsi etrafımı sarıyor..."
+    },
+    {
+      "id": 88,
+      "content": "Kendimden doğuyorum. Çaresizce büyüyorum. Amansızca büyüyorum."
+    },
+    {
+      "id": 89,
+      "content": "<i>Bir Zamansal Dolanıklığa girdin, Yoshihide.</i>"
+    },
+    {
+      "id": 90,
+      "content": "Ancak o zaman karanlığın içine ince bir ışık teli sızıyor."
+    },
+    {
+      "id": 91,
+      "content": "Gözlerime batan iğneler onlar—karşılaşacağım başlangıç ve son, acıdan başka bir şey olmayan iplikler."
+    },
+    {
+      "id": 92,
+      "content": "Bazı şeyler yalnızca unutarak kaybedilemez. Yalnızca kaybedilerek unutulabilecek şeyler vardır."
+    },
+    {
+      "id": 93,
+      "content": "Etrafıma dolanmış her bir ipliği kesip koparmalıyım."
+    },
+    {
+      "id": 94,
+      "content": "Babalıkları biçip devirmeliyim..."
+    },
+    {
+      "id": 95,
+      "content": "... ki tek bir tel bile bir daha yüzeye çıkamasın, gökyüzüne bakamasın. Ki hiç kimse ve hiçbir şey adımı anamasın."
+    },
+    {
+      "id": 96,
+      "model": "료슈",
+      "teller": "Yoshihide",
+      "title": "Örümcekler Evi'nin Kılıcı",
+      "content": "……."
+    },
+    {
+      "id": 97,
+      "content": "Başım hafiflemiş gibi."
+    },
+    {
+      "id": 98,
+      "content": "Zamanın sayısız teline yerleşmiş o korkunç anıların her yerdeki varlığını artık hissetmiyorum,"
+    },
+    {
+      "id": 99,
+      "content": "sanki kılıcı—Arayashiki'yi—savurmak, beni aşağı çeken o bağlayıcı ipliği kesip koparmış gibi."
+    },
+    {
+      "id": 100,
+      "content": "Derin bir nefes alıp veriyorum. Parmaklarımı yumruk yapıp sıkıyor, sonra tekrar açıyorum. Bu küçük hareket bile neredeyse ferahlatıcı geliyor."
+    },
+    {
+      "id": 101,
+      "content": "Yoshihide. Yoshihide. Yoshihide."
+    },
+    {
+      "id": 102,
+      "content": "Babalıklar adımı haykırarak bağırıyor. Acı içinde kıvranırken bile sadece sessizce izleyen o kalpsiz kadınları ve erkekleri böylesine bir çaresizlikle çığlık attıran nedir?"
+    },
+    {
+      "id": 103,
+      "content": "O isimle sayısız kez çağrılmıştım ama bugün rahatsız edici bir yankı taşıyor."
+    },
+    {
+      "id": 104,
+      "content": "Böylece acının bitmesini bekliyorum."
+    },
+    {
+      "id": 105,
+      "content": "... Bitmesini mi? Hayır, bitmesini değil. Bunu söylerken bile inkâr edilemez bir uyumsuzluk var. Bitse bile ne işe yarayacak? Sonrasında ne yapacağım ki zaten?"
+    },
+    {
+      "id": 106,
+      "content": "Bitmiş bir acı, eşyasız boş bir odadır. Sondan sonra hiçbir şey yoktur, tıpkı bir Babalık'ın bana eskiden okuduğu resimli kitaplarda olduğu gibi. Şimdi sonla yüzleşip bir şeylerin değişmesini ummak için biraz fazla geç."
+    },
+    {
+      "id": 107,
+      "content": "Bu gerçeği göremediğim için ıstırap içinde çırpınıp durdum. Duvarları tırmalar, dolan gözyaşlarımı bastırır ve bazen de zihnim amaçsız bir dehşet içinde koşuştururken ifadesiz bir sessizlik içinde otururdum."
+    },
+    {
+      "id": 108,
+      "content": "Babalık bana bir keresinde bir hikâye okumuştu."
+    },
+    {
+      "id": 109,
+      "content": "Hikâye, kendine bir çift kanat ören, yükseklere süzülen ve gökyüzündeki göz kamaştırıcı ışıkla yüzleşen bir adam hakkındaydı. Ama hikâye orada bitmedi. Ateş kanatlarını yutarken çığlıklar atarak çalkantılı dalgalara çakıldığı anda bitti. Babalık'ın masalı, o rahatsız edici sonuna ulaşana dek inatla devam etti."
+    },
+    {
+      "id": 110,
+      "content": "Bir öncekinin bıraktığı o huzursuz edici tadı silmek umuduyla başka bir masal isterdim ama hepsi aynı şekilde biterdi:"
+    },
+    {
+      "id": 111,
+      "content": "Trajediyle. Kitap seçimlerim Babalık'ın bana verdikleriyle sınırlıydı, iradem ise Babalıkların yarattığı bu dar dünyaya hapsolmuştu. Her seçim anlamsız bir formaliteden ibaretti."
+    },
+    {
+      "id": 112,
+      "content": "Hangi yoldan yürürsem yürüyeyim, Örümcekler Evi'nde kalıyorum. Nereye gidersem gideyim, örümcek ağının tam kalbinde kalıyorum."
+    },
+    {
+      "id": 113,
+      "content": "Su çekmiş giysiler gibi üzerime çöken umutsuzluktan tek sığınağım uyku olsa da, orada bile o korkunç anlar davetsizce gelir, beni uyanık dünyaya prangalardı."
+    },
+    {
+      "id": 114,
+      "content": "Ama hayır, belki de uykumun bölündüğü falan yoktur; dün uyudum, o yüzden bugün uyanığım. Evet—hepsi bu."
+    },
+    {
+      "id": 115,
+      "content": "Bugünden sonra gelen yarın değil, dündür; uyku yakında iznimle ya da iznim olmadan beni alacaktır."
+    },
+    {
+      "id": 116,
+      "content": "Gözlerimi açıyorum; boyun eğmez bir kaçınılmazlık ve sönükleşen mavi ışıklar karşılıyor beni."
+    },
+    {
+      "id": 117,
+      "content": "Anlatılan her hikâye bitmek üzere tasarlanmıştır."
+    },
+    {
+      "id": 118,
+      "content": "Çünkü ne kadar bükülüp dolaşmış olursak olalım, hepimiz aynı, tek bir dünyaya baktık..."
+    },
+    {
+      "id": 119,
+      "content": "Zamanın hiçbir dolaşmış ipliği yalnız kalmasın diye..."
+    },
+    {
+      "id": 120,
+      "content": "Ben yalnız kalmayayım diye."
+    },
+    {
+      "id": 121,
+      "content": "Masalı sonuna kadar okumalı ve zaten çok iyi bildiğim o trajediye kendimi bırakmalıyım."
+    },
+    {
+      "id": 122,
+      "model": "료슈",
+      "teller": "Yoshihide",
+      "title": "Örümcekler Evi'nin Kılıcı",
+      "content": "Sizler bunu bilemezsiniz ama... hangi iplik teline bakarsam bakayım, her bir benliğim birbirine tutundu, asla bırakmayı reddetti."
+    },
+    {
+      "id": 123,
+      "model": "료슈",
+      "teller": "Yoshihide",
+      "title": "Örümcekler Evi'nin Kılıcı",
+      "content": "Beni bunca zamandır içine hapseden bu Örümcekler Evi'nin sonunu da başlangıcını da bu yüzden biliyorum."
+    },
+    {
+      "id": 124,
+      "content": "Yalnızca doğduğum için benim olan küçücük bir dünya. Var olduğum için. Birileri beni hatırladığı için."
+    },
+    {
+      "id": 125,
+      "content": "Buradaydılar, Babalıklar, parçası olduğum her sahnede, Örümcekler Evi'nde geçen her bir anda."
+    },
+    {
+      "id": 126,
+      "content": "Zamanımın tek bir günü ya da tek bir saati bile onların bir parçası olmadan geçmedi."
+    },
+    {
+      "id": 127,
+      "content": "Ve örümcekler anılarımın köşelerine bir ev ördü; Babalıklar, içinde yer aldıkları hayatımın her saatini kirletti."
+    },
+    {
+      "id": 128,
+      "content": "Ve elbette, o anıdan bile tiksindim ve kılıç tutan elimi durduracak hiçbir şey yoktu."
+    },
+    {
+      "id": 129,
+      "model": "료슈",
+      "teller": "Yoshihide",
+      "title": "Örümcekler Evi'nin Kılıcı",
+      "content": "Dünyamı besleyip sizin dünyanıza dönüştürdünüz—yapraklarının gün ışığını değil ölümü aradığı, acı ve kederle dolu bir dünyaya."
+    },
+    {
+      "id": 130,
+      "model": "료슈",
+      "teller": "Yoshihide",
+      "title": "Örümcekler Evi'nin Kılıcı",
+      "content": "Bu trajediye bir son verelim. Fazlasıyla uzun sürdü."
+    },
+    {
+      "id": 131,
+      "model": "료슈",
+      "teller": "Yoshihide",
+      "title": "Örümcekler Evi'nin Kılıcı",
+      "content": "Kesip koparalım."
+    },
+    {
+      "id": 132,
+      "content": "Çünkü her koparılıp atılışınızın ardından gelen o sessizliğin tadını çıkarıyorum."
+    },
+    {
+      "id": 133,
+      "content": "Beni pusuya düşüren anlarda bile Babalıkların sesleri zayıflıyor."
+    },
+    {
+      "id": 134,
+      "content": "Her şey dökülüp gidiyor, koparılıyor, boş bir beyazlığa yanıp kavruluyor, dünyadan katman katman soyuluyor,"
+    },
+    {
+      "id": 135,
+      "content": "geride yalnızca parçalanmış anılar arasında dalgalanan dağınık anlar bırakarak."
+    },
+    {
+      "id": 136,
+      "content": "Çığlıklar, debelenmeler... hepsi algının sınırlarının ötesinde kalan önemsiz anlara indirgeniyor."
+    },
+    {
+      "id": 137,
+      "content": "İplik kopuşu."
+    },
+    {
+      "id": 138,
+      "content": "Anıları koparmak, Babalıkları koparmak, kendimi koparmak."
+    },
+    {
+      "id": 139,
+      "content": "Bir insanı oluşturan her şey dilim dilim kesilip atılıyor; boşluğu doldurabilecek şeyler bile kendi içlerinde oyuklaşıyor."
+    },
+    {
+      "id": 140,
+      "content": "İsteyecek hiçbir şey olmadan."
+    },
+    {
+      "id": 141,
+      "content": "Geriye dönüp bakacak hiçbir şey olmadan."
+    },
+    {
+      "id": 142,
+      "content": "İşte tarifsiz bir görkem geliyor. İşte tarifsiz bir haz geliyor."
+    },
+    {
+      "id": 143,
+      "content": "İşte tarifsiz bir boşluk geliyor. İşte tarifsiz bir ıstırap geliyor."
+    },
+    {
+      "id": 144,
+      "content": "İşte o tarifsiz olan geliyor..."
+    },
+    {
+      "id": 145,
+      "content": "İşte yolun sonundan geliyorlar."
+    },
+    {
+      "id": 146
+    },
+    {
+      "id": 147
+    },
+    {
+      "id": 148
+    },
+    {
+      "id": 149,
+      "teller": "???",
+      "title": "Başparmak'ın Consigliere'i",
+      "content": "Ve böylece proje nihayet sona erdi. *iç çeker* Eh, bana öyle geliyor ki tam da saygıdeğer Capo dei Capi'nin öngördüğü şekilde tamamlanmış."
+    },
+    {
+      "id": 150,
+      "teller": "???",
+      "title": "Yüzük Parmağı'nın Maestro'su",
+      "content": "Muhteşem. Taşınabilen bir şey olsaydı, ana galerimde sergilemeyi çok isterdim."
+    },
+    {
+      "id": 151,
+      "teller": "???",
+      "title": "Serçe Parmak'ın Bir Yıldızı",
+      "content": "... Tiansha Yıldızı. Zaman sürekliliğindeki çeşit çeşit varoluşlar ve anlar alanını değil, evreni kuşatan bir manzarayı gören ve zamansal dolanıklığı mümkün kılan ışığı yayan yıldız..."
+    },
+    {
+      "id": 152,
+      "teller": "???",
+      "title": "Serçe Parmak'ın Bir Yıldızı",
+      "content": "Sanki o aynı yıldız tam önümde doğmuş gibi. Parıltısı bir incininki kadar kederli."
+    },
+    {
+      "id": 153,
+      "teller": "???",
+      "title": "Başparmak'ın Consigliere'i",
+      "content": "Sözü açılmışken, onu tamamlamayı başaranların ödüllerini konuşmanın vakti geldi sanırım."
+    },
+    {
+      "id": 154,
+      "teller": "???",
+      "title": "Başparmak'ın Consigliere'i",
+      "content": "Yani, Örümcekler Evi Projesi'nin tamamlanmasında <i>birileri</i> merkezi bir rol oynamış olmalı, değil mi? Ne yazık ki her kimse, kendi yarattığı şey tarafından yutulmuş gibi görünüyor."
+    },
+    {
+      "id": 155,
+      "teller": "???",
+      "title": "Orta Parmak'ın Büyük Ablası",
+      "content": "Eh, muhtemelen işe yaramaz bir çöpün tekidir."
+    },
+    {
+      "id": 156,
+      "teller": "???",
+      "title": "Orta Parmak'ın Büyük Ablası",
+      "content": "Burası sonuçta bir <i>çöplük</i>, öyle değil mi?"
+    },
+    {
+      "id": 157,
+      "teller": "???",
+      "title": "Orta Parmak'ın Büyük Ablası",
+      "content": "İçine çekilen her kimse, muhtemelen atılmayı hak eden pis bir herifin tekiydi."
+    },
+    {
+      "id": 158,
+      "teller": "???",
+      "title": "İşaret Parmağı'nın Habercisi",
+      "content": "... Buyruk, bu fenomenin yönetimini İşaret Parmağı'nın devralacağını emrediyor. 3 gün sonra yürürlüğe girecek."
+    },
+    {
+      "id": 159,
+      "teller": "???",
+      "title": "Orta Parmak'ın Büyük Ablası",
+      "content": "Ah, sizi İşaret Parmağı'nın yavşakları—"
+    },
+    {
+      "id": 160,
+      "teller": "???",
+      "title": "İşaret Parmağı'nın Habercisi",
+      "content": "Hııh...!"
+    },
+    {
+      "id": 161,
+      "teller": "???",
+      "title": "Başparmak'ın Consigliere'i",
+      "content": "Parmaklar'dan hiçbiri hiçbir koşulda ortak mülkümüzün tek başına sahipliğini alma niyeti beyan etmemelidir. Buyruğun İradesi, Habercilerinin hayatlarını ölüme gönderecek kadar az mı umursuyor? Amaçları her zamanki gibi muamma."
+    },
+    {
+      "id": 162,
+      "teller": "???",
+      "title": "Yüzük Parmağı'nın Maestro'su",
+      "content": "İşaret Parmağı'nın 3 gün dolmadan, mülkiyet hakkını Parmaklar arasında eşit olarak paylaşmalarını emreden bir Buyruk almayacağını kim söyleyebilir? Harekete geçmeden önce işlerin nasıl gelişeceğini bekleyip görelim."
+    },
+    {
+      "id": 163,
+      "teller": "???",
+      "title": "Orta Parmak'ın Büyük Ablası",
+      "content": "Haberciye gelince... Şunu \"çöplüğe\" fırlatalım. Çöplerin \"gömülmesi\" gereken yer orası, değil mi?"
+    },
+    {
+      "id": 164,
+      "teller": "???",
+      "title": "Serçe Parmak'ın Bir Yıldızı",
+      "content": "... Öyleyse yıldız, kısacık bir anlığına daha parıldayacak."
+    }
+  ]
+}

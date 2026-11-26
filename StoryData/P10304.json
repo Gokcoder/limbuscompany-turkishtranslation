@@ -1,0 +1,219 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "N Corp. Mittelhammer",
+      "content": "“Yine de seninle bir yemin edeceğim…”"
+    },
+    {
+      "id": 1,
+      "content": "Çocuk, kan lekeli zırhını giymeden öncesinden beri bir hayal besliyordu."
+    },
+    {
+      "id": 2,
+      "content": "Şehir'de yargıç diye bir şey olsaydı, bu çocuk kötülüğün üzerine yargı çekicini indiren kişi olmak—tıpkı bir yargıcın tokmağı gibi adalet dağıtmak isterdi."
+    },
+    {
+      "id": 3,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "N Corp. Mittelhammer",
+      "content": "“Kendilerini böylesi iğrenç uzuvlarla kirletenleri çivilemeyi göstererek…”"
+    },
+    {
+      "id": 4,
+      "content": "Çocuğun kendini okumaya verme konusunda da epey yatkınlığı vardı."
+    },
+    {
+      "id": 5,
+      "content": "Bu da zamanla, bir şeylere göz gezdirmediği zamanlarda sürekli mırıldanma alışkanlığına dönüştü…"
+    },
+    {
+      "id": 6,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "N Corp. Mittelhammer",
+      "content": "Aha. Demek kötülüğü çivilerle delmemizin sebebi, Kavrayan Kişi adaleti tesis edebilsin diye onları birer araç olarak kullanmakmış… Fuhee."
+    },
+    {
+      "id": 7,
+      "content": "Çocuk bunu haykırırken gözleri parladı. Işık biraz bulanık olsa da yine de görülebilecek bir kıvılcım vardı."
+    },
+    {
+      "id": 8,
+      "teller": "Sert Engizisyoncu",
+      "title": "N Corp. Großhammer",
+      "content": "Mola bitti. Tüm Mittelhämmer ve Kleinhämmer, sıraya geçin."
+    },
+    {
+      "id": 9,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "N Corp. Mittelhammer",
+      "content": "Verimli bir istirahat daha oldu… Dinlenirken Kavrayan Kişi'nin sözlerini özümseyebilmek—bundan daha iyi bir muamele dileyemezdim."
+    },
+    {
+      "id": 10,
+      "content": "Çocuk, kendisinden büyük bir çekice yaslanarak tazelenmiş bir ifadeyle ayağa kalktı."
+    },
+    {
+      "id": 11,
+      "teller": "Sert Engizisyoncu",
+      "title": "N Corp. Großhammer",
+      "content": "Üçüncü Çekiç, iki blok ileri marş. Sokakları temizleyin."
+    },
+    {
+      "id": 12,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "N Corp. Mittelhammer",
+      "content": "Beklentilerinizi karşılayacağım! Adalet yerini bulacaktır!"
+    },
+    {
+      "id": 13,
+      "content": "Daha deneyimli Çekiçler bile bitmek bilmeyen “arındırma” seferlerinden yorgun düşmeye başlamıştı ama bu çocuk hiç yorgun görünmüyordu."
+    },
+    {
+      "id": 14,
+      "content": "Aksine, enerjiyle dolup taşıyordu; emir verilir verilmez şaşırtıcı bir hızla ileri atıldı."
+    },
+    {
+      "id": 15,
+      "teller": "Sert Engizisyoncu",
+      "title": "N Corp. Großhammer",
+      "content": "…O mu? Konserve erzaklardan bir kez bile yememiş olan o meşhur Çekiç?"
+    },
+    {
+      "id": 16,
+      "teller": "Ağırbaşlı Engizisyoncu",
+      "title": "N Corp. Großhammer",
+      "content": "Ve dahası ne biliyor musun? Kleinhammer olduğundan beri tek bir “disiplin” seansına bile tabi tutulmamış."
+    },
+    {
+      "id": 17,
+      "teller": "Sert Engizisyoncu",
+      "title": "N Corp. Großhammer",
+      "content": "…Bu gerçekten şaşırtıcı."
+    },
+    {
+      "id": 18,
+      "content": "Çocuğun toz bulutları içinde uzaklara doğru dört nala koşmasını izleyen iki Çekiç sohbete koyuldu."
+    },
+    {
+      "id": 19,
+      "teller": "Sert Engizisyoncu",
+      "title": "N Corp. Großhammer",
+      "content": "Sadakat ne kadar erdemli bir şey olsa da… kesinlikle tuhaf biri."
+    },
+    {
+      "id": 20,
+      "teller": "Ağırbaşlı Engizisyoncu",
+      "title": "N Corp. Großhammer",
+      "content": "Sorma. Molalarda çizmelerini neden çıkarmadığını biliyor musun peki?"
+    },
+    {
+      "id": 21,
+      "teller": "Sert Engizisyoncu",
+      "title": "N Corp. Großhammer",
+      "content": "Söylentilerin doğru olduğunu mu ima ediyorsun? …Altına bir çift koşu ayakkabısı giydiğini, bu yüzden çıkarmanın zahmetli olduğunu…"
+    },
+    {
+      "id": 22,
+      "teller": "Ağırbaşlı Engizisyoncu",
+      "title": "N Corp. Großhammer",
+      "content": "Onların birlikte adaleti getireceği yoldaşları olduğunu söylüyor. Neyse, Kavrayan Kişi böyle bir davranışı cezalandırmamı emretmediği için kendi haline bıraktım."
+    },
+    {
+      "id": 23,
+      "content": "Bundan sonra söyleyecek pek fazla sözleri kalmadı."
+    },
+    {
+      "id": 24,
+      "content": "Hiçbir disiplin seansı ya da konserve deneyimi olmadan öğretiye bu kadar kendini kaptıran başka bir acemi daha önce görmemişlerdi. Bu durum onları rahatsız etmiş olmalı."
+    },
+    {
+      "id": 25,
+      "content": "Belki de onları soğutmak için gereken şeyin bu olması bir şanstır."
+    },
+    {
+      "id": 26,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "N Corp. Mittelhammer",
+      "content": "Muahahahah! Hahaha!!"
+    },
+    {
+      "id": 27,
+      "content": "Çocuğun karşısındaki zavallıların tek bir izlenim bile dile getirmeye fırsatları olmadı."
+    },
+    {
+      "id": 28,
+      "teller": "Tutsak Protez",
+      "title": "???",
+      "content": "Y—Yardım et."
+    },
+    {
+      "id": 29,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "N Corp. Mittelhammer",
+      "content": "Bakın hele, kalpsiz bir teneke kap konuşuyor! Ahaha!"
+    },
+    {
+      "id": 30,
+      "content": "Yırtılan etin sesi yükseldi ve devasa, küt bir silah havayı yardı."
+    },
+    {
+      "id": 31,
+      "teller": "Dehşete Kapılmış Protez",
+      "title": "???",
+      "content": "B—Ben yapabilirim. Bunu çıkarabilirim. B—Ben."
+    },
+    {
+      "id": 32,
+      "content": "Şimdi yarıklar, kesikler, yırtılmalar ve morluklar."
+    },
+    {
+      "id": 33,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "N Corp. Mittelhammer",
+      "content": "Hayır, bir kötünün sözlerine güvenilemez!"
+    },
+    {
+      "id": 34,
+      "teller": "Dehşete Kapılmış Protez",
+      "title": "???",
+      "content": "Ben…? Neden, kötü—"
+    },
+    {
+      "id": 35,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "N Corp. Mittelhammer",
+      "content": "Juicio!"
+    },
+    {
+      "id": 36,
+      "content": "Sanki her türlü yara ve gürültü o alanda toplanmıştı."
+    },
+    {
+      "id": 37,
+      "content": "“Kargaşa” bu manzara için yerinde bir tanım olsa gerek."
+    },
+    {
+      "id": 38,
+      "content": "Bazıları en korkutucu insanların, her zaman haklı olduklarına inananlar olduğunu söyler…"
+    },
+    {
+      "id": 39,
+      "content": "Hımm, bunda bir gerçeklik payı olmalı."
+    },
+    {
+      "id": 40,
+      "content": "Belki de çocuk sadece inanmak istediği şeye inanmak istemişti."
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "content": "Vergilius'un dediğine göre..."
+    },
+    {
+      "id": 1,
+      "content": "Tekne atölyesindekiler, eskiden Fixer Ofislerinin bulunduğu V Corp'un Arka Sokakları'na geri dönmek için para biriktiriyorlarmış."
+    },
+    {
+      "id": 2,
+      "content": "Bir WARP treni arızası yaşadıktan sonra, görünüşe göre arabayla gitmeyi tercih etmişler."
+    },
+    {
+      "id": 3,
+      "content": "...Onlara pek çok Identity'den öğrendiğim gerçeği söylemeyi düşündüm ama cehalet mutluluktur diyerek mecazi ağzımı kapalı tuttum."
+    },
+    {
+      "id": 4,
+      "content": "...Belki de söylediklerimin yine kötü sonuçlar doğuracağından korktum."
+    },
+    {
+      "id": 5,
+      "content": "Tıpkı Ishmael ile aramızın bozulması gibi."
+    },
+    {
+      "id": 6,
+      "place": "Molar Tekne Atölyesi Girişi",
+      "model": "미카",
+      "teller": "Mika",
+      "title": "Molar Tekne Atölyesi",
+      "content": "Hadi ama... Çalışsana..."
+    },
+    {
+      "id": 7,
+      "model": "올가",
+      "teller": "Olga",
+      "title": "Molar Tekne Atölyesi",
+      "content": "Ohh, işte şimdi oldu!"
+    },
+    {
+      "id": 8,
+      "model": "미카",
+      "teller": "Mika",
+      "title": "Molar Tekne Atölyesi",
+      "content": "Oh be... Görünüşe göre işimiz bitti."
+    },
+    {
+      "id": 9,
+      "model": "레인",
+      "teller": "Rain",
+      "title": "Molar Tekne Atölyesi",
+      "content": "Ve... şanslısınız, sular yükseldi. Artık yola çıkabilirsiniz."
+    },
+    {
+      "id": 10,
+      "model": "미카",
+      "teller": "Mika",
+      "title": "Molar Tekne Atölyesi",
+      "content": "Şimdi... Tekne moduna geç!"
+    },
+    {
+      "id": 11,
+      "model": "돈키호테",
+      "content": "Oooh?! Demek bu şekilde dönüşüyor!"
+    },
+    {
+      "id": 12,
+      "model": "미카",
+      "teller": "Mika",
+      "title": "Molar Tekne Atölyesi",
+      "content": "Söylemeliyim ki bu aracı kim tasarladıysa büyük hayranlık duydum. Hikâyelerini duymuştum ama hareket hâlindeyken bizzat görmek..."
+    },
+    {
+      "id": 13,
+      "model": "미카",
+      "teller": "Mika",
+      "title": "Molar Tekne Atölyesi",
+      "content": "Uğraşsanız, çekirdeği sağlam olduğu sürece kesinlikle başka biçimlere de girebilir."
+    },
+    {
+      "id": 14,
+      "model": "미카",
+      "teller": "Mika",
+      "title": "Molar Tekne Atölyesi",
+      "content": "Böyle bir çekirdek nasıl gerçek olabilir? Sadece... şaşkınım, daha iyi bir ifade bulamıyorum."
+    },
+    {
+      "id": 15,
+      "model": "파우스트",
+      "content": "Elbette, Faust harikadır."
+    },
+    {
+      "id": 16,
+      "model": "레인",
+      "teller": "Rain",
+      "title": "Molar Tekne Atölyesi",
+      "content": "Pekâlâ, şimdi... Aracınıza binin. Suya girdikten sonra modu tekrar değiştirebilirsiniz."
+    },
+    {
+      "id": 17,
+      "place": "Büyük Göl",
+      "content": "Artık tekne şeklini almış olan Mephistopheles'in güvertesinde, giderek yükselen sulara doğru ilerledik."
+    },
+    {
+      "id": 18,
+      "content": "Ishmael ile ilişkim hâlâ pamuk ipliğine bağlıydı ve bu konuda ne yapacağımı hâlâ bilmiyordum..."
+    },
+    {
+      "id": 19,
+      "content": "Ama Sinners'tan bazıları da Ishmael'e destek olmaya çalıştığı için, bu arada bir çözüm bulmaya çalışmamın en iyisi olacağına karar verdim."
+    },
+    {
+      "id": 20,
+      "content": "Belki Büyük Göl'ün kıyılarından uzaklaştıkça daha fazla şey öğrenirim."
+    },
+    {
+      "id": 21,
+      "place": "Molar Tekne Atölyesi Koyu",
+      "model": "레인",
+      "teller": "Rain",
+      "title": "Molar Tekne Atölyesi",
+      "content": "Hım. Gayet güzel yol alıyor."
+    },
+    {
+      "id": 22,
+      "model": "올가",
+      "teller": "Olga",
+      "title": "Molar Tekne Atölyesi",
+      "content": "Bu, artık paramızı alıp dışarıda yemek yiyebileceğimiz anlamına mı geliyor?"
+    },
+    {
+      "id": 23,
+      "model": "레인",
+      "teller": "Rain",
+      "title": "Molar Tekne Atölyesi",
+      "content": "Aslında paramızı bir dakika önce aldık. Sözleşmenin bize düşen kısmını yerine getirir getirmez Devyat Birliği'nden bir teslimat Fixer'ı gelip kalan tutarı ödedi."
+    },
+    {
+      "id": 24,
+      "model": "올가",
+      "teller": "Olga",
+      "title": "Molar Tekne Atölyesi",
+      "content": "Oho~ Müşterimiz bayağı büyük bir balıkmış, ha?"
+    },
+    {
+      "id": 25,
+      "model": "올가",
+      "teller": "Olga",
+      "title": "Molar Tekne Atölyesi",
+      "content": "Vay canına, işte buna av derim! Çöp yengeçlere biraz ara verip domuz etine parayı kıymaya ne dersiniz? Domuz göbeği barbekü!"
+    },
+    {
+      "id": 26,
+      "model": "레인",
+      "teller": "Rain",
+      "title": "Molar Tekne Atölyesi",
+      "content": "Kulağa hoş geliyor, Abla."
+    },
+    {
+      "id": 27,
+      "model": "올가",
+      "teller": "Olga",
+      "title": "Molar Tekne Atölyesi",
+      "content": "Hahaha! ...Bu arada, Mika?"
+    },
+    {
+      "id": 28,
+      "model": "미카",
+      "teller": "Mika",
+      "title": "Molar Tekne Atölyesi",
+      "content": "Efendim?"
+    },
+    {
+      "id": 29,
+      "model": "올가",
+      "teller": "Olga",
+      "title": "Molar Tekne Atölyesi",
+      "content": "Modifikasyonlara ne zaman denizaltı modu ekledik?"
+    },
+    {
+      "id": 30,
+      "model": "미카",
+      "teller": "Mika",
+      "title": "Molar Tekne Atölyesi",
+      "content": "Biz... eklemedik?"
+    },
+    {
+      "id": 31,
+      "model": "레인",
+      "teller": "Rain",
+      "title": "Molar Tekne Atölyesi",
+      "content": "Gemi yan yatıyor gibi görünüyor..."
+    },
+    {
+      "id": 32,
+      "model": "히스클리프",
+      "content": "Hey! Suyu boşaltın, çabuk!"
+    },
+    {
+      "id": 33,
+      "model": "싱클레어",
+      "content": "Kovalar! Kovalar nerede?!"
+    },
+    {
+      "id": 34,
+      "model": "이상",
+      "content": "Bir delik buldum! Bu olsa olsa..."
+    },
+    {
+      "id": 35,
+      "model": "료슈",
+      "content": "T. F."
+    },
+    {
+      "id": 36,
+      "model": "카론",
+      "content": "Yola çıktık, gluk gluk."
+    },
+    {
+      "id": 37,
+      "model": "이스마엘",
+      "content": "Of..."
+    },
+    {
+      "id": 38,
+      "model": "레인",
+      "teller": "Rain",
+      "title": "Molar Tekne Atölyesi",
+      "content": "...Can kurtaran sandalını getiriyorum."
+    },
+    {
+      "id": 39,
+      "model": "미카",
+      "teller": "Mika",
+      "title": "Molar Tekne Atölyesi",
+      "content": "Sanırım ceza ücretlerini ödemeye de hazırlansak iyi olacak..."
+    },
+    {
+      "id": 40,
+      "model": "올가",
+      "teller": "Olga",
+      "title": "Molar Tekne Atölyesi",
+      "content": "Haha... Hapı yuttuk."
+    },
+    {
+      "id": 41
+    },
+    {
+      "id": 42
+    },
+    {
+      "id": 43,
+      "content": "...Otobüsü boşaltmak için verdiğimiz telaşlı çabalar ve Charon'un usta kürek çekişi sayesinde..."
+    },
+    {
+      "id": 44,
+      "content": "Tekne atölyesine geri dönüp otobüsü tamir ettirmeyi başardık..."
+    },
+    {
+      "id": 45,
+      "content": "Böylece Büyük Göl'deki yolculuğumuz bir şekilde ciddiyetle başlamış oldu..."
+    }
+  ]
+}

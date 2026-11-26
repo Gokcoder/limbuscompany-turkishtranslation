@@ -1,0 +1,509 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Butter Sokağı, 14. Bölge",
+      "model": "에즈라먼지",
+      "content": "... Aynen. Tamamdır. Anlaşıldı, Takım Lideri."
+    },
+    {
+      "id": 1,
+      "model": "에즈라먼지",
+      "content": "*iç çeker* İlk rapor da tamamlandı. İyi iş çıkardınız millet."
+    },
+    {
+      "id": 2,
+      "content": "Telsizini yerine koyan Ezra, rahatlamış bir sesle bizi tebrik etti."
+    },
+    {
+      "id": 3,
+      "model": "이상",
+      "content": "Distortion görev sırasında öldü... Bu bir soruna yol açmaz mı?"
+    },
+    {
+      "id": 4,
+      "model": "에즈라먼지",
+      "content": "Şey... Evet, o biraz kötü oldu ama sizin elinizden gelecek bir şey yoktu ki. Distortion'ın kendi Dönüm Noktası'nı öldüreceği kimin aklına gelirdi?"
+    },
+    {
+      "id": 5,
+      "model": "에즈라먼지",
+      "content": "Bunu önceden bilseydik muhtemelen durdurmak için bir şeyler hazırlardık ama... *iç çeker*"
+    },
+    {
+      "id": 6,
+      "model": "에즈라먼지",
+      "content": "Neyse, orasını artık LCD ile Takım Lideri araştırır. Her şeye rağmen N Corp.'tan gelen o Distortion'ı ortadan kaldırmayı başardığımız ve müşterimizi de memnun ettiğimiz için bu görev yine de başarılı sayılır."
+    },
+    {
+      "id": 7,
+      "model": "에즈라먼지",
+      "content": "Ayrıca..."
+    },
+    {
+      "id": 8,
+      "content": "Ezra, az öncesine kıyasla çok daha az endişeli bir halde, umursamazca omuz silkerek Aeng-du ve Kim'e baktı."
+    },
+    {
+      "id": 9,
+      "model": "에즈라먼지",
+      "content": "... bize haber vermeden neden kendi başına ortadan kaybolup durduğunu da sonunda öğrenmiş oldum. Artık bunun için bir sebebin kalmamış gibi durduğuna sevindim, o yüzden her şey yolunda."
+    },
+    {
+      "id": 10,
+      "model": "에즈라먼지",
+      "content": "Hey, bana sorarsanız bu görevin asıl \"zaferi\" bu."
+    },
+    {
+      "id": 11,
+      "model": "에즈라먼지",
+      "content": "Oh be! Özetle, başardık! İşi hallettik, bitti gitti! Vallahi yemin ederim, Takım Lideri olmadan bir daha <i>asla</i> böyle bir şeye kalkışmayacağım. Cidden, birkaç kez aklımı kaçırmaya <i>ramak</i> kaldı."
+    },
+    {
+      "id": 12,
+      "content": "Görünüşe göre LCD'deki astlarına göz kulak olma sorumluluğu, görev boyunca onu stresli ve gergin tutmuştu."
+    },
+    {
+      "id": 13,
+      "content": "Fark etmemiştim ama kaşları nihayet gevşemiş, daha aşina olduğum o neşeli Ezra geri dönmüştü."
+    },
+    {
+      "id": 14,
+      "model": "뉴앵두",
+      "content": "... Bu yüzden tembelliğinize daha fazla göz yummayacağım; bundan böyle bizden beklendiği gibi görevlere ve işlere bizimle birlikte katılacaksınız. Anlaşıldı mı, Usta?"
+    },
+    {
+      "id": 15,
+      "model": "뉴김삿갓",
+      "content": "Aeng-du... Yenimi çekiştirmeyi bırakır mısın...? Ah, şu an yere uzanıp bayılmak için neler vermezdim..."
+    },
+    {
+      "id": 16,
+      "content": "Kim'in sesindeki o ham duygu da aynı şekilde silinmişti ve Aeng-du'nun sesi artık derinliklerdeki kadar dikenli olmadığından, ikisinin de tanıdığım o daha rahat hallerine döndüğünü hissediyordum."
+    },
+    {
+      "id": 17,
+      "content": "Şey, Kim için pek \"daha rahat\" diyemem gerçi... Çünkü en azından benim gördüğüm kadarıyla o hep böyleydi. Her neyse..."
+    },
+    {
+      "id": 18,
+      "model": "뉴앵두",
+      "content": "Pekâlâ. Bıraktım."
+    },
+    {
+      "id": 19,
+      "model": "뉴김삿갓",
+      "content": "Oh... Beni epey iyi—yani sert sarstın. Kendimi pek iyi hissetmiyorum..."
+    },
+    {
+      "id": 20,
+      "model": "뉴김삿갓",
+      "content": "Sahi Aeng-du, korkarım kolunu güçlendirirken biraz aşırıya kaçmış olabilirler—"
+    },
+    {
+      "id": 21,
+      "model": "뉴앵두",
+      "content": "Yenini bıraktığıma göre şunu tekrarlamama izin ver..."
+    },
+    {
+      "id": 22,
+      "model": "뉴김삿갓",
+      "content": "D-dur..."
+    },
+    {
+      "id": 23,
+      "content": "... Onları didişirken izledikçe benim de yüreğim huzur buluyor."
+    },
+    {
+      "id": 24,
+      "model": "단테",
+      "content": "<Herkes iyi mi?>"
+    },
+    {
+      "id": 25,
+      "model": "오티스",
+      "content": "Evet, İcra Yöneticisi. Birliklerimiz yalnızca saati geri sarma zahmetine girmenizi gerektirmeyecek hafif yaralar aldı."
+    },
+    {
+      "id": 26,
+      "model": "히스클리프",
+      "content": "Şey, bir dakika bekle dostum. Benim omzum çıktı."
+    },
+    {
+      "id": 27,
+      "model": "오티스",
+      "content": "Senin için onu hemen yerine oturtabilirim. İzin ver, sahada buna benzer yaralanmalarla ilgilenmişliğim var—"
+    },
+    {
+      "id": 28,
+      "model": "히스클리프",
+      "content": "He, geçen sefer bunu yapmana izin verdiğimde ne olduğunu hatırla bakalım! Lanet kolumu ters yöne çevirip omzumdaki kemikleri un ufak etmiştin!!!"
+    },
+    {
+      "id": 29,
+      "model": "단테",
+      "content": "<... Dert etme, onu geri sarabilirim.>"
+    },
+    {
+      "id": 30,
+      "content": "Artık Sinner'ların yaralarını geri sarmanın acısına çoktan alışmıştım. Çıkık bir omuz büyük bir sorun olmamalı."
+    },
+    {
+      "id": 31,
+      "model": "돈키호테",
+      "content": "Şey, sana bir sualim olacak; izninle bir hususu aydınlatmak isterim."
+    },
+    {
+      "id": 32,
+      "model": "단테",
+      "content": "<Evet?>"
+    },
+    {
+      "id": 33,
+      "model": "돈키호테",
+      "content": "N Corp.'un... şey, Pin... frame Ekibi'yle çarpışırken düşmanların fotoğraflarımızı çektiğini hatırlar mısın?"
+    },
+    {
+      "id": 34,
+      "model": "이스마엘",
+      "content": "Hı-hı, ee...?"
+    },
+    {
+      "id": 35,
+      "model": "돈키호테",
+      "content": "Onlar bir Tabu'yu ihlal eden kişiyi tespit edip yakalamak üzere gönderilenler değil midir, hakikaten?"
+    },
+    {
+      "id": 36,
+      "model": "돈키호테",
+      "content": "Yollarının üzerinde durduğumuz için kavgaya tutuşmamızda şaşılacak bir yan yok. Lakin şunu ziyadesiyle şaşırtıcı buluyorum: Neden bizim o kadar çok fotoğrafımızı çektiler?"
+    },
+    {
+      "id": 37,
+      "model": "이스마엘",
+      "content": "Hmm, belki konumlarını bildirmek için fotoğraf çekiyorlardı?"
+    },
+    {
+      "id": 38,
+      "model": "이스마엘",
+      "content": "N Corp.'ta görüntü kaydı almak Tabu'dur, yani buraya güvenlik kamerası kuramazlar. Bir vakayı veya kişiyi takip ederken tutarlı bir kayıt tutmalarının tek yolu fotoğraf çekmektir."
+    },
+    {
+      "id": 39,
+      "model": "돈키호테",
+      "content": "Hmm hmm hmm~ Sözlerin mantıklı lakin... Hımm... Pek muammalı, pek muammalı doğrusu..."
+    },
+    {
+      "id": 40,
+      "model": "돈키호테",
+      "content": "Zira belli bir noktadan sonra bizi yenilenmiş bir takıntıyla fotoğraflamaya başladıklarını berrak bir şekilde hatırlıyorum."
+    },
+    {
+      "id": 41,
+      "model": "단테",
+      "content": "<... A! Hey, bu tam Meursault'ya sorulacak bir soruya benziyor!>"
+    },
+    {
+      "id": 42,
+      "content": "Bu görevde Meursault'nun sağladığı bilgilere ne kadar sık bel bağlamak zorunda kaldığım düşünülürse, ondan ihtiyacım olan cevapları çekip almak için sorularımı doğru şekilde nasıl kuracağım konusunda yeterince pratik yapmışım gibi hissediyorum."
+    },
+    {
+      "id": 43,
+      "content": "Meseleler hakkındaki kendi yargılarını bize söyletemiyordum ama gördüklerine dair neredeyse fotografik bir hafızaya sahip gibi göründüğünden..."
+    },
+    {
+      "id": 44,
+      "model": "단테",
+      "content": "<Meursault, N Corp. çalışanlarının bizim kaç tane fotoğrafımızı çektiğini hatırlıyor musun?>"
+    },
+    {
+      "id": 45,
+      "model": "뫼르소",
+      "content": "Hatırlıyorum. 56 kez."
+    },
+    {
+      "id": 46,
+      "model": "이스마엘",
+      "content": "Bu <i>bayağı</i> fazla fotoğraf. Bizi çektikleri sayıyı gerçekten <i>tamı tamına</i> hatırlıyor musun?"
+    },
+    {
+      "id": 47,
+      "model": "뫼르소",
+      "content": "Hatırlıyorum."
+    },
+    {
+      "id": 48,
+      "model": "로쟈",
+      "content": "Hafızasını iş başında görmek her seferinde çok havalı... Peki, en çok hangimizin fotoğrafının çekildiğini görme şansın oldu mu?"
+    },
+    {
+      "id": 49,
+      "model": "뫼르소",
+      "content": "Oldu."
+    },
+    {
+      "id": 50,
+      "model": "로쟈",
+      "content": "Ooh! Kimmiş, kimmiş?! Fuhu... Ben miyim? İtiraf etmeliyim ki benden harika bir model olur."
+    },
+    {
+      "id": 51,
+      "model": "뫼르소",
+      "content": "Hayır, sen değildin."
+    },
+    {
+      "id": 52,
+      "model": "뫼르소",
+      "content": "Bendim."
+    },
+    {
+      "id": 53,
+      "model": "단테",
+      "content": "<... Ha?>"
+    },
+    {
+      "id": 54,
+      "model": "단테",
+      "content": "<Ama neden?>"
+    },
+    {
+      "id": 55,
+      "model": "뫼르소",
+      "content": "......."
+    },
+    {
+      "id": 56,
+      "model": "단테",
+      "content": "<Y-yani, şey... \"Senin olmasının istatistiksel olarak en olası sebebi nedir?\">"
+    },
+    {
+      "id": 57,
+      "content": "Tam o anda, bize doğru yaklaşan botların altındaki çakıl taşlarının giderek yükselen çıtırtısını duydum."
+    },
+    {
+      "id": 58,
+      "model": "에즈라먼지",
+      "content": "N-ne oluyor be?!"
+    },
+    {
+      "id": 59,
+      "model": "뉴앵두",
+      "content": "N Corp...."
+    },
+    {
+      "id": 60,
+      "model": "에즈라먼지",
+      "content": "Ah, kahretsin. Birkaç adamınızı patakladık diye mi buradasınız?! B-bakın, Distortion yüzünden mecbur kaldık! Anlıyor musunuz...?"
+    },
+    {
+      "id": 61,
+      "model": "파우스트",
+      "content": "Söylediği gibidir. Bu çatışma, Distortion fenomeniyle mücadele etmenin talihsiz bir sonucuydu."
+    },
+    {
+      "id": 62,
+      "model": "파우스트",
+      "content": "Limbus Company, bu tür öngörülemeyen olaylar için bir müşteri hasar tazminat programı sunmaktadır. Bizimle çatışmaya girmek yerine, lütfen öncelikli olarak merkezimizdeki Acil Durum Müdahale Ekibi ile iletişime geçmeyi..."
+    },
+    {
+      "id": 63,
+      "model": "N사해결사1",
+      "content": "Evet, çatışmayı çevreleyen koşulları tamamen anlıyoruz ve tavsiye ettiğiniz üzere hasar tazminatı için ivedilikle talepte bulunmayı planlıyoruz."
+    },
+    {
+      "id": 64,
+      "model": "N사해결사1",
+      "content": "Ancak buraya başka bir mesele için geldik, bu yüzden konuşmamıza izin verme nezaketini gösterirseniz..."
+    },
+    {
+      "id": 65,
+      "model": "단테",
+      "content": "<Başka bir mesele mi...?>"
+    },
+    {
+      "id": 66,
+      "model": "뫼르소",
+      "content": "Beni tutuklamak için buradalar, Yönetici."
+    },
+    {
+      "id": 67,
+      "model": "단테",
+      "content": "<Bir dakika, Meursault. Önce onları bir dinleye—>"
+    },
+    {
+      "id": 68,
+      "model": "단테",
+      "content": "<Bekle, ne?>"
+    },
+    {
+      "id": 69,
+      "content": "Meursault direnmedi. Yanımızdan geçip N Corp. çalışanlarının grubuna katıldı."
+    },
+    {
+      "id": 70,
+      "model": "N사해결사1",
+      "content": "Eskiden Çivileyen unvanını taşıyan ve Grand Magasin Sisyphe merkezindeki Bakım ve Yönetim Ekibi'nin eski bir üyesi olan Meursault olduğunuzu onaylayın."
+    },
+    {
+      "id": 71,
+      "model": "뫼르소",
+      "content": "Onaylandı."
+    },
+    {
+      "id": 72,
+      "model": "N사해결사1",
+      "content": "\"Devler\"in hükmü uyarınca, uymama durumunda hapis cezası öngörülmek üzere N Corp.'tan ihraç edildiniz. Tahliye Yönetmeliği'nin 12. Maddesi gereğince, N Corp.'un Bölgesi'nde 6 saatten fazla kalmanız halinde derhal tutuklanabileceğiniz de tarafınıza bildirilmişti."
+    },
+    {
+      "id": 73,
+      "model": "N사해결사1",
+      "content": "Yukarıda bahsi geçen olaya ilişkin hafızanızın silinmediğini ve olayı eksiksiz olarak hatırlayacak akli melekelerinizin yerinde olduğunu onaylayın."
+    },
+    {
+      "id": 74,
+      "model": "뫼르소",
+      "content": "Onaylandı."
+    },
+    {
+      "id": 75,
+      "model": "N사해결사1",
+      "content": "Pekâlâ. O halde yönetmelik gereğince, şu anda tutuklanacağınızı ve nakledileceğinizi tarafınıza bildiririm. Ellerinizi arkanızda birleştirin ve lütfen direnç göstermeyin. Direnç göstermenin ek cezalara yol açabileceğini bildirmekle yükümlüyüm."
+    },
+    {
+      "id": 76,
+      "model": "뫼르소",
+      "content": "Hım."
+    },
+    {
+      "id": 77,
+      "model": "단테",
+      "content": "<B-bekle...! Durun!>"
+    },
+    {
+      "id": 78,
+      "content": "Ne halt dönüyor burada?!"
+    },
+    {
+      "id": 79,
+      "content": "Durun, bunların hepsini boş verin!"
+    },
+    {
+      "id": 80,
+      "model": "단테",
+      "content": "<Bunun olacağını biliyor muydun, Meursault?!>"
+    },
+    {
+      "id": 81,
+      "content": "N Corp. çalışanları kendisini kelepçelerken elleri arkasında sakince duran Meursault, bana doğru dingin bir şekilde başını salladı."
+    },
+    {
+      "id": 82,
+      "model": "뫼르소",
+      "content": "Biliyordum, Yönetici."
+    },
+    {
+      "id": 83,
+      "model": "단테",
+      "content": "<O zaman neden bizi uyar—>"
+    },
+    {
+      "id": 84,
+      "content": "... Bu bir sorudan ziyade bir refleksti ama nedenini bilmek için cevabını duymama gerek yoktu."
+    },
+    {
+      "id": 85,
+      "model": "단테",
+      "content": "<Doğru... Hiç sormadım, değil mi?>"
+    },
+    {
+      "id": 86,
+      "model": "뫼르소",
+      "content": "Sormadınız."
+    },
+    {
+      "id": 87,
+      "model": "단테",
+      "content": "<\"Bizi çok daha önce uyarmalıydın,\" derdim ama sen sadece, \"Bundan böyle o talimatlara uyacağım,\" diye cevap verirdin, değil mi?>"
+    },
+    {
+      "id": 88,
+      "model": "뫼르소",
+      "content": "Evet, verirdim."
+    },
+    {
+      "id": 89,
+      "model": "N사해결사1",
+      "content": "Şahıs gözaltına alınmıştır. Bu andan itibaren şüpheli konumundasınız ve yargılanmak üzere N Corp. merkezine nakledileceksiniz."
+    },
+    {
+      "id": 90,
+      "model": "N사해결사1",
+      "content": "Geri kalanlarınıza gelince... Şüphelinin mensubu olduğu organizasyon siz misiniz?"
+    },
+    {
+      "id": 91,
+      "model": "히스클리프",
+      "content": "Organizasyonunuz batsın, ne halt ettiğinizi sanıyorsunuz siz...?!"
+    },
+    {
+      "id": 92,
+      "model": "파우스트",
+      "content": "Heathcliff. Bir Wing olan N Corp.'u karşına almak üzeresin."
+    },
+    {
+      "id": 93,
+      "model": "파우스트",
+      "content": "Sözleşme gibi makul ve haklı bir sebep bulunmadığı sürece, Şehir'in kurumsal yapılarıyla çatışmaya girmek kesinlikle tavsiye edilmez."
+    },
+    {
+      "id": 94,
+      "model": "히스클리프",
+      "content": "Öyle mi?! Onu sürükleyip götürürlerken biz öylece kollarımızı kavuşturup izleyecek miyiz yani?!"
+    },
+    {
+      "id": 95,
+      "model": "파우스트",
+      "content": "... Bu da benden gizlemeyi \"ihmal ettikleri\" bir başka bilgi olmalı."
+    },
+    {
+      "id": 96,
+      "model": "파우스트",
+      "content": "Çoktan kesinleşmiş bir başka gelişme daha."
+    },
+    {
+      "id": 97,
+      "content": "Sakin ve soğukkanlı açıklamasına rağmen, N Corp. çalışanlarına huzursuz bir bakış attığı için bunun Faust açısından da hoş bir durum olmadığını anlayabiliyordum."
+    },
+    {
+      "id": 98,
+      "model": "로쟈",
+      "content": "P-peki onu nereye götürüyorsunuz?"
+    },
+    {
+      "id": 99,
+      "model": "N사해결사1",
+      "content": "......."
+    },
+    {
+      "id": 100,
+      "model": "N사해결사1",
+      "content": "Sürgün cezasının infazı için yeniden yargılama planlanacaktır."
+    },
+    {
+      "id": 101,
+      "content": "Meursault'yu gözaltına alırlarken duygusuzca cevap verdiler."
+    },
+    {
+      "id": 102,
+      "content": "Ne yapacağımızı ya da ne söyleyeceğimizi bilemeden arkalarından bakakaldık."
+    },
+    {
+      "id": 103,
+      "content": "Öğleden sonra geç saatlerin güneşi, binlerce kızgın iğne gibi tenimize batıyordu."
+    },
+    {
+      "id": 104,
+      "content": "Artık kelepçeli olan Meursault ise sıradan bir günde hiç de yadırganmayacak bir ifadeyle bize bakıyordu."
+    }
+  ]
+}

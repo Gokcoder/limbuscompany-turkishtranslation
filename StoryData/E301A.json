@@ -1,0 +1,480 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Bodhisattva Tavukçusu",
+      "model": "그레고르",
+      "content": "Pekâlâ, artık her şey hallolduğuna göre asıl konuya dönmeye ne dersin, dost canlısı dört gözlü yabancı?"
+    },
+    {
+      "id": 1,
+      "model": "삼조",
+      "teller": "???",
+      "title": "???",
+      "content": "Böyle bir lakaba itiraz etmek zorundayım; özellikle de aynı şekilde gözlük takan birinden geliyorsa."
+    },
+    {
+      "id": 2,
+      "model": "그레고르",
+      "content": "Ha—Ah, öyle mi… Kusura bakma o zaman, sanırım."
+    },
+    {
+      "id": 3,
+      "model": "뫼르소",
+      "content": "Kişinin kimliği gibi temel kişisel bilgiler, ölüm kaydından kolaylıkla edinilebilir."
+    },
+    {
+      "id": 4,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "???",
+      "content": "…Ah, kendimi tanıtmayı ihmal ettim. İşte kartvizitim. Bana Samjo diyebilirsiniz."
+    },
+    {
+      "id": 5,
+      "content": "Adam, etrafında giderek artan düşmanlığı umursamadan kartını hemen bize uzattı."
+    },
+    {
+      "id": 6,
+      "model": "히스클리프",
+      "content": "Bir K Corp… Gıda Kaynağı Geliştirme Departmanı Araştırma Merkezi iştiraki…"
+    },
+    {
+      "id": 7,
+      "model": "히스클리프",
+      "content": "……"
+    },
+    {
+      "id": 8,
+      "model": "히스클리프",
+      "content": "Hah! Bir sürü süslü büyük lafa kanacağımızı mı sandın?"
+    },
+    {
+      "id": 9,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Corp. Gıda Kaynağı Geliştirme Departmanı",
+      "content": "Elbette. İkna ve açıklama benim en güçlü olduğum alanlardır, o yüzden lütfen sakin kalın ve dinleyin."
+    },
+    {
+      "id": 10,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Corp. Gıda Kaynağı Geliştirme Departmanı",
+      "content": "Az önceki dövüşünüzde sergilediğiniz hünerler beni fazlasıyla etkiledi."
+    },
+    {
+      "id": 11,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Corp. Gıda Kaynağı Geliştirme Departmanı",
+      "content": "Özellikle de yanı başınızda can çekişen bir meslektaşınızı açıkça umursamadan düşmanlarınıza saldırmaya devam ettiğiniz anlar. Hatta birkaçınız bu manzaraya güldü bile."
+    },
+    {
+      "id": 12,
+      "model": "오티스",
+      "content": "Heh… Dost ya da düşman, yolumuza çıkmaya cüret edenler derhal ortadan kaldırılmalıdır."
+    },
+    {
+      "id": 13,
+      "content": "Outis, adamın sözleri bir iltifata hiç benzememesine rağmen gurur dolu bir ifadeyle yanıt verdi."
+    },
+    {
+      "id": 14,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Corp. Gıda Kaynağı Geliştirme Departmanı",
+      "content": "Gördüğünüz gibi, bu restoranın önünü işgal eden kaynağı belirsiz o tavuk kafalılar ciddi hasara yol açıyor."
+    },
+    {
+      "id": 15,
+      "model": "히스클리프",
+      "content": "…Ee, ne olmuş?"
+    },
+    {
+      "id": 16,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Corp. Gıda Kaynağı Geliştirme Departmanı",
+      "content": "Mekânın müdürü de az öncesine kadar yataklara düşmüştü."
+    },
+    {
+      "id": 17,
+      "content": "Bitkin yüzlü başka bir adam sendeleyerek yanımıza geldi; bu da Samjo'nun restoran sahibinin endişeden hastalandığı konusunda yalan söylemediğini az çok belli ediyordu."
+    },
+    {
+      "id": 18,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Corp. Gıda Kaynağı Geliştirme Departmanı",
+      "content": "Artık konuşabilirsiniz."
+    },
+    {
+      "id": 19,
+      "model": "보살치킨",
+      "teller": "Bodhisattva Tavukçusu Müdürü",
+      "title": "Bodhisattva Tavukçusu",
+      "content": "Şey… Durum şöyle… Bizim kızartmacı birkaç ay önce hemen Eunbong’un Bar & Kızartmacısı’nın karşısında açıldı."
+    },
+    {
+      "id": 20,
+      "model": "보살치킨",
+      "teller": "Bodhisattva Tavukçusu Müdürü",
+      "title": "Bodhisattva Tavukçusu",
+      "content": "Şubemiz üstün soylu kümes hayvanları kullanarak bol porsiyonlu ve lezzetli yemekler sunduğu için Eunbong’un tüm müşterilerini kendimize çekmemiz doğaldı."
+    },
+    {
+      "id": 21,
+      "model": "보살치킨",
+      "teller": "Bodhisattva Tavukçusu Müdürü",
+      "title": "Bodhisattva Tavukçusu",
+      "content": "Ama bir gün, durup dururken Eunbong’un sahibi gerçekten tuhaf davranmaya başladı. Müşterilerini kaybetmek onu şoka sokmuş olmalı ya da öyle bir şey, şimdi de tüm işimizi batırmaya çalışıyor."
+    },
+    {
+      "id": 22,
+      "model": "그레고르",
+      "content": "Yani, rakiplerin birbirine laf atması pek nadir bir şey değil, değil mi—"
+    },
+    {
+      "id": 23,
+      "content": "Restoran sahibinin dertlerini doğrularcasına, sokağın karşı tarafından çığlıklar yankılandı."
+    },
+    {
+      "id": 24,
+      "teller": "Nest Sakini",
+      "title": "K Corp.",
+      "content": "Kyaaaahhh!!! Bu da neyin nesi böyle!!!"
+    },
+    {
+      "id": 25,
+      "model": "뒤틀린주인",
+      "teller": "Eunbong’un Bar & Kızartmacısı Sahibi?",
+      "title": "Eunbong’un Bar & Kızartmacısı?",
+      "content": "Khh… Ghh… Kagh…"
+    },
+    {
+      "id": 26,
+      "content": "Eunbong’un sahibi olduğu sanılan adam bir şeyler mırıldanarak kolunu salladığında, tavuklar hep bir ağızdan karşılık verdi."
+    },
+    {
+      "id": 27,
+      "content": "Çiğ tavuklar… insanların üstüne atladı."
+    },
+    {
+      "id": 28,
+      "model": "이스마엘",
+      "content": "…Neler oluyor böyle? Tavuklara emir mi veriyor?"
+    },
+    {
+      "id": 29,
+      "model": "그레고르",
+      "content": "Bu kesinlikle tuhaf bir davranış. Bir insanın böyle şeylere başvurması için ne kadar kin dolu olması gerekir ki…?"
+    },
+    {
+      "id": 30,
+      "model": "보살치킨",
+      "teller": "Bodhisattva Tavukçusu Müdürü",
+      "title": "Bodhisattva Tavukçusu",
+      "content": "Güçlendirilmişler midir nedirler bilmem ama o tüyleri yolunup hazırlanmış tavuklar restorana dalıp ortalığı darmadağın ediyor…"
+    },
+    {
+      "id": 31,
+      "place": "Eunbong’un Bar & Kızartmacısı Önü",
+      "model": "보살치킨",
+      "teller": "Bodhisattva Tavukçusu Müdürü",
+      "title": "Bodhisattva Tavukçusu",
+      "content": "Üstelik şimdi kafalarına o tavukları geçiren insanlar da çıktı… Bu böyle devam ederse restoranımız çok büyük zarara uğrayacak…"
+    },
+    {
+      "id": 32,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Corp. Gıda Kaynağı Geliştirme Departmanı",
+      "content": "İşte onun tüylü şarkısı böyle."
+    },
+    {
+      "id": 33,
+      "model": "이상",
+      "content": "Hmm…"
+    },
+    {
+      "id": 34,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Corp. Gıda Kaynağı Geliştirme Departmanı",
+      "content": "Göz yaşartıcı yakarışı bu kadardı. Bu vakayla ilgilenmeye razı olur muydunuz?"
+    },
+    {
+      "id": 35,
+      "model": "단테",
+      "content": "<Bu senin de tüylerini kabarttı ha, Yi Sang?>"
+    },
+    {
+      "id": 36,
+      "model": "이상",
+      "content": "Hımm…"
+    },
+    {
+      "id": 37,
+      "model": "히스클리프",
+      "content": "Göz yaşartıcıymış bilmem neymiş, yine de bir tavukçudan iş al—"
+    },
+    {
+      "id": 38,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Corp. Gıda Kaynağı Geliştirme Departmanı",
+      "content": "Ömür boyu geçerli kupon."
+    },
+    {
+      "id": 39,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Corp. Gıda Kaynağı Geliştirme Departmanı",
+      "content": "Bu talebi halledin, size çığır açıcı bir ayrıcalık sunayım: hayatınızın geri kalanı boyunca bu restorandan ücretsiz sipariş verme hakkı."
+    },
+    {
+      "id": 40,
+      "model": "보살치킨",
+      "teller": "Bodhisattva Tavukçusu Müdürü",
+      "title": "Bodhisattva Tavukçusu",
+      "content": "Ömür boyu geçerli kupon mu?! Böyle bir şeyi hiç duyma—"
+    },
+    {
+      "id": 41,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Corp. Gıda Kaynağı Geliştirme Departmanı",
+      "content": "Hatta sizin için birkaç ücretsiz tadımlık bile hazırladım."
+    },
+    {
+      "id": 42,
+      "model": "보살치킨",
+      "teller": "Bodhisattva Tavukçusu Müdürü",
+      "title": "Bodhisattva Tavukçusu",
+      "content": "Ne yaptınız?!"
+    },
+    {
+      "id": 43,
+      "content": "Samjo, bir anda ellerinde beliren kızarmış tavuk parçalarını bizzat dağıttı."
+    },
+    {
+      "id": 44,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Corp. Gıda Kaynağı Geliştirme Departmanı",
+      "content": "Şimdi şimdi, sıraya geçin ve düzeni bozmayın. Farklı soylardan tadımlıklar getirdim, dilediğinizi seçmekte özgürsünüz. Her biri kendine özgü bir lezzet sunar ve farklı et kesimlerindeki hünerini ortaya koyar."
+    },
+    {
+      "id": 45,
+      "model": "돈키호테",
+      "content": "Mmmmh… Tatmak için yalnızca tek bir lezzet mi seçmek zorundayım? Hepsi de damak tadı açısından eşit derecede yüce görünüyor…"
+    },
+    {
+      "id": 46,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Corp. Gıda Kaynağı Geliştirme Departmanı",
+      "content": "O zaman size şunu önereyim: Diğer lezzetleri gelecekteki öğünlerinizde dört gözle bekleyeceğiniz birer tat olarak bırakın. Ömür boyu geçerli kupon elinize geçtiğinde bu hiç sorun olmayacaktır."
+    },
+    {
+      "id": 47,
+      "model": "돈키호테",
+      "content": "Oho… Hakikaten, pek kusursuz bir teklif bu…"
+    },
+    {
+      "id": 48,
+      "content": "Görünüşe göre Samjo, ikna edici sözleri ve nefis tavuk tadımlıklarıyla Sinners'ın çoğunun kalbini kazanmış."
+    },
+    {
+      "id": 49,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Corp. Gıda Kaynağı Geliştirme Departmanı",
+      "content": "Ne diyorsunuz?"
+    },
+    {
+      "id": 50,
+      "model": "히스클리프",
+      "content": "……"
+    },
+    {
+      "id": 51,
+      "content": "Heathcliff'in birinin sözleri karşısında sessiz kaldığını ilk kez görüyor olabilirim."
+    },
+    {
+      "id": 52,
+      "model": "히스클리프",
+      "content": "Bu… hiç de fena değilmiş hani…"
+    },
+    {
+      "id": 53,
+      "model": "이스마엘",
+      "content": "Pardon…? Bizim altın butların değil, Golden Bough'ların peşinde olmamız gerekmiyor muydu? Ne zamandan beri—"
+    },
+    {
+      "id": 54,
+      "model": "히스클리프",
+      "content": "Duymadın mı adamı? Sonsuza kadar bedava çıtır tavuk yiyeceğiz!"
+    },
+    {
+      "id": 55,
+      "model": "로쟈",
+      "content": "Kullanım sınırı yok, değil mi? Gerçekten sonsuza kadar bedava tavuk, değil mi? Ha? Paket servis de sayılıyor mu?"
+    },
+    {
+      "id": 56,
+      "model": "로쟈",
+      "content": "Hah, bu beni eski günlere götürdü. Hatırlayan var mı acaba~ Hani şu HamHamPangPang'ın taze kızarmış tavuğu vardı ya, acayip lezzetliydi."
+    },
+    {
+      "id": 57,
+      "model": "히스클리프",
+      "content": "Ben hatırlıyorum tabii. Syndicate'imiz yüklü bir miktar para kırdığında tayfayla gidip birer tane gömerdik."
+    },
+    {
+      "id": 58,
+      "model": "이스마엘",
+      "content": "Off, Bayan Faust, şunların saçmalamasını durdurabilir misiniz artık? Kızarmış tavuk taleplerine karşı bir şirket maddesi falan yok mu?"
+    },
+    {
+      "id": 59,
+      "content": "Faust kendi başına derin düşüncelere dalmıştı."
+    },
+    {
+      "id": 60,
+      "model": "파우스트",
+      "content": "Pekâlâ, talebinizi kabul ediyoruz."
+    },
+    {
+      "id": 61,
+      "model": "이스마엘",
+      "content": "Efendim?!"
+    },
+    {
+      "id": 62,
+      "content": "Ishmael'in bu denli afalladığını da ilk kez görüyorum sanırım."
+    },
+    {
+      "id": 63,
+      "model": "이스마엘",
+      "content": "Kusura bakma Faust… ama bir anlığına… aklını mı kaçırdın?"
+    },
+    {
+      "id": 64,
+      "model": "그레고르",
+      "content": "Aman, Ishmael, bu kadar iğneleyici olmana gerek yok…"
+    },
+    {
+      "id": 65,
+      "model": "파우스트",
+      "content": "Söylemesi zor. Faust'un aklı çoğu zaman biraz havalarda gezer zaten."
+    },
+    {
+      "id": 66,
+      "model": "히스클리프",
+      "content": "Hahah! Bir kereliğine hepimiz gayet samimi olmuşuz, ha?"
+    },
+    {
+      "id": 67,
+      "model": "단테",
+      "content": "<Faust… Ciddi misin? Bedava tavuk için bir talebi mi kabul ediyorsun?>"
+    },
+    {
+      "id": 68,
+      "model": "파우스트",
+      "content": "Daha kesin konuşmak gerekirse… bu, bir ‘Distortion Olgusu’ vakasını çözmek içindir, Dante."
+    },
+    {
+      "id": 69,
+      "model": "단테",
+      "content": "<Distortion Olgusu mu?>"
+    },
+    {
+      "id": 70,
+      "model": "홍루",
+      "content": "Distortion'lar… Onlar ne?"
+    },
+    {
+      "id": 71,
+      "model": "파우스트",
+      "content": "Çoğu kişi için belirsiz bir terim olduğundan eminim. Şehrin dört bir yanında meydana geliyor olmasına rağmen, bu olguya dair genel halka hiçbir resmi duyuru yapılmamıştır."
+    },
+    {
+      "id": 72,
+      "model": "홍루",
+      "content": "Ah…"
+    },
+    {
+      "id": 73,
+      "model": "뫼르소",
+      "content": "Bildiğim kadarıyla, bir bireyin çoğu zaman “insan” sayılmaya uygun olmayan bir biçime büründüğü bir olgu. Bilinen bir nedeni yok ve görünümlerin hepsi birbirinden farklı."
+    },
+    {
+      "id": 74,
+      "model": "홍루",
+      "content": "Hmm… Bu pek açıklayıcı olmadı. Abnormality'ler gibi bir şey mi?"
+    },
+    {
+      "id": 75,
+      "model": "뫼르소",
+      "content": "Tam olarak değil; Abnormality'lerin aksine küçülüp yumurtaya dönüşmezler, tamamen ölmeleri mümkündür."
+    },
+    {
+      "id": 76,
+      "model": "뫼르소",
+      "content": "Geçmişte birkaç vakaya tanık oldum."
+    },
+    {
+      "id": 77,
+      "model": "파우스트",
+      "content": "Şirketimizin, Distortion'larla ilgili meselelere adanmış danışman Fixer'ları barındıran LCD adında bir departmanı vardır. Boyutu küçük olsa da bu, şirketin olguya duyduğu ilginin bir göstergesidir."
+    },
+    {
+      "id": 78,
+      "model": "단테",
+      "content": "<Yani Eunbong’un sahibi… o Distortion denen şeylerden birine mi dönüşmüş?>"
+    },
+    {
+      "id": 79,
+      "model": "파우스트",
+      "content": "Doğrudur. İnsan, yalnızca aklını yitirerek çiğ tavuklardan oluşan bir orduyu yönetme yeteneği kazanmaz."
+    },
+    {
+      "id": 80,
+      "model": "단테",
+      "content": "<Anlıyorum… >"
+    },
+    {
+      "id": 81,
+      "model": "이스마엘",
+      "content": "Demek mesele buymuş? Oh… Neredeyse aklını başına getirmek zorunda kalacağım diye endişelenmiştim, Faust."
+    },
+    {
+      "id": 82,
+      "model": "그레고르",
+      "content": "Gürzünü bu yüzden mi o kadar sıkı tutuyordun, Ishmael…?"
+    },
+    {
+      "id": 83,
+      "model": "돈키호테",
+      "content": "Elbette öyle! Bu kargaşa bir can kaybına yol açmadan harekete geçmeliyiz. Nam-nam…"
+    },
+    {
+      "id": 84,
+      "model": "로쟈",
+      "content": "Aa? Yüzüne sos bulaşmış, chiquita!"
+    },
+    {
+      "id": 85,
+      "content": "Rodya'nın Don Quixote'un ağzını silmesini izledim."
+    },
+    {
+      "id": 86,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Corp. Gıda Kaynağı Geliştirme Departmanı",
+      "content": "Bunu evet olarak kabul ediyor ve sizden haber bekliyorum."
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Eunbong’s Bar & Fryers Mutfağı",
+      "content": "Uzun bir süre Gregor'un yemeğine baktım."
+    },
+    {
+      "id": 1,
+      "model": "단테",
+      "content": "<Bu da… ne böyle, Gregor?>"
+    },
+    {
+      "id": 2,
+      "model": "그레고르요리사",
+      "content": "Askerî hayatta kalma tayını… ya da onun gibi bir şey mi?"
+    },
+    {
+      "id": 3,
+      "model": "단테",
+      "content": "<Orduda… gerçekten bunu mu yiyorlar?>"
+    },
+    {
+      "id": 4,
+      "model": "그레고르요리사",
+      "content": "Bak Yönetici Dostum, hafızanı kaybettiğini söylememiş miydin? Ne zamandan beri bu kadar seçici bir yemek eleştirmeni oldun, ha?"
+    },
+    {
+      "id": 5,
+      "content": "Gregor her zamanki sakin tavrını bir kenara bırakıp aniden bana çıkıştı."
+    },
+    {
+      "id": 6,
+      "content": "Sonra Ryōshū'nun hazırladığı tabağa baktım."
+    },
+    {
+      "id": 7,
+      "content": "Yepyeni bir sanat eserine bakıyor gibi hissettim."
+    },
+    {
+      "id": 8,
+      "content": "Yani, bunun ne olması gerektiği hakkında hiçbir fikrim yoktu."
+    },
+    {
+      "id": 9,
+      "model": "단테",
+      "content": "<……>"
+    },
+    {
+      "id": 10,
+      "model": "단테",
+      "content": "<Ryōshū, emin olmak için soruyorum, hedefimizi Distortion'a uğramış restoran sahibini öldürmekle karıştırmadın, değil mi?>"
+    },
+    {
+      "id": 11,
+      "model": "료슈요리사",
+      "content": "S.S."
+    },
+    {
+      "id": 12,
+      "model": "싱클레어",
+      "content": "Saati susturmak istiyor…"
+    },
+    {
+      "id": 13,
+      "content": "Bu arada Heathcliff ve Meursault, Eunbong’s dükkânının sahibini yakalayıp bir sandalyeye oturtmuştu…"
+    },
+    {
+      "id": 14,
+      "content": "Ona önce Ryōshū'nun yemeğini yedirmekle başladık."
+    },
+    {
+      "id": 15,
+      "model": "뒤틀린주인",
+      "teller": "Eunbong’s Bar & Fryers Sahibi",
+      "title": "Eunbong’s Bar & Fryers",
+      "content": "Grr… Urgh… Hrrgh…"
+    },
+    {
+      "id": 16,
+      "model": "파우스트",
+      "content": "Distortion'ın dilini çözümlemek güç. Konuşma örüntüsüne ve vurgusuna dayanarak deşifre etmem en az 70 saatimi alacaktır."
+    },
+    {
+      "id": 17,
+      "model": "싱클레어",
+      "content": "O kadar uzun mu? Bütün o süre boyunca tavuk kızartıp duramayız!"
+    },
+    {
+      "id": 18,
+      "model": "단테",
+      "content": "<Bekleyin…!>"
+    },
+    {
+      "id": 19,
+      "model": "단테",
+      "content": "<Sanırım kafamın içinde sesini duyabiliyorum.>"
+    },
+    {
+      "id": 20,
+      "model": "파우스트",
+      "content": "Hmm, ne ilginç. Bunun sebebi topladığımız Golden Bough'ların Yönetici Dante'nin kafasıyla rezonansa girmesi olabilir."
+    },
+    {
+      "id": 21,
+      "content": "Öf… Sanırım az önce sarsıcı bir şey duydum ama dükkân sahibinin çığlıkları dikkatimi çok dağıtıyor…"
+    },
+    {
+      "id": 22,
+      "model": "뒤틀린주인",
+      "teller": "Eunbong’s Bar & Fryers Sahibi",
+      "title": "Eunbong’s Bar & Fryers",
+      "content": "Gruh…Urg…Arrh…"
+    },
+    {
+      "id": 23,
+      "model": "료슈요리사",
+      "content": "Ne demeye çalışıyor?"
+    },
+    {
+      "id": 24,
+      "model": "단테",
+      "content": "<“Ağzımda bir cenaze alayı…”>"
+    },
+    {
+      "id": 25,
+      "model": "뒤틀린주인",
+      "teller": "Eunbong’s Bar & Fryers Sahibi",
+      "title": "Eunbong’s Bar & Fryers",
+      "content": "Grh… Urhh…erh…"
+    },
+    {
+      "id": 26,
+      "model": "단테",
+      "content": "<“Yemeğinin teması ‘kümes hayvanı kıyameti’ mi?” diye soruyor…>"
+    },
+    {
+      "id": 27,
+      "model": "료슈요리사",
+      "content": "Pekâlâ… Bugün o saati gövdesinden koparıp alacağım."
+    },
+    {
+      "id": 28,
+      "model": "단테",
+      "content": "<Ben sadece onun yorumunu aktarıyordum!>"
+    },
+    {
+      "id": 29,
+      "model": "료슈요리사",
+      "content": "O zaman ikiniz cehennemin dibini boylayabilirsiniz."
+    },
+    {
+      "id": 30,
+      "model": "그레고르요리사",
+      "content": "Fazla havaya girdin, ha, Ryōshū? Özgüven güzel şeydir ama yıllanmış tecrübenin yerini tutmaz."
+    },
+    {
+      "id": 31,
+      "model": "그레고르요리사",
+      "content": "Tamam, sıra bende galiba. Aç bakalım ağzını, ahbap."
+    },
+    {
+      "id": 32,
+      "model": "뒤틀린주인",
+      "teller": "Eunbong’s Bar & Fryers Sahibi",
+      "title": "Eunbong’s Bar & Fryers",
+      "content": "Ghh… Urhh… Urrg…"
+    },
+    {
+      "id": 33,
+      "model": "단테",
+      "content": "<……>"
+    },
+    {
+      "id": 34,
+      "model": "그레고르요리사",
+      "content": "Aha, kalbini açmaya mı başlıyor?"
+    },
+    {
+      "id": 35,
+      "model": "단테",
+      "content": "<Dışarıdaki yemek atığı çöpünden mi toplandı diye merak ediyor…>"
+    },
+    {
+      "id": 36,
+      "model": "그레고르요리사",
+      "content": "……"
+    },
+    {
+      "id": 37,
+      "model": "단테",
+      "content": "<Görünüşe göre ikinizin yemekleri de başarısız oldu…>"
+    },
+    {
+      "id": 38,
+      "content": "Dükkân sahibi ve tavukları hırıltılarla üzerimize atıldı."
+    },
+    {
+      "id": 39,
+      "content": "Sanki sahiplerinin öfkesini tümüyle dışa vururcasına…"
+    }
+  ]
+}

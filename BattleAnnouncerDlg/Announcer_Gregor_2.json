@@ -1,0 +1,120 @@
+{
+  "dataList": [
+    {
+      "id": "announcer_cheer_2_1",
+      "dlg": "Elimden geleni yapacağım. ...Az önce bir böceği dinlemeyeceğini söyleyen kimdi?"
+    },
+    {
+      "id": "announcer_cheer_2_2",
+      "dlg": "Tezahüratlarımın ne kadar faydası olur bilmem ama... elimden geleni yapayım bari."
+    },
+    {
+      "id": "announcer_specialcheer_2_1",
+      "dlg": "Bizimkiler epey tükenmiş görünüyor. Bundan bir çıkış yolun var mı?"
+    },
+    {
+      "id": "announcer_specialcheer_2_2",
+      "dlg": "Hepiniz fena hırpalanmış görünüyorsunuz. İyi olduğunuzdan emin misiniz?"
+    },
+    {
+      "id": "announcer_enemy_break_2_1",
+      "dlg": "Onları fena yakaladık. İleri atılıp saflarını dağıtalım."
+    },
+    {
+      "id": "announcer_ally_break_2_1",
+      "dlg": "Olmadı, düzenimiz bozuldu. Yeniden toparlanmamız lazım."
+    },
+    {
+      "id": "announcer_killenemy_2_1",
+      "dlg": "Hedef indirildi—pardon, eski alışkanlıklar kolay ölmüyor... Düşman yenildi. Güzel."
+    },
+    {
+      "id": "announcer_ally_dead_2_1",
+      "dlg": "Adam düştü. Ah... İzlemesi bile can yakıyor... Yönetici Dostum!"
+    },
+    {
+      "id": "announcer_enemy_adv_2_1",
+      "dlg": "...Böyle devam ederse toprağı öpeceğimizi biliyorsun, değil mi?"
+    },
+    {
+      "id": "announcer_ally_adv_2_1",
+      "dlg": "İşler yolunda gidiyor. Şunu çabucak bitirelim."
+    },
+    {
+      "id": "announcer_danger_2_1",
+      "dlg": "...İçimde kötü bir his var. Burada vereceğin kararlar çok şey belirleyebilir."
+    },
+    {
+      "id": "announcer_enemy_specialskill_2_1",
+      "dlg": "Görünüşe göre bir işler karıştırıyor olabilirler? Başımıza bela almak istemiyorsak hazırlansak iyi olur."
+    },
+    {
+      "id": "announcer_enemy_specialgimmick_2_1",
+      "dlg": "Düşmanlarımız tuhaf taktikler pişiriyor gibi. Bakalım ne yapacaklar."
+    },
+    {
+      "id": "announcer_advatk_physical_2_1",
+      "dlg": "O vuruş etkili oldu. Güzel, odaklanmaya devam."
+    },
+    {
+      "id": "announcer_disadvatk_physical_2_1",
+      "dlg": "Hop... O pek iyi olmadı. Neyse, dumm gelaufen. Pes etmediğimiz sürece üstesinden geliriz."
+    },
+    {
+      "id": "announcer_advatk_attr_2_1",
+      "dlg": "Sehr gut, sağlam bir stratejiydi. İlerlemeye devam."
+    },
+    {
+      "id": "announcer_disadvatk_attr_2_1",
+      "dlg": "Seçebileceğimiz en iyi seçenek değildi. Eh... Soğukkanlılığımızı koruyup tekrar deneyelim."
+    },
+    {
+      "id": "announcer_enemy_specialbuff_2_1",
+      "dlg": "Uyarıcı falan mı aldılar ne...? Düşmanlarımız güçlenmiş gibi görünüyor."
+    },
+    {
+      "id": "announcer_enemy_specialdebuff_2_1",
+      "dlg": "Moralleri bozuldu. Şimdi onları sersemletme şansımız var."
+    },
+    {
+      "id": "announcer_ally_specialbuff_2_1",
+      "dlg": "Keyfimiz yerinde. Onlara gerçekte nelerden yapıldığımızı gösterelim mi?"
+    },
+    {
+      "id": "announcer_ally_specialdebuff_2_1",
+      "dlg": "Bizimkiler hırpalanmış görünüyor. Hey, onları iyi durumda tutmak senin işin değil mi?"
+    },
+    {
+      "id": "announcer_enemy_destroy_2_2",
+      "dlg": "Parçalarından biri kırıldı. Temiz vuruştu."
+    },
+    {
+      "id": "announcer_enemy_destroy_2_1",
+      "dlg": "Harika, parçalarından birini indirdik. İyileşmesine zerre fırsat vermeyin."
+    },
+    {
+      "id": "announcer_round_takebigdmg_2_2",
+      "dlg": "Verdammt... Hey, iyi misin?"
+    },
+    {
+      "id": "announcer_round_takebigdmg_2_1",
+      "dlg": "Adamlarımızdan biri saldırıdan ağır yara almış görünüyor. Dayanabilir mi dersin?"
+    },
+    {
+      "id": "announcer_round_givebigdmg_2_2",
+      "dlg": "Vay be, fena iş çıkardı. Ona bir iki bira ısmarlamam gerekebilir."
+    },
+    {
+      "id": "announcer_round_givebigdmg_2_1",
+      "dlg": "Bu akışı aklında tut. Bu iş cepte sayılır."
+    },
+    {
+      "id": "announcer_multikillenemy_2_1",
+      "dlg": "İleri atılmak için bundan iyi zaman olamaz. Zafer hemen elimizin altında. Gerçi madalya falan istemem."
+    },
+    {
+      "id": "announcer_equip_2_1",
+      "dlg": "Öhöm... Gregor konuşuyor. Ahh... Ahhh... Başlamadan önce boğazımı temizlememde bir sakınca var mı?"
+    }
+  ]
+}

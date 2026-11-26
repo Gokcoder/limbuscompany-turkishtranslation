@@ -1,0 +1,443 @@
+{
+  "dataList": [
+    {
+      "id": 1,
+      "model": "오티스",
+      "content": "……."
+    },
+    {
+      "id": 2,
+      "content": "Gnom sürüsünü alt ettikten sonra..."
+    },
+    {
+      "id": 3,
+      "content": "Don Quixote ve Heathcliff herkesin önünde diz çöktü."
+    },
+    {
+      "id": 4,
+      "content": "Ben de onlarla birlikte orada olmam gerektiğini hissederek diz çöktüm... ama Outis beni sıkıca kenara çekti."
+    },
+    {
+      "id": 5,
+      "place": "Hediye Montajı",
+      "model": "단테",
+      "content": "<Mm... O ikisi için üzülüyorum.>"
+    },
+    {
+      "id": 6,
+      "model": "돈키호테",
+      "content": "... Ben hazırım... Başlayınız, Leydi Outis..."
+    },
+    {
+      "id": 7,
+      "model": "오티스",
+      "content": "Sizi ahmaklar... Bunun yolunda gideceğini nasıl düşünebildiniz?"
+    },
+    {
+      "id": 8,
+      "model": "오티스",
+      "content": "Yönetici'nin buraya gelmek için ne gibi riskler aldığının farkında mısınız?! Sizin için ne kadar endişelendiklerini biliyor musunuz?!"
+    },
+    {
+      "id": 9,
+      "model": "히스클리프",
+      "content": "Şey, aslında Saat Kafa da en başından beri işin içind—"
+    },
+    {
+      "id": 10,
+      "model": "오티스",
+      "content": "Sessiz ol!"
+    },
+    {
+      "id": 11,
+      "model": "오티스",
+      "content": "Yönetici'den böyle aşağılayıcı bir dille bahsetme! Küstah ahmak!"
+    },
+    {
+      "id": 12,
+      "model": "돈키호테",
+      "content": "Hıaaah! Benim hatamdı! Tamamen benim hatamdı!"
+    },
+    {
+      "id": 13,
+      "model": "뫼르소",
+      "content": "Gençliğimde annem de beni böyle azarlardı."
+    },
+    {
+      "id": 14,
+      "content": "Outis sert azarlamalarında hiç hız kesecek gibi görünmüyordu..."
+    },
+    {
+      "id": 15,
+      "content": "İkili de başlarını önlerine eğip tamamen sustu."
+    },
+    {
+      "id": 16,
+      "content": "... Bu manzaradan uzaklaşmaya karar verdim. Bu vicdan azabı benim için taşınamayacak kadar ağırdı."
+    },
+    {
+      "id": 17,
+      "model": "단테",
+      "content": "<... Crayon iyi mi...?>"
+    },
+    {
+      "id": 18,
+      "model": "파우스트",
+      "content": "Evet. Yalnızca aşırı derecede psikolojik şoka maruz kaldığı için bilincini kaybetti."
+    },
+    {
+      "id": 22,
+      "model": "이상",
+      "content": "Kendini nasıl böyle bir yerde buldun?"
+    },
+    {
+      "id": 23,
+      "model": "이스마엘",
+      "content": "Sen... bir insansın, değil mi? Ve biz gerçekten Dış Bölge'de miyiz?"
+    },
+    {
+      "id": 24,
+      "content": "Crayon başta soru yağmuru karşısında biraz afallamış göründü. Ama çok geçmeden açılmaya başladı."
+    },
+    {
+      "id": 25,
+      "model": "크레용",
+      "title": "???",
+      "content": "Yani... siz gerçekten Şehir'densiniz."
+    },
+    {
+      "id": 26,
+      "model": "크레용",
+      "content": "Ben Bulut Kasabası'ndanım. Dış Bölge'nin kuzey tarafında bir köy."
+    },
+    {
+      "id": 27,
+      "model": "그레고르",
+      "content": "Buralarda o gnomlar gibi... konuşabilen çok canavar var mı?"
+    },
+    {
+      "id": 28,
+      "model": "크레용",
+      "content": "Evet. Dışarıda gnomlardan başka daha bir sürü canavar var. Birkaçını kendim de gördüm ama... geri kalanını köyün büyükleri anlattı."
+    },
+    {
+      "id": 29,
+      "model": "크레용",
+      "content": "Köyümüz canavarları dışarıda tutmak için kuruldu. Bizi güvende tutmak için."
+    },
+    {
+      "id": 30,
+      "model": "크레용",
+      "content": "Eğer bu olmasaydı... şimdiye kadar hepimiz köyde akşam yemeğini hazırlıyor olurduk..."
+    },
+    {
+      "id": 31,
+      "model": "그레고르",
+      "content": "Demek köyünüze baskın düzenlediler."
+    },
+    {
+      "id": 32,
+      "model": "크레용",
+      "content": "Evet... hem de Avcılar yokken saldırdılar. Bu yüzden..."
+    },
+    {
+      "id": 33,
+      "model": "크레용",
+      "content": "Normalde yılın bu zamanlarında baskın yemeyiz, o yüzden güvende olduğumuzu sanıyordum... Ama kızaklarıyla hızla dalıp aniden saldırdılar..."
+    },
+    {
+      "id": 34,
+      "model": "크레용",
+      "content": "Bazılarımız savaşmaya çalıştı ama hiç şansımız yoktu. Ve... öldürdükleri herkes... o kızaktaki çuvallara tıkıldı."
+    },
+    {
+      "id": 35,
+      "model": "크레용",
+      "content": "Korkudan bayılmışım... beni de öldü sanmışlar. Diğer köylüler gibi beni de çuvallara tıktılar."
+    },
+    {
+      "id": 36,
+      "model": "그레고르",
+      "content": "Ah... Yaşaman hiç kolay olmayan bir şeyi anlatmaya zorladık seni. Özür dilerim."
+    },
+    {
+      "id": 37,
+      "model": "크레용",
+      "content": "H-hayır, sorun değil... Ben de... bir şeyler sorabilir miyim?"
+    },
+    {
+      "id": 38,
+      "model": "그레고르",
+      "content": "Ne istersen."
+    },
+    {
+      "id": 39,
+      "model": "크레용",
+      "content": "Şehir'deki pastel boya kutularında 48 farklı renk olduğu doğru mu? Ve altın ile gümüş rengi boyalar da var mı?"
+    },
+    {
+      "id": 40,
+      "model": "그레고르",
+      "content": "Şey... Muhtemelen..."
+    },
+    {
+      "id": 41,
+      "model": "크레용",
+      "content": "Ve..."
+    },
+    {
+      "id": 42,
+      "model": "크레용",
+      "content": "... Şehir'de sadece insanlar var, değil mi? Yani... bizi öldürmeye çalışan o gnomlar gibi canavarlar yok, değil mi?"
+    },
+    {
+      "id": 43,
+      "model": "로쟈",
+      "content": "Hmm... Buna cevap vermek biraz zor aslında."
+    },
+    {
+      "id": 44,
+      "model": "크레용",
+      "content": "Bazen Şehir'e bakmak için yüksek bir tepeye çıkardım. Oradan hep çok güzel, rengârenk ışıklar görürdüm... O kadar renkliydi ki hepsini çizmeye pastel boya kutumdaki renkler yetmezdi."
+    },
+    {
+      "id": 45,
+      "model": "크레용",
+      "content": "Keşke Şehir'de yaşayabilseydim. Orada yaşasaydım canavarların saldırısına uğrama endişem hiç olmazdı. Tüm komşularımla mutlu mesut yaşardım..."
+    },
+    {
+      "id": 46,
+      "model": "로쟈",
+      "content": "... Şehir'e gerçekten hiç gitmemişsin, ha."
+    },
+    {
+      "id": 47,
+      "model": "료슈",
+      "content": "H.Y.A.H."
+    },
+    {
+      "id": 48,
+      "model": "크레용",
+      "content": "Efendim...?"
+    },
+    {
+      "id": 49,
+      "model": "료슈",
+      "content": "Her yerde aynı hikâye. Nerede olduğunun bir önemi yok. Ölüm her zaman peşimizde."
+    },
+    {
+      "id": 50,
+      "model": "크레용",
+      "content": "Vay canına... bu çok havalıydı! Bir daha söyleyebilir misin?"
+    },
+    {
+      "id": 51,
+      "model": "단테",
+      "content": "<Ha? Bu havalı mıydı...?>"
+    },
+    {
+      "id": 52,
+      "model": "크레용",
+      "content": "... Ah! Şey, buralarda başka birini gördünüz mü acaba?"
+    },
+    {
+      "id": 53,
+      "model": "이스마엘",
+      "content": "Buralarda başka bir insana rastladığımızı sanmıyorum."
+    },
+    {
+      "id": 54,
+      "model": "크레용",
+      "content": "Hayır... Ama bizi kurtarmak için burada olmalı..."
+    },
+    {
+      "id": 55,
+      "model": "홍루",
+      "content": "Kimi kastediyorsun?"
+    },
+    {
+      "id": 56,
+      "model": "크레용",
+      "content": "Bulut Kasabası'nın en iyi Avcısı... Eğer köyde olsaydı, gnomlar asla..."
+    },
+    {
+      "id": 57,
+      "model": "이상",
+      "content": "Görünüşe göre Dış Bölge'de canavar avlamakta uzmanlaşmış 'Avcılar' var. Büyük Göl'ün Balina Avcıları gibi yani."
+    },
+    {
+      "id": 58,
+      "model": "로쟈",
+      "content": "Ama... Bir dakika."
+    },
+    {
+      "id": 59,
+      "model": "로쟈",
+      "content": "Yani bu hediyeler için insanları kaçırıp öldürüyorlarsa..."
+    },
+    {
+      "id": 60,
+      "model": "로쟈",
+      "content": "... Bu hediyeler kimin için?"
+    },
+    {
+      "id": 61,
+      "model": "산타타",
+      "teller": "???",
+      "title": "???",
+      "content": "HO! HO! HO!"
+    },
+    {
+      "id": 62,
+      "model": "산타타",
+      "teller": "???",
+      "title": "???",
+      "content": "Elbette hediyeler, ağlamayan zavallı ve iyi kalpli komşularımız için!"
+    },
+    {
+      "id": 63,
+      "model": "오티스",
+      "content": "Yönetici! Geri çekilin!"
+    },
+    {
+      "id": 64,
+      "content": "Ne zaman olduğunu bilmiyorum... ama üzerimize devasa bir gölge çökmüştü."
+    },
+    {
+      "id": 65,
+      "model": "로쟈",
+      "content": "Aah! O da ne öyle?!"
+    },
+    {
+      "id": 66,
+      "model": "산타타",
+      "content": "Ben Santata, komşularımıza hediyeler getiren! HO! HO! HO!"
+    },
+    {
+      "id": 67,
+      "content": "Kızıl giysiler içindeki kahkahalar atan dev, omzunda devasa bir hediye çuvalı taşıyordu."
+    },
+    {
+      "id": 68,
+      "content": "Kesinlikle insan değildi."
+    },
+    {
+      "id": 69,
+      "model": "히스클리프",
+      "content": "Evet! O herif işte! Patron bu!"
+    },
+    {
+      "id": 70,
+      "model": "돈키호테",
+      "content": "Bakınız! Kızıl kıyafet! Bahsettiğim kızıl kıyafet tam da budur!"
+    },
+    {
+      "id": 71,
+      "content": "İkili derhal dizlerinin üstünden fırlayıp hep bir ağızdan bağırmaya başladı."
+    },
+    {
+      "id": 72,
+      "model": "히스클리프",
+      "content": "Bu Kızıl Çuval'ın kıyafeti mi? Hey, o zaman o çoktan..."
+    },
+    {
+      "id": 73,
+      "model": "돈키호테",
+      "content": "H-hayır! Geyik Adam da mı?!"
+    },
+    {
+      "id": 74,
+      "model": "오티스",
+      "content": "Kapa çeneni! Bir kerelik şu boş lafları kesin..."
+    },
+    {
+      "id": 75,
+      "content": "Outis kısa ve sert bir emirle ikiliyi susturduktan sonra yanıma yaklaşıp alçak sesle konuştu."
+    },
+    {
+      "id": 76,
+      "model": "오티스",
+      "content": "Yönetici. Akıllı bir türe benzediği için onunla müzakere etmeyi deneyeceğim. ... Ancak görüşmeler sonuçsuz kalırsa diye savaşa hazırlansak iyi olur."
+    },
+    {
+      "id": 77,
+      "model": "단테",
+      "content": "<... Evet, iyi fikir.>"
+    },
+    {
+      "id": 78,
+      "model": "이스마엘",
+      "content": "Komşular derken kimi kastediyorsun...? Wing'ler mi? Şehir'den müşteriler mi?"
+    },
+    {
+      "id": 79,
+      "model": "산타타",
+      "content": "HO! HO! HO! Ama Şehir'e girmemiz yasak, öyle değil mi?"
+    },
+    {
+      "id": 80,
+      "model": "로쟈",
+      "content": "Şu koca et yığını da bir gnom mu...?"
+    },
+    {
+      "id": 81,
+      "model": "돈키호테",
+      "content": "Tutsaklığımız sırasında gnomların konuşmalarına kulak misafiri olmuştum... Efendilerine 'Sakallı Dev' diyorlar, sanırım kendisi bir gnom değil."
+    },
+    {
+      "id": 82,
+      "model": "그레고르",
+      "content": "Dev mi...? Dışarıda gerçekten her türden canavar varmış, ha."
+    },
+    {
+      "id": 83,
+      "model": "로쟈",
+      "content": "Dante, o bir Abnormality değil, değil mi?"
+    },
+    {
+      "id": 84,
+      "model": "단테",
+      "content": "<Hayır. O ne bir Abnormality ne de bir Distortion. Daha çok Balinalara benzediğini söyleyebilirim...>"
+    },
+    {
+      "id": 85,
+      "model": "산타타",
+      "content": "HO! HO! Siz de mi hediye arzuluyorsunuz? Oysa sizin türünüz zaten sahip olunabilecek her şeye sahip!"
+    },
+    {
+      "id": 86,
+      "model": "산타타",
+      "content": "Biz ve Dış Bölge'deki komşularımız o günü dört gözle bekliyoruz. İnsanlardan yapılan hediyelerle sevinç ve huzur bulmamıza izin verilen o tek günü."
+    },
+    {
+      "id": 87,
+      "model": "뫼르소",
+      "content": "Anlıyorum. İnsanlardan oyuncaklar üretip onları insanlara kin besleyenlere hediye ediyorsunuz."
+    },
+    {
+      "id": 88,
+      "model": "뫼르소",
+      "content": "Sırf kalbinizin temizliğinden, öyle mi."
+    },
+    {
+      "id": 89,
+      "model": "산타타",
+      "content": "Burada, insanlar tarafından dışlanan ve sürgün edilen herkesin toplanıp debelendiği yerde..."
+    },
+    {
+      "id": 90,
+      "model": "산타타",
+      "content": "... sonsuz nefretimizi ve özenimizi bu hediyeleri paketlemeye döküyoruz. HO! HO! HO!"
+    },
+    {
+      "id": 91,
+      "model": "오티스",
+      "content": "'Müzakere etmeyi reddediyorum' demenin epey dolambaçlı bir yolu."
+    },
+    {
+      "id": 92,
+      "model": "산타타",
+      "content": "HO! HO! HO! Neden buraya gelip bize katılmıyorsunuz, ihtiyacı olanlara neşe olmuyorsunuz?"
+    }
+  ]
+}

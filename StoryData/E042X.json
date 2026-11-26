@@ -1,0 +1,557 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "content": "Bir başka gün, bir başka uzun ve kasvetli bekleme, bekleme ve bir şeylerin olmasını biraz daha bekleme dönemi. Elbette otobüs-teknemiz hâlâ kıyıdaki Büyük Göl'ün üzerinde süzülüyordu."
+    },
+    {
+      "id": 1,
+      "content": "Sinner'lar arasındaki hoşnutsuzluk sesleri başta cılızdı, ancak son zamanlarda giderek dinmez bir hâl almaya başlamıştı."
+    },
+    {
+      "id": 2,
+      "model": "그레고르",
+      "content": "GAH! Kahretsin!"
+    },
+    {
+      "id": 3,
+      "place": "Mephistopheles Kabinleri",
+      "content": "Ansızın kabinlerin dört bir yanında kulakları sağır eden bir siren yankılanır."
+    },
+    {
+      "id": 4,
+      "content": "Yine o alarm— Bizi Mephistopheles'teki bir dengesizliğe karşı uyarıyordu. Ama daha önce duyduklarımızdan çok daha yüksek, çok daha acı vericiydi."
+    },
+    {
+      "id": 5,
+      "content": "Üstelik bu sefer duyularımıza saldıran tek şey bu değildi."
+    },
+    {
+      "id": 6,
+      "model": "로쟈",
+      "content": "Hıı...? Daha önce hiç böyle yanıp sönen ışıklar olmamıştı, değil mi?"
+    },
+    {
+      "id": 7,
+      "model": "히스클리프",
+      "content": "Bu sefer ne var? Bu lanet olası külüstür otobüse ne yedirdiniz?"
+    },
+    {
+      "id": 8,
+      "model": "돈키호테",
+      "content": "Ooo!! Bu, uzun zamandır beklenen maceranın nihayet yaklaştığının işareti olmalı!!!"
+    },
+    {
+      "id": 9,
+      "model": "싱클레어",
+      "content": "B-bu... bunca zamandır beklediğimiz şey mi?"
+    },
+    {
+      "id": 10,
+      "model": "베르길리우스",
+      "content": "... Hayır."
+    },
+    {
+      "id": 11,
+      "content": "Vergilius bir şeylerin ters gittiğini sezmiş gibi kaşlarını çattı. Faust'a döndü."
+    },
+    {
+      "id": 12,
+      "content": "Ondan en ufak bir şaşkınlık belirtisi sezebildiğim o nadir anlardan biriydi."
+    },
+    {
+      "id": 13,
+      "model": "카론",
+      "content": "Viuu viuu. Mephi ötüp ağlıyor. Mephi hasta mı?"
+    },
+    {
+      "id": 14,
+      "model": "베르길리우스",
+      "content": "Bu da ne, Bayan Faust? Daha önce böyle bir siren hakkında bilgilendirilmemiştim."
+    },
+    {
+      "id": 15,
+      "model": "파우스트",
+      "content": "……"
+    },
+    {
+      "id": 16,
+      "model": "파우스트",
+      "content": "Öncelikle, yanlış bilgilerin düzeltilmesi gerekmektedir. Mephistopheles 'lanet olası külüstür' değildir. Ve 'yemek yemek' onun davranışlarının bir parçası değildir."
+    },
+    {
+      "id": 17,
+      "model": "파우스트",
+      "content": "Yakıt için motora takılı Enkephalin besleme dişlisini seyrek olarak kullandığı doğrudur, ancak bunun olumsuz bir sonucu yoktur. Olsa bile, ortaya çıkabilecek her türlü sorun uygun bir tam söküm işleminin ardından kolaylıkla onarılabilir—"
+    },
+    {
+      "id": 18,
+      "model": "히스클리프",
+      "content": "Lafın gelişiydi o! Tüh. Eee, ne bu şimdi? Otobüs patlayacakmış gibi ses çıkarıyor!"
+    },
+    {
+      "id": 19,
+      "model": "파우스트",
+      "content": "Mephistopheles'i 'lanet olası külüstür bir otobüs' olarak yaftalamak, Faust'un onu tasarlamak için harcadığı emeği ve çektiği zahmeti tamamen hiçe saymaktır ve—"
+    },
+    {
+      "id": 20,
+      "model": "싱클레어",
+      "content": "Heathcliff, sözünü geri almazsan... sanırım hiç susmayacak..."
+    },
+    {
+      "id": 21,
+      "model": "히스클리프",
+      "content": "Hah, cidden mi...?"
+    },
+    {
+      "id": 22,
+      "model": "로쟈",
+      "content": "Evet, Heath. Geri al şunu... Yoksa o bir şey açıklamadan otobüs gerçekten havaya uçacak!"
+    },
+    {
+      "id": 23,
+      "model": "히스클리프",
+      "content": "Öf..."
+    },
+    {
+      "id": 24,
+      "model": "히스클리프",
+      "content": "... Az önce söylediğimi geri alıyorum."
+    },
+    {
+      "id": 25,
+      "model": "파우스트",
+      "content": "Az önce neyi geri almaya çalıştığınızı anlayamıyorum. Güya 'az önce' bahsettiğiniz bu bilinmeyen kavrama yönelik oldukça soyut atfınız pek açıklayıcı değil. Her neyse, bu eseri böylesine etkileyici kılan, Mephistopheles'in yapımında kullanılan vidaların teknik özelliklerini sıralamama izin verin. İlk olarak—"
+    },
+    {
+      "id": 26,
+      "model": "히스클리프",
+      "content": "Tamam! Otobüs hakkında söylediğimi geri alıyorum! Lanet olası külüstür falan değil, yemek de yemiyor! Özür dilerim, tamam mı?!!!"
+    },
+    {
+      "id": 27,
+      "content": "Kabin kısa bir süre onun haykırışlarıyla yankılanır, ardından... kısa bir sessizlik çöker."
+    },
+    {
+      "id": 28,
+      "model": "파우스트",
+      "content": "……"
+    },
+    {
+      "id": 29,
+      "content": "Sanırım... Faust'un yüzünde anlık bir memnuniyet sırıtışı gördüm..."
+    },
+    {
+      "id": 30,
+      "model": "파우스트",
+      "content": "Güzel."
+    },
+    {
+      "id": 31,
+      "model": "베르길리우스",
+      "content": "Soytarılık bitti mi? Bu çocukça, sıkıcı atışma sabrımı zorluyor."
+    },
+    {
+      "id": 32,
+      "model": "단테2",
+      "content": "<Evet, her zamanki alarmlardan biraz farklı... Bunun yeni bir kapı için olduğunu sanmıyorum.>"
+    },
+    {
+      "id": 33,
+      "model": "파우스트",
+      "content": "Oldukça basit. Gece geldi."
+    },
+    {
+      "id": 34,
+      "model": "료슈",
+      "content": "N.D.B."
+    },
+    {
+      "id": 35,
+      "model": "료슈",
+      "content": "K.Y.B.K.Ç."
+    },
+    {
+      "id": 36,
+      "model": "싱클레어",
+      "content": "Konuş, Yoksa Boynunu—"
+    },
+    {
+      "id": 37,
+      "model": "파우스트",
+      "content": "Görünüşe göre Walpurgis Gecesi geldi."
+    },
+    {
+      "id": 38,
+      "model": "뫼르소",
+      "content": "Gece gelmiş değil. En azından bu kıyı bölgesinde bunun böyle olmadığı çok açık."
+    },
+    {
+      "id": 39,
+      "model": "파우스트",
+      "content": "Bu... isim, güneşin görüş alanımızın ötesine geçtiği günün saatine atıfta bulunmamaktadır."
+    },
+    {
+      "id": 40,
+      "model": "뫼르소",
+      "content": "Hım."
+    },
+    {
+      "id": 41,
+      "model": "이상",
+      "content": "O hâlde bana öyle geliyor ki, bu adlandırmayla belirli bir fenomene atıfta bulunuyorsunuz?"
+    },
+    {
+      "id": 42,
+      "content": "Dalgalar biraz dinince Yi Sang'ın biraz daha iyi göründüğü anlaşılıyordu."
+    },
+    {
+      "id": 43,
+      "model": "파우스트",
+      "content": "Elbette. Ayna dünyalarından Identity ve E.G.O çıkarmanın Mephistopheles'in Motoru'nun birçok işlevinden biri olduğuna hepinizin son derece aşina olduğundan eminim."
+    },
+    {
+      "id": 44,
+      "model": "파우스트",
+      "content": "Ancak menzili oldukça sınırlıdır. Yolculuğumuz boyunca genişlemiş olsa da, kendi dünyamızdan çok uzak olan ayna dünyalarına henüz ulaşabilmiş değiliz."
+    },
+    {
+      "id": 45,
+      "model": "오티스",
+      "content": "Golden Bough'ların işi mi bu? Yolculuğumuz uzadıkça daha fazla yeni şey çekip çıkardığını fark ettim."
+    },
+    {
+      "id": 46,
+      "model": "파우스트",
+      "content": "Genel hatlarıyla, evet. Öyle diyebilirsiniz. Dante ve ortak deneyimlerimiz, Extraction menzilimizi kademeli olarak genişletmektedir."
+    },
+    {
+      "id": 47,
+      "model": "파우스트",
+      "content": "Normalde Extraction'lar belirli bir kaynak gerektirir... ancak Identity Kartlarının yoktan var olduğu zamanlar da olmuştu. Onları hatırlıyor musunuz, Dante?"
+    },
+    {
+      "id": 48,
+      "model": "단테2",
+      "content": "<Şey, evet. Bazıları motordan rastgele fırlayıverdi.>"
+    },
+    {
+      "id": 49,
+      "model": "히스클리프",
+      "content": "Dur. Dur. Yavaşla."
+    },
+    {
+      "id": 50,
+      "model": "히스클리프",
+      "content": "Identity Kartı da neyin nesi?"
+    },
+    {
+      "id": 51,
+      "model": "홍루",
+      "content": "Aa, hâlâ bilmiyor muydun? Hım... Seni kıskanıyorum, Heathcliff. Umursamadığın her şeyi görmezden gelme konusunda yeteneklisin~"
+    },
+    {
+      "id": 52,
+      "model": "히스클리프",
+      "content": "Kafanı ezmemi mi istiyorsun yoksa?"
+    },
+    {
+      "id": 53,
+      "model": "그레고르",
+      "content": "Tamam, tamam. Kesin şunu millet. Rehber Dost bize kötü kötü bakıyor."
+    },
+    {
+      "id": 54,
+      "model": "그레고르",
+      "content": "Onlar, bilirsin işte... şey, Yönetici Dost'un zaman zaman motordan çıkardığı şu şeyler."
+    },
+    {
+      "id": 55,
+      "model": "그레고르",
+      "content": "Alternatif dünyamızdaki... Dur, ayna dünyaları mıydı? Her neyse, üzerlerinde 'diğer' hâllerimizin tasvirleri bulunan o küçük dikdörtgen nesneler işte."
+    },
+    {
+      "id": 56,
+      "model": "홍루",
+      "content": "Evet! Mahjong taşlarına benzeyen şu şeyler."
+    },
+    {
+      "id": 57,
+      "model": "로쟈",
+      "content": "Ben biraz gofrete benzediklerini düşünmüştüm."
+    },
+    {
+      "id": 58,
+      "model": "이상",
+      "content": "İsimlendirmelerinin, Identity'leri içeren kartlar gibi görünmelerinden geldiğine inanıyorum. Dolayısıyla doğal olarak... Identity Kartları olarak adlandırılıyorlar."
+    },
+    {
+      "id": 59,
+      "model": "히스클리프",
+      "content": "Yani alternatif hâllerimize dönüşmek için o dikdörtgen oyuncakları mı kullanıyoruz?"
+    },
+    {
+      "id": 60,
+      "model": "히스클리프",
+      "content": "Ben onları hiç kullanmadım."
+    },
+    {
+      "id": 61,
+      "model": "단테2",
+      "content": "<Çünkü onları kullanan benim.>"
+    },
+    {
+      "id": 62,
+      "model": "파우스트",
+      "content": "Dante'ye verilen cihazda, Identity Kartlarının ve E.G.O'nun yerleştirilebileceği yuvalar bulunmaktadır. Bir savaşa katıldığımızda bunlar yansıtılır."
+    },
+    {
+      "id": 63,
+      "model": "그레고르",
+      "content": "Demek her dövüşten önce kurcalayıp durduğu şey oymuş..."
+    },
+    {
+      "id": 64,
+      "content": "Afallamış ifadesinden, bunların hiçbirinin Heathcliff'in aklının ucundan bile geçmediğini anlayabiliyordum."
+    },
+    {
+      "id": 65,
+      "model": "돈키호테",
+      "content": "……."
+    },
+    {
+      "id": 66,
+      "content": "Öte yandan Don Quixote... biraz kederli bir ifade takınmıştı."
+    },
+    {
+      "id": 67,
+      "model": "단테2",
+      "content": "<Sorun nedir, Don Quixote?>"
+    },
+    {
+      "id": 68,
+      "model": "돈키호테",
+      "content": "Şey, ben..."
+    },
+    {
+      "id": 69,
+      "model": "돈키호테",
+      "content": "Bu tam da Ishmael'in bu sohbete dalıp Heathcliff'i 'Hâlâ bilmiyor muydun? Tam senden bekleneceği gibi' gibi iğneleyici sözlerle yerden yere vuracağı zaman değil midir? Bu boşluk yüreğime ağır geliyor..."
+    },
+    {
+      "id": 70,
+      "model": "로쟈",
+      "content": "Ooo~ Haklısın. Bütün bu sohbette bir şey eksikti. Biliyordum."
+    },
+    {
+      "id": 71,
+      "model": "히스클리프",
+      "content": "Sizi gidi kalın kafalı herifler..."
+    },
+    {
+      "id": 72,
+      "model": "베르길리우스",
+      "content": "Yeter."
+    },
+    {
+      "id": 73,
+      "model": "베르길리우스",
+      "content": "İhtiyacımız olan bilgiyi alamıyoruz. Bayan Faust, lütfen mevcut durumu açıklayın. Bu yeşil ışıklar da nedir?"
+    },
+    {
+      "id": 74,
+      "model": "파우스트",
+      "content": "Anlaşıldı. Dante'nin hiç Lunacy harcamadan elde ettiği Identity Kartları vakasını hesaba katarsak, Mephistopheles'in Extraction'ının belirsizliğine bağlı bir öngörülemezlik unsuru barındırdığı sonucuna varabiliriz."
+    },
+    {
+      "id": 75,
+      "model": "히스클리프",
+      "content": "Ne saçmalıyor bu şimdi...?"
+    },
+    {
+      "id": 76,
+      "model": "이상",
+      "content": "Lakin bu aygıt sizin tasarımınız. Öngörülemezlik unsuru barındırdığını söylemek, şuna işaret eder ki..."
+    },
+    {
+      "id": 77,
+      "model": "파우스트",
+      "content": "Doğru. Motoru besleyen yakıt Enkephalin'dir, evet. Ancak Extraction'lar ve yeniden yapılandırmalar kaostan yararlanır... Yani daha basit bir ifadeyle, yakıt olarak olasılıklar kavramının kendisini kullandığını söyleyebilirsiniz."
+    },
+    {
+      "id": 78,
+      "model": "파우스트",
+      "content": "Sonsuz biçimde dallanan ayna dünyalarındaki belirli olasılıkları net bir şekilde gözlemleyebildiğimizde Extraction menzilimiz büyür. Ancak bu dönem boyunca... ayna gerçeklikleri arasındaki sınırlar tamamen parçalanır."
+    },
+    {
+      "id": 79,
+      "model": "파우스트",
+      "content": "Şimdiki zamanı dayanak noktamız olarak alırsak, mevcut Extraction menzilimizin geçmişe veya geleceğe doğru yaklaşık üç yıl olduğu söylenebilir. Ancak Walpurgis Gecesi sırasında bu menzil yaklaşık 10 yıla, hatta daha da ötesine uzanır."
+    },
+    {
+      "id": 80,
+      "model": "돈키호테",
+      "content": "Ö-öyleyse! Geçmiş zamanların seçkin Fixer'larının Identity'lerinin bizleri şereflendirebileceğini mi kastetmektesin...?!"
+    },
+    {
+      "id": 81,
+      "model": "파우스트",
+      "content": "Teorik olarak konuşursak, evet. Ancak her Walpurgis Gecesi'nin kendine özgü tuhaflıkları vardır. Tüm potansiyel olasılıklara ulaşmamıza izin vermeyecektir."
+    },
+    {
+      "id": 82,
+      "model": "돈키호테",
+      "content": "O-o-o-o-o zaman bu, o efsanevi Fixer, o yüce ihtişam, o biricik..."
+    },
+    {
+      "id": 83,
+      "model": "돈키호테",
+      "content": "K-KIZIL SİS olarak alternatif hâllerimize de kavuşabileceğimiz anlamına mı geliyor...?!"
+    },
+    {
+      "id": 84,
+      "model": "파우스트",
+      "content": "... Bu son derece düşük bir ihtimal. Ancak bu olasılığı tamamen göz ardı etmeyeceğim."
+    },
+    {
+      "id": 85,
+      "model": "파우스트",
+      "content": "Genişleyen menzilin, dünyanın şu anki hâlinin şekillenmesinde vazgeçilmez rol oynayan varlıklardan etkilenmiş dünyalarla tanımlanabileceğini söyleyebiliriz. Buna örnek olarak 'Beyaz Geceler ve Karanlık Günler' olayından önceki Lobotomy Corporation Genel Merkezi verilebilir."
+    },
+    {
+      "id": 86,
+      "model": "파우스트",
+      "content": "Bir bakıma... sözlerin bazen dolambaçlı bir yoldan hakikate ulaşıyor, Don Quixote."
+    },
+    {
+      "id": 87,
+      "model": "베르길리우스",
+      "content": "……"
+    },
+    {
+      "id": 88,
+      "content": "Bu Kızıl Sis'in kim olduğunu da, Beyaz Geceler ve Karanlık Günler'in ne olduğunu da bilmiyordum..."
+    },
+    {
+      "id": 89,
+      "content": "Ama adları geçer geçmez Vergilius'un yüzünün gözle görülür şekilde gerildiğine bakılırsa ikisinin de oldukça mühim şeyler olduğunu tahmin edebiliyordum. Sinner'lar da huzursuz olmuştu."
+    },
+    {
+      "id": 90,
+      "model": "베르길리우스",
+      "content": "O hâlde bu sirenin acil bir endişe kaynağı olmadığı sonucuna varabiliriz."
+    },
+    {
+      "id": 91,
+      "model": "파우스트",
+      "content": "Hayır, değil. Bunu... ara sıra gelen bir festival gibi düşünün. Şimdilik."
+    },
+    {
+      "id": 92,
+      "model": "카론",
+      "content": "Festival. Festival zamanı. Charon da şen."
+    },
+    {
+      "id": 93,
+      "model": "싱클레어",
+      "content": "Hepsini anladım mı bilmiyorum ama... bu beklediğimiz şey değil, öyle değil mi?"
+    },
+    {
+      "id": 94,
+      "model": "베르길리우스",
+      "content": "Hayır. Beklemeye devam edeceğiz."
+    },
+    {
+      "id": 95,
+      "model": "오티스",
+      "content": "Tüh."
+    },
+    {
+      "id": 96,
+      "content": "Yeni filizlenen heyecan sönüp giderken Sinner'lar hayal kırıklığıyla iç çekip homurdandılar."
+    },
+    {
+      "id": 97,
+      "content": "Eh, bir şeyler oldu gerçi... ama bizi harekete geçirecek bir şey değildi. Bunun onlar için ne büyük bir hayal kırıklığı olabileceğini anlayabiliyorum."
+    },
+    {
+      "id": 98,
+      "model": "그레고르",
+      "content": "Peki... o yeşil ışığın yanıp sönmesini nasıl durduracağız?"
+    },
+    {
+      "id": 99,
+      "model": "파우스트",
+      "content": "Dante motordan bir şey çıkardığında kendi kendine kapanacaktır. Endişelenmeyin."
+    },
+    {
+      "id": 100,
+      "model": "베르길리우스",
+      "content": "Pekâlâ, işimize dönelim millet. Dante, bir şey çıkar da şu alarmı kapat."
+    },
+    {
+      "id": 101,
+      "model": "료슈",
+      "content": "N.B.S. Çektikleri yeni şey ne olursa olsun Arka Kapı'dan yine bir sürü Dungeon'a gireceğiz zaten."
+    },
+    {
+      "id": 102,
+      "model": "홍루",
+      "content": "Yine de bu rahatlık çok nadir bulunan bir fırsat, değil mi~?"
+    },
+    {
+      "id": 103,
+      "model": "이상",
+      "content": "Sabredenler kutsanmıştır, öyle derler."
+    },
+    {
+      "id": 104,
+      "content": "Her bir Sinner söyleyeceğini söyledikten sonra yerine döner."
+    },
+    {
+      "id": 105,
+      "content": "Bazıları Göl'e bakmak için kabinin dışına çıkar. Bu noktada yapmaktan biraz bıkmış olmaları gereken bir şey bu. ... Belki de sadece derin bir iç çekmek için dışarı çıkıyorlardır."
+    },
+    {
+      "id": 106,
+      "content": "... Ve Outis yanıma yaklaştı."
+    },
+    {
+      "id": 107,
+      "model": "오티스",
+      "content": "Endişelenmiyor musunuz, Baş Yönetici?"
+    },
+    {
+      "id": 108,
+      "model": "단테2",
+      "content": "<Hı?>"
+    },
+    {
+      "id": 109,
+      "model": "오티스",
+      "content": "O çılgın bilim insanının söyledikleri hakkında. \"Şimdilik\"... Bu sözün altında yatan başka bir şey olmalı. Bu meseleyi daha derinlemesine araştırmalı mıyım?"
+    },
+    {
+      "id": 110,
+      "content": "Outis haklıydı... Faust bize bunu ara sıra gelen bir festivalden ibaret görmemizi söylemiş olsa da... kesinlikle dışarıya yansıttığından daha fazlasını biliyordu."
+    },
+    {
+      "id": 111,
+      "content": "Ama Faust bir şey hakkında her zamanki gibi gizemli konuşuyorsa... bu, kendisi isteyene kadar bize asla söylemeyeceği anlamına gelir."
+    },
+    {
+      "id": 112,
+      "model": "단테2",
+      "content": "<Şey, beni biraz rahatsız etmiyor değil... Ama şu an pek fazla seçeneğimiz yok. Şimdilik bunu bir kenara bırakalım.>"
+    },
+    {
+      "id": 113,
+      "content": "Outis onaylarcasına başını salladı, eğilerek selam verdi ve yerine döndü."
+    },
+    {
+      "id": 114,
+      "content": "Pekâlâ... hadi Faust'un dediği gibi Extraction yapalım."
+    }
+  ]
+}

@@ -1,0 +1,777 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Saat Kulesi",
+      "model": "다친시간살인마변신",
+      "content": "…… ."
+    },
+    {
+      "id": 1,
+      "model": "T사대표",
+      "teller": "Asistan",
+      "title": "T Corp.",
+      "content": "\"Keşke 10 dakikam daha olsaydı...! Hayır, bir dakika, hatta birkaç saniyem daha...!\""
+    },
+    {
+      "id": 2,
+      "model": "T사대표",
+      "teller": "Asistan",
+      "title": "T Corp.",
+      "content": "\"Keşke vaktim olsaydı da çok daha fazlasını değiştirebilseydim...!\""
+    },
+    {
+      "id": 3,
+      "model": "T사대표",
+      "teller": "Asistan",
+      "title": "T Corp.",
+      "content": "... Ya da bir zamanlar öyle sanırdım."
+    },
+    {
+      "id": 4,
+      "model": "다친시간살인마변신",
+      "content": "Y...ani..."
+    },
+    {
+      "id": 5,
+      "model": "다친시간살인마변신",
+      "content": "Ne... yaptın ki...? Herhangi bir şeyi... değiştirmeye... çalıştın mı ki...?"
+    },
+    {
+      "id": 6,
+      "model": "T사대표",
+      "teller": "Asistan",
+      "title": "T Corp.",
+      "content": "İnan ya da inanma..."
+    },
+    {
+      "id": 7,
+      "model": "T사대표",
+      "teller": "Asistan",
+      "title": "T Corp.",
+      "content": "Etrafında gördüğün her değişimin yaratıcısı benim."
+    },
+    {
+      "id": 8,
+      "model": "다친시간살인마변신",
+      "content": "…… ."
+    },
+    {
+      "id": 9,
+      "model": "T사대표",
+      "teller": "Asistan",
+      "title": "T Corp.",
+      "content": "Biliyorum, biliyorum. Aklındaki yakıcı sorunun ne olduğunu biliyorum. \"Ne değişimi?!\" değil mi? Çünkü günün sonunda burası da diğer o korkunç, berbat Yuvalardan farksız bir hâle geldi. Burada da çok acı var... tıpkı Şehir'in diğer her yerinde olduğu gibi."
+    },
+    {
+      "id": 10,
+      "model": "T사대표",
+      "teller": "Asistan",
+      "title": "T Corp.",
+      "content": "O yüzden... dinle, hem de iyi dinle. Çünkü acı çekmekten gerçekten kurtulmanın tek bir yolu var."
+    },
+    {
+      "id": 11,
+      "model": "T사대표",
+      "teller": "Asistan",
+      "title": "T Corp.",
+      "content": "Zamanı durdurmak."
+    },
+    {
+      "id": 12,
+      "model": "단테",
+      "content": "<Zamanı durdurmak mı...?>"
+    },
+    {
+      "id": 13,
+      "content": "Asistanımızın yüz ifadesi acılaştı. Konuyu daha fazla açmadı."
+    },
+    {
+      "id": 14,
+      "content": "Gerçi beni anlayabileceği de yoktu ya. Sinners ise sorumu ona iletemeyecek kadar gözlerini Zaman Yırtıcısı'na dikmekle meşguldü."
+    },
+    {
+      "id": 15,
+      "content": "Her zamanki gibi, LCA'nın özel operasyon birimi geldi ve çalışanla birkaç şey konuştu..."
+    },
+    {
+      "id": 16,
+      "content": "Bir Distortion olan Zaman Yırtıcısı'nı karmaşık bir sınıflandırma koduyla etiketlediler..."
+    },
+    {
+      "id": 17,
+      "content": "... ve Zaman Öldürme Zamanı Vakası da böylece kapandı."
+    },
+    {
+      "id": 18,
+      "content": "Ama..."
+    },
+    {
+      "id": 19,
+      "place": "T Corp. Saat Fabrikası",
+      "model": "범블",
+      "teller": "Bumble",
+      "title": "T Corp.",
+      "content": "Ay, sonunda faili yakalamanıza o kadar sevindim ki-aa~"
+    },
+    {
+      "id": 20,
+      "model": "범블",
+      "teller": "Bumble",
+      "title": "T Corp.",
+      "content": "Aha, bakın hele-ah! Portrem nihayet tamamlandı-aa~ Ne kadar da harika, değil mi-ah?"
+    },
+    {
+      "id": 21,
+      "model": "범블",
+      "teller": "Bumble",
+      "title": "T Corp.",
+      "content": "Çok yavaşsınız, herkes-aa! Tembelliği bırakıp işimizin başına dönelim, olur mu-ah? Hadi çabuk çabuk-aa~"
+    },
+    {
+      "id": 22,
+      "content": "Asistanımızın çok daha önce söyledikleri... doğruydu. T Corp. zerre kadar değişmemişti."
+    },
+    {
+      "id": 23,
+      "place": "Yerel Zaman Tahsilat Bürosu",
+      "model": "탐정로쟈",
+      "content": "Neden... Yırtıcı için yem olmaya gönüllü oldun, Hong Lu?"
+    },
+    {
+      "id": 24,
+      "model": "탐정로쟈",
+      "content": "D-dürüst olacağım. Ölesiye korkmuştum. Kendi zamanımın da öylece... benden koparılıp alınabileceğini düşündüğüm an, ben..."
+    },
+    {
+      "id": 25,
+      "model": "탐정홍루",
+      "content": "Ben... sadece anlamak istedim."
+    },
+    {
+      "id": 26,
+      "model": "탐정홍루",
+      "content": "Çünkü benim için dünya, anlayamadığım şeylerle doluydu."
+    },
+    {
+      "id": 27,
+      "model": "탐정홍루",
+      "content": "Doğrusu, hâlâ çok azını anlıyorum. İnsanlar neden zaman gibi bir şeye bu kadar umutsuzca tutunur ki? Böylesine... gelip geçici bir şeye?"
+    },
+    {
+      "id": 28,
+      "model": "탐정로쟈",
+      "content": "... Öyle mi?"
+    },
+    {
+      "id": 29,
+      "model": "탐정홍루",
+      "content": "Ama... bildiğim bir şey var."
+    },
+    {
+      "id": 30,
+      "model": "탐정홍루",
+      "content": "Sen suçluyu anladın, Rodya. Seni geri tutan tek şey korku değildi."
+    },
+    {
+      "id": 31,
+      "model": "탐정홍루",
+      "content": "Korku olsa da, bir yanın onu anlayabileceğini hissetti. Elini durduran şey buydu."
+    },
+    {
+      "id": 32,
+      "model": "탐정로쟈",
+      "content": "Bunu... bunu nereden biliyorsun?"
+    },
+    {
+      "id": 33,
+      "model": "탐정홍루",
+      "content": "Seni izlemek, Rodya, bana kardeşlerim beni ilk kez öldürmeye çalıştığında neden direnmediğimi hatırlattı."
+    },
+    {
+      "id": 34,
+      "model": "탐정홍루",
+      "content": "Sadece korkmuş değildim."
+    },
+    {
+      "id": 35,
+      "model": "탐정홍루",
+      "content": "Sanki... onları anlayabiliyormuşum gibi hissettim."
+    },
+    {
+      "id": 36,
+      "model": "탐정료슈",
+      "content": "Korku öylesine uç bir noktaya ulaşıp da kendi kaynağına geri döndüğünde..."
+    },
+    {
+      "id": 37,
+      "model": "탐정료슈",
+      "content": "O an o kadar kıymetli ve o kadar... güzel oluyor ki."
+    },
+    {
+      "id": 38,
+      "teller": "T Corp. Muhabiri",
+      "title": "T Corp.",
+      "content": "Pekâlâ, beyler bayanlar. Toplanın bakalım!"
+    },
+    {
+      "id": 39,
+      "model": "돈키호테",
+      "content": "Huuh... Ooooohhhh....!"
+    },
+    {
+      "id": 40,
+      "teller": "T Corp. Muhabiri",
+      "title": "T Corp.",
+      "content": "'Zaman Öldürme Zamanı Vakası'nın çözülmesinde en büyük rolü oynayan kişiler hakkında özel bir haber yapacağız. Bunun için de küçük bir grup fotoğrafı çekmek istiyoruz. Sizin için de uygun mudur, usta dedektifler?"
+    },
+    {
+      "id": 41,
+      "model": "돈키호테",
+      "content": "N-ne kadar da uğurlu bir gün bu böyle!"
+    },
+    {
+      "id": 42,
+      "model": "탐정로쟈",
+      "content": "…… ."
+    },
+    {
+      "id": 43,
+      "model": "단테",
+      "content": "<Neyin var, neden suratın asık, Rodya? Her şey yolunda mı?>"
+    },
+    {
+      "id": 44,
+      "model": "탐정로쟈",
+      "content": "Ha ha... Fotoğrafta olmayı hak ediyor muyum, onu bile bilmiyorum."
+    },
+    {
+      "id": 45,
+      "model": "탐정로쟈",
+      "content": "Orada pek bir iş başaramadım, öyle değil mi?"
+    },
+    {
+      "id": 46,
+      "model": "탐정홍루",
+      "content": "Ama Rodya, sonunda suçluyu yakaladık, değil mi~? Bu ancak hep birlikte çalıştığımız için mümkün oldu!"
+    },
+    {
+      "id": 47,
+      "model": "단테",
+      "content": "<Bence orada herkes harika bir iş çıkardı. Rodya, Hong Lu, Ryōshū, üçünüz de... iyi iş çıkardınız.>"
+    },
+    {
+      "id": 48,
+      "model": "탐정로쟈",
+      "content": "Hong Lu ve Ryōshū demek istiyorsun herhâlde. Ben suçluyla yüz yüze gelir gelmez sinip kaldım... Çok gülünçtüm."
+    },
+    {
+      "id": 49,
+      "model": "탐정홍루",
+      "content": "Eh, tüm büyük dedektiflerin yanında harika asistanların bulunduğu söylenir."
+    },
+    {
+      "id": 50,
+      "model": "탐정로쟈",
+      "content": "Hah, ne komik. Şu 'Lady Agatha'nın söylediği bir söz mü bu?"
+    },
+    {
+      "id": 51,
+      "model": "탐정홍루",
+      "content": "Hayır, ben söyledim. Az önce."
+    },
+    {
+      "id": 52,
+      "model": "탐정로쟈",
+      "content": "…… ."
+    },
+    {
+      "id": 53,
+      "model": "탐정료슈",
+      "content": "O A.S.'yi sadece ben yapabilirim."
+    },
+    {
+      "id": 54,
+      "model": "탐정료슈",
+      "content": "Gülümse, dedektif."
+    },
+    {
+      "id": 55,
+      "model": "탐정로쟈",
+      "content": "Ha... Ha ha..."
+    },
+    {
+      "id": 56,
+      "teller": "T Corp. Muhabiri",
+      "title": "T Corp.",
+      "content": "Evet, biraz daha birbirinize sokulabilir misiniz?"
+    },
+    {
+      "id": 57,
+      "model": "탐정로쟈",
+      "content": "... Ne kadar küçük olursa olsun, bir şeyleri değiştirmek için çabalayanları durdurmaya ne hakkım vardı ki..."
+    },
+    {
+      "id": 58,
+      "model": "탐정로쟈",
+      "content": "... ben hiçbir şey yapmamışken?"
+    },
+    {
+      "id": 59,
+      "content": "Görünüşe göre fısıldadığını duyan tek kişi bendim."
+    },
+    {
+      "id": 60,
+      "teller": "T Corp. Muhabiri",
+      "title": "T Corp.",
+      "content": "Pekâlâ, o zaman! Bir... iki..."
+    },
+    {
+      "id": 61,
+      "model": "돈키호테",
+      "content": "Durun, Duuuurun!"
+    },
+    {
+      "id": 62,
+      "content": "Klik!"
+    },
+    {
+      "id": 63,
+      "place": "T Corp. Ara Sokakları",
+      "model": "마이",
+      "teller": "Mai",
+      "title": "T Corp.",
+      "content": "Genel Müdürüm, vakit geldi."
+    },
+    {
+      "id": 64,
+      "model": "진짜T사대표",
+      "teller": "Genel Müdür?",
+      "title": "T Corp.",
+      "content": "Ah, Mai. Kıyafetlerini ödünç almama izin verdiğin için teşekkür ederim. Üzerine tek bir toz zerresi bile gelmemesine dikkat ettim, o yüzden çamaşır makinesine atma derdin olmayacak."
+    },
+    {
+      "id": 65,
+      "model": "단테",
+      "content": "<Genel Müdür mü...? Ne ara...>"
+    },
+    {
+      "id": 66,
+      "model": "진짜T사대표",
+      "teller": "Genel Müdür?",
+      "title": "T Corp.",
+      "content": "Uzun zamandır bu kadar heyecanlı bir gün geçirmemiştim. Teşekkürler, katılım ödülü."
+    },
+    {
+      "id": 67,
+      "model": "진짜T사대표",
+      "teller": "Genel Müdür?",
+      "title": "T Corp.",
+      "content": "Arada sırada şirket binasının dışındaki hayatın nasıl olduğunu deneyimlemek hoşuma gidiyor, bilirsiniz ya?"
+    },
+    {
+      "id": 68,
+      "model": "단테",
+      "content": "<Vakayı çözdüğümüz için bize teşekkür etmesi gerekmez miydi, yani... şey değil de...?>"
+    },
+    {
+      "id": 69,
+      "model": "진짜T사대표",
+      "teller": "Genel Müdür?",
+      "title": "T Corp.",
+      "content": "Mm~ Bakalım. Savaş alanındaki oldukça yetkin komutanı ve şu özel yeteneğini düşününce, belki 'üstün başarı' ödülünü bile kapabilird— Hm... aslında, hayır. Kendi güçlerinin mekanizmasını açıklayamadığın için onun yerine 'ayırt edici' ödülünü alırdın herhâlde. Saatin oldukça özel görünüyor ama içinden akan zaman, benim alışkın olduğum zaman kavramından pek de farklı değil gibi."
+    },
+    {
+      "id": 70,
+      "model": "진짜T사대표",
+      "teller": "Genel Müdür?",
+      "title": "T Corp.",
+      "content": "Pekâlâ, dağıtacak bir para ödülüm yok ama... onun yerine küçük bir ipucu vermeme izin ver. \\nUnutma. Zamanın gücünü kullanmanın bir bedeli vardır. Her zaman. Bu benim de başıma bela olan bir şey."
+    },
+    {
+      "id": 71,
+      "model": "진짜T사대표",
+      "teller": "Genel Müdür?",
+      "title": "T Corp.",
+      "content": "Ah, size teşekkür etmem gereken bir şey daha var."
+    },
+    {
+      "id": 72,
+      "model": "진짜T사대표",
+      "teller": "Genel Müdür?",
+      "title": "T Corp.",
+      "content": "Hayalim bir kez daha akmaya başladı."
+    },
+    {
+      "id": 73,
+      "model": "진짜T사대표",
+      "teller": "Genel Müdür?",
+      "title": "T Corp.",
+      "content": "Sınırın ötesine geçip bir yıldıza dilek tuttuğum o gün, hayalimin oracıkta durduğunu, bir daha asla akmayacağını sanmıştım."
+    },
+    {
+      "id": 74,
+      "model": "진짜T사대표",
+      "teller": "Genel Müdür?",
+      "title": "T Corp.",
+      "content": "Tekrar dilek tutma şansım olsaydı bambaşka bir şey dilerdim ama... tek şansımı harcadığıma inanmıştım."
+    },
+    {
+      "id": 75,
+      "content": "Bir yıldız... Nedenini anlamıyorum ama sadece bundan bahsedilmesi bile bana Sinners ile anlaşma yaptığım sırada gördüğüm o yıldızın anılarını birden geri getirdi."
+    },
+    {
+      "id": 76,
+      "model": "진짜T사대표",
+      "teller": "Genel Müdür?",
+      "title": "T Corp.",
+      "content": "O yıldızın bir daha asla bağlanamayacağını, zamanı asla geri çeviremeyeceğimi düşünürdüm. Benim gibi aşağılık adamlar, hayallerinin ne zaman sona erdiğini bilirler. Hayalin gidecek hiçbir yolu kalmadığında."
+    },
+    {
+      "id": 77,
+      "model": "진짜T사대표",
+      "teller": "Genel Müdür?",
+      "title": "T Corp.",
+      "content": "Ama yanılmışım. Tam gözlerimin önünde, aklımın ermediği bir şekilde zamanı geri saran bir şey vardı. Gerçi şu anki hipotezim senin aslında zamanı *geri sarmadığın* yönünde, ama bir potansiyel yine de potansiyeldir."
+    },
+    {
+      "id": 78,
+      "model": "진짜T사대표",
+      "teller": "Genel Müdür?",
+      "title": "T Corp.",
+      "content": "Ve zamanı yırtan o Distortion da... zaman hakkında bilinmesi gereken her şeyi henüz bilmediğimin bir başka kanıtı."
+    },
+    {
+      "id": 79,
+      "model": "진짜T사대표",
+      "teller": "Genel Müdür?",
+      "title": "T Corp.",
+      "content": "Böylece bir zamanlar bir göl kadar durgun olan hayalim, yeniden coşkun bir nehir gibi hırçınlaştı."
+    },
+    {
+      "id": 80,
+      "model": "진짜T사대표",
+      "teller": "Genel Müdür?",
+      "title": "T Corp.",
+      "content": "Zamana karşı o kayıtsız, korkusuz tavrın mı? O da bende bir iz bıraktı."
+    },
+    {
+      "id": 81,
+      "model": "진짜T사대표",
+      "teller": "Genel Müdür?",
+      "title": "T Corp.",
+      "content": "Gün geçtikçe zamanın doğasının ne kadar umursamaz olduğunu düşünüyorum; benim ölümümden sonra bile akıp gitmeye devam edeceğini. Ve bunun ne kadar, ne kadar..."
+    },
+    {
+      "id": 82,
+      "model": "진짜T사대표",
+      "teller": "Genel Müdür?",
+      "title": "T Corp.",
+      "content": "... korkutucu olduğunu."
+    },
+    {
+      "id": 83,
+      "model": "진짜T사대표",
+      "teller": "Genel Müdür?",
+      "title": "T Corp.",
+      "content": "Ölümden korkuyorum, evet. Ama ölümsüzlüğü araştırmakla ilgilenmiyorum. Zamanın akışı sürekli değişime eşdeğerdir; ölümden ve yok oluştan kaçış yoluna cüretle adım atanlar, çok geçmeden kendilerini ilk başta kaçmaya çalıştıkları şeyin bir başka duvarının önünde bulurlar."
+    },
+    {
+      "id": 84,
+      "model": "진짜T사대표",
+      "teller": "Genel Müdür?",
+      "title": "T Corp.",
+      "content": "Sürekli değişimin doğası, zamanın akışı gibi değişmez bir şeye bağlıyken değişimin önünü kesmek için ne yapılmalıdır? Elbette zamanın kendisi durdurulmalıdır."
+    },
+    {
+      "id": 85,
+      "model": "진짜T사대표",
+      "teller": "Genel Müdür?",
+      "title": "T Corp.",
+      "content": "Evet, sahiden de öyle. İşte açmaz da burada yatıyor. Zamanın kendisi hareket etmeyi bırakana kadar, tüm değişimler eninde sonunda büyük bir akıntıya dönüşür."
+    },
+    {
+      "id": 86,
+      "model": "단테",
+      "content": "<Düşünce silsilenizi takip etmekte zorlanıyorum...>"
+    },
+    {
+      "id": 87,
+      "model": "파우스트",
+      "content": "Dante, düşünce silsilenizi takip etmekte zorlandığını söylüyor."
+    },
+    {
+      "id": 88,
+      "model": "진짜T사대표",
+      "teller": "Genel Müdür?",
+      "title": "T Corp.",
+      "content": "Hm? Ah, ahh, özür dilerim! Sesli düşünüyor olmalıyım. Dinleyici, kesik kesik tik taklardan başka söyleyecek bir şeyi olmayan biri olunca insanın kiminle konuştuğunu unutabileceğini anlamalısın. Sanırım tüm bunlar, yeni yetme bir işletmenin yöneticisinin anlaması için biraz fazla ağır kaçtı, öyle değil mi?"
+    },
+    {
+      "id": 89,
+      "model": "파우스트",
+      "content": "Bu, on milyar Ahn tutarındaki Zaman Vergisi meselesinin kapandığı anlamına mı geliyor?"
+    },
+    {
+      "id": 90,
+      "model": "진짜T사대표",
+      "teller": "Genel Müdür?",
+      "title": "T Corp.",
+      "content": "Mhm, hepiniz muafsınız. Çözeceğiniz böyle bir vaka olmasaydı neler olacağını hayal edebiliyor musun? Hayatınızın geri kalanını koca bir güne yayılan zavallı dört saatle geçirmek zorunda kalacağınıza neredeyse inanabiliyor musunuz? İnanılmaz. Küçük bir şekerleme yaparsınız ve tam iki gün sonra uyanırsınız. Tabii, günlük dört saatlik asgari zaman politikası sizin için bile geçerli olsaydı."
+    },
+    {
+      "id": 91,
+      "model": "파우스트",
+      "content": "Evet, buna inanmak güç ama anlıyorum. O hâlde..."
+    },
+    {
+      "id": 92,
+      "model": "진짜T사대표",
+      "teller": "Genel Müdür?",
+      "title": "T Corp.",
+      "content": "Ah, neredeyse aklımdan çıkıyordu. Limbus Company'nin bana verdiği şu satın alma kataloğunu hatırlıyor musun? Oradaki şu 'Monolit'... gerçekten dikkatimi çekti. Onlardan satın almak istiyorum. Stoğunuzda ne kadar varsa."
+    },
+    {
+      "id": 93,
+      "model": "베르길리우스",
+      "content": "…… ."
+    },
+    {
+      "id": 94,
+      "model": "진짜T사대표",
+      "teller": "Genel Müdür?",
+      "title": "T Corp.",
+      "content": "Eyvallah, satış gerçekleşti. Epey de pahalıydı doğrusu. Kim bilir, belki bu size o övgü belgesini mi neyse işte onu kazandırır."
+    },
+    {
+      "id": 95,
+      "model": "파우스트",
+      "content": "... Anlaşıldı. Satın alma niyetiniz iletilecektir."
+    },
+    {
+      "id": 96,
+      "model": "베르길리우스",
+      "content": "Monolit mi...? Onunla ne yapmayı planlıyor—"
+    },
+    {
+      "id": 97,
+      "model": "진짜T사대표",
+      "teller": "Genel Müdür?",
+      "title": "T Corp.",
+      "content": "Bu bir sır. Henüz gerçekleşmemiş şeyler, bu yıldızsız göğün altında kalplerde gizli kalmalıdır."
+    },
+    {
+      "id": 98,
+      "model": "진짜T사대표",
+      "teller": "Genel Müdür?",
+      "title": "T Corp.",
+      "content": "Hadi gidelim, Mai."
+    },
+    {
+      "id": 99,
+      "model": "마이",
+      "teller": "Mai",
+      "title": "T Corp.",
+      "content": "Emredersiniz, Müdür Herbert."
+    },
+    {
+      "id": 100,
+      "model": "베르길리우스",
+      "content": "Bu şirket giderek daha da tuhaf bir hâl alıyor, Bayan Faust."
+    },
+    {
+      "id": 101,
+      "model": "베르길리우스",
+      "content": "Yalnızca Distortion yönetim hizmeti sunmakla kalmıyor, aynı zamanda Monolit gibi eserlerin satışına da mı el atıyoruz?"
+    },
+    {
+      "id": 102,
+      "model": "파우스트",
+      "content": "…… ."
+    },
+    {
+      "id": 103,
+      "model": "베르길리우스",
+      "content": "Monolitlerin bu kadar kolay alınıp satılması gerektiğine inanmıyorum. Ben onları satışa çıkarılacak değil, geri almamız gereken şeyler olarak görüyorum."
+    },
+    {
+      "id": 104,
+      "model": "베르길리우스",
+      "content": "Bir Distortion'ı tetikleyebilecek eserleri satmanın... doğuracağı sonuçları anlıyorsunuzdur, umarım?"
+    },
+    {
+      "id": 105,
+      "model": "파우스트",
+      "content": "Dünya, bir başka insanı sakat bırakabilecek ya da katledebilecek teknolojilerle dolu."
+    },
+    {
+      "id": 106,
+      "model": "파우스트",
+      "content": "Bunların hepsi zarar verme niyetiyle başlamadı. Aslında çoğu, insanlığın iyiliği için fedakârca bir proje olarak başladı."
+    },
+    {
+      "id": 107,
+      "model": "파우스트",
+      "content": "Başka bir deyişle... duruma göre değişir."
+    },
+    {
+      "id": 108,
+      "model": "베르길리우스",
+      "content": "Bunun gerçekten de şöyle diyerek geçiştirebileceğin bir mesele olduğunu mu sanıyorsun—"
+    },
+    {
+      "id": 109,
+      "model": "파우스트",
+      "content": "Vergilius."
+    },
+    {
+      "id": 110,
+      "model": "베르길리우스",
+      "content": "…… ."
+    },
+    {
+      "id": 111,
+      "model": "파우스트",
+      "content": "Benim yerimi biliyorsun. Kendininkini de."
+    },
+    {
+      "id": 112,
+      "model": "파우스트",
+      "content": "Seçim yapma lüksüne sahip olmadığımızın farkındasın."
+    },
+    {
+      "id": 113,
+      "model": "베르길리우스",
+      "content": "Haah."
+    },
+    {
+      "id": 114,
+      "model": "파우스트",
+      "content": "İkimiz de arzuladığımız şeye ulaşacağız. Bu bir garanti."
+    },
+    {
+      "id": 115,
+      "model": "베르길리우스",
+      "content": "... Pekâlâ."
+    },
+    {
+      "id": 116,
+      "content": "Faust ve Vergilius arasındaki bu tuhaf konuşmanın ardından otobüs yeni bir yolculuğa koyuluyor."
+    },
+    {
+      "id": 117,
+      "place": "Mephistopheles'in İçi",
+      "model": "로쟈",
+      "content": "... Ooooh~ Şimdiden çerçeveletiyor musun yani?!"
+    },
+    {
+      "id": 118,
+      "content": "Otobüse döndüğümüzden beri Rodya, Sinners arasında mekik dokuyor, ilgilerini çeken her konuda onlarla heyecanla sohbet ediyordu."
+    },
+    {
+      "id": 119,
+      "model": "돈키호테",
+      "content": "Öyle... öyle...! Aha! Böylece bu başarı, gelecek tüm çağlar boyunca ölümsüzleştirilmiş oldu!"
+    },
+    {
+      "id": 120,
+      "model": "이상",
+      "content": "Aha, onu sergilemeyi mi düşünüyorsun?"
+    },
+    {
+      "id": 121,
+      "content": "Elinde yer aldığımız makale vardı. Don Quixote kırışıklıkları titizlikle ütülemek, ince bir filmle kaplamak ve özenle bir çerçeveye yerleştirmek için hatırı sayılır bir zaman ve çaba harcamıştı."
+    },
+    {
+      "id": 122,
+      "content": "Bulanıklıktan ötürü onun olduğunu zor seçebiliyorduk ama... fotoğrafın bir parçası olmaktan o kadar mutlu görünüyordu ki."
+    },
+    {
+      "id": 123,
+      "model": "돈키호테",
+      "content": "Hm hm~ Herkesin görmesi için buraya asmayı pek arzulardım lakin bu, benim ilk başarım olarak sahiden de büyük bir mana taşımakta! Bu yüzden onu muhafaza etmek üzere kendi odama yerleştireceğim!"
+    },
+    {
+      "id": 124,
+      "model": "그레고르",
+      "content": "Vay be, kendinin bulanık bir fotoğrafı için gerçekten de havalara uçuyorsun, ha?"
+    },
+    {
+      "id": 125,
+      "model": "로쟈",
+      "content": "Ah, oyunbozanlık etme, tatlım~ Chiquita bundan mutlu ve önemli olan da bu, değil mi~?"
+    },
+    {
+      "id": 126,
+      "model": "돈키호테",
+      "content": "Mühim değil, zira bu bizim başarılarımızın bir nişanesidir!"
+    },
+    {
+      "id": 127,
+      "model": "로쟈",
+      "content": "Evet~ B-bizim... başarımız! Ha ha..."
+    },
+    {
+      "id": 128,
+      "content": "Rodya sanki hiçbir şey olmamış gibi onunla birlikte gülüyor ve tezahürat ediyordu..."
+    },
+    {
+      "id": 129,
+      "model": "단테",
+      "content": "<…… .>"
+    },
+    {
+      "id": 130,
+      "content": "... ama bu neşenin tamamen bir rol olduğu hiç bu kadar aşikâr olmamıştı. Ve... sanırım bu kalbimi acıttı."
+    },
+    {
+      "id": 131,
+      "content": "Yine de bu konuda elimden hiçbir şey gelmiyordu. Yapabileceğim en fazla şey havayı dağıtmak ve umarım dikkatlerini başka bir şeye çekmekti."
+    },
+    {
+      "id": 132,
+      "model": "단테",
+      "content": "<... Faust, Vergilius'a bir sonraki durağımızın neresi olduğunu sorabilir misin?>"
+    },
+    {
+      "id": 133,
+      "model": "파우스트",
+      "content": "Vergilius, Dante soruyor ki—"
+    },
+    {
+      "id": 134,
+      "content": "En azından bir sonraki varış noktamızdan bahsederken, geçmiş bir anlığına da olsa bulanıklaşıyor gibi görünüyor."
+    },
+    {
+      "id": 135,
+      "content": "Sorumun ardındaki niyet buydu."
+    },
+    {
+      "id": 136,
+      "model": "베르길리우스",
+      "content": "Evet, evet. Yöneticinin bana bir sonraki durağımız hakkında bilgi sormasının vaktinin geldiğini fark etmiştim."
+    },
+    {
+      "id": 137,
+      "content": "Şanslıyım. Haklıymışım—bir sonraki varış noktamızın konusu Sinners'ın dikkatini dağıtmaya yetti. Hepsi beklentiyle sessizliğe büründü."
+    },
+    {
+      "id": 138,
+      "model": "베르길리우스",
+      "content": "Bir sonraki durağımız..."
+    },
+    {
+      "id": 139,
+      "content": "Ne yazık ki umduğumdan fazlasını buldum."
+    },
+    {
+      "id": 140,
+      "model": "베르길리우스",
+      "content": "... bir WARP trenine, Dante."
+    },
+    {
+      "id": 141,
+      "content": "Sadece havayı dağıtmakla kalmadım... o tek cümle Sinners arasında koca bir fırtına kopardı."
+    }
+  ]
+}

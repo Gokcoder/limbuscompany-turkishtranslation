@@ -1,0 +1,865 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Daguanyuan - Heishou Hanedanları Meclisi",
+      "content": "Salon gergin bir havayla buz kesmişti,"
+    },
+    {
+      "id": 1,
+      "content": "ve orada bulunanların hepsi mutlak bir sessizlik içinde oturuyordu."
+    },
+    {
+      "id": 2,
+      "content": "Bir de dudakları hafifçe keyifsiz bir alayla kıvrılmış olan Jia Yuanchun vardı."
+    },
+    {
+      "id": 3,
+      "content": "Ve tüm bunların merkezinde, bundan sonra ne söyleyeceğini bilemeden oturan Jia Xichun vardı."
+    },
+    {
+      "id": 4,
+      "model": "가원춘",
+      "content": "Pekâlâ, millet…"
+    },
+    {
+      "id": 5,
+      "content": "Xichun'un oturduğu Hükümdar koltuğunun hemen yanında oturan Jia Yuanchun, durumu ustalıkla devralır ve meclisi başlatır."
+    },
+    {
+      "id": 6,
+      "model": "가원춘",
+      "content": "Hanedanların saygıdeğer reisleri, her ailenin lordları, vekilleri, üyeleri ve..."
+    },
+    {
+      "id": 7,
+      "content": "Bizim garip varlığımızı kabullenerek hafifçe başını sallar."
+    },
+    {
+      "id": 8,
+      "model": "가원춘",
+      "content": "Ve… buradaki, bizim H Corp.'taki kalışları öngörülebilir bir sonu olmaksızın uzayıp giden küçük Xichun'un misafirleri."
+    },
+    {
+      "id": 9,
+      "model": "그레고르",
+      "content": "Teknik olarak Q Corp.'tan gelmiyor mu o? Sanki bizden daha az yabancıymış gibi davranmasının sebebi ne?"
+    },
+    {
+      "id": 10,
+      "model": "이스마엘",
+      "content": "Evet, ayrıca… bunu duydunuz mu? “Bizim” H Corp. mu?"
+    },
+    {
+      "id": 11,
+      "model": "오티스",
+      "content": "Her şey bir yana, bu resmi meclisi bizzat Aile Hükümdarı Jia Xichun yönetirken onun toplantıyı en başından ele geçirmesi saçmalık…"
+    },
+    {
+      "id": 12,
+      "model": "오티스",
+      "content": "Açıkça görülüyor ki, bu süreçte kendi hâkimiyetini kurmak için Hükümdar'a yardım etme bahanesini kullanıyor."
+    },
+    {
+      "id": 13,
+      "model": "가원춘",
+      "content": "Hepimizin bildiği üzere, muhterem eski Jia Mu, H Corp.'un geleceğine yön veren en büyük öneme sahip meseleleri her zaman benimle tartışır ve bana danışırdı."
+    },
+    {
+      "id": 14,
+      "model": "가원춘",
+      "content": "Q Corp. için aileden ayrıldıktan sonra bile, muhterem eski Jia Mu bu tür meseleleri benimle istişare etmek için daima mektuplar yazmıştır."
+    },
+    {
+      "id": 15,
+      "content": "Bunda şüphe uyandıran bir şeyler vardı ama görgü kurallarını çiğnemeden ondan kanıt sunmasını talep etme fırsatını çoktan kaçırmıştık."
+    },
+    {
+      "id": 16,
+      "model": "가원춘",
+      "content": "Dolayısıyla, muhterem Jia Mu'nun iradesinin varisi olmam doğal bir sonuç olduğundan, H Corp.'un geleceğini tartışmak ve belirlemek üzere topladığımız bu olağan meclise ben başkanlık edeceğim."
+    },
+    {
+      "id": 17,
+      "content": "Ne kadar da görkemli ve kendini beğenmiş bir giriş. Kendini bu sahnenin başrolü falan sandığı açıkça ortadaydı."
+    },
+    {
+      "id": 18,
+      "model": "쩔쩔이사",
+      "teller": "Telaşlı Yönetim Kurulu Üyesi",
+      "title": "H Corp. Tüccar Temsilcisi",
+      "content": "Zarafetiniz makamınıza kesinlikle yaraşıyor, Leydi Yuanchun."
+    },
+    {
+      "id": 19,
+      "model": "굽신이사",
+      "teller": "Yağcı Yönetim Kurulu Üyesi",
+      "title": "H Corp. İdari Temsilcisi",
+      "content": "Zaten dolu olan programınıza rağmen Hongyuan halkına gösterdiğiniz azami bağlılıktan hepimiz çok etkilendik..."
+    },
+    {
+      "id": 20,
+      "model": "사사정",
+      "content": "Yüce gönüllülüğünüz için size ne kadar teşekkür etsek azdır, Leydi Yuanchun."
+    },
+    {
+      "id": 21,
+      "model": "사사정",
+      "content": "Ah, ebeveynlerim—burada olamamaları gerçekten büyük talihsizlik—her zaman sizin uzmanlığınıza övgüler düzerdi, Leydi Yuanchun."
+    },
+    {
+      "id": 22,
+      "model": "왕자우",
+      "content": "……."
+    },
+    {
+      "id": 23,
+      "content": "Katılımcıların yanıtları da en az onun kadar uzundu; tek fark kibirli değil, dalkavukça olmalarıydı."
+    },
+    {
+      "id": 24,
+      "content": "Bu hanedanların bazı reisleri, Hongyuan'a yabancı güçlerle iş birliği yaptıkları gerekçesiyle soruşturma altında olduğundan…"
+    },
+    {
+      "id": 25,
+      "content": "... yerlerindeki boşluk, birçoğuyla Aile Hükümdarı savaşı sırasında tanışma şerefine eriştiğimiz çocuklarının kuşağı tarafından doldurulmuştu."
+    },
+    {
+      "id": 26,
+      "model": "가원춘",
+      "content": "Pekâlâ. O halde…"
+    },
+    {
+      "id": 27,
+      "model": "가원춘",
+      "content": "… Hongyuan'ın Aile Hükümdarı koltuğuna oturacak bir sonraki kişi olan Jia Xichun'u karşılayalım mı?"
+    },
+    {
+      "id": 28,
+      "model": "가시춘",
+      "title": "Hongyuan Hükümdarı",
+      "content": "M-merhaba, ben—"
+    },
+    {
+      "id": 29,
+      "model": "가원춘",
+      "content": "Şimdi, başlayalım."
+    },
+    {
+      "id": 30,
+      "model": "가원춘",
+      "content": "Uzun yıllar boyunca, burada toplanan herkes H Corp.'un ebedi refahı ve büyümesi için gece gündüz demeden çalıştı."
+    },
+    {
+      "id": 31,
+      "model": "가시춘",
+      "title": "Hongyuan Hükümdarı",
+      "content": "……."
+    },
+    {
+      "id": 32,
+      "content": "Yuanchun onun kendini tanıtmasını kabaca yarıda kesince Jia Xichun'un yüz ifadesi anında ekşir."
+    },
+    {
+      "id": 33,
+      "model": "가원춘",
+      "content": "Bu meclisin gündemindeki ilk maddeler, çok uzun süredir ertelenen yeni büyük politika tasarılarının acil olarak görüşülmesi ve onaylanmasıdır: Dağıtımcı Katkı Hakları Açık Artırma politikası, Üç Aylık Af politikası—"
+    },
+    {
+      "id": 34,
+      "model": "가시춘",
+      "title": "Hongyuan Hükümdarı",
+      "content": "B-bir dakika, Yuanchun abla."
+    },
+    {
+      "id": 35,
+      "model": "가시춘",
+      "title": "Hongyuan Hükümdarı",
+      "content": "Dağıtımcı Katkı Hakları Açık Artırma politikasını geçirmek... yeniden inşa günlerinden bir gün önce kalan tüm odaların açık artırmaya çıkarılmasına izin verir... Ve, şey... Üç Aylık Af da... önceki çeyrekteki performanslarından bağımsız olarak onlara büyük gayrimenkul tahsisleri garanti ederek belirli ailelere ve yüksek servetli kişilere haksız avantaj sağlamaktan başka bir işe yaramaz..."
+    },
+    {
+      "id": 36,
+      "content": "Jia Xichun devam etmeden önce telaşlanarak biraz kekeler."
+    },
+    {
+      "id": 37,
+      "model": "가시춘",
+      "title": "Hongyuan Hükümdarı",
+      "content": "Demek istediğim, bu politikalar yürürlüğe girdiği anda H Corp.'un ekonomisini sarsacak."
+    },
+    {
+      "id": 38,
+      "model": "가시춘",
+      "title": "Hongyuan Hükümdarı",
+      "content": "Üstelik bu politikalar, neredeyse tamamen H Corp.'taki seçkin birkaç ailenin ve üst düzey yetkililerin cebini dolduracak şekilde hazırlanmış—"
+    },
+    {
+      "id": 39,
+      "model": "쩔쩔이사",
+      "teller": "Telaşlı Yönetim Kurulu Üyesi",
+      "title": "H Corp. Tüccar Temsilcisi",
+      "content": "Öhöm, öhöm… izninizle, muhterem Hükümdar. ‘Cebini doldurmak’ mı? Toplumun en çok katkıda bulunan üyelerine gösterebileceği asgari saygıyı ifade etmek için oldukça tuhaf bir tabir değil mi sizce de?"
+    },
+    {
+      "id": 40,
+      "model": "가원춘",
+      "content": "Ah, devam etmeden önce, Xichun... Farkında mısın bilmiyorum ama yeni Aile Hükümdarı tahta çıktığından beri Hongyuan'ın algılanan değeri—daha uygun bir tabir bulamadığım için—adeta dibe doğru yarışıyor."
+    },
+    {
+      "id": 41,
+      "model": "가원춘",
+      "content": "Açıkça görülüyor ki bu durum, Hongyuan'ın endişesini ve... yeni atanan Aile Hükümdarı'na duyduğu güven eksikliğini gözler önüne seriyor."
+    },
+    {
+      "id": 42,
+      "model": "가원춘",
+      "content": "Dolayısıyla elimizdeki en acil görevin, bu değer ve itibar çöküşünü durdurmak ve Hongyuan'a yeniden refah ile ihtişam kazandırmak olduğu kendiliğinden ortaya çıkıyor."
+    },
+    {
+      "id": 43,
+      "model": "가시춘",
+      "title": "Hongyuan Hükümdarı",
+      "content": "Evet, tamam da, bu benim— Bu Aile Hükümdarı'nın işi, değil mi? Neden sen—"
+    },
+    {
+      "id": 44,
+      "model": "가원춘",
+      "content": "H Corp.'un ana sözleşmesini dikkatle okumuş olsaydın, H Corp.'un kriz durumunda sayılması halinde dört büyük hanedanın ve yönetim kurulunun sesinin de mecliste fiili güç taşıyabileceğini bilirdin."
+    },
+    {
+      "id": 45,
+      "model": "가원춘",
+      "content": "Ve yönetim kurulu—yani bizler—şu anda bir kriz durumunda olduğumuza karar verdik."
+    },
+    {
+      "id": 46,
+      "model": "가시춘",
+      "title": "Hongyuan Hükümdarı",
+      "content": "Kriz durumu... ne krizi? Aile Hükümdarı olmama giden her şey, son onaya kadar tamamen meşruydu!"
+    },
+    {
+      "id": 47,
+      "model": "가원춘",
+      "content": "Bu yakışıksız söylentiler ve iftiralar, yıllar süren çabalarla özenle inşa ettiğimiz değerimizi yerle bir ediyor… Peki, kriz durumu değilse nedir bu?"
+    },
+    {
+      "id": 48,
+      "model": "가원춘",
+      "content": "Ve bu düşüş tam olarak onun tahta çıkışıyla aynı zamana denk gelmişken, yeni Aile Hükümdarı'nın niteliklerinden kim şüphe etmez ki?"
+    },
+    {
+      "id": 49,
+      "content": "... Jia Yuanchun, tek bir kanıt kırıntısı bile sunmadan odayı bir şekilde Xichun'a karşı kışkırtıyor, onu H Corp.'un değerini tek başına dibe çeken bir yük Hükümdar olarak resmediyordu."
+    },
+    {
+      "id": 50,
+      "content": "Meclisteki hiç kimse, orada bulunan ailelerden tek bir temsilci bile çıkıp Jia Xichun'un hızlı hamlelerinin Hongyuan'ın kapısına kadar dayanan dış güçleri en sonunda nasıl püskürttüğüne dikkat çekmedi…"
+    },
+    {
+      "id": 51,
+      "content": "… ya da Daguanyuan içindeki kaosu hızla kontrol altına alarak savaşın küllerini söndürmek için birliklerini nasıl ustalıkla yönettiğine."
+    },
+    {
+      "id": 52,
+      "content": "Göreceli deneyimsizliğine rağmen tahta çıktığından beri göze batan hiçbir yetersizlik belirtisi göstermemişti ama…"
+    },
+    {
+      "id": 53,
+      "model": "쩔쩔이사",
+      "teller": "Telaşlı Yönetim Kurulu Üyesi",
+      "title": "H Corp. Tüccar Temsilcisi",
+      "content": "Hmmm…"
+    },
+    {
+      "id": 54,
+      "content": "Hongyuan yönetim kurulundaki herkes, her ailenin reisi, sanki tüm bunlar akıl almaz bir şekilde zihinlerinden silinip gitmiş gibi bakışlarını kaçırdı."
+    },
+    {
+      "id": 55,
+      "model": "가원춘",
+      "content": "Demek kendini bu sorumluluk için nitelikli bir birey olarak görüyorsun, Xichun?"
+    },
+    {
+      "id": 56,
+      "model": "가원춘",
+      "content": "Pekâlâ. Öyleyse devam et."
+    },
+    {
+      "id": 57,
+      "model": "가원춘",
+      "content": "Hepimiz, Hongyuan'ın Singularity bağlantılı işletmelerinin son otuz yıllık çeyreklik net gelir kayıtlarına dair brifingine, gelecek yılın mali borç tahminlerine ilişkin hesaplamalarına ve son beş yılda tescil edilmiş Bolusların kesin reçete ve varyasyon sayılarına dair açıklamalarına meclis önünde başlamanı bekliyoruz."
+    },
+    {
+      "id": 58,
+      "model": "가시춘",
+      "title": "Hongyuan Hükümdarı",
+      "content": "Ş-şey, o…"
+    },
+    {
+      "id": 59,
+      "model": "웨이",
+      "title": "Xichun'un Klanı",
+      "content": "Muhterem Hükümdar toplantı öncesinde bu verileri almamıştır. Tahta çıkışı takip eden kaosun hepiniz farkındasınızdır—mevcut tüm materyalleri hâlâ tasnif ediyoruz—"
+    },
+    {
+      "id": 60,
+      "model": "가원춘",
+      "content": "Ne tuhaf değil mi? Hongyuan tarihinde bir Aile Hükümdarı'nın, Hongyuan'ın tarihsel istatistikleri hakkında anında ve ayrıntılı yanıtlar veremediği tek bir an bile olmamıştır."
+    },
+    {
+      "id": 61,
+      "model": "가시춘",
+      "title": "Hongyuan Hükümdarı",
+      "content": "……."
+    },
+    {
+      "id": 62,
+      "content": "Jia Yuanchun da başından beri biliyor olmalıydı."
+    },
+    {
+      "id": 63,
+      "content": "Önceki Aile Hükümdarlarının tamamının Xianhuang Solucanı ya da benzeri bir şey aracılığıyla doğrudan devasa bir bilgi deposuyla beslendiğini biliyor olmalıydı…"
+    },
+    {
+      "id": 64,
+      "content": "Ve bunu Xichun'un zayıf noktasını hedef almak için kullanıyor; Anamnaworm olmadan tahta çıkan ilk Aile Hükümdarı olan Xichun'un cevaplamasının imkânsız olduğu soruları bilerek soruyor."
+    },
+    {
+      "id": 65,
+      "model": "가원춘",
+      "content": "Muhterem Hükümdar makamı olan Jia Mu(家母) ile bağlantılı sorumluluklar, yalnızca ona bahşedilen büyük güçle denktir. Hal böyleyken, bu görev için bu denli hazırlıksız olduğu aşikâr olan birine Wing'in meselelerini nasıl emanet edebiliriz?"
+    },
+    {
+      "id": 66,
+      "model": "가원춘",
+      "content": "Mevcut koşullar göz önüne alındığında, güvensizlik önergesini oylamaya sunmak zorunda kalabiliriz."
+    },
+    {
+      "id": 67,
+      "model": "단테",
+      "content": "<Güvensizlik önergesi mi?>"
+    },
+    {
+      "id": 68,
+      "model": "파우스트",
+      "content": "Güvensizlik önergesi, üst düzey siyasi yetkililer tarafından onaylandığında yürütme organının başının görevden alınmasıyla sonuçlanabilir."
+    },
+    {
+      "id": 69,
+      "content": "Yani Xichun'un yetkilerinin peşindeler."
+    },
+    {
+      "id": 70,
+      "model": "오티스",
+      "content": "… Demek Jia Yuanchun'un çizmek istediği tablo buydu. H Corp. yönetim kurulunun neredeyse oybirliğiyle destek vermediği ilk toplantısında kekeleyip tökezleyen aciz bir Aile Hükümdar."
+    },
+    {
+      "id": 71,
+      "model": "히스클리프",
+      "content": "Her ne zırva çeviriyorlarsa çevirsinler, bana kalırsa ne kıza ne de bize zerre saygıları var."
+    },
+    {
+      "id": 72,
+      "model": "히스클리프",
+      "content": "Sayılara ve optimizasyonlara aşırı takıntılı pisliklere asla güvenme. Seni işe yaramaz gördükleri an ilk tekmeleyecek olanlar onlardır… tüh."
+    },
+    {
+      "id": 73,
+      "model": "이스마엘",
+      "content": "Sinirlenen tek kişi sen değilsin, o yüzden bir saniyeliğine ayağını sallamayı keser misin lütfen? Öfkemizi daha da belli etmemize gerek yok, biliyorsun..."
+    },
+    {
+      "id": 74,
+      "model": "히스클리프",
+      "content": "Bu olmasaydı kıçım çoktan sandalyeden kalkmıştı, kızım…"
+    },
+    {
+      "id": 75,
+      "model": "파우스트",
+      "content": "H Corp.'ta, yönetim kurulu önerge lehine oybirliğiyle oy kullanırsa, Aile Hükümdarı'nın yetkilerinin belirli kısımları elinden alınır. Yalnızca adı kalan bir Hükümdar'a dönüşmesi tamamen mümkün."
+    },
+    {
+      "id": 76,
+      "model": "이스마엘",
+      "content": "Ha, yani hizaya gelmezse onu kovmakla tehdit ediyorlar. Şunu yapmanın gereksiz yere dolambaçlı bir yolu—"
+    },
+    {
+      "id": 77,
+      "model": "가원춘",
+      "content": "Meclis şimdi güvensizlik önergesini değerlendirecektir."
+    },
+    {
+      "id": 78,
+      "model": "가원춘",
+      "content": "Aile Hükümdarı Jia Xichun hakkındaki güvensizlik önergesinin gündeme alınmasına herhangi bir itirazı olan var mı?"
+    },
+    {
+      "id": 79,
+      "model": "가시춘",
+      "title": "Hongyuan Hükümdarı",
+      "content": "B-bir dakika. Güvensizlik oylaması öyle hafife alıp da başvurabileceğiniz bir madde değil—"
+    },
+    {
+      "id": 80,
+      "model": "사화정",
+      "teller": "Shi Huazhen",
+      "content": "… Shi ailesinin bir itirazı yok."
+    },
+    {
+      "id": 81,
+      "model": "왕자우",
+      "content": "… Diyelim ki Wang ailesinin de bir itirazı yok."
+    },
+    {
+      "id": 82,
+      "model": "설보차",
+      "content": "Xue ailesinin de."
+    },
+    {
+      "id": 83,
+      "content": "Önceki aile reislerinin tutuklanması kesinlikle hiçbir şeyi değiştirmemiş gibi görünüyor. İktidardakiler daha genç yüzlere sahipti ama dilleri hâlâ değişime karşı o eski direnci taşıyordu."
+    },
+    {
+      "id": 84,
+      "content": "Yeni aile reisleri de her zamanki gibi iş birliğine yanaşmıyordu ve herkes yalnızca Jia Yuanchun'un gözüne girmekle ilgileniyor gibiydi."
+    },
+    {
+      "id": 85,
+      "content": "Yeni yüzler, aynı tas aynı hamam."
+    },
+    {
+      "id": 86,
+      "content": "Ve söylemeye gerek bile yok… öfkeden köpüren tek Sinner Heathcliff değildi."
+    },
+    {
+      "id": 87,
+      "model": "돈키호테",
+      "content": "… Yalnızca izleyip hiçbir şey yapmamak fazlasıyla can sıkıcı."
+    },
+    {
+      "id": 88,
+      "model": "싱클레어",
+      "content": "Değil mi? Bunun böyle geçip gitmesine izin vermeyeceğini biliyordum, Don Quixote. Xichun'u sanki burada bile değilmiş gibi ezip geçiyorlar...!"
+    },
+    {
+      "id": 89,
+      "model": "돈키호테",
+      "content": "… Doğrusu, böylesi bir adaletsizliğin dizginsizce vuku bulmasına göz yumamayız."
+    },
+    {
+      "id": 90,
+      "model": "싱클레어",
+      "content": "Hey… görünüşe göre ikimiz de aynı fikirdeyiz."
+    },
+    {
+      "id": 91,
+      "model": "싱클레어",
+      "content": "Tamamdır, sesimi duyurmaktan bir daha çekinmeyeceğim… Bu sefer cesur olmak istiyorum... senin yardımınla, Don Quixote..."
+    },
+    {
+      "id": 92,
+      "model": "싱클레어",
+      "content": "Hadi, bunu birlikte yapalım…! Tamam mı?"
+    },
+    {
+      "id": 93,
+      "model": "돈키호테",
+      "content": "Pekâlâ… Hemfikirim!"
+    },
+    {
+      "id": 94,
+      "model": "싱클레어",
+      "content": "Evet… O zaman üç deyince, aynı anda."
+    },
+    {
+      "id": 95,
+      "model": "가원춘",
+      "content": "Eğer bir itiraz yoksa…"
+    },
+    {
+      "id": 96,
+      "model": "싱클레어",
+      "content": "Bir… iki…"
+    },
+    {
+      "id": 97,
+      "model": "가원춘",
+      "content": "… meclis bu kararı bir ay içinde oylamaya sunacak ve…"
+    },
+    {
+      "id": 98,
+      "model": "싱클레어",
+      "content": "… üç…!"
+    },
+    {
+      "id": 99,
+      "model": "싱클레어",
+      "content": "Burada, ben it— İTİRAZ EDİYORUM!!!"
+    },
+    {
+      "id": 100,
+      "model": "히스클리프",
+      "content": "Lanet olsun— Hey, kafayı mı yedin sen?!"
+    },
+    {
+      "id": 101,
+      "content": "Sinclair, tüm odanın bölünmemiş şaşkınlığının tam ortasında dimdik ayakta duruyordu… tek başına."
+    },
+    {
+      "id": 102,
+      "model": "싱클레어",
+      "content": "… Ha?"
+    },
+    {
+      "id": 103,
+      "content": "Hâlâ koltuğunda sımsıkı oturan Don Quixote, Sinclair'in gururlu duruşuna baktı ve burnunu ovuşturdu."
+    },
+    {
+      "id": 104,
+      "model": "돈키호테",
+      "content": "Genç Sinclair… hakikaten de tekâmül etmişsin. Böylesine dinmek bilmez bir şevk ve görgü kurallarına mutlak bir aldırmazlıkla ne de amansız bir adalet takipçisi olmuşsun…"
+    },
+    {
+      "id": 105,
+      "model": "돈키호테",
+      "content": "Elbette, benim çabalarım… nihayet meyvesini verdi…"
+    },
+    {
+      "id": 106,
+      "model": "이스마엘",
+      "content": "Ne… ne oluyor be!? Don Quixote ya da Heathcliff birdenbire sana mı bulaştı?"
+    },
+    {
+      "id": 107,
+      "model": "싱클레어",
+      "content": "… Hayır, durun, hayır! Hayır!"
+    },
+    {
+      "id": 108,
+      "model": "싱클레어",
+      "content": "Az önce ne oldu öyle, Don Quixote…? Hani birlikte itiraz edecektik…?"
+    },
+    {
+      "id": 109,
+      "model": "돈키호테",
+      "content": "Hoh? Ben senin önerini, yüce Red Gaze'in ve LCC departmanının unvanlarını ödünç alarak hoşnutsuzluğumuzu resmi kanallar aracılığıyla dile getirmemiz gerektiği şeklinde anlamıştım?"
+    },
+    {
+      "id": 110,
+      "model": "돈키호테",
+      "content": "Böylesine yüksek bir yönetim düzeyindeki iktidar veraseti anlaşmazlıkları, düşüncesiz gösterişlerle pek nadiren çözülür... Sence de öyle değil mi?"
+    },
+    {
+      "id": 111,
+      "model": "싱클레어",
+      "content": "<i>Neden birdenbire normalleşiverdin…!?</i>"
+    },
+    {
+      "id": 112,
+      "model": "히스클리프",
+      "content": "Evlat... az önce ne oldu? O ürkek, pısırık çocuğa ne oldu?"
+    },
+    {
+      "id": 113,
+      "model": "싱클레어",
+      "content": "Ş-şey, o…"
+    },
+    {
+      "id": 114,
+      "model": "싱클레어",
+      "content": "Sanırım sadece… Limbus Company'de işlerin artık böyle yürüdüğünü varsaydım…"
+    },
+    {
+      "id": 115,
+      "model": "가원춘",
+      "content": "… Görünüşe göre Xichun'un misafirlerinden… beklenmedik bir çıkış geldi."
+    },
+    {
+      "id": 116,
+      "model": "가원춘",
+      "content": "İtirazını geri çek, biz de bunu anlık bir kontrol kaybı olarak kabul edip resmi tutanaklara geçirmeyelim."
+    },
+    {
+      "id": 117,
+      "model": "싱클레어",
+      "content": "Şey, ımm… o şeydi… ımm…"
+    },
+    {
+      "id": 118,
+      "content": "Sinclair'in gözleri, hayatı pamuk ipliğine bağlı biri gibi titriyordu."
+    },
+    {
+      "id": 119,
+      "model": "가시춘",
+      "title": "Hongyuan Hükümdarı",
+      "content": "……."
+    },
+    {
+      "id": 120,
+      "model": "가원춘",
+      "content": "Çekmezsen… onun yeteneklerine tam anlamıyla güvendiğini varsayıyorum."
+    },
+    {
+      "id": 121,
+      "model": "가원춘",
+      "content": "Öyleyse lütfen, ayrıntı vermeni rica ediyorum. Xichun, Aile Hükümdarı sorumlulukları için sahip olduğu ehliyeti ne zaman ve nasıl kanıtlayacak?"
+    },
+    {
+      "id": 122,
+      "model": "싱클레어",
+      "content": "Ben, ımm… ben…"
+    },
+    {
+      "id": 123,
+      "content": "Sesi bir köşeye sinip cılızlaşmaya devam eder."
+    },
+    {
+      "id": 124,
+      "model": "가원춘",
+      "content": "Kanıtlayamaz. Hem kim kanıtlayabilir ki?"
+    },
+    {
+      "id": 125,
+      "model": "가원춘",
+      "content": "Tahta çıkış yolunu hepimiz bu kadar net görmüşken kim kanıtlayabilir?"
+    },
+    {
+      "id": 126,
+      "model": "가원춘",
+      "content": "Aile Hükümdarı Değerlendirmesi sırasında Jia Baoyu, Jia Qiu'dan aldığı Coinleri sana bağışladı—özünde, acındırarak zafere ulaştın."
+    },
+    {
+      "id": 127,
+      "model": "단테",
+      "content": "<A-acındırarak mı…?>"
+    },
+    {
+      "id": 128,
+      "model": "가원춘",
+      "content": "Ve tahta çıkışında da Jia Qiu ve yeni yetme bir şirketten gelen o yabancılar seni neredeyse kelimenin tam anlamıyla koltuğa taşımak zorunda kaldı."
+    },
+    {
+      "id": 129,
+      "model": "가원춘",
+      "content": "Tüm bu süreçte kendi ellerinle kazandığın tek bir zafer bile oldu mu?"
+    },
+    {
+      "id": 130,
+      "model": "자공",
+      "teller": "???",
+      "title": "???",
+      "content": "Ah, ama Aile Hükümdarı Değerlendirmesi ve kendi tahta çıkışı sırasında sergilediği niteliklere hepimiz tanık olmadık mı? Hem göğün hem de yerin huzurunda çatal dilini cahil bir soytarı gibi oynattığına göre sende hiç utanma olmamalı."
+    },
+    {
+      "id": 131,
+      "content": "İşte o anda, sessiz ve düzenli ayak sesleri Jia Yuanchun'un Jia Xichun'u acımasızca yerle bir edişini böldü."
+    },
+    {
+      "id": 132,
+      "model": "가원춘",
+      "content": "…!"
+    },
+    {
+      "id": 133,
+      "model": "자공",
+      "title": "Serçe Parmak",
+      "content": "Yine de ne demek istediğini anlıyorum."
+    },
+    {
+      "id": 134,
+      "model": "자공",
+      "title": "Serçe Parmak",
+      "content": "Hükümdar'ın, zarafetiyle, halihazırda kanıtlanmış olan niteliklerini herkesin önünde göstermesi yeterli olacaktır."
+    },
+    {
+      "id": 135,
+      "model": "가원춘",
+      "content": "Burası bir yabancının konuşacağı yer değil… ama devam et. Kendini önümüzde tam olarak nasıl kanıtlayacak?"
+    },
+    {
+      "id": 136,
+      "model": "자공",
+      "title": "Serçe Parmak",
+      "content": "Hmm? Dakikalardır durmadan gevezelik eden bir başka yabancıdan ne kadar da tuhaf bir söz? Bağışla beni, bu denli laf kalabalığından bu mecliste söz hakkının tüm yabancılara açık olduğunu varsayabilirdim ancak."
+    },
+    {
+      "id": 137,
+      "model": "가원춘",
+      "content": "……."
+    },
+    {
+      "id": 138,
+      "model": "자공",
+      "title": "Serçe Parmak",
+      "content": "Kendin söyledin, öyle değil mi? Güvensizlik önergesi oylamasının bir ay içinde yapılacağını."
+    },
+    {
+      "id": 139,
+      "model": "자공",
+      "title": "Serçe Parmak",
+      "content": "Bu, muhterem Hükümdar'a her ailenin güvenini yeniden kazanması için bir ay veriyor gibi görünüyor."
+    },
+    {
+      "id": 140,
+      "model": "싱클레어",
+      "content": "Ne…?"
+    },
+    {
+      "id": 141,
+      "model": "자공",
+      "title": "Serçe Parmak",
+      "content": "Aile Hükümdarı savaşındaki kendi yenilgisini kabullenmekte zorlanan pek çok kişi olduğu benim için oldukça açık… Böyle bir şüphe kolayca giderilebilir. Klanlar arası bir müsabaka sonuçları apaçık ortaya koyacaktır."
+    },
+    {
+      "id": 142,
+      "model": "가원춘",
+      "content": "… Pekâlâ. <i>Klanlar</i> arasında adil bir meydan okuma."
+    },
+    {
+      "id": 143,
+      "model": "가원춘",
+      "content": "Ki bu da Aile Hükümdarı'nın Heishou Sürüleri'nin ve Jialan muhafızlarının katılımını dışarıda bırakacaktır."
+    },
+    {
+      "id": 144,
+      "model": "자공",
+      "title": "Serçe Parmak",
+      "content": "… Yani oyun daha başlamadan onun <ruby=Top>pao(砲)</ruby> ve <ruby=Savaş Arabası>ju(車)</ruby> taşlarını mı alacaksın? Durum buysa, neden bu ‘sınavı’ hem ilim hem de dövüş sanatlarında bir dizi talim müsabakasına dönüştürmüyoruz?"
+    },
+    {
+      "id": 145,
+      "model": "가원춘",
+      "content": "… Hah. Ne cüret… Jia Xichun'un yeteneklerine gerçekten bu kadar güveniyor musun?"
+    },
+    {
+      "id": 146,
+      "model": "가원춘",
+      "content": "Bu müsabakaları kaybetmenin sonuçlarını biliyor olmalısın, değil mi? Güvensizlik oylamasının oybirliğiyle, tek taraflı sonu olur. Ve doğal olarak, Aile Hükümdarı'na ait tüm hak ve yetkiler yönetim kuruluna devredilir."
+    },
+    {
+      "id": 147,
+      "model": "자공",
+      "title": "Serçe Parmak",
+      "content": "Bizim için uygun. Uygun gördüğünüz herhangi bir şampiyonu seçmekte özgürsünüz."
+    },
+    {
+      "id": 148,
+      "model": "가원춘",
+      "content": "… Ne yazık ki astların senin bu şişirilmiş özgüvenini paylaşıyor gibi görünmüyor—"
+    },
+    {
+      "id": 149,
+      "content": "Ancak diğer Sinnerların şaşkın ve afallamış sessizliğinin ortasında, berrak, kaygısız ama meydan okuyan bir ses yükselir—Hong Lu'nun karşılığı."
+    },
+    {
+      "id": 150,
+      "model": "홍루",
+      "content": "Bu hiç de doğru değil, Yuanchun abla."
+    },
+    {
+      "id": 151,
+      "model": "홍루",
+      "content": "Aslında biz Xichun'a en az onun kendine güvendiği kadar güveniyoruz~"
+    },
+    {
+      "id": 152,
+      "content": "İri gözleri doğrudan ve kırpmadan Jia Yuanchun'unkilere dikilir."
+    },
+    {
+      "id": 153,
+      "content": "Bunun onun öfkesini ifade etme biçimi olabileceği aklıma geldi."
+    },
+    {
+      "id": 154,
+      "model": "가원춘",
+      "content": "<size=80%>… Küstah çocuk. Hangi cüretle bana böyle dik dik bakar…?</size>"
+    },
+    {
+      "id": 155,
+      "model": "가원춘",
+      "content": "O halde denemekte özgürsünüz."
+    },
+    {
+      "id": 156,
+      "model": "가원춘",
+      "content": "Bir ay. Huzurdaki herkese onun gerçekten de Aile Hükümdarı olmaya layık olduğunu kanıtlamak için yalnızca bir ayınız var. Başarısız olursanız… oylama sadece bir formaliteden ibaret kalacaktır."
+    },
+    {
+      "id": 157,
+      "model": "자공",
+      "title": "Serçe Parmak",
+      "content": "Başka bir deyişle…"
+    },
+    {
+      "id": 158,
+      "model": "자공",
+      "title": "Serçe Parmak",
+      "content": "Kendini başarıyla kanıtlaması halinde, hiçbiriniz bir daha Aile Hükümdarı'na bahşedilen bağımsız hak ve yetkilere haklı olarak itiraz edemeyeceksiniz."
+    },
+    {
+      "id": 159,
+      "model": "자공",
+      "title": "Serçe Parmak",
+      "content": "Böylesi bir dikbaşlılığın sonuçları, hainlerin yüzleştiği sonuçlardan farklı olmayacaktır, öyle değil mi?"
+    },
+    {
+      "id": 160,
+      "model": "자공",
+      "title": "Serçe Parmak",
+      "content": "Pekâlâ, o halde. Biz şimdi izninizi isteyeceğiz."
+    },
+    {
+      "id": 161,
+      "model": "가시춘",
+      "title": "Hongyuan Hükümdarı",
+      "content": "Bekle, ben— ben—"
+    },
+    {
+      "id": 162,
+      "content": "Zigong aynı gizemli gülümsemeyle bize doğru döner ve bizi yavaşça meclis salonunun dışına yönlendirir."
+    },
+    {
+      "id": 163,
+      "model": "가원춘",
+      "content": "Bunlara ‘talim müsabakaları’ diyebiliriz ama her birinin Aile Hükümdarı koltuğundaki hakkını kanıtlaman için bir sınav olduğunu bilmelisin."
+    },
+    {
+      "id": 164,
+      "model": "가원춘",
+      "content": "Kim olursa olsun, köklü bir gelişim için bir ay fazlasıyla kısa bir süre. Düzgün bir ustadan on ay boyunca aralıksız ders almak sana birkaç şey öğretebilir belki ama…"
+    },
+    {
+      "id": 165,
+      "model": "가원춘",
+      "content": "… böyle bir ustayı aramanın ne kadar süreceğini kim bilebilir? Daguanyuan'ın surlarından içeri sokmak için geçmen gereken ve iki ayı bulabilen resmi prosedürlerden bahsetmiyorum bile. Şimdi pes edip Aile Hükümdarı olarak yetkilerinin bir kısmını yönetim kuruluna devretsen—"
+    },
+    {
+      "id": 166,
+      "model": "자공",
+      "title": "Serçe Parmak",
+      "content": "Görünüşe göre bu yabancı dostumuzun zihinsel melekeleri hayli yetersiz."
+    },
+    {
+      "id": 167,
+      "model": "자공",
+      "title": "Serçe Parmak",
+      "content": "Efendim geçmişte, üç kişi bir aradayken onlardan en az birinin benim öğretmenim olacağından emin olabileceğimi söylemişti."
+    },
+    {
+      "id": 168,
+      "model": "자공",
+      "title": "Serçe Parmak",
+      "content": "Ve işte buradalar, öyle değil mi? Jia Xichun'un ustaları; her biri ona öğretecek yeni bir şeyler taşıyor."
+    },
+    {
+      "id": 169,
+      "model": "자공",
+      "title": "Serçe Parmak",
+      "content": "On üçü birden."
+    },
+    {
+      "id": 170,
+      "content": "Zigong kendinden emin bir şekilde afallamış Sinnerlara doğru işaret etti ve meclis sona erdi."
+    }
+  ]
+}

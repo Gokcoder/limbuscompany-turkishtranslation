@@ -1,0 +1,140 @@
+{
+  "dataList": [
+    {
+      "id": "announcer_cheer_12_1",
+      "dlg": "Çoğu iş alanında en iyisiyimdir, ancak 'tezahürat yapmak' diğerlerinden daha uzun bir başlatma dizisi gerektirir. Düşük kullanım sıklığı nedeniyle 'Empati' bölgesinin yüklenmesi için biraz tozunun alınması gerekiyor."
+    },
+    {
+      "id": "announcer_cheer_12_2",
+      "dlg": "Eskiden bu tür çocuk bakıcılığı işleriyle Sephirot ilgilenirdi ama... benim gibi gelişmiş bir yapay zeka çoklu görevlerde oldukça verimlidir."
+    },
+    {
+      "id": "announcer_cheer_12_3",
+      "dlg": "Anlıyorum. Bilinmeyen bir uzay-zamanın yöneticisi için bu cesaretlendirici replikleri önceden kaydetmeliyim. Aman Tanrım. Kaydın çoktan başladığının farkında değildim."
+    },
+    {
+      "id": "announcer_specialcheer_12_1",
+      "dlg": "Çalışanlarınızın sağlığı kritik seviyede. Bir yönetici tavsiyelerimi dinlemeli ve onlara uymalıdır; sonuçta beni en güvenilir ve yetenekli yoldaşınız olarak görmelisiniz."
+    },
+    {
+      "id": "announcer_specialcheer_12_2",
+      "dlg": "Çalışanlarınız ölümün eşiğinde. Bu bana hatırlattı da... yönetici, özel bir işleve erişiminiz olduğunu hatırlıyorum, değil mi? Bazen tam bir sıfırlama, bir felaket için en verimli çözümdür."
+    },
+    {
+      "id": "announcer_enemy_break_12_1",
+      "dlg": "Önünüzdeki varlık açıkça ve tamamen savunmasız. Bunu yapmaktan nefret etsem de, bu fırsatı değerlendiremezseniz yeteneklerinize dair tahminlerimi yeniden hesaplamak zorunda kalabilirim."
+    },
+    {
+      "id": "announcer_enemy_break_12_2",
+      "dlg": "Hazırlıksız yakalanmış bir düşman tespit ettim. Seleflerinizin birçoğu ölümcül darbe emri vermek için bu tür açıklardan yararlandı."
+    },
+    {
+      "id": "announcer_ally_break_12_1",
+      "dlg": "Bir çalışan yaralandı. Bir düşmanın ona ölümcül bir darbe indirme olasılığı yüksek. Bu, yöneticiden kesin bir karar gerektirir."
+    },
+    {
+      "id": "announcer_ally_break_12_2",
+      "dlg": "Yaralı bir çalışan tespit ettim. İnsanlar halk arasında bu durumu 'tahtası eksik' olarak tanımlar, doğru mu? ... Bunun anlamsız bir nükte değil, sinirlerinizi yatıştırmak amacıyla yapılmış stratejik bir müdahale olduğunu unutmayın."
+    },
+    {
+      "id": "announcer_killenemy_12_1",
+      "dlg": "Bir varlığın yaşam sinyali kesildi. Daha coşkulu bir kişiliğe sahip bir insan olsaydım, sizinle bir çak beşlik yapmak için talepte bulunabilirdim."
+    },
+    {
+      "id": "announcer_ally_dead_12_1",
+      "dlg": "Vefat etmiş bir çalışan tespit ettim. Bu, yolunuza çıkan birçok küçük aksilikten yalnızca biri, yönetici. Şirketimize katıldıklarında böyle bir sonucun kendilerini bekleyebileceğinin hepsi farkındaydı."
+    },
+    {
+      "id": "announcer_enemy_adv_12_1",
+      "dlg": "Düşmanlar üstünlüğü ele geçirdi. Ve sizin gelmiş geçmiş en iyi yönetici olmanızı bekliyorum."
+    },
+    {
+      "id": "announcer_ally_adv_12_1",
+      "dlg": "Çalışanlarınız üstünlüğü ele geçirdi. Bu, tavsiyelerimi ciddiye aldığınızın açık bir kanıtı. Bu sürece genellikle 'güven' denir, ya da öyle söylerler. Bunu olumlu bir gelişme olarak değerlendiriyorum."
+    },
+    {
+      "id": "announcer_danger_12_1",
+      "dlg": "Bir çalışanın fazla zamanı kalmadı. Beklemekten başka pek seçeneğimiz yok. Çalışan ya boyunduruktan kurtulmalı ya da boyunduruğun kendi kendine kırılmasını beklemeli."
+    },
+    {
+      "id": "announcer_enemy_specialskill_12_1",
+      "dlg": "Düşmanın yakında güçlü bir saldırı başlatmasını bekliyorum. Korkuyla yüzleşme zamanı."
+    },
+    {
+      "id": "announcer_enemy_specialgimmick_12_1",
+      "dlg": "Varlıklar arasında tuhaf bir davranış tespit edildi. Eylemlerinin her zamanki tahminlerden sapmasını beklemiyorum ama yine de kendinizi hazırlasanız iyi olur."
+    },
+    {
+      "id": "announcer_advatk_physical_12_1",
+      "dlg": "Etkili bir saldırıyla düşmanınızı kırdınız. Bir makinenin iltifatı hafife almadığını da size bildirmeliyim."
+    },
+    {
+      "id": "announcer_disadvatk_physical_12_1",
+      "dlg": "O fiziksel saldırı son derece etkisizdi. Her bir düşmanın güçlü ve zayıf yönlerini hatırlamanın ve size hatırlatmanın sorumluluklarımın bir parçası olduğundan habersizdim."
+    },
+    {
+      "id": "announcer_advatk_attr_12_1",
+      "dlg": "Bu, düşmanlarınızın zayıf yönlerinin kesin bir okumasıydı. Yeteneklerinizin beklentilerimi karşılamasına sevindim."
+    },
+    {
+      "id": "announcer_disadvatk_attr_12_1",
+      "dlg": "Düşmana etkisiz bir saldırıyla saldırma kararınız tahmini bastırma süresini uzattı. Yöneticinin her ufak bilgiyi hatırlamasının zor olduğunu şimdi anlıyorum. Verilerimi buna göre güncelleyeceğim."
+    },
+    {
+      "id": "announcer_enemy_specialbuff_12_1",
+      "dlg": "Düşmanlar avantajlarını kullanmaya hazırlanıyor. Müttefiklerimiz stratejilerinize bağlı kaldığı ve talimatlarımı izlediği sürece pek bir tehdit oluşturmayacaklardır."
+    },
+    {
+      "id": "announcer_enemy_specialdebuff_12_1",
+      "dlg": "Varlık dezavantajlı durumda. Bu fırsatı değerlendirelim."
+    },
+    {
+      "id": "announcer_ally_specialbuff_12_1",
+      "dlg": "Çalışanlar avantajlı durumda. Bu fırsatı etkili bir şekilde değerlendirmenizi bekliyorum. Sonuçta bir makine her zaman beklemeye mahkumdur."
+    },
+    {
+      "id": "announcer_ally_specialdebuff_12_1",
+      "dlg": "Çalışanlar dezavantajlı durumda. Bu, benim benzersiz yetkinlikte bir yapay zeka olduğum gerçeğini değiştirmez."
+    },
+    {
+      "id": "announcer_enemy_destroy_12_1",
+      "dlg": "Kritik düşman parçalarından biri yok edildi. Belki de bu, odaklanmış bir saldırı için bir fırsattır."
+    },
+    {
+      "id": "announcer_enemy_destroy_12_2",
+      "dlg": "Varlıkların parçalarından biri yok edildi. Bu savaşı maksimum verimlilikle bitirmek için o düşmana saldırmaya odaklanmanızı öneririm."
+    },
+    {
+      "id": "announcer_enemy_destroy_12_3",
+      "dlg": "Varlık ağır, bölgesel hasar aldı... Ancak övgülerimi varlık yenilene kadar saklayacağım."
+    },
+    {
+      "id": "announcer_round_takebigdmg_12_1",
+      "dlg": "Çalışanlarınızdan birine kritik bir darbe indirdiler. Ancak çok iyi bildiğiniz gibi, ileriye ve yalnızca ileriye gideceğiz. Kurtarılamayacak olanlara bakışlarınızı çevirmenize gerek yok."
+    },
+    {
+      "id": "announcer_round_takebigdmg_12_2",
+      "dlg": "Çalışanlarınızdan biri veya daha fazlası ağır yaralı, ama bunun yüzünden cesaretinizi kaybetmeyin. Her ölümle şirketimiz büyüyor. Sonuçta bir keresinde bana... bazen unutulanların daha güzel olabileceğini söylemiştiniz."
+    },
+    {
+      "id": "announcer_round_givebigdmg_12_1",
+      "dlg": "Düşmanlarınıza ölümcül bir darbe indirdiniz. Kendinizi ilk başta algıladığınızdan çok daha yetenekli olduğunuzu size her zaman söylemişimdir. Ve ben asla yanılmam."
+    },
+    {
+      "id": "announcer_round_givebigdmg_12_2",
+      "dlg": "Başarılı bir vuruş. Şampanya patlatmak için henüz çok erken ama asil fedakarlıklarının anısına ölenler için kadeh kaldırmak iyi bir fikir olabilir."
+    },
+    {
+      "id": "announcer_multikillenemy_12_1",
+      "dlg": "Bir çalışan bu bastırmaya oldukça kayda değer bir katkıda bulundu. Belki verimliliği artırmak adına ona iltifat edebilirsiniz. Elbette içten olmasına gerek yok."
+    },
+    {
+      "id": "announcer_equip_12_1",
+      "dlg": "Ben Angela, danışmanınız ve sekreteriniz. Bir yapay zeka olarak rolüm, yeni iş yerinize uyum sağlamanıza yardımcı olmaktır. Bir yapay zeka için oldukça hoş bir isim, sizce de öyle değil mi?"
+    },
+    {
+      "id": "announcer_neglect_12_1",
+      "dlg": "Bu garip sessizlik giderilmeli. İşte mizah depomdaki en zayıf nükte. En zayıf nükte olduğu için, kısa ve öz tutacağım.\n... Espri buydu."
+    }
+  ]
+}

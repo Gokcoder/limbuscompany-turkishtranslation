@@ -1,0 +1,120 @@
+{
+  "dataList": [
+    {
+      "id": "announcer_cheer_23_1",
+      "dlg": "- Om!!! Bir yığın malzeme-om!\n- Nerede-om? Nerede-om!?\n- Şurada-om! Çabuk olun-om!"
+    },
+    {
+      "id": "announcer_cheer_23_2",
+      "dlg": "- Omm! Bunlardan sürüyle hediye yapabiliriz-om!\n- Om, om! Ne neşe, ne sevinç-om!"
+    },
+    {
+      "id": "announcer_specialcheer_23_1",
+      "dlg": "- Neden herkesin yüzü böyle asık-om?!\n- Eh, epeydir hiç mola vermeden çalışıyoruz-om..."
+    },
+    {
+      "id": "announcer_specialcheer_23_2",
+      "dlg": "- Sırt ağrısına rağmen çalışmaya devam-om! Oyalanmak, mızmızlanmak yok-om!\n- Mola işten sonra-om!"
+    },
+    {
+      "id": "announcer_enemy_break_23_1",
+      "dlg": "- Şuradaki ham madde sersemlemiş görünüyor-om!\n- Om! Hemen budamaya başlayın-om!"
+    },
+    {
+      "id": "announcer_ally_break_23_1",
+      "dlg": "- Aylaklığı bırakın-om!\n- Kendinizi toparlayın-om! Yönetici Dodoru bunu görmesin-om!"
+    },
+    {
+      "id": "announcer_killenemy_23_1",
+      "dlg": "- Sürükleyip götürelim onları-om!\n- Acele edin, acele edin-om! Haydi iş başına-om!"
+    },
+    {
+      "id": "announcer_ally_dead_23_1",
+      "dlg": "- OM!!! Bu bir dostumuz değil mi-om?\n- Om, om! Artık sadece bir ceset-om!"
+    },
+    {
+      "id": "announcer_enemy_adv_23_1",
+      "dlg": "- Vay canına! Neler oluyor burada-om?\n- Hepimiz kısa bir mola verelim ve ortalık durulunca geri gelelim-om!"
+    },
+    {
+      "id": "announcer_ally_advex_23_1",
+      "dlg": "- Azıcık daha-om!\n- Ah evet-om! Dostlarımız hediye-omları açtığında ne kadar mutlu olacak bir düşünün!\n- Neşe acıdan uzun sürsün-om!"
+    },
+    {
+      "id": "announcer_danger_23_1",
+      "dlg": "- Acil durum! Acil durum!\n- Ham maddeler bozulmak üzere-om! Onlarla hediye yapamayız-om!\n- Kapa çeneni-om! Çene çalmayı bırak da gel el at-om!"
+    },
+    {
+      "id": "announcer_enemy_specialskill_23_1",
+      "dlg": "- Om? Başka duyan oldu mu bunu-om?\n- Oom! Şuraya bakın-om!\n- Kötü bir şey geliyor-om!"
+    },
+    {
+      "id": "announcer_enemy_specialgimmick_23_1",
+      "dlg": "- Bir şeyler fena halde tuhaf görünüyor-om!\n- Bana fabrika müdürünün tepesinin attığı zamanları hatırlattı-om...\n- O zaman topuklamamız lazım-om!!!"
+    },
+    {
+      "id": "announcer_advatk_physical_23_1",
+      "dlg": "- El işlerine bayağı yatkınlığın varmış-om!\n- Boş zamanlarında sürekli el sanatları falan mı çalışıyorsun-om?"
+    },
+    {
+      "id": "announcer_disadvatk_physical_23_1",
+      "dlg": "- Hay aksi-om! Yanlış alet-om!\n- Om! Başka bir şey dene-om!"
+    },
+    {
+      "id": "announcer_advatk_attr_23_1",
+      "dlg": "- Az önce seğirdi-om!\n- Tam can evinden vurdun-om!"
+    },
+    {
+      "id": "announcer_disadvatk_attr_23_1",
+      "dlg": "- Bu ne baştan savma bir paketleme işi-om!\n- Seni yönetici Dodoru'ya söyleyeceğiz-om!"
+    },
+    {
+      "id": "announcer_enemy_specialbuff_23_1",
+      "dlg": "- Hırçın ham maddelerden güzel hediye olur-om!\n- Kesinlikle öyle-om!"
+    },
+    {
+      "id": "announcer_enemy_specialdebuff_23_1",
+      "dlg": "- Om! Uyku tozu harika iş çıkarıyor-om!\n- Hop diye oyuncak kalıbının içine girmeye hazır-om!"
+    },
+    {
+      "id": "announcer_ally_specialbuff_23_1",
+      "dlg": "- Bana mı öyle geliyor, yoksa herkes daha mı hızlı çalışıyor-om?\n- İyi malzemelerle çalışmak işe yarıyor-om!"
+    },
+    {
+      "id": "announcer_ally_specialdebuff_23_1",
+      "dlg": "- Om? Ne halt oldu böyle-om?\n- Bilmem-om. Onlara uyku toz-omları serperken gaz maskelerinizi mi unuttunuz?"
+    },
+    {
+      "id": "announcer_enemy_destroy_23_1",
+      "dlg": "- Budama işi tamam-om!\n- Devam edelim-om!"
+    },
+    {
+      "id": "announcer_enemy_destroy_23_2",
+      "dlg": "- Om, om! İyi iş-om!\n- İşte buna kaliteli işçilik derim-om!"
+    },
+    {
+      "id": "announcer_round_takebigdmg_23_1",
+      "dlg": "- Om?\n- Om?\n- Om?"
+    },
+    {
+      "id": "announcer_round_takebigdmg_23_2",
+      "dlg": "- Ne halt ediyorsun sen-om! Kendini toparla-om!\n- Ham maddelerin seni yemesine izin verme-om!"
+    },
+    {
+      "id": "announcer_round_givebigdmg_23_1",
+      "dlg": "- Om!\n- Oooom?!\n- Ooooooom!!!"
+    },
+    {
+      "id": "announcer_round_givebigdmg_23_2",
+      "dlg": "- Vay canına! Malzeme budamada programın önüne geçtik-om!\n- Belki bugün işten erken çıkabiliriz-om!"
+    },
+    {
+      "id": "announcer_multikillenemy_23_1",
+      "dlg": "- Bir leş-om, iki leş-om, üç leş-om, oooom!\n- Hassiktir-om!"
+    },
+    {
+      "id": "announcer_equip_23_1",
+      "dlg": "- Om!\n- Oom!\n- Oooom!"
+    }
+  ]
+}

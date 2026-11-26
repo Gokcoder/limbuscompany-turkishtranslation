@@ -1,0 +1,120 @@
+{
+  "dataList": [
+    {
+      "id": "announcer_cheer_14_1",
+      "dlg": "Iı... Yani. Iı, öhöm. İyi şanslar, ahbap."
+    },
+    {
+      "id": "announcer_cheer_14_2",
+      "dlg": "Orada ne istiyorsan yap! Eminim hepsini tek darbede yere sereceksin!"
+    },
+    {
+      "id": "announcer_specialcheer_14_1",
+      "dlg": "Haah... Bu acınası manzarayı ilk görüşüm değil. Kan revan içinde, ölümün eşiğinde sallanıyorlar... Ama kaçıp korkak gibi görünmek istemiyoruz, değil mi?"
+    },
+    {
+      "id": "announcer_specialcheer_14_2",
+      "dlg": "Bu gidişle hepiniz geberip gideceksiniz... Neyse, Saatkafa sizi geri getirmek için burada, o yüzden bu sizi durdurmasın! Bastırmaya devam, tamam mı?"
+    },
+    {
+      "id": "announcer_enemy_break_14_1",
+      "dlg": "Şunlara bak, paçavraya dönmüşler! Şu özellikle bitkin görünüyor... kafasını patlat şunun!"
+    },
+    {
+      "id": "announcer_ally_break_14_1",
+      "dlg": "Kahretsin... Sana yoldan çekil demiştim, değil mi? Hey, birisi! Şu ayağa kalkana kadar düşmanın dikkatini dağıtsın."
+    },
+    {
+      "id": "announcer_killenemy_14_1",
+      "dlg": "Biri indi. Onları devirmeye devam edin, sonunda ayakta kalan tek taraf biz olacağız. İşte gerçek dövüş buna denir, değil mi?"
+    },
+    {
+      "id": "announcer_ally_dead_14_1",
+      "dlg": "Şunun için saati çevirmekte bol şans... bayağı acıtacak gibi duruyor. Hey, belki de Saatkafa'nın katlanması daha az acı verecek şekillerde ölmenin bir yolu vardır?"
+    },
+    {
+      "id": "announcer_enemy_adv_14_1",
+      "dlg": "Hah, ne rezalet ama... Devam edebilirsiniz ama eninde sonunda saati çevirmek zorunda kaldığınızda daha çok acıyacak."
+    },
+    {
+      "id": "announcer_ally_advex_14_1",
+      "dlg": "Doğru. Ben ne demiştim? Kazanan her zaman en son ayakta kalandır. Dinle. Ne kadar acıyacağını düşünme... o herif öldükten sonra ne yapacağını düşün. Bu sana güç verecek."
+    },
+    {
+      "id": "announcer_danger_14_1",
+      "dlg": "Tek bir ufak hata yaparsan işin biter! Hamle yapmadan önce iyi düşün."
+    },
+    {
+      "id": "announcer_enemy_specialskill_14_1",
+      "dlg": "Hey! Şu oradaki salağa bakın! Bir şeyler dönüyor... Hadi, saklanın!"
+    },
+    {
+      "id": "announcer_enemy_specialgimmick_14_1",
+      "dlg": "Bir şeylerin kokusunu almakta iyiyimdir, tamam mı? Belli ki bir haltlar karıştıracaklar ama ne olduğu hakkında hiçbir fikrim yok. Şuna bir kafa yorsana, ha?"
+    },
+    {
+      "id": "announcer_advatk_physical_14_1",
+      "dlg": "Şiddet gerçekten de en iyi çözüm, değil mi? Kıçını tekmele şunun!"
+    },
+    {
+      "id": "announcer_disadvatk_physical_14_1",
+      "dlg": "Bu ıı... pek etkili değil, değil mi? Yani tamamen işe yaramaz değildi sanırım ama... neyse, zamanla alışırsın."
+    },
+    {
+      "id": "announcer_advatk_attr_14_1",
+      "dlg": "Oo! Akıllıca bir hamleydi, değil mi? Bana eskiden Sendika günlerimde tanıştığım o zeki tipleri hatırlattı."
+    },
+    {
+      "id": "announcer_disadvatk_attr_14_1",
+      "dlg": "Bu... Hm. Şimdi bana aptal dedirtme."
+    },
+    {
+      "id": "announcer_enemy_specialbuff_14_1",
+      "dlg": "Bu heriflerin hepsi neye bu kadar heyecanlandı? İçimde kötü bir his var..."
+    },
+    {
+      "id": "announcer_enemy_specialdebuff_14_1",
+      "dlg": "Hey, hepsi zilzurna sarhoş gibi görünüyor!"
+    },
+    {
+      "id": "announcer_ally_specialbuff_14_1",
+      "dlg": "Oo, hepinizin enerjisi tavan yapmış! Komik bir şey mi gördünüz?"
+    },
+    {
+      "id": "announcer_ally_specialdebuff_14_1",
+      "dlg": "Bu surat asma da neyin nesi? Hadi, gülümseyin! Ne oldu, biri mi öldü?"
+    },
+    {
+      "id": "announcer_enemy_destroy_14_1",
+      "dlg": "Güzeeel~ Herifin bacağını kırdın. Yakın zamanda bu kavgadan kaçamayacak!"
+    },
+    {
+      "id": "announcer_enemy_destroy_14_2",
+      "dlg": "Sinirimi bozan o parçayı yok ettin. Fırsatımız bu! Beyler, bayanlar! İndirin şunları!"
+    },
+    {
+      "id": "announcer_round_takebigdmg_14_1",
+      "dlg": "Vay! Ah... acımış gibi göründü. İyi misin, ahbap?"
+    },
+    {
+      "id": "announcer_round_takebigdmg_14_2",
+      "dlg": "Tekrar içeri dalmadan önce şuna bir baktırsan iyi olur. Asabiyimdir bilirim ama benim gözüme bile kötü göründü. Toparlanmak için biraz zaman ayır."
+    },
+    {
+      "id": "announcer_round_givebigdmg_14_1",
+      "dlg": "Vay canına, ne vuruştu ama! Onları darmadağın ettin!"
+    },
+    {
+      "id": "announcer_round_givebigdmg_14_2",
+      "dlg": "Heh, onlara pahalıya patladı... şimdi ne olacak? Hey, bu arada fena halde muazzam bir vuruştu!"
+    },
+    {
+      "id": "announcer_multikillenemy_14_1",
+      "dlg": "Bunu... tek başına mı yaptın? Bana da nasıl yapıldığını öğretsene."
+    },
+    {
+      "id": "announcer_equip_14_1",
+      "dlg": "Sonunda Cathy'yi gördüğümde ona ne söylemeliyim...? Ah, kayıt çoktan başladı mı? Öhöm. Şu mikrofon işine pek alışkın değilim... ama hadi başlayalım."
+    }
+  ]
+}

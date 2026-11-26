@@ -1,0 +1,758 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Dante'nin Odası",
+      "model": "단테2",
+      "content": "<... Pekâlâ, sanırım danışma seansımızı burada sonlandırabiliriz.>"
+    },
+    {
+      "id": 1,
+      "content": "Bir süredir Sinners ile düzenli danışma seansları yapıyorum."
+    },
+    {
+      "id": 2,
+      "content": "Heathcliff ile olan seansım beklediğimden daha erken bitti."
+    },
+    {
+      "id": 3,
+      "model": "단테2",
+      "content": "<Peki... o deftere ne yazıyorsun?>"
+    },
+    {
+      "id": 4,
+      "model": "히스클리프2",
+      "content": "Ha, bu mu?"
+    },
+    {
+      "id": 6,
+      "model": "히스클리프2",
+      "content": "Sonradan işime yarar diye not alıyorum. Bir şeyi hatırlamam gerekirse diye."
+    },
+    {
+      "id": 7,
+      "content": "Heathcliff, bu seans başladığından beri o defteri elinden bırakmamıştı..."
+    },
+    {
+      "id": 8,
+      "content": "Tüm konuşmamızı baştan sona kaydediyor gibi değildi; daha çok hatırlamaya değer gördüğü şeyleri not alıyordu sanki."
+    },
+    {
+      "id": 9,
+      "model": "단테2",
+      "content": "<Catherine hakkında mı yazıyorsun?>"
+    },
+    {
+      "id": 10,
+      "model": "히스클리프2",
+      "content": "Bunun da payı olmadığını inkâr edemem."
+    },
+    {
+      "id": 11,
+      "content": "Onun adını duyunca yüzünde anlaması güç, karmaşık bir ifade beliriyor; ciğerlerine derin bir nefes çekip ağır bir iç geçiriyor."
+    },
+    {
+      "id": 12,
+      "content": "Defterini masanın üzerinden bana doğru kaydırmadan önce garip bir şekilde gülümsüyor."
+    },
+    {
+      "id": 13,
+      "content": "Sayfalara hızlıca bir göz atıyorum. İçeriği de en az el yazısı kadar dağınık ve karmaşık..."
+    },
+    {
+      "id": 14,
+      "content": "Ama..."
+    },
+    {
+      "id": 15,
+      "content": "O dağınık notların birçoğunun, yolculuğumuzdaki önemli anların yanına karalanmış, Catherine ile olan anılarının kayıtları olduğunu da fark ediyorum. Kaybetmek istemediği anıların kayıtları."
+    },
+    {
+      "id": 16,
+      "model": "히스클리프2",
+      "content": "... Neyse, önemli bir şey değil."
+    },
+    {
+      "id": 17,
+      "model": "히스클리프2",
+      "content": "Pekâlâ, buradaki işimiz bittiyse ben kaçtım."
+    },
+    {
+      "id": 18,
+      "content": "Heathcliff defteri alıp odadan çıkıyor. Kapıdan geçerken yüzündeki o buruk ifadeyi bir anlığına yakalıyorum."
+    },
+    {
+      "id": 19,
+      "content": "... Çok geçmeden Rodya neredeyse kapıyı kırarcasına içeri dalıyor."
+    },
+    {
+      "id": 20,
+      "model": "로쟈",
+      "content": "Selam, az önce Heathcliff'in odadan çıktığını gördüm de sıranın bana geldiğini düşündüm. Bayağı kısa bir görüşme olmuş, ha?"
+    },
+    {
+      "id": 21,
+      "model": "단테2",
+      "content": "<Evet, pek bir şey konuşmadık.>"
+    },
+    {
+      "id": 22,
+      "model": "로쟈",
+      "content": "Son zamanlarda ona ne oldu anlamadım. Çok... uysallaşmış sanki?"
+    },
+    {
+      "id": 23,
+      "model": "단테2",
+      "content": "<Şikâyetçi değilim açıkçası... Otursana, Rodya.>"
+    },
+    {
+      "id": 24,
+      "content": "Rodya otururken neşeyle mırıldandı. Gerçekten de her zamanki hâlinden pek farklı görünmüyordu."
+    },
+    {
+      "id": 25,
+      "content": "'Danışma seanslarımız' genelde ufak tefek sohbetlerden ve onun atıştırmalıkları mideye indirmesini izlemekten ibaret olurdu ama..."
+    },
+    {
+      "id": 26,
+      "model": "단테2",
+      "content": "<Şey, Rodya... Sanırım bugün konuşmamız gereken bir şey var.>"
+    },
+    {
+      "id": 27,
+      "model": "로쟈",
+      "content": "Ö-öyle mi? Oo, bugün pek bir ciddisin. Hayırdır~?"
+    },
+    {
+      "id": 28,
+      "model": "단테2",
+      "content": "<Timekilling Time Vakası'yla ilgilenirken bana sorduğun şeyi hatırlıyor musun, Rodya?>"
+    },
+    {
+      "id": 29,
+      "model": "로쟈",
+      "content": "... Bilmem, ne demişim ki?"
+    },
+    {
+      "id": 30,
+      "content": "*Çok* şey."
+    },
+    {
+      "id": 31,
+      "content": "Rodya bakışlarını dikkatle kaçırıyor, parmakları bu seanslar için hazırlanan atıştırmalıklarla oynuyor. Hâlâ bu konuda bu kadar kaçamak davranırken konuyu açmak için doğru zaman olup olmadığından şüphe etmeye başlıyorum."
+    },
+    {
+      "id": 32,
+      "content": "Ortamın, soruşturma sırasındaki kadar buz kesmesini gerçekten istemiyorum..."
+    },
+    {
+      "id": 33,
+      "content": "... ama bu aşırı neşeli, geveze tavır da hâlâ sızlayan bir yaranın üzerine gelişigüzel çekilmiş bir yara bandından ibaret, değil mi?"
+    },
+    {
+      "id": 34,
+      "content": "Orada oturmuş, Rodya'ya ve o yapmacık gülümsemesine bakıyorum. Sormam gerek."
+    },
+    {
+      "id": 35,
+      "content": "Evet. Bu danışma seansları tam da bunun için var. Bunu yapmak için şimdiden daha iyi bir zaman mı olur?"
+    },
+    {
+      "id": 36,
+      "model": "단테2",
+      "content": "<Sonya hakkında sorduğun o zamandan bahsediyorum. Eğer sen—>"
+    },
+    {
+      "id": 37,
+      "content": "... Alarm da çalmak için tam da bunu dile getirecek cesareti nihayet topladığım şu anı seçmek zorundaydı sanki."
+    },
+    {
+      "id": 38,
+      "model": "단테2",
+      "content": "<…!>"
+    },
+    {
+      "id": 39,
+      "model": "단테2",
+      "content": "<Bir saniye, bu...!>"
+    },
+    {
+      "id": 40,
+      "content": "Çınlayan alarmla birlikte refleks olarak ayağa fırlıyorum."
+    },
+    {
+      "id": 41,
+      "content": "Birkaç saniye sonra birinin otobüsün anons sistemine tıklattığını duyuyorum."
+    },
+    {
+      "id": 42,
+      "content": "Çok geçmeden odamda takılı olan hoparlörden kısa bir *bızz* sesi geliyor."
+    },
+    {
+      "id": 43,
+      "model": "오티스",
+      "content": "A-a. A-a. Ses deneme. Sürücü koltuğundan anons: Otobüste dinlenmekte olan tüm birimler derhal koridorda toplansın."
+    },
+    {
+      "id": 44,
+      "model": "오티스",
+      "content": "Tekrar ediyorum. Otobüste dinlenmekte olan tüm birimler—"
+    },
+    {
+      "id": 45,
+      "model": "카론",
+      "content": "... Sürücü koltuğu, Charon'un koltuğu."
+    },
+    {
+      "id": 46,
+      "model": "오티스",
+      "content": "Ah, çekiştirip durma beni! Çok önemli bir anons yapıyorum burada!"
+    },
+    {
+      "id": 47,
+      "model": "카론",
+      "content": "Charon ile Mephi'nin arasına girme."
+    },
+    {
+      "id": 48,
+      "model": "베르길리우스",
+      "content": "Haaah..."
+    },
+    {
+      "id": 49,
+      "content": "Charon ile Outis'in kısa süren atışması aniden sona ermeden önce otobüsün anons sisteminden duyduğumuz son şey Vergilius'un derin iç çekişi oldu."
+    },
+    {
+      "id": 50,
+      "model": "로쟈",
+      "content": "Vay, yeni bir Backdoors olayı mı? Alarm genelde o anlama geliyor, değil mi?"
+    },
+    {
+      "id": 51,
+      "model": "단테2",
+      "content": "<Bakalım... Tahminimce bu seferki bir Refraction Railway için...?>"
+    },
+    {
+      "id": 52,
+      "model": "로쟈",
+      "content": "Öf, şu Railway'lerden hiç hazzetmiyorum. Çok yorucu oluyorlar..."
+    },
+    {
+      "id": 53,
+      "content": "Rodya yerinden kalkmadan önce bir anlığına homurdanıyor."
+    },
+    {
+      "id": 54,
+      "content": "Sanki soruma cevap vermekten ustaca sıvışmaya çalışıyor gibi..."
+    },
+    {
+      "id": 55,
+      "model": "로쟈",
+      "content": "Ne dikilip duruyorsun öyle, Dante? Hadi, neler oluyor bakmayacak mısın?"
+    },
+    {
+      "id": 56,
+      "model": "단테2",
+      "content": "<Şey... Evet, geliyorum.>"
+    },
+    {
+      "id": 57,
+      "content": "Boş danışma notlarımı geride bırakıp Rodya'nın peşinden koridora çıkıyorum."
+    },
+    {
+      "id": 58,
+      "place": "Otobüsün Arka Kapısı",
+      "content": "Oldukça kalabalık bir koridora."
+    },
+    {
+      "id": 59,
+      "content": "Uğultu giderek yükseliyor; Sinners kendi aralarında bu alarmın ne için olabileceğine dair fikirlerini paylaşıyordu."
+    },
+    {
+      "id": 60,
+      "model": "싱클레어",
+      "content": "B-bu seferki kesin Refraction Railway, değil mi?"
+    },
+    {
+      "id": 61,
+      "model": "그레고르",
+      "content": "Aynen. Büyük ihtimalle 4. Hat... ha. Bu bayağı can sıkıcı olacak, değil mi?"
+    },
+    {
+      "id": 62,
+      "model": "오티스",
+      "content": "Dik-kat! Baş Yönetici teşrif ettiler!"
+    },
+    {
+      "id": 63,
+      "model": "오티스",
+      "content": "Öhöm. Kuvvetlerinizi şimdiden vakitlice topladım."
+    },
+    {
+      "id": 64,
+      "model": "단테2",
+      "content": "<T-teşekkürler.>"
+    },
+    {
+      "id": 65,
+      "model": "파우스트",
+      "content": "Hoş geldin, Dante."
+    },
+    {
+      "id": 66,
+      "model": "단테2",
+      "content": "<Anonsu duydum... Bu seferki Refraction Railway mi?>"
+    },
+    {
+      "id": 67,
+      "model": "파우스트",
+      "content": "Evet. Tam olarak söylemek gerekirse, Refraction Railway'in dördüncü hattı."
+    },
+    {
+      "id": 68,
+      "model": "로쟈",
+      "content": "Hey, galiba buna alışmaya başladılar."
+    },
+    {
+      "id": 69,
+      "model": "료슈",
+      "content": "... N.Z.G.B."
+    },
+    {
+      "id": 70,
+      "model": "돈키호테",
+      "content": "\"Nicedir Zamanın Gelmesini B—\""
+    },
+    {
+      "id": 71,
+      "model": "그레고르",
+      "content": "\"Ne... Zaman...\""
+    },
+    {
+      "id": 72,
+      "model": "이상",
+      "content": "Görünüşe göre Railway'e giriş takvimimize ilişkin bilgi talep ediyor."
+    },
+    {
+      "id": 73,
+      "model": "싱클레어",
+      "content": "Tam olarak, sanırım şunu soruyor... \"Ne zaman giriyoruz be?\""
+    },
+    {
+      "id": 74,
+      "content": "Her bir Sinner tahmin yürütürken çatık kaşlarla dinleyen Ryōshū, nihayet huzura kavuşmuş gibi görünüyordu."
+    },
+    {
+      "id": 75,
+      "content": "Sinclair tam on ikiden vurmuştu."
+    },
+    {
+      "id": 76,
+      "content": "Eh, en azından Gregor ile Yi Sang da yarısını doğru bilmişti..."
+    },
+    {
+      "id": 77,
+      "content": "Otobüs alarmları giderek alıştığımız tek şey değildi. Sinners da birbirini gerçekten tanımaya başlıyordu."
+    },
+    {
+      "id": 78,
+      "model": "단테2",
+      "content": "<Eh, hadi gidip hemen bakalım.>"
+    },
+    {
+      "id": 79,
+      "model": "돈키호테",
+      "content": "O hâlde kapıları ben açacağım!"
+    },
+    {
+      "id": 80,
+      "place": "Refraction Railway Peronu",
+      "content": "Kapı gıcırdayarak açılıyor ve görüşümü parlak mavi bir ışık dolduruyor."
+    },
+    {
+      "id": 81,
+      "content": "Mavi atmosfer neredeyse tüm odanın sıcaklığını düşürüyor gibi."
+    },
+    {
+      "id": 82,
+      "content": "3. Hat'tan ve onun turuncu tonundan tamamen farklı, bambaşka bir Railway Hattı."
+    },
+    {
+      "id": 83,
+      "model": "돈키호테",
+      "content": "Yönetici Hazretleri, bakınız! Şu perdeler, şu maskeler... Derim ki, önümüzde bir cümbüşün alametleri serili, hakikaten!"
+    },
+    {
+      "id": 84,
+      "model": "단테2",
+      "content": "<Maskeler mi?>"
+    },
+    {
+      "id": 85,
+      "content": "Yine kendi başına koşup giden Don Quixote'yi gözlerimle takip ediyorum. Dediği gibiydi; duvarlar her biri farklı ifadeler taşıyan çeşitli maskelerle kaplıydı."
+    },
+    {
+      "id": 86,
+      "content": "Bunun burada karşılaşmak üzere olduğumuz düşmanların temasıyla bir ilgisi var mıdır acaba..."
+    },
+    {
+      "id": 87,
+      "model": "돈키호테",
+      "content": "Ooooh?! Tez buraya geliniz, cümleten! Burada Leydi Outis'in tıpatıp aynısı bir hanımefendi var!"
+    },
+    {
+      "id": 88,
+      "model": "오티스",
+      "content": "... Ne?"
+    },
+    {
+      "id": 89,
+      "content": "Sesindeki telaş hissediliyordu. Diğer Sinners da peşimde olmak üzere hızla Don Quixote'nin olduğu yere koştum."
+    },
+    {
+      "id": 90,
+      "content": "Ve işte oradaydı; Outis'in birebir kopyası karşımızda duruyordu."
+    },
+    {
+      "id": 91,
+      "content": "... Umarım ciddi bir şey değildir..."
+    },
+    {
+      "id": 92,
+      "model": "그레고르",
+      "content": "Vay canına... şaka yapmıyormuş."
+    },
+    {
+      "id": 93,
+      "model": "싱클레어",
+      "content": "U-umarım bu bir Abnormality'nin bıraktığı bir tuzak falan değildir..."
+    },
+    {
+      "id": 94,
+      "model": "히스클리프2",
+      "content": "Hey. Şom ağzını açmasan diyorum, ufaklık?"
+    },
+    {
+      "id": 95,
+      "model": "홍루",
+      "content": "Hm. Ama Outis'in aksine sessiz duruyor. Üstelik tuhaf bir gölgeyle kaplı."
+    },
+    {
+      "id": 96,
+      "model": "홍루",
+      "content": "Vay canına~ Bakın, burada da tıpkı bana benzeyen biri var~!"
+    },
+    {
+      "id": 97,
+      "content": "Hong Lu, yaptığı her hareketi taklit eden insansı bir siluetin yanında duruyordu."
+    },
+    {
+      "id": 98,
+      "content": "O ellerini kaldırdığında siluet de ellerini kaldırıyordu. Gözlerini kapattığında siluet de gözlerini kapatıyordu."
+    },
+    {
+      "id": 99,
+      "content": "Evet, karanlığı ve taklitçiliğiyle neredeyse bir gölge gibi..."
+    },
+    {
+      "id": 100,
+      "model": "단테2",
+      "content": "<Durun, bu... bu Hong Lu'nun Identity'lerinden birine benziyor.>"
+    },
+    {
+      "id": 101,
+      "content": "Yakınlarda duran iki, üç tane daha insansı gölge fark ediyorum."
+    },
+    {
+      "id": 102,
+      "content": "Neler oluyor burada Allah aşkına?"
+    },
+    {
+      "id": 103,
+      "model": "오티스",
+      "content": "Bir Abnormality'nin yan ürünü olsalar çok daha iyi olurdu. Ancak eğer bunlar klonsa..."
+    },
+    {
+      "id": 104,
+      "model": "오티스",
+      "content": "Onları derhal imha etmek için harekete geçmeliyiz, Baş Yönetici."
+    },
+    {
+      "id": 105,
+      "model": "오티스",
+      "content": "Bize derhal savaşa hazırlanma emri vermenizi talep ediyorum."
+    },
+    {
+      "id": 106,
+      "model": "단테2",
+      "content": "<Bir saniye, önce Faust'a sorayım da—>"
+    },
+    {
+      "id": 107,
+      "model": "오티스",
+      "content": "Hayır! Şu an karar vermek zorundasınız! Eğer gerçekten klonlarsa, o zaman Head—!"
+    },
+    {
+      "id": 108,
+      "content": "Böyle bir karar vermemizi istediği ilk sefer değil ama..."
+    },
+    {
+      "id": 109,
+      "content": "... daha önce hiç bu kadar ciddi ve ısrarcı olmamıştı."
+    },
+    {
+      "id": 110,
+      "content": "Yi Sang gerginliği fark edip hızla ikimizin arasına girdi."
+    },
+    {
+      "id": 111,
+      "model": "이상",
+      "content": "Faust Hanım... bu fenomene dair bildiklerinizi bizimle paylaşma lütfunda bulunur musunuz?"
+    },
+    {
+      "id": 112,
+      "model": "파우스트",
+      "content": "Evet. Bu varlık bir klon değildir."
+    },
+    {
+      "id": 113,
+      "model": "파우스트",
+      "content": "Dolayısıyla bir hafta bile geçse, Head harekete geçmeyecektir."
+    },
+    {
+      "id": 114,
+      "content": "Faust sanki yeni bir şey öğrenmiş gibi bilgece başını salladı, ardından bana doğru baktı."
+    },
+    {
+      "id": 115,
+      "content": "Doğru ya, muhtemelen bunun ne olduğunu açıklamamı istiyor. Aklıma ilk gelen şeyi hemen ağzımdan kaçırıverdim."
+    },
+    {
+      "id": 116,
+      "model": "단테2",
+      "content": "<... Bu, bir Peccatulum gibi hissettiriyor.>"
+    },
+    {
+      "id": 117,
+      "content": "... Tam olarak emin değildim ama Peccatula'larla her karşılaştığımızda hissetmeye çok alıştığım duygu buydu."
+    },
+    {
+      "id": 118,
+      "model": "오티스",
+      "content": "Bir Peccatulum..."
+    },
+    {
+      "id": 119,
+      "model": "이스마엘",
+      "content": "Hong Lu ne yapıyorsa körü körüne taklit ediyor. Bilinci ya da egosu var mı, pek emin değilim. Onun birebir kopyası gibi de durmuyor."
+    },
+    {
+      "id": 120,
+      "model": "이상",
+      "content": "Lütfen sükûnete eriniz, Outis Hanım. Görünüşe göre bir şey sizi hayli tedirgin etmiş."
+    },
+    {
+      "id": 121,
+      "content": "Outis başını eğiyor; utancı belli olsa da zihni rahatlamayla berraklaşmış."
+    },
+    {
+      "id": 122,
+      "model": "오티스",
+      "content": "En içten özürlerimi sunarım, Baş Yönetici. Huzurunuzda böylesine yakışıksız bir tavır sergilememeliydim."
+    },
+    {
+      "id": 123,
+      "content": "Belli ki Sinners hakkında hâlâ öğrenecek çok şeyim var. Bu anların her biri yeni bir şeyi gün yüzüne çıkarıyor gibi."
+    },
+    {
+      "id": 124,
+      "content": "Ben Outis'in yüz ifadesini daha iyi okumaya çalışırken Heathcliff aniden yüksek sesle bir soru sordu."
+    },
+    {
+      "id": 125,
+      "model": "히스클리프2",
+      "content": "Şey... Şu 'Peccatula' denen şeyler canavara benzemiyor muydu yahu?"
+    },
+    {
+      "id": 126,
+      "model": "파우스트",
+      "content": "Distortion'lar ve Peccatula, fiziksel görünümleri gibi 'sağduyuya' dayalı bir referansla yargılanmamalıdır."
+    },
+    {
+      "id": 127,
+      "model": "싱클레어",
+      "content": "A-ama sizce bunlarla başa çıkabilir miyiz?"
+    },
+    {
+      "id": 128,
+      "model": "이스마엘",
+      "content": "Eh, evet. Eğer malikânedeki gibi üstümüze üşüşürlerse ya da bir şekilde Vergilius'u kopyalamayı başarırlarsa... işte o zaman başımız belada demektir."
+    },
+    {
+      "id": 129,
+      "model": "이상",
+      "content": "Bundan evvel göğüs gerdiğimiz Refraction Railway'leri yâd ediniz. Karşımıza yenemeyeceğimiz bir hasım çıkarmayacaktır. Lakin sürecin her zamanki gibi çetin olacağından şüphelenmekteyim."
+    },
+    {
+      "id": 130,
+      "model": "파우스트",
+      "content": "Faust, bu varlığın bir Kıskançlık Peccatulum'u... yani Peccatulum Invidiae olduğunun farkındadır. Şimdiye dek karşılaştığımız Peccatula'ların gücü göz önüne alındığında, yenme kabiliyetimizin çok ötesinde düşmanlarla karşılaşmamız olası değildir."
+    },
+    {
+      "id": 131,
+      "model": "뫼르소",
+      "content": "Hmm. Kesin ve kademeli bir etiketleme sisteminin eksikliği, kişinin öznel bir yargıya varmasını güçleştirmektedir."
+    },
+    {
+      "id": 132,
+      "model": "이스마엘",
+      "content": "Lafı açılmışken, Peccatula ve Distortion'lar için yeni Risk Seviyeleri ve Sınıflandırmalar ne zaman çıkacakmış?"
+    },
+    {
+      "id": 133,
+      "model": "파우스트",
+      "content": "LCD, söz konusu proje hakkında önemli ilerleme kaydettiklerini bildirmiştir. Detaylar daha somut hâle geldiğinde paylaşılması muhtemeldir."
+    },
+    {
+      "id": 134,
+      "model": "홍루",
+      "content": "Ah, bunu bilmek güzel~"
+    },
+    {
+      "id": 135,
+      "model": "홍루",
+      "content": "Ayy! Görünüşe göre Peccatula'lar birdenbire kaçmaya başladı."
+    },
+    {
+      "id": 136,
+      "content": "Biz orada durmuş kendi aramızda konuşurken, Hong Lu'ya benzeyen bir Peccatulum aniden onu kenara itip başka bir yöne doğru depar atmaya başladı."
+    },
+    {
+      "id": 137,
+      "model": "히스클리프2",
+      "content": "Ne oluyor be, ahbap?! Hepsi tabanları yağlamış kaçarken öylece dikilip aval aval bakmayın!"
+    },
+    {
+      "id": 138,
+      "content": "Heathcliff de o figürün peşinden koştu ama çok geçmeden aniden durup yavaşça geri geri çekilmeye başladı."
+    },
+    {
+      "id": 139,
+      "model": "히스클리프2",
+      "content": "Vay canına..."
+    },
+    {
+      "id": 140,
+      "content": "Yüksek bir korna sesiyle perona bir metro treni yanaşıyor."
+    },
+    {
+      "id": 141,
+      "content": "Pencerelerin ardında... mor gölgelerle ağzına kadar dolu bir metro vagonu görüyorum."
+    },
+    {
+      "id": 142,
+      "content": "... Sinners'ın suretindeki gölgelerle."
+    },
+    {
+      "id": 143,
+      "model": "그레고르",
+      "content": "Ha... Bu... bayağı fazlalar."
+    },
+    {
+      "id": 144,
+      "model": "싱클레어",
+      "content": "Öf... Sanırım tıpkı bana benzeyen en az üç gölge gördüm..."
+    },
+    {
+      "id": 145,
+      "content": "Bu akılalmaz manzara hepimizi olduğumuz yere mıhlamaya yetti ve Peccatulum'un metro vagonuna binmesine fırsat verdi..."
+    },
+    {
+      "id": 146,
+      "content": "Ve kapı arkasından kapandı."
+    },
+    {
+      "id": 147,
+      "model": "이상",
+      "content": "Bu Refraction Railway'den... içimi daraltan bir tekinsizlik seziyorum."
+    },
+    {
+      "id": 148,
+      "model": "그레고르",
+      "content": "Millet, bu tarafa bir tane daha geliyor!"
+    },
+    {
+      "id": 149,
+      "content": "Peccatula'ları taşıyan metro treni istasyondan ayrılır ayrılmaz, içeri yeni bir tanesi girmeye başlıyor."
+    },
+    {
+      "id": 150,
+      "content": "İçimi rahatlatan bir şekilde, bu seferki gölge insanlarla ağzına kadar dolu görünmüyor."
+    },
+    {
+      "id": 151,
+      "model": "단테2",
+      "content": "<Ama... o da ne?>"
+    },
+    {
+      "id": 152,
+      "model": "단테2",
+      "content": "<Perdeler ve... maskeler mi var? Daha önce meydan okuduğumuz Railway'lerde böyle bir şey gördüğümü hatırlamıyorum.>"
+    },
+    {
+      "id": 153,
+      "model": "료슈",
+      "content": "Ne kadar da ruhsuz."
+    },
+    {
+      "id": 154,
+      "model": "로쟈",
+      "content": "Hey, demin şu klon karmaşasından fark etmemiştim ama... o tren daha önce gördüklerimizden çok daha gösterişli durmuyor mu?"
+    },
+    {
+      "id": 155,
+      "model": "홍루",
+      "content": "Haklısın~ Her türlü süslemeyle donatılmış."
+    },
+    {
+      "id": 156,
+      "content": "Tam da Sinners bu trenin şatafatına ağzı açık bakarken, tren vagonunun kapısından dışarı bir şey fırladı."
+    },
+    {
+      "id": 157,
+      "model": "싱클레어",
+      "content": "Aah-vay canına! Ş-şey, o şey az önce önümüze halı mı serdi...?"
+    },
+    {
+      "id": 158,
+      "model": "단테2",
+      "content": "<Sanki bir şey bizi içeri davet ediyor gibi...>"
+    },
+    {
+      "id": 159,
+      "model": "이상",
+      "content": "Böyle bir davetten hiç hazzetmedim..."
+    },
+    {
+      "id": 160,
+      "content": "Yi Sang'a katılıyordum. Bu, üzerine atlamaktan mutluluk duyacağım bir davet değil ama..."
+    },
+    {
+      "id": 161,
+      "content": "... eminim yolculuğumuzda bundan çok daha kötü şeylerle karşılaşacağız. Sinners'ı güçlendirmek için elimize geçen her fırsatı değerlendireceğim."
+    },
+    {
+      "id": 162,
+      "model": "단테2",
+      "content": "<... Gidelim.>"
+    },
+    {
+      "id": 163,
+      "content": "Halının üzerine ilk adımlarımı attım..."
+    },
+    {
+      "id": 164,
+      "content": "... ve metro trenine bindim."
+    }
+  ]
+}

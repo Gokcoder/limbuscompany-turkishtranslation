@@ -1,0 +1,432 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Derinliklerin Mirror Dungeon'ı",
+      "model": "뉴김삿갓",
+      "content": "Hatırladığım kadar güçlü değil... yine de Damga'nın ağırlığı altında ben de pek ileride ya da geride sayılmam."
+    },
+    {
+      "id": 1,
+      "model": "이스마엘다침",
+      "content": "Bilmem ki... Bence gayet iyi gidiyorsun."
+    },
+    {
+      "id": 2,
+      "model": "돈키호테다침",
+      "content": "Hakikaten de denk görünürler. Lakin..."
+    },
+    {
+      "id": 3,
+      "model": "뉴료슈담배다침",
+      "content": "*püf* O kılıcı sanki kendini öldürtmeye çalışıyormuş gibi savuruyor."
+    },
+    {
+      "id": 4,
+      "model": "뉴료슈담배다침",
+      "content": "O kılıç ustalığı onun seviyesinin çok altında... Sonunu burada mı arıyor?"
+    },
+    {
+      "id": 5,
+      "model": "임경업",
+      "content": "Bir düelloda gözünü ayırma lüksün var mı?!"
+    },
+    {
+      "id": 6,
+      "model": "뉴김삿갓",
+      "content": "...!"
+    },
+    {
+      "id": 7,
+      "model": "임경업",
+      "content": "... Ne yapıyorsun? Kılıcımı savuşturmak yerine kendi kılıcınla kilitlemeyi mi yeğliyorsun?"
+    },
+    {
+      "id": 8,
+      "model": "뉴김삿갓",
+      "content": "Kılıçları kilitlemeden düzgün bir kılıç dövüşü olmaz ama, değil mi?"
+    },
+    {
+      "id": 9,
+      "model": "뉴김삿갓",
+      "content": "Bir Syndicate akıl hocası ile S Şirketi'nin Askerî Komiseri arasındaki düello başa baş geçiyor; çarpışma üstüne çarpışmanın ardından iki savaşçı nihayetinde güçlerini sınamak üzere kılıçlarını kilitliyor ve son, ölümcül bir hamleyle her şey sona eriyor... Toz duman dağıldığında, akıl hocası kumların üzerinde ölü yatıyor."
+    },
+    {
+      "id": 10,
+      "model": "임경업",
+      "content": "... İstediğin buysa, sana bunu bahşedeceğim."
+    },
+    {
+      "id": 11,
+      "model": "뉴김삿갓",
+      "content": "... Güzel. Bitirelim şu işi..."
+    },
+    {
+      "id": 12,
+      "model": "뉴앵두",
+      "content": "*iç çeker*"
+    },
+    {
+      "id": 14,
+      "content": "Tam Bamboo-hatted Kim ve Im Gyeong-eop son hamlelerine hazırlanırken, Aeng-du aralarına atladı."
+    },
+    {
+      "id": 13,
+      "model": "뉴김삿갓",
+      "content": "Ah...! Aeng-du?!"
+    },
+    {
+      "id": 15,
+      "model": "뉴앵두",
+      "content": "Yaşam yerine ölümü seçtirecek kadar utanıyor musunuz gerçekten, Ustam?"
+    },
+    {
+      "id": 16,
+      "model": "뉴앵두",
+      "content": "Ölmeyi yeğleyecek kadar yaşamaktan mı korkuyorsunuz?"
+    },
+    {
+      "id": 17,
+      "model": "뉴김삿갓",
+      "content": "......"
+    },
+    {
+      "id": 18,
+      "model": "뉴김삿갓",
+      "content": "... Evet, korkuyorum. Korkuyorum. Bana inanma talihsizliğine düşmüş her şeyi ve herkesi—görevimi, onurumu, yoldaşlarımı—yüzüstü bırakmamışım gibi, yolum hayaletlerce musallat edilmemiş gibi, göklerin izleyen gözleri önünde yüzsüzce durabilirmişim gibi günlerimi yaşama cüretimden dehşete düşüyorum."
+    },
+    {
+      "id": 19,
+      "model": "뉴김삿갓",
+      "content": "Bana bahşedilen hayatla ne yaptım ki sanki? Vatanımın gerçeklerine kör kalarak sadakat ve adalet yerine siyaseti seçen bir efendiye hizmet ettim. Benim gibi bir ahmağa güvenmeyi <i>seçen</i> kendi yoldaşlarımı kılıçtan geçirdim."
+    },
+    {
+      "id": 20,
+      "model": "뉴김삿갓",
+      "content": "Tüm hayatım boyunca akıntının beni sürüklediği yere yürüdüm ve nihayet dönüp arkama bakacak aklı başıma topladığımda, gittiğim her yerde gördüğüm tek şey kan kırmızısı izlerdi. Bu oyunun kazanılamayacağını, artık—"
+    },
+    {
+      "id": 21,
+      "model": "뉴앵두",
+      "content": "Ustam. Gücünüzdeki zayıflık görevinizi yüzüstü bıraktı."
+    },
+    {
+      "id": 22,
+      "model": "뉴김삿갓",
+      "content": "......."
+    },
+    {
+      "id": 23,
+      "model": "뉴앵두",
+      "content": "Konumunuzdaki zayıflık onurunuzu yüzüstü bıraktı. Yüreğinizdeki zayıflık ise yoldaşlarınızı biçen o şeytani kılıca dönüştü."
+    },
+    {
+      "id": 24,
+      "model": "뉴김삿갓",
+      "content": "... Aeng-du? Beni yaşamaya devam etmeye ikna etmek için burada olduğunu sanmıştım. Oysa sözlerin bana çok acı veriyor."
+    },
+    {
+      "id": 25,
+      "model": "뉴앵두",
+      "content": "Bu kez hangi zayıflığınız yüzünden kendi inancınızı ve hayatınızı bir kenara atıyorsunuz?"
+    },
+    {
+      "id": 26,
+      "model": "뉴앵두",
+      "content": "Bugün bahane olarak başka hangi zayıflığınızı öne süreceksiniz?"
+    },
+    {
+      "id": 27,
+      "model": "뉴앵두",
+      "content": "Sizden istenmeyen sorumlulukları üstlenmeye çalışmayı bırakın. Blade Lineage hiçbir zaman sorumlulukla ilgili değildi, <i>sizinle</i> de ilgili değildi, Ustam. Yoksa bu ezici suçluluk duygunuz kendinizi gereğinden fazla önemsemenize mi yol açıyor?"
+    },
+    {
+      "id": 28,
+      "model": "뉴앵두",
+      "content": "Neydi o söz yine, \"aynı teknedeki yolcular birbirine yardım eder\" miydi? Tek bir kişi bile sizden bunu talep etmedi."
+    },
+    {
+      "id": 29,
+      "model": "뉴김삿갓",
+      "content": "D-düşene bir de tekme atmak buna denir herhalde..."
+    },
+    {
+      "id": 30,
+      "model": "뉴앵두",
+      "content": "Ve şu kaygısız şakacılığınızdan da bıktım usandım! Hepimiz bıktık! Tüm o hafifmeşrep tavırlarınızın, kendi omuzlarınıza yüklediğiniz ağırlıktan kurtulma çabası olduğunu hiçbirimizin anlamadığına gerçekten inanıyor musunuz?"
+    },
+    {
+      "id": 31,
+      "model": "뉴앵두",
+      "content": "Hiçbirimiz sizden imkânsız bir şey beklemedik. Kendinizi tanımlamak için hep ne derdiniz?"
+    },
+    {
+      "id": 32,
+      "model": "뉴앵두",
+      "content": "\"Kendi kendini savurmayan bir kasap bıçağından, istekli ellerin tuttuğu bir aletten başka bir şey\" olmadığınızı."
+    },
+    {
+      "id": 33,
+      "model": "뉴앵두",
+      "content": "Sahi Ustam, sıradan bir aletin ne gibi bir utancı ya da sorumluluğu olurmuş, siz biliyor musunuz? Çünkü ben hiçbirini göremiyorum."
+    },
+    {
+      "id": 34,
+      "model": "뉴김삿갓",
+      "content": "......."
+    },
+    {
+      "id": 35,
+      "model": "뉴앵두",
+      "content": "Eğer utancınız hâlâ dinmiyorsa..."
+    },
+    {
+      "id": 36,
+      "model": "뉴앵두",
+      "content": "... o zaman yüzünüzü o bambu şapkanızla örtün ve yaşamaya devam edin."
+    },
+    {
+      "id": 37,
+      "model": "뉴앵두",
+      "content": "Yaşamaya devam edin ki borçlarınızı ödeyebilesiniz."
+    },
+    {
+      "id": 38,
+      "model": "뉴김삿갓",
+      "content": "......."
+    },
+    {
+      "id": 39,
+      "model": "뉴김삿갓",
+      "content": "... \"Kılıçlar kırık, oklar tükenmiş.\" (刀折矢盡)"
+    },
+    {
+      "id": 40,
+      "model": "뉴김삿갓",
+      "content": "Ölümü arzulayan yürek bile ayaklarının dibinde yenik düştü; bir sonraki hamlem için elimde taş kalmadı."
+    },
+    {
+      "id": 41,
+      "model": "뉴김삿갓",
+      "content": "Artık... başka bir şey yok."
+    },
+    {
+      "id": 42,
+      "model": "뉴앵두",
+      "content": "*iç çeker...*"
+    },
+    {
+      "id": 43,
+      "model": "뉴김삿갓",
+      "content": "Doğru. Belki de sözlerinde bir hikmet vardı—bu aptal taş oyunundan çekilip bir kılıç iblisine dönüşmem gerektiği konusunda."
+    },
+    {
+      "id": 44,
+      "model": "뉴앵두",
+      "content": "Ustam...? Ben... öyle bir şey demedim..."
+    },
+    {
+      "id": 45,
+      "model": "뉴김삿갓",
+      "content": "... İlginç. Bu şiiri nereden duydun?"
+    },
+    {
+      "id": 46,
+      "model": "뉴김삿갓",
+      "content": "Evet, ters çevrildiğinde bambu bir şapka yüksüz bir gemiye benzer."
+    },
+    {
+      "id": 47,
+      "content": "Aeng-du ve Im Gyeong-eop, görünmez bir güç tarafından savrulmuş gibi Bamboo-hatted Kim'den uzağa fırlatıldı."
+    },
+    {
+      "id": 48,
+      "content": "Kim, sanki orada biri varmış gibi bakışlarını boşluğa dikiyor, dudaklarından içi boş bir kahkaha dökülüyor."
+    },
+    {
+      "id": 49,
+      "content": "Kiminle konuştuğunu biliyoruz."
+    },
+    {
+      "id": 50,
+      "model": "단테",
+      "content": "<O ses...>"
+    },
+    {
+      "id": 51,
+      "model": "뉴김삿갓",
+      "content": "Fakat son hamlen pek iyi değildi. Doğru, bir kılıç olmak istemiştim—peki sen ne yaptın? Beni dost düşman ayırt etmeden körü körüne biçen bir kılıca dönüştürdün. Görünüşe göre heyecana kapılıp o son hamleyle kendini köşeye sıkıştırmışsın."
+    },
+    {
+      "id": 52,
+      "model": "뉴김삿갓",
+      "content": "Eh, geçmiş hamlelerimizi yeniden gözden geçirme fırsatı bulduğuma göre, bu kez farklı bir şey denememe izin ver."
+    },
+    {
+      "id": 53,
+      "model": "뉴김삿갓",
+      "content": "Ah, bu tur yüzünden pek canını sıkma—senin de dediğin gibi, bir sonraki oyunun ne getireceğini asla bilemeyiz."
+    },
+    {
+      "id": 54,
+      "model": "뉴김삿갓",
+      "content": "Tavsiyelerinin geri kalanını takdir ediyor ve kıymetini biliyorum."
+    },
+    {
+      "id": 55,
+      "model": "뉴김삿갓",
+      "content": "Ama... bu gecenin oyununu benim kurallarımla oynayalım."
+    },
+    {
+      "id": 56,
+      "model": "히스클리프다침2",
+      "content": "... Bu sefer bi' şeyler farklı, di mi?"
+    },
+    {
+      "id": 57,
+      "model": "히스클리프다침2",
+      "content": "Distortion geçirmiyor. Sanırım bu..."
+    },
+    {
+      "id": 58,
+      "model": "이상다침",
+      "content": "... Bir çiçeklenme, belki de."
+    },
+    {
+      "id": 59,
+      "model": "뉴김삿갓",
+      "content": "Hiçbir şey kesin değildir, elbette... Yine de geriye kalan son takipçimin sözlerinin senin kulaklarına da ulaştığına inanıyorum, hı?"
+    },
+    {
+      "id": 60,
+      "model": "뉴김삿갓",
+      "content": "Ben yalnızca istekli ellerin tuttuğu bir aletim. Hayatımda hiçbir şey hiçbir zaman kesin olmadı."
+    },
+    {
+      "id": 61,
+      "model": "뉴김삿갓",
+      "content": "Bu hamlenin yenilgimi kesinleştirip kesinleştirmeyeceğini bilmiyorum, lakin yine de muzaffer bir taş olmasını arzuluyorum."
+    },
+    {
+      "id": 62,
+      "model": "뉴김삿갓",
+      "content": "... Teşekkür ederim. Bulabildiğim her türlü cesareti kabul edeceğim."
+    },
+    {
+      "id": 63,
+      "content": "O tuhaf, görünmez baskı dağılıyor ve zırhlı kadın, Im Gyeong-eop, kılıcını kavrayışını düzeltiyor."
+    },
+    {
+      "id": 64,
+      "content": "Kim ona bakmak için arkasını döndü ve yüzündeki o ağır gölgenin kalktığını, yerini rahatlama ve kararlılık karışımı bir ifadeye bıraktığını gördüm."
+    },
+    {
+      "id": 65,
+      "model": "임경업",
+      "content": "......"
+    },
+    {
+      "id": 66,
+      "model": "뉴김삿갓안광",
+      "content": "... Şimdi duruşumu değiştirmek biraz utanç verici ama..."
+    },
+    {
+      "id": 67,
+      "model": "뉴김삿갓안광",
+      "content": "... artık yaşamak için dövüşüyorum."
+    },
+    {
+      "id": 68,
+      "model": "뉴김삿갓안광",
+      "content": "Sanırım senin için de bir sakıncası yoktur?"
+    },
+    {
+      "id": 69,
+      "model": "임경업",
+      "content": "... Elbette."
+    },
+    {
+      "id": 70
+    },
+    {
+      "id": 71,
+      "place": -1,
+      "model": "뉴김삿갓",
+      "content": "Göklerin bakışından saklanmak için taktım bu şapkayı;"
+    },
+    {
+      "id": 72,
+      "model": "뉴김삿갓",
+      "content": "Boş bir tekne gibi taşıdı dostlarımı yanımda."
+    },
+    {
+      "id": 73,
+      "model": "뉴김삿갓",
+      "content": "Bambuyla örtülü, sürükleniriz kıyıdan kıyıya;"
+    },
+    {
+      "id": 74,
+      "model": "뉴김삿갓",
+      "content": "Şarapla takarım şapkamı çiçeklerin cümbüşünü izlemeye,"
+    },
+    {
+      "id": 75,
+      "model": "뉴김삿갓",
+      "content": "Neşeyle çıkarırım o örtüyü aya hayranlık duymaya."
+    },
+    {
+      "id": 76
+    },
+    {
+      "id": 77,
+      "model": "뉴김삿갓",
+      "content": "İşte alnımı örten bu bambu şapkayla şimdi,"
+    },
+    {
+      "id": 78,
+      "model": "뉴김삿갓",
+      "content": "Rüzgârlar ve yağmurlar azsa da, sarsılmam."
+    },
+    {
+      "id": 79,
+      "model": "임경업",
+      "content": "......."
+    },
+    {
+      "id": 80,
+      "model": "임경업",
+      "content": "Yaklaş bana, bambu şapkalı; adını söyle, zira kılığını pek tekin bulmadım."
+    },
+    {
+      "id": 81,
+      "model": "뉴김삿갓",
+      "content": "Ben, kılıç soyuna vakitsiz sonuna dek akıl hocalığı yapmış olanım;"
+    },
+    {
+      "id": 82,
+      "model": "뉴김삿갓",
+      "content": "Ben, ezilmişlere kurtuluş getirmeye çalışıp da muvaffak olamamış olanım."
+    },
+    {
+      "id": 83,
+      "model": "뉴김삿갓",
+      "content": "Dünyanın yükünden kurtulamamış bir adama ne denir? Dünyanın ağırlığını taşıyamamış bir adama ne ad verilir? Hiçbir ad yok..."
+    },
+    {
+      "id": 84
+    },
+    {
+      "id": 85,
+      "model": "뉴김삿갓",
+      "content": "Öyleyse bana... Bamboo-hatted Kim de."
+    },
+    {
+      "id": 86,
+      "model": "뉴김삿갓",
+      "content": "Bamboo-hatted Kim, o hain sefil."
+    },
+    {
+      "id": 87
+    }
+  ]
+}

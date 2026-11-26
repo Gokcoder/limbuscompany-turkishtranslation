@@ -1,0 +1,831 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Iberia Köyü?",
+      "model": "단테",
+      "content": "<Burası pek bir köye benzemiyor… Daha çok bir köy harabesi gibi, değil mi?>"
+    },
+    {
+      "id": 1,
+      "model": "아미야",
+      "content": "Buraya pek düzgün bir bakım yapılmış gibi durmuyor… En azından uzun zamandır."
+    },
+    {
+      "id": 2,
+      "model": "스카디",
+      "content": "… Gerçekten buradalar, bir arada yaşıyorlar."
+    },
+    {
+      "id": 3,
+      "content": "Bu tuhaf binalar, geçmiş bir çağın eski refahının hikâyelerini anlatıyor."
+    },
+    {
+      "id": 4,
+      "place": "Faro Muerto, Entrance",
+      "content": "Adımlarımız ıslak, çamurlu zeminde hiç iz bırakmıyor; yerde, üzerinde <i>Faro Muerto</i> adı yazılı çürümüş bir tabela görüyorum."
+    },
+    {
+      "id": 5,
+      "content": "Bu köyde nereye baksam, uzun ve sessiz bir terk edilmişliğin izlerini görüyorum."
+    },
+    {
+      "id": 6,
+      "model": "이스마엘",
+      "content": "Şehir’de de bu tür terk edilmiş harabeleri pek sık görmeyiz."
+    },
+    {
+      "id": 7,
+      "model": "그레고르",
+      "content": "Eh, tabii. İster bir Sendika ister bir şirket olsun, böyle bedava mülkün üzerine konup orayı toparlamak için bekleyen birileri ya da bir şeyler mutlaka vardır. En azından bundan daha iyi hâle getirirler."
+    },
+    {
+      "id": 8,
+      "model": "단테",
+      "content": "<Peki, Sinners nerede?>"
+    },
+    {
+      "id": 9,
+      "model": "홍루",
+      "content": "Ah~ Aşağıda bir açıklık var, orada—"
+    },
+    {
+      "id": 10,
+      "model": "돈키호테",
+      "teller": "???",
+      "title": "???",
+      "content": "İki devasa geminin arasında sıkışıp kalmıştık, aralık daralıyor, rüzgârlar yelkenimize karşı esiyordu…!"
+    },
+    {
+      "id": 11,
+      "teller": "Köylüler",
+      "title": "Faro Muerto",
+      "content": "Ooooh…!"
+    },
+    {
+      "id": 12,
+      "model": "돈키호테",
+      "teller": "???",
+      "title": "???",
+      "content": "Ve işte tam o anda genç Ishmael gürledi, emri öylesine yankılanıyordu ki!"
+    },
+    {
+      "id": 13,
+      "model": "단테",
+      "content": "<… Başka söze gerek yok.>"
+    },
+    {
+      "id": 14,
+      "content": "Onları aramaya çalışmama bile gerek kalmadı. Boş binaların arasında zaferle yankılanan o tartışmasız gür ve tanıdık ses…"
+    },
+    {
+      "id": 15,
+      "place": "Faro Muerto, Açıklık",
+      "content": "Bu, macera hikâyelerini anlatırkenki Don Quixote’nin sesi."
+    },
+    {
+      "id": 16,
+      "content": "İşte oradaydı; sahnedeki bir oyuncu gibi alçak bir kürsünün tepesinde durmuş, gezgin bir tiyatrocu misali paçavralar içindeki bir grup insana maceralarımızın hikâyelerini anlatıyordu."
+    },
+    {
+      "id": 17,
+      "model": "돈키호테",
+      "content": "CEVAP VERİN, BRE KÖPEKLER!! KÜREKÇİLER!!! Mephistopheles gemisinin ikinci kaptanı ben Ishmael’in dümeni kıra—aaahhh!"
+    },
+    {
+      "id": 18,
+      "model": "이스마엘",
+      "content": "Dur! Bek—bekle bir dakika! Tam olarak ne yaptığını sanıyorsun sen!?"
+    },
+    {
+      "id": 19,
+      "model": "돈키호테",
+      "content": "Mmphh! Genç Ishmael! Ağzımı bırak, tam da onlara Büyük Göl’deki en muhteşem macera hikâyemizi anlatmak üzerey—aah! Yönetici Efendi!!"
+    },
+    {
+      "id": 20,
+      "model": "돈키호테",
+      "content": "Hakikaten de Yönetici Efendi’yi sağ salim yanınızda getirmişsiniz!"
+    },
+    {
+      "id": 21,
+      "model": "히스클리프",
+      "content": "Ne!? Saatkafa’yı bulmuşlar mı?"
+    },
+    {
+      "id": 22,
+      "model": "이베리아주민1",
+      "content": "Kafası yerine yanan bir s-saat mi…?!"
+    },
+    {
+      "id": 23,
+      "model": "이베리아주민2",
+      "content": "Çocukken, kafası alevler içinde olan efsanevi bir Sarkaz hakkında bir hikâye duymuştum…"
+    },
+    {
+      "id": 24,
+      "model": "이베리아주민1",
+      "content": "Böyle biri neden bizim mütevazı köyümüzü ziyaret etsin ki…?"
+    },
+    {
+      "id": 25,
+      "model": "뫼르소",
+      "content": "Mm. Dış görünüşü bazılarında korku uyandıran unsurlar taşısa da endişelenecek bir durum yok."
+    },
+    {
+      "id": 26,
+      "model": "싱클레어",
+      "content": "E-evet. Öyle görünüyor olabilir ama o bizim yöneticimiz Dante. Diğerleri de…"
+    },
+    {
+      "id": 27,
+      "model": "스카디",
+      "content": "……."
+    },
+    {
+      "id": 28,
+      "model": "아미야",
+      "content": "Ah, merhaba."
+    },
+    {
+      "id": 29,
+      "model": "싱클레어",
+      "content": "A-affedersiniz, siz ikiniz kimsiniz!?"
+    },
+    {
+      "id": 30,
+      "model": "홍루",
+      "content": "Onlar Dante’yi bulmamıza yardım eden çok iyi iki insan. Bu Rhodes Island’ın lideri Bayan Amiya,"
+    },
+    {
+      "id": 31,
+      "model": "홍루",
+      "content": "bu da onların Operator’ı Bayan Skadi. Bir süre bizimle birlikte gelecekler~"
+    },
+    {
+      "id": 32,
+      "model": "히스클리프",
+      "content": "Ha? Bizimle mi?"
+    },
+    {
+      "id": 33,
+      "model": "아미야",
+      "content": "Rhodes Island olarak araştırdığımız boyut kapısının, sizin burada Iberia’da aniden uyanmanızla bir ilgisi olduğunu düşünüyoruz…"
+    },
+    {
+      "id": 34,
+      "content": "Amiya, Sinners’a durumu anlatırken…"
+    },
+    {
+      "id": 35,
+      "model": "이베리아주민2",
+      "content": "Ahh…"
+    },
+    {
+      "id": 36,
+      "content": "… bizi merakla süzen köylüler yanımıza yaklaştı."
+    },
+    {
+      "id": 37,
+      "content": "Konuşmamız onları bir tehdit olmadığımıza ikna etmeyi başarmış mıdır? Umarım öyledir."
+    },
+    {
+      "id": 38,
+      "model": "이베리아주민2",
+      "content": "Ah… siz kurtarıcılarımızın dostlarısınız."
+    },
+    {
+      "id": 39,
+      "model": "스카디",
+      "content": "Kurtarıcılar mı?"
+    },
+    {
+      "id": 40,
+      "model": "돈키호테",
+      "content": "Doğrusu pek görkemli bir unvan; lâkin bize hitap ettikleri sözcük hakikaten de budur!"
+    },
+    {
+      "id": 41,
+      "model": "뫼르소",
+      "content": "Daha kesin konuşmak gerekirse, ‘kurtarıcılar’ derken yalnızca Faust ve Outis’i kastediyorlar."
+    },
+    {
+      "id": 42,
+      "content": "Göz göze geldiğimizde Faust bana hafifçe başını salladı ama… dudaklarının çok, çok belirsiz bir gülümseme yayı çizdiğini fark edebiliyordum."
+    },
+    {
+      "id": 43,
+      "model": "단테",
+      "content": "<Demek… bir şeyler olmuş diye tahmin ediyorum.>"
+    },
+    {
+      "id": 44,
+      "model": "이상",
+      "content": "İlk vardığımızda oldukça güvensizlerdi."
+    },
+    {
+      "id": 45,
+      "place": "Faro Muerto, Dün",
+      "model": "파비우스",
+      "teller": "???",
+      "title": "Faro Muerto",
+      "content": "Yabancıların burada ne işi var?"
+    },
+    {
+      "id": 46,
+      "model": "이베리아주민1",
+      "content": "Y-ya Engizisyon’danlarsa?"
+    },
+    {
+      "id": 47,
+      "model": "이베리아주민2",
+      "content": "Eyvah, eyvah, ne yapacağız? Buraya kadar gelmek için onca şey atlattıktan sonra…"
+    },
+    {
+      "id": 48,
+      "model": "파비우스",
+      "teller": "???",
+      "title": "Faro Muerto",
+      "content": "Sakin olun, herkes sakin olsun. Hiçbirinin elinde kutsal kitaplara ya da lambalara benzer bir şey yok… önce kim olduklarını bir anlamaya çalışalım."
+    },
+    {
+      "id": 49,
+      "model": "그레고르",
+      "content": "Off, yakın zamanda bize güveneceklerini hiç sanmıyorum."
+    },
+    {
+      "id": 50,
+      "model": "료슈",
+      "content": "Hepsi huysuz moruklar. Hadi B.K.A. yapalım. Sonra da T.S.B."
+    },
+    {
+      "id": 51,
+      "model": "싱클레어",
+      "content": "Bunu yapamazsın, Ryōshū! Erzak depolarını yağmalayamayız… zaten durumları yeterince zormuş gibi görünüyor…"
+    },
+    {
+      "id": 52,
+      "model": "홍루",
+      "content": "B.K.A. ile başlamanın da iyi bir yol olduğunu sanmıyorum."
+    },
+    {
+      "id": 53,
+      "model": "로쟈",
+      "content": "Yardımı başka yerde mi arasak? Şu kollarının ne kadar ince olduğuna baksana."
+    },
+    {
+      "id": 54,
+      "model": "로쟈",
+      "content": "Bize yardım edebilecek durumda olduklarını hiç sanmıyorum."
+    },
+    {
+      "id": 55,
+      "model": "이상",
+      "content": "Belki de konaklayacağımız yere karar vermeden evvel nerede bulunduğumuzu sorabiliriz."
+    },
+    {
+      "id": 56,
+      "model": "이상",
+      "content": "Manzara kesinlikle U Corp.’u andırsa da…"
+    },
+    {
+      "id": 57,
+      "model": "이스마엘",
+      "content": "Ama U Corp.’un her köşesine gittiğimi söyleyemesem de buna benzeyen bir yer gördüğümü ya da duyduğumu hatırlamıyorum."
+    },
+    {
+      "id": 58,
+      "model": "파비우스",
+      "teller": "???",
+      "title": "Faro Muerto",
+      "content": "Tekrar soruyorum. Yabancıların burada ne işi var?"
+    },
+    {
+      "id": 59,
+      "model": "뫼르소",
+      "content": "Parmakları silahlarının kabzalarını sıkıca kavrıyor. Sessizliği uzatmak büyük ihtimalle bunu düşmanca bir çatışmaya dönüştürecektir."
+    },
+    {
+      "id": 60,
+      "model": "싱클레어",
+      "content": "Buna izin veremeyiz! M-merhaba, biz Limbus Company’den geliyoruz. Biz—"
+    },
+    {
+      "id": 61,
+      "model": "돈키호테",
+      "content": "ADALETİN FIXER’LARIYIZ!!!"
+    },
+    {
+      "id": 62,
+      "model": "히스클리프",
+      "content": "Hah, işte o. Adaletin Fixer’— Hey, sesini ne zaman kısacağını bilmiyor musun sen?!"
+    },
+    {
+      "id": 63,
+      "model": "파비우스",
+      "teller": "???",
+      "title": "Faro Muerto",
+      "content": "Fixer’lar mı…?"
+    },
+    {
+      "id": 64,
+      "model": "오티스",
+      "content": "……."
+    },
+    {
+      "id": 65,
+      "model": "오티스",
+      "content": "Şu oradaki—bir gemi planı, değil mi? Yoksa bir gemiyi onarmaya mı çalışıyorsunuz? Bütün bu inşaat malzemeleri buna işaret ediyor gibi."
+    },
+    {
+      "id": 66,
+      "model": "이베리아주민2",
+      "content": "Reis…!"
+    },
+    {
+      "id": 67,
+      "model": "파비우스",
+      "teller": "Köy Reisi",
+      "title": "Faro Muerto",
+      "content": "… Bu sizi ilgilendirmez. Sıradan bir yabancının anlayabileceği bir şey değil—"
+    },
+    {
+      "id": 68,
+      "model": "오티스",
+      "content": "İlginç, daha önce hiç böyle bir enerji kaynağı görmemiştim. Herhangi bir kararlılık sorununu elemek için testleri yaptınız mı?"
+    },
+    {
+      "id": 69,
+      "model": "이상",
+      "content": "Isı eşanjörünü füzyon enerjisi kullanımına benzer bir yöntemle besliyor gibi görünüyor. Bu konuda bir düşünceniz var mı, Bayan Faust?"
+    },
+    {
+      "id": 70,
+      "model": "파우스트",
+      "content": "Genel tasarım yapısı biraz eski moda, ancak bu tasarımda özellikle çekirdek enerji kaynağının kullanımı konusunda kesinlikle ilham verici kısımlar var. Kararlılığının daha fazla incelenmesi gerekse de… bu teknoloji inanılmaz derecede enerji verimli görünüyor."
+    },
+    {
+      "id": 71,
+      "model": "파비우스",
+      "teller": "Köy Reisi",
+      "title": "Faro Muerto",
+      "content": "…!"
+    },
+    {
+      "id": 72,
+      "model": "파비우스",
+      "teller": "Köy Reisi",
+      "title": "Faro Muerto",
+      "content": "S-siz bütün bunları yalnızca şu plana bir göz atarak mı tespit ettiniz?"
+    },
+    {
+      "id": 73,
+      "model": "오티스",
+      "content": "… O hâlde köy reisi siz olmalısınız?"
+    },
+    {
+      "id": 74,
+      "model": "오티스",
+      "content": "Öyleyse, size bir teklifim var."
+    },
+    {
+      "id": 75,
+      "place": "Faro Muerto Açıklığı",
+      "model": "이상",
+      "content": "Gemi onarımına yardım etmemiz karşılığında, gemilerinde bize bir yer verileceğine söz verildi. Bayan Faust, belki de denize açılarak geldiğimiz yere dönmenin bir yolunu bulabileceğimiz teorisini ortaya attı."
+    },
+    {
+      "id": 76,
+      "model": "단테",
+      "content": "<…! Bu, denizde bir yerlerde geri dönüş yolunu bulabileceğimiz anlamına mı geliyor?>"
+    },
+    {
+      "id": 77,
+      "model": "파우스트",
+      "content": "Henüz hiçbir şey kesin değil, Dante."
+    },
+    {
+      "id": 78,
+      "model": "파우스트",
+      "content": "Şu anda… bir önseziye dayanarak hareket ediyoruz."
+    },
+    {
+      "id": 79,
+      "model": "단테",
+      "content": "<Bir önsezi mi?>"
+    },
+    {
+      "id": 80,
+      "content": "Kelime seçiminin ardındaki örtük işareti sezerek yavaşça arkamı dönüp Faust’a baktım… o da karşılık olarak ağırbaşlı bir şekilde başını salladı."
+    },
+    {
+      "id": 81,
+      "content": "… Eğer gerçekten farklı bir dünyadaysak, onun Gesellschaft’ı bile…"
+    },
+    {
+      "id": 82,
+      "model": "파우스트",
+      "content": "… Onarım sürecinde hiçbir sorunla karşılaşılmadı."
+    },
+    {
+      "id": 83,
+      "content": "Faust etrafına bakarken hafifçe gülümsüyor, ardından beni eteklerimden çekiyor. Alçak bir sesle fısıldıyor."
+    },
+    {
+      "id": 84,
+      "model": "파우스트",
+      "content": "Gesellschaft ile olan bağlantım şu anda ideal seviyenin altında çalışıyor, Dante."
+    },
+    {
+      "id": 85,
+      "model": "단테",
+      "content": "<Yani en azından… hâlâ bağlı mı?>"
+    },
+    {
+      "id": 86,
+      "model": "파우스트",
+      "content": "Evet, öyle. Ancak mevcut hesaplamalara göre basit bilgi alışverişleri bile onlarca saat sürüyor."
+    },
+    {
+      "id": 87,
+      "model": "단테",
+      "content": "<Bu da WARP treni gibi bir durum mu? Farklı bir boyutta olduğumuz için mi?>"
+    },
+    {
+      "id": 88,
+      "model": "파우스트",
+      "content": "Sebebi aynı olmalı. Tanımlanamayan, öngörülemez bir boyuta bağlandık."
+    },
+    {
+      "id": 89,
+      "model": "파우스트",
+      "content": "Ancak Faust, WARP trenindeki durumun aksine, bu sefer özgün boyutumuza giden geçidin henüz kapanmadığının farkında."
+    },
+    {
+      "id": 90,
+      "model": "단테",
+      "content": "<O hâlde, geldiğimiz yere geri dönmek için…>"
+    },
+    {
+      "id": 91,
+      "model": "파우스트",
+      "content": "Doğru. ‘Geçit’ üzerinden yolculuk etmek en uygulanabilir çözüm."
+    },
+    {
+      "id": 92,
+      "model": "단테",
+      "content": "<Ve bundan yola çıkarak gemiyi onarıp denize açılma planını kurdun, öyle mi?>"
+    },
+    {
+      "id": 93,
+      "model": "파우스트",
+      "content": "Evet, tabii. Ne de olsa ben aynı zamanda bir dahiyim."
+    },
+    {
+      "id": 94,
+      "model": "단테",
+      "content": "<Amiya da muhtemelen bir tür boyut kapısından geçtiğimizi tahmin etmişti… Görünüşe göre Faust’un aradığı şey o boyut kapısı olabilir.>"
+    },
+    {
+      "id": 95,
+      "model": "파우스트",
+      "content": "Yüksek olasılıkla, evet."
+    },
+    {
+      "id": 96,
+      "content": "… En azından geri dönmenin bir yolu var. Kendimi biraz daha sakinleşmiş hissediyorum."
+    },
+    {
+      "id": 97,
+      "model": "단테",
+      "content": "<Ah! Bu arada, onarım işini ne zaman bitirebileceğinizi düşünüyorsunuz?>"
+    },
+    {
+      "id": 98,
+      "model": "오티스",
+      "content": "Şansımız yaver gitti ki onarımın en çok zaman alan kısımlarının büyük çoğunluğu yerliler tarafından çoktan tamamlanmış."
+    },
+    {
+      "id": 99,
+      "model": "오티스",
+      "content": "Çekirdek parçalarını yeniden işler hâle getirmemiz bir iki günden fazla sürmeyecektir, İdari Yönetici."
+    },
+    {
+      "id": 100,
+      "model": "단테",
+      "content": "<O hâlde birkaç gün daha burada kalacağız… Dün geceyi nasıl idare ettiniz?>"
+    },
+    {
+      "id": 101,
+      "model": "그레고르",
+      "content": "Şey… daha önce dediğim gibi, bunca zamandır sizi aramakla meşguldük. Sırayla onarımlara yardım edip dinlendik ama… aramızdan herhangi birinin düzgün bir gece uykusu uyuyabildiğini sanmıyorum."
+    },
+    {
+      "id": 102,
+      "model": "싱클레어",
+      "content": "Yine de… bütün gece bizim için ateşi canlı tutan köylüler sayesinde üşümedik."
+    },
+    {
+      "id": 103,
+      "model": "로쟈",
+      "content": "Bize çizdikleri şu yerel haritayla da çok yardımları dokundu, orası ayrı. Ha bir de—reis az önce şunu verdi, bu ne işe yarıyor?"
+    },
+    {
+      "id": 104,
+      "model": "이스마엘",
+      "content": "Ah… su toplamak için bir tuluma benziyor. Ver onu buraya, nasıl takılacağını biliyorum."
+    },
+    {
+      "id": 105,
+      "model": "이상",
+      "content": "Bayan Faust ve Bayan Outis’in gemilerini onarma çabalarının karşılığını ödemek için olmalı, fakat… karşılıklı çıkar ilişkisi göz önüne alındığında bile bize sundukları hizmet kesinlikle oldukça cömert."
+    },
+    {
+      "id": 106,
+      "model": "단테",
+      "content": "<Bize gerçekten ellerinden gelen en iyi muameleyi gösteriyorlar, ha…>"
+    },
+    {
+      "id": 107,
+      "model": "싱클레어",
+      "content": "Yiyeceğe gelince, Rodya’nın ceplerinde taşıdığı birkaç kurabiye ve ekmekle karnımızı doyurmayı başardık. Zaten kıt kanaat geçinirlerken onların erzaklarına göz dikmek istemedik, anlarsın ya…?"
+    },
+    {
+      "id": 108,
+      "content": "… On iki kişiye yetecek kadar kurabiye ve ekmek mi taşıyor?"
+    },
+    {
+      "id": 109,
+      "model": "히스클리프",
+      "content": "Bize biraz yiyecek, şu kurutulmuş balık benzeri şeylerden teklif ettiler ama… reddettik. İhtiyacı olanın ekmeğini elinden alacak değilim."
+    },
+    {
+      "id": 110,
+      "model": "스카디",
+      "content": "……."
+    },
+    {
+      "id": 111,
+      "model": "파비우스",
+      "teller": "Köy Reisi",
+      "title": "Faro Muerto",
+      "content": "Misafirperverliğimizi bu kadar dert etmenize gerek yok."
+    },
+    {
+      "id": 112,
+      "model": "파비우스",
+      "teller": "Köy Reisi",
+      "title": "Faro Muerto",
+      "content": "Kalacağınız yeri hak etmek için fazlasını yaptınız."
+    },
+    {
+      "id": 113,
+      "content": "O gür, tok sesin kaynağına bakmak için arkamı döndüm ve diğer köylülerinkinden ayırt edilen bir kıyafet giymiş yaşlı bir adam gördüm."
+    },
+    {
+      "id": 114,
+      "model": "오티스",
+      "content": "İşte buradasın, reis. Geceyi geçirebileceğimiz bir yer var mı?"
+    },
+    {
+      "id": 115,
+      "model": "파비우스",
+      "teller": "Köy Reisi",
+      "title": "Faro Muerto",
+      "content": "Mm… en azından bu sisli nemden korunabileceğiniz yerlerimiz var."
+    },
+    {
+      "id": 116,
+      "model": "파비우스",
+      "teller": "Köy Reisi",
+      "title": "Faro Muerto",
+      "content": "Orada boş bir bina var, geceyi orada geçirebilirsiniz."
+    },
+    {
+      "id": 117,
+      "model": "그레고르",
+      "content": "Ooh… emin misin? Yani, benim için sokakta yatmak da sorun değil."
+    },
+    {
+      "id": 118,
+      "model": "로쟈",
+      "content": "Hey, kendi adına konuş! Ben neredeyse dünden beri başımın üstünde bir çatıyla uyumayı dört gözle bekliyorum."
+    },
+    {
+      "id": 119,
+      "model": "오티스",
+      "content": "Bu ortamda açıkta uyursanız soğuk alırsınız. Diğerleriniz için sorun değil ama İdari Yönetici’nin ya da şeref konuklarımızın bu akıbete uğramasına göz yumamayız."
+    },
+    {
+      "id": 120,
+      "model": "아미야",
+      "content": "Ş-şeref konukları mı!?"
+    },
+    {
+      "id": 121,
+      "model": "오티스",
+      "content": "Heh. İdari Yönetici’yi aramaya giden dördünden neler olduğunu duydum."
+    },
+    {
+      "id": 122,
+      "model": "오티스",
+      "content": "Öncelikle, İdari Yönetici’yi bulup kurtardığınız için size sonsuz şükranlarımı sunmak isterim."
+    },
+    {
+      "id": 123,
+      "model": "오티스",
+      "content": "Bir ilaç şirketinde lider olduğunuzu duydum—buradaki kalışımız ciddi şekilde uzarsa bu tanışıklık kesinlikle çok işimize yarayacaktır, ha ha!"
+    },
+    {
+      "id": 124,
+      "model": "이스마엘",
+      "content": "Onlar tam karşımızda dururken böylesine çıkarcı bir şeyi söyleme cesaretine gerçekten şaşırdım…"
+    },
+    {
+      "id": 125,
+      "model": "아미야",
+      "content": "……."
+    },
+    {
+      "id": 126,
+      "model": "아미야",
+      "content": "Ben de köyünde kalabilir miyim, reis?"
+    },
+    {
+      "id": 127,
+      "content": "Köy reisi kızın sağ bileğindeki etek uçlarına kısaca göz attı, ardından başını salladı."
+    },
+    {
+      "id": 128,
+      "model": "파비우스",
+      "teller": "Köy Reisi",
+      "title": "Faro Muerto",
+      "content": "… Faro Muerto’ya hoş geldin. İstediğin kadar kalabilirsin."
+    },
+    {
+      "id": 129,
+      "model": "파비우스",
+      "teller": "Köy Reisi",
+      "title": "Faro Muerto",
+      "content": "Ve lütfen, yiyeceksiz kalırsanız bana mutlaka bildirin. Erzağımız gerçekten kısıtlı olabilir ama gemiyi onarmaya yardım edenlerle paylaşacak kadarımız var."
+    },
+    {
+      "id": 130,
+      "model": "로쟈",
+      "content": "Ooh… sonradan sözünden dönmeyesin sakın! Heh heh… Acaba ne gibi yerel lezzetler bekliyor bizi… Belki az önce yedikleri gibi kurutulmuş balıktır?"
+    },
+    {
+      "id": 131,
+      "model": "스카디",
+      "content": "Hey, reis."
+    },
+    {
+      "id": 132,
+      "model": "파비우스",
+      "teller": "Köy Reisi",
+      "title": "Faro Muerto",
+      "content": "Nedir?"
+    },
+    {
+      "id": 133,
+      "model": "스카디",
+      "content": "Burada, <i>denizin kıyısında</i> tam olarak nasıl hayatta kalıyorsunuz?"
+    },
+    {
+      "id": 134,
+      "model": "파비우스",
+      "teller": "Köy Reisi",
+      "title": "Faro Muerto",
+      "content": "Mm… belki de ‘nasıl’ hayatta kaldığımız sorusu biraz yanlış yönlendirilmiş olabilir."
+    },
+    {
+      "id": 135,
+      "model": "파비우스",
+      "teller": "Köy Reisi",
+      "title": "Faro Muerto",
+      "content": "Çünkü biz yalnızca hayatta kalmak zorunda olduğumuz ‘için’ mümkün olan her yolu deniyoruz."
+    },
+    {
+      "id": 136,
+      "model": "스카디",
+      "content": "……."
+    },
+    {
+      "id": 137,
+      "content": "Reis, Skadi’nin sezilen düşmanlığına içten bir gülümsemeyle karşılık veriyor. Gece için biraz yakacak odun bıraktıktan sonra oradan ayrıldı."
+    },
+    {
+      "id": 138,
+      "model": "스카디",
+      "content": "Ben gidiyorum. Buradan daha fazla bir şey öğrenemem."
+    },
+    {
+      "id": 139,
+      "model": "그레고르",
+      "content": "Ha? Bu saatte bir yere mi gidiyorsun?"
+    },
+    {
+      "id": 140,
+      "model": "스카디",
+      "content": "……."
+    },
+    {
+      "id": 141,
+      "model": "단테",
+      "content": "<Skadi, bunun kıyıyla bir ilgisi var mı…?>"
+    },
+    {
+      "id": 142,
+      "model": "단테",
+      "content": "<Köye gelmeden önce söylediklerini hatırlıyorum. Kıyıların yaşamak için pek de iyi yerler olmadığına dair bir şeyler söylemiştin.>"
+    },
+    {
+      "id": 143,
+      "model": "아미야",
+      "content": "Dante bunun kıyıyla bir ilgisi olup olmadığını bilmek istiyor mu…?"
+    },
+    {
+      "id": 144,
+      "model": "스카디",
+      "content": "… Sen."
+    },
+    {
+      "id": 145,
+      "model": "스카디",
+      "content": "Ægir dilini anlıyor musun?"
+    },
+    {
+      "id": 146,
+      "model": "단테",
+      "content": "<Ægir dili mi…? Şey… hayır…?>"
+    },
+    {
+      "id": 147,
+      "model": "아미야",
+      "content": "Dante. Skadi az önce Ægirce konuştu."
+    },
+    {
+      "id": 148,
+      "model": "아미야",
+      "content": "Skadi ile reisin konuşmasından tek kelime bile anlayamadım çünkü Ægirce bilmiyorum."
+    },
+    {
+      "id": 149,
+      "model": "파우스트",
+      "content": "… Belki de yalnızca Şehir’in dillerinden biri ile Skadi’nin konuştuğu dil arasında, anlamı kavrayabilmelerine yetecek kadar sözcüksel benzerlik vardı."
+    },
+    {
+      "id": 150,
+      "model": "스카디",
+      "content": "… Tuhaf tesadüf."
+    },
+    {
+      "id": 151,
+      "model": "스카디",
+      "content": "Her neyse, araştırmam gereken bazı şeyler var. Hepinizin fark etmekte fazla yavaş kaldığı bir şey."
+    },
+    {
+      "id": 152,
+      "model": "아미야",
+      "content": "… Yine de sonradan bize bundan bahsetmen gerekecek."
+    },
+    {
+      "id": 153,
+      "model": "아미야",
+      "content": "Lütfen tek kişilik bir görevde olmadığını unutma, Skadi. Bu, Rhodes Island’ın ortak bir ekip çalışması."
+    },
+    {
+      "id": 154,
+      "model": "스카디",
+      "content": "… Öyle olsun."
+    },
+    {
+      "id": 155,
+      "content": "Skadi hafifçe başını salladıktan sonra gecenin karanlığına sıçrayıp gözden kayboldu."
+    },
+    {
+      "id": 156,
+      "model": "단테",
+      "content": "<Biraz endişelendim…>"
+    },
+    {
+      "id": 157,
+      "model": "아미야",
+      "content": "İnsanlarla arası pek iyi değildir ama… oldukça düşüncelidir de. İyi olacaktır."
+    },
+    {
+      "id": 158,
+      "model": "아미야",
+      "content": "Ah! İçeri girsek mi? Güneş şimdiden batmaya başladı."
+    },
+    {
+      "id": 159,
+      "model": "단테",
+      "content": "<E-evet, haklısın. Muhtemelen ışığı yanmayan bir bina seçip geceyi orada geçirebiliriz, değil mi?>"
+    },
+    {
+      "id": 160,
+      "content": "Tuhaf bir hâl almaya başlayan havayı görmezden gelmek için elimizden geleni yaparak yakındaki boş bir binaya doğru ilerledik."
+    }
+  ]
+}

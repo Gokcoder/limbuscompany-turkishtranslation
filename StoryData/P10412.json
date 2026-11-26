@@ -1,0 +1,554 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "teller": "Duyuru",
+      "title": "N Şirketi",
+      "content": "<i>Simülasyon #66 Tamamlandı. Katılan tüm denekler, lütfen beklemede kalın.</i>"
+    },
+    {
+      "id": 1,
+      "model": "료슈",
+      "teller": "Ryōshū",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Püf..."
+    },
+    {
+      "id": 2,
+      "content": "Çocuk keskin kılıcıyla seri bir iz çizer, kılıcın ağzındaki kan sıçramalarını savurup atar ve aynı ölçüde bilenmiş, kusursuz tek bir akışkan hareketle bir sigara çıkarır."
+    },
+    {
+      "id": 3,
+      "content": "Gözlerinin önünde parçalanmış etlerden oluşan bir tepe yatmaktadır; bir zamanlar ayrı olan şeylerin, bir bütün olarak artık tamamen tanınmaz hâle gelmiş bir yığını."
+    },
+    {
+      "id": 4,
+      "content": "Bu korkunç manzara midesi zayıf olanların öğürmesine yetecek cinstendir, ancak çocuğu zerre kadar rahatsız etmişe benzemez."
+    },
+    {
+      "id": 5,
+      "model": "료슈",
+      "teller": "Ryōshū",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Biraz basmakalıp, değil mi? İstiflenme biçimi."
+    },
+    {
+      "id": 6,
+      "content": "... Belki de onu eleştiriyordur."
+    },
+    {
+      "id": 7,
+      "model": "이상",
+      "teller": "Yi Sang",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Hmm. Ne denli dehşetengiz bir manzara bu."
+    },
+    {
+      "id": 8,
+      "content": "Arkasından ayak sesleri yaklaşır."
+    },
+    {
+      "id": 9,
+      "model": "료슈",
+      "teller": "Ryōshū",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Ne var? E.S. için mi buradasın?"
+    },
+    {
+      "id": 10,
+      "model": "이상",
+      "teller": "Yi Sang",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Şayet E.S. ile 'Eğitim Simülasyonu'nu kastediyorsan, evet—hakikaten de bir emir aldım. Lakin sormam icap eder..."
+    },
+    {
+      "id": 11,
+      "model": "이상",
+      "teller": "Yi Sang",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Madem vazife tamamlandı, temizleme makinesini çalıştırmak yerine neden oyalanıyorsun?"
+    },
+    {
+      "id": 12,
+      "model": "료슈",
+      "teller": "Ryōshū",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "İş bittikten sonra biraz dinlenip sonuçların tadını çıkarma lüksünü yaşamak gerek."
+    },
+    {
+      "id": 13,
+      "model": "료슈",
+      "teller": "Ryōshū",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Gerçi, makine her şeyi tertemiz süpürene dek yaratım sürecinin bitmediğini de savunabilirsin."
+    },
+    {
+      "id": 14,
+      "model": "이상",
+      "teller": "Yi Sang",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Sanata bakış açın hakkında nutuk çekecek değilim, lakin istemeyenlere seyirlik dayatmamanı yeğlerim."
+    },
+    {
+      "id": 15,
+      "model": "료슈",
+      "teller": "Ryōshū",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Hıh."
+    },
+    {
+      "id": 16,
+      "content": "Çocuk... sigarayı yere atıp söndürmek yerine, ucunu duvardaki kırmızı düğmeye bastırarak cızırdatır ve düğmeyi içeri iter."
+    },
+    {
+      "id": 17,
+      "content": "Ardından, elektrikli süpürgeyi andıran devasa bir makine aşağı iner ve gelişigüzel yığılmış et tepesini içine çeker."
+    },
+    {
+      "id": 18,
+      "model": "료슈",
+      "teller": "Ryōshū",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Yoldaşlarının sırtına kurşun sıktığını gördüğümde sanatsal bir eğilimin olduğuna dair büyük umutlarım vardı ama... iyice B.S. oldun."
+    },
+    {
+      "id": 19,
+      "model": "이상",
+      "teller": "Yi Sang",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "... E.G.O Teçhizatı Aşınması'nın yan etkileri, fazlası değil."
+    },
+    {
+      "id": 20,
+      "content": "Çocuk hayal kırıklığı dolu bir iç çekişle başını sallar, ancak diğer çocuk omzundan sarkan eski ateşli silahı indirirken yalnızca istifini bozmayan bir yanıt verir. Besbelli bu türden bir etkileşim ilk kez yaşanmıyordu."
+    },
+    {
+      "id": 21,
+      "content": "İkili, N Şirketi'ne katıldıklarından beri bir düzineden fazla çarpışmada birlikte yer almıştı, fakat ilişkileri çoğunlukla tek taraflı ve mesafeliydi."
+    },
+    {
+      "id": 22,
+      "content": "Birbirleriyle kelam ettikleri tek anlar, kılıç taşıyan çocuğun diğerine laf attığı zamanlardı."
+    },
+    {
+      "id": 23,
+      "model": "료슈",
+      "teller": "Ryōshū",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "İçini kemirip eğlenceyi berbat etmesine izin verme. Tadını çıkarabildiğim kadar çıkarmak isterim, heh."
+    },
+    {
+      "id": 24,
+      "content": "... Elbette, ona dostane bir jest olarak laf atıyor gibi de pek görünmüyordu."
+    },
+    {
+      "id": 25,
+      "model": "이상",
+      "teller": "Yi Sang",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Kıyılmış etler, şekillenmeye başlayan bir deneyin hikâyesini anlatıyor."
+    },
+    {
+      "id": 26,
+      "model": "료슈",
+      "teller": "Ryōshū",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Ah, şu mesele. Müdürün... un hamuru deneyi."
+    },
+    {
+      "id": 27,
+      "model": "이상",
+      "teller": "Yi Sang",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Identity'ler üzerine bir deney... deneğe, farklı ve paralel bir dünyadaki kendi karşılığını zorla giydirmek."
+    },
+    {
+      "id": 28,
+      "model": "료슈",
+      "teller": "Ryōshū",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Denek mi? Hah, demek o şeyler bir zamanlar insandı?"
+    },
+    {
+      "id": 29,
+      "model": "이상",
+      "teller": "Yi Sang",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Öyle olmalılar."
+    },
+    {
+      "id": 30,
+      "model": "이상",
+      "teller": "Yi Sang",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Müdür, bizzat kendi uzmanlık alanımı irdeleyen bu deneyden beni dışlamayı yeğliyor... Arzulayacak olsam dahi öğrenmem yasaklanmış durumda. Elbette, bu tür şeyler ilgi alanımdan çıkalı çok oldu."
+    },
+    {
+      "id": 31,
+      "model": "료슈",
+      "teller": "Ryōshū",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Sonunda neye dönüşürse dönüşsün... umarım nihai ürün diye hayal gücünden yoksun, basmakalıp bir metamorfozu gururla sergilemezler."
+    },
+    {
+      "id": 32,
+      "model": "료슈",
+      "teller": "Ryōshū",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Bunları sıçanlar ve sokak itleri gibi insan dışı deneklere giydirmeye çalışmalarını görmek isterdim. Evet, işte o zaman fena sayılmayacak bir manzara çıkardı."
+    },
+    {
+      "id": 33,
+      "model": "이상",
+      "teller": "Yi Sang",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Hm... hakikaten, şayet Identity'ler nüfusu yüksek ve bireysel değeri pek az olan organizmaların üzerine yansıtılabilseydi... silah olarak kullanılabilirlerdi. Belki de müdürün vizyonu budur."
+    },
+    {
+      "id": 34,
+      "content": "……."
+    },
+    {
+      "id": 35,
+      "model": "료슈",
+      "teller": "Ryōshū",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "\"U.B.D.\" tavrın da buraya kadarmış. Kafan fena çalışıyor."
+    },
+    {
+      "id": 36,
+      "model": "이상",
+      "teller": "Yi Sang",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "... Boş bir hezeyan, fazlası değil."
+    },
+    {
+      "id": 37,
+      "model": "이상",
+      "teller": "Yi Sang",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Bu çabanın gayesi askerî güçlendirme olsaydı, seri üretim N Şirketi zırhları ile güçlendirmelerinin... yahut protezlerin kullanımı çok daha makul olmaz mıydı?"
+    },
+    {
+      "id": 38,
+      "model": "료슈",
+      "teller": "Ryōshū",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Müdürün o taklitçi makine bedenleri kullanacağını sahiden sanıyor musun? Savaşta kimlere yardım ettiğimize bir baksana."
+    },
+    {
+      "id": 39,
+      "model": "이상",
+      "teller": "Yi Sang",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "... Sanırım protez takan herkesin üzerine pek de keyifle çivi çakıyorlardı. Son zamanlarda daha da büyük bir şiddetle..."
+    },
+    {
+      "id": 40,
+      "model": "료슈",
+      "teller": "Ryōshū",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Elbette, hâlâ burada olmamın tek sebebi, bu muazzam silahı ve giysiyi cübbem kuşanıp bayağılıktan güzellik yontmaya doyamamam."
+    },
+    {
+      "id": 41,
+      "model": "료슈",
+      "teller": "Ryōshū",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Beni o klişe fanatiklerin ilhamsız katliamlarına devşirmeye kalksalardı, bu aşağılık binayı çoktan ikiye böler ve çekip giderdim."
+    },
+    {
+      "id": 42,
+      "model": "이상",
+      "teller": "Yi Sang",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "... Sözcüklerine aşırı baskın bir renk sinmiş."
+    },
+    {
+      "id": 43,
+      "model": "료슈",
+      "teller": "Ryōshū",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Saçmalık. Ben hep böyleydim."
+    },
+    {
+      "id": 44,
+      "model": "이상",
+      "teller": "Yi Sang",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Hm. Yine de Aşınma'ya karşı tetikte kal."
+    },
+    {
+      "id": 45,
+      "model": "료슈",
+      "teller": "Ryōshū",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Söyleyene bak."
+    },
+    {
+      "id": 46,
+      "content": "Keskin bir alarm sesi bu kuru sohbeti böler."
+    },
+    {
+      "id": 47,
+      "teller": "Duyuru",
+      "title": "N Şirketi",
+      "content": "<i>Eğitim Simülasyonu #67 başlatılıyor. Bu eğitimin denekleri Ryōshū, Yi Sang. Bu eğitim, eş zamanlı katılımı test edecektir...</i>"
+    },
+    {
+      "id": 48,
+      "model": "이상",
+      "teller": "Yi Sang",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "... İkimizin aynı anda burada bulunmasının izahı da böylece yapılmış oldu."
+    },
+    {
+      "id": 49,
+      "model": "료슈",
+      "teller": "Ryōshū",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Harekete geçme vakti. Yürü ve kes."
+    },
+    {
+      "id": 50,
+      "content": "Kısa duyurunun ardından, her yönden yere birkaç et yığını pat diye düştü."
+    },
+    {
+      "id": 51,
+      "content": "Bir bakıma tamamlanmamış, ıslak kili... bir başka bakıma ise erimiş yarı-insan birikintilerini andırıyorlardı. Etleri eğitim odasının zeminine çarptığı anda hızla iki çocuğun peşine düştüler."
+    },
+    {
+      "id": 52,
+      "content": "Bunlar mutlak, katıksız bir vahşetin sonuçlarıdır... onlara fazla yakından bakmak pek hayırlı olmaz."
+    },
+    {
+      "id": 53,
+      "model": "이상",
+      "teller": "Yi Sang",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Benim... Aşınma'ma karşı tetikte ol. Nngh."
+    },
+    {
+      "id": 54,
+      "model": "이상",
+      "teller": "Yi Sang",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Bu odadaki yegâne müttefikim sen olduğundan, kurşunlarımın sana yönelmesi kaçınılmaz bir akıbet olabilir."
+    },
+    {
+      "id": 55,
+      "model": "료슈",
+      "teller": "Ryōshū",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Hah, cesaretin var mı?"
+    },
+    {
+      "id": 56,
+      "content": "Çocuk her silah patlamasının arasından sıçrayıp, sendeleyen et yığınlarının arasından süzülürken altın kılıcıyla onları birer birer biçti."
+    },
+    {
+      "id": 57,
+      "model": "료슈",
+      "teller": "Ryōshū",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "O hâlde... denemekten çekinme. Becerebilirsen del geç beni."
+    },
+    {
+      "id": 58,
+      "model": "이상",
+      "teller": "Yi Sang",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Ngh... Sana... Aşınma hakkında gereken uyarıyı yaptım."
+    },
+    {
+      "id": 59,
+      "model": "료슈",
+      "teller": "Ryōshū",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Ben eşsizim, benzersizim; bana çevrilen her bakış huşuyla titrer."
+    },
+    {
+      "id": 60,
+      "model": "료슈",
+      "teller": "Ryōshū",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Yine de beni delip geçecek olursan... bu da başlı başına bir estetik teşkil eder."
+    },
+    {
+      "id": 61,
+      "model": "이상",
+      "teller": "Yi Sang",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "…!"
+    },
+    {
+      "id": 62,
+      "content": "Ateşli silah taşıyan çocuk aniden hızla arkasını döner ve ateş eder."
+    },
+    {
+      "id": 63,
+      "content": "Kurşun dosdoğru uçar, doğrudan altın giysili çocuğun sırtını hedef alır."
+    },
+    {
+      "id": 64,
+      "model": "료슈",
+      "teller": "Ryōshū",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "... Hıh."
+    },
+    {
+      "id": 65,
+      "content": "Fakat delip geçmeyi başaramaz."
+    },
+    {
+      "id": 66,
+      "model": "이상",
+      "teller": "Yi Sang",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Bu da...?"
+    },
+    {
+      "id": 67,
+      "content": "Kurşun, kılıç taşıyan çocuğu çevreleyen yarı saydam bir küre tarafından saptırılmıştı."
+    },
+    {
+      "id": 68,
+      "model": "이상",
+      "teller": "Yi Sang",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Bir tür savunma alanı... bu E.G.O teçhizatının böylesi işlevler barındırdığından bîhaberdim."
+    },
+    {
+      "id": 69,
+      "model": "료슈",
+      "teller": "Ryōshū",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Hiçbir fikrim yok. Daha önce hiç görmedim."
+    },
+    {
+      "id": 70,
+      "model": "이상",
+      "teller": "Yi Sang",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "... Bu, neden birlikte eğitim yapmamız gerektiğini izah edebilir."
+    },
+    {
+      "id": 71,
+      "model": "료슈",
+      "teller": "Ryōshū",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Böyle bir işlevin var olduğunu bilmek yeterli. Sıkıcı."
+    },
+    {
+      "id": 72,
+      "model": "료슈",
+      "teller": "Ryōshū",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Beni tekrar vur. Kurşununu tam şuradaki şerefsizin üzerine sektireceğim."
+    },
+    {
+      "id": 73,
+      "model": "이상",
+      "teller": "Yi Sang",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Müdür bu teçhizatlara bir kez daha yeni teknoloji entegre ediyor olmalı... yahut bu, onlarla artan senkronizasyonumuzun basit bir neticesidir."
+    },
+    {
+      "id": 74,
+      "model": "료슈",
+      "teller": "Ryōshū",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "... Yine kendi dünyasında kayboldu. Hah."
+    },
+    {
+      "id": 75,
+      "content": "Fakat o, bu tür şeyleri pek umursamadı. Diğer çocuk hayallere dalmak uğruna silahını indirmişken, o özellikle saldırgan olan et yığınlarını hızla doğrayıp kesmeye devam etti."
+    },
+    {
+      "id": 76,
+      "content": "Belki de böyle bir şey ilk kez yaşanmıyordu. Yahut belki de sadece daha fazla kesebildiği için memnundu; çocuğun kılıcı durmadı ve kendisi de hiç şikâyet etmedi."
+    },
+    {
+      "id": 77,
+      "model": "이상",
+      "teller": "Yi Sang",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Müdürün düşüncelerini çözümlemek güç... hm. Calw dedikleri o köye yaptığımız ziyareti anımsıyor musun?"
+    },
+    {
+      "id": 78,
+      "model": "료슈",
+      "teller": "Ryōshū",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "... Ah, şu bilgisayar takıntılı küçük velet mi?"
+    },
+    {
+      "id": 79,
+      "model": "료슈",
+      "teller": "Ryōshū",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Günlerce odasında bir bilgisayarın başında oturup duruyordu... ta ki müdür ona o harareti ateşleyecek <i>bir şey</i> gösterene dek, sanırım."
+    },
+    {
+      "id": 80,
+      "model": "이상",
+      "teller": "Yi Sang",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Doğrudur. Kendisine hiç E.G.O teçhizatı tahsis edilmemiş olmasına karşın, Aşınmış biri gibi davranıyordu."
+    },
+    {
+      "id": 81,
+      "model": "이상",
+      "teller": "Yi Sang",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Şayet bu, Aşınma'nın bir neticesi değilse, o hâlde..."
+    },
+    {
+      "id": 82,
+      "model": "이상",
+      "teller": "Yi Sang",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "... ihtiyatlı olmamızda fayda var. Besi hayvanı gibi yetiştirilirken müdürün gizli bir art niyet besliyor olması pekâlâ mümkündür."
+    },
+    {
+      "id": 83,
+      "model": "료슈",
+      "teller": "Ryōshū",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Hah!"
+    },
+    {
+      "id": 84,
+      "content": "Çocuk, üç insanın birleşimi büyüklüğündeki bir başka devasa et yığınını ikiye biçer ve küçümsercesine güler."
+    },
+    {
+      "id": 85,
+      "model": "료슈",
+      "teller": "Ryōshū",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Hıh, böyle bir girişimi memnuniyetle karşılarım."
+    },
+    {
+      "id": 86,
+      "content": "Ardından devam etti..."
+    },
+    {
+      "id": 87,
+      "model": "료슈",
+      "teller": "Ryōshū",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Yaratıcı bir ihanet olsa iyi olur. Daha fazlasını hak ediyorum..."
+    },
+    {
+      "id": 88,
+      "model": "료슈",
+      "teller": "Ryōshū",
+      "title": "N Şirketi Yeni Dokuz Edebiyatçı Birliği",
+      "content": "... bayat, klişe bir sırtından bıçaklamadan fazlasını. Bana böylesi bir gösteri sunulmazsa, müdür bu acınası özgünlük yoksunluğunun bedelini ödemek zorunda kalacak."
+    },
+    {
+      "id": 89,
+      "content": "... gözleri hem heyecan hem de küçümsemeyle parlıyordu."
+    }
+  ]
+}

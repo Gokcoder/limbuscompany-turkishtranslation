@@ -1,0 +1,180 @@
+{
+  "dataList": [
+    {
+      "id": "announcer_cheer_39_1",
+      "dlg": "Sephirot'un en iyi savaş departmanı olan Disiplin Ekibinin öne çıkma vakti geldi. \"Abnormality\" demek zorunda kaldığımız şu canavarlar... Onlara işin nasıl yapıldığını gösterelim."
+    },
+    {
+      "id": "announcer_cheer_39_2",
+      "dlg": "Bir Abnormality kaçtı. O canavarlar asla ölmez ama en azından acı hissediyor gibi görünüyorlar.\nKorkaklık etmeseniz iyi olur. Öldürmeyi reddedip en ufak bir hatada geberip giden çalışanlara ihtiyacımız yok."
+    },
+    {
+      "id": "announcer_cheer_39_3",
+      "dlg": "Departmanımda diğerlerinden çok daha az çalışan olmasının geçerli bir sebebi var. Ancak bunun aynı zamanda buraya yalnızca en iyilerin toplandığı anlamına geldiğini de aklınızda tutmanızı istiyorum."
+    },
+    {
+      "id": "announcer_specialcheer_39_1",
+      "dlg": "Kendinizi toparlayın. Zaten ölü sayılırsınız; bari onları da yanınızda götürün. O şerefsizin suratına son bir bıçak darbesi, son bir kurşun indirin."
+    },
+    {
+      "id": "announcer_specialcheer_39_2",
+      "dlg": "Tırsmak yok. Abnormality'lerin gizemli güçleri olabilir, elbette, ama onlardan çıkardığımız E.G.O ekipmanları için de aynısı geçerli.\nCimrilik etmeyin ve o canavarların feryat edip çığlık attığını duyana kadar bunları iyi kullanın."
+    },
+    {
+      "id": "announcer_specialcheer_39_3",
+      "dlg": "Burada ölürseniz eşyalarınız—son sözleriniz, vasiyetleriniz, mallarınız, her şeyiniz—doğruca çöplüğü boylar. Biberon veya battaniye gibi şeyler bile...\nO yüzden, kendiniz ölmek istemiyorsanız o canavarı öldürün! Geberene kadar deşin!"
+    },
+    {
+      "id": "announcer_enemy_break_39_1",
+      "dlg": "Abnormality'ler hasar alabilir ama asla yok edilemezler.\nBitmek bilmeyen hayatlarını olabildiğince acı verici kılalım."
+    },
+    {
+      "id": "announcer_ally_break_39_1",
+      "dlg": "İçinde savaşacak güç kalmadıysa kıçını çekip yoldan çık.\nBöyle dalıp gitmeye devam edersen... suratına bir İnfaz Kurşunu yersin."
+    },
+    {
+      "id": "announcer_killenemy_39_1",
+      "dlg": "Güzel! Hepsini silip süpürün. Ama işlerini çok çabuk bitirmeyin. Tekrar yumurtaya dönüşene kadar acı çektirin onlara."
+    },
+    {
+      "id": "announcer_killenemy_39_2",
+      "dlg": "Ona biraz fazla yumuşak davrandın ama... en azından bastırma başarılı oldu.\nEh, hiç de büyütülecek bir şey değildi, ha?"
+    },
+    {
+      "id": "announcer_ally_dead_39_1",
+      "dlg": "Bir çalışan daha öldü. Gerçi gözyaşı dökmeye veya yas tutmaya zahmet etmeye gerek yok. Cesur bir ölümün sulu gözlülüğe ihtiyacı yoktur."
+    },
+    {
+      "id": "announcer_enemy_adv_39_1",
+      "dlg": "Disiplin Ekibinde bu seviyedeki bir kriz yüzünden zırlayan zayıflara yer yok.\nElinden gelenin en iyisini yap, Yönetici. Bedenimin ezilmesine ve çalışanlarımın ölmesine katlanabilirim... Ama en azından o ölümlerin bir anlamı olmasını sağla."
+    },
+    {
+      "id": "announcer_ally_adv_39_1",
+      "dlg": "... Hod haklıydı; savunma manevrası kafa kafaya bir saldırıdan çok daha az kayıp verdiriyor.\nAma... bu tür bir karşılıkla o Abnormality'lere fazla iyi davranmıyor muyuz?"
+    },
+    {
+      "id": "announcer_ally_advex_39_1",
+      "dlg": "İşte bu! Bir darbe indirmek için bir kolunuza mal olsa bile umurunuzda değilmiş gibi dalın! Kolunuz kalmadıysa tekmelemek için bacaklarınızı kullanın. Korkak gibi ağlamak sadece ölümünüze yol açar. Biraz omurgalı olun... ve o şerefsizi de yanınızda götürün."
+    },
+    {
+      "id": "announcer_ally_advex_39_2",
+      "dlg": "O canavarın her zamankinden daha fazla yıkıma yol açtığını görebiliyorum. Ama buna neyin sebep olduğuna odaklanmaya gerek yok.\nÖnemli olan tek şey elimizdeki sorunu çözmemiz."
+    },
+    {
+      "id": "announcer_danger_39_1",
+      "dlg": "Zamanımız kalmadı. Gördüğün fedakarlıkların seni geri tutmasına izin verme.\n... O canavarlar kaçtığı an kimin ölüp kimin kalacağının hiçbir önemi kalmayacak. Yapılması gerekeni yap, Yönetici."
+    },
+    {
+      "id": "announcer_enemy_specialskill_39_1",
+      "dlg": "İçgüdülerim... Mümkünse şimdi kaçınma vakti diyor. O saldırıyı doğrudan yersen tek parça kalamazsın."
+    },
+    {
+      "id": "announcer_enemy_specialskill_39_2",
+      "dlg": "... Eski halim için bu çocuk oyuncağı olurdu ama artık seni bundan koruyacak gücüm yok. Mümkünse saldırıdan kaçın. Tepki veremezsen seni öldürür."
+    },
+    {
+      "id": "announcer_enemy_specialgimmick_39_1",
+      "dlg": "Karmaşık meselelere kafa patlatmaktan ziyade güç kullanarak bastırmaya daha yatkınım... Burada karar tamamen senin, Yönetici."
+    },
+    {
+      "id": "announcer_enemy_specialgimmick_39_2",
+      "dlg": "Güç kullanarak bastıracak birine mi ihtiyacın var? O işi bana bırakabilirsin. Ama böyle kafa patlatmamı gerektiren karmaşık meseleler için... Eh, karar tamamen senin, Yönetici."
+    },
+    {
+      "id": "announcer_advatk_physical_39_1",
+      "dlg": "Bir Disiplin Ekibi çalışanından beklenen de tam olarak budur. Asgari olanı yaptığın için iltifat edilmeyi beklemiyorsun herhalde, değil mi?"
+    },
+    {
+      "id": "announcer_disadvatk_physical_39_1",
+      "dlg": "Hmm... tuhaf, hala burada ne arıyorsun? Disiplin Ekibinin, hangi silahın hangi hedefe karşı en etkili olduğunu bile ayırt edemeyen birine ihtiyacı yok."
+    },
+    {
+      "id": "announcer_advatk_attr_39_1",
+      "dlg": "Her hasar türünden en az bir ekipman hazırlamalarını özellikle bu yüzden istedim. Verimlilik dediğin, iş için doğru aleti kullanmaktır."
+    },
+    {
+      "id": "announcer_advatk_attr_39_2",
+      "dlg": "Diğer departmanlardan E.G.O getirdiğim iyi olmuş. Verimlilik dediğin, iş için doğru aleti kullanmaktır."
+    },
+    {
+      "id": "announcer_disadvatk_attr_39_1",
+      "dlg": "... Refah Ekibinden transfer falan mısın nesin? O kadar aptalca bir karardı ki bundan başka bir ihtimal düşünemiyorum."
+    },
+    {
+      "id": "announcer_disadvatk_attr_39_2",
+      "dlg": "Sana bir uyarı... Onlara iyi davranmayı aklından bile geçirme."
+    },
+    {
+      "id": "announcer_enemy_specialbuff_39_1",
+      "dlg": "Uyuyor olması gerekenler bile uyandı."
+    },
+    {
+      "id": "announcer_enemy_specialdebuff_39_1",
+      "dlg": "O ölümsüz şeylerde korkma cüreti mi var? ... İğrenç."
+    },
+    {
+      "id": "announcer_ally_specialbuff_39_1",
+      "dlg": "Psikolojik eğitimin işe yaradığını görebiliyorum. Gördüğün gibi nefret, çalışanların bu Abnormality'leri döve döve öldürmesini sağlayan motordur. Gözlerindeki o bakışı sevdim; neredeyse onları kıyma yapıp kanlarını içmeye hazırlar."
+    },
+    {
+      "id": "announcer_ally_specialbuff_39_2",
+      "dlg": "... Aynen öyle. O yılmaz öfkeyi tıpkı böyle besle.\nGörünüşe göre bugün konuşarak kendimi yormama gerek kalmayacak."
+    },
+    {
+      "id": "announcer_ally_specialdebuff_39_1",
+      "dlg": "Bir canavar kafanın içine mi girdi? Bunun sebebi zayıf iradeli olman! Her şey zihinsel dayanıklılıkta biter; sıkı bir silkelenip kendine gel!"
+    },
+    {
+      "id": "announcer_enemy_destroy_39_1",
+      "dlg": "Parça kırıldı. Nihayet... Şimdi ona hiç nefes aldırmayın! Bastırın, hemen!"
+    },
+    {
+      "id": "announcer_enemy_destroy_39_2",
+      "dlg": "Parça kırıldı. O silahı savurmayı sakın kesmeyin, duydunuz mu? Daha yeni başlıyoruz."
+    },
+    {
+      "id": "announcer_enemy_destroy_39_3",
+      "dlg": "Şu halinle başka ne yapabilirsin bilmiyorum ama... çırpınmayı sakın bırakma.\nHadi, sana daha fazla acı çektirmem için bana bir bahane ver."
+    },
+    {
+      "id": "announcer_round_takebigdmg_39_1",
+      "dlg": "... Burada durmayın. Molaya ihtiyacımız yok... hala savaşabiliriz."
+    },
+    {
+      "id": "announcer_round_takebigdmg_39_2",
+      "dlg": "Kapa çeneni! Hala savaşabilirim dedim!\nLanet olsun... bu boktan beden neden istediğim gibi hareket etmiyor... neden!"
+    },
+    {
+      "id": "announcer_round_givebigdmg_39_1",
+      "dlg": "Gördün mü? Bir Abnormality'yi bastırmak için ihtiyacın olan tek şey biziz."
+    },
+    {
+      "id": "announcer_round_givebigdmg_39_2",
+      "dlg": "Chesed buna tanıklık etmek için burada olmalıydı. Abnormality'leri kafese kapatıp onlardan enerji sıkıyoruz; bu seviyedeki savaş uzmanlığı standart olmalı. Refah Ekibi tek başına ne işe yarar ki zaten...?"
+    },
+    {
+      "id": "announcer_round_givebigdmg_39_3",
+      "dlg": "Durumu kontrol altına aldığımızda Tiphereth'e bunun videoya kaydedilip kaydedilmediğini sor.\nBu, Bayan Angela'ya Tavşanlar gibilerinin yardımına ihtiyacımız olmadığını kanıtlamaya fazlasıyla yetecektir."
+    },
+    {
+      "id": "announcer_multikillenemy_39_1",
+      "dlg": "... Zaman zaman eski günleri anıyorum. Bir zamanlar ben de... böyleydim. Kılıcımı sıkıca kavrar ve tek bir kesişle..."
+    },
+    {
+      "id": "announcer_multikillenemy_39_2",
+      "dlg": "... Ne demeye çalıştığını biliyorum ama ben kahraman değilim. Hiç olmadım ve asla olmayacağım."
+    },
+    {
+      "id": "announcer_battle_win_39_1",
+      "dlg": "O canavarları ne kadar sert deşip kırarsanız kırın, er ya da geç iyileşecekler. Tıpkı benim parçalarımın savaşta kırılıp parçalanması... ve hemen ardından yenilenip onarılması gibi.\nSırf bana özel, ne kusursuz bir küçük cehennem ama."
+    },
+    {
+      "id": "announcer_battle_defeat_39_1",
+      "dlg": "Tüm çalışanların öldü. Bu anı hafızana kazı, Yönetici. Eğer bir şans daha elde edersen... her türlü merhamet kırıntısını söküp atmış olsan iyi edersin."
+    },
+    {
+      "id": "announcer_equip_39_1",
+      "dlg": "Eh, en azından buraya kadar gelebildiğine göre biraz kandan korkan tam bir ölü ağırlık olmayacaksındır herhalde.\nDisiplin Ekibinden Gebura. O sızlanıp duran sinir bozucu tiplerden biri olmadığın sürece... gayet iyi anlaşırız."
+    }
+  ]
+}

@@ -1,0 +1,638 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "???, 14. Bölge",
+      "model": "에즈라",
+      "content": "... Yani doğru mu anladım? Herif daha bir dakika önce <i>buradaydı</i>, şimdi ise nereye sıvıştığını kimse bilmiyor mu?"
+    },
+    {
+      "id": 1,
+      "model": "히스클리프",
+      "content": "Evet. Herif yoktan var oldu, çenesini çalıştırdı, sonra da kimse yakalayamadan tüydü."
+    },
+    {
+      "id": 2,
+      "model": "에즈라",
+      "content": "*iç çekiş*"
+    },
+    {
+      "id": 3,
+      "content": "Ezra, sanki Kim hakkında şikâyet etmekten bile bıkıp usanmış gibi uzun, bezgin bir iç çekti."
+    },
+    {
+      "id": 4,
+      "model": "뉴앵두",
+      "content": "Leydi Ezra... Hayal kırıklığınızın yersiz olduğunu söyleyemem. Yine de Üstat'ın eylemlerinin çoğu zaman derin bir tasarıya dayandığının siz de farkındasınızdır."
+    },
+    {
+      "id": 5,
+      "model": "뉴앵두",
+      "content": "Şimdiye dek görev yerini asla amaçsızca terk etmemiştir..."
+    },
+    {
+      "id": 6,
+      "model": "에즈라",
+      "content": "Yok, anlıyorum tamam da... Yine kendi başına fırlayıp gitmeden önce bize bir haber verse ölür mü yani?"
+    },
+    {
+      "id": 7,
+      "model": "에즈라",
+      "content": "Onu durduracak değiliz ki! Ne yapacağız, bağlayacak mıyız? Dolaba mı kilitleyeceğiz? Bizim ekipte öyle şeyler yapmayız, değil mi?"
+    },
+    {
+      "id": 8,
+      "model": "에즈라",
+      "content": "Geçen seferi hatırlıyor musunuz? Hepimiz onun uslu bir hasta olup revirde uyuyarak iyileştiğini sanmıştık ama ne gezer! LCE sızmaya uğradığında kimseye çaktırmadan sıvışmış, sonra da hiçbir şey olmamış gibi geri dönmüş. Ekip lideri de bunun için ona fırça bile atmamış..."
+    },
+    {
+      "id": 9,
+      "model": "뉴앵두",
+      "content": "...! Leydi Ezra, bu...!"
+    },
+    {
+      "id": 10,
+      "model": "에즈라",
+      "content": "Eyvah. Bundan bahsetmemem gerekiyordu... değil mi?"
+    },
+    {
+      "id": 11,
+      "model": "오티스",
+      "content": "... O hâlde operasyona katılamamasının sebebi..."
+    },
+    {
+      "id": 12,
+      "model": "오티스",
+      "content": "... yalnızca LCD'nin personelini denetlemede gevşek davranmasıydı. İma ettiğiniz şey bu mu?"
+    },
+    {
+      "id": 13,
+      "model": "뉴앵두",
+      "content": "... Leydi Moses tam da bu sebeple dilimizi tutmamızı emretmişti. Üstat'ın niyetlerinin tam olarak bu şekilde yanlış anlaşılacağını gayet iyi biliyordu..."
+    },
+    {
+      "id": 14,
+      "model": "오티스",
+      "content": "Bunun neresini yanlış anlamışım? Adamın izinsiz olarak görev yerini terk ettiğini az önce bizzat ifşa etmediniz mi?"
+    },
+    {
+      "id": 15,
+      "model": "에즈라",
+      "content": "Mesele de o ya! Öylece başıboş dolaşmıyordu. Dışarıda, tek başına, LCE Departmanı'na inen asansörü kilitleyen Ring Automanikinlerini indiriyordu."
+    },
+    {
+      "id": 16,
+      "model": "에즈라",
+      "content": "Tamam, karşısındaki en güçlü düşman değildi belki. Ama revirde acil durum alarmı yoktu, departmandan onu uyaracak kimse de yoktu orada. Bir şekilde... durumu çakıp işi kendi başına halletmiş..."
+    },
+    {
+      "id": 17,
+      "model": "오티스",
+      "content": "Hım..."
+    },
+    {
+      "id": 18,
+      "model": "에즈라",
+      "content": "Duyduğuma göre tesis ekibinin iletişimi geri getirip o LCE Şefi herifle çok daha hızlı irtibat kurabilmesi hep onun sayesinde olmuş; bu da LCA'nın gerçekten sahaya inmesini sağlamış. Araya girmeseymiş bir iki saat daha gecikeceklermiş anlaşılan."
+    },
+    {
+      "id": 19,
+      "model": "에즈라",
+      "content": "Üstelik henüz tam iyileşmeden dövüşmeye gitmiş, o yüzden kıyma makinesinden geçmiş gibi bir hâlde geri dönmüş. Yani evet, sonunda uslu bir hasta gibi yatakta kalmak zorunda <i>kalmış</i>... hem de epey acı çekerek."
+    },
+    {
+      "id": 20,
+      "model": "오티스",
+      "content": "Öhöm. O hâlde asker bütünüyle kınanmayı hak etmiyor."
+    },
+    {
+      "id": 21,
+      "model": "에즈라",
+      "content": "Etmiyor ya. \"Az laf, çok iş\" tiplerinden sanırım."
+    },
+    {
+      "id": 22,
+      "model": "에즈라",
+      "content": "Neyse, o olay sırasında hepimiz binanın içinde mahsur kalmıştık, o yüzden peki, elden bir şey gelmezdi diyelim. Ama bugün—neyse boş verin. Onunla hep böyle oluyor! Hep sıvışıp gidiyor, sonra da \"Halloldu.\" diyerek çıkageliyor."
+    },
+    {
+      "id": 23,
+      "model": "에즈라",
+      "content": "Demek istediğim... ya bir gün o tek kişilik görevlerden biri ters giderse ve sokakta bir yerde ölüp kalırsa ne olacak? O zaman ona nasıl yardım edeceğiz?"
+    },
+    {
+      "id": 24,
+      "model": "뉴앵두",
+      "content": "......."
+    },
+    {
+      "id": 25,
+      "model": "에즈라",
+      "content": "Aslında, kimse ona talimat vermemişken ne yapılması gerektiğini ilk etapta nereden biliyor ki?"
+    },
+    {
+      "id": 26,
+      "model": "히스클리프",
+      "content": "Hım... Herif içgüdülerine güveniyor olmalı, değil mi?"
+    },
+    {
+      "id": 27,
+      "model": "에즈라",
+      "content": "İçgüdü mü...?"
+    },
+    {
+      "id": 28,
+      "model": "히스클리프",
+      "content": "Bakın, herifi sadece kısa bir süreliğine gördüm, o yüzden onu tamamen çözdüğümü söyleyemem."
+    },
+    {
+      "id": 29,
+      "model": "히스클리프",
+      "content": "Sinir bozucu bir herif ama nereye bastığını bilmeyen aptalın teki gibi de durmuyordu."
+    },
+    {
+      "id": 30,
+      "content": "Heathcliff çenesini kaşıdı, ardından bariz bir gerçeği dile getiriyormuş gibi konuşmaya devam etti."
+    },
+    {
+      "id": 31,
+      "model": "히스클리프",
+      "content": "Bugün yeterince kanıt var işte. Bizden biri değil, yani Saatkafa o kadar uzaktan ona ulaşıp da bize destek olması için göndermiş olamaz... Ve tam da dövüşe girmek üzereyken bizimle <i>tesadüfen</i> karşılaşmış olmasının imkânı yok, değil mi?"
+    },
+    {
+      "id": 32,
+      "model": "이상",
+      "content": "O zaman..."
+    },
+    {
+      "id": 33,
+      "model": "히스클리프",
+      "content": "Şey, herifin zehir gibi bir kafası olup parçaları birleştirmiş olması da mümkün. O da olabilir."
+    },
+    {
+      "id": 34,
+      "model": "히스클리프",
+      "content": "Ama bende de o içgüdü müdür nedir, onun bir anda çaktığı anlar oluyor. Patronum Matthew da öyle zırvaları \"duyabildiğini\" söylerdi. \"Çarkların döndüğünü duyabiliyorum,\" ya da \"Sanırım etrafta koşuşturan fareler duyuyorum...\" derdi."
+    },
+    {
+      "id": 35,
+      "model": "히스클리프",
+      "content": "Aklının ermeyeceği işler yapardı. Dinle, bir keresinde ölüm kalım savaşı bekliyorduk. Matthew \"çarkların döndüğünü duyabiliyorum\" dedi, rastgele bir bara daldı, kafayı yemiş gibi içkileri devirmeye başladı..."
+    },
+    {
+      "id": 36,
+      "model": "이스마엘",
+      "content": "Hı-hı. Kulağa gerçekten de <i>kafayı</i> yemiş biri gibi geliyor..."
+    },
+    {
+      "id": 37,
+      "model": "이스마엘",
+      "content": "Eskiden gemideyken bazı denizciler, Whale'larla savaşmadan önce korkularını bastırmak için fıçıyı dibine kadar içerdi... sonra da güvertede yalpalayıp denize düşerlerdi."
+    },
+    {
+      "id": 38,
+      "model": "히스클리프",
+      "content": "Evet, Patron da bir Whale gibi içebilirdi. Yine de mesele şu ki, bir bölge savaşından hemen önce zilzurna sarhoş olmak aklı başında çoğu insanın iyi fikir diyeceği bir şey değildir. Hepimizi çileden çıkardı, biz de peşinden daldık içeri..."
+    },
+    {
+      "id": 39,
+      "model": "히스클리프",
+      "content": "Ve tahmin et ne oldu, meğer <i>o</i> bar rakip Syndicate'in saklandığı gizli inmiş. İhtiyarın etrafını sarmışlar, onu öldürüp Dead Rabbits'in işini nasıl bitireceklerini anlatıp atıp tutuyorlardı. İşte tam o anda biz içeri daldık ve asıl biz onların etrafını sardık."
+    },
+    {
+      "id": 40,
+      "model": "히스클리프",
+      "content": "Tek bir tanesi bile kaçamadı. Hepsini kan revan içinde bıraktık, her bir pisliği... ve Patron işin böyle sonuçlanacağını biliyordu."
+    },
+    {
+      "id": 41,
+      "model": "이스마엘",
+      "content": "Kusura bakma ama bu bana bayağı meyhane böbürlenmesi gibi geldi... Bunun sadece bir tesadüf olmadığından emin misin?"
+    },
+    {
+      "id": 42,
+      "model": "뉴앵두",
+      "content": "Bana kalırsa... bu salt bir tesadüf değildi."
+    },
+    {
+      "id": 43,
+      "model": "뉴앵두",
+      "content": "Böyle söylediğine göre... bu da pek çok \"tesadüften\" yalnızca biri olmalı. Öyle değil mi?"
+    },
+    {
+      "id": 44,
+      "model": "히스클리프",
+      "content": "Evet. Matthew ne zaman böyle bir numara çekse bizim tayfa daha da büyüdü. Sırf tesadüf olsaydı her seferinde bu kadar tıkırında işlemezdi."
+    },
+    {
+      "id": 45,
+      "model": "파우스트",
+      "content": "... Bu muhtemelen sıklıkla \"içgüdüsel his\" veya \"deneyime dayalı öngörü\" olarak adlandırılan şeydir. Daha doğrusu, bilinçaltında biriken bilgilerin ayrıştırılıp mantıklı sonuçlara dönüştürüldüğü bilinçdışı bir süreç."
+    },
+    {
+      "id": 46,
+      "model": "파우스트",
+      "content": "Heathcliff'in, Faust'u bile şaşırtan tutarlı sonuçlara ulaşma becerisi sergilediği <i>son derece</i> nadir vakalar olmuştur. Daha ayrıntılı bir analizde, bazılarının \"altıncı his\" dediği şeye benzer bir mekanizma kullandığı anlaşılmıştır."
+    },
+    {
+      "id": 47,
+      "model": "히스클리프",
+      "content": "Bu bir iltifat mı, yoksa benimle dalga mı geçiyorsun?"
+    },
+    {
+      "id": 48,
+      "model": "뉴앵두",
+      "content": "Üstadım attığı her adımı açıklama gereği duymasa da..."
+    },
+    {
+      "id": 49,
+      "model": "뉴앵두",
+      "content": "Her şey olup bittiğinde, hiçbir adımının boşa atılmadığını görürüm sık sık."
+    },
+    {
+      "id": 50,
+      "model": "뉴앵두",
+      "content": "Sizden ricam, ona birazcık zaman tanıyıp beklemenizdir. Beklemeye devam ederseniz niyetinin sureti elbet berraklaşacaktır."
+    },
+    {
+      "id": 51,
+      "model": "뉴앵두",
+      "content": "Gerçi itiraf etmeliyim ki son zamanlarda onun için ben de endişeleniyorum. Son günlerdeki sessizliği, geçmişte gözlemlediklerimden çok daha ağır."
+    },
+    {
+      "id": 52,
+      "model": "돈키호테",
+      "content": "Beklemek..."
+    },
+    {
+      "id": 53,
+      "content": "Don Quixote söze başladı, tereddüt etti, sonra devamını getirmekten vazgeçti. Yalnızca sessizce başını salladı."
+    },
+    {
+      "id": 54,
+      "model": "에즈라",
+      "content": "Evet, tamam... Sanırım ekip liderimizin onu kendi hâline bırakmak için kendine göre sebepleri vardır..."
+    },
+    {
+      "id": 55,
+      "model": "에즈라",
+      "content": "Yine de bu, durumdan memnun olduğum anlamına gelmiyor. *iç çekiş*"
+    },
+    {
+      "id": 56,
+      "model": "뉴앵두",
+      "content": "Şimdilik elimizdeki göreve dönelim ve yapabileceğimizi yapalım."
+    },
+    {
+      "id": 57,
+      "model": "에즈라",
+      "content": "Peki, peki~"
+    },
+    {
+      "id": 58,
+      "content": "Diğerleri sessizleşince, nihayet kendimizi içinde bulduğumuz yeri fark edecek fırsatım oldu."
+    },
+    {
+      "id": 59,
+      "content": "Tek bir ışık huzmesi bile yoktu—yalnızca her yandan bastıran koyu bir kırmızı ton vardı."
+    },
+    {
+      "id": 60,
+      "model": "그레고르",
+      "content": "Bunca zamandır karanlıkta çene çaldığımıza inanamıyorum çocuklar. Şu kırmızı ışıkların da hiç faydası yok... Özellikle benim yaşlanan gözlerimle."
+    },
+    {
+      "id": 61,
+      "model": "싱클레어",
+      "content": "Aa, elektrik düğmesini mi arıyorsun? Tam burada—"
+    },
+    {
+      "id": 62,
+      "content": "Ve tam o anda..."
+    },
+    {
+      "id": 63,
+      "model": "뫼르소",
+      "content": "Işığı açmayın."
+    },
+    {
+      "id": 64,
+      "content": "... Meursault'nun, bulmayı beklemediğim bir köşeden gelen kesik uyarısını duydum."
+    },
+    {
+      "id": 65,
+      "model": "싱클레어",
+      "content": "M-Meursault? Neredesin?"
+    },
+    {
+      "id": 66,
+      "model": "단테",
+      "content": "<Ah... İşte orada. Şu köşede. Bir şey mi... yıkıyor...?>"
+    },
+    {
+      "id": 67,
+      "model": "뫼르소",
+      "content": "Film rulosunu banyo ediyorum, Yönetici. Işığa maruz kalması tüm ruloyu mahvedebilir. Lütfen dikkatli olun."
+    },
+    {
+      "id": 68,
+      "content": "Demek kendi işiyle meşgulmüş... Bunca zamandır neden sessiz olduğu anlaşıldı."
+    },
+    {
+      "id": 69,
+      "model": "그레고르",
+      "content": "Ha. Fotoğraf basmayı bildiğini bilmezdim dostum."
+    },
+    {
+      "id": 70,
+      "model": "뫼르소",
+      "content": "Hı."
+    },
+    {
+      "id": 71,
+      "model": "단테",
+      "content": "<Hem o ne için ki?>"
+    },
+    {
+      "id": 72,
+      "model": "뫼르소",
+      "content": "Filmin banyo edilmesini arzuladığınızı belirtmiştiniz, Yönetici. O talimatı yerine getiriyorum."
+    },
+    {
+      "id": 73,
+      "model": "단테",
+      "content": "<An... Anladım.>"
+    },
+    {
+      "id": 74,
+      "place": "Karanlık Oda, 14. Bölge",
+      "model": "이상",
+      "content": "Önce bir fotoğraf stüdyosu, şimdi de bir karanlık oda... Bu yalnızca bir varsayımdan ibaret olabilir, ancak bu Distortion'ın ekseninin bir fotoğrafçıya dayandığını düşünmek yersiz olmayacaktır."
+    },
+    {
+      "id": 75,
+      "model": "뫼르소",
+      "content": "Filmin seri numaraları ya fotoğraf stüdyosunda bulunanlarla eşleşiyor ya da yalnızca tek bir rakamla farklılık gösteriyor. Bu karanlık odanın bir şekilde stüdyoyla bağlantılı olduğu kesin."
+    },
+    {
+      "id": 76,
+      "model": "뉴앵두",
+      "content": "Hım... Görüntüler şu fotoğraflarla çarpıcı bir benzerlik taşıyor. Ben de bu bina ile o fotoğraf stüdyosu arasında güçlü bir bağlantı olduğuna inanıyorum."
+    },
+    {
+      "id": 77,
+      "model": "그레고르",
+      "content": "Aa? Bu fotoğrafları nereden buldun?"
+    },
+    {
+      "id": 78,
+      "model": "뉴앵두",
+      "content": "Bir kısmını fotoğraf stüdyosundan getirdim. Resimlerdeki konumların adını kesin olarak söyleyemem ama hepsi N Corp. Bölgesi'ndeki çeşitli yerlerde çekilmiş gibi görünüyor. Çoğunlukla binalar."
+    },
+    {
+      "id": 79,
+      "model": "에즈라",
+      "content": "Hey, durun! Bunların ne olduğunu biliyorum. İnsanlar o büyük mağazaya malzeme tedarik ederken böyle fotoğraflar çekiyor."
+    },
+    {
+      "id": 82,
+      "model": "뫼르소",
+      "content": "Doğru. Fotoğraflar bir Docugrapher tarafından çekilmiş olmalı."
+    },
+    {
+      "id": 83,
+      "content": "... Meursault, bu kez elinde tuhaf, silindirik bir kap tutarak söze katıldı."
+    },
+    {
+      "id": 84,
+      "content": "Kabı ara sıra ölçülü bir ritimle çalkalıyordu. Yaptığı her neyse, filmi banyo etme sürecinin bir parçası gibi görünüyordu."
+    },
+    {
+      "id": 85,
+      "model": "뫼르소",
+      "content": "Film ruloları, N Corp.'taki sıradan bir sakin için pek de karşılanabilir şeyler değildir."
+    },
+    {
+      "id": 86,
+      "model": "뫼르소",
+      "content": "Çoğu durumda fotoğraf çekmek, mesleki görevlerin bir parçası olarak yapılır."
+    },
+    {
+      "id": 87,
+      "model": "뫼르소",
+      "content": "14. Bölge'de fotoğrafçılıktan yararlanan yaklaşık 21 meslek bulunmaktadır. Ancak yalnızca tek bir meslek, bu resimlerde gözlemlenebilen sabit standartlara bağlı kalarak belirli binaları rutin olarak fotoğraflamayı içerir."
+    },
+    {
+      "id": 88,
+      "model": "단테",
+      "content": "<Ve bahsettiğin bu \"Docugrapher\"lar... bu işle görevlendirilen kişiler mi?>"
+    },
+    {
+      "id": 89,
+      "model": "뫼르소",
+      "content": "Evet. Canned Experience'ın içine doldurulacak bilgileri fotoğraflarlar."
+    },
+    {
+      "id": 97,
+      "model": "뉴앵두",
+      "content": "Bir Docugrapher... Böylesine iyi kazandıran bir mesleğe sahip biri nasıl Distortion'a düşebilir ki?"
+    },
+    {
+      "id": 99,
+      "model": "에즈라",
+      "content": "İyi bir iş olabilir. Ama iyi bir <i>insan</i> olup olmadığını nereden bileceğiz?"
+    },
+    {
+      "id": 100,
+      "content": "Ezra yalnızca kısa bir duraksamanın ardından net bir yanıt verdi."
+    },
+    {
+      "id": 101,
+      "model": "홍루",
+      "content": "Neden böyle söylüyorsun?"
+    },
+    {
+      "id": 102,
+      "model": "에즈라",
+      "content": "Bulunduğumuz fotoğraf stüdyosunda hiç karanlık oda yoktu, değil mi?"
+    },
+    {
+      "id": 103,
+      "model": "이스마엘",
+      "content": "Hayır, yoktu..."
+    },
+    {
+      "id": 104,
+      "model": "에즈라",
+      "content": "Ekip liderim film rulolarını işlemenin başka yolları da olduğunu söyledi ama N Corp.'ta onları banyo edip basmak için bir karanlık odaya gitmek zorundasın."
+    },
+    {
+      "id": 105,
+      "model": "뫼르소",
+      "content": "Doğru. Film ruloları genellikle işlenmek üzere geliştirici solüsyona batırılır."
+    },
+    {
+      "id": 106,
+      "model": "에즈라",
+      "content": "Hı-hı! Bu yüzden fotoğraf stüdyolarının hemen yanında kırmızı emniyet ışıklarıyla donatılmış bu karanlık odalar bulunur."
+    },
+    {
+      "id": 107,
+      "model": "에즈라",
+      "content": "Ama burası? O fotoğraf stüdyosundan epey uzakta."
+    },
+    {
+      "id": 108,
+      "model": "히스클리프",
+      "content": "... Ha. Evet, şimdi sen söyleyince..."
+    },
+    {
+      "id": 109,
+      "model": "에즈라",
+      "content": "Şu pencerelere bakın. Sadece gazetelerle kaplanmışlar, hem de karmakarışık. Film rulolarının ışığa ne kadar hassas olduğunu düşünürseniz, bu karanlık odada düzgün karartma panellerinin olmaması gerçekten aşırı şüpheli!"
+    },
+    {
+      "id": 110,
+      "model": "에즈라",
+      "content": "Ve Şehrin bazı yerlerinde filmlerin servet değerinde olabildiğini biliyorsunuz, değil mi? Aklı başında kim dünkü gazeteyle yamalı bir odada fotoğraf basar ki?"
+    },
+    {
+      "id": 111,
+      "model": "이스마엘",
+      "content": "Aa..."
+    },
+    {
+      "id": 112,
+      "model": "에즈라",
+      "content": "Burası muhtemelen gerçek bir karanlık oda bile değil. Biri sadece film banyo etmek için gereken en temel aletleri getirip aceleyle bir araya getirivermiş..."
+    },
+    {
+      "id": 113,
+      "model": "에즈라",
+      "content": "Fotoğraf basarken görülmek istemeyen biri. Ve insanlar da pek... düzgün olmayan bir iş çevirmedikleri sürece genellikle gözlerden saklanmazlar."
+    },
+    {
+      "id": 114,
+      "model": "이스마엘",
+      "content": "Eğer durum buysa... o zaman neden Distortion'a uğramış olabileceğini anlayabiliyorum."
+    },
+    {
+      "id": 115,
+      "model": "에즈라",
+      "content": "Değil mi?"
+    },
+    {
+      "id": 118,
+      "model": "뫼르소",
+      "content": "... Yönetici."
+    },
+    {
+      "id": 119,
+      "content": "Meursault sessizce yanıma geldi,"
+    },
+    {
+      "id": 120,
+      "content": "hâlâ ara sıra o tuhaf silindiri çalkalayarak."
+    },
+    {
+      "id": 121,
+      "model": "뫼르소",
+      "content": "Bu film rulosunu banyo etme talimatınızla ilgili bir ricam var."
+    },
+    {
+      "id": 122,
+      "model": "단테",
+      "content": "<Nedir?>"
+    },
+    {
+      "id": 123,
+      "model": "뫼르소",
+      "content": "Lütfen banyo işlemi tamamlanana kadar bu odadaki ışığın açılmadığından emin olun."
+    },
+    {
+      "id": 124,
+      "model": "단테",
+      "content": "<Şey... Zaten öyle yapmıyor muyuz?>"
+    },
+    {
+      "id": 125,
+      "model": "뫼르소",
+      "content": "Evet. Ancak bir çatışmaya girmek, kontrol edilemeyen değişkenlere kapı aralar. Bu nedenle ayrı bir ricada bulunmayı gerekli gördüm."
+    },
+    {
+      "id": 126,
+      "content": "Çatışma mı?"
+    },
+    {
+      "id": 127,
+      "model": "뫼르소",
+      "content": "Endişelenmeye gerek yok. Banyo sürecini sürdürürken de çatışmaya katılabilirim."
+    },
+    {
+      "id": 128,
+      "model": "단테",
+      "content": "<B-bir dakika... Yavaşlayabilir misin?>"
+    },
+    {
+      "id": 129,
+      "model": "뉴앵두",
+      "content": "Çatışma diyorsun. Buna inanman için elbet bir sebebin vardır."
+    },
+    {
+      "id": 130,
+      "model": "뫼르소",
+      "content": "Fotoğraf stüdyosunda, N Corp.'un Pinframe Ekibi personeli alt edildikten tam 11 dakika 34 saniye sonra takviye kuvvetler ulaştı."
+    },
+    {
+      "id": 131,
+      "model": "뫼르소",
+      "content": "Şimdiye kadarki olaylara dayanan çıkarımlar, fotoğraf stüdyosu ile bu karanlık odanın bir tür bağlantıyı paylaştığını açıkça ortaya koyuyor."
+    },
+    {
+      "id": 132,
+      "model": "뫼르소",
+      "content": "Ayrıca Sinner Heathcliff, Sinner Hong Lu ve Sinner Gregor tam da bu konumda N Corp.'un Pinframe Ekibi ile savaştı."
+    },
+    {
+      "id": 133,
+      "content": "... Merdivenlerden hızla yukarı çıkan ve giderek yaklaşan ayak sesleri duyuyorum."
+    },
+    {
+      "id": 134,
+      "content": "Meursault'nun nereye varmaya çalıştığını aşağı yukarı tahmin ediyorum ama yine de soruyorum."
+    },
+    {
+      "id": 135,
+      "model": "단테",
+      "content": "<... Yani?>"
+    },
+    {
+      "id": 136,
+      "model": "뫼르소",
+      "content": "İlk durulama tamamlandı. İşlem şu anda ikinci çalkalamanın tamamlanmasına yarı yolda. Bu da banyo başlangıcından itibaren 11 dakika 30 saniye geçtiğini gösteriyor."
+    },
+    {
+      "id": 137,
+      "model": "뫼르소",
+      "content": "Bir çatışma kapıda. Lütfen güvenli bir konuma çekilin, Yönetici."
+    },
+    {
+      "id": 138,
+      "content": "Meursault, sen..."
+    },
+    {
+      "id": 139,
+      "content": "*güm*"
+    },
+    {
+      "id": 140,
+      "model": "단테",
+      "content": "<Bunu çok daha önce haber vermeliydin!!!>"
+    },
+    {
+      "id": 141,
+      "model": "뫼르소",
+      "content": "Anlaşıldı, Yönetici. Bundan sonra bu talimata uyacağım."
+    }
+  ]
+}

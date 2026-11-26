@@ -1,0 +1,120 @@
+{
+  "dataList": [
+    {
+      "id": "announcer_cheer_19_1",
+      "dlg": "- Öğh, bu ssanghwa-cha kokusu... cidden onu ta buralara kadar getirdin mi?\n- Hemen... ıı, pencereyi açayım, seonbae.\n- Bu yaşlı adamın geriye kalan nadir keyiflerinden biri bu, Yuna. Lütfen anlayış göster."
+    },
+    {
+      "id": "announcer_cheer_19_2",
+      "dlg": "- Sanırım bu sözleşmeyi bitirdikten sonra seonbae'ye bir çayevine gitmeyi teklif edeceğim...\n- Mm... Kirayı hallettikten sonra bir düşünürüm.\n- S-seonbae! Ne zaman geldin buraya?!"
+    },
+    {
+      "id": "announcer_specialcheer_19_1",
+      "dlg": "- Ah...\n- Hoho, Philip. Şuraya bak; görünüşe göre senin sık sık yaptığın hatanın aynısını yapmışlar."
+    },
+    {
+      "id": "announcer_specialcheer_19_2",
+      "dlg": "- N-ne yapacağız? Ortalık fena kızışıyor.\n- Onlara yakın duracağız.\n- Sözleşme hala devam ediyor, moruk."
+    },
+    {
+      "id": "announcer_enemy_break_19_1",
+      "dlg": "- Böyle durumlarda tereddüt etmeden vurmak tek çözümdür. Değil mi, ustam?\n- Doğru. Bu mükemmel bir fırsat."
+    },
+    {
+      "id": "announcer_ally_break_19_1",
+      "dlg": "- Benim zamanımda böyle darbelere diş sıkıp dayanırdık... Şimdiki gençlerin bedenleri çok narin.\n- Yine eski hikayeler, ha."
+    },
+    {
+      "id": "announcer_killenemy_19_1",
+      "dlg": "- Birini öldürmeyi aklına koyduğunda tüm merhameti bir kenara bırakmalısın. Tıpkı onlar gibi.\n- Bunu mutlaka aklımda tutacağım, ustam."
+    },
+    {
+      "id": "announcer_ally_dead_19_1",
+      "dlg": "- Tek seçeneğimiz... burada oturup meslektaşlarımızın ölmesini izlemek mi...?\n- Philip... her zaman seçme şansımız olmaz."
+    },
+    {
+      "id": "announcer_enemy_adv_19_1",
+      "dlg": "- Gidişat aleyhinize olsa bile sonuna kadar savaşın.\n- Seonbae haklı. Sonuna kadar... savaşmalısınız..."
+    },
+    {
+      "id": "announcer_ally_advex_19_1",
+      "dlg": "- İyi olduklarından emin misiniz...? Tehlikedeymiş gibi görünüyorlar.\n- Allah Allah... Daha yakından gözlemle, Philip. Düşmanların durumu da pek parlak görünmüyor, değil mi?"
+    },
+    {
+      "id": "announcer_danger_19_1",
+      "dlg": "- Böylesine bir şiddet... Bu bana Smoke War günlerini hatırlatıyor.\n- Böyle stresli durumların üstesinden gelmeden kendine gerçek bir Fixer diyemezsin."
+    },
+    {
+      "id": "announcer_enemy_specialskill_19_1",
+      "dlg": "- Kişi rakibinin hareketlerini gözlemleyerek bir sonraki hamlesini tahmin edebilir.\n- Doğru. Sonrasında ne olacağını öngörmek savaşın kaderini belirleyebilir."
+    },
+    {
+      "id": "announcer_enemy_specialgimmick_19_1",
+      "dlg": "- Seonbae, bu...!\n- Evet. Orada bir şeyler dönüyor... dikkat edin."
+    },
+    {
+      "id": "announcer_advatk_physical_19_1",
+      "dlg": "- Oldukça iyi bir saldırı planıydı.\n- Sadece onlara bakarak bunu anlayabildin mi, seonbae...?\n- Eh, bu sadece temel bir gözlem."
+    },
+    {
+      "id": "announcer_disadvatk_physical_19_1",
+      "dlg": "- Hoho, bu oldukça etkisizdi.\n- Sen de mi fark ettin, moruk?\n- Yaşlı bir adamın bedeni, yaşlandığı kadar tecrübe de barındırır."
+    },
+    {
+      "id": "announcer_advatk_attr_19_1",
+      "dlg": "- Çok yönlü düşünme tarzını sevdim. Ona saldırmanın doğru yolu buydu.\n- Az önce ne yaptığını aklında tutmaya çalış, tamam mı?"
+    },
+    {
+      "id": "announcer_disadvatk_attr_19_1",
+      "dlg": "- O... saldırı... tamamen anlamsız gibi görünüyordu—\n- Yani, tamamen ıskalamadılar da sayılır, değil mi?"
+    },
+    {
+      "id": "announcer_enemy_specialbuff_19_1",
+      "dlg": "- Buna inanmak istemiyorum ama... sanırım düşmanlar güçlendi.\n- Mm. Zaferin hala ulaşılabilir olduğuna inanıyorum."
+    },
+    {
+      "id": "announcer_enemy_specialdebuff_19_1",
+      "dlg": "- Düşmanlarda bir tuhaflık var. Belki bir şeye hazırlanıyorlardır?\n- Hayır, bu...\n- ... Bir fırsat. Kolay kolay ele geçmeyecek bir fırsat."
+    },
+    {
+      "id": "announcer_ally_specialbuff_19_1",
+      "dlg": "- Görünüşe göre rahatlamak için biraz vaktimiz olacak. Philip? Zahmet olmazsa bana bir fincan ssanghwa-cha demler misin?\n- H-hemen, ustam!\n- Öğh..."
+    },
+    {
+      "id": "announcer_ally_specialdebuff_19_1",
+      "dlg": "- İçinde bulunduğunuz durum göz önüne alındığında... savaşmaya devam etmek biraz delice görünüyor.\n- Bunun delice olup olmadığına karar vermek bize düşmez, Philip. Sahadakilere düşer."
+    },
+    {
+      "id": "announcer_enemy_destroy_19_1",
+      "dlg": "- Bir parçasını kırdılar!\n- Hey, fena strateji değil."
+    },
+    {
+      "id": "announcer_enemy_destroy_19_2",
+      "dlg": "- Önce tek bir parçayı yok etmeye odaklanmak her zaman etkili bir strateji gibi görünüyor.\n- Kesinlikle. Seçeneklerini kısıtlayarak saldırılarını daha tahmin edilebilir hale getiriyor."
+    },
+    {
+      "id": "announcer_round_takebigdmg_19_1",
+      "dlg": "- Bu hiç iyi değil. Düşmanlar onları tam can evinden vurdu.\n- Düşmanların saldırı gücü tükendiğinde kendi şansları doğacaktır, değil mi?"
+    },
+    {
+      "id": "announcer_round_takebigdmg_19_2",
+      "dlg": "- İyi olduklarından emin misiniz, ustam? Belki de geri çekilme vakti gelmiştir...\n- Geri çekilmek her zaman bir seçenek değildir, Philip. Şu an da öyle bir durum."
+    },
+    {
+      "id": "announcer_round_givebigdmg_19_1",
+      "dlg": "- Ne tekil bir vuruş ama. City'nin onlar gibi daha fazla Fixer'a ihtiyacı var.\n- Ben de... daha çok çabalayacağım."
+    },
+    {
+      "id": "announcer_round_givebigdmg_19_2",
+      "dlg": "- İleride benim de böyle bir şey başarabileceğimi düşünüyor musunuz?\n- Elbette, Philip. Sende büyük bir potansiyel görüyorum.\n- Ah, tabii. Her seferinde ssanghwa-cha demleme görevini bu yüzden mi ona veriyorsun?"
+    },
+    {
+      "id": "announcer_multikillenemy_19_1",
+      "dlg": "- Hoho, bu gençliğimin dövüşmesini izlemek gibi.\n- Eskiden gerçekten çok sıkı biri olduğunuzu duymuştum, ustam.\n- Moruğu yağlamayı kes, Philip. Yoksa her iki cümlede bir bunu beklemeye başlayacak."
+    },
+    {
+      "id": "announcer_equip_19_1",
+      "dlg": "- Bu sözleşmede başka bir Fixer'ı gözlemlemekle görevlendirildik—\n- Hm, kelimesi kelimesine okumaya gerek yok. Ben çoktan göz gezdirdim.\n- Ben de öyle, gerekli tüm bilgileri biliyorum. Brifinge gerek yok.\n- Pekala..."
+    }
+  ]
+}

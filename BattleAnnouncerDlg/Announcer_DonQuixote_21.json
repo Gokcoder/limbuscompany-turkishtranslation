@@ -1,0 +1,130 @@
+{
+  "dataList": [
+    {
+      "id": "announcer_cheer_21_1",
+      "dlg": "Hark, dear compatriots! Let us face them in open challenge! We shall triumph over this ordeal and continue our pursuit of the endless adventure!"
+    },
+    {
+      "id": "announcer_cheer_21_2",
+      "dlg": "We shan't ever give up, no matter the peril! Their assault pales before our burning passion!"
+    },
+    {{
+  "dataList": [
+    {
+      "id": "announcer_cheer_21_1",
+      "dlg": "İşitin, sevgili yoldaşlarım! Onlarla açık meydanda yüzleşelim! Bu çilenin üstesinden gelecek ve bitmek bilmeyen maceramızın peşinden gitmeye devam edeceğiz!"
+    },
+    {
+      "id": "announcer_cheer_21_2",
+      "dlg": "Tehlike ne olursa olsun asla pes etmeyeceğiz! Onların saldırısı, yanan tutkumuzun yanında sönük kalır!"
+    },
+    {
+      "id": "announcer_specialcheer_21_1",
+      "dlg": "Seni küstah— Öhöm! Onların aşağılık hileleri gelip geçici bir sefaletten ibarettir! Nihayetinde galip gelecek ve mızraklarını kıracağız!"
+    },
+    {
+      "id": "announcer_specialcheer_21_2",
+      "dlg": "Tehlikesiz bir maceraya tek bir kez bile atılmadık! Yine de her masalın sonunda zaferi koparan hep biz olduk!\nHakikaten, bu bizim kendi destanımızın bir anlatımıdır!"
+    },
+    {
+      "id": "announcer_enemy_break_21_1",
+      "dlg": "Zafer rüzgarları arkamızda esiyor! O sersemlemiş düşmanı devirin ki moralleri yerle bir olsun! HÜCUM!"
+    },
+    {
+      "id": "announcer_ally_break_21_1",
+      "dlg": "Zaman zaman diz çökmekten korkmamalısın! Yaranın üzerine biraz salyamdan sürdüm mü tez vakitte iyileşecektir, hakikaten!\n... Iı. Belki bu kadarı fazla kaçtı..."
+    },
+    {
+      "id": "announcer_killenemy_21_1",
+      "dlg": "Düşmanlarımızın moralini yerle yeksan ettik! Hiç kimse yolumuzda duramayacak!"
+    },
+    {
+      "id": "announcer_ally_dead_21_1",
+      "dlg": "... Seni hatırlayacağım; Yönetici Hazretleri de hatırlayacaktır.\nYiğitçe savaştın. Dönüşünü dört gözle bekliyorum."
+    },
+    {
+      "id": "announcer_enemy_adv_21_1",
+      "dlg": "Böyle bir durumda sen ne yapardın, Baba?\n... Haha. Onun hiç böyle bir duruma düştüğünü sanmam. İşitin! Bu henüz son değil, yoldaşlarım!"
+    },
+    {
+      "id": "announcer_ally_advex_21_1",
+      "dlg": "Atlarınızın üzerinde sarsılmadan duracaksınız, yoldaşlarım. Ne kadar kan kaybedersek edelim, nefesimiz ne kadar daralırsa daralsın, zafer her daim avucumuzun içindeydi."
+    },
+    {
+      "id": "announcer_danger_21_1",
+      "dlg": "Bu son hamle savaşın gidişatını değiştirecek! Şu an köşeye sıkışmış olabiliriz ama bugünün zafer destanı bizim ellerimizle yazılacak!"
+    },
+    {
+      "id": "announcer_enemy_specialskill_21_1",
+      "dlg": "Tıpkı Dulcinea'nın Geçit Töreninin finali için yaptığı o özenli hazırlıklar gibi...\nAma geleceğini zaten biliyordum, o yüzden beni pek etkilemedi. ...Dolayısıyla! Böylesi kurnazlıklardan yılmayacağız! Lütfen kendinizi ona göre hazırlayınız!"
+    },
+    {
+      "id": "announcer_enemy_specialgimmick_21_1",
+      "dlg": "Berber'in bol sürprizli gösterisini hatırlıyor musun?!\nGözlerini dört açıp dikkatle seyret ve böylesi aldatmacaların aklını karıştırmasına izin verme!"
+    },
+    {
+      "id": "announcer_advatk_physical_21_1",
+      "dlg": "Kesinlikle HARİKULADE bir seçim, Yönetici Hazretleri! Hakikaten, gözlerin gerçeği görüyor!"
+    },
+    {
+      "id": "announcer_disadvatk_physical_21_1",
+      "dlg": "Öhöm... Öhöm. Doğrusu, bilgeliğinin derinliği... epey... tarif edilemez..."
+    },
+    {
+      "id": "announcer_advatk_attr_21_1",
+      "dlg": "Uzağı gören—mecazi anlamda—gözlerin gerçekten... ah, kendi gözlerimi bile yaşartıyor!\nFixer kahramanlık kitaplarımdan birinde tam da böyle bir durum için kusursuz bir alıntı görmüştüm. Hmm..."
+    },
+    {
+      "id": "announcer_disadvatk_attr_21_1",
+      "dlg": "Hoh? Yine de düşmanlarımız böylesi bir darbeye karşı epey sağlam görünüyor... Aah, o halde onlara adil bir düello şansı veriyorsun! Hakikaten, devam et!"
+    },
+    {
+      "id": "announcer_enemy_specialbuff_21_1",
+      "dlg": "Onlara kan torbası falan mı içirdiler ne...? H-hayır.\nDüşmanlarımız ötede, moralleri tavan yapmış bir halde dikiliyor! Lütfen kendine dikkat et!"
+    },
+    {
+      "id": "announcer_enemy_specialdebuff_21_1",
+      "dlg": "Aşikardır ki onlara indirdiğin darbe, tıpkı üzerime su sıçratmak gibiydi!\nÖğh... Sırf bahsini etmek bile biraz midemi bulandırdı."
+    },
+    {
+      "id": "announcer_ally_specialbuff_21_1",
+      "dlg": "... Mm! Aranızda güçlü bir aura seziyorum! Bizzat acizane şahsım tarafından seçilen, cesaret aşılayan EN İYİ 5 kahramanlık masalını nasıl buldunuz?!"
+    },
+    {
+      "id": "announcer_ally_specialdebuff_21_1",
+      "dlg": "Rahip gibi güzel söz söyleme yeteneğiyle kutsanmamış olsam da, ben... kalbindeki sıkıntıları gidermek için elimden geleni yapacağım.\n... Yüzünde neden böylesine hoşnutsuz kırışıklıklar belirdi?"
+    },
+    {
+      "id": "announcer_enemy_destroy_21_1",
+      "dlg": "Ah, bir parçasını kopardın! Bu aklıma bir keresinde yaşadığım bir macerayı getirdi—\nMm."
+    },
+    {
+      "id": "announcer_enemy_destroy_21_2",
+      "dlg": "Düşmanımızın bedeninden önemli bir parça koparıldı! Onları yalnızca ölümcül bir son bekliyor; öyleyse at sürün, mahvoluşlarına doğru sürün!"
+    },
+    {
+      "id": "announcer_round_takebigdmg_21_1",
+      "dlg": "Y-yazıklar olsun...\nAgh... Baba o aptalı bir anda yok edebilirdi..."
+    },
+    {
+      "id": "announcer_round_takebigdmg_21_2",
+      "dlg": "Saldırıları pek acımasızdı... Yine de kalbin tereddüde düşmesin, yarını görmek için yaşayacağız!\nHakikaten, insan hiç denemeden bir savaşın sonucunu nasıl bilebilir ki?!"
+    },
+    {
+      "id": "announcer_round_givebigdmg_21_1",
+      "dlg": "O-o da nasıl bir darbeydi öyle?! En görkemli boyutlarda bir çarpışmaydı bu...!"
+    },
+    {
+      "id": "announcer_round_givebigdmg_21_2",
+      "dlg": "Aha, bu son derece etkileyici darbeyi kayda geçiriyorum, zira böylesine muazzam bir saldırı daha sonra akranlarımız arasında anlatılmalıdır!"
+    },
+    {
+      "id": "announcer_multikillenemy_21_1",
+      "dlg": "UOOOOH! Hayranlığından çenemi yerinden çıkaran tek bir darbe!!!"
+    },
+    {
+      "id": "announcer_equip_21_1",
+      "dlg": "Hmhm! Böyle bir kayıt faaliyetinde yer almayı ben de çok arzulamıştım! Böylesi sorumlulukları üstlenmeye hazırım!"
+    }
+  ]
+}

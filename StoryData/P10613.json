@@ -1,0 +1,944 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "content": "<i><color=#5bffde>Yalvarır durur, kızıl gözyaşları süzülürken,</i></color>"
+    },
+    {
+      "id": 1,
+      "content": "<i><color=#5bffde>Lakin kim kulak asar ki bu hezeyana?</i></color>"
+    },
+    {
+      "id": 2,
+      "content": "<i><color=#5bffde>Zira ortada tek bir düş vardı yalnızca...</i></color>"
+    },
+    {
+      "id": 3,
+      "content": "<i><color=#5bffde>Ey gafil olanlar, kulak verin bu ikaza:</i></color>"
+    },
+    {
+      "id": 4,
+      "content": "<i><color=#5bffde>Sakının ejderhanın yükselişinden.</i></color>"
+    },
+    {
+      "id": 5,
+      "content": "<i>Aile Hiyerarkının yükselişinin başladığı Daguanyuan'a duyurulalı 52 saat geçmişti.</i>"
+    },
+    {
+      "id": 6,
+      "content": "Söylentiler ve rivayetler havadis taşıyanların dillerini dağlar, Bahçe birbirini tutmayan anlatılarla kaynar dururdu; lakin hiçbiri Aile Hiyerarkının tahtına geri dönmezdi."
+    },
+    {
+      "id": 7,
+      "content": "Bu boğucu kaosu yarıp geçebilenler, yalnızca akıl almaz nitelikteki haberler gibiydi."
+    },
+    {
+      "id": 8,
+      "content": "Dört büyük hane harabeye dönmüş, eski ihtişamları lekelenmişti. Tiekan Tapınağı ise tamamen ve kalıcı olarak kapatılmıştı."
+    },
+    {
+      "id": 9,
+      "content": "Aile Hiyerarkı Değerlendirmeleri ilga edildi. Üç Aylık Af politikası yürürlükten kaldırıldı."
+    },
+    {
+      "id": 10,
+      "content": "Odalar üzerinde mutlak ve eksiksiz bir tekel ilan edildi. Ölümsüzlük arayışı Tabu sayıldı."
+    },
+    {
+      "id": 11,
+      "content": "Kadim, sayısız ve çok katmanlı kaideler ile yasalar tarihin perdeleri ardında silinip giderken, onların bıraktığı boşluğu Hongyuan'ın hizmetindeki yeni kurallar doldurdu."
+    },
+    {
+      "id": 12,
+      "content": "Zamanın akışıyla mavi denizlerin dut ormanlarına dönüşmesi misali diyar da başkalaşır(滄海桑田); yasa diye kabullenilmiş o uğursuz adetler, dalga dalga gelen obsidyen canavarlarca silinip süpürülür."
+    },
+    {
+      "id": 13,
+      "content": "Daguanyuan'ın kıymetli mücevheri, Jia Baoyu."
+    },
+    {
+      "id": 14,
+      "content": "Sabah çiyi kadar serin, insanı ürpertecek denli buz gibi bakışları Daguanyuan'ı delip geçer. Lakin bu duruşu, eski nazik mizacından tamamen kopmuştur."
+    },
+    {
+      "id": 15,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "Hongyuan'ın Efendisi",
+      "content": "Huzurumda başını kaldırmaya cüret edemeyen onca kişinin arasında, fırçanla pek meşgul görünüyorsun."
+    },
+    {
+      "id": 16,
+      "teller": "Vakanüvis",
+      "title": "Daguanyuan",
+      "content": "Hongyuan'a büyük bir dalga vurdu efendim; hayra mı yormalı şerre mi bilmem, lakin tarihin bu kayıtlara hakkıyla geçmesi gerekir."
+    },
+    {
+      "id": 17,
+      "content": "Buna karşılık Hongyuan'ın zirvesindeki zat şöyle buyurdu:"
+    },
+    {
+      "id": 18,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "Hongyuan'ın Efendisi",
+      "content": "Bu kaosa rağmen yüreğinde pek az korku varmış; görüyorum ki vazifen uğruna Tiekan Tapınağı'ndan buraya dek bana eşlik etmişsin. \nPekala. Kayıtların bundan böyle <ruby=Haklı Mirasın Kroniği>Zheng Cheng Lu(正承錄)</ruby> olarak bilinsin."
+    },
+    {
+      "id": 19,
+      "teller": "Vakanüvis",
+      "title": "Daguanyuan",
+      "content": "Emriniz başım üstüne, efendim."
+    },
+    {
+      "id": 20,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "Hongyuan'ın Efendisi",
+      "content": "Küstahlığın bağışlandı, zira Hongyuan'ın hizmetindeydi; yine de içeriğini merak etmeye başladığımı inkar edemem."
+    },
+    {
+      "id": 21,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "Hongyuan'ın Efendisi",
+      "content": "Getir onu önüme. Düzeltmeni istemeyeceğim."
+    },
+    {
+      "id": 22,
+      "teller": "Vakanüvis",
+      "title": "Daguanyuan",
+      "content": "... Emredersiniz, efendim."
+    },
+    {
+      "id": 23,
+      "model": "이스마엘",
+      "title": "Hongyuan Hiyerarkı",
+      "content": "... Baoyu ağabey?"
+    },
+    {
+      "id": 24,
+      "model": "이스마엘",
+      "title": "Hongyuan Hiyerarkı",
+      "content": "Ne kadar... şanslıyım... Gözümü açtığım anda... Daguanyuan'ın kıymetli yeşimini görmek..."
+    },
+    {
+      "id": 25,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "???",
+      "content": "……."
+    },
+    {
+      "id": 26,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "???",
+      "content": "O solucan küçük kız kardeşimin hem dilini hem de ruhunu kirletmiş."
+    },
+    {
+      "id": 27,
+      "model": "이스마엘",
+      "title": "Hongyuan Hiyerarkı",
+      "content": "Nihayet... bir oldum..."
+    },
+    {
+      "id": 28,
+      "model": "이스마엘",
+      "title": "Hongyuan Hiyerarkı",
+      "content": "... Hong'un dipsiz tarihiyle—hnghh...!"
+    },
+    {
+      "id": 29,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "???",
+      "content": "Derler ki bahar manzaraları nadiren kalıcı olurmuş."
+    },
+    {
+      "id": 30,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "???",
+      "content": "Sahiden de, çiçeklerin o aynı beyhudeliğiyle açar ve solar."
+    },
+    {
+      "id": 31,
+      "content": "Böylece Jia ailesinden Ishmael, hak ettiği Aile Hiyerarkı makamına tam anlamıyla oturmadan can verdi."
+    },
+    {
+      "id": 32,
+      "content": "Bu hadise, Jia ailesinin adını taşıyan Baoyu'nun yanında yalnızca Mao Kolu'ndan bir Üstat ile Tiekan Tapınağı'na doğru yola çıkmasından sonraki bir saat içinde vuku buldu."
+    },
+    {
+      "id": 33,
+      "content": "<i>Hem güneşin hem ayın hesabıyla, Aile Hiyerarkı Yükselişinin başlamasından 23 saat sonraydı.</i>"
+    },
+    {
+      "id": 34,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "???",
+      "content": "Tamamen özümsenmeden önce işi bitirebildiğimize sevindim."
+    },
+    {
+      "id": 35,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "???",
+      "content": "Xianhuang Solucanı'nı çıkarın, her bir dokusuna kadar parçalara ayırın ve lütfen sunabileceği ne varsa çekip alın. İşi halletmek için ne gerekiyorsa yapın—hiçbir şey sormayacağım."
+    },
+    {
+      "id": 36,
+      "model": "파우스트",
+      "title": "Heishou Sürüsü - Mao Kolu Üstadı",
+      "content": "Arzunuz emrimdir."
+    },
+    {
+      "id": 37,
+      "model": "파우스트",
+      "title": "Heishou Sürüsü - Mao Kolu Üstadı",
+      "content": "Lakin efendim..."
+    },
+    {
+      "id": 38,
+      "model": "파우스트",
+      "title": "Heishou Sürüsü - Mao Kolu Üstadı",
+      "content": "... içeridekiler ne olacak?"
+    },
+    {
+      "id": 39,
+      "content": "Hongyuan'a büyük hizmetlerde bulunmuş olanlar ölümsüzlüğün sırlarını öğrenecek ve daha yüce bir varoluş katına yükselme hakkı kazanacaktır."
+    },
+    {
+      "id": 40,
+      "content": "Daguanyuan sakinlerince pek iyi bilinen, saygıdeğer Xianren'in şarkısı işte böyle söylerdi."
+    },
+    {
+      "id": 41,
+      "content": "Lakin hiçbiri, Tiekan Tapınağı'nın duvarları ardında bekleyen o korkunç, çarpık ve tuhaf hakikati öngörememişti."
+    },
+    {
+      "id": 42,
+      "model": "어르신그림자",
+      "teller": "Küp İçindeki İhtiyar",
+      "content": "K-küçük Baoyu...! Bu da ne demek oluyor?! Herkesin içinde bir de sen, nasıl yaparsın?!"
+    },
+    {
+      "id": 43,
+      "content": "Biçimleri tanınmayacak ölçüde mutasyona uğramış ucube figürler, yamyamlığa olan düşkünlüklerine tanıklık eden insan kalıntılarıyla dolu toprağın ortasında oturmaktadır."
+    },
+    {
+      "id": 44,
+      "content": "Bu vakanüvisin gözleri önündeki manzara, tıpkı kötücül hayaletler ve hortlakların bir araya gelişi(魑魅魍魎), doğaüstü güçlerin, kaosun ve ruhların bedene bürünmüş hali gibiydi(怪力亂神)."
+    },
+    {
+      "id": 45,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "???",
+      "content": "Ha, ha ha. Bu iyiydi, büyükbaba."
+    },
+    {
+      "id": 46,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "???",
+      "content": "\"Bir de sen\" mi? ... Sahiden, başka kimi bekliyordun ki?"
+    },
+    {
+      "id": 47,
+      "model": "어르신그림자",
+      "teller": "Keşiş Cüppeli İhtiyar",
+      "content": "Sokaklarda başıboş gezen bir it bile kendini büyütenlere karşı böylesi bir saygısızlık göstermeye cüret etmezdi! Nankör sıçan seni! Ne cüretle—!"
+    },
+    {
+      "id": 48,
+      "model": "어르신그림자",
+      "teller": "Makine İçindeki İhtiyar",
+      "content": "Hongyuan tarihinin kalbi olan Tiekan Tapınağı'nda böylesi kaba bir çeliği savurmaya nasıl cüret edersin! Sözlerimi aklına yaz; bu haddini aşmaların ağır sonuçlar doğuracak!"
+    },
+    {
+      "id": 49,
+      "content": "Xue ailesinin bir ihtiyarı olan Xianren, Jia Baoyu'ya bayağı küfürler savurur."
+    },
+    {
+      "id": 50,
+      "content": "Lakin o, en ufak bir öfke belirtisi bile göstermeden sakince yanıt verir—"
+    },
+    {
+      "id": 51,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "Hongyuan'ın Efendisi",
+      "content": "Belki de yola olan sarsılmaz bağlılığımdan doğan bir yanlış anlaşılmadır. Bu doğru değil."
+    },
+    {
+      "id": 52,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "Hongyuan'ın Efendisi",
+      "content": "Hayır, bayağı sözlerinin yüreğimde uzun süre yer etmesine izin vermedim. Yine de... o boş göz çukuru hala sızlıyordu."
+    },
+    {
+      "id": 53,
+      "teller": "Vakanüvis",
+      "title": "Daguanyuan",
+      "content": "……."
+    },
+    {
+      "id": 54,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "Hongyuan'ın Efendisi",
+      "content": "Kes. Kalkmana lüzum yok. Fırçaya dürüstlük yön vermiş olsa bile, kayıtlar çoğu zaman hakikati dile getirmekte aciz kalır."
+    },
+    {
+      "id": 55,
+      "content": "Ardından Hongyuan'ın yeni efendisi, derin düşüncelere dalarak gözünü yumdu."
+    },
+    {
+      "id": 56,
+      "content": "Düşünceli bir şekilde çenesini ovuşturdu, sonra ancak bir fincan çay içecek kadar vakit geçtikten sonra yeniden konuştu."
+    },
+    {
+      "id": 57,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "Hongyuan'ın Efendisi",
+      "content": "Oradaki sen, başını ellerinin arasına gömüp yerlere kapanan—konuş. Kong ailesinin hikayesini ve nasıl yok edildiklerini anlat bize."
+    },
+    {
+      "id": 58,
+      "teller": "Korkmuş Çalışan",
+      "title": "H Corp. Yönetim Kurulu Üyesi",
+      "content": "K-Kong ailesi, açgözlülüklerine yenik düşüp Hongyuan yasalarını çiğnedi..."
+    },
+    {
+      "id": 59,
+      "teller": "Korkmuş Çalışan",
+      "title": "H Corp. Yönetim Kurulu Üyesi",
+      "content": "... ve bu yüzden yok edildiler... efendim."
+    },
+    {
+      "id": 60,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "Hongyuan'ın Efendisi",
+      "content": "Hmmh. Kayıtlardan içtenlikle okumuş olmasına rağmen nasıl da yalancı durumuna düşürüldüğünü görüyor musun?"
+    },
+    {
+      "id": 61,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "Hongyuan'ın Efendisi",
+      "content": "Yine de Kong'ların itibarını iade etmek, şimdilik Hongyuan'a hiçbir fayda sağlamayacaktır."
+    },
+    {
+      "id": 62,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "Hongyuan'ın Efendisi",
+      "content": "Bu incelemeyi sürdürelim."
+    },
+    {
+      "id": 63,
+      "model": "어르신그림자",
+      "teller": "Makine İçindeki İhtiyar",
+      "content": "İrademize, Hongyuan'ın saygıdeğer atalarının iradesine karşı gelmeye nasıl cüret edersin... Hiç mi utanman yok, sana bahşettiğimiz kıymetli nimetlerden faydalanmadın mı—"
+    },
+    {
+      "id": 64,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "???",
+      "content": "Ah... Çocuksu eğlence ihtiyacınızı tatmin etmek uğruna bana verdiklerinize böyle mi diyorsunuz? \"Nimetler\" mi?"
+    },
+    {
+      "id": 65,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "???",
+      "content": "Sırf Xianren'in eğlencesi uğruna, Kong ailesini yerle bir eden o yıkıma tanıklık etmek zorunda bırakıldım."
+    },
+    {
+      "id": 66,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "???",
+      "content": "İnsanları gagalayarak parçalayan, yuvalarını ele geçiren, yumurtalarını zorla içlerine bırakan kara tüylü guguk kuşları... ve midelerini yarıp dünyaya çıkan yenidoğanlar, ve... ve insanlar... ha... ha ha!"
+    },
+    {
+      "id": 67,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "???",
+      "content": "Ne menfur bir döngü, ne korkunç çığlıklar, ne dehşet verici manzaralar... Daha fazla dayanamadığım için gözümü oyup çıkardım."
+    },
+    {
+      "id": 68,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "???",
+      "content": "Acaba o anın zihnime kazınan dehşetine kapıldığım için miydi? "
+    },
+    {
+      "id": 69,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "???",
+      "content": "Hayır, hayır."
+    },
+    {
+      "id": 70,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "???",
+      "content": "Sadece katlanılmaz bir tiksintiydi. Hongyuan'ın o yaşlı ve iğrenç solucanlarının, o hastalıklı haşerelerinin o gözün ardında pusuya yattığını, açgözlü çenelerinin duygularımı nasıl arzuladığını bilmek... Kusmamak için onu söküp atmak zorundaydım."
+    },
+    {
+      "id": 71,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "???",
+      "content": "Bunlar <i>nimet</i> değildi. Bana verdiğiniz tek şey bir lanetti."
+    },
+    {
+      "id": 72,
+      "model": "어르신그림자",
+      "teller": "Küp İçindeki İhtiyar",
+      "content": "C-canım evladım, o eğlencenin keyfini anlamanla aranda yalnızca zaman var... zamanla sen de bileceksin!"
+    },
+    {
+      "id": 73,
+      "model": "어르신그림자",
+      "teller": "Küp İçindeki İhtiyar",
+      "content": "Hatırlamıyor musun evladım...? Aradığın, arzuladığın hiçbir şey için masraftan asla kaçınmadık!"
+    },
+    {
+      "id": 74,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "???",
+      "content": "Ah... <i>şu mesele</i>."
+    },
+    {
+      "id": 75,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "???",
+      "content": "Hala hatırlıyorum. O göz odamda kilitli kalalı henüz bir hafta olmuştu ki can sıkıntısına dayanamayıp bana birini gönderdiniz."
+    },
+    {
+      "id": 76,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "???",
+      "content": "Yeşimle birlikte yol masrafı olarak bir milyar ahn istemiştim, zira sizi başka hangi yolla caydırabileceğimi bilememiştim. Ve... çok geçmeden Shi Miyin, önüme her türlü kıymetli hazineyi getirmeleri için Devyat' Fixer'larını yolladı."
+    },
+    {
+      "id": 77,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "???",
+      "content": "Ama bana verdiğiniz tüm o altınlar, tüm o hazineler yalnızca... birer ticaretti, öyle değil mi?"
+    },
+    {
+      "id": 78,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "???",
+      "content": "Aşırı uzamış varoluşlarınızın can sıkıntısını giderecek bir şey, size eğlence sunmamı istediniz; ben de karşılığında altın ve hazineler aldım."
+    },
+    {
+      "id": 79,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "???",
+      "content": "Mal ve hizmet takasından başka nedir ki bu? İlişkimiz—eğer buna ilişki denebilirse—yalnızca... işti."
+    },
+    {
+      "id": 80,
+      "model": "어르신그림자",
+      "teller": "Keşiş Cüppeli İhtiyar",
+      "content": "Yeter! Küstahlığına daha fazla katlanmayacağız... ne korkunç bir vahşiye dönüşmüşsün!\nTasalanma, bu ahmakça isyan girişimi yakında son bulacak. Tiekan Tapınağı açıldığına göre Jialan Muhafızları her an burada olabilir!"
+    },
+    {
+      "id": 81,
+      "content": "Jia ailesinin koruyucuları, Jialan Muhafızları."
+    },
+    {
+      "id": 82,
+      "content": "Sadakatleri tasmalarını tutan ele göre değişen Heishou'ların aksine, Jialan Muhafızları Aile Hiyerarkına ve Daguanyuan'a mutlak sadakat yemini etmiştir."
+    },
+    {
+      "id": 83,
+      "content": "Şöhretlerinin doğası gereği, dövüş güçleriyle tanınan pek çok kişi Jialan Muhafızlarına katılmaya tenezzül etmiştir..."
+    },
+    {
+      "id": 84,
+      "content": "Dolayısıyla Xianren, tüm güçleriyle Tiekan Tapınağı'na ulaştıklarında Jia Baoyu'nun işini çabucak bitirecekleri inancında görünüyordu."
+    },
+    {
+      "id": 85,
+      "model": "어르신그림자",
+      "teller": "Küp İçindeki İhtiyar",
+      "content": "Dışarıda nasıl çocukça oyunlar hazırlamış olursan ol, Hongyuan—"
+    },
+    {
+      "id": 86,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "???",
+      "content": "... Bu klostrofobik odada geçen yıllar belli ki beyinlerinizi çürütmüş."
+    },
+    {
+      "id": 87,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "???",
+      "content": "Ishmael öldü; makamı dolduracak bir sonraki Aile Hiyerarkı olmadan yükseliş hükümsüz kalır ve canavarların molası sona erer."
+    },
+    {
+      "id": 88,
+      "model": "어르신그림자",
+      "teller": "Keşiş Cüppeli İhtiyar",
+      "content": "…!"
+    },
+    {
+      "id": 89,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "???",
+      "content": "Her bir hanenin ve hizmet edecekleri bir Aile Hiyerarkı olmadan başıboş dolanan canavarların tasmalarını elimde tutuyorum."
+    },
+    {
+      "id": 90,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "???",
+      "content": "... On iki canavarın hepsi benim."
+    },
+    {
+      "id": 91,
+      "model": "어르신그림자",
+      "teller": "Küp İçindeki İhtiyar",
+      "content": "Bu... bu olamaz... Baoyu, nasıl?! Hepsini sen mi kontrol ediyorsun?!"
+    },
+    {
+      "id": 92,
+      "model": "어르신그림자",
+      "teller": "Makine İçindeki İhtiyar",
+      "content": "H-hayır...! Bu nasıl mümkün olabilir?! Ey saygıdeğer Heishou-Xianren... neden... neden Jia Baoyu...?"
+    },
+    {
+      "id": 93,
+      "content": "Efendim, \"Heishou-Xianren\" derken..."
+    },
+    {
+      "id": 94,
+      "teller": "Vakanüvis",
+      "title": "Daguanyuan",
+      "content": "... Üstatlarının bir başka adı mıdır acaba?"
+    },
+    {
+      "id": 95,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "Hongyuan'ın Efendisi",
+      "content": "Hayır. Üstatlar kudretli olabilir, lakin hala sürünün hayvanlarıdırlar."
+    },
+    {
+      "id": 96,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "Hongyuan'ın Efendisi",
+      "content": "Hongyuan'ın tüm kudretini kuşanabilmek için on iki Heishou-Xianren'in onayına ihtiyacım vardı."
+    },
+    {
+      "id": 97,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "Hongyuan'ın Efendisi",
+      "content": "Her bir Kolun gerçek gücünü de ödünç almayı her şeyden çok isterdim, ne yazık ki... bu topraklara yabancı güçlerle savaşma gereği doğmadıkça bu tür kuvvetlerin konuşlandırılamayacağı konusunda kararlıydılar."
+    },
+    {
+      "id": 98,
+      "teller": "Vakanüvis",
+      "title": "Daguanyuan",
+      "content": "……."
+    },
+    {
+      "id": 99,
+      "model": "파우스트",
+      "title": "Heishou Sürüsü - Mao Kolu Üstadı",
+      "content": "Şu ana dek duyduğun her şey gizli bilgidir. Bunları kaydetmeyeceksin."
+    },
+    {
+      "id": 100,
+      "content": "... Mao Üstadı böyle konuştu ve Heishou-Xianren ile varlığından o güne dek bihaber olduğumuz kimselerle yapılan müzakerelere dair tek bir kayıt dahi bırakmaması gerektiğini bu vakanüvisin zihnine kazıdı."
+    },
+    {
+      "id": 101,
+      "content": "Mao Üstadı, bu vakanüvisin tüm konuşmasını harfi harfine yazıya döktüğünü fark edince elini kılıcının kabzasına yaklaştırdı; şüphesiz başının gövdesinden vakitsizce ayrılmasını tasarlıyordu, ta ki Hongyuan'ın yeni efendisi gülüp şöyle diyene dek:"
+    },
+    {
+      "id": 102,
+      "content": "\"Yeni Hongyuan'da kayıtlara karşı hiçbir kural yoktur—dilediğince kaydet!\" dedi ve bu kaydın tutulmasına izin verdi."
+    },
+    {
+      "id": 103,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "On İki Canavarın Efendisi",
+      "content": "Kulak verin bana, on iki canavar."
+    },
+    {
+      "id": 104,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "On İki Canavarın Efendisi",
+      "content": "Hongyuan'ın refahına karşı çalışan bu asalakları Avīci'nin lağımlarına fırlatın."
+    },
+    {
+      "id": 105,
+      "content": "Tek bir anlık soluklanma fırsatı dahi tanınmadı onlara, varoluşları artık ebediyen lanetlenmişti."
+    },
+    {
+      "id": 106,
+      "content": "Nefretle lekelenmiş ve ızdıraba bulanmış çığlıklar Tiekan Tapınağı'nın duvarları arasında sonsuzca yankılanır."
+    },
+    {
+      "id": 107,
+      "content": "Jia Baoyu gözündeki cehennemi sakince seyreder."
+    },
+    {
+      "id": 108,
+      "content": "Dışarı çıkıldığında, bu vakanüvis onun gözünde boşluktan başka hiçbir şeyin yansımadığını gördü—ne mutluluk, ne öfke, ne keder, ne sevinç... yalnızca duygulardan arınmış bir boşluk."
+    },
+    {
+      "id": 109,
+      "content": "Ancak belki de bir tatmin duygusu vardı, zira eski Hiyerarkı—bir zamanlar saygıdeğer Jia Mu ya da Shi Taijun diye anılanı—ve Xianren'den bazılarını biçmişti..."
+    },
+    {
+      "id": 110,
+      "content": "... çünkü Tiekan Tapınağı'ndan ayrılırken adımları hafifti."
+    },
+    {
+      "id": 111,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "On İki Canavarın Efendisi",
+      "content": "Derler ki, göksel kaideleri gözlemlemek için insanın onlara doğru yükselmesi gerekirmiş."
+    },
+    {
+      "id": 112,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "On İki Canavarın Efendisi",
+      "content": "Oysa ben Tiekan Tapınağı'nın dipsiz çukurundan bile onu, o yüce gökyüzünü apaçık görüyorum hala."
+    },
+    {
+      "id": 113,
+      "content": "Hiçbir ruh Jia Baoyu'nun göğe yükselişinin önünde durmaya cüret edemez."
+    },
+    {
+      "id": 114,
+      "content": "Ne Jialan Muhafızları, ne de dört ailenin askerleri."
+    },
+    {
+      "id": 115,
+      "model": "파우스트",
+      "title": "Heishou Sürüsü - Mao Kolu Üstadı",
+      "content": "Yüce olabilir, lakin bu gökyüzü yalnızca bir suretten ibarettir efendim."
+    },
+    {
+      "id": 116,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "On İki Canavarın Efendisi",
+      "content": "Yalan hakikate dönüştüğünde, hakikat de yalana dönüşür; yokluk varlığa dönüştüğünde, varlık da yokluktur."
+    },
+    {
+      "id": 117,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "On İki Canavarın Efendisi",
+      "content": "Shi Miyin için o gökyüzü gerçekti. Öyleyse, bir gökyüzüydü."
+    },
+    {
+      "id": 118,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "On İki Canavarın Efendisi",
+      "content": "Bana da bir gökyüzü gibi görünüyor—öyleyse, bir gökyüzü olarak kalacaktır."
+    },
+    {
+      "id": 119,
+      "model": "파우스트",
+      "title": "Heishou Sürüsü - Mao Kolu Üstadı",
+      "content": "……."
+    },
+    {
+      "id": 120,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "On İki Canavarın Efendisi",
+      "content": "Zor bir kavram değil; odağını hakikati yalandan ayırt etmekten uzaklaştırıp, bunun yerine dünyaya hangi perspektiften baktığını belirle."
+    },
+    {
+      "id": 121,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "On İki Canavarın Efendisi",
+      "content": "Senin seviyenden konuşmak gerekirse... ah, evet. Benim perspektifimden bakıldığında, Jialan Muhafızları Hongyuan'ın kalkanları değildir."
+    },
+    {
+      "id": 122,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "On İki Canavarın Efendisi",
+      "content": "Durduğum yerden bakınca onlar, Hongyuan'ın yeni efendisine karşı durmaya cüret eden asi pisliklerdir."
+    },
+    {
+      "id": 123,
+      "model": "파우스트",
+      "title": "Heishou Sürüsü - Mao Kolu Üstadı",
+      "content": "... Öyleyse tasfiye çoktan başlamış."
+    },
+    {
+      "id": 124,
+      "content": "<i>Xu saati, Aile Hiyerarkı Değerlendirmesinin başlamasından otuz iki saat sonra.</i>"
+    },
+    {
+      "id": 125,
+      "content": "Jialan Muhafızları Tiekan Tapınağı'nı yönetim kuruluna bağlayan her geçide barikat kurarak son direnişlerini gösterir,"
+    },
+    {
+      "id": 126,
+      "content": "lakin erişimleri Daguanyuan'ın her köşesini fethetmiş olan Heishou'ların pençelerinde, Xu saati bitmeden kökleri kazınır."
+    },
+    {
+      "id": 127,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "Hongyuan'ın Efendisi",
+      "content": "Akabinde Jia Baoyu, salt kudretiyle dört aileyi ve yönetim kurulunu alt etti ve—ah, görünen o ki günceli yakalamışım."
+    },
+    {
+      "id": 128,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "Hongyuan'ın Efendisi",
+      "content": "Yeterince eğlendik. Kendileri kadar cahil bir meseleyi—\"<i>güvensizlik oyu</i>\" muydu neydi?—tartışmak üzere toplanan o ahmakların hepsinin icabına bakılmış olmalı."
+    },
+    {
+      "id": 129,
+      "content": "Bir vakitler Hongyuan'ı en yüksek zirvelerinden yönetmeye alışkın olanlar, onun huzurunda yerden başlarını kaldırmaya cüret edemezdi."
+    },
+    {
+      "id": 130,
+      "content": "Hongyuan'ın yeni efendisi herkesten daha yüksekte oturur, önündeki dalkavuk kalabalığı seyreder."
+    },
+    {
+      "id": 131,
+      "content": "Zamanı bildiren çan çaldığında..."
+    },
+    {
+      "id": 132,
+      "content": "Konuşur, sesi Hongyuan'ın her köşesinde yankılanır."
+    },
+    {
+      "id": 133,
+      "content": "Ses tonu alçaktı, lakin uğultusu derin ve iliklere işleyecek denli ürperticiydi..."
+    },
+    {
+      "id": 134,
+      "content": "... dolayısıyla Hongyuan'da hiç kimse onun nutkundan kaçamadı."
+    },
+    {
+      "id": 135,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "Hongyuan'ın Efendisi",
+      "content": "Sesime kulak verin, Daguanyuan sakinleri."
+    },
+    {
+      "id": 136,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "Hongyuan'ın Efendisi",
+      "content": "Jia'lar nefes alır gibi kolayca yalan söyler, Wang'lar ise içine uzanacak küçük bir odadan dahi yoksundur."
+    },
+    {
+      "id": 137,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "Hongyuan'ın Efendisi",
+      "content": "Büyük bereket yıllarında bile Xue'lerin gözünü altın hırsı bürür, Shi'leri ise on adımda tek bir nakış bile karşılamaz."
+    },
+    {
+      "id": 138,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "Hongyuan'ın Efendisi",
+      "content": "Dört büyük hane çöküşte. Hongyuan'ın yürüdüğü tarih yolunda yalnızca kan lekeleri kalmış."
+    },
+    {
+      "id": 139,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "Hongyuan'ın Efendisi",
+      "content": "Bu sebeple Hongyuan artık Hiyerarklara katlanmayacaktır."
+    },
+    {
+      "id": 140,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "Hongyuan'ın Efendisi",
+      "content": "Yine de efendisinin bir isme ihtiyacı var... yeni bir unvana."
+    },
+    {
+      "id": 141,
+      "model": "홍루",
+      "teller": "Jia Baoyu",
+      "title": "Lord",
+      "content": "Hongyuan Lordu."
+    },
+    {
+      "id": 142,
+      "model": "홍루",
+      "teller": "Hong Lu",
+      "title": "Lord",
+      "content": "Bundan böyle herkes bana Hongyuan Lordu <ruby=Kızıl Çiy>Hong Lu(紅露)</ruby> diye hitap edecek."
+    },
+    {
+      "id": 143,
+      "content": "…"
+    },
+    {
+      "id": 144,
+      "content": "…"
+    },
+    {
+      "id": 145,
+      "content": "."
+    },
+    {
+      "id": 146,
+      "content": "Çoktan oluk oluk kan dökülmüştü, lakin kızıl çiy Hongyuan'ın her şafağını kızıla boyamaya devam ediyordu."
+    },
+    {
+      "id": 147,
+      "content": "Majesteleri, bencil emeller peşinde koşmaya cüret edenlere zerre merhamet göstermedi."
+    },
+    {
+      "id": 148,
+      "content": "Güneş devran ettikçe, ay küçüldükçe, Daguanyuan'ın sancakları birer birer düştü..."
+    },
+    {
+      "id": 149,
+      "content": "... ve gecesi hala aydınlık olsa da, ışıkta tek bir insanın dahi gölgesi düşmez oldu."
+    },
+    {
+      "id": 150,
+      "content": "Bazıları onu zalim ve müstebit diye yerer, zira Majestelerinin ardında o metalik kan kokusu daima eksik olmazdı;"
+    },
+    {
+      "id": 151,
+      "content": "lakin o kan bedeli ödenmeden sabah asla gelemezdi."
+    },
+    {
+      "id": 152,
+      "content": "Majesteleri, huzurunda dürüstçe konuşanları kovmadı ve kendisine samimi öğütler verenlere devlet makamları bahşetti."
+    },
+    {
+      "id": 153,
+      "content": "Sokaklar sakindi, lakin artık ayazın pençesinde değildi..."
+    },
+    {
+      "id": 154,
+      "content": "... ve makine ormanının dar sokakları arasında çocuk kahkahaları yankılanıyordu."
+    },
+    {
+      "id": 155,
+      "content": "Bu yüzden bazıları onu şefkatli ve merhametli bir lord olarak yüceltir, zira ihtişam ve parıltı onun önündeki yolu aydınlatırdı."
+    },
+    {
+      "id": 156,
+      "content": "Hongyuan Lordu, Hong Lu(紅露)."
+    },
+    {
+      "id": 157,
+      "content": "Şehrin çamurlu akıntıları bir gün onun büyük işlerini silip süpürebilse de..."
+    },
+    {
+      "id": 158,
+      "content": "... kısacık varoluşu boyunca Hongyuan'ı kutsayan şey tıpkı bir düş gibiydi."
+    },
+    {
+      "id": 159,
+      "content": "Bu nedenle bu vakanüvis, Majestelerinin emri gereği o güne dek Zheng Cheng Lu olarak anılan bu başlığın adını düzeltecek..."
+    },
+    {
+      "id": 160,
+      "content": "... ve ona <ruby=Kızıl Çiy Damlalarının Düşü>Hong Lu Meng(紅露夢)</ruby> adını verecektir."
+    },
+    {
+      "id": 161
+    },
+    {
+      "id": 162
+    },
+    {
+      "id": 163
+    },
+    {
+      "id": 164,
+      "teller": "???",
+      "title": "???",
+      "content": "Majesteleri, artık tahta geçtiğinize göre sağlığınıza öncelik vermenizin tam vaktidir."
+    },
+    {
+      "id": 165,
+      "model": "홍루",
+      "teller": "Hong Lu",
+      "title": "Lord",
+      "content": "Boş düşlerin peşine düşüyorsun. Üstlendiğim bu sorumlulukla kendime ayıracak vaktim yok."
+    },
+    {
+      "id": 166,
+      "model": "홍루",
+      "teller": "Hong Lu",
+      "title": "Lord",
+      "content": "Şu ana dek öğrendiklerimden layığıyla faydalandım. Daha genişe bakmalı, gözümü yeni öğretilere dikmeliyim."
+    },
+    {
+      "id": 167,
+      "model": "홍루",
+      "teller": "Hong Lu",
+      "title": "Lord",
+      "content": "... Shin, Mang ve Psychoment'ler..."
+    },
+    {
+      "id": 168,
+      "model": "홍루",
+      "teller": "Hong Lu",
+      "title": "Lord",
+      "content": "Bu tekniklerin ustalarını bulup huzuruma getireceksiniz."
+    },
+    {
+      "id": 169,
+      "teller": "???",
+      "title": "???",
+      "content": "Majesteleri, yani..."
+    },
+    {
+      "id": 170,
+      "model": "홍루",
+      "teller": "Hong Lu",
+      "title": "Lord",
+      "content": "Bir Wing Savaşına hazırlanın."
+    }
+  ]
+}

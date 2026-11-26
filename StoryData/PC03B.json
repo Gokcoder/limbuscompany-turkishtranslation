@@ -1,0 +1,1028 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Faro Muerto, Boş Bina",
+      "content": "On beş kadar kişiyi alabilecek büyüklükte bir salona rastlamadan önce birkaç dar binanın ve dar bina kalıntılarının önünden geçtik."
+    },
+    {
+      "id": 1,
+      "model": "아미야",
+      "content": "Tamam... artık hazırız. Penceredeki perdeleri de çıkardığımıza göre dumanın çıkacak yeri var."
+    },
+    {
+      "id": 2,
+      "model": "로쟈",
+      "content": "Vay canına! Sırılsıklam olmuş yakacak odunlarla tir tir titreyerek uyumaya mahkûm olduğumuzu sanmıştım... Bunun işe yarayacağı hiç aklıma gelmezdi."
+    },
+    {
+      "id": 3,
+      "model": "아미야",
+      "content": "Odunlar kuruyup tutuşana kadar altında küçük bir ateş yakmamız yeterli. Tek kötü yanı şu duman işte..."
+    },
+    {
+      "id": 4,
+      "model": "오티스",
+      "content": "Saha tecrübesi olduğu belli. Tanıdığım bazı... ahmakların aksine."
+    },
+    {
+      "id": 5,
+      "model": "돈키호테",
+      "content": "Burada oturup emeğin yükünü tek başına sırtlamasına izin veremem! Malzemelerini bana bahşet, genç Rodion! Zira sana bir kazan dolusu özel Fixer Çorbası hazırlayacağım!"
+    },
+    {
+      "id": 6,
+      "model": "아미야",
+      "content": "Kurabiye ve jöleyle… çorba mı yapıyorsun…?"
+    },
+    {
+      "id": 7,
+      "model": "싱클레어",
+      "content": "Hayııır! Hayır! Hayır! Geçen sefer pişirdiğin şeyden sonra bir daha mutfağın yakınından bile geçmeyeceksin!"
+    },
+    {
+      "id": 8,
+      "model": "이상",
+      "content": "Belli bir düzeyde ilgi duyduğumu itiraf etmem gerekse de..."
+    },
+    {
+      "id": 9,
+      "model": "이상",
+      "content": "... yoldaşlarımızın çoğunun iç organları senin ellerinden çıkan yemekleri tükettikten sonra şiddetli bir ıstırapla kıvrandığından, bu merasimi daha güvenli bir ortama saklamak belki de daha akıllıca olacaktır..."
+    },
+    {
+      "id": 10,
+      "model": "로쟈",
+      "content": "D-doğru ya~ Hatırlamıyor musun? Böyle bir duruma düşersek yemek işini Meur ya da Outi'ye bırakmaya karar vermiştik, hatırladın mı?"
+    },
+    {
+      "id": 11,
+      "model": "단테",
+      "content": "<Öyle mi yapmıştık?>"
+    },
+    {
+      "id": 12,
+      "model": "그레고르",
+      "content": "Bak, bence yaşanan onca şeyden sonra bu bir nevi yazılı olmayan kurala dönüştü."
+    },
+    {
+      "id": 13,
+      "model": "그레고르",
+      "content": "Hatırlıyor musun? Geçen yıl K Corp.'taki yemek yarışmasında, uzaktan yakından olumlu sayılabilecek yorumlar alabilen tek iki kişi onlardı."
+    },
+    {
+      "id": 14,
+      "model": "싱클레어",
+      "content": "Ooh... Bu, Outis'in yemeklerini bir kez daha tadabileceğimiz anlamına mı geliy—"
+    },
+    {
+      "id": 15,
+      "model": "오티스",
+      "content": "Reddedildi. Burada hâlâ kurabiye ve jöle gibi bol miktarda yüksek kalorili yiyeceğimiz var; bu denli verimsiz bir şey yapmak için hiçbir sebep görmüyorum."
+    },
+    {
+      "id": 16,
+      "model": "아미야",
+      "content": "Şartlar göz önüne alındığında herkesin hâlâ enerjik olduğunu görmek sevindirici. Birdenbire yabancı bir ortamda uyanmak kolay olmasa gerek."
+    },
+    {
+      "id": 17,
+      "model": "단테",
+      "content": "<Eh, hepimiz yabancı yerlere savrulmaya oldukça alışığız.>"
+    },
+    {
+      "id": 18,
+      "model": "단테",
+      "content": "<Sözü açılmışken, meslektaşlarına ulaşabildin mi, Amiya?>"
+    },
+    {
+      "id": 19,
+      "content": "Endişeyle başını iki yana salladı."
+    },
+    {
+      "id": 20,
+      "model": "아미야",
+      "content": "İletişim cihazlarını kaybetmiş olabilirler... ya da belki başka bir belaya bulaşmışlardır..."
+    },
+    {
+      "id": 21,
+      "model": "단테",
+      "content": "<Tehlikede olabilirler mi?>"
+    },
+    {
+      "id": 22,
+      "model": "아미야",
+      "content": "Bilmiyorum ama… iyi olduklarına eminim. Doctor… Dr. Kal’tsit… ikisi de kendi başlarının çaresine bakabilecek kadar yetkinler."
+    },
+    {
+      "id": 23,
+      "model": "이상",
+      "content": "Mm... bu merak içimde uzun zamandır yer etmekteydi; bu yüzden sormama müsaade et."
+    },
+    {
+      "id": 24,
+      "model": "이상",
+      "content": "Şirketler, doğaları gereği, kâr peşinde koşan kuruluşlardır."
+    },
+    {
+      "id": 25,
+      "model": "이상",
+      "content": "Lakin 'şirketinizin' faaliyetleri, bir ilaç firmasından ziyade bir hayır kurumunun işlerini andırmakta. Bu bulanık ayrımı izah edebilecek bir şey var mıdır?"
+    },
+    {
+      "id": 26,
+      "model": "홍루",
+      "content": "Aha! Ben de merak ediyordum."
+    },
+    {
+      "id": 27,
+      "model": "홍루",
+      "content": "Rhodes Island gibi bir ilaç şirketi nasıl oluyor da insanlara yardım ediyor?"
+    },
+    {
+      "id": 28,
+      "content": "Hong Lu'nun söylediklerinde tatsız anıları geri getiren bir şeyler var."
+    },
+    {
+      "id": 29,
+      "content": "Istırabın karşısında dökülen gözyaşlarının ardından görülen o korkunç deneyler; Hong Lu'nun derinliklerinde korkunç bir yara bırakan açgözlülüğün vücut bulmuş hâli."
+    },
+    {
+      "id": 30,
+      "content": "Yolculuğum boyunca gördüğüm ilaç şirketleri, iyileştirme gücüne sahip olmalarına rağmen, bunun sağlayacağı kâra takıntılı olmayı seçen şirketlerdi."
+    },
+    {
+      "id": 31,
+      "model": "아미야",
+      "content": "Terra'da... bir hastalıktan muzdarip çok fazla insan var."
+    },
+    {
+      "id": 32,
+      "model": "아미야",
+      "content": "Bu hastalık vücudu kristalleştiriyor; Enfekte kişinin iç organlarına giderek daha derine yayılıyor ve sonunda ölümüne yol açıyor."
+    },
+    {
+      "id": 33,
+      "model": "아미야",
+      "content": "Adı Oripathy."
+    },
+    {
+      "id": 34,
+      "content": "Amiya bana, üzerinde obsidyen kristalleşmelerine benzeyen beneklerin bulunduğu sağ elinin üstünü gösterdi."
+    },
+    {
+      "id": 35,
+      "content": "Görünüşü bana Arka Sokaklar'daki biyo-tedavileri hatırlattı… ama bunda daha fazlası vardı. Daha huzursuz edici, daha uğursuz bir şey."
+    },
+    {
+      "id": 36,
+      "model": "아미야",
+      "content": "Korkunç, acı verici bir hastalık ama… şimdiye kadar tam iyileşme kaydedilmiş tek bir vaka bile yok."
+    },
+    {
+      "id": 37,
+      "model": "아미야",
+      "content": "Ama… bundan daha da kötü bir sorun var."
+    },
+    {
+      "id": 38,
+      "model": "돈키호테",
+      "content": "Söyle lütfen, çaresiz ve ölümcül bir hastalıktan daha kötü ne olabilir ki?"
+    },
+    {
+      "id": 39,
+      "model": "아미야",
+      "content": "Bölgeden bölgeye değişmekle birlikte… Terra genelinde Enfektelere yönelik ayrımcılık çok yaygın."
+    },
+    {
+      "id": 40,
+      "model": "이상",
+      "content": "Bu hastalıktan muzdarip olanlar haksız muameleye maruz kalmak zorunda kalıyor."
+    },
+    {
+      "id": 41,
+      "content": "Yi Sang, karanlık bir ifadeyle söze başladı."
+    },
+    {
+      "id": 42,
+      "model": "아미야",
+      "content": "Bazıları korkunç, insanlık dışı koşullara sahip yerlerde karantinaya alınıyor… ve katliamlar da yaşandı."
+    },
+    {
+      "id": 43,
+      "model": "오티스",
+      "content": "… Duygusuz görünmek istemem ama bu ‘Oripathy’ çok mu bulaşıcı?"
+    },
+    {
+      "id": 44,
+      "model": "아미야",
+      "content": "Hayır. Kişiler hayatta olduğu sürece temas yoluyla bulaşan hiçbir vaka kaydedilmemiştir."
+    },
+    {
+      "id": 45,
+      "model": "아미야",
+      "content": "Fakat... enfekte kişi öldüğünde, vücudundaki kristal oluşumları çürüyüp toza dönüşüyor ve etrafa saçılıyor... hastalığı yayan şey de bu."
+    },
+    {
+      "id": 46,
+      "model": "오티스",
+      "content": "O hâlde, can kayıplarının beklendiği aktif savaş alanları gibi ortamlar haricinde, günlük yaşamda Enfektelerin yakınında bulunmak neredeyse hiç risk teşkil etmiyor gibi görünüyor."
+    },
+    {
+      "id": 47,
+      "model": "싱클레어",
+      "content": "Şey… o zaman sorun ne ki?"
+    },
+    {
+      "id": 48,
+      "model": "그레고르",
+      "content": "… \"Sorunun\" ne olduğunu umursama noktasını çoktan geçmişler. "
+    },
+    {
+      "id": 49,
+      "model": "그레고르",
+      "content": "İnsanlar bir kere huylanmaya görsün... tüm mantık pencereden uçup gider."
+    },
+    {
+      "id": 50,
+      "model": "단테",
+      "content": "<O zaman Rhodes Island’ın amacı…>"
+    },
+    {
+      "id": 51,
+      "model": "아미야",
+      "content": "Evet, Oripathy için bir tedavi geliştirmek önemli. Ama…"
+    },
+    {
+      "id": 52,
+      "model": "아미야",
+      "content": "… Bence asıl önemli olan, Enfektelerin içinde bulunduğu koşulları daha iyiye doğru değiştirmek."
+    },
+    {
+      "id": 53,
+      "model": "홍루",
+      "content": "Bu pek kolay bir uğraş olmayacak. Yine de... çabanıza daha fazla anlam katan şey de bu."
+    },
+    {
+      "id": 54,
+      "model": "홍루",
+      "content": "... Umarım bu amacına ulaşabilirsin, Amiya. Gerçekten umuyorum."
+    },
+    {
+      "id": 55,
+      "model": "돈키호테",
+      "content": "Hıçkırık, hıçkırık... hakikat uğruna..."
+    },
+    {
+      "id": 56,
+      "model": "그레고르",
+      "content": "... Şehir... bu dünya... ikimiz de sürprizlerle dolu dünyalarda yaşıyoruz, değil mi?"
+    },
+    {
+      "id": 57,
+      "model": "아미야",
+      "content": "Nasıl bir dünyadan geldiniz… Bu ‘Şehir’ nasıl bir yer?"
+    },
+    {
+      "id": 58,
+      "content": "Şehir nasıl bir yer mi… şey…"
+    },
+    {
+      "id": 59,
+      "content": "Fazlasıyla anlamsız kuralın olduğu bir yer…"
+    },
+    {
+      "id": 60,
+      "content": "Tam ‘bu kadarı da fazla değil mi?’ diye düşündüğün anda, daha da beterini gördüğün bir yer…"
+    },
+    {
+      "id": 61,
+      "content": "Ne kadar uğraşsam da Şehir hakkında tek bir olumlu şey bile düşünemedim."
+    },
+    {
+      "id": 62,
+      "content": "Sinner'lar da hemfikir görünüyordu, zira sonrasında gelen sözlerin çoğu oldukça sertti."
+    },
+    {
+      "id": 63,
+      "model": "이스마엘",
+      "content": "İyiliklerin neredeyse hiç cezasız kalmadığı bir yer. Sırtından bıçaklanmayı seviyorsan merhamet göstermenin harika bir tutum olduğu bir yer. Orada hiçbir iyi şey yolunda gitmez."
+    },
+    {
+      "id": 64,
+      "model": "히스클리프",
+      "content": "Bok çukurunun teki."
+    },
+    {
+      "id": 65,
+      "model": "싱클레어",
+      "content": "… Saçmalıklarla dolu, akıl dışı bir yer."
+    },
+    {
+      "id": 66,
+      "model": "뫼르소",
+      "content": "Saçmalık her yerde mevcut olan bir olgudur."
+    },
+    {
+      "id": 67,
+      "model": "뫼르소",
+      "content": "Dolayısıyla, kişinin bundan dolayı kederlenmesini gerektirecek bir konu değildir."
+    },
+    {
+      "id": 68,
+      "model": "로쟈",
+      "content": "Yine de en azından şikâyet edebiliriz ama. Yani, elimizden gelen tek şey bu."
+    },
+    {
+      "id": 69,
+      "model": "뫼르소",
+      "content": "Yakınmak yerine daha fazla deneyimleyip buna uyum sağlamak daha doğru olacaktır."
+    },
+    {
+      "id": 70,
+      "model": "싱클레어",
+      "content": "Geçen sefer de buna benzer bir şey söylemiştin..."
+    },
+    {
+      "id": 71,
+      "model": "뫼르소",
+      "content": " Mm."
+    },
+    {
+      "id": 72,
+      "content": "Tam ortamın havası iyice ekşimeye başlamışken, Don Quixote'un haykırışı bu gergin sessizliği paramparça etti."
+    },
+    {
+      "id": 73,
+      "model": "돈키호테",
+      "content": "Hakikaten, kötülerin ve onların alçakça işlerinin lekelemediği tek bir gün dahi geçmiyor."
+    },
+    {
+      "id": 74,
+      "model": "돈키호테",
+      "content": "Lakin tasalanmayın! Zira kötülüğün baş gösterdiği her yerde, Adaletin Fixer'ları da—!"
+    },
+    {
+      "id": 75,
+      "content": "Don Quixote yerinden fırladı ve coşkuyla yumruğunu salladı…"
+    },
+    {
+      "id": 76,
+      "content": "… bunun hemen ardından ağır bir çatırtı ve aşağı yuvarlanan küçük taşların sesi duyuldu…"
+    },
+    {
+      "id": 77,
+      "model": "아미야",
+      "content": "Don Quixote, dikkat et!"
+    },
+    {
+      "id": 78,
+      "model": "돈키호테",
+      "content": "V-vayy!"
+    },
+    {
+      "id": 79,
+      "model": "메이어스",
+      "teller": "???",
+      "title": "???",
+      "content": "…?"
+    },
+    {
+      "id": 80,
+      "content": "Ve Don Quixote'un kazara yıktığı duvarın arkasından, yabancı bir köylü yüzü belirdi ve ona dik dik baktı. Görünüşe göre bir yandan kitap okuyor, bir yandan da konserve kutusundan bir şeyler yiyordu."
+    },
+    {
+      "id": 81,
+      "model": "돈키호테",
+      "content": "……."
+    },
+    {
+      "id": 82,
+      "model": "메이어스",
+      "teller": "???",
+      "title": "???",
+      "content": "……."
+    },
+    {
+      "id": 83,
+      "model": "돈키호테",
+      "content": "N-nasılsınız acaba?"
+    },
+    {
+      "id": 84,
+      "model": "로쟈",
+      "content": "Ne hâli ya! Önce özür dilemen lazım!"
+    },
+    {
+      "id": 85,
+      "model": "히스클리프",
+      "content": "Off… bizim kız bugün biraz fazla hareketliydi sanki."
+    },
+    {
+      "id": 86,
+      "model": "돈키호테",
+      "content": "Nngh! Ö-özür dilerim, zira duvarın bu kadar kolay yıkılacağını hiç beklememiştim—"
+    },
+    {
+      "id": 87,
+      "model": "돈키호테",
+      "content": "İyi misin? Bir yaran falan var mı…?"
+    },
+    {
+      "id": 88,
+      "model": "메이어스",
+      "teller": "???",
+      "title": "???",
+      "content": "……."
+    },
+    {
+      "id": 89,
+      "model": "메이어스",
+      "teller": "???",
+      "title": "???",
+      "content": "Ne yapmak için?"
+    },
+    {
+      "id": 90,
+      "model": "돈키호테",
+      "content": "N-ne yapmak için mi? Söyle lütfen, ne?"
+    },
+    {
+      "id": 91,
+      "model": "메이어스",
+      "teller": "???",
+      "title": "???",
+      "content": "Özür dilemeyi boş ver. Sadece devamında ne olduğunu bilmek istiyorum. Adaletin Fixer'ları baş gösterdi de... ne yapmak için?"
+    },
+    {
+      "id": 92,
+      "model": "돈키호테",
+      "content": "Ooh..."
+    },
+    {
+      "id": 93,
+      "model": "돈키호테",
+      "content": "Oooooo!!! Yoksa! Yoksa Fixer hikâyelerini dinlemek için mi bana geldin!?"
+    },
+    {
+      "id": 94,
+      "model": "아미야",
+      "content": "B-bize geldiğinden pek emin değilim, sonuçta duvarı yumruklayıp yıkan Don Quixote Hanım'dı...?"
+    },
+    {
+      "id": 95,
+      "model": "돈키호테",
+      "content": "... Öhöm."
+    },
+    {
+      "id": 96,
+      "model": "메이어스",
+      "teller": "???",
+      "title": "???",
+      "content": "Oh, saat çok mu geç oldu? Eğer uyumak istiyorsanız sabaha kadar beklemem sorun değil—"
+    },
+    {
+      "id": 97,
+      "model": "돈키호테",
+      "content": "ASLA! Hiç de geç değil! Bilakis, hikâyeler için henüz pek erken bir saat! Buyur, şöyle yanıma otur lütfen!"
+    },
+    {
+      "id": 98,
+      "model": "오티스",
+      "content": "Seni zapt edilemez ahmak… sakin ol! Onun kim olduğunu bile bilmiyoruz."
+    },
+    {
+      "id": 99,
+      "model": "오티스",
+      "content": "Ve o Fixer hikâyelerini uykumuzu bölmemek için şu köşede anlatmayı da unutma sakın."
+    },
+    {
+      "id": 100,
+      "model": "돈키호테",
+      "content": "Kabulü imkânsız bir ricada bulunuyorsun… bu hikâyeler tam merkezden, büyük bir coşkuyla tüm dünyaya ilan edilmeyi hak ediyor…"
+    },
+    {
+      "id": 101,
+      "model": "메이어스",
+      "teller": "???",
+      "title": "???",
+      "content": "Evet, bu tür hikâyeleri dinlemenin en iyi yolu budur. Ama sanırım önce birbirimize kendimizi tanıtmalıyız."
+    },
+    {
+      "id": 102,
+      "model": "메이어스",
+      "content": "Adım Mayors. Ben… hm… nasıl desem…"
+    },
+    {
+      "id": 103,
+      "model": "메이어스",
+      "content": "Ah! Gün içinde köy muhtarıyla tanıştınız mı? O benim dedem olur."
+    },
+    {
+      "id": 104,
+      "model": "그레고르",
+      "content": "Oh, şu iyi kalpli adam mı? Demek bir torunu varmış."
+    },
+    {
+      "id": 105,
+      "model": "이상",
+      "content": "Fakat… gün ışığında sizi bir kez bile görmedim, Mayors Hanım."
+    },
+    {
+      "id": 106,
+      "model": "로쟈",
+      "content": "Aman da aman, haklısın. Köyde hiç genç kan kalmadığını sanıyordum~"
+    },
+    {
+      "id": 107,
+      "content": "Rodya'nın dediği gibi, Mayors'ı dışarıda görmemiş olsak da, köyde gönül rahatlığıyla ‘genç’ diyebileceğimiz başka kimse yoktu."
+    },
+    {
+      "id": 108,
+      "model": "메이어스",
+      "content": "Bana mı söylüyorsun. Dedem yok yere endişelenip bana içeride kalmamı söyledi."
+    },
+    {
+      "id": 109,
+      "model": "메이어스",
+      "content": "Dışarıdan gelenlerin oluşturduğu tehlikelerden falan bahsedip durdu."
+    },
+    {
+      "id": 110,
+      "model": "파우스트",
+      "content": "Görünüşe göre ‘kurtarıcılarına’ tam anlamıyla güven duymuyorlar."
+    },
+    {
+      "id": 111,
+      "model": "오티스",
+      "content": "Canını emanet ettiğin kişilerle bile paylaşamayacağın şeyler vardır. Gerçi… nedenini bilmek isterdim."
+    },
+    {
+      "id": 112,
+      "model": "로쟈",
+      "content": "Vay vay. Yani bu köyde kapalı kapılar ardında tutulan bir sürü başka genç daha mı var?"
+    },
+    {
+      "id": 113,
+      "model": "메이어스",
+      "content": "... Hayır. Köyde benim yaşımda hiç kimse yok, tek bir kişi bile."
+    },
+    {
+      "id": 114,
+      "model": "싱클레어",
+      "content": "Eğer durum buysa... sanırım neden bu kadar aşırı korumacı davrandığını anlayabiliyorum."
+    },
+    {
+      "id": 115,
+      "model": "로쟈",
+      "content": "Her neyse, sıra bizde! Biz—"
+    },
+    {
+      "id": 116,
+      "model": "메이어스",
+      "content": "Ah, gerek yok. Bir fikir edinecek kadarını duydum zaten."
+    },
+    {
+      "id": 117,
+      "model": "히스클리프",
+      "content": "Duydun… mu…?"
+    },
+    {
+      "id": 118,
+      "model": "돈키호테",
+      "content": "Hoh? Söyle bakalım, bizi nasıl duydun? Odamızda pek gizli bir dinleme cihazı mı mevcut yoksa?!"
+    },
+    {
+      "id": 119,
+      "content": "Mayors duvarın bir kenarına (en azından hâlâ ayakta duran kısmına) hafifçe vurdu ve alaycı bir şekilde gülümsedi."
+    },
+    {
+      "id": 120,
+      "model": "메이어스",
+      "content": "Ses yalıtımı berbat. Şey… Don Quixote, değil mi? Don Quixote'un gün boyunca adeta şarkı söyler gibi anlattığı her şeyi duyabiliyordum."
+    },
+    {
+      "id": 121,
+      "model": "돈키호테",
+      "content": "Eheh, heh heh... h-hakikaten, anlıyorum!"
+    },
+    {
+      "id": 122,
+      "model": "그레고르",
+      "content": "Bir kereliğine de olsa biraz utanma duygun olsa keşke..."
+    },
+    {
+      "id": 123,
+      "model": "메이어스",
+      "content": "Eh, sanırım tanışma faslı için bu kadarı yeterli, o hâlde…"
+    },
+    {
+      "id": 124,
+      "model": "메이어스",
+      "content": "Bana Şehrin kötülüklerine adalet getiren Fixer'ların hikâyesini anlatmaya ne dersin?"
+    },
+    {
+      "id": 125,
+      "model": "돈키호테",
+      "content": "Heh heh heh... Şüphesiz! O zaman… aha, bu iş görecektir! Sana o efsanevi Fixer'ın, bizzat o yüce şahsiyetin, Red Mist'in—"
+    },
+    {
+      "id": 126,
+      "model": "히스클리프",
+      "content": "Tch… Anlaşılan deliksiz bir uyku umudumuz da suya düştü."
+    },
+    {
+      "id": 127,
+      "model": "싱클레어",
+      "content": "Ama… şey, etraf ne kadar gürültülü olursa olsun kafanı yastığa koyduğun anda bir dakika içinde sızıp kalmıyor musun sen genellikle?"
+    },
+    {
+      "id": 128,
+      "model": "히스클리프",
+      "content": "Ne...? Beni kış uykusuna yatan bir ayı falan mı sanıyorsun? Bak, her yerde gürültü varken ben bile uyumakta zorlanı—"
+    },
+    {
+      "id": 129,
+      "model": "히스클리프",
+      "content": "Hırrr…"
+    },
+    {
+      "id": 130,
+      "model": "이스마엘",
+      "content": "Off… \"kış uykusundaki ayı\" bence gayet yerinde bir tanım."
+    },
+    {
+      "id": 131,
+      "model": "싱클레어",
+      "content": "Onca söylenip sızlanmasına rağmen… hepimizden önce uyuyakaldı."
+    },
+    {
+      "id": 132,
+      "content": "Başını yere koyduğu anda horlamaya başlayan Heathcliff'in yanı sıra, diğer bazı Sinner'lar da çoktan derin bir uykuya dalmıştı."
+    },
+    {
+      "id": 133,
+      "content": "Meursault her zamanki gibi rutinine sarsılmaz bir bağlılık göstererek uykuya geçerken, Faust günün mesaisinin bittiği kesinleşir kesinleşmez mevcut az sayıdaki bez örtüden birine el koymuştu."
+    },
+    {
+      "id": 134,
+      "content": "Dün geceyi tamamen bu yabancı diyarda beni arayarak geçiren Sinner'lar da yavaş yavaş uykuya dalmaya başladı."
+    },
+    {
+      "id": 135,
+      "model": "돈키호테",
+      "content": "Bu sırada! Zwei Association'ın birinci Bölümünün Fixer'ı—"
+    },
+    {
+      "id": 136,
+      "content": "... Gece hayli ilerlemiş olmasına rağmen, Don Quixote en ufak bir yorgunluk belirtisi bile göstermeden macera hikâyelerini coşkuyla paylaşmaya devam ediyordu."
+    },
+    {
+      "id": 137,
+      "content": "Bunu gün doğumuna kadar sürdürmeye kararlı değil, değil mi?"
+    },
+    {
+      "id": 138,
+      "model": "메이어스",
+      "content": "Ooh..."
+    },
+    {
+      "id": 139,
+      "content": "Sanırım sorun yok, Mayors eğleniyor gibi görünüyor…"
+    },
+    {
+      "id": 140,
+      "content": "İkiliyi hafif bir endişeyle izlemeye devam ederken, henüz uyumamış olan Amiya yanıma yaklaştı."
+    },
+    {
+      "id": 141,
+      "model": "아미야",
+      "content": "Don Quixote Hanım'ın bahsettiği bu ‘Şehir’… adaletin Fixer'ları ve heyecan verici macera hikâyeleriyle dolu gibi görünüyor."
+    },
+    {
+      "id": 142,
+      "model": "아미야",
+      "content": "Bunların hepsini gerçekten bizzat yaşadınız mı?"
+    },
+    {
+      "id": 143,
+      "model": "이스마엘",
+      "content": "Hayır, tabii ki hayır. Don Quixote'un hikâyeleri genellikle diğer ünlü kişilerin başından geçenlerdir."
+    },
+    {
+      "id": 144,
+      "model": "아미야",
+      "content": "Ama öyle bir coşkuyla anlatıyor ki neredeyse kendisi de oradaymış gibi geliyor kulağa..."
+    },
+    {
+      "id": 145,
+      "model": "이스마엘",
+      "content": "… Şey, sanırım… işin aslına bakacak olursan, bazıları Don Quixote'un kendi kişisel deneyimlerinin yeniden anlatımı olabilir."
+    },
+    {
+      "id": 146,
+      "content": "Ishmael, La Manchaland'da izlemek zorunda bırakıldığımız oyunları hatırlayarak tereddütle yanıtladı."
+    },
+    {
+      "id": 147,
+      "model": "그레고르",
+      "content": "Yani..."
+    },
+    {
+      "id": 148,
+      "model": "그레고르",
+      "content": "Bence tüm bu hikâyeler, sadece kısmen doğru olsalar bile, oranın ne kadar saçma bir yer olabileceğini gösteriyor."
+    },
+    {
+      "id": 149,
+      "model": "그레고르",
+      "content": "Gerçekten adil bir dünyada yaşasaydık en başta “adaletin Fixer'larına” ihtiyacımız olmazdı, değil mi? Yaşanacak gerçekten iyi bir yer, birilerinin zorlamasına gerek kalmadan sessiz ve huzurlu olurdu."
+    },
+    {
+      "id": 150,
+      "model": "아미야",
+      "content": "Ha ha, bu doğru."
+    },
+    {
+      "id": 151,
+      "model": "아미야",
+      "content": "Umarım… gelecekte bir gün Rhodes Island da normal bir ilaç şirketi olabilir."
+    },
+    {
+      "id": 152,
+      "model": "메이어스",
+      "content": "……."
+    },
+    {
+      "id": 153,
+      "model": "그레고르",
+      "content": "Hm?"
+    },
+    {
+      "id": 154,
+      "model": "단테",
+      "content": "<Bir sorun mu var?>"
+    },
+    {
+      "id": 155,
+      "model": "그레고르",
+      "content": "Hayır, ben… sadece Mayors Hanım'la göz göze geldiğimizi sandım."
+    },
+    {
+      "id": 156,
+      "content": "Konuşmamıza kulak misafiri mi oldu acaba?"
+    },
+    {
+      "id": 157,
+      "content": "Ben de onun olduğu yöne baktım ama gördüğüm tek şey, Don Quixote'un hikâyelerine heyecanla tepki veren Mayors'tı."
+    },
+    {
+      "id": 158,
+      "model": "메이어스",
+      "content": "Vay canına... Sonra ne oldu?"
+    },
+    {
+      "id": 159,
+      "model": "돈키호테",
+      "content": "Böylece Leydi Outis, yolumuzun üzerinde duran askerlerin karşısında cesurca haykırdı!"
+    },
+    {
+      "id": 160,
+      "model": "돈키호테",
+      "content": "“Liyakatsiz bir efendinin hizmetkârları, yolumuza çıkmaya cüret mi ediyorsunuz?! Ben, Outis, sizlere edep nasıl öğrenilir—”"
+    },
+    {
+      "id": 161,
+      "content": "Don Quixote artık Limbus Company'nin Hongyuan'daki maceralarını anlatıyordu ve…"
+    },
+    {
+      "id": 162,
+      "content": "Don Quixote'un hikâyeyi istemeden değiştirmesine daha fazla katlanamayan Outis, ayağa fırlayıp bağırdı."
+    },
+    {
+      "id": 163,
+      "model": "오티스",
+      "content": "Lanet olsun, ona nasıl saçmalıklar anlatıyorsun sen…? Ben asla öyle bir şey söylemedim!"
+    },
+    {
+      "id": 164,
+      "model": "돈키호테",
+      "content": "Öhöm... hakikaten, bu anlatımın belirli kısımları biraz abartılmış olabilir..."
+    },
+    {
+      "id": 165,
+      "model": "메이어스",
+      "content": "Ahaha, macera hikâyeleri böyledir işte. Bir hikâye fazla gerçekçi ve olduğu gibi anlatıldığında biraz kuru kalmaya mahkûmdur, değil mi?"
+    },
+    {
+      "id": 166,
+      "model": "메이어스",
+      "content": "Biliyor musunuz, The Profound Silence bu köyü kasıp kavurduktan sonra geriye hiçbir şey… düzgün bir kayda ya da kitaba benzeyen tek bir şey bile kalmadı."
+    },
+    {
+      "id": 167,
+      "model": "메이어스",
+      "content": "Bu yüzden bu tür hikâyelere karşı hep bir açlık duymuşumdur."
+    },
+    {
+      "id": 168,
+      "model": "아미야",
+      "content": "Ama Iberia, sıkı göçmenlik kontrollerinin aksine, İberyalıların göç etmesini engellemiyor."
+    },
+    {
+      "id": 169,
+      "model": "아미야",
+      "content": "Buradan ayrılmayı hiç… düşündün mü…?"
+    },
+    {
+      "id": 170,
+      "model": "메이어스",
+      "content": "Sınırı geçmek yine de zor… Özellikle de Inquisition tarafından yönetilen büyük şehirlerden geçmemiz gerekeceği için."
+    },
+    {
+      "id": 171,
+      "model": "오티스",
+      "content": "Bu ‘Inquisition’dan pek hoşlanmıyor gibisin. Neden?"
+    },
+    {
+      "id": 172,
+      "model": "메이어스",
+      "content": "Çünkü bu köy… Inquisition'ın yönetimi altında yaşamaktan bıkıp kaçan insanlar tarafından kuruldu."
+    },
+    {
+      "id": 173,
+      "model": "싱클레어",
+      "content": "Affedersiniz ama nasıl bir örgüt bu... Inquisition?"
+    },
+    {
+      "id": 174,
+      "content": "Sinclair, \"Inquisition\" kelimesini ve insanların ondan kaçtığını duyunca yüzü buz keserek sordu."
+    },
+    {
+      "id": 175,
+      "content": "Evet, Calw'da gördüğümüz Nagel und Hammer, öyle kolayca unutulacak türden anılar değil..."
+    },
+    {
+      "id": 176,
+      "model": "아미야",
+      "content": "Dr. Kal’tsit’e göre, Iberia kaosa sürüklendiğinde oluşan güç boşluğunu dolduran yapı Inquisition'mış."
+    },
+    {
+      "id": 177,
+      "model": "아미야",
+      "content": "Engizitörlerinin, Iberia şehirlerini kanunsuzluktan koruyan meç ve fener taşıyan koruyucular olduğunu söylemişti."
+    },
+    {
+      "id": 178,
+      "model": "싱클레어",
+      "content": "Şey… tek başına bu kulağa iyi insanlarmış gibi geliyor ama."
+    },
+    {
+      "id": 179,
+      "model": "메이어스",
+      "content": "Evet, öyleler. Ama..."
+    },
+    {
+      "id": 180,
+      "model": "메이어스",
+      "content": "Bir de Church of the Deep var."
+    },
+    {
+      "id": 181,
+      "model": "메이어스",
+      "content": "Inquisition, Seaborn'lara tapan Kilise ile ilgili olayları çözmek için her türlü yola başvurur."
+    },
+    {
+      "id": 182,
+      "model": "돈키호테",
+      "content": "Tüh! O canavarlara tapan bir örgüt mü!?"
+    },
+    {
+      "id": 183,
+      "model": "오티스",
+      "content": "Görünüşe göre tarikatvari fanatizm nereye gidersek gidelim bir veba gibi peşimizde."
+    },
+    {
+      "id": 184,
+      "model": "싱클레어",
+      "content": "Her türlü yanlış inanca ve itikada sahip insanların bu kadar... yaygın olduğunu hissediyorum."
+    },
+    {
+      "id": 185,
+      "model": "메이어스",
+      "content": "Bakın, Iberia'yı bu hâle getirenler Seaborn'lar. Bu yüzden onların mantığına göre, onlarla uzaktan yakından bağlantısı varmış gibi görünen herkesi tutuklamakta bir sakınca görmüyorlar."
+    },
+    {
+      "id": 186,
+      "model": "아미야",
+      "content": "Iberia'nın bu hâlde olmasının sebebinin… Seaborn'lar olduğunu mu söylüyorsun?"
+    },
+    {
+      "id": 187,
+      "model": "그레고르",
+      "content": "Şu deminki şeyler mi…? Sanırım başa çıkması biraz zahmetliydi ama… o kadar da güçlü görünmüyorlardı."
+    },
+    {
+      "id": 188,
+      "model": "메이어스",
+      "content": "… Her neyse, bu sadece dedemden duyduğum bir şey ama… Inquisition, Church of the Deep'e karşı yürüttüğü seferde pek çok masum insanı da infaz etmiş."
+    },
+    {
+      "id": 189,
+      "model": "돈키호테",
+      "content": "Adaletin safında olduklarını iddia edenler için, böylesine alçaklıklar işlemeye pek hevesli görünüyorlar…!"
+    },
+    {
+      "id": 190,
+      "model": "오티스",
+      "content": "Bana makul bir politika kararı gibi görünüyor."
+    },
+    {
+      "id": 191,
+      "model": "오티스",
+      "content": "Ama… sivillerin günlük yaşamları için açık bir tehlike oluşturuyor olmalı."
+    },
+    {
+      "id": 192,
+      "model": "메이어스",
+      "content": "Evet. Duyduğuma göre sağ kalan tek kişi benmişim. Ailemdeki herkes ölmüş."
+    },
+    {
+      "id": 193,
+      "model": "싱클레어",
+      "content": "Ne kadar uzun bir acı dönemine katlanmak zorunda kalmışsındır..."
+    },
+    {
+      "id": 194,
+      "model": "싱클레어",
+      "content": "... böylesine bir şeyi bu kadar soğukkanlılıkla söyleyebilmek için."
+    },
+    {
+      "id": 195,
+      "model": "메이어스",
+      "content": "……."
+    },
+    {
+      "id": 196,
+      "model": "메이어스",
+      "content": "Iberia için onlar… bu toprakları eski görkemli günlerine döndürecek kahramanlar. Ama dedem için, hayatını zorlaştıran zalimlerden başka bir şey değillerdi."
+    },
+    {
+      "id": 197,
+      "model": "메이어스",
+      "content": "Bu yüzden hepimiz buraya geldik. Inquisition'ın bakışlarından kaçarak."
+    },
+    {
+      "id": 198,
+      "model": "돈키호테",
+      "content": "… Y-yine de, neden böylesine… epey… şey bir yere yerleşmeye karar verdiniz ki…"
+    },
+    {
+      "id": 199,
+      "model": "메이어스",
+      "content": "Harabe mi?"
+    },
+    {
+      "id": 200,
+      "model": "돈키호테",
+      "content": "Hakikaten…"
+    },
+    {
+      "id": 201,
+      "model": "메이어스",
+      "content": "Evet, biliyorum. Ama alışınca o kadar da kötü değil. Hem sizin sayenizde yeni bir yol da bulmayı başardık."
+    },
+    {
+      "id": 202,
+      "model": "단테",
+      "content": "<Yeni bir yol mu…?>"
+    },
+    {
+      "id": 203,
+      "model": "메이어스",
+      "content": "... Neyse, saat geç oluyor. Yarın da gemiyi tamir edecek misiniz?"
+    },
+    {
+      "id": 204,
+      "model": "단테",
+      "content": "<Buranın gerçekten hiç ses yalıtımı yokmuş, ha…>"
+    },
+    {
+      "id": 205,
+      "model": "메이어스",
+      "content": "Güzel sohbetti, millet. Umarım yarın da bunu yapma şansımız olur!"
+    },
+    {
+      "id": 206,
+      "content": "Mayors'ı kendi odasına uğurladıktan sonra, diğer Sinner'larla—en azından hâlâ ayakta olanlarla—birlikte, sert taş zeminin üzerine sırtımızla zemin arasında sadece ince bir bez parçası olacak şekilde uzandık."
+    },
+    {
+      "id": 207,
+      "content": "Ne Şehir ne de Outskirts olan gizemli bir dünya…"
+    },
+    {
+      "id": 208,
+      "content": "Ama görünüşe göre insanlarının sürdüğü hayatlar, başka herhangi bir yerdeki kadar zordu."
+    }
+  ]
+}

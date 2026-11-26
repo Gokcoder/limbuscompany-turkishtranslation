@@ -1,0 +1,615 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "content": "Otobüsten indikten sonra..."
+    },
+    {
+      "id": 1,
+      "place": "8. Bölge Arka Sokakları, Giriş",
+      "model": "그레고르",
+      "content": "Off yaaa... Otobüsden burada inmek zorunda kaldığımıza inanamıyorum."
+    },
+    {
+      "id": 2,
+      "model": "이스마엘",
+      "content": "Bu saçmalık için H Corp.'a resmi bir şikâyette bulunmalıyız. Doğrudan Yuva'ya çıkan otoyolun girişinde böyle baştan savma bir inşaat işi yaparken ne düşünüyorlardı ki?"
+    },
+    {
+      "id": 3,
+      "model": "이상",
+      "content": "Böylesi inşaat projelerinin pek çok sebebi olabilir, ancak... alana yaklaşmamızdan evvel bir erken uyarı levhası konulması yerinde bir ekle— ıh."
+    },
+    {
+      "id": 4,
+      "model": "돈키호테",
+      "content": "Genç Charon'un o pek yiğitçe drifti olmasaydı... aah, korkunç ihtimalleri hayal ederken bile ürperiyorum! Bir macera için ne kadar da feci bir son olurdu..."
+    },
+    {
+      "id": 5,
+      "content": "Sinners'ın hepsinin söyleyecek bir çift sözü olmasına şaşmamalı."
+    },
+    {
+      "id": 6,
+      "content": "Girişe doğru sürerken, yolun ortasında önümüzü kesen, gelişigüzel birleştirilmiş çelik levhalardan oluşan bir yığınla beklenmedik şekilde karşılaştık; Charon otobüsü hızla döndürünce herkes bez bebekler gibi sağa sola savruldu."
+    },
+    {
+      "id": 7,
+      "model": "로쟈",
+      "content": "İyi ki otoyoldan Şehir'e çıkan başka bir yol varmış, değil mi~? Bahse girerim Charon, son kavşağa kadar geri viteste gitmeye çalışırdı."
+    },
+    {
+      "id": 8,
+      "model": "로쟈",
+      "content": "Ama... görünüşe göre Yuva'ya ulaşmak için tüm bu dolambaçlı ara sokaklardan geçmemiz gerekecek."
+    },
+    {
+      "id": 9,
+      "model": "단테",
+      "content": "<Burası çok karanlık...>"
+    },
+    {
+      "id": 10,
+      "content": "Otobüsten indiğimizde bizi yalnızca cılız ışık huzmelerinin aydınlattığı karanlık bir sokak karşıladı."
+    },
+    {
+      "id": 11,
+      "content": "Kendimizi H Corp.'un Arka Sokakları'nda bulduğumuz ilk bakışta belli oluyordu."
+    },
+    {
+      "id": 12,
+      "model": "히스클리프",
+      "content": "Dışarıdan bakınca epey etkileyici görünüyordu ama... içeriden diğer Arka Sokaklar'dan hiçbir farkı yok, ha?"
+    },
+    {
+      "id": 13,
+      "model": "로쟈",
+      "content": "Evet. Tanıdık bir manzara. Açıkçası iyice baymaya başladı."
+    },
+    {
+      "id": 14,
+      "model": "돈키호테",
+      "content": "Sana sorarım, bu Bölge'nin Yuva'sı da böylesi bir karanlığa mı bürünmüştür...?"
+    },
+    {
+      "id": 15,
+      "model": "파우스트",
+      "content": "Hayır. Bu tür manzaralar yalnızca 8. Bölge'nin Arka Sokakları'yla sınırlıdır."
+    },
+    {
+      "id": 16,
+      "content": "Bu Bölge'nin Arka Sokakları, geçmişte ziyaret ettiğimiz diğerlerinden pek de farklı değildi."
+    },
+    {
+      "id": 17,
+      "content": "Sanki bir şey tarafından kovalanıyormuş gibi sokaklarda aceleyle koşturan insanlar, bir hastalık ya da rahatsızlıkla yüzlerini buruşturup yere dik dik bakan insanlar... Şehir'in her köşesinde sıkça rastlanan manzaralar."
+    },
+    {
+      "id": 18,
+      "content": "Ancak burayı diğer bölgelerden ayıran bir şey vardı..."
+    },
+    {
+      "id": 19,
+      "model": "단테",
+      "content": "<Ben, şey... bunlar bana biraz 4. Bölge'deki eski G Corp. askerlerini hatırlatıyor...>"
+    },
+    {
+      "id": 20,
+      "model": "그레고르",
+      "content": "...Ne? Ne demek istiyorsun? Şu heriflerden mi bahsediyorsun...?"
+    },
+    {
+      "id": 21,
+      "content": "Etlerindeki büyümeler protez olamayacak kadar organik görünüyordu. Bazılarının derisinden dışarı fırlayan tuhaf çıkıntılar veya yumrular da vardı."
+    },
+    {
+      "id": 22,
+      "model": "그레고르",
+      "content": "Hiç de değil, yönetici dostum. Baksana, hepsi mesela böceğimsi bir form gibi aynı düzende mutasyona uğramamış."
+    },
+    {
+      "id": 23,
+      "model": "그레고르",
+      "content": "Eh, onlara önyargılı bir gözle bakmadığın için seni takdir etmeliyim sanırım."
+    },
+    {
+      "id": 24,
+      "model": "파우스트",
+      "content": "8. Bölge'nin kendine özgü tedavi yönteminin sonuçlarını gözlemliyorsunuz."
+    },
+    {
+      "id": 25,
+      "model": "이스마엘",
+      "content": "Oooh...! Demek o mavimsi iyileştirici merhem hakkındaki söylentiler buradan çıkıyormuş, ha? Görünüşe göre sargı beziyle sarılı tek bir gecenin ardından her türlü et yarasını iyileştirebiliyormuş?"
+    },
+    {
+      "id": 26,
+      "model": "파우스트",
+      "content": "... Görünüşe göre bazı yanlış anlaşılmaların giderilmesi gerekiyor."
+    },
+    {
+      "id": 27,
+      "model": "파우스트",
+      "content": "Bunlar, H Corp.'un Tekilliği olan 'Bolus'un türevleridir."
+    },
+    {
+      "id": 28,
+      "model": "싱클레어",
+      "content": "B-Bolus mu...?"
+    },
+    {
+      "id": 29,
+      "model": "뫼르소",
+      "content": "Muhtemelen demlenip küre şeklinde haplar haline getirilen ilaçları kastediyor."
+    },
+    {
+      "id": 30,
+      "model": "파우스트",
+      "content": "Doğru. H Corp.... veya Hongyuan Biyomühendislik Grubu, esas olarak tedavi özleri içeren Bolus'lar üretir."
+    },
+    {
+      "id": 31,
+      "model": "파우스트",
+      "content": "Bolus'lar ağız yoluyla alınabilir, suyla ezilip macun kıvamına getirilerek doğrudan ilgili bölgeye uygulanabilir veya suda çözündürülüp bandajlara emdirilerek tedavi için gereken bölgenin etrafına sarılabilir."
+    },
+    {
+      "id": 32,
+      "model": "이스마엘",
+      "content": "Ah... Demek söylentiler yayıldıkça şekil değiştiriyor."
+    },
+    {
+      "id": 33,
+      "model": "싱클레어",
+      "content": "Aa... Anlıyorum. Ben de az önce, şey... K Corp.'da işleri nasıl yaptıklarını düşünüyordum."
+    },
+    {
+      "id": 34,
+      "model": "파우스트",
+      "content": "K Corp.'un teknolojisinin odak noktası, kişinin durumunun tersine çevrilmesi veya iyileştirilmesidir. Onların tedavisinde anahtar kelime \"orijinal haline döndürme\"dir."
+    },
+    {
+      "id": 35,
+      "model": "파우스트",
+      "content": "8. Bölge'nin Arka Sokakları sakinlerinin, üretilen Bolus'ları kullanarak bağımsız olarak geliştirdikleri özgün teknik ve teknolojilere rastlamak nadir bir durum değildir. Tedaviler her hasta için bireysel olarak özelleştirilmez; bunun yerine odak noktaları, durumlarındaki eksiklikleri gidermek için sayısız seçenek arasından uygun tekniği seçmektir."
+    },
+    {
+      "id": 36,
+      "model": "파우스트",
+      "content": "Belki de onların tedavi yöntemini daha açıklayıcı bir şekilde tanımlamak için... 'Dönüşüm' veya 'Evrim' kelimeleri seçilebilir."
+    },
+    {
+      "id": 37,
+      "model": "싱클레어",
+      "content": "Yani... onlar... 'tedavi edilmiş' sayılan halleri bu mu?"
+    },
+    {
+      "id": 38,
+      "content": "Sinclair'in işaret ettiği kalabalık kesinlikle yarasız görünüyordu, çünkü hiçbiri kanamıyor ya da aksayarak yürümüyordu, ama..."
+    },
+    {
+      "id": 39,
+      "content": "... birçoğu sersemlemiş gibi görünüyor, boşluğa anlamsızca bakıyor... ya da mutasyona uğramış uzuvlarını dalgın dalgın kaşıyordu."
+    },
+    {
+      "id": 40,
+      "model": "홍루",
+      "content": "Ah... Onlar 'müdavimler' olmalı."
+    },
+    {
+      "id": 41,
+      "content": "Beklenmedik bir şekilde, cevabımızı Faust'tan ya da Meursault'tan değil, Hong Lu'dan aldık."
+    },
+    {
+      "id": 42,
+      "model": "단테",
+      "content": "<Müdavimler mi?>"
+    },
+    {
+      "id": 43,
+      "model": "홍루",
+      "content": "Evet. Çocukken onlardan bahsedildiğini duymuştum. Gizemli tedavilerini aramak için kliniklere gitmeye fazla alışmış insanlar."
+    },
+    {
+      "id": 44,
+      "model": "홍루",
+      "content": "Müdavimler ilk bakışta çoğu insandan daha ürkütücü görünebilir, ama görünüşe göre biriktirdikleri tüm o yan etkiler onları tuhaf şekillerde değiştiriyor."
+    },
+    {
+      "id": 45,
+      "model": "뫼르소",
+      "content": "Mm. Tek bir vücuda birbirinden son derece farklı tedavi yöntemleri uygulandığında, işleyişler arası çatışmaların veya sorunların ortaya çıkması kuvvetle muhtemeldir."
+    },
+    {
+      "id": 46,
+      "model": "홍루",
+      "content": "En azından Hayat Sigortası yaptırmayan insanlar için daha ucuz bir alternatif~"
+    },
+    {
+      "id": 47,
+      "model": "이상",
+      "content": "Hayat... sigortasından mı bahsediyorsun?"
+    },
+    {
+      "id": 48,
+      "model": "홍루",
+      "content": "Evet, Hayat Sigortası. Müşterinin ölümü halinde onu hayata döndürmek için özel bir sigorta seçeneği var."
+    },
+    {
+      "id": 49,
+      "model": "단테",
+      "content": "<Yani, buradaki ironiyi kaçırmış değilim ama...>"
+    },
+    {
+      "id": 50,
+      "model": "단테",
+      "content": "<İnsanları diriltmenin Head'in Tabularından biri olduğunu sanıyordum?>"
+    },
+    {
+      "id": 51,
+      "model": "파우스트",
+      "content": "... Head, Hayat Sigortası yoluyla diriltmeyi diriltme yasağı Tabusunun bir ihlali olarak görmez."
+    },
+    {
+      "id": 52,
+      "model": "오티스",
+      "content": "Teknik düzeyde, bu 'diriltme'nin tam bir diriliş yerine beyin canlandırması olarak sınıflandırılması muhtemeldir; elbette işlevlerindeki bozulmalar da hesaba katılarak."
+    },
+    {
+      "id": 53,
+      "model": "파우스트",
+      "content": "Bu teknolojinin bir diğer ölümcül dezavantajı ise, yöneticinin saat kurmasının aksine, beyni yok edilmişse öznenin geri getirilememesidir. Ayrıca bilgi aktarımı sürecinde... önemli 'kayıplar' yaşanma riski de vardır."
+    },
+    {
+      "id": 54,
+      "model": "이스마엘",
+      "content": "Kayıplar, ha... Yani belki de mutasyonlarından bazıları bu tedavilerin yan etkilerinden fazlasıdır."
+    },
+    {
+      "id": 55,
+      "model": "홍루",
+      "content": "Hm... belki, ama o kadar değişmek için bir veya iki dirilişten fazlasının gerektiğini duymuştum."
+    },
+    {
+      "id": 56,
+      "model": "홍루",
+      "content": "Ve görünüşe göre Arka Sokaklar'daki insanlar düzenli sigorta yenileme ücretlerini ödemeyi hayal bile edemedikleri için..."
+    },
+    {
+      "id": 57,
+      "model": "홍루",
+      "content": "Ne de olsa, hizmetlerinden yararlanmak insanı böylesine acınası bir hale düşürebilecekse kim sigorta yaptırır ki?"
+    },
+    {
+      "id": 58,
+      "model": "삼삼",
+      "teller": "???",
+      "title": "???",
+      "content": "... Evet, siz zengin piçlere göre acınası ve zavallı görünüyorlar, değil mi?"
+    },
+    {
+      "id": 59,
+      "model": "삼삼",
+      "teller": "???",
+      "title": "???",
+      "content": "Yakında siz de onlarla aynı gemide olacaksınız, o yüzden biraz acımayı kendinize saklayın."
+    },
+    {
+      "id": 60,
+      "model": "오티스",
+      "content": "... Kimliğini açıkla."
+    },
+    {
+      "id": 61,
+      "content": "Yabancının sesi, konuşmamızı yabancı bir enstrüman gibi kesip attı. Arkamızı döndüğümüzde, niyetlerinin hiç de iyi olmadığı açıkça belli olan kalabalık bir grupla karşılaştık."
+    },
+    {
+      "id": 62,
+      "model": "삼삼",
+      "teller": "???",
+      "title": "???",
+      "content": "Sen şu kibirli Jia ailesinin 'küçük beyi' olmalısın, ha? Güzel yüzüne bakınca bile anlayabiliyorum."
+    },
+    {
+      "id": 63,
+      "model": "로쟈",
+      "content": "Arkadaşların mı, Hong Lu?"
+    },
+    {
+      "id": 64,
+      "model": "홍루",
+      "content": "Şey... hayır. Arka Sokaklar'dan insanlarla tanışmaya pek fırsatım olmadı, o yüzden... ı-ıh, onları daha önce hiç görmedim~"
+    },
+    {
+      "id": 65,
+      "model": "삼삼",
+      "teller": "???",
+      "title": "???",
+      "content": "Elbette görmedin. Biz ayaktakımından bambaşka bir dünyada keyif çatıp tanrıcılık oynamakla fazla meşgulsün, ha?"
+    },
+    {
+      "id": 66,
+      "model": "삼삼",
+      "teller": "???",
+      "title": "???",
+      "content": "Gerçi fark etmez. Biz sadece Aile Reisi Değerlendirmesi'ne sunmak için buraya getirdiğin şeyi almaya geldik."
+    },
+    {
+      "id": 67,
+      "model": "이스마엘",
+      "content": "Neyin değerlendirmesi...? Tamam, burada bariz bir yanlış anlaşılma var."
+    },
+    {
+      "id": 68,
+      "model": "그레고르",
+      "content": "Sayıları epey fazla. Pek iyi bir başlangıç yapmadık, ha... dostum."
+    },
+    {
+      "id": 69,
+      "model": "삼삼",
+      "teller": "???",
+      "title": "???",
+      "content": "Aslında, hayır."
+    },
+    {
+      "id": 70,
+      "model": "삼삼",
+      "teller": "???",
+      "title": "???",
+      "content": "Adi haydutlar gibi üzerlerine çullanmak, Ofisimizin temel değerlerine aykırı olur."
+    },
+    {
+      "id": 71,
+      "model": "삼삼",
+      "teller": "Shan San",
+      "title": "Tri-axe Ofisi",
+      "content": "Ben, Tri-axe Ofisi'nin üçüncü oğlu Shan San, Jia ailesinden Jia Baoyu'yu düelloya davet ediyorum."
+    },
+    {
+      "id": 72,
+      "model": "삼삼",
+      "teller": "Shan San",
+      "title": "Tri-axe Ofisi",
+      "content": "Bahsimiz... kazananın kaybedenden istediği her şeyi alabilmesi olacak."
+    },
+    {
+      "id": 73,
+      "model": "싱클레어",
+      "content": "Bir saniye, düello derken neyi kastediyorsun...?"
+    },
+    {
+      "id": 74,
+      "model": "돈키호테",
+      "content": "D-d-d-d-düdüdü-düello!"
+    },
+    {
+      "id": 75,
+      "model": "돈키호테",
+      "content": "İşitmişimdir ki Cinq Birliği doğu şubesinin şerefli Fixer'ları, 'düello' yaparken eldivenlerini fırlatmak yerine mensup oldukları yeri ve adlarını beyan ederek niyetlerini ilan ederlermiş! Ve genç Ishmael'in daha önce bana takdim ettiği broşür, Tri-axe Ofisi'nin hakikaten doğuya ait bir Ofis olduğu gerçeğini ortaya koymaktadır, her ne kadar daha düşük kalitede olsalar da! Şahit olduğumuz şey gerçek, sahici, kusursuz bir düello ilanıdır!"
+    },
+    {
+      "id": 76,
+      "model": "이스마엘",
+      "content": "... Of."
+    },
+    {
+      "id": 77,
+      "model": "히스클리프",
+      "content": "Yani... 'teke tek gel, kapışalım' demenin süslü bir yolu işte, değil mi?"
+    },
+    {
+      "id": 78,
+      "model": "단테",
+      "content": "<Yani, bu adam pek de dişli görünmüyor... Ne dersin, Faust?>"
+    },
+    {
+      "id": 79,
+      "model": "파우스트",
+      "content": "Katılıyorum. Bu şahıs, Hong Lu için zorluk çıkarabilecek olağanüstü bir beceriye sahip görünmüyor."
+    },
+    {
+      "id": 80,
+      "model": "홍루",
+      "content": "Hm~ Sanırım sorun olmayacak. Bir dakikaya dönerim, Dante."
+    },
+    {
+      "id": 81,
+      "model": "단테",
+      "content": "<Şey, bunun iyi olacağından emin misin? Ona karşı kaybedeceğini sanmıyorum ama... bilirsin işte... her ihtimale karşı?>"
+    },
+    {
+      "id": 82,
+      "model": "홍루",
+      "content": "Merak etme. Çocukluğumdan benim de biraz düello tecrübem var. Sanırım on tane falan yapmışımdır?"
+    },
+    {
+      "id": 83,
+      "model": "삼삼",
+      "teller": "Shan San",
+      "title": "Tri-axe Ofisi",
+      "content": "Hah! Demek zengin velet biraz düello işine bulaşmış, ha? Bu—"
+    },
+    {
+      "id": 84,
+      "model": "홍루",
+      "content": "Ah... Sanırım yanlış anladın."
+    },
+    {
+      "id": 85,
+      "model": "홍루",
+      "content": "Günde yaklaşık on tane yaptığımı söylemek istemiştim. Ah, ama büyükannem bazen onları atlamama izin verirdi, o yüzden bazı günler bundan biraz daha az olmuş olabilir?"
+    },
+    {
+      "id": 86,
+      "model": "삼삼",
+      "teller": "Shan San",
+      "title": "Tri-axe Ofisi",
+      "content": "Ne... ne?"
+    },
+    {
+      "id": 87,
+      "model": "홍루",
+      "content": "Ben, Limbus Company'den Hong Lu... hm, hayır."
+    },
+    {
+      "id": 88,
+      "model": "홍루",
+      "content": "Ben, Jia ailesinden Baoyu, bu düelloyu kabul ediyorum."
+    },
+    {
+      "id": 89,
+      "content": "Hong Lu, rakibi az önce duyduklarını sindirmeye çalışırken kendinden emin bir şekilde öne çıktı."
+    },
+    {
+      "id": 90,
+      "content": "Bir anlığına Hong Lu, zerre kadar saldırganlık belirtisi göstermeyen bir duruşla orada durdu... ardından merakla başını yana eğdi."
+    },
+    {
+      "id": 91,
+      "model": "홍루",
+      "content": "Şey... affedersin, bir şeyi mi bekliyoruz?"
+    },
+    {
+      "id": 92,
+      "model": "삼삼",
+      "teller": "Shan San",
+      "title": "Tri-axe Ofisi",
+      "content": "Mm?"
+    },
+    {
+      "id": 93,
+      "model": "홍루",
+      "content": "Ah, şey... Düellolarda ilk iki hamleyi hep rakibime bırakırım. Lütfen, çekinme."
+    },
+    {
+      "id": 94,
+      "model": "삼삼",
+      "teller": "Shan San",
+      "title": "Tri-axe Ofisi",
+      "content": "Bana 'bırakmak' mı...? Seni küçük..."
+    },
+    {
+      "id": 95,
+      "model": "삼삼",
+      "teller": "Shan San",
+      "title": "Tri-axe Ofisi",
+      "content": "Tsk, o küstah gururun sonun olacak!"
+    },
+    {
+      "id": 96,
+      "content": "Kendini Shan San olarak tanıtan adam, Hong Lu'nun üzerine atıldı. Sonra, yaklaşık... bir dakika geçtikten sonra..."
+    },
+    {
+      "id": 97,
+      "model": "삼삼",
+      "teller": "Shan San",
+      "title": "Tri-axe Ofisi",
+      "content": "Nasıl... nasıl oluyor bu...?"
+    },
+    {
+      "id": 98,
+      "content": "Kaynayan bir tutkuyla yumruklar ve darbeler savuran Shan San'ın aksine, Hong Lu sanki pikniğe çıkmış gibi rakibinin saldırıları arasından zahmetsizce süzülüyordu."
+    },
+    {
+      "id": 99,
+      "content": "Sanki bu, bir bahçede yapılan keyifli bir gezintiden ibaretmiş gibi..."
+    },
+    {
+      "id": 100,
+      "content": "Shan San ne zaman güçlü bir yumruk savursa, Hong Lu yumruğu kolaylıkla yana yönlendiriyor, yumruk yalnızca kıyafetlerini sıyırıp geçiyordu."
+    },
+    {
+      "id": 101,
+      "content": "Havada zahmetsizce süzülen el ve ayaklarının tüy gibi hafif hareketlerine büyülenmiş bir halde bakıyorduk... ta ki göz açıp kapayıncaya kadar geçen bir anın ardından Shan San'ın çoktan yüzüstü yerde, yenilmiş halde yattığını fark edene kadar."
+    },
+    {
+      "id": 102,
+      "model": "돈키호테",
+      "content": "Hoh? Genç Hong Lu, huzurumuzda gerçek gücünü gizlemekte miydin?!"
+    },
+    {
+      "id": 103,
+      "model": "홍루",
+      "content": "Ah hayır, öyle demezdim. Her dövüşe her zaman tüm gücümü veririm."
+    },
+    {
+      "id": 104,
+      "model": "돈키호테",
+      "content": "Y-yine de, bu düşmanı böylesine kesin bir şekilde yenmek, darbeleri arasında böylesi bir zarafetle dans etmek... sanki mahareti ancak bir çocuğunkiyle ölçüşebilecek biriyle düello ediyormuşsun gibiydi!"
+    },
+    {
+      "id": 105,
+      "model": "홍루",
+      "content": "Hm... Ama dövüşlerimizin çoğu pek çok değişkenin bulunduğu ortamlarda gerçekleşiyor. Ve genellikle her türlü beklenmedik silaha ve güce sahip düşmanlara karşı savaşıyoruz."
+    },
+    {
+      "id": 106,
+      "model": "료슈",
+      "content": "Onu okudun."
+    },
+    {
+      "id": 107,
+      "model": "료슈",
+      "content": "O aptalın hareketlerine şimdiden aşina mısın?"
+    },
+    {
+      "id": 108,
+      "model": "홍루",
+      "content": "Oooh~ evet. Biwu eğitmenlerimden biri buradaki beyefendiyle benzer teknikler kullanıyordu."
+    },
+    {
+      "id": 109,
+      "model": "홍루",
+      "content": "Pratik mükemmelleştirir ve mükemmellik uzmanlaştırır, değil mi? Fuhu."
+    },
+    {
+      "id": 110,
+      "model": "그레고르",
+      "content": "Doğru, ama bunun burada ne kadar geçerli olduğundan emin değilim..."
+    },
+    {
+      "id": 111,
+      "model": "삼삼다침",
+      "teller": "Shan San",
+      "title": "Tri-axe Ofisi",
+      "content": "……."
+    },
+    {
+      "id": 112,
+      "model": "그레고르",
+      "content": "Neyse, her halükarda... şu düelloda kıçını fena tekmelendi gibi görünüyor. Geçmemize izin ver, ne dersin?"
+    },
+    {
+      "id": 113,
+      "model": "그레고르",
+      "content": "... Ve tercihen şu an yapmak üzere olduğunu düşündüğüm şeyi yapma."
+    },
+    {
+      "id": 114,
+      "model": "삼삼다침",
+      "teller": "Shan San",
+      "title": "Tri-axe Ofisi",
+      "content": "Bu düello zaten bir noter Ofisi gözetiminde yapılmadı... Hem sadece çekip gidersek işverenimiz bu başarısızlığı yanımıza bırakmaz..."
+    },
+    {
+      "id": 115,
+      "model": "삼삼다침",
+      "teller": "Shan San",
+      "title": "Tri-axe Ofisi",
+      "content": "Heh... öylece oturup durmayın! Kıçınızı kaldırın da çullanın şunların üstüne!"
+    },
+    {
+      "id": 116,
+      "model": "료슈",
+      "content": "Hıh. Acınası."
+    },
+    {
+      "id": 117,
+      "model": "그레고르",
+      "content": "... Pusu yemekte nasıl uzmanlaştığımızı görebiliyorum sanırım."
+    },
+    {
+      "id": 118,
+      "content": "Mağlubun acı haykırışıyla birlikte çetesi üzerimize doğru atıldı."
+    }
+  ]
+}

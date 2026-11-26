@@ -1,0 +1,138 @@
+{
+  "dataList": [
+    {
+      "id": "announcer_cheer_25_1",
+      "dlg": "- Hm. Senin yerinde olsam onları biraz geri çekerdim.\n- Hey, burada sadece onlara tezahürat yapmamız gerektiği yazıyor, taktiksel tavsiye vermemiz değil."
+    },
+    {
+      "id": "announcer_cheer_25_2",
+      "dlg": "- Görev başladı.\n- Örüntüleri okuyun ve odaklanın, tamam mı?\n- Ve başladığında, iş bitene kadar tetiği çekmeyi asla bırakmayın."
+    },
+    {
+      "id": "announcer_specialcheer_25_1",
+      "dlg": "- Geri çekilip yeniden toparlanmak yerinde olabilir.\n- Arkada düşman yok. Geri çekilecekseniz tam sırası.\n- Bence hala şansları var. Yenlerinde sakladıkları bir koz olduğu sürece..."
+    },
+    {
+      "id": "announcer_specialcheer_25_2",
+      "dlg": "- Hm... Biraz bitkin görünüyorlar.\n- Olacağı buydu.\n- Sözleşme ihlali cezalarından bahsetmiyorum bile."
+    },
+    {
+      "id": "announcer_enemy_break_25_1",
+      "dlg": "- Açık yakaladınız. Temiz bir atış...\n- Tek bir kurşun yeter.\n- ... Beyler, bu bizim sözleşmemiz değil."
+    },
+    {
+      "id": "announcer_ally_break_25_1",
+      "dlg": "- Bu gidişle hepsi ölecek.\n- Daha sıkı bir düzen sonraki birkaç dalgaya dayanmaya yardımcı olabilir."
+    },
+    {
+      "id": "announcer_killenemy_25_1",
+      "dlg": "- Hedef imhası onaylandı.\n- İşte bu olumlu bir işaret. Yine de şimdi odağınızı kaybetmeyin."
+    },
+    {
+      "id": "announcer_ally_dead_25_1",
+      "dlg": "- Saflarınızı kaybediyorsunuz...\n- Eh, City böyle bir yer işte. Tetikte kalın, yoksa mezbahaya giden sırada en başta olursunuz."
+    },
+    {
+      "id": "announcer_enemy_adv_25_1",
+      "dlg": "- Hala savaşıyorlar mı? Silahlarını bırakıp—\n- Ne saçmalıyorsun sen be?!\n- Öylece silahlarını atıp gidemezsin."
+    },
+    {
+      "id": "announcer_ally_advex_25_1",
+      "dlg": "- İyi bir geri dönüşü severim.\n- Geri dönüşmüş kıçım, görevlerden canımızı her zaman ucu ucuna kurtarıyoruz.\n- Sonunda hep kazandık. Önemli olan da bu."
+    },
+    {
+      "id": "announcer_danger_25_1",
+      "dlg": "- O bir keresini hatırlıyor musun? Aramızda sadece tek bir kurşun kaldığı zamanı.\n- Ve geriye üç düşman kalmıştı. Gerçi Tamaki hepsini tek atışta halletmişti.\n- Belki onlar da benzer bir şey başarır."
+    },
+    {
+      "id": "announcer_enemy_specialskill_25_1",
+      "dlg": "- Orada bir şeyler dönüyor...\n- Şu. Bir şeye hazırlandığı kesin."
+    },
+    {
+      "id": "announcer_enemy_specialgimmick_25_1",
+      "dlg": "- Bu hangi Atölyeden çıkma? Daha önce hiç böyle bir şey görmemiştim—\n- Hiçbir Atölyeden olmayabilir. Ya Tekillik tabanlı bir silahsa?"
+    },
+    {
+      "id": "announcer_advatk_physical_25_1",
+      "dlg": "- Tesir ateşi. Çok iyi.\n- Aynen. Tempoyu koruyun."
+    },
+    {
+      "id": "announcer_disadvatk_physical_25_1",
+      "dlg": "- Ne büyük mühimmat israfı...\n- Delemedikleri bile bir şeye ateş ederek kaç tanesini çöpe atıyorlar?"
+    },
+    {
+      "id": "announcer_advatk_attr_25_1",
+      "dlg": "- Oo, iyi karardı. \n- Körlemesine ateş etmek yerine düşmanlarınızı yakından gözlemlemek önemlidir."
+    },
+    {
+      "id": "announcer_disadvatk_attr_25_1",
+      "dlg": "- Doğru hedef için doğru kurşunu kullanmak lazım.\n- Eh... Eminim bu sadece kurşunlardan fazlası için geçerli olan bir tavsiyedir. Muhtemelen."
+    },
+    {
+      "id": "announcer_enemy_specialbuff_25_1",
+      "dlg": "- Epey gaza gelmiş görünüyorlar... Belki bir şey içmişlerdir.\n- Evet, hayır. Saldırmak için hiç iyi bir zaman değil."
+    },
+    {
+      "id": "announcer_enemy_specialdebuff_25_1",
+      "dlg": "- Şuraya yakınlaştır.\n- Hm... Durumları pek iyi görünmüyor. Saldırıyı sıklaştırma vakti."
+    },
+    {
+      "id": "announcer_ally_specialbuff_25_1",
+      "dlg": "- İyi görünüyor.\n- Bu gidişle daha yüksek zorluktaki sözleşmelere bile meydan okuyabilirler."
+    },
+    {
+      "id": "announcer_ally_specialdebuff_25_1",
+      "dlg": "- Burada kafayı yiyeceğim... Neyi bekliyorlar?\n- Düşük moral, belki. Şimdilik kısaca yeniden toparlanmak iyi bir fikir olabilir."
+    },
+    {
+      "id": "announcer_enemy_destroy_25_1",
+      "dlg": "- Hedef parçaları havaya uçuruldu.\n- Güzel. Bir delik daha tıkandı."
+    },
+    {
+      "id": "announcer_enemy_destroy_25_2",
+      "dlg": "- Evet! Ateş açın!\n- Doğru. Fazla heyecanlanmayalım ve ağırdan alalım—\n- Ağırdan almakmış kıçım! Sadece kırılan parçaya ateş yoğunlaştıramıyorlar mı?"
+    },
+    {
+      "id": "announcer_round_takebigdmg_25_1",
+      "dlg": "- O düşmanlara karşı başka ne yapabilirler bilmiyorum.\n- Evet, o farkı kapatmanın bir yolunu göremiyorum. Görünüşe göre şansları bok gibi."
+    },
+    {
+      "id": "announcer_round_takebigdmg_25_2",
+      "dlg": "- Sadece meraktan soruyorum. Böyle bir saldırıyla ölümün eşiğine gelecek kadar havaya uçurulursam ne yaparsın?\n- Seni geride bırakırım. Elimden pek bir şey gelmez.\n- ... Tamam, bu cevabı bekliyordum. Ama yine de."
+    },
+    {
+      "id": "announcer_round_givebigdmg_25_1",
+      "dlg": "- Kesinlikle böyle birini ekibe almamız lazım...\n- Daha fazla insan işe alacak maddi özgürlüğümüz yok."
+    },
+    {
+      "id": "announcer_round_givebigdmg_25_2",
+      "dlg": "- Etkileyiciydi.\n- Tek kişiden gelen muazzam bir hasar. Bu bambaşka bir şeydi."
+    },
+    {
+      "id": "announcer_multikillenemy_25_1",
+      "dlg": "- Vay canına, işte bu nadir görülen bir manzara~ Kahretsin!\n- Bunu daha sonra incelemeye değer.\n- Hıhı. Bunu aklımda tutacağım."
+    },
+    {
+      "id": "announcer_special_25_1",
+      "dlg": "Kilise adamları yakında üzerinize üşüşecek... Tetikte olun ve silahlarınızın iyi durumda olup olmadığını kontrol edin!",
+      "imgStr": "Stephan_announcer",
+      "isHide": true
+    },
+    {
+      "id": "announcer_special_25_2",
+      "dlg": "Kafalarına dişliler tıkıştırılmış bu ucubelerin sonu gelmiyor... Gözünüz cephane sayınızda olsun, tamam mı?",
+      "imgStr": "Stephan_announcer",
+      "isHide": true
+    },
+    {
+      "id": "announcer_special_25_3",
+      "dlg": "Bu sonuncusuydu... Ama içimden bir ses tehlikeli olduklarını söylüyor. Rehavete kapılmayın.",
+      "imgStr": "Stephan_announcer",
+      "isHide": true
+    },
+    {
+      "id": "announcer_equip_25_1",
+      "dlg": "- Bu sefer basit bir sözleşme. Sadece burada oturup bir video izleyeceğiz ve biraz yorum yapacağız.\n- Güzel~ Görünüşe göre biraz kurşun masrafından tasarruf edeceğiz.\n- Şiddet içermeyen işler yapma fırsatlarını takdir ediyorum."
+    }
+  ]
+}

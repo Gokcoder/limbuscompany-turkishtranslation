@@ -1,0 +1,244 @@
+{
+  "dataList": [
+    {
+      "id": "announcer_cheer_37_1",
+      "dlg": "Geliyorlar! Savaşa hazırlanın, herkes!"
+    },
+    {
+      "id": "announcer_cheer_37_2",
+      "dlg": "Limbus Company ile birlikte çalışacağım için heyecanlıyım."
+    },
+    {
+      "id": "announcer_specialcheer_37_1",
+      "dlg": "Sinner'ların bunun üstesinden gelebileceğinden eminim. Hepinize inanıyorum."
+    },
+    {
+      "id": "announcer_specialcheer_37_2",
+      "dlg": "Ah... demek Limbus Company böyle savaşıyor. Çok şey öğreniyorum."
+    },
+    {
+      "id": "announcer_enemy_break_37_1",
+      "dlg": "Kendi sebepleri olduğundan eminim. Ama burada duramayız."
+    },
+    {
+      "id": "announcer_ally_break_37_1",
+      "dlg": "Kendinizi toparlayın, herkes!"
+    },
+    {
+      "id": "announcer_killenemy_37_1",
+      "dlg": "Eğer savaş kaçınılmazsa..."
+    },
+    {
+      "id": "announcer_ally_dead_37_1",
+      "dlg": "Bir Sinner düştü... ne yapacağız?!"
+    },
+    {
+      "id": "announcer_ally_dead_37_2",
+      "dlg": "Bir Sinner geri çekilemedi. Ah, doğru ya! Dante onları hayata döndürebiliyordu, değil mi? Oh..."
+    },
+    {
+      "id": "announcer_enemy_adv_37_1",
+      "dlg": "Avantaj onlarda! Durumu tekrar gözden geçirelim."
+    },
+    {
+      "id": "announcer_ally_adv_37_1",
+      "dlg": "Üstünlük bizde! Şimdi avantajı değerlendirme zamanı!"
+    },
+    {
+      "id": "announcer_ally_adv_37_2",
+      "dlg": "Zafer için bu fırsatı yakalayalım, herkes."
+    },
+    {
+      "id": "announcer_danger_37_1",
+      "dlg": "Görev ne kadar zor olursa olsun, Dante yanınızda olduğu sürece hepinizin bunun üstesinden gelebileceğinden eminim."
+    },
+    {
+      "id": "announcer_enemy_specialskill_37_1",
+      "dlg": "Geliyor! Hazır olun, herkes!"
+    },
+    {
+      "id": "announcer_enemy_specialgimmick_37_1",
+      "dlg": "Dante... Bir şeylerin kesinlikle ters gittiğini hissedebiliyorum."
+    },
+    {
+      "id": "announcer_advatk_physical_37_1",
+      "dlg": "Etkili bir saldırıydı!"
+    },
+    {
+      "id": "announcer_advatk_physical_37_2",
+      "dlg": "Mükemmel komutanız bana Doktor'un kendi komutasını hatırlatıyor!"
+    },
+    {
+      "id": "announcer_disadvatk_physical_37_1",
+      "dlg": "En uygun saldırı açısı olmasa da, o an mümkün olan en iyi kararı verdiğinizden eminim."
+    },
+    {
+      "id": "announcer_advatk_attr_37_1",
+      "dlg": "Etkili bir stratejiydi, Dante!"
+    },
+    {
+      "id": "announcer_disadvatk_attr_37_1",
+      "dlg": "Bunu yapmanın daha etkili yolları olmalı..."
+    },
+    {
+      "id": "announcer_enemy_specialbuff_37_1",
+      "dlg": "Düşman davranışlarında bazı değişiklikler görüyorum."
+    },
+    {
+      "id": "announcer_enemy_specialdebuff_37_1",
+      "dlg": "Durumlarının pek iyi olduğunu sanmıyorum!"
+    },
+    {
+      "id": "announcer_ally_specialbuff_37_1",
+      "dlg": "Sinner'larda bir şeyler değişmiş gibi görünüyor..."
+    },
+    {
+      "id": "announcer_ally_specialdebuff_37_1",
+      "dlg": "Yönetici, lütfen Sinner'ların durumlarını kontrol edin!"
+    },
+    {
+      "id": "announcer_enemy_destroy_37_1",
+      "dlg": "Parça kırıldı! Devam edelim."
+    },
+    {
+      "id": "announcer_enemy_destroy_37_2",
+      "dlg": "Hepimiz kırılan parçaya odaklanalım."
+    },
+    {
+      "id": "announcer_round_takebigdmg_37_1",
+      "dlg": "Bir Sinner ölümcül hasar aldı! Derhal önlem almalıyız."
+    },
+    {
+      "id": "announcer_round_takebigdmg_37_2",
+      "dlg": "Bu bile planın bir parçası mıydı...? Demek Limbus Company böyle savaşıyor..."
+    },
+    {
+      "id": "announcer_round_givebigdmg_37_1",
+      "dlg": "Düşmana karşı etkili bir darbeydi."
+    },
+    {
+      "id": "announcer_round_givebigdmg_37_2",
+      "dlg": "Bu onları yakında indirebilmeli!"
+    },
+    {
+      "id": "announcer_round_givebigdmg_37_3",
+      "dlg": "Becerileriniz tıpkı Elit Operatörlerinki gibi!"
+    },
+    {
+      "id": "announcer_round_givebigdmg_37_4",
+      "dlg": "Bir düşman ağır yaralandı."
+    },
+    {
+      "id": "announcer_multikillenemy_37_1",
+      "dlg": "Birden fazla düşman indirildi."
+    },
+    {
+      "id": "announcer_multikillenemy_37_2",
+      "dlg": "Demek Limbus Company'nin eşsiz savaş stratejisi bu... Öğrenmiş oldum."
+    },
+    {
+      "id": "announcer_neglect_37_1",
+      "dlg": "Acaba... Doktor bu durumda ne yapardı diye merak ediyorum?",
+      "isHide": true
+    },
+    {
+      "id": "announcer_neglect_37_2",
+      "dlg": "Emirleriniz, Yönetici...!",
+      "isHide": true
+    },
+    {
+      "id": "announcer_special_37_1",
+      "dlg": "Yi Sang, hala artık ulaşamayacağın geçmişe özlem duyuyorsun... Ama ileriye doğru gitmek için kanatlarını çırptığını da görebiliyorum.",
+      "isHide": true
+    },
+    {
+      "id": "announcer_special_37_1-01",
+      "dlg": "Ah... düşüncelerini hissedebiliyorum, Yi Sang. Bu... ha? Nane aromalı kahveye karşı yoğun bir sevgi mi...?",
+      "isHide": true
+    },
+    {
+      "id": "announcer_special_37_2",
+      "dlg": "Faust, sen... ah, o kadar çok düşünce var ki... Başım dönüyor.",
+      "isHide": true
+    },
+    {
+      "id": "announcer_special_37_3",
+      "dlg": "Yorulmak bilmeyen iraden, Don Quixote, bana Rhodes Island'daki belli bir Operatörü hatırlatıyor.",
+      "isHide": true
+    },
+    {
+      "id": "announcer_special_37_4",
+      "dlg": "Vay... düşüncelerini de baş harflerle mi kısaltıyorsun, Ryōshū? Anlamıyorum... Ama bir gün onları çözebileceğim, değil mi?",
+      "isHide": true
+    },
+    {
+      "id": "announcer_special_37_5",
+      "dlg": "Meursault, düşüncelerini açıklamak o kadar... zor ki. Yani tek dileğin kabullenmek mi?",
+      "isHide": true
+    },
+    {
+      "id": "announcer_special_37_6",
+      "dlg": "Hong Lu, kalbin büyük bir nehir gibi engin... İleriye doğru akarken bile o kadar nazik ki... akıyor ama taşmıyor.",
+      "isHide": true
+    },
+    {
+      "id": "announcer_special_37_7",
+      "dlg": "Heathcliff, sinirli olduğunu biliyorum ama lütfen iş arkadaşlarını yumruklamak için kollarını sıvama...!",
+      "isHide": true
+    },
+    {
+      "id": "announcer_special_37_7-01",
+      "dlg": "Kalbinin sevgiyle kabardığını hissedebiliyorum ama... kimin için? Bilmiyorum...",
+      "isHide": true
+    },
+    {
+      "id": "announcer_special_37_8",
+      "dlg": "Çeşitli durumlar etrafında her zaman titizlikle plan yapmaya çalışıyorsun, Ishmael.",
+      "isHide": true
+    },
+    {
+      "id": "announcer_special_37_8-01",
+      "dlg": "Bir denizcinin maceracı ruhu zaman zaman parlıyor, Ishmael. Ve benim de kalbimi hızlandırıyor.",
+      "isHide": true
+    },
+    {
+      "id": "announcer_special_37_9",
+      "dlg": "Rodya, akşam yemeği düşüncelerini görev sonrasına saklamaya çalışalım!",
+      "isHide": true
+    },
+    {
+      "id": "announcer_special_37_9-01",
+      "dlg": "Rodya, kalbin zaman zaman... soğuk buz gibi.",
+      "isHide": true
+    },
+    {
+      "id": "announcer_special_37_10",
+      "dlg": "Sinclair, taşıdığın bu üzüntü... Seni daha da ileriye itecek bir güce dönüşeceğine inanıyorum.",
+      "isHide": true
+    },
+    {
+      "id": "announcer_special_37_11",
+      "dlg": "Outis, benim Doktor'a değer verdiğim gibi sen de Yönetici'ye değer veriyorsun.",
+      "isHide": true
+    },
+    {
+      "id": "announcer_special_37_11-01",
+      "dlg": "Ah... Outis, bu duygular, bu anılar da ne...?",
+      "isHide": true
+    },
+    {
+      "id": "announcer_special_37_12",
+      "dlg": "İşleri yarım yamalak yapıyormuşsun gibi görünebilir, Gregor, ama gerçekten işe koyulduğunda herkesten daha ciddisin!",
+      "isHide": true
+    },
+    {
+      "id": "announcer_special_37_12-01",
+      "dlg": "Gregor... Çok fazla üzüntü, çok fazla acı verici anı taşımışsın... Zor bir hayat yaşamışsın.",
+      "isHide": true
+    },
+    {
+      "id": "announcer_equip_37_1",
+      "dlg": "Yönetici Dante siz olmalısınız. Ben Rhodes Island'dan Amiya; brifingden ben sorumlu olacağım. Hadi başlayalım."
+    }
+  ]
+}

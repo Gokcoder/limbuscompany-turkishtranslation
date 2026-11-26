@@ -1,0 +1,179 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "LCE Araştırma Ekibi Lab. Birimi",
+      "model": "호엔하임",
+      "content": "Sıradaki Gulae—Oburluk."
+    },
+    {
+      "id": 1,
+      "model": "호엔하임",
+      "content": "Bitki kökleri besin arayışıyla toprağı kazar."
+    },
+    {
+      "id": 2,
+      "model": "호엔하임",
+      "content": "Ne var ki onları ayıran şey, yalnızca doymakla yetinmemeleridir; kökler büyümeye devam eder, giderek daha fazla besin kaynağı arar."
+    },
+    {
+      "id": 3,
+      "model": "후디히스",
+      "content": "Dur bir dakika, bu da ne?"
+    },
+    {
+      "id": 4,
+      "content": "Heathcliff, birkaç sayfa daha ileri çevirdikten sonra başını kaldırıp Hohenheim'a baktı ve bağırdı."
+    },
+    {
+      "id": 5,
+      "model": "후디히스",
+      "content": "Şu Peccatulum'ların her biri için gerçekten bu tantanayı yapacak mıyız? Biz Sinners'ı eşleştirdiğin gibi hepsini bir araya toplasak ya?"
+    },
+    {
+      "id": 6,
+      "model": "오티스",
+      "content": "Hah! Şimdiden sabrın mı tükendi? Böylesine basit bir öneriyi ancak ahmaklar yapar."
+    },
+    {
+      "id": 7,
+      "model": "오티스",
+      "content": "Haberin yoksa diye söylüyorum, bu standart protokol. Ben de bu süreçten memnun değilim ama bazen doğru test sonuçları uğruna şikâyetlerimizi yutup söyleneni yapmalıyız."
+    },
+    {
+      "id": 8,
+      "model": "호엔하임",
+      "content": "Hm. Geçerli bir öneride bulundun."
+    },
+    {
+      "id": 9,
+      "model": "오티스",
+      "content": "... Ne?"
+    },
+    {
+      "id": 10,
+      "model": "호엔하임",
+      "content": "Pekâlâ. Önümüzdeki yoğun program da düşünüldüğünde, bu Peccatula'larla tek tek savaşmanın gerekliliğini ben de göremiyorum. Önerin kabul edildi, asistan."
+    },
+    {
+      "id": 11,
+      "model": "후디히스",
+      "content": "Ha? Ne? Cidden mi?"
+    },
+    {
+      "id": 12,
+      "model": "단테",
+      "content": "<Öneren sen değil miydin zaten...?>"
+    },
+    {
+      "id": 13,
+      "model": "오티스",
+      "content": "Madem bunlarla tek tek savaşmamız gerekmiyordu, o zaman neden en başından böyle yapmadık?"
+    },
+    {
+      "id": 14,
+      "model": "알리사",
+      "content": "Çünkü onları tek tek test etmek daha kesin bir sonuç verir."
+    },
+    {
+      "id": 15,
+      "model": "알리사",
+      "content": "Araştırmalar, aynı anda birden fazla varlığı test ederken hata payının %0,06 oranında artabileceğini gösteriyor."
+    },
+    {
+      "id": 16,
+      "model": "오티스",
+      "content": "Anlıyorum. Ancak bana kalırsa daha küçük bir hata payının faydaları, hepsini bir araya toplamanın sağlayacağı kolaylıktan daha ağır basıyor. Neden planlandığı gibi devam etmiyoruz?"
+    },
+    {
+      "id": 17,
+      "model": "후디히스",
+      "content": "Lanet olsun, uzatma artık, tamam mı?"
+    },
+    {
+      "id": 18,
+      "model": "로쟈",
+      "content": "Aynen, Outis. Hadi ama~"
+    },
+    {
+      "id": 19,
+      "model": "오티스",
+      "content": "Tsk, tam da bu dikkatsizlik yüzünden—"
+    },
+    {
+      "id": 20,
+      "model": "단테",
+      "content": "<Bence %0,06 daha fazla hata payını göze alabiliriz, değil mi?>"
+    },
+    {
+      "id": 21,
+      "model": "오티스",
+      "content": "… Doğrusu, bazen kusursuzluk arayışı yerine verimliliğe öncelik vermek gerekir. Baş Yönetici'nin kararına uyacağım."
+    },
+    {
+      "id": 22,
+      "model": "후디히스",
+      "content": "……."
+    },
+    {
+      "id": 23,
+      "model": "로쟈",
+      "content": "……."
+    },
+    {
+      "id": 24,
+      "model": "호엔하임",
+      "content": "Pekâlâ. O hâlde Peccatula Morositatis—Kasvet'i de açıklamama izin verin."
+    },
+    {
+      "id": 25,
+      "model": "호엔하임",
+      "content": "Kendinizi hiç derin sulara bıraktınız mı? Derinlere batmak ne kadar da kolay, değil mi?"
+    },
+    {
+      "id": 26,
+      "model": "호엔하임",
+      "content": "Ancak... insan ne kadar derine batarsa, yeniden yüzeye çıkması o kadar zorlaşır. Basınç dört bir yandan boğar sizi—tutunacak bir şey umuduyla çaresizce ne kadar çırpınırsanız çırpının, bulduğunuz tek şey beyhudeliktir. Kasvet işte böyledir."
+    },
+    {
+      "id": 27,
+      "model": "오티스",
+      "content": "Sanırım bu şirkette çalışmanın az sayıdaki faydalarından biri de, sürekli hareket hâlinde olmamızın bu tür duyguların bizi aşağı çekmesine vakit bırakmaması. Özellikle de artık sözleşmenin kendi üzerlerine düşen kısmını gerçekten yerine getireceklerine dair bir nebze güven duyduğum şu sıralar."
+    },
+    {
+      "id": 28,
+      "model": "로쟈",
+      "content": "Ooo, sanki bir fikir ayrılığı doğuyor gibi~ Otobüs ekibine katıldıktan sonra bile hâlâ derin bir çukurda debeleniyormuşum gibi hissediyorum, biliyor musun? Gerçi burada olmamın tek sebebi kendi isteğim ama yine de."
+    },
+    {
+      "id": 29,
+      "model": "오티스",
+      "content": "... O 'çukurda' kendi seçiminle olduğundan emin misin? Belki de sadece yüzeye nasıl çıkacağını bilmiyorsundur."
+    },
+    {
+      "id": 30,
+      "model": "로쟈",
+      "content": "Ha ha... Ne demek istediğimi bile bilmeyen birinden bunu duymak hiç hoşuma gitmedi."
+    },
+    {
+      "id": 31,
+      "model": "후디히스",
+      "content": "... Öhöm. Ş-şey, artık her şey hazır. İçeri geçin."
+    },
+    {
+      "id": 32,
+      "model": "호엔하임",
+      "content": "Sen de, asistan. Testlerden muaf değilsin."
+    },
+    {
+      "id": 33,
+      "model": "후디히스",
+      "content": "Ha? Ben de mi?"
+    },
+    {
+      "id": 34,
+      "model": "후디히스",
+      "content": "Tam zamanında... Tüm bu zihin jimnastiğinden biraz sıkılmaya başlamıştım zaten. Pekâlâ, o zaman... şunu çabucak halledelim!"
+    }
+  ]
+}

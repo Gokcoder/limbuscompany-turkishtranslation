@@ -1,0 +1,343 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "teller": "Soğukkanlı Sakin",
+      "title": "19. Bölge",
+      "content": "*nefes nefese* Hemen ileride, delikanlı. Çok yakında T Corp. Arka Sokakları'nın sınırını geçmiş olacağız..."
+    },
+    {
+      "id": 1,
+      "teller": "Genç Sakin",
+      "title": "19. Bölge",
+      "content": "Ne... *nefes nefese* Diğerlerine ne oldu?"
+    },
+    {
+      "id": 2,
+      "teller": "Soğukkanlı Sakin",
+      "title": "19. Bölge",
+      "content": "Hepsi Ch'unokkunlar tarafından tuzağa düşürüldü... o aşağılık herifler..."
+    },
+    {
+      "id": 3,
+      "teller": "Genç Sakin",
+      "title": "19. Bölge",
+      "content": "E-efendim, arkanızda! Arkanıza bakın!"
+    },
+    {
+      "id": 4,
+      "teller": "Soğukkanlı Sakin",
+      "title": "19. Bölge",
+      "content": "Gah...!"
+    },
+    {
+      "id": 5,
+      "model": "홍루",
+      "title": "Ch'unokkun",
+      "content": "Yakaladım."
+    },
+    {
+      "id": 6,
+      "content": "Gecenin oldukça geç saatleriydi; Arka Sokaklar Gecesi'nin üzerinden yalnızca birkaç dakika geçmişti."
+    },
+    {
+      "id": 7,
+      "content": "Bu tekinsiz saati fırsat bilip S Corp.'tan kaçmaya çalışan iki sakinin peşine düşen çocuk, içlerinden birine ağır bir kement fırlattı."
+    },
+    {
+      "id": 8,
+      "content": "Kement, <i>Ohra</i> ya da Kızıl Bağlar adı verilen halatlardan yapılmıştı."
+    },
+    {
+      "id": 9,
+      "content": "Kaçak çaresizce yere kapaklandı ve çok geçmeden çocuğun önüne sürüklendi."
+    },
+    {
+      "id": 10,
+      "teller": "Genç Sakin",
+      "title": "19. Bölge",
+      "content": "Hayır!"
+    },
+    {
+      "id": 11,
+      "teller": "Soğukkanlı Sakin",
+      "title": "19. Bölge",
+      "content": "Beni bırak ve kaç! <i>Git!</i>"
+    },
+    {
+      "id": 12,
+      "content": "Kaçak, en azından çocuğu oradan kurtarmak için umutsuzca haykırdı ama..."
+    },
+    {
+      "id": 13,
+      "content": "... karşısındaki çocuk bir Ch'unokkun'du ve Ch'unokkunlar <i>asla</i> yalnız avlanmazdı."
+    },
+    {
+      "id": 14,
+      "content": "Kraliyet fermanıyla hareket eden Kraliyet Müfettişleri'nin aksine, Ch'unokkunlar her biri kendi çıkarının peşinde koşan birer Fixer'dır."
+    },
+    {
+      "id": 15,
+      "content": "Ve av başladığında, aynı hedeften kazanç sağlayacak olanlarla birleşip sürüler kurarlar."
+    },
+    {
+      "id": 16,
+      "model": "홍루",
+      "title": "Ch'unokkun",
+      "content": "Veledi halletme işini sana bırakabilir miyim?"
+    },
+    {
+      "id": 17,
+      "teller": "Meslektaş",
+      "title": "Ch'unokkun",
+      "content": "Elbette."
+    },
+    {
+      "id": 18,
+      "model": "홍루",
+      "title": "Ch'unokkun",
+      "content": "......."
+    },
+    {
+      "id": 19,
+      "teller": "Soğukkanlı Sakin",
+      "title": "19. Bölge",
+      "content": "... Ara sokaklar labirentinde izimizi kaybettirdiğimizi sanmıştım. Ne kadar kıymeti varsa, azmini takdir ediyorum."
+    },
+    {
+      "id": 20,
+      "model": "홍루",
+      "title": "Ch'unokkun",
+      "content": "Hehe, hevesini kırmak istemem ama buralar siz kaçaklar için pek bilindik bir kaçış rotasıdır~"
+    },
+    {
+      "id": 21,
+      "model": "홍루",
+      "title": "Ch'unokkun",
+      "content": "Yani sayenizde bu ara sokak ağının tamamında gözlerim kapalı bile yolumu bulabilirim!"
+    },
+    {
+      "id": 22,
+      "teller": "Soğukkanlı Sakin",
+      "title": "19. Bölge",
+      "content": "... Bununla gurur mu duyuyorsun?"
+    },
+    {
+      "id": 23,
+      "model": "홍루",
+      "title": "Ch'unokkun",
+      "content": "Gurur mu? Hayır, gururla alakası yok—sadece buraya o kadar çok geldim ki avucumun içi gibi biliyorum."
+    },
+    {
+      "id": 24,
+      "content": "S Corp.'tan çıkış yolu arayanların pek fazla seçeneği yoktu, bu da rotalarını oldukça öngörülebilir kılıyordu."
+    },
+    {
+      "id": 25,
+      "content": "Genellikle Bölgeler arasındaki sınırlara yönelirlerdi; avcılarının da onların ortaya çıkacağını bildiği yerlere..."
+    },
+    {
+      "id": 26,
+      "content": "Karanlık ara sokakların kuytusunda, yıkılmış duvarların arasındaki dar boşluklarda ve saklanacak başka yeri olmayanların bulabildikleri o cılız sığınağı aradığı terk edilmiş evlerin içinde..."
+    },
+    {
+      "id": 27,
+      "content": "Hiç şüphe yoktu: memleketlerinden kaçanlar, Ch'unokkunların ilk olarak buralara bakmaya pek hevesli olduğunu zaten biliyordu."
+    },
+    {
+      "id": 28,
+      "content": "Ama ellerinde başka bir seçenek de yoktu."
+    },
+    {
+      "id": 29,
+      "content": "Zaten gidebilecekleri başka bir yer de bulunmuyordu."
+    },
+    {
+      "id": 30,
+      "teller": "Soğukkanlı Sakin",
+      "title": "19. Bölge",
+      "content": "... S Corp.'un daha iyiye gideceğine dair tüm umudumu çoktan yitirdim."
+    },
+    {
+      "id": 31,
+      "teller": "Soğukkanlı Sakin",
+      "title": "19. Bölge",
+      "content": "Vazgeçtim. Mevcut gidişatı artık umurumda değil—tek istediğimiz burayı ardımızda bırakıp bir daha arkamıza bakmamak, yine de peşimizi böylesine inatla bırakmıyorsunuz... Neden...?"
+    },
+    {
+      "id": 32,
+      "model": "홍루",
+      "title": "Ch'unokkun",
+      "content": "Çünkü sizi yakalayıp getirmek iyi para ediyor. Hem kim bilir, belki büyük bir balık yakalarım da basamakları tırmanırım."
+    },
+    {
+      "id": 33,
+      "teller": "Soğukkanlı Sakin",
+      "title": "19. Bölge",
+      "content": "......."
+    },
+    {
+      "id": 34,
+      "model": "홍루",
+      "title": "Ch'unokkun",
+      "content": "Aslında bir süredir merak ettiğim bir şey var."
+    },
+    {
+      "id": 35,
+      "model": "홍루",
+      "title": "Ch'unokkun",
+      "content": "Sizin gibiler neden kaçıyor? Gerçekten bir şeylerin değişmesini mi bekliyorsunuz? Diğer Bölgelerde sizin için hiçbir şey yok."
+    },
+    {
+      "id": 36,
+      "model": "홍루",
+      "title": "Ch'unokkun",
+      "content": "Başka bir Wing'e ulaşınca hayatının düzeleceğini mi sanıyorsun? Wing'lerin hepsi aynı. Sizin gibi meteliksiz, güçsüz insanların hayatlarını iyileştirmek için yapabileceği hiçbir şey yok."
+    },
+    {
+      "id": 37,
+      "content": "İçeride çırpınıp debelen, dışarıda başka bir Wing'e kaç; ama hiçbir şey değişmeyecek."
+    },
+    {
+      "id": 38,
+      "content": "Hayatlarını riske attıklarını bile bile neden kaçıyorlar? Onları harekete geçiren şey ne olabilir ki?"
+    },
+    {
+      "id": 39,
+      "content": "Çocuk, kaçma konusundaki bu çaresiz arzularının ardındaki itici gücü anlayamıyordu."
+    },
+    {
+      "id": 40,
+      "content": "Ve asla da anlayamayacaktı."
+    },
+    {
+      "id": 41,
+      "teller": "Soğukkanlı Sakin",
+      "title": "19. Bölge",
+      "content": "... Sıcaklık ve güvenlik arayışıyla kaçtığımızı mı sanıyorsun? Bir yuva, hayır, herhangi bir şey <i>arayışıyla</i> mı?"
+    },
+    {
+      "id": 42,
+      "teller": "Soğukkanlı Sakin",
+      "title": "19. Bölge",
+      "content": "Yanılıyorsun. Biz... umut edemeyecek kadar yorgun, daha iyi günlere doğru en ufak bir dönüşü bile bekleyemeyecek kadar bitkin düştük."
+    },
+    {
+      "id": 43,
+      "teller": "Soğukkanlı Sakin",
+      "title": "19. Bölge",
+      "content": "Tek arzumuz bu cehennemden kurtulmak."
+    },
+    {
+      "id": 44,
+      "teller": "Soğukkanlı Sakin",
+      "title": "19. Bölge",
+      "content": "Ailelerimizi, komşularımızı ve nihayetinde... hayatlarımızı elimizden alacak bu korkunç cehennemden kurtulmak."
+    },
+    {
+      "id": 45,
+      "model": "홍루",
+      "title": "Ch'unokkun",
+      "content": "Dilediğin şeye dikkat et, çünkü yolculuğunun sonunda bundan daha da beter bir cehennemle karşılaşabilirsin."
+    },
+    {
+      "id": 46,
+      "teller": "Soğukkanlı Sakin",
+      "title": "19. Bölge",
+      "content": "Öyle olabilir. Bundan daha korkunç bir hayat gerçekten de bizi bekliyor olabilir."
+    },
+    {
+      "id": 47,
+      "teller": "Soğukkanlı Sakin",
+      "title": "19. Bölge",
+      "content": "Fakat özgürlükten başka hiçbir şey dilemeyen bizler için yarının belirsizliği, gönülden göze alacağımız bir tehlikedir."
+    },
+    {
+      "id": 48,
+      "content": "Sakinin bu gizemli cevabından pek hoşnut kalmayan çocuk, yakalanan Nobi ile sohbet etmeyi kesti..."
+    },
+    {
+      "id": 49,
+      "content": "... ve tutsak da sessizliğe gömülerek gözlerini Nobi çocuğun kaçtığı yöne çevirdi."
+    },
+    {
+      "id": 50,
+      "teller": "Soğukkanlı Sakin",
+      "title": "19. Bölge",
+      "content": "......."
+    },
+    {
+      "id": 51,
+      "content": "Sessizlik içinde geçen belirsiz bir sürenin ardından..."
+    },
+    {
+      "id": 52,
+      "content": "... diğer Ch'unokkun geri döndü, ancak çocuk onun dönüşünü karşılamak yerine dilini şaklatarak tepki verdi..."
+    },
+    {
+      "id": 53,
+      "content": "... çünkü ortağının eli boş döndüğünü, belli ki çocuğu elinden kaçırdığını fark etmişti."
+    },
+    {
+      "id": 54,
+      "model": "홍루",
+      "title": "Ch'unokkun",
+      "content": "... Velet nerede?"
+    },
+    {
+      "id": 55,
+      "teller": "Meslektaş",
+      "title": "Ch'unokkun",
+      "content": "Yeni türeyen bir Sendika önümü kesti. Geçmek istiyorsam haraç öksürmem gerektiğini söylediler."
+    },
+    {
+      "id": 56,
+      "model": "홍루",
+      "title": "Ch'unokkun",
+      "content": "Yapacak bir şey yok sanırım. Neticede ticaret yapıyoruz—gereksiz masrafa girmeye lüzum yok."
+    },
+    {
+      "id": 57,
+      "content": "Nobileri geri götürmeye hazırlanırlarken çocuk keyfini kaçıran bir şey fark etti. Yakalanan Nobi'nin yüzündeki ifadeydi bu. Bir gülümseme."
+    },
+    {
+      "id": 58,
+      "content": "Çocuk, kaçağın bu tuhaf neşesine anlam veremeyip kaşlarını çattı. Geri sürüklendiğinde göreceği muamelenin daha da sertleşeceğini bal gibi biliyordu. Neyin sırıtışı olabilirdi bu?"
+    },
+    {
+      "id": 59,
+      "content": "Meraklanan çocuk, kaçağa bağlı Kızıl Bağ'ı çekiştirip sordu:"
+    },
+    {
+      "id": 60,
+      "model": "홍루",
+      "title": "Ch'unokkun",
+      "content": "... Kaçıp kurtulan o velet senin için sadece bir yabancı, değil mi? Akraban bile değil."
+    },
+    {
+      "id": 61,
+      "model": "홍루",
+      "title": "Ch'unokkun",
+      "content": "Geri götürüldüğünde seni cezalandıracaklarını biliyorsun, değil mi? Bunca çabaya rağmen başarabildiğin tek şey başka birinin kaçmasına yardım etmek oldu. Söyle bakalım—neye gülümsüyorsun böyle?"
+    },
+    {
+      "id": 62,
+      "teller": "Soğukkanlı Sakin",
+      "title": "19. Bölge",
+      "content": "......."
+    },
+    {
+      "id": 63,
+      "content": "Çocuğun sorusu bir başka sessiz gülümsemeyle karşılandı."
+    },
+    {
+      "id": 64,
+      "content": "O gülümsemenin taşıdığı anlamı..."
+    },
+    {
+      "id": 65,
+      "content": "... <i>bu</i> çocuk asla anlayamayacaktı."
+    },
+    {}
+  ]
+}

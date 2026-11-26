@@ -1,0 +1,360 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "T Corp. Arka Sokakları",
+      "teller": "???",
+      "title": "???",
+      "content": "Şu herif senin tarafına doğru geliyor, aniki!"
+    },
+    {
+      "id": 1,
+      "teller": "???",
+      "title": "???",
+      "content": "Beni merak etme, onu ben hallederim! Sen kendini öldürtmemeye bak, anladın mı?!"
+    },
+    {
+      "id": 2,
+      "model": "단테",
+      "content": "<Ne karmaşa ama...>"
+    },
+    {
+      "id": 3,
+      "content": "Otobüsten indik ve kendimizi doğrudan şiddetli bir çete savaşının savaş alanına benzeyen bir yerin ortasında bulduk."
+    },
+    {
+      "id": 4,
+      "content": "Gri gökyüzünün altında siyah pelerinler dalgalanıyor, kana susamış bıçaklar şiddetle çarpışıyordu. Otobüs, çatışmanın en yoğun yerinden 30 adım bile uzakta durmamıştı."
+    },
+    {
+      "id": 5,
+      "model": "이스마엘",
+      "content": "Bunlar... Kurokumo Klanı mı?"
+    },
+    {
+      "id": 6,
+      "content": "Kurokumo Klanı. Onları daha önce duymuştum."
+    },
+    {
+      "id": 7,
+      "content": "Eminim o Sendikadan bazı Identity'lerimiz vardı. Bazı Identity Kartlarında 'Wakashu' da yazıyordu."
+    },
+    {
+      "id": 8,
+      "content": "'The Thumb' adlı çok daha büyük bir Sendikanın epey büyük bir alt kolular. Sanırım Identity'ler de buradakilerin giydiklerine benzer kıyafetler giyiyordu."
+    },
+    {
+      "id": 9,
+      "model": "단테",
+      "content": "<Sanırım haklısın. ... Peki kiminle savaşıyorlar?>"
+    },
+    {
+      "id": 10,
+      "model": "히스클리프",
+      "content": "Bir husumet olmalı."
+    },
+    {
+      "id": 11,
+      "content": "Heathcliff, sanki bir ansiklopediden okuyormuş gibi tekdüze bir sesle yanıtladı."
+    },
+    {
+      "id": 12,
+      "model": "히스클리프",
+      "content": "Arka Sokaklarda Sendikaların birbiriyle kapıştığını görmek pek nadir bir şey değildir."
+    },
+    {
+      "id": 13,
+      "model": "히스클리프",
+      "content": "Kesin haraçla ya da başka bir ıvır zıvır bölge kavgasıyla ilgili bir şeydir."
+    },
+    {
+      "id": 14,
+      "model": "돈키호테",
+      "content": "Sülükler...! Zayıfları şiddetle ezip sömürmeye çalışan kan emici alçaklar! Yazıklar olsun, bu pisliklerin musallat olmadığı tek bir yer bile yok..."
+    },
+    {
+      "id": 15,
+      "model": "히스클리프",
+      "content": "Yeni bir şey değil be kızım... Çoğu Sendika böyledir. Aralarındaki tek fark ne kadar ileri gitmeye razı oldukları."
+    },
+    {
+      "id": 16,
+      "model": "히스클리프",
+      "content": "Mesela... hah, işte orada. Şu karşıdaki herif gibiler. Dosdoğru üstümüze yürüyen şu tip."
+    },
+    {
+      "id": 17,
+      "content": "Heathcliff sopasını kaldırdı ve yaklaşan adama doğrulttu."
+    },
+    {
+      "id": 18,
+      "content": "Diğer Kurokumo Klanı üyeleriyle aynı kıyafeti giyiyordu."
+    },
+    {
+      "id": 19,
+      "model": "흑운회조직원2",
+      "teller": "???",
+      "title": "Kurokumo Klanı",
+      "content": "Ne dik dik bakıyorsunuz lan? Sanki bela çıkarmaya gelmişsiniz gibi toplanmışsınız..."
+    },
+    {
+      "id": 20,
+      "model": "흑운회조직원2",
+      "teller": "???",
+      "title": "Kurokumo Klanı",
+      "content": "O sopayı bana doğrultmaya devam mı edeceksin? Kapışmak mı istiyorsun? Derdin o mu?"
+    },
+    {
+      "id": 21,
+      "model": "오티스",
+      "content": "Hey, silahını indir. Düşüncesizce bir şey yapmayalım; olayı daha da büyütmeye gerek yok, değil mi?"
+    },
+    {
+      "id": 22,
+      "content": "Outis, Heathcliff'i uyarmak için araya girdi ama o yerinden kıpırdamadı. Kımıldamadan durdu, sopası hâlâ havada ve yaklaşan adama tehditkâr bir şekilde doğrulmuştu."
+    },
+    {
+      "id": 23,
+      "model": "히스클리프",
+      "content": "Burada ne yaptığımızın bir önemi yok. Sonuç zaten en başından belli."
+    },
+    {
+      "id": 24,
+      "model": "싱클레어",
+      "content": "... Onunla dövüşmek zorunda kalacağımız mı?"
+    },
+    {
+      "id": 25,
+      "model": "히스클리프",
+      "content": "Aynen öyle, delikanlı."
+    },
+    {
+      "id": 26,
+      "model": "히스클리프",
+      "content": "Tam bir husumetin ortasındalar. Buranın kendi bölgeleri olduğunu belli etme konusunda acayip hassas olacaklardır."
+    },
+    {
+      "id": 27,
+      "model": "히스클리프",
+      "content": "Bunu yapmanın, hiçbir şeyden haberi olmayan birkaç yolcuyu geçiş ücreti ödemeye zorlamaktan daha iyi bir yolu var mı?"
+    },
+    {
+      "id": 28,
+      "model": "흑운회조직원2",
+      "teller": "???",
+      "title": "Kurokumo Klanı",
+      "content": "Heh, bakıyorum da aranızda kafası çalışan biri varmış."
+    },
+    {
+      "id": 29,
+      "content": "Kurokumo Klanı'nın fedaisi, sanki buranın sahibiymiş gibi önümüzde kasıla kasıla yürüdü."
+    },
+    {
+      "id": 30,
+      "model": "이스마엘",
+      "content": "Tam da ne kadar aptal olabileceğini merak etmeye başlamışken... o kurnaz dedektif yanını gösteriyorsun. İtiraf etmeliyim, tam bir muamma."
+    },
+    {
+      "id": 31,
+      "content": "Ishmael, yüzünde açıkça 'Ben size demiştim' diyen bir ifadeyle bize omuz silken Heathcliff'e söylenerek mırıldandı."
+    },
+    {
+      "id": 32,
+      "model": "흑운회조직원2",
+      "teller": "???",
+      "title": "Kurokumo Klanı",
+      "content": "Eh, madem siz soytarılar bu işlerin nasıl yürüdüğünü zaten biliyorsunuz... doğrudan sadede geleyim."
+    },
+    {
+      "id": 33,
+      "model": "흑운회조직원2",
+      "teller": "???",
+      "title": "Kurokumo Klanı",
+      "content": "Geçiş ücreti beş yüz bin Ahn. Kişi başı."
+    },
+    {
+      "id": 34,
+      "model": "돈키호테",
+      "content": "B-b-b-bbbeş yüz bin Ahn mı?!?!"
+    },
+    {
+      "id": 35,
+      "model": "흑운회조직원2",
+      "teller": "???",
+      "title": "Kurokumo Klanı",
+      "content": "Dur bakalım... Bir, iki... tamam, burada on üç kişi saydım. Hem hepiniz bir otobüsle geldiğinize göre, eminim içeride bir de şoför vardır."
+    },
+    {
+      "id": 36,
+      "model": "흑운회조직원2",
+      "teller": "???",
+      "title": "Kurokumo Klanı",
+      "content": "Sakın bizden eksik hesap çıkarmaya kalkmayın ha. Otobüsü kendimiz arayıp bu işi... kirli bir hâle getirmek zorunda kalmazsak sevinirim."
+    },
+    {
+      "id": 37,
+      "model": "로쟈",
+      "content": "Duydun mu bunu, Dante? Bu resmen güpegündüz soygun."
+    },
+    {
+      "id": 38,
+      "model": "단테",
+      "content": "<Öyle sayılır, değil mi?>"
+    },
+    {
+      "id": 39,
+      "content": "Aslında ne kadar istediklerinin pek bir önemi yoktu. Zaten onlarla pazarlık yapacak değildim."
+    },
+    {
+      "id": 40,
+      "model": "이스마엘",
+      "content": "……."
+    },
+    {
+      "id": 41,
+      "content": "Ishmael dönüp sessizce benim yönüme baktı. Başımı sallayarak karşılık verdim."
+    },
+    {
+      "id": 42,
+      "model": "돈키호테",
+      "content": "Durun! Şurada, şu savaş meydanında...!"
+    },
+    {
+      "id": 43,
+      "content": "Don Quixote... bir şeyi işaret etti."
+    },
+    {
+      "id": 44,
+      "model": "돈키호테",
+      "content": "Orada yaralı bir hanımefendi yatıyor... Derhal yetişip onu kurtarmalıyız! ... Sizler de katılırsınız, değil mi?"
+    },
+    {
+      "id": 45,
+      "content": "Tıpkı Don Quixote'nin dediği gibi, çarpışan bıçaklar ve siyah pelerinlerin yarattığı kargaşanın arasından yerde kanlar içinde yatan birini seçebiliyordum."
+    },
+    {
+      "id": 46,
+      "model": "히스클리프",
+      "content": "Hey, şu 'adalet' saçmalığı hakkında ne demiştim ben? Bu bir Sendika bölge savaşı, tamam mı? Hiçbiri diğerinden daha onurlu ya da onursuz değil."
+    },
+    {
+      "id": 47,
+      "model": "뫼르소",
+      "content": "Katılıyorum. Bu çatışmaya dâhil olmamız hâlinde, bu girişimde gereksiz müttefik kayıpları yaşanacağını öngörmek karmaşık bir hesap gerektirmez."
+    },
+    {
+      "id": 48,
+      "model": "돈키호테",
+      "content": "Ah, lakin onu böyle savunmasız bir hâlde geride bırakmaya gönlüm elvermiyor..."
+    },
+    {
+      "id": 49,
+      "content": "Sanırım bu bir gelişme... Maceralarımızın ilk günlerinde, Don Quixote'nin gözü kara ama pervasız kurtarma girişimi yüzünden beş dakika önce çoktan bu çatışmanın içine sürüklenmiş olurduk."
+    },
+    {
+      "id": 50,
+      "model": "돈키호테",
+      "content": "Mmmhh..."
+    },
+    {
+      "id": 51,
+      "content": "Görünüşe göre ateşten gömlek giye giye dersini almış. İlk defa kendini tutmaya başlıyordu."
+    },
+    {
+      "id": 52,
+      "content": "... Ama bu sefer durum biraz farklı."
+    },
+    {
+      "id": 53,
+      "model": "단테",
+      "content": "<Tamam, o kadına yardım etmemiz gerektiğini ben de düşünüyorum. Ama—>"
+    },
+    {
+      "id": 54,
+      "model": "돈키호테",
+      "content": "OOOOOOOOO?!"
+    },
+    {
+      "id": 55,
+      "model": "히스클리프",
+      "content": "Ne?!"
+    },
+    {
+      "id": 56,
+      "model": "이스마엘",
+      "content": "Yönetici...? Az önceki baş sallamanızın bununla ilgili olduğunu sanmıyordum...?"
+    },
+    {
+      "id": 57,
+      "model": "단테",
+      "content": "<Hayır, hayır. 'Yapılması gereken doğru şey bu' olduğu için falan karışalım demiyorum.>"
+    },
+    {
+      "id": 58,
+      "content": "Eğer Vergilius az önce bize doğruyu söylüyorduysa, özellikle bu husumetin tam ortasından geçirilmiş olma ihtimalimiz var. Bu da burada bulmamızı bekledikleri bir şey olması gerektiği anlamına geliyor..."
+    },
+    {
+      "id": 59,
+      "content": "Sonuçta bizi her zaman bir sebeple tehlikenin ortasına atıyorlar."
+    },
+    {
+      "id": 60,
+      "model": "단테",
+      "content": "<... Sadece o yaralı kadının bize söyleyeceği bir şeyler olabileceği gibi bir his var içimde. Belki... bir tür istihbarat.>"
+    },
+    {
+      "id": 61,
+      "model": "단테",
+      "content": "<Ve... eğer o istihbaratı o kadından değil de Kurokumo Klanı'ndan almamız gerekiyormuşsa, o zaman sanırım onlardan döve döve sökeceğiz.>"
+    },
+    {
+      "id": 62,
+      "model": "오티스",
+      "content": "... Oho."
+    },
+    {
+      "id": 63,
+      "model": "오티스",
+      "content": "Muhteşem, Baş Yönetici! Ben, Outis, dehanız karşısında gerçekten hayranlık içindeyim!"
+    },
+    {
+      "id": 64,
+      "content": "... 'Gerçekten' mi? Ne yani, her zamanki yağcılıklarının sahte olduğunu mu ima ediyor?"
+    },
+    {
+      "id": 65,
+      "model": "흑운회조직원2",
+      "teller": "???",
+      "title": "Kurokumo Klanı",
+      "content": "Kurokumo Klanı'na sanki başıboş sokak köpeği sürüsüymüşüz gibi davranmanız hiç hoşuma gitmedi..."
+    },
+    {
+      "id": 66,
+      "model": "흑운회조직원2",
+      "teller": "???",
+      "title": "Kurokumo Klanı",
+      "content": "Hem ona attığınız o acıyan bakışı da gözden kaçırdığımı sanmayın. Bunun tek bir anlamı olabilir..."
+    },
+    {
+      "id": 67,
+      "model": "흑운회조직원2",
+      "teller": "???",
+      "title": "Kurokumo Klanı",
+      "content": "... siz soytarıların Blade Lineage ile içli dışlı olduğunuz."
+    },
+    {
+      "id": 68,
+      "content": "Adam kılıcını çekerken, müzakerelerimizin (zaten müzakere edecek değildim ya) dağılışını neredeyse kulaklarımla duyabiliyordum."
+    },
+    {
+      "id": 69,
+      "model": "오티스",
+      "content": "Akılcı bir değerlendirmenin ardından gelen mantıklı bir karar. Muazzam liderliğinize duyduğum minneti kusursuz bir zaferle taçlandıracağım."
+    },
+    {
+      "id": 70,
+      "model": "오티스",
+      "content": "Tüm birimler! Savaşa hazırlanın!"
+    }
+  ]
+}
