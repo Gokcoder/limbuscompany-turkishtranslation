@@ -1,0 +1,307 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Wuthering Heights Koridorları",
+      "content": "Heathcliff, ölen Dead Rabbits üyelerinin ceplerini karıştırıyordu."
+    },
+    {
+      "id": 1,
+      "model": "단테",
+      "content": "<Ne arıyorsun, Heathcliff?>"
+    },
+    {
+      "id": 2,
+      "model": "히스클리프",
+      "content": "Onlarda yok."
+    },
+    {
+      "id": 3,
+      "model": "단테",
+      "content": "<Yi Sang'ın az önce bahsettiği saatleri mi?>"
+    },
+    {
+      "id": 4,
+      "model": "히스클리프",
+      "content": "Evet. T Corp.'ta doğup büyüyen herkes saat taşır. Taşımak zorundadır."
+    },
+    {
+      "id": 5,
+      "content": "Doğru... Yong-jin binasında dövüştüğümüz Kurokumo Klanı subayı da bir saat arıyordu."
+    },
+    {
+      "id": 6,
+      "model": "히스클리프",
+      "content": "Bu... bir tür kişisel kimlik belgesi gibi. Başkalarına kim olduğunu göstermek için yanında taşıdığın bir şey."
+    },
+    {
+      "id": 7,
+      "model": "히스클리프",
+      "content": "T Corp.'tan ayrıldığımda saatimi atmıştım ama..."
+    },
+    {
+      "id": 8,
+      "model": "넬리",
+      "content": "Anlıyorum... Yanlarında cep saati zincirleri bile yok."
+    },
+    {
+      "id": 9,
+      "model": "넬리",
+      "content": "Eğer saat taşısaydılar, en azından nereden geldiklerini öğrenebilirdik."
+    },
+    {
+      "id": 10,
+      "model": "로쟈",
+      "content": "Yani ya birileri kim olduklarının anlaşılmasını istemiyor... ya da buralardan değiller. Öyle değil mi?"
+    },
+    {
+      "id": 11,
+      "model": "이상",
+      "content": "T Corp. topraklarında bu tür kıyafetlerin sıkça giyildiğine şahit oldum. Yerli olduklarından hiç şüphem yok..."
+    },
+    {
+      "id": 12,
+      "model": "오티스",
+      "content": "Cevaplanmamış pek çok soru var... ama bu tartışmayı sonraya saklayalım."
+    },
+    {
+      "id": 13,
+      "model": "히스클리프",
+      "content": "... İşte burası."
+    },
+    {
+      "id": 14,
+      "model": "넬리",
+      "content": "Oh... Epey uzun bir yolculuktu, değil mi? İçeri girelim mi?"
+    },
+    {
+      "id": 15,
+      "model": "히스클리프",
+      "content": "... Nelly. Söyle bana."
+    },
+    {
+      "id": 16,
+      "model": "히스클리프",
+      "content": "Ben... tek kelime etmeden gittikten sonra... Catherine nasıldı?"
+    },
+    {
+      "id": 17,
+      "model": "넬리",
+      "content": "……."
+    },
+    {
+      "id": 18,
+      "model": "히스클리프",
+      "content": "Elbette, o herif Linton'la sonsuza dek mutlu yaşadığını zaten biliyorum. Ama..."
+    },
+    {
+      "id": 19,
+      "model": "넬리",
+      "content": "Bilmek istediğinden emin misin?"
+    },
+    {
+      "id": 20,
+      "model": "히스클리프",
+      "content": "Lanet olsun, istiyorum. Ama... istemiyorum da."
+    },
+    {
+      "id": 21,
+      "model": "히스클리프",
+      "content": "Çok... acınası görünüyor olmalıyım. Cathy burada olsaydı benimle acımasızca dalga geçerdi."
+    },
+    {
+      "id": 22,
+      "model": "넬리",
+      "content": "Yüzündeki o paha biçilemez ifadeyi görebilmen için sana bir ayna getirirdim..."
+    },
+    {
+      "id": 23,
+      "model": "넬리",
+      "content": "... tabii hepsini malikâneden kaldırmamış olsaydım... Ha ha."
+    },
+    {
+      "id": 24,
+      "model": "히스클리프",
+      "content": "Tsk, aptalca şakalarınla ilgilenmiyorum."
+    },
+    {
+      "id": 25,
+      "model": "히스클리프",
+      "content": "Ama ben gittiğimden beri Catherine benden bir kez bile olsa bahsetti mi?"
+    },
+    {
+      "id": 26,
+      "model": "넬리",
+      "content": "... Hayır."
+    },
+    {
+      "id": 27,
+      "model": "히스클리프",
+      "content": "……."
+    },
+    {
+      "id": 28,
+      "model": "히스클리프",
+      "content": "Elbette bahsetmemiştir. Benim gibi akılsız bir haydut, bir alçak… Eminim Catherine için benim—"
+    },
+    {
+      "id": 29,
+      "model": "넬리",
+      "content": "O kadar emin olma derim, Heathcliff."
+    },
+    {
+      "id": 30,
+      "model": "넬리",
+      "content": "Demek istediğim o değildi."
+    },
+    {
+      "id": 31,
+      "model": "넬리",
+      "content": "Sen gittiğinde, Bayan Catherine… günden güne solmaya başladı. Günlerce odasına kapandı; yemek yemeyi, hatta konuşmayı bile reddetti."
+    },
+    {
+      "id": 32,
+      "model": "넬리",
+      "content": "Sonra aniden gözleri dolar, çığlıklar atar, ağlar, kendi kendine bir şeyler fısıldardı… Bay Linton onu ikna etmek için yanına gelirdi ama pek bir işe yaramazdı."
+    },
+    {
+      "id": 33,
+      "model": "넬리",
+      "content": "Öyle hastaydı ki önceden bir cenaze levazımatçısıyla ayarlamalar yapmaya başlamamız gerekecek diye endişelenmiştim."
+    },
+    {
+      "id": 34,
+      "model": "히스클리프",
+      "content": "Gerçekten mi? Ben... Catherine… bu kadar acı mı çekiyordu?"
+    },
+    {
+      "id": 35,
+      "content": "Heathcliff inanamayarak sordu."
+    },
+    {
+      "id": 36,
+      "model": "넬리",
+      "content": "Evet. Onun acı çektiğini izlemek bile bizi kahrediyordu. Ve bir gün, o…"
+    },
+    {
+      "id": 37,
+      "model": "캐서린",
+      "content": "Nelly, bak. Linton yastığımın üzerine bir çiçek bırakmış."
+    },
+    {
+      "id": 38,
+      "model": "캐서린",
+      "content": "Ah, altın renginde. Wuthering Heights'a baharın çoktan geldiğini bilmiyordum. Sanırım karlar da neredeyse tamamen erimiş."
+    },
+    {
+      "id": 39,
+      "model": "넬리",
+      "content": "Ne kadar da romantik bir davranış, değil mi hanımım?"
+    },
+    {
+      "id": 40,
+      "model": "캐서린",
+      "content": "Öyle görünüyor olsa gerek. Bunun için epey bir servet ödemiş olmalı."
+    },
+    {
+      "id": 41,
+      "model": "캐서린",
+      "content": "Ama eğer Linton beni gerçekten önemseseydi, sırf benim için bir çiçeğe rengini geri döndürmeyi gerçekten isteseydi..."
+    },
+    {
+      "id": 42,
+      "model": "캐서린",
+      "content": "... o zaman bana menekşe rengi bir çiçek getirmeliydi."
+    },
+    {
+      "id": 43,
+      "model": "넬리",
+      "content": "……."
+    },
+    {
+      "id": 44,
+      "model": "캐서린",
+      "content": "Yani... bu çiçeği benim için getirmedi. Bu sadece kendi tatmini içindi."
+    },
+    {
+      "id": 45,
+      "model": "넬리",
+      "content": "İyi... misiniz, Hanımım?"
+    },
+    {
+      "id": 46,
+      "model": "캐서린",
+      "content": "Ne demek istiyorsun? Bugün olduğumdan daha iyi hiç hissetmemiştim."
+    },
+    {
+      "id": 47,
+      "model": "캐서린",
+      "content": "Benimle yürür müsün? Kış soğuğuna direnip hangi çiçeklerin açtığını görmek istiyorum."
+    },
+    {
+      "id": 48,
+      "model": "넬리",
+      "content": "O günden sonra, Bayan Catherine gerçekten iyileşiyor gibi görünüyordu."
+    },
+    {
+      "id": 49,
+      "model": "넬리",
+      "content": "Hepimiz Bayan Catherine'in yeniden eski haline döndüğünü gördüğümüz için mutluyduk ama..."
+    },
+    {
+      "id": 50,
+      "model": "넬리",
+      "content": "... şimdi düşününce, biraz tuhaftı. Aylar boyunca ateşler içinde kıvranmıştı; nasıl olur da biri tek bir gecelik dinlenmenin ardından bunca şeyden böyle aniden iyileşebilirdi?"
+    },
+    {
+      "id": 51,
+      "model": "넬리",
+      "content": "Wuthering Heights'ı Bay Hindley Earnshaw'dan satın aldığı zaman da tam o sıradaydı..."
+    },
+    {
+      "id": 52,
+      "model": "넬리",
+      "content": "... ve burada köklü değişiklikler yapmaya başladı."
+    },
+    {
+      "id": 53,
+      "model": "넬리",
+      "content": "İkisinin Wuthering Heights'a dönmeyi planladığını düşünmüştüm, bu yüzden burayla tam olarak ne yapmayı planladıklarını sordum… ama bana hiçbir zaman net bir cevap vermediler."
+    },
+    {
+      "id": 54,
+      "model": "넬리",
+      "content": "Ah. Ben de en az senin kadar bilgisizim. Aklından ne geçtiğine dair en ufak bir fikrim yok..."
+    },
+    {
+      "id": 55,
+      "model": "히스클리프",
+      "content": "Peki ya... mektuplarım?"
+    },
+    {
+      "id": 56,
+      "model": "히스클리프",
+      "content": "Ona mektuplar gönderdim. Bu şirkete katıldığımdan beri gönderemedim ama... o çetedeyken..."
+    },
+    {
+      "id": 57,
+      "model": "히스클리프",
+      "content": "... ona mektuplar yazdım. Gerçi üzerlerine adımı yazmamıştım."
+    },
+    {
+      "id": 58,
+      "model": "히스클리프",
+      "content": "Ben... sadece iyi olduğumu bilmesini istemiştim."
+    },
+    {
+      "id": 59,
+      "model": "넬리",
+      "content": "Şey, herhangi bir mektubu açtığını hiç hatırlamıyorum."
+    },
+    {
+      "id": 60,
+      "model": "넬리",
+      "content": "Cidden, bir şeye kafasını koydu mu kimse onu aksine ikna edemezdi. Kimse..."
+    }
+  ]
+}

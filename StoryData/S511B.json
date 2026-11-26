@@ -1,0 +1,36 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "İkiz Kanca Korsanlarının Sığınağı",
+      "model": "단테2",
+      "content": "<Sence tüm bu nakliye konteynerleri ... ile mi dolu?>"
+    },
+    {
+      "id": 1,
+      "model": "그레고르",
+      "content": "Doğru... Bu düşüncenin üzerinde pek durmamaya çalışalım."
+    },
+    {
+      "id": 2,
+      "content": "Korsanların o nakliye konteyneri dağının içinde ne gibi korkunç şeyler saklıyor olabileceği üzerine kafa yormamak için elimden geleni yaptım."
+    },
+    {
+      "id": 3,
+      "model": "쌍갈고리파조직원2",
+      "teller": "Bağıran Haydut",
+      "title": "İkiz Kanca Korsanları?",
+      "content": "Hey! Kim var orada? Burayı nasıl buldunuz?!"
+    },
+    {
+      "id": 4,
+      "model": "로쟈",
+      "content": "Ah, şey, biz sadece şuradaki yeşil üçgenli nakliye konteynerine bakmaya gelmiştik~ Sonra hemen başınızdan gideceğiz, tamam mı?"
+    },
+    {
+      "id": 5,
+      "model": "단테2",
+      "content": "<Ajanımızın başına daha kötü bir şey gelmeden şunları halledelim...>"
+    }
+  ]
+}

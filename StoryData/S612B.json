@@ -1,0 +1,604 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Wuthering Heights Salonu",
+      "model": "히스클리프헝클어짐",
+      "content": "Ögh..."
+    },
+    {
+      "id": 1,
+      "model": "단테",
+      "content": "<İyi misin, Heathcliff?>"
+    },
+    {
+      "id": 2,
+      "model": "히스클리프헝클어짐",
+      "content": "... Şu klasik Nelly tekniği, ha... Bizi rüyalar diyarına postalayan o gizli tekniği. ... Bayağı oldu."
+    },
+    {
+      "id": 3,
+      "model": "넬리",
+      "content": "Çok özür dilerim, Heathcliff. Sana 'uyku şaplağını' kullanmaktan kaçınmayı umuyordum, hem de böyle bir kavuşmadan sonra..."
+    },
+    {
+      "id": 4,
+      "model": "히스클리프헝클어짐",
+      "content": "……."
+    },
+    {
+      "id": 5,
+      "model": "히스클리프헝클어짐",
+      "content": "Doğru mu, Nelly...?"
+    },
+    {
+      "id": 6,
+      "model": "히스클리프헝클어짐",
+      "content": "Catherine gerçekten... gitti mi?"
+    },
+    {
+      "id": 7,
+      "model": "넬리",
+      "content": "Evet."
+    },
+    {
+      "id": 8,
+      "model": "넬리",
+      "content": "Ve Bayan Catherine..."
+    },
+    {
+      "id": 9,
+      "model": "넬리",
+      "content": "... vasiyetine senin adını da yazdı."
+    },
+    {
+      "id": 10,
+      "model": "히스클리프헝클어짐",
+      "content": "……."
+    },
+    {
+      "id": 11,
+      "model": "이스마엘",
+      "content": "... Vasiyeti mi? En azından Heathcliff'ten neden bahsettiğini duymak için bir kulak vermeliyiz."
+    },
+    {
+      "id": 12,
+      "content": "Heathcliff tek kelime etmeden oturdu."
+    },
+    {
+      "id": 13,
+      "model": "홍루",
+      "content": "Yani... bu malikâne Bayan Catherine'in miydi?"
+    },
+    {
+      "id": 14,
+      "model": "넬리",
+      "content": "Şey, bir zamanlar Genç Efendi Hindley'nindi. Sonra..."
+    },
+    {
+      "id": 15,
+      "model": "힌들리",
+      "content": "... Catherine, o cadaloz. Beni sırtımdan bıçakladı."
+    },
+    {
+      "id": 16,
+      "model": "힌들리",
+      "content": "Şu haksızlığı biraz daha açsana, Linton! Catherine ile Linton Edgar'ın beni nasıl sırtımdan bıçakladığını anlat! İkinizin beni nasıl mahvettiğini!"
+    },
+    {
+      "id": 17,
+      "model": "린튼",
+      "content": "Ortada bir haksızlık yoktu. Her şey tamamen yasalara uygun şekilde yapıldı; istersen davayı T Corp. mahkemelerine taşı. Hiçbir şeyi değiştirmeyecek."
+    },
+    {
+      "id": 18,
+      "content": "İki adam birbirine hırlamaya devam ederken elinde bir kâğıt tutan bir Öufi Birliği Fixer'ı Hindley ile Linton'ın arasına girdi."
+    },
+    {
+      "id": 19,
+      "model": "외우피협회보스F",
+      "teller": "Öufi Birliği Direktörü",
+      "title": "Öufi Birliği",
+      "content": "Tanınan ara sona ermiştir. Şimdi miras devri vasiyetnamesinin okunmasına geçeceğiz."
+    },
+    {
+      "id": 20,
+      "model": "외우피협회보스F",
+      "teller": "Öufi Birliği Direktörü",
+      "title": "Öufi Birliği",
+      "content": "Bu, merhumenin vasiyetnamesidir. Birden fazla test ve taramayla herhangi bir sahtecilik ya da benzeri bir tahrifat yapılmadığı doğrulanmıştır."
+    },
+    {
+      "id": 21,
+      "model": "로쟈",
+      "content": "Sahte olup olmadığını onlar doğruluyorsa, düpedüz yalan söylemediklerini kim doğruluyor peki?"
+    },
+    {
+      "id": 22,
+      "model": "료슈",
+      "content": "Güzel soru."
+    },
+    {
+      "id": 23,
+      "model": "홍루",
+      "content": "Belki de sadece standart bir sektör uygulamasıdır?"
+    },
+    {
+      "id": 24,
+      "model": "외우피협회보스F",
+      "teller": "Öufi Birliği Direktörü",
+      "title": "Öufi Birliği",
+      "content": "Bayan Catherine, bu mektubun üç katılımcının huzurunda okunmasını talep etti..."
+    },
+    {
+      "id": 25,
+      "model": "외우피협회보스F",
+      "teller": "Öufi Birliği Direktörü",
+      "title": "Öufi Birliği",
+      "content": "... kişisel mülklerin devrine başlanmadan önce."
+    },
+    {
+      "id": 26,
+      "model": "외우피협회보스F",
+      "teller": "Öufi Birliği Direktörü",
+      "title": "Öufi Birliği",
+      "content": "Şimdi vasiyetnamesinin tam metnini okuyacağım."
+    },
+    {
+      "id": 27,
+      "content": "<color=#c29a5f>Nihayet.</color>"
+    },
+    {
+      "id": 28,
+      "content": "<color=#c29a5f>Hepiniz burada toplandınız.</color>"
+    },
+    {
+      "id": 29,
+      "content": "<color=#c29a5f>Tek dileğim, sözlerimin aranızda düşmanlık olmadan, saygıyla karşılanmasıdır.</color>"
+    },
+    {
+      "id": 30,
+      "content": "<color=#c29a5f>Umarım bu vesileyle hiçbiriniz öfkeye kapılmazsınız. Ne de olsa bu benim ilk ve tek cenazem.</color>"
+    },
+    {
+      "id": 31,
+      "content": "<color=#c29a5f>Huzur içindeyim; bulunduğum yerde ne acı var ne de ızdırap.</color>"
+    },
+    {
+      "id": 32,
+      "content": "<color=#c29a5f>Bu yüzden ölümümü trajik bir son olarak görmeyin.</color>"
+    },
+    {
+      "id": 33,
+      "content": "<color=#c29a5f>Çünkü siz bunları duyduğunuzda, ben kendi cennetime ulaşmış olmalıyım.</color>"
+    },
+    {
+      "id": 34,
+      "content": "<color=#c29a5f>Bu, kalplerinize keder sokmamanız gerektiği anlamına gelmiyor elbette.</color>"
+    },
+    {
+      "id": 35,
+      "content": "<color=#c29a5f>Ağlayın, isterseniz.</color>"
+    },
+    {
+      "id": 36,
+      "content": "<color=#c29a5f>Ki yasınızı hissedebileyim ve hepinizin beni gerçekten sevdiğini bileyim.</color>"
+    },
+    {
+      "id": 37,
+      "content": "<color=#c29a5f>Wuthering Heights. Eski ve ıssız bir malikâne.</color>"
+    },
+    {
+      "id": 38,
+      "content": "<color=#c29a5f>Bu yerden hep korktum. Her gece korku ve kâbuslar beni yiyip bitirirdi.</color>"
+    },
+    {
+      "id": 39,
+      "content": "<color=#c29a5f>... Ama artık hayatımın sonunun eşiğindeyken, bu malikâneyi olduğu gibi kabullenmeyi öğrendim.</color>"
+    },
+    {
+      "id": 40,
+      "content": "<color=#c29a5f>Bu malikâneyi bırakacağım kişi...</color>"
+    },
+    {
+      "id": 41,
+      "content": "<color=#c29a5f>... kocam Linton Edgar'dır.</color>"
+    },
+    {
+      "id": 42,
+      "content": "<color=#c29a5f>Bu malikâneyi koru ve varlığıyla beni hatırla.</color>"
+    },
+    {
+      "id": 43,
+      "model": "린튼",
+      "content": "……."
+    },
+    {
+      "id": 44,
+      "model": "힌들리",
+      "content": "Ne diyo— Kahretsin...!"
+    },
+    {
+      "id": 45,
+      "content": "<color=#c29a5f>Ve ağabeyim, Hindley. Biricik ağabeyim.</color>"
+    },
+    {
+      "id": 46,
+      "model": "힌들리",
+      "content": "İşte bu...! Orada bir yerlerde adımın geçeceğini biliyordum...!"
+    },
+    {
+      "id": 47,
+      "content": "Hindley'nin bacakları gerginlikten titremeye başladı. Sesi de öyle."
+    },
+    {
+      "id": 48,
+      "content": "<color=#c29a5f>Oldukça ağır bir borç batağına saplandığını duydum.</color>"
+    },
+    {
+      "id": 49,
+      "content": "<color=#c29a5f>Ve günlerinin çoğunu içki içip kumar oynayarak geçirdiğini.</color>"
+    },
+    {
+      "id": 50,
+      "content": "<color=#c29a5f>Bu yüzden ben de...</color>"
+    },
+    {
+      "id": 51,
+      "model": "힌들리",
+      "content": "Hadi ama Catherine. Bana bir şeyler ver, ne olursa..."
+    },
+    {
+      "id": 52,
+      "content": "<color=#c29a5f>... seni M Corp.'taki 'Abyss Travma Islah Tesisi'ne kaydettirdim.</color>"
+    },
+    {
+      "id": 53,
+      "content": "<color=#c29a5f>Bu vasiyet okuma törenine katıldıktan sonraki 1 hafta içinde tesise gitmezsen...</color>"
+    },
+    {
+      "id": 54,
+      "content": "<color=#c29a5f>... gelip seni kendileri alacaklar.</color>"
+    },
+    {
+      "id": 55,
+      "model": "힌들리",
+      "content": "Ne... ne?"
+    },
+    {
+      "id": 56,
+      "content": "<color=#c29a5f>Kalbinin şifa bulmasını tüm içtenliğimle diliyorum, sevgili ağabeyim.</color>"
+    },
+    {
+      "id": 57,
+      "model": "힌들리",
+      "content": "HAYIR! Tamamen saçmalık bu...! Bir hafta içinde M Corp.'a nasıl gidecekmişim ben?!"
+    },
+    {
+      "id": 58,
+      "content": "<color=#c29a5f>Elbette senin için M Corp.'a bir WARP treni bileti çoktan hazırladım, bu yüzden yol masraflarını dert etme lütfen.</color>"
+    },
+    {
+      "id": 59,
+      "model": "힌들리",
+      "content": "Hayır, bu tam bir zırvalık!!!"
+    },
+    {
+      "id": 60,
+      "model": "외우피협회보스F",
+      "teller": "Öufi Birliği Direktörü",
+      "title": "Öufi Birliği",
+      "content": "Bu vasiyetnamenin infazına yönelik bir başka taşkınlık daha yaşanması halinde..."
+    },
+    {
+      "id": 61,
+      "model": "외우피협회보스F",
+      "teller": "Öufi Birliği Direktörü",
+      "title": "Öufi Birliği",
+      "content": "... uyarı yapmaksızın zor kullanılacaktır."
+    },
+    {
+      "id": 62,
+      "model": "힌들리",
+      "content": "N-ne cüretle, sizi ayak takımı..."
+    },
+    {
+      "id": 63,
+      "content": "<color=#c29a5f>Ve sen, Heathcliff.</color>"
+    },
+    {
+      "id": 64,
+      "model": "히스클리프헝클어짐",
+      "content": "……."
+    },
+    {
+      "id": 65,
+      "content": "<color=#c29a5f>Evine hoş geldin.</color>"
+    },
+    {
+      "id": 66,
+      "model": "히스클리프헝클어짐",
+      "content": "Cathy, ben..."
+    },
+    {
+      "id": 67,
+      "model": "린튼",
+      "content": "……."
+    },
+    {
+      "id": 68,
+      "content": "<color=#c29a5f>Bu malikâneye yedinci yıldırım düştüğünde...</color>"
+    },
+    {
+      "id": 69,
+      "content": "<color=#c29a5f>... Golden Bough'um senin olacak.</color>"
+    },
+    {
+      "id": 70,
+      "model": "이스마엘",
+      "content": "... Ha?"
+    },
+    {
+      "id": 71,
+      "content": "Golden Bough'un adının geçmesi bile..."
+    },
+    {
+      "id": 72,
+      "content": "... az önce hissettiğim duyguyu bir anda şiddetlendirdi. Golden Bough'un bu malikânenin içinde bir yerde olduğunu kesinlikle hissediyordum."
+    },
+    {
+      "id": 73,
+      "model": "단테",
+      "content": "<…….>."
+    },
+    {
+      "id": 74,
+      "content": "Ama Golden Bough'un buralarda bir yerde olduğunu zaten anlamıştım. Bu malikâneye adım attığımız andan beri biliyordum."
+    },
+    {
+      "id": 75,
+      "content": "Yine de tam yerini kestiremiyordum, çünkü..."
+    },
+    {
+      "id": 76,
+      "content": "<color=#c29a5f>Golden Bough'umu sana bırakıyorum, Heathcliff.</color>"
+    },
+    {
+      "id": 77,
+      "model": "이스마엘",
+      "content": "Golden Bough... onun şahsi malı mıymış? Mülkünün ya da ailesinin bile değil? Sadece onun?"
+    },
+    {
+      "id": 78,
+      "model": "싱클레어",
+      "content": "Yedinci yıldırım düşmesi mi? Sence bu ne anlama geliyor?"
+    },
+    {
+      "id": 79,
+      "model": "단테",
+      "content": "<Bu 'tek bir' Golden Bough değil...>"
+    },
+    {
+      "id": 80,
+      "model": "힌들리",
+      "content": "Bu lanet olasıca da ne demek oluyor?! Ne...!"
+    },
+    {
+      "id": 81,
+      "content": "Burada birden fazla var."
+    },
+    {
+      "id": 82,
+      "model": "파우스트",
+      "content": "Dante. İyi misin?"
+    },
+    {
+      "id": 83,
+      "model": "단테",
+      "content": "<Bu malikânede... ikinci bir Golden Bough var.>"
+    },
+    {
+      "id": 84,
+      "model": "히스클리프헝클어짐",
+      "content": "Hayır... benim istediğim hiç de bu... ben..."
+    },
+    {
+      "id": 85,
+      "model": "히스클리프헝클어짐",
+      "content": "Geri dön, Cathy. Lütfen..."
+    },
+    {
+      "id": 86,
+      "model": "히스클리프헝클어짐",
+      "content": "Sesimi bir kez olsun duy, Cathy!!!"
+    },
+    {
+      "id": 87,
+      "model": "어린캐서린",
+      "content": "Ciddiyim! Ah Nelly, bu oda perili! Bir hayalet gördüm!"
+    },
+    {
+      "id": 88,
+      "model": "넬리",
+      "content": "Yine mi aynı şey, Bayan Cathy? Ne demiştim? O kötü hayaleti pataklayıp kurutma askısına asacağımı söylemiştim."
+    },
+    {
+      "id": 89,
+      "model": "어린힌들리",
+      "content": "Hayaletler gerçek değil. Çok büyük bir yalancı o."
+    },
+    {
+      "id": 90,
+      "model": "어린캐서린",
+      "content": "Yalan söylemiyorum!"
+    },
+    {
+      "id": 91,
+      "model": "언쇼",
+      "teller": "Bay Earnshaw",
+      "title": "Wuthering Heights",
+      "content": "Üzgünüm çocuklar. Çok beklediniz mi?"
+    },
+    {
+      "id": 92,
+      "model": "어린힌들리",
+      "content": "Baba, kemanım nerede?"
+    },
+    {
+      "id": 93,
+      "model": "어린캐서린",
+      "content": "Peki ya benim X Corp. çok amaçlı İngiliz anahtarım?!"
+    },
+    {
+      "id": 94,
+      "model": "언쇼",
+      "teller": "Bay Earnshaw",
+      "title": "Wuthering Heights",
+      "content": "Tekrar üzgünüm. Keman için de İngiliz anahtarı için de yerim kalmamıştı."
+    },
+    {
+      "id": 95,
+      "model": "어린힌들리",
+      "content": "Ne yeri...? Ögh, o da ne öyle?"
+    },
+    {
+      "id": 96,
+      "model": "어린캐서린",
+      "content": "O kirli paçavra da ne? Iyy..."
+    },
+    {
+      "id": 97,
+      "model": "언쇼",
+      "teller": "Bay Earnshaw",
+      "title": "Wuthering Heights",
+      "content": "Bu çocuğu sokaklarda tek başına ölmek üzereyken buldum. Annesi babası da yoktu, evi de... böyle bir havada çocuk kesinlikle ölürdü."
+    },
+    {
+      "id": 98,
+      "model": "어린캐서린",
+      "content": "Olmuşsa olmuş? O iğrenç, pis çocuğun burada yaşamasını istemiyorum."
+    },
+    {
+      "id": 99,
+      "model": "어린힌들리",
+      "content": "Evet! Kemanımı istiyorum! At şu şeyi dışarı..."
+    },
+    {
+      "id": 100,
+      "teller": "Heathcliff",
+      "title": "???",
+      "content": "... Neye dik dik bakıyorsunuz?"
+    },
+    {
+      "id": 101,
+      "model": "어린캐서린",
+      "content": "……."
+    },
+    {
+      "id": 102,
+      "model": "어린힌들리",
+      "content": "Keman! İstiyorum! Kemanımı!"
+    },
+    {
+      "id": 103,
+      "model": "어린캐서린",
+      "content": "... Baba, neden tek başınaydı? Sokaklarda?"
+    },
+    {
+      "id": 104,
+      "model": "언쇼",
+      "teller": "Bay Earnshaw",
+      "title": "Wuthering Heights",
+      "content": "Çünkü ona bakacak kimsesi yoktu. Zavallı çocuk..."
+    },
+    {
+      "id": 105,
+      "model": "언쇼",
+      "teller": "Bay Earnshaw",
+      "title": "Wuthering Heights",
+      "content": "Arka Sokaklar'da onun gibi başka çocuklar da var. Onlara bakacak ne anne babaları ne akrabaları, ne de sığınacak bir evleri var..."
+    },
+    {
+      "id": 106,
+      "model": "어린캐서린",
+      "content": "O zaman... şimdi neyi var?"
+    },
+    {
+      "id": 107,
+      "model": "언쇼",
+      "teller": "Bay Earnshaw",
+      "title": "Wuthering Heights",
+      "content": "Şey, Cathy, artık ona bakacak biz varız. Ve evi olarak da burası var."
+    },
+    {
+      "id": 108,
+      "model": "어린힌들리",
+      "content": "HAYIR! O çirkin şeyi istemiyorum."
+    },
+    {
+      "id": 109,
+      "model": "어린캐서린",
+      "content": "Yani onu istemediğini söylüyorsun... öyle mi?"
+    },
+    {
+      "id": 110,
+      "model": "캐서린",
+      "content": "Rüzgâr uluyor. Bir şeyin feryat ettiğini duyabiliyorum; çığlığı malikânenin koridorlarında yankılanıyor."
+    },
+    {
+      "id": 111,
+      "model": "넬리",
+      "content": "Ben de duyuyorum, küçük hanım. Pencereleri kapatın; dışarıda keskin bir ayaz var."
+    },
+    {
+      "id": 112,
+      "model": "넬리",
+      "content": "Hâlâ hatırlıyor musun? Çocukken bu uluyan rüzgârlardan ödün kopardı..."
+    },
+    {
+      "id": 113,
+      "model": "넬리",
+      "content": "Hayaletler gördüğünü söylerdin..."
+    },
+    {
+      "id": 114,
+      "model": "캐서린",
+      "content": "Nelly. Onları hâlâ görüyorum."
+    },
+    {
+      "id": 115,
+      "model": "넬리",
+      "content": "Küçük hanım. Heathcliff malikâneden ayrıldığından beri fazlasıyla güçsüz düştünüz. Bu yüzden hayaller görüyorsunuz."
+    },
+    {
+      "id": 116,
+      "model": "캐서린",
+      "content": "Sorun değil, Nelly."
+    },
+    {
+      "id": 117,
+      "model": "캐서린",
+      "content": "Artık hayaletlerden korkmuyorum."
+    },
+    {
+      "id": 118,
+      "model": "캐서린",
+      "content": "Çünkü tüm korkular, kaynağını bilmemekten doğar."
+    },
+    {
+      "id": 119,
+      "model": "캐서린",
+      "content": "... Sence nerededir? Heathcliff."
+    },
+    {
+      "id": 120,
+      "model": "넬리",
+      "content": "Küçük hanım..."
+    },
+    {
+      "id": 121,
+      "model": "캐서린",
+      "content": "Elinde hiçbir şeyi kalmadı. Sahip olduğu tek şey benim..."
+    }
+  ]
+}

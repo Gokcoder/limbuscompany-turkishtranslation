@@ -1,0 +1,189 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Ego'nun Derinlikleri - Labirent",
+      "model": "오티스",
+      "content": "Hangi Alan'ın bir parçası olman gerekiyor?"
+    },
+    {
+      "id": 1,
+      "model": "장미침식혈귀",
+      "teller": "Aşınmış Kan İblisi",
+      "content": "Biz... gülmeyen Kan İblisleriyiz... Bu yüzden hiçbir Alan'ın parçası değiliz... Biz... sürgünleriz!"
+    },
+    {
+      "id": 2,
+      "model": "장미침식혈귀",
+      "teller": "Aşınmış Kan İblisi",
+      "content": "Bu hapishaneye... arzularından vazgeçemeyenlerin kapatıldığı yere..."
+    },
+    {
+      "id": 3,
+      "content": "Hapishane mi...? Hayır, bu... nedense tanıdık geliyor..."
+    },
+    {
+      "id": 4,
+      "model": "단테",
+      "content": "<... Hah. Bu 'hapishane'... size de Lobotomy Corp.'un muhafaza ünitelerini hatırlatmıyor mu?>"
+    },
+    {
+      "id": 5,
+      "model": "싱클레어",
+      "content": "Gerçekten mi? Öyleyse..."
+    },
+    {
+      "id": 6,
+      "model": "이상",
+      "content": "Mm, şimdiye dek eski L Corp. logolarının sayısız izine rastladık."
+    },
+    {
+      "id": 7,
+      "model": "이상",
+      "content": "Öyleyse, La Manchaland mühürlendiğinde... buraya bir Lobotomy Corp. şubesinin inşa edilmiş olması akla yatkındır."
+    },
+    {
+      "id": 8,
+      "model": "단테",
+      "content": "<Peki... o şube nereye gitti...?>"
+    },
+    {
+      "id": 9,
+      "model": "이상",
+      "content": "Belki La Manchaland'ın yeniden açılışının ardından aşağıdaki toprağa savrulmuştur; yahut bu eğlence parkı, Büyük Göl'ün Balinası'nın yaptığı gibi onu yutmuştur."
+    },
+    {
+      "id": 10,
+      "model": "이상",
+      "content": "Ne var ki bu, bendenizin şüpheli bir nazariyesinden ibarettir; zira kesin bir yargıya varmak için gereken sair malumattan yoksunuz."
+    },
+    {
+      "id": 11,
+      "model": "이상",
+      "content": "Hm. Söyleyeceklerim bundan ibaret; lakin bunca zaman karanlıkta bırakıldıktan sonra böylesi cılız sözler işitmek şevk kırıcı olabilir."
+    },
+    {
+      "id": 12,
+      "model": "파우스트",
+      "content": "……"
+    },
+    {
+      "id": 13,
+      "content": "Faust, Yi Sang'ın önerisine onaylarcasına başını salladı."
+    },
+    {
+      "id": 14,
+      "content": "... Öyleyse..."
+    },
+    {
+      "id": 15,
+      "model": "장미침식혈귀",
+      "teller": "Aşınmış Kan İblisi",
+      "content": "Ah... Leydi Sancho... yanımıza döndünüz... bizi kurtarmaya..."
+    },
+    {
+      "id": 16,
+      "model": "산초",
+      "content": "…….\n"
+    },
+    {
+      "id": 17,
+      "model": "장미침식혈귀",
+      "teller": "Aşınmış Kan İblisi",
+      "content": "Beni... tanımıyor musunuz?"
+    },
+    {
+      "id": 18,
+      "model": "장미침식혈귀",
+      "teller": "Aşınmış Kan İblisi",
+      "content": "Biz... Kan İblisi Savaşı'nda birlikte dövüştük... Birlikte... nice Kan İblisi Ailesi'ni katlettik..."
+    },
+    {
+      "id": 19,
+      "model": "산초",
+      "content": "Evet, seni tanıyorum."
+    },
+    {
+      "id": 20,
+      "model": "장미침식혈귀",
+      "teller": "Aşınmış Kan İblisi",
+      "content": "Siz Baba ile birlikte buradan kaybolduğunuzda..."
+    },
+    {
+      "id": 21,
+      "model": "장미침식혈귀",
+      "teller": "Aşınmış Kan İblisi",
+      "content": "Ve her zamanki gibi, bir Geçit Töreni başlattık... her zamanki gibi..."
+    },
+    {
+      "id": 22,
+      "model": "장미침식혈귀",
+      "teller": "Aşınmış Kan İblisi",
+      "content": "Nice mutlu, mesut insanla dolu bir geçit töreni..."
+    },
+    {
+      "id": 23,
+      "model": "산초",
+      "content": "……."
+    },
+    {
+      "id": 24,
+      "model": "장미침식혈귀",
+      "teller": "Aşınmış Kan İblisi",
+      "content": "Baba faili bulmak istedi ama... nasıl bulabilirdi ki..."
+    },
+    {
+      "id": 25,
+      "model": "장미침식혈귀",
+      "teller": "Aşınmış Kan İblisi",
+      "content": "... hepimiz işin içindeyken?"
+    },
+    {
+      "id": 26,
+      "model": "장미침식혈귀",
+      "teller": "Aşınmış Kan İblisi",
+      "content": "Kan kokusunu alır almaz... başka hiçbir şeyi görmez olduk..."
+    },
+    {
+      "id": 27,
+      "model": "장미침식혈귀",
+      "teller": "Aşınmış Kan İblisi",
+      "content": "... ve Geçit Töreni sürdü, sürdü, sürdü... ve La Manchaland hiç kapanmadı..."
+    },
+    {
+      "id": 28,
+      "model": "장미침식혈귀",
+      "teller": "Aşınmış Kan İblisi",
+      "content": "İşte o zaman bir şeyi nihayet idrak ettim, Leydi Sancho."
+    },
+    {
+      "id": 29,
+      "model": "장미침식혈귀",
+      "teller": "Aşınmış Kan İblisi",
+      "content": "Yaptıklarımız yüzünden... çok, çok uzun bir süre cezalandırılacak olsak bile..."
+    },
+    {
+      "id": 30,
+      "model": "장미침식혈귀",
+      "teller": "Aşınmış Kan İblisi",
+      "content": "... o an öyle mutluyduk ki... çağlar sürecek bir hapis bile bizi caydıramazdı..."
+    },
+    {
+      "id": 31,
+      "model": "장미침식혈귀",
+      "teller": "Aşınmış Kan İblisi",
+      "content": "Kan dudaklarımıza değdiği saniye... yaşamı hissettik."
+    },
+    {
+      "id": 32,
+      "model": "장미침식혈귀",
+      "teller": "Aşınmış Kan İblisi",
+      "content": "Neden... neden bizi terk ettiniz...?"
+    },
+    {
+      "id": 33,
+      "model": "산초",
+      "content": "…….\n"
+    }
+  ]
+}

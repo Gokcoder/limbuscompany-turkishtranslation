@@ -1,0 +1,100 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Catherine'in Odası",
+      "model": "넬리",
+      "content": "Siz... Ne yapıyorsunuz?"
+    },
+    {
+      "id": 1,
+      "content": "Artık sahibinden yoksun olan oda, tamamen altüst edilmişti."
+    },
+    {
+      "id": 2,
+      "content": "Ve tüm o karmaşanın ortasında, sanki suçüstü yakalanmışlar gibi hareketlerinin ortasında donakalmış, tuhaf bir şekilde dikilen Kâhyalar duruyordu."
+    },
+    {
+      "id": 3,
+      "model": "린튼버틀러1",
+      "teller": "Ketum Kâhya",
+      "title": "Edgar Ailesi",
+      "content": "... Efendi Linton'ın emri üzerine odayı temizliyorduk."
+    },
+    {
+      "id": 4,
+      "model": "넬리",
+      "content": "Siz resmen odayı talan ediyordunuz!"
+    },
+    {
+      "id": 5,
+      "model": "린튼버틀러2",
+      "teller": "Kararlı Kâhya",
+      "title": "Edgar Ailesi",
+      "content": "... Başkâhya Nelly, buraya gelirken hiç Dead Rabbits üyesi ya da Wuthering Heights Kâhyalarından birini gördünüz mü?"
+    },
+    {
+      "id": 6,
+      "model": "린튼버틀러2",
+      "teller": "Kararlı Kâhya",
+      "title": "Edgar Ailesi",
+      "content": "Wuthering Heights Kâhyalarının, Efendi Linton'a zarar vermek için o alçak Hindley ile gizlice iş çevirdiğine inanmak için haklı sebeplerimiz var."
+    },
+    {
+      "id": 7,
+      "model": "히스클리프",
+      "content": "... Dead Rabbits sebepsiz yere adam öldürecek türden bir çete değil."
+    },
+    {
+      "id": 8,
+      "model": "그레고르",
+      "content": "İyi de, bizi sebepsiz yere öldürmeye çalıştılar."
+    },
+    {
+      "id": 9,
+      "model": "히스클리프",
+      "content": "Biliyorum lanet olsun! Patron tüm bunları boşuna yapıyor olamaz. Bunun için geçerli bir açıklaması olmalı."
+    },
+    {
+      "id": 10,
+      "model": "히스클리프",
+      "content": "Bize Catherine'in odasında ne haltlar karıştırdığınızı söyleyin yeter."
+    },
+    {
+      "id": 11,
+      "model": "린튼버틀러1",
+      "teller": "Ketum Kâhya",
+      "title": "Edgar Ailesi",
+      "content": "Sana söyledik, Heathcliff. Biz... odayı temizliyorduk."
+    },
+    {
+      "id": 12,
+      "model": "린튼버틀러1",
+      "teller": "Ketum Kâhya",
+      "title": "Edgar Ailesi",
+      "content": "Yoksa sen de o aşağılık heriflerin, yani Dead Rabbits'in tarafına mı geçtin?"
+    },
+    {
+      "id": 13,
+      "model": "히스클리프",
+      "content": "Efendisi neyse Kâhyaları da o, ha? Tıpkı Linton denen herif gibi aptal ve sünepesiniz."
+    },
+    {
+      "id": 14,
+      "model": "린튼버틀러1",
+      "teller": "Ketum Kâhya",
+      "title": "Edgar Ailesi",
+      "content": "Buna hiç gerek yoktu."
+    },
+    {
+      "id": 15,
+      "model": "히스클리프",
+      "content": "Hayır. Asıl sizin burada çevirmeye çalıştığınız bu pis işlere gerek yok. Çizgiyi aştınız."
+    },
+    {
+      "id": 16,
+      "model": "히스클리프",
+      "content": "Bu odayla ne yapacağınızı size sadece ben söyleyebilirim. O züppe herif değil."
+    }
+  ]
+}

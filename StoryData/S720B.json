@@ -1,0 +1,387 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": -1,
+      "content": "<color=#cc2424>Hayır, benimle alay etme, serüvenimi bir ahmaklar işiymiş gibi hafife alma.</color>"
+    },
+    {
+      "id": 1,
+      "content": "<color=#cc2424>Gerçek maceranın ne olduğunu bilmediğini zaten izah etmiştim.</color>"
+    },
+    {
+      "id": 2,
+      "content": "<color=#cc2424>Yakında eşi benzeri görülmemiş, muazzam şiddette bir ıstırap yoluna çıkacağız.</color>"
+    },
+    {
+      "id": 3,
+      "content": "<color=#cc2424>Önümüzde yükselip ardına dek açılmış o görkemli macera kapısını görmüyor musun?</color>"
+    },
+    {
+      "id": 4,
+      "content": "<color=#cc2424>O hâlde gevezeliği kes ve hazırlıklara devam et; vakit kaybetmeden yola çıkalım.</color>"
+    },
+    {
+      "id": 5,
+      "content": "<color=#ffef23>…….</color>"
+    },
+    {
+      "id": 6,
+      "content": "<color=#ffef23>... Yine de bu epey tuhaf.</color>"
+    },
+    {
+      "id": 7,
+      "content": "<color=#ffef23>……. </color>"
+    },
+    {
+      "id": 8,
+      "content": "<color=#ffef23>Rocinante'ye ne zamandan beri konuşma yetisi bahşedildi?</color>"
+    },
+    {
+      "id": 9,
+      "place": "La Manchaland, 2. Bölge",
+      "content": "Çekincelerimiz olsa da Sansón'un önümüzde açtığı yoldan ilerleyip bir sonraki Bölgeye ulaştık."
+    },
+    {
+      "id": 10,
+      "model": "싱클레어",
+      "content": "Xichun ve diğer Fixer'lar için endişeleniyorum. 2. Bölgeye atanmışlardı, değil mi? Umarım iyilerdir..."
+    },
+    {
+      "id": 11,
+      "model": "홍루",
+      "content": "Xichun iyi olacaktır, eminim. Ah, bu bana hatırlattı da... Paylaşacak komik bir aile içi şakamız var..."
+    },
+    {
+      "id": 12,
+      "model": "그레고르",
+      "content": "Oho, dinleyelim bakalım."
+    },
+    {
+      "id": 13,
+      "model": "홍루",
+      "content": "Şöyle ki: Ailemizde on üç yaşına kadar kendi başına hayatta kalmayı başarabilen kardeşlerimizden herhangi biri, Outskirts'in ortasına atılsa bile muhtemelen sapasağlam kalır! Hehe..."
+    },
+    {
+      "id": 14,
+      "model": "그레고르",
+      "content": "... Öhöm. Pekâlâ, acele etmeliyiz. Bahse girerim 2. Bölge de 1. Bölge kadar kötüdür... hatta daha bile beterdir. Kız kardeşinin başına gözlerinin önünde kötü bir şey gelse—"
+    },
+    {
+      "id": 15,
+      "model": "홍루",
+      "content": "O zaman eve döndüğümde, ne zaman olursa artık, onun naaşını toplar ve ebedi istirahatgâhına defnederim."
+    },
+    {
+      "id": 16,
+      "model": "홍루",
+      "content": "Xichun da benim için aynısını yapardı."
+    },
+    {
+      "id": 17,
+      "model": "그레고르",
+      "content": "... Öyle mi?"
+    },
+    {
+      "id": 18,
+      "model": "그레고르",
+      "content": "... Neyse~ Püf! Burası biraz cereyan yapmıyor mu millet?"
+    },
+    {
+      "id": 19,
+      "content": "Burası 1. Bölgeden çok farklı hissettiriyor."
+    },
+    {
+      "id": 20,
+      "content": "Son derece şatafatlı ve abartılı biçimde süslenmiş 1. Bölgenin aksine..."
+    },
+    {
+      "id": 21,
+      "content": "... burası uğursuz, kasvetli bir sessizlikle dolup taşıyor."
+    },
+    {
+      "id": 22,
+      "model": "이스마엘",
+      "content": "Evet. Burası... nasıl desem... Ürkütücü derecede sessiz. Neredeyse tekinsiz, hatta..."
+    },
+    {
+      "id": 23,
+      "model": "로쟈",
+      "content": "Eh, umarım bu iyi türden bir sessizliktir~"
+    },
+    {
+      "id": 24,
+      "model": "로쟈",
+      "content": "Bilirsiniz, ya buraya ilk ulaşan Fixer'lar tüm Bloodfiend'leri çoktan hakladığı için aşağısı bu kadar sessizse?"
+    },
+    {
+      "id": 25,
+      "model": "단테",
+      "content": "<Dövüşü kimin kazandığını... ya da ortada bir dövüş olup olmadığını bile bilmeden burada oturmak epey boğucu.>"
+    },
+    {
+      "id": 26,
+      "model": "그레고르",
+      "content": "Kayıp şahıs ilanlarıyla dolu o duvara eklenmemeye çalışalım..."
+    },
+    {
+      "id": 27,
+      "model": "싱클레어",
+      "content": "La Manchaland kapanana kadar ne kadar vaktimiz var?\n"
+    },
+    {
+      "id": 28,
+      "model": "이상",
+      "content": "Tahminime göre beş saat."
+    },
+    {
+      "id": 29,
+      "model": "로쟈",
+      "content": "Güzel, güzel. Fena bir tempoda ilerlemiyoruz derim. Hey, ya kendi Bölgesindeki cihazı etkinleştirmeyi başaran ilk grup bizsek?"
+    },
+    {
+      "id": 30,
+      "model": "이스마엘",
+      "content": "Şey, birkaç kayıp verdik gerçi..."
+    },
+    {
+      "id": 31,
+      "model": "오티스",
+      "content": "Kayıp mı? Sanırım yalnızca aramızdaki bir haini temizledik."
+    },
+    {
+      "id": 32,
+      "model": "이상",
+      "content": "Yine de... zihnimin gerisinde hâlâ içime sinmeyen bir şeyler var."
+    },
+    {
+      "id": 33,
+      "model": "이상",
+      "content": "İlk Bölgeyi kendi irademiz ve çabamızla geçmiş değiliz; büyücü kılığındaki o adamın buyruğuyla geçmemiz 'sağlandı'."
+    },
+    {
+      "id": 34,
+      "model": "로쟈",
+      "content": "Şey... epey tuhaf bir Bloodfiend'di."
+    },
+    {
+      "id": 35,
+      "model": "싱클레어",
+      "content": "D-değil mi? Hem... tam olarak ne olduğunu kestiremedim ama onda tanıdık bir şeyler vardı..."
+    },
+    {
+      "id": 36,
+      "model": "로쟈",
+      "content": "Tanıdık bir şeyler mi? Hım, sanırım o sanatçı bozuntusu havasıyla Ryōshū'ya biraz benziyordu."
+    },
+    {
+      "id": 37,
+      "model": "료슈",
+      "content": "…….\n"
+    },
+    {
+      "id": 38,
+      "content": "Ryōshū sessizce bir duman bulutu üfledi. Duman havada kısa bir süre asılı kaldıktan sonra tuhaf bir şekle büründü."
+    },
+    {
+      "id": 39,
+      "model": "싱클레어",
+      "content": "Ç-çok şirin... kedi şeklinde bir duman mı o?"
+    },
+    {
+      "id": 40,
+      "model": "료슈",
+      "content": "Hoo... Sensin. Ağlayıp sızlanıyorsun."
+    },
+    {
+      "id": 41,
+      "model": "료슈",
+      "content": "Gelecekte beni yanlış çevirirsen katlanacağın sonuçların bir ifadesi."
+    },
+    {
+      "id": 42,
+      "model": "단테",
+      "content": "<…….>\n"
+    },
+    {
+      "id": 43,
+      "model": "그레고르",
+      "content": "Ooh...? Hah, burası epey hoşmuş."
+    },
+    {
+      "id": 44,
+      "model": "단테",
+      "content": "<Ooh, neymiş o?>"
+    },
+    {
+      "id": 45,
+      "model": "그레고르",
+      "content": "Bakın şuraya, haritada var. Bir revirleri bile varmış."
+    },
+    {
+      "id": 46,
+      "model": "그레고르",
+      "content": "'Bir oyuncakta yaralanan misafirler, sakinleşmek için bir anlığa ihtiyaç duyan misafirler ya da acilen kana ihtiyacı olan Bloodfiend'ler, burada yardım bulabilirsiniz!'..."
+    },
+    {
+      "id": 47,
+      "model": "그레고르",
+      "content": "Vay, ne kadar da düşüncelilermiş."
+    },
+    {
+      "id": 48,
+      "model": "싱클레어",
+      "content": "La Manchaland'in Bloodfiend'lerin ve insanların barış ve mutluluk içinde bir arada yaşayabileceği bir yer olarak tasarlandığını söylemişlerdi."
+    },
+    {
+      "id": 49,
+      "model": "싱클레어",
+      "content": "Belki de... çok, çok uzun zaman önce... bir süreliğine gerçekten işe yaramıştır. En azından bu haritadaki açıklamalara göre."
+    },
+    {
+      "id": 50,
+      "model": "돈키호테",
+      "content": "Saçmalık! Besbelli ki imkânsız bir iş olurdu bu!"
+    },
+    {
+      "id": 51,
+      "model": "돈키호테",
+      "content": "Böylesi bir macera Don Quixote'nin hiçbir hikâyesinde yer alamaz. Kötülerle bir arada yaşanacak bir yer mi...? Peh, gülünç..."
+    },
+    {
+      "id": 52,
+      "model": "돈키호테",
+      "content": "Hım, bu mevzu bana Sör Siegfried'in vaktiyle çözdüğü bir vakayı hatırlattı."
+    },
+    {
+      "id": 53,
+      "model": "돈키호테",
+      "content": "Bir köprünün üzerindeki muharebeydi! O vakitler kötüler, bu mekânı mesken tutan şerirlerin sunduğuna pek benzeyen, son derece sinsi bir uzlaşma teklif etmişlerdi."
+    },
+    {
+      "id": 54,
+      "model": "돈키호테",
+      "content": "Onu kendi saflarına çekmek için zenginlik ve güç vaatleriyle baştan çıkarmaya kalkıştılar!"
+    },
+    {
+      "id": 55,
+      "model": "돈키호테",
+      "content": "Lakin Sör Siegfried diz çökmeyi reddetti!"
+    },
+    {
+      "id": 56,
+      "model": "돈키호테",
+      "content": "Tekliflerine kötünün çenesine indirdiği muazzam bir yumrukla karşılık verdi...!"
+    },
+    {
+      "id": 57,
+      "model": "이스마엘",
+      "content": "Ah, şu bir saatlik 'muharebe' kurgusu mu? Kurmaca olduğu epey bariz değil miydi—"
+    },
+    {
+      "id": 58,
+      "model": "돈키호테",
+      "content": "... ve şöyle haykırdı!"
+    },
+    {
+      "id": 59,
+      "model": "돈키호테",
+      "content": "'O sefil paranızla ben Siegfried'i satın alınabilir bir metaya dönüştüremeyeceksiniz!'"
+    },
+    {
+      "id": 60,
+      "model": "돈키호테",
+      "content": "VE! Süper özel lazer ışını topunu kötü adama doğru ateşledi! ZVAAAAAHHHH—"
+    },
+    {
+      "id": 61,
+      "model": "오티스",
+      "content": "Hazır ol, askerler."
+    },
+    {
+      "id": 62,
+      "content": "... Outis'in tam zamanında müdahalesi Don Quixote'nin hikâyesine son verdi."
+    },
+    {
+      "id": 63,
+      "model": "오티스",
+      "content": "Bu cazibe merkezinin yakınlarında etrafa saçılmış Bloodbag kalıntıları var."
+    },
+    {
+      "id": 64,
+      "model": "오티스",
+      "content": "Adı... dur bakayım. 'Perili: Bloody Mary'..."
+    },
+    {
+      "id": 65,
+      "model": "로쟈",
+      "content": "Hım. Bu şu, şey, 'perili köşk' atraksiyonlarından biri mi?"
+    },
+    {
+      "id": 66,
+      "model": "로쟈",
+      "content": "Hey, Sinclair. Sence bu perili köşklerde gerçekten—"
+    },
+    {
+      "id": 67,
+      "model": "싱클레어",
+      "content": "O-orada dur bakalım! Hey, benim ailem de beni lunaparka götürdü, tamam mı? Y-yani bunu benimle dalga geçmek ya da beni korkutmak için kullanabileceğini sanma—"
+    },
+    {
+      "id": 68,
+      "model": "로쟈",
+      "content": "... Gerçekten merak ettiğimden sordum. Hiç lunaparka gitmedim ben, bilirsin."
+    },
+    {
+      "id": 69,
+      "model": "이상",
+      "content": "Aa..."
+    },
+    {
+      "id": 70,
+      "model": "싱클레어",
+      "content": "Ö-özür dilerim."
+    },
+    {
+      "id": 71,
+      "model": "로쟈",
+      "content": "Eh, dert etme! Ee, buralarda gerçekten hayalet oluyor mu, olmuyor mu?"
+    },
+    {
+      "id": 72,
+      "model": "싱클레어",
+      "content": "E-en kötü ihtimalle epey ucuz görünümlü animatronikler veya mankenler vardır diye tahmin ediyorum."
+    },
+    {
+      "id": 73,
+      "model": "뫼르소",
+      "content": "Bu kategorideki cazibe merkezleri genellikle çocuklar da dahil olmak üzere her yaştan misafiri kabul ettiğinden, içlerine hayaletler gibi gerçek doğaüstü varlıklar yerleştirilmez. Ancak misafirlerde korku tepkisi uyandırmak için sıklıkla çeşitli araçlar ve görsel efektler kurulur."
+    },
+    {
+      "id": 74,
+      "model": "싱클레어",
+      "content": "Evet, bunlar genelde ailece gidilen yerlerdir."
+    },
+    {
+      "id": 75,
+      "place": -1,
+      "content": "<color=#cc2424>Ailen nerede? Kardeşlerin?</color>"
+    },
+    {
+      "id": 76,
+      "content": "<color=#ffef23>Doğduğum gün bile hiç kimsem olmadı. Bildiğim tek şey... soğuk... ve yalnızlık...</color>"
+    },
+    {
+      "id": 77,
+      "content": "<color=#cc2424>Öyleyse bırak da…</color>"
+    },
+    {
+      "id": 78,
+      "content": "<color=#cc2424>... sana yaşama arzusunu bahşedeyim.</color>"
+    },
+    {
+      "id": 79,
+      "content": "<color=#cc2424>Sana bahşedeceğim aile daima yanında olacak. Benimle gel.</color>"
+    }
+  ]
+}

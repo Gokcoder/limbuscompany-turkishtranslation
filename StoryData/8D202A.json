@@ -1,0 +1,390 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Değerlendirme Arenası B1",
+      "model": "로쟈",
+      "content": "Vay canına~ İşte buna büyük balık denir!"
+    },
+    {
+      "id": 1,
+      "model": "로쟈",
+      "content": "Sikkeler için sağ ol, dostum~"
+    },
+    {
+      "id": 2,
+      "model": "다친사사정",
+      "content": "Ben... <i>O</i> pisliğin sikkelerimi almasına izin vermem..."
+    },
+    {
+      "id": 3,
+      "model": "다친사사정",
+      "content": "Çe... Çekiliyorum! Oyundan çekiliyorum!"
+    },
+    {
+      "id": 4,
+      "model": "사회자",
+      "content": "Aha~ Shi ailesinden bir aday az önce oyundan çekileceğini duyurdu!"
+    },
+    {
+      "id": 5,
+      "model": "사회자",
+      "content": "Ah, bu arada—çekildiği sırada elinde bulunan sikke sayısı nihai sıralamasına yansıtılacak!"
+    },
+    {
+      "id": 6,
+      "model": "로쟈",
+      "content": "Ne? Ne diyorsun be, böyle bir kural yoktu! Bunu az önce uydurdun!"
+    },
+    {
+      "id": 7,
+      "model": "이스마엘",
+      "content": "Görünüşe göre yarışmacı sayısı onun altına düşerse diye önlem alıyorlar."
+    },
+    {
+      "id": 8,
+      "model": "오티스",
+      "content": "Onu bayıltmalıydık. Sinsi herif."
+    },
+    {
+      "id": 9,
+      "model": "다친사사정",
+      "content": "Baba... Lütfen affet beni... Bundan daha iyisini yapmalıydım..."
+    },
+    {
+      "id": 10,
+      "model": "오티스",
+      "content": "Ağlamayı kes, seni utanç verici süt kuzusu!"
+    },
+    {
+      "id": 11,
+      "model": "홍루",
+      "content": "……."
+    },
+    {
+      "id": 12,
+      "place": "Kong Ailesi Binası, Geçmiş",
+      "model": "어린임대옥",
+      "content": "Öf, beni utandırıyorsun ağabey!"
+    },
+    {
+      "id": 13,
+      "model": "어린임대옥",
+      "content": "Bütün gün somurtmaktan, sürekli ağlayacakmış gibi görünmeye geçtiğinin farkında mısın?!"
+    },
+    {
+      "id": 14,
+      "model": "어린임대옥",
+      "content": "Ne oldu sana böyle?"
+    },
+    {
+      "id": 15,
+      "model": "어린가환",
+      "content": "Ben neden böyle olduğunu biliyorum."
+    },
+    {
+      "id": 16,
+      "model": "어린홍루",
+      "content": "…!"
+    },
+    {
+      "id": 17,
+      "model": "어린홍루",
+      "content": "Nasıl... biliyorsun?"
+    },
+    {
+      "id": 18,
+      "model": "어린가환",
+      "content": "Çünkü dün okçuluk oyununda Daiyu abla onun poposunu tekmeledi~"
+    },
+    {
+      "id": 19,
+      "model": "어린가환",
+      "content": "O yüzden bugün ona biraz insaflı davran abla!"
+    },
+    {
+      "id": 20,
+      "model": "어린임대옥",
+      "content": "Olmaz~ Oyun dediğin adil ve dürüst olmalı!"
+    },
+    {
+      "id": 21,
+      "model": "어린홍루",
+      "content": "Ben... Sanırım artık gideceğim. Büyükannem beni arıyordur."
+    },
+    {
+      "id": 22,
+      "model": "어린가환",
+      "content": "……."
+    },
+    {
+      "id": 23,
+      "model": "어린가환",
+      "content": "Ne güzel."
+    },
+    {
+      "id": 24,
+      "model": "어린가환",
+      "content": "Baoyu ağabeyin yerinde ben olsaydım, o süper havalı deneylere bizzat tanık olabilmeyi büyük bir onur sayardım."
+    },
+    {
+      "id": 25,
+      "place": "Hongyuan'ın Laboratuvarı, Geçmiş",
+      "model": "어린홍루",
+      "content": "Büyükanne..."
+    },
+    {
+      "id": 26,
+      "model": "어린홍루",
+      "content": "Bu deney... gerçekten yeni bir Heishou kolu yaratmak için yapılan bir deney mi...?"
+    },
+    {
+      "id": 27,
+      "model": "과거가모",
+      "content": "Sonunda bana anlamlı bir soru soruyorsun."
+    },
+    {
+      "id": 28,
+      "model": "어린홍루",
+      "content": "Duyduğuma göre kollarını yaratmak için kullanılan Bolus'un tarifini yalnızca Heishou-Xianren bilirmiş... ve bu sırrı Aile Reisi'yle bile paylaşmazlarmış."
+    },
+    {
+      "id": 29,
+      "model": "과거가모",
+      "content": "Şüphelerin doğru. On üçüncü bir Heishou kolu yaratmak... en başından beri başarısızlığa mahkûmdu."
+    },
+    {
+      "id": 30,
+      "model": "과거가모",
+      "content": "Sadece bir anlığına sabırla üzerine kafa yorsalardı bunu kendileri de anlayabilirlerdi."
+    },
+    {
+      "id": 31,
+      "model": "과거가모",
+      "content": "Bunun yerine bana tam güven duymayı seçtiler. Tuzağı kuran ben olsam da yemimi onlar için karşı konulmaz kılan, yüreklerindeki o iltihaplı açgözlülüktü."
+    },
+    {
+      "id": 32,
+      "model": "과거가모",
+      "content": "Ne kadar da akılsızlar. Yeni bir Heishou kolu yaratmak gibi muazzam bir işin, bedel ödenmeden bu kadar kolayca başarılabileceğine gerçekten inandılar mı?"
+    },
+    {
+      "id": 33,
+      "model": "어린홍루",
+      "content": "Eğer hepsi imkânsızsa, o zaman... neden...? Burada aşağıda... ne yapıyorsunuz ki...?"
+    },
+    {
+      "id": 34,
+      "model": "과거가모",
+      "content": "Küçük Baoyu, onlar sadece birer sahtekâr. Çalıntı güçlerini sanki kendi soylu erdemleriyle kazanmış gibi davranan hilekâr şarlatanlardan başka bir şey değiller."
+    },
+    {
+      "id": 35,
+      "model": "과거가모",
+      "content": "Hongyuan eskiden... farklıydı. O türden kimselerin keyfine göre yönetip şekillendireceği bir yer değildi."
+    },
+    {
+      "id": 36,
+      "model": "과거가모",
+      "content": "Eğer onu hakiki efendisine teslim etmeyi reddediyorlarsa, benim de ellerinden zorla almaktan başka çarem kalmaz."
+    },
+    {
+      "id": 37,
+      "model": "어린홍루",
+      "content": "Büyükanne..."
+    },
+    {
+      "id": 38,
+      "model": "어린홍루",
+      "content": "Kork... korkuyorum. Yapamıyorum... Artık izlemek istemiyorum. Biri yardım etsin, yardım edin bana, kimse yok mu..."
+    },
+    {
+      "id": 39,
+      "model": "과거가모",
+      "content": "Küçük Baoyu, sen bu kutsal planın vazgeçilmez bir parçası, paha biçilmez, eşsiz bir hazinesisin."
+    },
+    {
+      "id": 40,
+      "model": "과거가모",
+      "content": "Bu yüzden, fani dünyanın ahmak kalabalıkları arasında böyle uluorta konuşmaman elzemdir."
+    },
+    {
+      "id": 41,
+      "model": "어린홍루",
+      "content": "……."
+    },
+    {
+      "id": 42,
+      "model": "과거가모",
+      "content": "Şu kız, Xiren, her zaman akıllı biriydi."
+    },
+    {
+      "id": 43,
+      "model": "과거가모",
+      "content": "Ancak görünüşe göre bu dünyanın işleyişi konusunda oldukça safmış."
+    },
+    {
+      "id": 44,
+      "model": "어린홍루",
+      "content": "Ne... ne yapıyorsunuz... ne..."
+    },
+    {
+      "id": 45,
+      "model": "과거가모",
+      "content": "Bil ki bunların hepsi senin iyiliğin içindi."
+    },
+    {
+      "id": 46,
+      "place": "Yihongyuan İç Mekân, Geçmiş",
+      "model": "습인과거",
+      "content": "Hoş geldiniz, genç efendi."
+    },
+    {
+      "id": 47,
+      "model": "어린홍루",
+      "content": "Xiren...!"
+    },
+    {
+      "id": 48,
+      "model": "어린홍루",
+      "content": "Ah, çok şükür. Büyükanne beni gerçekten korkuttu, dedi ki..."
+    },
+    {
+      "id": 49,
+      "model": "어린홍루",
+      "content": "Dedi ki..."
+    },
+    {
+      "id": 50,
+      "model": "습인과거",
+      "content": "Genç efendi."
+    },
+    {
+      "id": 51,
+      "model": "어린홍루",
+      "content": "...Xiren?"
+    },
+    {
+      "id": 52,
+      "model": "어린홍루",
+      "content": "Sana... bir şey mi oldu?"
+    },
+    {
+      "id": 53,
+      "model": "습인과거",
+      "content": "Bir Heishou beni ziyaret etti."
+    },
+    {
+      "id": 54,
+      "model": "습인과거",
+      "content": "Haddimi bilmediğim için dövüldüm. Haddimi bilmediğim için başım gövdemden ayrıldı."
+    },
+    {
+      "id": 55,
+      "model": "어린홍루",
+      "content": "Ne...? Neler söylüyorsun sen?"
+    },
+    {
+      "id": 56,
+      "model": "습인과거",
+      "content": "Fakat muhterem Jia Mu'nun merhameti sayesinde yeniden inşa edildim. Artık endişelenmenize gerek yok."
+    },
+    {
+      "id": 57,
+      "model": "습인과거",
+      "content": "Titriyorsunuz. Bir fincan çay ister misiniz?"
+    },
+    {
+      "id": 58,
+      "model": "어린홍루",
+      "content": "Xiren... Ben... ben... çok korkuyorum... öylesine korkuyorum ki... Hiç bitmiyor... hiç bitmiyor..."
+    },
+    {
+      "id": 59,
+      "model": "습인과거",
+      "content": "Elimizden bir şey gelmez, genç efendi."
+    },
+    {
+      "id": 60,
+      "model": "어린홍루",
+      "content": "O zaman... ne yapmalıyım?"
+    },
+    {
+      "id": 61,
+      "model": "습인과거",
+      "content": "Genç efendi..."
+    },
+    {
+      "id": 62,
+      "model": "습인과거",
+      "content": "En sağduyulu seçenek, her şeye sessizlik içinde tanıklık etmektir."
+    },
+    {
+      "id": 63,
+      "model": "어린홍루",
+      "content": "……."
+    },
+    {
+      "id": 64,
+      "model": "습인과거",
+      "content": "Genç efendi, saygıdeğer Xianren'i ziyaret etme vaktiniz geldi."
+    },
+    {
+      "id": 65,
+      "model": "습인과거",
+      "content": "Saçınızı özenle tarayın ve en zarif kıyafetinizi giyin. Hürmetkâr bir tavır takınmayı da unutmayın."
+    },
+    {
+      "id": 66,
+      "model": "어린홍루",
+      "content": "...Tamam."
+    },
+    {
+      "id": 67,
+      "place": "Hongyuan'ın Laboratuvarı, Geçmiş",
+      "model": "죄수과거",
+      "content": "Affedin bizi, affedin bizi..."
+    },
+    {
+      "id": 68,
+      "model": "죄수과거",
+      "content": "Bir daha asla günah işlemeyeceğim... Bir daha asla başkasının odasına göz dikmeyeceğim. Bir daha asla başkasının yemeğine göz dikmeyeceğim. Bir daha asla başkasının servetine göz dikmeyeceğim."
+    },
+    {
+      "id": 69,
+      "place": "Kong Ailesi Binası, Geçmiş",
+      "model": "어린임대옥",
+      "content": "Bana bunu kaç kez sorduracaksın?! Ne! Oldu?!"
+    },
+    {
+      "id": 70,
+      "model": "어린임대옥",
+      "content": "...Söyle bana."
+    },
+    {
+      "id": 71,
+      "model": "어린임대옥",
+      "content": "Eğer bir tür sırsa, kulağıma fısılda."
+    },
+    {
+      "id": 72,
+      "model": "어린홍루",
+      "content": "...Şey..."
+    },
+    {
+      "id": 73,
+      "model": "어린홍루",
+      "content": "Bir... şey yok. Dai...yu."
+    },
+    {
+      "id": 74,
+      "model": "어린홍루",
+      "content": "İnsanlar, ben..."
+    },
+    {
+      "id": 75,
+      "model": "어린홍루",
+      "content": "...Düşüşlerini hâlâ duyabiliyorum..."
+    }
+  ]
+}

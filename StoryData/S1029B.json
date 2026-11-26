@@ -1,0 +1,163 @@
+{
+  "dataList": [
+    {
+      "id": 1,
+      "place": "Restoran, 5. Kat",
+      "content": "Ta ki en sonunda... bir yarık açılıp Pwie olması gereken bir şey içinden çıkana dek."
+    },
+    {
+      "id": 2,
+      "content": "Karşımızda duran figür devasa ve heybetliydi; Rouges'ların her zaman doğacağını iddia ettiği bir ilahın... ya da bir kralın... görkemli varlığına sahipti."
+    },
+    {
+      "id": 3,
+      "model": "뷔페어른",
+      "teller": "Pwie?",
+      "content": "......."
+    },
+    {
+      "id": 4,
+      "model": "뷔페어른",
+      "teller": "Pwie?",
+      "content": "Sen... hâlâ yanımda kaldın..."
+    },
+    {
+      "id": 5,
+      "model": "이상",
+      "content": "... Değişmişsin, Pwie. Uykun... huzurlu muydu?"
+    },
+    {
+      "id": 6,
+      "model": "뷔페어른",
+      "teller": "Pwie?",
+      "content": "Öyleydi. Ve o huzurlu uykuda... bir rüya gördüm."
+    },
+    {
+      "id": 7,
+      "model": "그레고르",
+      "content": "Eh, buna sevindim. Çocuklar ot gibi çabuk büyür derler ama... neredeyse yeniden tanışmamız gerekecek kadar büyümüşsün."
+    },
+    {
+      "id": 8,
+      "model": "단테",
+      "content": "<Cidden... Bayağı boy atmışlar.>"
+    },
+    {
+      "id": 9,
+      "model": "뷔페어른",
+      "teller": "Pwie?",
+      "content": "... Rüyamda, sonunda gerçek adımı söylemeyi öğrendim."
+    },
+    {
+      "id": 10,
+      "model": "뷔페어른",
+      "teller": "Pwie?",
+      "content": "Dile getirilmeden önce hep boğazıma düğümlenen o adı."
+    },
+    {
+      "id": 11,
+      "model": "뷔페어른",
+      "content": "\"Buffet\"—bu isim yeterli olacaktır."
+    },
+    {
+      "id": 12,
+      "model": "이상",
+      "content": "... Görünüşe göre henüz olgunlaşmadığın için dudaklarından \"Buffet\"in yalnızca ilk hecesi dökülebiliyordu—bu yüzden \"Pwie.\""
+    },
+    {
+      "id": 13,
+      "model": "그레고르",
+      "content": "Ha... Neyse, senin adına sevindim! Artık o kadar şirin bir takma ad için biraz fazla büyüksün zaten."
+    },
+    {
+      "id": 14,
+      "model": "뷔페어른",
+      "content": "......."
+    },
+    {
+      "id": 15,
+      "model": "뫼르소",
+      "content": "Şimdi 6. Kata çıkan yürüyen merdiveni arayacağız."
+    },
+    {
+      "id": 16,
+      "model": "뫼르소",
+      "content": "Buffet. Bundan sonra... ne yapacaksın?"
+    },
+    {
+      "id": 17,
+      "model": "뷔페어른",
+      "content": "Ben..."
+    },
+    {
+      "id": 18,
+      "model": "뷔페어른",
+      "content": "Ben, açlıktan kıvranan herkesin arzularıyla yoğrulmuş bir varlığım."
+    },
+    {
+      "id": 19,
+      "model": "뷔페어른",
+      "content": "Açlık ve susuzluk, daha ben doğmadan önce bile içimi kemiriyordu."
+    },
+    {
+      "id": 20,
+      "model": "뷔페어른",
+      "content": "Ama... bunlar hiçbir zaman bana ait değildi."
+    },
+    {
+      "id": 21,
+      "model": "뷔페어른",
+      "content": "Beni oluşturan her bir iplik... bir başkasının açlığından doğan bir dilekten eğrildi. Ya da... başkalarının rüyasından mı demeliyim?"
+    },
+    {
+      "id": 22,
+      "model": "뷔페어른",
+      "content": "O dipsiz açlıktan dokundum ben."
+    },
+    {
+      "id": 23,
+      "model": "뫼르소",
+      "content": "... Burası bir restoran."
+    },
+    {
+      "id": 24,
+      "model": "뫼르소",
+      "content": "Bir yere oturup beklersen... açlığını dindirecek bir yemek servis edilecektir."
+    },
+    {
+      "id": 25,
+      "model": "뷔페어른",
+      "content": "... Hayır. Hiçbir yemek bu bomboş mideyi dolduramaz..."
+    },
+    {
+      "id": 26,
+      "model": "뷔페어른",
+      "content": "... çünkü bu açlığın sonu gelmeyecek."
+    },
+    {
+      "id": 27,
+      "model": "뷔페어른",
+      "content": "Bu yüzden... artık beklemek yok. Uyulacak bir servis sırası ya da tam menü bir yemek de yok."
+    },
+    {
+      "id": 28,
+      "model": "단테",
+      "content": "<.......>"
+    },
+    {
+      "id": 29,
+      "model": "뷔페어른",
+      "content": "... Bana katıl. Artık yukarı tırmanmak zorunda kalmayacaksın."
+    },
+    {
+      "id": 30,
+      "model": "뷔페어른",
+      "content": "Hepimiz burada kalıp kendimizi hiç durmadan doyurabiliriz. Susuzluğun filizlenmesine hiç yer bırakmayız. Yukarıdaki uzak yerlere özlem duymamıza da gerek kalmaz."
+    },
+    {
+      "id": 31,
+      "model": "이상",
+      "content": "Ne demek istiyorsun...?"
+    }
+  ]
+}

@@ -1,0 +1,918 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Aile Reisi Değerlendirmesi'nin Son Odası",
+      "model": "에고가환",
+      "content": "Haah..."
+    },
+    {
+      "id": 1,
+      "content": "Jia Huan bıkkınlıkla iç çeker."
+    },
+    {
+      "id": 2,
+      "model": "에고가환",
+      "content": "Bu katlanılmaz bir şey. Ne kadar da boş bir söz düellosu."
+    },
+    {
+      "id": 3,
+      "model": "에고가환",
+      "content": "Daha önce de söylediğim gibi, Hongyuan'ın dümeninde pratik çıkarların peşinden gitmeyi bilen bir gerçekçiye ihtiyacı var. Bundan ne bir eksik ne bir fazla olduğunu nasıl hiçbiriniz anlamıyorsunuz?"
+    },
+    {
+      "id": 4,
+      "model": "에고가환",
+      "content": "Yaşayıp ölmekle bu kadar meşgul olanların, acil ve somut çıkarlarının karşılanmasına ihtiyacı vardır."
+    },
+    {
+      "id": 5,
+      "model": "에고가환",
+      "content": "Bunların sadece sanrı ya da fantezi olması fark etmez. Tek ihtiyaçları, arzularını ve hayallerini gözlerinde canlandırmalarını ve onlara tanıklık etmelerini sağlayacak birisi ya da bir şeydir. Mesele bundan ibaret."
+    },
+    {
+      "id": 6,
+      "model": "돈키호테다침",
+      "content": "……."
+    },
+    {
+      "id": 7,
+      "model": "이상다침",
+      "content": "Bu..."
+    },
+    {
+      "id": 8,
+      "model": "가치우",
+      "content": "... Yanlış değil."
+    },
+    {
+      "id": 9,
+      "model": "가치우",
+      "content": "Yine de Jia Huan, senin Yolun akla yatkın olsa da içi boş."
+    },
+    {
+      "id": 10,
+      "model": "다친홍루",
+      "content": "……."
+    },
+    {
+      "id": 11,
+      "model": "다친홍루",
+      "content": "O zaman ağabey Qiu, senin..."
+    },
+    {
+      "id": 12,
+      "model": "다친홍루",
+      "content": "... insanlık ve doğruluk Yolunda yürüdüğünü mü söylüyorsun?"
+    },
+    {
+      "id": 13,
+      "model": "가치우",
+      "content": "Ne gördün? Benim 'Yolum' senin gözünde nasıl bir şekle büründü?"
+    },
+    {
+      "id": 14,
+      "model": "다친홍루",
+      "content": "... Bir hararet gördüm. Yanan bir hararet."
+    },
+    {
+      "id": 15,
+      "model": "다친홍루",
+      "content": "Sıcaklığıyla pek çok şeyi eritip yok eden bir ateş gibi."
+    },
+    {
+      "id": 16,
+      "model": "가치우",
+      "content": "Eriten bir ateş."
+    },
+    {
+      "id": 17,
+      "model": "가치우",
+      "content": "Demek gördüğün bu."
+    },
+    {
+      "id": 18,
+      "model": "다친홍루",
+      "content": "Eğer gerçekten insanlık ve doğruluk Yolunda yürüyorsan... o hâlde erdemli olmak ne demektir?"
+    },
+    {
+      "id": 19,
+      "model": "가치우",
+      "content": "Kendin söyledin ya."
+    },
+    {
+      "id": 20,
+      "model": "가치우",
+      "content": "Yıllar süren gaddar eylemler insanları yutan vadileri şekillendirdi; insanlar bu bozuk, adaletsiz düzeni akıl olarak, değişmez doğanın bir parçası olarak kabullendi."
+    },
+    {
+      "id": 21,
+      "model": "가치우",
+      "content": "Ve bu çarpık varoluşta insanların kalpleri soğuyup taşlaştı. Oysa iyilikseverlik—gerçek insanlık ve doğruluk, o kireçleşmiş kalbi yumuşatan şeydir."
+    },
+    {
+      "id": 22,
+      "model": "다친홍루",
+      "content": "……."
+    },
+    {
+      "id": 23,
+      "model": "가치우",
+      "content": "Daguanyuan benden sessizlik talep etti."
+    },
+    {
+      "id": 24,
+      "model": "가치우",
+      "content": "O günü sorma, o gün hakkında daha fazla şey öğrenmeye çalışma."
+    },
+    {
+      "id": 25,
+      "model": "가치우",
+      "content": "Yasaklanmış açgözlülüğün sonuçlarından başka bir şey değildi; acınası ama hak edilmiş."
+    },
+    {
+      "id": 26,
+      "model": "다친홍루",
+      "content": "……."
+    },
+    {
+      "id": 27,
+      "model": "가치우",
+      "content": "Her şeyi akıp gitmeye bırakmaya zorlanan tek kişi sen değildin, Jia Baoyu."
+    },
+    {
+      "id": 28,
+      "model": "가치우",
+      "content": "Fark şu ki... ben asla bırakmadım."
+    },
+    {
+      "id": 29,
+      "model": "다친홍루",
+      "content": "... Ama hiçbir şey yoktu."
+    },
+    {
+      "id": 30,
+      "place": -1,
+      "model": "어린홍루",
+      "content": "……."
+    },
+    {
+      "id": 31,
+      "model": "다친홍루",
+      "content": "Sonsuz, dipsiz bir karanlıktan başka hiçbir şey yoktu."
+    },
+    {
+      "id": 32,
+      "place": "Saygıdeğer Xianren'e Giden Yol",
+      "model": "다친홍루",
+      "content": "Tek düşünebildiğim, birinin beni kollarına alıp her şeyin yoluna gireceğini söylemesini istediğimdi."
+    },
+    {
+      "id": 33,
+      "model": "다친홍루",
+      "content": "İhtiyarlar zaman zaman sert olabiliyordu ama..."
+    },
+    {
+      "id": 34,
+      "model": "다친홍루",
+      "content": "... Daguanyuan'daki herkesten daha çok benimle ilgileniyorlardı."
+    },
+    {
+      "id": 35,
+      "model": "과거가모",
+      "content": "Şimdi içeri gir, küçük Baoyu."
+    },
+    {
+      "id": 36,
+      "model": "과거가모",
+      "content": "Saygıdeğer Xianren bekliyor."
+    },
+    {
+      "id": 37,
+      "model": "다친홍루",
+      "content": "Hepsini dökmek istedim. Her şeyini."
+    },
+    {
+      "id": 38,
+      "model": "다친홍루",
+      "content": "Tanık olduğum ama asla tanık olmamam gereken her şeyi."
+    },
+    {
+      "id": 39,
+      "model": "다친홍루",
+      "content": "O tekinsiz şeylerin vecd içindeki çığlıkları, ölmekte olanların ve ölülerin yankılanan nefreti... feryat eden evren."
+    },
+    {
+      "id": 40,
+      "model": "다친홍루",
+      "content": "Kahkahalar. Haykırışlar. Çığlıklar. Sonra hiçlik."
+    },
+    {
+      "id": 41,
+      "model": "다친홍루",
+      "content": "Bugünden sonra başıma bir daha asla iyi bir şey gelmeyecek."
+    },
+    {
+      "id": 42,
+      "model": "다친홍루",
+      "content": "Her sabah beni uykumdan söküp alacak olan an bu."
+    },
+    {
+      "id": 43,
+      "model": "다친홍루",
+      "content": "Ve her gece, beni uykumdan çekip çıkaracak."
+    },
+    {
+      "id": 44,
+      "model": "다친홍루",
+      "content": "O yüzden lütfen... lütfen beni teselli et."
+    },
+    {
+      "id": 45,
+      "model": "다친홍루",
+      "content": "Her şeyin yoluna gireceğini söyle. Artık korkmama gerek olmadığını söyle."
+    },
+    {
+      "id": 46,
+      "model": "어린홍루",
+      "content": "……."
+    },
+    {
+      "id": 47,
+      "teller": "İhtiyarlar",
+      "title": "Daguanyuan",
+      "content": "Hoş geldin, küçük Baoyu."
+    },
+    {
+      "id": 48,
+      "teller": "İhtiyarlar",
+      "title": "Daguanyuan",
+      "content": "Yüzyıllardır o manzara kadar coşku verici bir şey izlememiştim."
+    },
+    {
+      "id": 49,
+      "teller": "İhtiyarlar",
+      "title": "Daguanyuan",
+      "content": "Başlangıcı en keyifli kısmıydı. Hayatına acınası bir şekilde tutunup o burkulmuş bileğine rağmen kaostan sürünerek kaçmaya çalışan o kişi—ah, sıradan, sürünen bir insanı izlemenin bu kadar sürükleyici olması gerçekten büyüleyici."
+    },
+    {
+      "id": 50,
+      "teller": "İhtiyarlar",
+      "title": "Daguanyuan",
+      "content": "Dış Bölge'den gelip Kong annenin rahminde peyda olan ve doğan o varlık kesinlikle hızla yetişkinliğe ulaştı—gerçekten de pek görkemli bir manzaraydı. Üreme içgüdüleri devreye girdiğinde gözlerindeki o açlık parıltısını kolay kolay unutmayacağım."
+    },
+    {
+      "id": 51,
+      "teller": "İhtiyarlar",
+      "title": "Daguanyuan",
+      "content": "Yaratığın rahminden fırladığını gördüğünde annenin yüzünün aldığı o şekli gördünüz mü? Delilik onu çarçabuk ele geçirdi."
+    },
+    {
+      "id": 52,
+      "teller": "İhtiyarlar",
+      "title": "Daguanyuan",
+      "content": "Sahiden de ne dramatik bir finaldi ama! Pençeler'in tam zamanında gelişini izlemek... Beklentilerimizi gerçekten aştılar, kelimenin tam anlamıyla geride hiçbir şey bırakmadılar. Tıpkı duyduğumuz gibiydi."
+    },
+    {
+      "id": 53,
+      "teller": "İhtiyarlar",
+      "title": "Daguanyuan",
+      "content": "Pek ilahi bir sunuydu doğrusu. Senin bu nadide armağanınla, önümüzdeki aylar boyunca eğlencemizi sürdürmek için onu yâd edeceğiz."
+    },
+    {
+      "id": 54,
+      "teller": "İhtiyarlar",
+      "title": "Daguanyuan",
+      "content": "Baoyu, ah sevgili küçük Baoyu... Sen..."
+    },
+    {
+      "id": 55,
+      "teller": "İhtiyarlar",
+      "title": "Daguanyuan",
+      "content": "... ailemizin eşsiz yeşim taşısın. Parıltısı, Tiekan Tapınağı'nın demir eşiğinin ötesinde yatanları bize yansıtan bir ayna ve bir pencere gibidir."
+    },
+    {
+      "id": 56,
+      "teller": "İhtiyarlar",
+      "title": "Daguanyuan",
+      "content": "Işığını arındırmaya ve parlatmaya devam et—parıltısının bulanıklıkla lekelenmediğinden emin ol."
+    },
+    {
+      "id": 57,
+      "place": -1,
+      "model": "어린홍루",
+      "content": "……."
+    },
+    {
+      "id": 58,
+      "model": "어린임대옥",
+      "content": "Ne yapıyorsun, ağabey?"
+    },
+    {
+      "id": 59,
+      "model": "어린임대옥",
+      "content": "Hadi ama, uçurtman uçup gidiyor, gidip yakalasana!"
+    },
+    {
+      "id": 60,
+      "model": "어린홍루",
+      "content": "... Yakalayıp da ne yapayım?"
+    },
+    {
+      "id": 61,
+      "model": "어린홍루",
+      "content": "Bırak rüzgâr nereye götürürse oraya süzülüp gitsin."
+    },
+    {
+      "id": 62,
+      "model": "다친홍루",
+      "content": "Şu ileride, küçük bir tarlada çiçek yapraklarından bir mezar yaptım."
+    },
+    {
+      "id": 63,
+      "model": "다친홍루",
+      "content": "Taç yaprakları ve çiçekleri çiçek keseme topladım ve onlara güzel bir cenaze töreni yaptım."
+    },
+    {
+      "id": 64,
+      "model": "다친홍루",
+      "content": "Böylece toprağa karışsalar bile... sanki hiç burada olmamışlar gibi tertemiz kalacaklar... değil mi?"
+    },
+    {
+      "id": 65,
+      "model": "다친홍루",
+      "content": "Ve şimdi onları gömdüğüme göre..."
+    },
+    {
+      "id": 66,
+      "model": "다친홍루",
+      "content": "... kendimi bu boğucu, bitmek bilmeyen renk selinden kurtulmuş buldum."
+    },
+    {
+      "id": 67,
+      "model": "다친홍루",
+      "content": "Ancak o zaman..."
+    },
+    {
+      "id": 68,
+      "model": "다친홍루",
+      "content": "gülümseyebildim."
+    },
+    {
+      "id": 69,
+      "place": "Aile Reisi Değerlendirmesi'nin Son Odası",
+      "model": "가치우",
+      "content": "Jia Baoyu. Sen Daguanyuan'da kendi Yolunu terk ettin."
+    },
+    {
+      "id": 70,
+      "model": "가치우",
+      "content": "Fakat Daguanyuan'ın çitlerinin ötesinde öğrendiğim bu Yolum..."
+    },
+    {
+      "id": 71,
+      "model": "가치우",
+      "content": "... bana sabrı öğretti, bana huzur verdi."
+    },
+    {
+      "id": 72,
+      "model": "가치우",
+      "content": "İnsanlıktan ve doğruluktan yoksun arzu, yalnızca kendini yakıp kül etmeyi doğurur."
+    },
+    {
+      "id": 73,
+      "model": "가치우",
+      "content": "Oysa Yola bağlılıkla yönlendirilen arzu, korlarını canlı tutar."
+    },
+    {
+      "id": 74,
+      "model": "가치우",
+      "content": "Karanlık çöktüğünde onu karşılamak için ateş yükselmezse, tüm yollar sonunda hiçlikten başka bir şeyin bulunmadığı bir patikada birleşecektir."
+    },
+    {
+      "id": 75,
+      "model": "다친홍루",
+      "content": "……."
+    },
+    {
+      "id": 76,
+      "model": "가치우",
+      "content": "Peki ya içinde ne yatıyor, Jia Baoyu?"
+    },
+    {
+      "id": 77,
+      "model": "가치우",
+      "content": "Bunca yıl senin içinde kıvrılıp uyuyan şey neydi?"
+    },
+    {
+      "id": 78,
+      "model": "다친홍루",
+      "content": "Hepsini gömdüm, ağabey..."
+    },
+    {
+      "id": 79,
+      "model": "다친홍루",
+      "content": "Şeftali çiçeklerinin bir fırtınadaymış gibi savrulduğu o aynı günde."
+    },
+    {
+      "id": 80,
+      "model": "가치우",
+      "content": "……."
+    },
+    {
+      "id": 81,
+      "model": "가치우",
+      "content": "Nihayetinde kraterin içine yalnızca ben tek başıma giriyorum."
+    },
+    {
+      "id": 82,
+      "model": "가치우",
+      "content": "Bu yüzden, beni onun derinliklerinden çıkarabilecek tek kişi de yine benim."
+    },
+    {
+      "id": 83,
+      "model": "다친홍루",
+      "content": "……."
+    },
+    {
+      "id": 84,
+      "model": "다친홍루",
+      "content": "Hongyuan'ın ihtiyacı olan şey..."
+    },
+    {
+      "id": 85,
+      "place": "Hongyuan, Geçmiş",
+      "model": "과거가모",
+      "content": "Küçük Baoyu, herkesi kurtaramazsın."
+    },
+    {
+      "id": 86,
+      "model": "어린홍루",
+      "content": "Herkesi kurtaramayacağımı biliyorum. Ama..."
+    },
+    {
+      "id": 87,
+      "model": "어린홍루",
+      "content": "En azından düşmek üzere olan şu tek kişiyi, lütfen..."
+    },
+    {
+      "id": 88,
+      "place": "Aile Reisi Değerlendirmesi'nin Son Odası",
+      "model": "다친홍루",
+      "content": "... şefkattir."
+    },
+    {
+      "id": 89,
+      "model": "다친홍루",
+      "content": "Şefkatli olmak birbirini önemsemek, acı çekenlere kucak açmaktır."
+    },
+    {
+      "id": 90,
+      "model": "다친홍루",
+      "content": "Yas tutan bir dostla birlikte ağlamaktır. Sevinçten havalara uçtuğunda kahkahasına ortak olmaktır."
+    },
+    {
+      "id": 91,
+      "model": "다친홍루",
+      "content": "Şefkatin ve inceliğin sıcaklığına ihtiyacı var."
+    },
+    {
+      "id": 92,
+      "model": "가치우",
+      "content": "……."
+    },
+    {
+      "id": 93,
+      "model": "가치우",
+      "content": "Sözlerin..."
+    },
+    {
+      "id": 94,
+      "model": "가치우",
+      "content": "... tüm varoluşu nazik kucağına almak isteyen engin, kıvrımlı bir nehir gibi akıyor."
+    },
+    {
+      "id": 95,
+      "model": "가치우",
+      "content": "Yine de tek başına şefkat, etrafındakileri aydınlatabilse bile, ona ihtiyaç duyan herkesi kucaklamaya asla yetmeyecektir."
+    },
+    {
+      "id": 96,
+      "model": "가치우",
+      "content": "Hongyuan'ın efendisinin böylesine küçük, önemsiz şeyler için ağlayıp kahkaha atmasının ona ne kadar yakışıksız düşeceğinden bahsetmiyorum bile."
+    },
+    {
+      "id": 97,
+      "model": "다친홍루",
+      "content": "Bu doğru değil."
+    },
+    {
+      "id": 98,
+      "content": "Hong Lu, sesinde az öncesine kıyasla daha fazla özgüvenle konuşmaya devam eder."
+    },
+    {
+      "id": 99,
+      "model": "다친홍루",
+      "content": "Eğer insanlar başkalarında gördükleri aynı kederi ve sevinci görebilir, hissedebilir ve paylaşabilirlerse..."
+    },
+    {
+      "id": 100,
+      "model": "다친홍루",
+      "content": "Ve bu onları, sadece tek bir başka kişi bile olsa, birbirlerine sarılmaya iterse..."
+    },
+    {
+      "id": 101,
+      "model": "다친홍루",
+      "content": "... herkes <i>birini</i> kucaklamaya, bir başka insanın sıcaklığını paylaşmaya yönelebilir... ben tek başıma hepsine birden sarılmayı umamasam bile."
+    },
+    {
+      "id": 102,
+      "model": "가치우",
+      "content": "……."
+    },
+    {
+      "id": 103,
+      "model": "가치우",
+      "content": "Sana tanıdığım bunca zamana kıyasla oldukça yetersiz bir cevaptı."
+    },
+    {
+      "id": 104,
+      "model": "가치우",
+      "content": "Ama..."
+    },
+    {
+      "id": 105,
+      "model": "가치우",
+      "content": "Yeterli."
+    },
+    {
+      "id": 106,
+      "model": "가치우",
+      "content": "Hiçlikte her şey tekdüze, gri bir anlamsızlık tarafından yutulur; ama boş bir tuval yeniden boyanabilir."
+    },
+    {
+      "id": 107,
+      "model": "에고가환",
+      "content": "Jia Qiu, bunca zamandır bu... sulugözlü basmakalıp laflar için mi bekleyip durdun?"
+    },
+    {
+      "id": 108,
+      "model": "에고가환",
+      "content": "Aklım almıyor."
+    },
+    {
+      "id": 109,
+      "model": "에고가환",
+      "content": "O aptalın zırvalıkları, hükmetmenin ne anlama geldiğinden bundan daha uzak olamazdı."
+    },
+    {
+      "id": 110,
+      "model": "에고가환",
+      "content": "Şefkat insanlara arzuladıkları tatmini veremez. Hiçbir şefkat bugüne dek tek bir hayat kurtarmadı, aç bir karnı da doyurmadı."
+    },
+    {
+      "id": 111,
+      "model": "에고가환",
+      "content": "Böyle aptalca hayalperestliklerle Hongyuan'ı değiştiremezsin."
+    },
+    {
+      "id": 112,
+      "model": "가치우",
+      "content": "Jia Huan, senin yalnızca kendi seçtiğin yolda yürümen yeter."
+    },
+    {
+      "id": 113,
+      "model": "가치우",
+      "content": "Ancak bu odada ben, kendi gerçek insanlık anlayışımın peşinden bir an bile tereddüt etmeden, berrak bir zihinle gideceğim."
+    },
+    {
+      "id": 114,
+      "model": "에고가환",
+      "content": "... Ne yapıyorsun?"
+    },
+    {
+      "id": 115,
+      "model": "가치우",
+      "content": "Demek oluyor ki ben..."
+    },
+    {
+      "id": 116,
+      "model": "가치우",
+      "content": "... Aile Reisi Değerlendirmesi'nden çekiliyorum."
+    },
+    {
+      "id": 117,
+      "model": "사회자",
+      "content": "…!"
+    },
+    {
+      "id": 118,
+      "model": "단테",
+      "content": "<Ne-ne?!>"
+    },
+    {
+      "id": 119,
+      "content": "Hoparlörlerden şaşkın, boğuk bir nefes sesi yükseldi."
+    },
+    {
+      "id": 120,
+      "model": "에고가환",
+      "content": "……."
+    },
+    {
+      "id": 121,
+      "model": "가치우",
+      "content": "Artık geriye yalnızca Jia Baoyu ve klanı kalmalı."
+    },
+    {
+      "id": 122,
+      "model": "가치우",
+      "content": "Az sonra yapacağım aynı seçimden vazgeçmeyi seçersen, o hâlde çok kan dökmeye hazırlan."
+    },
+    {
+      "id": 123,
+      "model": "가치우",
+      "content": "Ama buraya Aile Reisi tahtını aramaya gelmedin, öyle değil mi?"
+    },
+    {
+      "id": 124,
+      "model": "에고가환",
+      "content": "... Hah!"
+    },
+    {
+      "id": 125,
+      "model": "에고가환",
+      "content": "Beni iyi tanıyorsun. Hedefim, bir sonraki Hongyuan Reisi'nin kim olacağına dair bu önemsiz didişmenin çok ötesinde."
+    },
+    {
+      "id": 126,
+      "model": "에고가환",
+      "content": "Ama üzerimde bir tür kontrolü olduğunu sanan birinin bana ne yapacağımı söylemesinden hoşlanmam."
+    },
+    {
+      "id": 127,
+      "model": "가치우",
+      "content": "Vicdansızlık ve huysuzluk maskenin altında, yalnızca akıl ve mantığın uç noktalarının peşinden giden birisin."
+    },
+    {
+      "id": 128,
+      "model": "가치우",
+      "content": "... Ve inanıyorum ki aklın, seni de burada çekilmeye yönlendirecektir."
+    },
+    {
+      "id": 129,
+      "model": "에고가환",
+      "content": "Biliyor musun...?"
+    },
+    {
+      "id": 130,
+      "model": "에고가환",
+      "content": "İkiniz de iğrenç ikiyüzlülersiniz! Bu ikiyüzlülük kokusu ikinizin de peşini bırakmıyor ve sahtekârlığınızdan doğan her anlamsız, dolambaçlı sözünüze siniyor."
+    },
+    {
+      "id": 131,
+      "model": "에고가환",
+      "content": "... Gubo, gidiyoruz."
+    },
+    {
+      "id": 132,
+      "model": "에고가환",
+      "content": "Ben de oyundan çekiliyorum."
+    },
+    {
+      "id": 133,
+      "model": "에고가환",
+      "content": "Bu aptal sikkelerden yeterinden fazlasını zaten topladım."
+    },
+    {
+      "id": 134,
+      "model": "다친홍루",
+      "content": "... Ağabey Qiu?"
+    },
+    {
+      "id": 135,
+      "model": "가치우",
+      "content": "Sen göklerin yükseklerinde süzülen bir bulut tutamı gibisin."
+    },
+    {
+      "id": 136,
+      "model": "가치우",
+      "content": "Evet, bulutlar ağaçlara, toprağa ya da herhangi bir şeye acı çektirmez—ezen bir güç değildir."
+    },
+    {
+      "id": 137,
+      "content": "Ne tuhaf."
+    },
+    {
+      "id": 138,
+      "content": "Jia Qiu yanımızdan geçip kendi isteğiyle bu odanın çıkışına doğru yürür."
+    },
+    {
+      "id": 139,
+      "model": "가치우",
+      "content": "Ama bulutlar bundan fazlasını yapamaz. Sözünü ettiğin insanlık ve doğruluk anlayışının gerektirdiği gibi bir başka insanı kucaklayabilmek için, yüce bir bulut tutamı gibi süzülüp geçmek yerine, bizzat bir insan olarak kendi iki ayağınla yeryüzünde yürümelisin."
+    },
+    {
+      "id": 140,
+      "model": "가치우",
+      "content": "Kendi yolunu açarken bunu aklından çıkarma."
+    },
+    {
+      "id": 141,
+      "content": "Bununla birlikte Jia Qiu belindeki ipi çözdü ve Hong Lu'ya uzattı."
+    },
+    {
+      "id": 142,
+      "content": "Şimdiye kadar topladığımız tüm sikkelerin toplamından birkaç kat daha büyük, devasa bir sikke demeti ağır ağır şıngırdadı."
+    },
+    {
+      "id": 143,
+      "model": "이스마엘",
+      "content": "Bek-bekle...! Ama neden...?"
+    },
+    {
+      "id": 144,
+      "model": "다친홍루",
+      "content": "……."
+    },
+    {
+      "id": 145,
+      "content": "Jia Qiu tek kelime daha etmeden odadan ayrıldı."
+    },
+    {
+      "id": 146,
+      "model": "사회자",
+      "content": "……."
+    },
+    {
+      "id": 147,
+      "model": "사회자",
+      "content": "Jia ailesinden Jia Qiu ve Jia Huan'ın her ikisi de çekilme yoluyla oyundan aynı anda elendi!"
+    },
+    {
+      "id": 148,
+      "model": "로쟈",
+      "content": "... Bi-bir dakika, bu bizi birinci sıraya yerleştirmiyor mu...?"
+    },
+    {
+      "id": 149,
+      "model": "히스클리프",
+      "content": "Bunda ne sorun var ki? İkinci olmaktansa birinci olmayı yeğlerim."
+    },
+    {
+      "id": 150,
+      "model": "이스마엘",
+      "content": "Sorun o değil! Biz buraya hazineden o Golden Bough'u almaya geldik, Hong Lu'yu Aile Reisi tahtına oturtmaya değil...!"
+    },
+    {
+      "id": 151,
+      "content": "Sinners bu akıl almaz gidişat karşısında kaotik bir telaşa kapılmışken..."
+    },
+    {
+      "id": 152,
+      "model": "싱클레어",
+      "content": "Durun, dışarıda hâlâ Aile Reisi olmak için var gücüyle çabalayan biri var."
+    },
+    {
+      "id": 153,
+      "model": "싱클레어",
+      "content": "Ve hâlâ pes etmiş değil."
+    },
+    {
+      "id": 154,
+      "model": "사회자",
+      "content": "Görünüşe göre bir sonraki Reisimizin kim olacağını hepimiz az çok kestirebiliyoruz, ha? Değerlendirme'nin tamamlanmasına yalnızca on dakika kaldı!"
+    },
+    {
+      "id": 155,
+      "model": "단테",
+      "content": "<…….>"
+    },
+    {
+      "id": 156,
+      "model": "단테",
+      "content": "<Hey, millet...>"
+    },
+    {
+      "id": 157,
+      "model": "단테",
+      "content": "<... Benim düşündüğümü mü düşünüyorsunuz?>"
+    },
+    {
+      "id": 158,
+      "content": "Bir süre sonra..."
+    },
+    {
+      "id": 159,
+      "place": "Daguanyuan - Aojingguan Ziyafet Salonu",
+      "model": "가원춘",
+      "content": "Böylelikle Aile Reisi Değerlendirmesi sona ermiştir. Bu etkinlikteki örnek katılımlarından dolayı her adaya ve klanlarına hayranlığımı ve tebriklerimi sunuyorum."
+    },
+    {
+      "id": 160,
+      "model": "가시춘",
+      "content": "Yani... ımm... bu gerçekten oluyor, değil mi? Biri bana bunun nasıl gerçekten olduğunu söylesin."
+    },
+    {
+      "id": 161,
+      "model": "가원춘",
+      "content": "Burada bulunan herkesin bu kutsal sonucu zarafetle kabul etmesini rica ediyorum."
+    },
+    {
+      "id": 162,
+      "model": "가원춘",
+      "content": "Galip olan kişi önce Tiekan Tapınağı'na inecek ve saygıdeğer ihtiyarlarımıza hürmetlerini sunacaktır. Ardından yüzeye döndüğünde Daguanyuan'ın birinci katına yürüyecek ve Hongyuan Aile Reisi makamına oturacaktır."
+    },
+    {
+      "id": 163,
+      "model": "로쟈",
+      "content": "Dürüst olmak gerekirse, buraya gerçekte nasıl geldiğimizi hâlâ hepimiz anlamaya çalışıyoruz..."
+    },
+    {
+      "id": 164,
+      "model": "가원춘",
+      "content": "Bu Aile Reisi Değerlendirmesi'nin nihai sonuçları aşağıdaki gibidir."
+    },
+    {
+      "id": 165,
+      "model": "가원춘",
+      "content": "Üçüncü: Jia ailesinden Huan."
+    },
+    {
+      "id": 166,
+      "model": "웨이",
+      "content": "Hanımım, lütfen kendinizi toplayın... etrafta çok göz var... korumanız gereken bir itibarınız—"
+    },
+    {
+      "id": 167,
+      "model": "가원춘",
+      "content": "İkinci: Jia ailesinden Baoyu."
+    },
+    {
+      "id": 168,
+      "model": "이상",
+      "content": "... Bunu neden yaptığına dair bir fikrin var mı... Hong Lu?"
+    },
+    {
+      "id": 169,
+      "model": "홍루",
+      "content": "Imm... hayır."
+    },
+    {
+      "id": 170,
+      "model": "홍루",
+      "content": "Bilmiyorum."
+    },
+    {
+      "id": 171,
+      "model": "가시춘",
+      "content": "Siz hepiniz ne haltlar hakkında konuşuyorsunuz böyle...?"
+    },
+    {
+      "id": 172,
+      "model": "그레고르",
+      "content": "Eh... Sonu iyi biten her şey iyidir, değil mi...?"
+    },
+    {
+      "id": 173,
+      "model": "가시춘",
+      "content": "Hayır, öyle değil... Ben... Ama neden ben—neden ben...?"
+    },
+    {
+      "id": 174,
+      "model": "가원춘",
+      "content": "Ve birinci, bir sonraki muhterem Reisimiz ve Aile Reisi Değerlendirmesi'nin nihai galibi..."
+    },
+    {
+      "id": 175,
+      "model": "가시춘",
+      "content": "Ben..."
+    },
+    {
+      "id": 176,
+      "model": "가원춘",
+      "content": "Jia ailesinden Xichun."
+    },
+    {
+      "id": 177,
+      "model": "가시춘",
+      "content": "Gerçekten... bir sonraki Reis ben miyim?"
+    },
+    {
+      "id": 178,
+      "content": "Oyunlar, kapanışı simgeleyen göstermelik bir alkıştan bile yoksun, derin bir sessizlikle sona erdi."
+    },
+    {
+      "id": 179,
+      "content": "Jia Xichun hâlâ durumu idrak etmeye çalışarak şaşkınlıktan donakalmış bir hâlde duruyordu."
+    },
+    {
+      "id": 180,
+      "content": "Ve ben hâlâ Hong Lu'nun neye baktığını bilmiyordum."
+    },
+    {
+      "id": 181,
+      "content": "İşte Aile Reisi savaşı... böylece sona erdi."
+    }
+  ]
+}

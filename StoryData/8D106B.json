@@ -1,0 +1,196 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Değerlendirme Arenası 1. Kat",
+      "model": "이스마엘",
+      "content": "... Yan tarafta şüpheli görünen bir kapı var. İçeride ne olduğuna bakalım mı?"
+    },
+    {
+      "id": 1,
+      "model": "단테",
+      "content": "<Hmm... Evet, ne yapsak acaba?>"
+    },
+    {
+      "id": 2,
+      "model": "히스클리프",
+      "content": "Senin kararın, kendi kendini <i>sınıf başkanı</i> ilan eden."
+    },
+    {
+      "id": 3,
+      "content": "Heathcliff umursamazca yanıtladı."
+    },
+    {
+      "id": 4,
+      "model": "이스마엘",
+      "content": "Peki, tamam..."
+    },
+    {
+      "id": 5,
+      "model": "이스마엘",
+      "content": "O zaman doğrudan içeri girelim."
+    },
+    {
+      "id": 6,
+      "place": "???",
+      "model": "죄수",
+      "teller": "???",
+      "title": "???",
+      "content": "……."
+    },
+    {
+      "id": 7,
+      "place": "Değerlendirme Arenası 1. Kat",
+      "model": "이스마엘",
+      "content": "……."
+    },
+    {
+      "id": 8,
+      "model": "단테",
+      "content": "<…….>"
+    },
+    {
+      "id": 9,
+      "model": "로쟈",
+      "content": "E-evet, harika hamleydi, Ishy. Hadi bunların hiçbiri olmamış gibi davranalım, arkamızı dönüp yürümeye devam edelim."
+    },
+    {
+      "id": 10,
+      "model": "오티스",
+      "content": "Ne oldu?!"
+    },
+    {
+      "id": 11,
+      "model": "이스마엘",
+      "content": "B-bilmiyorum—sadece <i>bunu</i> beklemiyordum, anlarsın ya...?"
+    },
+    {
+      "id": 12,
+      "model": "단테",
+      "content": "<Yani... bu, hiçbir şey olmamış gibi yolumuza devam edebileceğimiz anlamına mı geliyor? Yoksa geri dönüş yok mu—>"
+    },
+    {
+      "id": 13,
+      "content": "Tam o sırada sunucunun sesi, uzun bir sessizliğin ardından aniden tekrar cızırdamaya başladı."
+    },
+    {
+      "id": 14,
+      "model": "사회자",
+      "content": "Vay canına... Adaylardan biri ve klanı, gizemli bir kapıyı cesurca açmayı seçti... ama hemen ardından korkuyla suratına çarptı! Pekâlâ... Böylesine utanç verici bir korkaklık gösterisi olduğu için isim vermeyeceğim ama hey. Size bunu telafi etmeniz için bir şans vereceğim!"
+    },
+    {
+      "id": 15,
+      "model": "돈키호테",
+      "content": "Hııığh! Y-Yönetici Hazretleri! Derhal o kapıyı bir kez daha açmalıyız! Eğer tez elden harekete geçmezsek, tez canlı birer korkak ilan edileceğiz!"
+    },
+    {
+      "id": 16,
+      "content": "Don Quixote kapıya doğru koştu ve gerçek bir panikle yerinde zıplamaya başladı."
+    },
+    {
+      "id": 17,
+      "model": "단테",
+      "content": "<İçeride oldukça çirkin görünen bir şey gördük ama...>"
+    },
+    {
+      "id": 18,
+      "model": "단테",
+      "content": "<O bir Abnormality ya da Distortion değildi. Buralarda da buna benzer bir şey hissetmedim.>"
+    },
+    {
+      "id": 19,
+      "model": "로쟈",
+      "content": "Bilmem, bu durumu neredeyse daha da kötü yapıyor..."
+    },
+    {
+      "id": 20,
+      "model": "이스마엘",
+      "content": "... Sunucu sadece hakkımızda saçma sapan yorumlar yapmak için oradaymış gibi görünebilir ama şimdiye kadar söylediklerinin hepsinde en azından bir parça doğruluk payı vardı."
+    },
+    {
+      "id": 21,
+      "model": "이스마엘",
+      "content": "Of... içeride ne olduğuna bakalım. Bizzat yüzleşmedikçe orada bizi neyin beklediğini bilemeyeceğiz."
+    },
+    {
+      "id": 22,
+      "content": "Az önceki hatasını telafi etmeye kararlı olan Ishmael, kendinden emin bir şekilde kapıyı açtı."
+    },
+    {
+      "id": 23,
+      "place": "???",
+      "model": "뫼르소",
+      "content": "Varlığın boynunda, oyunun başında aldığımız türden bir sikke asılı."
+    },
+    {
+      "id": 24,
+      "content": "Meursault'un kusursuz gözlem yeteneğinin bir başka göstergesi."
+    },
+    {
+      "id": 25,
+      "model": "싱클레어",
+      "content": "H-ha, haklısın! Neden sikke takıyor ki...?"
+    },
+    {
+      "id": 26,
+      "model": "그레고르",
+      "content": "Eh, şartlara bakılırsa şu canavarın işini bitirip o sikkeyi alabiliriz herhalde, değil mi?"
+    },
+    {
+      "id": 27,
+      "model": "죄수",
+      "teller": "???",
+      "title": "???",
+      "content": "Biz..."
+    },
+    {
+      "id": 28,
+      "model": "죄수",
+      "teller": "???",
+      "title": "???",
+      "content": "Biz... yalnızca tövbe etmek istiyoruz... Ebedi bir tövbe... Biz yalnızca tövbe etmek istiyoruz... Ebedi bir tövbe..."
+    },
+    {
+      "id": 29,
+      "content": "O şey, anlaşılmaz bir mantrayı durmaksızın tekrarlıyor."
+    },
+    {
+      "id": 30,
+      "content": "Sesi hem çaresiz hem de umutsuz geliyordu."
+    },
+    {
+      "id": 31,
+      "model": "홍루",
+      "content": "Kesinlikle anormal varlıklar değiller."
+    },
+    {
+      "id": 32,
+      "model": "이스마엘",
+      "content": "...? Evet, Dante de az önce bunu söyledi."
+    },
+    {
+      "id": 33,
+      "content": "Hong Lu, onları tanıyormuş gibi söze başladı."
+    },
+    {
+      "id": 34,
+      "model": "홍루",
+      "content": "Onlar... insan."
+    },
+    {
+      "id": 35,
+      "place": "Değerlendirme Arenası - Mahkûmlar Odası 1. Kat",
+      "model": "홍루",
+      "content": "Hongyuan'ın mahkûmları."
+    },
+    {
+      "id": 36,
+      "model": "임대옥",
+      "content": "……."
+    },
+    {
+      "id": 37,
+      "content": "Mahkûmlar üzerimize saldırırken çılgınca uludular."
+    }
+  ]
+}

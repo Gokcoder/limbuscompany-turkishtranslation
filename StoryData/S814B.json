@@ -1,0 +1,622 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Daguanyuan - Yihongyuan İç Mekan",
+      "model": "습인",
+      "content": "... Dönmüşsünüz, genç efendi."
+    },
+    {
+      "id": 1,
+      "model": "홍루",
+      "content": "Evet. İyi akşamlar, Xiren."
+    },
+    {
+      "id": 2,
+      "content": "Xiren, daha önce hissettiğimiz o aynı mesafeli soğuklukla tek kelime etmeden eğildi."
+    },
+    {
+      "id": 3,
+      "content": "Bugün efendisinin elde ettiği başarıya hiç heyecanlanmış görünmüyordu, onun için endişeleniyor gibi de durmuyordu."
+    },
+    {
+      "id": 4,
+      "model": "습인",
+      "content": "Size bir mektup geldi, genç efendi Baoyu."
+    },
+    {
+      "id": 5,
+      "model": "이스마엘",
+      "content": "……."
+    },
+    {
+      "id": 6,
+      "model": "이스마엘",
+      "content": "Zarfın kurcalandığını gizlemeye bile çalışmadın, değil mi?"
+    },
+    {
+      "id": 7,
+      "model": "습인",
+      "content": "Benim sorumluluğum mektubu teslim etmekti..."
+    },
+    {
+      "id": 8,
+      "model": "습인",
+      "content": "Bütünlüğünü korumak yükümlülüklerimden biri değildi."
+    },
+    {
+      "id": 9,
+      "model": "이스마엘",
+      "content": "Hong Lu, onun senin hizmetçin olduğundan emin misin?"
+    },
+    {
+      "id": 10,
+      "model": "홍루",
+      "content": "Sorun değil~"
+    },
+    {
+      "id": 11,
+      "model": "홍루",
+      "content": "Haksız sayılmaz."
+    },
+    {
+      "id": 12,
+      "place": "Daguanyuan - Yihongyuan İç Mekan, Geçmiş",
+      "model": "어린홍루",
+      "content": "Xiren, Xiren! Sana bir şey sorabilir miyim? Jia Ling benimle taş sektirme oyunu oynamaya söz vermişti ama onu hiçbir yerde bulamıyorum."
+    },
+    {
+      "id": 13,
+      "model": "습인과거",
+      "content": "Ah, o şey... ıı..."
+    },
+    {
+      "id": 14,
+      "model": "습인과거",
+      "content": "Şey, ıhm... dur bakalım. Şimdiye kadar kaç sayı öğrendin, genç efendi?"
+    },
+    {
+      "id": 15,
+      "model": "어린홍루",
+      "content": "Xiren'le birlikte ona kadar öğrendik!"
+    },
+    {
+      "id": 16,
+      "model": "습인과거",
+      "content": "Hımm, o zaman yüz gece uyuduktan sonra geri dönecektir. On gece uyu, bunu on kez yap, işte o zaman yüz gece eder."
+    },
+    {
+      "id": 17,
+      "model": "어린홍루",
+      "content": "Vay canına, çok havalı~ Xiren, sen çok zekisin!"
+    },
+    {
+      "id": 18,
+      "model": "습인과거",
+      "content": "Ah, önemli değil. Hepimizin büyürken öğrendiği bir şey bu."
+    },
+    {
+      "id": 19,
+      "model": "어린홍루",
+      "content": "Xiren. On kez on gece uyudum ama Jia Ling'in nereye gittiğini hâlâ bilmiyorum."
+    },
+    {
+      "id": 20,
+      "model": "습인과거",
+      "content": "……."
+    },
+    {
+      "id": 21,
+      "model": "습인과거",
+      "content": "... Genç efendi Jia Ling'in geri döneceğini mi söylemiştim?"
+    },
+    {
+      "id": 22,
+      "model": "어린홍루",
+      "content": "Hı-hı, yüz gece sonra geri döneceğini söylemiştin."
+    },
+    {
+      "id": 23,
+      "model": "습인과거",
+      "content": "Ah..."
+    },
+    {
+      "id": 24,
+      "model": "습인과거",
+      "content": "Yüz gece pek yeterli değil, genç efendi."
+    },
+    {
+      "id": 25,
+      "model": "습인과거",
+      "content": "En az bin gece sürecektir."
+    },
+    {
+      "id": 26,
+      "model": "습인과거",
+      "content": "Ona yaptıklarını düşünürsek."
+    },
+    {
+      "id": 27,
+      "model": "어린홍루",
+      "content": "Anlıyorum."
+    },
+    {
+      "id": 28,
+      "model": "어린홍루",
+      "content": "Her zamanki gibi zekisin, Xiren."
+    },
+    {
+      "id": 29,
+      "model": "습인",
+      "content": "Genç efendi. Yıllar geçti ama genç efendi Jia Ling'in bedeni hâlâ çürüyor."
+    },
+    {
+      "id": 30,
+      "model": "습인",
+      "content": "Vücudunun yarısından fazlasının kontrolünü kaybetti."
+    },
+    {
+      "id": 31,
+      "model": "어린홍루",
+      "content": "……."
+    },
+    {
+      "id": 32,
+      "model": "어린홍루",
+      "content": "... Ona gönderdiğim Bolusları içirdikten sonra bile mi...?"
+    },
+    {
+      "id": 33,
+      "model": "습인",
+      "content": "Bana, Boluslarınızın hiçbir işe yaramadığını iletmem söylendi, genç efendi."
+    },
+    {
+      "id": 34,
+      "model": "습인",
+      "content": "Çürüme beynine ulaşmış ve diğer hizmetkârların böyle bir yaradan iyileşmenin imkânsız olduğuna dair dedikodu yaptığını duydum."
+    },
+    {
+      "id": 35,
+      "model": "습인",
+      "content": "Bedeni işlevsel olarak ölü. Aslında ölüm daha yeğ olurdu."
+    },
+    {
+      "id": 36,
+      "model": "습인",
+      "content": "Bu yüzden o saf umudunuzdan vazgeçin ve onu unutun."
+    },
+    {
+      "id": 37,
+      "model": "어린홍루",
+      "content": "……."
+    },
+    {
+      "id": 38,
+      "model": "어린홍루",
+      "content": "Sen... her zaman çok zekisin, Xiren."
+    },
+    {
+      "id": 39,
+      "place": "Daguanyuan - Yihongyuan İç Mekan",
+      "model": "단테",
+      "content": "<…….>"
+    },
+    {
+      "id": 40,
+      "model": "오티스",
+      "content": "Şimdi mektubu okuyacağım, Baş Yönetici."
+    },
+    {
+      "id": 41,
+      "model": "단테",
+      "content": "<Ha? Ah, doğru. Evet.>"
+    },
+    {
+      "id": 42,
+      "content": "Ben orada düşüncelere dalmış dikilirken, Outis elinde mektupla öne çıktı."
+    },
+    {
+      "id": 43,
+      "model": "오티스",
+      "content": "... Yönetici Saude'den gelmiş."
+    },
+    {
+      "id": 44,
+      "model": "뉴소드",
+      "content": "Herkese merhaba, ilk turu geçmeyi başardığınızı duydum."
+    },
+    {
+      "id": 45,
+      "model": "뉴소드",
+      "content": "Aslında bu mektubu haberi duymadan önce yazmıştım. Geçememiş olsaydınız bu mektubu okuyor bile olmazdınız."
+    },
+    {
+      "id": 46,
+      "model": "로쟈",
+      "content": "Ne alaka...?"
+    },
+    {
+      "id": 47,
+      "model": "뉴소드",
+      "content": "Ama kutlamaları sonraya saklayalım. Asıl oyun 2. turda başlıyor."
+    },
+    {
+      "id": 48,
+      "model": "뉴소드",
+      "content": "Diğer adaylar muhtemelen ittifaklar kuruyor, stratejiler geliştiriyor, bir sonraki tur hakkında bilgi paylaşıyorlardır..."
+    },
+    {
+      "id": 49,
+      "model": "뉴소드",
+      "content": "... oysa sizler amaçsızca ve tek başınıza etrafta dolanıp konaklayacağınız yere döndünüz. Ve işte şimdi burada, mektubumu okuyorsunuz."
+    },
+    {
+      "id": 50,
+      "model": "히스클리프",
+      "content": "Bizi... bir yerlerden izliyor mu?"
+    },
+    {
+      "id": 51,
+      "model": "뉴소드",
+      "content": "Ama endişelenmeyin. Özellikle sizin ekibiniz için 2. tur pek fazla strateji gerektirmiyor..."
+    },
+    {
+      "id": 52,
+      "model": "뉴소드",
+      "content": "... çünkü karmakarışık ve ardı arkası kesilmeyen savaşlarla dolu olacak."
+    },
+    {
+      "id": 53,
+      "model": "뉴소드",
+      "content": "O yüzden her zaman yaptığınız gibi savaşmaya devam edin."
+    },
+    {
+      "id": 54,
+      "model": "그레고르",
+      "content": "Ha?"
+    },
+    {
+      "id": 55,
+      "model": "뉴소드",
+      "content": "En iyi yaptığınız şey bu, değil mi?"
+    },
+    {
+      "id": 56,
+      "model": "로쟈",
+      "content": "B-bir saniye..."
+    },
+    {
+      "id": 57,
+      "model": "뉴소드",
+      "content": "Bu mektupta daha fazla ayrıntıya girmek isterdim ama eminim ki bu mektup diğer adayların klanlarından veya koalisyonlarından biri tarafından ele geçirilecektir—hatta büyük ihtimalle çoktan ele geçirilmiştir."
+    },
+    {
+      "id": 58,
+      "model": "뉴소드",
+      "content": "Dolayısıyla hedefimize ulaşmak için şimdiye kadar öğrendiklerinize ve kazandıklarınıza güvenmek zorundasınız: sezgilerinize ve korkusuzluğunuza."
+    },
+    {
+      "id": 59,
+      "model": "뉴소드",
+      "content": "Daha önce de söylediğim gibi, tek bir amacımız var."
+    },
+    {
+      "id": 60,
+      "model": "뫼르소",
+      "content": "Bağlamsal ipuçları, 'tek amacımız' ifadesinin 'ikinci sırayı almak ve Golden Bough'u elde etmek' anlamına geldiğini gösteriyor."
+    },
+    {
+      "id": 61,
+      "model": "뉴소드",
+      "content": "Eh, her şeyi özetlediğimize göre. Ha, son bir şey daha...!"
+    },
+    {
+      "id": 62,
+      "model": "뉴소드",
+      "content": "<i>Bu mektubun içeriğine izinsiz göz gezdiren utanmaz köpekler, nesiller boyu sürecek bir talihsizlik lanetine uğrasın; doğası ne olursa olsun hiçbir girişimlerinde asla başarılı olamasınlar—</i>"
+    },
+    {
+      "id": 63,
+      "model": "단테",
+      "content": "<Mektubun alt kısmı yırtılmış, ha...>"
+    },
+    {
+      "id": 64,
+      "model": "이스마엘",
+      "content": "Bir mektubu bitirmenin ne harika bir yolu..."
+    },
+    {
+      "id": 65,
+      "model": "그레고르",
+      "content": "Peki... 2. turda bizi neyin beklediğini bilen var mı? Bu mektup hiçbir şeye yardımcı olmadı."
+    },
+    {
+      "id": 66,
+      "model": "파우스트",
+      "content": "... Kesin kuralları yerinde öğrenmek ve bizzat organizatörlerden duymak daha iyi olacaktır."
+    },
+    {
+      "id": 67,
+      "model": "파우스트",
+      "content": "Gözü ve kulağı şimdiden üzerimizde olan güçlerin bulunması muhtemel."
+    },
+    {
+      "id": 68,
+      "model": "오티스",
+      "content": "... Baş Yönetici, kapıda biri var."
+    },
+    {
+      "id": 69,
+      "model": "히스클리프",
+      "content": "Tam da zamanında, ha..."
+    },
+    {
+      "id": 70,
+      "model": "홍루",
+      "content": "Hımm~ Sanırım düşündüğümüz şey değil."
+    },
+    {
+      "id": 71,
+      "model": "단테",
+      "content": "<…!>"
+    },
+    {
+      "id": 72,
+      "model": "오티스",
+      "content": "Kahretsin, seni! Silahlarınızı kapın, savaşa hazırl—"
+    },
+    {
+      "id": 73,
+      "content": "Telaşımıza rağmen kapıdaki kişi Jia Xichun'dan başkası değildi."
+    },
+    {
+      "id": 74,
+      "content": "Artık oldukça aşina olduğumuz bir ifadeyle bakıyordu: bıkkınlık ve hayal kırıklığının ilginç bir birleşimi."
+    },
+    {
+      "id": 75,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Neden senden artık daha iyi bir şey bekliyorum ki?"
+    },
+    {
+      "id": 76,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Yani kapıyı çalanın kim olduğuna bile bakmadan öylece herkese açıyor musun? Öylesine mi?"
+    },
+    {
+      "id": 77,
+      "model": "이스마엘",
+      "content": "Şey, ben seninle konuşmayı bitirdiğimizi sanıyordum—"
+    },
+    {
+      "id": 78,
+      "model": "로쟈",
+      "content": "Ha ha ha, evet, zaman zaman biraz dikkatsiz olabiliyoruz."
+    },
+    {
+      "id": 79,
+      "model": "홍루",
+      "content": "Hımm~ Ama bizi öldürmeye niyeti olan birinin, kapımın önünde durup çalıp çalmamakta tereddüt edecek kadar nezaket göstereceğini sanmıyorum."
+    },
+    {
+      "id": 80,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "……."
+    },
+    {
+      "id": 81,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Daha önce, 1. turda..."
+    },
+    {
+      "id": 82,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Jia Mu ve Yuanchun ablanın önünde kendini öldürttün, değil mi?"
+    },
+    {
+      "id": 83,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Ve sanırım onların önünde kendini yeniden dirilttin de..."
+    },
+    {
+      "id": 84,
+      "model": "홍루",
+      "content": "... Evet."
+    },
+    {
+      "id": 85,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Neden bu kadar ileri gittin ki, ha...?"
+    },
+    {
+      "id": 86,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Sana ne oldu böyle, ağabey? Aile Reisi olmak mı, gerçekten mi? Neden şimdi, neden birdenbire?"
+    },
+    {
+      "id": 87,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Yüzündeki o ifadeden bile anlayabiliyorum..."
+    },
+    {
+      "id": 88,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "... Aile Reisi gibi bir şey olmayı zerre kadar umursamadığını."
+    },
+    {
+      "id": 89,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Gerçekten... sadece bu mu? Sana bunu yapmanı söyledikleri için mi?"
+    },
+    {
+      "id": 90,
+      "model": "로쟈",
+      "content": "Xichun, sadece bir anlığına hayal et. Ya, saaaadece ya, yani, ya... asıl hedefimiz birinci olmak değilse?"
+    },
+    {
+      "id": 91,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "... Cidden buna inanmamı mı bekliyorsun?"
+    },
+    {
+      "id": 92,
+      "model": "로쟈",
+      "content": "Ha ha... değil mi? Kesinlikle. Doğrusu, ben de buna inanmazdım..."
+    },
+    {
+      "id": 93,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Her neyse..."
+    },
+    {
+      "id": 94,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Buraya seninle ittifak kurmaya ya da pazarlık yapmaya gelmedim. Seninle bir daha asla, kesinlikle böyle bir şey yapmayacağım, ağabey."
+    },
+    {
+      "id": 95,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Yakında gece olacak, biliyorsun."
+    },
+    {
+      "id": 96,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Ve senin odan içeri bir tutam ay ışığı bile neredeyse hiç sokmadığın için hep çok karanlık olmuştur."
+    },
+    {
+      "id": 97,
+      "model": "오티스",
+      "content": "Görünüşe göre yakında bazı... davetsiz misafirler tarafından ziyaret edileceğimiz konusunda bizi uyarıyor."
+    },
+    {
+      "id": 98,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Evet. Senin gibi ani, öngörülemez bir değişkenin geceyi huzur içinde geçirmesine asla izin vermezler."
+    },
+    {
+      "id": 99,
+      "model": "단테",
+      "content": "<Ama daha önce 2. tur adaylarının birbirine zarar vermesinin yasak olduğu konusunda bizi uyarmamışlar mıydı...?>"
+    },
+    {
+      "id": 100,
+      "model": "오티스",
+      "content": "... Anlıyorum. Önemli olan tek şey yasanın ruhu değil, tam olarak nasıl yazıldığı."
+    },
+    {
+      "id": 101,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Doğru. Bir aday, başka bir adayı kelimenin tam anlamıyla kendi elleriyle öldürmeye çalışmadığı sürece müdahale etmeyeceklerdir."
+    },
+    {
+      "id": 102,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Bu yüzden kimseye güvenme, hizmetçilerine bile."
+    },
+    {
+      "id": 103,
+      "model": "홍루",
+      "content": "……."
+    },
+    {
+      "id": 104,
+      "model": "홍루",
+      "content": "Bizzat buraya geldiğin için teşekkürler, Xichun."
+    },
+    {
+      "id": 105,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Yarın... yarın gerçekten düşman olacağız."
+    },
+    {
+      "id": 106,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Herhangi bir şeyi değiştirmek için çok geç olduğunu biliyorum... ama yarın..."
+    },
+    {
+      "id": 107,
+      "content": "Jia Xichun kelimeleri toparlayamadı, sesi kısıldı, ardından söylemek istediklerini yutmuş gibi arkasını dönüp gitti."
+    },
+    {
+      "id": 108,
+      "model": "웨이",
+      "title": "Xichun'un Klanı",
+      "content": "……."
+    },
+    {
+      "id": 109,
+      "model": "웨이",
+      "title": "Xichun'un Klanı",
+      "content": "Sizi bizzat ziyaret etmek istediğini belirttiğinde, onu bundan vazgeçirmek için üç kez girişimde bulundum."
+    },
+    {
+      "id": 110,
+      "model": "웨이",
+      "title": "Xichun'un Klanı",
+      "content": "Benim konumumdaki birinin ona üç kez karşı çıkması son derece küstahçaydı, evet, ama..."
+    },
+    {
+      "id": 111,
+      "model": "웨이",
+      "title": "Xichun'un Klanı",
+      "content": "... hepinizden, onun buraya gelme kararının hiç kolay olmadığını bilmenizi istirham ediyorum."
+    },
+    {
+      "id": 112,
+      "model": "이스마엘",
+      "content": "... Bu sorunun biraz meraklıca gelebileceğini biliyorum ama... orada işler yolunda mı?"
+    },
+    {
+      "id": 113,
+      "model": "웨이",
+      "title": "Xichun'un Klanı",
+      "content": "Sınava elimizden gelenin en iyisiyle göğüs gereceğiz."
+    },
+    {
+      "id": 114,
+      "model": "웨이",
+      "title": "Xichun'un Klanı",
+      "content": "Yarın yollarımızın kesişmemesini tüm kalbimle diliyorum."
+    },
+    {
+      "id": 115,
+      "model": "이상",
+      "content": "Ben de onunla aynı duyguları paylaşıyorum."
+    },
+    {
+      "id": 116,
+      "model": "이상",
+      "content": "Onlara asla zarar vermek istemem, onların da aynı şekilde bize zarar vermesini istemem."
+    },
+    {
+      "id": 117,
+      "model": "히스클리프",
+      "content": "Eh, ne zaman bir şey istediğimiz gibi gitti ki, ha...?"
+    },
+    {
+      "id": 118,
+      "content": "Ama Heathcliff'in sesi de aynı derecede huzursuz çıkıyordu."
+    }
+  ]
+}

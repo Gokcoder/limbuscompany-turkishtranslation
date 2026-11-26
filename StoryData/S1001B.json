@@ -1,0 +1,310 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "content": "Çivilerle kaplı bir zemin görüş alanıma girdi. Her birinin sivriltilmiş ucu dosdoğru yukarı bakıyordu."
+    },
+    {
+      "id": 1,
+      "content": "Dosdoğru üzerlerine düşmeye devam edersem beni şişleyeceklerine şüphe yoktu."
+    },
+    {
+      "id": 2,
+      "content": "Çaresizce aşağı yuvarlanmaktan başka elimden bir şey gelmiyordu; düşüşün çarpma anından çok, aşağıda beni bekleyen acı ve işkenceden dehşete kapılmıştım."
+    },
+    {
+      "id": 3,
+      "content": "Ama tam o anda bir ses duydum."
+    },
+    {
+      "id": 4,
+      "content": "<color=#4457b1>... O hâlde denize doğru yol al...</color>"
+    },
+    {
+      "id": 5,
+      "content": "O sesin duyulmasıyla birlikte çivi dolu zemin uçsuz bucaksız bir denize dönüştü; mavi yüzeyi hafif dalgalarla çalkalanıyordu."
+    },
+    {
+      "id": 6,
+      "content": "Ve o dipsiz suların dalgaları nihayet beni karşılamak için yükseldiğinde..."
+    },
+    {
+      "id": 7,
+      "content": "<color=#916e46>Bugün Grand Magasin Sisyphe'i ziyaret eden değerli misafirlerimize en içten hoş geldiniz dileklerimizi sunarız.</color>"
+    },
+    {
+      "id": 8,
+      "content": "<color=#916e46>Grand Magasin Sisyphe, müşterilerimizin içeride edindiği her bir deneyime değer vermeye daima kararlıdır.</color>"
+    },
+    {
+      "id": 9,
+      "content": "<color=#916e46>En son moda akımlarını yakından takip edebilmek adına, mağazamızda yer alan geniş yelpazedeki dükkânların trendlere göre açılıp kapanmasını aktif olarak teşvik etmekteyiz. Mağazamızı gezerken yolunuzu kaybetmemeye lütfen özen gösteriniz.</color>"
+    },
+    {
+      "id": 10,
+      "content": "<color=#916e46>Her zaman olduğu gibi, tüm katlardaki tuvaletler şu anda tadilat altındadır. Ziyaretinizi planlarken lütfen bunu göz önünde bulundurunuz. Verdiğimiz rahatsızlıktan dolayı özür dileriz.</color>"
+    },
+    {
+      "id": 11,
+      "content": "<color=#916e46>Hijyen sorunlarını önlemek amacıyla her kata giriş, yalnızca gerekli Prestij Kademesine ulaşmış müşterilerimizle sınırlandırılacaktır. Diğer tüm sorularınız için lütfen altıncı kattaki Müşteri Hizmetleri Merkezimizi ziyaret ediniz.</color>"
+    },
+    {
+      "id": 12,
+      "content": "<color=#916e46>Müşterilerimiz, sergilenen tüm Mankenler ile fiziksel temasta bulunabilirler. Aynı şekilde Mankenlerin de tüm müşterilerimizle fiziksel temasta bulunmasına izin verilmektedir. Katılmak isterseniz lütfen ilgili dükkândaki satış danışmanıyla görüşünüz; size memnuniyetle yardımcı olacaklardır.</color>"
+    },
+    {
+      "id": 13,
+      "content": "<color=#916e46>Müşterilerimize bir gün daha kayda değer bir tüketici deneyimi sunabilmek için herkesten elinden gelenin en iyisini yapmasını rica ederiz. Grand Magasin Sisyphe'i tercih ettiğiniz için teşekkür eder, keyifli alışverişler dileriz.</color>"
+    },
+    {
+      "id": 14,
+      "place": "Tuvalet?",
+      "model": "이상",
+      "content": "Az önce yaşadığımız şey..."
+    },
+    {
+      "id": 15,
+      "model": "이스마엘",
+      "content": "Tek bildiğim, bunu bir daha asla yaşamak istemediğim... Yani bu ekipte çok farklı şekillerde öldürüldüm ama ortada bir çatışma bile yokken ölümle yüzleşmeye zorlanmak... Üstüne üstlük bunu <i>kendi elimle yapıyormuş</i> hissini tatmak... kesinlikle benden uzak dursun."
+    },
+    {
+      "id": 16,
+      "model": "이스마엘",
+      "content": "N Corp. sakinlerinin bu iğrenç deneyimi satın almak için <i>para</i> ödediğine inanamıyorum. Bana para verseniz bile bunu ikinci kez yaşamam."
+    },
+    {
+      "id": 17,
+      "model": "돈키호테",
+      "content": "......."
+    },
+    {
+      "id": 18,
+      "model": "돈키호테",
+      "content": "Yaşamın bizzat koparılışını bir eğlence gibi paketleyip ardından ürün olarak satmak..."
+    },
+    {
+      "id": 19,
+      "model": "돈키호테",
+      "content": "Sıkıntıyı yenmek hakikaten kolay bir iş değildir lakin bu... hmm..."
+    },
+    {
+      "id": 20,
+      "model": "홍루",
+      "content": "Hayal ettiğimden çok daha gerçekçi hissettirdi."
+    },
+    {
+      "id": 21,
+      "model": "홍루",
+      "content": "Her şeyin bir makinenin içinde gerçekleştiğini biliyordum... Ama yine de o an, gerçekten de... hayatımın son anlarına tanıklık ediyormuşum gibi hissettim."
+    },
+    {
+      "id": 22,
+      "model": "로쟈",
+      "content": "İlmek sıkıldığında boynumun kırılacağını sandım..."
+    },
+    {
+      "id": 23,
+      "model": "로쟈",
+      "content": "Ishy'ye katılıyorum... İnsanlar kendilerini buna maruz bırakmak için gerçekten <i>para</i> mı ödüyor?"
+    },
+    {
+      "id": 24,
+      "model": "파우스트",
+      "content": "Ortada gerçek bir amaç olmaksızın, kendilerini bir halata bağlayıp yükseklerden atlayanlar ya da sular altında kalıp kalmayacaklarını görmek için kendilerini azgın dalgalara bırakanlar vardır."
+    },
+    {
+      "id": 25,
+      "model": "파우스트",
+      "content": "İnsanların, kendilerini ölüme sonsuz derecede yaklaştıran deneyimler aracılığıyla hayatta olma hissini çok daha keskin bir şekilde duyumsadıkları söylenir."
+    },
+    {
+      "id": 26,
+      "model": "로쟈",
+      "content": "... Yani bunu bilerek yaptıklarını mı söylüyorsun?"
+    },
+    {
+      "id": 27,
+      "model": "로쟈",
+      "content": "Mide bulandırıcı."
+    },
+    {
+      "id": 28,
+      "content": "Herkes o deneyimin sarsıntısını üzerinden atmaya çalışırken ortama sessizlik çöktü."
+    },
+    {
+      "id": 29,
+      "model": "단테",
+      "content": "<Neredeyiz biz böyle...?>"
+    },
+    {
+      "id": 30,
+      "content": "Aslında gereksiz bir soruydu. Gözlerimin önüne serilen manzara, bu odanın tam olarak ne amaçla kullanıldığını hiçbir şüpheye yer bırakmayacak şekilde anlatıyordu."
+    },
+    {
+      "id": 31,
+      "place": "Tuvalet",
+      "model": "이스마엘",
+      "content": "... Burası bir tuvalet."
+    },
+    {
+      "id": 32,
+      "model": "돈키호테",
+      "content": "Hakikaten de bir hela bu!"
+    },
+    {
+      "id": 33,
+      "model": "이상",
+      "content": "İnsanın en derinlerdeki dertlerini boşaltabileceği bir mekân."
+    },
+    {
+      "id": 34,
+      "model": "히스클리프",
+      "content": "O lanet makinede bunca pisliği... sırf bir tuvalete ulaşmak için mi çektik?"
+    },
+    {
+      "id": 35,
+      "model": "홍루",
+      "content": "Nelly'nin yalanlarının bizi daha önce tehlikeye attığı doğru ama bana kalırsa bu sefer bize zarar vermeye ya da bizi kandırmaya çalışmıyordu..."
+    },
+    {
+      "id": 36,
+      "model": "로쟈",
+      "content": "Fau. Tetiklediğimiz makine... bir tür ışınlayıcı mıydı?"
+    },
+    {
+      "id": 37,
+      "model": "파우스트",
+      "content": "Deneyimi nasıl yorumladığımıza bağlı olarak varılacak yargı değişecektir ancak bedenlerimizin buraya fiziksel olarak gönderilmediği kesindir. Yine de bu bir sorun teşkil etmemeli; zira ulaşmayı hedeflediğimiz varış noktası burasıydı ve buraya başarıyla ulaştık."
+    },
+    {
+      "id": 38,
+      "model": "로쟈",
+      "content": "Peki... tam olarak neredeyiz biz? Meur'ü bulmak için nereye gideceğiz?"
+    },
+    {
+      "id": 39,
+      "content": "Rodya tamamen afallamış bir hâlde sordu."
+    },
+    {
+      "id": 40,
+      "model": "파우스트",
+      "content": "Anonsun da işaret ettiği üzere burası..."
+    },
+    {
+      "id": 41,
+      "model": "파우스트",
+      "content": "Grand Magasin Sisyphe. Meursault'yu burada bulabileceğiz."
+    },
+    {
+      "id": 42,
+      "model": "그레고르",
+      "content": "Şu Konserve Deneyimler'i üreten fabrika değil mi orası...?"
+    },
+    {
+      "id": 43,
+      "model": "오티스",
+      "content": "... Orada duran kadında burası hakkında daha fazla bilgi olabilir."
+    },
+    {
+      "id": 44,
+      "model": "싱클레어",
+      "content": "...!"
+    },
+    {
+      "id": 45,
+      "model": "싱클레어",
+      "content": "Görünüşü... Demian'a benziyor..."
+    },
+    {
+      "id": 46,
+      "model": "오티스",
+      "content": "Kimliğini açıkla. Burası hakkında ne biliyorsun?"
+    },
+    {
+      "id": 47,
+      "model": "푸른여인",
+      "content": "... Burası..."
+    },
+    {
+      "id": 48,
+      "content": "Dudaklarına müşfik bir gülümseme yerleşmiş olan kadın, bizi dinginlikle izliyor."
+    },
+    {
+      "id": 49,
+      "content": "Sadece gülümsemesini görmek bile içimi rahatlatmaya yetiyor."
+    },
+    {
+      "id": 50,
+      "model": "푸른여인",
+      "content": "... Yıkanıp giden her şeyin dinlenmeye çekildiği yerdir. \"Kaynak\"..."
+    },
+    {
+      "id": 51,
+      "model": "오티스",
+      "content": "... Sorduğumuz şey bu değildi."
+    },
+    {
+      "id": 52,
+      "model": "오티스",
+      "content": "Bu işletmeyle bir bağlantın var mı? Sende tanıdık bir şeyler olduğunu inkâr edemem."
+    },
+    {
+      "id": 53,
+      "model": "푸른여인",
+      "content": "... Her şey... kişinin inandığı gibi görünür."
+    },
+    {
+      "id": 54,
+      "model": "이스마엘",
+      "content": "Eh, en azından bize karşı düşmanca bir tavrı yok gibi..."
+    },
+    {
+      "id": 55,
+      "model": "이스마엘",
+      "content": "Acaba burada... ne yapmamız gerektiğini biliyor musunuz...? Biliyorsanız bize söyleyebilir misiniz?"
+    },
+    {
+      "id": 56,
+      "model": "오티스",
+      "content": "... Demian, Rim, Sansón..."
+    },
+    {
+      "id": 57,
+      "model": "오티스",
+      "content": "Üçüyle de oldukça benzer bir izlenim bırakıyor. Özellikle de dost mu yoksa düşman mı olduğunu kestirmenin ne kadar zor olduğu konusunda."
+    },
+    {
+      "id": 58,
+      "model": "오티스",
+      "content": "Öte yandan, o üçü anlaşılmaz niyetlerine rağmen nihayetinde bize bir ölçüde faydalı olmuştu. Belki bu da aynı şekildedir."
+    },
+    {
+      "id": 59,
+      "model": "푸른여인",
+      "content": "......."
+    },
+    {
+      "id": 60,
+      "content": "Görünüşe göre söylemek istediği her şeyi söylemişti, çünkü karşılık olarak yalnızca sessiz bir gülümseme sundu. Az önce bize yönelttiği o aynı müşfik gülümsemeyi."
+    },
+    {
+      "id": 61,
+      "model": "싱클레어",
+      "content": "Şuradaki kapıdan çıkıp gitsek yine de güvende olur muyuz dersiniz?"
+    },
+    {
+      "id": 62,
+      "model": "푸른여인",
+      "content": "......."
+    },
+    {
+      "id": 63,
+      "content": "... Hâlâ tek kelime etmedi ama başını onaylarcasına belli belirsiz eğdiğini görür gibi oldum."
+    },
+    {
+      "id": 64,
+      "model": "단테",
+      "content": "<... Başka seçeneğimiz yok gibi görünüyor. Dışarı çıkıp ne var ne yok bir bakalım.>"
+    }
+  ]
+}

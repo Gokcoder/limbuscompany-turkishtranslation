@@ -1,0 +1,614 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Değerlendirme Arenası - Mahkûmlar Odası 1. Kat",
+      "content": "Aynı anda duyulan bir tıkırtıyla, mahkûmların boyunlarından sarkan sikkeler şakırdayarak yere düştü."
+    },
+    {
+      "id": 1,
+      "model": "사회자",
+      "content": "Artık birçok adayın da fark etmiş olması gerektiği üzere..."
+    },
+    {
+      "id": 2,
+      "model": "사회자",
+      "content": "Bu oyun, yarışmacılarına o kıymetli sikkeleri elde etmenin pek çok, pek çok yolunu sunuyor!"
+    },
+    {
+      "id": 3,
+      "model": "사회자",
+      "content": "Bazı özel odalardaki savaşları tamamlayarak kazanabilirsiniz ya da— Aha! Bir başka aday daha birkaç sikke elde etti!"
+    },
+    {
+      "id": 4,
+      "content": "Sunucunun enerjik sesine rağmen, Hong Lu'nun söylediklerinden rahatsız olmadan edemedik."
+    },
+    {
+      "id": 5,
+      "model": "이상",
+      "content": "Hongyuan'ın mahkûmları mı...? Bu özel adlandırma seçiminin ardındaki ima nedir, Hong Lu?"
+    },
+    {
+      "id": 6,
+      "model": "홍루",
+      "content": "Yıllar önce büyüklerim bana pek çok, pek çok eski fabl ve efsane anlatmıştı."
+    },
+    {
+      "id": 7,
+      "model": "홍루",
+      "content": "'Ardından... bir horozun ibiği yüze aşılanır, bir keçinin toynakları bacakların altında hareket eder ve bir kadim ağacın dalları kollardan uzanır; böylece Daguanyuan sınırsız sonsuzluğa daha da yaklaşır.'"
+    },
+    {
+      "id": 8,
+      "model": "이상",
+      "content": "……."
+    },
+    {
+      "id": 9,
+      "model": "이상",
+      "content": "... Bolus teknolojisinin genişletilmesine yönelik deneyler, öyle mi?"
+    },
+    {
+      "id": 10,
+      "model": "홍루",
+      "content": "Kendi gözlerimle görmedim ama bir keresinde Daguanyuan'ın bodrumlarının bile altında... gizli ve değerli Bolus'ları araştırmak için inşa edilmiş bir laboratuvar olduğunu duymuştum."
+    },
+    {
+      "id": 11,
+      "model": "오티스",
+      "content": "Ve onlar... bu mahkûmlar üzerinde deney yaptılar."
+    },
+    {
+      "id": 12,
+      "model": "오티스",
+      "content": "Wing'ler arasında pek de eşsiz bir uygulama sayılmaz."
+    },
+    {
+      "id": 13,
+      "model": "임대옥",
+      "content": "En ufak bir açgözlülük zerresinin bile tüm talihsizliklerin kökeninde yattığına inanıyorum."
+    },
+    {
+      "id": 14,
+      "model": "임대옥",
+      "content": "Hongyuan'ın başlangıçta aradığı ölümsüzlük tanımının, şimdi aradıklarıyla aynı olduğuna inanmıyorum."
+    },
+    {
+      "id": 15,
+      "model": "홍루",
+      "content": "……."
+    },
+    {
+      "id": 16,
+      "place": "Kong Ailesi Binası, Geçmiş",
+      "model": "어린임대옥",
+      "content": "Seni bu kadar geciktiren ne, Baoyu abi?"
+    },
+    {
+      "id": 17,
+      "model": "어린홍루",
+      "content": "Üzgünüm... Jia Mu'nun deneyleri planlanandan uzun sürdü."
+    },
+    {
+      "id": 18,
+      "model": "어린가환",
+      "teller": "???",
+      "title": "???",
+      "content": "Çok havalı. Ben de orada ne yaptıklarını görmek istiyorum."
+    },
+    {
+      "id": 19,
+      "model": "어린가환",
+      "teller": "???",
+      "title": "???",
+      "content": "Haksızlık ama! Neden oraya sadece sen girebiliyorsun, abi? Ben de hızlı öğrenirim."
+    },
+    {
+      "id": 20,
+      "model": "어린홍루",
+      "content": "Oraya... bir şey öğrenmek için gitmiyorum."
+    },
+    {
+      "id": 21,
+      "model": "어린가환",
+      "teller": "???",
+      "title": "???",
+      "content": "O zaman niye?"
+    },
+    {
+      "id": 22,
+      "model": "어린홍루",
+      "content": "Bilmem. Ben..."
+    },
+    {
+      "id": 23,
+      "model": "어린홍루",
+      "content": "Sadece izlemek için oradayım."
+    },
+    {
+      "id": 24,
+      "model": "어린가환",
+      "teller": "???",
+      "title": "???",
+      "content": "Tuhaf. Zaten güzel bir hayat sürmek için bizim gibi bir şeyler uğruna çalışman da gerekmiyor, abi."
+    },
+    {
+      "id": 25,
+      "model": "어린가환",
+      "teller": "???",
+      "title": "???",
+      "content": "Belki de ailemizin kıymetli yeşimi olduğun içindir?"
+    },
+    {
+      "id": 26,
+      "model": "어린임대옥",
+      "content": "Hey, Jia Huan! Sana böyle şeyler söylememeni söylemiştim, değil mi?! Dün öğrendiğim yeni hareketleri görmek ister misin?!"
+    },
+    {
+      "id": 27,
+      "model": "어린가환",
+      "content": "Vay, özür dilerim... Bir daha yapmayacağım..."
+    },
+    {
+      "id": 28,
+      "model": "어린임대옥",
+      "content": "Her neyse... Bugün top oyunu oynayacağız!"
+    },
+    {
+      "id": 29,
+      "model": "어린임대옥",
+      "content": "Kurallar şöyle. Bu topu birbirimize tekmeleyerek başlayacağız ve topu düşürmeden en uzun süre dayanan kazanacak!"
+    },
+    {
+      "id": 30,
+      "model": "어린홍루",
+      "content": "Böyle bir oyun... oynamanın ne anlamı var ki...?"
+    },
+    {
+      "id": 31,
+      "model": "어린임대옥",
+      "content": "...? Çünkü eğlenceli, tabii ki."
+    },
+    {
+      "id": 32,
+      "model": "어린가환",
+      "content": "Ben Bolus yapma oyunu oynamak istiyorum!"
+    },
+    {
+      "id": 33,
+      "model": "어린가환",
+      "content": "Bir sürü kum, çakıl taşı, yaprak ve tohum toplayıp bir Bolus yapalım, en iyi Bolus'u yapan kazansın!"
+    },
+    {
+      "id": 34,
+      "model": "어린임대옥",
+      "content": "Olmaz öyle şey~"
+    },
+    {
+      "id": 35,
+      "model": "어린임대옥",
+      "content": "Unutma, ben Lin ailesindenim, sizler de Jia ailesindensiniz. Bu soylu ailelerin çocukları öyle inekçe bir oyun oynamamalı."
+    },
+    {
+      "id": 36,
+      "model": "어린가환",
+      "content": "Abi! Abi, gelip bizimle oynamak ister misin?"
+    },
+    {
+      "id": 37,
+      "model": "과거가환",
+      "content": "Ah, küçük Huan. Üzgünüm. O çok ciddi oyununuza katılmayı ne kadar istesem de, onun oynamama izin vereceğini sanmıyorum."
+    },
+    {
+      "id": 38,
+      "model": "과거가환",
+      "content": "Beni oyuna sürüklersen Daiyu hem sana hem bana kurallar hakkında bir güzel nutuk çeker. Öyle değil mi?"
+    },
+    {
+      "id": 39,
+      "model": "어린임대옥",
+      "content": "Jia Huan, oyundan kaytarmaya çalışıyorsun, değil mi?"
+    },
+    {
+      "id": 40,
+      "model": "어린임대옥",
+      "content": "Peki, peki. Top oyunumuz bittikten sonra o Bolus yapma oyununu oynarız."
+    },
+    {
+      "id": 41,
+      "model": "어린임대옥",
+      "content": "Yarın da Baoyu abinin en sevdiği oyun neyse onu oynarız. Nasıl plan ama, ha?"
+    },
+    {
+      "id": 42,
+      "model": "어린홍루",
+      "content": "Ben..."
+    },
+    {
+      "id": 43,
+      "model": "어린홍루",
+      "content": "Benim için her şey uyar, gerçekten..."
+    },
+    {
+      "id": 44,
+      "model": "어린임대옥",
+      "content": "Peki ya <i>sen</i> ne istiyorsun? Sana bir ödev—yarın buluştuğumuzda sevdiğin bir şey bulmuş olsan iyi olur, tamam mı?"
+    },
+    {
+      "id": 45,
+      "place": "Hongyuan Laboratuvarı, Geçmiş",
+      "model": "공우진",
+      "content": "Sabırsızlığımın beni ele geçirmesine izin veriyor olabilirim, anlıyorum ama..."
+    },
+    {
+      "id": 46,
+      "model": "공우진",
+      "content": "Heishou Pack'in... on üçüncü kolu hakkındaki plandan ne kadar... eminsiniz?"
+    },
+    {
+      "id": 47,
+      "model": "과거가모",
+      "content": "Sizi hiç hayal kırıklığına uğrattım mı?"
+    },
+    {
+      "id": 48,
+      "model": "과거가모",
+      "content": "Nihayetinde bir ailenin gücü, hükmettiği Heishou'lardan gelir. Yine de eski zamanlardan beri bunların yalnızca on iki kolu olmuştur; büyük aileler arasındaki bu çıkmazı sürdüren de budur."
+    },
+    {
+      "id": 49,
+      "model": "과거가모",
+      "content": "Evet, Heishou'lar Daguanyuan'ın gölgesi, en maharetli ve yetenekli uzuvlarıdır, ancak... zaafları da vardır. Patlayıcı güçlerini muazzam bir fiziksel bedel takip eder."
+    },
+    {
+      "id": 50,
+      "model": "과거가모",
+      "content": "Bir Heishou Pack'e hükmediyor olsanız bile sayılarını artırmak zordur, zira nüfusları her kolun Heishou-Xianren'i tarafından sıkı bir şekilde kontrol edilir."
+    },
+    {
+      "id": 51,
+      "model": "과거가모",
+      "content": "Gerçekten de... kimse yeni bir kol yaratmaya teşebbüs dahi edemezdi, çünkü Heishou-Xianren'ler kendi eşsiz Bolus tariflerini gizlemişlerdir."
+    },
+    {
+      "id": 52,
+      "model": "과거가모",
+      "content": "Ancak ben Bolus yapımının yollarında bilgeyim ve Xianren'lerin öngörüsüyle donanmış durumdayım. Kong ailesinin yardımıyla bu kesinlikle uygulanabilir bir girişimdir."
+    },
+    {
+      "id": 53,
+      "model": "과거가모",
+      "content": "Kong ailesi bir zamanlar biyomühendislik başarılarıyla Şehir'in tıp bilimlerinin ön saflarında yer alıyordu, ama şimdi... Ailenizin Şehir'deki yerinin ne kadar pamuk ipliğine bağlı olduğunu biliyor olmalısınız."
+    },
+    {
+      "id": 54,
+      "model": "과거가모",
+      "content": "Daha kolay tedaviler, daha iyi modifikasyonlar için gelişmeler yaşandı... Şehir'in dört bir yanından üstün Singularity'ler yükseliyor; başlangıçta yalnızca çalışma ve araştırma konusuydular, ancak çeşitli uygulamalar sayesinde birçoğu artık seri ticarileşme aşamasına giriyor."
+    },
+    {
+      "id": 55,
+      "model": "과거가모",
+      "content": "Mevcut gidişat devam ederse H Corp. geride kalacak... ve bir gün, bir Wing'ler savaşının kurbanı olacak kadar bile gerileyebilir."
+    },
+    {
+      "id": 56,
+      "model": "과거가모",
+      "content": "Hongyuan, nesilden nesile aktarılan pek çok değerli sırrı saklar; toprakları içindeki belirli bölgeler Harabeler'e bile açılır. Pek çok Wing bizi kırılıp açılmayı bekleyen bir hazine sandığı olarak bile görüyor."
+    },
+    {
+      "id": 57,
+      "model": "과거가모",
+      "content": "Şehir'in Hongyuan'dan korkması, Kong ailesinden korkması için mutlak bir güce hükmetmelisiniz. Belki de... seri üretim kabiliyetine sahip yeni bir Heishou kolunun sağlayabileceği bir güce."
+    },
+    {
+      "id": 58,
+      "model": "공우진",
+      "content": "Bunu... eşimden gizli tutar mısınız?"
+    },
+    {
+      "id": 59,
+      "model": "공우진",
+      "content": "Bu deneyin başarısının onun için mutlu bir sürpriz olmasını isterim."
+    },
+    {
+      "id": 60,
+      "model": "공우진",
+      "content": "Doğrusu, doktorlardan bir çocuğa gebe kalmayı başardığımız haberini aldık..."
+    },
+    {
+      "id": 61,
+      "model": "공우진",
+      "content": "Dolayısıyla, bu olayı bir zamanlar imkânsız sayılan o yeni, uğurlu yola dair keşfimizle denk getirebilirsek..."
+    },
+    {
+      "id": 62,
+      "model": "공우진",
+      "content": "... bu tüm Daguanyuan'ın—hayır, Hongyuan'ın sevinmesi için mutlu bir vesile olmaz mı?"
+    },
+    {
+      "id": 63,
+      "model": "공우진",
+      "content": "Herhangi bir yardıma, malzemeye veya insana ihtiyaç duyarsanız sadece söyleyin; biz Kong ailesi olarak temin ederiz."
+    },
+    {
+      "id": 64,
+      "model": "공우진",
+      "content": "Öyleyse bunu ikimizin arasında bir sır olarak bırakalım mı?"
+    },
+    {
+      "id": 65,
+      "model": "과거가모",
+      "content": "Anlaşıldı. Yeni bir hayatın doğumunu kutlamak için özel bir Bolus hazırlayacağım."
+    },
+    {
+      "id": 66,
+      "model": "과거가모",
+      "content": "……."
+    },
+    {
+      "id": 67,
+      "model": "과거가모",
+      "content": "Bugünlük eve dönmek için iyi bir zaman gibi görünüyor, küçük Baoyu."
+    },
+    {
+      "id": 68,
+      "model": "어린홍루",
+      "content": "Büyükanne... bugün neden bu kadar mutlu görünüyorsun?"
+    },
+    {
+      "id": 69,
+      "model": "과거가모",
+      "content": "Ahmak balık, uzun zamandır hazırladığım yemi yuttu."
+    },
+    {
+      "id": 70,
+      "model": "과거가모",
+      "content": "Teklifim, basitçe geçiştiremeyecekleri kadar cazip olmalıydı."
+    },
+    {
+      "id": 71,
+      "model": "과거가모",
+      "content": "Kong ailesinin iddialı aşırı özgüveni kan bağlarının bir nişanesi olmaya devam ediyor; bunu cömertlik perdesinin altına gizlemekte başarılı oldular. Ama insan doğasının üstesinden gelemez."
+    },
+    {
+      "id": 72,
+      "model": "어린홍루",
+      "content": "……."
+    },
+    {
+      "id": 73,
+      "model": "과거가모",
+      "content": "Haydi, acele edelim."
+    },
+    {
+      "id": 74,
+      "model": "과거가모",
+      "content": "Saygıdeğer Xianren'ler bizi bekliyor."
+    },
+    {
+      "id": 75,
+      "place": "Değerlendirme Arenası - Mahkûmlar Odası 1. Kat",
+      "model": "임대옥",
+      "content": "……."
+    },
+    {
+      "id": 76,
+      "content": "... Lin Daiyu da bizimle birlikte anının içine bakmıştı."
+    },
+    {
+      "id": 77,
+      "model": "임대옥",
+      "content": "Top oyunu..."
+    },
+    {
+      "id": 78,
+      "content": "Çoktan unutulmuş bir anıyı hatırlamış gibi kısa, düşünceli bir sessizliğe gömüldü."
+    },
+    {
+      "id": 79,
+      "model": "임대옥",
+      "content": "Hatırlıyorum. Sen..."
+    },
+    {
+      "id": 80,
+      "model": "임대옥",
+      "content": "O oyunu sen kazanmıştın."
+    },
+    {
+      "id": 81,
+      "model": "임대옥",
+      "content": "Hatırlıyorum çünkü beni fiziksel bir oyunda ilk kez o zaman yenmiştin."
+    },
+    {
+      "id": 82,
+      "model": "임대옥",
+      "content": "Tepeden tırnağa... kuma bulandığımı hatırlıyorum..."
+    },
+    {
+      "id": 83,
+      "model": "임대옥",
+      "content": "Jia Huan'ın... elindeki o küçücük sıyrık için sızlandığını hatırlıyorum..."
+    },
+    {
+      "id": 84,
+      "model": "홍루",
+      "content": "……."
+    },
+    {
+      "id": 85,
+      "model": "홍루",
+      "content": "Öyle olmuştu."
+    },
+    {
+      "id": 86,
+      "content": "Hong Lu, sanki sonsuzluk kadar uzun zaman önce yaşanmış bir şeyden bahsediyormuş gibi mırıldandı."
+    },
+    {
+      "id": 87,
+      "content": "Daiyu, anıların etkisinden sıyrılmak için başını salladı."
+    },
+    {
+      "id": 88,
+      "model": "임대옥",
+      "content": "On üçüncü Heishou kolu... bu da ne? Bunun bir Tabu ile ilgisi olmalı, değil mi?"
+    },
+    {
+      "id": 89,
+      "model": "홍루",
+      "content": "Daiyu. O zamandan beri çok zaman geçti ama..."
+    },
+    {
+      "id": 90,
+      "model": "홍루",
+      "content": "... bana hangi soruyu sorarsan sor, ben hangi cevabı verirsem vereyim... bu senin istediğin cevap olmayacak."
+    },
+    {
+      "id": 91,
+      "model": "임대옥",
+      "content": "Buna... karar vermek sana düşmez."
+    },
+    {
+      "id": 92,
+      "model": "홍루",
+      "content": "Aradığını asla bulamayacaksın. Öyleyse neden elde etmeye çalışasın ki, hem de ne uğruna?"
+    },
+    {
+      "id": 93,
+      "model": "홍루",
+      "content": "İşte bu yüzden sorularının böylesine anlamsız sorgulamalar olduğunu söyledim hep. İşte bu yüzden gözlemlemekten fazlasını yapmıyorum."
+    },
+    {
+      "id": 94,
+      "model": "임대옥",
+      "content": "……."
+    },
+    {
+      "id": 95,
+      "model": "단테",
+      "content": "<Hong Lu... tüm bu anıları görmek senin için sorun değil mi?>"
+    },
+    {
+      "id": 96,
+      "content": "Hong Lu, neden böyle bir soru sorduğumu anlamamış gibi merakla başını yana eğdi."
+    },
+    {
+      "id": 97,
+      "model": "홍루",
+      "content": "Mm... Bunun benim için sorun olup olmamasıyla ilgili bir mesele olduğunu sanmıyorum. Sadece yabancı hissettiriyor... zaten unutmak istediğim bir anı değildi, hatırlamak istediğim bir anı da değildi."
+    },
+    {
+      "id": 98,
+      "model": "홍루",
+      "content": "... O zamanlar hissettiğim duygular bana şimdi çok, çok uzak geliyor."
+    },
+    {
+      "id": 99,
+      "model": "홍루",
+      "content": "Onlara çok yüksek bir yerden aşağı bakıyormuşum gibi hissediyorum."
+    },
+    {
+      "id": 100,
+      "model": "홍루",
+      "content": "Bu yüzden 'iyi misin' gibi bir soruya ne diyeceğimi bilmiyorum."
+    },
+    {
+      "id": 101,
+      "model": "홍루",
+      "content": "Çünkü değiştirecek başka bir şeyim kalmadı."
+    },
+    {
+      "id": 102,
+      "model": "단테",
+      "content": "<…….>"
+    },
+    {
+      "id": 103,
+      "model": "이상",
+      "content": "Hong Lu'nun anılarından şu çıkarılabilir ki..."
+    },
+    {
+      "id": 104,
+      "model": "이상",
+      "content": "... on üçüncü Heishou kolunu araştırma önerisini ilk ortaya atan Jia Mu'ydu."
+    },
+    {
+      "id": 105,
+      "model": "뫼르소",
+      "content": "Ancak bu arzunun Kong ailesi tarafından da karşılıklı olarak paylaşıldığı anlaşılıyor."
+    },
+    {
+      "id": 106,
+      "model": "이스마엘",
+      "content": "... Evet ama levhanın ima ettiği gibi açgözlülükten deliye dönmüş gibi görünmüyorlardı. Elbette hırsları vardı, bunu inkâr etmeyeceğim, ama yine de..."
+    },
+    {
+      "id": 107,
+      "model": "싱클레어",
+      "content": "D-doğru değil mi? Elimde sadece bu belirsiz his var ama... Hongyuan için gerçekten en iyisini istemişler gibi görünüyordu."
+    },
+    {
+      "id": 108,
+      "model": "임대옥",
+      "content": "Buradaki neredeyse otuz yıllık hayatımda farkına vardığım şey şu ki..."
+    },
+    {
+      "id": 109,
+      "model": "임대옥",
+      "content": "... hem karakter hem de mizaç bakımından cömert bir lider bulmak son derece nadirdir."
+    },
+    {
+      "id": 110,
+      "model": "임대옥",
+      "content": "Çoğu, kendisinden başka kimseye şans vermeyi reddeder. Herkesin gözü anlık kâr ve çıkarlarından başka her şeye kör olmuş."
+    },
+    {
+      "id": 111,
+      "model": "임대옥",
+      "content": "Ama Kong ailesinin insanları, en azından benim hatırladıklarım... en azından başkalarına bir şans vermeye çalışırdı."
+    },
+    {
+      "id": 112,
+      "model": "임대옥",
+      "content": "Bir zamanlar böylesine önemsiz olan Lin ailemizin bir muhafız ailesi haline gelebilmesi yalnızca onların desteğiyle mümkün oldu; çünkü onlar soyluluklarına göre değil, liyakate göre seçimi önceliklendiriyorlardı."
+    },
+    {
+      "id": 113,
+      "model": "임대옥",
+      "content": "Ancak Kong ailesi ortadan kaldırıldığında, dört sütun dışındaki her aile yukarı tırmanma imkânını kaybetti."
+    },
+    {
+      "id": 114,
+      "model": "임대옥",
+      "content": "Bu yüzden onların... sadece açgözlülükle gözleri kör olduğu için yok olup gittiklerini duyduğumda, sanki..."
+    },
+    {
+      "id": 115,
+      "model": "임대옥",
+      "content": "... O zamanlar sadece bir çocuktum ama o ezici hissi hâlâ canlı bir şekilde hatırlıyorum."
+    },
+    {
+      "id": 116,
+      "model": "임대옥",
+      "content": "Tam bir yıkımdı."
+    },
+    {
+      "id": 117,
+      "model": "임대옥",
+      "content": "Çünkü artık dönebileceğim hiçbir yer kalmamıştı."
+    },
+    {
+      "id": 118,
+      "model": "그레고르",
+      "content": "Dostum... Sana da bayağı kötü bir el gelmiş, ha. Buralarda tutunmak zor olmalı."
+    },
+    {
+      "id": 119,
+      "content": "Ancak bu gerçeklerin ortaya çıkmasına rağmen, Aile Reisi savaşı hâlâ devam ediyordu."
+    },
+    {
+      "id": 120,
+      "content": "Böylece Gregor'un özlü teselli sözlerinin ardından bölgeden ayrılarak yükselen duvarlardan uzaklaştık."
+    }
+  ]
+}

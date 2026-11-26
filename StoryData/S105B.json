@@ -1,0 +1,265 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "4. Bölge'nin Arka Sokaklarından Biri",
+      "model": "베르길리우스",
+      "content": "Hey! Bu kadarı yeter. Misafirimiz her an burada olabilir."
+    },
+    {
+      "id": 1,
+      "content": "Vergilius başını pencereden uzatarak söyledi."
+    },
+    {
+      "id": 2,
+      "model": "단테",
+      "content": "<Misafir mi? Kim?>"
+    },
+    {
+      "id": 3,
+      "model": "파우스트",
+      "content": "Bu bir zindana ilk gidişimiz olduğu için bir rehbere ihtiyacımız olacağını belirledim."
+    },
+    {
+      "id": 4,
+      "model": "유리",
+      "teller": "Yuri",
+      "title": "8. Seviye Fixer",
+      "content": "Affedersiniz... Limbus Company'den gelenler siz misiniz?"
+    },
+    {
+      "id": 5,
+      "content": "Biri bariz bir tereddütle bize doğru yaklaşıyor."
+    },
+    {
+      "id": 6,
+      "model": "유리",
+      "teller": "Yuri",
+      "title": "8. Seviye Fixer",
+      "content": "Öyle görünüyorsunuz..."
+    },
+    {
+      "id": 7,
+      "content": "Otobüs yemeğini neredeyse bitirmiş, son kemik parçalarını çiğniyordu."
+    },
+    {
+      "id": 8,
+      "place": "Mephistopheles'te",
+      "content": "Yuri kendini tanıtmadan önce bunu kayıtsızca izledi."
+    },
+    {
+      "id": 9,
+      "model": "유리",
+      "teller": "Yuri",
+      "title": "8. Seviye Fixer",
+      "content": "Ben Yuri, eski L Corp.'un eski bir çalışanıyım. Sizinle çalışmayı dört gözle bekliyorum."
+    },
+    {
+      "id": 10,
+      "model": "단테",
+      "content": "<\"Eski\" L Corp. mu? Yani...>"
+    },
+    {
+      "id": 11,
+      "model": "그레고르",
+      "content": "Lobotomy Corporation olmalı."
+    },
+    {
+      "id": 12,
+      "model": "파우스트",
+      "content": "Doğru. Lobotomy Corporation'ın eski şube tesislerini—yani düşmüş L Corp.'u—keşfetmeye devam edeceğiz."
+    },
+    {
+      "id": 13,
+      "model": "이스마엘",
+      "content": "Senin yerinde olsam, biri benden özellikle rica etse bile bu işi kabul etmezdim."
+    },
+    {
+      "id": 14,
+      "model": "이스마엘",
+      "content": "Düşmüş bir Wing olduğunu düşünürsek, buradaki işinin sonunun pek hoş anılar bıraktığından şüpheliyim."
+    },
+    {
+      "id": 15,
+      "model": "로쟈",
+      "content": "Neden bahsediyorsun? Düşmüş Wing olsun ya da olmasın, yüklü bir ödeme en acımasız işi bile hoş bir anıya çevirir."
+    },
+    {
+      "id": 16,
+      "model": "그레고르",
+      "content": "Hım, o tesislerin şu anda bile canavarlarla kaynadığını duymuştum..."
+    },
+    {
+      "id": 17,
+      "model": "파우스트",
+      "content": "\"Canavar\" değil—Abnormality'ler. Her halükârda, söylediğin doğru. Ancak orası o varlıklardan çok daha önemli şeylere de ev sahipliği yapıyor."
+    },
+    {
+      "id": 18,
+      "model": "파우스트",
+      "content": "Bu şube tesislerinin en derin bölgelerinde, henüz yeni oluşmaya başlamış bitki benzeri büyümeler var: L Corp. teknolojisinin özü."
+    },
+    {
+      "id": 19,
+      "model": "베르길리우스",
+      "content": "Dante, birkaç gün önce söylediklerimi hatırlıyorsan, sana zamanla Suretini kazıma şansı sunmuştum."
+    },
+    {
+      "id": 20,
+      "model": "베르길리우스",
+      "content": "Bu \"öz\"—yani Golden Bough'lar—geri alındığında, bu iş çocuk oyuncağı olacak."
+    },
+    {
+      "id": 21,
+      "content": "\"Suret\" kelimesini duymak hâlâ başımı ağrıtıyor."
+    },
+    {
+      "id": 22,
+      "content": "\"Ben\" tam olarak ne yapmaya çalışıyordum?"
+    },
+    {
+      "id": 23,
+      "model": "파우스트",
+      "content": "Hatırlayamadığın şeyleri hatırlamaya çalışarak beynini yormana gerek yok. Zamanı gelince hepsi geri dönecektir."
+    },
+    {
+      "id": 24,
+      "content": "Faust'un sakin tavsiyesine yavaşça başımı sallayarak karşılık verdim."
+    },
+    {
+      "id": 25,
+      "content": "Pekâlâ, şimdilik mevcut benliğimin kavrayabildiği şeylere odaklanmalıyım."
+    },
+    {
+      "id": 26,
+      "model": "단테",
+      "content": "<Ve eğer araştırdığımız yer Lobotomy Corp. ise... biraz Enkephalin de bulabiliriz.>"
+    },
+    {
+      "id": 27,
+      "model": "싱클레어",
+      "content": "Ah, bu artık aracımıza... daha fazla insan yedirmek zorunda kalmayacağımız anlamına mı geliyor?"
+    },
+    {
+      "id": 28,
+      "model": "이스마엘",
+      "content": "Şanslıysak biraz E.G.O da kapabiliriz, yani bir taşla üç kuş."
+    },
+    {
+      "id": 29,
+      "content": "E.G.O mu? Bu da başımı yana eğmeme neden olan bir başka bilinmeyen terim..."
+    },
+    {
+      "id": 30,
+      "content": "Ama her neyse, otobüste bir misafirimiz varken kendi aramızda konuşmaya devam etmek oldukça kaba görünüyordu."
+    },
+    {
+      "id": 31,
+      "content": "...Ve görünüşe göre, böyle düşünen tek kişi ben değildim."
+    },
+    {
+      "id": 32,
+      "model": "그레고르",
+      "content": "Ee, Bayan Yuri, L Corp.'tan sonra neler yaptınız?"
+    },
+    {
+      "id": 33,
+      "content": "Gregor, sohbet başlatma umuduyla yeni yolcumuza elinden gelen en nazik gülümsemeyi vermeye çalıştı."
+    },
+    {
+      "id": 34,
+      "content": "Belli ki alışık olmadığı bir yüz ifadesini zorlamaktan göz kenarları seğirdi, ama ben fark etmemiş gibi davrandım."
+    },
+    {
+      "id": 35,
+      "model": "돈키호테",
+      "content": "Görüyorum ki sen onurlu bir Fixer'sın! Tüm Fixer'ların asil kahraman kokusu yaydığı söylenir!"
+    },
+    {
+      "id": 36,
+      "content": "Yuri hafifçe başını sallarken, Ishmael'in derin bir iç çektiğini duydum."
+    },
+    {
+      "id": 37,
+      "model": "이스마엘",
+      "content": "Bu fikri sana kim verdi bilmiyorum ama Fixer'lar asil ya da kahraman olmaktan çok uzaktır. Alacağın tek koku, ücretli kölelerin sefil kokusudur."
+    },
+    {
+      "id": 38,
+      "model": "그레고르",
+      "content": "...Bu kadar kısa sürede başka bir iş bulmak kolay olmamıştır. Yine de iyi idare ediyorsun."
+    },
+    {
+      "id": 39,
+      "model": "유리",
+      "teller": "Yuri",
+      "title": "8. Seviye Fixer",
+      "content": "Şimdilik... sadece sözleşmeli bir çalışanım."
+    },
+    {
+      "id": 40,
+      "model": "이스마엘",
+      "content": "Aha. Bu, buraya sürünerek geri dönmeye neden karar verdiğini açıklıyor."
+    },
+    {
+      "id": 41,
+      "model": "이스마엘",
+      "content": "Eski iş yerinden geriye kalanlarda büyük bir bulgu karşılığında sana ekip liderliği ya da benzeri bir pozisyon mu vaat ettiler?"
+    },
+    {
+      "id": 42,
+      "model": "유리",
+      "teller": "Yuri",
+      "title": "8. Seviye Fixer",
+      "content": "...Sonuçlarla dönersem sözleşmem uzatılabilir."
+    },
+    {
+      "id": 43,
+      "model": "그레고르",
+      "content": "D-doğru. Kalıcı bir yer hedefliyorsan güçlü bir performans ölüm kalım meselesi haline geliyor."
+    },
+    {
+      "id": 44,
+      "model": "이스마엘",
+      "content": "*iç çeker* Ne kadar da anlamsız bir hayat."
+    },
+    {
+      "id": 45,
+      "model": "그레고르",
+      "content": "(Hey, bu alaycılık da neyin nesi? Canını sıkan bir şey mi var?)"
+    },
+    {
+      "id": 46,
+      "model": "이스마엘",
+      "content": "...Bilmem, şu an duyduğum her bir şey sinirlerime dokunuyor."
+    },
+    {
+      "id": 47,
+      "content": "Bu sert tavırdan etkilenmemiş görünen Yuri, sessizce boş bir koltuğa oturdu."
+    },
+    {
+      "id": 48,
+      "content": "İkisinin arasında gidip gelen bakışların ardından, Gregor da başını kaşıyarak kendi koltuğuna döndü."
+    },
+    {
+      "id": 49,
+      "model": "단테",
+      "content": "<Ben... bu insanların etrafında olmaya asla alışamayacağım sanırım.>"
+    },
+    {
+      "id": 50,
+      "model": "베르길리우스",
+      "content": "İşini kolaylaştırmak istiyorsan çabuk uyum sağlamaya bak, Dante."
+    },
+    {
+      "id": 51,
+      "model": "베르길리우스",
+      "content": "...Charon, gitme vakti. Misafirimiz yerine oturdu."
+    },
+    {
+      "id": 52,
+      "model": "카론",
+      "content": "Mephi'nin karnı canlandı. Charon sürmeye hazır."
+    }
+  ]
+}

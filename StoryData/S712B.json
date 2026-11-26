@@ -1,0 +1,107 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "La Manchaland, 1. Bölge",
+      "model": "이발사부하",
+      "teller": "Makas Tutan Bloodfiend",
+      "title": "La Manchaland",
+      "content": "L-lütfen... Beni öldürmeyin."
+    },
+    {
+      "id": 1,
+      "model": "이발사부하",
+      "teller": "Makas Tutan Bloodfiend",
+      "title": "La Manchaland",
+      "content": "B-bu kadar doyduğumdan beri iki yüz yıl geçti... İki koca asır boyunca o doymaz açlığın seni diri diri kemirmesinin... nasıl bir his olduğunu hayal edebiliyor musun...?"
+    },
+    {
+      "id": 2,
+      "model": "이발사부하",
+      "teller": "Makas Tutan Bloodfiend",
+      "title": "La Manchaland",
+      "content": "Lütfen, ne olur? B-ben... fazla heyecanlandım. Eskisi gibi gölgelerin içinde yaşarım. Sanki hiç var olmamışım gibi. Lütfen..."
+    },
+    {
+      "id": 3,
+      "model": "오티스",
+      "content": "Bize cihazın nerede olduğunu söyle, ben de bir düşüneyim."
+    },
+    {
+      "id": 4,
+      "model": "이발사부하",
+      "teller": "Makas Tutan Bloodfiend",
+      "title": "La Manchaland",
+      "content": "Ş-şu taraftaki eğlence aracına doğru gidin. Sizi doğrudan düğmeye çıkaracak bir kestirme göstereceğim. Beni takip edin yeter."
+    },
+    {
+      "id": 5,
+      "model": "이발사부하",
+      "teller": "Makas Tutan Bloodfiend",
+      "title": "La Manchaland",
+      "content": "İçeri girin ve hemen sağa dönün..."
+    },
+    {
+      "id": 6,
+      "model": "휴고",
+      "content": "Ooh. Güzel, güzel... Hemen sağa dönüyoruz ve..."
+    },
+    {
+      "id": 7,
+      "model": "오티스",
+      "content": "...!"
+    },
+    {
+      "id": 8,
+      "model": "돈키호테",
+      "content": "Alçaklarla pazarlık yapmayacağız."
+    },
+    {
+      "id": 9,
+      "model": "돈키호테",
+      "content": "Bu alçağın ardında bıraktığı cesetleri görmez misiniz? Masum kurbanlarını? Bakınız, bazıları henüz taze bedenlere benzemektedir."
+    },
+    {
+      "id": 10,
+      "content": "Eğlence aracına yaklaştıkça, yollar parçalanmış cesetlerle dolup taşmaya başladı."
+    },
+    {
+      "id": 11,
+      "content": "Don Quixote haklıydı. Bazıları gerçekten de oldukça yeni görünüyordu... kimilerinin ölümünün üzerinden en fazla birkaç saat geçmişti."
+    },
+    {
+      "id": 12,
+      "content": "... Elbette Outis, onun bu mantığına zerrece ikna olmuş görünmüyordu."
+    },
+    {
+      "id": 13,
+      "model": "오티스",
+      "content": "... O kestirmeyle çok zaman kazanabilirdik. Büyük resimde avantaj elde etmek için düşmanlarımızla uzlaşmamız gereken zamanlar vardır—"
+    },
+    {
+      "id": 14,
+      "model": "돈키호테",
+      "content": "Heyhat! Lakin yoluna şer odaklarının eli kılavuzluk ediyorsa, o 'kestirmenin' ne anlamı kalır ki?"
+    },
+    {
+      "id": 15,
+      "model": "오티스",
+      "content": "Hâlâ nasıl bu saçmalığı sürdürebiliyorsun, seni küçük—"
+    },
+    {
+      "id": 16,
+      "model": "히스클리프",
+      "content": "Hey, bırak kızı kendi hâline. İlk sefer değil ya, öyle değil mi? Gözünüzü açın. Üstümüze yenileri geliyor."
+    },
+    {
+      "id": 17,
+      "model": "휴고",
+      "content": "Kahretsin... daha fazlası var!"
+    },
+    {
+      "id": 18,
+      "model": "피주머니",
+      "content": "Kyaaah!"
+    }
+  ]
+}

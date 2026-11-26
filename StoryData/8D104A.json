@@ -1,0 +1,591 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Değerlendirme Arenası 1. Kat - Laboratuvar Harabeleri",
+      "model": "오티스",
+      "content": "Şimdi... tüm Coin keseni bana ver. Çıkar bakalım, zaten çok olmadığını biliyorum."
+    },
+    {
+      "id": 1,
+      "model": "사화정다침",
+      "content": "Ama... bütün Coin'lerimi alırsan elenirim..."
+    },
+    {
+      "id": 2,
+      "model": "오티스",
+      "content": "Evet, aynen öyle. Burada elenen adaylar yargısız infaza mı tabi tutuluyor?"
+    },
+    {
+      "id": 3,
+      "model": "사화정다침",
+      "content": "Ö-öyle bir kural yoktu..."
+    },
+    {
+      "id": 4,
+      "model": "사회자",
+      "content": "Görünüşe göre bazı adaylar sonunda birbirleriyle heyecanlı karşılaşmalar yaşamaya başlamış!"
+    },
+    {
+      "id": 5,
+      "model": "사회자",
+      "content": "Hatırlatmak gerekirse, bu oyunun amacı verilen süre içinde mümkün olduğunca çok Coin toplamak."
+    },
+    {
+      "id": 6,
+      "model": "사회자",
+      "content": "Elbette iş birliği ve ittifaklar hoş güzeldir ama müzakereler suya düştüğünde kaba kuvvet oldukça güvenilir bir B planına dönüşür."
+    },
+    {
+      "id": 7,
+      "model": "사회자",
+      "content": "Yine de endişelenmeyin! Arenanın köşelerinde gizlenen Hongyuan gölgeleri, Coin'siz kalan her adaya binadan çıkarken güvenli bir şekilde eşlik edecektir."
+    },
+    {
+      "id": 8,
+      "model": "사회자",
+      "content": "Ha, bu arada—onlara direnmek pek de iyi bir fikir değil. Duyduğuma göre konuşmaktan ziyade icraata geçmekte çok daha hızlalarmış."
+    },
+    {
+      "id": 9,
+      "model": "파우스트",
+      "content": "Buraya Heishou'ları yerleştirmiş olmalılar."
+    },
+    {
+      "id": 10,
+      "model": "사화정다침",
+      "content": "N-ne diyorsun ya, saçmalık bu!"
+    },
+    {
+      "id": 11,
+      "model": "사회자",
+      "content": "Tabii Coin'lerinden fazlasını kaybettiysen... mesela hayatını... sanırım Heishou'lar bu sefer buradan senin cesedine eşlik edecektir. Ha ha ha!"
+    },
+    {
+      "id": 12,
+      "model": "오티스",
+      "content": "... Duydun işte. Cesedinin dışarı çıkarılmasını mı istersin, yoksa kendi rızanla mı gidersin?"
+    },
+    {
+      "id": 13,
+      "model": "사화정다침",
+      "content": "Tamam... Coin'lerim senin olsun. Hepsini al..."
+    },
+    {
+      "id": 14,
+      "model": "사회자",
+      "content": "Aha, Shi ailesinden bir aday oyundan elendi. Karşı adayın klan üyesinden ne kadar da ezici ve baskın bir karizma gösterisi!"
+    },
+    {
+      "id": 15,
+      "model": "사회자",
+      "content": "Elendiyseniz lütfen koridorlara çıkın, silahlarınızı teslim edin ve sonraki talimatları bekleyin. Elenen her adayın Aile Reisi Değerlendirmeleri adaylarına ait tüm hak ve ayrıcalıkları kaybettiğini lütfen unutmayın, ayrıca..."
+    },
+    {
+      "id": 16,
+      "model": "홍루",
+      "content": "Aa, şimdi hatırladım. Adı Shi Huazhen~"
+    },
+    {
+      "id": 17,
+      "model": "로쟈",
+      "content": "Şimdiden yedi Coin'e ulaştık, ha?"
+    },
+    {
+      "id": 18,
+      "model": "로쟈",
+      "content": "Hey, hiç fena değil! Şu işi bir an önce bitirelim de şu ürkütücü yerden toz olalım~"
+    },
+    {
+      "id": 19,
+      "model": "이상",
+      "content": "Dört bir yanımız keder ve trajediyle kuşatılmış. Burası amacı meçhul bir laboratuvar imiş gibi görünüyor..."
+    },
+    {
+      "id": 20,
+      "content": "Yi Sang'ın gözleri, odanın dört bir yanına dağınık şekilde saçılmış çeşitli makineleri taradı."
+    },
+    {
+      "id": 21,
+      "model": "왕자우",
+      "content": "Büyük ihtimalle Kong ailesinin laboratuvarı."
+    },
+    {
+      "id": 22,
+      "model": "그레고르",
+      "content": "Evet... az önce plaketi gördüm. Görünüşe göre bir Tabu'yu mu ne çiğnedikleri için bütün aileleri tamamen yok edilmiş."
+    },
+    {
+      "id": 23,
+      "model": "싱클레어",
+      "content": "Hong Lu'nun az önce söylediklerine bakılırsa... ve şimdiye kadar Kong ailesi hakkında duyduğumuz her şeyi bir araya getirince... h-hepsi ölmüş gibi duruyor..."
+    },
+    {
+      "id": 24,
+      "model": "왕자우",
+      "content": "Jia ailesinin şimdiki kadar büyük bir güce sahip olmadığı zamanlardı..."
+    },
+    {
+      "id": 25,
+      "model": "왕자우",
+      "content": "Vay canına, Kong ailesi o zamanlar gerçekten bir başkaymış."
+    },
+    {
+      "id": 26,
+      "model": "왕자우",
+      "content": "Her biri eşsiz niteliklere sahip, çığır açan yeni Bolus'ları durmadan üretmek hiç kolay olmasa gerek. Ama o zamanlar bir şekilde başarıyorlardı."
+    },
+    {
+      "id": 27,
+      "model": "왕자우",
+      "content": "Kong ailesi, Hongyuan sınırlarını bile aşarak Şehir'in bütününe böylesine etkileyici katkılar sağladığı için..."
+    },
+    {
+      "id": 28,
+      "model": "왕자우",
+      "content": "... diğer aileler, önlerinde dev bir dağ gibi yükselen bu aileyi hayranlıkla izlemekten başka bir şey yapamıyordu."
+    },
+    {
+      "id": 29,
+      "model": "홍루",
+      "content": "Evet, burada çeşitli araştırma konularına daldıklarını duymuştum."
+    },
+    {
+      "id": 30,
+      "model": "왕자우",
+      "content": "Eh. Tüm o ihtişama rağmen sonunda onları bekleyen şey bir trajedi oldu."
+    },
+    {
+      "id": 31,
+      "model": "이스마엘",
+      "content": "Yani burada ne tür deneyler yaptıklarını bize gösterecek hiçbir kayıt ya da kanıt kalmamış mı?"
+    },
+    {
+      "id": 32,
+      "model": "왕자우",
+      "content": "Hayır. Hepsi temizlendi. Deneyleriyle ilgili ne varsa buraya gelen Claw'lar tarafından adeta atomlarına ayrıldı."
+    },
+    {
+      "id": 33,
+      "model": "이상",
+      "content": "... Belki de yeninin arayışı içindeyken kontrolden çıkan açgözlülüğü fark edemediler; tutkusu araştırma olanlar arasında sıkça tekrarlanan bir durum."
+    },
+    {
+      "id": 34,
+      "model": "왕자우",
+      "content": "Bir süre Hongyuan'ın o kibirli büyük ailelerinden insanlar bu binanın olduğu yöne bakmayı bile reddetti. Buranın sapkın olduğunu ve kendilerine uğursuzluk getireceğini düşündüler."
+    },
+    {
+      "id": 35,
+      "model": "왕자우",
+      "content": "Tabii o zamanlar oldukça küçüktüm, yani bütün bunlar büyüklerin bana anlattıkları."
+    },
+    {
+      "id": 36,
+      "model": "이상",
+      "content": "O zamanlardan herhangi bir şey hatırlıyor musun... Hong Lu?"
+    },
+    {
+      "id": 37,
+      "model": "홍루",
+      "content": "Ben de çok küçüktüm, sadece on yaşındaydım, bu yüzden anılarım pek net değil..."
+    },
+    {
+      "id": 38,
+      "model": "홍루",
+      "content": "Ama hatırlıyorum. Hatırlıyorum işte."
+    },
+    {
+      "id": 39,
+      "model": "홍루",
+      "content": "... Açgözlülüğün ağırlığının Kong ailesinin hem üstündeki göğü hem altındaki yeri yarıp onları yerle bir ettiği o günü hatırlıyorum."
+    },
+    {
+      "id": 40,
+      "model": "단테",
+      "content": "<…….>."
+    },
+    {
+      "id": 41,
+      "model": "홍루",
+      "content": "Ama varlığımız kâğıt kadar kırılgan, tıpkı onlarınki gibi hiçliğe karışıp yok olmaya mahkûm."
+    },
+    {
+      "id": 42,
+      "model": "홍루",
+      "content": "Bu yüzden... sanırım aşırılığa karşı her zaman dikkatli olmalı, taşmamak için kendimizi boşaltmalıyız."
+    },
+    {
+      "id": 43,
+      "content": "Hong Lu, sayısız hayatın yitip gittiği o gün hakkında son derece sakin ve soğukkanlı bir şekilde konuştu."
+    },
+    {
+      "id": 44,
+      "teller": "Duyuru",
+      "title": "???",
+      "content": "……."
+    },
+    {
+      "id": 45,
+      "teller": "Duyuru",
+      "title": "???",
+      "content": "Kong ailesi ve Hongyuan'ın... ebedi... refahı için... bugün burada... bulunan... herkese... tekrar... çok teşekkür... ederiz."
+    },
+    {
+      "id": 46,
+      "content": "Bu... Kong ailesinin tamamen yok edilmesinden önceki bir kayıt olmalı."
+    },
+    {
+      "id": 47,
+      "teller": "Duyuru",
+      "title": "???",
+      "content": "Bu... deney... bizim için bir başka görkemli başarı olsun... ki Hongyuan'daki... herkes... ölümsüz yaşama... ulaşmaya... bir adım daha yaklaşsın..."
+    },
+    {
+      "id": 48,
+      "teller": "Duyuru",
+      "title": "???",
+      "content": "Bilin ki... başarımız..."
+    },
+    {
+      "id": 49,
+      "place": "Hongyuan Laboratuvarı, Geçmiş",
+      "teller": "Duyuru",
+      "title": "Hongyuan Laboratuvarı",
+      "content": "Bilin ki başarımız kesindir, bu yüzden tüm araştırma personelimizden her projeye ellerinden gelenin en iyisini koymalarını rica ediyoruz."
+    },
+    {
+      "id": 50,
+      "model": "과거가모",
+      "content": "Şimdi görüyor musunuz? Önceki Bolus'unuzun etkisini azaltan şey formül meselesi değil, süreçti; bileşenlerin katılma sırasıydı."
+    },
+    {
+      "id": 51,
+      "model": "과거가모",
+      "content": "Bir örnekle göstereyim. Taban tabana zıt iki bileşeni—ateş elementini taşıyan aspir çiçeğini (紅花) ve su elementini taşıyan çoban değneğini (何首烏)—doğrudan karıştırmak itici bir tepkimeye yol açar. Böyle bir durumda Kong ailesi ne yapar?"
+    },
+    {
+      "id": 52,
+      "model": "공우진",
+      "content": "Hm. İki bileşeni eklemenin arasında bir arada var olabilmeleri için beyaz şakayık (白芍藥) ya da altın kullanırız."
+    },
+    {
+      "id": 53,
+      "model": "과거가모",
+      "content": "Evet, Bolus üretim yönteminin temel bir uygulaması. Ancak bilmemiz gereken bir şey var ki bileşenlerimizin uyduğu yasa yalnızca beş element ve sekiz trigram ile tanımlanmaz. Beş element doğru hizalanmış olsa bile, hem göksel gövdeler hem de yersel dallarla ayrılan altmışlık döngünün unsurlarıyla bezeli her bileşen farklı etkiler sergiler."
+    },
+    {
+      "id": 54,
+      "model": "과거가모",
+      "content": "Bu zanaatın göz önünde bulundurulması gereken bir diğer yönü ise uzayzamanın kendisinin yin ve yang'ın işleyiş yasalarını değiştiren bir değişken olmasıdır; dolayısıyla aynı tarif harfi harfine takip edilse dahi, Bolus'un birleştirildiği saat, dakika ve saniye onun kalitesini ve özelliklerini etkiler."
+    },
+    {
+      "id": 55,
+      "model": "공사혜",
+      "content": "Demek aynı aile tariflerini takip etmek bile farklı etkilere sahip Bolus'lar ortaya çıkarabiliyormuş."
+    },
+    {
+      "id": 56,
+      "model": "과거가모",
+      "content": "Ayrıca Bolus'lar tamamlandıktan sonra nerede saklandığına ve gölgeden ne zaman çıkarılacağına da dikkat etmelisiniz."
+    },
+    {
+      "id": 57,
+      "model": "과거가모",
+      "content": "Unutmayın ki bilge bir Bolus ustası, bileşenler arasındaki uyum ve uyumsuzluğun her zaman keskin bir şekilde farkındadır."
+    },
+    {
+      "id": 58,
+      "model": "공우진",
+      "content": "Bolus'lar konusunda gerçekten olağanüstü derecede yüksek bir uzmanlığa sahipsiniz."
+    },
+    {
+      "id": 59,
+      "model": "공우진",
+      "content": "Size böylesine bel bağlamaktan kendimi alamıyorum. Bu Bolus'ları üretmek için böylesine yenilikçi yollar bulabilecek tek kişi sizsiniz."
+    },
+    {
+      "id": 60,
+      "model": "공사혜",
+      "content": "Aylardır uğraştığımız bu yan etkiyi birkaç dakika içinde çözmeyi başardınız. Maharetiniz karşısında hafif bir mahcubiyet hissetmekten kendimizi alamıyoruz."
+    },
+    {
+      "id": 61,
+      "model": "과거가모",
+      "content": "... Bu lütfu, engin ve derin cömertliğinizin iyi karması olarak kabul edin."
+    },
+    {
+      "id": 62,
+      "model": "공사혜",
+      "content": "Bunların hepsi sizin bilgeliğiniz ve keskin zekânız sayesinde, saygıdeğer Jia Mu."
+    },
+    {
+      "id": 63,
+      "model": "공사혜",
+      "content": "Yalnızca yeteneğiniz ve aklınızla buralara kadar geldiğiniz için her türlü saygı ve hayranlığı hak ediyorsunuz."
+    },
+    {
+      "id": 64,
+      "model": "공사혜",
+      "content": "Başarılarınıza hayran kaldıkça, kendileri de umut bulacaklardır."
+    },
+    {
+      "id": 65,
+      "model": "과거가모",
+      "content": "... Elbette."
+    },
+    {
+      "id": 66,
+      "model": "과거가모",
+      "content": "Ne de olsa düşüşteki Shi ailesinin bir sonraki Reisi çıkaracağını kimse öngöremezdi. Özellikle de düzgün bir klanı olmayan birini."
+    },
+    {
+      "id": 67,
+      "model": "공사혜",
+      "content": "Ah...! Kastettiğim bu değildi, saygıdeğer Jia Mu. Eğer sizi gücendirdiysem, bir ihtimal—"
+    },
+    {
+      "id": 68,
+      "model": "과거가모",
+      "content": "Endişelenmeyin, zira doğruyu söylediniz."
+    },
+    {
+      "id": 69,
+      "model": "과거가모",
+      "content": "Yükselebilmemin tamamen Kong ailesinin cömertliği sayesinde olduğunun farkındayım. Aile Reisi koltuğuna oturma şansı bulamadan beni kolayca ortadan kaldırabileceğinizi herkesten iyi biliyorum."
+    },
+    {
+      "id": 70,
+      "model": "과거가모",
+      "content": "Kong ailesinin buradaki konumunu daha da sağlamlaştırmak isteseydiniz, bunu yapardınız da."
+    },
+    {
+      "id": 71,
+      "model": "공우진",
+      "content": "Aslına bakarsanız, Aile Reisi savaşının bu son derece beklenmedik sonucu kalplerimizi gerçekten derinden etkiledi."
+    },
+    {
+      "id": 72,
+      "model": "공우진",
+      "content": "Tüm şartlar aleyhinizeyken yalnızca bilgeliğinizle zafere ulaştınız."
+    },
+    {
+      "id": 73,
+      "model": "공우진",
+      "content": "Bize lütufkâr bir şekilde sunduğunuz tüm yardımlar için de son derece minnettarız."
+    },
+    {
+      "id": 74,
+      "model": "과거가모",
+      "content": "İltifatlarınızı kendinize saklayın lütfen. Benim naçizane numaralarımı işe yarar bulmanızdan yalnızca onur duyarım."
+    },
+    {
+      "id": 75,
+      "model": "과거가모",
+      "content": "Ne de olsa ortak gayemiz Hongyuan'ın ebedi refahını sürdürmek, değil mi?"
+    },
+    {
+      "id": 76,
+      "model": "어린홍루",
+      "content": "... Büyükanne, yine yeni Bolus'lar mı yapıyorsun?"
+    },
+    {
+      "id": 77,
+      "model": "과거가모",
+      "content": "Öyle, küçük Baoyu."
+    },
+    {
+      "id": 78,
+      "model": "과거가모",
+      "content": "Ödenmesi gereken bir karma var."
+    },
+    {
+      "id": 79,
+      "model": "어린홍루",
+      "content": "Peki ben... seninle buraya gelmeye devam etmek zorunda mıyım, büyükanne?"
+    },
+    {
+      "id": 80,
+      "model": "과거가모",
+      "content": "Evet. Sen tanıklık etmeden bu güzel manzara tamamlanmış olmaz."
+    },
+    {
+      "id": 81,
+      "place": "Değerlendirme Arenası 1. Kat - Laboratuvar Harabeleri",
+      "model": "이상",
+      "content": "Buraya… düzenli olarak gelir miydin, Hong Lu?"
+    },
+    {
+      "id": 82,
+      "model": "홍루",
+      "content": "... Evet. Büyükannem el ele tutuşup oynamam için beni sık sık buraya getirirdi."
+    },
+    {
+      "id": 83,
+      "model": "왕자우",
+      "content": "…….."
+    },
+    {
+      "id": 84,
+      "model": "왕자우",
+      "content": "Oh, topluca dalıp gitmeniz bitti mi? Siz yokken ben biraz düşündüm."
+    },
+    {
+      "id": 85,
+      "model": "왕자우",
+      "content": "Ve aklıma oldukça ilginç bir şey geldi."
+    },
+    {
+      "id": 86,
+      "model": "왕자우",
+      "content": "Şimdi, ikinci turun sonuçları ancak süre dolduğunda belirlendiğine göre..."
+    },
+    {
+      "id": 87,
+      "model": "왕자우",
+      "content": "... eminim dışarıda şöyle stratejiler kuran adaylar vardır..."
+    },
+    {
+      "id": 88,
+      "model": "왕자우",
+      "content": "\"Makul miktarda Coin topla, saklanacak güzel, kuytu bir köşe bul, ortalık yatışana kadar bekle; böylece iyi bir sıralamayla sıyrılabiliriz.\" Ne demek istediğimi anlıyor musunuz?"
+    },
+    {
+      "id": 89,
+      "model": "오티스",
+      "content": "O planın birçok açık noktası var ama... açık çatışmada şansına pek güvenmeyen adaylar için gerçekten de uygun bir strateji olurdu."
+    },
+    {
+      "id": 90,
+      "model": "왕자우",
+      "content": "Değil mi?"
+    },
+    {
+      "id": 91,
+      "model": "왕자우",
+      "content": "Ama işin aslı şu. Adayların çoğu oyunun büyük kısmında sadece saklanıp hiçbir şey yapmazsa bu çok sıkıcı bir gösteri olmaz mıydı? Yani, bu şov için bir de izleyici toplamışlar o kadar."
+    },
+    {
+      "id": 92,
+      "model": "왕자우",
+      "content": "Kesin bir—"
+    },
+    {
+      "id": 93,
+      "place": "Değerlendirme Arenası 1. Kat",
+      "content": "Laboratuvardan çıkıp koridorlara adım attığımız an çok hafif bir titreşim hissettim."
+    },
+    {
+      "id": 94,
+      "content": "Wang Zhao da hissetmiş olmalı. Olduğu yerde durup etrafına bakındı."
+    },
+    {
+      "id": 95,
+      "model": "그레고르",
+      "content": "Bir dakika. Şunu duyuyor musunuz?"
+    },
+    {
+      "id": 96,
+      "model": "왕자우",
+      "content": "Pekâlâ... görünüşe göre kısa süren yoldaşlığımız burada sona eriyor."
+    },
+    {
+      "id": 97,
+      "model": "왕자우",
+      "content": "Kısa ama hoş bir sohbetti, Jia Baoyu."
+    },
+    {
+      "id": 98,
+      "model": "왕자우",
+      "content": "Ama... en çok Coin'i elinde tutması gereken kişinin sen olduğunu düşünmüyorum."
+    },
+    {
+      "id": 99,
+      "model": "단테",
+      "content": "<Ne...?>"
+    },
+    {
+      "id": 100,
+      "model": "왕자우",
+      "content": "Oyunlar bittiğinde, umarım hepimiz buraya ne için geldiysek onu buluruz."
+    },
+    {
+      "id": 101,
+      "model": "오티스",
+      "content": "Zaten tüm tur boyunca onunla kalmayı planlamıyorduk ama..."
+    },
+    {
+      "id": 102,
+      "model": "이스마엘",
+      "content": "Evet, biraz ani oldu, değil mi? Yine de düpedüz ihanete uğramaktan iyidir sanırım."
+    },
+    {
+      "id": 103,
+      "model": "싱클레어",
+      "content": "B-böylece yollarımızı ayırıyor muyuz...? "
+    },
+    {
+      "id": 104,
+      "model": "파우스트",
+      "content": "... Onun için endişelenerek harcayacak vaktimiz yok."
+    },
+    {
+      "id": 105,
+      "model": "오티스",
+      "content": "...!"
+    },
+    {
+      "id": 106,
+      "model": "오티스",
+      "content": "Dik-kat! Saat 3 yönüne tam sürat koşun! Hadi, hadi, hadi!"
+    },
+    {
+      "id": 107,
+      "model": "히스클리프",
+      "content": "Ha? N-ne?! Hey, en azından neler olduğunu söyle!"
+    },
+    {
+      "id": 108,
+      "model": "오티스",
+      "content": "Gözler ileri! Duvarlar... zeminden yükseliyor!"
+    },
+    {
+      "id": 109,
+      "content": "Tam o sırada sunucunun neşeli sesi hoparlörlerden gümbürdeyerek durumu heyecanla açıklamaya başladı."
+    },
+    {
+      "id": 110,
+      "model": "사회자",
+      "content": "İşleri ilginç tutmak için... yeni bir kural koyalım!"
+    },
+    {
+      "id": 111,
+      "model": "사회자",
+      "content": "Bu da adayların işi ne kadar garantiye aldığını izlemekten sıkıntıdan patlamış olan siz sevgili izleyicilerimiz için! Şu andan itibaren duvarlar belirli aralıklarla odaları kapatıp adaylarımızı sıkıştırmaya başlayacak ve arenayı küçültecek!"
+    },
+    {
+      "id": 112,
+      "model": "사회자",
+      "content": "Eğer bir şekilde bir odada mahsur kalırsanız, küçülen arenaya yetişemezseniz...? Eh, bu elenmek demek tabii ki!"
+    },
+    {
+      "id": 113,
+      "model": "오티스",
+      "content": "Tabii ki..."
+    },
+    {
+      "id": 114,
+      "model": "사회자",
+      "content": "Aha~ Dışarısı bayağı kaotik görünüyor! Şimdi, şansınızı fazla zorlayıp duvarların arasında sıkışmamaya çalışın, tamam mı? Parçalarınızı duvarlardan kazıyıp temizlemek bizim için epey zahmetli bir iş olur. Hareket etmeye başlasanız iyi olur!"
+    },
+    {
+      "id": 115,
+      "content": "Sunucunun küstahça neşeli ses tonu her an bizimle alay ederken, duvarların zeminden yükselmeye başladığı yere doğru son hız koşmaya başladık."
+    },
+    {
+      "id": 116,
+      "model": "사회자",
+      "content": "Of! Görünüşe göre bazılarınız yetişemedi! Çok da yaklaşmıştınız hâlbuki... Ve... ah, kargaşada klanından ayrı düşmüş bir aday görüyorum. Vay, bu kargaşada Coin'lerini kaybetmemeye çalış!"
+    }
+  ]
+}

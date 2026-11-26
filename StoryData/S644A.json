@@ -1,0 +1,177 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Çatıya Çıkan Merdiven Boşluğu",
+      "model": "넬리",
+      "content": "Şu sefili bayıltacağım! Düşmanları etkisiz hale getirmek, Kâhyaların pek bilinmeyen yeteneklerinden biridir."
+    },
+    {
+      "id": 1,
+      "model": "파우스트",
+      "content": "Dante. En öncelikli meselemiz..."
+    },
+    {
+      "id": 2,
+      "model": "파우스트",
+      "content": "... Erlking Heathcliff'e her dünyadaki Heathcliff'leri ve Catherine'leri kimin gösterdiğini bulmak olmalı. Gözlerini Ayna Dünyalarına açan kişiyi."
+    },
+    {
+      "id": 3,
+      "model": "단테",
+      "content": "<... Şimdi anlıyorum. Faust, sen sadece her şeyi bilme potansiyeline sahipsin... her şeyin bilgisine değil.>"
+    },
+    {
+      "id": 4,
+      "model": "파우스트",
+      "content": "... Eğer bu sözün beni kastediyorsa, evet. Ama bu—"
+    },
+    {
+      "id": 5,
+      "model": "단테",
+      "content": "<Sanırım sıran geldiğinde öğreneceğim. Her şeyi sırayla, Faust. Gelin bunu en başından düşünelim.>"
+    },
+    {
+      "id": 6,
+      "model": "파우스트",
+      "content": "Anlaşıldı. Sormamız gereken ilk soru, Catherine'in nasıl olup da birdenbire Ayna Dünyalarını araştırmaya bu denli yoğun bir ilgi duymaya başladığıdır. Heathcliff'in gidişinden önce nispeten normal bir hayat sürdüğü göz önüne alındığında, bu davranış son derece olağan dışı görünüyor."
+    },
+    {
+      "id": 7,
+      "model": "이스마엘",
+      "content": "Yani perde arkasında iş çeviren, onu kışkırtan birinin olduğu neredeyse kesin..."
+    },
+    {
+      "id": 8,
+      "model": "파우스트",
+      "content": "Doğru. Catherine'e aynayı verip o laboratuvarı kurmasına yol açan biri. Erlking Heathcliff'i bu malikâneye davet etmiş olması gereken biri."
+    },
+    {
+      "id": 9,
+      "model": "뫼르소",
+      "content": "Catherine'e yakın biri olmalı. Çok güvendiği biri."
+    },
+    {
+      "id": 10,
+      "model": "오티스",
+      "content": "……."
+    },
+    {
+      "id": 11,
+      "model": "오티스",
+      "content": "Baş Yönetici. Eğer birkaç şüphemi dile getirmeme izin verirseniz."
+    },
+    {
+      "id": 12,
+      "model": "오티스",
+      "content": "Bodrumda Golden Bough'yu ilk keşfettiğimizde Nelly'nin ne dediğini hatırlıyor musunuz?"
+    },
+    {
+      "id": 13,
+      "model": "넬리",
+      "content": "Ş-şurada! Aradığınız Golden Bough o mu...?"
+    },
+    {
+      "id": 14,
+      "model": "단테",
+      "content": "<Doğru... gerçekten de öyle demişti.>"
+    },
+    {
+      "id": 15,
+      "model": "오티스",
+      "content": "Baş Yönetici. Bizim aktif olarak Golden Bough'ların peşinde olduğumuzu bilmesi mümkün değildi. Bu bilgiyi onunla asla paylaşmadık. O aşamada bilmesi gereken tek şey Catherine'in vasiyetinde yazanlardı: yani Golden Bough'yu Heathcliff'e bıraktığı."
+    },
+    {
+      "id": 16,
+      "model": "오티스",
+      "content": "Ve..."
+    },
+    {
+      "id": 17,
+      "model": "오티스",
+      "content": "Koridorda Dead Rabbits ile karşılaştığımızda..."
+    },
+    {
+      "id": 18,
+      "model": "오티스",
+      "content": "'Sokaktaki söylentilere' göre kırmızı gözlü Dead Rabbits üyelerine karşı dikkatli olmamız gerektiğini iddia etti ama... sizin de gayet iyi bildiğiniz gibi, 'sokaklarda' gözlerinin herhangi bir rengi olmazdı."
+    },
+    {
+      "id": 19,
+      "model": "로쟈",
+      "content": "Değil mi? Gözlerini görebileceği bir açıda bile değildi."
+    },
+    {
+      "id": 20,
+      "model": "오티스",
+      "content": "Bu, onlarla karşılaşmamızdan önce bile bu gerçeğin farkında olduğu anlamına gelir."
+    },
+    {
+      "id": 21,
+      "model": "단테",
+      "content": "<Nelly...>"
+    },
+    {
+      "id": 22,
+      "model": "단테",
+      "content": "<Nelly'nin Heathcliff'in yanına yaklaşmasına izin vermeyin...!>"
+    },
+    {
+      "id": 23,
+      "content": "Ama çok geç kalmıştık."
+    },
+    {
+      "id": 24,
+      "model": "넬리",
+      "content": "Şimdi çatıya çık... Heathcliff."
+    },
+    {
+      "id": 25,
+      "model": "히스클리프",
+      "content": "... Nelly? Onunla neden konuşuyorsun...?"
+    },
+    {
+      "id": 26,
+      "model": "마왕히스클리프2",
+      "title": "Uzak Bir Dünya",
+      "content": "Hâlâ anlamıyor musun?"
+    },
+    {
+      "id": 27,
+      "model": "마왕히스클리프2",
+      "title": "Uzak Bir Dünya",
+      "content": "Beni bu malikâneye davet eden Nelly'ydi!"
+    },
+    {
+      "id": 28,
+      "model": "마왕히스클리프2",
+      "title": "Uzak Bir Dünya",
+      "content": "Beni buraya o çağırdı, o aptal Hindley'yi tamamen mahvetmek için ihtiyaç duyduğum bilgileri bana o verdi."
+    },
+    {
+      "id": 29,
+      "model": "마왕히스클리프2",
+      "title": "Uzak Bir Dünya",
+      "content": "Ah, ayrıca beni o kızla, Isabella ile tanıştıran da Nelly'ydi."
+    },
+    {
+      "id": 30,
+      "model": "마왕히스클리프2",
+      "title": "Uzak Bir Dünya",
+      "content": "Neden diye sorma, çünkü cevabı gayet açık. İkimiz de katlanmaktan yorulmuştuk!"
+    },
+    {
+      "id": 31,
+      "content": "Nelly'nin eliyle artık özgür kalan Erlking Heathcliff..."
+    },
+    {
+      "id": 32,
+      "model": "단테",
+      "content": "<HAYIR!>"
+    },
+    {
+      "id": 33,
+      "content": "Malikânenin çatısına doğru gözden kayboldu."
+    }
+  ]
+}

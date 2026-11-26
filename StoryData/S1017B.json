@@ -1,0 +1,443 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "content": "Düğmeye bastığımda görüşüm netleşti."
+    },
+    {
+      "id": 1,
+      "content": "Sert bir zemine çarpma hissini duyuyorum, ama sarsıcı ağrılar çok geçmeden diniyor. Soğuk su bedenimi dalgalarıyla yutuyor ve dibe çekiyor."
+    },
+    {
+      "id": 2,
+      "content": "Çok geçmeden ciğerlerim suyla doluyor. Nefes alamıyorum."
+    },
+    {
+      "id": 3,
+      "content": "Bulanık görüşümün arasından dalgalanan suyu ve kabaran beyaz köpükleri görüyorum. Ötesindeki manzaranın üzerine güneş ışığı dökülüyor."
+    },
+    {
+      "id": 4,
+      "content": "Göğsümü ezen basınç çok geçmeden kayboluyor. Beni saran su sıcak bir kucaklama gibi hissettiriyor."
+    },
+    {
+      "id": 5,
+      "content": "Normalde asla aklımdan geçirmeyeceğim düşünceler kontrolsüzce fışkırıp zihnimi dolduruyor."
+    },
+    {
+      "id": 6,
+      "content": "Sinirlerimin zonkladığını hissedebiliyorum."
+    },
+    {
+      "id": 7,
+      "content": "Bana bağlı olan ama aslında benim olmayan bu baş, sonsuza dek suyun altında kalacakmış gibi hissediyorum."
+    },
+    {
+      "id": 8,
+      "content": "Üzerime çöken şey rahatlama mı...? Yoksa..."
+    },
+    {
+      "id": 9,
+      "content": "<color=#916e46>Bugün Grand Magasin Sisyphe'i ziyaret eden değerli misafirlerimize en içten hoş geldiniz dileklerimizi sunuyoruz.</color>"
+    },
+    {
+      "id": 10,
+      "content": "<color=#916e46>Grand Magasin Sisyphe, müşterilerimizin içeride edindiği her deneyime değer vermeye daima kararlıdır.</color>"
+    },
+    {
+      "id": 11,
+      "content": "<color=#916e46>En son modayı yakından takip etmek amacıyla, mağazamızda bulunan çok çeşitli dükkânların trendlere göre açılıp kapanmasını aktif olarak teşvik ediyoruz. Tesisi keşfederken yolunuzu kaybetmemeye lütfen özen gösterin.</color>"
+    },
+    {
+      "id": 12,
+      "content": "<color=#916e46>Her zamanki gibi, tüm katlardaki tuvaletler şu anda tadilattadır. Ziyaretinizi planlarken lütfen bunu göz önünde bulundurun. Verdiğimiz rahatsızlıktan dolayı özür dileriz.</color>"
+    },
+    {
+      "id": 13,
+      "content": "<color=#916e46>Hijyen sorunlarını önlemek amacıyla her kata giriş, gerekli Prestij Kademesine ulaşmış müşterilerle sınırlı olacaktır. Herhangi bir sorunuz için lütfen altıncı kattaki Müşteri Hizmetleri Merkezimizi ziyaret edin.</color>"
+    },
+    {
+      "id": 14,
+      "content": "<color=#916e46>Müşterilerimiz sergilenen tüm Mankenlerle fiziksel temasta bulunabilirler. Aynı şekilde, Mankenlerin de tüm müşterilerle fiziksel temasta bulunmasına izin verilmektedir. Katılmak isterseniz lütfen ilgili dükkândaki satış danışmanıyla görüşün; size yardımcı olmaktan memnuniyet duyacaklardır.</color>"
+    },
+    {
+      "id": 15,
+      "content": "<color=#916e46>Müşterilerimize bir gün daha kayda değer bir tüketici deneyimi sunmak için herkesin elinden gelenin en iyisini yapmasını rica ediyoruz. Grand Magasin Sisyphe'i tercih ettiğiniz için teşekkür eder, keyifli alışverişler dileriz.</color>"
+    },
+    {
+      "id": 16,
+      "place": "Pınar, 1. Kat",
+      "model": "이상",
+      "content": "Az önce yaşadığımız şey..."
+    },
+    {
+      "id": 17,
+      "model": "이스마엘",
+      "content": "Tek bildiğim, bunu bir daha asla yaşamak istemediğim... Yani, bu ekipte çok çeşitli şekillerde öldürüldüm ama ortada bir çatışma durumu bile yokken ölümle yüzleşmeye zorlanmak... Üstelik bir de <i>bunu kendi kendime yapma</i> hissini tatmak... kesinlikle kabul edilemez."
+    },
+    {
+      "id": 18,
+      "model": "이스마엘",
+      "content": "N Corp. sakinlerinin o iğrenç deneyimi satın almak için <i>para</i> ödediğine inanamıyorum. Bana para verseniz bile bunu ikinci kez yaşamam."
+    },
+    {
+      "id": 19,
+      "model": "돈키호테",
+      "content": "......."
+    },
+    {
+      "id": 20,
+      "model": "돈키호테",
+      "content": "Yaşamın koparılışını bile bir eğlence olarak paketleyip ardından ürün diye satmak..."
+    },
+    {
+      "id": 21,
+      "model": "돈키호테",
+      "content": "Can sıkıntısını yenmek, hakikaten, hiç de kolay bir iş değildir lakin bu... hmm..."
+    },
+    {
+      "id": 22,
+      "model": "홍루",
+      "content": "Hayal ettiğimden çok daha gerçekçi hissettirdi."
+    },
+    {
+      "id": 23,
+      "model": "홍루",
+      "content": "Her şeyin bir makinenin içinde gerçekleştiğini biliyordum... Yine de o an, gerçekten sanki... hayatımın son anlarına tanıklık ediyormuşum gibi hissettim."
+    },
+    {
+      "id": 24,
+      "model": "로쟈",
+      "content": "İlmek sıkılaştığında boynum kırılacak sandım..."
+    },
+    {
+      "id": 25,
+      "model": "로쟈",
+      "content": "Ishy'ye katılıyorum... İnsanlar kendilerine bunu yaşatmak için gerçekten <i>para</i> mı ödüyor?"
+    },
+    {
+      "id": 26,
+      "model": "파우스트",
+      "content": "Hiçbir gerçek amacı olmadan kendini bir ipe bağlayıp yükseklerden atlayanlar ya da sürüklenip sürüklenmeyeceğini görmek için kendini hırçın dalgalara bırakanlar vardır."
+    },
+    {
+      "id": 27,
+      "model": "파우스트",
+      "content": "İnsanların, kendilerini ölüme sonsuz derecede yaklaştıran deneyimler sayesinde hayatta olma hissini daha keskin bir şekilde duyumsadıkları söylenir."
+    },
+    {
+      "id": 28,
+      "model": "로쟈",
+      "content": "... Yani bunu bilerek yaptıklarını mı söylüyon?"
+    },
+    {
+      "id": 29,
+      "model": "로쟈",
+      "content": "Zevksiz."
+    },
+    {
+      "id": 30,
+      "content": "Bir dakika, ben... bu konuşmayı daha önce birebir duymuştum."
+    },
+    {
+      "id": 31,
+      "content": "Bu konuşmayı ne zaman... nerede duymuştum daha önce...? Beynim birbirinden kopuk bilgilerin karmakarışık bir yığını gibi hissettiriyor; her şeyi düzene sokmam biraz zaman alacak gibi."
+    },
+    {
+      "id": 32,
+      "model": "단테",
+      "content": "<Burası... Pınar...>"
+    },
+    {
+      "id": 33,
+      "model": "로쟈",
+      "content": "Ne? Pınar mı? Açıkça bir—"
+    },
+    {
+      "id": 34,
+      "model": "이스마엘",
+      "content": "... Tuvaletteyiz."
+    },
+    {
+      "id": 35,
+      "model": "돈키호테",
+      "content": "Hakikaten, burası bir heladır!"
+    },
+    {
+      "id": 36,
+      "model": "이상",
+      "content": "İnsanın en derin dertlerini boşaltabileceği bir yer."
+    },
+    {
+      "id": 37,
+      "model": "히스클리프",
+      "content": "O lanet makinede onca pisliği... sırf bir tuvalete ulaşmak için mi çektik?"
+    },
+    {
+      "id": 38,
+      "model": "홍루",
+      "content": "Nelly'nin yalanlarının bizi daha önce tehlikeye attığı doğru, ama bu sefer bize zarar vermeye ya da bizi kandırmaya çalışıyor gibi görünmüyordu..."
+    },
+    {
+      "id": 39,
+      "model": "로쟈",
+      "content": "Fau. Tetiklediğimiz makine... bir tür ışınlayıcı mıydı?"
+    },
+    {
+      "id": 40,
+      "model": "파우스트",
+      "content": "Deneyimi nasıl yorumladığımıza bağlı olarak varılacak yargı değişecektir, ancak bedenlerimizin bu yere fiziksel olarak gönderilmediği kesindir. Yine de bu bir sorun teşkil etmemelidir; zira gitmeyi hedeflediğimiz yer gerçekten de burasıdır ve buraya başarıyla ulaşmış bulunuyoruz."
+    },
+    {
+      "id": 41,
+      "model": "로쟈",
+      "content": "Yani... neredeyiz biz? Meur'u bulmak için nereye gideceğiz?"
+    },
+    {
+      "id": 42,
+      "model": "단테",
+      "content": "<Neden bahsediyorsun? Meursault hemen orada, çıkışın yanındaki her zamanki yerinde—>"
+    },
+    {
+      "id": 43,
+      "model": "단테",
+      "content": "<Ha...?>"
+    },
+    {
+      "id": 44,
+      "content": "Meursault'un... eskiden durduğu çıkış noktasına doğru döndüm ve orada olmadığını fark ettim. Nerede olduğunu bulmak için tuvaletin etrafına bakındım ama onu hiçbir yerde göremedim."
+    },
+    {
+      "id": 45,
+      "model": "이스마엘",
+      "content": "Asıl <i>sen</i> neden bahsediyorsun, Dante? Buraya gelmemizin tek sebebi Meursault'u bulmak, hatırladın mı?"
+    },
+    {
+      "id": 46,
+      "model": "히스클리프",
+      "content": "... Hey, İntihar Otomatı Saat'in çarklarından birini yerinden oynatmış olmalı. Kendinde değil."
+    },
+    {
+      "id": 47,
+      "model": "단테",
+      "content": "<Hayır, asıl <i>ne</i>den bahsediyorsunuz </i>siz</i>?! Başarısız olduk. Sonsuza dek mahkûm—>"
+    },
+    {
+      "id": 48,
+      "content": "Neredeyse her zaman işin aslını bilmesine güvenebileceğim Faust'a döndüm..."
+    },
+    {
+      "id": 49,
+      "model": "단테",
+      "content": "<Faust!>"
+    },
+    {
+      "id": 50,
+      "model": "파우스트",
+      "content": "... Ah. Eğer... eğer durum buysa..."
+    },
+    {
+      "id": 51,
+      "model": "파우스트",
+      "content": "... o zaman bu konuda mümkün olduğunca az konuşsam iyi olur."
+    },
+    {
+      "id": 52,
+      "content": "... ama benden bakışlarını kaçırmakla yetindi; bu, hiçbir şey açıklamaya niyetli olmadığının açık bir işaretiydi."
+    },
+    {
+      "id": 53,
+      "model": "료슈",
+      "content": "Saat."
+    },
+    {
+      "id": 54,
+      "model": "단테",
+      "content": "<Bunu hatırlayan tek kişi ben miyim? Biz zaten... Grand Magasin'in sonuna tanık olmuştuk... Biz...>"
+    },
+    {
+      "id": 55,
+      "model": "료슈9장",
+      "content": "Déjà vu... Daha önce buraya gelmiştim. Geri dönmeden... ya da sanırım <i>geri sarılmadan</i> önce bir şeye tanık olmuştum."
+    },
+    {
+      "id": 56,
+      "model": "단테",
+      "content": "<…!>"
+    },
+    {
+      "id": 57,
+      "model": "료슈2",
+      "content": "O yüzden sakin ol, S.K."
+    },
+    {
+      "id": 58,
+      "content": "Arayashiki titreşerek sanki onaylarcasına hafif bir uğultu çıkarıyor."
+    },
+    {
+      "id": 59,
+      "model": "히스클리프",
+      "content": "... Durun, durun. Devam edecek kadar iyi olduğundan pek emin değilim. Kafasındaki o ateş bile biraz daha sıcak gibi geldi bana..."
+    },
+    {
+      "id": 60,
+      "model": "료슈",
+      "content": "Kim bilir. H.Z. falandır."
+    },
+    {
+      "id": 61,
+      "model": "싱클레어",
+      "content": "\"Hafıza zehirlenmesi falandır\" mı...? Gıda zehirlenmesi gibi mi? O da ne demek..."
+    },
+    {
+      "id": 62,
+      "model": "로쟈",
+      "content": "Aaa, belki de Dante bu yüzden Meursault'u çıkışın yanında halüsinasyon olarak görmüştür. Grand Magasin hakkında söylediği o rastgele şeyleri de bu açıklar; buraya gelirken muhtemelen Meur'un anılarının bombardımanına tutulmuştur!"
+    },
+    {
+      "id": 63,
+      "model": "홍루",
+      "content": "Belki de öyle olmuştur. Ne zaman birinin \"sırası\" gelse, Dante onun anılarına göz atma şansı yakalıyor."
+    },
+    {
+      "id": 64,
+      "content": "Ryōshū çatılmış kaşlarında okunan bir huzursuzlukla odaya göz gezdirdi."
+    },
+    {
+      "id": 65,
+      "content": "Acaba Ryōshū gerçekten daha önceden Grand Magasin hakkında bir şey hatırlıyor mu...? Hayır, olan şeyin bu olduğunu sanmıyorum. Ama şu anda kesin tahminlerde bulunabilmek için bir şeyi gözden kaçırdığıma dair o rahatsız edici histen kurtulamıyorum."
+    },
+    {
+      "id": 66,
+      "content": "Öyleyse bütün bunlar hayal gücümün bir ürünü müydü? Ya da bir rüya?"
+    },
+    {
+      "id": 67,
+      "model": "단테",
+      "content": "<Bu pek akla yatkın görünmüyor...>"
+    },
+    {
+      "id": 68,
+      "content": "Gerçekten sadece bir yanılsama veya rüya olsaydı, Faust bir şeyler biliyormuş gibi tepki vermezdi. Üstelik Grand Magasin'de yaşadığımız her şey, anlık bir sanrının ürünü olarak geçiştirilme ihtimalini ortadan kaldıracak kadar canlıydı; en azından benim için."
+    },
+    {
+      "id": 69,
+      "model": "이상",
+      "content": "Şimdilik... şu duvara yaslanıp biraz dinlenmeniz ve toparlanmanız gerektiğini söylerim. Hâlihazırda doğrudan bir tehdit oluşturan hiçbir şey görünmüyor."
+    },
+    {
+      "id": 70,
+      "model": "오티스",
+      "content": "İşlevi şüpheli o makineye kendimizi bu kadar körü körüne hiç atmamalıydık..."
+    },
+    {
+      "id": 71,
+      "model": "오티스",
+      "content": "Belki Baş Yönetici çok ihtiyaç duyduğu dinlenmeyi yaparken, oradaki kadını sorgulayabilir ve biraz bilgi toplayabiliriz."
+    },
+    {
+      "id": 72,
+      "model": "싱클레어",
+      "content": "...!"
+    },
+    {
+      "id": 73,
+      "model": "싱클레어",
+      "content": "Demian'a... benziyor..."
+    },
+    {
+      "id": 74,
+      "model": "오티스",
+      "content": "Kimliğini açıkla. Burası hakkında ne biliyorsun?"
+    },
+    {
+      "id": 75,
+      "model": "푸른여인",
+      "content": "... Burası..."
+    },
+    {
+      "id": 76,
+      "content": "Dudaklarında müşfik bir gülümseme olan kadın, bizi sükûnetle izliyor."
+    },
+    {
+      "id": 77,
+      "content": "Onu da daha önce görmüştüm."
+    },
+    {
+      "id": 78,
+      "model": "푸른여인",
+      "content": "... Yıkanıp giden her şeyin dinlenmeye çekildiği yerdir. \"Pınar\"..."
+    },
+    {
+      "id": 79,
+      "model": "로쟈",
+      "content": "Pınar mı?! Hey, Dante az önce buraya böyle demişti—"
+    },
+    {
+      "id": 80,
+      "model": "료슈",
+      "content": "Şşt."
+    },
+    {
+      "id": 81,
+      "content": "Outis duraksayıp Rodya ve Ryōshū'nun kısa atışmasının bitmesini bekledi, ardından gizemli kadına sorularını yöneltmeye devam etti."
+    },
+    {
+      "id": 82,
+      "model": "오티스",
+      "content": "... Sorduğumuz şey bu değil."
+    },
+    {
+      "id": 83,
+      "model": "오티스",
+      "content": "Bu tesisle bir bağlantın var mı? Sende tanıdık bir şeyler olduğu inkâr edilemez."
+    },
+    {
+      "id": 84,
+      "model": "푸른여인",
+      "content": "... Her şey... kişinin inandığı gibi görünür."
+    },
+    {
+      "id": 85,
+      "model": "이스마엘",
+      "content": "Eh, en azından bize karşı düşmanca bir tavrı yok gibi..."
+    },
+    {
+      "id": 86,
+      "model": "이스마엘",
+      "content": "Burada... ne yapmamız gerektiğini biliyor musunuz acaba...? Biliyorsanız bize söyleyebilir misiniz?"
+    },
+    {
+      "id": 87,
+      "model": "푸른여인",
+      "content": "......."
+    },
+    {
+      "id": 88,
+      "content": "... Mavi elbiseli kadının söyleyecek başka bir şeyi yok gibi görünüyor. Aynı müşfik gülümsemeyle bizi sessizce süzmeye devam ediyor."
+    },
+    {
+      "id": 89,
+      "model": "싱클레어",
+      "content": "Şu kapıdan çıkıp gitsek... güvenli olur mu dersiniz?"
+    },
+    {
+      "id": 90,
+      "model": "푸른여인",
+      "content": "......."
+    },
+    {
+      "id": 91,
+      "content": "Bütün bunların yalnızca hayal gücümün bir ürünü olup olmadığını anlamanın çok net bir yolu vardı ve bunu doğrulamaya hazırdım. O çıkıştan dışarı adım attığımızda, bizi ilk olarak adeta bir ceset şelalesi karşılayacak. Ardından, olayların bu ani dönüşü karşısında paniğe kapıldığımızda, Kromer'in kız kardeşi bir yerden çıkıp yapmacık samimiyetiyle bizimle sohbete koyulacak."
+    },
+    {
+      "id": 92,
+      "content": "Ne olursa olsun, önceki deneyime dair hafızam yerinde duruyor. Her ayrıntıyı hatırlıyorum."
+    },
+    {
+      "id": 93,
+      "model": "단테",
+      "content": "<Her şeyden önce... Harekete geçelim ve dışarıda ne olduğuna bir bakalım.>"
+    }
+  ]
+}

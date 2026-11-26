@@ -1,0 +1,205 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Yüzük Koridoru",
+      "model": "싱클레어",
+      "content": "Burada..."
+    },
+    {
+      "id": 1,
+      "model": "싱클레어",
+      "content": "... kimseyi göremiyorum."
+    },
+    {
+      "id": 2,
+      "model": "9장소드다침",
+      "teller": "Telsiz",
+      "content": "Tüm ekipler plana göre Örümcekler Evi'ne girdi. Tüm istasyonlar, herhangi bir hareketliliğe karşı teyakkuzda kalın."
+    },
+    {
+      "id": 3,
+      "model": "싱클레어",
+      "content": "Herkes... iyi mi?"
+    },
+    {
+      "id": 4,
+      "model": "알리사",
+      "content": "......."
+    },
+    {
+      "id": 5,
+      "model": "알리사",
+      "content": "Pek sayılmaz. Doktor önümüzdeki birkaç ay boyunca günlük hayatımda bazı zorluklarla karşılaşacağımı söyledi."
+    },
+    {
+      "id": 6,
+      "model": "호엔하임2",
+      "content": "Ben de şu efsanevi \"ücretli hastalık izni\"ne tanık olma fırsatını dört gözle bekliyordum. Bu fırsatı elinin tersiyle itmiş olmanı hâlâ aklım almıyor."
+    },
+    {
+      "id": 7,
+      "model": "호엔하임2",
+      "content": "Tamamen dürüst olmak gerekirse, tamamen aklını kaçırmış olabileceğini düşünmeye başlıyorum."
+    },
+    {
+      "id": 8,
+      "model": "알리사",
+      "content": "Yaptığım şey tamamen delice görünebilir ama seni temin ederim ki aklım hâlâ başımda."
+    },
+    {
+      "id": 9,
+      "model": "알리사",
+      "content": "Yine de bu görevin bir parçası olmama izin verilmeseydi gerçekten delirirdim."
+    },
+    {
+      "id": 10,
+      "model": "싱클레어",
+      "content": "... Bay Marton'a ne yaptılar?"
+    },
+    {
+      "id": 11,
+      "model": "9장소드다침",
+      "teller": "Telsiz",
+      "content": "... Naaşı geri alındı."
+    },
+    {
+      "id": 12,
+      "model": "호엔하임2",
+      "content": "Geri mi alındı? Ne zamandan beri 14. Bölge'nin bir parçası olduk?"
+    },
+    {
+      "id": 13,
+      "model": "호엔하임2",
+      "content": "Yoksa Limbus Company birdenbire ona düzgün bir cenaze töreni düzenleyecek kadar vicdan kırıntısı mı buldu?"
+    },
+    {
+      "id": 14,
+      "model": "9장소드다침",
+      "teller": "Telsiz",
+      "content": "... Belki ikiniz sağ salim dönerseniz düzenlerler."
+    },
+    {
+      "id": 15,
+      "content": "Bir süre önce, Arka Kapı'ya girmeden önce"
+    },
+    {
+      "id": 16,
+      "place": "Limbus Company Portal İzleme Odası, bir süre önce",
+      "model": "파우스트",
+      "content": "Görevlendirmeler kesindir. Kadrolarınızın düzene sokulduğundan emin olun."
+    },
+    {
+      "id": 17,
+      "model": "오티스",
+      "content": "... Bu durum hiç hoşuma gitmiyor. Yönetici'nin ekibinin mevcut kadrosunun onun güvenliğini sağlayabilecek donanıma sahip olduğuna gerçekten inanıyor olamazsınız."
+    },
+    {
+      "id": 18,
+      "model": "파우스트",
+      "content": "Hiçbir sorun çıkmayacak. Dante'nin yeni uyanan gücü varken değil."
+    },
+    {
+      "id": 19,
+      "model": "로쟈",
+      "content": "Evet, hiç merak etmeyin! Büyük patronlar toplantı yapıp ortalığı toparlamakla meşgulken Dante o uzaktan görme yeteneği üzerinde sıkı çalışıyordu~ Bir de bizi içeri dışarı ışınlayacak o ışınlanma gücüyle hiçbir sorunumuz kalmaz!"
+    },
+    {
+      "id": 20,
+      "model": "파우스트",
+      "content": "\"Işınlanma\"... Hm... Elbette."
+    },
+    {
+      "id": 21,
+      "content": "Faust'un yanıt veriş şekli bunun \"ışınlanma\" dışında her şey olabileceğini ima ediyordu ama ses tonu, ayrıntıya girmeye hiç niyeti olmadığını açıkça belli ediyordu."
+    },
+    {
+      "id": 22,
+      "model": "오티스",
+      "content": "......."
+    },
+    {
+      "id": 23,
+      "model": "이상",
+      "content": "Operasyondan evvel böylesi vedalar etmek pek garip hissettiriyor..."
+    },
+    {
+      "id": 24,
+      "model": "홍루",
+      "content": "Umarım her şey bittiğinde sağ salim yeniden buluşabiliriz."
+    },
+    {
+      "id": 25,
+      "model": "그레고르",
+      "content": "Bak Hong Lu. Dostum. Savaşa girmeden önce böyle şeyler söylenmez, tamam mı? Genelde tam tersi etki yaratır."
+    },
+    {
+      "id": 26,
+      "model": "그레고르",
+      "content": "Peki ya... \"En fazla ne ters gidebilir ki?\""
+    },
+    {
+      "id": 27,
+      "model": "그레고르",
+      "content": "Hah, işte bu daha iyi."
+    },
+    {
+      "id": 28,
+      "model": "이스마엘",
+      "content": "... Bu daha mı iyi oldu yani?"
+    },
+    {
+      "id": 29,
+      "model": "싱클레어",
+      "content": "......."
+    },
+    {
+      "id": 30,
+      "model": "싱클레어",
+      "content": "Pekâlâ, vakit geldi. Ben önden gidiyorum."
+    },
+    {
+      "id": 31,
+      "model": "단테",
+      "content": "<Şey—>"
+    },
+    {
+      "id": 32,
+      "model": "단테",
+      "content": "<Hey, Sinclair...!>"
+    },
+    {
+      "id": 33,
+      "model": "싱클레어",
+      "content": "Evet?"
+    },
+    {
+      "id": 34,
+      "model": "단테",
+      "content": "<Olan... olan her şeyle ilgili... Sadece...>"
+    },
+    {
+      "id": 35,
+      "model": "단테",
+      "content": "<Olan oldu artık... bunu kabullenmen gerek.>"
+    },
+    {
+      "id": 36,
+      "content": "Sinclair bir an duraksadı, ardından..."
+    },
+    {
+      "id": 37,
+      "content": "... sessizce gülümsedi."
+    },
+    {
+      "id": 38,
+      "model": "싱클레어",
+      "content": "Tamam, kabulleneceğim."
+    },
+    {
+      "id": 39,
+      "model": "료슈",
+      "content": "......."
+    }
+  ]
+}

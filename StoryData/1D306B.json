@@ -1,0 +1,60 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "4. Bölge - LC Şubesi İçi",
+      "model": "파우스트",
+      "content": "Dante, bu muhafaza ünitesinde diğerlerinden farklı bir şey var gibi görünüyor, öyle değil mi?"
+    },
+    {
+      "id": 1,
+      "model": "단테",
+      "content": "<Evet, gerçekten de öyle... Bir dakika, bu―?>"
+    },
+    {
+      "id": 2,
+      "model": "파우스트",
+      "content": "Evet, Golden Bough'un kök saldığı Abnormality'yi büyük ihtimalle orada bulabiliriz."
+    },
+    {
+      "id": 3,
+      "model": "그레고르",
+      "content": "Haah... Buraya kadar gelmeyi başardık ha."
+    },
+    {
+      "id": 4,
+      "model": "유리",
+      "teller": "Yuri",
+      "title": "8. Seviye Fixer",
+      "content": "Baksana, Gregor..."
+    },
+    {
+      "id": 5,
+      "model": "유리",
+      "teller": "Yuri",
+      "title": "8. Seviye Fixer",
+      "content": "... Otobüse döndüğümüzde Charon'a harita kullanmayı öğretebilir miyim?"
+    },
+    {
+      "id": 6,
+      "model": "그레고르",
+      "content": "... Olur, kulağa hoş geliyor. Eminim hoşuna gidecektir."
+    },
+    {
+      "id": 7,
+      "model": "싱클레어",
+      "content": "Pek sanmıyorum..."
+    },
+    {
+      "id": 8,
+      "content": "Sinclair başını iki yana salladı, ardından kuru kuru öğürdü."
+    },
+    {
+      "id": 9,
+      "model": "유리",
+      "teller": "Yuri",
+      "title": "8. Seviye Fixer",
+      "content": "*kıkırdar* Geri dönecek bir yerin olması güzel."
+    }
+  ]
+}

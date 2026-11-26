@@ -1,0 +1,562 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Wuthering Heights Laboratuvarı",
+      "model": "이스마엘",
+      "content": "Şuna bir gelip baksanız iyi olur..."
+    },
+    {
+      "id": 1,
+      "model": "이스마엘",
+      "content": "Az önce yendiğimiz Dead Rabbits patronunun cesedine bakın."
+    },
+    {
+      "id": 2,
+      "model": "이스마엘",
+      "content": "Bu... diğer dünyadan gelen Heathcliff değil. Sanırım bu kişiyi daha önce hiç görmedik."
+    },
+    {
+      "id": 3,
+      "model": "넬리",
+      "content": "Aman Tanrım, bu...!"
+    },
+    {
+      "id": 4,
+      "model": "히스클리프",
+      "content": "Onu tanıyorum."
+    },
+    {
+      "id": 5,
+      "model": "넬리",
+      "content": "Bayan Isabella, nasıl... bu nasıl olabilir...!"
+    },
+    {
+      "id": 6,
+      "model": "단테",
+      "content": "<Isabella?>"
+    },
+    {
+      "id": 7,
+      "model": "히스클리프",
+      "content": "Isabella Edgar... Linton'ın kız kardeşi. Linton ile birlikte birkaç kez bu malikaneye gelmişti."
+    },
+    {
+      "id": 8,
+      "model": "단테",
+      "content": "<Linton'ın kız kardeşinin üzerine... Heathcliff'in Identity'sini mi yazmışlar...?>"
+    },
+    {
+      "id": 9,
+      "model": "히스클리프",
+      "content": "Gerçek bile değilmiş... Onu kaybettik."
+    },
+    {
+      "id": 10,
+      "model": "단테",
+      "content": "<... Identity'leri çağırmak için kullandıkları bu teknoloji... kesinlikle bizimkine çok benziyor.>"
+    },
+    {
+      "id": 11,
+      "model": "이상",
+      "content": "……."
+    },
+    {
+      "id": 12,
+      "model": "뫼르소",
+      "content": "Toplamda dört ayrı yıldırım düşmesi vakası gerçekleşti."
+    },
+    {
+      "id": 13,
+      "content": "Sessizliği ilk bozan Meursault oldu."
+    },
+    {
+      "id": 14,
+      "model": "뫼르소",
+      "content": "Şirketimiz açısından bakıldığında en mantıklı hareket tarzı..."
+    },
+    {
+      "id": 15,
+      "model": "뫼르소",
+      "content": "... tıpkı Linton'ın az önce önerdiği gibi, Golden Bough bizim için erişilebilir hale gelene kadar beklemek olurdu."
+    },
+    {
+      "id": 16,
+      "model": "히스클리프",
+      "content": "Ne yani, korkaklar gibi ahırda saklanıp yedinci yıldırımın düşmesini mi bekleyecektik?"
+    },
+    {
+      "id": 17,
+      "model": "히스클리프",
+      "content": "Ne kadar da yardımsever bir topluluksunuz. Cesaretlendirici sözleriniz için çok teşekkürler. Biliyor musunuz? En başından beri öyle yapmalıydık... Benimki de aptallıktı—"
+    },
+    {
+      "id": 18,
+      "model": "뫼르소",
+      "content": "... Sözümü bitirmeme izin ver, Heathcliff. Konuşmamı hızlandırma pratiği yapma ihtiyacı hissetmeye başlıyorum."
+    },
+    {
+      "id": 19,
+      "model": "뫼르소",
+      "content": "Sadece malikanede dolaşırken bile sürekli artan bir riskle karşılaştık. Dahası, Heathcliff'in güvenliğini sağlamak giderek zorlaşıyor."
+    },
+    {
+      "id": 20,
+      "model": "뫼르소",
+      "content": "Bu nedenle, sonuç olarak..."
+    },
+    {
+      "id": 21,
+      "content": "Meursault bir an duraksadı."
+    },
+    {
+      "id": 22,
+      "model": "뫼르소",
+      "content": "... yıldırımın düşmesini engellememiz gerekebileceği kanısına vardım."
+    },
+    {
+      "id": 23,
+      "model": "뫼르소",
+      "content": "Bu karar Golden Bough'u elde edemememize yol açsa bile."
+    },
+    {
+      "id": 24,
+      "content": "Meursault'un yargısını duyan herkes derin düşüncelere dalarak sessizliğe büründü. Bu, ondan görmeye alıştığımız soğuk ve katı gerçeklere dayalı bir karar değildi."
+    },
+    {
+      "id": 25,
+      "model": "오티스",
+      "content": "Katılıyorum..."
+    },
+    {
+      "id": 26,
+      "model": "오티스",
+      "content": "Yıldırım düşmeleri hiçbir zaman doğal bir olayın sonucu gibi görünmedi. Her zaman en dramatik anlarda düştü. Daima belirli bir tetikleyiciyle, malikanenin elektriğini şaşmaz bir şekilde keserek."
+    },
+    {
+      "id": 27,
+      "model": "그레고르",
+      "content": "Tamam, bir düşünelim. Koşulları bir gözden geçirelim..."
+    },
+    {
+      "id": 28,
+      "model": "그레고르",
+      "content": "... her bir yıldırım düşmesinin etrafındaki koşulları."
+    },
+    {
+      "id": 29,
+      "model": "이스마엘",
+      "content": "İlki... evet, cenazedeydi."
+    },
+    {
+      "id": 30,
+      "model": "이스마엘",
+      "content": "Catherine'ın vasiyeti okunurken..."
+    },
+    {
+      "id": 31,
+      "model": "로쟈",
+      "content": "Hayır, bundan biraz daha net olabiliriz."
+    },
+    {
+      "id": 32,
+      "model": "로쟈",
+      "content": "Heath'in Catherine'ın adını haykırdığı andı."
+    },
+    {
+      "id": 33,
+      "model": "싱클레어",
+      "content": "İkincisi..."
+    },
+    {
+      "id": 34,
+      "model": "싱클레어",
+      "content": "... Linton'ın Heathcliff'e kırıcı bir şey söylediği andı. Bütün o sözlü hakaretler..."
+    },
+    {
+      "id": 35,
+      "model": "이상",
+      "content": "Üçüncüsü, Hindley son nefesini verdiğindeydi. Ve..."
+    },
+    {
+      "id": 36,
+      "model": "린튼",
+      "content": "Böylece her şey mahvoldu..."
+    },
+    {
+      "id": 37,
+      "content": "Linton'ın bitkin sesi düşüncelerimizi böldü."
+    },
+    {
+      "id": 38,
+      "content": "Harap olmuş laboratuvara, cesetlere ve ölü Peccatula kabuklarına bakıyor. Gözlerinde bomboş bir ifade vardı."
+    },
+    {
+      "id": 39,
+      "content": "Zaten solgun olan yüzü iyice rengini kaybetmişti. Ama yine de dik duruyordu."
+    },
+    {
+      "id": 40,
+      "content": "Linton'ın bakışları kız kardeşinin parçalanmış cesedinin üzerinde bir an oyalandıktan sonra tabuttaki Catherine'a doğru kaydı."
+    },
+    {
+      "id": 41,
+      "model": "린튼",
+      "content": "Isabella... canım kardeşim."
+    },
+    {
+      "id": 42,
+      "model": "린튼",
+      "content": "Demek yeniden kavuşmamız böyle olacaktı. Evimizden tek kelime etmeden ayrılışın daha dün gibi..."
+    },
+    {
+      "id": 43,
+      "model": "이스마엘",
+      "content": "Birbirinize mektup bile yazmadınız mı?"
+    },
+    {
+      "id": 44,
+      "model": "린튼",
+      "content": "Bana birkaç çocukça mektup göndermişti. Kaderindeki eşle tanıştığını... Gerçek aşkı bulduğunu yazmıştı. Ama onu benimle kesinlikle tanıştıramazmış, çünkü onay vermeyi mutlaka reddedermişim..."
+    },
+    {
+      "id": 45,
+      "model": "히스클리프",
+      "content": "Sen..."
+    },
+    {
+      "id": 46,
+      "model": "히스클리프",
+      "content": "Ne yaptığının farkında mısın sen?"
+    },
+    {
+      "id": 47,
+      "model": "린튼",
+      "content": "Ben yalnızca önüme serilen yolu takip ediyorum."
+    },
+    {
+      "id": 48,
+      "model": "린튼",
+      "content": "... Yıldırım dört kez düştü."
+    },
+    {
+      "id": 49,
+      "model": "그레고르",
+      "content": "Evet, biliyoruz. Saymayı biliyoruz herhalde..."
+    },
+    {
+      "id": 50,
+      "model": "오티스",
+      "content": "Baş Yönetici... Bu adamın konuşma tarzından anlayabiliyorum..."
+    },
+    {
+      "id": 51,
+      "model": "오티스",
+      "content": "... yıldırım düşmelerini tetikleyen koşulları biliyor olabilir."
+    },
+    {
+      "id": 52,
+      "content": "Outis sesini alçaltmaya bile çalışmadan açıkça konuştu."
+    },
+    {
+      "id": 53,
+      "model": "린튼",
+      "content": "Yıldırım düşmeleri..."
+    },
+    {
+      "id": 54,
+      "model": "린튼",
+      "content": "Her bir yıldırım düşmesi bir lütuftur..."
+    },
+    {
+      "id": 55,
+      "model": "린튼",
+      "content": "Çünkü onun kalbinde bir yerin olduğunu gösterir."
+    },
+    {
+      "id": 56,
+      "content": "Linton doğrudan Heathcliff'e baktı ve yüzünü ilk kez net bir şekilde görebildim."
+    },
+    {
+      "id": 57,
+      "content": "Yüzünde derin, dipsiz bir acının ifadesi vardı..."
+    },
+    {
+      "id": 58,
+      "content": "Bu durum, Linton'ın hâlâ son derece şüpheli olduğu ve hesap vermesi gereken bir sürü şey bulunduğu gerçeğini değiştirmiyordu ama..."
+    },
+    {
+      "id": 59,
+      "content": "... onun da sevdiği birinin yasını tutan bir adam olduğu yavaş yavaş anlaşılmaya başlamıştı."
+    },
+    {
+      "id": 60,
+      "model": "린튼",
+      "content": "Sana yalan söyledim, Heathcliff."
+    },
+    {
+      "id": 61,
+      "model": "린튼",
+      "content": "Evliliğimiz... hiç mutlu değildi."
+    },
+    {
+      "id": 62,
+      "model": "린튼",
+      "content": "Ama tüm hayatımı onun kalbinde bir yer edinebilmek için çabalayarak geçirdim."
+    },
+    {
+      "id": 63,
+      "model": "린튼",
+      "content": "Beni içeri alması için kapısını çalıp durdum."
+    },
+    {
+      "id": 64,
+      "model": "린튼",
+      "content": "Ama hiçbir şey olmadı. Bana bir kez olsun cevap vermedi. Şimdi bile sessizliğini koruyor."
+    },
+    {
+      "id": 65,
+      "model": "이상",
+      "content": "Linton."
+    },
+    {
+      "id": 66,
+      "model": "이상",
+      "content": "Hiçbir şey... bunların hiçbiri, bu iğrenç laboratuvarı kurarak işlediğin vahşeti haklı çıkarmaz."
+    },
+    {
+      "id": 67,
+      "model": "린튼",
+      "content": "……."
+    },
+    {
+      "id": 68,
+      "model": "뫼르소",
+      "content": "Bu kadar çok insanın arkalarında tek bir kanıt kırıntısı bile bırakmadan nasıl ortadan kaybolabildiği üzerine biraz düşündüm."
+    },
+    {
+      "id": 69,
+      "model": "뫼르소",
+      "content": "Hiçbir direniş belirtisi olmadığı için çetelerin onları zorla kaçırdığı söylenemez."
+    },
+    {
+      "id": 70,
+      "model": "뫼르소",
+      "content": "Eş zamanlı kaybolma vakaları da yaşandı. Bazen bütün ailelerin bir anda ortadan kaybolduğu bile oldu."
+    },
+    {
+      "id": 71,
+      "model": "로쟈",
+      "content": "Gerçekten... makalenin tamamını mı okudun?"
+    },
+    {
+      "id": 72,
+      "model": "뫼르소",
+      "content": "O halde, iradeleri dışında götürülmedikleri sonucuna varılabilir. Onları kaçıracak olan kişilerin peşinden kendi istekleriyle gittiklerini söylemek daha inandırıcı olur."
+    },
+    {
+      "id": 73,
+      "model": "린튼",
+      "content": "……."
+    },
+    {
+      "id": 74,
+      "model": "이스마엘",
+      "content": "Bu da demek oluyor ki... kaçıran kişi tanınmış biriydi. Saygın bir itibara sahip biri."
+    },
+    {
+      "id": 75,
+      "model": "이스마엘",
+      "content": "Ne yaptın, onlara malikanede iş mi teklif ettin? Güzel bir yemek ısmarlayacağına falan mı söz verdin?"
+    },
+    {
+      "id": 76,
+      "model": "린튼",
+      "content": "……."
+    },
+    {
+      "id": 77,
+      "model": "이상",
+      "content": "'İnsan üretme' deneyi, ya da öyle adlandırılıyordu."
+    },
+    {
+      "id": 78,
+      "model": "이상",
+      "content": "Ancak bu menfur deneylere, tüm bu fedakârlığa, bu acıya... değecek tek bir insan bile hayal edemiyorum."
+    },
+    {
+      "id": 79,
+      "model": "넬리",
+      "content": "Efendi Linton, bunu yapmanızı Bayan Catherine istemiş olsa bile, bu kadarı fazla—"
+    },
+    {
+      "id": 80,
+      "model": "히스클리프",
+      "content": "... Ne?"
+    },
+    {
+      "id": 81,
+      "model": "넬리",
+      "content": "Ah...!"
+    },
+    {
+      "id": 82,
+      "model": "히스클리프",
+      "content": "Catherine... bütün bunları yapmanı o mu istedi? Hayır, bu... imkânsız."
+    },
+    {
+      "id": 83,
+      "content": "Linton, Sinner'ın öfkeli suçlama selini kıpırtısız bir ifadeyle karşılıyor."
+    },
+    {
+      "id": 84,
+      "model": "린튼",
+      "content": "Evet. Her şeyin Catherine'ın isteği üzerine olduğunu inkâr etmeyeceğim. Ama her bir isteğinin harfiyen yerine getirilmesi benim irademle oldu."
+    },
+    {
+      "id": 85,
+      "model": "히스클리프",
+      "content": "Sana nedenini soruyorum—"
+    },
+    {
+      "id": 86,
+      "model": "린튼",
+      "content": "'Neden'i benim için hiçbir zaman önemli olmadı. Bu yüzden ona hiç sormadım."
+    },
+    {
+      "id": 87,
+      "model": "린튼",
+      "content": "Tek önemsediğim, onun arzularını yerine getirmek, bana söyleneni yapmak için durmaksızın çabalamaktı."
+    },
+    {
+      "id": 88,
+      "model": "이스마엘",
+      "content": "Yine de... neden? Ailenin servetiyle ömrünün geri kalanını harcayacak bolca paranla tam bir lüks içinde yaşayabilirdin. Öyleyse neden..."
+    },
+    {
+      "id": 89,
+      "model": "이상",
+      "content": "Eğer T Corp. burada yaşananlardan haberdar olursa..."
+    },
+    {
+      "id": 90,
+      "model": "이상",
+      "content": "... aile adın cezayı hafifletse bile ağır bir yaptırımla karşı karşıya kalabilirsin."
+    },
+    {
+      "id": 91,
+      "model": "린튼",
+      "content": "Bana neden diye mi soruyorsun? Aşikar değil mi?"
+    },
+    {
+      "id": 92,
+      "model": "린튼",
+      "content": "Çünkü Catherine'ı seviyordum. Ona ilk baktığım andan bugüne kadar. Hayatımın her bir anını onun hasretini çekerek geçirdim."
+    },
+    {
+      "id": 93,
+      "model": "이스마엘",
+      "content": "Kendi takıntınla kör olmuş, umutsuzca onun sevgisi için dileniyorsun..."
+    },
+    {
+      "id": 94,
+      "model": "린튼",
+      "content": "Hakkımda istediğin gibi kötü konuş. Umurumda değil."
+    },
+    {
+      "id": 95,
+      "model": "린튼",
+      "content": "Çünkü benim sevincim, onun bana lütfettiği bir kırıntı sevgiden ibaret."
+    },
+    {
+      "id": 96,
+      "model": "린튼",
+      "content": "Bu yüzden... seni ne kadar kıskandığımı bilemezsin, Heathcliff."
+    },
+    {
+      "id": 97,
+      "model": "히스클리프",
+      "content": "Beni... mi kıskandın? Sen?"
+    },
+    {
+      "id": 98,
+      "model": "린튼",
+      "content": "Gençliğinde bile, bu malikaneye Catherine ile vakit geçirmeye geldiğimde..."
+    },
+    {
+      "id": 99,
+      "model": "린튼",
+      "content": "Bana hep aynı soruyu sorardı."
+    },
+    {
+      "id": 100,
+      "model": "린튼",
+      "content": "\"Acaba Heathcliff nereye gitti? Keşke burada olsaydı.\""
+    },
+    {
+      "id": 101,
+      "model": "린튼",
+      "content": "Elbette, ondan saklanıyor olmalıydın. Çünkü ikimizi birlikte görmeye dayanamıyordun."
+    },
+    {
+      "id": 102,
+      "model": "린튼",
+      "content": "İnan ya da inanma, mektuplarını yakan ben değildim."
+    },
+    {
+      "id": 103,
+      "model": "린튼",
+      "content": "Doğrusunu söylemek gerekirse, mektupların elime geçseydi onları ona bizzat ulaştırırdım. Çünkü Catherine senden gelecek haberleri işte bu kadar umutsuzca bekliyordu."
+    },
+    {
+      "id": 104,
+      "model": "린튼",
+      "content": "Sen gittikten sonra Catherine... kendini odasına kapattı, yemek yemeyi reddetti ve günden güne solup gitti."
+    },
+    {
+      "id": 105,
+      "model": "린튼",
+      "content": "Gece gündüz bir aynaya bakarak... ta ki bir gün, o odadan sakince çıkıp benimle evlenmek isteyene kadar."
+    },
+    {
+      "id": 106,
+      "model": "히스클리프",
+      "content": "Bir ayna..."
+    },
+    {
+      "id": 107,
+      "model": "히스클리프",
+      "content": "... Günlükte de aynı şeyden bahsetmişti. Aynada kendini gördüğünü yazmıştı."
+    },
+    {
+      "id": 108,
+      "model": "린튼",
+      "content": "Oysa yaşadığımız malikanede hiç ayna bulundurmazdık."
+    },
+    {
+      "id": 109,
+      "model": "린튼",
+      "content": "Onun baktığı ayna, söylediğine göre, bir hediyeymiş."
+    },
+    {
+      "id": 110,
+      "model": "히스클리프",
+      "content": "... Kimden bir hediye?"
+    },
+    {
+      "id": 111,
+      "model": "린튼",
+      "content": "O aynada ne gördüğünü, benimle evlenmek istemesine yol açan o şeyin ne olduğunu öğrenmek istiyorsan..."
+    },
+    {
+      "id": 112,
+      "model": "린튼",
+      "content": "... Neden günlüğün kendisine sormuyorsun?"
+    },
+    {
+      "id": 113,
+      "model": "린튼",
+      "content": "Önümde inatçı bir sessizlik içinde duran o eski günlüğe sor."
+    }
+  ]
+}

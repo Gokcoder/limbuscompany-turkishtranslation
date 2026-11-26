@@ -1,0 +1,139 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Pequod Kasabası",
+      "model": "피쿼드호주민1",
+      "teller": "???",
+      "title": "???",
+      "content": "İşte geldik! Pequod Kasabası'na hoş geldiniz."
+    },
+    {
+      "id": 1,
+      "model": "피쿼드호주민2",
+      "teller": "???",
+      "title": "???",
+      "content": "Döndük, Kaptan! Bakın sudan ne çıkardık!"
+    },
+    {
+      "id": 2,
+      "model": "단테",
+      "content": "<Kaptan?>"
+    },
+    {
+      "id": 3,
+      "model": "에이해브",
+      "teller": "Kaptan?",
+      "title": "???",
+      "content": "Gerçekten de harika bir av! Kesinlikle mükemmel bir gözcüsün, Starbuck!"
+    },
+    {
+      "id": 4,
+      "content": "Sırım gibi yaşlı bir kadın bize yaklaştı; sert sesi kulaklarımızı gıdıklıyordu."
+    },
+    {
+      "id": 5,
+      "model": "에이해브",
+      "teller": "Kaptan?",
+      "title": "???",
+      "content": "Sana iki altın sikke, evlat. Bu da ikizler için."
+    },
+    {
+      "id": 6,
+      "model": "피쿼드호주민1",
+      "teller": "???",
+      "title": "???",
+      "content": "Teşekkürler, Kaptan."
+    },
+    {
+      "id": 7,
+      "model": "에이해브",
+      "teller": "Kaptan?",
+      "title": "???",
+      "content": "Pequod Kasabamızın yeni köylüler kazanmasının üzerinden çok, çok uzun zaman geçmişti."
+    },
+    {
+      "id": 8,
+      "model": "그레고르",
+      "content": "... Köylüler mi? Misafirler değil mi?"
+    },
+    {
+      "id": 9,
+      "model": "오티스",
+      "content": "Görünüşe göre o kadın bizi şimdiden bu köye bağlı sanıyor."
+    },
+    {
+      "id": 10,
+      "model": "이스마엘",
+      "content": "Biliyordum..."
+    },
+    {
+      "id": 11,
+      "model": "에이해브",
+      "teller": "Kaptan?",
+      "title": "???",
+      "content": "Hoş geldiniz. Bu köyü ben kurdum ve bu zavallı, sefil ruhlara ben göz kulak oldum. Yakında mürettebatımla birlikte son yolculuğa yelken açacağım."
+    },
+    {
+      "id": 12,
+      "model": "에이해브",
+      "content": "Ben Kaptan Ahab."
+    },
+    {
+      "id": 13,
+      "model": "단테",
+      "content": "<... Ah, Ishmael...!>"
+    },
+    {
+      "id": 14,
+      "model": "이스마엘",
+      "content": "Bu anı nasıl beklediğimi... nasıl özlemle arzuladığımı... tahmin bile edemezsin. Asla bilemeyeceksin."
+    },
+    {
+      "id": 15,
+      "model": "이스마엘",
+      "content": "Çünkü öğrenmeye fırsatın bile olmadan karnını bir balık gibi deşeceğim."
+    },
+    {
+      "id": 16,
+      "content": "Ishmael mırıldanarak Ahab'ın üzerine atıldı."
+    },
+    {
+      "id": 17,
+      "model": "에이해브",
+      "content": "Kaptanını ne güzel karşılıyorsun böyle, Ishmael."
+    },
+    {
+      "id": 18,
+      "content": "Kaptan, Ishmael aniden üzerine atılmasına rağmen sükûnetini korudu."
+    },
+    {
+      "id": 19,
+      "model": "스타벅",
+      "teller": "???",
+      "title": "Pequod Kasabası",
+      "content": "I-Ishmael...?! Bi...r dakika, şimdi sen söyleyince—"
+    },
+    {
+      "id": 20,
+      "model": "피쿼드호주민1",
+      "teller": "Kör Edilmiş Pequod Kasabası Köylüsü",
+      "title": "Pequod Kasabası",
+      "content": "Sizi nankör herifler. Kaptanımıza saldırmaya nasıl cüret edersiniz?!"
+    },
+    {
+      "id": 21,
+      "model": "피쿼드호주민2",
+      "teller": "Ağzı Bağlı Pequod Kasabası Köylüsü",
+      "title": "Pequod Kasabası",
+      "content": "Size neler yapabileceğimizi göstereceğiz!"
+    },
+    {
+      "id": 22,
+      "model": "피쿼드호주민1",
+      "teller": "Kör Edilmiş Pequod Kasabası Köylüsü",
+      "title": "Pequod Kasabası",
+      "content": "Sizi o asit nehrine geri atacağız!"
+    }
+  ]
+}

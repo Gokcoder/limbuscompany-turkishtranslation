@@ -1,0 +1,317 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "K Yuvası - LC Şubesi İçi",
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Şirketi Gıda Kaynağı Geliştirme Departmanı",
+      "content": "Pekâlâ, o zaman... Bize bir açıklama yapmak ister misin, Shrenne?"
+    },
+    {
+      "id": 1,
+      "content": "Shrenne, sanki nasıl yüz ifadesi takınacağını unutmuş gibi donuk bir suratla Dongrang'a boş boş bakar."
+    },
+    {
+      "id": 2,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Şirketi Gıda Kaynağı Geliştirme Departmanı",
+      "content": "Ne zamandan beri onların tarafına geçtin?"
+    },
+    {
+      "id": 3,
+      "model": "슈렌느",
+      "teller": "Shrenne",
+      "title": "K Şirketi Laboratuvarı",
+      "content": "...Gerçekten de başkasın. Şaşırmış gibi bile davranmıyorsun."
+    },
+    {
+      "id": 4,
+      "model": "슈렌느",
+      "teller": "Shrenne",
+      "title": "K Şirketi Laboratuvarı",
+      "content": "Hah, ampuller olmadan hayata döndürülebilen çalışanlar, ha... Planlarda bu yoktu... Bu hiç adil değil."
+    },
+    {
+      "id": 5,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Şirketi Gıda Kaynağı Geliştirme Departmanı",
+      "content": "Laboratuvarda neden gönüllü olarak peşimden geldiğini sorduğumda bana şunu söylemiştin:"
+    },
+    {
+      "id": 6,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Şirketi Gıda Kaynağı Geliştirme Departmanı",
+      "content": "\"Üç iş arkadaşım öldü.\""
+    },
+    {
+      "id": 7,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Şirketi Gıda Kaynağı Geliştirme Departmanı",
+      "content": "O saldırıda bizden beş kişi öldü. Üç, teknoloji kurtuluş ittifakının verdiği kayıp sayısıydı."
+    },
+    {
+      "id": 8,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Şirketi Gıda Kaynağı Geliştirme Departmanı",
+      "content": "Ah, ayrıca ağ geçmişini de kontrol ettim."
+    },
+    {
+      "id": 9,
+      "model": "슈렌느",
+      "teller": "Shrenne",
+      "title": "K Şirketi Laboratuvarı",
+      "content": "Ne yaptın... Buna iznin var mı ki?"
+    },
+    {
+      "id": 10,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Şirketi Gıda Kaynağı Geliştirme Departmanı",
+      "content": "Sana söyleyip durdukları gibi, en iyi çalışanın tüm ayrıcalıklarını saymak bir tam gün ve sonrasındaki geceyi alır."
+    },
+    {
+      "id": 11,
+      "model": "슈렌느",
+      "teller": "Shrenne",
+      "title": "K Şirketi Laboratuvarı",
+      "content": "Yine o aptal \"en iyi\" zırvası..."
+    },
+    {
+      "id": 12,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Şirketi Gıda Kaynağı Geliştirme Departmanı",
+      "content": "Ran ayrıldıktan sonra bile onunla tonlarca posta alışverişinde bulunduğunu gördüm. Neyle ilgiliydi? Birlikte kahve içmeye çağırdığım tek bir postaya bile cevap vermezdin."
+    },
+    {
+      "id": 13,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Şirketi Gıda Kaynağı Geliştirme Departmanı",
+      "content": "Sanırım... işe girdiğinden beri Ran'a çok saygı duyuyormuşsun. Şifreni bile \"missyouran\" yapmışsın, ne dersin?"
+    },
+    {
+      "id": 14,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Şirketi Gıda Kaynağı Geliştirme Departmanı",
+      "content": "Durun, bunların... hepsi doğru mu?"
+    },
+    {
+      "id": 15,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Şirketi Gıda Kaynağı Geliştirme Departmanı",
+      "content": "Anlamıyorum. K Şirketi'nin araştırma enstitüleri bir bilim insanı olarak isteyebileceğiniz en iyi çalışma ortamıdır; istikrarlı bir iştir, çalışanların refahını önemser ve akademinin ilgi odağıdır."
+    },
+    {
+      "id": 16,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Şirketi Gıda Kaynağı Geliştirme Departmanı",
+      "content": "Ama neden buna sırtını dönüp o teröristlerle iş birliği yapasın ki..."
+    },
+    {
+      "id": 17,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Şirketi Gıda Kaynağı Geliştirme Departmanı",
+      "content": "Seni geleceği parlak bir araştırmacı olarak görüyordum... Dongrang Bey'e kıyasla katetmen gereken çok yol vardı ama yine de..."
+    },
+    {
+      "id": 18,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Şirketi Gıda Kaynağı Geliştirme Departmanı",
+      "content": "Evet, Shrenne. Neden kendin söylemiyorsun?"
+    },
+    {
+      "id": 19,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Şirketi Gıda Kaynağı Geliştirme Departmanı",
+      "content": "Neden onlarla iş birliği yapmaya karar verdin?"
+    },
+    {
+      "id": 20,
+      "model": "슈렌느",
+      "teller": "Shrenne",
+      "title": "K Şirketi Laboratuvarı",
+      "content": "……"
+    },
+    {
+      "id": 21,
+      "model": "슈렌느",
+      "teller": "Shrenne",
+      "title": "K Şirketi Laboratuvarı",
+      "content": "Gözyaşları durmuyordu."
+    },
+    {
+      "id": 22,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Şirketi Gıda Kaynağı Geliştirme Departmanı",
+      "content": "Sen..."
+    },
+    {
+      "id": 23,
+      "model": "슈렌느",
+      "teller": "Shrenne",
+      "title": "K Şirketi Laboratuvarı",
+      "content": "Bunun ne anlama geldiğini biliyorsun, değil mi? Ben..."
+    },
+    {
+      "id": 24,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Şirketi Gıda Kaynağı Geliştirme Departmanı",
+      "content": "…!"
+    },
+    {
+      "id": 25,
+      "content": "Shrenne'in söylemeye çalıştığı şeyin geri kalanını duyamadık."
+    },
+    {
+      "id": 26,
+      "content": "İlk başta, vücudunda ince kırmızı bir çizgi çizilmiş gibi görünüyordu..."
+    },
+    {
+      "id": 27,
+      "content": "Sonra bunun sadece bir çizgi olmadığını fark ettik."
+    },
+    {
+      "id": 28,
+      "model": "그레고르",
+      "content": "Hey... Shrenne..."
+    },
+    {
+      "id": 29,
+      "content": "Tam ortadan ikiye kesilmişti; yenilenme ampullerinin bunu iyileştiremeyeceğini bildirircesine, ayrılan beyin yarım kürelerinden sıvı fışkırdı."
+    },
+    {
+      "id": 30,
+      "model": "료슈",
+      "content": "Hah, haha... Çenenizi kapatın ve kıpırdamayın. Nefes bile almayın."
+    },
+    {
+      "id": 31,
+      "content": "Ayak seslerini bile duyurmadan Shrenne'i arkasındaki duvarla birlikte biçip geçenler..."
+    },
+    {
+      "id": 32,
+      "model": "이스마엘",
+      "content": "…!"
+    },
+    {
+      "id": 33,
+      "model": "료슈",
+      "content": "Gölgelerde ahmakça süzülen Fixer'lar... Size G.A.S. unvanını bahşediyorum. Heh."
+    },
+    {
+      "id": 34,
+      "model": "이스마엘",
+      "content": "Bu şekilde çalışan Fixer'lar... Shi Birliği'ne... mensup olmalı."
+    },
+    {
+      "id": 35,
+      "model": "이스마엘",
+      "content": "Yalnızca suikast taleplerini kabul eden bir Fixer Birliği."
+    },
+    {
+      "id": 36,
+      "model": "이스마엘",
+      "content": "Büyük ihtimalle kolayca dövüşüp yenebileceğimiz kişiler değillerdir. Ne kadar ödeme aldıklarına ve hangi Kısım'dan olduklarına bağlı ama bu durumda..."
+    },
+    {
+      "id": 37,
+      "model": "이스마엘",
+      "content": "Varlıklarının izlerini yalnızca Ryōshū'nun yakalayabildiğine bakılırsa... 5. ya da 6. Kısım'dan acemiler olmadıkları kesin."
+    },
+    {
+      "id": 38,
+      "model": "암살자",
+      "teller": "Suikastçı",
+      "title": "Shi Birliği",
+      "content": "……"
+    },
+    {
+      "id": 39,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Şirketi Gıda Kaynağı Geliştirme Departmanı",
+      "content": "Shrenne Hanım... Neden..."
+    },
+    {
+      "id": 40,
+      "model": "료슈",
+      "content": "Tch, çoktan gitmişler."
+    },
+    {
+      "id": 41,
+      "content": "Ben onları hiç göremesem ve duyamasam da Ryōshū dilini şaklatıp suikastçıların geri çekilmesinden yakındı."
+    },
+    {
+      "id": 42,
+      "model": "히스클리프",
+      "content": "Ne saçmalık. İç çatışmayla parçalanmış."
+    },
+    {
+      "id": 43,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Şirketi Gıda Kaynağı Geliştirme Departmanı",
+      "content": "Kıdemli Araştırmacı Ran, Shrenne şirkete ilk katıldığında onun akıl hocasıydı. Görünüşe göre aralarındaki bağ sandığımdan çok daha uzun sürmüş."
+    },
+    {
+      "id": 44,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Şirketi Gıda Kaynağı Geliştirme Departmanı",
+      "content": "Görüyor musun, Dante? Aynı şirkette çalışan meslektaşlardık ama yine de gizli anlaşmalar ve yandaşlık var."
+    },
+    {
+      "id": 45,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Şirketi Gıda Kaynağı Geliştirme Departmanı",
+      "content": "İhanet, bölünme, göz yumma. Her insan topluluğunda olur... Sanırım bu kaçınılmaz bir döngü."
+    },
+    {
+      "id": 46,
+      "model": "단테",
+      "content": "<Bunu bana söylemenin bir anlamı olduğundan emin değilim...>"
+    },
+    {
+      "id": 47,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Şirketi Gıda Kaynağı Geliştirme Departmanı",
+      "content": "Söylesene... Sinners'ına ne kadar güveniyorsun?"
+    },
+    {
+      "id": 48,
+      "model": "단테",
+      "content": "<Şey... pardon, ne?>"
+    },
+    {
+      "id": 49,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Şirketi Gıda Kaynağı Geliştirme Departmanı",
+      "content": "Onlar hakkında neredeyse hiçbir şey bilmiyorsun, değil mi? Tıpkı benim Shrenne hakkında her şeyi bilemediğim gibi. Yanılıyor muyum?"
+    },
+    {
+      "id": 50,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Şirketi Gıda Kaynağı Geliştirme Departmanı",
+      "content": "Sen... hangisinin benimle bir geçmişi olduğunu bile bilmiyorsun."
+    }
+  ]
+}

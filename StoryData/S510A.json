@@ -1,0 +1,453 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Marlin Limanı Kulübü VIP Odası",
+      "model": "다친스미",
+      "teller": "Smee",
+      "title": "Çift Kanca Korsanları",
+      "content": "B-bekle! Uzak durun! Bana parmağınızı bile sürerseniz pişman olursunuz!"
+    },
+    {
+      "id": 1,
+      "model": "다친스미",
+      "teller": "Smee",
+      "title": "Çift Kanca Korsanları",
+      "content": "Arkamda kimin durduğundan haberiniz yok sizin."
+    },
+    {
+      "id": 2,
+      "model": "그레고르",
+      "content": "Ne?"
+    },
+    {
+      "id": 3,
+      "model": "다친스미",
+      "teller": "Smee",
+      "title": "Çift Kanca Korsanları",
+      "content": "Şey... şimdi ödünüz patlamasın ama... bir Büyük Ağabey. 'Orta'dan."
+    },
+    {
+      "id": 4,
+      "model": "료슈",
+      "content": "... Oho. Bir B.A. mı?"
+    },
+    {
+      "id": 5,
+      "model": "다친스미",
+      "teller": "Smee",
+      "title": "Çift Kanca Korsanları",
+      "content": "Ve bu Queequeg var ya? Bilmiyorsanız söyleyeyim, Orta onun o güzel kafasına epey yüklü bir ödül koydu."
+    },
+    {
+      "id": 6,
+      "model": "다친스미",
+      "teller": "Smee",
+      "title": "Çift Kanca Korsanları",
+      "content": "Sadece Orta'dan ayrılmaya cüret etmekle kalmadı, bir de ortalıktan tamamen kaybolmaya karar verdi. İşte buna katıksız aptallık denir."
+    },
+    {
+      "id": 7,
+      "model": "다친스미",
+      "teller": "Smee",
+      "title": "Çift Kanca Korsanları",
+      "content": "Malum, Orta... asla unutmaz."
+    },
+    {
+      "id": 8,
+      "model": "이스마엘",
+      "content": "... Tamam. Lafın bitti mi?"
+    },
+    {
+      "id": 9,
+      "model": "다친스미",
+      "teller": "Smee",
+      "title": "Çift Kanca Korsanları",
+      "content": "Bekle, cidden mi...? Beni yine de öldürecek misin?"
+    },
+    {
+      "id": 10,
+      "model": "이스마엘",
+      "content": "Bu bizim meselemiz. Arkamda pürüz bırakacak değilim."
+    },
+    {
+      "id": 11,
+      "model": "다친스미",
+      "teller": "Smee",
+      "title": "Çift Kanca Korsanları",
+      "content": "Orta'dan bahsediyoruz burada! Orta! Kim olduklarını bilmiyor musunuz siz?!"
+    },
+    {
+      "id": 12,
+      "model": "이스마엘",
+      "content": "......"
+    },
+    {
+      "id": 13,
+      "model": "다친스미",
+      "teller": "Smee",
+      "title": "Çift Kanca Korsanları",
+      "content": "Bekle! Tamam, tamam! Arkadaşınızın nerede olduğunu söyleyeceğim!"
+    },
+    {
+      "id": 14,
+      "model": "다친스미",
+      "teller": "Smee",
+      "title": "Çift Kanca Korsanları",
+      "content": "Aradığınız nakliye konteyneri... Canlı rehineleri üzerinde yeşil üçgen işareti olan konteynerlerde tutuyoruz. Yakın zamanda yakalandığı için onu muhtemelen Doğu tarafında bulabilirsiniz..."
+    },
+    {
+      "id": 15,
+      "model": "이스마엘",
+      "content": "Yeşil üçgen ha? Ya birden fazla varsa? Ya yeşilin farklı bir tonundaysa? Ya sadece paçayı kurtarmak için yalan söylüyorsan?"
+    },
+    {
+      "id": 16,
+      "model": "다친스미",
+      "teller": "Smee",
+      "title": "Çift Kanca Korsanları",
+      "content": "Anlamanız lazım! Görür görmez anlamanız lazım! Ciddiyim... Lütfen!"
+    },
+    {
+      "id": 17,
+      "model": "이스마엘",
+      "content": "... Al işte. Bunun fazlasıyla yeterli bir teyit olduğunu söyleyebilirim. Mutlu oldun mu, Sinclair?"
+    },
+    {
+      "id": 18,
+      "model": "싱클레어",
+      "content": "......"
+    },
+    {
+      "id": 19,
+      "content": "Sinclair kaşlarını çatmıştı ama Ishmael'in umurunda değil gibiydi."
+    },
+    {
+      "id": 20,
+      "content": "Olduğu yerde durmuş, silahını tutan kolunun bileğini ovuyordu. Sanki Smee'nin kafasını tek bir hamlede ezip püreye çevirmek için gereken gücü ölçüyormuş gibi görünüyordu."
+    },
+    {
+      "id": 21,
+      "model": "단테2",
+      "content": "<... Bekle. Onu öldürmek başımıza büyük bela açabilir.>"
+    },
+    {
+      "id": 22,
+      "model": "단테2",
+      "content": "<Rehinenin nerede olduğunu öğrendik, bence bu kadarı yeterli. Hadi geri dönelim.>"
+    },
+    {
+      "id": 23,
+      "model": "이스마엘",
+      "content": "... Sizi ikna etmek zorunda olduğumu hissetmiyorum, yönetici. Lütfen yolumdan çekilin."
+    },
+    {
+      "id": 24,
+      "model": "이스마엘",
+      "content": "Bu işle daha fazla vakit kaybetmek istemiyorum."
+    },
+    {
+      "id": 25,
+      "model": "다친스미",
+      "teller": "Smee",
+      "title": "Çift Kanca Korsanları",
+      "content": "B-başka ne vakit kaybı biliyor musunuz? Beni öldürmek. Herkes kendi yoluna gitse nasıl olur, ha?"
+    },
+    {
+      "id": 26,
+      "model": "이스마엘",
+      "content": "Katılmıyorum."
+    },
+    {
+      "id": 27,
+      "model": "단테2",
+      "content": "<Ishmael!>"
+    },
+    {
+      "id": 28,
+      "model": "이스마엘",
+      "content": "Oldukça hızlı olabilirim."
+    },
+    {
+      "id": 29,
+      "content": "Ishmael'in gözleri hâlâ donuk ve dalgındı. Zıpkınını tutan kolunu vurmaya hazır bir şekilde geriye savurdu ve..."
+    },
+    {
+      "id": 30,
+      "content": "Ben ne yaptığımı bile fark etmeden... araya atlamıştım."
+    },
+    {
+      "id": 31,
+      "model": "이스마엘",
+      "content": "...!"
+    },
+    {
+      "id": 32,
+      "model": "오티스",
+      "content": "Baş Yönetici!"
+    },
+    {
+      "id": 33,
+      "model": "이스마엘",
+      "content": "Dante... aklını mı kaçırdın?"
+    },
+    {
+      "id": 34,
+      "model": "오티스",
+      "content": "Asıl aklını kaçıran sensin!!! Baş Yöneticimize el kaldırmaya nasıl cüret edersin? İtaatsizliğin yetmedi mi?!"
+    },
+    {
+      "id": 35,
+      "model": "다친스미",
+      "teller": "Smee",
+      "title": "Çift Kanca Korsanları",
+      "content": "A... Akıllıca bir seçim."
+    },
+    {
+      "id": 36,
+      "model": "다친스미",
+      "teller": "Smee",
+      "title": "Çift Kanca Korsanları",
+      "content": "Beni öldürseydiniz... bir Büyük Ağabey ya da Büyük Abla bile peşinize düşerdi."
+    },
+    {
+      "id": 37,
+      "content": "Tam tersinin yaşandığı o anı hatırladım..."
+    },
+    {
+      "id": 38,
+      "content": "Ishmael'in önüme atlayıp arızalı makinenin kurşunlarını benim yerime göğüslediği..."
+    },
+    {
+      "id": 39,
+      "content": "Ve bedeni sıvılaşırken adımı haykırdığı o anı."
+    },
+    {
+      "id": 40,
+      "content": "Sanki sadece adım bile her şeyi yeniden yoluna koyabilirmiş gibi inanarak."
+    },
+    {
+      "id": 41,
+      "model": "이스마엘",
+      "content": "Az önce... Az önce o sürtük için zıpkının önüne mi atladın?"
+    },
+    {
+      "id": 42,
+      "model": "이스마엘",
+      "content": "Biraz daha yana nişan alsam yüzüne saplanacaktı! O aptal saat suratına!! Anlıyor musun?!"
+    },
+    {
+      "id": 43,
+      "model": "단테2",
+      "content": "<Evet, anlıyorum... Vay be, şu zıpkını da amma bilemişsin... Gerçekten çok acıyor.>"
+    },
+    {
+      "id": 44,
+      "model": "이스마엘",
+      "content": "Ne... Şu aptalca esprilerini kesebilir misin artık!"
+    },
+    {
+      "id": 45,
+      "model": "오티스",
+      "content": "Baş Yönetici."
+    },
+    {
+      "id": 46,
+      "model": "오티스",
+      "content": "Az önceki sözleri ve eylemleri tam teşekküllü bir isyan sayılmak için fazlasıyla yeterli. Doğrudan üstünün canına kastetti!"
+    },
+    {
+      "id": 47,
+      "model": "오티스",
+      "content": "Artık buna seyirci kalamam. Cezalandırma yetkiniz olmasa bile..."
+    },
+    {
+      "id": 48,
+      "model": "오티스",
+      "content": "Bu olayların ayrıntılı bir raporunu hazırlayıp gelecekteki adımlarımızı görüşmek üzere şirketin üst yönetimine iletmeliyiz."
+    },
+    {
+      "id": 49,
+      "model": "단테2",
+      "content": "<Sorun değil, Outis. Onun önüne atlamayı ben seçtim.>"
+    },
+    {
+      "id": 50,
+      "model": "오티스",
+      "content": "Sorun değil falan DEĞİL!!"
+    },
+    {
+      "id": 51,
+      "model": "오티스",
+      "content": "Bu şahıs görevimizi defalarca ve istikrarlı bir şekilde ciddi anlamda sekteye uğrattı!"
+    },
+    {
+      "id": 52,
+      "model": "오티스",
+      "content": "Ve bu da, Baş Yönetici, haddi aşmaktır!"
+    },
+    {
+      "id": 53,
+      "model": "단테2",
+      "content": "<Outis. Sorun yok dedim.>"
+    },
+    {
+      "id": 54,
+      "model": "단테2",
+      "content": "<Zıpkının önüne o kadın için atlamadım. Ishmael için atladım.>"
+    },
+    {
+      "id": 55,
+      "model": "이스마엘",
+      "content": "Haa?"
+    },
+    {
+      "id": 56,
+      "model": "이스마엘",
+      "content": "Ne yani, birdenbire düğmeye basıp hümanist olmaya mı karar verdin?"
+    },
+    {
+      "id": 57,
+      "model": "이스마엘",
+      "content": "Ellerini tek bir damla kanla bile kirletmek zorunda kalmadın. Bir kez olsun bile..."
+    },
+    {
+      "id": 58,
+      "model": "이스마엘",
+      "content": "Sadece arkana yaslanıp senin yerine bizim ellerimizi kana bulamamızı emrettin."
+    },
+    {
+      "id": 59,
+      "model": "이스마엘",
+      "content": "Şimdi de bize ne diyorsun, 'cinayetleri biraz azaltın' mı? Ne demeye çalışıyorsun ki? Artık travma yaşamamızı istemediğini falan mı? Öyle duygusal saçmalıklar mı?"
+    },
+    {
+      "id": 60,
+      "model": "단테2",
+      "content": "<Hayır, sadece içgüdüm öyle söyledi.>"
+    },
+    {
+      "id": 61,
+      "model": "단테2",
+      "content": "<... Bu pek ikna edici olmadı, değil mi?>"
+    },
+    {
+      "id": 62,
+      "model": "이스마엘",
+      "content": "Hayır. Elbette olmadı... İçgüdü deneyimden gelir. Anılardan."
+    },
+    {
+      "id": 63,
+      "model": "이스마엘",
+      "content": "Sen o saatten öncesine dair hiçbir halt hatırlamıyorsun, Dante. İçgüdüne nasıl güvenebilirim?"
+    },
+    {
+      "id": 64,
+      "model": "단테2",
+      "content": "<O kadın... En azından bu Bölge'de epey önemli bir güç konumunda gibi görünüyor. Enine boyuna düşünmeden onu öldürmek işleri karmaşıklaştırabilir.>"
+    },
+    {
+      "id": 65,
+      "model": "이스마엘",
+      "content": "Onu öldürmemenin de işleri karmaşıklaştırabileceği hiç aklına gelmedi mi?"
+    },
+    {
+      "id": 66,
+      "model": "단테2",
+      "content": "<... Sadece böyle sağa sola, yolumuza çıkan herkesi öldürmenin...>"
+    },
+    {
+      "id": 67,
+      "model": "단테2",
+      "content": "<... Gelecekte bize bir faydası olmayacağını düşünüyorum.>"
+    },
+    {
+      "id": 68,
+      "model": "이스마엘",
+      "content": "... Gelecekte, ha."
+    },
+    {
+      "id": 69,
+      "model": "단테2",
+      "content": "<Üzgünüm... Az önce yaptığım şeye... bundan daha iyi bir açıklama getiremiyorum.>"
+    },
+    {
+      "id": 70,
+      "model": "이스마엘",
+      "content": "Ne kadar uzak bir gelecekten bahsediyorsun bilmiyorum ama..."
+    },
+    {
+      "id": 71,
+      "model": "이스마엘",
+      "content": "... Orada bizi bekleyen bambaşka şeyler olduğundan eminim, Dante."
+    },
+    {
+      "id": 72,
+      "model": "단테2",
+      "content": "<Ah...>"
+    },
+    {
+      "id": 73,
+      "model": "이상",
+      "content": "Dante..."
+    },
+    {
+      "id": 74,
+      "model": "이상",
+      "content": "Bir daha asla kendini böylesi bir tehlikeye atmayasın."
+    },
+    {
+      "id": 75,
+      "model": "단테2",
+      "content": "<Yapma ama... Bu tavsiyenin sizlerden birinden gelmesi pek ikna edici değil.>"
+    },
+    {
+      "id": 76,
+      "model": "이상",
+      "content": "Omuzlarında on iki canın yükü var, Dante. Bu yüzden kendini on iki kat daha fazla sakınmalısın."
+    },
+    {
+      "id": 77,
+      "model": "이상",
+      "content": "Hele ki... sen yok olursan... seni geri getirecek bir çaremiz olmadığından, iki kat daha fazla."
+    },
+    {
+      "id": 78,
+      "model": "이상",
+      "content": "Ve..."
+    },
+    {
+      "id": 79,
+      "model": "이상",
+      "content": "Geri getirilemeyenler... ardında katlanılması güç bir boşluk bırakır."
+    },
+    {
+      "id": 80,
+      "content": "Yi Sang haklıydı. Omzumda katlanılması güç bir ağrı vardı."
+    },
+    {
+      "id": 81,
+      "model": "히스클리프",
+      "content": "Hey... Şey, iyi misin, saat kafa?"
+    },
+    {
+      "id": 82,
+      "model": "단테2",
+      "content": "<Evet, iyiyim. Saat hâlâ çalışıyor.>"
+    },
+    {
+      "id": 83,
+      "model": "히스클리프",
+      "content": "Ne? Demek istediğim o değil... Hah, kaçık herif. Senin de tahtan eksikmiş. Ya da kafayı yemen biraz zaman aldı, ha?"
+    },
+    {
+      "id": 84,
+      "model": "히스클리프",
+      "content": "Ben de otobüste en azından bir tane aklı başında kişi var sanıyordum. Ama sen de farklı değilmişsin."
+    },
+    {
+      "id": 85,
+      "content": "Heathcliff başını iki yana sallayıp uzaklaştı."
+    }
+  ]
+}

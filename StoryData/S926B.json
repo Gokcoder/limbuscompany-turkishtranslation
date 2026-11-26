@@ -1,0 +1,407 @@
+{
+  "dataList": [
+    {
+      "id": 1,
+      "place": "LCE Araştırma Ekibi Koridoru",
+      "model": "검지제자2",
+      "content": "Oh! A-asansör hemen şu köşede."
+    },
+    {
+      "id": 2,
+      "model": "단테",
+      "content": "<Doğru, Golden Bough'un varlığının yaklaştığını hissedebiliyorum...>"
+    },
+    {
+      "id": 3,
+      "model": "단테",
+      "content": "<Ha...?>"
+    },
+    {
+      "id": 4,
+      "content": "Ancak öncekinden farklı olarak, Golden Bough'dan yayılan enerji net bir şekilde gelmiyordu."
+    },
+    {
+      "id": 5,
+      "content": "Sanki katman katman ince duvarlar onu engelliyormuş gibi..."
+    },
+    {
+      "id": 6,
+      "place": "LCE Araştırma Ekibi\nAsansörü",
+      "model": "료슈",
+      "content": "......."
+    },
+    {
+      "id": 7,
+      "model": "료슈",
+      "content": "Sen..."
+    },
+    {
+      "id": 8,
+      "model": "소지아비3",
+      "content": "......."
+    },
+    {
+      "id": 9,
+      "content": "Pinky Nursefather, Golden Bough'larla dolu konteyneri tutarak asansörün önünde duruyordu."
+    },
+    {
+      "id": 10,
+      "content": "Ve tıpkı önceki gibi, sanki bizi bekliyormuşçasına kılını bile kıpırdatmadan orada dikiliyordu."
+    },
+    {
+      "id": 11,
+      "model": "호엔하임",
+      "teller": "Telsiz",
+      "content": "*cızzt* Ah—sesim geliyor mu? Bunun on birinci monolog yayınım olmasını pek istemem doğrusu. Bunun için sinyal güçlendiriciyi bile açtım."
+    },
+    {
+      "id": 12,
+      "model": "그레고르",
+      "content": "... Evet, seni duyuyoruz."
+    },
+    {
+      "id": 13,
+      "model": "호엔하임",
+      "teller": "Telsiz",
+      "content": "... Güzel. Bizim tarafta güç yakında tamamen geri gelecek."
+    },
+    {
+      "id": 14,
+      "model": "호엔하임",
+      "teller": "Telsiz",
+      "content": "Golden Bough'lar... Onları buldunuz mu?"
+    },
+    {
+      "id": 15,
+      "model": "그레고르",
+      "content": "... Evet. Tam önümüzdeler."
+    },
+    {
+      "id": 16,
+      "model": "그레고르",
+      "content": "Sorun şu ki bizim elimizde değiller... Konteyneri aşıran kadını az önce asansörün önünde beklerken bulduk."
+    },
+    {
+      "id": 17,
+      "model": "호엔하임",
+      "teller": "Telsiz",
+      "content": "... Anlıyorum."
+    },
+    {
+      "id": 18,
+      "model": "호엔하임",
+      "teller": "Telsiz",
+      "content": "Asansöre binmesini engelleyebilir misiniz? Güç geri geldiğinde... başka bir kata kaçabilir."
+    },
+    {
+      "id": 19,
+      "content": "Hohenheim'ın sesi bir tuhaf geliyordu..."
+    },
+    {
+      "id": 20,
+      "content": "Hafifçe titriyordu—sanki bir şey saklıyormuş gibi."
+    },
+    {
+      "id": 21,
+      "model": "이상",
+      "content": "Hohenheim."
+    },
+    {
+      "id": 22,
+      "model": "이상",
+      "content": "Sesin... İyi misin?"
+    },
+    {
+      "id": 23,
+      "model": "호엔하임",
+      "teller": "Telsiz",
+      "content": "Sizin tarafınızda işlerin buradakinden daha hoş olduğundan şüpheliyim."
+    },
+    {
+      "id": 24,
+      "model": "그레고르",
+      "content": "Öyle ama yine de... Orada durumlar nasıl?"
+    },
+    {
+      "id": 25,
+      "model": "호엔하임",
+      "teller": "Telsiz",
+      "content": "... Benimkinden ziyade kendi durumunuza odaklanmanız en iyisi."
+    },
+    {
+      "id": 26,
+      "model": "그레고르",
+      "content": "Doğru... En azından burada tek bir düşman var—bir şekilde hallederiz."
+    },
+    {
+      "id": 27,
+      "model": "료슈",
+      "content": "Gardınızı indirmeyin. O bir Nursefather..."
+    },
+    {
+      "id": 28,
+      "model": "료슈",
+      "content": "Bu da uşağından tamamen farklı bir seviyede olduğu anlamına geliyor."
+    },
+    {
+      "id": 29,
+      "model": "단테",
+      "content": "<.......>"
+    },
+    {
+      "id": 30,
+      "content": "Şu anki sayımız göz önüne alındığında... normalde yenebileceğimiz türden bir düşman bile bizi sınırlarımıza kadar zorlardı."
+    },
+    {
+      "id": 31,
+      "content": "Keşke 12 Sinner'ın hepsi yanımda olsaydı... daha iyi bir şansımız olabilirdi."
+    },
+    {
+      "id": 32,
+      "content": "Ama bu, düşman gözlerimizin önünde Golden Bough'ları alıp kaçarken öylece elimiz kolumuz bağlı oturacağımız anlamına gelmiyor."
+    },
+    {
+      "id": 33,
+      "model": "단테",
+      "content": "<Birkaç defadan fazla ölmeye... hazır olun.>"
+    },
+    {
+      "id": 34,
+      "model": "라비",
+      "content": "Bu... hiç iyi görünmüyor. Onunla dövüşecek misiniz?"
+    },
+    {
+      "id": 35,
+      "model": "이상",
+      "content": "... Kaçınılmaz görünüyor."
+    },
+    {
+      "id": 36,
+      "model": "라비",
+      "content": "Bana uygun bir E.G.O teçhizatı verilmiş olsaydı size yardım edebilirdim..."
+    },
+    {
+      "id": 37,
+      "model": "라비",
+      "content": "... ama burada yapabileceğim bir şey var gibi görünmüyor. Üzgünüm."
+    },
+    {
+      "id": 38,
+      "model": "그레고르",
+      "content": "Doğru. Akıllıca bir karar."
+    },
+    {
+      "id": 39,
+      "model": "라비",
+      "content": "Sora...? Sende o pranga şeklindeki E.G.O var. Onlara yardım edeceksin, değil mi?"
+    },
+    {
+      "id": 40,
+      "model": "검지제자2",
+      "content": "H-ha...? Ben... Hep birlikte asansöre binip kaçacağız sanıyordum..."
+    },
+    {
+      "id": 41,
+      "model": "그레고르",
+      "content": "Eh, gördüğün gibi saldırganlardan biri Golden Bough'ları almış."
+    },
+    {
+      "id": 42,
+      "model": "검지제자2",
+      "content": "A-ama o gerçekten, çok güçlü olmalı... B-bütün meslektaşlarım bir araya gelse bile ona karşı şansları olmaz. Bizi rüzgârdaki mumlar gibi söndürüverir."
+    },
+    {
+      "id": 43,
+      "model": "라비",
+      "content": "Bunu nereden biliyorsun...?"
+    },
+    {
+      "id": 44,
+      "model": "그레고르",
+      "content": "Anladık. Sen ve Ravi olabildiğince geride durun. Ortasında kalmak istemiyorsanız siperin arkasında kalın."
+    },
+    {
+      "id": 45,
+      "model": "검지제자2",
+      "content": "H-hayır, öyle yaparsam muhtemelen azar işitirim..."
+    },
+    {
+      "id": 46,
+      "model": "검지제자2",
+      "content": "Bunu istemiyorum. Şimdiye kadar i-iyi bir iş çıkardım... Sadece iyi iş çıkardığımın söylenmesini istiyorum..."
+    },
+    {
+      "id": 47,
+      "model": "라비",
+      "content": "Sora...?"
+    },
+    {
+      "id": 48,
+      "model": "라비",
+      "content": "Ghk..."
+    },
+    {
+      "id": 49,
+      "model": "검지제자2",
+      "content": "Ç-çok üzgünüm. Bay Rien dedi ki... eğer bir gün a-aileyle karşılaşırsam... onlara yardım etmeliymişim."
+    },
+    {
+      "id": 50,
+      "content": "Sora tam dönüp bana doğru atılırken Yi Sang ve Meursault onun önünü kesmek için harekete geçti..."
+    },
+    {
+      "id": 51,
+      "content": "... ve Ryōshū beni iterek yoldan çekti."
+    },
+    {
+      "id": 52,
+      "model": "그레고르",
+      "content": "Evet, işin buraya varacağını tahmin etmiştim."
+    },
+    {
+      "id": 53,
+      "model": "이상",
+      "content": "Dante!"
+    },
+    {
+      "id": 54,
+      "model": "단테",
+      "content": "<...!>"
+    },
+    {
+      "id": 55,
+      "content": "Ryōshū'nun kınındaki kılıcı, Sora'yı olduğu yerde ikiye bölecek kadar güçlü bir savuruşla indi..."
+    },
+    {
+      "id": 56,
+      "content": "Ama arkamdan gelen metalik zincir şıngırtısını duymamla omzuma keskin bir ağrının saplanması bir oldu."
+    },
+    {
+      "id": 57,
+      "model": "단테",
+      "content": "<Gah...!>"
+    },
+    {
+      "id": 58,
+      "model": "료슈",
+      "content": "Bu hareket... Sen Index Nursefather'ının N.C.'si olmalısın."
+    },
+    {
+      "id": 59,
+      "content": "Dengemi kaybedip yere yığıldım. Başımı kaldırdığımda... Sora çoktan dövüşe hazırlanmış, savaş pozisyonuna geçmişti."
+    },
+    {
+      "id": 61,
+      "model": "검지제자",
+      "content": "H-hiçbirinize zarar vermek istememiştim, gerçekten. Sadece asansöre binip hepinizle birlikte buradan gitmek istemiştim..."
+    },
+    {
+      "id": 62,
+      "model": "검지제자",
+      "content": "A-ama Prescript aksini söyledi. Ü-üstelik, Bay Rien'in istediklerini y-yapmayı tercih ederim..."
+    },
+    {
+      "id": 63,
+      "model": "이상",
+      "content": "... Tahmin ettiğim gibi. Örümcek Evi'ndensin."
+    },
+    {
+      "id": 64,
+      "model": "검지제자",
+      "content": "K-keşke Ravi ile birlikte o vanilyalı dondurmayı yiyebilseydik..."
+    },
+    {
+      "id": 65,
+      "model": "검지제자",
+      "content": "D-diğer çocuklar... bana hiç bu kadar nazik davranmamıştı."
+    },
+    {
+      "id": 66,
+      "model": "그레고르",
+      "content": "... Ravi sana nazik davrandı çünkü senin bir meslektaşı olduğuna inanıyordu."
+    },
+    {
+      "id": 67,
+      "model": "검지제자",
+      "content": "Ah, d-doğru. Üzerimdeki o teçhizatı bir cesetten ödünç almıştım... O zaman sanırım Ravi... yine de benimle vanilyalı dondurma paylaşmak istemezdi..."
+    },
+    {
+      "id": 68,
+      "model": "이상",
+      "content": "Peki ya Ravi..."
+    },
+    {
+      "id": 69,
+      "model": "료슈",
+      "content": "M.O. Gitti."
+    },
+    {
+      "id": 70,
+      "model": "뫼르소",
+      "content": "Tehdidi karşılıklı ve sözsüz olarak fark etmemiz, yöneticiyi ve yeni elemanı saldırgandan hızla uzaklaştırmamızı sağladı. Ancak saldırının koşulları, ikisinden birini seçmemizi zorunlu kıldı."
+    },
+    {
+      "id": 71,
+      "content": "... Ravi, vücudunun yarısı parçalanmış halde koridorun köşesinde yatıyordu."
+    },
+    {
+      "id": 72,
+      "model": "료슈",
+      "content": "Saat. Ayağa kalkabiliyor musun?"
+    },
+    {
+      "id": 73,
+      "model": "단테",
+      "content": "<Hırk... Sanmıyorum.>"
+    },
+    {
+      "id": 74,
+      "model": "검지제자",
+      "content": "L-lider sensin, bu yüzden önce seni saf dışı bırakmam gerektiğini düşündüm... Ü-üzgünüm."
+    },
+    {
+      "id": 75,
+      "model": "검지제자",
+      "content": "T-tik-tak sesini dinlemeyi gerçekten... çok sevmiştim. Ne yazık... Tıpkı Bay Rien'in ç-çağrı cihazı gibi ses çıkarıyordu."
+    },
+    {
+      "id": 76,
+      "content": "Sora, sanki gerçekten üzgünmüş gibi ağlamaklı bir ifadeyle dudaklarını bükerek bana baktı."
+    },
+    {
+      "id": 77,
+      "model": "검지제자",
+      "content": "N-ne yazık ki burada yaralarını iyileştirebilecek kimse yok..."
+    },
+    {
+      "id": 78,
+      "content": "... Bunu inkâr etmek zordu."
+    },
+    {
+      "id": 79,
+      "content": "Keşke daha fazla gücüm olsaydı... belki Ravi kurtarılabilirdi. En azından ben bu kadar ağır yaralanmazdım."
+    },
+    {
+      "id": 80,
+      "content": "Sinclair eğitiminden geçerken benim de bir şeyler yapmam gerekirdi herhalde."
+    },
+    {
+      "id": 81,
+      "model": "료슈",
+      "content": "Hâlâ tik-taklamaya devam edebiliyorsun, değil mi?"
+    },
+    {
+      "id": 82,
+      "model": "단테",
+      "content": "<... Evet.>"
+    },
+    {
+      "id": 83,
+      "content": "Ama şimdi neler yapabileceğimi düşünüp hayıflanma zamanı değil."
+    },
+    {
+      "id": 84,
+      "content": "Önce... yapmam gerekeni yapmalıyım. Şu an yapabileceğim şeyi."
+    }
+  ]
+}

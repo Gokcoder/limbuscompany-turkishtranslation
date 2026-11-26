@@ -1,0 +1,806 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Tiekan Tapınağı Köprüsü",
+      "model": "로쟈",
+      "content": "Hâlâ... yer altındayız, değil mi? Burası resmen dışarısı gibi görünüyor."
+    },
+    {
+      "id": 1,
+      "model": "이상",
+      "content": "Yapay bir ışık... yine de insan burayı kolaylıkla gerçek bir güneşin altındaki bir diyar sanabilir."
+    },
+    {
+      "id": 2,
+      "model": "단테",
+      "content": "<Artık oldukça yaklaşmış olmalıyız... ama...>"
+    },
+    {
+      "id": 3,
+      "model": "파우스트",
+      "content": "... Evet. Biri bizden önce davranmış."
+    },
+    {
+      "id": 4,
+      "content": "Tiekan Tapınağı'na uzanan köprünün önünde küçük bir tepe vardı."
+    },
+    {
+      "id": 5,
+      "model": "홍루",
+      "content": "……."
+    },
+    {
+      "id": 6,
+      "model": "홍루",
+      "content": "Bunlar Xichun'un paralı askerleri."
+    },
+    {
+      "id": 7,
+      "content": "... Hepsi tanınmayacak ve kaç kişi oldukları bile sayılamayacak kadar parçalanmış, kırılmış cesetlerden oluşan küçük bir tepe vardı."
+    },
+    {
+      "id": 8,
+      "content": "Tepenin zirvesinde Lei Heng oturuyordu."
+    },
+    {
+      "id": 9,
+      "content": "Ve onun önündeki ağır yaralı figür ise..."
+    },
+    {
+      "id": 10,
+      "model": "싱클레어",
+      "content": "Wei...!"
+    },
+    {
+      "id": 11,
+      "model": "웨이다침",
+      "title": "Xichun'un Klanı",
+      "content": "... Hiç... iyi şartlar altında karşılaşamıyoruz, değil mi...?"
+    },
+    {
+      "id": 12,
+      "model": "이스마엘",
+      "content": "Ne oldu—?"
+    },
+    {
+      "id": 13,
+      "model": "뇌횡",
+      "content": "Vay anasını, kışın pekmez gibi ağır kalmışsınız yahu... Sizinkiler teşrif edene kadar ben de biraz eğleniyordum."
+    },
+    {
+      "id": 14,
+      "model": "뇌횡",
+      "content": "Bana kalırsa bu oğlan, şu tahta çıkış curcunası bitene kadar kıçını buraya park edip bekleyecekti."
+    },
+    {
+      "id": 15,
+      "model": "뇌횡",
+      "content": "Biliyor musunuz, sözde Heishou - midilli kolunun mu neyin Üstadı olduğu için bu kapışma için biraz heyecanlanmıştım. O zehir vücudunda olmayınca pek de bir numarası yokmuş, ha?"
+    },
+    {
+      "id": 16,
+      "model": "료슈",
+      "content": "……."
+    },
+    {
+      "id": 17,
+      "model": "이스마엘",
+      "content": "Onun burada ne işi var...?"
+    },
+    {
+      "id": 18,
+      "model": "뫼르소",
+      "content": "Planımız, Daguanyuan'ın ön kapısındaki savaş alanında Lei Heng meselesini Jia Qiu'nun halletmesine bırakmaktı."
+    },
+    {
+      "id": 19,
+      "model": "파우스트",
+      "content": "Stratejiyi fark etmişler."
+    },
+    {
+      "id": 20,
+      "model": "오티스",
+      "content": "Ve görünüşe göre Jia Qiu'nun Zilu'yu bizimle göndermesi tam da bu senaryoya karşı bir güvenceymiş."
+    },
+    {
+      "id": 21,
+      "model": "자로피",
+      "content": "……."
+    },
+    {
+      "id": 22,
+      "content": "Ve tam da sözü edilmiş gibi, Zilu çıkageldi."
+    },
+    {
+      "id": 23,
+      "content": "Baştan ayağa kan içindeydi ama bu kanın ona ait olmadığını kolayca tahmin edebiliyordum."
+    },
+    {
+      "id": 24,
+      "model": "뇌횡",
+      "content": "Vay canına..."
+    },
+    {
+      "id": 25,
+      "model": "뇌횡",
+      "content": "Buraya girmenin iki yolu olduğunu bana <i>şimdi</i> mi söylüyorsunuz? Biri gizli geçit, tamam da... hmmm? Şu sürünüp çıktığı tavşan deliği bana epey dar göründü."
+    },
+    {
+      "id": 26,
+      "model": "뇌횡",
+      "content": "Tüh be, doğrudan bir geçit olduğunu bilseydim bu lanet olası saray labirentinin etrafını dolaşmak yerine oradan gelirdim! Buralarda bir yerlerde hiç harita yok mu? Bu yaşımda kaybolmak fena rezillik olurdu..."
+    },
+    {
+      "id": 27,
+      "model": "뇌횡",
+      "content": "Eh... dışarıdaki çocuklara bir selam verdiniz mi bari?"
+    },
+    {
+      "id": 28,
+      "model": "오티스",
+      "content": "... Onları öteki tarafa yolcu ettik. Demek o pusuyu kuran gerçekten sendin."
+    },
+    {
+      "id": 29,
+      "model": "뇌횡",
+      "content": "Bakın şimdi. Onların hâlâ toy olduğunu anlamanız lazım, tamam mı? Daha öğrenecek çok şeyleri var. Onlara sert bir nutuk çekerim."
+    },
+    {
+      "id": 30,
+      "model": "이스마엘",
+      "content": "Sanırım... sen de buraya bir başkasının emriyle geldin, değil mi?"
+    },
+    {
+      "id": 31,
+      "model": "이스마엘",
+      "content": "Ya Hierarch yükselişini engellemek... ya da mümkün olduğunca geciktirmek için."
+    },
+    {
+      "id": 32,
+      "model": "뇌횡",
+      "content": "Şey, o Jia Xichun denen kızı içeri girmeden yakalayacaktım ama fırsatı kaçırdım."
+    },
+    {
+      "id": 33,
+      "model": "뇌횡",
+      "content": "Bundan ibaret işte. Sanki buraya büyük bir gövde gösterisi yapmaya gelmişim gibi konuşuyorsunuz."
+    },
+    {
+      "id": 34,
+      "model": "이스마엘",
+      "content": "O zaman bu, görevinin çoktan başarısız olduğu anlamına gelmez mi?"
+    },
+    {
+      "id": 35,
+      "model": "뇌횡",
+      "content": "Yok canım, kızın yükselişini tamamlamak için ana konağa dönüp o tahta kurulması lazım. Ben mi? Benim sadece ondan önce kızı yakalamam gerek."
+    },
+    {
+      "id": 36,
+      "model": "이스마엘",
+      "content": "... Yani o fiziksel olarak tahta oturana kadar Heishou harekete geçirilmeyecek."
+    },
+    {
+      "id": 37,
+      "model": "뇌횡",
+      "content": "Şey, baksana."
+    },
+    {
+      "id": 38,
+      "model": "뇌횡",
+      "content": "Sizin oralarda görgü kuralları diye bir şey yok mu?"
+    },
+    {
+      "id": 39,
+      "model": "이스마엘",
+      "content": "... Kahretsin, doğru ya. Thumb."
+    },
+    {
+      "id": 40,
+      "model": "뇌횡",
+      "content": "Orada oturup benimle sanki ahbapınızmışım gibi çene çalmanız, laflamanız hiç yakışık almıyor."
+    },
+    {
+      "id": 41,
+      "model": "홍루",
+      "content": "……."
+    },
+    {
+      "id": 42,
+      "model": "홍루",
+      "content": "Affedersiniz, bir şey sormak istiyorum."
+    },
+    {
+      "id": 43,
+      "model": "뇌횡",
+      "content": "... Pekâlâ, öyle olsun. Koca Jia ailesinin genç efendisi Baoyu, işleri tuhaflaştırmadan yüzüme konuşacak kadar nüfuza sahip."
+    },
+    {
+      "id": 44,
+      "model": "뇌횡",
+      "content": "Eee? Anlat bakalım o zaman."
+    },
+    {
+      "id": 45,
+      "model": "홍루",
+      "content": "Bay Wei'yi henüz öldürmemenizin bir sebebi var mı?"
+    },
+    {
+      "id": 46,
+      "model": "홍루",
+      "content": "Burada kurduğunuz bu düzen bana... bizimle pazarlık yapmak istediğinizi düşündürüyor."
+    },
+    {
+      "id": 47,
+      "model": "뇌횡",
+      "content": "Pazar-lık... Vay canına."
+    },
+    {
+      "id": 48,
+      "model": "뇌횡",
+      "content": "Pazarlık genelde eşit şartlarda yapılır, değil mi? Limbus Company'den gelip buna pazarlık demeniz epey komik doğrusu."
+    },
+    {
+      "id": 49,
+      "model": "뇌횡",
+      "content": "Aman neyse. Sanırım haksız sayılmazsın."
+    },
+    {
+      "id": 50,
+      "model": "뇌횡",
+      "content": "Ama mesele şu—bu herifin sizin için ne kadar önemli olduğuna dair en ufak bir fikrim yok."
+    },
+    {
+      "id": 51,
+      "model": "뇌횡",
+      "content": "Hâlâ nefes alıyor, orası kesin ama bir pazarlıkta işe yarar mı bilmem... cık. Hiçbir halt edemiyorsa Heishou Üstadı olmanın da pek anlamı kalmıyor, değil mi? Üstünde garip bir lanet falan mı var?"
+    },
+    {
+      "id": 52,
+      "model": "자로피",
+      "content": "Konuş."
+    },
+    {
+      "id": 53,
+      "content": "Başından beri yanımızda sessizce dikilen Zilu aniden söze girdi."
+    },
+    {
+      "id": 54,
+      "model": "자로피",
+      "content": "Ne istiyorsun?"
+    },
+    {
+      "id": 55,
+      "content": "Sesi o kadar derin, yankılı ve samimiydi ki..."
+    },
+    {
+      "id": 56,
+      "content": "... neredeyse Wei'ye karşılık onun istediği her şeyi gerçekten vereceğini düşünmeme yol açacaktı."
+    },
+    {
+      "id": 57,
+      "model": "뇌횡",
+      "content": "Sesin de amma ikna ediciymiş ha? İnsanı havaya sokuyor, söyleyeyim."
+    },
+    {
+      "id": 58,
+      "model": "뇌횡",
+      "content": "Evet, şey... istediğim şey..."
+    },
+    {
+      "id": 59,
+      "model": "뇌횡",
+      "content": "Seni istiyorum, seni baş belası tavşan."
+    },
+    {
+      "id": 60,
+      "model": "자로피",
+      "content": "……."
+    },
+    {
+      "id": 61,
+      "model": "이스마엘",
+      "content": "Sakın bana Zilu'nun onun için ölmesini istediğini—"
+    },
+    {
+      "id": 62,
+      "model": "뇌횡",
+      "content": "Yok canım, tabii ki hayır. O kadar da yüzsüz değilim."
+    },
+    {
+      "id": 63,
+      "model": "오티스",
+      "content": "O zaman...?"
+    },
+    {
+      "id": 64,
+      "model": "뇌횡",
+      "content": "Seni doğramama izin ver. Sadece tek bir kesik."
+    },
+    {
+      "id": 65,
+      "model": "뇌횡",
+      "content": "Sonrasında ne olduğu mühim değil—geberirsin, gebermezsin, benimle dövüşürsün... fark etmez. Kılıcımdan tek bir darbe ye, şu adamı teslim edeyim."
+    },
+    {
+      "id": 66,
+      "model": "뇌횡",
+      "content": "Hadi ama kızım, bana öyle bakma! Bu işlerin nasıl yürüdüğünü biliyorsun! Bu piyasada bunu bilecek kadar uzun süredir varım, değil mi?"
+    },
+    {
+      "id": 67,
+      "model": "뇌횡",
+      "content": "Adil dövüş! Düello! Bayılırım! Yapmayı her şeyden çok isterim! Ama şartlar malum... şu an pek mümkün değil."
+    },
+    {
+      "id": 68,
+      "model": "뇌횡",
+      "content": "İkimiz de kiralık silahız, değil mi? Üstümüze düşeni yapmak zorunda olduğumuzu biliyorsun."
+    },
+    {
+      "id": 69,
+      "model": "뇌횡",
+      "content": "Görüyorsun ya tatlı tavşan, doğrudan karşıtım olan birine karşı şansımı pek beğenmedim."
+    },
+    {
+      "id": 70,
+      "model": "료슈",
+      "content": "Pislik herif. Hiç değişmemişsin."
+    },
+    {
+      "id": 71,
+      "model": "뇌횡",
+      "content": "Öyle mi? Heh heh."
+    },
+    {
+      "id": 72,
+      "model": "료슈2",
+      "content": "Seni ikiye böler. Garanti."
+    },
+    {
+      "id": 73,
+      "model": "료슈",
+      "content": "Onu öldürmek istediğini itiraf et işte... hah. Dilin hiç ağzının içinde durmaktan yorulmuyor mu?"
+    },
+    {
+      "id": 74,
+      "model": "뇌횡",
+      "content": "Sen de Jia Qiu'dan bir şeyler öğrenen o öğrencilerden biri değil misin? Uzaklardan gelen garip bir teknik kullandığınızı duymuştum."
+    },
+    {
+      "id": 75,
+      "model": "뇌횡",
+      "content": "'Shin(心)' miydi neydi? Bir tür enerji koruma tekniği kullanıyormuşsunuz, değil mi? Güya güçlendirmeler kadar sağlam oluyormuşsunuz."
+    },
+    {
+      "id": 76,
+      "model": "뇌횡",
+      "content": "Sonra da o 'Shin' denen şeyi güce dönüştürüp uzuvlarının ya da silahlarının etrafında ışık halkaları oluşturuyormuşsun, ona da 'Mang(望)' deniyormuş, doğru mu?"
+    },
+    {
+      "id": 77,
+      "model": "뇌횡",
+      "content": "O şeyin nasıl çalıştığını öğrenmeye çalışıyordum... denemek için bir fırsat kolluyordum. Artık bir tane Mang oluşturabileceğimden epey eminim."
+    },
+    {
+      "id": 78,
+      "model": "뇌횡",
+      "content": "Seninkini benimkine karşı denemeni görmek istiyorum, anladın mı?"
+    },
+    {
+      "id": 79,
+      "content": "Lei Heng, yüzünde iğrenç bir sırıtışla Zilu'ya baktı."
+    },
+    {
+      "id": 80,
+      "model": "자로피",
+      "content": "……."
+    },
+    {
+      "id": 81,
+      "content": "Zilu'yu tanımıyoruz. Tanıdık bile sayılmayız. Neredeyse yabancı olduğu insanlar için hayatını riske atması imkânsız."
+    },
+    {
+      "id": 82,
+      "content": "Peki ya Wei? Birbirlerini tanıyorlar mı ki? Ona bizim kadar yakın olduğundan ciddi anlamda şüpheliyim."
+    },
+    {
+      "id": 83,
+      "content": "... Kulağa soğuk gelebilir ama aslında biz bile Wei ile o kadar yakın değiliz..."
+    },
+    {
+      "id": 84,
+      "model": "단테",
+      "content": "<…….>"
+    },
+    {
+      "id": 85,
+      "content": "Ondan hayatını böyle riske atmasını istemeye dilim varmıyor."
+    },
+    {
+      "id": 86,
+      "content": "Muhtemelen şaka da yapmıyor."
+    },
+    {
+      "id": 87,
+      "content": "Lei Heng'in etrafı en az birkaç düzine cesetle çevrili... ama üzerinde tek bir çizik bile yok."
+    },
+    {
+      "id": 88,
+      "model": "웨이다침",
+      "title": "Xichun'un Klanı",
+      "content": "……."
+    },
+    {
+      "id": 89,
+      "content": "Wei, kesik kesik nefesler arasından konuşmaya çabalıyor."
+    },
+    {
+      "id": 90,
+      "content": "... Ama gözleri, kaderini çoktan kabullendiğini söylüyor."
+    },
+    {
+      "id": 91,
+      "model": "웨이다침",
+      "title": "Xichun'un Klanı",
+      "content": "Tek istediğim..."
+    },
+    {
+      "id": 92,
+      "model": "웨이다침",
+      "title": "Xichun'un Klanı",
+      "content": "... Tek istediğim hanımımın güvende olması. Bu... felaket tamamen benim hatamdı... etrafımıza daha çok dikkat etseydim..."
+    },
+    {
+      "id": 93,
+      "model": "웨이다침",
+      "title": "Xichun'un Klanı",
+      "content": "Ben gidince kimsesi kalmayacak... Lütfen, onu koruyun..."
+    },
+    {
+      "id": 94,
+      "content": "Wei, kendi hayatı için yalvarmak yerine bizden Jia Xichun'a göz kulak olmamızı istiyor."
+    },
+    {
+      "id": 95,
+      "content": "Her zaman yaptığı gibi..."
+    },
+    {
+      "id": 96,
+      "model": "자로피",
+      "content": "Wei..."
+    },
+    {
+      "id": 97,
+      "content": "Zilu, Hong Lu'ya bakıyor."
+    },
+    {
+      "id": 98,
+      "model": "자로피",
+      "content": "... senin için önemli mi?"
+    },
+    {
+      "id": 99,
+      "model": "홍루",
+      "content": "……."
+    },
+    {
+      "id": 100,
+      "content": "Doğrusunu söylemek gerekirse Wei, Hong Lu için muhtemelen o kadar da önemli değil."
+    },
+    {
+      "id": 101,
+      "content": "Wei, Jia Xichun'un sadık bir takipçisiydi, hepsi bu kadardı. Hong Lu, Daguanyuan'dayken de onunla pek muhatap olmadığını söylemişti."
+    },
+    {
+      "id": 102,
+      "content": "Ama... sanırım Hong Lu..."
+    },
+    {
+      "id": 103,
+      "content": "... değer verdiği insanların artık daha fazla gözyaşı döktüğünü görmek istemezdi. Kong ailesinin yok edilişinden beri bundan fazlasını görmüştü zaten."
+    },
+    {
+      "id": 104,
+      "content": "Aynı şey bizim için de geçerli. Onu gerçekten öylece gözden çıkarabilir miyiz?"
+    },
+    {
+      "id": 105,
+      "content": "Onunla çok fazla konuşmamıştık ama birlikte epey uzun bir zaman geçirmiştik. Ve farkında olmadan ona daha fazla değer vermeye başlamıştık."
+    },
+    {
+      "id": 106,
+      "content": "Onun kim olduğunu daha yakından tanıdık. Efendisi Jia Xichun'un nasıl biri olduğunu gördük."
+    },
+    {
+      "id": 107,
+      "content": "En olmadık yerlerde onlarla ne zaman karşılaşsak gördüğümüze seviniyorduk. Ve gerçekten iyi olmalarını istiyorduk."
+    },
+    {
+      "id": 108,
+      "content": "İkisinin de... ölmesini istemiyorduk."
+    },
+    {
+      "id": 109,
+      "content": "Ve ne kadar kısa ömürlü olursa olsun, kendi irademizle edindiğimiz ilk müttefiklerimizdi."
+    },
+    {
+      "id": 110,
+      "content": "... Burada Wei'yi öldürmesine izin verirsek..."
+    },
+    {
+      "id": 111,
+      "content": "... birini daha yüzüstü bıraktığımızı bilerek geçmişimize bir pişmanlık daha eklemiş olacağız..."
+    },
+    {
+      "id": 112,
+      "content": "... Tıpkı Saude ile her karşılaştığımızda, yüzündeki ince ama belirgin hüznü gördüğümüzde hatırladığımız gibi."
+    },
+    {
+      "id": 113,
+      "content": "Kendimizi suçlayacağız, zayıflığımıza lanet edeceğiz, daha güçlü olsaydık bunu nasıl önleyebileceğimizi düşünüp duracağız."
+    },
+    {
+      "id": 114,
+      "content": "Buraya kadarki yolculuğumuzda sayısız kez öldük ve öldürdük ama ölüm, en çökkün anlarımızda tepemize çöküp ona asla alışamayacağımızı hatırlatan bir güç."
+    },
+    {
+      "id": 115,
+      "model": "자로피",
+      "content": "Konuş."
+    },
+    {
+      "id": 116,
+      "content": "Biliyorum. Herkesi kurtaramayacağımızı biliyorum."
+    },
+    {
+      "id": 117,
+      "content": "Bunu bilecek kadar çok arkadaşımızın, müttefikimizin ve arkadaşımız olabilecek insanın ölümünü gördüm."
+    },
+    {
+      "id": 118,
+      "content": "Wei'nin özel olması için hiçbir sebep yoktu. Kendime, yakınımızdaki hiç kimsenin bir daha ölmesine izin vermeyeceğime dair bir söz de vermiyordum."
+    },
+    {
+      "id": 119,
+      "content": "Ama..."
+    },
+    {
+      "id": 120,
+      "content": "Ama Hong Lu..."
+    },
+    {
+      "id": 121,
+      "model": "홍루",
+      "content": "Ben..."
+    },
+    {
+      "id": 122,
+      "model": "홍루",
+      "content": "... Bay Wei'nin yaşamasını istiyorum."
+    },
+    {
+      "id": 123,
+      "model": "홍루",
+      "content": "Ve Xichun'un... tekrar karşılaştığımızda üzülmesini istemiyorum."
+    },
+    {
+      "id": 124,
+      "model": "자로피",
+      "content": "……."
+    },
+    {
+      "id": 125,
+      "model": "홍루",
+      "content": "Beni dinlemek için hiçbir sebebin olmadığını biliyorum, Zilu, ama—"
+    },
+    {
+      "id": 126,
+      "model": "자로피",
+      "content": "Tamam."
+    },
+    {
+      "id": 127,
+      "content": "Zilu, Hong Lu'nun sözünü bitirmesine bile izin vermedi. Kararlı adımlarla Lei Heng'e doğru yürüdü."
+    },
+    {
+      "id": 128
+    },
+    {
+      "id": 129,
+      "model": "자로피",
+      "content": "Kes beni, <ruby=Tiantui Yıldızı, Kanatlı Kaplan>Chachihu</ruby>."
+    },
+    {
+      "id": 130,
+      "model": "뇌횡",
+      "content": "... Hah!"
+    },
+    {
+      "id": 131,
+      "model": "뇌횡",
+      "content": "Pekâlâ, <ruby=Tianjiu Yıldızı, Dizginsiz>Meizhelan</ruby>."
+    },
+    {
+      "id": 132,
+      "model": "이스마엘",
+      "content": "Dur, ne yapıyo—"
+    },
+    {
+      "id": 133,
+      "content": "Alevler fışkırarak Lei Heng'in heybetli podao'sunu sarıyor, ardından etrafında tek bir ışık halkası belirirken azgın bir ateş sütununa dönüşüyor."
+    },
+    {
+      "id": 134,
+      "content": "Öte yandan Zilu'nun bedeninden, muhtemelen Lei Heng'in az önce bahsettiği ışık olan sıcak, huzur verici bir ışık yayılıp parıldamaya başladı."
+    },
+    {
+      "id": 135,
+      "model": "뇌횡",
+      "content": "Ben Lei Heng. Thumb'ın Capo'su, Doğu'nun On Kılıcı'ndan biri. Şimdi seni tüm gücümle biçeceğim."
+    },
+    {
+      "id": 136,
+      "model": "자로피",
+      "content": "Beni dilinle mi kesmeyi planlıyorsun?"
+    },
+    {
+      "id": 137
+    },
+    {
+      "id": 138,
+      "content": "Ve tam o anda Lei Heng, Zilu'nun kıpırdamayan bedenine çapraz bir darbe savurdu."
+    },
+    {
+      "id": 139,
+      "model": "단테",
+      "content": "<…!>"
+    },
+    {
+      "id": 140,
+      "content": "Darbenin yarattığı rüzgâr basıncı ve sıcaklık... bazılarımızı geriye savuracak kadar güçlüydü."
+    },
+    {
+      "id": 141,
+      "content": "Ama..."
+    },
+    {
+      "id": 142,
+      "content": "Zilu hâlâ az önceki gibi sessizce ayakta duruyordu."
+    },
+    {
+      "id": 143,
+      "model": "뇌횡",
+      "content": "Vay anasını... Kafaya nişan almadığımı biliyorum ama o darbeden sağ çıkabilmen resmen mucize."
+    },
+    {
+      "id": 144,
+      "model": "뇌횡",
+      "content": "Şu 'Shin' zımbırtısı bayağı sağlam şeymiş ha? Elim uyuştu resmen."
+    },
+    {
+      "id": 145,
+      "model": "뇌횡",
+      "content": "Eh... yine de tam anlamıyla yenilmezlik değil, öyle değil mi?"
+    },
+    {
+      "id": 146,
+      "model": "뇌횡",
+      "content": "Zor tutunuyorsun... değil mi?"
+    },
+    {
+      "id": 147,
+      "content": "Lei Heng sorusunu sorduğu anda Zilu'dan kan fışkırdı ve..."
+    },
+    {
+      "id": 148,
+      "model": "홍루",
+      "content": "Bayan Zilu...!"
+    },
+    {
+      "id": 149,
+      "content": "Hong Lu, düşmesini engellemek için Zilu'ya doğru koştu."
+    },
+    {
+      "id": 150,
+      "model": "홍루",
+      "content": "Bayan Zilu..."
+    },
+    {
+      "id": 151,
+      "model": "홍루",
+      "content": "Neden böyle...?"
+    },
+    {
+      "id": 152,
+      "model": "자로피2",
+      "content": "Çünkü bu yeterliydi."
+    },
+    {
+      "id": 153,
+      "model": "자로피2",
+      "content": "Çok değer verdiğin kişiyi üzgün görmek istemediğin yanıtı."
+    },
+    {
+      "id": 154,
+      "content": "Zilu, fışkıran kana rağmen kararlılıkla devam ediyor."
+    },
+    {
+      "id": 155,
+      "model": "자로피2",
+      "content": "Ve öğrendiğim 'gerçek insanlık' budur... benim adalet yolum, benim insanlığım."
+    },
+    {
+      "id": 156,
+      "model": "자로피2",
+      "content": "Gerisini sana bırakıyorum, saat."
+    },
+    {
+      "id": 157,
+      "model": "단테",
+      "content": "<…….>"
+    },
+    {
+      "id": 158,
+      "content": "Tek bir kelime bile etmediğim bu kadın, bana samimi bir lakapla sesleniyor."
+    },
+    {
+      "id": 159,
+      "content": "Kendi hayatı pamuk ipliğine bağlıyken."
+    },
+    {
+      "id": 160,
+      "model": "뇌횡",
+      "content": "Oh be! Sonunda şu sinir bozucu tavşanı aradan çıkardım."
+    },
+    {
+      "id": 161,
+      "model": "뇌횡",
+      "content": "Pekâlâ, sözünün eri bir adamımdır, o da bunu biliyor. Bu yüzden onu güzelce doğramama izin verdi."
+    },
+    {
+      "id": 162,
+      "content": "Bunu söyledikten sonra Lei Heng, Wei'yi bizim yönümüze doğru tekmeledi."
+    },
+    {
+      "id": 163,
+      "model": "뇌횡",
+      "content": "Alın şunu. Üç dört aylık bir iyileşme sürecinden sonra ayağa kalkar."
+    },
+    {
+      "id": 164,
+      "model": "뇌횡",
+      "content": "Tabii... bugün elimden sağ kurtulabilirseniz."
+    },
+    {
+      "id": 165,
+      "model": "뇌횡",
+      "content": "Genç efendiyi alıp şu kapıyı açacaksınız, değil mi?"
+    },
+    {
+      "id": 166,
+      "model": "뇌횡",
+      "content": "Eh, o zaman..."
+    },
+    {
+      "id": 167,
+      "content": "Lei Heng, boynunu kütürdeterek bize doğru yürümeye başlıyor."
+    },
+    {
+      "id": 168,
+      "model": "뇌횡",
+      "content": "... bir el kapışmaya hazır mısınız?"
+    },
+    {
+      "id": 169,
+      "model": "뇌횡",
+      "content": "Onlar şu ayin işini bitirene kadar burayı halletmiş oluruz."
+    },
+    {
+      "id": 170,
+      "model": "뇌횡",
+      "content": "Hadi... <i>Dans edelim.</i>"
+    }
+  ]
+}

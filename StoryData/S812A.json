@@ -1,0 +1,612 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Daguanyuan - Tubitang",
+      "content": "Savaşın ardından salonun içinde kalan manzara yıkıcıydı."
+    },
+    {
+      "id": 1,
+      "content": "İzleyici koltuklarındaki pek çok kişi kaçmıştı; bir zamanlar insanlarla dolup taşan koltukların sadece yarısı doluydu..."
+    },
+    {
+      "id": 2,
+      "content": "... ve aşağıdaki aday bölgesi ise parçalanarak öldürülen adayların cesetleriyle doluydu."
+    },
+    {
+      "id": 3,
+      "content": "Bu sırada küp canavarları karınlarını iyice doyurmuş, çoktan küpün içine geri sürünmüşlerdi."
+    },
+    {
+      "id": 4,
+      "content": "Etrafa baktığımda, son nefeslerini verirken bile yarışmaya getirdikleri hazinelere sımsıkı sarılan bazı adaylar gördüm."
+    },
+    {
+      "id": 5,
+      "content": "Tüm bu yıkımın ortasında ise bu kaosun sebebi duruyor, yaşanan katliamı kendinden emin bir özgüvenle izliyordu..."
+    },
+    {
+      "id": 6,
+      "model": "설반",
+      "content": "Heheh, ha, ahahaha!"
+    },
+    {
+      "id": 7,
+      "model": "설반",
+      "content": "Bu kadar körelmiş zihinlerle ve bu kadar kırılgan bedenlerle yaşlanmaktan nasıl kurtulacaksınız, ölümden nasıl azat olacaksınız?"
+    },
+    {
+      "id": 8,
+      "model": "설반",
+      "content": "Ne dersiniz, yargıçlar?!"
+    },
+    {
+      "id": 9,
+      "model": "설반",
+      "content": "Size yalnızca ölümsüzlüğün ipucunu değil, sizi kandırmaya cüret edecek olanların başına yıkım getiren bir hazineyi de sunuyorum! İşte o kadim soruya cevabım!"
+    },
+    {
+      "id": 10,
+      "model": "가모",
+      "content": "... Demek bize küpün kilini getirdin."
+    },
+    {
+      "id": 11,
+      "model": "가원춘",
+      "content": "Bundan sağ çıkamayanların Aile Reisi adayı olmaya layık olmadığını söyleyebiliriz, değil mi?"
+    },
+    {
+      "id": 12,
+      "model": "가정",
+      "content": "……."
+    },
+    {
+      "id": 13,
+      "model": "가정",
+      "content": "Xue ailesinden Pan geçer."
+    },
+    {
+      "id": 14,
+      "model": "그레고르",
+      "content": "Buradaki herkesi neredeyse öldürtecekken geçebiliyor mu yani...?"
+    },
+    {
+      "id": 15,
+      "model": "파우스트",
+      "content": "Önemli olan tek şey, getirdiği şeyin onların standartlarını karşılaması."
+    },
+    {
+      "id": 16,
+      "model": "오티스",
+      "content": "Görünüşe göre bir taşla iki kuş vurmayı başardı. Dikkat dağıtan ayak takımını yarışmadan eledi."
+    },
+    {
+      "id": 17,
+      "model": "히스클리프",
+      "content": "2. turda o şerefsizle karşılaşırsak, ona birkaç taneden fazla geçirmeme izin verseniz iyi olur."
+    },
+    {
+      "id": 18,
+      "model": "가정",
+      "content": "Yirmi sekizinci aday... Shi ailesinden Shi Dazhen."
+    },
+    {
+      "id": 19,
+      "content": "Ancak platforma kimse çıkmadı."
+    },
+    {
+      "id": 20,
+      "model": "가정",
+      "content": "... Kendisi gelmediği için... otomatik olarak elenmiştir."
+    },
+    {
+      "id": 21,
+      "content": "Jia Zheng bunun ardından birkaç isim daha okudu, fakat..."
+    },
+    {
+      "id": 22,
+      "model": "가정",
+      "content": "Yirmi dokuzuncu aday..."
+    },
+    {
+      "id": 23,
+      "model": "가정",
+      "content": "Otuzuncu aday..."
+    },
+    {
+      "id": 24,
+      "model": "오티스",
+      "content": "... Adayların sayısı açıkça kırpılmış."
+    },
+    {
+      "id": 25,
+      "content": "Fakat hiçbiri ortaya çıkmadı."
+    },
+    {
+      "id": 26,
+      "model": "료슈",
+      "content": "Hayal kırıklığı yaratacak kadar S.V."
+    },
+    {
+      "id": 27,
+      "model": "싱클레어",
+      "content": "Evet... tüm vasat güruh o saldırıda silinip gitti..."
+    },
+    {
+      "id": 28,
+      "model": "료슈",
+      "content": "Geriye kalanlar da bitkin düşmüş durumda."
+    },
+    {
+      "id": 29,
+      "content": "Ryōshū sanki bir tür eleştiri yapıyormuş gibi etrafa bakındı."
+    },
+    {
+      "id": 30,
+      "model": "료슈",
+      "content": "... Ha? Şu azman..."
+    },
+    {
+      "id": 31,
+      "model": "뇌횡",
+      "teller": "???",
+      "title": "???",
+      "content": "……."
+    },
+    {
+      "id": 32,
+      "model": "료슈",
+      "content": "O orospu çocu—"
+    },
+    {
+      "id": 33,
+      "model": "뇌횡",
+      "teller": "???",
+      "title": "???",
+      "content": "<i>Vay</i> canına, olaya bak... ben de yerin dibine girip yok oldun sanmıştım! Ne halt etmeye buralarda sürtüyorsun bakalım?"
+    },
+    {
+      "id": 34,
+      "model": "뇌횡",
+      "teller": "???",
+      "title": "???",
+      "content": "Kız! Bana ters ters baktığını gördüm, insan en azından nezaketen bir selam verir, ha?"
+    },
+    {
+      "id": 35,
+      "model": "단테",
+      "content": "<Ryō... Ryōshū, şu adam seninle konuşuyor, değil mi?>"
+    },
+    {
+      "id": 36,
+      "model": "료슈",
+      "content": "... Hah."
+    },
+    {
+      "id": 37,
+      "content": "Ve çok ama çok nadir görülen bir ham duygu patlamasıyla..."
+    },
+    {
+      "id": 38,
+      "content": "... Onun endişeli... ve öfkeden deliye dönmüş olduğunu fark ettim."
+    },
+    {
+      "id": 39,
+      "model": "싱클레어",
+      "content": "Ah... onu tanıyor musun?"
+    },
+    {
+      "id": 40,
+      "model": "히스클리프",
+      "content": "Ne azman herif ama... Boyu en az iki metre vardır."
+    },
+    {
+      "id": 41,
+      "model": "파우스트",
+      "content": "... O adama bakmayın, Dante. Herkes de gözlerini kaçırsın."
+    },
+    {
+      "id": 42,
+      "model": "파우스트",
+      "content": "Ona tek kelime bile etmememiz şiddetle tavsiye edilir."
+    },
+    {
+      "id": 43,
+      "model": "뇌횡",
+      "teller": "???",
+      "title": "???",
+      "content": "Hah şöyle, bücürler. Çenenizi çalıştırmadan önce o ufacık beyinlerinizi biraz zorlayıp benim rütbeme yaklaşıp yaklaşmadığınızı iyice bir düşüneceksiniz, anlaşıldı mı?"
+    },
+    {
+      "id": 44,
+      "model": "료슈",
+      "content": "O pislik herif, Lei Heng... o bir Parmak."
+    },
+    {
+      "id": 45,
+      "model": "파우스트",
+      "content": "Başparmak, Parmaklar arasında bile katı hiyerarşik yapıya en sıkı şekilde bağlı olan Sendikadır."
+    },
+    {
+      "id": 46,
+      "model": "파우스트",
+      "content": "Ve hiyerarşideki konumu kendi Capoları arasında bile en yükseğidir; rütbesi doğrudan bir Sottocapo'nun, yani alt patronun hemen altındadır."
+    },
+    {
+      "id": 47,
+      "model": "파우스트",
+      "content": "Küçük bir hata bizi savaşmak istemediğimiz bir çatışmaya sürükleyebilir. Lütfen herkese tek kelime etmemelerini emredin, Dante."
+    },
+    {
+      "id": 48,
+      "model": "단테",
+      "content": "<Neler döndüğünü bilmiyorum... Ama anladım. Peşimize bir Ricardo daha takmaya ramak kaldı diyorsun, değil mi?>"
+    },
+    {
+      "id": 49,
+      "model": "단테",
+      "content": "<Evet, bundan kaçınalım. Herkes Faust'un dediğini yapsın.>"
+    },
+    {
+      "id": 50,
+      "content": "Lei Heng kalabalığın içinden bize doğru ağır adımlarla yürümeye başladı, yoluna çıkan herkesi gelişigüzel ama sert bir şekilde kenara itiyordu. Yürüyüşü umursamaz ve kaba saba olsa da gözlerinin dikkatle Ryōshū'ya kilitlendiğini fark ettim."
+    },
+    {
+      "id": 51,
+      "content": "Kalabalığın arasında daha yüksek mevkilerde olan bazı kişiler de var gibiydi, ancak onlar bile ya gözlerini kaçırdı ya da kendi istekleriyle yolundan çekildi."
+    },
+    {
+      "id": 52,
+      "content": "Donup kalmış kalabalığın içinden sanki bu tür bir karşılamaya alışkınmış gibi kendinden emin adımlarla ilerledi; ta ki kalabalıktan bir haykırış yükselene kadar."
+    },
+    {
+      "id": 53,
+      "model": "하인3",
+      "teller": "Öfkeli Hizmetkâr",
+      "title": "Daguanyuan",
+      "content": "Hey sen, koca hödük! Genç efendi Nangong Xianhe'nin görüşünü kapatmaya nasıl cüret edersin?! Bilesin ki karşında yakında dört büyük haneden biri olacak Nangong ailesinin maiyeti duruyor—"
+    },
+    {
+      "id": 54,
+      "content": "Bir cevap yerine bir barut patlaması duyduk, ardından konuşan adamın sağ kolunun havaya fırladığını gördük."
+    },
+    {
+      "id": 55,
+      "model": "하인3",
+      "teller": "Öfkeli Hizmetkâr",
+      "title": "Daguanyuan",
+      "content": "AAAAARG—"
+    },
+    {
+      "id": 56,
+      "content": "Lei Heng devasa elini adamın boğazından aşağı zorla sokunca çığlık boğuldu. Ardından, ıslak etin yırtılma sesiyle birlikte adamın dilini kökünden söküp ağzından dışarı çıkardı."
+    },
+    {
+      "id": 57,
+      "model": "뇌횡",
+      "content": "Genç efendi Nangong Xianhe sensin, değil mi? Artık bana bir kol borçlusun. Kusura bakma ama adamının çenesini daha sıkı tutmalıydın."
+    },
+    {
+      "id": 58,
+      "content": "Saygın bir hanenin genç efendisi, dehşete kapıldığı her halinden belli olsa da sağ elini uzattı. Lei Heng de onun elini kavrayıp bir dal parçasını kırar gibi önkolundan koparıverdi."
+    },
+    {
+      "id": 59,
+      "model": "뇌횡",
+      "content": "Sana insaflı davrandım, evlat. Tanıdık bir yüz görmek keyfimi yerine getirdi."
+    },
+    {
+      "id": 60,
+      "model": "뇌횡",
+      "content": "Her neyse... Örümcekler Evi'ni özlediğini pek sanmıyorum? Eh, kim özler ki zaten. Ne zaman uğramam gerekse benim bile tüylerimi diken diken ediyor."
+    },
+    {
+      "id": 61,
+      "model": "뇌횡",
+      "content": "Sonra biraz hasret gideririz. Sana kılıcını tıpkı eskisi gibi adamakıllı nasıl tutacağını öğretirim."
+    },
+    {
+      "id": 62,
+      "model": "뇌횡",
+      "content": "Hepsinin arasında en iyisi benimki değil miydi? Sana her kesiği nasıl lanet olası derecede leziz yapacağını öğrettiğimi sanıyordum."
+    },
+    {
+      "id": 63,
+      "model": "파우스트",
+      "content": "Ryōshū, henüz zamanı değil."
+    },
+    {
+      "id": 64,
+      "content": "Faust başını kaldırmadan kısık bir sesle Ryōshū'ya fısıldadı."
+    },
+    {
+      "id": 65,
+      "model": "료슈",
+      "content": "Bir saniyeliğine çeneni kapa..."
+    },
+    {
+      "id": 66,
+      "model": "파우스트",
+      "content": "Faust, işe alınmandan önce yapılan sözü hâlâ hatırladığına güveniyor."
+    },
+    {
+      "id": 67,
+      "model": "뇌횡",
+      "content": "Kıçındaki o kazığı çıkar artık, ufaklık. Seni almaya gelmedim, eskisi gibi sana ders vermeye çalıştığım da yok elbette."
+    },
+    {
+      "id": 68,
+      "model": "뇌횡",
+      "content": "Bebeğin hâlâ o evde, değil mi?"
+    },
+    {
+      "id": 69,
+      "content": "... Ryōshū, kılıcını kınından çekmek üzereymiş gibi kabzasını kavrıyordu."
+    },
+    {
+      "id": 70,
+      "content": "Tüm yolculuğumuz boyunca kınından çıkarmayı reddettiği o aynı kılıcı."
+    },
+    {
+      "id": 71,
+      "model": "뇌횡",
+      "content": "Hah, yanılıyor muyum yoksa? Eee, <i>ne</i> haltlar döndü o zaman? Heriflerin işine burnumu sokmuş değilim pek, anlayışla karşıla. Ama kesin bir boklar dönmüş, öyle değil mi?"
+    },
+    {
+      "id": 72,
+      "model": "뇌횡",
+      "content": "Hyahhh~ İşte bu da bir şey. Demek o bıçağı gerçekten kınından çekmeye niyetlisin?  "
+    },
+    {
+      "id": 73,
+      "model": "파우스트",
+      "content": "... Bayan Ryōshū."
+    },
+    {
+      "id": 74,
+      "content": "Faust, sessiz ama buz gibi sert bir sesle Ryōshū'nun adını seslenir."
+    },
+    {
+      "id": 75,
+      "model": "료슈",
+      "content": "……."
+    },
+    {
+      "id": 76,
+      "content": "Ryōshū..."
+    },
+    {
+      "id": 77,
+      "content": "<i>......</i>♬<i>......</i>"
+    },
+    {
+      "id": 78,
+      "model": "뇌횡",
+      "content": "Hay aksi, ne oluyor lanet olası... Haah~ Kusura bakmayın millet. Buna gerçekten bakmam lazım. Arayan alt patron, halden anlarsınız ya."
+    },
+    {
+      "id": 79,
+      "model": "뇌횡",
+      "content": "Pekâlâ o zaman, sonra görüşürüz. Babanızla ilgili mevzuları konuşur ya da başka bir haltlar yeriz. Görüşürüz, Yoshihide!"
+    },
+    {
+      "id": 80,
+      "content": "Garip adam arkasını dönüp kalabalığın içinden tekrar ağır adımlarla yürümeye başlar; aramayı gürültülü ve taşkın bir şekilde yanıtladıkça gür sesi tüm salonda yankılanır."
+    },
+    {
+      "id": 81,
+      "model": "단테",
+      "content": "<Aile Reisi savaşı için burada olmalı, değil mi?>"
+    },
+    {
+      "id": 82,
+      "model": "파우스트",
+      "content": "Aile Reisi Değerlendirmesi'nin sonucu H Corp.'un yakın gelecekteki kaderini belirleyeceğinden, farklı ve muhtemelen birbiriyle çatışan çıkarlara sahip tarafları buraya çekiyor."
+    },
+    {
+      "id": 83,
+      "model": "이스마엘",
+      "content": "Hey, Heathcliff. Bu sefer öne atılmadığını fark ettim. Orta Parmak'la olan olay gibi olacak diye endişelenmiştim."
+    },
+    {
+      "id": 84,
+      "model": "히스클리프",
+      "content": "Tch, eski Sendika günlerimden Başparmak hakkında bir iki şey bilirim. Orta Parmak meselesine gelince de—dediğim gibi, o şeylerin kime ait olduğuna dair en ufak bir fikrim yoktu. Hem o herif..."
+    },
+    {
+      "id": 85,
+      "model": "뫼르소",
+      "content": "... Geçmişte karşılaştığımız Ricardo'dan daha güçlü ve daha vahşi."
+    },
+    {
+      "id": 86,
+      "model": "이상",
+      "content": "Başparmak, Orta Parmak'ınkinden farklı olarak kendine has bir dehşet ve şiddet anlayışına sahiptir..."
+    },
+    {
+      "id": 87,
+      "content": "Hepimiz Lei Heng hakkındaki izlenimlerimizi paylaşırken, Ryōshū'nun Lei Heng yanından geçip gittiğinde olduğu pozisyonda donup kaldığını, dalıp gittiğini gördüm."
+    },
+    {
+      "id": 88,
+      "model": "료슈",
+      "content": "Serçe Parmak'a kadar uzanmış, ha..."
+    },
+    {
+      "id": 89,
+      "content": "Ryōshū kendi kendine bir şeyler mırıldandı. Kalabalığı ve adayları daha da büyük bir kaos sarmak üzereyken..."
+    },
+    {
+      "id": 90,
+      "model": "가정",
+      "content": "Otuz ikinci aday, Jia Qiu."
+    },
+    {
+      "id": 91,
+      "content": "Jia Zheng sıradaki adayı çağırdı."
+    },
+    {
+      "id": 92,
+      "content": "Ve yalnızca bu ismin anılmasıyla bile, salonu yutmuş olan kaos anında fısıltılı bir sessizliğe büründü."
+    },
+    {
+      "id": 93,
+      "model": "가치우",
+      "content": "……."
+    },
+    {
+      "id": 94,
+      "model": "알란",
+      "teller": "???",
+      "title": "???",
+      "content": "……."
+    },
+    {
+      "id": 95,
+      "model": "하나후다",
+      "teller": "???",
+      "title": "???",
+      "content": "……."
+    },
+    {
+      "id": 96,
+      "content": "Jia Qiu platforma yürüdü,"
+    },
+    {
+      "id": 97,
+      "content": "kendi hizbi yanında olmadan, ama yalnız da değildi."
+    },
+    {
+      "id": 98,
+      "model": "단테",
+      "content": "<Jia Qiu'nun yanındaki o insanlar da kim...?>"
+    },
+    {
+      "id": 99,
+      "model": "홍루",
+      "content": "Onlarla daha önce hiç tanışmadım."
+    },
+    {
+      "id": 100,
+      "model": "홍루",
+      "content": "... Ohh~ O zaman bunlar Jia Qiu abimin ölümsüzlüğe verdiği cevaplar olmalı."
+    },
+    {
+      "id": 101,
+      "model": "이스마엘",
+      "content": "Kim olabilirler ki...?"
+    },
+    {
+      "id": 102,
+      "model": "오티스",
+      "content": "İkisi de dövüş konusunda pek yetenekli görünmüyor..."
+    },
+    {
+      "id": 103,
+      "model": "싱클레어",
+      "content": "Evet, ikisi de gerginlermiş gibi sürekli etrafa bakınıyorlar..."
+    },
+    {
+      "id": 104,
+      "model": "파우스트",
+      "content": "Onlar... şey..."
+    },
+    {
+      "id": 105,
+      "model": "파우스트",
+      "content": "Faust, onların Kütüphane'den sağ kurtulanlar olduğuna inanıyor."
+    },
+    {
+      "id": 106,
+      "model": "단테",
+      "content": "<Sağ kurtulanlar mı?>"
+    },
+    {
+      "id": 107,
+      "model": "파우스트",
+      "content": "O imkânsız, kaçınılmaz ihtimallerden ve o aşılmaz güçten sağ çıkabilen tek kişiler..."
+    },
+    {
+      "id": 108,
+      "model": "파우스트",
+      "content": "O gücü açıklayabilecek tek sağ kurtulanlar onlar. ... Muhtemelen."
+    },
+    {
+      "id": 109,
+      "model": "가정",
+      "content": "Jia ailesinden Aday Qiu..."
+    },
+    {
+      "id": 110,
+      "content": "Jia Qiu perdelerin arkasında fazla vakit geçirmedi. Çok geçmeden dışarı çıktı, çelik gibi ifadesi içeri girdiği andan hiç değişmemişti."
+    },
+    {
+      "id": 111,
+      "model": "가모",
+      "content": "Tanıklık doğru çıkıyor. İkisi de kaybolmadan önce... Şehrin Yıldızı'nın bile ötesine yükselen o yerden sağ kurtulanlar."
+    },
+    {
+      "id": 112,
+      "model": "가원춘",
+      "content": "O zamanlar kendimize bir davetiye edinemediğimiz için yazık oldu."
+    },
+    {
+      "id": 113,
+      "model": "가정",
+      "content": "Geçer."
+    },
+    {
+      "id": 114,
+      "content": "Jia Qiu'nun ifadesi kılını bile kıpırdatmadı."
+    },
+    {
+      "id": 115,
+      "model": "로쟈",
+      "content": "Endişe kelimesi bu herifin lügatinde yok herhalde."
+    },
+    {
+      "id": 116,
+      "model": "가정",
+      "content": "O halde... tüm adaylar tamamlanmış görünüyor."
+    },
+    {
+      "id": 117,
+      "model": "가정",
+      "content": "İlk turun tamamlanmasıyla birlikte, bu salonu şereflendiren dört ailenin tümüne—"
+    },
+    {
+      "id": 118,
+      "model": "홍루",
+      "content": "Affedersiniz~!"
+    },
+    {
+      "id": 119,
+      "content": "Görünüşü salonu mutlak bir sessizliğe gömen Jia Qiu'nun aksine, Hong Lu'nun ani müdahalesi odayı bir kez daha uğultulu bir şaşkınlık kaosuna sürükledi."
+    },
+    {
+      "id": 120,
+      "model": "가정",
+      "content": "Baoyu, ne...?"
+    },
+    {
+      "id": 121,
+      "model": "홍루",
+      "content": "Sanırım bir adayı atlamış olabilirsiniz."
+    },
+    {
+      "id": 122,
+      "model": "가정",
+      "content": "... Ne demek istiyorsun? Listedeki mevcut her adayı ele aldığımıza inanıyorum..."
+    },
+    {
+      "id": 123,
+      "model": "홍루",
+      "content": "Beni atladınız."
+    },
+    {
+      "id": 124,
+      "model": "홍루",
+      "content": "Jia ailesinden Jia Baoyu, Aile Reisi Değerlendirmesi'ne katılacaktır."
+    }
+  ]
+}

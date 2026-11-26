@@ -1,0 +1,325 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Le Rouge Çanta Salonu, 4. Kat",
+      "model": "카르멘",
+      "content": "<color=#E1B643>Seninle tanışmak ne güzel, Dante.</color>"
+    },
+    {
+      "id": 1,
+      "model": "카르멘",
+      "content": "<color=#E1B643>Birbirimizi ilk kez bu kadar yakından görüyoruz, değil mi?</color>"
+    },
+    {
+      "id": 2,
+      "model": "단테",
+      "content": "<...!>"
+    },
+    {
+      "id": 3,
+      "content": "Daha önce duyduğum o cılız mırıltının aksine, aynı ses şimdi adeta kulağımın dibinde fısıldayan birinin netliğiyle hayali kulağımı gıdıklayıp ısıtıyordu. Aynı zamanda, ses imkânsız derecede uzak bir yerden konuşuyormuş gibiydi; her sözcük yalnızca benim için yankılanıyordu."
+    },
+    {
+      "id": 4,
+      "content": "Sanki çok, çok uzun zamandır beni çağıran o tınıyı nihayet keşfetmem sağlanmıştı. Evet, hissettirdiği tam olarak buydu..."
+    },
+    {
+      "id": 5,
+      "model": "뫼르소",
+      "content": "... Yönetici."
+    },
+    {
+      "id": 6,
+      "model": "뫼르소",
+      "content": "Lütfen geri çekilin. Sese yanıt vermeyin."
+    },
+    {
+      "id": 7,
+      "model": "뫼르소",
+      "content": "Güneş ışığına... uzun süre maruz kalmak... tavsiye edilmez..."
+    },
+    {
+      "id": 8,
+      "content": "Meursault'nun uyarısı kesin ve netti; buna rağmen kendimi duvardan tek bir adım bile uzaklaşamaz halde buldum."
+    },
+    {
+      "id": 9,
+      "content": "Üstelik tek ben değildim. Hong Lu ve Don Quixote, sanki bir şey onları yere mıhlamış gibi oldukları yerde çakılı kalmışlardı; hatta tek bir kaslarını bile kıpırdatamıyor, kulaklarını kapatıp sesi engellemek için dahi hareket edemiyor gibi görünüyorlardı."
+    },
+    {
+      "id": 10,
+      "model": "카르멘",
+      "content": "<color=#E1B643>Meur... Her zamanki gibi benden ses duymaktan pek hoşnut olmadığını görebiliyorum.</color>"
+    },
+    {
+      "id": 11,
+      "model": "카르멘",
+      "content": "<color=#E1B643>Ama biliyorsun... belki de bana duyduğun kişisel hoşnutsuzluğun,\\narkadaşlarınla sohbet edip edemeyeceğime karar vermesine izin vermemelisin.\\nDoğru ve yanlış üzerine böylesine yargılayıcı davranmak, senin hiç sevmediğin türden bir şey değil mi?</color>"
+    },
+    {
+      "id": 12,
+      "place": "Bir Oturma Odası, Geçmiş",
+      "content": "Oturma odasının sessizliğiyle çevrili halde, pencere pervazındaki bir aralıktan sızan güneş ışığının içinde dalgınca oturuyordum."
+    },
+    {
+      "id": 13,
+      "content": "Bir zamanlar orada olan şeyin bıraktığı boşluk. Havada dolaşan ılık serinlik. Güneş."
+    },
+    {
+      "id": 14,
+      "content": "Sonra... birdenbire, sanki öğle vakti bir parkta gözlerimi açmışım gibi görüş alanımı ılık bir güneş ışığı doldurdu."
+    },
+    {
+      "id": 15,
+      "content": "Öylesine sınırsızca parlaktı ki... gözlerimi korumak için elimi kaldırdım."
+    },
+    {
+      "id": 16,
+      "model": "과거뫼르소",
+      "content": "... Göz kamaştırıcı."
+    },
+    {
+      "id": 17,
+      "model": "카르멘",
+      "content": "<color=#E1B643>Işığım gözlerini kamaştırıyorsa, bunun tek sebebi çok uzun süredir karanlıkta kalmış olman.</color>"
+    },
+    {
+      "id": 18,
+      "model": "과거뫼르소",
+      "content": "......."
+    },
+    {
+      "id": 19,
+      "model": "카르멘",
+      "content": "<color=#E1B643>.......</color>"
+    },
+    {
+      "id": 20,
+      "model": "카르멘",
+      "content": "<color=#E1B643>Oldukça fazla ketum insanla konuştuğumu düşünürüm, Meursault...\\n... ama aralarında en suskunu kesinlikle sensin.</color>"
+    },
+    {
+      "id": 21,
+      "model": "카르멘",
+      "content": "<color=#E1B643>Çok boğucu olmalı.\\nO sessiz, suskun tavrının altında uluyan on binlerce düşünce...\\n... ve kimse durup dinlemedi, öyle değil mi? \\n\\nDinlemiş olsalardı bile, dünyanın senin gözlerine nasıl yansıdığını anlayabileceklerini sanmıyorum.</color>"
+    },
+    {
+      "id": 22,
+      "content": "Güneş ışığı perdesi benimle güzel bir sesle konuşuyordu. Parlak. İç açıcı."
+    },
+    {
+      "id": 23,
+      "content": "Zihnimdeki kimsenin anlamadığı şeylere empati duyuyordu. Başka tek bir ruha bile göstermediğim düşünceleri açıkça ortaya seriyordu."
+    },
+    {
+      "id": 24,
+      "content": "Sese yanıt vermemem gerektiğini biliyordum... yine de dudaklarım iradem dışında titredi."
+    },
+    {
+      "id": 25,
+      "model": "카르멘",
+      "content": "<color=#E1B643>Anlıyorum. Kulaklarını tıkamayı ve gözlerini sımsıkı yummayı seçtin.</color>"
+    },
+    {
+      "id": 26,
+      "model": "카르멘",
+      "content": "<color=#E1B643>Ama Meursault...\\nEğer kulaklarını kapatarak duyulmaz olabilseydi, gözlerini yumarak görülmez olabilseydi...\\n... o zaman bu muhtemelen en başından beri hiç güneş ışığı olmamıştı.</color>"
+    },
+    {
+      "id": 27,
+      "model": "카르멘",
+      "content": "<color=#E1B643>Görüyorsun ya, en sevdiğim astımın gökyüzüne fırlatmak, ekmek için bunca çaba harcadığı o ışık...\\n... her yere, herkesin üzerine parlıyor. Ayrım gözetmiyor.</color>"
+    },
+    {
+      "id": 28,
+      "model": "과거뫼르소",
+      "content": "......."
+    },
+    {
+      "id": 29,
+      "model": "카르멘",
+      "content": "<color=#E1B643>Tek istediğim sana bir seçenek sunmak.\\nDuydukların hoşuna gitmezse her zaman hayır diyebilirsin.</color>"
+    },
+    {
+      "id": 30,
+      "content": "Ciğerlerimden kontrolsüz kesik nefesler sızıyor—coşkulu, neşeli, heyecanlı, umut dolu. Aldığım her nefesle birlikte o sıcak, iyi hissettiren duygular burnumdan girip boğazımın gerisinde birikiyor."
+    },
+    {
+      "id": 31,
+      "content": "Kalbimin bir köşesinde onları dizginlemeye çalışarak 10'a kadar sayıyorum. Sonra zihnimde 20'ye. Sıra sıra saçmalıklar hayal ediyorum. Hiçbiri işe yaramıyor. Kaçınılmaz güneş ışığıyla köklerine kadar ısınan ses tellerim heyecanla karıncalanmaya başlıyor."
+    },
+    {
+      "id": 32,
+      "model": "과거뫼르소",
+      "content": "... Ne..."
+    },
+    {
+      "id": 33,
+      "model": "과거뫼르소",
+      "content": "... Ne teklif ediyorsun?"
+    },
+    {
+      "id": 34,
+      "model": "카르멘",
+      "content": "<color=#E1B643>Bu korkunç dünyadan sıyrılıp kopmanın... nasıl bir şey olacağını hayal edebiliyor musun? Tamamen kendi başına.</color>"
+    },
+    {
+      "id": 35,
+      "model": "카르멘",
+      "content": "<color=#E1B643>Ya artık o zincirleri kendine dolamak zorunda kalmasaydın... kimsenin bakışları altına çivilenmeseydin, başkaları tarafından tutsak edilmeseydin ya da \"sağduyu\" ile bağlanmasaydın?</color>"
+    },
+    {
+      "id": 36,
+      "content": "Işığın içinde soyunmuş, çırılçıplağım. Güneş ışığı tüm sırları açığa çıkarıyor ve bana gerçekten istediğim o tek şeyi fısıldıyor."
+    },
+    {
+      "id": 37,
+      "model": "카르멘",
+      "content": "<color=#E1B643>Artık başkalarının bakışlarını umursamak yok.\\nArtık başkalarının düşüncelerini umursamak yok.\\nSadece kendin <i>olabilir</i>... kendin gibi <i>yaşayabilirsin</i>.</color>"
+    },
+    {
+      "id": 38,
+      "model": "과거뫼르소",
+      "content": "Bu... imkânsız."
+    },
+    {
+      "id": 39,
+      "model": "카르멘",
+      "content": "<color=#E1B643>Haklısın. Şehir böyle bir şeye asla izin vermedi.</color>"
+    },
+    {
+      "id": 40,
+      "model": "카르멘",
+      "content": "<color=#E1B643>Nasıl yapılacağını bilemezdin. Yolu bulamazdın.\\nSenin için dünya hep yabancı kaldı; ona ne kadar vurursan vur,\\nverdiği tek yanıt sessizlikti... seni dilsiz bıraktı.</color>"
+    },
+    {
+      "id": 41,
+      "model": "카르멘",
+      "content": "<color=#E1B643>Ama bu güneş ışığını taşıyan yeni bir çağ geldi.\\nİstediğin kadar yüksek sesle haykırabileceğin ve... insanların <i>dinleyeceği</i> yeni bir çağ.</color>"
+    },
+    {
+      "id": 42,
+      "model": "과거뫼르소",
+      "content": "......."
+    },
+    {
+      "id": 43,
+      "model": "카르멘",
+      "content": "<color=#E1B643>Sana yardım etmeme izin ver. \\nSeninki başka hiçbir insanın anlayamayacağı bir renk olsa bile,\\no renk yalnızca senin gözlerinde kalsa bile... \\ndünyayı onunla boyamana yine de yardım edeceğim.</color>"
+    },
+    {
+      "id": 44,
+      "model": "과거뫼르소",
+      "content": "... Anneme de aynı teklifi mi yaptın?"
+    },
+    {
+      "id": 45,
+      "model": "카르멘",
+      "content": "<color=#E1B643>Benzer belki... ama aynı değil.\\nİnsanlar birbirlerini anladıklarını, ruh eşi olduklarını düşünmeyi severler...\\nAma günün sonunda, başkaları hakkında hiçbir şey anlamazlar—anlayamazlar.\\nNe de olsa hepimiz kendimize özgü varlıklarız.</color>"
+    },
+    {
+      "id": 46,
+      "content": "Neşeli ses, kalbimin derinliklerine gömülü, hiçbir elin asla ulaşamayacağı bir yerdeki kaşıntıyı kaşıyor gibiydi."
+    },
+    {
+      "id": 47,
+      "model": "카르멘",
+      "content": "<color=#E1B643>Dileğine <i>kavuşabilirsin</i>. Ve bu, tam şu anda içinde kabaran duygulara karşı dürüst olmakla başlar.</color>"
+    },
+    {
+      "id": 48,
+      "model": "카르멘",
+      "content": "<color=#E1B643>Sorun değil, Meur. O duyguya... ses vermene izin var.</color>"
+    },
+    {
+      "id": 49,
+      "model": "과거뫼르소",
+      "content": "Güneş ışığı..."
+    },
+    {
+      "id": 50,
+      "model": "카르멘",
+      "content": "<color=#E1B643>.......</color>"
+    },
+    {
+      "id": 51,
+      "model": "과거뫼르소",
+      "content": "... beklediğimden daha geveze."
+    },
+    {
+      "id": 52,
+      "model": "과거뫼르소",
+      "content": "Sinir bozucu derecede hem de."
+    },
+    {
+      "id": 53,
+      "content": "Yanıtımda duyduğum rahatsızlığı olabildiğince belli etmeye çalıştım..."
+    },
+    {
+      "id": 54,
+      "content": "... Ama yine de güneş ışığında, neşeyle dolu hafif bir kahkaha tınısı vardı."
+    },
+    {
+      "id": 55,
+      "place": "Ayakkabı Salonu, 4. Kat",
+      "model": "뫼르소",
+      "content": "......."
+    },
+    {
+      "id": 56,
+      "model": "카르멘",
+      "content": "<color=#E1B643>Kimseye sırtımı dönmem.\\nHem... bu büyük mağazadaki çocukların güneş ışığına ihtiyacı var.\\nÜzerlerine parlayacak ılık, nazik bir güneş ışığına ihtiyaçları var.</color>"
+    },
+    {
+      "id": 57,
+      "model": "카르멘",
+      "content": "<color=#E1B643>Bu çocuklar... varlıklarını birilerinin onlara bakıyor olmasından alıyorlar.\\nDilekleri bu, ve ben de yalnızca bunu gerçekleştirmeyi amaçlıyorum.</color>"
+    },
+    {
+      "id": 58,
+      "model": "카르멘",
+      "content": "<color=#E1B643>Hayal et, Meursault.\\nBu boğucu tavanların ve duvarların yıkılıp dışarıdaki dünyayı ortaya çıkardığını hayal et.\\nHerkes ılık bir güneş ışığının altında bir arada dinlenip tepedeki uçsuz bucaksız gökyüzünü izliyor.</color>"
+    },
+    {
+      "id": 59,
+      "model": "뫼르소",
+      "content": "......."
+    },
+    {
+      "id": 60,
+      "model": "카르멘",
+      "content": "<color=#E1B643>Hâlâ çok sessizsin. O zamandan beri hiç değişmemişsin.</color>"
+    },
+    {
+      "id": 61,
+      "model": "카르멘",
+      "content": "<color=#E1B643>Dante, sanırım onların Yöneticisi olarak biraz daha sıkı çalışman gerekecek.</color>"
+    },
+    {
+      "id": 62,
+      "model": "단테",
+      "content": "<... Ben mi?>"
+    },
+    {
+      "id": 63,
+      "model": "뫼르소",
+      "content": "Yönetici. Yanıt <i>vermeyin</i>."
+    },
+    {
+      "id": 64,
+      "model": "단테",
+      "content": "<Ü-üzgünüm, neden yaptığımı bilmiyorum...>"
+    },
+    {
+      "id": 65,
+      "model": "카르멘",
+      "content": "<color=#E1B643>Meursault'ya gelince... Senin yanındaki bu yolculuk turunun sonunda... belki de değişebilir.</color>"
+    },
+    {
+      "id": 66,
+      "model": "카르멘",
+      "content": "<color=#E1B643>Bunu dört gözle bekliyorum.</color>"
+    }
+  ]
+}

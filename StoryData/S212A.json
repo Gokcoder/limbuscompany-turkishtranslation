@@ -1,0 +1,294 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Kumarhane 2. Kat",
+      "model": "이스마엘",
+      "content": "Bunu söylediğime inanamıyorum ama bu katı geçmek için en iyi şansımız…"
+    },
+    {
+      "id": 1,
+      "model": "이스마엘",
+      "content": "… kalplerini yerinden oynatacak kadar görkemli bir dans olabilir."
+    },
+    {
+      "id": 2,
+      "model": "단테",
+      "content": "<Dans mı…? Bu \"dans\" dediğiniz kavram da neyin nesi? Hepinizin bildiği gibi, hafızam pek yerinde değil…>"
+    },
+    {
+      "id": 3,
+      "content": "Hafıza kaybı, böyle zamanlarda işin içinden sıyrılmak için çok kullanışlı bir bahane oluyordu."
+    },
+    {
+      "id": 4,
+      "content": "Elbette hafıza kaybım \"dans\" kelimesinin anlamını bile unutacak kadar kötü değildi, ancak içinde bulunduğumuz durum göz önüne alındığında, dürüst olmak için pek de ikna edici bir sebep göremiyordum."
+    },
+    {
+      "id": 5,
+      "model": "단테",
+      "content": "<Söylesene Hong Lu, hiç dans dersi falan aldın mı?>"
+    },
+    {
+      "id": 6,
+      "model": "홍루",
+      "content": "Biraz <ruby=yüz değiştirme sanatı>bian lian</ruby> öğrenmiştim ama bana ders veren sadece üç eğitmen vardı. Bunu sergilemem için birkaç maskeye, yelpazeye, makyaj malzemesine ve…"
+    },
+    {
+      "id": 7,
+      "model": "단테",
+      "content": "<… Onları burada bulamayız. Sıradaki.>"
+    },
+    {
+      "id": 8,
+      "model": "히스클리프",
+      "content": "Eh, balolarda birkaç züppe herifin ayağına basmışlığım var."
+    },
+    {
+      "id": 9,
+      "model": "이상",
+      "content": "İç sesim korkusunu dile getiriyor."
+    },
+    {
+      "id": 10,
+      "model": "이스마엘",
+      "content": "… Ben mi? Ömrümün yarısı gemide geçti."
+    },
+    {
+      "id": 11,
+      "model": "돈키호테",
+      "content": "Dans benim—! Hıh! Sözlerimi bölmeyi derhal kesiniz!"
+    },
+    {
+      "id": 12,
+      "model": "료슈",
+      "content": "Uzun zamandan sonra bir kılıç dansı fena olmaz. Pisti kırıp geçeceğim."
+    },
+    {
+      "id": 13,
+      "model": "오티스",
+      "content": "Bugüne dek yalnızca yoklama sırasındaki sabah sporu programlarının ritmine ayak uydurmuş olsam da, eğer Baş Yönetici emrederse derhal—"
+    },
+    {
+      "id": 14,
+      "model": "로쟈",
+      "content": "Ş-şey, Dante… Çoğu konuda iyiyimdir amaaa, iş dansa gelince biraz… utangaç bir kızım diyebiliriz. Ahaha…"
+    },
+    {
+      "id": 15,
+      "model": "그레고르",
+      "content": "Benim için sorun değil ama kolum heyecandan kontrolden çıkıp seyircilerin kafasına doğru atılabilir."
+    },
+    {
+      "id": 16,
+      "model": "뫼르소",
+      "content": "……"
+    },
+    {
+      "id": 17,
+      "model": "파우스트",
+      "content": "Faust keyif için dans etmekten pek hoşlanmaz, ancak görev icabı memnuniyetle bir gösteri sergileyebilir."
+    },
+    {
+      "id": 18,
+      "model": "파우스트",
+      "content": "Ancak onların istediği şey teknik kusursuzluk değil. Dengesiz ve ham bir şey arıyorlar; tıpkı…"
+    },
+    {
+      "id": 19,
+      "model": "로쟈",
+      "content": "Sinclair!"
+    },
+    {
+      "id": 20,
+      "model": "싱클레어",
+      "content": "Ne?!"
+    },
+    {
+      "id": 21,
+      "model": "로쟈",
+      "content": "Çocukken birkaç figür öğrenmişsindir, değil mi?"
+    },
+    {
+      "id": 22,
+      "model": "싱클레어",
+      "content": "F-figür mü? Sanırım… okulda seçmeli ders olarak temel marakas kursu almıştım…"
+    },
+    {
+      "id": 23,
+      "model": "단테",
+      "content": "<Sinclair de mi zengin çocuğuymuş? Bunu nasıl anladın, Rodya?>"
+    },
+    {
+      "id": 24,
+      "model": "로쟈",
+      "content": "Yürüyüşünden ve konuşmasından anlayabiliyorum."
+    },
+    {
+      "id": 25,
+      "model": "로쟈",
+      "content": "Öte yandan, görgüsüz olanlar… Pff… Belli oluyor, anlarsın ya?"
+    },
+    {
+      "id": 26,
+      "content": "Rodya, Heathcliff'e bakarak sessizce kıkırdadı, ardından Sinclair'in arkasına süzülüp kollarını omuzlarına doladı."
+    },
+    {
+      "id": 27,
+      "model": "로쟈",
+      "content": "Pekâlâ~ Benim küçük Sinclair'im, senin için çooook önemli bir görevim var."
+    },
+    {
+      "id": 28,
+      "model": "싱클레어",
+      "content": "Ha? Hey? Rodya? Beni nereye götürüyorsun—"
+    },
+    {
+      "id": 29,
+      "content": "Kısa bir süre sonra Sinclair ağırbaşlı adımlarla sahneye çıktı."
+    },
+    {
+      "id": 30,
+      "model": "단테",
+      "content": "<Sinclair… Bunu yapabilirsin.>"
+    },
+    {
+      "id": 31,
+      "model": "이스마엘",
+      "content": "Evet, Heathcliff'in seni ezdiği tüm o zamanları düşün…"
+    },
+    {
+      "id": 32,
+      "model": "싱클레어",
+      "content": "B-ben…"
+    },
+    {
+      "id": 33,
+      "content": "Sinclair hâlâ endişeli bir ifadeyle Rodya'ya döndü."
+    },
+    {
+      "id": 34,
+      "model": "싱클레어",
+      "content": "Bunu… Bunu gerçekten yapabilir miyim?"
+    },
+    {
+      "id": 35,
+      "model": "로쟈",
+      "content": "Yanlış soru, Sinclair."
+    },
+    {
+      "id": 36,
+      "model": "로쟈",
+      "content": "Bu sadece senin yapabileceğin bir şey."
+    },
+    {
+      "id": 37,
+      "content": "Kararlı bir şekilde başını salladı."
+    },
+    {
+      "id": 38,
+      "model": "흥겨운마리아치조직원",
+      "teller": "Mariachi Alegre",
+      "title": "Los Mariachis",
+      "content": "Bileklerinin o kıvrak hareketi... O tutkuyla kendini kaptırmış ifadesi... Dizginlenmiş ritim... Kusursuz!"
+    },
+    {
+      "id": 39,
+      "model": "경쾌한마리아치조직원",
+      "teller": "Mariachi Vivaz",
+      "title": "Los Mariachis",
+      "content": "Sakin… Yine de kalbimi yerinden oynatan bir sakinlik… Bu genç adam—içinden bir şeyleri dışa vuruyor…"
+    },
+    {
+      "id": 40,
+      "model": "경쾌한마리아치조직원",
+      "teller": "Mariachi Vivaz",
+      "title": "Los Mariachis",
+      "content": "Bu bir <i>yüceltme</i>..."
+    },
+    {
+      "id": 41,
+      "model": "경쾌한마리아치조직원",
+      "teller": "Mariachi Vivaz",
+      "title": "Los Mariachis",
+      "content": "Bedeninin hareketleriyle bastırılmış karanlığını ve içindeki fırtınayı alt etmek için savaşıyor…!"
+    },
+    {
+      "id": 42,
+      "model": "경쾌한마리아치조직원",
+      "teller": "Mariachi Vivaz",
+      "title": "Los Mariachis",
+      "content": "Ohhh… Bir ateş fırtınasının sönmeyen közleri… ritmi ısıtıyor… her bir harekete yön veriyor… Bu, bütün gece boyunca yanmış bir şenlik ateşini getiriyor gözlerimin önüne! Ve bizler, o ateşin külleri üzerinde dans eden bir kadrilin tanıklarıyız!"
+    },
+    {
+      "id": 43,
+      "model": "단테",
+      "content": "<Pardon, ne?>"
+    },
+    {
+      "id": 44,
+      "model": "흥겨운마리아치조직원",
+      "teller": "Mariachi Alegre",
+      "title": "Los Mariachis",
+      "content": "Delikanlı, bize katılmayı düşünmez misin? Çok büyüme potansiyelin var."
+    },
+    {
+      "id": 45,
+      "model": "소드",
+      "teller": "Saude",
+      "title": "LCCB",
+      "content": "O çocuk bizim şirketimize ait. Değerli bir yeteneği mevcut işinden izinsiz olarak ayartmanın ciddi bir suç olduğunu bilmelisiniz."
+    },
+    {
+      "id": 46,
+      "content": "Birkaç saat içinde Sinclair, bizim aptallar sürüsündeki sıradan bir ahmaktan şirketin değerli bir varlığına dönüşmüştü."
+    },
+    {
+      "id": 47,
+      "model": "흥겨운마리아치조직원",
+      "teller": "Mariachi Alegre",
+      "title": "Los Mariachis",
+      "content": "Ne muhteşem bir gösteri. En üst kata çıkmak istiyorsunuz, değil mi?"
+    },
+    {
+      "id": 48,
+      "model": "경쾌한마리아치조직원",
+      "teller": "Mariachi Vivaz",
+      "title": "Los Mariachis",
+      "content": "Geçebilirsiniz. Bu hakkı kazandınız."
+    },
+    {
+      "id": 49,
+      "model": "흥겨운마리아치조직원",
+      "teller": "Mariachi Alegre",
+      "title": "Los Mariachis",
+      "content": "Yine de uyarayım, yukarıdakiler bizim kadar anlayışlı olmayacaktır. Kafalarında şenlik diye bir kavram yok."
+    },
+    {
+      "id": 50,
+      "content": "Sinclair canlanmış bir ifadeyle yanımıza döndü."
+    },
+    {
+      "id": 51,
+      "model": "싱클레어",
+      "content": "İçimde kabaran şeyler… Mesele buymuş meğer."
+    },
+    {
+      "id": 52,
+      "model": "싱클레어",
+      "content": "Bunun zor olacağını neden düşündüğüme şaşırdım. Şimdi kendimi çok daha rahat hissediyorum."
+    },
+    {
+      "id": 53,
+      "content": "Dansıyla Sendika'yı derinden etkileyen bu içsel mücadelenin ne olduğunu merak ediyordum."
+    },
+    {
+      "id": 54,
+      "content": "Ve onun gibi el bebek gül bebek büyütülmüş görünen genç bir beyefendinin ne tür zorluklar yaşamış olabileceğini…"
+    },
+    {
+      "id": 55,
+      "content": "Ama bu sorular bekleyebilirdi; şimdilik merdivenlerden üçüncü kata doğru çıktık."
+    }
+  ]
+}

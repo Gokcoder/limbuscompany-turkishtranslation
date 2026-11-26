@@ -1,0 +1,283 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "T Corp. Sokakları",
+      "model": "히스클리프",
+      "content": "Siz..."
+    },
+    {
+      "id": 1,
+      "model": "T사시민",
+      "teller": "Aşırı Dramatik Sivil",
+      "title": "T Corp.",
+      "content": "İİİİK!!!"
+    },
+    {
+      "id": 2,
+      "model": "히스클리프",
+      "content": "Sessiz ol… Yoksa daha fazlasını başımıza çekeceksin."
+    },
+    {
+      "id": 3,
+      "model": "히스클리프",
+      "content": "Çeneni hemen kapa yoksa seni o döküntü, yamyam otobüsümüzdeki kıyma makinesine atarız. Anlaşıldı mı?"
+    },
+    {
+      "id": 4,
+      "model": "T사시민",
+      "teller": "Aşırı Dramatik Sivil",
+      "title": "T Corp.",
+      "content": "O-o zaman..."
+    },
+    {
+      "id": 5,
+      "model": "T사시민",
+      "teller": "Aşırı Dramatik Sivil",
+      "title": "T Corp.",
+      "content": "Beni kaçırmaya gelmediniz mi?"
+    },
+    {
+      "id": 6,
+      "model": "그레고르",
+      "content": "Hayır. Bunu sana… kaçıncı kez söylüyoruz bilmiyorum bile."
+    },
+    {
+      "id": 7,
+      "model": "돈키호테",
+      "content": "Elbette hayır, doğrusu! Zira bizler Limbu— Fix— Adale—"
+    },
+    {
+      "id": 8,
+      "content": "… Söylememek için gerçekten çok ama çok çabalıyor."
+    },
+    {
+      "id": 9,
+      "model": "돈키호테",
+      "content": "… adalet yolcularıyız. Sör Heathcliff burada konuşma tarzında biraz kaba olabiliyor, hepsi bu..."
+    },
+    {
+      "id": 10,
+      "model": "T사시민",
+      "teller": "Aşırı Dramatik Sivil",
+      "title": "T Corp.",
+      "content": "D-doğru… Adalet yolcuları..."
+    },
+    {
+      "id": 11,
+      "model": "홍루",
+      "content": "Peki neden bizden para değil de zaman istiyorlar?"
+    },
+    {
+      "id": 12,
+      "model": "로쟈",
+      "content": "… Belki de burada zaman, alınıp satılan sıradan bir metadan ibarettir."
+    },
+    {
+      "id": 13,
+      "model": "이스마엘",
+      "content": "Millet… yine sadece ben mi okudum…? T Corp. tanıtım broşürünü… gerçekten kimse…?"
+    },
+    {
+      "id": 14,
+      "content": "…Ishmael'in gözleri donuklaşmaya başlıyor. Gideceğimiz yer hakkında zahmet edip okuyan tek Sinner yine o olabilir…"
+    },
+    {
+      "id": 15,
+      "model": "이상",
+      "content": "T Corp.'ta… diğer adıyla TimeTrack Corporation'da..."
+    },
+    {
+      "id": 16,
+      "model": "이상",
+      "content": "… yurttaşlar kişisel kimlik olarak saatler kullanır. Fiziksel para birimi yerine sıklıkla ‘zaman’ ile ticaret yaparlar; işlemlerini de yanlarında taşıdıkları saatler aracılığıyla gerçekleştirirler. Bu diyarlardaki emekçilerin çoğu, çabalarının karşılığını zamanla alır."
+    },
+    {
+      "id": 17,
+      "model": "이스마엘",
+      "content": "Haah… açıklama için teşekkürler, Yi Sang. Bu seferlik görmezden geleceğim."
+    },
+    {
+      "id": 18,
+      "model": "단테",
+      "content": "<Yani… bu bir sorun olacak mı? Aramızda saat taşıyan tek kişi Outis.>"
+    },
+    {
+      "id": 19,
+      "model": "홍루",
+      "content": "Ohh~ onun bozuk kol saatini mi kastediyorsun? Durmuş bir saat takmanın hep hoş bir moda anlayışı olduğunu düşünmüşümdür—"
+    },
+    {
+      "id": 20,
+      "model": "오티스",
+      "content": "… O bir moda aksesuarı değil. Hiçbir zaman da olmadı. Böyle varsayman ne büyük küstahlık."
+    },
+    {
+      "id": 21,
+      "model": "그레고르",
+      "content": "Doğru, sormak istiyordum… demin kaçırılma konusunda seni bu kadar korkutan neydi?"
+    },
+    {
+      "id": 22,
+      "model": "T사시민",
+      "teller": "Aşırı Dramatik Sivil",
+      "title": "T Corp.",
+      "content": "Ah… Bu T Corp. sokaklarında rastgele adam kaçırmalara dair oldukça korkutucu bir söylenti dolaşıyor."
+    },
+    {
+      "id": 23,
+      "model": "T사시민",
+      "teller": "Aşırı Dramatik Sivil",
+      "title": "T Corp.",
+      "content": "Buralar terk edilmiş sokaklar, bu yüzden bir düzine kadar insanın birlikte koşuşturduğunu görünce sizin şu meşhur kaçırma Sendikası falan olduğunuzu sanıp korktum..."
+    },
+    {
+      "id": 24,
+      "model": "오티스",
+      "content": "Daha fazla ayrıntıya ihtiyacımız var. Kim, ne zaman, nerede, ne, nasıl ve neden; hepsini bilmek istiyorum. Devam et."
+    },
+    {
+      "id": 25,
+      "model": "T사시민",
+      "teller": "Aşırı Dramatik Sivil",
+      "title": "T Corp.",
+      "content": "B-buralarda insanlar kayboluyor."
+    },
+    {
+      "id": 26,
+      "model": "T사시민",
+      "teller": "Aşırı Dramatik Sivil",
+      "title": "T Corp.",
+      "content": "Burası bir sürü kayıp insanın bilinen son noktası hâline geldi. Sisli günlerde kimse kaçırılmak istemediği için herkes evine kapanıyor."
+    },
+    {
+      "id": 27,
+      "model": "T사시민",
+      "teller": "Aşırı Dramatik Sivil",
+      "title": "T Corp.",
+      "content": "B-bakın, elimdeki şu T-Times gazetesinin ön sayfasında bile yazıyor. Gizemli Kaçırılma Korkusu Bölgeyi Sardı… Tek Bir Ceset Bile Bulunamadı… İsterseniz okumaya devam edebilirim...?"
+    },
+    {
+      "id": 28,
+      "content": "Meursault, Rodya ve Don Quixote, adamın gösterdiği gazetedeki sansasyonel başlıkları ve ekli makaleleri hevesle okumaya başladı."
+    },
+    {
+      "id": 29,
+      "model": "뫼르소",
+      "content": "Hm..."
+    },
+    {
+      "id": 30,
+      "model": "로쟈",
+      "content": "Ah… Ohoho… Şu ödüllü lokantaya kesinlikle uğramalıyım… bulunduğumuz yerden pek de uzak değilmiş..."
+    },
+    {
+      "id": 31,
+      "model": "돈키호테",
+      "content": "Aha, demek zaman tahsilatı Fixer'ları bu röportajlarda böyle söylemiş..."
+    },
+    {
+      "id": 32,
+      "model": "단테",
+      "content": "<Siz aynı makaleyi mi okuyorsunuz?>"
+    },
+    {
+      "id": 33,
+      "model": "히스클리프",
+      "content": "... Eleman haklı. Buralarda hatırladığımdan çok daha az insan var."
+    },
+    {
+      "id": 34,
+      "model": "히스클리프",
+      "content": "Bu sokak eskiden fabrikadaki işlerine giden işçilerle ve işe yaramaz ıvır zıvırlarını satan mucitlerle dolup taşardı… Hiç bu kadar… boş olmamıştı."
+    },
+    {
+      "id": 35,
+      "content": "T Corp.'un bu boş sokağı yoğun bir sisle kaplıydı; Heathcliff'in anılarındaki o hareketli kalabalıktan eser yoktu."
+    },
+    {
+      "id": 36,
+      "content": "Belki de renklerin yokluğu sisi olduğundan daha da yoğun gösteriyordu."
+    },
+    {
+      "id": 37,
+      "model": "오티스",
+      "content": "Bu bana Blade Lineage vakası üzerinde çalışırken duyduğumuz şu kaçırılma ‘söylentisini’ hatırlattı."
+    },
+    {
+      "id": 38,
+      "model": "이스마엘",
+      "content": "Kayıp insanlar… Belki de bu bölgede gerçekten insan kaçıran, insan ticareti yapan sapkın bir Sendika kol geziyordur."
+    },
+    {
+      "id": 39,
+      "model": "히스클리프",
+      "content": "Buralarda cirit atan böyle bir Sendika hiç duymadım. En azından ben burada yaşarken yoktu."
+    },
+    {
+      "id": 40,
+      "model": "뫼르소",
+      "content": "İnsan ticareti yapan bir Sendika'nın geride sıfır kanıt bırakması istatistiksel olarak imkânsızdır. Elbet parmaklarının arasından kaçırdıkları bir iki kişi olur."
+    },
+    {
+      "id": 41,
+      "model": "뫼르소",
+      "content": "Özellikle de bu 'Sendika', halkı dolaylı yoldan evlerinden çıkmaktan caydıracak kadar faalse, mutlaka bir iki ceset bulunurdu."
+    },
+    {
+      "id": 42,
+      "model": "싱클레어",
+      "content": "Eğer gerçekten hiç ceset bırakmadılarsa, belki de sıradan cinayetlerden daha kötü bir şeydir..."
+    },
+    {
+      "id": 43,
+      "model": "홍루",
+      "content": "Belki de ne kadar derine inersek o kadar tehlikeli olur?"
+    },
+    {
+      "id": 44,
+      "model": "단테",
+      "content": "<Eğer bu sadece sıradan bir şiddet trajedisi değilse… o zaman işin içinde sandığımızdan fazlası vardır. Belki de ipleri elinde tutan güçlü bir organizasyon vardır...>"
+    },
+    {
+      "id": 45,
+      "model": "로쟈",
+      "content": "Biliyor musun, sadece hiç ceset bulunamadığı gerçeğinden yola çıkarak bayağı fazla varsayımda bulunuyorsun."
+    },
+    {
+      "id": 46,
+      "model": "싱클레어",
+      "content": "Anlamadım?"
+    },
+    {
+      "id": 47,
+      "model": "로쟈",
+      "content": "Millet. Backstreets Gecesi."
+    },
+    {
+      "id": 48,
+      "model": "로쟈",
+      "content": "O Sweeper'ların tek bir süpürmesi geride hiçbir şey bırakmaz. Cesetler de dahil olmak üzere Backstreets'teki her türlü çöp tamamen temizlenir."
+    },
+    {
+      "id": 49,
+      "model": "그레고르",
+      "content": "Doğru… Cesetleri bile temizlerlerdi, evet."
+    },
+    {
+      "id": 50,
+      "model": "로쟈",
+      "content": "Tabii, sadece çöpten fazlasını temizlemeleri biraz ürkütücü~"
+    },
+    {
+      "id": 51,
+      "model": "단테",
+      "content": "<Evet… Sweeper fikri Sinclair'i bir süreliğine bayağı ürkütmüştü.>"
+    },
+    {
+      "id": 52,
+      "model": "싱클레어",
+      "content": "… O da Rodya her gece bana komik sesler çıkarıp Sweeper taklidi yaptığı içindi…!"
+    }
+  ]
+}

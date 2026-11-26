@@ -1,0 +1,80 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Tadilat Dükkânı, 3. Kat",
+      "model": "싱클레어",
+      "content": "Şey... Merhaba?"
+    },
+    {
+      "id": 1,
+      "model": "3층가위",
+      "content": "Omuz dikişleri biraz fazla sarkmış... kol etekleri bir karış kısa kalmış. Bunda yapılacak çok iş var. Evet, neyin tadilatını yaptırmak isterdiniz?"
+    },
+    {
+      "id": 2,
+      "model": "뫼르소",
+      "content": "Bir makas temin etmek istiyoruz."
+    },
+    {
+      "id": 3,
+      "model": "싱클레어",
+      "content": "... Ne? Makas mı?"
+    },
+    {
+      "id": 4,
+      "model": "3층가위",
+      "content": "... Benim makaslarım ürün raflarına asılıp satılacak aletler değildir. Bıçaklarımı öyle herkesle paylaşmam, anlayacağınız."
+    },
+    {
+      "id": 5,
+      "model": "3층가위",
+      "content": "Onlar, gözleri <i>kırt-kırt</i> kesme arzusuyla parlayan müşteriler için saklanır. Tıpkı uzun süreli müşterilerim Noir'lar gibi; bana kumaş dokutmaya hep uğrarlar."
+    },
+    {
+      "id": 6,
+      "model": "싱클레어",
+      "content": "Noir'ları... yakından tanıyor musunuz?"
+    },
+    {
+      "id": 7,
+      "model": "3층가위",
+      "content": "Bir süredir onlara kumaş tedarik ediyorum, yani ortak olduğumuz söylenebilir."
+    },
+    {
+      "id": 8,
+      "model": "3층가위",
+      "content": "Noir'lar son zamanlarda epey meşgul; kırmızılıların bir işler çevirdiğinden şüphelenip ortalığa laf yayıyor, bilgi topluyorlar."
+    },
+    {
+      "id": 9,
+      "model": "3층가위",
+      "content": "Sizde o aynı tutkulu arzuyu göremiyorum açıkçası. Yine de satın alabileceğiniz başka ürünlerim var."
+    },
+    {
+      "id": 10,
+      "model": "단테",
+      "content": "<Görünüşe göre onda doğrudan konuya girmek işe yaramayacak... Geçen sefer böyle olmamıştı.>"
+    },
+    {
+      "id": 11,
+      "model": "뫼르소",
+      "content": "Belki de... makası bir sonraki fırsatta temin edebiliriz, Yönetici."
+    },
+    {
+      "id": 12,
+      "model": "단테",
+      "content": "<Başka seçeneğimiz olduğunu sanmıyorum.>"
+    },
+    {
+      "id": 13,
+      "model": "싱클레어",
+      "content": "Yani... makasa neden ihtiyacımız vardı demiştik?"
+    },
+    {
+      "id": 14,
+      "model": "오티스",
+      "content": "Makaslar, kusursuz biçimde bilendiğinde harika birer silah olabilir. Elbette ki yaklaşan savaşa hazırlık için."
+    }
+  ]
+}

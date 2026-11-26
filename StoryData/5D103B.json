@@ -1,0 +1,385 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Solgun Balina'nın Midesi",
+      "content": "Böylece dökülen mide asidinin arasından sıyrılmaya çalışarak koştuk..."
+    },
+    {
+      "id": 1,
+      "content": "... nereye gitmemiz gerektiğini bile bilmeden."
+    },
+    {
+      "id": 2,
+      "teller": "???",
+      "title": "???",
+      "content": "Vay be, dostum. Ne... ne komik bir manzara, ha?"
+    },
+    {
+      "id": 3,
+      "teller": "???",
+      "title": "???",
+      "content": "Komik mi? Bu komikten çok şüpheli."
+    },
+    {
+      "id": 4,
+      "teller": "???",
+      "title": "???",
+      "content": "Çok gürültü yapıyorsun...! Harika, şimdi dikkatlerini çektik."
+    },
+    {
+      "id": 5,
+      "model": "단테",
+      "content": "<...? Kim var orada?>"
+    },
+    {
+      "id": 6,
+      "teller": "???",
+      "title": "???",
+      "content": "Hey. Aşağıda... konuştuğunuzu duydum."
+    },
+    {
+      "id": 7,
+      "model": "이상",
+      "content": "Şu Deniz Kızları... konuşuyor mu...?"
+    },
+    {
+      "id": 8,
+      "teller": "???",
+      "title": "???",
+      "content": "Biz... Deniz Kızı değiliz. Hiç bu kadar geveze bir De...niz Kızı gördün mü?"
+    },
+    {
+      "id": 9,
+      "model": "뫼르소",
+      "content": "Solgunlaşma etkileri henüz yalnızca kısmen ilerlemiş."
+    },
+    {
+      "id": 10,
+      "model": "로쟈",
+      "content": "Yani bu onları ne yapıyor? Yarı insan, yarı balık mı?"
+    },
+    {
+      "id": 11,
+      "teller": "???",
+      "title": "???",
+      "content": "Pekâlâ, fazla... vaktimiz yok. O yüzden... kısa keseceğim."
+    },
+    {
+      "id": 12,
+      "teller": "???",
+      "title": "???",
+      "content": "Bu bölge... yaklaşık her 10 dakikada bir asitle... dolar."
+    },
+    {
+      "id": 13,
+      "teller": "???",
+      "title": "???",
+      "content": "Eğer hepiniz... çelikten yapılmadıysanız..."
+    },
+    {
+      "id": 14,
+      "teller": "???",
+      "title": "???",
+      "content": "... çabuk karar verseniz iyi olur! Ya aşağı sarkıtacağımız ipi tu...tun ya da..."
+    },
+    {
+      "id": 15,
+      "teller": "???",
+      "title": "???",
+      "content": "... Balina için balçık gibi bir besine... dönüşüp sonsuza dek onunla bir olun."
+    },
+    {
+      "id": 16,
+      "teller": "???",
+      "title": "???",
+      "content": "Gerçi hepiniz balçığa dönüşseniz bile silahlarınızı hâlâ kurtarabiliriz. Kaybedecek hiçbir şeyimiz yok."
+    },
+    {
+      "id": 17,
+      "teller": "???",
+      "title": "???",
+      "content": "Bazıları şimdiden erimeye başlamış bile."
+    },
+    {
+      "id": 18,
+      "model": "단테",
+      "content": "<Başka seçeneğimiz var mı ki?>"
+    },
+    {
+      "id": 19,
+      "model": "히스클리프",
+      "content": "İP! HEMEN!"
+    },
+    {
+      "id": 20,
+      "content": "Bu durumu komik bulmuş gibi kendi aralarında bir şeyler mırıldandılar... ve bizim yönümüze tuhaf görünümlü bir ip attılar."
+    },
+    {
+      "id": 21,
+      "model": "그레고르",
+      "content": "Bu ip bir tuhaf hissettiriyor."
+    },
+    {
+      "id": 22,
+      "teller": "???",
+      "title": "???",
+      "content": "Şu elinizdeki... ip, doğrudan akciğerlerinden çektiğimiz kılcal damarlardan yapıldı. Mide asidinde bile... bir saatten fazla dayanır."
+    },
+    {
+      "id": 23,
+      "model": "로쟈",
+      "content": "Greg... Bunu neden sordun ki...? Öğğ, nefret ettim..."
+    },
+    {
+      "id": 24,
+      "content": "Rodya ve söylenmeleri de peşimizde, kılcal damar yığını ipten güçlükle yukarı tırmandık."
+    },
+    {
+      "id": 25,
+      "model": "단테",
+      "content": "<... Oh be. Kim olduğunuzu bilmiyorum... Ama teşekkürler.>"
+    },
+    {
+      "id": 26,
+      "model": "피쿼드호주민1",
+      "teller": "???",
+      "title": "???",
+      "content": "Harika, ne av ama! Bundan en az 3 altın sikke kaldırırız."
+    },
+    {
+      "id": 27,
+      "model": "피쿼드호주민2",
+      "teller": "???",
+      "title": "???",
+      "content": "Bence bu tik-taklayan arkadaş bundan daha fazla edebilir."
+    },
+    {
+      "id": 28,
+      "model": "료슈",
+      "content": "Av mı? Bizi oltayla çektiğinizi falan mı sanıyorsunuz?"
+    },
+    {
+      "id": 29,
+      "model": "스타벅",
+      "teller": "???",
+      "title": "???",
+      "content": "Arada bir buraya gelip... kıyıya vuran biri var mı diye... kontrol ediyoruz, evet."
+    },
+    {
+      "id": 30,
+      "model": "스타벅",
+      "teller": "???",
+      "title": "???",
+      "content": "Ama o zavallı kazazedelerin çoğu... biz onları bulduğumuzda neredeyse tamamen Deniz Kızı'na dönüşmüş oluyor. Birkaç dakika... içinde bizi öldürmek için üstümüze atılıyorlar. Geri kalanlar da... bildiğin sıradan Deniz Kızları."
+    },
+    {
+      "id": 31,
+      "model": "홍루",
+      "content": "Haha, o zaman bu özel bir durum, öyle mi?"
+    },
+    {
+      "id": 32,
+      "model": "스타벅",
+      "teller": "???",
+      "title": "???",
+      "content": "Muhtemelen ilk kez... hem konuşabilen hem de yarı yarıya Deniz Kızı'na... dönüşmemiş denizciler buluyoruz."
+    },
+    {
+      "id": 33,
+      "model": "단테",
+      "content": "<Peki o zaman neden arada bir buraya geliyorsunuz?>"
+    },
+    {
+      "id": 34,
+      "model": "스타벅",
+      "teller": "???",
+      "title": "???",
+      "content": "Buradaki saat arkadaş... sürekli tik-taklıyor. Bir şey... mi söylüyor? Tamamen robot olduğunu sanmam."
+    },
+    {
+      "id": 35,
+      "model": "스타벅",
+      "teller": "???",
+      "title": "???",
+      "content": "Çoğu insan vücudunu protezlerle de...ğiştirirken bile konuşma yetisini korumayı tercih etmez mi? Biz buraya düştüğümüzden beri modalar ger...çekten değişmiş."
+    },
+    {
+      "id": 36,
+      "model": "그레고르",
+      "content": "Şey, şu dostumuz... Uzun hikâye. Ama evet, normal şekilde iletişim kuramıyor."
+    },
+    {
+      "id": 37,
+      "model": "스타벅",
+      "teller": "???",
+      "title": "???",
+      "content": "Hm, sorun... değil. Herkesin anlatmak istemediği bir hikâ...yesi vardır."
+    },
+    {
+      "id": 38,
+      "model": "스타벅",
+      "teller": "???",
+      "title": "???",
+      "content": "Biraz anlayabiliyoruz. Konuşmak... pek de kolay bir şe...y değil."
+    },
+    {
+      "id": 39,
+      "model": "피쿼드호주민1",
+      "teller": "???",
+      "title": "???",
+      "content": "Kendinizi şanslı sayın, millet! Her şeyin arasında bizimle karşılaştınız!"
+    },
+    {
+      "id": 40,
+      "model": "피쿼드호주민2",
+      "teller": "???",
+      "title": "???",
+      "content": "Çünkü çok yakında buradan çıkacağız!"
+    },
+    {
+      "id": 41,
+      "content": "Kendinden emin, yol gösteren adımlarını takip ettik ama bu duruma biraz şüpheyle yaklaşmamak elde değildi."
+    },
+    {
+      "id": 42,
+      "model": "단테",
+      "content": "<Sizce bizi nereye götürüyorlar?>"
+    },
+    {
+      "id": 43,
+      "model": "단테",
+      "content": "<Ya bizi bir tuzağa çekiyorlarsa...?>"
+    },
+    {
+      "id": 44,
+      "model": "이스마엘",
+      "content": "Bize saldırmak isteselerdi, tam uçurumun tepesine çıkmak üzereyken yaparlardı. Orada saldırılara karşı tamamen savunmasızdık."
+    },
+    {
+      "id": 45,
+      "model": "이스마엘",
+      "content": "Ve..."
+    },
+    {
+      "id": 46,
+      "content": "Ishmael bir şey söyleyecekmiş gibi ağzını açtı, ardından arkasını dönmeden önce kendini durdurdu. Görünüşe göre düşüncelerini henüz tam olarak toparlayamamıştı."
+    },
+    {
+      "id": 47,
+      "model": "이스마엘",
+      "content": "... O zıpkını daha önce bir yerde gördüğüme eminim..."
+    },
+    {
+      "id": 48,
+      "model": "스타벅",
+      "teller": "???",
+      "title": "???",
+      "content": "Ee, hangi gemi...dendiniz siz?"
+    },
+    {
+      "id": 49,
+      "model": "그레고르",
+      "content": "Şey... Adı... Limbus. Muhtemelen duymamışsınızdır, evet..."
+    },
+    {
+      "id": 50,
+      "model": "피쿼드호주민1",
+      "teller": "???",
+      "title": "???",
+      "content": "Doğru düzgün konuşsana, dostum! Deniz Kızı değilsin ya. Kaptanınız kim? U Şirketi'ndense adı belki tanıdık gelir."
+    },
+    {
+      "id": 51,
+      "model": "그레고르",
+      "content": "Şey... bizim Kaptanımız... kimdi?"
+    },
+    {
+      "id": 52,
+      "model": "단테",
+      "content": "<Bilmiyorum, millet. Hiç dümen başına geçmedim. Burada kendime Kaptan diyebilir miyim, emin değilim.>"
+    },
+    {
+      "id": 53,
+      "model": "돈키호테",
+      "content": "Dümen... Hakikaten... Eğer mesele yalnızca çarkı kimin çevirdiğiyse..."
+    },
+    {
+      "id": 54,
+      "model": "돈키호테",
+      "content": "Kaptanımızın kim olduğunu pekâlâ biliyorum!!! Charon bizim Kaptanımızdır, elbette!"
+    },
+    {
+      "id": 55,
+      "model": "스타벅",
+      "teller": "???",
+      "title": "???",
+      "content": "Aha... yok. Hiç duy...madım. Demek ki gerçekten... uzun zaman olmuş..."
+    },
+    {
+      "id": 56,
+      "content": "Başını kaşıdı. 'Kaptan' Charon belli ki hiç tanıdık gelmemişti."
+    },
+    {
+      "id": 57,
+      "model": "이스마엘",
+      "content": "Siz... Buraya kısılalı ne kadar oldu?"
+    },
+    {
+      "id": 58,
+      "model": "피쿼드호주민1",
+      "teller": "???",
+      "title": "???",
+      "content": "Sekiz ay."
+    },
+    {
+      "id": 59,
+      "model": "피쿼드호주민2",
+      "teller": "???",
+      "title": "???",
+      "content": "Hayır, aptal! Üçüncü yılımızdayız! En son 644. günde saymıştık, yani..."
+    },
+    {
+      "id": 60,
+      "model": "스타벅",
+      "teller": "???",
+      "title": "???",
+      "content": "Bilmiyorum, ha...nımefendi. Günleri say...mayı bırakalı çok oldu. Güneşin doğmadığı bu derin...liklerde sıkışıp kaldığımızdan beri zamanın hesabı...nı tamamen kaybettim."
+    },
+    {
+      "id": 61,
+      "model": "이스마엘",
+      "content": "... Anlıyorum."
+    },
+    {
+      "id": 62,
+      "model": "이스마엘",
+      "content": "Zıpkınına böyle düğüm atan tek bir kişi tanıyorum..."
+    },
+    {
+      "id": 63,
+      "model": "스타벅",
+      "teller": "???",
+      "title": "???",
+      "content": "Ha, bu mu? Buna Çare...sizin Düğümü denir. Bizim kasabada bile sadece... birkaç deneyimli kişi bunu nasıl bağlayacağını bilir."
+    },
+    {
+      "id": 64,
+      "model": "이스마엘",
+      "content": "Demek... buradalar...?"
+    },
+    {
+      "id": 65,
+      "model": "이스마엘",
+      "content": "Ben... Sanırım seni tanıyorum."
+    },
+    {
+      "id": 66,
+      "content": "Ishmael aniden durdu. Rehberlerimiz de öyle."
+    },
+    {
+      "id": 67,
+      "content": "... Onun söyledikleri yüzünden değil."
+    }
+  ]
+}

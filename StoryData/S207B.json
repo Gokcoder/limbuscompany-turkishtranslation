@@ -1,0 +1,66 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Kumarhane Girişi",
+      "model": "콩콩이파보스",
+      "teller": "Tingtang Patronu",
+      "title": "Tingtang Çetesi",
+      "content": "Hım? Nedir bu gürültü patırtı?"
+    },
+    {
+      "id": 1,
+      "model": "콩을싫어하는콩콩파조직원",
+      "teller": "Fasulyeden Nefret Eden Tingtanglı",
+      "title": "Tingtang Çetesi",
+      "content": "Patron! Nereden çıktığı belli olmayan birkaç fasulye damladı—kimin için çalıştıklarını bile söylemiyorlar!"
+    },
+    {
+      "id": 2,
+      "model": "콩콩이파보스",
+      "teller": "Tingtang Patronu",
+      "title": "Tingtang Çetesi",
+      "content": "Sizi kim gönderdi? Kılık kıyafetinize bakılırsa ne Los Habaneros'tansınız ne de Kasaplar'dan..."
+    },
+    {
+      "id": 3,
+      "model": "콩콩이파보스",
+      "teller": "Tingtang Patronu",
+      "title": "Tingtang Çetesi",
+      "content": "Ayaklarıma kapanıp af dilemeniz için size tek bir şans veriyorum. Bunu yaparsanız, uzuvlarınız yerindeyken buradan sürünerek çıkmanıza izin veririm."
+    },
+    {
+      "id": 4,
+      "model": "이상",
+      "content": "... Üzerinizdeki kıyafetleri bizim için çıkarmaya razı olursanız, memnuniyetle yollarımızı ayırırız."
+    },
+    {
+      "id": 5,
+      "model": "그레고르",
+      "content": "Biliyor musun, bunu söylemenin milyon tane başka yolu vardı, Yi Sang."
+    },
+    {
+      "id": 6,
+      "model": "콩을싫어하는콩콩파조직원",
+      "teller": "Fasulyeden Nefret Eden Tingtanglı",
+      "title": "Tingtang Çetesi",
+      "content": "Patron… Sanırım bunlar o tipler... Milletin aralarında fısıldaştığı o tuhaf tipler. Hani... bilirsin işte, insanların vücut kokularıyla falan bir şeyler yapan, garip garip işler çevirenler..."
+    },
+    {
+      "id": 7,
+      "model": "콩콩이파보스",
+      "teller": "Tingtang Patronu",
+      "title": "Tingtang Çetesi",
+      "content": "Öğh… İğrenç sapıklar… Bak söyleyeyim, bu harbiden hastalıklı bir pislik."
+    },
+    {
+      "id": 8,
+      "content": "Çetenin patronu gibi görünen adam bize apaçık bir tiksintiyle bakıyor."
+    },
+    {
+      "id": 9,
+      "model": "단테",
+      "content": "<... Sanırım daha önce hiç bir kavgayı bu kadar kazanmak istememiştim.>"
+    }
+  ]
+}

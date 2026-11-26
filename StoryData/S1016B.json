@@ -1,0 +1,137 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Boutique du Rouge, 3. Kat",
+      "model": "뫼르소",
+      "content": "... O kıyafeti Donut Sokağı'ndaki bir restoranda margarita pizza yediğimiz gün giymiştin. Kıyafetin verdiği rahatsızlık yüzünden sindirim sorunları yaşadığından şikâyet etmiştin."
+    },
+    {
+      "id": 1,
+      "model": "뫼르소",
+      "content": "Pencere kenarındaki masayı tercih etmene rağmen, restoranın rezervasyon sistemindeki sorun bizi salonun ortasına oturtmuştu—ki bunu da talihsiz bulmuştun."
+    },
+    {
+      "id": 2,
+      "content": "<color=#a5ab8e>... Bazıları sende gerçek bir romantik görebilir. Eski sevgilisinin fısıldadığı tek bir kelimeden koca bir günü—sanki daha dün yaşanmış gibi—yeniden canlandırıp renklendiren bir adam. Sanki onunla birlikte yaptığı tek bir şeyi bile unutamıyormuş gibi.</color>"
+    },
+    {
+      "id": 3,
+      "content": "<color=#a5ab8e>Ama o kusursuz hafızan, çocukluğunda maruz bırakıldığın anımsama eğitiminin yalnızca mantıksal, mekanik bir sonucu.</color>"
+    },
+    {
+      "id": 4,
+      "model": "뫼르소",
+      "content": "......."
+    },
+    {
+      "id": 5,
+      "content": "<color=#a5ab8e>Yine de yanlış anlamışsın. O gün kızdığım şey pencere kenarındaki masa değildi.</color>"
+    },
+    {
+      "id": 6,
+      "content": "<color=#a5ab8e>Yeni elbisemi gördüğünde ağzından çıkan ilk şeyin, onu iade edip bir beden büyüğünü almam gerektiğini söylemek olması yüzünden kızmıştım.</color>"
+    },
+    {
+      "id": 7,
+      "model": "뫼르소",
+      "content": "Bir beden büyüğünü alman gerektiği doğruydu. Kıyafetin darlığı günlük aktivitelerde çeşitli zorluklara yol açıyordu."
+    },
+    {
+      "id": 8,
+      "content": "<color=#a5ab8e>Doğru, ama bunu yüzüme söylemek <i>zorunda mıydın</i>? Elbiseme iltifat edip geçebilirdin.</color>"
+    },
+    {
+      "id": 9,
+      "content": "<color=#a5ab8e>Neyse, o elbiseyi giydikçe başlangıçtaki rahatsızlık yavaş yavaş aklımın bir köşesine çekildi.</color>"
+    },
+    {
+      "id": 10,
+      "content": "<color=#a5ab8e>Ama daha rahat bir şey giydiğimde... O boğucu rahatsızlık bir anda hücum etti ve başından beri kendi bedenime göre dikilmemiş bir kıyafetle boğuştuğumu fark ettim.</color>"
+    },
+    {
+      "id": 11,
+      "content": "<color=#a5ab8e>O Rouge için de yerinde bir benzetme... Gerçi benim aksime, o daha rahat bir şey giymeyi reddetti.</color>"
+    },
+    {
+      "id": 12,
+      "content": "Meursault'nun annesi olduğunu tahmin ettiğim kişinin sesi duvarların arkasından bir yerden hâlâ çalıyor—bir daha asla yeni sözler söylemeyecek olan o ses."
+    },
+    {
+      "id": 13,
+      "model": "3층하이도메루주번데기",
+      "teller": "L'Inamovible",
+      "title": "Le Rouge",
+      "content": "Evet, evet... Yaptığım her şeyin... tüm bunların bir anlamı olmalıydı... Bir amacı..."
+    },
+    {
+      "id": 14,
+      "model": "3층하이도메루주번데기",
+      "teller": "L'Inamovible",
+      "title": "Le Rouge",
+      "content": "Altın Post'u yüzüp durmamın sebebi... evet, işte bu."
+    },
+    {
+      "id": 15,
+      "content": "<color=#a5ab8e>Hmm, bu beklenmedikti.</color>"
+    },
+    {
+      "id": 16,
+      "content": "<color=#a5ab8e>\"Bir anlamı olmalıydı,\" hmm...? Bu kişi ne gibi bir anlam buldu acaba? Ne kadar da kafa karıştırıcı. Sanki bambaşka bir Ses duyuyor gibi.</color>"
+    },
+    {
+      "id": 17,
+      "model": "오티스",
+      "content": "......."
+    },
+    {
+      "id": 18,
+      "content": "<color=#a5ab8e>Bu sefer beni görmezden mi geleceksin? Fena bir seçim değil sanırım.</color>"
+    },
+    {
+      "id": 19,
+      "model": "3층하이도메루주번데기",
+      "teller": "L'Inamovible",
+      "title": "Le Rouge",
+      "content": "Benimle konuşuyor... bir kez daha... Öyle net geliyor ki, kesilmeden, solmadan..."
+    },
+    {
+      "id": 20,
+      "model": "3층하이도메루주번데기",
+      "teller": "L'Inamovible",
+      "title": "Le Rouge",
+      "content": "Bana tırnaklarımı bu kıyafete geçirmemi... hepsini söküp atmamı söylüyor... Çıplak bedenimde gerçek benliğimi bulacağımı..."
+    },
+    {
+      "id": 21,
+      "model": "단테",
+      "content": "<Burada dedikleri gibi bir \"Manken\"e dönüşüyor...>"
+    },
+    {
+      "id": 22,
+      "model": "단테",
+      "content": "<Hepsi farklı aşamalarda olsa da, Grand Magasin'de karşılaştığımız tüm Rouge ve Noir çalışanları istisnasız Distortion'a uğruyordu. Ama... bunun durumu çok daha hızlı ilerliyor...>"
+    },
+    {
+      "id": 23,
+      "model": "3층하이도메루주번데기",
+      "teller": "L'Inamovible",
+      "title": "Le Rouge",
+      "content": "Sonunda... sıyrılıyor, üzerimden sıyrılıp dökülüyor. Şu boğucu şeyleri çıkarın üzerimden... Gerçek benliğim olmak istiyorum..."
+    },
+    {
+      "id": 24,
+      "model": "3층하이도메루주",
+      "teller": "L'Inamovible",
+      "title": "Le Rouge Mankeni",
+      "content": "Senin de üzerine bu yalanları örten biri mi oldu?"
+    },
+    {
+      "id": 25,
+      "model": "3층하이도메루주",
+      "teller": "L'Inamovible",
+      "title": "Le Rouge Mankeni",
+      "content": "Gel, seni o bunaltıcı giysilerden kurtarayım... Ve sen de... tıpkı benim gibi hissedeceksin..."
+    }
+  ]
+}

@@ -1,0 +1,717 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Değerlendirme Arenası 1. Kat",
+      "model": "이스마엘",
+      "content": "Sikkelerimizi karşılaşabileceğimiz diğer adaylardan olabildiğince korumak bir yana, ..."
+    },
+    {
+      "id": 1,
+      "model": "이스마엘",
+      "content": "... bu aynı zamanda daha fazla sikke kazanmamızın tek yolunun onları diğer adaylardan almak olduğu anlamına geliyor."
+    },
+    {
+      "id": 2,
+      "model": "오티스",
+      "content": "İyi nokta. Oyun ortasında yeni bir kural bildirilmediği sürece, diğer adaylardan alabildiğimiz kadar çok sikke almaya da öncelik vermeliyiz."
+    },
+    {
+      "id": 3,
+      "model": "이스마엘",
+      "content": "Evet, sunucu sıralamamızın elimizdeki sikke sayısına göre belirleneceğini söyledi."
+    },
+    {
+      "id": 4,
+      "model": "파우스트",
+      "content": "Aile Reisi Değerlendirmesi'nin ilk turunun konusu uzun zamandır herkesin bildiği bir sırdı."
+    },
+    {
+      "id": 5,
+      "model": "파우스트",
+      "content": "Yaşlanmaktan ve ölümden kurtuluşa dair bir ipucu bulmak."
+    },
+    {
+      "id": 6,
+      "model": "파우스트",
+      "content": "Ancak değerlendirmenin ikinci turuna ilişkin kamuoyuna açıklanan tek bilgi, bunun bir dövüş müsabakası olacağı yönündeydi."
+    },
+    {
+      "id": 7,
+      "model": "파우스트",
+      "content": "Elbette gizli kurallar ya da sunucunun bize bilerek açıklamayı ihmal ettiği kurallar olabilir. Fakat bilgi avantajı açısından bu oyundaki tüm katılımcıların eşit derecede donanımsız olması kuvvetle muhtemel."
+    },
+    {
+      "id": 8,
+      "model": "파우스트",
+      "content": "Bu da her zamanki o karmaşık arbedelerimize giriştiğimiz takdirde..."
+    },
+    {
+      "id": 9,
+      "model": "파우스트",
+      "content": "... en azından grubun ortalarında bir yerde bitireceğimiz öngörüsüne varıyor."
+    },
+    {
+      "id": 10,
+      "model": "로쟈",
+      "content": "Aa, bu kadar karamsar olma, Fau! Buraya geliş amacımıza ulaşmak için en azından ilk ikiye girmemiz lazım~!"
+    },
+    {
+      "id": 11,
+      "model": "싱클레어",
+      "content": "Şey, en azından henüz saldırı altında değiliz... şimdilik..."
+    },
+    {
+      "id": 12,
+      "content": "Sinclair, başka bir adayın aniden yoktan belirip Hong Lu'nun tüm sikkelerini kapacağından endişelenerek çevreyi dikkatle kolaçan ediyor."
+    },
+    {
+      "id": 13,
+      "model": "오티스",
+      "content": "Düşman hareketi tespit edilmedi... şimdilik..."
+    },
+    {
+      "id": 14,
+      "content": "Outis, yüksek alarmda ve Hong Lu'nun sikke kesesinin yanında korumacı bir şekilde durarak ileri yürürken benzer bir şey mırıldandı."
+    },
+    {
+      "id": 15,
+      "model": "그레고르",
+      "content": "İyi bir şey mi emin değilim ama... en azından bu binanın devasa boyutu sağda solda diğer adaylarla burun buruna gelmeyeceğimiz anlamına geliyor."
+    },
+    {
+      "id": 16,
+      "model": "료슈",
+      "content": "... Dikizleme makineleri. Her yerdeler."
+    },
+    {
+      "id": 17,
+      "model": "사회자",
+      "content": "Mm~ Buradan yukarıdaki kameralara tehditkâr hareketler yapan birilerini görüyorum ama... lütfen şu kuralı bilin: bir kamera kırarsanız, bedelini kendi sikkenizden ödersiniz!"
+    },
+    {
+      "id": 18,
+      "model": "그레고르",
+      "content": "... Bu kuralı <i>az önce</i> uydurduğuna neredeyse eminim."
+    },
+    {
+      "id": 19,
+      "model": "홍루",
+      "content": "Ah, bu koridoru takip ederek ilerlemeye devam edebiliriz."
+    },
+    {
+      "id": 20,
+      "content": "Her şeye rağmen Hong Lu hâlâ sakinliğini koruyor."
+    },
+    {
+      "id": 21,
+      "model": "이스마엘",
+      "content": "Hong Lu, buraya daha önce gelmiştin, değil mi...?"
+    },
+    {
+      "id": 22,
+      "model": "홍루",
+      "content": "Geldim. Ama diğer adaylardan herhangi birinin geldiğini sanmıyorum. Ah, belki Qiu ağabey hariç."
+    },
+    {
+      "id": 23,
+      "model": "홍루",
+      "content": "Hem, buraya daha önce adım atmış olan herkes çoktan..."
+    },
+    {
+      "id": 24,
+      "content": "Hong Lu duraksadı."
+    },
+    {
+      "id": 25,
+      "model": "홍루",
+      "content": "Mm, en azından kaybolmaktan endişe etmemize gerek kalmayacak, bu güzel~"
+    },
+    {
+      "id": 26,
+      "model": "그레고르",
+      "content": "Tam ağzından bir şey kaçırmak üzereyken dilini ısırmaya karar verdi, değil mi?"
+    },
+    {
+      "id": 27,
+      "model": "로쟈",
+      "content": "Millet, bende... bir türlü üzerimden atamadığım garip, içimi kemiren bir his var."
+    },
+    {
+      "id": 28,
+      "model": "로쟈",
+      "content": "Daguanyuan... orası devasaydı, değil mi? Yani aptalca derecede devasaydı, öyle değil mi?"
+    },
+    {
+      "id": 29,
+      "model": "로쟈",
+      "content": "Yani bir düşünsenize. Hong Lu'nun odasının yakınına bile gelmeden önce o tahtırevanda bir süre sohbet etmiştik."
+    },
+    {
+      "id": 30,
+      "model": "이스마엘",
+      "content": "Evet, görünüşe göre bahçede koşturan geyikler, kendilerine ait koca bir göl falan var..."
+    },
+    {
+      "id": 31,
+      "model": "로쟈",
+      "content": "Aynen! Öyleyse orada fazlasıyla yerleri varken neden Aile Reisi Değerlendirmesi'ni böyle ürkütücü, terk edilmiş bir binada yapıyorlar?"
+    },
+    {
+      "id": 32,
+      "model": "료슈",
+      "content": "Basit. Sanat, kendi ihtişamına denk bir sergiyi hak eder."
+    },
+    {
+      "id": 33,
+      "model": "로쟈",
+      "content": "Tamam da neden? Neden bizi ta buralara kadar sürüklediler? Sanki... bize bir şey göstermeye çalışıyorlar gibi."
+    },
+    {
+      "id": 34,
+      "model": "그레고르",
+      "content": "Bize ne gösterecekler?"
+    },
+    {
+      "id": 35,
+      "model": "왕자우",
+      "teller": "???",
+      "title": "???",
+      "content": "Daguanyuan'ın gururunu ve ihtişamını. Ve Kong ailesi hanesinin ibretlik hikâyesini."
+    },
+    {
+      "id": 36,
+      "model": "왕자우",
+      "teller": "???",
+      "title": "???",
+      "content": "Ki müstakbel Aile Reisi ve diğer adaylar onların çöküşünü unutmasın."
+    },
+    {
+      "id": 37,
+      "model": "오티스",
+      "content": "……."
+    },
+    {
+      "id": 38,
+      "model": "오티스",
+      "content": "Sana sormadık, davetsiz misafir. Bize pusu kurmaya mı geldin?"
+    },
+    {
+      "id": 39,
+      "content": "Farklı bir adayın aniden ortaya çıkmasıyla Sinners'ın tamamı derhâl savunma pozisyonu aldı."
+    },
+    {
+      "id": 40,
+      "model": "왕자우",
+      "teller": "???",
+      "title": "???",
+      "content": "Ah, yanlış anlamayın. Buraya sizinle dövüşmeye gelmedim."
+    },
+    {
+      "id": 41,
+      "model": "왕자우",
+      "teller": "???",
+      "title": "???",
+      "content": "Sizi daha önce, ilk tur sırasında görmüştüm."
+    },
+    {
+      "id": 42,
+      "model": "왕자우",
+      "teller": "???",
+      "title": "???",
+      "content": "O ilginç iyileştirme yönteminizi de gördüm. Aile Reisi savaşının ilk turunu onunla geçtiğinizi tahmin ediyorum."
+    },
+    {
+      "id": 43,
+      "model": "이스마엘",
+      "content": "... Bu adamı tanıyor musun, Hong Lu?"
+    },
+    {
+      "id": 44,
+      "model": "홍루",
+      "content": "Şey... hayır. Ama sanırım Wang ailesinden, gerçi daha önce kendisiyle pek laflamışlığımız yok."
+    },
+    {
+      "id": 45,
+      "model": "왕자우",
+      "content": "Wang Zhao. Kim olduğumu bilmemene şaşırmadım."
+    },
+    {
+      "id": 46,
+      "model": "왕자우",
+      "content": "Kendimi sana tanıtmak için pek fırsat verdiğim de söylenemez... Ben hep odamda oturup kitap okuyarak vakit geçirmeyi tercih eden tiptendim."
+    },
+    {
+      "id": 47,
+      "model": "단테",
+      "content": "<Dövüşmeye gelmediyse... ittifak kurmaya mı geldi?>"
+    },
+    {
+      "id": 48,
+      "model": "그레고르",
+      "content": "Hah... Bak buraya ahbap. Biz buraya arkadaş edinmeye gelmedik, tamam mı? Bu konuda yeterince kötü tecrübemiz var zaten."
+    },
+    {
+      "id": 49,
+      "model": "왕자우",
+      "content": "Evet, kesinlikle. Sizi anlıyorum. Ben de ittifak kurmaya gelmedim. Sadece hedeflerimiz çakışmadığına göre en azından birlikte yol alabiliriz diye düşündüm."
+    },
+    {
+      "id": 50,
+      "model": "왕자우",
+      "content": "Aslında bir sonraki Aile Reisi olmak gibi bir niyetim yok. Amacım, şey, nasıl desem..."
+    },
+    {
+      "id": 51,
+      "model": "왕자우",
+      "content": "... daha çok bir Xiangqi oyununda <ruby=top>pao</ruby>(砲) olmak gibi. Bir <ruby=savaş arabası>ju</ruby>(車) olmanın bile beni aşacağını bilecek kadar öz farkındalığım var."
+    },
+    {
+      "id": 52,
+      "model": "왕자우",
+      "content": "Size bir gösteri yapayım. Tutun."
+    },
+    {
+      "id": 53,
+      "model": "단테",
+      "content": "<…!>"
+    },
+    {
+      "id": 54,
+      "content": "Meursault tek eliyle sikkeyi havada ustalıkla yakaladı."
+    },
+    {
+      "id": 55,
+      "model": "로쟈",
+      "content": "Vay! Güzel yakaladın, Meur!"
+    },
+    {
+      "id": 56,
+      "model": "뫼르소",
+      "content": "Mm."
+    },
+    {
+      "id": 57,
+      "model": "단테",
+      "content": "<Bu...?>"
+    },
+    {
+      "id": 58,
+      "model": "싱클레어",
+      "content": "Bu g-gerçek bir sikke mi? Şu yaşam nişanlarından falan mı...?"
+    },
+    {
+      "id": 59,
+      "model": "왕자우",
+      "content": "İnanmıyorsanız ısırıp bakabilirsiniz."
+    },
+    {
+      "id": 60,
+      "model": "히스클리프",
+      "content": "Hey, ısır şunu!"
+    },
+    {
+      "id": 61,
+      "model": "파우스트",
+      "content": "... Bu malzeme ayırt etme yöntemi, altın gibi yumuşak metallerden yapılmamış sikkelerde işe yaramaz."
+    },
+    {
+      "id": 62,
+      "model": "싱클레어",
+      "content": "Neden durduk yere..."
+    },
+    {
+      "id": 63,
+      "model": "싱클레어",
+      "content": "Bunun iyi bir strateji olduğundan emin misin?"
+    },
+    {
+      "id": 64,
+      "model": "왕자우",
+      "content": "Hm, şey..."
+    },
+    {
+      "id": 65,
+      "model": "왕자우",
+      "content": "Eminim sevgili sunucumuzun bu konuda söyleyecek bir şeyi vardır."
+    },
+    {
+      "id": 66,
+      "content": "Wang Zhao'nun yanıtından kısa bir süre sonra hoparlörlerden sunucunun sesi cızırdadı."
+    },
+    {
+      "id": 67,
+      "model": "사회자",
+      "content": "Aha, bir aday kendi isteğiyle sikkesini bir başkasına teslim etti!"
+    },
+    {
+      "id": 68,
+      "model": "사회자",
+      "content": "Evet, elbette! Adayların sikkeleri zorla almak zorunda kalmadan kendi aralarında sikke ve iyilik takası yapmalarına izin verilmektedir. Bunu başkalarını istediğiniz gibi yönlendirmek ya da çeşitli başka stratejiler geliştirmek için kullanabilirsiniz."
+    },
+    {
+      "id": 69,
+      "model": "뫼르소",
+      "content": "O hâlde nişanları temsilen sikke kullanılması sembolik açıdan yerinde bir karar."
+    },
+    {
+      "id": 70,
+      "model": "단테",
+      "content": "<Sunucu neler olup bittiğini hemen anlamıyor, ha? Ryōshū'nun o kameranın önünde yaptığı şeye tepki vermesi de biraz sürmüştü.>"
+    },
+    {
+      "id": 71,
+      "model": "오티스",
+      "content": "Son derece keskin bir gözlem, Baş Yönetici. Görünüşe göre her adayın eylemlerine dayanarak yorum eklemek için araya giriyor."
+    },
+    {
+      "id": 72,
+      "model": "파우스트",
+      "content": "... Seyircileri adayların eylemleri hakkında bilgilendirmek için."
+    },
+    {
+      "id": 73,
+      "model": "왕자우",
+      "content": "Biliyordum."
+    },
+    {
+      "id": 74,
+      "model": "왕자우",
+      "content": "Sonuçta sikkeleri zorla almamız gerekmiyor."
+    },
+    {
+      "id": 75,
+      "content": "Wang Zhao, hoparlörler tekrar sessizliğe bürününce bir miktar memnuniyetle mırıldandı."
+    },
+    {
+      "id": 76,
+      "model": "싱클레어",
+      "content": "Yani... şey... şimdi bunu geri almak ister misin?"
+    },
+    {
+      "id": 77,
+      "model": "왕자우",
+      "content": "Sorun değil. Oyunu çözmeme yardım ettiğiniz için bir teşekkür nişanesi olarak kabul edin."
+    },
+    {
+      "id": 78,
+      "model": "이스마엘",
+      "content": "Peki... sikke için teşekkürler sanırım... Ama sikkeni öylece vermenin iyi bir strateji olduğundan emin misin?"
+    },
+    {
+      "id": 79,
+      "model": "왕자우",
+      "content": "Amacım birinci olmak olsaydı muhtemelen olmazdı. ... Ama daha önce de söylediğim gibi, ben avcıdan çok av hayvanı sayılırım."
+    },
+    {
+      "id": 80,
+      "model": "왕자우",
+      "content": "Benim gibi av hayvanları çevrelerinin son derece farkında olmalı ve gözlem yapmalıdır. Bunda yeterince ustalaştığınızda da... hangi müstakbel adayın en çok sikkeyi elinde tutması gerektiğini görürsünüz."
+    },
+    {
+      "id": 81,
+      "model": "왕자우",
+      "content": "Benim stratejim de bu."
+    },
+    {
+      "id": 82,
+      "model": "로쟈",
+      "content": "Ooo... o da biz oluyoruz, ha? En fazla sikkeyi elinde tutmayı hak eden takımın biz olduğumuzu mu söylüyorsun?"
+    },
+    {
+      "id": 83,
+      "model": "로쟈",
+      "content": "Mhmm, hmm... hey, bayağı iyimser hissetmeye başladım! Vay canına, sonunda birinin bizi böyle takdir etmesi gerçekten ferahlatıcı, değil mi?"
+    },
+    {
+      "id": 84,
+      "model": "오티스",
+      "content": "Bizi yağlamaya çalışıyor. Bu adam da sıradan, sıkıcı, yaltaklanan bir entrikacı işte."
+    },
+    {
+      "id": 85,
+      "model": "그레고르",
+      "content": "Yine de... daha en başından dört sikkeye ulaştık bile. İyi bir başlangıç sayılır, ha?"
+    },
+    {
+      "id": 86,
+      "model": "싱클레어",
+      "content": "Bu gidişle gerçekten birinci olabiliriz."
+    },
+    {
+      "id": 87,
+      "model": "왕자우",
+      "content": "Ee... ne diyorsunuz? Oyunun bu kadar erken bir aşamasında bilgi avantajı oldukça önemli bir değişken olabilir."
+    },
+    {
+      "id": 88,
+      "model": "왕자우",
+      "content": "Ben sizi takip edip şansımı arar ve oyunun nabzını tutarım, siz de bilgi kazanırsınız."
+    },
+    {
+      "id": 89,
+      "model": "왕자우",
+      "content": "Kazan-kazan durumu, değil mi? İkimiz de istediğimizi alırız ve zamanı geldiğinde yollarımızı ayırırız."
+    },
+    {
+      "id": 90,
+      "model": "싱클레어",
+      "content": "N-ne yapmalıyız? Bizi sırtımızdan bıçaklayıp sikkelerimizi çalacak kadar... çevik görünmüyor bence."
+    },
+    {
+      "id": 91,
+      "content": "Sinclair, Wang Zhao'ya yan gözle bakarak soruyor."
+    },
+    {
+      "id": 92,
+      "model": "이스마엘",
+      "content": "Bence mantıklı konuşuyor. Sonuçta durup dururken bize ittifak teklif etmiyor... Dediği gibi, iki taraf için de güzel bir kazan-kazan stratejisi bence."
+    },
+    {
+      "id": 93,
+      "model": "오티스",
+      "content": "Karar sizin, Baş Yönetici. Gizli bir niyeti var gibi görünmüyor... Belki de sayıca üstünlüğümüzü kullanarak bize eşlik etmesine izin vermek karşılığında ondan daha fazla sikke talep edebiliriz."
+    },
+    {
+      "id": 94,
+      "model": "뫼르소",
+      "content": "Şimdiden net bir sikke kârı elde edildi. Bu şahısla ittifak kurmak sizi endişelendiriyorsa, kârdayken bağları koparmak rasyonel bir seçim olacaktır."
+    },
+    {
+      "id": 95,
+      "model": "단테",
+      "content": "<Hmm...>"
+    },
+    {
+      "id": 96,
+      "content": "Sinners'ın argümanlarının hepsi kulağa oldukça makul geliyordu, bu yüzden Aile Reisi savaşının asıl adayı olan Hong Lu'ya işaret vermeye çalıştım ama..."
+    },
+    {
+      "id": 97,
+      "model": "단테",
+      "content": "<Bu konuda ne düşünüyorsun, Hong Lu?>"
+    },
+    {
+      "id": 98,
+      "model": "홍루",
+      "content": "Bence hepsi kulağa gayet hoş geliyor!"
+    },
+    {
+      "id": 99,
+      "content": "Yanıtı kısa, neşeli ve düşüncesiz."
+    },
+    {
+      "id": 100,
+      "content": "... Bana öyle geliyor ki hâlâ tek bir seçim bile yapmaya niyeti yok."
+    },
+    {
+      "id": 101,
+      "model": "단테",
+      "content": "<... Teklifini kabul edelim. Outis, lütfen herhangi bir ihanet belirtisine karşı gözünü dört aç.>"
+    },
+    {
+      "id": 102,
+      "model": "오티스",
+      "content": "Bu görevi yerine getireceğimden zerrece şüpheniz olmasın, Baş Yönetici!"
+    },
+    {
+      "id": 103,
+      "model": "홍루",
+      "content": "Hadi yapalım şunu, Wang Zhao."
+    },
+    {
+      "id": 104,
+      "model": "왕자우",
+      "content": "Pekâlâ, Jia Baoyu. Yapalım."
+    },
+    {
+      "id": 105,
+      "model": "왕자우",
+      "content": "... Ee, hâlâ Daguanyuan'ın gözde çocuğu musun?"
+    },
+    {
+      "id": 106,
+      "model": "홍루",
+      "content": "……."
+    },
+    {
+      "id": 107,
+      "place": "Kong Ailesi Binası, Geçmiş",
+      "model": "어린홍루",
+      "content": "Şey... Şeyy... Jia... Jia Baoyu size... saygılarını sunar..."
+    },
+    {
+      "id": 108,
+      "teller": "Akraba",
+      "title": "Daguanyuan",
+      "content": "Ah... Hoş geldin, küçük Baoyu."
+    },
+    {
+      "id": 109,
+      "teller": "Akraba",
+      "title": "Daguanyuan",
+      "content": "Uzun zaman oldu, Baoyu."
+    },
+    {
+      "id": 110,
+      "model": "과거가모",
+      "content": "Cevap ver onlara, Baoyu. Sen uslu bir çocuksun, değil mi?"
+    },
+    {
+      "id": 111,
+      "model": "어린홍루",
+      "content": "... Peeki."
+    },
+    {
+      "id": 112,
+      "teller": "Akraba",
+      "title": "Daguanyuan",
+      "content": "Her zamanki gibi güzel ve parlak."
+    },
+    {
+      "id": 113,
+      "teller": "Akraba",
+      "title": "Daguanyuan",
+      "content": "O gerçekten de Daguanyuan'ın değişmeyen, kıymetli yeşim taşı. Ona sahip olduğunuz için çok mutlu olmalısınız, muhterem Jia Mu."
+    },
+    {
+      "id": 114,
+      "teller": "Akraba Çocuğu",
+      "title": "Daguanyuan",
+      "content": "Aha... Demek o Jia Baoyu denen çocuk bu?"
+    },
+    {
+      "id": 115,
+      "teller": "Akraba Çocuğu",
+      "title": "Daguanyuan",
+      "content": "Cidden mi? Daha... özel görünür sanmıştım. Yakından bakınca bayağı sıradanmış."
+    },
+    {
+      "id": 116,
+      "teller": "Akraba Çocuğu",
+      "title": "Daguanyuan",
+      "content": "Ha evet, annem bana ondan bahsetmişti."
+    },
+    {
+      "id": 117,
+      "teller": "Akraba",
+      "title": "Daguanyuan",
+      "content": "Şşt, sus bakalım evlat. Onunla öylece konuşamazsın."
+    },
+    {
+      "id": 118,
+      "teller": "Akraba Çocuğu",
+      "title": "Daguanyuan",
+      "content": "Aaa, az önce bana baktı galiba."
+    },
+    {
+      "id": 119,
+      "teller": "Akraba Çocuğu",
+      "title": "Daguanyuan",
+      "content": "Peki neden hepsi onu bu kadar seviyor?"
+    },
+    {
+      "id": 120,
+      "teller": "Akraba Çocuğu",
+      "title": "Daguanyuan",
+      "content": "Bilmem, belki içini altınla falan boyamışlardır."
+    },
+    {
+      "id": 121,
+      "teller": "Akraba Çocuğu",
+      "title": "Daguanyuan",
+      "content": "Doğduğun andan itibaren herkes tarafından sevilip şımartılmak güzel olmalı."
+    },
+    {
+      "id": 122,
+      "teller": "Akraba Çocuğu",
+      "title": "Daguanyuan",
+      "content": "Ama... neden bu kadar asık suratlı görünüyor?"
+    },
+    {
+      "id": 123,
+      "teller": "Akraba",
+      "title": "Daguanyuan",
+      "content": "O çocuk ölene dek bir kez bile acı çekmeyecek."
+    },
+    {
+      "id": 124,
+      "teller": "Akraba",
+      "title": "Daguanyuan",
+      "content": "Evet, bunun için ona imreniyorum ama... bilmiyorum..."
+    },
+    {
+      "id": 125,
+      "teller": "Akraba",
+      "title": "Daguanyuan",
+      "content": "... Neden hiç gülmeyen bir çocuk olduğunu bilmiyorum..."
+    },
+    {
+      "id": 126,
+      "model": "어린홍루",
+      "content": "……."
+    },
+    {
+      "id": 127,
+      "place": "Değerlendirme Arenası 1. Kat",
+      "model": "히스클리프",
+      "content": "Şey... bu anılar sadece Saat Kafa'nın gözleri için değil miydi? Biz niye görebiliyoruz ki?"
+    },
+    {
+      "id": 128,
+      "model": "단테",
+      "content": "<Şey... ha? Siz de mi gördünüz bunu?>"
+    },
+    {
+      "id": 129,
+      "model": "파우스트",
+      "content": "Görünüşe göre Golden Bough'nun kademeli olarak yeniden inşası, Dante'nin derinliklere bakma yeteneğini genişletiyor."
+    },
+    {
+      "id": 130,
+      "model": "단테",
+      "content": "<Öyle... öyle mi? Ben de pek emin değilim.>"
+    },
+    {
+      "id": 131,
+      "model": "파우스트",
+      "content": "Şimdilik bu kadarı yeterli, Dante."
+    },
+    {
+      "id": 132,
+      "model": "파우스트",
+      "content": "... Belki gelecekte bu güçler kontrol edilebilir hâle gelir ve kişinin dilediği gibi kullanmasına imkân tanır."
+    },
+    {
+      "id": 133,
+      "model": "홍루",
+      "content": "Hehe, çocukluğumu herkesle böyle paylaşacağımı hiç düşünmemiştim."
+    },
+    {
+      "id": 134,
+      "content": "Eğer Wang Zhao da bizimle birlikte Derinlikler Zindanı'na girmiş olsaydı, Hong Lu'nun geçmişini o da görmüş olmalıydı..."
+    },
+    {
+      "id": 135,
+      "model": "왕자우",
+      "content": "Hepiniz neden öyle dikiliyorsunuz? Sakın stratejinizin burada oturup her şeyin kendiliğinden geçmesini beklemek olduğunu söylemeyin, değil mi?"
+    },
+    {
+      "id": 136,
+      "model": "단테",
+      "content": "<…….>"
+    },
+    {
+      "id": 137,
+      "content": "... ama görünüşe göre bu görü sadece bizim gözlerimiz içindi."
+    },
+    {
+      "id": 138,
+      "content": "Tanıdığımız Hong Lu'nun aksine, onun genç hâlinin..."
+    },
+    {
+      "id": 139,
+      "content": "... yüzünde o tanıdık gülümsemeden eser bile yoktu. Gözlerini sessizce yere dikmişti, yaptığı tek şey buydu."
+    }
+  ]
+}

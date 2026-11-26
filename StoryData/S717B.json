@@ -1,0 +1,498 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Fantezi Kan Atışı",
+      "model": "돈키호테",
+      "content": "Ben..."
+    },
+    {
+      "id": 1,
+      "model": "산손",
+      "teller": "???",
+      "title": "???",
+      "content": "Lütfen bir saniye bekleyin. Uygun bir arka plan ve havayı yakalayacak biraz müzik olmadan iyi bir masal anlatılmaz, öyle değil mi?"
+    },
+    {
+      "id": 2,
+      "content": "Sihirbaz asasını hızla sallamasıyla etrafımızdaki her şeyi bir anda değiştirip büküyor."
+    },
+    {
+      "id": 3,
+      "place": -1,
+      "content": "<color=#3e7fed>[BÖLÜM 1] - 'DON QUIXOTE'NİN EN HARİKULADE MACERALARININ ANLATILDIĞI KISIM'</color>"
+    },
+    {
+      "id": 4,
+      "place": "Kimsenin Adım Atmadığı Yer",
+      "model": "그레고르",
+      "content": "N-ne?! N-neler oluyor be?!"
+    },
+    {
+      "id": 5,
+      "model": "단테",
+      "content": "<G-Golden Bough rezonansı mı...?!>"
+    },
+    {
+      "id": 6,
+      "model": "산손",
+      "teller": "???",
+      "title": "???",
+      "content": "Hatırla. Bir zamanlar yaşadığın macera dolu günleri hatırla!"
+    },
+    {
+      "id": 7,
+      "model": "기사돈키",
+      "content": "... Haklısın. Macera hikâyelerimde sayısız tehlikeyle ve düşmanla yüzleştim."
+    },
+    {
+      "id": 8,
+      "model": "산손",
+      "teller": "???",
+      "title": "???",
+      "content": "Öyleyse özellikle unutulmaz bulduğun birkaç seçkin macerayı paylaşmaya ne dersin?"
+    },
+    {
+      "id": 9,
+      "model": "산손",
+      "teller": "???",
+      "title": "???",
+      "content": "Herkes senin o görkemli kahramanlıklarını görsün... hem de apaçık bir şekilde."
+    },
+    {
+      "id": 10,
+      "model": "산손",
+      "teller": "???",
+      "title": "???",
+      "content": "Ah, peki ya bu masala ne dersin?"
+    },
+    {
+      "id": 11,
+      "model": "산손",
+      "teller": "???",
+      "title": "???",
+      "content": "Adı şöyle olsun..."
+    },
+    {
+      "id": 12,
+      "model": "산손",
+      "teller": "???",
+      "title": "???",
+      "content": "... Don Quixote'nin Kutlu Maceraları..."
+    },
+    {
+      "id": 13,
+      "model": "산손",
+      "teller": "???",
+      "title": "???",
+      "content": "... ve Beyaz Ay Şövalyesi."
+    },
+    {
+      "id": 14,
+      "model": "기사산손",
+      "teller": "Beyaz Ay Şövalyesi",
+      "title": "???",
+      "content": "Ta-da."
+    },
+    {
+      "id": 15,
+      "model": "오티스",
+      "content": "Beyaz Ay Şövalyesi mi? Gerçekten kim olduğun bu mu?"
+    },
+    {
+      "id": 16,
+      "model": "기사산손",
+      "teller": "???",
+      "title": "???",
+      "content": "Ha ha, elbette hayır. Kendimi geç tanıttığım için özür dilerim."
+    },
+    {
+      "id": 17,
+      "model": "기사산손",
+      "content": "Benim adım Sansón ve La Manchaland ziyaretiniz boyunca rehberiniz olacağım. 'Beyaz Ay Şövalyesi' yalnızca oynadığım bir rolden ibaret."
+    },
+    {
+      "id": 18,
+      "model": "기사돈키",
+      "content": "... Beyaz Ay... Şövalyesi..."
+    },
+    {
+      "id": 19,
+      "model": "기사산손",
+      "content": "Nasıl görünüyorum? Yeterince benziyor muyum, ne dersin?"
+    },
+    {
+      "id": 20,
+      "model": "기사산손",
+      "content": "Hımm. Böyle bir rolün benim gibi birine verilmesinden pek hoşnutsuz görünüyorsun."
+    },
+    {
+      "id": 21,
+      "model": "기사산손",
+      "content": "Pekâlâ o halde. Burada bu karakteri canlandıracak başka bir oyuncumuz daha var. Biraz toy, biraz eksik, ama yine de büyük bir potansiyelin izlerini taşıyor."
+    },
+    {
+      "id": 22,
+      "model": "기사산손",
+      "content": "Beyaz Ay Şövalyesi rolünü sana veriyorum."
+    },
+    {
+      "id": 23,
+      "model": "기사싱클",
+      "content": "…?"
+    },
+    {
+      "id": 24,
+      "model": "기사싱클",
+      "content": "B-ben mi?"
+    },
+    {
+      "id": 25,
+      "content": "Sinclair bir anlığına alnını tuttu, ardından şaşkınlıkla değişen görünüşüne baktı."
+    },
+    {
+      "id": 26,
+      "content": "Ama bu uzun sürmedi."
+    },
+    {
+      "id": 27,
+      "model": "기사싱클",
+      "content": "……."
+    },
+    {
+      "id": 28,
+      "model": "단테",
+      "content": "<Sinclair bile... sessizleşti. Sanki bir şey zihnini kontrol ediyor gibi.>"
+    },
+    {
+      "id": 29,
+      "model": "파우스트",
+      "content": "Görünüşe göre bir sahnedeki 'oyunculara' dönüşmüş durumdalar. O kişi konuştuğu sürece rolden çıkamıyorlar."
+    },
+    {
+      "id": 30,
+      "model": "로쟈",
+      "content": "V-vay canına, bu güvenli mi?!"
+    },
+    {
+      "id": 31,
+      "model": "산손",
+      "content": "İkili, hikâyeleri yalnızca efsanelerde anlatılan belirli bir nehri arıyordu."
+    },
+    {
+      "id": 32,
+      "model": "산손",
+      "content": "Oraya giden yolu yalnızca Beyaz Ay Şövalyesi biliyordu. Don Quixote sadece Şövalye'nin yönlendirdiği şekilde ilerliyordu."
+    },
+    {
+      "id": 33,
+      "model": "산손",
+      "content": "Ah, affedersiniz. 'Üçlü'; sevgili Rocinante'mizi unutamayız."
+    },
+    {
+      "id": 34,
+      "model": "산손",
+      "content": "Her birinin ayak sesleri de oldukça belirgin ve farklıydı."
+    },
+    {
+      "id": 35,
+      "model": "산손",
+      "content": "Şövalye'nin deneyimli ama rahat yürüyüşü."
+    },
+    {
+      "id": 36,
+      "model": "산손",
+      "content": "Rocinante'nin metanetli ama güçlü adımları."
+    },
+    {
+      "id": 37,
+      "model": "산손",
+      "content": "Ve senin... bir o yana bir bu yana tökezleyişin."
+    },
+    {
+      "id": 38,
+      "model": "산손",
+      "content": "Kimsenin adım atmaya cesaret edemediği derin, çok derin bir yerdir orası."
+    },
+    {
+      "id": 39,
+      "model": "산손",
+      "content": "Bir zamanlar sayısız maceracının, Şövalye'nin ve Fixer'ın meydan okuduğu, Şehir'in en derin noktası..."
+    },
+    {
+      "id": 40,
+      "model": "산손",
+      "content": "Yalnızca süzülen bulutsuların mesken tuttuğu sessiz, ürkütücü derecede sakin bir yer..."
+    },
+    {
+      "id": 41,
+      "model": "기사싱클",
+      "content": "\"Daha... ilerlememiz gereken az bir yol kaldı.\""
+    },
+    {
+      "id": 42,
+      "model": "기사싱클",
+      "content": "“…….”"
+    },
+    {
+      "id": 43,
+      "model": "기사싱클",
+      "content": "\"Nehri bulduğumuzda...\""
+    },
+    {
+      "id": 44,
+      "model": "기사싱클",
+      "content": "\"Seni bundan böyle ikamet edeceğin yere götüreceğim.\""
+    },
+    {
+      "id": 45,
+      "model": "기사싱클",
+      "content": "\"Kimsenin uğramadığı terk edilmiş bir deniz feneri.\""
+    },
+    {
+      "id": 46,
+      "model": "기사싱클",
+      "content": "\"Lütfen, orayı yuvan bil.\""
+    },
+    {
+      "id": 47,
+      "model": "산손",
+      "content": "Ahh, Şövalye kahramanımıza yaşayacak bir yer verdi."
+    },
+    {
+      "id": 48,
+      "model": "산손",
+      "content": "Ne kadar da nazik bir şövalye. Böylesine sadık bir dostluk gözlerimi yaşartıyor."
+    },
+    {
+      "id": 49,
+      "model": "기사돈키",
+      "content": "\"Pekâlâ! Öyleyse yol göstermeni sana emanet ed—\""
+    },
+    {
+      "id": 50,
+      "model": "산손",
+      "content": "Hayır, hayır. Burada senin repliğin yoktu."
+    },
+    {
+      "id": 51,
+      "model": "산손",
+      "content": "Neden acaba, insan merak ediyor... Dilini çözen şey heyecan mıydı, yoksa beklenti mi?"
+    },
+    {
+      "id": 52,
+      "model": "산손",
+      "content": "Eh, eh. Bir macera için pek de heyecan verici bir başlangıç sayılmazdı, değil mi?"
+    },
+    {
+      "id": 53,
+      "model": "산손",
+      "content": "İşleri ilginç tutalım. Devam edelim mi?"
+    },
+    {
+      "id": 54,
+      "place": -1,
+      "content": "<color=#3e7fed>[BÖLÜM 2] - 'DON QUIXOTE'NİN HAYDUTLARLA KARŞILAŞMASININ ANLATILDIĞI KISIM'</color>"
+    },
+    {
+      "id": 55,
+      "place": "Kimsenin Adım Atmadığı Yer",
+      "model": "히스클리프",
+      "content": "Ah, lanet olsun! Hareket edemiyorum!"
+    },
+    {
+      "id": 56,
+      "model": "뫼르소",
+      "content": "Bu sahne oyununun akışından kaçabileceğimiz gözlemlenebilir bir yöntem yok."
+    },
+    {
+      "id": 57,
+      "model": "단테",
+      "content": "<Eğer bu konuda bir seçeneğimiz yoksa... o zaman en azından dikkatle izleyelim.>"
+    },
+    {
+      "id": 58,
+      "content": "Geriye dönüp düşününce, daha önce Don Quixote'nin hikâyelerine hiç bu kadar kulak vermemiştik. Onları fazla saçma buluyorduk. Dinlemesi fazla yorucu geliyordu. Binlerce farklı bahane sayabilirim..."
+    },
+    {
+      "id": 59,
+      "content": "... hikâyelerini dinlemek zorunda kalmamak için uydurduğumuz."
+    },
+    {
+      "id": 60,
+      "model": "단테",
+      "content": "<Bu seferlik Don Quixote'nin hikâyesine, hiç bilmediğimiz o hikâyesine kulak verelim.>"
+    },
+    {
+      "id": 61,
+      "model": "산손",
+      "content": "Bu masalda, Don Quixote'nin sayısız macerasından yalnızca birine bakıyoruz."
+    },
+    {
+      "id": 62,
+      "model": "산손",
+      "content": "Yolculuğu boyunca büyük maceracı Don Quixote pek çok köy ziyaret etti."
+    },
+    {
+      "id": 63,
+      "place": "Çobanlar Köyü",
+      "model": "산손",
+      "content": "Ve nihayetinde, maceracımız bir çobanlar köyüne ulaştı."
+    },
+    {
+      "id": 64,
+      "model": "기사돈키",
+      "content": "Gerçekten de bir çobanlar köyü..."
+    },
+    {
+      "id": 65,
+      "model": "기사돈키",
+      "content": "Varır varmaz köyün bir grup yol kesen ve yağmacı tarafından düzenli olarak dehşete düşürüldüğünü açıkça görebiliyordum. Doğrusu, köylülerin yüzlerindeki elle tutulur korkuyu okuyabiliyordum. Böylece onlara neyin dert olduğunu öğrenmek için içlerinden birine sordum."
+    },
+    {
+      "id": 66,
+      "model": "주민로쟈",
+      "content": "\"Aman Tanrım...! Siz şu cesur ve meşhur maceracı Don Quixote olmalısınız! Lütfen, bizi bu acıdan kurtarın efendim.\""
+    },
+    {
+      "id": 67,
+      "model": "기사돈키",
+      "content": "\"Vah ki ne vah! O şerir alçaklar—o haydutlar—köyünüzün üzerine çökmüş demek!\""
+    },
+    {
+      "id": 68,
+      "model": "기사돈키",
+      "content": "……."
+    },
+    {
+      "id": 69,
+      "model": "기사돈키",
+      "content": "\"Ben, Don Quixote, bu apaçık kötülüğün ve zorbalığın cezasız kalmasına izin vermeyeceğim!\""
+    },
+    {
+      "id": 70,
+      "model": "기사돈키",
+      "content": "\"Endişelenmeyesin, zira tüm varlığım üzerine yemin ederim ki o beş para etmez haydutları köyünden defedeceğim!\""
+    },
+    {
+      "id": 71,
+      "model": "주민로쟈",
+      "content": "\"Ama... tek başınıza alt edemeyeceğiniz kadar çoklar, sevgili maceracı!\""
+    },
+    {
+      "id": 72,
+      "model": "기사돈키",
+      "content": "\"Böylesi bir korkunun zihnini bulandırmasına izin verme, zira benim, Don Quixote'nin galip gelmediği hiçbir macera yoktur! Sen de katılmaz mısın?\""
+    },
+    {
+      "id": 73,
+      "model": "산손",
+      "content": "Ah... durun, bir dakika durun. Bir şeyler tuhaf geliyor, değil mi?"
+    },
+    {
+      "id": 74,
+      "model": "기사돈키",
+      "content": "... Bir şey mi?"
+    },
+    {
+      "id": 75,
+      "model": "산손",
+      "content": "Kiminle konuşuyor olabilirsin? Beyaz Ay Şövalyesi ile mi? Yoksa... cesur küheylanın Rocinante ile mi?"
+    },
+    {
+      "id": 76,
+      "model": "기사돈키",
+      "content": "Eh, açıkçası..."
+    },
+    {
+      "id": 77,
+      "model": "기사돈키",
+      "content": "... Rocinante olmalı."
+    },
+    {
+      "id": 78,
+      "model": "기사돈키",
+      "content": "Rocinante ile omuz omuza nice maceralara atıldım. Dünyadaki hiçbir şeye değişmeyeceğim bir dost ve yoldaş!"
+    },
+    {
+      "id": 79,
+      "model": "기사돈키",
+      "content": "\"Öyle değil mi, sevgili Rocinante!\""
+    },
+    {
+      "id": 80,
+      "model": "말레고르",
+      "content": "\"E-ev, evet, muhterem efendim, Don Quixote.\""
+    },
+    {
+      "id": 81,
+      "model": "주민로쟈",
+      "content": "Pffft, Greg? Az önce ata mı dönüştün sen?"
+    },
+    {
+      "id": 82,
+      "model": "산손",
+      "content": "Şimdi, şimdi. Bu maceraya odaklanmaya çalışalım, olur mu? Aksi halde, ne kadar cesur bir maceracı olursa olsun, Don Quixote bu koca haydut sürüsünü tek başına püskürtemez."
+    },
+    {
+      "id": 83,
+      "model": "기사돈키",
+      "content": "Gerçekten de... Sayıları çok fazlaydı. Tıpkı köylülerin korktuğu gibi, son derece çetin bir savaştı."
+    },
+    {
+      "id": 84,
+      "model": "말레고르",
+      "content": "\"Bu plan işe yarayacak mı, muhterem efendim?\""
+    },
+    {
+      "id": 85,
+      "model": "기사돈키",
+      "content": "\"Senin önereceğin daha iyi bir plan neymiş, sevgili Rocinante?\""
+    },
+    {
+      "id": 86,
+      "model": "말레고르",
+      "content": "\"Ah, şey. Benim bir planım falan yok. Macera işlerinden sizin kadar anlamam, Don Quixote.\""
+    },
+    {
+      "id": 87,
+      "model": "기사돈키",
+      "content": "\"Ben, apaçık ben olan kendim olarak dimdik duracağım, Rocinante. Yani, korkusuzca duracağım!\""
+    },
+    {
+      "id": 88,
+      "model": "말레고르",
+      "content": "\"Yine de... sayıca ne kadar az olduğumuzu görmüyor musunuz? Bilin ki geri çekilmek kaçmak değildir; tehlike umudu aştığında insan adımını ne zaman durduracağını bilmelidir...\""
+    },
+    {
+      "id": 89,
+      "model": "산손",
+      "content": "Yazık, görünüşe göre Rocinante, Don Quixote kadar cesur değilmiş. Üstelik bir at için... ya da bir çift koşu ayakkabısı için pek de uysal sayılmazmış."
+    },
+    {
+      "id": 90,
+      "model": "말레고르",
+      "content": "... Haah."
+    },
+    {
+      "id": 91,
+      "model": "기사돈키",
+      "content": "\"Yazıklar olsun sana, Rocinante. Dilini tut! Yaşadığım bunca yıl ve gezdiğim bunca diyar boyunca, senin kadar dik başlı bir çift koşu ayakkabısı daha görmedim! Onlarla savaşacak cesaretimi yeterince göremedin mi? Öyleyse ben, Don Quixote, bunu sana şu an kanıtlayacağım, Rocinante!\""
+    },
+    {
+      "id": 92,
+      "model": "기사돈키",
+      "content": "Böylece ben, Don Quixote, ne öncesinde ne de sonrasında eşi benzeri görülmemiş bir çatışmanın ortasına atıldım."
+    },
+    {
+      "id": 93,
+      "model": "기사돈키",
+      "content": "\"Kaçmayın, sizi sinsi alçaklar!\""
+    },
+    {
+      "id": 94,
+      "model": "기사돈키",
+      "content": "Böyle haykırarak, tüm gücümü mızrağımın ardına verip sapladım da sapladım."
+    }
+  ]
+}

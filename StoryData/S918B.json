@@ -1,0 +1,471 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "LCE Araştırma Ekibi Laboratuvarı Girişi",
+      "model": "그레고르",
+      "content": "... Görünüşe göre geldik. Laboratuvar burası."
+    },
+    {
+      "id": 1,
+      "model": "그레고르",
+      "content": "Son iletişimden bu yana LCD ve LCE'den bir daha ses çıkmadı."
+    },
+    {
+      "id": 2,
+      "model": "이상",
+      "content": "Umarım başlarına bir felaket gelmemiştir..."
+    },
+    {
+      "id": 3,
+      "model": "그레고르",
+      "content": "Hey, Yönetici Dostum, bir şey hissedebiliyor musun? Golden Bough'dan bahsediyorum... Eğer o tipler bizden önce ulaştıysa..."
+    },
+    {
+      "id": 4,
+      "model": "단테",
+      "content": "<Henüz değil, ulaştıklarını sanmıyorum...>"
+    },
+    {
+      "id": 5,
+      "model": "단테",
+      "content": "<Hâlâ içeride.>"
+    },
+    {
+      "id": 6,
+      "model": "그레고르",
+      "content": "*iç çeker* Öyle mi? Hâlâ bir şansımız olduğuna sevinmeliyim sanırım."
+    },
+    {
+      "id": 7,
+      "content": "Gregor kasvetli bir ses tonuyla mırıldandı."
+    },
+    {
+      "id": 8,
+      "model": "그레고르",
+      "content": "Hohenheim bunu duyduğuna rahatlayacaktır."
+    },
+    {
+      "id": 9,
+      "content": "Laboratuvara adım attık. Işıklar kapalıydı; içerisi zifiri karanlıktı."
+    },
+    {
+      "id": 10,
+      "place": "LCE Araştırma Ekibi Laboratuvarı",
+      "content": "Eğer saldırganların peşinde olduğu şey gerçekten Golden Bough ise... onunla ne yapmak istiyor olabilirler?"
+    },
+    {
+      "id": 11,
+      "model": "료슈",
+      "content": "……."
+    },
+    {
+      "id": 12,
+      "content": "Düşüncelere dalmışken Ryōshū'nun birden durduğunu fark ettim."
+    },
+    {
+      "id": 13,
+      "model": "단테",
+      "content": "<Ryōshū?>"
+    },
+    {
+      "id": 14,
+      "model": "료슈",
+      "content": "İleriden bir leş kokusu geliyor... Mide bulandırıcı derecede tanıdık bir koku."
+    },
+    {
+      "id": 15,
+      "content": "Işıksız laboratuvarın boğucu karanlığında bile Ryōshū ters giden bir şeyleri sezmiş gibiydi."
+    },
+    {
+      "id": 16,
+      "model": "그레고르",
+      "content": "Bir koku mu alıyorsun...? Ben senin sigarandan başka bir koku almıyo—"
+    },
+    {
+      "id": 17,
+      "model": "료슈",
+      "content": "……."
+    },
+    {
+      "id": 18,
+      "model": "그레고르",
+      "content": "... Ha, doğru ya. Bayağıdır... sigara içmiyordun."
+    },
+    {
+      "id": 19,
+      "content": "Laboratuvarda bizi yalnızca sessizlik karşıladı."
+    },
+    {
+      "id": 20,
+      "content": "En ufak bir nefes sesi bile duyamıyorduk ama oradaydı işte; sigara kokusu ve adını tam koyamadığımız, tüyler ürpertici, bedensiz bir dehşet hissi."
+    },
+    {
+      "id": 21,
+      "model": "료슈",
+      "content": "……."
+    },
+    {
+      "id": 22,
+      "model": "료슈",
+      "content": "O yeri terk ettiğimde..."
+    },
+    {
+      "id": 23,
+      "model": "료슈",
+      "content": "Birine karşı yoğun bir tiksinti duyduğumu hatırlıyorum."
+    },
+    {
+      "id": 24,
+      "model": "료슈",
+      "content": "Kesinlikle o olmalıydı..."
+    },
+    {
+      "id": 25,
+      "content": "Ryōshū, sanki o ürpertiye kapılmış gibi mırıldanmaya başladı."
+    },
+    {
+      "id": 26,
+      "content": "Ancak benimle konuşmadığını fark ettim. Sanki o anki duygularına tutunabilmek için parçalanmış anılardan oluşan bir bataklıkta debeleniyor gibiydi."
+    },
+    {
+      "id": 27,
+      "place": -1,
+      "model": "과거료슈3",
+      "content": "Dihui Star(地慧星), sen..."
+    },
+    {
+      "id": 28,
+      "model": "과거료슈3",
+      "content": "En başından beri bana sonuna kadar acı çektirmek istedin, değil mi?"
+    },
+    {
+      "id": 29,
+      "model": "소지아비",
+      "teller": "Dihui Star",
+      "title": "???",
+      "content": "Ne cüret. Sana acı çektirenin ben olduğumu mu sanıyorsun, Yoshihide?"
+    },
+    {
+      "id": 30,
+      "model": "소지아비",
+      "teller": "Dihui Star",
+      "title": "???",
+      "content": "Hayatımdaki tek engelin hep sen olduğunun farkındasın, değil mi?"
+    },
+    {
+      "id": 31,
+      "model": "소지아비",
+      "teller": "Dihui Star",
+      "title": "???",
+      "content": "Ödeşmemizin tek yolu bu."
+    },
+    {
+      "id": 32,
+      "model": "소지아비",
+      "teller": "Dihui Star",
+      "title": "???",
+      "content": "Yoshihide, bu..."
+    },
+    {
+      "id": 33,
+      "model": "소지아비",
+      "teller": "Dihui Star",
+      "title": "???",
+      "content": "Hiç durmuyor."
+    },
+    {
+      "id": 34,
+      "model": "소지아비",
+      "teller": "Dihui Star",
+      "title": "???",
+      "content": "Ayaklarımdaki paslı ve ağır pranganın sesi... Nasıl da şakırdayıp tıkırdıyor..."
+    },
+    {
+      "id": 35,
+      "content": "Geçmişe dair o görüde Ryōshū, kılıcını dayanılmaz derecede ağır bir hareketle kaldırıyor; daha önce kınından çıktığını hiç görmediğimiz o bıçağı çekiyor—"
+    },
+    {
+      "id": 36,
+      "content": "—Solgun ağzının altında en ufak bir merhamet kırıntısı bile barındırmayan, duygusuz bir saflıkta bembeyaz bir bıçak."
+    },
+    {
+      "id": 37,
+      "content": "Bıçağın parıltısıyla gözlerimin kamaştığı o kısacık anda..."
+    },
+    {
+      "id": 38,
+      "content": "... Ryōshū, kapüşonlu figürün çenesini ezici bir güçle kavradı."
+    },
+    {
+      "id": 39,
+      "content": "Ardından bir an bile tereddüt etmeden, o göz kamaştırıcı parlaklıktaki kılıcı figürün ağzının içine sapladı."
+    },
+    {
+      "id": 40,
+      "model": "소지아비",
+      "teller": "Dihui Star",
+      "title": "???",
+      "content": "Gah... *öğürür*"
+    },
+    {
+      "id": 41,
+      "model": "소지아비",
+      "teller": "Dihui Star",
+      "title": "???",
+      "content": "*soluklanır* Hrrk..."
+    },
+    {
+      "id": 42,
+      "content": "Ryōshū kılıcı tek ve seri bir hareketle geri çekti."
+    },
+    {
+      "id": 43,
+      "model": "소지아비",
+      "teller": "Dihui Star",
+      "title": "???",
+      "content": "*şap*"
+    },
+    {
+      "id": 44,
+      "content": "Figür, koyu bir kan öbeğiyle birlikte kesilmiş dilinin bir parçasını öksürerek dışarı attı."
+    },
+    {
+      "id": 45,
+      "model": "소지아비",
+      "teller": "Dihui Star",
+      "title": "???",
+      "content": "Hah..."
+    },
+    {
+      "id": 46,
+      "model": "소지아비",
+      "teller": "Dihui Star",
+      "title": "???",
+      "content": "Hah! Ha... haha... Haha!"
+    },
+    {
+      "id": 47,
+      "content": "Fakat ağzından tükürdüğü tek şey o kanlı et parçası değildi. Boğazından kesik kesik bir kahkaha da koptu..."
+    },
+    {
+      "id": 48,
+      "content": "Hayatının zaferini az önce elde etmiş birinin muzaffer kahkahası."
+    },
+    {
+      "id": 49,
+      "content": "Ryōshū derin, kesik bir nefes alarak kılıcı elinden bıraktı."
+    },
+    {
+      "id": 50,
+      "content": "Olduğu yere çakılmış hâlde, çırpınan figüre katıksız bir şaşkınlıkla bakakaldı."
+    },
+    {
+      "id": 51,
+      "place": "LCE Araştırma Ekibi Laboratuvarı",
+      "model": "료슈",
+      "content": "... G.S.K.H."
+    },
+    {
+      "id": 52,
+      "model": "료슈",
+      "content": "Geçmişin Sinsi Kokusu... Havada."
+    },
+    {
+      "id": 53,
+      "content": "Ve tam şu anda, Ryōshū'nun gözlerinin önünde..."
+    },
+    {
+      "id": 54,
+      "content": "Geçmişin anılarından kopup gelen o canlı varlık, beyaz bir silüet hâlinde hayat buldu;"
+    },
+    {
+      "id": 55,
+      "content": "eli, Ryōshū'nun acımasızca kestiği organın yokluğunu hatırlamak istercesine, ardında artık dil bulunmayan dudaklarına yavaşça dokunuyordu..."
+    },
+    {
+      "id": 56,
+      "content": "Tıpkı gelişimizi bekleyerek nöbet tutan yalnız bir gözcü gibi."
+    },
+    {
+      "id": 57,
+      "model": "소지아비",
+      "teller": "Dihui Star",
+      "title": "???",
+      "content": "……."
+    },
+    {
+      "id": 58,
+      "model": "소지아비",
+      "teller": "Dihui Star",
+      "title": "???",
+      "content": "... Ha."
+    },
+    {
+      "id": 59,
+      "content": "Dilini yitirmiş ağız, bir kez bile açılmadan Ryōshū'ya döndü."
+    },
+    {
+      "id": 60,
+      "content": "Fakat dudaklarının arasından süzülen boş bir iç çekişin fısıltısını duyar gibi oldum."
+    },
+    {
+      "id": 61,
+      "model": "료슈",
+      "content": "Beş \"babam\" yüzünden... bu dünyadaki en önemli şeyi geride bırakmak zorunda kaldım."
+    },
+    {
+      "id": 62,
+      "model": "료슈",
+      "content": "Ve bu yüzden..."
+    },
+    {
+      "id": 63,
+      "model": "료슈",
+      "content": "Onu geri almalıyım."
+    },
+    {
+      "id": 64,
+      "model": "소지제자",
+      "teller": "???",
+      "title": "???",
+      "content": "Seni tekrar gördüğüme çok sevindim, Ryōshū. Gerçekten."
+    },
+    {
+      "id": 65,
+      "model": "소지제자",
+      "teller": "???",
+      "title": "???",
+      "content": "... Efendimin iletmemi buyurduğu sözler bunlardı."
+    },
+    {
+      "id": 66,
+      "model": "료슈",
+      "content": "... Serçe Parmak Bakıcı Babası."
+    },
+    {
+      "id": 67,
+      "model": "소지제자",
+      "teller": "???",
+      "content": "Efendim... benim gibi değersiz birinden hiçbir şey beklemediği için..."
+    },
+    {
+      "id": 68,
+      "model": "소지제자",
+      "teller": "???",
+      "content": "Doğanın sessiz döngüsü içinde paslanan bir bıçaktan ibaretim; bugünün tekdüzeliğine ve yarınların boşluğuna katlanmaya mahkûmum."
+    },
+    {
+      "id": 69,
+      "model": "소지제자",
+      "teller": "???",
+      "content": "Ve tam da bu noktada, örümceğin ipliğinin peşinden gitmen sayesinde..."
+    },
+    {
+      "id": 70,
+      "model": "소지제자",
+      "teller": "???",
+      "content": "Efendimin iradesini yerine getirme şansına bir kez daha nail oldum."
+    },
+    {
+      "id": 71,
+      "model": "료슈",
+      "content": "... Bir çenesi düşük daha. Defol."
+    },
+    {
+      "id": 72,
+      "content": "Çırağı bize doğru yaklaşırken, Ryōshū'nun \"Bakıcı Babası\" yavaşça uzaklaştı..."
+    },
+    {
+      "id": 73,
+      "content": "... Golden Bough'ların bulunduğu, yumuşak bir parıltı yayan muhafaza kabına doğru."
+    },
+    {
+      "id": 74,
+      "model": "소지제자",
+      "teller": "???",
+      "content": "... Hazırlıklar tamamlandı. Planı unutmadığından eminim?"
+    },
+    {
+      "id": 75,
+      "model": "약지제자1",
+      "teller": "???",
+      "title": "???",
+      "content": "……."
+    },
+    {
+      "id": 76,
+      "content": "\"Bakıcı Baba\"nın ayrıldığı yerden, çelik zırhlar kuşanmış bir figür içeri girdi."
+    },
+    {
+      "id": 77,
+      "model": "단테",
+      "content": "<Bu da ne...>"
+    },
+    {
+      "id": 78,
+      "model": "이상",
+      "content": "Bu zırh donanımı... ileri teknolojiyle donatılmış bir teçhizat olmak için biraz fazla kaba duruyor."
+    },
+    {
+      "id": 79,
+      "model": "이상",
+      "content": "... Daha önce Sinclair'in evinin bodrumunda gördüğümüz işkence aletine benziyor."
+    },
+    {
+      "id": 80,
+      "model": "료슈",
+      "content": "Bir dövüşte... ne et var, ne kan, ne de gösterilecek kemik mi?"
+    },
+    {
+      "id": 81,
+      "model": "료슈",
+      "content": "Gözlerim için hazırlanmış bir sanat eserine göre... estetikten ve zarafetten epey yoksun."
+    },
+    {
+      "id": 82,
+      "model": "약지제자1",
+      "teller": "???",
+      "title": "???",
+      "content": "……."
+    },
+    {
+      "id": 83,
+      "model": "료슈",
+      "content": "Böyle bir anda bile ağzını kapalı tutmak... Sana bunda hiçbir güzellik olmadığını öğretmedi mi?"
+    },
+    {
+      "id": 84,
+      "model": "료슈",
+      "content": "Onu burada istiyorum. Yüzük Parmağı Bakıcı Babası nerede?"
+    },
+    {
+      "id": 85,
+      "content": "Zırhlı figür, Ryōshū'nun sorusuna..."
+    },
+    {
+      "id": 86,
+      "content": "... devasa kılıcını savurarak yanıt verdi."
+    },
+    {
+      "id": 87,
+      "model": "단테",
+      "content": "<Bunu çabucak halletmeli... ve Golden Bough'un izini sürmeliyiz.>"
+    },
+    {
+      "id": 88,
+      "model": "단테",
+      "content": "<Hepsini püskürtelim.>"
+    },
+    {
+      "id": 89,
+      "model": "료슈",
+      "content": "Estetiğin temel kurallarını kavramaya başlıyorsun, Saat."
+    },
+    {
+      "id": 90,
+      "model": "료슈",
+      "content": "İzle de A.O.S.'un anlamını sana göstereyim."
+    }
+  ]
+}

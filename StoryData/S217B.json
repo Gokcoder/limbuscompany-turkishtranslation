@@ -1,0 +1,362 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Özel Oda",
+      "model": "아이드",
+      "teller": "Aida",
+      "title": "Los Mariachis",
+      "content": "Ve işte son tura geldik. Herkes fişlerine göz kulak oluyor mu?"
+    },
+    {
+      "id": 1,
+      "model": "로쟈",
+      "content": "Hm, rest çekiyorum."
+    },
+    {
+      "id": 2,
+      "model": "아이드",
+      "teller": "Aida",
+      "title": "Los Mariachis",
+      "content": "… Rest mi?"
+    },
+    {
+      "id": 3,
+      "model": "소냐",
+      "teller": "Sonya",
+      "title": "Yurodivy",
+      "content": "Ooh~ Güzel el gelmiş ha, Rodya?"
+    },
+    {
+      "id": 4,
+      "model": "철공회보스",
+      "teller": "Ekip Patronu",
+      "title": "Tieqiu Crew",
+      "content": "Hah~ Şu havalı tavırların başından beri sinirime dokunuyordu. Bu turu kaybedersen elenirsin, biliyorsun di mi? Neyine güveniyorsun lan?"
+    },
+    {
+      "id": 5,
+      "model": "로쟈",
+      "content": "Ben son tur bahsinin o görkemli finaline oynayan bir kızım."
+    },
+    {
+      "id": 6,
+      "model": "로쟈",
+      "content": "……"
+    },
+    {
+      "id": 7,
+      "model": "철공회보스",
+      "teller": "Ekip Patronu",
+      "title": "Tieqiu Crew",
+      "content": "O kadar hızlı değil. Sıva bakalım kolunu. Oradaki ufak el çabukluğunu görmedim sanma."
+    },
+    {
+      "id": 8,
+      "model": "로쟈",
+      "content": "Sorunun ne senin?"
+    },
+    {
+      "id": 9,
+      "model": "철공회보스",
+      "teller": "Ekip Patronu",
+      "title": "Tieqiu Crew",
+      "content": "Az önce Tingtang patronundan aldığın şu dilek çıkartmalarından birini koluna yapıştırdın."
+    },
+    {
+      "id": 10,
+      "model": "철공회보스",
+      "teller": "Ekip Patronu",
+      "title": "Tieqiu Crew",
+      "content": "Bu tur tüm fişlerinle rest çekmenin sebebi de bu—Golden Bough'u kendine kapmak istiyorsun. Beni kandıramazsın."
+    },
+    {
+      "id": 11,
+      "model": "철공회보스",
+      "teller": "Ekip Patronu",
+      "title": "Tieqiu Crew",
+      "content": "Bakın hele, millet! Tam da elinin altında, şu şey. Kesin o çıkartma, ha?"
+    },
+    {
+      "id": 12,
+      "model": "로쟈",
+      "content": "… İspatlayabilir misin peki?"
+    },
+    {
+      "id": 13,
+      "model": "소냐",
+      "teller": "Sonya",
+      "title": "Yurodivy",
+      "content": "Kusura bakma, Rodya, ama bir saniye bileğine bakabilir miyim?"
+    },
+    {
+      "id": 14,
+      "model": "로쟈",
+      "content": "……"
+    },
+    {
+      "id": 15,
+      "model": "철공회보스",
+      "teller": "Ekip Patronu",
+      "title": "Tieqiu Crew",
+      "content": "Hop, dur bakalım! Dokunma ona. Kim bilir, belki ikiniz iş birliği yapıyorsunuzdur."
+    },
+    {
+      "id": 16,
+      "model": "철공회보스",
+      "teller": "Ekip Patronu",
+      "title": "Tieqiu Crew",
+      "content": "Şimdiii, kolunu açacağım, gözlerinizi dört açın, tamam mı? Bu kurnaz tilkinin kirli oynayacağını biliyordum."
+    },
+    {
+      "id": 17,
+      "model": "아이드",
+      "teller": "Aida",
+      "title": "Los Mariachis",
+      "content": "Dur bir dakika, bu durum... bu atışma... her şey tuhaf bir şekilde tanıdık geliyor. Dejavu mu yaşıyorum ben?"
+    },
+    {
+      "id": 18,
+      "model": "로쟈",
+      "content": "Kocaman bir metal yığınına göre kafan bayağı küçükmüş, ha? Niye bu kadar kılı kırk yaran bir pislik gibi davranıyorsun?"
+    },
+    {
+      "id": 19,
+      "model": "철공회보스",
+      "teller": "Ekip Patronu",
+      "title": "Tieqiu Crew",
+      "content": "Sana çalınan Dilek Gücü'nün ağır sorumluluk getirdiğini öğretmediler mi?"
+    },
+    {
+      "id": 20,
+      "model": "로쟈",
+      "content": "… Çok fazla film izlemişsin sen. Ne çalınan Dilek Gücü'ymüş?"
+    },
+    {
+      "id": 21,
+      "model": "로쟈",
+      "content": "Peki ya yanılıyorsan, ha? Elini bırakıp oyundan çekilecek misin?"
+    },
+    {
+      "id": 22,
+      "model": "철공회보스",
+      "teller": "Ekip Patronu",
+      "title": "Tieqiu Crew",
+      "content": "Hah, yürekli çıktın. Pekâlâ, bileğinde Dilek Gücü'nden bir parça olduğuna tüm varımı yoğumu koyuyorum. Ne dersin?"
+    },
+    {
+      "id": 23,
+      "model": "로쟈",
+      "content": "Seninkiyle aynı, yani ya sen ya ben. O yüzden kendine şunu sor: Kendimi şanslı hissediyor muyum? Söyle bakalım, dangalak?"
+    },
+    {
+      "id": 24,
+      "model": "철공회보스",
+      "teller": "Ekip Patronu",
+      "title": "Tieqiu Crew",
+      "content": "Pahahaha! Ay ne sevimli. Bir de çok film izleyen benmişim, öyle mi? Her neyse, bahsimiz kesinleşti, di mi?"
+    },
+    {
+      "id": 25,
+      "model": "아이드",
+      "teller": "Aida",
+      "title": "Los Mariachis",
+      "content": "Aman tanrım… <i>Tıpkı</i> o filmdeki gibi— Sanırım bunun nereye varacağını biliyorum…"
+    },
+    {
+      "id": 26,
+      "model": "철공회보스",
+      "teller": "Ekip Patronu",
+      "title": "Tieqiu Crew",
+      "content": "İşte başlıyoruz, hakikat anı~"
+    },
+    {
+      "id": 27,
+      "model": "철공회보스",
+      "teller": "Ekip Patronu",
+      "title": "Tieqiu Crew",
+      "content": "……"
+    },
+    {
+      "id": 28,
+      "model": "철공회보스",
+      "teller": "Ekip Patronu",
+      "title": "Tieqiu Crew",
+      "content": "N-ne? Neler oluyor burada?"
+    },
+    {
+      "id": 29,
+      "model": "철공회보스",
+      "teller": "Ekip Patronu",
+      "title": "Tieqiu Crew",
+      "content": "Gördüm. Bu kurnaz tilkinin bileğini ovuşturduğunu gördüm! İ—imkânsız…"
+    },
+    {
+      "id": 30,
+      "model": "소냐",
+      "teller": "Sonya",
+      "title": "Yurodivy",
+      "content": "Bu da elendiğin anlamına geliyor. Ne yazık."
+    },
+    {
+      "id": 31,
+      "model": "로쟈",
+      "content": "Peki kaybedene ne oluyor? Bir elini falan mı kesiyoruz?"
+    },
+    {
+      "id": 32,
+      "model": "소냐",
+      "teller": "Sonya",
+      "title": "Yurodivy",
+      "content": "Şaka yapıyorsun, değil mi, Rodya? Protez bir eli kesmenin ne anlamı var?"
+    },
+    {
+      "id": 33,
+      "model": "철공회보스",
+      "teller": "Ekip Patronu",
+      "title": "Tieqiu Crew",
+      "content": "Hayır, bu… Bu doğru olamaz…"
+    },
+    {
+      "id": 34,
+      "model": "소냐",
+      "teller": "Sonya",
+      "title": "Yurodivy",
+      "content": "Yenilenlere cömertlik gösterilir ama asılsız suçlamaların icabına daha kesin bir şekilde bakılmalıdır."
+    },
+    {
+      "id": 35,
+      "model": "아이드",
+      "teller": "Aida",
+      "title": "Los Mariachis",
+      "content": "Bir saniye, yoksa sen…?"
+    },
+    {
+      "id": -1,
+      "content": "[DEVELOPER COMMENT NOT TO DISPLAY]"
+    },
+    {
+      "id": 36,
+      "model": "로쟈",
+      "content": "……"
+    },
+    {
+      "id": 37,
+      "model": "로쟈",
+      "content": "Öğh… Bu da ne…!"
+    },
+    {
+      "id": 38,
+      "model": "아이드",
+      "teller": "Aida",
+      "title": "Los Mariachis",
+      "content": "Vay anasını, araba kazası gibi daldınız içeri! Uyarı için sinyal falan verseydiniz bari?!"
+    },
+    {
+      "id": 39,
+      "model": "아이드",
+      "teller": "Aida",
+      "title": "Los Mariachis",
+      "content": "Iyy… Şu makine yağına ve omurilik sıvısına bak… *öğk*"
+    },
+    {
+      "id": 40,
+      "model": "소냐",
+      "teller": "Sonya",
+      "title": "Yurodivy",
+      "content": "Hatırlıyor musun, Rodya? Arka Sokaklar'daki hurdalığımızda bulunan o çöp sıkıştırıcısının aynısı."
+    },
+    {
+      "id": 41,
+      "model": "로쟈",
+      "content": "……"
+    },
+    {
+      "id": 42,
+      "model": "소냐",
+      "teller": "Sonya",
+      "title": "Yurodivy",
+      "content": "O zamanlar ne dediğimi hatırlıyor musun?"
+    },
+    {
+      "id": 43,
+      "model": "소냐",
+      "teller": "Sonya",
+      "title": "Yurodivy",
+      "content": "Biz proleterlerin birleşip yönetici sınıfı devirmemiz ve yeni bir toplum kurmamız gerektiğini."
+    },
+    {
+      "id": 44,
+      "model": "소냐",
+      "teller": "Sonya",
+      "title": "Yurodivy",
+      "content": "Senin cevabını bile hatırlıyorum:"
+    },
+    {
+      "id": 45,
+      "model": "소냐",
+      "teller": "Sonya",
+      "title": "Yurodivy",
+      "content": "“Eğer zenginleri toplayıp şu sıkıştırıcılardan birinin altında dümdüz etmemiz gerektiğini kastediyorsan, ben varım.”"
+    },
+    {
+      "id": 46,
+      "model": "로쟈",
+      "content": "… Ufak bir düzeltme: “patlayana kadar ezelim” demiştim."
+    },
+    {
+      "id": 47,
+      "model": "소냐",
+      "teller": "Sonya",
+      "title": "Yurodivy",
+      "content": "… Öyle mi."
+    },
+    {
+      "id": 48,
+      "model": "소냐",
+      "teller": "Sonya",
+      "title": "Yurodivy",
+      "content": "Rodya, hâlâ Yurodiviye'ye dönmeye niyetin yok mu?"
+    },
+    {
+      "id": 49,
+      "model": "로쟈",
+      "content": "Ben…"
+    },
+    {
+      "id": 50,
+      "model": "그레고르",
+      "content": "Az önce o büyük gürültüyü hepimiz duyduk, değil mi?"
+    },
+    {
+      "id": 51,
+      "model": "소드",
+      "teller": "Saude",
+      "title": "LCCB",
+      "content": "Ben kesinlikle duydum. Dilek Gücü ve benzeri şeylerle ilgili bir tartışmanın ardından…"
+    },
+    {
+      "id": 52,
+      "model": "히스클리프",
+      "content": "Ne? Çaktılar mı durumu? Hey, dalmayı kes de şu saati çevirmeyi dene."
+    },
+    {
+      "id": 53,
+      "model": "이스마엘",
+      "content": "Off, itmeyi kesebilir misin— Ahhh!"
+    },
+    {
+      "id": 54,
+      "model": "싱클레어",
+      "content": "Ha, hooop—?!"
+    },
+    {
+      "id": 55,
+      "content": "Ne yazık ki yaslandığımız kapı, pirinç kâğıdıyla kaplı dayanıksız bir ahşap çerçeveden ibaretti..."
+    },
+    {
+      "id": 56,
+      "content": "... ve kapı devrilince hepimiz içeri yuvarlandık."
+    }
+  ]
+}

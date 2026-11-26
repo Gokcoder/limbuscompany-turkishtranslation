@@ -1,0 +1,144 @@
+{
+  "dataList": [
+    {
+      "id": "1",
+      "content": "Bir Mirror Dungeon seferini tamamladıktan sonra ödülleri almak için Enkephalin Modülü gerekir."
+    },
+    {
+      "id": "2",
+      "content": "Her Skill en az 1 Coin'den oluşur."
+    },
+    {
+      "id": "3",
+      "content": "Bir Coin'in Gücü, geldiği yüze bağlı olarak artabilir veya azalabilir."
+    },
+    {
+      "id": "4",
+      "content": "Coin yüzleri belirli Skill efektlerinin etkinleşmesini de etkiler."
+    },
+    {
+      "id": "5",
+      "content": "Birimlerin Sanity değeri belirli bir eşiğin altına düştüğünde Panik durumuna girebilirler."
+    },
+    {
+      "id": "6",
+      "content": "Düşük Sanity'ye sahip Sinner'lar E.G.O tarafından aşındırılır."
+    },
+    {
+      "id": "7",
+      "content": "Aşınmış Sinner'lar dost düşman ayırt etmeden saldırır, bu yüzden dikkatli olun."
+    },
+    {
+      "id": "8",
+      "content": "Bir durum efektinin Tesiri (Potency), ne kadar hasar vereceğini gösterir."
+    },
+    {
+      "id": "9",
+      "content": "Kullanıldıktan sonra Skill'ler, Sin Yakınlıklarına karşılık gelen E.G.O kaynaklarına dönüştürülür."
+    },
+    {
+      "id": "10",
+      "content": "Bir Abnormality'yi birden fazla kez yenmek Gözlem Seviyesini yükseltir ve gelecekteki karşılaşmalarda ona daha fazla hasar vermenizi sağlar."
+    },
+    {
+      "id": "11",
+      "content": "Kaynak gerektiren Skill'ler, karakterde gerekli miktar eksikse iptal edilir."
+    },
+    {
+      "id": "12",
+      "content": "Hız, her tur belirli bir aralık içinde rastgele belirlenir."
+    },
+    {
+      "id": "13",
+      "content": "Hız, savaştaki birimlerin dizilişini belirler."
+    },
+    {
+      "id": "14",
+      "content": "Savaşın başında karakterleriniz, kuşandıkları en düşük dereceli E.G.O'nun Sin Dirençlerini kuşanır."
+    },
+    {
+      "id": "15",
+      "content": "Bir Sinner E.G.O kullandıktan sonra Sin Dirençleri güncellenir; ancak düşecek olan değerler bunun yerine olduğu gibi kalır."
+    },
+    {
+      "id": "16",
+      "content": "Oluşturulan bir Savunma Skill'i, Sinner'ın en alt Skill yuvasını doldurarak mevcut Skill'in veya E.G.O'nun yerini alır."
+    },
+    {
+      "id": "17",
+      "content": "Kullanmadan önce E.G.O'yu iptal etmek kaynaklarını iade eder."
+    },
+    {
+      "id": "18",
+      "content": "Aynı Sin'e ait 2+ Skill bir zincirde yer alırsa Sin Rezonansı etkinleşerek saldırılarınızı güçlendirir."
+    },
+    {
+      "id": "19",
+      "content": "Aynı Sin'e ait 3+ Skill doğrudan art arda gelirse Mutlak Rezonans etkinleşerek saldırılarınızı güçlendirir."
+    },
+    {
+      "id": "20",
+      "content": "Bir Clash ne kadar uzun sürerse, galibin nihai hasarı o kadar yüksek olur."
+    },
+    {
+      "id": "21",
+      "content": "Bir karakterin canı Stagger Eşiğinin altına düştüğünde tüm saldırılara karşı savunmasız hâle gelir ve bir sonraki turun sonuna kadar hareket edemez."
+    },
+    {
+      "id": "22",
+      "content": "Zindanlarda Kontrol Noktalarında iyileşebilir ve ilerlemenizi kaydedebilirsiniz."
+    },
+    {
+      "id": "23",
+      "content": "Her Identity'nin bir Savaş Passive'i ve bir Destek Passive'i vardır."
+    },
+    {
+      "id": "24",
+      "content": "Savaşa katılan Identity'ler Savaş Passive'lerini kullanır."
+    },
+    {
+      "id": "25",
+      "content": "Savaşa doğrudan katılmayan Sinner'lar Destek Passive'leri ile yardım sağlar."
+    },
+    {
+      "id": "26",
+      "content": "Bir Abnormality'nin Parçaları farklı Dirençlere ve davranışlara sahip olabilir."
+    },
+    {
+      "id": "27",
+      "content": "Odaklı Karşılaşmalarda Abnormality'lerle yüzleşirken seçim yapmanızı gerektiren durumlarla karşılaşabilirsiniz; sonuca bağlı olarak çeşitli efektler ve hatta E.G.O Hediyeleri alabilirsiniz."
+    },
+    {
+      "id": "28",
+      "content": "Gerekli Sin olmasa bile bir kontrolü geçmek yine de mümkündür."
+    },
+    {
+      "id": "29",
+      "content": "Bir Zindanda ilerledikçe hem kontrollerden hem de savaşlardan E.G.O Hediyeleri elde edebilirsiniz."
+    },
+    {
+      "id": "30",
+      "content": "Bir düşmanın Sanity'si tükendiğinde ve Paniğe kapıldığında olumsuz efektlere maruz kalır."
+    },
+    {
+      "id": "31",
+      "content": "Stagger olmuş bir karakterin Canı bir sonraki Stagger Eşiğinin altına düşerse ekstra hasar alır."
+    },
+    {
+      "id": "32",
+      "content": "Bir durum efektinin Sayacı (Count), savaş sırasında ne kadar süreceğini veya kaç kez etkinleşeceğini gösterir."
+    },
+    {
+      "id": "33",
+      "content": "E.G.O Skill'leri, bir Sinner'ın sütununun en altına yerleştirilir."
+    },
+    {
+      "id": "34",
+      "content": "İki Saldırı Skill'i birbirini hedef aldığında Clash meydana gelir."
+    },
+    {
+      "id": "35",
+      "content": "Savaş Passive'leri ve Destek Passive'leri, etkinleşmek için belirli Sin Yakınlıklarının zincirlenmesini veya kaynaklarına sahip olunmasını gerektirir."
+    }
+  ]
+}

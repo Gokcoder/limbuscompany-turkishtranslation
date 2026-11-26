@@ -1,0 +1,175 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "10. Bölge Arka Sokakları",
+      "model": "히스클리프",
+      "content": "Lanet olsun, bir türlü arkası kesilmiyor!"
+    },
+    {
+      "id": 1,
+      "model": "히스클리프",
+      "content": "Böyle giderse o lanet kumarhaneye adımımızı bile atamadan pestilimiz çıkacak!"
+    },
+    {
+      "id": 2,
+      "model": "홍루",
+      "content": "Tasalanma, Heathcliff. Yönetici yanımızda olduğu sürece yorgunluktan ölme ihtimalimiz yok—"
+    },
+    {
+      "id": 3,
+      "model": "히스클리프",
+      "content": "Sanki bunu BİLMİYORUM, seni %#@&**?!"
+    },
+    {
+      "id": 4,
+      "model": "뫼르소",
+      "content": "Çözüm basit: Liderini öldürerek her örgüt çökertilebilir. Kafayı ezersen, onu ayakta tutan et çuvalı da devrilir."
+    },
+    {
+      "id": 5,
+      "model": "히스클리프",
+      "content": "İşte duymak istediğim laf bu. Bu güruh arasında aklı başında konuşan tek kişi sensin."
+    },
+    {
+      "id": 6,
+      "model": "히스클리프",
+      "content": "Tepem fena attı, gidip bir şeyler kıralım—kemik, kafa, ne denk gelirse."
+    },
+    {
+      "id": 7,
+      "model": "돈키호테",
+      "content": "Haydi öyleyse! İleri, çetin yolumuza!"
+    },
+    {
+      "id": 8,
+      "model": "에피",
+      "teller": "Effie",
+      "title": "LCCB",
+      "content": "Bekleyin! Buraya dönün, hepiniz!"
+    },
+    {
+      "id": 9,
+      "model": "에피",
+      "teller": "Effie",
+      "title": "LCCB",
+      "content": "... Eşlik etmen gereken güruh <i>bu</i> mu, Faust?"
+    },
+    {
+      "id": 10,
+      "model": "파우스트",
+      "content": "Hayat gizemlerle doludur."
+    },
+    {
+      "id": 11,
+      "model": "이상",
+      "content": "Belki de onu ideal bir yansıma kılan budur, değil mi?"
+    },
+    {
+      "id": 12,
+      "model": "히스클리프",
+      "content": "Patronunuzun nerede olduğunu söyle bana! Onu görmek istiyorum, hemen!"
+    },
+    {
+      "id": 13,
+      "content": "Heathcliff bir Tingtang üyesini yakasından kavrayıp şiddetle sarstı; adamın bilincinin son kırıntısı da hızla tükeniyor gibi görünmesine rağmen..."
+    },
+    {
+      "id": 14,
+      "content": "... belki de bir daha hiç geri dönmemek üzere."
+    },
+    {
+      "id": 15,
+      "model": "세보이고싶었던콩콩파조직원",
+      "teller": "Göğsünü Kabartan Tingtang Üyesi",
+      "title": "Tingtang Çetesi",
+      "content": "Deniz kalbi… araba pagodasında olmalı…"
+    },
+    {
+      "id": 16,
+      "model": "히스클리프",
+      "content": "<i>Ne</i> dedin? Orası cehennemin dibinde neresi?! Adam akıllı konuş, yoksa...!"
+    },
+    {
+      "id": 17,
+      "model": "에피",
+      "teller": "Effie",
+      "title": "LCCB",
+      "content": "Muhtemelen yakınlardaki hurdalığı kastediyordur."
+    },
+    {
+      "id": 18,
+      "model": "에피",
+      "teller": "Effie",
+      "title": "LCCB",
+      "content": "Ama cidden—Tingtang'ın Patronunu haklamayı mı planlıyorsunuz gerçekten?"
+    },
+    {
+      "id": 19,
+      "model": "에피",
+      "teller": "Effie",
+      "title": "LCCB",
+      "content": "Bunun çalışan performans değerlendirmenizde size hiçbir şey kazandırmayacağının farkındasınız, değil mi?"
+    },
+    {
+      "id": 20,
+      "model": "이스마엘",
+      "content": "Harekete geçmeden önce böyle şeyleri hesaba katacak kadar kafası çalışmıyor."
+    },
+    {
+      "id": 21,
+      "model": "오티스",
+      "content": "Doğrudur. Kendisi ayrıca entrikalardan ve öngörüden fersah fersah uzak, saçmalıklarla pek haşır neşir bir çöp yığınıdır."
+    },
+    {
+      "id": 22,
+      "model": "소드",
+      "teller": "Saude",
+      "title": "LCCB",
+      "content": "Aslında… Planı geçerli bir alternatif olabilir."
+    },
+    {
+      "id": 23,
+      "model": "소드",
+      "teller": "Saude",
+      "title": "LCCB",
+      "content": "Endişelenecek bir şey yok, Effie. Her zaman bir B Planımız vardır, öyle değil mi?"
+    },
+    {
+      "id": 24,
+      "content": "dedi Saude, yüzünde nazik bir gülümsemeyle."
+    },
+    {
+      "id": 25,
+      "content": "Saude sakin konuşsa da, o soğukkanlılık maskesinin altındaki belli belirsiz çatlakları yakaladım—sanki kendini bir arada tutmak için bile muazzam bir çaba sarf ediyormuş gibiydi."
+    },
+    {
+      "id": 26,
+      "model": "소드",
+      "teller": "Saude",
+      "title": "LCCB",
+      "content": "Eğer size verilen rollere bürünerek kılık değiştirmek artık bir seçenek değilse..."
+    },
+    {
+      "id": 27,
+      "model": "소드",
+      "teller": "Saude",
+      "title": "LCCB",
+      "content": "O hâlde onun yerine Tingtang Çetesi üyeleri gibi davranabilirsiniz."
+    },
+    {
+      "id": 28,
+      "model": "소드",
+      "teller": "Saude",
+      "title": "LCCB",
+      "content": "Bu şekilde grup hâlinde hareket etseniz bile pek şüphe çekmezsiniz. En üst kata da fazla sorun yaşamadan ulaşabilmelisiniz."
+    },
+    {
+      "id": 29,
+      "model": "소드",
+      "teller": "Saude",
+      "title": "LCCB",
+      "content": "Hem elimiz değmişken, belki Tingtang Çetesi'nden biraz dilek gücü de hortumlayabiliriz."
+    }
+  ]
+}

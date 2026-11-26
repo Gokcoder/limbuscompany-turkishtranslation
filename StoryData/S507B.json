@@ -1,0 +1,92 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Marlin Limanı Kulüp Girişi",
+      "model": "홍루",
+      "content": "Vay canına, bizi böyle içeri aldıklarına inanamıyorum!"
+    },
+    {
+      "id": 1,
+      "model": "단테2",
+      "content": "<... Gidelim.>"
+    },
+    {
+      "id": 2,
+      "content": "Onu düzeltip korumaların bizi içeri almadığını, ya bir hendekte yüzüstü yattıklarını ya da kaçtıklarını, bizimse kendi kendimize içeri girdiğimizi söylemek istedim..."
+    },
+    {
+      "id": 3,
+      "content": "Ama sanırım havamda değildim."
+    },
+    {
+      "id": 4,
+      "place": "Marlin Limanı Kulüp Girişi",
+      "model": "클럽손님",
+      "teller": "Konuk",
+      "title": "U Şirketi",
+      "content": "Heyy... burada yanında biri var mı?"
+    },
+    {
+      "id": 5,
+      "model": "파우스트",
+      "content": "Evet. Yanımda on iki yoldaşım var."
+    },
+    {
+      "id": 6,
+      "model": "클럽손님",
+      "teller": "Konuk",
+      "title": "U Şirketi",
+      "content": "O-on iki mi...?"
+    },
+    {
+      "id": 7,
+      "model": "쌍갈고리파조직원4",
+      "teller": "Twinhook Korsanları?",
+      "title": "???",
+      "content": "İşte oradalar! Yakalayın onları!"
+    },
+    {
+      "id": 8,
+      "model": "클럽손님",
+      "teller": "Konuk",
+      "title": "U Şirketi",
+      "content": "Aaah! R-rahatsız ettiğim için özür dilerim!"
+    },
+    {
+      "id": 9,
+      "teller": "Kulüp DJ'i",
+      "title": "U Şirketi",
+      "content": "Pekâlâ millet~ Sevgili Marlin Limanı'mızın meşhur 'Marlin Dansı'nı yapalım!"
+    },
+    {
+      "id": 10,
+      "teller": "Kulüp DJ'i",
+      "title": "U Şirketi",
+      "content": "Kolları açın~ İşte böyle! Salla~ ve kilitle! Salla~ ve kilitle!"
+    },
+    {
+      "id": 11,
+      "model": "히스클리프",
+      "content": "Ngh... bu gümbürdeyen bas da neyin nesi?"
+    },
+    {
+      "id": 12,
+      "model": "이상",
+      "content": "Ses dalgaları sanki tüm beyin dokumu titretiyormuş gibi hissediyorum..."
+    },
+    {
+      "id": 13,
+      "model": "이스마엘",
+      "content": "Yolumdan çekilin yoksa hepiniz pişman olursunuz."
+    },
+    {
+      "id": 14,
+      "content": "Ishmael gürzünü savurup yakındaki bir masayı paramparça etti..."
+    },
+    {
+      "id": 15,
+      "content": "Ve bu, kulüptekilerin durumun ciddiyetini anlaması için fazlasıyla yeterliydi. Hızla çıkışa koşup kulübü boşalttılar."
+    }
+  ]
+}

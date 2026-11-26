@@ -1,0 +1,580 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Solgun Balina'nın Kalbi",
+      "model": "에이해브다침",
+      "content": "Beni bıçaklamalıydın! O zıpkın benim kalbimi delmeliydi! Nasıl! Neden sen—!"
+    },
+    {
+      "id": 1,
+      "model": "에이해브다침",
+      "content": "Solgun Balina'yı bulmalıyız! Canlanın, adamlar! Atılın! Kükreyin!"
+    },
+    {
+      "id": 2,
+      "model": "에이해브다침",
+      "content": "Zıpkıncılar, zıpkınlarınızın halatlarını sıkın! Dümenci, rotayı Balina'ya kır!"
+    },
+    {
+      "id": 3,
+      "model": "에이해브다침",
+      "content": "Yelkenler fora! Yelkenler fora, ikinci kaptanım! Kürek çekin! Dünyadaki tüm kötülüklerin fışkırdığı o Solgun Balina'ya yelken açıyoruz!"
+    },
+    {
+      "id": 4,
+      "model": "에이해브다침",
+      "content": "Kılavuzlar, rotayı çizin…! Yelken açıyoruz! Yelken… açıyoruz…"
+    },
+    {
+      "id": 5,
+      "content": "Ahab kükrüyor. Mürettebatına sesleniyor ama onlar asla geri dönmeyecek."
+    },
+    {
+      "id": 6,
+      "content": "Sesi hiçliğe karışıp dağılıyor."
+    },
+    {
+      "id": 7,
+      "model": "이스마엘",
+      "content": "Yaşamanı izleyeceğim. Çünkü sen benim avare yıllarımın kanıtısın."
+    },
+    {
+      "id": 8,
+      "model": "이스마엘",
+      "content": "Ki yutucu denizlere karşı sonsuza dek mücadele edebileyim. Günahlarımın kanıtı. Benim Balinam."
+    },
+    {
+      "id": 9,
+      "model": "에이해브다침",
+      "content": "Hayır, bana tepeden bakamazsın…!"
+    },
+    {
+      "id": 10,
+      "model": "에이해브다침",
+      "content": "Ben Kaptan Ahab'ım. Ben, ben…!"
+    },
+    {
+      "id": 11,
+      "content": "Balina'nın kalbindeki kocaman yarıktan solgun kan fışkırıyor."
+    },
+    {
+      "id": 12,
+      "content": "Sanki Pequod'un mürettebatı zafere kadeh kaldırıyormuş gibi."
+    },
+    {
+      "id": 13,
+      "content": "Solgun Balina'nın ölümüne için."
+    },
+    {
+      "id": 14,
+      "content": "Kaptan Ahab'ın çöküşüne için."
+    },
+    {
+      "id": 15,
+      "content": "Böylece yolculuk sona erdi."
+    },
+    {
+      "id": 16,
+      "model": "히스클리프",
+      "content": "Hey... Balina bizi dışarı salmıyor, kendi içine çöküyor...!"
+    },
+    {
+      "id": 17,
+      "model": "싱클레어",
+      "content": "Yani kalbi yok edip kaçmak hakkında söyledikleri..."
+    },
+    {
+      "id": 18,
+      "model": "그레고르",
+      "content": "Elbette... Sonuna kadar yalanlarla dolu."
+    },
+    {
+      "id": 19,
+      "model": "오티스",
+      "content": "Aslında teknik olarak yalan değildi. Sonunda Balina'nın dışına çıkacağız."
+    },
+    {
+      "id": 20,
+      "model": "로쟈",
+      "content": "Sanırım Balina'nın dışına tek parça hâlinde çıkmaktan bahsetmemişti. Of, bunun olacağını görmeliydim~"
+    },
+    {
+      "id": 21,
+      "content": "GÜM!"
+    },
+    {
+      "id": 22,
+      "content": "Birisi, bir şey yukarımızdan büyük, sağlam bir halat sarkıttı."
+    },
+    {
+      "id": 23,
+      "model": "이스마엘",
+      "content": "…!"
+    },
+    {
+      "id": 24,
+      "model": "단테",
+      "content": "<O halatı kim attı...?>"
+    },
+    {
+      "id": 25,
+      "model": "로쟈",
+      "content": "Önemi yok, tutunun!"
+    },
+    {
+      "id": 26,
+      "content": "Ishmael bir anlığına o halata baktı."
+    },
+    {
+      "id": 27,
+      "model": "히스클리프",
+      "content": "Orada ne dikiliyorsunuz? Hadi gidelim."
+    },
+    {
+      "id": 28,
+      "model": "이스마엘",
+      "content": "Bu halat..."
+    },
+    {
+      "id": 29,
+      "model": "이스마엘",
+      "content": "İçimde bu halatın kopmayacağına dair bir his var."
+    },
+    {
+      "id": 30,
+      "model": "에이해브다침",
+      "content": "Sen... Beni öldürmeliydin..."
+    },
+    {
+      "id": 31,
+      "model": "에이해브다침",
+      "content": "Balina'yı öldüren ben olmalıydım...!"
+    },
+    {
+      "id": 32,
+      "model": "히스클리프",
+      "content": "Peki... ya o?"
+    },
+    {
+      "id": 33,
+      "model": "이스마엘",
+      "content": "... Buranın etrafında çöküşünü izlemesine izin vereceğiz."
+    },
+    {
+      "id": 34,
+      "model": "이스마엘",
+      "content": "Ne de olsa Kaptan gemisiyle birlikte batmalıdır."
+    },
+    {
+      "id": 35,
+      "content": "Hepimiz halata tutunduk ve tırmandık."
+    },
+    {
+      "id": 36,
+      "content": "Ishmael'in dediği gibi, bu halat kopmadı. Dışarıdan esen serin rüzgârı hissettik."
+    },
+    {
+      "id": 37,
+      "content": "Balina denen o uçuruma bir kez bile dönüp bakmadık."
+    },
+    {
+      "id": 38,
+      "content": "Asla."
+    },
+    {
+      "id": 39,
+      "content": "Bir süre sonra..."
+    },
+    {
+      "id": 40,
+      "place": "Mephistopheles'in Kamaraları",
+      "model": "로쟈",
+      "content": "Görünüşe göre Balina'nın derisi çoğu şeyin delemeyeceği kadar kalın ve sertmiş..."
+    },
+    {
+      "id": 41,
+      "model": "로쟈",
+      "content": "... Peki sen nasıl yaptın? Hı? Hııı?"
+    },
+    {
+      "id": 42,
+      "content": "Çivit Yaşlısı, Rodya'nın ısrarcı ve biraz da kaba sorularını umursamıyor gibiydi; sabırla yanıtladı."
+    },
+    {
+      "id": 43,
+      "model": "쪽빛노인",
+      "teller": "Çivit Yaşlısı",
+      "title": "???",
+      "content": "Solgun Balina'nın Golden Bough'u yutmasından mı... yoksa seni ve arkadaşlarını yutmasından mı kaynaklandı bilmiyorum. Ama davranışları daha önce hiç görmediğim şekillerde değişti. Sanırım beyninde bir şeyler ters gitmişti."
+    },
+    {
+      "id": 44,
+      "model": "쪽빛노인",
+      "teller": "Çivit Yaşlısı",
+      "title": "???",
+      "content": "Ben de çapamla onda bir delik açtım. Hepsi bu."
+    },
+    {
+      "id": 45,
+      "model": "베르길리우스",
+      "content": "Artık... Gölün beş Felaketinden ikisi sizin ellerinizde son buldu."
+    },
+    {
+      "id": 46,
+      "model": "베르길리우스",
+      "content": "Burada mı kalacaksınız, Çivit Yaşlısı?"
+    },
+    {
+      "id": 47,
+      "model": "쪽빛노인",
+      "teller": "Çivit Yaşlısı",
+      "title": "???",
+      "content": "Neden gideyim ki? Deniz hâlâ üç Felakete ev sahipliği yapıyor."
+    },
+    {
+      "id": 48,
+      "model": "베르길리우스",
+      "content": "Hım."
+    },
+    {
+      "id": 49,
+      "model": "싱클레어",
+      "content": "Ah... Şu kelebek..."
+    },
+    {
+      "id": 50,
+      "place": "Mephistopheles'in Güvertesinde",
+      "content": "Yalnız bir kelebek bir anlığına dinleniyor, ardından Gölün yüzeyi üzerinde kanat çırpıyor."
+    },
+    {
+      "id": 51,
+      "model": "싱클레어",
+      "content": "O kelebek, Lobotomy Corp. Şubesinde gördüğümüze benziyor."
+    },
+    {
+      "id": 52,
+      "model": "뫼르소",
+      "content": "Tam olarak aynı Kelebek gibi görünüyor."
+    },
+    {
+      "id": 53,
+      "model": "홍루",
+      "content": "Kıskandım doğrusu. Gölleri böyle özgürce, hiçbir şeye bağlı kalmadan aşabilmek..."
+    },
+    {
+      "id": 54,
+      "model": "단테",
+      "content": "<Onun olayı neydi sence? Rim...>"
+    },
+    {
+      "id": 55,
+      "model": "단테",
+      "content": "<Günün sonunda bize yardım etti ama...>"
+    },
+    {
+      "id": 56,
+      "model": "파우스트",
+      "content": "Bizden belirli beklentileri var. Geri döneceğini öngörüyorum."
+    },
+    {
+      "id": 57,
+      "model": "히스클리프",
+      "content": "Şüpheli bir herifin oyunlarında piyon olmaktan hiç hoşlanmam."
+    },
+    {
+      "id": 58,
+      "model": "싱클레어",
+      "content": "Sanırım... bizi pek de uzak olmayan bir mesafeden izliyordu. Belki de sadece bir adım öteden."
+    },
+    {
+      "id": 59,
+      "content": "Ishmael, Gölün ufkunun ötesine bakıyordu."
+    },
+    {
+      "id": 60,
+      "content": "Artık bakışlarını sularına dikmiyor."
+    },
+    {
+      "id": 61,
+      "model": "단테",
+      "content": "<Ishmael.>"
+    },
+    {
+      "id": 62,
+      "model": "이스마엘",
+      "content": "Ah, rüzgârları okuyordum."
+    },
+    {
+      "id": 63,
+      "model": "오티스",
+      "content": "Kıl payı kurtuluyoruz. Her an bize doğru hücum eden Dalgaları görmeyi bekliyorum."
+    },
+    {
+      "id": 64,
+      "model": "이스마엘",
+      "content": "... Heh."
+    },
+    {
+      "id": 65,
+      "content": "Ishmael hafifçe kıkırdadı."
+    },
+    {
+      "id": 66,
+      "model": "이스마엘",
+      "content": "O hâlde bu sefer doğrudan yüzleşelim. Hazır mısın, Dante?"
+    },
+    {
+      "id": 67,
+      "model": "단테",
+      "content": "<Ben... gemi kullanmayı bilmiyorum.>"
+    },
+    {
+      "id": 68,
+      "model": "이스마엘",
+      "content": "Haah... Hâlâ anlamadın mı? Bunca şeyden sonra? Ne kadar iyi bir denizci olduğunun bir önemi yok."
+    },
+    {
+      "id": 69,
+      "model": "이스마엘",
+      "content": "Önemli olan... seni doğru yöne yönlendirmeye yardım edecek birinin olması."
+    },
+    {
+      "id": 70,
+      "model": "이스마엘",
+      "content": "Ve bu geminin ikinci kaptanı olarak, senin talimatlarına güvenip uyacağım."
+    },
+    {
+      "id": 71,
+      "model": "이스마엘",
+      "content": "Yani... benim Kaptanımsın. Şimdilik."
+    },
+    {
+      "id": 72,
+      "model": "이스마엘",
+      "content": "Benim sandalım da bir gün kendi macerasına çıkacak. Ama şimdilik o sandalı Limbus Company denen daha büyük bir gemiye ve sana bağladım."
+    },
+    {
+      "id": 73,
+      "model": "이스마엘",
+      "content": "Çünkü bu yolculuğun sonunda beni neyin beklediğini gerçekten öğrenmek istiyorum."
+    },
+    {
+      "id": 74,
+      "model": "이스마엘",
+      "content": "... Hem zaten kalan tek arkadaşlarım sizlersiniz."
+    },
+    {
+      "id": 75,
+      "model": "단테",
+      "content": "<Ishmael...>"
+    },
+    {
+      "id": 76,
+      "model": "이스마엘",
+      "content": "Kararlarına ve emirlerine güveneceğim, Kaptan. Ama onları olduğu gibi kabul etmeyeceğim. Sürekli sorgulayacak ve anlamaya çalışacağım."
+    },
+    {
+      "id": 77,
+      "model": "이스마엘",
+      "content": "Böylece pusulamın artık seninkiyle aynı yönü göstermediğini fark ettiğimde, sandalımı alıp yelken açabilirim."
+    },
+    {
+      "id": 78,
+      "model": "이스마엘",
+      "content": "Ki bir daha hiçbir şeyin beni tüketmesine izin vermeyeyim. Ki bir daha kendimi kaybetmeyeyim."
+    },
+    {
+      "id": 79,
+      "content": "Uzaktan bize doğru hücum eden Dalgaları görebiliyorum."
+    },
+    {
+      "id": 80,
+      "content": "Dalgalar her zamanki gibi devasa. Kalbimde biraz korku var."
+    },
+    {
+      "id": 81,
+      "content": "Yine de..."
+    },
+    {
+      "id": 82,
+      "model": "단테",
+      "content": "<Şey, sanırım bunun üstesinden gelebiliriz.>"
+    },
+    {
+      "id": 83,
+      "model": "이스마엘",
+      "content": "Heh."
+    },
+    {
+      "id": 84,
+      "place": "Mephistopheles'in Kamaraları",
+      "model": "오티스",
+      "content": "Dalgalar 15 saniye içinde geliyor. Dümene geç, Miço— Hayır."
+    },
+    {
+      "id": 85,
+      "model": "오티스",
+      "content": "İkinci kaptan Ishmael."
+    },
+    {
+      "id": 86,
+      "model": "이스마엘",
+      "content": "Sen Kaptan bile değilsin, Outis. Yapma ama."
+    },
+    {
+      "id": 87,
+      "model": "카론",
+      "content": "Araya girdiğim için özür dilerim."
+    },
+    {
+      "id": 88,
+      "model": "카론",
+      "content": "Ama dümen Charon'da. Sıkı tutunun, herkes."
+    },
+    {
+      "id": 89,
+      "model": "오티스",
+      "content": "Öhöm..."
+    },
+    {
+      "id": 90,
+      "model": "이스마엘",
+      "content": "Haaah..."
+    },
+    {
+      "id": 91,
+      "content": "İşte bu tam bir Ishmael iç çekişi. Uzun zamandır böyle yaptığını duymamıştım."
+    },
+    {
+      "id": 92,
+      "content": "Bununla birlikte, bakışlarını yaklaşan Dalgalara dikerek otobüsün tutamaçlarından birini sıkıca kavradı."
+    },
+    {
+      "id": 93,
+      "content": "Dalgaların getirdiği fırtınaya kendisini asla kaptırmamaya kararlıydı."
+    },
+    {
+      "id": 94,
+      "content": "Gün batımı rengindeki saçları rüzgârda dalgalanıp savruluyor."
+    },
+    {
+      "id": 95,
+      "model": "이스마엘",
+      "content": "Rüzgâr... güzel hissettiriyor."
+    },
+    {
+      "id": 96,
+      "model": "이스마엘",
+      "content": "Bizi yeni bir yolculuğa doğru itecek mükemmel bir esinti."
+    },
+    {
+      "id": 97,
+      "model": "카론",
+      "content": "Hı-hı. Dondurmaya yolculuk. Şap şup."
+    },
+    {
+      "id": 98
+    },
+    {
+      "id": 99,
+      "place": "Büyük Göl",
+      "model": "헤르만",
+      "teller": "Hermann",
+      "title": "N Corp.",
+      "content": "Vay canına, ne karmaşa..."
+    },
+    {
+      "id": 100,
+      "teller": "Ahab",
+      "title": "???",
+      "content": "……."
+    },
+    {
+      "id": 101,
+      "teller": "Ahab",
+      "title": "???",
+      "content": "Hâlâ... görüş alanınızda değil mi...?"
+    },
+    {
+      "id": 102,
+      "teller": "Ahab",
+      "title": "???",
+      "content": "Bu olamaz... Aramaya devam etmeliyiz... Her köşeyi... didik didik arayın..."
+    },
+    {
+      "id": 103,
+      "model": "헤르만",
+      "teller": "Hermann",
+      "title": "N Corp.",
+      "content": "Balina öldüğü için üzgünüm."
+    },
+    {
+      "id": 104,
+      "model": "헤르만",
+      "teller": "Hermann",
+      "title": "N Corp.",
+      "content": "Ama yaşamaktan tamamen vazgeçmek zorunda değilsin, öyle değil mi? Kaybettiğin şey yalnızca 'tek' bir Balina."
+    },
+    {
+      "id": 105,
+      "teller": "Ahab",
+      "title": "???",
+      "content": "Sen... Bu Kaptan Ahab'ı parmakla gösterip alay etmeye mi geldin...?"
+    },
+    {
+      "id": 106,
+      "model": "헤르만",
+      "teller": "Hermann",
+      "title": "N Corp.",
+      "content": "Kaptan. Sonsuz olasılıklarla dolu bu dünyada... Gerçekten yalnızca tek bir Solgun Balina olduğunu mu sanıyorsun?"
+    },
+    {
+      "id": 107,
+      "model": "에이해브",
+      "content": "……."
+    },
+    {
+      "id": 108,
+      "model": "헤르만",
+      "teller": "Hermann",
+      "title": "N Corp.",
+      "content": "Evet, şimdi gözlerinde bir kıvılcım var. Sanırım birbirimizi anlamaya başlıyoruz."
+    },
+    {
+      "id": 109,
+      "model": "헤르만",
+      "teller": "Hermann",
+      "title": "N Corp.",
+      "content": "O Balina'yı öldürmene yardım edeceğim. Ve bu sefer bunu yapan kişinin sen olduğundan emin olacağım."
+    },
+    {
+      "id": 110,
+      "model": "헤르만",
+      "teller": "Hermann",
+      "title": "N Corp.",
+      "content": "Böylece her dünyadaki her Solgun Balina'yı avlayabilirsin."
+    },
+    {
+      "id": 111,
+      "model": "헤르만",
+      "teller": "Hermann",
+      "title": "N Corp.",
+      "content": "Senden tek istediğim sarsılmaz kararlılığın ve inancın."
+    },
+    {
+      "id": 112,
+      "model": "헤르만",
+      "teller": "Hermann",
+      "title": "N Corp.",
+      "content": "Peki, bu gemime binmen için fazlasıyla yeterli bir sebep değil mi?"
+    },
+    {
+      "id": 113,
+      "model": "헤르만",
+      "teller": "Hermann",
+      "title": "N Corp.",
+      "content": "Bu yolculuğu güzel kılalım."
+    }
+  ]
+}

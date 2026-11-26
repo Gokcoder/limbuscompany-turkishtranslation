@@ -1,0 +1,433 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Uzak Bir Dünyanın Uğultulu Tepeleri",
+      "model": "히스클리프과거",
+      "teller": "Heathcliff",
+      "title": "???",
+      "content": "O... öldü mü?"
+    },
+    {
+      "id": 1,
+      "model": "히스클리프과거",
+      "teller": "Heathcliff",
+      "title": "???",
+      "content": "Bana her şeyi anlat. Lütfen, olayın gerçeğini söyle. Nasıl... C-Cathy nasıl öldü? Yüzünde yine o nazik gülümsemeyle mi göçüp gitti?"
+    },
+    {
+      "id": 2,
+      "model": "넬리",
+      "content": "Sessizce, bir kuzu gibi."
+    },
+    {
+      "id": 3,
+      "model": "히스클리프과거",
+      "teller": "Heathcliff",
+      "title": "???",
+      "content": "Peki... benden hiç bahsetti mi?"
+    },
+    {
+      "id": 4,
+      "model": "넬리",
+      "content": "Bahsedemedi; çünkü bilinci bir daha yerine gelmedi. Yüzünde tatlı bir gülümsemeyle yatıyordu. Hayatı tatlı bir rüyada sona erdi... son uykusu huzur içinde geçsin."
+    },
+    {
+      "id": 5,
+      "model": "히스클리프과거",
+      "teller": "Heathcliff",
+      "title": "???",
+      "content": "Hayır..."
+    },
+    {
+      "id": 6,
+      "model": "히스클리프과거",
+      "teller": "Heathcliff",
+      "title": "???",
+      "content": "Hayır... Onun... Cathy..."
+    },
+    {
+      "id": 7,
+      "model": "히스클리프과거",
+      "teller": "Heathcliff",
+      "title": "???",
+      "content": "... Azap içinde uyansın!"
+    },
+    {
+      "id": 8,
+      "model": "넬리",
+      "content": "Ne... ne?"
+    },
+    {
+      "id": 9,
+      "model": "히스클리프과거",
+      "teller": "Heathcliff",
+      "title": "???",
+      "content": "Ben... B-Ben... Ben... Cathy'yi ben öldürdüm, değil mi? Onun katili benim, öyle değil mi?"
+    },
+    {
+      "id": 10,
+      "model": "히스클리프과거",
+      "teller": "Heathcliff",
+      "title": "???",
+      "content": "Öyleyse musallat ol bana, Cathy! Bir hayalet ol ve musallat ol bana, hep benimle kal! Yeter ki beni seni bulamayacağım bu dipsiz karanlıkta bırakma. Sensiz yaşayamam!"
+    },
+    {
+      "id": 11,
+      "model": "넬리",
+      "content": "H-Heathcliff?"
+    },
+    {
+      "id": 12,
+      "model": "히스클리프과거",
+      "teller": "Heathcliff",
+      "title": "???",
+      "content": "Cathy, sen... ben yaşadığım sürece huzura kavuşamayasın! Ben de kavuşmayacağım!"
+    },
+    {
+      "id": 13,
+      "place": "Mephistopheles'te",
+      "model": "단테",
+      "content": "<Uğultulu Tepeler'den neden ayrıldın? Hayatının aşkı orada yaşamıyor mu?>"
+    },
+    {
+      "id": 14,
+      "place": "Mep@istopheles'*#e",
+      "model": "히스클리프",
+      "content": "Evet, Saat Kafa. Bu soruyu bana bir kere sormuştun."
+    },
+    {
+      "id": 15,
+      "model": "히스클리프",
+      "content": "Ama yanlış soruyu sordun. ... Bana neden ayrıldığımı değil, neden katlandığımı sormalıydın."
+    },
+    {
+      "id": 16,
+      "place": "M#$%ito@#eles'&#$*",
+      "model": "히스클리프",
+      "content": "Dayaklar, aşağılanmalar, hor görülmeler, acı, açlık... Hepsine katlanabilirdim. Sadece dişimi sıkıp geçmesini beklemem gerekiyordu. Zaten hep yaptığım şey buydu."
+    },
+    {
+      "id": 17,
+      "model": "히스클리프",
+      "content": "Tüm bunlara rağmen, Uğultulu Tepeler'i geride bırakmaya karar verdim çünkü..."
+    },
+    {
+      "id": 18,
+      "place": "&*@#!#$ @#%&@@&#^%les",
+      "model": "히스클리프",
+      "content": "... çünkü sonunda bir şeyi fark ettim."
+    },
+    {
+      "id": 19,
+      "place": "Geçmişteki Uğultulu Tepeler",
+      "model": "캐서린",
+      "content": "... Yani Linton yakında oldukça varlıklı biri olacak. Eğer onunla evlenirsem... muhitin en büyük mucidi olmaz mıyım? Belki T Corp tarafından 'Yılın Mucidi' ödülüne bile layık görülürüm!"
+    },
+    {
+      "id": 20,
+      "model": "넬리",
+      "content": "Peki... Heathcliff ne olacak, Bayan Catherine?"
+    },
+    {
+      "id": 21,
+      "model": "캐서린",
+      "content": "Nelly, lütfen! Böyle aptalca şeyler söyleme. Heathcliff ile evlenmek beni küçük düşürürdü."
+    },
+    {
+      "id": 22,
+      "model": "캐서린",
+      "content": "Böyle bir şey olsaydı ikimiz de sefil olurduk."
+    },
+    {
+      "id": 23,
+      "content": "<color=#dc3531>Söyle bana. Neden artık Uğultulu Tepeler'de kalmaya dayanamadığını söyle.</color>"
+    },
+    {
+      "id": 24,
+      "place": "&*%@#!#$% @#~*",
+      "model": "히스클리프",
+      "content": "Çünkü sonunda Catherine'in..."
+    },
+    {
+      "id": 25,
+      "model": "히스클리프",
+      "content": "... beni sevmediğini anladım."
+    },
+    {
+      "id": 26,
+      "model": "히스클리프",
+      "content": "Ve eğer burada kalıp gözlerimin önünde Linton ile evlenmesini izlemek zorunda kalsaydım..."
+    },
+    {
+      "id": 27,
+      "model": "히스클리프",
+      "content": "... Linton'a... hatta Cathy'ye karşı çok şiddetli, çok acımasız bir şey yapardım."
+    },
+    {
+      "id": 28,
+      "model": "히스클리프",
+      "content": "Buna dayanamazdım. Düşüncesine bile."
+    },
+    {
+      "id": 29,
+      "model": "히스클리프",
+      "content": "Ben de kaçtım."
+    },
+    {
+      "id": 30,
+      "model": "히스클리프",
+      "content": "Beni aşağılayan, benden bir sefil yaratan bu malikâneden."
+    },
+    {
+      "id": 31,
+      "model": "히스클리프",
+      "content": "Bana sevgiyi öğretip sonra da beni ondan mahrum bırakan bu malikâneden."
+    },
+    {
+      "id": 32,
+      "model": "히스클리프",
+      "content": "... Hayır. Ben hep bir sefildim. Doğduğum andan beri."
+    },
+    {
+      "id": 33,
+      "model": "히스클리프",
+      "content": "Benim gibi aşağılık bir şeyin en başından beri burada olmasına izin verilmemeliydi. İşte bu yüzden kendimi oradan söküp attım."
+    },
+    {
+      "id": 34,
+      "model": "히스클리프",
+      "content": "Ama... Cathy'den hiç vazgeçmedim."
+    },
+    {
+      "id": 35,
+      "model": "히스클리프",
+      "content": "Tek istediğim, yanıldığını anlamasıydı. Yaptığından pişman olmasıydı. Böylece bir gün bana geri dönecekti."
+    },
+    {
+      "id": 36,
+      "content": "<color=#dc3531>Peki... ya şimdi?</color>"
+    },
+    {
+      "id": 37,
+      "model": "히스클리프",
+      "content": "Anlamsız. Hepsi anlamsız."
+    },
+    {
+      "id": 38,
+      "content": "<color=#dc3531>O hâlde... şimdi ne yapabilirsin?</color>"
+    },
+    {
+      "id": 39,
+      "model": "외우피협회보스F",
+      "teller": "Öufi Birliği Direktörü",
+      "title": "Öufi",
+      "content": "'Merhumenin son arzusu gereği, vasiyetname burada, Bayan Catherine'in malikânesinde yüksek sesle okunacaktır...'"
+    },
+    {
+      "id": 40,
+      "model": "린튼",
+      "content": "‘Catherine, o... öldü.’"
+    },
+    {
+      "id": 41,
+      "model": "린튼",
+      "content": "'Evliydik.'"
+    },
+    {
+      "id": 42,
+      "model": "마왕히스클리프1",
+      "teller": "Heathcliff?",
+      "title": "???",
+      "content": "‘Catherine ölü yatıyor... senin yüzünden.’"
+    },
+    {
+      "id": 43,
+      "model": "마왕히스클리프1",
+      "teller": "Heathcliff?",
+      "title": "???",
+      "content": "‘Hâlâ anlayamıyor musun? Onun katilleri biziz.’"
+    },
+    {
+      "id": 44,
+      "model": "마왕히스클리프1",
+      "teller": "Heathcliff?",
+      "title": "???",
+      "content": "‘Her Catherine... sefalete... mahkûmdu.’"
+    },
+    {
+      "id": 45,
+      "model": "마왕히스클리프1",
+      "teller": "Heathcliff?",
+      "title": "???",
+      "content": "‘Heathcliff yüzünden.’"
+    },
+    {
+      "id": 46,
+      "model": "마왕히스클리프1",
+      "teller": "Heathcliff?",
+      "title": "???",
+      "content": "Bak! Mümkün olan her dünyanın parçalarına!"
+    },
+    {
+      "id": 47,
+      "model": "마왕히스클리프1",
+      "teller": "Heathcliff?",
+      "title": "???",
+      "content": "Her dünyada, sonsuz olasılıkların her bir ipliğinde... Heathcliff onun kalbini kırıyor ve onu en sefil ölüme mahkûm ediyor."
+    },
+    {
+      "id": 48,
+      "model": "히스클리프",
+      "content": "Başım ağrıyor."
+    },
+    {
+      "id": 49,
+      "model": "히스클리프",
+      "content": "Kanıyorum. Ve bu..."
+    },
+    {
+      "id": 50,
+      "model": "히스클리프",
+      "content": "... bu, benim... uzaklardaki kendimin başını ağaç gövdesine vuruşunun sesi."
+    },
+    {
+      "id": 51,
+      "model": "히스클리프과거",
+      "teller": "Heathcliff",
+      "title": "???",
+      "content": "Döndüm..."
+    },
+    {
+      "id": 52,
+      "model": "히스클리프과거",
+      "teller": "Heathcliff",
+      "title": "???",
+      "content": "Döndüm dedim, Cathy..."
+    },
+    {
+      "id": 53,
+      "content": "<color=#dc3531>Ona bak. Ne hissediyorsun?</color>"
+    },
+    {
+      "id": 54,
+      "model": "히스클리프",
+      "content": "... Bu bir insan bile sayılır mı?"
+    },
+    {
+      "id": 55,
+      "model": "히스클리프",
+      "content": "Bu şey, sadece insan etini andıran pis bir paçavraya sarılmış bir atık yığınından başka ne ki?"
+    },
+    {
+      "id": 56,
+      "model": "히스클리프",
+      "content": "Değişmiş miyim? Ona bir insan olarak nasıl olgunlaştığımı mı gösterecekmişim?"
+    },
+    {
+      "id": 57,
+      "model": "히스클리프",
+      "content": "Hayır. Elbette hayır. En başından beri asla yürüyemezdi."
+    },
+    {
+      "id": 58,
+      "model": "히스클리프",
+      "content": "Ben bir insan bile değilken nasıl yürüyebilirdi ki?"
+    },
+    {
+      "id": 59,
+      "content": "<color=#dc3531>Kendin hakkında ne düşünüyorsun, Heathcliff?</color>"
+    },
+    {
+      "id": 60,
+      "model": "히스클리프",
+      "content": "İnsanlar gibi konuşmayı bile hak ediyor muyum?"
+    },
+    {
+      "id": 61,
+      "model": "히스클리프",
+      "content": "Catherine'i öldüren ben..."
+    },
+    {
+      "id": 62,
+      "model": "히스클리프",
+      "content": "Beni Catherine'den mahrum bırakan sen..."
+    },
+    {
+      "id": 63,
+      "model": "히스클리프",
+      "content": "... Vahşi bir hayvandan bile daha aşağılık bir şey olmalıyız."
+    },
+    {
+      "id": 64,
+      "model": "히스클리프",
+      "content": "Öyleyse..."
+    },
+    {
+      "id": 65,
+      "model": "히스클리프",
+      "content": "... değilken neden hâlâ insanmış gibi davranmaya devam edeyim ki?"
+    },
+    {
+      "id": 66,
+      "model": "히스클리프",
+      "content": "Eğer haklılarsa... eğer gerçekten de uluyan, vahşi bir hayvandan başka bir şeye dönüşmeyeceksem..."
+    },
+    {
+      "id": 67,
+      "content": "<color=#dc3531>Sahibi tarafından terk edilmiş, kalbi kırık vahşi bir av köpeği...</color>"
+    },
+    {
+      "id": 68,
+      "content": "<color=#dc3531>... kalbinin ve arzusunun şekli bu, değil mi?</color>"
+    },
+    {
+      "id": 69,
+      "model": "히스클리프",
+      "content": "Evet. Cehennemden çıkma bir av köpeğine dönüşeceğim; hırlayan, Şehir'in dokusunu parçalayan... Ve kalıntılarını bu çuvala tıkıp... çatlamış toprağın üzerinde sürükleyeceğim."
+    },
+    {
+      "id": 70,
+      "model": "히스클리프",
+      "content": "Kendime lanet ediyorum... ve bana ve Cathy'ye bunu yapan her şeye..."
+    },
+    {
+      "id": 71,
+      "content": "<color=#dc3531>Öyleyse dilediğin gibi olsun.</color>"
+    },
+    {
+      "id": 72,
+      "model": "어린캐서린",
+      "content": "Kaç, Heathcliff!"
+    },
+    {
+      "id": 73,
+      "model": "어린캐서린",
+      "content": "Kaç!"
+    },
+    {
+      "id": 74,
+      "model": "어린히스클리프",
+      "content": "Cathy, bileğin...!"
+    },
+    {
+      "id": 75,
+      "model": "어린캐서린",
+      "content": "Git! Git dedim!"
+    },
+    {
+      "id": 76,
+      "model": "어린히스클리프",
+      "content": "Ben... Söz veriyorum...!"
+    },
+    {
+      "id": 77,
+      "model": "어린히스클리프",
+      "content": "Söz veriyorum, senin için geri döneceğim."
+    },
+    {
+      "id": 78,
+      "content": "<color=#4e3076>Evine hoş geldin, Heathcliff.</color>"
+    }
+  ]
+}

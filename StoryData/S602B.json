@@ -1,0 +1,54 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "T Corp. Sokakları",
+      "model": "T사갱단1",
+      "teller": "Acelesi Olan T Corp. Gangsteri",
+      "title": "T Corp.",
+      "content": "Çekilin şuradan, sersemler. Bu bizim!"
+    },
+    {
+      "id": 1,
+      "model": "T사갱단1",
+      "teller": "Acelesi Olan T Corp. Gangsteri",
+      "title": "T Corp.",
+      "content": "Görünüşe göre sizin de zamanınız azalmış… şansınıza küsün! Bizim bile sadece otuz dakikamız kaldı!"
+    },
+    {
+      "id": 2,
+      "model": "T사갱단2",
+      "teller": "Korkmuş T Corp. Gangsteri",
+      "title": "T Corp.",
+      "content": "Hey, belki de Dead Rabbits'ten falan biridirler."
+    },
+    {
+      "id": 3,
+      "model": "그레고르",
+      "content": "Otuz dakika mı? Ne için otuz dakika?"
+    },
+    {
+      "id": 4,
+      "model": "T사갱단1",
+      "teller": "Acelesi Olan T Corp. Gangsteri",
+      "title": "T Corp.",
+      "content": "İmkânsız. Eski Dead Rabbits ve o kanunsuz adalet dağıtma yöntemleri artık yok… Şimdilerde tek yaptıkları, o garip maskelerin arkasından size tuhaf tuhaf bakmak."
+    },
+    {
+      "id": 5,
+      "model": "히스클리프",
+      "content": "Maskeler mi? Ne? Sen ne—"
+    },
+    {
+      "id": 6,
+      "model": "T사갱단2",
+      "teller": "Korkmuş T Corp. Gangsteri",
+      "title": "T Corp.",
+      "content": "Saçmalık, buna ayıracak vaktimiz yok… şunları çabucak gebertelim!"
+    },
+    {
+      "id": 7,
+      "content": "Heathcliff'in cümlesini bitirmesine bile fırsat vermeden kan çanağına dönmüş gözlerle üzerimize atılmaya başladılar."
+    }
+  ]
+}

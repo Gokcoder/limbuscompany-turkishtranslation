@@ -1,0 +1,88 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Gürültülü Dokuz Edebiyatçı Cemiyeti",
+      "model": "이상",
+      "content": "Çiçekler döküldü ve tüm varlıklar telaşlı adımlar atmaya başladı."
+    },
+    {
+      "id": 1,
+      "model": "이상",
+      "content": "Her geçen gün daha fazla insan bizi ziyaret ediyor ve havayı iki kat daha fazla gürültü dolduruyor."
+    },
+    {
+      "id": 2,
+      "model": "과거동백",
+      "teller": "Dongbaek",
+      "title": "Dokuz Edebiyatçı Cemiyeti",
+      "content": "Burası şehir merkezindeki bir pazar yeri falan değil. Ortalık iyice gürültülü bir hal aldı."
+    },
+    {
+      "id": 3,
+      "model": "과거동백",
+      "teller": "Dongbaek",
+      "title": "Dokuz Edebiyatçı Cemiyeti",
+      "content": "...Dokuz kişi tam olması gereken sayıydı."
+    },
+    {
+      "id": 4,
+      "model": "돈키호테",
+      "content": "Oho... Mekânı pek çok yeni ve ilginç şey doldurmuş! Buradaki icatlara dokunmama izin var mıdır?"
+    },
+    {
+      "id": 5,
+      "model": "과거동백",
+      "teller": "Dongbaek",
+      "title": "Dokuz Edebiyatçı Cemiyeti",
+      "content": "...Şu çeneni kapatır mısın?"
+    },
+    {
+      "id": 6,
+      "model": "돈키호테",
+      "content": "Khmgh..."
+    },
+    {
+      "id": 7,
+      "model": "단테",
+      "content": "<Ne kadar da korkutucu...>"
+    },
+    {
+      "id": 8,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Şirketi Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Bu kadar asık suratlı olma, Dongbaek. Canlılık iyidir."
+    },
+    {
+      "id": 9,
+      "model": "이상",
+      "content": "Kimileri bu toplanmayı yalnızca bir gürültü olarak gördü... // Kimileri ise bundan hiç hoşnut olmadı..."
+    },
+    {
+      "id": 10,
+      "model": "이상",
+      "content": "Kimileri bu kargaşayı bir büyüme olarak değerlendirdi. // Ve kimileri de bunu yeni bir yöne atılmış bir adım olarak gördü."
+    },
+    {
+      "id": 11,
+      "model": "이상",
+      "content": "Bana gelince... Her zamanki gibi yan gözle baktım."
+    },
+    {
+      "id": 12,
+      "model": "이상",
+      "content": "Tıpkı berrak bir gökyüzünün ardından günlerce sağanak yağmur yağabileceği gibi..."
+    },
+    {
+      "id": 13,
+      "model": "이상",
+      "content": "Havanın kaprislerini anlamaya çalışmakta bir mana görmedim."
+    },
+    {
+      "id": 14,
+      "model": "이상",
+      "content": "Yalnızca ortalığın durulmasını bekler, o günün gelişini gözlerdim."
+    }
+  ]
+}

@@ -1,0 +1,348 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "LCE Araştırma Ekibi Koridoru",
+      "content": "Cesetler ve enkazla dolu koridora doğru ilerlemeye devam ettik."
+    },
+    {
+      "id": 1,
+      "model": "그레고르",
+      "content": "Umarım Bayan Alyssa gibi hâlâ bilinci açık birilerine daha rastlarız..."
+    },
+    {
+      "id": 2,
+      "model": "검지제자2",
+      "teller": "???",
+      "title": "???",
+      "content": "Ayy! E-elime bastınız, Bayım!"
+    },
+    {
+      "id": 3,
+      "model": "그레고르",
+      "content": "Pardon, benim hatam..."
+    },
+    {
+      "id": 4,
+      "model": "그레고르",
+      "content": "... Bir dakika, az önce konuşan... bir sağ kalan mıydı?"
+    },
+    {
+      "id": 5,
+      "content": "Gregor'ın sesindeki telaşı duyan herkes arkasına döndü."
+    },
+    {
+      "id": 6,
+      "content": "Enkaz altında ezilmiş bedenlerin arasında bilinci açık görünen tek kişi olan sağ kalan, yüzü acıyla buruşmuş bir hâlde başını kaldırıp bize bakıyordu."
+    },
+    {
+      "id": 7,
+      "model": "이상",
+      "content": "İyi... misiniz?"
+    },
+    {
+      "id": 8,
+      "model": "검지제자2",
+      "teller": "???",
+      "title": "???",
+      "content": "D-değilim. Çok acıyor. Çok uzun zamandır burada bekliyorum ama kimse gelmedi..."
+    },
+    {
+      "id": 9,
+      "model": "검지제자2",
+      "teller": "???",
+      "title": "???",
+      "content": "Bilincimi açık tutmak için yanımdaki şu kişiyle sohbet ediyordum... A-ama sonra birden konuşmayı kesti—ş-şimdiden 10 dakika oldu. İsimlerimizi bile paylaşmıştık!"
+    },
+    {
+      "id": 10,
+      "model": "뫼르소",
+      "content": "Bu adamdan söz ediyor olmalısınız. Ölü taklidi yapıyor ama nabzı durmamış."
+    },
+    {
+      "id": 11,
+      "model": "검지제자2",
+      "teller": "???",
+      "title": "???",
+      "content": "N-neee?"
+    },
+    {
+      "id": 12,
+      "content": "Takım elbiseli adam ölü numarası yapmayı bırakıp yavaşça gözlerini açtı."
+    },
+    {
+      "id": 13,
+      "model": "라비",
+      "teller": "???",
+      "title": "???",
+      "content": "Ah, yakaladınız beni."
+    },
+    {
+      "id": 14,
+      "model": "라비",
+      "teller": "???",
+      "title": "???",
+      "content": "Üstümüzdeki enkazın altında yavaşça ezilirken buradan çıkınca yiyeceğimiz yemeklerden laflamak...."
+    },
+    {
+      "id": 15,
+      "model": "라비",
+      "teller": "???",
+      "title": "???",
+      "content": "Yani, \"şundan bir sağ kurtulalım\" diyen karakterlerin başına ne geldiğini bilirsiniz..."
+    },
+    {
+      "id": 16,
+      "model": "검지제자2",
+      "teller": "???",
+      "title": "???",
+      "content": "B-ben şundan bir sağ kurtulalım da üstüne badem serpilmiş vanilyalı dondurma istiyorum... Bir de bol bol peynirli bir sandviç! Ya sen, Ravi?"
+    },
+    {
+      "id": 17,
+      "model": "라비",
+      "title": "???",
+      "content": "……."
+    },
+    {
+      "id": 18,
+      "model": "그레고르",
+      "content": "... Yardım lazım mı?"
+    },
+    {
+      "id": 19,
+      "model": "라비",
+      "title": "???",
+      "content": "Evet, lütfen."
+    },
+    {
+      "id": 20,
+      "model": "단테",
+      "content": "<... Hadi onları çıkaralım.>"
+    },
+    {
+      "id": 21,
+      "content": "Sinners'ın yardımıyla, enkazın altında mahsur kalan iki çalışan kendilerini kurtarmayı başardı."
+    },
+    {
+      "id": 22,
+      "model": "라비",
+      "title": "???",
+      "content": "Hıh. Sadece sol bacağım. Onun dışında iyiyim."
+    },
+    {
+      "id": 23,
+      "model": "검지제자2",
+      "teller": "???",
+      "title": "???",
+      "content": "Ay, çok acıyor! S-sanırım sağ kolumu k-kırdım, şey, ama birkaç gün bol bol badem ve balık yersem y-yenisi gibi sapasağlam olur."
+    },
+    {
+      "id": 24,
+      "model": "검지제자2",
+      "content": "Ah. B-bizi oradan çıkardığınız için teşekkürler. Ben Sora."
+    },
+    {
+      "id": 25,
+      "model": "라비",
+      "title": "???",
+      "content": "Sayenizde bir gün daha yaşayabildik. Bana Ravi diyebilirsiniz."
+    },
+    {
+      "id": 26,
+      "model": "라비",
+      "title": "???",
+      "content": "Bu arada... Hangi departmandan olduğunuzu sorabilir miyim?"
+    },
+    {
+      "id": 27,
+      "model": "그레고르",
+      "content": "Şey... bizi daha önce görmemiş miydiniz? Geçen sefer kontrol için buradaydık."
+    },
+    {
+      "id": 28,
+      "model": "라비",
+      "content": "Ah. Biz yeni işe alındık. Bugün işteki ilk günümüz."
+    },
+    {
+      "id": 29,
+      "model": "그레고르",
+      "content": "Y-yeni mi işe alındınız...?"
+    },
+    {
+      "id": 30,
+      "model": "라비",
+      "content": "Evet. LCE'nin Enkephalin Arıtma Departmanı için yeni iş ilanları vardı. Biz yeni başlayanlar için bugün 1. gün."
+    },
+    {
+      "id": 31,
+      "model": "라비",
+      "content": "Oryantasyonumuzla ilgilenecek araştırmacıyı görmeye gidiyorduk... ve sonra <i>bu</i> oldu."
+    },
+    {
+      "id": 32,
+      "model": "검지제자2",
+      "content": "B-bu ekipman... İlk kez giyiyorum. Baktıkça daha da ilgimi çekiyor."
+    },
+    {
+      "id": 33,
+      "model": "단테",
+      "content": "<... Enkazın altında nasıl mahsur kaldınız?>"
+    },
+    {
+      "id": 34,
+      "model": "이상",
+      "content": "Söyleyin lütfen, enkazın altında nasıl mahsur kaldınız?"
+    },
+    {
+      "id": 35,
+      "model": "검지제자2",
+      "content": "Ş-şey... Koridorda yürüyordum ve bir anlığına durdum..."
+    },
+    {
+      "id": 36,
+      "model": "검지제자2",
+      "content": "B-ben zaten hep sakarımdır. Aklıma b-bir şey takıldı mı aynı anda başka hiçbir şey... yapamıyorum."
+    },
+    {
+      "id": 37,
+      "model": "이상",
+      "content": "Anlayabiliyorum. İlham kıvılcımı çaktığında araştırmacılar sık sık zihinlerinin derinliklerine dalar."
+    },
+    {
+      "id": 38,
+      "model": "검지제자2",
+      "content": "E.G.O ekipmanı deneyi i-için bir fikrim vardı... v-ve kafamda oturtmadan yerimden kıpırdayamadım."
+    },
+    {
+      "id": 39,
+      "model": "이상",
+      "content": "E.G.O ekipmanı mı dediniz... Bileklerinizdeki şu prangadan mı söz ediyorsunuz?"
+    },
+    {
+      "id": 40,
+      "model": "검지제자2",
+      "content": "E-evet, öyle. Kullanımı pek rahat değil... ama benim biricik E.G.O'm."
+    },
+    {
+      "id": 41,
+      "model": "그레고르",
+      "content": "……."
+    },
+    {
+      "id": 42,
+      "model": "료슈",
+      "content": "Lafı uzatma da sonra ne olduğunu anlat."
+    },
+    {
+      "id": 43,
+      "model": "검지제자2",
+      "content": "Ü-üzgünüm. Bir anda... h-hiç yoktan oldu... Koridorun diğer ucundan yüksek bir gürültü duyduk ve insanlar koşmaya başladı... İşte o zaman... t-tavanlar çöktü."
+    },
+    {
+      "id": 44,
+      "model": "검지제자2",
+      "content": "*iç çeker* K-keşke dalıp gitmeseydim... Enkazın altında kalmazdım."
+    },
+    {
+      "id": 45,
+      "model": "그레고르",
+      "content": "... Buna şanslı demek ne kadar doğru olur bilmem ama enkazın altında kalmanız sizi tesise saldıran davetsiz misafirlerden kurtarmış olabilir. Şimdiden çok fazla kişiyi öldürdüler."
+    },
+    {
+      "id": 46,
+      "model": "검지제자2",
+      "content": "Ne? B-biz mahsur kalmışken mi...?"
+    },
+    {
+      "id": 47,
+      "model": "이상",
+      "content": "... Başınız sağ olsun. Maalesef söyleyebileceğim başka bir söz yok."
+    },
+    {
+      "id": 48,
+      "model": "라비",
+      "content": "Başka sağ kalan... bulabildiniz mi?"
+    },
+    {
+      "id": 49,
+      "model": "이상",
+      "content": "Yaklaşık 20 kişi hayatta. Şans eseri ekip lideri ve diğerleri yeniden bir araya gelmeyi başardı."
+    },
+    {
+      "id": 50,
+      "model": "라비",
+      "content": "İçim rahatladı...."
+    },
+    {
+      "id": 51,
+      "model": "이상",
+      "content": "Ya siz... İyi olduğunuzdan emin misiniz? Bir şirkete yeni katılan birinin böylesi krizler karşısında bu denli soğukkanlı kalabilmesi oldukça dikkate değer."
+    },
+    {
+      "id": 52,
+      "model": "라비",
+      "content": "Bu tür durumlar için eğitim alıyoruz, yani tamamen hazırlıksız değildim... Sadece ilk günden böyle bir şeyin başımıza geleceğini hiç düşünmemiştim..."
+    },
+    {
+      "id": 53,
+      "model": "그레고르",
+      "content": "... Yine de yeni biri için epey etkileyici."
+    },
+    {
+      "id": 54,
+      "model": "라비",
+      "content": "Her neyse, nereye gidiyordunuz?"
+    },
+    {
+      "id": 55,
+      "model": "그레고르",
+      "content": "Ah, doğru. Asansörü arıyoruz. Sanırım bu tarafta bir yerde... ama emin değilim."
+    },
+    {
+      "id": 56,
+      "model": "검지제자2",
+      "content": "Ah, a-asansör mü...! B-ben nerede olduğunu biliyorum. Sizinle gelebilir miyim?"
+    },
+    {
+      "id": 57,
+      "model": "료슈",
+      "content": "... Yolu göster."
+    },
+    {
+      "id": 58,
+      "model": "호엔하임",
+      "teller": "Telsiz",
+      "content": "*cızz*... bu bileşenler... *cızz*..."
+    },
+    {
+      "id": 59,
+      "model": "검지제자2",
+      "content": "T-telsizin diğer ucundan sesler duyuyorum... Sizin ekibiniz mi?"
+    },
+    {
+      "id": 60,
+      "model": "단테",
+      "content": "<Bağlantı kesik kesik geliyor...>"
+    },
+    {
+      "id": 61,
+      "model": "그레고르",
+      "content": "Hmm, görünüşe göre yayın menzilinin dışına çıkmışız... Diğerlerinin durumu nasıldır acaba."
+    },
+    {
+      "id": 62,
+      "model": "검지제자2",
+      "content": "U-umarım ben de meslektaşlarımdan bir haber alabilirim..."
+    },
+    {
+      "id": 63,
+      "model": "라비",
+      "content": "Bu konuda sana katılıyorum..."
+    },
+    {
+      "id": 64,
+      "content": "Biz asansör yönüne doğru aceleyle ilerlerken iki LCE araştırmacısı endişeyle iç çekti."
+    }
+  ]
+}

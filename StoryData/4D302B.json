@@ -1,0 +1,251 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "N Corp. Kübik Oda",
+      "model": "홍루",
+      "content": "Gubo denen o zat aynayla ne yapmak istiyordu acaba?"
+    },
+    {
+      "id": 1,
+      "model": "이상",
+      "content": "N Corp.'un tam olarak ne arzuladığını... ayrıntısıyla bilmiyorum. Sormaya da tenezzül etmedim."
+    },
+    {
+      "id": 2,
+      "model": "이상",
+      "content": "Lakin..."
+    },
+    {
+      "id": 3,
+      "model": "헤르만",
+      "teller": "Hermann",
+      "title": "N Corp.",
+      "content": "Burayı nasıl buldun, yeterince rahat mı? Karnını doyurabiliyor musun?"
+    },
+    {
+      "id": 4,
+      "model": "이상",
+      "content": "……"
+    },
+    {
+      "id": 5,
+      "model": "구보",
+      "teller": "Gubo",
+      "title": "N Corp.",
+      "content": "Dediğim gibi hanımefendi, kendisi ketum bir adamdır."
+    },
+    {
+      "id": 6,
+      "model": "헤르만",
+      "teller": "Hermann",
+      "title": "N Corp.",
+      "content": "Aynadaki ve cam penceredeki tüm dünyaları ve onların temsil ettiği sayısız olasılığı yok etmenin... bir yolunu biliyor musun?"
+    },
+    {
+      "id": 7,
+      "model": "이상",
+      "content": "Ben..."
+    },
+    {
+      "id": 8,
+      "model": "헤르만",
+      "teller": "Hermann",
+      "title": "N Corp.",
+      "content": "Elbette hayır diyeceksin. Sana neyi araştırman gerektiğini söylüyorum."
+    },
+    {
+      "id": 9,
+      "model": "헤르만",
+      "teller": "Hermann",
+      "title": "N Corp.",
+      "content": "İstemediğini söylesen bile elimde başka pek çok yöntem var."
+    },
+    {
+      "id": 10,
+      "model": "헤르만",
+      "teller": "Hermann",
+      "title": "N Corp.",
+      "content": "Yine de arkadaşının hatırına, önce senden nazikçe rica etme nezaketini göstermem gerektiğini düşündüm."
+    },
+    {
+      "id": 11,
+      "model": "헤르만",
+      "teller": "Hermann",
+      "title": "N Corp.",
+      "content": "Ah, bunu üçümüz arasında küçük bir sır olarak tutalım, olur mu?"
+    },
+    {
+      "id": 12,
+      "model": "헤르만",
+      "teller": "Hermann",
+      "title": "N Corp.",
+      "content": "...İkisi hâlâ Birliğe yeniden katılmaya isteksiz mi? Aseah pek umursamıyor gibiydi ama bu ikisi epey zorluk çıkarıyor."
+    },
+    {
+      "id": 13,
+      "model": "구보",
+      "teller": "Gubo",
+      "title": "N Corp.",
+      "content": "Endişelenmeye gerek yok. Yakında kararlarını vereceklerdir."
+    },
+    {
+      "id": 14,
+      "model": "구보",
+      "teller": "Gubo",
+      "title": "N Corp.",
+      "content": "Burada kurulan yeni Birlik her zamankinden daha güçlü olacak. Arkasında bizzat Bayan Hermann var."
+    },
+    {
+      "id": 15,
+      "model": "구보",
+      "teller": "Gubo",
+      "title": "N Corp.",
+      "content": "Sorun nedir? Yanında Dongrang ve Dongbaek olmadan teklifi kabul etmekte tereddüt mü ediyorsun?"
+    },
+    {
+      "id": 16,
+      "model": "구보",
+      "teller": "Gubo",
+      "title": "N Corp.",
+      "content": "...Duruşunu netleştirdiğinde ancak içimin rahat edeceğini gerçekten görmüyor musun?"
+    },
+    {
+      "id": 17,
+      "model": "이상",
+      "content": "Fikrim eskisinden değişmiş değil."
+    },
+    {
+      "id": 18,
+      "model": "구보",
+      "teller": "Gubo",
+      "title": "N Corp.",
+      "content": "……"
+    },
+    {
+      "id": 19,
+      "model": "상이",
+      "teller": "Sang Yi",
+      "title": "Yeonsim",
+      "content": "...Ayna dünyalarının yok edilmesi, ha. Gubo ve Hermann bu konuda epey ciddi görünüyordu."
+    },
+    {
+      "id": 20,
+      "model": "이상",
+      "content": "Haklısın. Bir kere akıllarına koydular mı, şüphesiz ki bunu yapacaklardır."
+    },
+    {
+      "id": 21,
+      "model": "이상",
+      "content": "Ve ben... onun gayesine hizmet etmiş olacağım..."
+    },
+    {
+      "id": 22,
+      "model": "이상",
+      "content": "Lakin..."
+    },
+    {
+      "id": 23,
+      "model": "이상",
+      "content": "Bunun neticesinde senin de yok olup gitmeni arzulamıyorum."
+    },
+    {
+      "id": 24,
+      "model": "이상",
+      "content": "Gubo seni de yok etmeden evvel kanatlanıp buradan gitmelisin."
+    },
+    {
+      "id": 25,
+      "model": "상이",
+      "teller": "Sang Yi",
+      "title": "Yeonsim",
+      "content": "...Peki ya sen?"
+    },
+    {
+      "id": 26,
+      "model": "이상",
+      "content": "Her şey apaçık ortada değil mi? Elimden gelen hiçbir şey yok. Senin aksine, uçacak kanatlarım da yok."
+    },
+    {
+      "id": 27,
+      "model": "이상",
+      "content": "Bir şikâyetim yok. Ne talep ederlerse sessizce yerine getirirsem, en azından beni kendi hâlime bırakacaklardır."
+    },
+    {
+      "id": 28,
+      "model": "이상",
+      "content": "Dediğim gibi, geriye kalan tek şeyim... aynanın dışındaki sensin."
+    },
+    {
+      "id": 29,
+      "model": "상이",
+      "teller": "Sang Yi",
+      "title": "Yeonsim",
+      "content": "...Bir kayıp yaşadığında, o boşluğu yeni şeylerle doldurmayı düşünmen gerekmez mi?"
+    },
+    {
+      "id": 30,
+      "model": "이상",
+      "content": "Ne tuhaf bir sual. Benim dünyamdan ibaret olan tek şey bu; öyleyse onu yeniden nasıl doldurabilirim ki?"
+    },
+    {
+      "id": 31,
+      "model": "이상",
+      "content": "Ondan sonra, bir müddet karşıma çıkmadın."
+    },
+    {
+      "id": 32,
+      "model": "이상",
+      "content": "Zaman zaman aklıma bir sual düşer."
+    },
+    {
+      "id": 33,
+      "model": "이상",
+      "content": "Sahip olduğum tek şeyin bu olduğunu söyleyen bendim; öyleyse neden her şeyini kaybetmişçesine böylesine yıkılmış bir ifadeye büründün?"
+    },
+    {
+      "id": 34,
+      "model": "이스마엘",
+      "content": "Kulağa aynadaki Yi Sang..."
+    },
+    {
+      "id": 35,
+      "model": "이스마엘",
+      "content": "Onu bu yerde tutmak istemiş gibi geliyor. Dışarının güvenli olmadığını, bu yüzden içeride kalması gerektiğini söyleyerek..."
+    },
+    {
+      "id": 36,
+      "model": "싱클레어",
+      "content": "Ama neden böyle bir..."
+    },
+    {
+      "id": 37,
+      "model": "T사기술청1",
+      "teller": "3. Sınıf Tahsildar",
+      "title": "T Corp.",
+      "content": "Yasa dışı faaliyetler yürüten yetkisiz bir örgüt olan Dokuzlar Birliği'nin yarattığı teknolojiye el koymaya geldik."
+    },
+    {
+      "id": 38,
+      "model": "T사기술청1",
+      "teller": "3. Sınıf Tahsildar",
+      "title": "T Corp.",
+      "content": "Saatlerinizi ibraz edin ve kimliklerinizi ayrıntılı biçimde beyan edin."
+    },
+    {
+      "id": 39,
+      "model": "단테",
+      "content": "<Teknoloji dairesi görevlileri onu ta oraya kadar takip mi etmiş?>"
+    },
+    {
+      "id": 40,
+      "model": "뫼르소",
+      "content": "T Corp.'un teknoloji dairesi çalışanlarının onu N Corp.'a kadar kovalamış olması akla yatkın değil."
+    },
+    {
+      "id": 41,
+      "model": "뫼르소",
+      "content": "Bu da, ego derinliklerine sızmaya çalışan yabancı bir unsur olduğu anlamına geliyor."
+    }
+  ]
+}

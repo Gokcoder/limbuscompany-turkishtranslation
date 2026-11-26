@@ -1,0 +1,119 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Karnaval Geçidi",
+      "content": "Ucu bucağı görünmeyen o uzun geçit töreni..."
+    },
+    {
+      "id": 1,
+      "content": "...uzaktan bakıldığında neşe ve kutlamalarla dolu gerçek bir festival gibi görünebilirdi."
+    },
+    {
+      "id": 2,
+      "content": "Sıra sıra yürüyen insanlar, sonu gelmeyen şarkılar."
+    },
+    {
+      "id": 3,
+      "content": "Müziklerinin melodisi öylesine umut dolu, öylesine neşeliydi ki..."
+    },
+    {
+      "id": 4,
+      "content": "...neredeyse onlara katılıp karnaval alayıyla birlikte dans etme isteğine kapılacaktım."
+    },
+    {
+      "id": 5,
+      "content": "Tabii söz konusu geçit töreni, sendeleyerek yürüyen Bloodbag'lerle ve kurbanlarının dehşet içindeki hıçkırıkları ve yalvarışlarıyla dolu olmasaydı."
+    },
+    {
+      "id": 6,
+      "model": "돌시부하1",
+      "teller": "???",
+      "content": "♬Hep birlikte yürüyelim, ey mutlu saat♬"
+    },
+    {
+      "id": 7,
+      "model": "돌시부하1",
+      "teller": "???",
+      "content": "♬Neşeli davulların ritmine uyarak♬"
+    },
+    {
+      "id": 8,
+      "model": "돌시부하1",
+      "teller": "???",
+      "content": "♬Ne dert ne de tasa olmadan♬"
+    },
+    {
+      "id": 9,
+      "model": "돌시부하1",
+      "teller": "???",
+      "content": "♬İşte burada, görkemli La Mancha Karnavalı'nda (La Mancha!)♬"
+    },
+    {
+      "teller": "Esir Kurban",
+      "title": "La Manchaland",
+      "content": "Y-yardım edin, lütfen..."
+    },
+    {
+      "id": 10,
+      "model": "오티스",
+      "content": "...İleride ne var?"
+    },
+    {
+      "id": 11,
+      "model": "돌시부하1",
+      "teller": "Şemsiyeli Bloodfiend",
+      "content": "Aha! Yeni bir misafirimiz var! Evet, bugün çok ama çok fazla misafirimiz geliyor~"
+    },
+    {
+      "id": 12,
+      "model": "돌시부하1",
+      "teller": "Şemsiyeli Bloodfiend",
+      "content": "İleride ne mi var, diye soruyorsun? Elbette güzeller güzeli Dulcinea, Geçit Töreni'nin Hanımefendisi!"
+    },
+    {
+      "id": 13,
+      "model": "홍루",
+      "content": "Ah, buralarda başka Fixer'larla karşılaştınız mı?"
+    },
+    {
+      "id": 14,
+      "model": "가시춘",
+      "title": "???",
+      "content": "...Kardeşim, hâlâ ortamı okumayı öğrenemedin mi? Bunca zamandan sonra bile?"
+    },
+    {
+      "id": 15,
+      "model": "돌시부하1",
+      "teller": "Şemsiyeli Bloodfiend",
+      "title": "La Manchaland",
+      "content": "Burada yalnızca iki ihtimal var. Ya Bloodbag'e dönüştürülüp burada bizimle dans ediyorlar~"
+    },
+    {
+      "id": 16,
+      "model": "돌시부하1",
+      "teller": "Şemsiyeli Bloodfiend",
+      "title": "La Manchaland",
+      "content": "~ ya da Bloodbag'leri öldürüp en öne kadar ulaştılar!"
+    },
+    {
+      "id": 17,
+      "model": "이스마엘",
+      "content": "Hm. Öyleyse en öne doğru ilerlemeye devam etmeliyiz gibi görünüyor."
+    },
+    {
+      "id": 18,
+      "model": "돌시부하1",
+      "teller": "Şemsiyeli Bloodfiend",
+      "title": "La Manchaland",
+      "content": "Hayır, bizimle kal."
+    },
+    {
+      "id": 19,
+      "model": "돌시부하1",
+      "teller": "Şemsiyeli Bloodfiend",
+      "title": "La Manchaland",
+      "content": "Hadi, bizimle kal ve dans et!"
+    }
+  ]
+}

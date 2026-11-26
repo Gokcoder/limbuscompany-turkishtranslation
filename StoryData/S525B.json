@@ -1,0 +1,911 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Terk Edilmiş Lobotomy Corp. Sondaj Gemisi",
+      "model": "돈키호테",
+      "content": "......"
+    },
+    {
+      "id": 1,
+      "content": "Don Quixote olduğu yerde çakılıp kalmıştı. Duvarın bir bölümüne boş gözlerle bakıyordu."
+    },
+    {
+      "id": 2,
+      "model": "로쟈",
+      "content": "İlginç bir şey mi gördün, ufaklık?"
+    },
+    {
+      "id": 3,
+      "model": "돈키호테",
+      "content": "Burada. Duvarın içinde."
+    },
+    {
+      "id": 4,
+      "model": "로쟈",
+      "content": "Hı...?"
+    },
+    {
+      "id": 5,
+      "model": "돈키호테",
+      "content": "Bu duvarın içinde... bir insan var."
+    },
+    {
+      "id": 6,
+      "model": "로쟈",
+      "content": "... B-belki de bir heykeldir?"
+    },
+    {
+      "id": 7,
+      "model": "료슈",
+      "content": "... Böylesine gerçeğe yakın bir heykel yapabilen biri varsa, her şeyi bırakır beni öğrencisi olarak alması için sanatçıya yalvarırım."
+    },
+    {
+      "id": 8,
+      "model": "로쟈",
+      "content": "Ah..."
+    },
+    {
+      "id": 9,
+      "model": "싱클레어",
+      "content": "Öğh... Hayır... Bunlar Pilot'un aradığı insanlar mı...?"
+    },
+    {
+      "id": 10,
+      "model": "돈키호테",
+      "content": "Dinle! Sözlerime kulak ver!"
+    },
+    {
+      "id": 11,
+      "model": "로쟈",
+      "content": "Ne diye onunla konuşuyorsun ki?!"
+    },
+    {
+      "id": 12,
+      "teller": "Gömülü... Ajan",
+      "title": "???",
+      "content": "… … …."
+    },
+    {
+      "id": 13,
+      "model": "돈키호테",
+      "content": "Bakın! Bu adam hayatta!"
+    },
+    {
+      "id": 14,
+      "model": "로쟈",
+      "content": "Ah, bu en kötüsü. Kesinlikle en kötüsü. Midemi fena bulandırıyor..."
+    },
+    {
+      "id": 15,
+      "model": "파우스트",
+      "content": "... Hım."
+    },
+    {
+      "id": 16,
+      "model": "이상",
+      "content": "……."
+    },
+    {
+      "id": 17,
+      "model": "돈키호테",
+      "content": "Dinleyin, dostlarım! Bu adam hayatta! Onu bu esaretten derhal kurtarmalıyız!"
+    },
+    {
+      "id": 18,
+      "model": "홍루",
+      "content": "Hm... İstesek bile, onun için biraz geç kalınmış gibi görünüyor."
+    },
+    {
+      "id": 19,
+      "model": "료슈",
+      "content": "Oradan çıkmasının tek yolu tamamen parçalara ayrılması gibi duruyor. Heh."
+    },
+    {
+      "id": 20,
+      "model": "돈키호테",
+      "content": "Ne..."
+    },
+    {
+      "id": 21,
+      "model": "그레고르",
+      "content": "Eh, artık bu başarısızlıklara alışmış olmamız lazım..."
+    },
+    {
+      "id": 22,
+      "model": "뫼르소",
+      "content": "Beden duvarların içine sıkıca yerleşmiş. Sıradan bir insan gücü bedenini oradan ayıramaz."
+    },
+    {
+      "id": 23,
+      "model": "뫼르소",
+      "content": "İnsanüstü bir güç kullanılırsa, bedenin birkaç parçaya ayrılma riski vardır."
+    },
+    {
+      "id": 24,
+      "model": "돈키호테",
+      "content": "Lanet olsun, bu... karşılıksız kalamayacak bir kötülük..."
+    },
+    {
+      "id": 25,
+      "model": "료슈",
+      "content": "Etkileyici... Kimsenin onu duvarların içine zorla soktuğuna dair bir iz yok."
+    },
+    {
+      "id": 26,
+      "model": "료슈",
+      "content": "Oldukça doğal bir sergi. Sanki en başından beri bu şekilde tasarlanmış gibi."
+    },
+    {
+      "id": 27,
+      "model": "싱클레어",
+      "content": "Sanmıştık ki... Bu sefer farklı olacak sanmıştım. Bir söz verdik, yemin ettik..."
+    },
+    {
+      "id": 28,
+      "model": "이상",
+      "content": "……."
+    },
+    {
+      "id": 29,
+      "content": "Diğer Sinners'ın aksine, Ishmael duvarların içine hapsolmuş olanlara bir bakış bile atmadı."
+    },
+    {
+      "id": 30,
+      "model": "이스마엘",
+      "content": "Yönetici, onlara dik dik bakmak Golden Bough'u sihirli bir şekilde avuçlarına getirmeyecek. Bir şey söyle de yolumuza devam edelim."
+    },
+    {
+      "id": 31,
+      "model": "단테2",
+      "content": "<Sanırım onlar için yapabileceğimiz bir şey yok. Yine de...>"
+    },
+    {
+      "id": 32,
+      "model": "이스마엘",
+      "content": "Ve zaman kaybetmek istemediğimi defalarca söyledim."
+    },
+    {
+      "id": 33,
+      "model": "홍루",
+      "content": "Burada Göl'ün kuralları için endişelenmemize gerek yok, o yüzden neden biraz daha ağırdan—"
+    },
+    {
+      "id": 34,
+      "model": "이스마엘",
+      "content": "Tabii, istediğiniz kadar etrafa bakın. Ama burada hayatta kalan kimseyi bulamayacaksınız."
+    },
+    {
+      "id": 35,
+      "model": "돈키호테",
+      "content": "İddianı çürüten kanıt tam burada!"
+    },
+    {
+      "id": 36,
+      "model": "이스마엘",
+      "content": "O şeyler gerçekten canlı değil. Sadece öyleymiş gibi yapıyorlar."
+    },
+    {
+      "id": 37,
+      "model": "돈키호테",
+      "content": "Yine de..."
+    },
+    {
+      "id": 38,
+      "model": "이스마엘",
+      "content": "Bunları tanıyorum. Bunlar... o şeyin ardında bıraktığı yıkım. Geçtiği yerde hiçbir şeyi değiştirmeden bırakmayan o şeyin."
+    },
+    {
+      "id": 39,
+      "model": "이스마엘",
+      "content": "Göz açıp kapayıncaya kadar dünyayı yutabilir. Ama aynı hızla geri de kusar."
+    },
+    {
+      "id": 40,
+      "model": "이스마엘",
+      "content": "Ve kustuğu şeyler... bir daha asla eskisi gibi olmaz..."
+    },
+    {
+      "id": 41,
+      "model": "이스마엘",
+      "content": "Komik değil mi? Madem geri kusacak, en başta yutmasının ne anlamı var ki?"
+    },
+    {
+      "id": 42,
+      "model": "이스마엘",
+      "content": "Anlamıyorum... Neden karşısına çıkan her şeyi yutmaya çalışıyor?"
+    },
+    {
+      "id": 43,
+      "model": "단테2",
+      "content": "<Daha önce bahsettiğin... o aynı Balina'dan mı söz ediyorsun...?>"
+    },
+    {
+      "id": 44,
+      "model": "이스마엘",
+      "content": "……."
+    },
+    {
+      "id": 45,
+      "model": "돈키호테",
+      "content": "Hiçbir macera hikâyesinde böylesine korkunç bir Balina'nın adını duymadım! Gerçekten bir Balina mı?!"
+    },
+    {
+      "id": 46,
+      "model": "이스마엘",
+      "content": "O zaman size hazır olmadığımızı söylediğimde neden dinlemediniz? Dinleseydiniz, en azından Göl için doğru kafa yapısında olabilirdik. Ama hayır."
+    },
+    {
+      "id": 47,
+      "model": "단테2",
+      "content": "<Yani... karşılaştığın o Balina'nın bu binayı yuttuğunu mu söylüyorsun?>"
+    },
+    {
+      "id": 48,
+      "model": "이스마엘",
+      "content": "Evet."
+    },
+    {
+      "id": 49,
+      "model": "단테2",
+      "content": "<Bundan nasıl bu kadar emin olabiliyorsun?>"
+    },
+    {
+      "id": 50,
+      "model": "이스마엘",
+      "content": "Çünkü... bu soluk yıkım, o Balina'nın ardında bıraktığı şey. Her şey solgunlaşıyor... tıpkı bu bina gibi."
+    },
+    {
+      "id": 51,
+      "model": "이스마엘",
+      "content": "…!"
+    },
+    {
+      "id": 52,
+      "teller": "LCCB Ajanı?",
+      "title": "???",
+      "content": "B... O... ben... dal..."
+    },
+    {
+      "id": 53,
+      "model": "오티스",
+      "content": "Şüpheli bir şahıs görüş alanımda."
+    },
+    {
+      "id": 54,
+      "model": "싱클레어",
+      "content": "Belki bir Abnormality'dir? Sonuçta bir Lobotomy Corp. Şubesi'ndeyiz..."
+    },
+    {
+      "id": 55,
+      "model": "로쟈",
+      "content": "E-evet. Öyle olduğunu varsayıp biçelim gitsin."
+    },
+    {
+      "id": 56,
+      "model": "이스마엘",
+      "content": "... Bekleyin, bir dakika bekleyin! Bu hayatta kalan biri olabilir!"
+    },
+    {
+      "id": 57,
+      "model": "오티스",
+      "content": "İyi de burada hayatta kalan kimse olmayacağını söyleyen sen değil miydin? Hangisi doğru?"
+    },
+    {
+      "id": 58,
+      "model": "이스마엘",
+      "content": "Öyle dedim. Zaten bu yüzden... bu kadar... inanılmaz..."
+    },
+    {
+      "id": 59,
+      "model": "오티스",
+      "content": "Hey!"
+    },
+    {
+      "id": 60,
+      "model": "단테2",
+      "content": "<I-Ishmael! Bu kadar yaklaşmamalısın...!>"
+    },
+    {
+      "id": 61,
+      "content": "Ishmael siluete doğru adımladı."
+    },
+    {
+      "id": 62,
+      "model": "싱클레어",
+      "content": "Belki de bir Abnormality tarafından zihin kontrolü altındadır?!"
+    },
+    {
+      "id": 63,
+      "model": "뫼르소",
+      "content": "Böyle bir belirti tespit edilmedi. Gözlerinde olağan dışı hiçbir şey yok."
+    },
+    {
+      "id": 64,
+      "model": "LCCB직원백화1",
+      "teller": "LCCB Ajanı?",
+      "title": "???",
+      "content": "Ya... Iah."
+    },
+    {
+      "id": 65,
+      "content": "Ishmael yaklaştıkça, siluetin bedeninin daha büyük bir kısmı o solgun, kirli beyaz zarla kaplanıyor. Ses giderek anlaşılmaz bir hal alıyor."
+    },
+    {
+      "id": 66,
+      "model": "LCCB직원백화2",
+      "teller": "LCCB Ajanı?",
+      "title": "???",
+      "content": "…. … …… … ……. …"
+    },
+    {
+      "id": 67,
+      "model": "이스마엘",
+      "content": "Bu imkânsız."
+    },
+    {
+      "id": 68,
+      "model": "이스마엘",
+      "content": "Az önce... Konuşuyordu. Tıpkı bir insan gibi."
+    },
+    {
+      "id": 69,
+      "model": "단테2",
+      "content": "<... Ishmael...>"
+    },
+    {
+      "id": 70,
+      "model": "이스마엘",
+      "content": "Sen de gördün! Az önce, o...!"
+    },
+    {
+      "id": 71,
+      "model": "단테2",
+      "content": "<Ishmael! Uzaklaşmalısın—>"
+    },
+    {
+      "id": 72,
+      "model": "이스마엘",
+      "content": "Hayır, hayır. Bu gerçek olamaz. E-eğer hayatım boyunca burası hakkında bildiğim her şey... Büyük Göl hakkında..."
+    },
+    {
+      "id": 73,
+      "model": "뫼르소",
+      "content": "Yoğun duygular yaşıyor."
+    },
+    {
+      "id": 74,
+      "model": "단테2",
+      "content": "<Lanet olsun, Ishmael!!>"
+    },
+    {
+      "id": 75,
+      "content": "Sinners'tan birinden onu durdurmasını isteyebilirdim ama... Ne yaptığımın farkına bile varmadan... Ishmael'e doğru koşuyordum."
+    },
+    {
+      "id": 76,
+      "content": "Sanırım beni harekete geçiren şey suçluluk duygusuydu. Ishmael'i bu noktaya sürüklemede payım olabileceği düşüncesinin verdiği suçluluk."
+    },
+    {
+      "id": 77,
+      "model": "이상",
+      "content": "Dante! Sakın—"
+    },
+    {
+      "id": 78,
+      "model": "이스마엘",
+      "content": "Ah."
+    },
+    {
+      "id": 79,
+      "content": "Ama suçluluk duygusu bazen işe yarayabilir."
+    },
+    {
+      "id": 80,
+      "content": "Ishmael'e yaklaştığımda siluetin yüzü yeniden değişti."
+    },
+    {
+      "id": 81,
+      "content": "Yüzünü kaplayan beyaz zar, sanki görünmez bir güç onu deriden soyuyormuş gibi geri çekilmeye başlıyor."
+    },
+    {
+      "id": 82,
+      "content": "Ağız geri gelmedi... ama bize bakan gözler hiç kuşkusuz insan şeklindeydi."
+    },
+    {
+      "id": 83,
+      "content": "Gözlerini kırpıyorlardı. Zorlukla."
+    },
+    {
+      "id": 84,
+      "model": "LCCB직원백화1",
+      "teller": "LCCB Ajanı?",
+      "title": "???",
+      "content": "… … ……. … ……"
+    },
+    {
+      "id": 85,
+      "model": "이스마엘",
+      "content": "Zar... gitti mi...?"
+    },
+    {
+      "id": 86,
+      "model": "이스마엘",
+      "content": "Bu... Sen yaklaşınca bu lanet olası beyaz zar... soldu."
+    },
+    {
+      "id": 87,
+      "model": "파우스트",
+      "content": "Görünüşe göre Golden Bough, onun etkilerini nötralize ediyor."
+    },
+    {
+      "id": 88,
+      "content": "Faust yanımıza yaklaştı."
+    },
+    {
+      "id": 89,
+      "model": "파우스트",
+      "content": "Dante, saatinin içine yerleşmiş olan Golden Bough parçasının bu... Solgunlaşma etkisinin enfeksiyonunu bir dereceye kadar nötralize ettiği anlaşılıyor."
+    },
+    {
+      "id": 90,
+      "content": "Ağzı hâlâ solgun bir zarla sarılı olan siluet, yorgun bir şekilde gözlerini kırptı. Sanki söylediklerimizi anlayabiliyormuş gibi."
+    },
+    {
+      "id": 91,
+      "model": "이스마엘",
+      "content": "... Nötralize... mi ediyor?"
+    },
+    {
+      "id": 92,
+      "model": "이스마엘",
+      "content": "Durun, yani bir Golden Bough ile..."
+    },
+    {
+      "id": 93,
+      "model": "이스마엘",
+      "content": "Bir Denizkızı... Ha ha. Bir Denizkızı tekrar insana dönüşebilir mi? Söylediğin şey bu mu? Doğru mu anladım? Faust?"
+    },
+    {
+      "id": 94,
+      "model": "파우스트",
+      "content": "... Bu teori henüz yeterince çapraz sorgulamadan geçirilmemiş olsa da..."
+    },
+    {
+      "id": 95,
+      "model": "이스마엘",
+      "content": "Sadece! ... Sadece bunun mümkün olup olmadığını söyle."
+    },
+    {
+      "id": 96,
+      "content": "Sözleri kısa ve keskin olsa da... Sesinde daha önce hiç bu kadar yoğun bir çaresizlik duymamıştım."
+    },
+    {
+      "id": 97,
+      "model": "파우스트",
+      "content": "... Evet. Her ne kadar bu durum muhtemelen bu yapıyı yutan Balina'nın Denizkızları ile sınırlı olsa da."
+    },
+    {
+      "id": 98,
+      "model": "이스마엘",
+      "content": "Ha... Ha ha..."
+    },
+    {
+      "id": 99,
+      "model": "이스마엘",
+      "content": "Yönetici... Dante... Sen tam olarak nesin...?"
+    },
+    {
+      "id": 100,
+      "model": "이스마엘",
+      "content": "Yapabileceğim bir şey olduğunu fark etmek... O günün anıları... kilitleyip saklamak için çok uğraştığım o kâbus..."
+    },
+    {
+      "id": 101,
+      "model": "이스마엘",
+      "content": "Tam gözlerimin önünde geri geliyorlar."
+    },
+    {
+      "id": 102,
+      "model": "이스마엘",
+      "content": "Onları görebiliyorum; o Balina'nın ağzından kusulmuş, tuzlu denizde batan, su yüzünde sürüklenen... Hepsini..."
+    },
+    {
+      "id": 103,
+      "content": "Ishmael bana boş bir ifadeyle baktı."
+    },
+    {
+      "id": 104,
+      "model": "이스마엘",
+      "content": "Sen de duyuyorsun, değil mi...?"
+    },
+    {
+      "id": 105,
+      "model": "이스마엘",
+      "content": "O gün dalgaların nasıl kükrediğini duyuyorsun..."
+    },
+    {
+      "id": 106,
+      "content": "Ishmael haklıydı... Geçmişin duyguları önümde taşmaya, kükremeye başlıyor."
+    },
+    {
+      "id": 107,
+      "content": "Ishmael..."
+    },
+    {
+      "id": 108,
+      "content": "Yüksek, kabaran dalgalardan oluşan bir denizin ortasında tek başına duruyor."
+    },
+    {
+      "id": 109,
+      "model": "단테2",
+      "content": "<…….>"
+    },
+    {
+      "id": 110,
+      "content": "Dikkatlice başımı salladım."
+    },
+    {
+      "id": 111,
+      "model": "이스마엘",
+      "content": "... Bir zamanlar denizciydim."
+    },
+    {
+      "id": 112,
+      "model": "이스마엘",
+      "content": "Bir Fixer. Bir gemici."
+    },
+    {
+      "id": 113,
+      "model": "이스마엘",
+      "content": "Bizim Balina Avcıları dediğimiz... o tuhaf ara bölgede bir yerdeydim."
+    },
+    {
+      "id": 114,
+      "model": "이스마엘",
+      "content": "Anlıyor musun? Hayır... Onları görüyor musun?"
+    },
+    {
+      "id": 115,
+      "model": "이스마엘",
+      "content": "Her şeyini ortaya koymaya cesaret edenlerin... ve artık ortaya koyacak hiçbir şeyi kalmayanların yüzlerindeki o ifadeyi görüyor musun?"
+    },
+    {
+      "id": 116,
+      "model": "이스마엘",
+      "content": "Balina gemileri, onlar gibi insanları dalgaların ötesine taşır."
+    },
+    {
+      "id": 117,
+      "model": "단테2",
+      "content": "<Yani... Kendi gözlerinle gördün mü? Burayı yutan Balina'yı?>"
+    },
+    {
+      "id": 118,
+      "model": "이스마엘",
+      "content": "Şimdiye kadar karşılaştığımız Balinalar... yuttukları kişileri tamamen farklı bir şeye dönüştürür. Tüm bedenlerini yeniden düzenleyip değiştirerek eskiden oldukları kişiden tamamen tanınmaz bir hale getirirler."
+    },
+    {
+      "id": 119,
+      "model": "이스마엘",
+      "content": "Ama o Balina... farklı."
+    },
+    {
+      "id": 120,
+      "model": "이스마엘",
+      "content": "Solgun Balina tarafından yutulanlar dönüşmez. Hâlâ kendileridirler... sadece soluk bir zarla sarılmışlardır."
+    },
+    {
+      "id": 121,
+      "model": "이스마엘",
+      "content": "Hah. Gerçi hâlâ kendileri olduklarını söylemek biraz abartı olur."
+    },
+    {
+      "id": 122,
+      "model": "이스마엘",
+      "content": "Bazen gemimizi Dış Bölgeler'e doğru sürerdik."
+    },
+    {
+      "id": 123,
+      "model": "이스마엘",
+      "content": "Orada o gemileri görürdük. O... sahte gemileri."
+    },
+    {
+      "id": 124,
+      "model": "이스마엘",
+      "content": "Tamamen solgunlaşmış gemileri."
+    },
+    {
+      "id": 125,
+      "model": "이스마엘",
+      "content": "İçinde bulundukları Göl'ün etrafından dolaşmak anlamına gelse bile, o gemilerden ne pahasına olursa olsun uzak durulması gerektiği Balina Avcıları arasında eski bir bilgeliktir."
+    },
+    {
+      "id": 126,
+      "model": "이스마엘",
+      "content": "Çünkü o Balina'nın yuttuğu denizciler her şeylerini korur; alışkanlıklarını, yeteneklerini..."
+    },
+    {
+      "id": 127,
+      "model": "이스마엘",
+      "content": "Tek fark, Göl'de yalnızca karşılarına çıkan her şeye saldırmak için başıboş gezinmeleridir."
+    },
+    {
+      "id": 128,
+      "model": "이스마엘",
+      "content": "Gemimiz 'Pequod'un Kaptanı..."
+    },
+    {
+      "id": 129,
+      "model": "이스마엘",
+      "content": "Bir görevi vardı. O Solgun Balina'yı kendi iki eliyle avlamak."
+    },
+    {
+      "id": 130,
+      "model": "이스마엘",
+      "content": "Pequod'da yelken açtığımız tüm o zaman boyunca... o Balina'yı avlamanın ne kadar değerli, ne kadar onurlu bir görev olduğu konusunda başımızın etini yedi."
+    },
+    {
+      "id": 131,
+      "model": "이스마엘",
+      "content": "Sinir bozucuydu ve aklının pek de yerinde olmadığını biliyorduk ama..."
+    },
+    {
+      "id": 132,
+      "model": "이스마엘",
+      "content": "... Hayır. Belki de sadece geri kalanımızı kendi deliliğinin derinliklerine nasıl çekeceğini çok iyi biliyordu."
+    },
+    {
+      "id": 133,
+      "model": "이스마엘",
+      "content": "Onun görevi çok geçmeden bizim kendi görevimiz oldu. O Solgun Balina'yı avlamak kurtuluşumuz haline geldi. Kaderimiz oldu."
+    },
+    {
+      "id": 134,
+      "model": "이스마엘",
+      "content": "O Kaptan, gemideki herkesi deliye çevirdi."
+    },
+    {
+      "id": 135,
+      "model": "이스마엘",
+      "content": "Nihayet o Balina'yla, dünyadaki tüm nefretin, tüm kötülüklerin fışkırdığı o Balina'yla yüzleşme zamanı geldiğinde..."
+    },
+    {
+      "id": 136,
+      "model": "이스마엘",
+      "content": "Anında ezildik. Yutulduk. Dağılmış bir odun yığınına döndük."
+    },
+    {
+      "id": 137,
+      "model": "이스마엘",
+      "content": "Kendime geldiğimde, denizin uçsuz bucaksız soğuğunda sürükleniyor, can havliyle bir tahta parçasına tutunuyordum... geriye hiçbir şey kalmamıştı.\\nHiçbir şey."
+    },
+    {
+      "id": 138,
+      "model": "이스마엘",
+      "content": "Ve tutunduğum şeyin bir tahta parçası değil de... olduğunu fark ettiğimde..."
+    },
+    {
+      "id": 139,
+      "model": "이스마엘",
+      "content": "İşte bu yüzden onu asla affedemem..."
+    },
+    {
+      "id": 140,
+      "content": "Bir noktadan sonra, bu bir sohbet olmaktan çıktı."
+    },
+    {
+      "id": 141,
+      "content": "Ishmael'in sözleri denizin girdabı gibi giderek amaçsızlaştı, olduğu yerde durmaksızın dönüp durdu..."
+    },
+    {
+      "id": 142,
+      "content": "Artık Ishmael'in görevinin ne olduğu açıktı. Jilet gibi keskin zıpkınının ucunun nereyi hedef aldığı belliydi."
+    },
+    {
+      "id": 143,
+      "content": "Hepsini lanete sürükleyen Kaptan'a yönelmişti—ezici bir nefret ve saplantı dalgası, ona doğru şiddetle yanıyordu."
+    },
+    {
+      "id": 144,
+      "model": "이스마엘",
+      "content": "Onu öldüreceğim... kendi iki elimle..."
+    },
+    {
+      "id": 145,
+      "content": "Onu aksine ikna etmek için mantığa ya da sağduyuya yer yoktu."
+    },
+    {
+      "id": 146,
+      "model": "단테2",
+      "content": "<…….>"
+    },
+    {
+      "id": 147,
+      "content": "Sanırım Ishmael'in saplantısından..."
+    },
+    {
+      "id": 148,
+      "content": "... eski Kaptanı'na dair bir anlık görüntü gördüğümü söylemek... şu anda hiçbir işe yaramayacak."
+    },
+    {
+      "id": 149,
+      "model": "단테2",
+      "content": "<Ishmael... O Kaptan'ın hâlâ hayatta olup olmadığını bile bilmiyoruz.>"
+    },
+    {
+      "id": 150,
+      "model": "이스마엘",
+      "content": "En yakın dostumun tabutuna... her şeyimi paylaştığım birinin tabutuna umutsuzca tutunuyordum. İşte o zaman, fırtınanın içinden Kaptan'ı gördüm."
+    },
+    {
+      "id": 151,
+      "model": "이스마엘",
+      "content": "O şerefsizi, Balina gemisini yutarken tek başına dikilip ona meydan okurken gördüm. Delice gülüyordu."
+    },
+    {
+      "id": 152,
+      "model": "이스마엘",
+      "content": "Ölümüne sadık mürettebatı Dış Bölgeler'in deniz yüzeyinde sürükleniyor, kendilerinin de yutulmasını beklemekten başka hiçbir şey yapamıyordu. Ama bunların hiçbiri umurunda değildi."
+    },
+    {
+      "id": 153,
+      "model": "이스마엘",
+      "content": "O alçak yaşıyor."
+    },
+    {
+      "id": 154,
+      "model": "이스마엘",
+      "content": "Hâlâ hayatta olmalı. Olmak zorunda."
+    },
+    {
+      "id": 155,
+      "model": "이스마엘",
+      "content": "Bu yüzden... onu bulmalıyım..."
+    },
+    {
+      "id": 156,
+      "model": "이스마엘",
+      "content": "Yapmalıyız... Kaptan'ı öldürmeden... önce olmaz..."
+    },
+    {
+      "id": 157,
+      "model": "단테2",
+      "content": "<Ishmael...>"
+    },
+    {
+      "id": 158,
+      "content": "Ona hangi \"biz\"den bahsettiğini sormak istedim,"
+    },
+    {
+      "id": 159,
+      "content": "Ama..."
+    },
+    {
+      "id": 160,
+      "content": "Söyleyeceğim hiçbir şeyin durumu iyileştirmeyeceğini, hatta her şeyi tamamen yerle bir edebileceğini düşünmeye başlamıştım."
+    },
+    {
+      "id": 161,
+      "content": "... İşte tam o sırada, fark edilmeyecek kadar hafif bir esinti sessizliği bozdu."
+    },
+    {
+      "id": 162,
+      "content": "Tek başına bir kelebek."
+    },
+    {
+      "id": 163,
+      "content": "Bu ağır sessizliğin ağırlığından korkmuyormuş gibi, kırılganlıkla harmanlanmış bir zarafetle hareket ediyordu."
+    },
+    {
+      "id": 164,
+      "content": "Bir anlığına durup nazikçe bir su birikintisinin üzerine kondu."
+    },
+    {
+      "id": 165,
+      "model": "이스마엘",
+      "content": "……."
+    },
+    {
+      "id": 166,
+      "model": "파우스트",
+      "content": "... Bu bir kelebek."
+    },
+    {
+      "id": 167,
+      "model": "료슈",
+      "content": "Hıh, sıradan bir kelebeğin böyle bir yere geleceğini mi sanıyorsun?"
+    },
+    {
+      "id": 168,
+      "content": "Kısa bir dinlenmenin ardından kelebek kanatlarını çırptı ve yeniden havalandı."
+    },
+    {
+      "id": 169,
+      "model": "싱클레어",
+      "content": "Sanki... kelebek onu takip etmemizi istiyor gibi."
+    },
+    {
+      "id": 170,
+      "model": "히스클리프",
+      "content": "Bir Abnormality mi? Nihayet. Çirkin suratlarını ne zaman gösterecekler diye merak ediyordum."
+    },
+    {
+      "id": 171,
+      "model": "이상",
+      "content": "……."
+    },
+    {
+      "id": 172,
+      "model": "단테2",
+      "content": "<Bir tuzak olabilir... Ama kaybolduk. Şu anda yön duygusuna sahip tek şey o.>"
+    },
+    {
+      "id": 173,
+      "model": "이상",
+      "content": "Aynı fikirdeyim."
+    },
+    {
+      "id": 174,
+      "model": "이상",
+      "content": "Benim de... kelebeğe karşı epey ilgim uyandı doğrusu."
+    },
+    {
+      "id": 175,
+      "model": "LCCB직원백화1",
+      "teller": "LCCB Ajanı?",
+      "title": "???",
+      "content": "… … …. …"
+    },
+    {
+      "id": 176,
+      "model": "싱클레어",
+      "content": "Sizce ne... söylüyorlar?"
+    },
+    {
+      "id": 177,
+      "model": "이상",
+      "content": "Kulak kabartıp durdum ama bana ulaşan tek bir kelam bile olmadı."
+    },
+    {
+      "id": 178,
+      "model": "파우스트",
+      "content": "Belli bir örüntüyle konuşuyorlar, ancak şifresini çözemiyorum."
+    },
+    {
+      "id": 179,
+      "model": "파우스트",
+      "content": "Bir tür kod. Ses frekansları ve şifreleme örüntülerinin bir karışımı."
+    },
+    {
+      "id": 180,
+      "model": "돈키호테",
+      "content": "Ah..."
+    },
+    {
+      "id": 181,
+      "content": "Don Quixote sıranın en arkasındaydı, dönüp siluete bakıyordu."
+    },
+    {
+      "id": 182,
+      "model": "돈키호테",
+      "content": "Sanırım... Yönetici Efendi olmadan, senin bu talihsiz durumuna bir çözüm bulunamayacağı doğruymuş..."
+    },
+    {
+      "id": 183,
+      "content": "Ben uzaklaşınca, solgun zar yeniden yüzünün üzerini kaplayarak onu gömdü."
+    },
+    {
+      "id": 184,
+      "content": "Ve... sendeleyerek yürümeye başladı."
+    },
+    {
+      "id": 185,
+      "content": "Ishmael'in dediği gibi mi...? Artık Büyük Göl'de başıboş gezinip karşılarına çıkan herkese ve her şeye saldıracaklar mı?"
+    },
+    {
+      "id": 186,
+      "content": "Yalnızca fiziksel duyuları değil, benlik duyguları da... solgun zarın derinliklerinde unutulmuş bir halde."
+    }
+  ]
+}

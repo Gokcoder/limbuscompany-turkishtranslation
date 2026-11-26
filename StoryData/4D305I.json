@@ -1,0 +1,443 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "K Corp. Laboratuvarı",
+      "model": "이상",
+      "content": "Oysa ayrıldığımdan emindim."
+    },
+    {
+      "id": 1,
+      "model": "이상",
+      "content": "...Görünüşe göre hâlâ o beyaz karenin içindeyim."
+    },
+    {
+      "id": 2,
+      "model": "이상",
+      "content": "Bu noktada, her şey benim için salt birer noktaya indirgenmiş durumda; uyarmaktan da ilham vermekten de bütünüyle aciz."
+    },
+    {
+      "id": 3,
+      "model": "이상",
+      "content": "Tüm hayatım boyunca avarelik ederek bu anlamsız yürüyüşü mü sürdüreceğim?"
+    },
+    {
+      "id": 4,
+      "model": "이상",
+      "content": "Bizler yalnızca kanatları durmaksızın kırpılan tavuklarız..."
+    },
+    {
+      "id": 5,
+      "model": "싱클레어",
+      "content": "Bay Yi Sang pek iyi bir durumda görünmüyor..."
+    },
+    {
+      "id": 6,
+      "model": "홍루",
+      "content": "Dante."
+    },
+    {
+      "id": 7,
+      "model": "홍루",
+      "content": "Young-ji'nin sözlerini yalnızca dilimle aktarmış olsam da... bu bana bir şey düşündürüyor."
+    },
+    {
+      "id": 8,
+      "model": "홍루",
+      "content": "Belki de Yi Sang'ın yazdığı bu mektuplar... yalnızca aynadaki Yi Sang'a yönelik değildi."
+    },
+    {
+      "id": 9,
+      "model": "홍루",
+      "content": "Geçmişte bağ kurduğu herkese, şimdide tanıdıklarına ve gelecekte karşılaşabileceği kişilereydi."
+    },
+    {
+      "id": 10,
+      "model": "단테",
+      "content": "<Yani, biz de dâhil miyiz...>"
+    },
+    {
+      "id": 11,
+      "model": "홍루",
+      "content": "Sanırım başından beri yardım çağrısında bulunuyormuş."
+    },
+    {
+      "id": 12,
+      "model": "단테",
+      "content": "<Yi Sang...>"
+    },
+    {
+      "id": 13,
+      "model": "단테",
+      "content": "<N Corp'tan ayrılmadan hemen önce aklından ne geçiyordu?>"
+    },
+    {
+      "id": 14,
+      "model": "이상",
+      "content": "Gubo ile yollarımı ayırdığımda..."
+    },
+    {
+      "id": 15,
+      "model": "이상",
+      "content": "Yıldızlar parıltısını yitirip karanlığın havayı doldurmasına izin verdi ve kendimi âdeta sakat kalmış gibi hissettim."
+    },
+    {
+      "id": 16,
+      "model": "이상",
+      "content": "Yine de..."
+    },
+    {
+      "id": 17,
+      "model": "이상",
+      "content": "Kanatlarım olmasa ve bacaklarım aksasa bile yaşamaya devam etmeme izin verecek bir yer olabileceğini düşündüm."
+    },
+    {
+      "id": 18,
+      "model": "이상",
+      "content": "Umut ipliği bundan daha ince olamazdı, ama yine de o cılız ihtimale tutundum."
+    },
+    {
+      "id": 19,
+      "model": "동백",
+      "teller": "Dongbaek",
+      "title": "???",
+      "content": "Biz... ya da en azından ben senin aynanı gördüğümde, sahip olmadığımız şeyleri gördüğümü sanmıştım."
+    },
+    {
+      "id": 20,
+      "model": "동백",
+      "teller": "Dongbaek",
+      "title": "???",
+      "content": "Bu yüzden çok uzak görünmüşlerdi ve bu yüzden sadece bakabilmiştim."
+    },
+    {
+      "id": 21,
+      "model": "동백",
+      "teller": "Dongbaek",
+      "title": "???",
+      "content": "Bu yüzden bu gerçekliğe razı olmak zorunda kalmıştım."
+    },
+    {
+      "id": 22,
+      "model": "동백",
+      "teller": "Dongbaek",
+      "title": "???",
+      "content": "Tıpkı havai fişekleri izlerken yıldızların hayalini kurmam gibi."
+    },
+    {
+      "id": 23,
+      "model": "동백",
+      "teller": "Dongbaek",
+      "title": "???",
+      "content": "Ama ayna..."
+    },
+    {
+      "id": 24,
+      "model": "동백",
+      "teller": "Dongbaek",
+      "title": "???",
+      "content": "Gösterdiği şeyler olasılıklar. Yani... ne demek istediğimi anlıyor musun? Aynadaki görüntülere imrenmek zorunda değilsin."
+    },
+    {
+      "id": 25,
+      "model": "동백",
+      "teller": "Dongbaek",
+      "title": "???",
+      "content": "Gördüğün şey... senin taşıdığın olasılıklardı."
+    },
+    {
+      "id": 26,
+      "model": "동백",
+      "teller": "Dongbaek",
+      "title": "???",
+      "content": "Onlara başından beri sahiptin."
+    },
+    {
+      "id": 27,
+      "model": "동백",
+      "teller": "Dongbaek",
+      "title": "???",
+      "content": "Olasılığını gerçeğe dönüştürecek kanatlara."
+    },
+    {
+      "id": 28,
+      "model": "동백",
+      "teller": "Dongbaek",
+      "title": "???",
+      "content": "...Sana söylemek istediğim buydu."
+    },
+    {
+      "id": 29,
+      "model": "이상",
+      "content": "……"
+    },
+    {
+      "id": 30,
+      "model": "파우스트",
+      "teller": "???",
+      "title": "???",
+      "content": "Yi Sang, ilk Sinner. Seni bekliyordum."
+    },
+    {
+      "id": 31,
+      "model": "파우스트",
+      "teller": "???",
+      "title": "???",
+      "content": "Eğer Limbus Company'ye katılırsan..."
+    },
+    {
+      "id": 32,
+      "model": "파우스트",
+      "teller": "???",
+      "title": "???",
+      "content": "Yırtılmış ve kırılmış kanatlarını iyileştirmene yardım edeceğimize söz veriyorum."
+    },
+    {
+      "id": 33,
+      "model": "파우스트",
+      "teller": "???",
+      "title": "???",
+      "content": "Ve..."
+    },
+    {
+      "id": 34,
+      "model": "이상",
+      "content": "……"
+    },
+    {
+      "id": 35,
+      "model": "상이",
+      "teller": "Sang Yi",
+      "title": "Yeonsim",
+      "content": "Ee?"
+    },
+    {
+      "id": 36,
+      "model": "이상",
+      "content": "Ben..."
+    },
+    {
+      "id": 37,
+      "model": "이상",
+      "content": "Paramparça olmuş parçaları toplama yeteneğine sahip değilim."
+    },
+    {
+      "id": 38,
+      "model": "이상",
+      "content": "Ancak, o parıldayan gözler... sahte değildi."
+    },
+    {
+      "id": 39,
+      "model": "상이",
+      "teller": "Sang Yi",
+      "title": "Yeonsim",
+      "content": "Dolambaçlı yolumuz sefaletin etrafında dönüp duracak."
+    },
+    {
+      "id": 40,
+      "model": "상이",
+      "teller": "Sang Yi",
+      "title": "Yeonsim",
+      "content": "Bağ sandığımız şeyler kaçınılmaz olarak yitip gidecek ve kıymetli şeyler, senin yumuşak kalbine saplanan kırıklara dönüşüp parçalanacak."
+    },
+    {
+      "id": 41,
+      "model": "이상",
+      "content": "...Gayet farkındayım."
+    },
+    {
+      "id": 42,
+      "model": "이상",
+      "content": "İşte bu sebeple her şey, beyhude bir fanilikten öte değer taşımayacaktır."
+    },
+    {
+      "id": 43,
+      "model": "단테",
+      "content": "<Yi Sang, aynayı neden yaptın?>"
+    },
+    {
+      "id": 44,
+      "model": "이상",
+      "content": "……"
+    },
+    {
+      "id": 45,
+      "model": "이상",
+      "content": "Ben..."
+    },
+    {
+      "id": 46,
+      "model": "이상",
+      "content": "Teknolojiyi içinde bir değer barındırsın diye hiç üretmedim."
+    },
+    {
+      "id": 47,
+      "model": "이상",
+      "content": "Geçmişe dönmemin hiçbir yolu olmadığını gayet iyi biliyorum."
+    },
+    {
+      "id": 48,
+      "model": "이상",
+      "content": "Yalnızca..."
+    },
+    {
+      "id": 49,
+      "model": "상이",
+      "teller": "Sang Yi",
+      "title": "Yeonsim",
+      "content": "Elinde tuttuğun o ayna..."
+    },
+    {
+      "id": 50,
+      "model": "이상",
+      "content": "Benim Yeonsim adını verdiğim şeydir."
+    },
+    {
+      "id": 51,
+      "model": "상이",
+      "teller": "Sang Yi",
+      "title": "Yeonsim",
+      "content": "Yeonsim, ha...\n(硏, bilemek veya araştırmak; 尋, aramak)"
+    },
+    {
+      "id": 52,
+      "model": "이상",
+      "content": "Bu, bir şeyi bilemenin... parlatmak için zihni dahi kazımanın bir ürünüdür."
+    },
+    {
+      "id": 53,
+      "model": "상이",
+      "teller": "Sang Yi",
+      "title": "Yeonsim",
+      "content": "Anlıyorum. Sanırım Yi Sang'ın tüm versiyonları kendini araştırmaya adamış."
+    },
+    {
+      "id": 54,
+      "model": "이상",
+      "content": "Kanatlarımı yitirdiğimi, onlara sahip olamayacağımı sanmıştım."
+    },
+    {
+      "id": 55,
+      "model": "이상",
+      "content": "Araştırmaya tutunup, bir zamanlar kanatların bulunduğu eklemleri acınası bir biçimde okşadığımı sanmıştım..."
+    },
+    {
+      "id": 56,
+      "model": "이상",
+      "content": "Ama artık aynanın gerçek adını bildiğime inanıyorum."
+    },
+    {
+      "id": 57,
+      "model": "이상",
+      "content": "Yeonsim.\n(連心, \"kalpleri birbirine bağlamak\")"
+    },
+    {
+      "id": 58,
+      "model": "이상",
+      "content": "Kalpleri birbirine kavuşturan bir köprüdür."
+    },
+    {
+      "id": 59,
+      "model": "이상",
+      "content": "Aynayı yaptım çünkü yaşamaya, kanat çırpmaya ve süzülmeye devam etmek istedim."
+    },
+    {
+      "id": 60,
+      "model": "이상",
+      "content": "Sonrasında düşecek olsam bile, bir kez daha göğe yükselmeyi diledim."
+    },
+    {
+      "id": 61,
+      "model": "이상",
+      "content": "Bir gün umutsuzluk elbet gelecektir... İşte bu yüzden... hayat devam etmeli... gidebildiği yere kadar."
+    },
+    {
+      "id": 62,
+      "model": "이상",
+      "content": "Kanatlarımın olup olmaması... mühim değildi."
+    },
+    {
+      "id": 63,
+      "model": "상이",
+      "teller": "Sang Yi",
+      "title": "Yeonsim",
+      "content": "……"
+    },
+    {
+      "id": 64,
+      "model": "상이",
+      "teller": "Sang Yi",
+      "title": "Yeonsim",
+      "content": "Tüm Yi Sang'lar olağanüstü bir yeteneğe sahip. Aynı zamanda, tüm Yi Sang'lar cahil."
+    },
+    {
+      "id": 65,
+      "model": "상이",
+      "teller": "Sang Yi",
+      "title": "Yeonsim",
+      "content": "Tüm Yi Sang'lar kanatları görebilir, ancak yalnızca tek bir Yi Sang uçabilir."
+    },
+    {
+      "id": 66,
+      "model": "이상",
+      "content": "Şayet durum buysa..."
+    },
+    {
+      "id": 67,
+      "model": "상이",
+      "teller": "Sang Yi",
+      "title": "Yeonsim",
+      "content": "Aynadaki Yi Sang, dışarıdaki Yi Sang'ın tam zıddı olmalı... ama bir o kadar da benziyorlar."
+    },
+    {
+      "id": 68,
+      "model": "상이",
+      "teller": "Sang Yi",
+      "title": "Yeonsim",
+      "content": "Gördüğünü söylediğin kanatlardan bahsediyorum... o ışıl ışıl ve görkemli kanatlardan."
+    },
+    {
+      "id": 69,
+      "model": "상이",
+      "teller": "Sang Yi",
+      "title": "Yeonsim",
+      "content": "Onlar benim kanatlarım ve yansımadaki senin kanatların."
+    },
+    {
+      "id": 70,
+      "model": "상이",
+      "teller": "Sang Yi",
+      "title": "Yeonsim",
+      "content": "Neden mi böyle düşünüyorum? ...Çok açık. Ayna, benliğin bir yansımasıdır."
+    },
+    {
+      "id": 71,
+      "model": "상이",
+      "teller": "Sang Yi",
+      "title": "Yeonsim",
+      "content": "Bende kanatlar gördüysen, o hâlde sende de vardılar... Elbette ki sana aitler."
+    },
+    {
+      "id": 72,
+      "model": "상이",
+      "teller": "Sang Yi",
+      "title": "Yeonsim",
+      "content": "Haydi, yerden sıçra ve kanatlarını çırp."
+    },
+    {
+      "id": 73,
+      "model": "이상",
+      "content": "Tek dilediğim..."
+    },
+    {
+      "id": 74,
+      "model": "이상",
+      "content": "Sadece bir kez daha..."
+    },
+    {
+      "id": 75,
+      "model": "이상",
+      "content": "Uçmayı dilemiştim."
+    }
+  ]
+}

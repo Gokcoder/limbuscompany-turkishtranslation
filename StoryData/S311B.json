@@ -1,0 +1,293 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Mephistopheles'in İçinde",
+      "content": "Otobüse geri döndüğümüzde, Vergilius elini gelişigüzel kaldırarak bizi selamlıyor."
+    },
+    {
+      "id": 1,
+      "model": "베르길리우스",
+      "content": "Her zamanki düşmanlarınıza kıyasla başa çıkması biraz daha zahmetli değil miydi?"
+    },
+    {
+      "id": 2,
+      "model": "로쟈",
+      "content": "Bir el atsan şu işi çok daha hızlı bitirebileceğimizi söyleyip duruyorum~"
+    },
+    {
+      "id": 3,
+      "model": "베르길리우스",
+      "content": "Ve her zaman dediğim gibi, size yardım edersem bunun hiçbir anlamı kalmaz."
+    },
+    {
+      "id": 4,
+      "model": "이스마엘",
+      "content": "O insanlar… Bizi kâfir olarak damgaladılar. Yargıları neye dayanıyor ki?"
+    },
+    {
+      "id": 5,
+      "model": "단테",
+      "content": "<Sanırım beni hedef alıyorlardı.>"
+    },
+    {
+      "id": 6,
+      "model": "뫼르소",
+      "content": "Nagel und Hammer… Deneyime her şeyden çok değer veren Wing."
+    },
+    {
+      "id": 7,
+      "content": "Meursault belli belirsiz mırıldandı."
+    },
+    {
+      "id": 8,
+      "model": "단테",
+      "content": "<Deneyim mi?>"
+    },
+    {
+      "id": 9,
+      "model": "뫼르소",
+      "content": "İnsanlar değerlerine uygun deneyimler yaşamak ve eylemlerde bulunmak için yaratılmıştır… Onların söylediği bu."
+    },
+    {
+      "id": 10,
+      "model": "오티스",
+      "content": "Yöneticimizin kesik başını teslim etmemizi söylediler."
+    },
+    {
+      "id": 11,
+      "model": "오티스",
+      "content": "Bu demek oluyor ki…"
+    },
+    {
+      "id": 12,
+      "model": "싱클레어",
+      "content": "…Geri döndüler. Unutmamışlar. Öylece geri gelip—"
+    },
+    {
+      "id": 13,
+      "content": "Sinclair bu noktada neredeyse sinir krizi geçiriyordu."
+    },
+    {
+      "id": 14,
+      "content": "Rodya ona acıyan gözlerle baktı ama bu konuda yapabileceği pek bir şey yoktu."
+    },
+    {
+      "id": 15,
+      "model": "카론",
+      "content": "Verg-verg, ses kutusu gürültü yapıyor."
+    },
+    {
+      "id": 16,
+      "model": "베르길리우스",
+      "content": "…Görünüşe göre öncü ekibin bize söyleyecekleri var."
+    },
+    {
+      "id": -1,
+      "model": "//효과음",
+      "content": "Telsizden çeşitli parazit sesleri geldi."
+    },
+    {
+      "id": 17,
+      "model": "에피",
+      "teller": "Effie",
+      "title": "LCCB",
+      "content": "*Pzzt Zzzt Zzzt* Ben… *Pzzz…*"
+    },
+    {
+      "id": 18,
+      "model": "에피",
+      "teller": "Effie",
+      "title": "LCCB",
+      "content": "*Zzzt Pzzt* Saude… *Pzzz…*"
+    },
+    {
+      "id": 19,
+      "model": "그레고르",
+      "content": "Ver şunu."
+    },
+    {
+      "id": 20,
+      "model": "그레고르",
+      "content": "Effie, burası otobüs. Orada durumlar nasıl?"
+    },
+    {
+      "id": -1,
+      "model": "//효과음",
+      "content": "Hoparlörlerden cehennemi andıran çığlıklar geldi."
+    },
+    {
+      "id": 21,
+      "model": "에피",
+      "teller": "Effie?",
+      "title": "LCCB",
+      "content": "“…Burada tüm günahlarını yüklenip arınacaksın.”"
+    },
+    {
+      "id": -1,
+      "model": "SE // 뚝"
+    },
+    {
+      "id": 22,
+      "model": "그레고르",
+      "content": "Effie?"
+    },
+    {
+      "id": 23,
+      "model": "이스마엘",
+      "content": "Bu… Effie'nin sesi miydi? Yoksa başka bir şey mi?"
+    },
+    {
+      "id": 24,
+      "model": "이스마엘",
+      "content": "Hayır, aslında… Bu bir insan sesi miydi ki?"
+    },
+    {
+      "id": 25,
+      "model": "싱클레어",
+      "content": "Islık sesleri…"
+    },
+    {
+      "id": 26,
+      "model": "로쟈",
+      "content": "Sinclair, neden bahsediyorsun?"
+    },
+    {
+      "id": 27,
+      "model": "싱클레어",
+      "content": "Islık seslerini duydunuz! Tam sonunda… Hafifçe…"
+    },
+    {
+      "id": 28,
+      "model": "그레고르",
+      "content": "Öyle miymiş…?"
+    },
+    {
+      "id": 29,
+      "model": "싱클레어",
+      "content": "O gelmiş! O sefil orada! Bunca zamandan sonra… Kasabamızın geri kalanını da yok etmek için…"
+    },
+    {
+      "id": 30,
+      "model": "단테",
+      "content": "<Sakin ol, Sinclair. Islık sesleriyle neyi kastediyorsun ve bu “sefil” kadın da kim?>"
+    },
+    {
+      "id": 31,
+      "model": "싱클레어",
+      "content": "Beni bekliyor. Bu beni çağıran bir mesajdı!"
+    },
+    {
+      "id": 32,
+      "content": "Sinclair sayıklarken yüzünden öfke ve keder dolu gözyaşları süzülüyordu."
+    },
+    {
+      "id": 33,
+      "model": "이스마엘",
+      "content": "Bir dakika, ileride az önce yolda karşılaştığımız tiplerden var…"
+    },
+    {
+      "id": 34,
+      "model": "싱클레어",
+      "content": "Geri dönmeliyiz…"
+    },
+    {
+      "id": 35,
+      "model": "단테",
+      "content": "<Ne?>"
+    },
+    {
+      "id": 36,
+      "model": "싱클레어",
+      "content": "Geri… dönemez miyiz? Gitmek istemiyorum—hadi geri dönelim. Direksiyonu kırıp…"
+    },
+    {
+      "id": 37,
+      "model": "로쟈",
+      "content": "Evlat… Sorun ne? Karşına çıkmasından bu kadar korktuğun şey ne?"
+    },
+    {
+      "id": 38,
+      "model": "싱클레어",
+      "content": "Gitmemeliyiz. Hepimiz öleceğiz—geri dönmemiz lazım."
+    },
+    {
+      "id": 39,
+      "model": "베르길리우스",
+      "content": "Emil Sinclair. Saçmalama…"
+    },
+    {
+      "id": 40,
+      "model": "오티스",
+      "content": "……"
+    },
+    {
+      "id": -1,
+      "content": "Küt."
+    },
+    {
+      "id": 41,
+      "content": "Outis sakince bileğini silkeliyordu."
+    },
+    {
+      "id": 42,
+      "model": "오티스",
+      "content": "Kısa süreliğine bilincini kaybetmesi için karnına hafif bir darbe indirdim, hepsi bu."
+    },
+    {
+      "id": 43,
+      "model": "베르길리우스",
+      "content": "Görünüşe göre bir kereliğine hemfikiriz. Neredeyse ben müdahale edecektim."
+    },
+    {
+      "id": 44,
+      "model": "오티스",
+      "content": "Savaş alanımda korkaklara yer yok. Onu otobüsten dışarı atamaz mıyım?"
+    },
+    {
+      "id": 45,
+      "model": "단테",
+      "content": "<Bu… biraz fazla ileri gitmek olur.>"
+    },
+    {
+      "id": 46,
+      "model": "오티스",
+      "content": "…Siz öyle diyorsanız, Yönetici."
+    },
+    {
+      "id": 47,
+      "content": "Outis hoşnutsuz bir yüz ifadesiyle Sinclair'e tepeden baktı."
+    },
+    {
+      "id": 48,
+      "content": "Çekingen biri olsa da şimdiye dek hiçbir şeye bu kadar şiddetle karşı çıkmamıştı."
+    },
+    {
+      "id": 49,
+      "content": "Bu görülmemiş davranışı beni huzursuz etti…"
+    },
+    {
+      "id": 50,
+      "content": "Ama bana anlatabilecek durumda gibi görünmediği için nedenini sormaya cesaret edemedim."
+    },
+    {
+      "id": 51,
+      "content": "Çok geçmeden Sinclair kendine geldi. Boş gözlerle pencereden dışarı baktı."
+    },
+    {
+      "id": 52,
+      "model": "단테",
+      "content": "<…Diğerlerinin hepsi dışarıda savaşıyor.>"
+    },
+    {
+      "id": 53,
+      "model": "싱클레어",
+      "content": "Özür… dilerim. Ben de onlara katılacağım."
+    },
+    {
+      "id": 54,
+      "model": "싱클레어",
+      "content": "Diğerlerini aşağı çekmeye devam edemem."
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Corridor, 3. Kat",
+      "model": "잔느",
+      "content": "<color=#a5ab8e>Hadi ama, bundan biraz daha fazla coşkuyu hak etmiyor muyum? Sesimi duymak çok nadir bir ayrıcalıktır, bilirsiniz. Buradaki pek çok insan bütün hayatlarını takip edebilecekleri bir Ses arayarak geçirir... ve birini bile duyamadan solup gider.</color>"
+    },
+    {
+      "id": 1,
+      "model": "오티스",
+      "content": "Görgü kurallarınız nerede? Görünüşe göre kimse size bir sohbete başlarken yüzünü göstermenin en temel nezaket kuralı olduğunu öğretmemiş."
+    },
+    {
+      "id": 2,
+      "model": "잔느",
+      "content": "<color=#a5ab8e>Biliyorum, çok yazık. Grand Magasin Sisyphe'in dışında karşılaşmış olsaydık hepinizi sohbet etmek için şu sevimli yerel kafeye götürürdüm.</color>"
+    },
+    {
+      "id": 3,
+      "model": "잔느",
+      "content": "<color=#a5ab8e>Ama sizin aksinize ben Grand Magasin'de bir müşteri değilim. \"Devler\" denen kişilerden biriyim—burayı ayakta tutan sütunlardan.</color>"
+    },
+    {
+      "id": 4,
+      "model": "오티스",
+      "content": "\"Devler\"den biri mi diyorsunuz? Mahkeme salonundaki duruşmanın ardından bu unvanı ilk kez duymuyoruz."
+    },
+    {
+      "id": 5,
+      "model": "잔느",
+      "content": "<color=#a5ab8e>Bizler Grand Magasin halkının \"Sesler\" diye andığı kişileriz. Gerçekten zor bir iş—Grand Magasin'in günlük işleyişi tamamen biz Devler'in yönetimine dayanıyor. İstediğimiz zaman ücretli izin bile alamıyoruz, ki Meursault'nun bunu iyi hatırladığına eminim. Öyle değil mi?</color>"
+    },
+    {
+      "id": 6,
+      "model": "싱클레어",
+      "content": "Ş-şey, affedersiniz..."
+    },
+    {
+      "id": 7,
+      "content": "Sinclair çekingen bir şekilde sohbete yanaştı."
+    },
+    {
+      "id": 8,
+      "model": "싱클레어",
+      "content": "İkinizin arasının... \"bayağı ateşli\" olduğunu söylerken tam olarak neyi kastettiniz?"
+    },
+    {
+      "id": 9,
+      "model": "잔느",
+      "content": "<color=#a5ab8e>Ah, teşekkür ederim. Tam da kimsenin sormayacağını düşünmeye başlamıştım.</color>"
+    },
+    {
+      "id": 10,
+      "model": "잔느",
+      "content": "<color=#a5ab8e>Bunu tamamen gerçek anlamıyla kastettim—karşılıklı özlemle yanan... ve yalnızca anlık tatminle söndürülen türden bir ilişki. İkimizin arasında işleri <i>ateşli</i> hale getirmek için tek bir anı bile boşa harcamazdık.</color>"
+    },
+    {
+      "id": 11,
+      "model": "잔느",
+      "content": "<color=#a5ab8e>Öyle değil mi, ma puce?</color>"
+    },
+    {
+      "id": 12,
+      "model": "오티스",
+      "content": "Tamamen saçmalık gibi geliyor. Şu duvar gibi adam asla böylesine uygunsuz—"
+    },
+    {
+      "id": 13,
+      "model": "뫼르소",
+      "content": "Haklı."
+    },
+    {
+      "id": 14,
+      "model": "뫼르소",
+      "content": "Eskiden bir ilişkimiz vardı."
+    },
+    {
+      "id": 15,
+      "model": "오티스",
+      "content": "Sen <i>ne?</i>"
+    },
+    {
+      "id": 16,
+      "model": "잔느",
+      "content": "<color=#a5ab8e>Vay canına. Şimdiden geçmiş zaman aşamasına geçtik, öyle mi? Bir kızın duygularını bundan daha fazla inciten hiçbir şey yoktur... Özellikle de N Corp.'a döndüğünü duyduğu an soluğu mahkeme salonunda alan bir kızın.</color>"
+    },
+    {
+      "id": 17,
+      "model": "단테",
+      "content": "<O zaman duruşma sırasında gördüğümüz o siluet...>"
+    },
+    {
+      "id": 18,
+      "content": "Birden izleyicilerden birinin o oldukça yoğun bakışını hatırladım; diğerlerinden çok daha uzun süre üzerimizde oyalanan o bakışı."
+    },
+    {
+      "id": 19,
+      "model": "잔느",
+      "content": "<color=#a5ab8e>N Corp. topraklarına girmenin Sisyphe emrini imzalayacağını biliyordun. Bunu biliyordun, değil mi?</color>"
+    },
+    {
+      "id": 20,
+      "model": "잔느",
+      "content": "<color=#a5ab8e>Lütfen bana bunun olmasını beklemediğini söyleme. Ya da seni buraya göndermelerini engellemek için ne kadar uğraşmak zorunda kaldığımı bilmediğini.</color>"
+    },
+    {
+      "id": 21,
+      "model": "뫼르소",
+      "content": "Evet, bu sonucu bekliyordum."
+    },
+    {
+      "id": 22,
+      "model": "잔느",
+      "content": "<color=#a5ab8e>O halde... Yok artık, <i>gerçekten</i> benim için mi buradasın? Beni özlediğin için mi?</color>"
+    },
+    {
+      "id": 23,
+      "model": "뫼르소",
+      "content": "Hayır."
+    },
+    {
+      "id": 24,
+      "content": "Meursault hiç tereddüt etmeden yanıtladı. Jeanne keskin bir nefes aldı, ardından sanki az önce özellikle komik bir şaka duymuş gibi bunu bir kahkaha tufanıyla bastırdı."
+    },
+    {
+      "id": 25,
+      "model": "잔느",
+      "content": "<color=#a5ab8e>İşte herkesin bildiği ve sevdiği Meursault. Ben de sizinle geçirdiği zamanın onu birazcık olsun yumuşatıp yumuşatmadığını merak ediyordum.</color>"
+    },
+    {
+      "id": 26,
+      "model": "잔느",
+      "content": "<color=#a5ab8e>Çoğu eski sevgili en azından seni özlediğini söyler—eski bir aşka gösterilen en temel nezaket. Yoksa imkânsızı mı istiyorum?</color>"
+    },
+    {
+      "id": 27,
+      "model": "뫼르소",
+      "content": "... Bir dahaki sefere öyle bir şey söylerim."
+    },
+    {
+      "id": 28,
+      "model": "뫼르소",
+      "content": "Bir şey daha. O zamanlar benim için elinden gelen her şeyi yaptığını da biliyorum."
+    },
+    {
+      "id": 29,
+      "model": "잔느",
+      "content": "<color=#a5ab8e>Pfft... Pekâlâ, en azından denedin. Ne de olsa unutmak senin kitabında yazmaz.</color>"
+    },
+    {
+      "id": 30,
+      "model": "오티스",
+      "content": "Eski sevgilinin burada, Grand Magasin'de yönetici pozisyonunda olduğunu söylemeyi işine geldiği gibi es geçmiş olman bir yana..."
+    },
+    {
+      "id": 31,
+      "model": "잔느",
+      "content": "<color=#a5ab8e>Gerçekten mi? Yeni arkadaşlar edindin ama benden tek kelime bile bahsetmeye zahmet etmedin mi? İşte bu kalbime çakılan bir başka çivi oldu.</color>"
+    },
+    {
+      "id": 32,
+      "model": "오티스",
+      "content": "... burada sonsuza dek mahsur kalmayı planlamıyoruz. Bu durumdan kurtulma ihtimalimiz konusunda belirli bir çekincem olduğunu kabul etsem de, Grand Magasin Sisyphe'de yönetici pozisyonunda olan biri davamıza kesinlikle büyük fayda sağlayacaktır. Bizi buradan çıkarmanın bir yolunu biliyor musun, kadın?"
+    },
+    {
+      "id": 33,
+      "model": "잔느",
+      "content": "<color=#a5ab8e>Büyük bir istek. O kadar büyük ki, yardımımı isteyen kişi Meursault olsaydı bile hemen evet der miydim bilmiyorum. Aslında, neden yalvarmayı denemiyorsun? İşin içine biraz duygu kat—bana gerçek hisler göster.</color>"
+    },
+    {
+      "id": 34,
+      "model": "뫼르소",
+      "content": "Kadının talimatları doğrultusunda bunu deneyebilir miyim, Yönetici?"
+    },
+    {
+      "id": 35,
+      "model": "단테",
+      "content": "<... Olur, denemekten zarar gelmez...>"
+    },
+    {
+      "id": 36,
+      "model": "뫼르소",
+      "content": "Bizi çıkışa yönlendirebilir misin, Jeanne?"
+    },
+    {
+      "id": 37,
+      "model": "뫼르소",
+      "content": "Lütfen."
+    },
+    {
+      "id": 38,
+      "content": "Onun deyimiyle duygu kırıntısının böylesine kurak oluşu, sanki saçma bir komedi skeçinden fırlamış gibiydi. Ses yine keyifli bir kıkırdama koyuverdi, belli ki çok eğlenmişti."
+    },
+    {
+      "id": 39,
+      "model": "잔느",
+      "content": "<color=#a5ab8e>Haha... Seni gerçekten iyi kullanıyorlar, değil mi?</color>"
+    },
+    {
+      "id": 40,
+      "model": "잔느",
+      "content": "<color=#a5ab8e>Bu dokunaklı performans için teşekkürler ama gitmenize izin veremem.</color>"
+    },
+    {
+      "id": 41,
+      "model": "잔느",
+      "content": "<color=#a5ab8e>İsteğini daha iyi anlaman için şöyle anlatayım. Sürekli yeni partilerle beslenen, yüz milyonlarca zıplayan pireyle dolu bir pire tankının yöneticisi olduğumu hayal et. Sonra bir gün, benden kendi denizlerinde yüzen sayısız pirenin arasından tek bir altın renkli pireyi seçip cımbızla çekip almam isteniyor; üstelik yenileri de akın etmeye devam ederken. Benden istediğin şey tam olarak bu.</color>"
+    },
+    {
+      "id": 42,
+      "model": "잔느",
+      "content": "<color=#a5ab8e>Ayrıca ben bir Dev'im ve buradaki, Grand Magasin Sisyphe'deki düzeni korumak benim sorumluluğum. Kaçmanıza yardım ederek Sisyphe Cezası'nı kendim alma riskine giremem.</color>"
+    },
+    {
+      "id": 43,
+      "model": "잔느",
+      "content": "<color=#a5ab8e>Hmm, ama sanırım bu, seninle burada sonsuzluğu geçireceğim anlamına gelir. Bu da kabul edilebilir bir son.</color>"
+    },
+    {
+      "id": 44,
+      "model": "오티스",
+      "content": "Varlığın pek de hoş karşılanmıyor, kadın. Sürekli göz hapsinde tutulmaya maruz kalmaktan hoşlanmıyoruz."
+    },
+    {
+      "id": 45,
+      "model": "잔느",
+      "content": "<color=#a5ab8e>Tam olarak bunu yapmaya ne kadar hevesli olsam da gözlerimi her zaman üzerinizde tutamam. Büyük bir mağazayı yönetmek zor iş, bilesiniz.</color>"
+    },
+    {
+      "id": 46,
+      "model": "잔느",
+      "content": "<color=#a5ab8e>Bu yüzden her yerde hazır ve nazır olamamam sizi fazla hayal kırıklığına uğratmasın. Grand Magasin'de sizden daha fazla ilgimi gerektiren pek çok başka şey var...</color>"
+    },
+    {
+      "id": 47,
+      "model": "싱클레어",
+      "content": "Bize yardım etmeyi, hatta bizi gözetlemeyi bile planlamıyorsan... neden bizimle laflamaya kalktın ki?"
+    },
+    {
+      "id": 48,
+      "model": "잔느",
+      "content": "<color=#a5ab8e>Buranın havası yeterince hoş. Beni eskilere götürüyor...</color>"
+    },
+    {
+      "id": 49,
+      "model": "잔느",
+      "content": "<color=#a5ab8e>Café de Flore'u hatırlıyor musun? O koyu siyah kahvelerini içmek seninle ilgili anıları su yüzüne çıkarırdı. Seni bir daha asla göremeyeceğimi bilmekle birlikte ne kadar da acı bir şekilde canlıydılar.</color>"
+    },
+    {
+      "id": 50,
+      "model": "잔느",
+      "content": "<color=#a5ab8e>Peki sen ne yaptın? Kendi iradenle doğruca N Corp.'a geri yürüdün ve anında Grand Magasin Sisyphe'de müebbet hapsi boyladın.</color>"
+    },
+    {
+      "id": 51,
+      "model": "잔느",
+      "content": "<color=#a5ab8e>Bakışlarımı burada oyalayacak kadar ilgilenmeme gerçekten bu kadar şaşırdın mı?</color>"
+    }
+  ]
+}

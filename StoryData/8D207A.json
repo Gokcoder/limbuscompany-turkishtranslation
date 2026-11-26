@@ -1,0 +1,489 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Değerlendirme Arenası B2",
+      "model": "그레고르",
+      "content": "Görünüşe göre herkes giderek daha çaresizleşiyor. Tıpkı bizim gibi hepsi köşeye sıkışmış durumda."
+    },
+    {
+      "id": 1,
+      "model": "이스마엘",
+      "content": "Kahretsin, peşimize düşerek bir sürü sikke kazanacak değiller ya!"
+    },
+    {
+      "id": 2,
+      "model": "오티스",
+      "content": "Şu an en iyi hareket tarzımız bu durumdan faydalanmak olur. Sikkeleriyle üzerimize gelerek bize zaman kazandırıyorlar."
+    },
+    {
+      "id": 3,
+      "model": "임대옥",
+      "content": "…!"
+    },
+    {
+      "id": 4,
+      "content": "Aşağı inip peş peşe düşman gruplarını püskürtürken..."
+    },
+    {
+      "id": 5,
+      "content": "Koridorun çok da uzak olmayan bir noktasından yüksek bir silah sesi yankılandı."
+    },
+    {
+      "id": 6,
+      "model": "단테",
+      "content": "<…!>"
+    },
+    {
+      "id": 7,
+      "content": "Hong Lu'nun önüne atlayan Lin Daiyu yere yığılır."
+    },
+    {
+      "id": 8,
+      "model": "임대옥다침",
+      "content": "Ah...!"
+    },
+    {
+      "id": 9,
+      "model": "에고구보총",
+      "content": "Ah..."
+    },
+    {
+      "id": 10,
+      "model": "에고구보총",
+      "content": "Kesinlikle hedefim o değildi; bağışlayın. Bu 'E.G.O'yu kullanmaya hâlâ alışmaya çalışıyorum."
+    },
+    {
+      "id": 11,
+      "model": "에고구보총",
+      "content": "Doğru nişan almak hiçbir zaman kolay olmuyor."
+    },
+    {
+      "id": 12,
+      "model": "로쟈",
+      "content": "Daiyu, iyi... iyi misin? Yaran epey büyük görünüyor..."
+    },
+    {
+      "id": 13,
+      "model": "임대옥다침",
+      "content": "İyiyim... ben..."
+    },
+    {
+      "id": 14,
+      "model": "홍루",
+      "content": "Daiyu... neden?"
+    },
+    {
+      "id": 15,
+      "model": "임대옥다침",
+      "content": "Bana öyle bakma. Sadece alışkanlıktı."
+    },
+    {
+      "id": 16,
+      "model": "임대옥다침",
+      "content": "Yoksa çoktan unuttun mu? Ben muhafızlar ailesi olan Lin ailesindenim."
+    },
+    {
+      "id": 17,
+      "model": "홍루",
+      "content": "Benim yaralarım geri sarılabilir, Daiyu."
+    },
+    {
+      "id": 18,
+      "model": "홍루",
+      "content": "Seninkilerin aksine... Bunu biliyordun."
+    },
+    {
+      "id": 19,
+      "model": "임대옥다침",
+      "content": "Endişelendiğin şey buysa Hongyuan'ın Hayat Sigortasını her türlü kullanabilirim."
+    },
+    {
+      "id": 20,
+      "model": "홍루",
+      "content": "Çok uzun süredir ölü olan birinde işe yaramaz."
+    },
+    {
+      "id": 21,
+      "model": "홍루",
+      "content": "Ve ben—"
+    },
+    {
+      "id": 22,
+      "content": "Hong Lu'nun gözleri bir anlığına titredi. Aklım Xiren'in geçmişine, ardından da şimdiki hâline kaydı. Belki onun da öyle olmuştur."
+    },
+    {
+      "id": 23,
+      "model": "임대옥다침",
+      "content": "... Belki de sana yıllardır beslediğim kırgınlığın küçücük bir kısmını olsun telafi edebileceğimi düşünmüşümdür."
+    },
+    {
+      "id": 24,
+      "model": "임대옥다침",
+      "content": "Hem seni acı çekerken görmek istemiyorum."
+    },
+    {
+      "id": 25,
+      "model": "에고구보",
+      "content": "Bu oldukça tuhaf."
+    },
+    {
+      "id": 26,
+      "model": "에고구보",
+      "content": "Bilen birileri, başka bir adayın klanından birinin aldığı bu yaranın neden bu kadar yaygara kopardığını bana açıklamak ister mi?"
+    },
+    {
+      "id": 27,
+      "model": "에고구보",
+      "content": "Size bir tavsiyede bulunmama izin verin. Yoldaşlıklar kurmakta bu kadar aceleci olmayın."
+    },
+    {
+      "id": 28,
+      "model": "에고구보",
+      "content": "Zira birlikte bir gelecek inşa edeceğiniz bir yoldaş olduğuna güvendiğiniz birinin, tek kelime etmeden uçup gittiğine şahit olabilirsiniz."
+    },
+    {
+      "id": 29,
+      "model": "이상",
+      "content": "Böyle küstahça konuşmayacaksın, Gubo."
+    },
+    {
+      "id": 30,
+      "model": "이상",
+      "content": "Ortak geçmişimiz senin alay konun olamaz...!"
+    },
+    {
+      "id": 31,
+      "model": "에고구보",
+      "content": "Elbette... son konuşmalarımızdan anlıyorum ki artık dikkatini yerdeki tozdan ziyade karşındakine vererek konuşmayı öğrenmişsin."
+    },
+    {
+      "id": 32,
+      "model": "에고구보",
+      "content": "Ama Yi Sang, ben eski hâlini çok daha fazla tercih ederdim."
+    },
+    {
+      "id": 33,
+      "model": "에고구보",
+      "content": "Şimdi fazlasıyla... dur bakalım. Evet, fazlasıyla kurnazsın. Yeni yoldaşını savunmak için hiç tereddüt etmemenden bunu anlayabiliyorum."
+    },
+    {
+      "id": 34,
+      "model": "에고구보",
+      "content": "O yüzden lütfen yolumdan çekil. Bir kez daha yanlış hedefi vurmak istemiyorum."
+    },
+    {
+      "id": 35,
+      "model": "에고가환",
+      "content": "Gerek yok, Gubo."
+    },
+    {
+      "id": 36,
+      "model": "에고가환",
+      "content": "Küçük kardeşimin belinden sarkanlara bakın. Orada neredeyse hiç sikke yok. İşte karşınızda Daguanyuan'ın gururu ve neşesi Baoyu."
+    },
+    {
+      "id": 37,
+      "model": "에고가환",
+      "content": "Yani o şeye kurşun harcamana gerek kalmayacak."
+    },
+    {
+      "id": 38,
+      "model": "에고가환",
+      "content": "Resmen utanç verici."
+    },
+    {
+      "id": 39,
+      "model": "홍루",
+      "content": "……."
+    },
+    {
+      "id": 40,
+      "model": "에고가환",
+      "content": "Bu acınası performansınla Jia ailesini küçük düşürüyorsun. Biz Jialar dört hanenin en iyisi olmayı hak ediyoruz."
+    },
+    {
+      "id": 41,
+      "model": "홍루",
+      "content": "Sanki Jia ailesinden her adayla çoktan karşılaşmışsın gibi konuşuyorsun, ağabey."
+    },
+    {
+      "id": 42,
+      "model": "에고가환",
+      "content": "Evet, öyle denebilir. Jia Xichun'un yakında elenmesini sağladım."
+    },
+    {
+      "id": 43,
+      "model": "에고가환",
+      "content": "Aptal bir ikiliydiler, hem hanımefendi hem de koruması. Varlığıyla yokluğu bir olan klanının geri kalanından bahsetmiyorum bile."
+    },
+    {
+      "id": 44,
+      "model": "에고가환",
+      "content": "Başkaları olabildiğince çok sikke toplamak için takipçilerinin kollarını bacaklarını tuzaklara feda ederken..."
+    },
+    {
+      "id": 45,
+      "model": "에고가환",
+      "content": "... o inatla dosdoğru, dürüst ve sıkıcı yolu seçiyor... Sikkesi bu kadar az olan birine tanınmayan bir ayrıcalığı."
+    },
+    {
+      "id": 46,
+      "model": "에고가환",
+      "content": "Acılarına bir kerede son vermek için kafatasını kırmak üzereydim ama... tüh, elimden kurtulmayı başardı."
+    },
+    {
+      "id": 47,
+      "model": "그레고르",
+      "content": "Berbat ilk izlenimimizi düzeltmeye pek niyeti yok gibi, değil mi?"
+    },
+    {
+      "id": 48,
+      "model": "그레고르",
+      "content": "Henüz kavga başlatacak gibi görünmüyor, o yüzden şurada Daiyu hanıma biraz ilk yardım yapalım—"
+    },
+    {
+      "id": 49,
+      "model": "료슈",
+      "content": "Hayır. Gerek yok."
+    },
+    {
+      "id": 50,
+      "model": "오티스",
+      "content": "……."
+    },
+    {
+      "id": 51,
+      "model": "오티스",
+      "content": "... Heishoular burada. Bu demek oluyor ki..."
+    },
+    {
+      "id": 52,
+      "model": "사회자",
+      "content": "Ne yazık... Xue ailesinin geriye kalan son adayı da elendi, ama öncesinde kontrolden çıkan Shi ailesi adayına böylesine dramatik bir yenilgi tattırmayı ihmal etmedi."
+    },
+    {
+      "id": 53,
+      "model": "사회자",
+      "content": "Ne yazık ki o dövüşte çok fazla zaman kaybetti ve yükselen duvarları geçemedi. Adayından ayrılmış olan klan üyeleri varsa lütfen bulunduğunuz yerde kıpırdamadan bekleyin."
+    },
+    {
+      "id": 54,
+      "model": "사회자",
+      "content": "Prosedürlere göre... yakında toplanacaksınız."
+    },
+    {
+      "id": 55,
+      "model": "임대옥다침",
+      "content": "Demek Baochai hanım elenmiş."
+    },
+    {
+      "id": 56,
+      "model": "임대옥다침",
+      "content": "... Görünüşe göre benim yolum buraya kadarmış."
+    },
+    {
+      "id": 57,
+      "model": "임대옥다침",
+      "content": "Bu yolculuk kısa sürmüş olsa da birçok yanlış anlaşılmayı çözebildiğimiz için memnunum."
+    },
+    {
+      "id": 58,
+      "model": "홍루",
+      "content": "Daiyu..."
+    },
+    {
+      "id": 59,
+      "model": "임대옥다침",
+      "content": "Sana... güvenli bir yolculuk diliyorum."
+    },
+    {
+      "id": 60,
+      "model": "임대옥다침",
+      "content": "O yüzden lütfen, bu sefer geri dön."
+    },
+    {
+      "id": 61,
+      "model": "사회자",
+      "content": "Oyun sonuna doğru hızla ilerliyor!"
+    },
+    {
+      "id": 62,
+      "model": "사회자",
+      "content": "Bu sefer deneyimi gerçekten zirveye çıkarmak için eşsiz bir şey deneyelim, ne dersiniz? Daha fazla heyecan, daha fazla dram, daha fazla tehlike~!"
+    },
+    {
+      "id": 63,
+      "model": "사회자",
+      "content": "Mesela... bir düşünelim. İlk üç adayı aynı odaya toplasak nasıl olur...?"
+    },
+    {
+      "id": 64,
+      "model": "사회자",
+      "content": "Adayların sıralamaları artık epey kesinleşmiş gibi görünüyor, değil mi? Peki ya bunu bir şekilde altüst edip tarihin en büyük geri dönüşüne imza atabilir miyiz?!"
+    },
+    {
+      "id": 65,
+      "model": "사회자",
+      "content": "Sonu tahmin edilebilir oyunlar~ sevgili izleyicilerimiz için epey sıkıcı olabiliyor."
+    },
+    {
+      "id": 66,
+      "model": "단테",
+      "content": "<Yani bu da demek oluyor ki...?>"
+    },
+    {
+      "id": 67,
+      "model": "사회자",
+      "content": "Mevcut sıralamayı bir gözden geçirelim, ne dersiniz? Birinci, Jia ailesinden Jia Qiu! İkinci, Jia ailesinden Jia Huan! Üçüncü, Jia ailesinden Jia... Baoyu!"
+    },
+    {
+      "id": 68,
+      "model": "이스마엘",
+      "content": "... Bizi onlarla aynı odaya mı koyacaklar?"
+    },
+    {
+      "id": 69,
+      "model": "사회자",
+      "content": "Bir geri dönüşe mi tanıklık edeceğiz? Bu mümkün mü? Pekâlâ, yakında öğreneceğiz!"
+    },
+    {
+      "id": 70,
+      "model": "에고가환",
+      "content": "Haah..."
+    },
+    {
+      "id": 71,
+      "model": "에고가환",
+      "content": "Bak bu ilginç işte."
+    },
+    {
+      "id": 72,
+      "model": "에고가환",
+      "content": "O üç beş sikkeyle üçüncülüğe kadar çıktıysan, o hâlde... birinci olan bütün sikkeleri kendine istiflemiş olmalı."
+    },
+    {
+      "id": 73,
+      "model": "에고가환",
+      "content": "Önce benim girmeme izin ver, küçük kardeş. Seninle en ufak bir dostluk emaresi bile sergilemekten nefret ederim."
+    },
+    {
+      "id": 74,
+      "model": "에고가환",
+      "content": "Gerçi sınırlarını doğru değerlendirip oyundan şimdi çekilsen de hiç fena olmaz."
+    },
+    {
+      "id": 75,
+      "model": "그레고르",
+      "content": "... Geri dönüş mü?"
+    },
+    {
+      "id": 76,
+      "model": "그레고르",
+      "content": "Bu 'geri dönüşün' ne anlamı var ki...? İzleyicilerin keyif alması için gösteriyi daha ilginç hâle getirmenin başka bir yolu değil mi?"
+    },
+    {
+      "id": 77,
+      "model": "이스마엘",
+      "content": "Eğer üçüncü olursak... onların da muhtemelen Golden Bough'ın peşinde olduğunu düşünürsek, hedefimizi onlara kaptırmamız neredeyse kesin."
+    },
+    {
+      "id": 78,
+      "model": "이스마엘",
+      "content": "Pekâlâ..."
+    },
+    {
+      "id": 79,
+      "model": "이스마엘",
+      "content": "Peki o Jia Qiu denen herifi nasıl alt edeceğiz biz...?"
+    },
+    {
+      "id": 80,
+      "model": "이스마엘",
+      "content": "Özellikle de Jia Huan ensemizde solurken?"
+    },
+    {
+      "id": 81,
+      "model": "홍루",
+      "content": "Ama... başka seçeneğimiz yok, değil mi?"
+    },
+    {
+      "id": 82,
+      "model": "홍루",
+      "content": "Dışarı çıkış yoksa tek yolumuz içeri girmektir."
+    },
+    {
+      "id": 83,
+      "model": "히스클리프",
+      "content": "Hey, bundan emin misin?"
+    },
+    {
+      "id": 84,
+      "model": "히스클리프",
+      "content": "İçeride seni bekleyen o ikisi, onlar..."
+    },
+    {
+      "id": 85,
+      "model": "히스클리프",
+      "content": "Onlar..."
+    },
+    {
+      "id": 86,
+      "content": "Heathcliff'in sesi kesildi."
+    },
+    {
+      "id": 87,
+      "content": "İkisi de Hong Lu'dan zerre kadar hoşlanmıyor, bu yüzden muhtemelen onu öldürmek için ellerinden geleni yapacaklar. Heathcliff bunu biliyordu."
+    },
+    {
+      "id": 88,
+      "model": "홍루",
+      "content": "Qiu ağabey içeride beni bekliyor olmalı."
+    },
+    {
+      "id": 89,
+      "model": "홍루",
+      "content": "……."
+    },
+    {
+      "id": 90,
+      "model": "홍루",
+      "content": "Qiu ağabey... babasının soyadını almıştı ama aslında Kong ailesinin bir parçası sayılırdı. Sadece Kong ailesinin mahvolduğu gün tesadüfen uzakta olduğu için hayatta kaldı."
+    },
+    {
+      "id": 91,
+      "model": "홍루",
+      "content": "Gerçeği ancak geri döndükten sonra öğrendi. Hem Kong ailesinden olan annesi hem de Jia ailesinden olan babası o kan banyosunda öldürülmüştü ve... geride tek bir yakın akrabası bile kalmamıştı."
+    },
+    {
+      "id": 92,
+      "model": "홍루",
+      "content": "Döndüğünde onu karşılayan şey bu binanın boş harabeleri, Daguanyuan halkının sessizliği ve Kong ailesinin yüz kızartıcı açgözlülüğünün onları nasıl yok ettiğinin hikâyesiydi."
+    },
+    {
+      "id": 93,
+      "model": "홍루",
+      "content": "Bazı hizmetkârlar, o günle muhtemelen bir ilgim olduğunu herkes tahmin edebileceği için Qiu ağabeyin canımı almaya gelebileceği konusunda beni uyarmıştı."
+    },
+    {
+      "id": 94,
+      "model": "홍루",
+      "content": "Ama beni bulmaya hiç gelmedi. Sadece Daguanyuan'ı, ardından da Hongyuan'ı terk etti."
+    },
+    {
+      "id": 95,
+      "model": "홍루",
+      "content": "Yani... geri dönmüş olması..."
+    },
+    {
+      "id": 96,
+      "model": "홍루",
+      "content": "... yorulmak bilmez kararlılığının ve iradesinin kanıtı olmalı."
+    },
+    {
+      "id": 97,
+      "model": "홍루",
+      "content": "Tabii ben... bunun nasıl bir şey olduğunu bilemem."
+    }
+  ]
+}

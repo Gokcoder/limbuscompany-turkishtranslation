@@ -1,0 +1,299 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "The Pequod",
+      "model": "핍과거",
+      "content": "Pip'i kurtarmaya çalışırken ısırıldı. Balina onu Pip'i kurtarmaya çalışırken ısırdı, o..."
+    },
+    {
+      "id": 1,
+      "model": "스타벅과거",
+      "content": "Kahretsin, o yağ varili neden kürekçimizin üstüne düşmek zorundaydı ki...?"
+    },
+    {
+      "id": 2,
+      "model": "스타벅과거",
+      "content": "Zaten en başından beri mantıklı değildi, o çocuğu yedek olarak küreğe oturtmak...!"
+    },
+    {
+      "id": 3,
+      "model": "핍과거",
+      "content": "Kaptan, lütfen Pip'e söyleyin. Stubb ölecek mi?"
+    },
+    {
+      "id": 4,
+      "model": "에이해브과거",
+      "content": "……."
+    },
+    {
+      "id": 5,
+      "model": "에이해브과거",
+      "content": "Ben ne dedim?"
+    },
+    {
+      "id": 6,
+      "model": "에이해브과거",
+      "content": "Benim mürettebatım olduğunuz sürece! Hiçbiriniz! Benim açık iznim olmadan ölmeyeceksiniz."
+    },
+    {
+      "id": 7,
+      "model": "에이해브과거",
+      "content": "Ve henüz hiçbirinize ölmek için izin verdiğimi hatırlamıyorum."
+    },
+    {
+      "id": 8,
+      "model": "스텁",
+      "content": "A-ama... Ben... Ne olacak..."
+    },
+    {
+      "id": 9,
+      "model": "에이해브과거",
+      "content": "The Pequod, nefretin Solgun Balinası'na ulaşmanın eşiğinde! Tek ihtiyacımız olan bizi ona götürecek iyi bir pusula."
+    },
+    {
+      "id": 10,
+      "model": "에이해브과거",
+      "content": "Önümüzdeki bu Denizkızı bu görevi her şeyden daha iyi yerine getirecektir."
+    },
+    {
+      "id": 11,
+      "model": "스텁",
+      "content": "A-ama, Kaptan, ben... bir Denizkızı... değilim..."
+    },
+    {
+      "id": 12,
+      "model": "스타벅과거",
+      "content": "…!"
+    },
+    {
+      "id": 13,
+      "model": "에이해브과거",
+      "content": "O Balina'nın yuttuğu her şey eninde sonunda bir Solgun Denizkızı'na dönüşür. Bunu biliyor olmalısın."
+    },
+    {
+      "id": 14,
+      "model": "에이해브과거",
+      "content": "Bu Denizkızı'nı aşağıdaki ambarların yanındaki büyük sarnıca hapsedin. İçgüdüsü onu nefretin Balinası'na doğru sürükleyecektir."
+    },
+    {
+      "id": 15,
+      "model": "이스마엘과거",
+      "content": "……."
+    },
+    {
+      "id": 16,
+      "model": "스텁",
+      "content": "Kaptan... Kaptan... Lütfen, hayır...!"
+    },
+    {
+      "id": 17,
+      "model": "에이해브과거",
+      "content": "Starbuck, bir filika indir."
+    },
+    {
+      "id": 18,
+      "model": "이스마엘과거",
+      "content": "... Ne? Şimdi mi?"
+    },
+    {
+      "id": 19,
+      "model": "스타벅과거",
+      "content": "... Emredersiniz."
+    },
+    {
+      "id": 20,
+      "model": "이스마엘과거",
+      "content": "Birkaç dakika sonra bir su şapırtısı duydum. Gemideki tüm tayfa görev yerlerinden çıkıp Ahab'ın etrafında toplandı."
+    },
+    {
+      "id": 21,
+      "model": "이스마엘과거",
+      "content": "Ve Ahab... gürledi."
+    },
+    {
+      "id": 22,
+      "model": "에이해브과거",
+      "content": "Ooh! Onu duyuyorum! İyi dinleyin, çünkü konuşan Stubb! Sesine kulak verin!"
+    },
+    {
+      "id": 23,
+      "model": "핍과거",
+      "content": "…?"
+    },
+    {
+      "id": 24,
+      "model": "이스마엘과거",
+      "content": "Ne halt ediyor bu..."
+    },
+    {
+      "id": 25,
+      "model": "에이해브과거",
+      "content": "Hepiniz! İyi dinleyin! Büyük denizci Stubb'ın sesi şu Göl'ün ötesinden yankılanıyor! Balina avı için hayatını gözünü kırpmadan tehlikeye atan büyük denizci Stubb!"
+    },
+    {
+      "id": 26,
+      "model": "스텁그림자",
+      "content": "... Ben... büyük..."
+    },
+    {
+      "id": 27,
+      "model": "에이해브과거",
+      "content": "Bu telaş içinde onu tekrar gemiye almaya vaktimiz olmadı!"
+    },
+    {
+      "id": 28,
+      "model": "에이해브과거",
+      "content": "Yine de yaşıyor! Ölmedi! Bu kader belirleyici savaşın ardından denize düşüp Göl'de sürükleniyor olsa da, onun için indirdiğim filikada çok geçmeden güvende olacak!"
+    },
+    {
+      "id": 29,
+      "model": "에이해브과거",
+      "content": "Haykırıyor! Ah evet, zaferimiz için haykırıyor! Ve devam etmemiz, zafere doğru yelken açmamız için haykırıyor!"
+    },
+    {
+      "id": 30,
+      "model": "이스마엘과거",
+      "content": "Bu nasıl bir delilik..."
+    },
+    {
+      "id": 31,
+      "model": "퀴케그과거",
+      "content": "... Biz. Yelken açıyoruz."
+    },
+    {
+      "id": 32,
+      "model": "이스마엘과거",
+      "content": "... Queequeg?"
+    },
+    {
+      "id": 33,
+      "model": "에이해브과거",
+      "content": "Bu yolculuk yakında zaferle son bulacak. Sonra en yakın limana yelken açacağım!"
+    },
+    {
+      "id": 34,
+      "model": "에이해브과거",
+      "content": "Ve orada bizi bekleyecek, büyük Stubb! Derin bir gülümsemeyle karşılayacak bizi."
+    },
+    {
+      "id": 35,
+      "model": "에이해브과거",
+      "content": "Hak ettiği ödülü alacak. Ve elbette, uykusuz geceler boyunca bu uzun yolculuğun hikâyelerini paylaşacağız!"
+    },
+    {
+      "id": 36,
+      "model": "스텁그림자",
+      "content": "Derin bir... gülümsemeyle... ben..."
+    },
+    {
+      "id": 37,
+      "model": "에이해브과거",
+      "content": "Ve hepiniz de orada olacaksınız! Meyhanedeki herkese Stubb'ın adına kadehler dolusu içki ısmarlayacağız!"
+    },
+    {
+      "id": 38,
+      "model": "에이해브과거",
+      "content": "Bu yolculuk! Bittiğinde! HER ŞEY! GERÇEK! OLACAK!"
+    },
+    {
+      "id": 39,
+      "model": "스타벅과거",
+      "content": "... Bu yolculuk bittiğinde."
+    },
+    {
+      "id": 40,
+      "model": "퀴케그과거",
+      "content": "Bu yolculuk... Bittiğinde."
+    },
+    {
+      "id": 41,
+      "model": "스텁그림자",
+      "content": "Bu... yolculuk... bittiğinde..."
+    },
+    {
+      "id": 42,
+      "model": "스텁그림자",
+      "content": "Nefret Balinası... sonunda... görüş alanımızda..."
+    },
+    {
+      "id": 43,
+      "model": "스텁그림자",
+      "content": "Onu öldüreceksin, değil mi...? Kaptan..."
+    },
+    {
+      "id": 44,
+      "model": "에이해브과거",
+      "content": "Çağrısına kulak verelim! Nefret Balinası'nı öldüreceğiz... SOLGUN BALİNA'YI ÖLDÜRECEĞİZ!"
+    },
+    {
+      "id": 45,
+      "model": "에이해브과거",
+      "content": "Herkes güverteye, adamlarım! O kötülüğü avlamak için herkes güverteye...!"
+    },
+    {
+      "id": 46,
+      "model": "에이해브과거",
+      "content": "Dünyadaki, Şehir'deki tüm kötülüklerin kaynağını, hepinizi ölümün eşiğine sürükleyen o nefret dolu kötülüğü avlamak için bu yolculuğa çıkıyoruz, herkes güverteye!"
+    },
+    {
+      "id": 47,
+      "model": "에이해브과거",
+      "content": "Tüm mücadeleleriniz, uğradığınız tüm adaletsizlikler, tüm acılarınız ve kayıplarınız... işte o kötülük, tam da o Balina'dan doğdu..."
+    },
+    {
+      "id": 48,
+      "model": "에이해브과거",
+      "content": "Bu yüzden onu öldüreceğiz! Onu öldüreceğiz ve onarılmış bir dünyanın üzerine doğan yeni şafağı izleyeceğiz!"
+    },
+    {
+      "id": 49,
+      "model": "퀴케그과거",
+      "content": "... Emredersiniz!"
+    },
+    {
+      "id": 50,
+      "model": "에이해브과거",
+      "content": "HAYKIRIN! KÜKREYİN!"
+    },
+    {
+      "id": 51,
+      "model": "스타벅과거",
+      "content": "Emredersiniz, Kaptan...!"
+    },
+    {
+      "id": 52,
+      "model": "핍과거",
+      "content": "Ehehehe, elveda! Stubb!! Tekrar görüşelim! Tekrar, ve tekrar!"
+    },
+    {
+      "id": 53,
+      "model": "스텁그림자",
+      "content": "... Emredersiniz!!!"
+    },
+    {
+      "id": 54,
+      "model": "이스마엘과거",
+      "content": "Evet. Solgun Balina'yı öldürdüğümüzde her şey bitecek."
+    },
+    {
+      "id": 55,
+      "model": "이스마엘과거",
+      "content": "Tüm kötülüklerin Balinası'nı öldürdüğümüzde..."
+    },
+    {
+      "id": 56
+    },
+    {
+      "id": 57,
+      "place": "Solgun Balina'nın Sağ Karıncığı",
+      "model": "단테",
+      "content": "<Demek başından beri sadece...>"
+    },
+    {
+      "id": 58,
+      "model": "단테",
+      "content": "<... Balina'nın içinde değil, aynı zamanda onun avuçlarının içinde de kapana kısılmışız...>"
+    }
+  ]
+}

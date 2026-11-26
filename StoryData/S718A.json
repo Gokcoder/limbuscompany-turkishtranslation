@@ -1,0 +1,49 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Fantezi Kan Atışı",
+      "model": "돈키호테",
+      "content": "Böylece ayıyı alt ettik ve efsanevi Mambrino Miğferi'ni kendimizin kıldık!"
+    },
+    {
+      "id": 1,
+      "place": -1,
+      "content": "<color=#ffef23>Gerçekten mi, bir ayı mı?</color>"
+    },
+    {
+      "id": 2,
+      "content": "<color=#ffef23>O zavallı hayvanı üç saniyeden kısa sürede yok edebilirim—</color>"
+    },
+    {
+      "id": 3,
+      "content": "<color=#cc2424>Ah, lütfen. Bunun neresi eğlenceli? Bu korkunç canavarla tıpkı... ...kitaplardaki gibi çarpışacağız!</color>"
+    },
+    {
+      "id": 4,
+      "place": "Fantezi Kan Atışı",
+      "model": "싱클레어",
+      "content": "M-miğfer mi...? Sizce bu hikâyeler... Don Quixote'nin gerçek maceraları mı?"
+    },
+    {
+      "id": 5,
+      "model": "이상",
+      "content": "Bayan Don Quixote. Macera hikâyelerinizle bizleri mest etmeniz için size bir kez olsun fırsat vermemiştik."
+    },
+    {
+      "id": 6,
+      "model": "홍루",
+      "content": "Hımm. Genellikle sadece diğer Fixer'ların maceralarından bahsederdi."
+    },
+    {
+      "id": 7,
+      "model": "이스마엘",
+      "content": "Ya da kendi maceralarımız hakkında ısrarla başımızın etini yerdi."
+    },
+    {
+      "id": 8,
+      "model": "단테",
+      "content": "<... Emin değilim. Dinlemeye devam edelim.>"
+    }
+  ]
+}

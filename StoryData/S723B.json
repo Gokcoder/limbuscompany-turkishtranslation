@@ -1,0 +1,390 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Perili Ev: Bloody Mary",
+      "teller": "Anlatıcı",
+      "title": "La Manchaland",
+      "content": "Cızzzt... zzzzt..."
+    },
+    {
+      "id": 1,
+      "teller": "Anlatıcı",
+      "title": "La Manchaland",
+      "content": "Tebrikler, ey cesur maceracılar. Krallığın tüm sırlarını ortaya çıkardınız."
+    },
+    {
+      "id": 2,
+      "teller": "Anlatıcı",
+      "title": "La Manchaland",
+      "content": "Artık gitmenize izin verme vakti geldi. Ötedeki dünyada böylesi dehşetlerle yüzleşecek olursanız, buradaki cesaretinizi hatırlayın ve bugün olduğu gibi onların da üstesinden gelin."
+    },
+    {
+      "id": 3,
+      "teller": "Anlatıcı",
+      "title": "La Manchaland",
+      "content": "Ve şimdi, lütfen 'Perili Ev: Bloody Mary' eğlence alanının Kan İblislerine sıcak bir karşılama sunun. Kendileri \"Kan İblisleriyle Ürkütücü Korkunç Fotoğraf Çekimi\" için burada olacaklar."
+    },
+    {
+      "id": 4,
+      "model": "이스마엘",
+      "content": "Ve anlatım tam burada kesiliyor, ha. Neyse, sırası gelince ortaya çıkması gereken Kan İblislerinin icabına zaten baktık, yani... evet. Mantıklı."
+    },
+    {
+      "id": 5,
+      "model": "료슈",
+      "content": "K.B.Ş. olacaktı."
+    },
+    {
+      "id": 6,
+      "model": "싱클레어",
+      "content": "... \"Kendisi bizi şereflendirecekmiş\", diyor."
+    },
+    {
+      "id": 7,
+      "model": "산손",
+      "teller": "Anlatıcı",
+      "title": "La Manchaland",
+      "content": "Ne talihsizlik! Bu trajik krallığın tarihinin sırlarına ışık tutabilecek her bir ipucu, sizden önce buradan geçen misafirler tarafından un ufak edilmiş."
+    },
+    {
+      "id": 8,
+      "model": "단테",
+      "content": "<... Ses az önce değişti mi? Bu seferki sadece ses kalitesi değildi, değil mi?>"
+    },
+    {
+      "id": 9,
+      "model": "돈키호테",
+      "content": "... Bu o Sansón'un sesidir."
+    },
+    {
+      "id": 10,
+      "model": "산손",
+      "teller": "Anlatıcı",
+      "title": "La Manchaland",
+      "content": "Ve size güzel bir sürpriz yapmak için bunca emek veren sevgili Kan İblisi oyuncularımız da ortadan kaybolmuş."
+    },
+    {
+      "id": 11,
+      "model": "돈키호테",
+      "content": "... O şerir sefillerin üzerine adil hükmümüzü indirdik."
+    },
+    {
+      "id": 12,
+      "model": "산손",
+      "teller": "Anlatıcı",
+      "title": "La Manchaland",
+      "content": "O anlatımdan sorumlu beyefendi bile..."
+    },
+    {
+      "id": 13,
+      "model": "산손",
+      "teller": "Anlatıcı",
+      "title": "La Manchaland",
+      "content": "Pekâlâ, belki de bir fotoğraf çekimi yerine bu krallığın sırlarına dair kısa bir açıklama sıkıştırabiliriz araya."
+    },
+    {
+      "id": 14,
+      "content": "Hoparlörün ötesindeki ses, sanki bu durumu başından beri bekliyormuşçasına hafif bir heyecanla söze başladı. Ya da belki de bundan bir şey çıkmasını umuyordur."
+    },
+    {
+      "id": 15,
+      "model": "산손",
+      "teller": "Anlatıcı",
+      "title": "La Manchaland",
+      "content": "... Uzun, çok uzun zaman önce, bu ulu şatonun göğe yükselen surları arasında yapayalnız bir kral yaşarmış."
+    },
+    {
+      "id": 16,
+      "model": "산손",
+      "teller": "Anlatıcı",
+      "title": "La Manchaland",
+      "content": "Böylesine ıssız bir yerde bunca yıl dayanmak... onu yıpratmış."
+    },
+    {
+      "id": 17,
+      "model": "산손",
+      "teller": "Anlatıcı",
+      "title": "La Manchaland",
+      "content": "Yalnız sabahlar, sessiz geceler. Kralın kalbi sonsuza dek bomboş bir uçurum."
+    },
+    {
+      "id": 18,
+      "model": "산손",
+      "teller": "Anlatıcı",
+      "title": "La Manchaland",
+      "content": "Böylece, bu ruh ezen yalnızlık kralı… bir aile özlemi çekmeye itmiş."
+    },
+    {
+      "id": 19,
+      "model": "산손",
+      "teller": "Anlatıcı",
+      "title": "La Manchaland",
+      "content": "Çaresizce. Ah, öylesine çaresizce."
+    },
+    {
+      "id": 20,
+      "model": "산손",
+      "teller": "Anlatıcı",
+      "title": "La Manchaland",
+      "content": "Bunun üzerine kral, dileğini gerçeğe dönüştürmeye başlamış. Günlerin sonuna dek hayatlarının geri kalanını birlikte geçirmek üzere, kan bağıyla bağlı kendi ailesini yaratmış."
+    },
+    {
+      "id": 21,
+      "model": "산손",
+      "teller": "Anlatıcı",
+      "title": "La Manchaland",
+      "content": "Kralın ailesine duyduğu sevgi dipsiz ve cömertmiş; çok geçmeden o soğuk, ıssız şato, sıcak kahkahalarla dolup taşan huzurlu bir yuvaya dönüşmüş."
+    },
+    {
+      "id": 22,
+      "model": "산손",
+      "teller": "Anlatıcı",
+      "title": "La Manchaland",
+      "content": "Yine de, belki de... mutluluk dediğiniz şey öylece sürüp giden bir şey değildir."
+    },
+    {
+      "id": 23,
+      "model": "산손",
+      "teller": "Anlatıcı",
+      "title": "La Manchaland",
+      "content": "O mutlu günlerden birinde, uzak bir diyardan gelen bir şövalye bu şatonun kapılarına dayanmış."
+    },
+    {
+      "id": 24,
+      "model": "산손",
+      "teller": "Anlatıcı",
+      "title": "La Manchaland",
+      "content": "Şövalye, şatonun dışındaki dünyanın dört bir yanından topladığı yüzlerce maceraya ve anlatacak binlerce hikâyeye sahip bir gezgin, bir seyyahmış."
+    },
+    {
+      "id": 25,
+      "model": "산손",
+      "teller": "Anlatıcı",
+      "title": "La Manchaland",
+      "content": "Tüm ömrünü şatonun dışına bir adım bile atmadan geçirmiş olan kral, şövalyeden kendisine bu maceraların hikâyelerini anlatmasını istemiş."
+    },
+    {
+      "id": 26,
+      "model": "산손",
+      "teller": "Anlatıcı",
+      "title": "La Manchaland",
+      "content": "Bu isteği geri çevirmek için hiçbir sebebi olmayan şövalye şöyle demiş: \"Ey yüce kral! Şahit olduğum dünyaların, atıldığım maceraların hikâyeleriyle sizleri mest edeceğim!\""
+    },
+    {
+      "id": 27,
+      "model": "산손",
+      "teller": "Anlatıcı",
+      "title": "La Manchaland",
+      "content": "Çok geçmeden, şatoyu yeni ve farklı bir şey doldurmaya başlamış—heyecan verici macera hikâyeleri. Bazı günler denizdeki uzun bir yolculuktan, amansız dalgalara göğüs geren kahramanlardan söz ederlermiş. Bazı günler âşıkların yürek burkan, trajik hikâyesini fısıldarlarmış. Bazı günler bir kahramanın boyun eğmez bir canavarla olan tehlikeli karşılaşmasını terennüm ederlermiş... ve bu böyle sürüp gitmiş, gitmiş, gitmiş; sanki 'son' kavramı onlara tamamen yabancıymış gibi."
+    },
+    {
+      "id": 28,
+      "model": "산손",
+      "teller": "Anlatıcı",
+      "title": "La Manchaland",
+      "content": "Kral, macera hikâyelerine dalıp uykusuz ve dinlenmeden günler üstüne günler geçirirken, çok geçmeden acı bir gerçeğin farkına varmış."
+    },
+    {
+      "id": 29,
+      "model": "산손",
+      "teller": "Anlatıcı",
+      "title": "La Manchaland",
+      "content": "Kan bağıyla kurduğu ailesinin... şatonun içine hapsolmuş bu sınırlı mutluluğun... kalbindeki o boşluğu dolduramadığını."
+    },
+    {
+      "id": 30,
+      "model": "산손",
+      "teller": "Anlatıcı",
+      "title": "La Manchaland",
+      "content": "Böylece kral, o boşluğu şövalyenin kendisine anlattığı macera hikâyeleriyle doldurmaya başlamış. Ve ailesine duyduğu o sonsuz sevgi, farklı bir yöne doğru büyümeye başlamış. Maceraya doğru. Şövalyeye doğru. Ve şatosunun sınırlarının ötesindeki dünyaya doğru."
+    },
+    {
+      "id": 31,
+      "model": "산손",
+      "teller": "Anlatıcı",
+      "title": "La Manchaland",
+      "content": "Ailesi bunun uzun sürmeyeceğini düşünmüş. Neticede geçici bir hevesten ibaretmiş—ayağına eski püskü çizmeler geçirip eline demir bir mızrak alarak kendini olmadığı biri gibi hayal ettiği kısa, aptalca bir kaprismiş sadece."
+    },
+    {
+      "id": 32,
+      "model": "산손",
+      "teller": "Anlatıcı",
+      "title": "La Manchaland",
+      "content": "Aile beklemiş. Kendilerine yalnızca sevgi vermekle kalmayıp... aynı kalp boşluğunu da miras bırakan yaratıcıları kralın, yeniden onları ve yalnızca onları sevmesini beklemişler."
+    },
+    {
+      "id": 33,
+      "model": "산손",
+      "teller": "Anlatıcı",
+      "title": "La Manchaland",
+      "content": "Ancak bunca bekleyişin ardından kralın ağzından dökülenler kulaklarına zehir gibi gelmiş."
+    },
+    {
+      "id": 34,
+      "model": "산손",
+      "teller": "Anlatıcı",
+      "title": "La Manchaland",
+      "content": "\"Bu şatonun duvarlarını yıkalım! Dışarıdakilerle dost olalım!\" diye ilan etmiş kral."
+    },
+    {
+      "id": 35,
+      "model": "산손",
+      "teller": "Anlatıcı",
+      "title": "La Manchaland",
+      "content": "Aile korkuya kapılmış. Şatoyu yıkmak, o rahat, tanıdık ve ebedi yuvalarının artık var olmayacağı anlamına geliyormuş."
+    },
+    {
+      "id": 36,
+      "model": "산손",
+      "teller": "Anlatıcı",
+      "title": "La Manchaland",
+      "content": "Fakat aile, yalnız kralı ve onun iradesini, kendi şatosunu yıkmasına yardım edecek kadar çok seviyormuş. Böylece ellerinde küreklerle bu işi yerine getirmişler."
+    },
+    {
+      "id": 37,
+      "model": "산손",
+      "teller": "Anlatıcı",
+      "title": "La Manchaland",
+      "content": "Lakin... şatonun dışında yaşayanlar, içeride yaşayanlardan fazlaca farklıymış."
+    },
+    {
+      "id": 38,
+      "model": "산손",
+      "teller": "Anlatıcı",
+      "title": "La Manchaland",
+      "content": "Kralın ailesi pek çok şeyden vazgeçmek zorunda kalmış."
+    },
+    {
+      "id": 39,
+      "model": "산손",
+      "teller": "Anlatıcı",
+      "title": "La Manchaland",
+      "content": "Mutluluk. Neşe. Coşku. Haz. Umut. Beklenti..."
+    },
+    {
+      "id": 40,
+      "model": "산손",
+      "teller": "Anlatıcı",
+      "title": "La Manchaland",
+      "content": "Hepsinden vazgeçmek zorunda kalmışlar, çünkü aksi takdirde... şatonun dışındakilerle dost olamazlarmış."
+    },
+    {
+      "id": 41,
+      "model": "산손",
+      "teller": "Anlatıcı",
+      "title": "La Manchaland",
+      "content": "Böylece kral, ailesine mutluluğu yasaklamış."
+    },
+    {
+      "id": 42,
+      "model": "산손",
+      "teller": "Anlatıcı",
+      "title": "La Manchaland",
+      "content": "Çünkü onların, yalnızca şatonun dışında yaşayan başkalarının mutluluğunun yeşermesini izleyerek mutlu olabileceklerine inanmış. Mutluluğun paylaşılabilen bir şey olduğuna."
+    },
+    {
+      "id": 43,
+      "model": "산손",
+      "teller": "Anlatıcı",
+      "title": "La Manchaland",
+      "content": "Zamanla onların mutluluğunun bizim kendi mutluluğumuz olabileceğine inanarak."
+    },
+    {
+      "id": 44,
+      "model": "산손",
+      "teller": "Anlatıcı",
+      "title": "La Manchaland",
+      "content": "Mutluluğun peşinden koşmamızın tamamı... bir günah sayılmış."
+    },
+    {
+      "id": 45,
+      "model": "산손",
+      "teller": "Anlatıcı",
+      "title": "La Manchaland",
+      "content": "Öyleyse soruyorum: Mutluluğumuz için neden tövbe etmek zorundayız?"
+    },
+    {
+      "id": 46,
+      "model": "싱클레어",
+      "content": "'Aile' kelimesi ne kadar da çok geçti... Sizce ne demeye çalışıyor?"
+    },
+    {
+      "id": 47,
+      "model": "료슈",
+      "content": "Koca bir saçmalık, başka ne olacak."
+    },
+    {
+      "id": 48,
+      "model": "히스클리프",
+      "content": "…….\\n"
+    },
+    {
+      "id": 49,
+      "model": "홍루",
+      "content": "Ne ilginç. Acaba o ailenin en başından beri gerçek bir mutluluğu olmuş muydu?"
+    },
+    {
+      "id": 50,
+      "content": "Herkes bu kasvetli hikâye karşısında nutku tutulmuş bir halde kalakalırken, Hong Lu sanki sıradan, neşeli bir masalmışçasına düşüncelerini paylaşmakta hiç tereddüt etmedi."
+    },
+    {
+      "id": 51,
+      "model": "홍루",
+      "content": "Ah, bakın; şurada çıkış tabelasını görüyorum. Görünüşe göre eğlence alanı burada bitiyor?"
+    },
+    {
+      "id": 52,
+      "model": "단테",
+      "content": "<... E-evet. Altında bir şeyler yazıyor...>"
+    },
+    {
+      "id": 53,
+      "content": "Duvarda kalın harflerle yazılmış talimatların bulunduğu bir tabela vardı."
+    },
+    {
+      "id": 54,
+      "content": "'Tüm Kan İblisleri, Rahip ile haftada en az bir danışma seansına katılmak zorundadır.'"
+    },
+    {
+      "id": 55,
+      "model": "그레고르",
+      "content": "Danışma seansı..."
+    },
+    {
+      "id": 56,
+      "model": "이상",
+      "content": "Ne tür danışmalar ve hangi konuda... İnsan merak ediyor doğrusu."
+    },
+    {
+      "id": 57,
+      "model": "로쟈",
+      "content": "Hmm... herhangi bir şeydir herhalde? Ya da belki... günah çıkarma gibi bir şeydir?"
+    },
+    {
+      "id": 58,
+      "model": "그레고르",
+      "content": "Hah. Artık kesinlikle öyle olmadığı belli ama..."
+    },
+    {
+      "id": 59,
+      "model": "그레고르",
+      "content": "... La Manchaland zamanında epey çaba sarf etmiş olmalı."
+    },
+    {
+      "id": 60,
+      "model": "이상",
+      "content": "Hakikaten. Belki de... bir zamanlar bir arada yaşamanın hayalini kurmuşlardır."
+    },
+    {
+      "id": 61,
+      "model": "돈키호테",
+      "content": "... Hayır."
+    },
+    {
+      "id": 62,
+      "model": "돈키호테",
+      "content": "Hepsi şeytani birer hileden ibarettir."
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "model": "이상",
+      "content": "Fazlasıyla uzun bir sessizlik, zamanın akışını örtmüştü."
+    },
+    {
+      "id": 1,
+      "model": "이상",
+      "content": "O süreçteki tüm vaktim, salt bir eklentiden ibaretti."
+    },
+    {
+      "id": 2,
+      "model": "이상",
+      "content": "Tamamen beyaza boyanmış bu karede, beni görmeye yalnızca iki ziyaretçi gelirdi."
+    },
+    {
+      "id": 3,
+      "place": "N Şirketi Kübik Odası",
+      "model": "이상",
+      "content": "Eklemek gerekirse... Biri karenin içindeki karede, diğeri ise karenin içindeki karenin içindeki karede ziyaret ederdi."
+    },
+    {
+      "id": 4,
+      "model": "구보",
+      "teller": "Gubo",
+      "title": "N Şirketi",
+      "content": "Burada araştırmalarını yapmakta özgürsün."
+    },
+    {
+      "id": 5,
+      "model": "구보",
+      "teller": "Gubo",
+      "title": "N Şirketi",
+      "content": "Pek bir sevdiğin o ayna."
+    },
+    {
+      "id": 6,
+      "model": "구보",
+      "teller": "Gubo",
+      "title": "N Şirketi",
+      "content": "Her gün yemeklerini ve takviyelerini almayı unutma."
+    },
+    {
+      "id": 7,
+      "model": "이상",
+      "content": "Aynaya bakıp seyrinden zevk alacak kimse kalmamıştı ve o da bir eğlence aracı olmaktan çıkmıştı..."
+    },
+    {
+      "id": 8,
+      "model": "이상",
+      "content": "Yine de ona tutunmaya devam ettim, bir sebepten ötürü..."
+    },
+    {
+      "id": 9,
+      "model": "상이",
+      "teller": "Sang Yi",
+      "title": "Yeonsim",
+      "content": "Bu aralar Gubo ile bile konuşmuyorsun. Bütün gün aynaya sıkı sıkıya tutunup duruyorsun."
+    },
+    {
+      "id": 10,
+      "model": "상이",
+      "teller": "Sang Yi",
+      "title": "Yeonsim",
+      "content": "Gitmeden önce sadece sırtına dik dik baktı. Yüzündeki ifade pek de iyi değildi."
+    },
+    {
+      "id": 11,
+      "model": "이상",
+      "content": "Beni ilgilendirmez. Seninle yüz yüze gelip konuşmayı yeğlerim."
+    },
+    {
+      "id": 12,
+      "model": "이상",
+      "content": "Ben başımı çevirdiğimde, senin de aynısını yapmanı isterim."
+    },
+    {
+      "id": 13,
+      "model": "상이",
+      "teller": "Sang Yi",
+      "title": "Yeonsim",
+      "content": "Yi Sang, Gubo seni gerçekten önemsiyor. Bunu biliyorsun, değil mi?"
+    },
+    {
+      "id": 14,
+      "model": "상이",
+      "teller": "Sang Yi",
+      "title": "Yeonsim",
+      "content": "Dağılmadan önce Birliğe katılmaya karar vermesinin en büyük sebebinin sen olduğundan oldukça eminim."
+    },
+    {
+      "id": 15,
+      "model": "이상",
+      "content": "Bu doğru değil. Gubo'nun en çok değer verdiği kişi... yine kendisidir."
+    },
+    {
+      "id": 16,
+      "model": "이상",
+      "content": "Yalnızca kendini öne çıkaracak şeyler ararken tesadüfen bana denk geldi."
+    },
+    {
+      "id": 17,
+      "model": "상이",
+      "teller": "Sang Yi",
+      "title": "Yeonsim",
+      "content": "Öyleyse... bırak yapsın. Onun yanında durduğun sürece sen de ilgi odağı olabilirsin."
+    },
+    {
+      "id": 18,
+      "model": "상이",
+      "teller": "Sang Yi",
+      "title": "Yeonsim",
+      "content": "Şu anda N Şirketi'nin yöneticisi senin, Gubo'nun ve Aseah'nın yer aldığı yeni bir Dokuzlar Birliği kurmaya çalışıyor."
+    },
+    {
+      "id": 19,
+      "model": "이상",
+      "content": "Kökleri tamamen farklıyken o oluşuma Birlik demeye dilim varmıyor. Yalnızca bir gün geri verilmesi gerekecek bir ismi ödünç almışlar."
+    },
+    {
+      "id": 20,
+      "model": "이상",
+      "content": "...Dışarıdaki dünyada işler nasıl gidiyor? Kanatlarınla dilediğin her yerde olabilirsin."
+    },
+    {
+      "id": 21,
+      "model": "상이",
+      "teller": "Sang Yi",
+      "title": "Yeonsim",
+      "content": "Dışarısı... Hah. Aynı yorucu şeyler işte. Dünya her zaman aynı akıntı boyunca sürüklenip gidiyor."
+    },
+    {
+      "id": 22,
+      "model": "상이",
+      "teller": "Sang Yi",
+      "title": "Yeonsim",
+      "content": "Hakikat bu değil mi? Birlik bir zamanlar böylesine güçlü bir dayanışmayla kenetlenmişti, ama artık dağıldı..."
+    },
+    {
+      "id": 23,
+      "model": "상이",
+      "teller": "Sang Yi",
+      "title": "Yeonsim",
+      "content": "Gelip geçen her an için sevinç ya da umutsuzluk duymanın bir anlamı yok."
+    },
+    {
+      "id": 24,
+      "model": "상이",
+      "teller": "Sang Yi",
+      "title": "Yeonsim",
+      "content": "Bu yüzden burada, benimle kalmanı istiyorum. Konuşabileceğim biri ol."
+    }
+  ]
+}

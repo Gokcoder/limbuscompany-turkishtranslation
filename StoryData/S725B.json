@@ -1,0 +1,607 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Günah Çıkarma Kabini",
+      "model": "가시춘",
+      "title": "???",
+      "content": "Dokunma ona. O şey benim."
+    },
+    {
+      "id": 1,
+      "content": "Xichun ve adamları, Rahip'e kıyasla gayet iyi bir durumda görünerek yanımıza yaklaştı."
+    },
+    {
+      "id": 2,
+      "model": "홍루",
+      "content": "... Xichun."
+    },
+    {
+      "id": 3,
+      "model": "가시춘",
+      "title": "???",
+      "content": "Kapa çeneni. Seninle konuşarak daha fazla vakit kaybetmek istemiyorum."
+    },
+    {
+      "id": 4,
+      "model": "홍루",
+      "content": "Ha ha."
+    },
+    {
+      "id": 5,
+      "model": "그레고르",
+      "content": "Bu herif neredeyse ölmüş. Onu hayatta tutmanın ne anlamı var?"
+    },
+    {
+      "id": 6,
+      "model": "오티스",
+      "content": "... Belli değil mi? Bunlar işkence izleri."
+    },
+    {
+      "id": 7,
+      "model": "오티스",
+      "content": "Görünüşe göre 2. Alan'daki cihaz çoktan etkinleştirilmiş... Öyleyse ona neden işkence ediyorsun? Daha fazla bilgi koparmak için mi?"
+    },
+    {
+      "id": 8,
+      "model": "가시춘",
+      "title": "???",
+      "content": "Evet. Sana daha önce söylememiş miydim?"
+    },
+    {
+      "id": 9,
+      "model": "가시춘",
+      "title": "???",
+      "content": "Benim amacım La Manchaland'ı yok etmek değil."
+    },
+    {
+      "id": 10,
+      "model": "이스마엘",
+      "content": "Pekâlâ. Ama buralara kadar sırf bir Kan İblisi'ne işkence etmenin tadını çıkarmak için geldiğinden şüpheliyim."
+    },
+    {
+      "id": 11,
+      "model": "가시춘",
+      "title": "???",
+      "content": "Haklısın. Biz şu Kan İblisi Avcıları gibi değiliz... Onlara zevk için işkence etmeyiz."
+    },
+    {
+      "id": 12,
+      "model": "가시춘",
+      "title": "???",
+      "content": "Avcılar yalnızca ellerine geçirebildikleri kadar çok Kan İblisi'ne olabildiğince fazla acı çektirmek için varlar, biliyor musun? Parayı umursamıyorlar bile."
+    },
+    {
+      "id": 13,
+      "model": "가시춘",
+      "title": "???",
+      "content": "Ama ben ikisini de umursamıyorum. Aradığım şey, ta buralara kadar gelme sebebim olan belirli bir bilgi."
+    },
+    {
+      "id": 14,
+      "content": "Bahsettiği 'belirli bilginin' ne olduğunu öğrenmek istiyordum ama bu soruya zaten cevap vermeyeceğinden oldukça emindim."
+    },
+    {
+      "id": 15,
+      "model": "가시춘",
+      "title": "???",
+      "content": "Neyse, tam zamanında geldiniz. Zaten kafatasını ve içindeki beyni ezmek üzereydim."
+    },
+    {
+      "id": 16,
+      "model": "가시춘",
+      "title": "???",
+      "content": "Hiçbir acı onu... içinde bulunduğu bu sersemlemiş halden uyandıramaz. Gördüğün gibi..."
+    },
+    {
+      "id": 17,
+      "model": "가시춘",
+      "title": "???",
+      "content": "... acıdan çoktan deliye dönmüş olmalı. Ailemizin Heishou'larını hatırlatıyor, değil mi ağabey?"
+    },
+    {
+      "id": 18,
+      "model": "홍루",
+      "content": "…….\n"
+    },
+    {
+      "id": 19,
+      "content": "Jia Xichun, yerde çaresizce serilmiş yatan Rahip'i işaret ederek sordu. Sesinden küçümseme akıyordu."
+    },
+    {
+      "id": 20,
+      "content": "Zehir zemberek tehditkâr sözlerine rağmen Rahip'in yüzündeki ifade sakindi. Bize olabilecek en huzurlu gözlerle bakıyordu."
+    },
+    {
+      "id": 21,
+      "model": "신부다침",
+      "content": "Seni ve... arkadaşlarını görmek... bana... günah çıkarma kabinimin ziyaretçilerinden birini hatırlatıyor."
+    },
+    {
+      "id": 22,
+      "model": "신부다침",
+      "content": "Tam ne zaman olduğunu hatırlamıyorum ama Lorenzo adında bir Kan İblisi günah çıkarma kabininin müdavimi olmuştu. İlk başta beni ziyaret etme gereğini neden duyduğunu anlayamamıştım; öylesine pozitif bir enerji yayıyordu ki."
+    },
+    {
+      "id": 23,
+      "model": "신부다침",
+      "content": "'Ah, sevgili Rahip. Bugün harikayım! Bu hemobarlar gerçekten de etkileyici icatlarmış.'"
+    },
+    {
+      "id": 24,
+      "model": "신부다침",
+      "content": "'Ah, bugün tam yüz on hemobar mideye indirdim. Tek oturuşta... Bu bir rekor olmalı, değil mi?'"
+    },
+    {
+      "id": 25,
+      "model": "신부다침",
+      "content": "Ne yazık ki Lorenzo'nun bu iyimserliği uzun sürmedi."
+    },
+    {
+      "id": 26,
+      "model": "신부다침",
+      "content": "'Bugün... üç saat boyunca bir şırıngayı yaladım. Üzerinde bir damla kan vardı... ve ah, iğnenin ucunda kalan o eşsiz tadı unutamıyorum.'"
+    },
+    {
+      "id": 27,
+      "model": "신부다침",
+      "content": "'Bugün tek bir hemobar bile yemedim. Bu aptal tuğlaların hiçbir işe yaramadığını bir süredir biliyoruz. Bizim için beş para etmezler, bunu sen de biliyorsun.'"
+    },
+    {
+      "id": 28,
+      "model": "신부다침",
+      "content": "'Daha ne kadar... daha ne kadar böyle yaşamak zorunda kalacağız?'"
+    },
+    {
+      "id": 29,
+      "model": "신부다침",
+      "content": "Sorusunun cevabını biliyordum, bu yüzden ona söyledim. \"Bunu zaten biliyorsun, Lorenzo...\""
+    },
+    {
+      "id": 30,
+      "model": "신부다침",
+      "content": "\"Sonsuz sabırdan birlikte yaşam doğar.\""
+    },
+    {
+      "id": 31,
+      "model": "신부다침",
+      "content": "\"Öyleyse daha yüksek sesle şarkı söyleyin ve neşelenin! Ne kadar acı hissederseniz hissedin, onu gömün, kahkahalarla bastırın! Burada, La Manchaland'da kahkahalar hiç dinmesin!\""
+    },
+    {
+      "id": 32,
+      "model": "신부다침",
+      "content": "Ancak... Lorenzo'nun yüzünde gerçek, içten bir gülümseme gördüğüm son an..."
+    },
+    {
+      "id": 33,
+      "model": "신부다침",
+      "content": "... kafası parçalanıp beyni dışarı taşmış halde bu yerin altına gömülmesinden hemen önceydi."
+    },
+    {
+      "id": 34,
+      "model": "신부다침",
+      "content": "Bu beni meraklandırdı."
+    },
+    {
+      "id": 35,
+      "model": "신부다침",
+      "content": "Hâlâ yaşayan birini gömmenin anlamı nedir?"
+    },
+    {
+      "id": 36,
+      "model": "신부다침",
+      "content": "Sen ve ben bu sorunun cevabını asla bilemeyeceğiz, değil mi?"
+    },
+    {
+      "id": 37,
+      "model": "신부다침",
+      "content": "Cassetti'nin bedenini de bizzat sen mi gömdün, hı? Şu kaçağınkini?"
+    },
+    {
+      "id": 38,
+      "model": "돈키호테",
+      "content": "...! Ç-çek ellerini üzerimden...!"
+    },
+    {
+      "id": 39,
+      "model": "단테",
+      "content": "<Don Quixote!>"
+    },
+    {
+      "id": 40,
+      "model": "가시춘",
+      "title": "???",
+      "content": "Evet, bu saçmalık bu kadar yeter. Çekil yolumdan."
+    },
+    {
+      "id": 41,
+      "content": "Jia Xichun yelpazesini Kan İblisi'ne doğru savurdu ama..."
+    },
+    {
+      "id": 42,
+      "content": "... ortalıkta görünmüyordu."
+    },
+    {
+      "id": 43,
+      "model": "웨이",
+      "title": "???",
+      "content": "Ngh..."
+    },
+    {
+      "id": 44,
+      "model": "가시춘",
+      "title": "???",
+      "content": "…!"
+    },
+    {
+      "id": 45,
+      "content": "Wei, Kan İblisi'nin arkadan gelen saldırısını engellemek için son anda araya girdi."
+    },
+    {
+      "id": 46,
+      "model": "산손",
+      "content": "Aralarında en derin inanca sahip olanı Rahip'ti."
+    },
+    {
+      "id": 47,
+      "model": "가시춘",
+      "title": "???",
+      "content": "Ne ara...?"
+    },
+    {
+      "id": 48,
+      "model": "단테",
+      "content": "<...! Şu sihirbaz...!>"
+    },
+    {
+      "id": 49,
+      "model": "산손",
+      "content": "Her şeyin yoluna gireceğine olan inanç. Her şeyin onun dilediği gibi olacağına olan inanç. Her şeyin sonunda hepimizin mutluluğu bulacağına olan inanç."
+    },
+    {
+      "id": 50,
+      "model": "산손",
+      "content": "Ve acılarımıza sırtını dönmeyen tek kişi oydu."
+    },
+    {
+      "id": 51,
+      "model": "산손",
+      "content": "Bu yüzden... aramızdan giderek daha fazla kişi sabrını yitirmeye başladığında, onlara ilk el uzatan o oldu. Yardım elini uzattı."
+    },
+    {
+      "id": 52,
+      "model": "산손",
+      "content": "Ne var ki... başkalarının kalbine özen gösteren kişi, kendi kalbine bakmakta başarısız olmaktan kaçamaz."
+    },
+    {
+      "id": 53,
+      "model": "산손",
+      "content": "Bu küçücük, daracık odanın bir köşesinde yapayalnız... Rahip'in kalbi hastalanıp solup gitti."
+    },
+    {
+      "id": 54,
+      "model": "산손",
+      "content": "Acaba kaçımız bunu biliyorduk."
+    },
+    {
+      "id": 55,
+      "model": "그레고르",
+      "content": "... Hey. Sohbetlere böyle doğal bir şekilde dalma sanatında ustalaşmış olmana senin adına gerçekten çok sevindim."
+    },
+    {
+      "id": 56,
+      "model": "그레고르",
+      "content": "Ama arkadaşını yine öylece çekip alabileceğini sanıyorsan fena halde yanılıyorsun, anladın mı?"
+    },
+    {
+      "id": 57,
+      "model": "산손",
+      "content": "Açık konuşalım, hı? Ben burada yalnızca hikâyeyi devam ettirmek için bulunuyorum."
+    },
+    {
+      "id": 58,
+      "model": "돈키호테",
+      "content": "Alçak! Aşağılık oyunlarınla dikkatimizi bir kez daha dağıtmaya mı geldin?!"
+    },
+    {
+      "id": 59,
+      "model": "산손",
+      "content": "Hayır, hayır. Elbette hayır."
+    },
+    {
+      "id": 60,
+      "model": "산손",
+      "content": "Benim aşağılık oyunlarım..."
+    },
+    {
+      "id": 61,
+      "model": "산손",
+      "content": "... tamamen senin için, başkası için değil."
+    },
+    {
+      "id": 62,
+      "model": "산손",
+      "content": "Yalnızca senin için."
+    },
+    {
+      "id": 63,
+      "model": "돈키호테",
+      "content": "N-ne...?"
+    },
+    {
+      "id": 64,
+      "model": "산손",
+      "content": "Eh, bir hikâye için bu kadar sefalet yeter, değil mi?"
+    },
+    {
+      "id": 65,
+      "model": "산손",
+      "content": "Paylaşacak daha nice sürükleyici macera hikâyen var, öyle değil mi?"
+    },
+    {
+      "id": 66,
+      "model": "산손",
+      "content": "Ey büyük maceracı Don Quixote."
+    },
+    {
+      "id": 67,
+      "model": "돈키호테",
+      "content": "... Nice büyük maceraya atıldım, lakin senin gibi alçak birine anlatacak tek bir hikâyem dahi yok."
+    },
+    {
+      "id": 68,
+      "model": "산손",
+      "content": "Vah vah... Daha düşünceli olmalıydım. Sanırım sahneye tek başına çıkmak biraz utandırıcı olmalı, hı?"
+    },
+    {
+      "id": 69,
+      "model": "돈키호테",
+      "content": "Demek istediğim o—"
+    },
+    {
+      "id": 70,
+      "model": "산손",
+      "content": "Seni çok iyi anlıyorum. Sahnede tek başına tüm seyirciyi etkilemek kolay iş değildir."
+    },
+    {
+      "id": 71,
+      "model": "산손",
+      "content": "İzin ver de sana biraz yardım edeyim."
+    },
+    {
+      "id": 72,
+      "place": -1,
+      "content": "<color=#ffef23>Dur! Dur, Rocinante...!</color>"
+    },
+    {
+      "id": 73,
+      "content": "<color=#ffef23>Gitmek istemiyorum, istemiyorum! Neden bana itaat etmeyi reddediyorsun...?</color>"
+    },
+    {
+      "id": 74,
+      "content": "<color=#ffef23>DUR!!!!!</color>"
+    },
+    {
+      "id": 75,
+      "model": "단테",
+      "content": "<Bu... da...>"
+    },
+    {
+      "id": 76,
+      "model": "돈키호테",
+      "content": "N... Ne... neydi o...?"
+    },
+    {
+      "id": 77,
+      "model": "산손",
+      "content": "Ağzımdan kaçmış olmalı. Kusura bakmayın, son gösterimden bu yana epey zaman geçti."
+    },
+    {
+      "id": 78,
+      "model": "로쟈",
+      "content": "Ağzından mı kaçtı?"
+    },
+    {
+      "id": 79,
+      "model": "산손",
+      "content": "Bazen oyun doruk noktasına ulaşıp da kabaran duygular insanı yerden kestiğinde işlerin sırası şaşabiliyor."
+    },
+    {
+      "id": 80,
+      "model": "산손",
+      "content": "İçtenlikle özür dilerim; haydi baştan başlayalım."
+    },
+    {
+      "id": 81,
+      "model": "산손",
+      "content": "Beyaz Ay Şövalyesi'ne karşı yapılan o kader belirleyici düello gününden."
+    },
+    {
+      "id": 82,
+      "model": "돈키호테",
+      "content": "O düello... katılma şerefine eriştiğim en büyük çarpışmalardan biriydi."
+    },
+    {
+      "id": 83,
+      "content": "... Don Quixote'nin sesi bir kez daha titreyip doğal olmayan bir sessizliğe bürünür."
+    },
+    {
+      "id": 84,
+      "content": "Sansón yine hilelerini konuşturuyor olmalı..."
+    },
+    {
+      "id": 85,
+      "model": "산손",
+      "content": "Gerçekten de öyle. O düello, Don Quixote ile Beyaz Ay Şövalyesi'nin ilk karşılaşmasıydı."
+    },
+    {
+      "id": 86,
+      "model": "산손",
+      "content": "Maceracımız Don Quixote'ye derinlerdeki nehre... Unutuş Nehri'ne giden yolda rehberlik eden o aynı Şövalye."
+    },
+    {
+      "id": 87,
+      "model": "가시춘",
+      "title": "???",
+      "content": "…….\n"
+    },
+    {
+      "id": 88,
+      "model": "가시춘",
+      "title": "???",
+      "content": "Derinlerdeki nehir..."
+    },
+    {
+      "id": 89,
+      "model": "싱클레어",
+      "content": "Yönetici, sanırım neler döndüğünü biliyorum."
+    },
+    {
+      "id": 90,
+      "model": "싱클레어",
+      "content": "O adam—"
+    },
+    {
+      "id": 91,
+      "model": "산손",
+      "content": "Şimdi, şimdi. Şimdilik rollerimize odaklanalım, olur mu?"
+    },
+    {
+      "id": 92,
+      "model": "산손",
+      "content": "Bakalım..."
+    },
+    {
+      "id": 93,
+      "model": "산손",
+      "content": "... Şövalye, gücüne denk düşen ilk kişiydi. Doğru mu?"
+    },
+    {
+      "id": 94,
+      "model": "돈키호테",
+      "content": "Doğrudur. Şövalye..."
+    },
+    {
+      "id": 95,
+      "place": "Belirli Bir Kale",
+      "model": "기사돈키",
+      "content": "... gerçekten de hayranlık uyandıran bir kudrete sahipti."
+    },
+    {
+      "id": 96,
+      "model": "히스클리프",
+      "content": "Kahretsin, yine mi..."
+    },
+    {
+      "id": 97,
+      "model": "가시춘",
+      "title": "???",
+      "content": "…! \n"
+    },
+    {
+      "id": 98,
+      "model": "로쟈",
+      "content": "Ngh, bu iş iyice can sıkmaya başladı..."
+    },
+    {
+      "id": 99,
+      "model": "기사돈키",
+      "content": "Beyaz Ay Şövalyesi, oldukça yabancı ve gülünç görünen paçavralardan ibaret bir kıyafet kuşanmıştı..."
+    },
+    {
+      "id": 100,
+      "model": "기사돈키",
+      "content": "Bana ilk meydan okuyan da yine Şövalye olmuştu. Doğrusu, o gözü pek cesaretten oldukça etkilenmiştim."
+    },
+    {
+      "id": 101,
+      "model": "기사돈키",
+      "content": "Maceralarım sayesinde adım Şehir'in dört bir yanında nam saldığından, Şövalye de kudretimi sınamayı merak etmiş olsa gerekti."
+    },
+    {
+      "id": 102,
+      "model": "산손",
+      "content": "... Senin gibi büyük bir maceracı bu düelloyu büyük bir şevkle kabul etmiştir, muhakkak?"
+    },
+    {
+      "id": 103,
+      "model": "기사돈키",
+      "content": "Şüphesiz! Şöyle karşılık verdim: \"Gerçek bir maceracı, kendisine meydan okunan bir düellodan asla sinip kaçmaz! Haydi çarpışalım, ey cesur Şövalye!\""
+    },
+    {
+      "id": 104,
+      "model": "산손",
+      "content": "Böylece kılıç fırtınası başladı; mızrağın..."
+    },
+    {
+      "id": 105,
+      "model": "산손",
+      "content": "... Beyaz Ay Şövalyesi'nin büyük kılıcıyla çarpıştı."
+    },
+    {
+      "id": 106,
+      "model": "기사싱클2",
+      "content": "Hımm..."
+    },
+    {
+      "id": 107,
+      "model": "산손",
+      "content": "Lakin ne kadar büyük ya da önemsiz olursa olsun her düellonun ucunda bir ödül vardır. Bu tarihi düellonun da onlardan farkı olmamıştır herhalde."
+    },
+    {
+      "id": 108,
+      "model": "기사싱클2",
+      "content": "\"Bu çarpışmadan galip mi yoksa mağlup mu ayrılacağım umurumda değil.\""
+    },
+    {
+      "id": 109,
+      "model": "기사싱클2",
+      "content": "\"Ancak... Ey Don Quixote, eğer adil bir düelloda meydan okumama karşılık verirsen...\""
+    },
+    {
+      "id": 110,
+      "model": "기사싱클2",
+      "content": "\"Sana söz veriyorum. En çok arzuladığın şeyi ellerine teslim edeceğim.\""
+    },
+    {
+      "id": 111,
+      "model": "산손",
+      "content": "Savaşçılar cesurca ve amansızca bir kez daha çarpıştı..."
+    },
+    {
+      "id": 112,
+      "model": "산손",
+      "content": "Ve Rocinante bu düellonun başlangıç işaretini verdi."
+    },
+    {
+      "id": 113,
+      "model": "산손",
+      "content": "Çünkü eğer izleyen biri varsa, o da Rocinante olurdu."
+    },
+    {
+      "id": 114,
+      "model": "말레고르",
+      "content": "…….\n"
+    },
+    {
+      "id": 115,
+      "model": "말레고르",
+      "content": "\"Hazır... Başla!\""
+    },
+    {
+      "id": 116,
+      "model": "기사돈키",
+      "content": "Üç gün üç gece boyunca kılıçlarımızın gücünü sınadık."
+    },
+    {
+      "id": 117,
+      "model": "산손",
+      "content": "Bir dakika. Elinde kılıç değil de mızrak yok muydu senin?"
+    },
+    {
+      "id": 118,
+      "model": "기사돈키",
+      "content": "... Mecaz yapıyordum sadece!"
+    }
+  ]
+}

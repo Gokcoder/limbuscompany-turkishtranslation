@@ -1,0 +1,571 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Bitmeyen Ceset Tepesi",
+      "model": "싱클레어",
+      "content": "D… Demian…"
+    },
+    {
+      "id": 1,
+      "model": "데미안",
+      "teller": "Demian",
+      "title": "???",
+      "content": "Kendi kaderini değiştirdin, Sinclair."
+    },
+    {
+      "id": 2,
+      "model": "데미안",
+      "teller": "Demian",
+      "title": "???",
+      "content": "Şu anda ne bir korkaksın ne de bir kahraman. Ama korkularını hâlâ tamamen bırakabilmiş değilsin."
+    },
+    {
+      "id": 3,
+      "model": "데미안",
+      "teller": "Demian",
+      "title": "???",
+      "content": "Daha önce de söylemiştim, değil mi? “Birinden korktuğunda…”"
+    },
+    {
+      "id": 4,
+      "model": "싱클레어",
+      "content": "“Bunun sebebi… senin üzerinde kontrol kurma gücünü onlara vermiş olmandır…”"
+    },
+    {
+      "id": 5,
+      "model": "데미안",
+      "teller": "Demian",
+      "title": "???",
+      "content": "Doğru. Ve ben… başka kimsenin senin üzerinde tahakküm kurmasını istemiyorum."
+    },
+    {
+      "id": 6,
+      "model": "데미안",
+      "teller": "Demian",
+      "title": "???",
+      "content": "O Kromer'dan bu yüzden kurtuldum."
+    },
+    {
+      "id": 7,
+      "content": "Demian denen adam ardından yürümeye başladı. Sanki hafif bir gezintiye çıkıyormuş gibi havadar adımlar atıyordu."
+    },
+    {
+      "id": 8,
+      "model": "데미안",
+      "teller": "Demian",
+      "title": "???",
+      "content": "Dünya yeni bir doğuma doğru yol almak üzere. Ve oraya yalnızca birkaç kişi ulaşabilir."
+    },
+    {
+      "id": 9,
+      "model": "데미안",
+      "teller": "Demian",
+      "title": "???",
+      "content": "Sinclair, sen de onlardan birisin."
+    },
+    {
+      "id": 10,
+      "content": "Sinclair cevap veremeden bayıldı…"
+    },
+    {
+      "id": 11,
+      "content": "Demian yavaşça bana doğru yaklaştı."
+    },
+    {
+      "id": 12,
+      "model": "데미안",
+      "teller": "Demian",
+      "title": "???",
+      "content": "Kromer… geçmişte insanların inandığı söylenen tanrılar gibi bir tanrı olmaya kalkıştı. Sinclair neredeyse onun basamağı olacaktı."
+    },
+    {
+      "id": 13,
+      "model": "데미안",
+      "teller": "Demian",
+      "title": "???",
+      "content": "Yine de eninde sonunda, insan yumurtasını kendi kırmalıdır."
+    },
+    {
+      "id": 14,
+      "model": "데미안",
+      "teller": "Demian",
+      "title": "???",
+      "content": "Kromer, Sinclair'in ilk madeni parasını kaybettiği zamana bir gönderme yaratmak için şunu bunu yaparak epey çaba sarf etti."
+    },
+    {
+      "id": 15,
+      "model": "데미안",
+      "teller": "Demian",
+      "title": "???",
+      "content": "Noel'in hâlâ biraz uzakta olmasına aldırmaksızın…"
+    },
+    {
+      "id": 16,
+      "model": "데미안",
+      "teller": "Demian",
+      "title": "???",
+      "content": "Bu kadar derinden nefret ettikleri bir şeye, sahte imgeler yaratmaya başvurmaları ne ironik. Sence de öyle değil mi?"
+    },
+    {
+      "id": 17,
+      "model": "단테",
+      "content": "<Neden bahsediyorsun? Sen kimsin?>"
+    },
+    {
+      "id": 18,
+      "model": "데미안",
+      "teller": "Demian",
+      "title": "???",
+      "content": "Tanıştığımıza memnun oldum, Dante."
+    },
+    {
+      "id": 19,
+      "model": "데미안",
+      "teller": "Demian",
+      "title": "???",
+      "content": "Demek şu an için Sinclair'i yönlendirecek olan yetişkin sensin."
+    },
+    {
+      "id": 20,
+      "model": "데미안",
+      "teller": "Demian",
+      "title": "???",
+      "content": "Benim kim olduğuma gelince…"
+    },
+    {
+      "id": 21,
+      "model": "데미안",
+      "teller": "Demian",
+      "title": "???",
+      "content": "Ve nelerden bahsettiğimi de zamanı gelince göreceksin."
+    },
+    {
+      "id": 22,
+      "model": "단테",
+      "content": "<…?!>"
+    },
+    {
+      "id": 23,
+      "model": "데미안",
+      "teller": "Demian",
+      "title": "???",
+      "content": "Sinclair, kalbinin gücüne sarsılmaz bir inançla kanat çırptığında…"
+    },
+    {
+      "id": 24,
+      "model": "데미안",
+      "teller": "Demian",
+      "title": "???",
+      "content": "Evet. Güzel yıldızlarla bir olduğunda…"
+    },
+    {
+      "id": 25,
+      "model": "데미안",
+      "teller": "Demian",
+      "title": "???",
+      "content": "…İşte o zaman geri döneceğim."
+    },
+    {
+      "id": 26,
+      "model": "데미안",
+      "teller": "Demian",
+      "title": "???",
+      "content": "O zamana kadar Sinclair'e iyi bak, Dante."
+    },
+    {
+      "id": 27,
+      "model": "단테",
+      "content": "<Sen… Beni duyabiliyor musun?>"
+    },
+    {
+      "id": 28,
+      "model": "데미안",
+      "teller": "Demian",
+      "title": "???",
+      "content": "Her türlü cıvıltıyı ve şakımayı duyabiliyorum, Dante. Senin sesini duymam son derece doğal."
+    },
+    {
+      "id": 29,
+      "model": "데미안",
+      "teller": "Demian",
+      "title": "???",
+      "content": "Her zaman olduğu gibi…"
+    },
+    {
+      "id": 30,
+      "model": "데미안",
+      "teller": "Demian",
+      "title": "???",
+      "content": "En önemli şey, göremediğin ya da duyamadığın şeydir."
+    },
+    {
+      "id": 31,
+      "content": "Mavi atkılı çocuk fark ettirmeden gözden kayboldu…"
+    },
+    {
+      "id": 32,
+      "content": "Ondan sonra yığınlar erimeye başladı."
+    },
+    {
+      "id": 33,
+      "content": "Et ve çamur karışımlarına dönüşüp çözünüyorlardı."
+    },
+    {
+      "id": 34,
+      "content": "Onlar gidince önümde sıcak ışığını yayan tek bir Golden Bough belirdi."
+    },
+    {
+      "id": 35,
+      "content": "Sinclair'in dünyası tepelerle birlikte yavaş yavaş eriyordu."
+    },
+    {
+      "id": 36,
+      "content": "Üst gövdemden geriye kalanları büyük bir acı içinde yerde sürükleyerek Sinclair'e ulaşmaya çalıştım."
+    },
+    {
+      "id": 37,
+      "model": "싱클레어",
+      "content": "……"
+    },
+    {
+      "id": 38,
+      "content": "Hâlâ nefes alıyordu."
+    },
+    {
+      "id": 39,
+      "content": "Ben de öyle; saati hâlâ çevirebileceğimi düşündüm."
+    },
+    {
+      "id": 40,
+      "content": "Dolayısıyla bu, hâlâ onların yöneticisi olduğum ve buna göre davranmam gerektiği anlamına geliyor."
+    },
+    {
+      "id": 41,
+      "content": "Üstelik, ölmek üzere olduğum o anlarda öğrendiğim üzere…"
+    },
+    {
+      "id": 42,
+      "content": "Daha sağduyulu bir yönetici olmak için çabalamalıyım."
+    },
+    {
+      "id": 43,
+      "content": "Tüm bunlarla birlikte ona şunu söylemem gerek…"
+    },
+    {
+      "id": 44,
+      "model": "단테",
+      "content": "<Senin hatan olmuş olabilir, Sinclair.>"
+    },
+    {
+      "id": 45,
+      "model": "단테",
+      "content": "<Ama sorun değil, gerçekten… Herkesin yapabileceği küçük bir hata bu.>"
+    },
+    {
+      "id": 46,
+      "model": "단테",
+      "content": "<Bunun için kendini bu kadar hırpalama.>"
+    },
+    {
+      "id": 47,
+      "content": "Yarı erimiş sağ kolumla sırtını sıvazlıyorum."
+    },
+    {
+      "id": 48,
+      "content": "Sinclair cevap vermiyor."
+    },
+    {
+      "id": 49,
+      "content": "Doğrusunu söylemek gerekirse, tüm bunların suçunu yükleyecek birini bulmaya çalışmak sonu gelmeyen bir uğraş olurdu."
+    },
+    {
+      "id": 50,
+      "content": "Her birimizin günahlarımızı yüklenip otobüse binmesinden tut…"
+    },
+    {
+      "id": 51,
+      "content": "Kafamı ve hafızamı kaybedip istemeden baş yönetici olarak atanmama kadar."
+    },
+    {
+      "id": 52,
+      "content": "…Tüm bunların kökünde, kendimden başka suçlayacak kimseyi bulamayabilirim."
+    },
+    {
+      "id": 53,
+      "content": "Yine de bu gerçeğe saplanıp kalmak, bir sonraki adımlarımızı atmamızı engellemekten başka bir işe yaramaz."
+    },
+    {
+      "id": 54,
+      "teller": "???",
+      "title": "???",
+      "content": "…Onları bulduk!"
+    },
+    {
+      "id": 55,
+      "content": "Korkunç şekilde etkisiz hâle gelmiş ekibimize yaklaşan birden fazla ayak sesi duyabiliyorum."
+    },
+    {
+      "id": 56,
+      "content": "…Vergilius başımızın belaya gireceğini tahmin etmiş ve bizi yerden toplamak için Artçı Ekibi çağırmış olmalı."
+    },
+    {
+      "id": 57,
+      "teller": "???",
+      "title": "LCCA",
+      "content": "Aradığımız kişi bu gibi görünüyor. Şimdi enjekte edeyim mi?"
+    },
+    {
+      "id": 58,
+      "teller": "???",
+      "title": "LCCA",
+      "content": "Bu kişi yaşadığı sürece diğerleri diriltilebilir. Tüm kaynakları bunun bedenini iyileştirmeye odaklayın."
+    },
+    {
+      "id": 59,
+      "model": "단테",
+      "content": "<Hrk…?!>"
+    },
+    {
+      "id": 60,
+      "content": "Omzumda bir iğne batması hissettim ve ardından garip bir his bedenimin erimiş kısımlarını sardı."
+    },
+    {
+      "id": 61,
+      "teller": "???",
+      "title": "LCCA",
+      "content": "Bize üç adet HP ampulü verildi. Üçünü de bunun üzerinde mi kullanayım?"
+    },
+    {
+      "id": 62,
+      "teller": "???",
+      "title": "LCCA",
+      "content": "Yenilenme sürecini takip et ve kendi takdirine göre kullan."
+    },
+    {
+      "id": 63,
+      "teller": "???",
+      "title": "LCCA",
+      "content": "Şanslı beleşçiler… Ekiplerinde bir Color olduğu için lüks içinde yüzüyorlar—hem de K Corp'ta arkadaşı olan bir Color…"
+    },
+    {
+      "id": 64,
+      "teller": "???",
+      "title": "LCCA",
+      "content": "…ksiyon …naylandı. Ek…"
+    },
+    {
+      "id": 65,
+      "content": "Etrafımdaki sesler solmaya başlıyor."
+    },
+    {
+      "id": 66,
+      "content": "Sinclair'in hıçkıra hıçkıra ağlayışı boşlukta belli belirsiz yankılanıyor."
+    },
+    {
+      "id": 67,
+      "content": "Üçüncü görevimiz, kasvetli bir yenilgiyle soğuk bir sona ulaştı."
+    },
+    {
+      "id": 68
+    },
+    {
+      "id": 69,
+      "place": "Mephistopheles'te",
+      "content": "Golden Bough'u ele geçirmiş olsak da kaybettik."
+    },
+    {
+      "id": 70,
+      "content": "Öte yandan otobüs her zamankinden daha canlıydı; muhtemelen herkes o moral bozucu sonucu görmezden gelmeye çalıştığı için."
+    },
+    {
+      "id": 71,
+      "model": "베르길리우스",
+      "content": "Hepinize birer tane düşecek kadar tavuk şiş aldım, yani kendi payını alamayan varsa gitsin dedektiflik oynayıp kendi bulsun."
+    },
+    {
+      "id": 72,
+      "model": "홍루",
+      "content": "Ne ilginç bir mutfak. Tavuk etini çubuğa geçirmenin amacı nedir?"
+    },
+    {
+      "id": 73,
+      "model": "이상",
+      "content": "Bu yemeğe aşina olabilirim… dak türünden bir kkochi."
+    },
+    {
+      "id": 74,
+      "model": "카론",
+      "content": "Tatlı bir koku. Mephi'nin sevdiği türden."
+    },
+    {
+      "id": 75,
+      "content": "Heveslenen Charon motora gaz verdi."
+    },
+    {
+      "id": 76,
+      "content": "Charon yine tanıdık bir melodi mırıldanıyordu. Bu sefer şarkıyı tanıyabilmiştim."
+    },
+    {
+      "id": 77,
+      "model": "그레고르",
+      "content": "Charon, Noel'e daha çok yok mu?"
+    },
+    {
+      "id": 78,
+      "model": "카론",
+      "content": "Charon'un eğlencesini bozma, Böcek Adam."
+    },
+    {
+      "id": 79,
+      "model": "카론",
+      "content": "Charon Noel gibi hissediyorsa, öyledir."
+    },
+    {
+      "id": 80,
+      "model": "그레고르",
+      "content": "A— Ama bu sefer sana adınla seslendim!"
+    },
+    {
+      "id": 81,
+      "model": "로쟈",
+      "content": "Eee, o zaman sen de ona “otobüs kızı” diyerek ödeşsene~ Bilirsin, kısasa kısas falan?"
+    },
+    {
+      "id": 82,
+      "model": "그레고르",
+      "content": "Hrrr…"
+    },
+    {
+      "id": 83,
+      "model": "베르길리우스",
+      "content": "……"
+    },
+    {
+      "id": 84,
+      "content": "Vergilius, tüm bunları alan kendisi olmasına rağmen yemeğinin soğumasına izin verip neredeyse tek lokma bile almadan yaşananları izliyordu."
+    },
+    {
+      "id": 85,
+      "content": "Belki de Charon'un şarkısı yüzünden sessizleşmiştir."
+    },
+    {
+      "id": 86,
+      "content": "Onun bir tünelden geçtiğini söylediği aklıma geliyor."
+    },
+    {
+      "id": 87,
+      "content": "Ve sonra…"
+    },
+    {
+      "id": 88,
+      "content": "Bakışlarımı diğer Sinners'ın arasında mahcupça gülen Sinclair'e çevirdim."
+    },
+    {
+      "id": 89,
+      "model": "단테",
+      "content": "<Eğer uzun bir tünelden geçiyorsak…>"
+    },
+    {
+      "id": 90,
+      "model": "단테",
+      "content": "<O hâlde yapacağımız şey sabahın gelmesini beklemek, değil mi?>"
+    },
+    {
+      "id": 91,
+      "model": "베르길리우스",
+      "content": "……"
+    },
+    {
+      "id": 92,
+      "model": "로쟈",
+      "content": "Ahahaha! O da neydi öyle, Dante? Saçma şiirleri bırak da bir şiş kap! Hadi! Aç ağzını~"
+    },
+    {
+      "id": 93,
+      "model": "뫼르소",
+      "content": "Yöneticimizin ağzı yok."
+    },
+    {
+      "id": 94,
+      "model": "오티스",
+      "content": "Baş yönetici tek kelime etmeden bize emir verme konusunda son derece yetkin olduğu için bir ağza ihtiyacı yoktur. Bunu aklınızda tutun."
+    },
+    {
+      "id": 95,
+      "model": "이스마엘",
+      "content": "Tanrım… O çizmeleri bu kadar temiz yalamaktan hiç bıkmıyor musun, Outis?"
+    },
+    {
+      "id": 96,
+      "model": "히스클리프",
+      "content": "Hey! …Bu zıkkımdan biraz daha var mı? Efsane olmuş."
+    },
+    {
+      "id": 97,
+      "model": "료슈",
+      "content": "Selam, B.A. Bir ateş versene."
+    },
+    {
+      "id": 98,
+      "model": "그레고르",
+      "content": "…Neyin kısaltması olduğunu anlamayacağımı mı sandın?"
+    },
+    {
+      "id": 99,
+      "content": "Sinners'a bu verimli ama başarısız görevin düşünce tarzımı nasıl değiştirdiğine dair bir konuşma yapmayı düşündüm…"
+    },
+    {
+      "id": 100,
+      "content": "Ama bu fikri hemen rafa kaldırdım."
+    },
+    {
+      "id": 101,
+      "content": "Ne de olsa Sinclair'e anlık bir başarısızlığın kendisini bağlamasına izin vermemesini söylemiştim."
+    },
+    {
+      "id": 102,
+      "content": "Bunun yerine, bu pek de ideal olmayan sonucu bir sonraki görevimizde telafi etmeye karar verdim."
+    },
+    {
+      "id": 103,
+      "model": "돈키호테",
+      "content": "Dikkatinizi… istirham edebilir miyim, Kızıl— Yani, Sör Vergilius."
+    },
+    {
+      "id": 104,
+      "model": "베르길리우스",
+      "content": "Ne."
+    },
+    {
+      "id": 105,
+      "model": "돈키호테",
+      "content": "Uyardığınız üzere yeterince ihtiyatlı davrandığıma inanmaktayım…"
+    },
+    {
+      "id": 106,
+      "model": "돈키호테",
+      "content": "Binaenaleyh… müsaadeniz olursa, bir şiş üzerinde hak iddia etmeme izin verir misiniz?"
+    },
+    {
+      "id": 107,
+      "model": "베르길리우스",
+      "content": "…Al bakalım."
+    },
+    {
+      "id": 108,
+      "content": "Don Quixote'nin heyecanlı sevinci zaten hareketli olan otobüse ayrı bir canlılık katarken…"
+    },
+    {
+      "id": 109,
+      "content": "Söyleyemediğim—ama bir şekilde iletildiğinden emin olduğum—mesaj aramızda yayılıyor."
+    },
+    {
+      "id": 110,
+      "content": "…Ve böylece sabah oldu."
+    },
+    {
+      "id": 111
+    }
+  ]
+}

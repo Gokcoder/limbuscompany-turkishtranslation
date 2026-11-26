@@ -1,0 +1,336 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Wuthering Heights Koridorları",
+      "model": "로쟈",
+      "content": "Az önce ne oldu öyle? Her yer bir anlığına karardı..."
+    },
+    {
+      "id": 1,
+      "model": "싱클레어",
+      "content": "Sanırım yıldırım kısa süreli bir elektrik kesintisine yol açtı... gerçi elektrikler geri geldi."
+    },
+    {
+      "id": 2,
+      "model": "이스마엘",
+      "content": "Az önce gördüklerimiz..."
+    },
+    {
+      "id": 3,
+      "model": "이스마엘",
+      "content": "... Catherine'in anılarıydı, değil mi?"
+    },
+    {
+      "id": 4,
+      "model": "히스클리프",
+      "content": "... Sanırım öyle."
+    },
+    {
+      "id": 5,
+      "model": "파우스트",
+      "content": "Geçmişte olduğu gibi, bu tür olaylar da Golden Bough'un etkisine atfedilebilir."
+    },
+    {
+      "id": 6,
+      "model": "이스마엘",
+      "content": "Bir dakika. Burası..."
+    },
+    {
+      "id": 7,
+      "model": "이스마엘",
+      "content": "... Burası daha önce geçtiğimiz koridor, değil mi? Elektrik kesintisinden önce bulunduğumuz yer değil burası."
+    },
+    {
+      "id": 8,
+      "model": "단테",
+      "content": "<Hindley'yi de Linton'ı da hiçbir yerde göremiyorum.>"
+    },
+    {
+      "id": 9,
+      "model": "넬리",
+      "content": "Aman Tanrım... az önce ne oldu böyle...?"
+    },
+    {
+      "id": 10,
+      "model": "로쟈",
+      "content": "Ama... tek bir adım bile atmadık, değil mi?"
+    },
+    {
+      "id": 11,
+      "model": "이상",
+      "content": "Hımm. Yoldaşlarımızdan hiçbirinin yerinden kıpırdadığını sanmıyorum."
+    },
+    {
+      "id": 12,
+      "model": "홍루",
+      "content": "Hepimiz yerimizde durduğumuza göre, demek ki hareket eden şey evin ta kendisiymiş!"
+    },
+    {
+      "id": 13,
+      "model": "그레고르",
+      "content": "Ne oluyor be... Bununla ilgili bir şey biliyor musun, Nelly?"
+    },
+    {
+      "id": 14,
+      "model": "넬리",
+      "content": "E-En ufak bir fikrim yok."
+    },
+    {
+      "id": 15,
+      "model": "넬리",
+      "content": "Ben de uzun yıllardır bu malikâneden uzaktaydım. Bayan Catherine, Efendi Linton ile evlenip onunla yaşamak için buradan ayrıldığından beri geri dönmek için pek bir sebebim olmamıştı."
+    },
+    {
+      "id": 16,
+      "model": "오티스",
+      "content": "Merhume Catherine... bu malikâneyi, yani Wuthering Heights'ı satın aldığını biri söylememiş miydi?"
+    },
+    {
+      "id": 17,
+      "model": "넬리",
+      "content": "Evet, gerçekten de öyle. Ama satın aldıktan hemen sonra buraya taşınmadı."
+    },
+    {
+      "id": 18,
+      "model": "넬리",
+      "content": "Ah! Siz söyleyince fark ettim de... ben yokken bu malikânede bazı değişiklikler yapılmış."
+    },
+    {
+      "id": 19,
+      "content": "Nelly muhtemelen açıkta kalan sayısız kabloyu, delikleri ve üzeri boyanmış gibi görünen çatlakları kastediyordu."
+    },
+    {
+      "id": 20,
+      "model": "넬리",
+      "content": "Bu malikânenin Baş Kâhyası ben olsaydım... böyle bir özensizliğe asla göz yummazdım."
+    },
+    {
+      "id": 21,
+      "model": "넬리",
+      "content": "Ama..."
+    },
+    {
+      "id": 22,
+      "model": "홍루",
+      "content": "Belki de malikânede tadilat yapmaya çalışıyordu?"
+    },
+    {
+      "id": 23,
+      "model": "로쟈",
+      "content": "Zenginlerin koskoca bir malikâne satın alıp kafalarına göre değiştirmeleri normal bir şey mi?"
+    },
+    {
+      "id": 24,
+      "model": "홍루",
+      "content": "Hımm... Arada sırada saç modelini değiştirmek gibi bir şey diyebilirim!"
+    },
+    {
+      "id": 25,
+      "model": "홍루",
+      "content": "Çok uzun süre aynı saç modelini kullanmak epey sıkıcı oluyor, bilirsiniz~"
+    },
+    {
+      "id": 26,
+      "model": "로쟈",
+      "content": "Hı-hı. Demek zenginler için baştan aşağı ev yenilemek bu kadar, şey, sıradan bir şeymiş. Anladım."
+    },
+    {
+      "id": 27,
+      "model": "넬리",
+      "content": "Heathcliff..."
+    },
+    {
+      "id": 28,
+      "model": "히스클리프",
+      "content": "……."
+    },
+    {
+      "id": 29,
+      "model": "넬리",
+      "content": "Sana ne diyeceğimi bilemiyorum. Şu an hangi sözlerin seni teselli edebileceğini bilmiyorum."
+    },
+    {
+      "id": 30,
+      "model": "넬리",
+      "content": "Ama Bayan Catherine'in ölümü hakkında söylediklerin... ve onun gerçekten öldüğüne inanmaman..."
+    },
+    {
+      "id": 31,
+      "model": "히스클리프",
+      "content": "... Ne."
+    },
+    {
+      "id": 32,
+      "model": "넬리",
+      "content": "... Bu fikir üzerine biraz düşündüm."
+    },
+    {
+      "id": 33,
+      "model": "넬리",
+      "content": "Ve katılıyorum. Bir noktaya kadar."
+    },
+    {
+      "id": 34,
+      "model": "히스클리프",
+      "content": "... Ne?"
+    },
+    {
+      "id": 35,
+      "content": "Heathcliff'in göz bebekleri aniden büyüdü."
+    },
+    {
+      "id": 36,
+      "model": "넬리",
+      "content": "Ben bile... Bayan Catherine'in naaşını görmedim."
+    },
+    {
+      "id": 37,
+      "model": "넬리",
+      "content": "Efendi Linton bana Bayan Catherine'in vefatını söylediğinde kendimden o kadar geçmiştim ki... bunu kendi gözlerimle doğrulamayı aklımdan bile geçirmedim."
+    },
+    {
+      "id": 38,
+      "model": "히스클리프",
+      "content": "Yani burada demek istediğin şey..."
+    },
+    {
+      "id": 39,
+      "model": "히스클리프",
+      "content": "Şey... gerçekten düşündüğüm şey mi? Cathy'nin... hâlâ hayatta olabileceğini mi söylüyorsun?"
+    },
+    {
+      "id": 40,
+      "model": "넬리",
+      "content": "Şimdilik sadece bir şüphe. ... Hem, Bayan Catherine'in nasıl biri olabildiğini sen de biliyorsun."
+    },
+    {
+      "id": 41,
+      "model": "넬리",
+      "content": "Katır gibi inatçı, bazen insanı korkutacak kadar beklenmedik şeyler yapan..."
+    },
+    {
+      "id": 42,
+      "model": "넬리",
+      "content": "Doğrusu, tüm bu cenaze meselesinin Hanımefendi'nin korkunç, ince ince planlanmış bir şakasından ibaret olup olmadığını bile düşündüm."
+    },
+    {
+      "id": 43,
+      "model": "히스클리프",
+      "content": "……."
+    },
+    {
+      "id": 44,
+      "model": "넬리",
+      "content": "Ancak kesin olan bir şey var ki, vasiyetname tartışmasız biçimde kendi el yazısıyla yazılmıştı."
+    },
+    {
+      "id": 45,
+      "model": "넬리",
+      "content": "Ve Efendi Linton da... malikânede değişiklik yapmayı bir an olsun bırakmadı..."
+    },
+    {
+      "id": 46,
+      "model": "넬리",
+      "content": "... Bayan Catherine vefat ettikten sonra bile."
+    },
+    {
+      "id": 47,
+      "model": "히스클리프",
+      "content": "Malikânedeki bu değişiklikleri o şerefsiz Linton mı yaptı?"
+    },
+    {
+      "id": 48,
+      "model": "넬리",
+      "content": "Evet. Buraya iyice bakma fırsatım olmadı, ona niyetini de şahsen sormadım ama..."
+    },
+    {
+      "id": 49,
+      "model": "넬리",
+      "content": "... burada bir şeylerin yaşanacağı apaçık ortada, değil mi? ... Ya da çoktan bir şeylerin yaşanmış olduğu."
+    },
+    {
+      "id": 50,
+      "model": "히스클리프",
+      "content": "Saçmalık... Hiçbir şey anlamıyorum bundan."
+    },
+    {
+      "id": 51,
+      "model": "싱클레어",
+      "content": "Vasiyetnamesindeki 'yıldırım' ile neyi kastediyor olabilir sence?"
+    },
+    {
+      "id": 52,
+      "model": "이스마엘",
+      "content": "Belki de kelimenin tam anlamıyla söylemiştir. Yedi yıldırım çarpması."
+    },
+    {
+      "id": 53,
+      "model": "오티스",
+      "content": "Tam olarak bu havada, cenazesinin olduğu gün buraya varacağımızı bildiğini mi ima ediyorsun? Ek iş olarak ünlü bir kâhinlik yapmıyorduysa bunun pek mümkün olduğunu sanmıyorum."
+    },
+    {
+      "id": 54,
+      "model": "그레고르",
+      "content": "Kim bilir? Bayan Catherine'in o vasiyetnameyle burada ne yapmaya çalıştığını ben bile anlamıyorum."
+    },
+    {
+      "id": 55,
+      "model": "로쟈",
+      "content": "Haklısın... Ölülerin iradesini... asla bilemeyiz."
+    },
+    {
+      "id": 56,
+      "model": "넬리",
+      "content": "Ah...!"
+    },
+    {
+      "id": 57,
+      "model": "넬리",
+      "content": "Belki de Bayan Catherine'in odasında bir şey, bir ipucu bulunabilir?"
+    },
+    {
+      "id": 58,
+      "model": "넬리",
+      "content": "Efendi Linton ile evlendikten sonra bile zaman zaman Wuthering Heights'ı ziyaret ederdi."
+    },
+    {
+      "id": 59,
+      "model": "넬리",
+      "content": "Hatırlamıyor musun, Heathcliff? Bayan Catherine..."
+    },
+    {
+      "id": 60,
+      "model": "히스클리프",
+      "content": "... Evet. Bilmeceleri hep severdi."
+    },
+    {
+      "id": 61,
+      "model": "넬리",
+      "content": "Senin gibi değildi; sen her şeyi kırıp dökmeyi içeren daha... doğrudan bir yaklaşımı tercih ederdin."
+    },
+    {
+      "id": 62,
+      "model": "히스클리프",
+      "content": "Arkasındaki niyeti düşünmeye bile çalışmadan sorunları kaba kuvvetle çözmeye kalktığım için başım çok belaya girmişti."
+    },
+    {
+      "id": 63,
+      "content": "Güzel bir anıyı hatırlamış gibi Heathcliff'in yüzünde hafif bir gülümseme belirdi..."
+    },
+    {
+      "id": 64,
+      "model": "히스클리프",
+      "content": "... O zamandan beri bu konuda biraz olsun geliştim mi bilmiyorum."
+    },
+    {
+      "id": 65,
+      "content": "Ama o ağır, kasvetli ifade çok geçmeden yüzüne geri döndü."
+    },
+    {
+      "id": 66,
+      "model": "단테",
+      "content": "<Sanırım... sıradaki işimiz o odanın nerede olduğunu bulmak.>"
+    }
+  ]
+}

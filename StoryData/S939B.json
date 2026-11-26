@@ -1,0 +1,568 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Bir Yerlerdeki Koridor",
+      "model": "오티스",
+      "content": "Toplamda dört kişiyiz. Faust'un dediği gibi vardık."
+    },
+    {
+      "id": 1,
+      "model": "오티스",
+      "content": "Belirlenen hedefimiz burası... hiçbir sorun yaşamadan ulaştık."
+    },
+    {
+      "id": 2,
+      "model": "오티스",
+      "content": "Baş Yönetici, Golden Bough'ın konumu...?"
+    },
+    {
+      "id": 3,
+      "model": "단테",
+      "content": "<Burada değil. Ama çok uzakta da değil.>"
+    },
+    {
+      "id": 4,
+      "model": "뫼르소",
+      "content": "Plan gereği LCA gelene kadar bu mevziyi koruyacağız, ardından Golden Bough'ı güvence altına almak için harekete geçeceğiz."
+    },
+    {
+      "id": 5,
+      "model": "단테",
+      "content": "<Evet, plan bu.>"
+    },
+    {
+      "id": 6,
+      "model": "단테",
+      "content": "<Gerçi... burada oturup beklememiz doğru mu, emin değilim...>"
+    },
+    {
+      "id": 7,
+      "model": "뫼르소",
+      "content": "Daha geriye çekilmelisiniz, Yönetici. Bu şahsın maskesi ve kıyafeti, brifingde bahsedilen Index Sütbabası olduğuna işaret ediyor."
+    },
+    {
+      "id": 8,
+      "content": "Arka Kapı'dan geçerek vardığımız oda..."
+    },
+    {
+      "id": 9,
+      "place": "Index Koridoru",
+      "model": "검지아비",
+      "content": "Evine hoş geldin."
+    },
+    {
+      "id": 10,
+      "model": "검지아비",
+      "content": "Ben de tam seni düşünüyordum."
+    },
+    {
+      "id": 11,
+      "content": "... Index'in Sütbabası'nın, yüzünde ışıl ışıl bir gülümsemeyle Ryōshū'yu beklediği bir odaydı."
+    },
+    {
+      "id": 12,
+      "content": "Gerçi... maskesindeki bir şey, bu gülümsemeye ürpertici bir keskinlik katıyordu."
+    },
+    {
+      "id": 13,
+      "model": "료슈",
+      "content": "......."
+    },
+    {
+      "id": 14,
+      "model": "검지아비",
+      "content": "Seni ne zaman özlesem, tatlım..."
+    },
+    {
+      "id": 15,
+      "model": "검지아비",
+      "content": "... parmaklarımı yüzüme dağladığın yanık izinin oluklarında gezdiriyorum."
+    },
+    {
+      "id": 16,
+      "model": "검지아비",
+      "content": "Bu tarafı pütürlü ama diğer tarafı ıslak kum gibi taneli. Tıpkı kıyıya vuran dalgaların bıraktığı iz gibi."
+    },
+    {
+      "id": 17,
+      "content": "Index Sütbabası, maskesinin pürüzsüz yüzeyini okşadı."
+    },
+    {
+      "id": 18,
+      "model": "검지아비",
+      "content": "Seni burada görmek... yüzümü yakıp sızlatıyor."
+    },
+    {
+      "id": 19,
+      "model": "료슈",
+      "content": "Kızım. Nerede?"
+    },
+    {
+      "id": 20,
+      "content": "Ryōshū, adamın söyleyeceği başka hiçbir şey umurunda değilmişçesine alçak bir sesle sordu."
+    },
+    {
+      "id": 21,
+      "model": "검지아비",
+      "content": "Araya... Seni çok severdi."
+    },
+    {
+      "id": 22,
+      "model": "검지아비",
+      "content": "Umarım yüzünü hâlâ hatırlayabiliyorsundur. O gün o kılıcı ne kadar pervasızca savurmuştun, değil mi?"
+    },
+    {
+      "id": 23,
+      "model": "료슈",
+      "content": "O kasayı... sadece ben açabilmeliydim."
+    },
+    {
+      "id": 24,
+      "model": "검지아비",
+      "content": "Emin misin, tatlım? Eminim sen bundan daha iyisini biliyorsundur."
+    },
+    {
+      "id": 25,
+      "model": "검지아비",
+      "content": "Yine de kurnazcaydı doğrusu."
+    },
+    {
+      "id": 26,
+      "model": "검지아비",
+      "content": "Shiomi sana karşı öfkesini ne zaman dışa vursa ortadan kaybolur, saklanırdın."
+    },
+    {
+      "id": 27,
+      "model": "검지아비",
+      "content": "O zamanlar saklambaç oyununda özel bir yeteneğin olduğunu sanırdım."
+    },
+    {
+      "id": 28,
+      "model": "검지아비",
+      "content": "Oysa gerçek, paylaştığınız kandaki o olağanüstü duyunun özel Zaman Kasası'nı etkinleştirmesi kadar basitmiş."
+    },
+    {
+      "id": 29,
+      "model": "료슈",
+      "content": "...!"
+    },
+    {
+      "id": 30,
+      "model": "료슈",
+      "content": "Dihui Yıldızı... Demek kasayı açan oydu. Araya'yı o aldı."
+    },
+    {
+      "id": 31,
+      "model": "검지아비",
+      "content": "Bu sonuca varmana şaşmamalı. Ne de olsa senden hep nefret etmiştir. Ve görevlerine en az bağlılık gösteren de oydu."
+    },
+    {
+      "id": 32,
+      "model": "검지아비",
+      "content": "O nefret, ne umudun ne de arzunun kaldığı iltihaplı bir çukurdan doğdu... çünkü kendi geleceğinden vazgeçmişti."
+    },
+    {
+      "id": 33,
+      "model": "검지아비",
+      "content": "Hadi, gel otur şuraya. Sana bir resimli kitap okuyayım mı?"
+    },
+    {
+      "id": 34,
+      "model": "료슈",
+      "content": "......."
+    },
+    {
+      "id": 35,
+      "model": "검지아비",
+      "content": "Küçükken masal saatini çok severdin."
+    },
+    {
+      "id": 36,
+      "model": "검지아비",
+      "content": "Ta ki bir gün bana soğuk davranıp doğruca odana gidene kadar. \"Böyle şeyler\" için artık büyüdüğünü söylemiştin."
+    },
+    {
+      "id": 37,
+      "model": "료슈",
+      "content": "Saçmalıklarını al da siktir git."
+    },
+    {
+      "id": 38,
+      "model": "료슈",
+      "content": "Sadece soruma cevap ver."
+    },
+    {
+      "id": 39,
+      "model": "검지아비",
+      "content": "İleri atlamaya çalışıyorsun."
+    },
+    {
+      "id": 40,
+      "model": "검지아비",
+      "content": "Kitaplarımızı hiç bitirmediğimizi hatırlıyor musun? Sonunu hep sonraya saklardık."
+    },
+    {
+      "id": 41,
+      "model": "검지아비",
+      "content": "Farkında mıydın bilmem ama hepsine ayraç koymuştum."
+    },
+    {
+      "id": 42,
+      "model": "검지아비",
+      "content": "Olur da bir gün o anları yeniden özlersen, tam kaldığımız yerden devam edebilelim diye."
+    },
+    {
+      "id": 43,
+      "place": "Index Koridoru, Geçmiş",
+      "model": "검지아비",
+      "content": "\"... işte böyle olmuş. Sonra maymun demiş ki—\""
+    },
+    {
+      "id": 44,
+      "model": "과거료슈2",
+      "content": "......."
+    },
+    {
+      "id": 45,
+      "model": "과거료슈2",
+      "content": "Baba, ben 13 yaşındayım."
+    },
+    {
+      "id": 46,
+      "model": "검지아비",
+      "content": "Ne dedin, tatlım? Ama ben seni hâlâ 5 yaşında sanıyordum!"
+    },
+    {
+      "id": 47,
+      "model": "과거료슈2",
+      "content": "......."
+    },
+    {
+      "id": 48,
+      "model": "검지아비",
+      "content": "Şaka yapıyorum sadece. Pek komik bulmadın sanırım."
+    },
+    {
+      "id": 49,
+      "model": "검지아비",
+      "content": "Elbette 13 yıl 7 aylık olduğunu biliyorum."
+    },
+    {
+      "id": 50,
+      "model": "과거료슈2",
+      "content": "Evet. Resimli kitap yaşını çoktan geçtim..."
+    },
+    {
+      "id": 51,
+      "model": "검지아비",
+      "content": "Belirli bir yaşı geçince masal okuyamazsın diye kim demiş?"
+    },
+    {
+      "id": 52,
+      "model": "과거료슈2",
+      "content": "Bak, tam burada. \"3~8 yaş içindir\" yazıyor."
+    },
+    {
+      "id": 53,
+      "model": "검지아비",
+      "content": "O sadece bir tavsiye, canım."
+    },
+    {
+      "id": 54,
+      "model": "검지아비",
+      "content": "Ben kendim bile bu resimli kitaplardan başka bir şey okumuyorum."
+    },
+    {
+      "id": 55,
+      "model": "과거료슈2",
+      "content": "... Garipsin. Yetişkinler resimli kitap okumaz sanırdım."
+    },
+    {
+      "id": 56,
+      "model": "검지아비",
+      "content": "Bu, resimsiz kitapları okuyabilmekle gereğinden fazla gurur duyan büyüklerin uydurduğu haksız bir önyargı."
+    },
+    {
+      "id": 57,
+      "model": "검지아비",
+      "content": "Sadece kelimelerden nasıl bilebiliriz ki..."
+    },
+    {
+      "id": 58,
+      "model": "검지아비",
+      "content": "... maymunun gözlerinin şeklini, renklerini... güldüğünde nasıl göründüğünü?"
+    },
+    {
+      "id": 59,
+      "model": "검지아비",
+      "content": "Bu yüzden ne zaman resimsiz bölümler okusam çok endişelenirim."
+    },
+    {
+      "id": 60,
+      "model": "검지아비",
+      "content": "Hayal gücümün, yazarın tanımladığı gerçeklikten farklı olmasından korkarım."
+    },
+    {
+      "id": 61,
+      "model": "검지아비",
+      "content": "Ya sen, canım..."
+    },
+    {
+      "id": 62,
+      "model": "검지아비",
+      "content": "... sen de bu kitapları seviyorsun, değil mi?"
+    },
+    {
+      "id": 63,
+      "model": "과거료슈2",
+      "content": "... Nefret etmiyorum."
+    },
+    {
+      "id": 64,
+      "model": "과거료슈2",
+      "content": "Sonraki sayfaya geçebilir miyiz artık? Maymuna ne oluyor?"
+    },
+    {
+      "id": 65,
+      "model": "검지아비",
+      "content": "......."
+    },
+    {
+      "id": 66,
+      "model": "검지아비",
+      "content": "Bugünlük burada duralım ve bir dahaki sefere devam edelim."
+    },
+    {
+      "id": 67,
+      "model": "검지아비",
+      "content": "Sonları hep sonraya saklamak en iyisidir, değil mi?"
+    },
+    {
+      "id": 68,
+      "model": "과거료슈2",
+      "content": "Hep öyle diyorsun ama tek bir kitabı bile bitirmedik."
+    },
+    {
+      "id": 69,
+      "model": "과거료슈2",
+      "content": "Maymunla kurbağa yarıştıktan sonra ne olduğunu bilmek istiyorum."
+    },
+    {
+      "id": 70,
+      "model": "검지아비",
+      "content": "Her şeyin bir zamanı var, güzelim. Serçe parmak sözü de bunun içindi ya."
+    },
+    {
+      "id": 71,
+      "model": "과거료슈2",
+      "content": "......."
+    },
+    {
+      "id": 72,
+      "model": "과거료슈2",
+      "content": "Eğer bana yalan söylersen..."
+    },
+    {
+      "id": 73,
+      "model": "검지아비",
+      "content": "Evet. Bin tane iğne yutarım."
+    },
+    {
+      "id": 74,
+      "model": "검지아비",
+      "content": "... Ne kadar ileri gitmeye hazırsın, canım?"
+    },
+    {
+      "id": 75,
+      "model": "과거료슈3",
+      "content": "Gerektiği kadar."
+    },
+    {
+      "id": 76,
+      "model": "검지아비",
+      "content": "Bu kulağa hoş geliyor."
+    },
+    {
+      "id": 77,
+      "model": "검지아비",
+      "content": "Neredeyse bu yaşlı baban için sahip olduğun her şeyden vazgeçmeye hazırmışsın gibi."
+    },
+    {
+      "id": 78,
+      "model": "검지아비",
+      "content": "Çocuğu nereye sakladın?"
+    },
+    {
+      "id": 79,
+      "model": "과거료슈3",
+      "content": "Senin ellerinden çok, çok uzak bir yere."
+    },
+    {
+      "id": 80,
+      "model": "검지아비",
+      "content": "O kılıç örümceklerin ipliğini kesemez, tatlım."
+    },
+    {
+      "id": 81,
+      "model": "검지아비",
+      "content": "Elindeki en keskin bıçakla günlerce savursan da kopmaz..."
+    },
+    {
+      "id": 82,
+      "model": "검지아비",
+      "content": "... İşte o kadar dayanıklıdır."
+    },
+    {
+      "id": 83,
+      "model": "검지아비",
+      "content": "Tatlım..."
+    },
+    {
+      "id": 84,
+      "model": "검지아비",
+      "content": "Sigarayı bırakmalısın."
+    },
+    {
+      "id": 85,
+      "place": "Index Koridoru",
+      "model": "검지아비",
+      "content": "Bu alışkanlıktan bir türlü vazgeçemedin, değil mi?"
+    },
+    {
+      "id": 86,
+      "model": "료슈",
+      "content": "......."
+    },
+    {
+      "id": 87,
+      "model": "검지아비",
+      "content": "Sanırım bu konuda Dihui Yıldızı'na çekmişsin, hm?"
+    },
+    {
+      "id": 88,
+      "model": "검지아비",
+      "content": "Kan bağı dediğin böyle bir şey."
+    },
+    {
+      "id": 89,
+      "model": "검지아비",
+      "content": "Shiomi ne zaman bir sigara yaksa ciğerlerin sökülene kadar öksürürdün."
+    },
+    {
+      "id": 90,
+      "model": "검지아비",
+      "content": "Ama yetişkinliğe adım attığın an, onunla aynı yolda yürümeye başladın."
+    },
+    {
+      "id": 91,
+      "model": "검지아비",
+      "content": "Seni doğru yola geri döndüren o yol gösterici el olmaktan başka ne çarem var?"
+    },
+    {
+      "id": 92,
+      "model": "검지아비",
+      "content": "Tatlım, Araya'yı bulmak istiyorsan Dihui Yıldızı'nı ziyaret et."
+    },
+    {
+      "id": 93,
+      "model": "검지아비",
+      "content": "Seni oraya götürecek bir yol açayım. Görünüşe göre daha fazla ziyaretçimiz geliyor."
+    },
+    {
+      "id": 94,
+      "model": "LCA네임드",
+      "content": "Bölgedeki tüm Müritler etkisiz hâle getirildi."
+    },
+    {
+      "id": 95,
+      "model": "LCA네임드",
+      "content": "LCB, planlandığı gibi Golden Bough'ları almak için harekete geçin."
+    },
+    {
+      "id": 96,
+      "model": "료슈",
+      "content": "......."
+    },
+    {
+      "id": 97,
+      "model": "료슈",
+      "content": "O adam..."
+    },
+    {
+      "id": 98,
+      "model": "료슈",
+      "content": "Hamlelerini tahmin etmeyi umamazsın."
+    },
+    {
+      "id": 99,
+      "model": "료슈",
+      "content": "Örüntülerini çözmeye çalışmakla uğraşma."
+    },
+    {
+      "id": 100,
+      "model": "LCA네임드",
+      "content": "......."
+    },
+    {
+      "id": 101,
+      "model": "LCA네임드",
+      "content": "Önce herkes kendi görevine baksın."
+    },
+    {
+      "id": 102,
+      "model": "LCA네임드",
+      "content": "... Pozisyonlara."
+    },
+    {
+      "id": 103,
+      "model": "LCA네임드",
+      "content": "Hedef yalnız ama o bir Index Elçisi ve bir zamanlar tek başına Şehrin Yıldızı'ydı. Elimizdeki her şeyi ona karşı kullanmaya hazırlanın."
+    },
+    {
+      "id": 104,
+      "model": "검지아비",
+      "content": "......."
+    },
+    {
+      "id": 105,
+      "model": "검지아비",
+      "content": "Canım, bu anıların yüzümle birlikte yanıp kül olmuş olabileceğini biliyorum ama..."
+    },
+    {
+      "id": 106,
+      "model": "검지아비",
+      "content": "... bırak da bazılarını seninle paylaşayım."
+    },
+    {
+      "id": 107,
+      "model": "검지아비",
+      "content": "Çocuğun siyah saçları var. Boyu da senin dizlerinin biraz üstüne kadar geliyor."
+    },
+    {
+      "id": 108,
+      "model": "검지아비",
+      "content": "Ve gülümsediğinde, hâlâ büyümekte olan süt dişleri görünüyor."
+    },
+    {
+      "id": 109,
+      "model": "검지아비",
+      "content": "Parlak kırmızı randoseru çantasını çok severdi... ve seni de."
+    },
+    {
+      "id": 110,
+      "model": "료슈",
+      "content": "......."
+    },
+    {
+      "id": 111,
+      "model": "검지아비",
+      "content": "Sadece tarif etmek en net resmi çizmiyor, değil mi?"
+    },
+    {
+      "id": 112,
+      "model": "검지아비",
+      "content": "Bu yüzden hep sadece resimli kitaplar okudum."
+    }
+  ]
+}

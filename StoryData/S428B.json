@@ -1,0 +1,339 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "model": "이상",
+      "content": "<color=#d4e1e8>O günleri düşündüğümde, o zamanlar hep havada süzülüyormuşum gibi hissediyorum.</color>"
+    },
+    {
+      "id": 1,
+      "model": "이상",
+      "content": "<color=#d4e1e8>Evet, gökyüzünde uçuyormuş hissiyle katlanıyordum hayata.</color>"
+    },
+    {
+      "id": 2,
+      "model": "이상",
+      "content": "<color=#d4e1e8>Böylece, gerçekten kanatlarım mı vardı yoksa yalnızca bir ahmak mıydım, kesin olarak bilmeden yaşayıp durdum.</color>"
+    },
+    {
+      "id": 3,
+      "model": "과거동랑",
+      "teller": "Dongrang",
+      "title": "???",
+      "content": "Yi Sang, yine bütün gece uyanık kalıp araştırman üzerinde mi çalıştın? Sana hep söylüyorum, uykusuz kalmak sonunu getirecek."
+    },
+    {
+      "id": 4,
+      "model": "과거동백",
+      "teller": "Dongbaek",
+      "title": "???",
+      "content": "O bambaşka biri. Bir şeye daldığında yemeyi içmeyi, uyumayı unuttuğunu hatırlamıyor musun?"
+    },
+    {
+      "id": 5,
+      "model": "과거동랑",
+      "teller": "Dongrang",
+      "title": "???",
+      "content": "Elinden bir şey gelmiyor, Dongbaek. Peki... bu aydınlatıcılar konferansında bize ne göstermeyi planlıyorsun?"
+    },
+    {
+      "id": 6,
+      "model": "과거동랑",
+      "teller": "Dongrang",
+      "title": "???",
+      "content": "Odanda bıkmadan usanmadan üzerinde çalıştığın şeyi dört gözle beklemekten kendimi alamıyorum."
+    },
+    {
+      "id": 7,
+      "model": "과거이상",
+      "teller": "Yi Sang",
+      "title": "???",
+      "content": "Bu defa... 'ayna' adını verdiğim bir şey yaptım."
+    },
+    {
+      "id": 8,
+      "content": "<color=#d4e1e8>Böylece, bu hep belirsiz kaldı.</color>"
+    },
+    {
+      "id": 9,
+      "content": "<color=#d4e1e8>O günden pişmanlık mı duyuyorum, yoksa onu sevgiyle mi yâd ediyorum, emin değilim.</color>"
+    },
+    {
+      "id": 10,
+      "place": "K Yuvası - LC Şubesi Yönetici Ofisi",
+      "model": "단테",
+      "content": "<...Sang... Yi Sang! İyi misin?>"
+    },
+    {
+      "id": 11,
+      "model": "이상",
+      "content": "……"
+    },
+    {
+      "id": 12,
+      "content": "Yi Sang'ın gözleri yavaşça açıldı."
+    },
+    {
+      "id": 13,
+      "content": "Hayatları o kadar kolayca hafif, o kadar kolayca telafi edilebilir ki."
+    },
+    {
+      "id": 14,
+      "model": "이상",
+      "content": "Anlıyorum... Ölümümü her zamanki gibi tersine çevirmişsin."
+    },
+    {
+      "id": 15,
+      "model": "단테",
+      "content": "<……>"
+    },
+    {
+      "id": 16,
+      "content": "Golden Bough tam göğsünü deldiği anda içinden bir ışık patlaması yayıldı ve bir anlığına herkesi kör etti..."
+    },
+    {
+      "id": 17,
+      "content": "Ve o sırada Dongbaek ortadan kaybolmuştu."
+    },
+    {
+      "id": 18,
+      "content": "Fotoğraftaki insanların birbirine attığı o gülümsemelerden artık eser yoktu."
+    },
+    {
+      "id": 19,
+      "content": "Dongrang ise içine düştüğümüz durumu gözden geçirerek bakışlarını boşluğa dikti."
+    },
+    {
+      "id": 20,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "...Eminim Dongbaek'in planı beni bıçaklamaktı."
+    },
+    {
+      "id": 21,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Shrenne ve Ran, dışarıdan yardım getirdiğimi muhtemelen ona söylemiştir..."
+    },
+    {
+      "id": 22,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Ama Yi Sang'ın da onlardan biri olacağını bilemezdi."
+    },
+    {
+      "id": 23,
+      "model": "홍루",
+      "content": "Ah~ Demek Yi Sang'ı buraya bilerek getirdiniz?"
+    },
+    {
+      "id": 24,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Hım... Pusuya düşürüleceğimi bile bile onu canlı kalkan olarak mı davet ettiğimi soruyorsun? Olayların gidişatını öngörme yeteneğim ne kadar üstün olursa olsun, kâhin değilim."
+    },
+    {
+      "id": 25,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Her halükârda, işler bizim lehimize gelişti. Saldırının öldürme kastıyla yapıldığı açık."
+    },
+    {
+      "id": 26,
+      "model": "그레고르",
+      "content": "Az önce ne dedin sen...? Ciddi olamazsın... Bizden biri patronun uğruna bıçaklanıp öldü, sen de her şey yolunda gitmiş gibi konuşuyorsun..."
+    },
+    {
+      "id": 27,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Yaralanmaları tazmin etmek bizim sorumluluğumuz değil, öyle değil mi? Bu durum psikolojik izler bıraktıysa tazminat talep etmekte özgürsünüz, ancak prosedürlerin oldukça karmaşık olacağını bilmenizi isterim..."
+    },
+    {
+      "id": 28,
+      "model": "그레고르",
+      "content": "Hayır, benim derdim bütün bu durumu anlatış biçiminle--"
+    },
+    {
+      "id": 29,
+      "model": "이상",
+      "content": "Konuyu burada kapatın."
+    },
+    {
+      "id": 30,
+      "model": "이상",
+      "content": "Zerre kadar acı hissetmiyorum. Dolayısıyla bu meselenin üzerine daha fazla gitmenize gerek yok."
+    },
+    {
+      "id": 31,
+      "content": "Saati çevirdiğimde, her sonuç tersine döner."
+    },
+    {
+      "id": 32,
+      "content": "Yırtılmış giysiler, kan lekeleri, en ufak yara izleri bile silinir."
+    },
+    {
+      "id": 33,
+      "content": "Ama bu, o hasarların sebebini hiç yaşanmamış kılmaz."
+    },
+    {
+      "id": 34,
+      "content": "Bu yüzden sormak zorundayım."
+    },
+    {
+      "id": 35,
+      "model": "단테",
+      "content": "<Gerçekten iyi misin, Yi Sang?>"
+    },
+    {
+      "id": 36,
+      "content": "Yi Sang, önceki sorma girişimimi basit bir \"Evet\" ile geçiştirmişti, bu yüzden şimdiye dek tekrar deneyememiştim..."
+    },
+    {
+      "id": 37,
+      "content": "Ama Gubo denen o adam, yoldaşı olduğunu iddia ederken bile Yi Sang'a silah doğrultmaktan çekinmemişti."
+    },
+    {
+      "id": 38,
+      "model": "이상",
+      "content": "Anlıyorum, oldukça meraklanmış olmalısın."
+    },
+    {
+      "id": 39,
+      "content": "Bu kez sorumdan kaçmaya niyeti yok gibiydi."
+    },
+    {
+      "id": 40,
+      "model": "이상",
+      "content": "Bir zamanlar Dokuzlar Birliği adlı bir topluluğun parçasıydım. Gubo, Dongrang ve göğsümü deşen Dongbaek. Gördüğün o simalar da onun üyeleriydi, yönetici."
+    },
+    {
+      "id": 41,
+      "model": "이상",
+      "content": "Lakin bir gün dağılıp savruldu. Her birimiz kendi yoluna sürüklendik."
+    },
+    {
+      "id": 42,
+      "model": "이상",
+      "content": "Hepsi bundan ibaretti."
+    },
+    {
+      "id": 43,
+      "model": "로쟈",
+      "content": "Aa, ne~ Hikâyende bir sürü ayrıntı eksikmiş gibi geliyor, biliyor musun?"
+    },
+    {
+      "id": 44,
+      "model": "로쟈",
+      "content": "Bir şeyler oldu diye dağıldınız ve şimdi birbirinize bıçak çekiyorsunuz~ Yani, hepsi bu mu?"
+    },
+    {
+      "id": 45,
+      "model": "싱클레어",
+      "content": "Ya da belki en başından beri arkadaş değillerdi."
+    },
+    {
+      "id": 46,
+      "model": "이상",
+      "content": "Bir andan fazlası değildi. Böylesine geçici bir zaman dilimi için tanıklığımın kâfi olduğu kanaatindeyim."
+    },
+    {
+      "id": 47,
+      "content": "Çok konuşmaya başladı. Henüz gevezeye dönüşmüş sayılmaz ama yakında daha konuşkan olacağına dair bir his vardı içimde."
+    },
+    {
+      "id": 48,
+      "content": "Faust'un bir keresinde onun aslında hiç de sessiz biri olmadığından bahsettiğini hatırladım."
+    },
+    {
+      "id": 49,
+      "model": "단테",
+      "content": "<Gerçekten iyi olduğundan emin misin, Yi Sang?>"
+    },
+    {
+      "id": 50,
+      "model": "이상",
+      "content": "Ben her zaman iyiydim."
+    },
+    {
+      "id": 51,
+      "content": "Eğer gerçek doğası buysa, o zaman bu pek de kötü bir şey olmayabilir."
+    },
+    {
+      "id": 52,
+      "content": "Yine de hislerim, onun iyiliğini gözetmem gerektiğini söylüyor."
+    },
+    {
+      "id": 53,
+      "model": "단테",
+      "content": "<Yakın zamandaki anılarından, şey... Özellikle mutlu ya da acı verici bir anın oldu mu, ya da buna benzer bir şey?>"
+    },
+    {
+      "id": 54,
+      "model": "이상",
+      "content": "...Bugün bana alışılmışın dışında bir ilgi gösteriyorsun. Hoşuma gitmese de... tavrın her zamankinden oldukça farklı olduğu için sana bir cevap vereceğim."
+    },
+    {
+      "id": 55,
+      "model": "이상",
+      "content": "Birini seçecek olsam, yakın hafızamdaki en mutlu hadise... bir aydınlatıcılar konferansı düzenlediğimiz zaman olurdu."
+    },
+    {
+      "id": 56,
+      "model": "이상",
+      "content": "En umutsuz olanı ise..."
+    },
+    {
+      "id": 57,
+      "model": "이상",
+      "content": "Seninle ilk kez karşılaştığım o ormanda."
+    },
+    {
+      "id": 58,
+      "model": "이상",
+      "content": "Orada sona erdiğinden emin olduğum anda hayatımın yeniden başladığı o an."
+    },
+    {
+      "id": 59,
+      "model": "이상",
+      "content": "Bir diğeri de şimdi. Bu yenilenmenin ne denli kusursuz, ne denli değişmez olduğunu bir kez daha idrak ediyorum."
+    },
+    {
+      "id": 60,
+      "model": "이상",
+      "content": "Umarım bu merakını gidermiştir."
+    },
+    {
+      "id": 61,
+      "model": "단테",
+      "content": "<……>"
+    },
+    {
+      "id": 62,
+      "model": "이상",
+      "content": "Şimdi, yola koyulmayalım mı? Önümüzde uzun bir yol görüyorum."
+    },
+    {
+      "id": 63,
+      "content": "Önden yürürken..."
+    },
+    {
+      "id": 64,
+      "content": "Neredeyse görebiliyordum."
+    },
+    {
+      "id": 65,
+      "content": "Yara kusursuzca silinmiş olsa da, hâlâ oradaydı..."
+    },
+    {
+      "id": 66,
+      "content": "Göğsünde, kapanacağına dair hiçbir belirti olmadan ardına kadar açılmış bir delik."
+    }
+  ]
+}

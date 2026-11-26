@@ -1,0 +1,162 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Karnaval Geçidi",
+      "content": "Sonunda Kan İblislerinden bir anlık da olsa soluklanacak fırsat bulduk..."
+    },
+    {
+      "id": 1,
+      "content": "Faust'a dönmeden önce bir anlığına Don Quixote'ye baktım."
+    },
+    {
+      "id": 2,
+      "content": "İlerlemeden önce bu sorunun cevabını bilmem gerekiyordu."
+    },
+    {
+      "id": 3,
+      "model": "단테",
+      "content": "<... Faust nedenini biliyor, değil mi?>"
+    },
+    {
+      "id": 4,
+      "model": "단테",
+      "content": "<Neden... o zamanlar Don Quixote'nin dönüşmesine ne sebep oldu...>"
+    },
+    {
+      "id": 5,
+      "model": "파우스트",
+      "content": "Evet..."
+    },
+    {
+      "id": 6,
+      "model": "파우스트",
+      "content": "Artık buraya geldiğimize göre, bu bilginin sizden daha fazla gizli tutulması için bir neden kalmadığını düşünüyorum."
+    },
+    {
+      "id": 7,
+      "model": "파우스트",
+      "content": "... Kan İblisleri için kan akışına karşı gelmek bir Tabu gibidir. WARP trenindeyken Cassetti, Don Quixote'yi kendi Soydaşına dönüştürmeye kalkıştı. Başka bir deyişle... alt seviye bir Kan İblisi, üst seviye bir Kan İblisini dönüştürmeye çalıştı."
+    },
+    {
+      "id": 8,
+      "model": "단테",
+      "content": "<Moses bunu yapmalarını neredeyse imkânsız kılan bir... psikolojik engel olduğunu söylememiş miydi?"
+    },
+    {
+      "id": 9,
+      "model": "파우스트",
+      "content": "Ancak o sırada Rocinante adında bir değişken vardı. Rocinante ayaklarında kaldığı sürece Don Quixote, kana duyduğu arzu dışında bir Kan İblisinin tüm özelliklerini ve güçlerini yitirir."
+    },
+    {
+      "id": 10,
+      "model": "파우스트",
+      "content": "Ardından Rocinante, Cassetti'nin Kan İblisi tabusunu çiğnediğini sezdiğinde Don Quixote'nin ayaklarından kendi kendine sıyrıldı..."
+    },
+    {
+      "id": 11,
+      "model": "파우스트",
+      "content": "... ve Kan İblisi doğasına geri dönen Don Quixote, tabuyu çiğnemeye kalkışan Cassetti'ye karşı içgüdüsel olarak güçlü bir tiksinti ve öfke duymuş olmalı."
+    },
+    {
+      "id": 12,
+      "model": "파우스트",
+      "content": "Bu da o sıradaki yüksek saldırganlık seviyesini açıklıyor."
+    },
+    {
+      "id": 13,
+      "model": "단테",
+      "content": "<O zaman...>"
+    },
+    {
+      "id": 14,
+      "model": "히스클리프",
+      "content": "Hadi ama, bu sıranın sonu nerede?!"
+    },
+    {
+      "id": 15,
+      "model": "오티스",
+      "content": "Sızlanacak vakit yok! Önümüzdeki yolu açın ki Yönetici'miz bu canavarlara katlanmak zorunda kalmasın."
+    },
+    {
+      "id": 16,
+      "model": "단테",
+      "content": "<…….>"
+    },
+    {
+      "id": 17,
+      "model": "파우스트",
+      "content": "Daha fazlasını sormayacak mısınız?"
+    },
+    {
+      "id": 18,
+      "model": "단테",
+      "content": "<Hayır...>"
+    },
+    {
+      "id": 19,
+      "content": "Elbette ona soracak bir yığın sorum vardı."
+    },
+    {
+      "id": 20,
+      "content": "Ama o soruların cevapları Faust'ta değildi."
+    },
+    {
+      "id": 21,
+      "model": "단테",
+      "content": "<Çünkü şu an önemli olan tek şey ilerlemeye devam etmemiz.>"
+    },
+    {
+      "id": 22,
+      "model": "돌시부하2",
+      "teller": "Şemsiye Tutan Kan İblisi",
+      "content": "♬Deliriyorum♬ ♬Bu yakıcı susuzluktan♬"
+    },
+    {
+      "id": 23,
+      "model": "돌시부하2",
+      "teller": "Şemsiye Tutan Kan İblisi",
+      "content": "♬Sokaklarda♬"
+    },
+    {
+      "id": 24,
+      "model": "돌시부하2",
+      "teller": "Şemsiye Tutan Kan İblisi",
+      "content": "Salınarak BİZİM İÇİN NE ÇOK LEZZETLİ LOKMA VAR!!"
+    },
+    {
+      "id": 25,
+      "model": "돌시부하2",
+      "teller": "Şemsiye Tutan Kan İblisi",
+      "content": "♬Yırtılırken♬ (Tırnaklarım dökülüyor…!)"
+    },
+    {
+      "id": 26,
+      "model": "돌시부하2",
+      "teller": "Şemsiye Tutan Kan İblisi",
+      "content": "♬Çatlarken♬ (Ellerim... yüzüm...!!!)"
+    },
+    {
+      "id": 27,
+      "model": "돌시부하1",
+      "teller": "Şemsiyeli Kan İblisi",
+      "content": "♬Gülümsemeye devam et♬ ♬O dudaklarla♬"
+    },
+    {
+      "id": 28,
+      "model": "돌시부하1",
+      "teller": "Şemsiyeli Kan İblisi",
+      "content": "Yapamıyorum... Dudaklarımı artık oynatamıyorum... Bir gülümsemeye takılı kaldı..."
+    },
+    {
+      "id": 29,
+      "model": "이스마엘",
+      "content": "Şarkı sözleri..."
+    },
+    {
+      "id": 30,
+      "model": "오티스",
+      "content": "... Evet. Giderek daha da iç karartıcı bir hâl alıyor."
+    }
+  ]
+}

@@ -1,0 +1,745 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "K Corp. Laboratuvar Lobisi",
+      "model": "단테",
+      "content": "<Yani… Benim için sorun değil ama ikiniz de beni duyamıyorsunuz zaten.>"
+    },
+    {
+      "id": 1,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Tüm grubun önünde bunu açmaya biraz utandım ama aslında… çalışanlarınızdan biri eski bir arkadaşımdı."
+    },
+    {
+      "id": 2,
+      "model": "단테",
+      "content": "<Aa, kimmiş o?>"
+    },
+    {
+      "id": 3,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Bana başıyla selam bile vermedi. Belki o da benim gibi utanmıştır. Ne kadar hayal kırıklığına uğradığımı gizlemek zor oldu."
+    },
+    {
+      "id": 4,
+      "model": "단테",
+      "content": "<Belki de sandığın kadar yakın değildinizdir? …Dur bir dakika, sesimi duyabiliyor musun?>"
+    },
+    {
+      "id": 5,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Bay Dongrang, bu şahıs normal şekilde iletişim kuramıyor."
+    },
+    {
+      "id": 6,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Ben de o yüzden konuşuyorum ya, Bay Samjo. Sanki çocukluğuma dönmüşüm de kurmalı bir oyuncağa dertlerimi mırıldanıyormuşum gibi, sence de öyle değil mi?"
+    },
+    {
+      "id": 7,
+      "content": "…Bütün bunlar kendi kendine konuşmak mıydı?"
+    },
+    {
+      "id": 8,
+      "model": "단테",
+      "content": "<İkiniz ne yapıyorsunuz böyle?>"
+    },
+    {
+      "id": 9,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Talebi size göndermeye karar vermemin başlıca sebebi oydu. Tanıdık birine, bir yabancıdan daha çok güvenebilirim."
+    },
+    {
+      "id": 10,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Görüyorsunuz ya, bu yüzden bir saniye bile gardımı indiremiyorum. İnsani bağlardan çok çabuk etkileniyorsunuz…"
+    },
+    {
+      "id": 11,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "O yüzden senden bir iyilik isteyeceğim; nezaketini ve inceliğini kullanıp… onunla aramdaki ilişki hakkında hiçbir şey bilmiyormuş gibi davran, olur mu?"
+    },
+    {
+      "id": 12,
+      "model": "단테",
+      "content": "<O arkadaşının kim olduğunu bile söylemedin ki…>"
+    },
+    {
+      "id": 13,
+      "content": "Derin bir iç çekip başımı iki yana sallamaktan başka bir şey yapamadım…"
+    },
+    {
+      "id": 14,
+      "content": "Hiçbir zaman karşı tarafa ulaşmayan bu sohbet, başladığı gibi keyfi bir şekilde sona erdi."
+    },
+    {
+      "id": 15,
+      "model": "단테",
+      "content": "<Bu iyilik istemek değil. Bildiğin bildirimde bulunuyorsun.>"
+    },
+    {
+      "id": 16,
+      "place": "K Corp. Laboratuvar Koridoru",
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Laboratuvar koridorundayız. Sıradan ziyaretçilerin bundan daha ileri gitmesine izin verilmez…"
+    },
+    {
+      "id": 17,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Ancak Bay Dongrang tarafından davet edildiğiniz için… size içeriyi göstereceğim."
+    },
+    {
+      "id": 18,
+      "model": "싱클레어",
+      "content": "Vay canına… Keşke… ben de bu kadar büyük bir şirkette çalışabilseydim."
+    },
+    {
+      "id": 19,
+      "model": "로쟈",
+      "content": "O zaman birine başvursaydın ya~ Neden şansını denemedin?"
+    },
+    {
+      "id": 20,
+      "model": "이스마엘",
+      "content": "Şaka yapıyorsun değil mi, Rodion? Herkes bu şirketlere giremez. Bu tür firmalar sadece seçkinlerin en iyilerini kabul eder."
+    },
+    {
+      "id": 21,
+      "model": "이스마엘",
+      "content": "Örneğin Faust ya da Yi Sang gibi…"
+    },
+    {
+      "id": 22,
+      "content": "Ishmael'in sözleri bana daha önceki sorumu gündeme getirmek için güzel bir fırsat verdi."
+    },
+    {
+      "id": 23,
+      "model": "단테",
+      "content": "<Evet, elinizdeki onca seçenek arasından neden Limbus Company'ye katılmayı seçtiniz? Hedefleyebileceğiniz daha iyi yerler olmalıydı.>"
+    },
+    {
+      "id": 24,
+      "model": "파우스트",
+      "content": "Çünkü ben Faust'um."
+    },
+    {
+      "id": 25,
+      "model": "단테",
+      "content": "<……>"
+    },
+    {
+      "id": 26,
+      "content": "Kendinden emin açıklayıcı tonunda, başka bir soru sormaktan beni caydıran belirli bir enerji vardı."
+    },
+    {
+      "id": 27,
+      "model": "단테",
+      "content": "<Peki ya sen, Yi Sang?>"
+    },
+    {
+      "id": 28,
+      "model": "이상",
+      "content": "Buna karşılık bir soru sorma zahmetine gireyim. Yönetici, siz çalıştığınız şirkete neden katıldınız?"
+    },
+    {
+      "id": 29,
+      "model": "단테",
+      "content": "<Yani, başka seçeneğim olmadığı için.>"
+    },
+    {
+      "id": 30,
+      "model": "이상",
+      "content": "…Bu, sorunuza yeterince yanıt vermiş olmalı."
+    },
+    {
+      "id": 31,
+      "model": "단테",
+      "content": "<……>"
+    },
+    {
+      "id": 32,
+      "content": "Görünüşe göre Ishmael bu firmaya girmek için gereken nitelikler konusunda abartmıyordu."
+    },
+    {
+      "id": 33,
+      "place": "K Corp. Laboratuvar Odası",
+      "content": "Laboratuvara, yalnızca herkesin tamamen odaklanmasıyla elde edilebilecek bir sessizlik hâkimdi."
+    },
+    {
+      "id": 34,
+      "model": "로쟈",
+      "content": "Dante, Dante, Dante, bak, orada… Görüyor musun? Buzdolabı atıştırmalıklarla dolu… Bir tane… ya da on tane alsak fark etmezler bile!"
+    },
+    {
+      "id": 35,
+      "content": "Ve biz o sessizliği umursamazca bozardık."
+    },
+    {
+      "id": 36,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "İstediğiniz kadar alın. Bay Samjo, dinlenme odasından biraz atıştırmalık alıp daha sonra onlara vermek üzere küçük paketler hazırlayın."
+    },
+    {
+      "id": 37,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Anlaşıldı."
+    },
+    {
+      "id": 38,
+      "model": "로쟈",
+      "content": "Harika bu, Ishy, belki de işimizi bırakıp buraya katılmalıyız?"
+    },
+    {
+      "id": 39,
+      "model": "이스마엘",
+      "content": "Herkes seni duyabiliyor, Rodya…"
+    },
+    {
+      "id": 40,
+      "model": "파우스트",
+      "content": "Rodion, iş sözleşmesinde der ki…"
+    },
+    {
+      "id": 41,
+      "model": "로쟈",
+      "content": "Şaka yapıyorum, Faust. Şaka. Gördün mü?"
+    },
+    {
+      "id": 42,
+      "model": "단테",
+      "content": "<……>"
+    },
+    {
+      "id": 43,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Şimdi talebe geçelim—"
+    },
+    {
+      "id": 44,
+      "model": "슈렌느",
+      "title": "K Corp. Laboratuvarı",
+      "content": "Artık binaya dışarıdan birilerini de mi getiriyorsun… Nesin sen, okul gezisi rehberi mi, Dongrang?"
+    },
+    {
+      "id": 45,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Ah. Bir saniye müsaadenizle. Bu Shrenne. Yanımdaki departmanın müdürü ve şirkete benimle aynı zamanda katılan bir meslektaşım. Kırıcı sözler savurmak için beni ziyaret etmek günlük rutininin büyük bir kısmını oluşturur."
+    },
+    {
+      "id": 46,
+      "model": "슈렌느",
+      "teller": "Shrenne",
+      "title": "K Corp. Laboratuvarı",
+      "content": "Şirketimizin refah bütçesini sömüren o devasa yükün senin ekibin olduğunu birinin yüzüne vurması gerektiğini düşündüm."
+    },
+    {
+      "id": 47,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Ah, refah bütçemizi nasıl harcadığımızı merak ediyorsan… Yılın Departmanı ödülü verildiğinde görürsün. Değil mi, Samjo?"
+    },
+    {
+      "id": 48,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "En iyi seçilen departmanın aldığı avantajları sıralamak tam bir gün sürerdi."
+    },
+    {
+      "id": 49,
+      "model": "슈렌느",
+      "teller": "Shrenne",
+      "title": "K Corp. Laboratuvarı",
+      "content": "Öğh, ikiniz de ukala züppelersiniz."
+    },
+    {
+      "id": 50,
+      "model": "그레고르",
+      "content": "Hm. Bu bir rakip mi? Mükemmelliğin nerede olursa olsun kıskançlıkla takip edildiğini tahmin edebiliyorum."
+    },
+    {
+      "id": 51,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Derler ki kıskançlık ilerlemeyi körükler, o yüzden geriden gelenlere biraz cömertlik göstermek bize yakışır. O dükkândan aldığımız turtalardan Shrenne'in departmanına da biraz verelim mi, Bay Samjo?"
+    },
+    {
+      "id": 52,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Öyle yapmayı planlıyordum. Özellikle biberli, acılı, marullu ve körili olanları."
+    },
+    {
+      "id": 53,
+      "model": "로쟈",
+      "content": "Ah… O da… kulağa lezzetli geliyor sanki?"
+    },
+    {
+      "id": 54,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Haha… Pekâlâ, asıl konumuza dönelim."
+    },
+    {
+      "id": 55,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Söylentileri duydum. “Golden Bough” adı verilen organik nesneleri toplayan yeni kurulmuş bir şirket hakkındaydı."
+    },
+    {
+      "id": 56,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Ve o Golden Bough'lar yalnızca Lobotomy Corp'un kapatılmış şube tesislerinin içinde bulunuyormuş."
+    },
+    {
+      "id": 57,
+      "model": "오티스",
+      "content": "Golden Bough'ların varlığını nasıl öğrendiniz?"
+    },
+    {
+      "id": 58,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Yakın zamanda yapılan bir keşifti. Birkaç ay öncesine kadar araştırma tesisimizin yakınındaki bir Lobotomy Corp. şubesini laboratuvar olarak kullanıyorduk."
+    },
+    {
+      "id": 59,
+      "model": "히스클리프",
+      "content": "O korkunç yerde… laboratuvar mı kurdunuz?"
+    },
+    {
+      "id": 60,
+      "model": "싱클레어",
+      "content": "Ama hepsinin yer altına gömüldüğünü sanıyordum…"
+    },
+    {
+      "id": 61,
+      "model": "그레고르",
+      "content": "Eh… Sanırım kullanabilecekleri nadir kaynaklar ve belgeler vardı…"
+    },
+    {
+      "id": 62,
+      "model": "파우스트",
+      "content": "…Araştırmanızın kapsamı Abnormality'leri de içeriyor muydu?"
+    },
+    {
+      "id": 63,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Elbette. Hiçbir araştırmacı böylesine ilgi çekici denekleri görmezden gelemez."
+    },
+    {
+      "id": 64,
+      "model": "히스클리프",
+      "content": "Araştırmacıların hepsi kafayı yemiş olmalı, ilgilendikleri şeye bak…"
+    },
+    {
+      "id": 65,
+      "model": "히스클리프",
+      "content": "…Dur bir saniye."
+    },
+    {
+      "id": 66,
+      "model": "히스클리프",
+      "content": "Saçma sapan mırıldanıp şu tavuk kafalılardan birine taş atarken, yoksa sen…"
+    },
+    {
+      "id": 67,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Öhö öhö…"
+    },
+    {
+      "id": 68,
+      "model": "파우스트",
+      "content": "Söylemeliyim ki, Heathcliff'in beklenmedik sezgi patlamaları beni bazen şaşırtıyor."
+    },
+    {
+      "id": 69,
+      "model": "파우스트",
+      "content": "Abnormality'ler hakkındaki araştırmanız için veri toplayabilmek amacıyla bizi “tesadüfi” bir karşılaşmada bir Distortion ile uğraşmaya yönlendirdiniz."
+    },
+    {
+      "id": 70,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Buradaki Bay Samjo rol yapma konusunda hiç iyi değildir. Sanırım bu onun dürüst yaşam tarzından kaynaklanıyor."
+    },
+    {
+      "id": 71,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Lütfen anlayışla karşılayın. Bir Distortion ile bir Abnormality'yi net bir şekilde ayırt edecek imkânımız yoktu."
+    },
+    {
+      "id": 72,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Bir insan “zihni mecazi olarak paramparça olduğunda…” Distortion'a uğruyordu, değil mi? Harika bir söz sanatıydı. Peki, onun parçalanmış zihnini iyileştirebildiniz mi?"
+    },
+    {
+      "id": 73,
+      "model": "파우스트",
+      "content": "Başka birinin kırılmış zihnini bir araya getirmenin hiçbir yolu yoktur."
+    },
+    {
+      "id": 74,
+      "model": "파우스트",
+      "content": "Biz ona yalnızca yolu gösterdik. Orada kalmak ya da o yoldan gitmek restoran sahibinin seçimiydi."
+    },
+    {
+      "id": 75,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Vay be, ne çok şey biliyorsun. Biraz daha genç olsaydım, sana çak yapmak için zıplayıp hoplardım."
+    },
+    {
+      "id": 76,
+      "model": "파우스트",
+      "content": "Denemen hiç de hoş karşılanmaz."
+    },
+    {
+      "id": 77,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Bay Dongrang, yine konudan sapıyorsunuz."
+    },
+    {
+      "id": 78,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Ah, haklısın. Pekâlâ… Sonra, bir gün, Lobotomy Corp. şube tesisindeki o laboratuvarda keyifle araştırmaya dalmışken, silahlı teröristler oraya saldırdı. Her şey çok ani oldu."
+    },
+    {
+      "id": 79,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Hiç gözlerinin önünde bir bombanın patladığını gördün mü? Oldukça görkemli bir manzara. Her şey saniyenin onda birinde başlayıp bitiyor. Tıpkı evren gibi, değil mi?"
+    },
+    {
+      "id": 80,
+      "model": "오티스",
+      "content": "Teröristler şimdi nerede?"
+    },
+    {
+      "id": 81,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Üyelerin neredeyse hiçbir ortak noktası yok ve amaçları bilinmiyor. Sadece yakın zamanda ortaya çıktılar."
+    },
+    {
+      "id": 82,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Sonunda terör örgütü Bay Dongrang'ın ekibinin kaldığı laboratuvarı ele geçirdi."
+    },
+    {
+      "id": 83,
+      "model": "오티스",
+      "content": "Hm. Laboratuvar o zaman taşınmış olmalı."
+    },
+    {
+      "id": 84,
+      "model": "이상",
+      "content": "…Hasar ne kadar ağırdı?"
+    },
+    {
+      "id": 85,
+      "content": "Dongrang bakışlarını Yi Sang'dan alıp yer yer boş kalmış koltuklara çevirdi."
+    },
+    {
+      "id": 86,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Görüyorsunuz ya, şu boş koltuklar…"
+    },
+    {
+      "id": 87,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Bir süre böyle kalacaklar. Sahipleri öldü—o terör saldırısında."
+    },
+    {
+      "id": 88,
+      "content": "Yakından bakınca, ölenlerin yasını tutmak için olsa gerek, minderlerinin üzerine atıştırmalıklar ve çiçekler konulduğunu gördüm."
+    },
+    {
+      "id": 89,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Ah, bu arkadaşın sadece bir parmağını kurtarabildik. Koyacak doğru bir yer bulamadık, bu yüzden depoda tutuyoruz. İkinci kattaki vitrinde olmalı."
+    },
+    {
+      "id": 90,
+      "content": "Ofisi ağır bir sessizlik doldurdu ama Dongrang, eliyle boş masayı okşayarak konuşmaya devam etti."
+    },
+    {
+      "id": 91,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Geride bırakmak zorunda kaldığımız çok şey var."
+    },
+    {
+      "id": 92,
+      "model": "그레고르",
+      "content": "…Dongrang…"
+    },
+    {
+      "id": 93,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Özellikle benim karakterimin yüzünden modellenmiş plaketi özlüyorum, en sevdiğim hatıralarımdan biriydi."
+    },
+    {
+      "id": 94,
+      "model": "그레고르",
+      "content": "Şaştım kaldım, söylediklerinin ne kadarının şaka ne kadarının ciddi olduğunu kestiremiyorum."
+    },
+    {
+      "id": 95,
+      "model": "오티스",
+      "content": "Peki ya şu koltuk?"
+    },
+    {
+      "id": 96,
+      "content": "Dikkatimiz tamamen boş olan beyaz bir masaya çekildi."
+    },
+    {
+      "id": 97,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Ah, orası ayrılmış durumda."
+    },
+    {
+      "id": 98,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "O koltuğu dolduracak yeni bir çalışanın gelmesini bekliyoruz."
+    },
+    {
+      "id": 99,
+      "model": "이스마엘",
+      "content": "Aa… Peki bu pozisyon için bir başvuru kılavuzu var mı? Nereden görebilirim?"
+    },
+    {
+      "id": 100,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Öhö."
+    },
+    {
+      "id": 101,
+      "content": "Ishmael'in gözleri parlayarak yaptığı sorgulama, Samjo'nun hoşnutsuz sesiyle kesildi."
+    },
+    {
+      "id": 102,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Aman canım, bizim Bay Samjo şimdi iyice huzursuz oldu. Artık sadede gelelim mi, Samjo?"
+    },
+    {
+      "id": 103,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Açık konuşayım; her iki tarafın da yararına olacak bir anlaşma öneriyorum."
+    },
+    {
+      "id": 104,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Laboratuvarı geri almamıza yardım ederseniz, bulduğumuz Golden Bough'un mülkiyetini size devredeceğiz."
+    },
+    {
+      "id": 105,
+      "model": "파우스트",
+      "content": "Bir sorum var. Bu sabit bir sözleşme mi, yoksa yerine getirme sonrası incelemeli bir sözleşme mi? Temsilci organlar tarafından mı yoksa eş yürütme üyeleri tarafından mı temsil edilecek?"
+    },
+    {
+      "id": 106,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Buna ben yanıt vereyim. Bu, garanti yükümlülüğü olmayan, derhal geçerli ve temsilci organlarca temsil edilen bir sözleşme olacak. Usulüne uygun olarak, 1. Derece Sözleşme Ofisi'nden bir gözlemcinin nezaretinde sözleşme imzalanacaktır."
+    },
+    {
+      "id": 107,
+      "model": "단테",
+      "content": "<Sözleşme Ofisi mi…? N-neler oluyor hiçbir fikrim yok… Gerçekten bu kadar karmaşık olmak zorunda mı?>"
+    },
+    {
+      "id": 108,
+      "model": "이스마엘",
+      "content": "J Corp'un Bölgesi'nde, anlaşmayı denetleyen kimse olmadığı için kazanmamıza rağmen Golden Bough'u hemen alamamıştık."
+    },
+    {
+      "id": 109,
+      "model": "그레고르",
+      "content": "Ha… Şu Merry Archils'ten Ayuda mı? Rodya oyunu kazandıktan sonra bile kavga çıkarmıştı."
+    },
+    {
+      "id": 110,
+      "model": "싱클레어",
+      "content": "Los Mariachis'ten Aida o…"
+    },
+    {
+      "id": 111,
+      "model": "이스마엘",
+      "content": "Doğru. Gözlemci rolünü üstlenmek yerine, bize Bough'u zorla almaktan başka seçenek bırakmamıştı."
+    },
+    {
+      "id": 112,
+      "model": "이스마엘",
+      "content": "Bu yüzden maliyetli olsa bile gözlemcilik yapması ya da sözleşmeyi noterden onaylaması için bir Birlik ya da Sözleşme Ofisi'nin hizmetinden yararlanmak daha güvenlidir. Sanırım Faust'un en dikkatli düşündüğü şey de buydu."
+    },
+    {
+      "id": 113,
+      "content": "Ishmael bunu herkesin bildiği sıradan bir şeymiş gibi açıkladı. Sanırım Şehir halkı arasında iyi bilinen bir durum…"
+    },
+    {
+      "id": 114,
+      "model": "파우스트",
+      "content": "Bu sözleşme kesinlikle bizim tarafımızın lehine."
+    },
+    {
+      "id": 115,
+      "model": "파우스트와삼조",
+      "teller": "Faust & Samjo",
+      "title": "İkisi",
+      "content": "Hedefe ulaşıldığı sürece."
+    },
+    {
+      "id": 116,
+      "content": "…İkisi sonucu aynı anda ilan ederken ağzımız açık bir şekilde izledik."
+    },
+    {
+      "id": 117,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Bu aramızda kalsın ama açıkçası Samjo'nun söylediklerinin yarısından fazlasını anlamıyorum. Sadece “Anladım~” der gibi başımı sallayıp geçiyorum."
+    },
+    {
+      "id": 118,
+      "model": "그레고르",
+      "content": "Tesadüfe bak? Bizde de durum aynı."
+    },
+    {
+      "id": 119,
+      "model": "이스마엘",
+      "content": "Sekreterinin sözlerinden bihaber olacak en son kişi sen değil misin…?"
+    },
+    {
+      "id": 120,
+      "model": "홍루",
+      "content": "Aha, yine de sanırım K Corp'un laboratuvarıyla sözleşme yapmak, bir süre Wing personeline karşı savaşmayacağımız anlamına geliyor."
+    },
+    {
+      "id": 121,
+      "model": "홍루",
+      "content": "Bilirsiniz, yaralarını sürekli iyileştirip duran şu insanlar."
+    },
+    {
+      "id": 122,
+      "content": "Ekip kasvetli bir sessizliğe büründü. Onlarla ilgili tüm anılar sefalet ve acıyla doluydu."
+    },
+    {
+      "id": 123,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Ah, demek K Corp'un yenilenme teknolojisini çoktan gördünüz."
+    },
+    {
+      "id": 124,
+      "model": "로쟈",
+      "content": "Öğh, görmekten de öte!"
+    },
+    {
+      "id": 125,
+      "model": "그레고르",
+      "content": "Tekrar tekrar uğraşmak zorunda kaldık, düşüncesi bile midemi bulandırıyor…"
+    },
+    {
+      "id": 126,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Ah… O zaman size kendi laboratuvarımı gezdireyim ne dersiniz? Gerçi burada değil… Asansöre bir kez daha binmeniz gerekecek."
+    },
+    {
+      "id": 127,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Gıh? Onlara o kadarını mı göstereceksiniz, Bay Dongrang? Orası yetkisiz personel için yasak bölge…"
+    },
+    {
+      "id": 128,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Hah, az önce gerçekten komik bir ses çıkardın, Bay Samjo. Neyse, bir zararı olmaz. Geçici sözleşmenin imzalanmasını kutlamak için biraz takılıyoruz işte."
+    },
+    {
+      "id": 129,
+      "content": "Bir şeyleri kutlamak için uygun bir yol olduğundan emin değildim… ama ekipten kimse itiraz etmediği için onu takip etmeye karar verdim."
+    }
+  ]
+}

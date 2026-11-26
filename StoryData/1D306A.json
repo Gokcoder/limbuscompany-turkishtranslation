@@ -1,0 +1,627 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "4. Bölge - LC Şubesi İçi",
+      "content": "Yuri'nin başı Gregor'a dönük, hareketsiz duruyordu. Yüzü dimdikti."
+    },
+    {
+      "id": 1,
+      "content": "Oysa bizim tanıdığımız Yuri, bizimle birlikte gelen Yuri, hep iki büklümdü."
+    },
+    {
+      "id": 2,
+      "content": "Sanki hayatta kalan tek kişi olmanın getirdiği ölü meslektaşlarının yükünü taşımak zorundaymış gibi kambur ve yük altındaydı."
+    },
+    {
+      "id": 3,
+      "content": "Bu yüzden onu uyarmak için tereddüt etmeme hiç gerek yoktu."
+    },
+    {
+      "id": 4,
+      "model": "단테",
+      "content": "<O Yuri değil, Gregor.>"
+    },
+    {
+      "id": 5,
+      "model": "그레고르",
+      "content": "... Hayır. Ben de öyle olduğunu sanmıyorum."
+    },
+    {
+      "id": 6,
+      "content": "Gregor bunu sakince kabullenir."
+    },
+    {
+      "id": 7,
+      "content": "Ardından kolunu uzatıp \"Yuri\"ye doğru savurur."
+    },
+    {
+      "id": 8,
+      "content": "Ancak, kol çok geçmeden havada duraksar."
+    },
+    {
+      "id": 9,
+      "model": "유리",
+      "teller": "Yuri",
+      "title": "8. Seviye Fixer",
+      "content": "Ölmek istemedim."
+    },
+    {
+      "id": 10,
+      "model": "그레고르",
+      "content": "......"
+    },
+    {
+      "id": 11,
+      "model": "단테",
+      "content": "<İndir onu, Gregor.>"
+    },
+    {
+      "id": 12,
+      "content": "Bir yönetici olarak yapılacak doğru şey bu mu bilmiyorum,"
+    },
+    {
+      "id": 13,
+      "model": "유리",
+      "teller": "Yuri",
+      "title": "8. Seviye Fixer",
+      "content": "Hiçbirimiz ölmek istemedik."
+    },
+    {
+      "id": 14,
+      "content": "ama artık Gregor'un çözülmesini engellemek için ona bağırmak zorundaydım."
+    },
+    {
+      "id": 15,
+      "model": "단테",
+      "content": "<Kes şunu artık!>"
+    },
+    {
+      "id": 16,
+      "model": "그레고르",
+      "content": "Gah, aaaaargh!!!"
+    },
+    {
+      "id": 17,
+      "teller": "İyi Kalpli Vatandaş",
+      "title": "Anımsanan Kişi",
+      "content": "Ö-ölmek istemiyorum!"
+    },
+    {
+      "id": 18,
+      "model": "그레고르",
+      "content": "Bu... Bu da..."
+    },
+    {
+      "id": 19,
+      "content": "Haşere kol, sivilin boğazını delip geçmeye santimler kala durdu."
+    },
+    {
+      "id": 20,
+      "content": "Tüm gücümle geri çekmeye çalıştım ama yerinden kımıldamadı."
+    },
+    {
+      "id": 21,
+      "model": "여자시민",
+      "teller": "İyi Kalpli Vatandaş",
+      "title": "Anımsanan Kişi",
+      "content": "L-lütfen, lütfen öldürme beni... Paramı al, ne istersen al—!"
+    },
+    {
+      "id": 22,
+      "teller": "Güvenlik Görevlisi",
+      "title": "Anımsanan Kişi",
+      "content": "Kadını bırak! Yoksa seni zor kullanarak durdururum!"
+    },
+    {
+      "id": 23,
+      "model": "그레고르",
+      "content": "Kolum... Kolumu kesin! Çabuk!"
+    },
+    {
+      "id": 24,
+      "teller": "Güvenlik Görevlisi",
+      "title": "Anımsanan Kişi",
+      "content": "Bu son uyarın. Onu hemen bırak, yoksa..."
+    },
+    {
+      "id": 25,
+      "model": "그레고르",
+      "content": "Kesin şunu!"
+    },
+    {
+      "id": 26,
+      "content": "Koparılan kol yere düşerken kadın nefes nefese duvardan aşağı kayar."
+    },
+    {
+      "id": 27,
+      "content": "Ancak huzur uzun sürmez; kol, seğiren kütüğünden yeniden çıkmaya başlar."
+    },
+    {
+      "id": 28,
+      "teller": "Güvenlik Görevlisi",
+      "title": "Anımsanan Kişi",
+      "content": "İyi misiniz, efendim?"
+    },
+    {
+      "id": 29,
+      "model": "그레고르",
+      "content": "Hayır, benden uzak dur! Daha fazla yaklaşma!"
+    },
+    {
+      "id": 30,
+      "content": "Yeniden büyüyen kol, az önce çektiği acıyı hatırlıyormuşçasına ileri atılır."
+    },
+    {
+      "id": 31,
+      "teller": "Yuri",
+      "title": "8. Seviye Fixer",
+      "content": "......"
+    },
+    {
+      "id": 32,
+      "teller": "???",
+      "title": "???",
+      "content": "Size sonsuz saygı duyuyorum, Yönetici Gregor, efendim!"
+    },
+    {
+      "id": 33,
+      "model": "그레고르",
+      "content": "Yapma... yapma bunu... Ben bu savaşın bir parçası olmayı hiç istemedim..."
+    },
+    {
+      "id": 34,
+      "teller": "Yuri",
+      "title": "8. Seviye Fixer",
+      "content": "......"
+    },
+    {
+      "id": 35,
+      "teller": "Yuri",
+      "title": "8. Seviye Fixer",
+      "content": "Ne yapmam gerekiyordu ki? Hayatta kalmış olmam bu kadar mı yanlış?"
+    },
+    {
+      "id": 36,
+      "model": "그레고르",
+      "content": "Lütfen, yaşa... sadece yaşamaya devam et... Hiçbirimiz bunların olmasını istemedik, hiçbirimiz bu belanın içine düşmek istemedik..."
+    },
+    {
+      "id": 37,
+      "teller": "Yuri",
+      "title": "8. Seviye Fixer",
+      "content": "......"
+    },
+    {
+      "id": 38,
+      "teller": "???",
+      "title": "???",
+      "content": "Böylesine yaklaşmışken, tam da sonun eşiğindeyken... emeğinizin meyvesini vermesine ramak kala durdurulmak. Ne büyük talihsizlik."
+    },
+    {
+      "id": 39,
+      "teller": "???",
+      "title": "???",
+      "content": "Pekâlâ, biz alalım o halde. Sahip çıkılmayan fırsatlar hükümsüz kalmaya mahkûmdur."
+    },
+    {
+      "id": 40,
+      "content": "Yuri'nin başı yere yuvarlandı."
+    },
+    {
+      "id": 41,
+      "content": "Bunu yapan Gregor değildi."
+    },
+    {
+      "id": 42,
+      "teller": "Yuri",
+      "title": "8. Seviye Fixer",
+      "content": "Nhh... Aah..."
+    },
+    {
+      "id": 43,
+      "content": "Yuri'nin ağzı açılır ve içinden bir şey çıkar."
+    },
+    {
+      "id": 44,
+      "content": "Parlak, altın rengi bir ışık yayan bir ağaç dalıydı bu."
+    },
+    {
+      "id": 45,
+      "teller": "???",
+      "title": "???",
+      "content": "Bough'ı mı arıyordunuz?"
+    },
+    {
+      "id": 46,
+      "model": "그레고르",
+      "content": "Sen..."
+    },
+    {
+      "id": 47,
+      "teller": "???",
+      "title": "???",
+      "content": "Biraz küçük değil mi?"
+    },
+    {
+      "id": 48,
+      "model": "헤르만",
+      "teller": "Hermann",
+      "title": "???",
+      "content": "Ben Hermann. Birbirimizi sık sık göreceğiz. Sebebine gelince..."
+    },
+    {
+      "id": 49,
+      "model": "헤르만",
+      "teller": "Hermann",
+      "title": "???",
+      "content": "Bizim... o Bough'lara ihtiyacımız var ve siz... onları bulabiliyorsunuz."
+    },
+    {
+      "id": 50,
+      "model": "헤르만",
+      "teller": "Hermann",
+      "title": "???",
+      "content": "Siz... ölmeyeceksiniz ama biz... sizi öldüreceğiz."
+    },
+    {
+      "id": 51,
+      "content": "Hermann, ayağıyla Yuri'nin başını dürter."
+    },
+    {
+      "id": 52,
+      "model": "그레고르",
+      "content": "......"
+    },
+    {
+      "id": 53,
+      "model": "헤르만",
+      "teller": "Hermann",
+      "title": "???",
+      "content": "Elbette her şeyin bir zamanı var."
+    },
+    {
+      "id": 54,
+      "model": "헤르만",
+      "teller": "Hermann",
+      "title": "???",
+      "content": "Bulduğunuz Golden Bough'a iyi bakacağız."
+    },
+    {
+      "id": 55,
+      "model": "이상",
+      "content": "Gubo... Aziz yoldaşım. Seçtiğin yol bu mu?"
+    },
+    {
+      "id": 56,
+      "model": "구보",
+      "teller": "Gubo",
+      "title": "???",
+      "content": "Elbette öyle. Artık pek azı kaldı."
+    },
+    {
+      "id": 57,
+      "model": "홍루",
+      "content": "... Uzun zaman oldu, Ağabey."
+    },
+    {
+      "id": 58,
+      "model": "가환",
+      "teller": "Jia Huan",
+      "title": "???",
+      "content": "Kıyafetlerinin ne kadar pis koktuğunun farkında mısın? Keşke ailen burada olsaydı da düştüğün bu acınası hali görseydi."
+    },
+    {
+      "id": 59,
+      "model": "오티스",
+      "content": "Ne harika bir kavuşma oldu ama."
+    },
+    {
+      "id": 60,
+      "model": "헤르만",
+      "teller": "Hermann",
+      "title": "???",
+      "content": "O hediyeme nasıl bakıyorsun bakalım, oğlum?"
+    },
+    {
+      "id": 61,
+      "model": "헤르만",
+      "teller": "Hermann",
+      "title": "???",
+      "content": "Sana bu kadar yatırımı, seni böyle perişan bir halde görmek için yapmadım."
+    },
+    {
+      "id": 62,
+      "model": "그레고르",
+      "content": "Bunu ben hiç istemedim... Bir kez bile..."
+    },
+    {
+      "id": 63,
+      "model": "헤르만",
+      "teller": "Hermann",
+      "title": "???",
+      "content": "En azından hediyenin paketini tamamen açmayı bitirmelisin."
+    },
+    {
+      "id": 64,
+      "model": "헤르만",
+      "teller": "Hermann",
+      "title": "???",
+      "content": "O küçük koldan ibaret değil her şey."
+    },
+    {
+      "id": 65,
+      "model": "가환",
+      "teller": "Jia Huan",
+      "title": "???",
+      "content": "Tamamdır. Bu kadar selamlaşma yeter."
+    },
+    {
+      "id": 66,
+      "content": "Jia Huan denilen adam iki kez el çırptı."
+    },
+    {
+      "id": 67,
+      "content": "Sonra her yer karardı."
+    },
+    {
+      "id": 68,
+      "content": "Tıpkı..."
+    },
+    {
+      "id": 69,
+      "content": "Uzun bir kâbustan şafak vaktine uyanmak gibi."
+    },
+    {
+      "id": 70,
+      "content": "Bir süre geçtikten sonra..."
+    },
+    {
+      "id": 71,
+      "place": "Mephistopheles'in İçi",
+      "model": "베르길리우스",
+      "content": "Ben de bunun sizin için yeterince kolay bir görev olacağını sanmıştım."
+    },
+    {
+      "id": 72,
+      "model": "베르길리우스",
+      "content": "Golden Bough'ı gözlerinizin önünde kaybettikten sonra sürünerek buraya geri dönme cüretiniz gerçekten takdire şayan."
+    },
+    {
+      "id": 73,
+      "model": "베르길리우스",
+      "content": "Yoksa gözümde fazla mı büyütmüşüm sizi?"
+    },
+    {
+      "id": 74,
+      "model": "단테",
+      "content": "<......>"
+    },
+    {
+      "id": 75,
+      "model": "베르길리우스",
+      "content": "Bana bir bahane sunsanıza, Bayan Faust."
+    },
+    {
+      "id": 76,
+      "model": "파우스트",
+      "content": "Görünüşe göre ölümsüzlük her şeyin çözümü değilmiş."
+    },
+    {
+      "id": 77,
+      "model": "베르길리우스",
+      "content": "... Hım."
+    },
+    {
+      "id": 78,
+      "model": "베르길리우스",
+      "content": "Kendini savunmak için söyleyeceğin bir şey var mı, Dante?"
+    },
+    {
+      "id": 79,
+      "model": "단테",
+      "content": "<Golden Bough'ın peşinde başka bir grup daha vardı.>"
+    },
+    {
+      "id": 80,
+      "model": "단테",
+      "content": "<Bunu biliyor olmalıydın, öyleyse beni neden uyarmadın?>"
+    },
+    {
+      "id": 81,
+      "model": "파우스트",
+      "content": "Golden Bough'ı arayan diğer fraksiyonu soruyorlar."
+    },
+    {
+      "id": 82,
+      "content": "Faust, sözlerimi sakince Vergilius'a aktardı."
+    },
+    {
+      "id": 83,
+      "model": "베르길리우스",
+      "content": "... Sakın bunun için beni suçladığını söyleme?"
+    },
+    {
+      "id": 84,
+      "model": "베르길리우스",
+      "content": "Öyleyse söyle bakalım, Dante. Hiçbir tehdidin olmadığı bir yere neden tam 12 savaşçı gönderelim ki?"
+    },
+    {
+      "id": 85,
+      "model": "베르길리우스",
+      "content": "Hem de onlara rehberlik etmesi için Fixer'lar tuttuktan sonra."
+    },
+    {
+      "id": 86,
+      "model": "단테",
+      "content": "<Şey...>"
+    },
+    {
+      "id": 87,
+      "model": "그레고르",
+      "content": "Bu kadarı yeter, Yönetici Dostum."
+    },
+    {
+      "id": 88,
+      "model": "그레고르",
+      "content": "Benim hatam. Suçlayacak birini arıyorsan, tam karşındayım..."
+    },
+    {
+      "id": 89,
+      "model": "베르길리우스",
+      "content": "Ne kadar da ilginç."
+    },
+    {
+      "id": 90,
+      "model": "베르길리우스",
+      "content": "Aranızda şimdiden bir yoldaşlık duygusu gelişmiş."
+    },
+    {
+      "id": 91,
+      "model": "베르길리우스",
+      "content": "Eh, madem aynı otobüstesiniz, birbirinizin açığını kapatmanız o kadar da kötü değil sanırım..."
+    },
+    {
+      "id": 92,
+      "model": "베르길리우스",
+      "content": "Ama şunu bilin ki birbirinizi kollamanız beceriksizliğinizi telafi etmiyor."
+    },
+    {
+      "id": 93,
+      "model": "파우스트",
+      "content": "... Bir çağrı aldık. Artçı Ekip'in Özel Harekat 4. Birimi görevleri için az önce yer altına inmiş."
+    },
+    {
+      "id": 94,
+      "model": "베르길리우스",
+      "content": "Kulağa mantıklı geliyor. Orada kalan E.G.O ve Abnormality'leri birilerinin kurtarması gerek."
+    },
+    {
+      "id": 95,
+      "model": "베르길리우스",
+      "content": "... Yine de özün kaybedilmiş olması gerçekten yazık."
+    },
+    {
+      "id": 96,
+      "model": "오티스",
+      "content": "Bu artık haddini aşıyor."
+    },
+    {
+      "id": 97,
+      "model": "오티스",
+      "content": "Savaş alanında başarısızlık olağan bir durumdur. Bir hedefe ulaşılamazsa başka bir plan yapar ve yeniden konuşlanırsınız."
+    },
+    {
+      "id": 98,
+      "model": "오티스",
+      "content": "İlk görevimiz için beklentilerinizin fazla yüksek olmadığından emin misiniz? Bilmenizi isterim ki Baş Yönetici'nin performansı olağanüstüydü."
+    },
+    {
+      "id": 99,
+      "model": "베르길리우스",
+      "content": "......"
+    },
+    {
+      "id": 100,
+      "model": "베르길리우스",
+      "content": "Sanırım konuyu burada kapatsak iyi olacak. Tamamen haksız sayılmazsın."
+    },
+    {
+      "id": 101,
+      "model": "파우스트",
+      "content": "Elbette."
+    },
+    {
+      "id": 102,
+      "content": "Vergilius ve Faust arasında tekinsiz bir gerilim var gibiydi..."
+    },
+    {
+      "id": 103,
+      "content": "Ama şu an meraklanıp kurcalayacak ne enerjim ne de iradem kalmıştı."
+    },
+    {
+      "id": 104,
+      "content": "Otobüs, kıyafetlerimize sinen kan ve vahşetin metalik kokusuyla ağırlaşmıştı ama kimse camları açmayı akıl etmedi."
+    },
+    {
+      "id": 105,
+      "content": "Kimsenin üstünü değiştirmeye de mecali yoktu."
+    },
+    {
+      "id": 106,
+      "content": "Hepimiz yerimizde oturmuş, sessizliğe gömülmüştük."
+    },
+    {
+      "id": 107,
+      "content": "Aralarımızda en yenik düşmüş görünen Gregor, umutsuzca pencereden dışarı bakıyordu..."
+    },
+    {
+      "id": 108,
+      "content": "Sonra birden cebinden çıkardığı bir şeyi otobüsün ön camının yakınına astı."
+    },
+    {
+      "id": 109,
+      "model": "카론",
+      "content": "Böcek Adam. Mephi'nin kafasına ne koydun öyle?"
+    },
+    {
+      "id": 110,
+      "model": "그레고르",
+      "content": "... Bir hatıra."
+    },
+    {
+      "id": 111,
+      "model": "그레고르",
+      "content": "İki kişilik bir hatıra."
+    },
+    {
+      "id": 112,
+      "model": "그레고르",
+      "content": "Tam Yuri yaşlarında bir kız kardeşim vardı."
+    },
+    {
+      "id": 113,
+      "model": "그레고르",
+      "content": "Hepsi... bu kadar."
+    },
+    {
+      "id": 114,
+      "content": "Ona moral verici bir konuşma yapmayı düşündüm ama bu fikir çabucak uçup gitti."
+    },
+    {
+      "id": 115,
+      "content": "Ishmael kederli bir ifadeye bürünmüştü, Sinclair sessizce ağlıyordu ve Rodya sıkıntılı bir iç çekti; onlar bile teselli edemiyorken benim ne faydam olacaktı ki?"
+    },
+    {
+      "id": 116,
+      "model": "베르길리우스",
+      "content": "Charon, bu senin görüşünü engellemez mi?"
+    },
+    {
+      "id": 117,
+      "model": "카론",
+      "content": "Hayır, Charon için sorun değil."
+    },
+    {
+      "id": 118,
+      "model": "베르길리우스",
+      "content": "... Pekâlâ, yola çıkalım."
+    },
+    {
+      "id": 119,
+      "model": "카론",
+      "content": "Vroom-vroom."
+    },
+    {
+      "id": 120,
+      "content": "Otobüs ağır ağır homurdanarak ilerledi."
+    },
+    {
+      "id": 121,
+      "content": "Ön camın kenarında asılı duran gaz maskesi bir süs gibi hafifçe sallanıyordu."
+    },
+    {
+      "id": 122
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "4. Bölge - LC Şubesi İç Mekânı",
+      "model": "파우스트",
+      "content": "Pekâlâ, sanırım burası da en az diğerleri kadar iş görür."
+    },
+    {
+      "id": 1,
+      "content": "Kapıyı açar açmaz Faust aniden yanıma doğru yürüyüp yolumu kesti."
+    },
+    {
+      "id": 2,
+      "model": "파우스트",
+      "content": "Dante, gözlerinizi kapatın ve karanlıkta saklanan yıldızı arayın."
+    },
+    {
+      "id": 3,
+      "model": "파우스트",
+      "content": "Parlak olmasa da varlığını belli etmek için göz kırpar; hakikatin yıldızı."
+    },
+    {
+      "id": 4,
+      "model": "단테",
+      "content": "<Yıldız mı... Bu seferki canımı yakmayacak, değil mi?>"
+    },
+    {
+      "id": 5,
+      "model": "파우스트",
+      "content": "Yalnızca yerini tespit edeceğiniz için size herhangi bir acı vermemesi gerekir."
+    },
+    {
+      "id": 6,
+      "content": "Faust'un bunu söyleyiş tarzında içime sinmeyen bir şey vardı ama ona güvenmeye karar verip görüşümü kapattım."
+    },
+    {
+      "id": 7,
+      "model": "파우스트",
+      "content": "Gözlerinizi açtığınızda, o çok uzak görünen yıldız..."
+    },
+    {
+      "id": 8,
+      "model": "파우스트",
+      "content": "... bakışlarınıza karşılık veriyor olacak."
+    },
+    {
+      "id": 9,
+      "model": "단테",
+      "content": "<Bu... çok güzel.>"
+    },
+    {
+      "id": 10,
+      "model": "단테",
+      "content": "<O ışık... Sadece bana mı görünüyor?>"
+    },
+    {
+      "id": 11,
+      "model": "파우스트",
+      "content": "Pek sayılmaz. Sizin aracılığınızla artık hepimiz görebiliyoruz."
+    },
+    {
+      "id": 12,
+      "model": "파우스트",
+      "content": "Bir zindanın içinde olsak da artık yıldız aracılığıyla yeteneğinizin nimetlerinden faydalanabiliriz."
+    },
+    {
+      "id": 13,
+      "model": "이스마엘",
+      "content": "O hâlde şu saati biraz çabuk çevirebilir misin lütfen? Sanırım omzum çıktı."
+    },
+    {
+      "id": 14,
+      "model": "유리",
+      "teller": "Yuri",
+      "title": "8. Seviye Fixer",
+      "content": "Saat mi? Sadece süs değil miydi o?"
+    },
+    {
+      "id": 15,
+      "model": "그레고르",
+      "content": "Tek yaptığı bu değil. Gerçekten harika bir gücü var. Gelip bir bakmalısın, Yuri."
+    },
+    {
+      "id": 16,
+      "model": "단테",
+      "content": "<... Çektiğim acıyı kimse fark etmeyecek mi?>"
+    }
+  ]
+}

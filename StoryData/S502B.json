@@ -1,0 +1,705 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Mephistopheles'in Güvertesi",
+      "model": "오티스",
+      "content": "Şimdi, adamlar! Böyle zamanlarda net emirler ve dayanışma en büyük öneme sahiptir!"
+    },
+    {
+      "id": 1,
+      "model": "오티스",
+      "content": "'HİSA' derken sağ bacak, 'FORA' derken sol bacak! Haydi!"
+    },
+    {
+      "id": 2,
+      "model": "오티스",
+      "content": "HİSA!"
+    },
+    {
+      "id": 3,
+      "model": "돈키호테",
+      "content": "FORA!"
+    },
+    {
+      "id": 4,
+      "model": "오티스",
+      "content": "HİSA!"
+    },
+    {
+      "id": 5,
+      "model": "히스클리프",
+      "content": "... HİSA FORA— biz burada kıçımızı yırtıp pedal çevirirken senin orada dikilip bize emir yağdırman neresinden adil ulan?"
+    },
+    {
+      "id": 6,
+      "model": "오티스",
+      "content": "Son derece kıt akıllıca bir soru. Bir Kaptan gücünü korumalıdır, yoksa astlarını tehlikeye atma riskini göze almış olur."
+    },
+    {
+      "id": 7,
+      "model": "오티스",
+      "content": "İşte tam da bu yüzden bu ortak çabaya bizzat katılmaktan imtina ediyorum!"
+    },
+    {
+      "id": 8,
+      "model": "단테2",
+      "content": "<……. >"
+    },
+    {
+      "id": 9,
+      "model": "히스클리프",
+      "content": "... Ne vakitten beri bizim Kumandanımız oldun ki?"
+    },
+    {
+      "id": 10,
+      "model": "단테2",
+      "content": "<Şey, Kumandan değil Kaptan olduğunu söyledi gerçi...>"
+    },
+    {
+      "id": 11,
+      "model": "료슈",
+      "content": "……."
+    },
+    {
+      "id": 12,
+      "model": "료슈",
+      "content": "Şu lanet martılar da defolup gitsin artık."
+    },
+    {
+      "id": 13,
+      "model": "히스클리프",
+      "content": "Şu martıları kaçırıp jeneratörü pedallamaları için eğitsek nasıl olur?"
+    },
+    {
+      "id": 14,
+      "model": "히스클리프",
+      "content": "Hey, Faust! Çokbilmiş! Hani dâhiydin; hallet şu işi! Senin o parlak zekân için çocuk oyuncağı olmalı, ha?"
+    },
+    {
+      "id": 15,
+      "model": "파우스트",
+      "content": "Bunu elbette gerçekleştirebilirim. Ancak verimsiz olacağı için yapmıyorum. Onları istikrarlı bir iş gücüne dönüştürmenin ilk adımı temel tuvalet eğitimi olacaktır."
+    },
+    {
+      "id": 16,
+      "model": "카론",
+      "content": "Charon sıkıldı. Charon vroom-vroom yapmak istiyor."
+    },
+    {
+      "id": 17,
+      "model": "료슈",
+      "content": "Ben devrediyorum. Sürücü sensin, işini yap. Bu seni bir süre oyalar."
+    },
+    {
+      "id": 18,
+      "model": "로쟈",
+      "content": "Oho, bundan emin misin? Vergie bunu yanına bırakmaz~ Kendine böyle 'danışma seansı' ayarlarsın, haberin olsun?"
+    },
+    {
+      "id": 19,
+      "model": "그레고르",
+      "content": "Haah... Bekleyin...! Şunu bir saniye düşünelim."
+    },
+    {
+      "id": 20,
+      "model": "그레고르",
+      "content": "Şu jeneratörü canımız çıkana kadar pedallayıp ter dökmemizin asıl sebebini bir düşünelim, ha?"
+    },
+    {
+      "id": 21,
+      "model": "오티스",
+      "content": "... Her ufak tefek şeyde kusur arayıp suçu yükleyecek birini aramak... kokuşmuş bir düşüncedir. Başarıya giden yolda yaşanan her şey, yalnızca sürecin bir parçasıdır."
+    },
+    {
+      "id": 22,
+      "model": "그레고르",
+      "content": "Bak, suçlu arama oyununa girelim demiyorum. Sadece en başından beri neden bu kadar deli gibi pedal çevirdiğimizi merak ediyorum. Peşimizde bir şey varmış gibi değil ki."
+    },
+    {
+      "id": 23,
+      "model": "그레고르",
+      "content": "U Corp.'un en büyük limanlarından birine doğru gidiyoruz ve tam olarak nerede olduğunu, oraya nasıl gideceğimizi de biliyoruz."
+    },
+    {
+      "id": 24,
+      "model": "그레고르",
+      "content": "Limanın yelken açıp gidecek hali yok ya, değil mi? Bu acele niye?"
+    },
+    {
+      "id": 25,
+      "model": "파우스트",
+      "content": "……."
+    },
+    {
+      "id": 26,
+      "model": "그레고르",
+      "content": "Yani, haksız mıyım? Büyük Göl şimdiye kadar gayet sakindi. Aniden yoktan bir canavar çıkıp bize saldıracak değil ya, değil mi?"
+    },
+    {
+      "id": 27,
+      "model": "파우스트",
+      "content": "Birikmiş saha deneyiminizin bir tür sezgiye evrildiği anlaşılıyor. Büyüleyici, Gregor."
+    },
+    {
+      "id": 28,
+      "model": "그레고르",
+      "content": "Ne...?"
+    },
+    {
+      "id": 29,
+      "model": "파우스트",
+      "content": "Faust bu gelişmeyi iyimser buluyor."
+    },
+    {
+      "id": 30,
+      "model": "파우스트",
+      "content": "Önümüzdeki 10 dakika içinde bu bölgeden çıkmalıyız. Tahminlerimin öngörüsünün... bir miktar gerisinde kalıyoruz."
+    },
+    {
+      "id": 31,
+      "model": "그레고르",
+      "content": "Tamam... bu hiç hayra alamet değildi. Neden tam olarak 10 dakika?"
+    },
+    {
+      "id": 32,
+      "model": "파우스트",
+      "content": "'Büyük Göl'ün yasaları'."
+    },
+    {
+      "id": 33,
+      "model": "로쟈",
+      "content": "Ohh... Biliyordum! Yine şu lanet olası Büyük Göl yasası, değil mi?!"
+    },
+    {
+      "id": 34,
+      "model": "파우스트",
+      "content": "...?"
+    },
+    {
+      "id": 35,
+      "model": "파우스트",
+      "content": "Büyük Göl'ün yasalarına dair ön bilginiz beklenmedik bir gelişme, Rodion. Birikmiş deneyime rağmen sezginizin bu kadar—"
+    },
+    {
+      "id": 36,
+      "model": "로쟈",
+      "content": "Pardon, pardon~ Sadece bir kez olsun konuya hakimmiş gibi görünmek istedim. İnsan her seferinde sormaktan yoruluyor, bilirsin işte."
+    },
+    {
+      "id": 37,
+      "model": "파우스트",
+      "content": "U Corp.'un Büyük Gölü'nde... asla çiğnenmemesi gereken yasalar vardır."
+    },
+    {
+      "id": 38,
+      "model": "파우스트",
+      "content": "Ve evet. Liman yelken açabilir ve açacaktır da, Gregor."
+    },
+    {
+      "id": 39,
+      "model": "히스클리프",
+      "content": "Alt tarafı lanet bir göl... Ne yasası olabilir ki?"
+    },
+    {
+      "id": 40,
+      "model": "히스클리프",
+      "content": "Ne yani, Göl polisleri gelip sınıf kurallarını bozan yaramaz çocukların poposuna sopayla mı vuracak?"
+    },
+    {
+      "id": 41,
+      "model": "료슈",
+      "content": "Bana Ç.K. izni veren bir yasa olsa iyi olur, mızmız velet. Kulaklarım kanamaya başladı."
+    },
+    {
+      "id": 42,
+      "content": "'Haah... Kesin şunu artık.'"
+    },
+    {
+      "id": 43,
+      "content": "Neredeyse tam zamanında gelen bir iç çekişin ardından dürüst ama acımasız, delici sözler işitir gibi oldum. Sanki birisi onun iç çekişini kaydedip kafamın içinde oynatıyordu."
+    },
+    {
+      "id": 44,
+      "content": "Ama Ishmael güvertede hiçbir yerde görünmüyordu."
+    },
+    {
+      "id": 45,
+      "model": "이스마엘",
+      "content": "Yani, bundan sonra benden istediğiniz bir şey olursa söyleyin. Açıkça."
+    },
+    {
+      "id": 46,
+      "content": "Şaka yapmıyordu. Ishmael odasında kaldı; bunca kargaşaya rağmen ne kendisi göründü ne de çıtı çıktı."
+    },
+    {
+      "id": 47,
+      "content": "O... olaydan beri yaşanan bunca şey boyunca bir kez bile ortaya çıkmadı."
+    },
+    {
+      "id": 48,
+      "model": "파우스트",
+      "content": "Size bir açıklama sunmayı ne kadar istesem de, bu bölgeden ayrılmak öncelik taşır."
+    },
+    {
+      "id": 49,
+      "model": "파우스트",
+      "content": "Hesaplamalarıma göre, son konuşmamızdan bu yana 7 dakikamız kaldı."
+    },
+    {
+      "id": 50,
+      "model": "뫼르소",
+      "content": "Bu bölgenin sınırından kuş uçuşu yaklaşık 15 km uzaktayız."
+    },
+    {
+      "id": 51,
+      "model": "뫼르소",
+      "content": "Zamanında kaçabilmemiz için her bir kişinin saatte en az 10 km hızla yol almaya yetecek enerjiyi üretmek üzere pedal çevirmesi gerekiyor."
+    },
+    {
+      "id": 52,
+      "model": "베르길리우스",
+      "content": "Harika. Bir kez olsun doğru düzgün bir takım çalışması görmeye bayılıyorum."
+    },
+    {
+      "id": 53,
+      "model": "돈키호테",
+      "content": "Hyaah! Rocinante! Varış noktamız pek yakındır! Dörtnala ileri!"
+    },
+    {
+      "id": 54,
+      "model": "로쟈",
+      "content": "Bu kız... bu enerjiyi... nereden buluyor... Ögh, ahh..."
+    },
+    {
+      "id": 55,
+      "model": "그레고르",
+      "content": "Öhö, öhö... Sanırım benim işim bitti... Siz bensiz devam edin..."
+    },
+    {
+      "id": 56,
+      "model": "싱클레어",
+      "content": "Seni nereye bırakalım... Bir geminin... üstündeyiz... ah."
+    },
+    {
+      "id": 57,
+      "model": "뫼르소",
+      "content": "Hop. Hop. Hop. Hop."
+    },
+    {
+      "id": 58,
+      "model": "뫼르소",
+      "content": "Diyafram nefesi, bu yoğunluktaki bir egzersizde istikrarlı hızı korumaya elverişlidir."
+    },
+    {
+      "id": 59,
+      "model": "파우스트",
+      "content": "Özellikle de her Sinner saatte yaklaşık 10 km'lik enerji çıkışından sorumluyken. Daha fazlası, bu hızı korumak için hiperpne gerektirirdi."
+    },
+    {
+      "id": 60,
+      "model": "로쟈",
+      "content": "Sen hiç yorulmaz mısın be kızım?!"
+    },
+    {
+      "id": 61,
+      "model": "파우스트",
+      "content": "Hayır. Şu an 3 dakika kaldı."
+    },
+    {
+      "id": 62,
+      "model": "로쟈",
+      "content": "Aahh... 3 dakika içinde ne olacağını bile bilmiyoruz! Bunu neden yapıyoruz ki?!"
+    },
+    {
+      "id": 63,
+      "model": "단테2",
+      "content": "<Zaman kalmadığını söyledi! Canınızı dişinize takıp basın pedallara!>"
+    },
+    {
+      "id": 64,
+      "model": "카론",
+      "content": "Charon vroom-vroom yapmak istiyordu. Bu gıcır-gıcır oluyor."
+    },
+    {
+      "id": 65,
+      "model": "카론",
+      "content": "Gıcır-gıcır. Hiç eğlenceli değil."
+    },
+    {
+      "id": 66,
+      "model": "홍루",
+      "content": "Hm hm hm~ İş şarkılarının bu kadar enerji verebileceğini bilmiyordum."
+    },
+    {
+      "id": 67,
+      "model": "로쟈",
+      "content": "Hıı?! Sizde hâlâ nasıl bu kadar enerji kaldı?"
+    },
+    {
+      "id": 68,
+      "model": "홍루",
+      "content": "Bu, ailemin bana zorla yaptırdığı eğitimlerin yanında ısınma bile sayılmaz~"
+    },
+    {
+      "id": 69,
+      "model": "히스클리프",
+      "content": "Ah, sizi gidi! Çenenizi kapayın da pedal çevirin!"
+    },
+    {
+      "id": 70,
+      "model": "파우스트",
+      "content": "30 saniye kaldı."
+    },
+    {
+      "id": 71,
+      "model": "싱클레어",
+      "content": "30... 30 saniye...!"
+    },
+    {
+      "id": 72,
+      "model": "돈키호테",
+      "content": "Khaaaa! Ne büyük bir heyecan bu böyle!!! İşte bu! Gerçek macera budur!!!"
+    },
+    {
+      "id": 73,
+      "model": "돈키호테",
+      "content": "Tıpkı ezici derecede devasa bir düşmanın üzerine atılmak gibi, öyle değil m— Ah?! Öhö! İğh!"
+    },
+    {
+      "id": 74,
+      "model": "뫼르소",
+      "content": "Sözlerinizi saklayın. Nefesinizi. Akışta. Kalın. Nefes al. Ver. Nefes al. Ver. Nefes al. Ver. Nefes al. Ver. Nefes al. Ver."
+    },
+    {
+      "id": 75,
+      "model": "그레고르",
+      "content": "Huff... Huff... Ne... kadar... zaman..."
+    },
+    {
+      "id": 76,
+      "model": "파우스트",
+      "content": "10 saniye kaldı."
+    },
+    {
+      "id": 77,
+      "model": "파우스트",
+      "content": "4 saniye."
+    },
+    {
+      "id": 78,
+      "model": "싱클레어",
+      "content": "4 mü? Neden... 5'in katları şeklinde saymıyorsun...?!"
+    },
+    {
+      "id": 79,
+      "model": "오티스",
+      "content": "Canlanın, tayfalar! Yüklenin! Çalışın, adamlar! Çalışın!"
+    },
+    {
+      "id": 80,
+      "content": "Bir şekilde, Faust sıfıra kadar saymayı bitirmeden bölgeden kaçmayı başardık."
+    },
+    {
+      "id": 81,
+      "content": "Bazı Sinnerlar kendilerini hemen gevşek kuklalar gibi geminin güvertesine attı, bazılarıysa sanki parktaki bir bankta kısa bir mola vermiş gibi görünüyordu."
+    },
+    {
+      "id": 82,
+      "model": "단테2",
+      "content": "<Yani... bir şekilde başardık ama...>"
+    },
+    {
+      "id": 83,
+      "model": "그레고르",
+      "content": "O 'yasaların' hiçbir belirtisini göremiyorum... Bir şeyi mi kaçırıyorum... Bayan Faust?"
+    },
+    {
+      "id": 84,
+      "model": "히스클리프",
+      "content": "Agh... Yemin ederim, şu 'Büyük Göl'ün yasası' zırvalığı uydurduğun bir saçmalıksa..."
+    },
+    {
+      "id": 85,
+      "model": "히스클리프",
+      "content": "... sırf şu yolculuk bir tık daha hızlı bitsin diye yaptıysan, gerçekten..."
+    },
+    {
+      "id": 86,
+      "content": "Az önce içinden pedal çevirerek geçtiğimiz o sakin Göl yüzeyi... sanki hiç var olmamış gibi yok olmuştu."
+    },
+    {
+      "id": 87,
+      "content": "Yerinde devasa... bir şey vardı. Sayısız bacağı —ya da dokunacı— kıvranarak Göl yüzeyinin üzerine yükseliyordu. O şeyin nerede bittiğini ve Göl'ün nerede başladığını bile ayırt edemiyordum."
+    },
+    {
+      "id": 88,
+      "content": "Göl'den mi fırladı? Yoksa..."
+    },
+    {
+      "id": 89,
+      "content": "Başından beri farkında olmadan onun gövdesinin üzerinde mi yolculuk ediyorduk?"
+    },
+    {
+      "id": 90,
+      "model": "돈키호테",
+      "content": "PHWAAAH?!"
+    },
+    {
+      "id": 91,
+      "content": "O şeyin büyüklüğünü tarif edecek doğru kelimeyi bile bulamıyordum. Ortaya çıkışı, sular boyunca bulunduğumuz bölgeye kadar uzanan dalgalar gönderdi..."
+    },
+    {
+      "id": 92,
+      "content": "Mephistopheles sanki alabora olacakmış gibi şiddetle sarsıldı. Güvertedeki Sinnerların zamansız bir duş aldığını söylemeye gerek bile yoktu."
+    },
+    {
+      "id": 93,
+      "model": "로쟈",
+      "content": "Vay... Kıl payı kurtulduk! Az kalsın pestilimiz çıkıyordu..."
+    },
+    {
+      "id": 94,
+      "model": "돈키호테",
+      "content": "Ş-şey! Tabii ki h-hiçbir m-macera, öhöm, öhö... t-tehlikesiz tamamlanmaz, elbette..."
+    },
+    {
+      "id": 95,
+      "model": "료슈",
+      "content": "F.D. İşte şimdi oldu."
+    },
+    {
+      "id": 96,
+      "model": "뫼르소",
+      "content": "Uzuvlarından birinin tek bir darbesine bile dayanma şansımız yok."
+    },
+    {
+      "id": 97,
+      "model": "베르길리우스",
+      "content": "Yok. Ama 'burada' olduğumuz sürece 'o' bizi rahat bırakacaktır."
+    },
+    {
+      "id": 98,
+      "model": "베르길리우스",
+      "content": "Büyük Göl'ün yasası budur."
+    },
+    {
+      "id": 99,
+      "model": "파우스트",
+      "content": "Artık açıklamalarım için vaktimiz var."
+    },
+    {
+      "id": 100,
+      "model": "파우스트",
+      "content": "Büyük Göl'ün yasaları çok sayıda olsa da, şimdilik yalnızca konuyla ilgili bilgileri aktaracağım."
+    },
+    {
+      "id": 101,
+      "model": "파우스트",
+      "content": "Tek bir Göl'de önceden belirlenmiş süreden daha uzun süre oyalanmak, kişinin o Göl'ün 'Dalgaları' tarafından vurulmasına sebep olur."
+    },
+    {
+      "id": 102,
+      "model": "그레고르",
+      "content": "'Dalgalar' mı...? Hiç de daha önce gördüğüm dalgalara benzemiyordu."
+    },
+    {
+      "id": 103,
+      "model": "파우스트",
+      "content": "Ayrıca gemilerin Göller arasındaki sınırları geçmesine izin verilen zamanı ve yönü düzenleyen yasalar da vardır."
+    },
+    {
+      "id": 104,
+      "model": "그레고르",
+      "content": "Dur bir dakika. Yani... olur da bir anlığına durursak, o... ahtapot dokunacına benzeyen şey bize patlatacak mı?"
+    },
+    {
+      "id": 105,
+      "model": "파우스트",
+      "content": "Kesinlikle. Dolayısıyla, Büyük Göl'deki her şeyin kendisini yasalara göre konumlandırmak için sürekli bir hareket halinde olması doğal bir sonuçtur."
+    },
+    {
+      "id": 106,
+      "model": "파우스트",
+      "content": "Ve varış noktamıza giden rota da buna göre değişecektir."
+    },
+    {
+      "id": 107,
+      "model": "홍루",
+      "content": "Hmm... Bu yasaların yazılı bir listesini alabilir miyim acaba? Dadım odama aile kurallarımızın yazılı olduğu bir kâğıt asardı. Hepsine uyabildiğimden değil ama…"
+    },
+    {
+      "id": 108,
+      "content": "İşte o an..."
+    },
+    {
+      "id": 109,
+      "content": "... bir kapının açıldığını duydum. Kapıyı açan her kimse, bunu bariz bir öfkeyle yapmıştı."
+    },
+    {
+      "id": 110,
+      "model": "이스마엘",
+      "content": "... Dalgalar sonunda vurdu, ha?"
+    },
+    {
+      "id": 111,
+      "model": "단테2",
+      "content": "<Ish... mael?>"
+    },
+    {
+      "id": 112,
+      "content": "Bu kadar uzun süren bir inzivanın ardından, Ishmael nihayet sendeleyerek odasından dışarı çıktı."
+    },
+    {
+      "id": 113,
+      "model": "이스마엘",
+      "content": "Büyük Göl'ün yasalarını bir not defterine karalayıp işin içinden çıkamazsınız. Büyük Göl'ü yöneten genel yasalar oldukça basit olsa da, her Göl'ün birbirinden tamamen farklı yasa kümeleri vardır."
+    },
+    {
+      "id": 114,
+      "model": "이스마엘",
+      "content": "Daha da önemlisi, bu yasaların izinsiz olarak kaydedilmesinin U Corp.'un en bilinen Tabularından biri olduğunu bilmelisiniz."
+    },
+    {
+      "id": 115,
+      "model": "료슈",
+      "content": "O zaman bedenim hatırlar."
+    },
+    {
+      "id": 116,
+      "model": "파우스트",
+      "content": "... Eğer kastettiğiniz şey onları vücudunuza dövme yaptırmaksa, bu da yasaktır."
+    },
+    {
+      "id": 117,
+      "model": "파우스트",
+      "content": "Tam olarak bunu deneyen şahısların peşine U Corp.'un Tabu Avcıları düşmüştür. Yasalarına dair hiçbir yazılı kayıt üretmememiz en iyisidir."
+    },
+    {
+      "id": 118,
+      "model": "단테2",
+      "content": "<… Bunca zamandır ne yapıyordun, Ishmael?>"
+    },
+    {
+      "id": 119,
+      "model": "이스마엘",
+      "content": "Zıpkınımı biliyordum."
+    },
+    {
+      "id": 120,
+      "model": "단테2",
+      "content": "<Zıpkınını mı? Neden?>"
+    },
+    {
+      "id": 121,
+      "model": "이스마엘",
+      "content": "Çünkü daha keskin olması gerekiyor."
+    },
+    {
+      "id": 122,
+      "model": "이스마엘",
+      "content": "Çünkü ona ölmeyi diletecek türden bir acı yaşatacağım. En ufak kesiklerde bile bunu hissedecek."
+    },
+    {
+      "id": 123,
+      "model": "히스클리프",
+      "content": "… O zaman bizi şu sefaletinden kurtar da deliğine geri sürün."
+    },
+    {
+      "id": 124,
+      "model": "이스마엘",
+      "content": "Korkarım öyle yapsam, sonradan güverteye çıktığımda her yerin sizin erimiş, tanınmaz haldeki etlerinizle kaplı olduğunu görürüm."
+    },
+    {
+      "id": 125,
+      "model": "이스마엘",
+      "content": "Ve böyle bir manzarayı bir daha görmeye hiç niyetim yok."
+    },
+    {
+      "id": 126,
+      "model": "이스마엘",
+      "content": "Hem..."
+    },
+    {
+      "id": 127,
+      "model": "이스마엘",
+      "content": "Siz kara sıçanlarının anlamadığınız bir gemiyi kurcalayarak vakit öldürmesini, değerli zamanı boşa harcamanızı izlemek... katlanılmazdı."
+    },
+    {
+      "id": 128,
+      "content": "Tersanedeki olayın üzerinden uzun zaman geçmiş olmasına rağmen, o iğneleyici ama kaygılı nutukları hiç körelmemişti."
+    },
+    {
+      "id": 129,
+      "content": "Sinnerlar arasında yeniden huzursuzluk çıkarabileceğinden korkuyordum..."
+    },
+    {
+      "id": 130,
+      "model": "단테2",
+      "content": "<... Pekâlâ, tamam.>"
+    },
+    {
+      "id": 131,
+      "content": "Ama o da bizimle birlikte dışarıdaydı ve bunun fazlasıyla yeterli olduğuna inanmak istedim. Onu daha fazla sorgulamamaya karar verdim."
+    },
+    {
+      "id": 132,
+      "model": "이스마엘",
+      "content": "... Hm. Böyle olacağını tahmin etmiştim."
+    },
+    {
+      "id": 133,
+      "content": "Ishmael dümene doğru yürüdü."
+    },
+    {
+      "id": 134,
+      "model": "오티스",
+      "content": "Ne yapıyorsun? Şu an sorunsuz seyrediyoruz. Kuzeye doğru esen bir rüzgâr bizi ileri itiyor."
+    },
+    {
+      "id": 135,
+      "model": "이스마엘",
+      "content": "Senin gibi basit, tek boyutlu, öngörülebilir piyadeler için öyle görünüyor olabilir tabii."
+    },
+    {
+      "id": 136,
+      "model": "오티스",
+      "content": "Seni küçük... Ne cüretle benim—"
+    },
+    {
+      "id": 137,
+      "model": "단테2",
+      "content": "<Outis, bırakalım da anlatsın.>"
+    },
+    {
+      "id": 138,
+      "model": "오티스",
+      "content": "... Şanslısın, miço."
+    },
+    {
+      "id": 139,
+      "model": "단테2",
+      "content": "<Tamam, Ishmael. Söyle bakalım... Nasıl sorunsuz seyretmiyoruz? Rüzgârı arkamıza almışız işte.>"
+    },
+    {
+      "id": 140,
+      "model": "이스마엘",
+      "content": "O rüzgâr değil."
+    },
+    {
+      "id": 141,
+      "model": "이스마엘",
+      "content": "Sürükleniyoruz."
+    },
+    {
+      "id": 142,
+      "model": "단테2",
+      "content": "<Sürükleniyor muyuz? Ne tarafından?>"
+    },
+    {
+      "id": 143,
+      "model": "이스마엘",
+      "content": "Şu gemiler tarafından."
+    }
+  ]
+}

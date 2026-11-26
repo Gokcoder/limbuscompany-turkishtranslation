@@ -1,0 +1,685 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "P Corp. WARP treni platformu",
+      "content": "Demek istasyonda buluşmamız gereken kişi bu..."
+    },
+    {
+      "id": 1,
+      "model": "체사라",
+      "teller": "???",
+      "title": "Müşteri",
+      "content": "Vay, vay... Red Gaze'in kendisiyle kanlı canlı tanışmak ne büyük bir onur."
+    },
+    {
+      "id": 2,
+      "model": "체사라",
+      "content": "Herkese merhaba, hepinizle tanıştığıma memnun oldum. Ben Cesara, P Corp. Arşiv Departmanı Baş Müdürü."
+    },
+    {
+      "id": 3,
+      "model": "오티스",
+      "content": "Arşiv Departmanı mı? Yani siz... kayıt tutucular mısınız, o hâlde?"
+    },
+    {
+      "id": 4,
+      "model": "체사라",
+      "content": "Bir bakıma evet. Diğer Wing'lerin kendi arşivcilerine nasıl davrandığından bağımsız olarak, P Corp. bünyesinde oldukça önemli bir departmandır."
+    },
+    {
+      "id": 5,
+      "model": "그레고르",
+      "content": "Böylesine önemli bir departmanın Baş Müdürü gibi büyük bir isim bizzat bizi görmeye geldiyse... vay be, sanırım gerçekten adımızı duyurmaya başlamışız."
+    },
+    {
+      "id": 6,
+      "model": "체사라",
+      "content": "Tamamen yanlış bir değerlendirme sayılmaz. Sizin ve Limbus Company hakkında kulaktan kulağa yayılan bazı şeyler duydum."
+    },
+    {
+      "id": 7,
+      "model": "체사라",
+      "content": "Neydi o...? Ah, evet. Çalışanlarının bir sözleşmeyi sonuna kadar götürmek için seve seve ölümü göze aldığı orta ölçekli bir işletme. Hem de sadece şu... 'Golden Bough'ları elde etmek için."
+    },
+    {
+      "id": 8,
+      "model": "그레고르",
+      "content": "Doğru sayılır sanırım, ama..."
+    },
+    {
+      "id": 9,
+      "model": "단테",
+      "content": "<Hey, aslında kulağa bayağı etkileyici gelmemizi sağlıyor, değil mi...?>"
+    },
+    {
+      "id": 10,
+      "model": "돈키호테",
+      "content": "Elbette! Ben ve en aziz yoldaşlarım, her türlü zorluk ve ölümcül düşman arasından sayısız kötülüğü alt ettik! Gerçekten de ölümü göze aldık."
+    },
+    {
+      "id": 11,
+      "content": "Diğer Sinner'lar onun bu tanımından etkilenmekten çok kafaları karışmış gibiydi ama Don Quixote'nin âdeta parıldayan gözlerinden bu sözlere fena hâlde kapıldığı belliydi."
+    },
+    {
+      "id": 12,
+      "model": "베르길리우스",
+      "content": "Bu sözleşmenin bir özetini aldık."
+    },
+    {
+      "id": 13,
+      "model": "베르길리우스",
+      "content": "Her türden Fixer'ın defalarca denemesine rağmen alt etmeyi başaramadığı, özellikle inatçı bir Şehir Kabusu vakası."
+    },
+    {
+      "id": 14,
+      "model": "체사라",
+      "content": "Doğru."
+    },
+    {
+      "id": 15,
+      "model": "베르길리우스",
+      "content": "Koskoca bir departmanın Baş Müdürünün, adını duyurmaya çalışan her sıradan Fixer Ofisini bizzat karşılamasının âdetten olduğunu sanmıyorum."
+    },
+    {
+      "id": 16,
+      "model": "체사라",
+      "content": "Yine doğru."
+    },
+    {
+      "id": 17,
+      "model": "베르길리우스",
+      "content": "Ve bu sözleşmeyi bizzat ellerimize gizlice teslim etmek için bunca zahmete girdiğinize göre..."
+    },
+    {
+      "id": 18,
+      "model": "베르길리우스",
+      "content": "...bu basit bir Şehir Kabusu imha sözleşmesi değil, öyle değil mi?"
+    },
+    {
+      "id": 19,
+      "model": "베르길리우스",
+      "content": "Bizden beklentilerinizin onu sadece yenmenin ötesine geçtiğini seziyorum."
+    },
+    {
+      "id": 20,
+      "model": "베르길리우스",
+      "content": "Vurgunuza bakılırsa, uğruna 'ölümü göze almamızı' beklediğiniz özel bir görev olmalı."
+    },
+    {
+      "id": 21,
+      "model": "체사라",
+      "content": "...Hm. Ne garip bir his. Zaten sizden saklayacak değildim ama... sanki beni açık bir kitap gibi okuyorsunuz."
+    },
+    {
+      "id": 22,
+      "content": "Vergilius'un sözleşmenin özüne ulaşmak için tüm dolambaçları zahmetsizce aşmasını şaşkın bir sessizlik içinde izledik."
+    },
+    {
+      "id": 23,
+      "model": "체사라",
+      "content": "Evet. Bizimle ilk iletişime geçtiğinizde adamlarınız bu konuda oldukça açıksözlüydü. İmha hedefimizin yakınlarında bir yerde şu 'Golden Bough'lardan birinin bulunduğunu söylediler."
+    },
+    {
+      "id": 24,
+      "model": "체사라",
+      "content": "Aman Tanrım, o telefonu açtığımda ne kadar şaşırmıştım. Adamlarınız sorularımızı yanıtlamayı reddetti, bu 'Golden Bough'ların ne olduğunu söylemeyi reddetti, tam koordinatları doğrulamak için adamlarınızı bölgenin içine sokmamızda ısrar etti... Neredeyse bir telefon şakası falan sandım."
+    },
+    {
+      "id": 25,
+      "model": "베르길리우스",
+      "content": "Sanırım size reddedemeyeceğiniz bir teklif de sunduk."
+    },
+    {
+      "id": 26,
+      "model": "체사라",
+      "content": "...Hah. Çok yönlü bir ajanınız mı var yoksa fazlasıyla atik bir istihbarat departmanınız mı bilmem ama şirketinizin ciddi bir bilgi toplama kabiliyeti var."
+    },
+    {
+      "id": 27,
+      "content": "Cesara derin bir iç çekti ve sırtını duvara yasladı, omuzları hafifçe çökmüştü."
+    },
+    {
+      "id": 28,
+      "model": "이스마엘",
+      "content": "Peki bu sefer tam olarak neyi imha ediyoruz?"
+    },
+    {
+      "id": 29,
+      "model": "이스마엘",
+      "content": "Göreve katılmak için sıraya giren umutlu Fixer'lar olduğuna göre... ne, yine bir yerlerde kaçak bir Abnormality mi ortalığı kasıp kavuruyor? Yoksa bir Distortion mı, çünkü eğer öyleyse—"
+    },
+    {
+      "id": 30,
+      "content": "Ishmael peş peşe sorularını sıralamaya başlarken Cesara tek kelime etmeden ona baktı."
+    },
+    {
+      "id": 31,
+      "model": "이스마엘",
+      "content": "Ah, şey... ha, doğru. Açıklamayı unuttum. Yani Abnormality'ler ve Distortion'lar ilk bakışta benzer görünebilen 'canavar' türleridir—"
+    },
+    {
+      "id": 32,
+      "model": "체사라",
+      "content": "...Keşke sorunumuz sadece başa çıkılacak bir başka canavar olsaydı."
+    },
+    {
+      "id": 33,
+      "content": "Bu yere vardığımız anda gözüme bir şey çarpmıştı."
+    },
+    {
+      "id": 34,
+      "model": "단테",
+      "content": "<Kayıp ilanı broşürleri...>"
+    },
+    {
+      "id": 35,
+      "content": "Her biri farklı bir kişiyi arayan sayısız ilan, istasyonun içindeki sütunlara bantlanmıştı."
+    },
+    {
+      "id": 36,
+      "content": "Görünüşe göre P Corp. halkı, yaş ya da cinsiyet ayrımı olmaksızın rastgele kayboluyor."
+    },
+    {
+      "id": 37,
+      "content": "Cesara, kayıp ilanlarıyla dolu duvara baktığımızı fark edince söze girdi."
+    },
+    {
+      "id": 38,
+      "model": "체사라",
+      "content": "Gördüğünüz gibi, ilanların hepsi eski, solmuş ve kâğıtları soyulmaya başlayacak kadar yıpranmış."
+    },
+    {
+      "id": 39,
+      "model": "체사라",
+      "content": "...Bu da hiçbiri evine sağ salim dönemedi demek oluyor."
+    },
+    {
+      "id": 40,
+      "model": "오티스",
+      "content": "……."
+    },
+    {
+      "id": 41,
+      "model": "오티스",
+      "content": "O hâlde bir varlıkla uğraşmıyoruz..."
+    },
+    {
+      "id": 42,
+      "model": "오티스",
+      "content": "...Bu bir fenomen."
+    },
+    {
+      "id": 43,
+      "model": "체사라",
+      "content": "En mutlu gülümsemelerin açtığı diyar."
+    },
+    {
+      "id": 44,
+      "model": "체사라",
+      "content": "Masalların ve efsanelerin 'eğlence parkı', La Manchaland."
+    },
+    {
+      "id": 45,
+      "model": "싱클레어",
+      "content": "La Manchaland..."
+    },
+    {
+      "id": 46,
+      "model": "체사라",
+      "content": "Birkaç düzineden fazla kişinin kaybolduğu bildirildi. Ama gerçek sayı muhtemelen çok daha yüksek."
+    },
+    {
+      "id": 47,
+      "model": "체사라",
+      "content": "İki ay önce P Corp.'un Arka Sokaklarında gizemli bir şekilde ortaya çıkan La Manchaland'ı ziyaret eden konukların çoğu... hâlâ içeride mahsur."
+    },
+    {
+      "id": 48,
+      "model": "돈키호테",
+      "content": "'Kayboldular' mı dersin? Lakin bu nasıl olabilir? Eğlence parklarının doğasına aykırıdır neşe yerine böylesi bir dehşetle dolmak...!"
+    },
+    {
+      "id": 49,
+      "model": "체사라",
+      "content": "Bununla başa çıkmak için yetkim altında yeterli iş gücüm yoktu. İlk ortaya çıkışından üç gün sonra Şehir Vebası olarak tanımlandı, şimdi ise Şehir Kabusu seviyesine yükseltildi."
+    },
+    {
+      "id": 50,
+      "model": "베르길리우스",
+      "content": "İlginç. Eğer bir Şehir Yıldızı bile değil, yalnızca bir Şehir Kabusu ise, P Corp. bunu kendi başına kolayca halledemez mi?"
+    },
+    {
+      "id": 51,
+      "model": "체사라",
+      "content": "Mm... mesele şu ki, diğer departmanlar bu fenomenle pek ilgilenmiyor; bu da Muharebe Departmanının bu vakayla ilgilenmek için seçkin çalışanlarını göndermeyeceği anlamına geliyor."
+    },
+    {
+      "id": 52,
+      "model": "돈키호테",
+      "content": "Ne— Lakin neden?! Neden P Corp. masumların hayatına yönelik bu tehdidi tez elden alt etmek için seçkin kuvvetlerini sevk etmez?!"
+    },
+    {
+      "id": 53,
+      "content": "Don Quixote, müşterimizin paylaştığı bu sürükleyici trajedi hikâyesine artık tamamen ve duygusal olarak kapılmıştı."
+    },
+    {
+      "id": 54,
+      "content": "...Cesara, Don Quixote'nin bu aşırı, neredeyse teatral tepkisinden keyif alıyor gibiydi."
+    },
+    {
+      "id": 55,
+      "model": "체사라",
+      "content": "Çünkü bu fenomen sadece Arka Sokakları etkiliyor."
+    },
+    {
+      "id": 56,
+      "model": "체사라",
+      "content": "Yuva'nın içinde bir yerde yaşandığını düşünsenize; ortaya çıktığı anda Sıkıştırma Departmanından seçkin ajan filoları tepesine inerdi."
+    },
+    {
+      "id": 57,
+      "model": "베르길리우스",
+      "content": "Lafı dolandırmayı bırakın artık, Baş Müdür Cesara. Daha ne saklıyorsunuz?"
+    },
+    {
+      "id": 58,
+      "model": "베르길리우스",
+      "content": "Sizin konumunuzdaki ve mevkinizdeki biri için başka bir departmandan ajan talep etmek çocuk oyuncağı olurdu."
+    },
+    {
+      "id": 59,
+      "model": "베르길리우스",
+      "content": "O hâlde açıklayın. Limbus Company'yi tutmak için neden gerçekten bunca zahmete girdiniz?"
+    },
+    {
+      "id": 60,
+      "model": "체사라",
+      "content": "Evet, evet. Vay canına, gerçekten de hiç pes etmiyorsunuz."
+    },
+    {
+      "id": 61,
+      "model": "체사라",
+      "content": "Pekâlâ. İtiraf ediyorum. Departmanımızın amacı..."
+    },
+    {
+      "id": 62,
+      "model": "체사라",
+      "content": "...La Manchaland'ı imha etmek değil."
+    },
+    {
+      "id": 63,
+      "model": "단테",
+      "content": "<...Ha?>"
+    },
+    {
+      "id": 64,
+      "model": "체사라",
+      "content": "Şimdi, yakında diğer Fixer'larla birlikte La Manchaland'a gireceksiniz."
+    },
+    {
+      "id": 65,
+      "model": "체사라",
+      "content": "İsterseniz bir tavsiye vereyim; diğer Fixer'ların buraya Golden Bough'u bulmak için geldiğinizi bilmesine izin vermeyin."
+    },
+    {
+      "id": 66,
+      "model": "체사라",
+      "content": "Eğer bir şekilde o bölgenin içinde bir yerlerde 'Golden Bough' denen bu gizemli eserin saklı olduğunu öğrenirlerse..."
+    },
+    {
+      "id": 67,
+      "model": "체사라",
+      "content": "...onu imha ödülünden ayrı bir ganimet olarak gören Fixer'ların istenmeyen ilgisini çekmeye başlayabilir. Ortalığı karıştırmaya gerek yok, hı?"
+    },
+    {
+      "id": 68,
+      "model": "체사라",
+      "content": "Ve eminim ki hepiniz, departmanımızın gerçek amacını da gizli tutmanın akıllıca olacağını bilecek kadar açıkgözsünüzdür... ne demek istediğimi anlıyorsanız."
+    },
+    {
+      "id": 69,
+      "model": "이스마엘",
+      "content": "Gayet net anladım. Bunu P Corp. ile Limbus Company arasında sır olarak tutalım, ikimiz de istediğimizi alalım ve bu iş bittiğinde kendi yollarımıza gidelim. Dertsiz, tasasız. Doğru anlamış mıyım?"
+    },
+    {
+      "id": 70,
+      "model": "체사라",
+      "content": "Oldukça iyi bir özet."
+    },
+    {
+      "id": 71,
+      "model": "오티스",
+      "content": "Bizi kim sanıyorsunuz? Size şunu söyleyeyim, konu operasyon güvenliği olduğunda—"
+    },
+    {
+      "id": 72,
+      "model": "오티스",
+      "content": "...aramızdan bazıları biraz geride kalabiliyor."
+    },
+    {
+      "id": 73,
+      "model": "베르길리우스",
+      "content": "Artık sadede gelmenin vakti geldi. Burada oyalanarak sadece daha fazla istenmeyen bakış çekiyoruz."
+    },
+    {
+      "id": 74,
+      "model": "체사라",
+      "content": "...Bu doğru."
+    },
+    {
+      "id": 75,
+      "model": "체사라",
+      "content": "Göreviniz şu. La Manchaland'a girin. La Manchaland'ı yaratan şeyi—ya da kişiyi—bulun ve bana getirin."
+    },
+    {
+      "id": 76,
+      "model": "오티스",
+      "content": "Ya da kişiyi mi...?"
+    },
+    {
+      "id": 77,
+      "model": "뫼르소",
+      "content": "\"Şey—ya da kişi\" fazlasıyla yetersiz bir tanım. Aradığımız şeyin organik mi yoksa inorganik bir maddeden mi yapıldığını bile bilmiyoruz."
+    },
+    {
+      "id": 78,
+      "model": "싱클레어",
+      "content": "Peki La Manchaland'ı yaratan... şeye... kişiye... neden ihtiyacınız var? Onu imha etmek yeterli olmaz mıydı?"
+    },
+    {
+      "id": 79,
+      "model": "체사라",
+      "content": "...Hah."
+    },
+    {
+      "id": 80,
+      "content": "Cesara'nın gözleri Sinclair'in üzerinde oyalanırken kısa bir anlığına parladı."
+    },
+    {
+      "id": 81,
+      "model": "싱클레어",
+      "content": "Y-yanlış bir şey mi söyledim...?"
+    },
+    {
+      "id": 82,
+      "model": "체사라",
+      "content": "Bilmem. Sanırım böyle bir soruyu sormaya cüret edecek kadar cesur olman karşısında afalladım."
+    },
+    {
+      "id": 83,
+      "model": "체사라",
+      "content": "Sizin neden Golden Bough'ların peşinde olduğunuzu sormadığımın farkındasındır umarım?"
+    },
+    {
+      "id": 84,
+      "model": "싱클레어",
+      "content": "Aah..."
+    },
+    {
+      "id": 85,
+      "model": "체사라",
+      "content": "Eh, öyle büyük bir sır falan da değil gerçi."
+    },
+    {
+      "id": 86,
+      "model": "체사라",
+      "content": "Eğer gerçekten bilmek istiyorsan, söyleyeyim. Sadece bu vakanın arkasında her kim ya da her ne varsa, sebep oldukları hasardan sorumlu tutulmasını istiyorum."
+    },
+    {
+      "id": 87,
+      "model": "돈키호테",
+      "content": "Mm, elbette! Böylesi menfur bir vahşeti işleyen alçak, en münasip cezayı hak eder!"
+    },
+    {
+      "id": 88,
+      "model": "체사라",
+      "content": "Ve küçük bir bonus olarak, departmanımı diğerlerinin önüne geçirmek için haneme birkaç başarı yazdırmış olurum. Şu sıralar biraz terfi fena olmazdı, bilirsiniz."
+    },
+    {
+      "id": 89,
+      "model": "단테",
+      "content": "<…….>."
+    },
+    {
+      "id": 90,
+      "model": "오티스",
+      "content": "...Teklifinizi kabul edip etmememizin bir önemi yok sanırım. Şirketimizin üst kademesiyle çoktan bir anlaşmaya varmış olmalısınız."
+    },
+    {
+      "id": 91,
+      "model": "히스클리프",
+      "content": "...Doğru. Peki ya o fenomenin kıçını tekmeledikten sonra, o tuhaf eğlence parkını yapan herifi getirmekle uğraşmazsak ne olacak?"
+    },
+    {
+      "id": 92,
+      "model": "히스클리프",
+      "content": "O zaman ne yapacaksın?"
+    },
+    {
+      "id": 93,
+      "content": "Heathcliff kaba konuştu ama makul bir soruydu."
+    },
+    {
+      "id": 94,
+      "content": "Ne de olsa, istesek bile suçluyu buraya getirmeyi *başaramama* ihtimalimiz de vardı."
+    },
+    {
+      "id": 95,
+      "model": "체사라",
+      "content": "Eh, o zaman hemen ellerimizi süremesek bile şu 'Golden Bough'ların ne olduğunu araştırmaya başlarız herhâlde."
+    },
+    {
+      "id": 96,
+      "model": "오티스",
+      "content": "Hah. Yani istediğinizi getirmezsek yolumuza çıkmaya başlayacaksınız, öyle mi?"
+    },
+    {
+      "id": 97,
+      "model": "체사라",
+      "content": "Elbette oldukça gereksiz ve maliyet açısından verimsiz bir araştırma yatırımı olurdu ama istediğimizi yapmazsanız elimizi buna mecbur bırakabilirsiniz."
+    },
+    {
+      "id": 98,
+      "model": "체사라",
+      "content": "Ayrıca... La Manchaland şu anda yalnızca bir Şehir Kabusu olsa da tehdit seviyesi katlanarak artıyor. Bu da Şehir'deki giderek daha fazla insanın bu vakadan haberdar olmaya başladığı anlamına geliyor."
+    },
+    {
+      "id": 99,
+      "model": "체사라",
+      "content": "Dediklerimi kanıtlamak istercesine, Şehir'in dört bir yanından çok sayıda Fixer tam şu anda La Manchaland'ı imha etmek için burada toplanıyor."
+    },
+    {
+      "id": 100,
+      "model": "이스마엘",
+      "content": "Yani, tek seçeneğinizin biz olmadığımızı söylüyorsunuz."
+    },
+    {
+      "id": 101,
+      "model": "체사라",
+      "content": "Hı-hı, şan ve serveti kim sevmez ki? İstesek her zaman kamyon dolusu gönüllü katılımcı bulabiliriz."
+    },
+    {
+      "id": 102,
+      "model": "체사라",
+      "content": "Ah, ve belki, sadece belki, aralarındaki bazı Fixer'lar şu Golden Bough'lara özellikle ilgi duymaya başlayabilir. Yemin ederim, bu kıymetli eserlerin Fixer'ları bala üşüşen arılar gibi çeken kendine has bir kokusu olmalı."
+    },
+    {
+      "id": 103,
+      "model": "이스마엘",
+      "content": "...Anlaşıldı. Fenomen çok fazla dikkat çekmeden bu görevin halledilmesini istiyorsunuz."
+    },
+    {
+      "id": 104,
+      "model": "체사라",
+      "content": "Ah, yine hiç uzatmadan doğrudan öze iniyorsunuz!"
+    },
+    {
+      "id": 105,
+      "model": "체사라",
+      "content": "Her neyse, doğru anladınız. Her ikimizin de aradığı şeyin diğerinin pek işine yaramayacağı izlenimine sahip olmamız ne büyük şans değil mi? En azından şimdilik?"
+    },
+    {
+      "id": 106,
+      "model": "체사라",
+      "content": "Sanırım bu yüzden siz o Golden Bough'ların doğasını gizli tutuyorsunuz ve biz de La Manchaland'ı neyin yarattığını el altından saklıyoruz."
+    },
+    {
+      "id": 107,
+      "model": "료슈",
+      "content": "Katılıyorum. Bir bilgiyi ne kadar çok göz görürse değeri o kadar azalır. Sıradan, seri üretim ürünler gibi."
+    },
+    {
+      "id": 108,
+      "model": "로쟈",
+      "content": "Haah... tabii ki yine her şey iş konuşması. Bir anlığına güzel hediyelik eşyalar alacağız sanıp heyecanlanmıştım."
+    },
+    {
+      "id": 109,
+      "model": "체사라",
+      "content": "Her birinizden çok yüksek beklentilerimiz var."
+    },
+    {
+      "id": 110,
+      "model": "체사라",
+      "content": "Ne de olsa hepiniz bunun için ölmeye hazırsınız, değil mi?"
+    },
+    {
+      "id": 111,
+      "model": "단테",
+      "content": "<Bunu söyleyip duruyor...>"
+    },
+    {
+      "id": 112,
+      "content": "Şimdiye kadarki tüm sözleşmelerimiz böyleydi."
+    },
+    {
+      "id": 113,
+      "content": "Bir görev ciddi anlamda başladığı anda güvenliğimiz ve istikrarımız pencereden uçup giderdi."
+    },
+    {
+      "id": 114,
+      "content": "Soğuk hedeflerimiz ve amaçlarımız dışında hiçbir şey paylaşmaz, en yüzeysel alışverişlerden daha derin bir şey değiş tokuş etmezdik."
+    },
+    {
+      "id": 115,
+      "content": "Bunu kaçınılmaz bir gerçek olarak kabullenmeye alışmıştım ama..."
+    },
+    {
+      "id": 116,
+      "content": "...bunun... muhtemelen doğru yol olmadığını biliyorum."
+    },
+    {
+      "id": 117,
+      "model": "돈키호테",
+      "content": "ÖHÖM!"
+    },
+    {
+      "id": 118,
+      "content": "Diğer Sinner'ların donuk ve kabullenmiş bakışlarının ortasında, yalnızca Don Quixote'nin gözleri tutkulu bir ateşle yanıyordu."
+    },
+    {
+      "id": 119,
+      "model": "돈키호테",
+      "content": "Bize itimat edebilirsiniz, Baş Müdür Cesara!"
+    },
+    {
+      "id": 120,
+      "model": "돈키호테",
+      "content": "Ben, Don Quixote ve Limbus Company'deki yoldaşlarım, bu 'La Manchaland'ın korkunç saltanatına son verecek ve pençesine düşen her bir kurbanı kurtaracağız!"
+    },
+    {
+      "id": 121,
+      "model": "돈키호테",
+      "content": "Ve sözlerimi unutmayın; La Manchaland'ı yaratan o alçak serseriyi yakasından tutup huzurunuza çıkaracağız! Rica ederim, herkesin yerine adalet çekiciyle başlarına inin."
+    },
+    {
+      "id": 122,
+      "model": "체사라",
+      "content": "Vay, vay...! Güven aşılamayı kesinlikle biliyorsunuz. Tanıdığım Fixer'ların büyük çoğunluğu için söyleyebileceğimden çok daha fazlası bu!"
+    },
+    {
+      "id": 123,
+      "model": "돈키호테",
+      "content": "Hık... Ben, Don Quixote, yiğitçe ve onurla çarpışacağım; böylece adım P Corp. salonlarına ebediyen kazınacak...!"
+    },
+    {
+      "id": 124,
+      "content": "Don Quixote, Cesara'nın bir işaretiyle emrine amade olmaya hazırmış gibi yerinde zıplayıp duruyordu."
+    },
+    {
+      "id": 125,
+      "model": "히스클리프",
+      "content": "Lütfen dur..."
+    },
+    {
+      "id": 126,
+      "model": "오티스",
+      "content": "Bu kadın onu avucunun içine almayı ne çabuk çözdü..."
+    },
+    {
+      "id": 127,
+      "model": "히스클리프",
+      "content": "Dürüst olmak gerekirse, kızın nasıl çalıştığını anlamak pek de zor değil hani..."
+    },
+    {
+      "id": 128,
+      "model": "체사라",
+      "content": "Pekâlâ, o zaman! Yola koyulalım mı?"
+    },
+    {
+      "id": 129,
+      "model": "돈키호테",
+      "content": "Hadi gidelim! Yol gösterin, Leydi Cesara!"
+    },
+    {
+      "id": 130,
+      "model": "체사라",
+      "content": "Ah, üzgünüm. Ne yazık ki sizinle oraya gelemem."
+    },
+    {
+      "id": 131,
+      "model": "체사라",
+      "content": "Lütfen bu kâğıt parçasında işaretli olan konuma gidin."
+    },
+    {
+      "id": 132,
+      "model": "돈키호테",
+      "content": "Lakin neden?! Tek başınıza çıkacağınız bir yolculuk pek kasvetli olmaz mı?"
+    },
+    {
+      "id": 133,
+      "model": "이스마엘",
+      "content": "Apaçık değil mi? Fixer'ların toplandığı yere peşimizde koskoca bir departmanın Baş Müdürüyle gidersek, kırmızı halıdaki süperstarlardan daha fazla dikkat çekeriz."
+    },
+    {
+      "id": 134,
+      "model": "로쟈",
+      "content": "Evet. P Corp. ile olan bağlantımızı bir bakışta koklayıp bulacaklarından eminim..."
+    },
+    {
+      "id": 135,
+      "model": "돈키호테",
+      "content": "Lakin... süper türden yıldızlar... uğruna çabalamaya değer güzel bir hedef değil midir?"
+    },
+    {
+      "id": 136,
+      "model": "그레고르",
+      "content": "Don Quixote... senin için yeni bir haber olabilir ama bazen kelimeler aynı anda birden fazla anlama gelebilir..."
+    },
+    {
+      "id": 137,
+      "model": "체사라",
+      "content": "İşte size P Corp.'un Arka Sokakları ile Yuva'sı arasında serbestçe geçiş yapmanızı sağlayacak bir izin belgesi. Ancak bunun bir çalışma vizesi olduğunu unutmayın, yani sonsuza dek geçerli olmayacak."
+    },
+    {
+      "id": 138,
+      "model": "싱클레어",
+      "content": "Hmm... Bu kadar önemli bir şeyi bu kadar kolayca verebiliyorlarsa, departmanının neden bunu kendi başına halledemediğini aklım almıyor..."
+    },
+    {
+      "id": 139,
+      "content": "Sinclair hâlâ sessizce şüpheleniyordu ama o küçük kuşku, Sinner'ların vizelerini almak için Cesara'nın önünde toplanmasıyla yaşanan kısa karmaşanın içinde neredeyse kaybolup gitti."
+    }
+  ]
+}

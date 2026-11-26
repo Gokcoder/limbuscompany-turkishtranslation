@@ -1,0 +1,105 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Özel Oda",
+      "model": "아이드",
+      "teller": "Aida",
+      "title": "Los Mariachis",
+      "content": "Eee… Sizler de kimsiniz acaba…?"
+    },
+    {
+      "id": 1,
+      "model": "단테",
+      "content": "<Rodya, nasıl geçti?!>"
+    },
+    {
+      "id": 2,
+      "model": "소냐",
+      "teller": "Sonya",
+      "title": "Yurodivy",
+      "content": "Görünüşe göre bu arada yeni arkadaşlar edinmişsin, Rodya."
+    },
+    {
+      "id": 3,
+      "content": "Sonya elindeki kartları masaya açtı."
+    },
+    {
+      "id": 4,
+      "model": "소냐",
+      "teller": "Sonya",
+      "title": "Yurodivy",
+      "content": "Oyun bitti."
+    },
+    {
+      "id": 5,
+      "model": "소냐",
+      "teller": "Sonya",
+      "title": "Yurodivy",
+      "content": "Sen kazandın, Rodion. İtirazım yok."
+    },
+    {
+      "id": 6,
+      "content": "Ardından kapıdan çıkıp gitti ve geri dönmedi."
+    },
+    {
+      "id": 7,
+      "content": "O gözden kaybolur kaybolmaz, odayı aniden sağır edici, içi boş bir alkış sesi doldurdu."
+    },
+    {
+      "id": 8,
+      "model": "아이드",
+      "teller": "Aida",
+      "title": "Los Mariachis",
+      "content": "Haha, caramba… Bu muhteşem oyun için teşekkürler ama…"
+    },
+    {
+      "id": 9,
+      "model": "아이드",
+      "teller": "Aida",
+      "title": "Los Mariachis",
+      "content": "…Ben Sonya kadar havalı değilim."
+    },
+    {
+      "id": 10,
+      "model": "아이드",
+      "teller": "Aida",
+      "title": "Los Mariachis",
+      "content": "Madem arkadaşlarını getirdin, ben de benimkilerden birkaçını tanıştırayım?"
+    },
+    {
+      "id": 11,
+      "model": "그레고르",
+      "content": "…Biliyor musun, şey, adamlarından birinin kumarın sadece eğlence için yapılan bir aktivite olduğunu falan söylediğini duymuştum sanki."
+    },
+    {
+      "id": 12,
+      "model": "아이드",
+      "teller": "Aida",
+      "title": "Los Mariachis",
+      "content": "Hı-hı, aynen öyle. Hemen pes etmekten daha eğlenceli değil mi?"
+    },
+    {
+      "id": 13,
+      "model": "로쟈",
+      "content": "Oyunu kim kazanırsa kazansın zorla aşağı inecektin, değil mi?"
+    },
+    {
+      "id": 14,
+      "model": "아이드",
+      "teller": "Aida",
+      "title": "Los Mariachis",
+      "content": "Pfh. Bir düşünsene. Onu ele geçirecek gücüm ve adamım varken, alt tarafı bir iki el oyun öyle dedi diye neden Golden Bough'tan vazgeçeyim ki?"
+    },
+    {
+      "id": 15,
+      "model": "로쟈",
+      "content": "İyi o zaman. Asi çıkmana sevindim aslında."
+    },
+    {
+      "id": 16,
+      "model": "로쟈",
+      "content": "Böyle oturup çene çalmaktan sıkılmaya başlamıştım zaten."
+    }
+  ]
+}

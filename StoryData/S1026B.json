@@ -1,0 +1,278 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Restoran, 5F",
+      "model": "맨얼굴크로머언니",
+      "content": "Uzun zaman oldu görüşmeyeli, yabancılar. Duyduğuma göre ben yokken türlü türlü eğlenceler yaşamışsınız; doğru mu bu? Çoktan koşup aranıza katılırdım ama... öff. Üzerime ne kadar iş yığıldığına inanamazsınız."
+    },
+    {
+      "id": 1,
+      "model": "단테",
+      "content": "<Gerçekten her yerden çıkabiliyor...>"
+    },
+    {
+      "id": 2,
+      "model": "그레고르",
+      "content": "... Madem buraya kadar geldin, bana bir şeyi cevapla. \\\"Erdemden yoksun olmak\\\" tam olarak ne anlama geliyor?"
+    },
+    {
+      "id": 3,
+      "model": "맨얼굴크로머언니",
+      "content": "Ne sıkıcı bir soru. Neredeyse şu senin antika kolun kadar sıkıcı."
+    },
+    {
+      "id": 4,
+      "model": "그레고르",
+      "content": "Şu soruya cevap versen olmaz mı?"
+    },
+    {
+      "id": 5,
+      "model": "맨얼굴크로머언니",
+      "content": "Hmm, pekâlâ. Zaten farklı bir son elde edemeyeceksin, o yüzden bu kadarını söyleyebilirim sanırım. Hem... içgüdüleri devreye girdiğinde o ufaklık da yakında kendi kendine çözer."
+    },
+    {
+      "id": 6,
+      "model": "단테",
+      "content": "<... Farklı bir son elde edemeyecek miyiz...?>"
+    },
+    {
+      "id": 7,
+      "model": "맨얼굴크로머언니",
+      "content": "Erdemden yoksun olmak, asaletten yoksun olmak demektir. Yani... asil ol, <i>prestijli</i> ol, o zaman bu mekâna giriş izni alırsın. Ne dediğimi anlıyor musun?"
+    },
+    {
+      "id": 8,
+      "model": "이상",
+      "content": "Hiçbir şey anlamıyorum... Ah. Yoksa bu, ola ki... bir moda meselesi midir?"
+    },
+    {
+      "id": 9,
+      "model": "맨얼굴크로머언니",
+      "content": "Burada \\\"daha asil olmanın\\\" ne anlama geldiğini <i>hâlâ</i> kavrayamamış olsaydın korkunç hayal kırıklığına uğrardım."
+    },
+    {
+      "id": 10,
+      "model": "맨얼굴크로머언니",
+      "content": "Her neyse, yine tam isabet. Asalet, kişinin konumuna yakışır bir tüketim gerektirir—ve ona yakışır giysiler de. Ve bu mağazada o konumu kesinlikle yükseltecek tek şey..."
+    },
+    {
+      "id": 11,
+      "model": "뫼르소",
+      "content": "Altın Deri... ya da Altın Reçine olarak bilinen malzemeden yapılmış bir giysi."
+    },
+    {
+      "id": 12,
+      "model": "맨얼굴크로머언니",
+      "content": "Bir dahaki karşılaşmamızda... arzuladığım sonuçla dönmeye gayret et, hı?"
+    },
+    {
+      "id": 13,
+      "model": "맨얼굴크로머언니",
+      "content": "Siz aptalların karanlıkta el yordamıyla debelenmesini izlemek ne kadar eğlenceli olsa da, şu \\\"aptal Grand Magasin'i yerle bir edip eritme\\\" kısmına geçmenizi çok daha fazla tercih ederim."
+    },
+    {
+      "id": 14,
+      "model": "맨얼굴크로머언니",
+      "content": "Görüşürüz~"
+    },
+    {
+      "id": 15,
+      "model": "뷔페어린이신발",
+      "content": "... Gitti."
+    },
+    {
+      "id": 16,
+      "model": "단테",
+      "content": "<Bize yine yardım etti ama asıl peşinde olduğu şeyin ne olduğunu hâlâ anlayamıyorum.>"
+    },
+    {
+      "id": 17,
+      "model": "단테",
+      "content": "<Yani, eğer bu Pwie'nin kendi başına da fark edebileceği bir şeyse, bize <i>o kadar</i> da yardım etmiş sayılmaz, değil mi? Sırf bizi huzursuz etmek için rastgele ortaya çıkıp duruyor mu ne...?>"
+    },
+    {
+      "id": 18,
+      "model": "이상",
+      "content": "... Eskisi gibi, bize gerçek anlamda fayda sağlayacak bilgiler vermeye pek hevesli görünmüyor. Belki de amacı yardımdan ziyade alay etmektir."
+    },
+    {
+      "id": 19,
+      "model": "그레고르",
+      "content": "Hey... Sizce önden içeri mi girdi? Orada insanlar var gibi görünüyor..."
+    },
+    {
+      "id": 20,
+      "model": "이상",
+      "content": "... Eğer içeri girmek için \\\"asalet\\\" ön koşulsa... o hâlde içeridekiler de bizzat asil mertebeden kimseler olmalı."
+    },
+    {
+      "id": 21,
+      "model": "뷔페어린이신발",
+      "content": "Şu insanlar..."
+    },
+    {
+      "id": 22,
+      "model": "뷔페어린이신발",
+      "content": "Görünüşe göre tek yapabildikleri... kendilerine söylenen yere oturup önlerine konanı yemek..."
+    },
+    {
+      "id": 23,
+      "model": "이상",
+      "content": "Hm... Törenin sırası da önceden belirlenmiş gibi görünüyor. Şatafatlı ve gösterişli bir ziyafet... Sanırım buna \\\"ince zevkli yemek\\\" deniyor."
+    },
+    {
+      "id": 24,
+      "model": "뷔페어린이신발",
+      "content": "......."
+    },
+    {
+      "id": 25,
+      "model": "뷔페어린이신발",
+      "content": "Neden her şeyi bir anda yemek yerine bir sonraki yemeği bekliyorlar? Yemek zamanını boşa harcamıyorlar mı?"
+    },
+    {
+      "id": 26,
+      "model": "뷔페어린이신발",
+      "content": "Neden kendilerine ayrılan yerlere oturup, ayrılan yemekleri, ayrılan miktarlarda yiyorlar?"
+    },
+    {
+      "id": 27,
+      "model": "뷔페어린이신발",
+      "content": "Anlamıyorum. Neden sadece yiyip durmuyorlar? Neden bir tabağı silip süpürdükten sonra hiçbir şey kalmayana kadar sıradakine geçmiyorlar?"
+    },
+    {
+      "id": 28,
+      "model": "그레고르",
+      "content": "Şey... farklı \\\"sınıflar\\\", farklı kültürler, değil mi?"
+    },
+    {
+      "id": 29,
+      "content": "Pwie, uzun bir süre perdenin ötesindeki ziyafeti sessizce izledi,"
+    },
+    {
+      "id": 30,
+      "content": "tıpkı vitrin camının arkasındaki görkemli bir ziyafete ağzının suyu akarak bakan aç bir çocuk gibi."
+    },
+    {
+      "id": 31,
+      "model": "뷔페어린이신발",
+      "content": "Ben... ben çok açım. Ve... onu giymek istiyorum."
+    },
+    {
+      "id": 32,
+      "model": "뷔페어린이신발",
+      "content": "Duvarlardan yüzülmüş Altın Deri'den yapılmış... bir Altın Kefen..."
+    },
+    {
+      "id": 33,
+      "model": "뷔페어린이신발",
+      "content": "... Ha?"
+    },
+    {
+      "id": 34,
+      "model": "단테",
+      "content": "<Bu fikir aklına öylece mi geldi?>"
+    },
+    {
+      "id": 35,
+      "model": "뫼르소",
+      "content": "Bu düşünce zihninde önceden bir muhakeme olmaksızın mı belirdi?"
+    },
+    {
+      "id": 36,
+      "model": "뷔페어린이신발",
+      "content": "Hı-hı. Öylece aklıma geldi."
+    },
+    {
+      "id": 37,
+      "model": "이상",
+      "content": "Kefen mi dedin? Kefen... son yolculuğuna çıkan birine mahsus bir giysidir. Ve sen böyle bir şey giymek mi istiyorsun...?"
+    },
+    {
+      "id": 38,
+      "model": "뷔페어린이신발",
+      "content": "Hı-hı. Bedenime geçirilecek son giysi."
+    },
+    {
+      "id": 39,
+      "model": "뷔페어린이신발",
+      "content": "Çünkü ben... büyüyeceğim."
+    },
+    {
+      "id": 40,
+      "model": "뷔페어린이신발",
+      "content": "Ve büyümek için, dönüşeceğim şeye uyacak kıyafetlere ihtiyacım olacak."
+    },
+    {
+      "id": 41,
+      "model": "단테",
+      "content": "<Eğer soyulmuş Altın Deri'den yapılıyorsa... o zaman üretim süreci Altın Kumaş yapmaktan farklı olmalı.>"
+    },
+    {
+      "id": 42,
+      "model": "뫼르소",
+      "content": "El çantası tasarımcısının beyanı doğruysa... yeraltında derileri işleyebilecek bir çalışan olmalı."
+    },
+    {
+      "id": 43,
+      "model": "단테",
+      "content": "<Orası B3F, değil mi...? Tıpkı beşinci katta yaptığımız gibi, önce yürüyen merdivenini bulmamız gerekecek sanırım.>"
+    },
+    {
+      "id": 44,
+      "model": "단테",
+      "content": "<Pekâlâ, aşağı inelim ve Pwie'nin kıyafetlerini yaptıralım.>"
+    },
+    {
+      "id": 45,
+      "model": "뫼르소",
+      "content": "... Sana tam uyan bir giysi yapacağız."
+    },
+    {
+      "id": 46,
+      "model": "뷔페어린이신발",
+      "content": "... Neden?"
+    },
+    {
+      "id": 47,
+      "model": "뫼르소",
+      "content": "Çünkü senin istediğin bu ve dolayısıyla bizim arzumuz da bu."
+    },
+    {
+      "id": 48,
+      "model": "뷔페어린이신발",
+      "content": "......."
+    },
+    {
+      "id": 49,
+      "model": "뷔페어린이신발",
+      "content": "... Teşekkürler."
+    },
+    {
+      "id": 50,
+      "model": "단테",
+      "content": "<.......>"
+    },
+    {
+      "id": 51,
+      "model": "그레고르",
+      "content": "Hey, Yönetici Dostum. Ne diye öyle boşluğa dalıp gittin?"
+    },
+    {
+      "id": 52,
+      "model": "단테",
+      "content": "<Yok, sadece... Pwie'nin bize teşekkür ettiğini duymak...>"
+    },
+    {
+      "id": 53,
+      "model": "단테",
+      "content": "<Bana hepinizin beni ilk kez dinlediğiniz anı hatırlattı. Gerçekten dinlediğiniz anı.>"
+    },
+    {
+      "id": 54,
+      "model": "이상",
+      "content": "... O andan önce yaşanmış olan her şey ve sonrasında gelenler için... daima minnettarım."
+    }
+  ]
+}

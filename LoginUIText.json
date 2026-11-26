@@ -1,0 +1,372 @@
+{
+  "dataList": [
+    {
+      "id": "loginui_sign_in_with_google",
+      "content": "Google ile giriş yap"
+    },
+    {
+      "id": "loginui_sign_in_with_apple",
+      "content": "Apple ile giriş yap"
+    },
+    {
+      "id": "loginui_sign_in_with_steam",
+      "content": "Steam ile giriş yap"
+    },
+    {
+      "id": "loginui_sign_in_with_guest",
+      "content": "Misafir olarak giriş yap"
+    },
+    {
+      "id": "loginui_sign_out_current_account",
+      "content": "Çıkış Yap"
+    },
+    {
+      "id": "loginui_sign_out_current_account_desc",
+      "content": "Mevcut hesaptan çıkış yapılsın mı?\nMisafir olarak oynuyorsanız verileriniz kaybolabilir."
+    },
+    {
+      "id": "loginui_sign_out_switch_account_desc",
+      "content": "Mevcut hesaptan çıkış yapılıp\nseçilen hesaba geçilsin mi?\nMisafir olarak oynuyorsanız verileriniz kaybolabilir."
+    },
+    {
+      "id": "switch_account",
+      "content": "Hesap Değiştir"
+    },
+    {
+      "id": "user_agreements",
+      "content": "Hizmet Şartları"
+    },
+    {
+      "id": "title_game_data_download",
+      "content": "Oyun Verilerini İndir"
+    },
+    {
+      "id": "content_game_data_download",
+      "content": "{0} veri indiriliyor."
+    },
+    {
+      "id": "content_game_data_download_description",
+      "content": "Cihazınızda yeterli depolama alanı yoksa başlık ekranına döndürülürsünüz."
+    },
+    {
+      "id": "content_game_data_download_recommend",
+      "content": "Doğrudan İnternet bağlantısı (Wi-Fi) önerilir."
+    },
+    {
+      "id": "switch_allcacheclear",
+      "content": "Tüm önbelleği temizle"
+    },
+    {
+      "id": "switch_oldcacheclear",
+      "content": "Eski önbelleği temizle"
+    },
+    {
+      "id": "networkingerror_content",
+      "content": "Ağ bağlantısı kararsız.\nLütfen İnternet bağlantınızı kontrol edin."
+    },
+    {
+      "id": "networkingerror_close",
+      "content": "Kapat"
+    },
+    {
+      "id": "networkingerror_retry",
+      "content": "Tekrar Dene"
+    },
+    {
+      "id": "loginui_ok",
+      "content": "Onayla"
+    },
+    {
+      "id": "login_cancel",
+      "content": "İptal"
+    },
+    {
+      "id": "loginui_loading_battlehint",
+      "content": "Savaş İpuçları"
+    },
+    {
+      "id": "servererror_content",
+      "content": "Bir sunucu hatası oluştu.\nLütfen birazdan tekrar deneyin."
+    },
+    {
+      "id": "serverstate_server_busy",
+      "content": "Sunucu şu anda meşgul.\nLütfen birazdan tekrar deneyin."
+    },
+    {
+      "id": "forcequit_content",
+      "content": "Oyun çalıştırılamıyor.\nŞimdi kapatılıyor."
+    },
+    {
+      "id": "serverstate_openpreparation",
+      "content": "Hazırlıklar henüz devam ediyor!"
+    },
+    {
+      "id": "serverstate_regularcheck",
+      "content": "Sunucu şu anda rutin bakımda."
+    },
+    {
+      "id": "serverstate_temporary_check",
+      "content": "Sunucu şu anda geçici bakımda."
+    },
+    {
+      "id": "serverstate_verify_invaliduser",
+      "content": "Hesap mevcut değil veya kapatılmış."
+    },
+    {
+      "id": "serverstate_verify_ban",
+      "content": "Hesabın oyuna erişimi kısıtlandı."
+    },
+    {
+      "id": "serverstate_verify_invalidauth",
+      "content": "Bir hata oluştu.\nLütfen tekrar giriş yapın."
+    },
+    {
+      "id": "guestlogin_failed_try_newguest",
+      "content": "Misafir Girişi Başarısız.\nHesap zaten bağlı veya Misafir hesabı mevcut değil.\n\nYeni bir Misafir hesabı oluşturmak ister misiniz?"
+    },
+    {
+      "id": "secession_remain_days",
+      "content": "Hesap şu anda kapatılma sürecinde.\nKalan Süre: {0}G {1}S {2}D\n\nŞimdi giriş yaparsanız hesabı kurtarabilirsiniz.\nHesap kurtarılsın mı?"
+    },
+    {
+      "id": "secession_canceled",
+      "content": "Hesap başarıyla kurtarıldı."
+    },
+    {
+      "id": "serverstate_verify_invalidclientversion",
+      "content": "Oyun istemcisi güncel değil.\nLütfen en son sürüme güncelleyin."
+    },
+    {
+      "id": "create_guest",
+      "content": "Misafir Hesabı Oluştur"
+    },
+    {
+      "id": "ask_to_remove_all_cache",
+      "content": "Tüm önbellek temizlensin mi?"
+    },
+    {
+      "id": "networkingerror_update",
+      "content": "Mağazaya Git"
+    },
+    {
+      "id": "speed_hack_warning",
+      "content": "Yetkisiz üçüncü taraf program kullanımı tespit edildi."
+    },
+    {
+      "id": "serverstate_verify_ban_startdate",
+      "content": "Tarih"
+    },
+    {
+      "id": "serverstate_verify_ban_reason",
+      "content": "Açıklama"
+    },
+    {
+      "id": "serverstate_verify_ban_reason_refund",
+      "content": "Açık Pazar iade sisteminin kötüye kullanımı"
+    },
+    {
+      "id": "serverstate_verify_ban_reason_cheat",
+      "content": "Anormal oyun etkinliği kayıtları"
+    },
+    {
+      "id": "serverstate_blocking_endpoint",
+      "content": "Bu işlev şu anda bakımda."
+    },
+    {
+      "id": "serverstate_verify_invaliduuid",
+      "content": "Bu istek zaten işlendi.\nEşitlemek için lütfen oyunu yeniden başlatın."
+    },
+    {
+      "id": "login_scene_mini_story_warning_spoiler_format",
+      "content": "Bu hikâye Ana Hikâye Bölüm {0} sonrasında geçmektedir. Hikâyeyi yine de görüntülemek ister misiniz?"
+    },
+    {
+      "id": "login_scene_mini_story_unlock_code_105",
+      "content": "5"
+    },
+    {
+      "id": "login_scene_mini_story_unlock_code_9105",
+      "content": "5.5"
+    },
+    {
+      "id": "switch_clearcatalog",
+      "content": "Kataloğu Sil"
+    },
+    {
+      "id": "panel_clearcatalog",
+      "content": "Katalog silinsin mi?"
+    },
+    {
+      "id": "serverstate_error_thirdparty_api",
+      "content": "Harici sunucu bağlantı hatası. Lütfen daha sonra tekrar deneyin."
+    },
+    {
+      "id": "servererror_invalid_purchasing_package",
+      "content": "İşlem başarısız oldu."
+    },
+    {
+      "id": "forcequit_cache_initialize_fail",
+      "content": "Oyun İstemcisi düzgün başlatılamadı.\nLütfen ağ durumunuzu doğrulayıp tekrar deneyin.\nİletişim: limbussupport+bug@projmoon.com"
+    },
+    {
+      "id": "push_notification_message_full_stamina_default_title",
+      "content": "Limbus Company"
+    },
+    {
+      "id": "push_notification_message_full_stamina_default_text",
+      "content": "Enkephalin tamamen doldu."
+    },
+    {
+      "id": "push_notification_message_full_stamina_1_title",
+      "content": "Enkephalin Doldu"
+    },
+    {
+      "id": "push_notification_message_full_stamina_1_text",
+      "content": "Nazar eyle, lakin bunda şaşılacak bir şey yok. İdeal olarak buradaki yegâne gayem Enkephalin'in kâmilen dolduğunu bildirmektir. Söyleyeceklerim bundan ibarettir."
+    },
+    {
+      "id": "push_notification_message_full_stamina_2_title",
+      "content": "Enkephalin Doldu"
+    },
+    {
+      "id": "push_notification_message_full_stamina_2_text",
+      "content": "Enkephalin dolumu tamamlandı. Sayın yönetici, verimlilik adına Enkephalin modülü dönüşümü tavsiye edilir."
+    },
+    {
+      "id": "push_notification_message_full_stamina_3_title",
+      "content": "Enkephalin Doldu"
+    },
+    {
+      "id": "push_notification_message_full_stamina_3_text",
+      "content": "YÖNETİCİ EFENDİ!!! YAKIT DEPOSU AĞZINA KADAR DOLDU!!! BURAYA GELİN, ZİRA MACERALARIMIZ DEVAM ETMELİ!!!"
+    },
+    {
+      "id": "push_notification_message_full_stamina_4_title",
+      "content": "Enkephalin Doldu"
+    },
+    {
+      "id": "push_notification_message_full_stamina_4_text",
+      "content": "E.D.(Enkephalin Doldu.)"
+    },
+    {
+      "id": "push_notification_message_full_stamina_5_title",
+      "content": "Enkephalin Doldu"
+    },
+    {
+      "id": "push_notification_message_full_stamina_5_text",
+      "content": "Enkephalin tamamen doldu, yönetici."
+    },
+    {
+      "id": "push_notification_message_full_stamina_6_title",
+      "content": "Enkephalin Doldu"
+    },
+    {
+      "id": "push_notification_message_full_stamina_6_text",
+      "content": "Vay canına~ Enkephalin şimdiden tamamen dolmuş~ Gelip bir bakmak ister misiniz?"
+    },
+    {
+      "id": "push_notification_message_full_stamina_7_title",
+      "content": "Enkephalin Doldu"
+    },
+    {
+      "id": "push_notification_message_full_stamina_7_text",
+      "content": "Şu, ıı. Enkef—? ... Yeşil zımbırtı dolmuş. Gel de bir göz at, ha?"
+    },
+    {
+      "id": "push_notification_message_full_stamina_8_title",
+      "content": "Enkephalin Doldu"
+    },
+    {
+      "id": "push_notification_message_full_stamina_8_text",
+      "content": "Enkephalin yeniden doldu... Hm. Evet, otobüs yeni bir sefere hazır. Hadi gidelim."
+    },
+    {
+      "id": "push_notification_message_full_stamina_9_title",
+      "content": "Enkephalin Doldu"
+    },
+    {
+      "id": "push_notification_message_full_stamina_9_text",
+      "content": "Dante~ Enkephalin doldu! Onları modüllere dönüştürmeyi unutma sakın!"
+    },
+    {
+      "id": "push_notification_message_full_stamina_11_title",
+      "content": "Enkephalin Doldu"
+    },
+    {
+      "id": "push_notification_message_full_stamina_11_text",
+      "content": "Merhaba, yönetici... meşgul... müsünüz? Ç-çok ciddi bir şey değil ama... Enkephalin taşmak üzere..."
+    },
+    {
+      "id": "push_notification_message_full_stamina_12_title",
+      "content": "Enkephalin Doldu"
+    },
+    {
+      "id": "push_notification_message_full_stamina_12_text",
+      "content": "İcra Yöneticisine arz ederim. Enkephalin tamamen yenilenmiştir. Kullanmanızı veya dönüştürmenizi önerebilir miyim?"
+    },
+    {
+      "id": "push_notification_message_full_stamina_13_title",
+      "content": "Enkephalin Doldu"
+    },
+    {
+      "id": "push_notification_message_full_stamina_13_text",
+      "content": "Iıı, yönetici dostum? Orada mısın? Şey, ıı, otobüsün yakıt deposu dolmuş da... Gelip bir baksan iyi olur?"
+    },
+    {
+      "id": "push_notification_message_full_stamina_14_title",
+      "content": "Enkephalin Doldu"
+    },
+    {
+      "id": "push_notification_message_full_stamina_14_text",
+      "content": "Molan bitti, Yönetici Dante. Otobüsü daha fazla bekletme."
+    },
+    {
+      "id": "push_notification_message_full_stamina_15_title",
+      "content": "Enkephalin Doldu"
+    },
+    {
+      "id": "push_notification_message_full_stamina_15_text",
+      "content": "Mephi tıka basa doydu. Charon, vroom-vroom zamanı."
+    },
+    {
+      "id": "custom_localize_button",
+      "content": "Özel Dil Seç"
+    },
+    {
+      "id": "custom_localize_title",
+      "content": "Özel Dil Seç"
+    },
+    {
+      "id": "custom_localize_desc",
+      "content": "※ Dil değişikliğini uygulamak için oyunu yeniden başlatın."
+    },
+    {
+      "id": "steam_overlay_cannot_activate_title",
+      "content": "Steam İşlem Hatası"
+    },
+    {
+      "id": "steam_overlay_cannot_activate_text",
+      "content": "Lütfen Steam'in oyun özellikleri - Genel sekmesinden\n[Oyun içi Steam Arayüzünü Etkinleştir] seçeneğini açın\nve oyunu yeniden başlatın."
+    },
+    {
+      "id": "servererror_remain_restore_purchasing",
+      "content": "Bir işlem hâlâ devam ediyor.\nLütfen [Satın Alımı Geri Yükle] düğmesini kullanın ve tekrar deneyin."
+    },
+    {
+      "id": "invalid_login_no_guest_uid",
+      "content": "Misafir hesabı mevcut değil\nveya silinmiş."
+    },
+    {
+      "id": "invalid_login_is_not_guest",
+      "content": "Bu Misafir hesabı zaten bir platforma bağlı.\nBağlı platformunuza giriş yapmak için lütfen [Hesap Değiştir] düğmesini kullanın."
+    },
+    {
+      "id": "try_new_guest",
+      "content": "Yeni bir Misafir hesabı oluşturulsun mu?"
+    },
+    {
+      "id": "need_verify_integrity_steam",
+      "content": "Eksik kaynaklar tespit edildi.\nLütfen Steam'in \"Oyun dosyalarının bütünlüğünü doğrula\" işlevini kullanın."
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Çobanlar Köyü",
+      "model": "기사돈키",
+      "content": "Nihayetinde köyü haydutlardan tamamen temizlemeyi ve huzuru ait olduğu yere geri getirmeyi başardım!"
+    },
+    {
+      "id": 1,
+      "model": "주민로쟈",
+      "content": "\"Ey Don Quixote, yüce efendimiz! Köyümüzü koruduğunuz için size minnettarız. Bu büyük iyiliğin karşılığını nasıl ödeyebiliriz?\""
+    },
+    {
+      "id": 2,
+      "model": "산손",
+      "content": "Köylüler, bu cesur maceracıya verilecek ödülden bahsettiler."
+    },
+    {
+      "id": 3,
+      "model": "산손",
+      "content": "Elbette bahsedeceklerdi. İyi yapılmış bir iş için ödül beklemek pek tabii en doğal şeydi. Ne de olsa kim böyle zorlu bir işi karşılıksız yapardı ki?"
+    },
+    {
+      "id": 4,
+      "model": "기사돈키",
+      "content": "\"Hiç lüzumu yok, iyi kalpli hanımefendi! Hiç mi hiç lüzumu yok. Ben yalnızca erdemli bir Fixer olarak vazifemi yerine getirdim.\""
+    },
+    {
+      "id": 5,
+      "model": "주민로쟈",
+      "content": "\"Aman Tanrım! Sahiden mi?! Bize... bedavaya mı yardım ettiniz? Hiçbir karşılık beklemeden mi?\""
+    },
+    {
+      "id": 6,
+      "model": "기사돈키",
+      "content": "\"Elbette! Zira bu! Bir Fixer'ın vazifesidir. Ah, lakin... öhöm. Şayet gerçekten yardım etmek arzusundaysan, o halde... senden istirham edeceğim bir şey var...\""
+    },
+    {
+      "id": 7,
+      "model": "주민로쟈",
+      "content": "\"Elbette! Sizin için her şey, cesur maceracı!\""
+    },
+    {
+      "id": 8,
+      "model": "기사돈키",
+      "content": "\"Şey yani...! Elbette mühim bir şey değil. Şey... ııı...\""
+    },
+    {
+      "id": 9,
+      "model": "기사돈키",
+      "content": "“…….”"
+    },
+    {
+      "id": 10,
+      "model": "주민로쟈",
+      "content": "\"... Hı?\""
+    },
+    {
+      "id": 11,
+      "place": -1,
+      "content": "<color=#ebcaa2>Ama, şey... borcumuzu nasıl ödeyebiliriz ki...? Pek paramız yok...</color>"
+    },
+    {
+      "id": 12,
+      "content": "<color=#ffef23>Koşu ayakkabılarınız iyi para eder gibi görünüyor...</color>"
+    },
+    {
+      "id": 13,
+      "content": "<color=#cc2424>Yazıklar olsun sana! Bir... ...servet vaadi üzerine adalet dağıtmaz!</color>"
+    },
+    {
+      "id": 14,
+      "content": "<color=#cc2424>Yine de, şayet gerçekten yardım etmek arzusundaysan, o halde...</color>"
+    },
+    {
+      "id": 15,
+      "place": "Çobanlar Köyü",
+      "model": "단테",
+      "content": "<Bu anı... O kişi... Don Quixote muydu...?>"
+    },
+    {
+      "id": 16,
+      "model": "산손",
+      "content": "Ah, sahnede böyle ölü sessizliği olmaz. Akışı bozmayalım ve sıradaki masala geçelim, ne dersiniz?"
+    }
+  ]
+}

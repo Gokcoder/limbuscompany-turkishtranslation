@@ -1,0 +1,376 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "2. Tur Değerlendirme Toplanma Alanı",
+      "model": "하인2",
+      "content": "Değerlendirmenin ikinci turunun yapılacağı alana vardık!"
+    },
+    {
+      "id": 1,
+      "content": "Kendimizi içinde birden fazla asansörün kurulu olduğu derin bir yeraltı alanında bulduk."
+    },
+    {
+      "id": 2,
+      "content": "Bazı yarışmacılar o asansörlerle şimdiden yukarı çıkıyordu ama çoğu, stratejilerini sessizce ve gizlice tartışmak için aşağıda kalmayı seçmişti."
+    },
+    {
+      "id": 3,
+      "content": "Bize gelince, girdiğimiz anda odadaki herkesin dikkatini üzerimize çekmeye yavaş yavaş alışıyorduk."
+    },
+    {
+      "id": 4,
+      "model": "하인2",
+      "content": "Yarışmacılar şimdi kendi asansörlerine binip yukarı çıkmalıdır."
+    },
+    {
+      "id": 5,
+      "model": "싱클레어",
+      "content": "Öyleyse... biz de gidelim mi artık?"
+    },
+    {
+      "id": 6,
+      "model": "싱클레어",
+      "content": "Fazla dikkat çekiyoruz gibi hissediyorum, o yüzden hadi—"
+    },
+    {
+      "id": 7,
+      "content": "Ama bize seslenen bir sesle durdurulduk."
+    },
+    {
+      "id": 8,
+      "model": "임대옥",
+      "content": "... Baoyu ağabey."
+    },
+    {
+      "id": 9,
+      "model": "홍루",
+      "content": "Ah, Daiyu."
+    },
+    {
+      "id": 10,
+      "model": "임대옥",
+      "content": "İyi miydin?"
+    },
+    {
+      "id": 11,
+      "content": "Hong Lu'nun anılarında ona tıpatıp benzeyen bir çocuğu birkaç kez görmüştüm. Bir eliyle taç yapraklarından bir tepecik yaparken Hong Lu'ya ışıl ışıl gülümsediğini hatırlıyorum—"
+    },
+    {
+      "id": 12,
+      "content": "... Ama şimdi, aynı elinde bir mızrakla, ona seçilebilir bir duygu olmaksızın bakıyordu."
+    },
+    {
+      "id": 13,
+      "model": "홍루",
+      "content": "……."
+    },
+    {
+      "id": 14,
+      "model": "홍루",
+      "content": "Daiyu. Aile Reisi savaşına katılacağını düşünmemiştim."
+    },
+    {
+      "id": 15,
+      "model": "임대옥",
+      "content": "Ailemin daha büyük hanelere hizmet etmeden var olamayacağını unuttun mu?"
+    },
+    {
+      "id": 16,
+      "model": "임대옥",
+      "content": "Ben yalnızca Xue ailesinden bir klana hizmet eden bir kılıcım."
+    },
+    {
+      "id": 17,
+      "model": "홍루",
+      "content": "Anlıyorum, Baochai ablanın ailesi için..."
+    },
+    {
+      "id": 18,
+      "model": "임대옥",
+      "content": "Evet. Günlerimin sonuna dek başkalarının hizmetinde savaşacağım."
+    },
+    {
+      "id": 19,
+      "model": "홍루",
+      "content": "... Daiyu."
+    },
+    {
+      "id": 20,
+      "content": "Hong Lu ona doğru bir adım attı ama kız elini kaldırıp onu uzaklaştırdı."
+    },
+    {
+      "id": 21,
+      "content": "Bu bir tehdit değildi, fakat hareketi öylesine örtük bir kararlılık taşıyordu ki Hong Lu'yu durdurmaya yetti."
+    },
+    {
+      "id": 22,
+      "place": "Daguanyuan - Yihongyuan Avlusu, Geçmiş",
+      "model": "과거홍루",
+      "content": "Daiyu. Yakında Daguanyuan'dan ayrılacağım. Büyükler buradan ayrılıp dünyayı daha fazla deneyimlememi emretti."
+    },
+    {
+      "id": 23,
+      "model": "임대옥",
+      "title": "Koruma",
+      "content": "Daguanyuan'dan ayrılıyor musun?"
+    },
+    {
+      "id": 24,
+      "model": "임대옥",
+      "title": "Koruma",
+      "content": "Demek beni şimdi, o güne dair gerçekleri bana hâlâ açıklamayı reddederek terk ediyorsun."
+    },
+    {
+      "id": 25,
+      "model": "임대옥",
+      "title": "Koruma",
+      "content": "……."
+    },
+    {
+      "id": 26,
+      "model": "임대옥",
+      "title": "Koruma",
+      "content": "Neden..."
+    },
+    {
+      "id": 27,
+      "model": "임대옥",
+      "title": "Koruma",
+      "content": "Neden öyle gülümsemeyi bırakmıyorsun?"
+    },
+    {
+      "id": 28,
+      "model": "임대옥",
+      "title": "Koruma",
+      "content": "O hâlde... umarım bir daha buraya hiç geri dönmezsin."
+    },
+    {
+      "id": 29,
+      "place": "2. Tur Değerlendirme Toplanma Alanı",
+      "model": "임대옥",
+      "content": "Bir zamanlar sıkı bir bağ paylaşırdık ama hepsi boşunaymış."
+    },
+    {
+      "id": 30,
+      "model": "임대옥",
+      "content": "Artık ne göklere bağlıyım, ne de toprağa."
+    },
+    {
+      "id": 31,
+      "model": "임대옥",
+      "content": "Şimdi bomboşlukla örülü şu kalbim sessizce yatıyor."
+    },
+    {
+      "id": 32,
+      "model": "임대옥",
+      "content": "Bir çiçek şimdilik güzel olabilir, ama solması kederin kılıcını, acının kılıcını biler..."
+    },
+    {
+      "id": 33,
+      "model": "임대옥",
+      "content": "Karşılaşmamız hiç yaşanmamalıydı."
+    },
+    {
+      "id": 34,
+      "model": "홍루",
+      "content": "... Her zaman duyması bu kadar zor ve hüzünlü şeyler söylüyorsun."
+    },
+    {
+      "id": 35,
+      "model": "임대옥",
+      "content": "Benim cenazem çoktan kaldırıldı. Ve şimdi, seninle son kez karşılaştıktan sonra..."
+    },
+    {
+      "id": 36,
+      "model": "임대옥",
+      "content": "… burada sonumuzla buluştuğumuzda…"
+    },
+    {
+      "id": 37,
+      "model": "임대옥",
+      "content": "… rüzgârlara savrulacak, biçimsiz bir dumanın tek bir ipliğine dönüşelim her birimiz."
+    },
+    {
+      "id": 38,
+      "content": "Bunun üzerine Daiyu yanımızdan uzaklaştı."
+    },
+    {
+      "id": 39,
+      "model": "홍루",
+      "content": "……."
+    },
+    {
+      "id": 40,
+      "model": "홍루",
+      "content": "Ah, onu herkese tanıştırmayı unuttum sanırım."
+    },
+    {
+      "id": 41,
+      "model": "홍루",
+      "content": "Çocukluğumda kısa bir bağ kurduğum biri kendisi. Gerçi yeniden bir araya gelişimiz pek de elverişli olmayan koşullar altında gerçekleşti sanırım."
+    },
+    {
+      "id": 42,
+      "model": "이상",
+      "content": "Buraya başka bir adayın hizmetinde gelmiş olması..."
+    },
+    {
+      "id": 43,
+      "content": "... Bir sonraki karşılaşmamızda düşman olacağımız anlamına geliyor."
+    },
+    {
+      "id": 44,
+      "content": "Yi Sang bu düşünceyi dile getirmeden sözünü yarıda kesti ve iç çekti."
+    },
+    {
+      "id": 45,
+      "model": "홍루",
+      "content": "Bağlar ne de olsa böylesine gelip geçici şeyler."
+    },
+    {
+      "id": 46,
+      "place": "Büyük Asansör",
+      "content": "Dört sütunla çevrili büyük asansöre girerken Hong Lu hafif bir yalnızlık tınısıyla mırıldandı."
+    },
+    {
+      "id": 47,
+      "content": "Asansör ağır ağır yükselir."
+    },
+    {
+      "id": 48,
+      "content": "Aşağı baktığımda, hâlâ kendi asansörlerini bekleyen diğer adayların bize doğru yukarı baktığını görebiliyordum. Bu savaşta kaderleri bizimkiyle kesişebilecek ya da kesişmeyebilecek adaylar."
+    },
+    {
+      "id": 49,
+      "model": "설반",
+      "content": "Jia Baoyu!"
+    },
+    {
+      "id": 50,
+      "model": "설반",
+      "content": "Buradan asla sağ çıkamayacaksın!"
+    },
+    {
+      "id": 51,
+      "model": "설반",
+      "content": "Ne pahasına olursa olsun, kelleni alacağız! Ne pahasına olursa olsun!"
+    },
+    {
+      "id": 52,
+      "content": "Altımızdan biri acı bir şekilde haykırıyor ama asansör durmuyor."
+    },
+    {
+      "id": 53,
+      "model": "돈키호테",
+      "content": "Genç Hong Lu..."
+    },
+    {
+      "id": 54,
+      "model": "돈키호테",
+      "content": "... bundan böyle bu serüvende kötü adamlarla mı çarpışacağız?"
+    },
+    {
+      "id": 55,
+      "model": "홍루",
+      "content": "Mm... ama onlara göre kötü adamlar biziz."
+    },
+    {
+      "id": 56,
+      "model": "홍루",
+      "content": "O hâlde bizim gözümüzde de onlar mı kötü olacak? Hehe, aradaki fark yalnızca bir isimden ibaret."
+    },
+    {
+      "id": 57,
+      "model": "이스마엘",
+      "content": "Eh, durum hangisi olursa olsun, şundan oldukça eminim ki..."
+    },
+    {
+      "id": 58,
+      "model": "이스마엘",
+      "content": "... düşmanlarla müttefikler arasında net bir çizgi çekmeye çalışmak pek bir anlam ifade etmeyecek."
+    },
+    {
+      "id": 59,
+      "content": "Asansör yavaşlarken nihayet varacağımız yere ulaşmışız gibi görünüyordu."
+    },
+    {
+      "id": 60,
+      "place": "Hongyuan'da Bir Yer",
+      "content": "İlk bakışta dışarıya aitmiş gibi görünen bir manzarayla karşılandık. Ama hâlâ açıkça Hongyuan sınırları içindeydik."
+    },
+    {
+      "id": 61,
+      "content": "Mavi gökyüzünün altında, devasa ve heybetli bir yapıya açılan iki metal kapı vardı. Binanın etrafında uğursuz kırmızı ışıklar yanıp sönüyordu."
+    },
+    {
+      "id": 62,
+      "model": "이스마엘",
+      "content": "Görünüşe göre bu kocaman alanı dışarısı gibi görünecek şekilde dekore etmişler... Bu projeye ne kadar para dökmüş olduklarını hayal bile edemiyorum."
+    },
+    {
+      "id": 63,
+      "model": "가원춘",
+      "content": "Aile Reisi Değerlendirmeleri 2. tur."
+    },
+    {
+      "id": 64,
+      "content": "Hoparlörlerden cızırtıyla birlikte bedensiz bir ses yankılandı."
+    },
+    {
+      "id": 65,
+      "model": "가원춘",
+      "content": "... Şimdi başlıyor."
+    },
+    {
+      "id": 66,
+      "content": "Bizi buraya çıkaran asansörün kapısı sıkıca kapandı."
+    },
+    {
+      "id": 67,
+      "model": "홍루",
+      "content": "Ohh... Nihayet nerede olduğumuzu tanıdım."
+    },
+    {
+      "id": 68,
+      "model": "그레고르",
+      "content": "Daha önce buraya gelmiş miydin?"
+    },
+    {
+      "id": 69,
+      "model": "홍루",
+      "content": "... Burası~"
+    },
+    {
+      "id": 70,
+      "model": "홍루",
+      "content": "~ bir zamanlar Kong ailesi tarafından yönetilen eski H Corp.'un arazisi."
+    },
+    {
+      "id": 71,
+      "model": "홍루",
+      "content": "Burası o zaman açılan yaralardan hâlâ kanıyor. Acaba bugün onların üzerine taze kan mı dökeceğiz?"
+    },
+    {
+      "id": 72,
+      "place": -1,
+      "content": "Kalabalık seyircilerin gürültülü ve yoğun uğultusuyla çevriliyiz."
+    },
+    {
+      "id": 73,
+      "content": "Hong Lu, ilk tanışmamızdan beri hep yaptığı gibi hâlâ gülümsüyor mu?"
+    },
+    {
+      "id": 74,
+      "content": "Ona bakmak için arkamı dönüyorum..."
+    },
+    {
+      "id": 75,
+      "content": "... ve karşımda çok daha genç bir Hong Lu görüyorum."
+    },
+    {
+      "id": 76,
+      "content": "Çocuğun gözlerindeki derin keder, sanki gözyaşlarına boğulmak üzereymiş gibi taşmak üzereydi."
+    }
+  ]
+}

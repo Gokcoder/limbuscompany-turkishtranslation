@@ -1,0 +1,372 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "LCCB Nakliye Kamyonu",
+      "model": "싱클레어",
+      "content": "Ah... Kamyonun Arka Kapı tarafını ele geçirdi. Geçit açılsa bile—"
+    },
+    {
+      "id": 1,
+      "model": "그레고르",
+      "content": "... Yapmamız gerekeni değiştirmez. Şunun icabına bakar, otobüscü kızı alır, karargâha döneriz."
+    },
+    {
+      "id": 2,
+      "model": "히스클리프",
+      "content": "Sikeyim böyle işi... Tam gücümüzle dövüşemiyoruz bile..."
+    },
+    {
+      "id": 3,
+      "content": "Ryōshū'nun güvencesine rağmen, Sinners onun Charon'a zarar gelmeyeceğine dair özgüvenini paylaşmıyordu..."
+    },
+    {
+      "id": 4,
+      "content": "... bu yüzden agresif bir şekilde dövüşemeyip yalnızca hareket eden cesetleri savuşturmakla yetindiler."
+    },
+    {
+      "id": 5,
+      "content": "Bu daracık savaş alanında saldırgana kılıcını kaldırabilecek kadar soğukkanlı olan tek kişi Ryōshū'ydu."
+    },
+    {
+      "id": 6,
+      "place": -1,
+      "model": "엄지아비",
+      "teller": "???",
+      "title": "???",
+      "content": "Sinir bozucu küçük budala. Kollarını düz tut dedim. Kaç kere... Daha kaç kere kendimi tekrar etmem gerekiyor?"
+    },
+    {
+      "id": 7,
+      "model": "엄지아비",
+      "teller": "???",
+      "title": "???",
+      "content": "Aman, yaygara koparmayı kes—o kadar da acımış olamaz. Ayağa kalk. Kaldır kıçını! Dinlenmeyi hak ettiğini de nereden çıkardın?"
+    },
+    {
+      "id": 8,
+      "model": "엄지아비",
+      "teller": "???",
+      "title": "???",
+      "content": "Mızmız küçük bir velet gibi davranmayı bırak da şu kılıcı al. Düz kes. Bak? O kadar da zor değilmiş, değil mi?"
+    },
+    {
+      "id": 9,
+      "model": "엄지아비",
+      "teller": "???",
+      "title": "???",
+      "content": "Eğer bir <i>daha</i> sızlandığını duyarsam... saçlarını kökünden yolarım, o yüzden aklını başına topla."
+    },
+    {
+      "id": 10,
+      "place": "LCCB Nakliye Kamyonu",
+      "model": "료슈",
+      "content": "... Sen."
+    },
+    {
+      "id": 11,
+      "model": "료슈",
+      "content": "Bu kılıç stiline yabancı değilsin."
+    },
+    {
+      "id": 12,
+      "model": "엄지제자",
+      "teller": "???",
+      "title": "???",
+      "content": "Palermitan Stili. Ben de bu stilde eğitildim."
+    },
+    {
+      "id": 13,
+      "model": "료슈",
+      "content": "Bunu o ayyaş Valencina'dan mı öğrendin?"
+    },
+    {
+      "id": 14,
+      "model": "엄지제자",
+      "teller": "???",
+      "title": "???",
+      "content": "Kendisine böylesine kaba bir sıfatla hakaret etmemenizi rica ediyorum. ... Ustam bu stili bana aktarırken bir emir verdi:"
+    },
+    {
+      "id": 15,
+      "model": "엄지제자",
+      "teller": "???",
+      "title": "???",
+      "content": "Bu stildeki ustalığım seninkinden ayırt edilemez hâle gelene dek onu yoğurup bilememi."
+    },
+    {
+      "id": 16,
+      "model": "엄지제자",
+      "teller": "???",
+      "title": "???",
+      "content": "Kılıç sanatım... artık senin hâlâ Örümcekler Evi'ne ait olduğun geçmişteki hâlinle denk."
+    },
+    {
+      "id": 17,
+      "model": "료슈",
+      "content": "Hiçbir şey anlamadan öğrenmek... ve sadece takıntılı bir şekilde beni taklit etmek mi...?"
+    },
+    {
+      "id": 18,
+      "model": "료슈",
+      "content": "Böyle bir taklitçilikle vakit harcamak... Gülünç ötesi."
+    },
+    {
+      "id": 19,
+      "model": "료슈",
+      "content": "Eğer bir taklitçiden fazlası değilsen, bileğinin açısı, ayaklarının arasındaki mesafe, kılıcın kendi dengesi—bunların her biri birebir aynı olmak zorunda, çünkü tek bir uyumsuzluk bile..."
+    },
+    {
+      "id": 20,
+      "place": -1,
+      "model": "엄지아비",
+      "title": "???",
+      "content": "Gerçekten bu kadar beceriksiz misin, yoksa dayak yemekten hoşlanıyor musun? Duruşunu bozma!"
+    },
+    {
+      "id": 21,
+      "model": "엄지아비",
+      "title": "???",
+      "content": "O aptal küçük kafanı kurnazlık yapmaya yorma da sana öğretilenlere bağlı kal! Ezberlediklerini uygula ve <i>kıpırda</i>!"
+    },
+    {
+      "id": 22,
+      "model": "엄지아비",
+      "title": "???",
+      "content": "Ne kadar çabuk her şeyi kesip geçen o kılıç olursan o kadar iyi. Ancak o zaman—"
+    },
+    {
+      "id": 23,
+      "place": "LCCB Nakliye Kamyonu",
+      "model": "료슈",
+      "content": "... formunu bozar ve kılıç ustalığını doğrudan düşüşe giden bir ip cambazı yürüyüşü kadar tehlikeli bir hâle getirir."
+    },
+    {
+      "id": 24,
+      "model": "료슈",
+      "content": "*püf* Şuradaki kurmalı bebeklerden hiçbir farkın yok."
+    },
+    {
+      "id": 25,
+      "model": "엄지제자",
+      "teller": "???",
+      "title": "???",
+      "content": "... Bana istediğin kadar kurmalı bebek de. Önemi yok."
+    },
+    {
+      "id": 26,
+      "model": "엄지제자",
+      "teller": "???",
+      "title": "???",
+      "content": "Sen de aynı şekilde Palermitan Stili'ni hatırlayıp layıkıyla kullanamıyorsun..."
+    },
+    {
+      "id": 27,
+      "model": "엄지제자",
+      "teller": "???",
+      "title": "???",
+      "content": "Bu da bana işlevimin henüz sona ermediğini gösteriyor."
+    },
+    {
+      "id": 28,
+      "model": "엄지제자",
+      "teller": "???",
+      "title": "???",
+      "content": "Aynı duruşu bin—hayır, on bin—kez tekrarlamam gerekse bile sana öğretilen her formu kusursuzlaştırmalıyım..."
+    },
+    {
+      "id": 29,
+      "model": "엄지제자",
+      "teller": "???",
+      "title": "???",
+      "content": "... eğer senin için kusursuzca hazırlanmış bir ders kitabı olacaksam."
+    },
+    {
+      "id": 30,
+      "model": "료슈",
+      "content": "Çocukça ders araçlarına ihtiyacım olmadığını söylesem ne olacak?"
+    },
+    {
+      "id": 31,
+      "model": "엄지제자",
+      "teller": "???",
+      "title": "???",
+      "content": "Reddetmenin bir önemi yok. Ders kitabın olarak rolüm çoktan başladı."
+    },
+    {
+      "id": 32,
+      "model": "료슈",
+      "content": "Hah. O hâlde sana kendi sanatımı resmedeceğim..."
+    },
+    {
+      "id": 33,
+      "model": "료슈",
+      "content": "... tanınmaz hâle gelene kadar doğranıp biçilene dek."
+    },
+    {
+      "id": 34,
+      "model": "엄지아비",
+      "title": "???",
+      "content": "Hah... Kahretsin. Gözüm yine yırtıldı—Evet, doğru yere inmişim. İşte benim Ticket'ım da burada."
+    },
+    {
+      "id": 35,
+      "place": "LCCB Nakliye Kamyonu",
+      "model": "료슈",
+      "content": "Gah...!"
+    },
+    {
+      "id": 36,
+      "model": "엄지아비",
+      "title": "???",
+      "content": "Sana söylemiştim, Lucio."
+    },
+    {
+      "id": 37,
+      "model": "엄지아비",
+      "title": "???",
+      "content": "Yıllarını becerilerini bilemekle geçirebilirsin..."
+    },
+    {
+      "id": 38,
+      "model": "엄지아비",
+      "title": "???",
+      "content": "Ama bu yine de bizim Yoshihide'ye yetişmeye yetmez."
+    },
+    {
+      "id": 39,
+      "model": "엄지제자",
+      "content": "......."
+    },
+    {
+      "id": 40,
+      "content": "Adam hafifçe sendeledi, aldığı darbenin etkisiyle başı yana doğru savruldu."
+    },
+    {
+      "id": 41,
+      "model": "엄지아비",
+      "title": "???",
+      "content": "Kendi gözlerinle gördükten sonra artık apaçık ortada değil mi?"
+    },
+    {
+      "id": 42,
+      "model": "엄지아비",
+      "title": "???",
+      "content": "Gelişiminin ne kadar acınası ve zavallı olduğu."
+    },
+    {
+      "id": 43,
+      "model": "엄지아비",
+      "title": "???",
+      "content": "İşte... Savaşın tadına bakmamış acemilerin sorunu bu... En ufak bir dikkatsizliğin kafanı uçurabileceği savaş alanının pisliği ve çamuru içinde sürünmenin ne demek olduğunu bilmiyorlar..."
+    },
+    {
+      "id": 44,
+      "model": "엄지아비",
+      "title": "???",
+      "content": "Kendinden üstün bir rakiple karşılaştığında sadece kaba kuvvete güvenme; kılıcının ucuyla saldırısının yayını kilitleyip gücünü yana yönlendir—bunu defalarca söyledim."
+    },
+    {
+      "id": 45,
+      "model": "엄지아비",
+      "title": "???",
+      "content": "Sayıca az olduğunda da duruşunu alçalt ve kılıcınla geniş yaylar çiz. Sesim kısılana kadar bağırarak kafana kazıdığım her şeyi unuttun mu?"
+    },
+    {
+      "id": 46,
+      "model": "엄지아비",
+      "title": "???",
+      "content": "Bir köşeyi tut,"
+    },
+    {
+      "id": 47,
+      "model": "엄지아비",
+      "title": "???",
+      "content": "onları sana tek sıra hâlinde gelmeye zorla..."
+    },
+    {
+      "id": 48,
+      "model": "엄지아비",
+      "title": "???",
+      "content": "Çünkü konumlanma her şeydir. Bunların hepsini sana daha önce söylememiş miydim?"
+    },
+    {
+      "id": 49,
+      "model": "엄지아비",
+      "title": "???",
+      "content": "Eğer Yoshihide benden tek bir dersi bile daha hatırlayacaksa, ders kitabında hiçbir kusur olmamalı."
+    },
+    {
+      "id": 50,
+      "model": "엄지제자",
+      "content": "... Affedin beni, Ustam."
+    },
+    {
+      "id": 51,
+      "model": "엄지아비",
+      "title": "???",
+      "content": "Ama... bunu talimat verildiği gibi toplamayı başardın. Belki de tamamen işe yaramaz değilsindir."
+    },
+    {
+      "id": 52,
+      "content": "Sesindeki yoğun nefretle Ryōshū, ikinci saldırgana karşı kılıç çekme duruşuna geçerken dişlerinin arasından \"Başparmak Sütbabası...\" diye tısladı."
+    },
+    {
+      "id": 53,
+      "model": "료슈",
+      "content": "......."
+    },
+    {
+      "id": 54,
+      "model": "엄지아비",
+      "content": "Hey. Neler yapıyorsun bakalım, Ticket?"
+    },
+    {
+      "id": 55,
+      "model": "엄지아비",
+      "content": "Uzakta olduğun süre boyunca formun gerçekten berbat hâle gelmiş. Şu özensiz tutuşu görmek bile iç çektiriyor. Eskiden bu alışkanlığı senden döve döve çıkarmak zorunda kalmıştım, hatırlıyor musun?"
+    },
+    {
+      "id": 56,
+      "model": "엄지아비",
+      "content": "Tch. Yine de... bu kavuşma uzun zamandır bekleniyordu, o yüzden sana biraz nezaket borçluyum sanırım. Artık ara sıra ters elle tokat atmama gerek kalmadan dediklerimi anlayacak yaşa gelmişsindir, değil mi?"
+    },
+    {
+      "id": 57,
+      "model": "료슈",
+      "content": "\"Ticket mı?\""
+    },
+    {
+      "id": 58,
+      "model": "료슈",
+      "content": "Bana hâlâ öyle seslenmeye niyetlisin demek..."
+    },
+    {
+      "id": 59,
+      "model": "료슈",
+      "content": "... Belli ki sen hâlâ kendi kazdığın çukurda debelenip duran zavallı bir bok çuvalından ibaretsin."
+    },
+    {
+      "id": 60,
+      "model": "엄지아비",
+      "content": "... Az önce bana... \"bok çuvalı\" mı dedin?"
+    },
+    {
+      "id": 61,
+      "model": "엄지아비",
+      "content": "Hah... Kaltak... kendinden üstünlere havlamadan önce haddini bilmelisin."
+    },
+    {
+      "id": 62,
+      "model": "엄지아비",
+      "content": "...!"
+    },
+    {
+      "id": 63,
+      "content": "Dışarıda ani bir varlık hisseden sözde Başparmak Sütbabası, Charon'ı kollarına kaptığı gibi hızla dövüş duruşuna geçti."
+    },
+    {
+      "id": 64
+    }
+  ]
+}

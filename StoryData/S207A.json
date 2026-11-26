@@ -1,0 +1,297 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Kumarhane Girişi",
+      "model": "콩콩이파보스",
+      "teller": "Tingtang Elebaşı",
+      "title": "Tingtang Çetesi",
+      "content": "Sizi… lanet olası küçük hamamböcekleri…"
+    },
+    {
+      "id": 1,
+      "model": "콩콩이파보스",
+      "teller": "Tingtang Elebaşı",
+      "title": "Tingtang Çetesi",
+      "content": "Kimin için çalışıyorsunuz lan siz…? Yeterince zarar vermediniz mi…? Artık… ötmenin vakti geldi…"
+    },
+    {
+      "id": 2,
+      "model": "그레고르",
+      "content": "Biz…"
+    },
+    {
+      "id": 3,
+      "model": "그레고르",
+      "content": "… Limbus Company’den geliyoruz."
+    },
+    {
+      "id": 4,
+      "model": "그레고르",
+      "content": "Sonunda. Boynumuzdaki yüklerden biri eksildi."
+    },
+    {
+      "id": 5,
+      "model": "콩콩이파보스",
+      "teller": "Tingtang Elebaşı",
+      "title": "Tingtang Çetesi",
+      "content": "Bu hiçbir şeyi… açıklamıyor ki…! \"Limbus Company\" de neyin nesi oluyor be…?!"
+    },
+    {
+      "id": 6,
+      "model": "소드",
+      "teller": "Saude",
+      "title": "LCCB",
+      "content": "Ah, bilginiz olsun diye söylüyorum—Effie ile ben farklı bir departmanda çalışıyoruz. Lütfen bizi bu insanlarla bir tutmayın."
+    },
+    {
+      "id": 7,
+      "model": "콩콩이파보스",
+      "teller": "Tingtang Elebaşı",
+      "title": "Tingtang Çetesi",
+      "content": "……"
+    },
+    {
+      "id": 8,
+      "content": "Birden fazla açıdan fena hırpalanan adam nihayet yere yığıldı—normal bir şekilde iletişim kurmaktan kaçınmamızın verdiği o katıksız sinir bozukluğu da bayılmasında etkili olmuş olmalıydı."
+    },
+    {
+      "id": 9,
+      "content": "Zavallı adamın sabrından geriye ne kaldıysa başı sağ olsun."
+    },
+    {
+      "id": 10,
+      "model": "로쟈",
+      "content": "Cidden bu kıyafetleri giymek zorunda mıyız ya? Ter ve kan kokuyorlar, bir de… öğk, iğrenç."
+    },
+    {
+      "id": 11,
+      "content": "Rodya, bir Tingtang üyesinin üzerinden çıkarılmış gömleği sanki son derece tiksinç bir çöp parçasını tutuyormuş gibi yalnızca iki parmağıyla havaya kaldırdı."
+    },
+    {
+      "id": 12,
+      "model": "로쟈",
+      "content": "Iyy, üzerinde kıl da var… Dante’nin gözlerinin olmamasını hayatımda ilk kez kıskanıyorum."
+    },
+    {
+      "id": 13,
+      "model": "단테",
+      "content": "<Görüşüm gayet iyi çalışıyor, haberin olsun…>"
+    },
+    {
+      "id": 14,
+      "model": "에피",
+      "teller": "Effie",
+      "title": "LCCB",
+      "content": "Kumaşı… aslında bayağı kaliteli duruyor. Anlaşılan işleri sandığımdan daha iyiymiş."
+    },
+    {
+      "id": 15,
+      "model": "료슈",
+      "content": "Onu istiyorum. Ver bana."
+    },
+    {
+      "id": 16,
+      "model": "에피",
+      "teller": "Effie",
+      "title": "LCCB",
+      "content": "V-veremem. Bu özel dikim."
+    },
+    {
+      "id": 17,
+      "model": "단테",
+      "content": "<… Şuradaki etikette \"Her bedene uyar\" yazıyor.>"
+    },
+    {
+      "id": 18,
+      "content": "Bakışlarımın etikete takılı kaldığını fark eden Effie terslendi:"
+    },
+    {
+      "id": 19,
+      "model": "에피",
+      "teller": "Effie",
+      "title": "LCCB",
+      "content": "Igh… E-eğer en başta o rehinci dükkânında ortalığı birbirine katmasaydınız bunların hiçbirini yapmak zorunda kalmazdık!"
+    },
+    {
+      "id": 20,
+      "model": "홍루",
+      "content": "Benim için sorun değil. Böyle kıyafetleri hep denemek istemişimdir. Sanki film çekiyormuşuz gibi."
+    },
+    {
+      "id": 21,
+      "model": "이스마엘",
+      "content": "Dürüst olmak gerekirse biraz gerginim. Kılık değiştirerek çalışmayalı epey zaman oldu."
+    },
+    {
+      "id": 22,
+      "model": "료슈",
+      "content": "Hiç havamda değilim. Tam ezik işi saçmalık."
+    },
+    {
+      "id": 23,
+      "model": "소드",
+      "teller": "Saude",
+      "title": "LCCB",
+      "content": "Kusura bakmayın ama biri şunun ağzını kapatabilir mi lütfen?"
+    },
+    {
+      "id": 24,
+      "model": "그레고르",
+      "content": "*hıh* Kaburgalarının ötesine kadar dilimlenmeyi göze alıyorsan denemekte serbestsin."
+    },
+    {
+      "id": 25,
+      "content": "Gregor’un sakin yanıtı, Sinners arasında boğuk kahkahalara yol açtı."
+    },
+    {
+      "id": 26,
+      "content": "Effie ve Saude, bu lafı nasıl karşılayacaklarını bilemeyerek bir anlığına tereddüt ettiler…"
+    },
+    {
+      "id": 27,
+      "content": "Ta ki üzerinde durmaya değmeyeceğine karar vermiş olacaklar ki konuyu geçiştirene kadar. Ardından Effie, sedef kakmalı gibi görünen küçük bir kabı havaya kaldırdı."
+    },
+    {
+      "id": 28,
+      "model": "에피",
+      "teller": "Effie",
+      "title": "LCCB",
+      "content": "… Bu, Tingtang Çetesi’nin elebaşından el koyduğumuz bir Dilek Kapsülü."
+    },
+    {
+      "id": 29,
+      "model": "에피",
+      "teller": "Effie",
+      "title": "LCCB",
+      "content": "Yönetici, senin üstlenebileceğin basit bir rol var."
+    },
+    {
+      "id": 30,
+      "model": "단테",
+      "content": "<Ne rolü…?>"
+    },
+    {
+      "id": 31,
+      "model": "소드",
+      "teller": "Saude",
+      "title": "LCCB",
+      "content": "Şaşkın el kol hareketlerinden anlaşılan o ki biraz açıklamaya ihtiyacın var."
+    },
+    {
+      "id": 32,
+      "model": "에피",
+      "teller": "Effie",
+      "title": "LCCB",
+      "content": "Uzun lafın kısası, bu şeyin içinde J Corp’un Tekilliği var. İnsanların \"dileklerini\" çekip enerji olarak depolayan bir alet."
+    },
+    {
+      "id": 33,
+      "model": "소드",
+      "teller": "Saude",
+      "title": "LCCB",
+      "content": "Kullanma vakti geldiğinde ise o Dilek Gücünü kâğıda bastırıyorsun ve işte bu kadar! Şansını göklere çıkaracak tek kullanımlık bir yapıştırma dövme elde ediyorsun!"
+    },
+    {
+      "id": 34,
+      "model": "에피",
+      "teller": "Effie",
+      "title": "LCCB",
+      "content": "Görünüşe göre Tingtang Çetesi’nin planı, başkalarının şansını sömürerek en üst kattaki oyunu kazanmakmış… Küçük çaplı bir çete elebaşının bunlardan birini ele geçirebilmiş olması inanılır gibi değil."
+    },
+    {
+      "id": 35,
+      "model": "에피",
+      "teller": "Effie",
+      "title": "LCCB",
+      "content": "Yönetici… Dante, değil mi? Pekâlâ, içeri girmeden önce… bunu senin tutmanı istiyorum."
+    },
+    {
+      "id": 36,
+      "model": "단테",
+      "content": "<Bu kadar önemli bir şeyi bana emanet etmek istediğinden emin misin?>"
+    },
+    {
+      "id": 37,
+      "model": "에피",
+      "teller": "Effie",
+      "title": "LCCB",
+      "content": "Pek güven verdiğin söylenemez, evet, ama seni bu göreve atamamızın sebepleri var."
+    },
+    {
+      "id": 38,
+      "model": "에피",
+      "teller": "Effie",
+      "title": "LCCB",
+      "content": "İlk olarak, her kumar masasında mimiksiz bir yüz ifadesi korumak şarttır."
+    },
+    {
+      "id": 39,
+      "model": "에피",
+      "teller": "Effie",
+      "title": "LCCB",
+      "content": "İfade okumakta ne kadar iyi olurlarsa olsunlar, bir saatin yüzünden duygu okuyamazlar."
+    },
+    {
+      "id": 40,
+      "model": "단테",
+      "content": "<……>"
+    },
+    {
+      "id": 41,
+      "model": "에피",
+      "teller": "Effie",
+      "title": "LCCB",
+      "content": "İkinci olarak, yönetici seçilmenin bir sebebi olduğuna gerçekten inanıyorum."
+    },
+    {
+      "id": 42,
+      "model": "에피",
+      "teller": "Effie",
+      "title": "LCCB",
+      "content": "İçgüdü de geç ama bir his bana liderlik ettiğin o Sinners’tan daha faydalı olacağını söylüyor."
+    },
+    {
+      "id": 43,
+      "content": "Düşününce… haksız sayılmazdı."
+    },
+    {
+      "id": 44,
+      "content": "Bana yönetici unvanı verilmişti ama kafamda canlandırdığım o karizmatik lider olma fırsatını hiç bulamamıştım. Aksine, gözetimim altındaki Sinners tarafından alaya alınıyor, tehdit ediliyor ve görmezden geliniyordum."
+    },
+    {
+      "id": 45,
+      "content": "Şimdiye kadar yerine getirebildiğim tek gerçek görev, onları hayata döndürmekti."
+    },
+    {
+      "id": 46,
+      "content": "Sinners düşmanlarımızla ter ve kan içinde savaşırken yapabildiğim tek şey arkalarına sinip onları diriltmenin acısını bir kez daha çekmemek için kafalarının ve kalplerinin sağlam kalması adına dua etmekti."
+    },
+    {
+      "id": 47,
+      "content": "İçimdeki ağır hisle, hazır olduğumu belirtmek için Effie’ye başımı salladım."
+    },
+    {
+      "id": 48,
+      "model": "에피",
+      "teller": "Effie",
+      "title": "LCCB",
+      "content": "Güzel. Şimdi bunu koluna yapıştır. Bununla kısa bir süreliğine Şehir’deki en şanslı kişi olabilirsin."
+    },
+    {
+      "id": 49,
+      "model": "소드",
+      "teller": "Saude",
+      "title": "LCCB",
+      "content": "Geri kalanınıza gelince, siz Tingtang üyesi gibi davranacaksınız, biz de krupiye olacağız. İyi şanslar, şeytanın bacağını kırın!"
+    },
+    {
+      "id": 50,
+      "content": "Ne olursa olsun bu görevi sonuna kadar götürmeye ant içerek,"
+    },
+    {
+      "id": 51,
+      "content": "kumarhaneye açılan kapıyı itip açtık."
+    }
+  ]
+}

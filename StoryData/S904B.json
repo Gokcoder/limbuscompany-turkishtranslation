@@ -1,0 +1,479 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "model": "아나운서",
+      "teller": "Anons",
+      "title": "LCE Departmanı",
+      "content": "LCE Departmanı'na varılıyor."
+    },
+    {
+      "id": 1,
+      "place": "LCE Araştırma Ekibi\nLab. Sektörü",
+      "model": "히스클리프",
+      "content": "Oy... Bu da neyin..."
+    },
+    {
+      "id": 2,
+      "content": "Bizi karşılayan manzara, düzenli kontrol için yaptığımız son ziyaretten hatırladığımıza hiç benzemiyordu."
+    },
+    {
+      "id": 3,
+      "model": "오티스",
+      "content": "... Çok geç kaldık."
+    },
+    {
+      "id": 4,
+      "model": "그레고르",
+      "content": "Karargâhın takviye birliklerinin hattı tutuyor olacağını düşünmüştüm... ya da en azından bir çatışmanın ortasına dalacağımızı..."
+    },
+    {
+      "id": 5,
+      "content": "... Oysa kaçmaya çalışanı bırak, ayakta kalan tek bir kişi bile yoktu."
+    },
+    {
+      "id": 6,
+      "content": "Görebildiğimiz tek şey, koridoru hareketsiz bir sessizlik içinde doldurarak yere yığılmış cesetlerdi."
+    },
+    {
+      "id": 7,
+      "model": "이스마엘",
+      "content": "Bu... Bu gerçekten korkunç... Geminin bu kadar kötü batacağını hiç düşünmemiştim..."
+    },
+    {
+      "id": 8,
+      "model": "이스마엘",
+      "content": "Faust, LCE'den kaç kişinin gerçekten çatışmaya hazır olduğu hakkında bir fikrin var mı?"
+    },
+    {
+      "id": 9,
+      "model": "파우스트",
+      "content": "LCE... diğer araştırma odaklı departmanlara kıyasla daha fazla çatışma denemesi ve deneyle karşılaşma eğilimindedir. Çalışanlarının büyük çoğunluğunun bahsi geçen konulara dair temel eğitimi tamamlamış olması gerekmektedir."
+    },
+    {
+      "id": 10,
+      "model": "파우스트",
+      "content": "E.G.O ekipmanlarına gelince... Mevcut araştırma ve çıkarma süreci, çatışmada kayda değer sonuçlar verecek kadar gelişmiş olsa da,"
+    },
+    {
+      "id": 11,
+      "model": "파우스트",
+      "content": "görünüşe göre böylesine önceden planlanmış bir pusunun üstesinden gelmek için yeterince donanımlı değillermiş."
+    },
+    {
+      "id": 12,
+      "model": "료슈",
+      "content": "O laboratuvar ineklerinin gerçek bir kavgada bir şey yapabilmesi imkânsız, hele ki ava çıkmış Örümceklere karşı."
+    },
+    {
+      "id": 13,
+      "place": -1,
+      "content": "Anılar zihnime hücum etti; kontrol sonuçlarımızı kâğıt yığınlarına not eden araştırmacılar ve düşük, yorgun gözleriyle dosyaları karıştıran Hohenheim."
+    },
+    {
+      "id": 14,
+      "content": "Daha yeni vedalaşmıştık ki, zaten stresten saçını başını yolan tükenmiş laboratuvar ekibini devam eden başka bir deneyi yönetmek üzere bir araya toplamıştı."
+    },
+    {
+      "id": 15,
+      "place": "LCE Araştırma Ekibi\nLab. Sektörü",
+      "model": "단테",
+      "content": "<Meursault. Eğer... Hohenheim'a benzeyen birini fark edersen... bana hemen haber ver.>"
+    },
+    {
+      "id": 16,
+      "model": "뫼르소",
+      "content": "... Hım."
+    },
+    {
+      "id": 17,
+      "model": "뫼르소",
+      "content": "İlk bakışta teşhis edilmesini zorlaştıran çeşitli durumlarda üç ceset tespit ettim. Ancak boyları ve kıyafetleri, bunlardan herhangi birinin Hohenheim olma ihtimalini son derece düşük kılıyor."
+    },
+    {
+      "id": 18,
+      "model": "그레고르",
+      "content": "Görünüşe bakılırsa... öldürülmeden önce kayda değer bir direniş gösterme şansı bile bulamamışlar."
+    },
+    {
+      "id": 19,
+      "content": "Gregor, gözlerinde kederli bir ifadeyle yere saçılmış cesetleri inceledi."
+    },
+    {
+      "id": 20,
+      "model": "뫼르소",
+      "content": "32 cesetten 26'sı aynı fiziksel travmayı gösteriyor."
+    },
+    {
+      "id": 21,
+      "model": "단테",
+      "content": "<Aynı mı...?>"
+    },
+    {
+      "id": 22,
+      "model": "뫼르소",
+      "content": "Her birinin göğsünün tam ortasında, kalbin bulunduğu yerde spiral şeklinde bir delik var. Ölüm nedenleri, ellerinde tuttukları aynı türden \"spiral\" silah gibi görünüyor, Yönetici."
+    },
+    {
+      "id": 23,
+      "model": "싱클레어",
+      "content": "Bu spiraller... Sanırım onları kendileri çekip çıkarmışlar... ama neden böyle bir..."
+    },
+    {
+      "id": 24,
+      "model": "료슈",
+      "content": "......."
+    },
+    {
+      "id": 25,
+      "model": "료슈",
+      "content": "... Yumuşak."
+    },
+    {
+      "id": 26,
+      "content": "Ryōshū bakışlarını aşağı indirdi ve sessizce avucuna baktı."
+    },
+    {
+      "id": 27,
+      "content": "Ağzından çıkan gizemli sözlerden ve yüzündeki düşünceli ifadeden,"
+    },
+    {
+      "id": 28,
+      "content": "geçmişinin gölgeleri arasında bir yolculuğa çıktığını kolayca tahmin edebiliyordum..."
+    },
+    {
+      "id": 29,
+      "content": "... görünmez bir nesneye avucuyla dokunup dokusunu hissediyor, ellerinin içinde olması gereken bir şeyi arıyordu."
+    },
+    {
+      "id": 30,
+      "content": "Ve onun geçmişini birlikte yeniden ziyaret edeceğimizi bilecek kadar çok şey yaşamıştım."
+    },
+    {
+      "id": 31,
+      "content": "Ancak..."
+    },
+    {
+      "id": 32,
+      "model": "단테",
+      "content": "<... Ha?>"
+    },
+    {
+      "id": 33,
+      "content": "Tanık olduğum şey, şimdiye kadar gördüğüm diğer Sinner'ların anılarından tamamen farklıydı."
+    },
+    {
+      "id": 34,
+      "place": -1,
+      "content": "Gördüğüm imge tamamen parçalanmıştı...."
+    },
+    {
+      "id": 35,
+      "content": "... sanki bir bıçak anılarını parçalara ayırmış gibi."
+    },
+    {
+      "id": 36,
+      "model": "과거료슈2",
+      "teller": "???",
+      "title": "???",
+      "content": "......."
+    },
+    {
+      "id": 37,
+      "content": "Ryōshū'nun anılarında, avucunun içinde gerçekten de bir şey duruyordu. Ancak..."
+    },
+    {
+      "id": 38,
+      "content": "Renginin siyaha mı yoksa beyaza mı daha yakın olduğunu bile seçemedim."
+    },
+    {
+      "id": 39,
+      "content": "Bir tür yiyecek miydi? Bir silah mı, yoksa tamamen başka bir şey mi?"
+    },
+    {
+      "id": 40,
+      "content": "Onu gördüğünde yüzünden geçen ifadeyi ve o an dudaklarından dökülen sözleri bile yakalayamadım."
+    },
+    {
+      "id": 41,
+      "model": "소지아비",
+      "teller": "???",
+      "title": "???",
+      "content": "......."
+    },
+    {
+      "id": 42,
+      "content": "Yine de kesin olarak gördüğüm bir şey vardı..."
+    },
+    {
+      "id": 43,
+      "content": "... büyük ihtimalle ona bunu vermiş olan kişinin..."
+    },
+    {
+      "id": 44,
+      "content": "... havaya kıvrılarak yükselen tembel bir duman bulutu üfleyip,"
+    },
+    {
+      "id": 45,
+      "content": "tam bir rahatlık içinde Ryōshū'nun tepkisini izlediğiydi."
+    },
+    {
+      "id": 46,
+      "place": "LCE Araştırma Ekibi\nLab. Sektörü",
+      "model": "단테",
+      "content": "<.......>"
+    },
+    {
+      "id": 47,
+      "content": "Gözlerimin önünden gelip geçen Ryōshū'nun anılarındaki o gizemli sahneleri zihnimde tekrar canlandırdım."
+    },
+    {
+      "id": 48,
+      "model": "료슈",
+      "content": "......."
+    },
+    {
+      "id": 49,
+      "model": "단테",
+      "content": "<Ryōshū? Hatırladığın herhangi bir şey var mı?>"
+    },
+    {
+      "id": 50,
+      "model": "료슈",
+      "content": "... \"Saru.\""
+    },
+    {
+      "id": 51,
+      "model": "료슈",
+      "content": "Hatırlayabildiğim tek şey bu isim."
+    },
+    {
+      "id": 52,
+      "model": "단테",
+      "content": "<Yani demek istediğin...>"
+    },
+    {
+      "id": 53,
+      "model": "료슈",
+      "content": "Gördüğün gibi, Saat, zihnim paramparça doğranmış."
+    },
+    {
+      "id": 54,
+      "model": "료슈",
+      "content": "Sırası ve şekilleri... Her şey birbirine dolanmış."
+    },
+    {
+      "id": 55,
+      "model": "료슈",
+      "content": "Anılarımla ilgili açıklayabileceğim hiçbir şey yok."
+    },
+    {
+      "id": 56,
+      "model": "오티스",
+      "content": "Görünüşe göre durumun özünü kavradık. Buradaki en kötü senaryo..."
+    },
+    {
+      "id": 57,
+      "model": "오티스",
+      "content": "... Abnormality'ler, Distortion'lar ve Peccatula'lar aynı anda muhafazadan kaçarken dışarıdan bir ihlalin gerçekleşmesi olurdu."
+    },
+    {
+      "id": 58,
+      "model": "로쟈",
+      "content": "Vay canına. İşte bu gerçekten düşünmek bile istemediğim bir durum... Hem davetsiz misafirlerle <i>hem de</i> serbest kalmış her türlü canavarla savaşmak zorunda kalırdık!"
+    },
+    {
+      "id": 59,
+      "model": "오티스",
+      "content": "Kesinlikle. Mevcut durumumuzu özetleyen şey tam olarak bu."
+    },
+    {
+      "id": 60,
+      "model": "로쟈",
+      "content": "Doğru..."
+    },
+    {
+      "id": 61,
+      "content": "Outis, herkesin moralini bozacak sonucu dile getirmekte hiç vakit kaybetmedi."
+    },
+    {
+      "id": 62,
+      "model": "오티스",
+      "content": "Baştan başlayalım."
+    },
+    {
+      "id": 63,
+      "model": "오티스",
+      "content": "İlk olarak, LCE Departmanı 2 saat önce kimliği belirsiz bir grup düşmanın saldırısına uğramış."
+    },
+    {
+      "id": 64,
+      "model": "오티스",
+      "content": "Araştırmacıları katletmek için kullanılan silahlar... tek tip değil. Kurbanlar çok çeşitli silahlarla öldürülmüş gibi görünüyor."
+    },
+    {
+      "id": 65,
+      "model": "료슈",
+      "content": "......."
+    },
+    {
+      "id": 66,
+      "place": -1,
+      "model": "검지아비상",
+      "teller": "???",
+      "title": "???",
+      "content": "Canım kızım."
+    },
+    {
+      "id": 67,
+      "model": "검지아비상",
+      "teller": "???",
+      "title": "???",
+      "content": "Gözlerin bende olsun. En uzağa ulaşan yaylar çizen düz silahları kullanırken..."
+    },
+    {
+      "id": 68,
+      "model": "검지아비상",
+      "teller": "???",
+      "title": "???",
+      "content": "Gözlerin bende olsun. En ufak kesiklerle öldüren silahları kullanırken..."
+    },
+    {
+      "id": 69,
+      "model": "검지아비상",
+      "teller": "???",
+      "title": "???",
+      "content": "Gözlerin bende olsun. Temas ettiği her şeyi ezen esnek silahları kullanırken..."
+    },
+    {
+      "id": 70,
+      "place": "LCE Araştırma Ekibi\nLab. Sektörü",
+      "model": "료슈",
+      "content": "......."
+    },
+    {
+      "id": 71,
+      "model": "료슈",
+      "content": "Tıpkı o herif gibi ne karmakarışık bir düzen."
+    },
+    {
+      "id": 72,
+      "model": "그레고르",
+      "content": "Burada ne tür silahların kullanıldığını söylemek zor... Kahretsin."
+    },
+    {
+      "id": 73,
+      "content": "Ryōshū saçlarını geriye savurup kaşlarını sıkıntıyla çattı."
+    },
+    {
+      "id": 74,
+      "model": "오티스",
+      "content": "... Katilin en az üç farklı silah türünde usta olduğunu söylemek mümkün."
+    },
+    {
+      "id": 75,
+      "model": "오티스",
+      "content": "Devam edelim..."
+    },
+    {
+      "id": 76,
+      "model": "오티스",
+      "content": "Bu, hiç vakit kaybetmeden gerçekleştirilen bir baskındı ve LCE'nin bir karşı saldırı planlamaya bile zamanı olmadı. Daha uygun bir ifade bulmak gerekirse, tam bir katliamdı."
+    },
+    {
+      "id": 77,
+      "model": "오티스",
+      "content": "Şimdi, dikkatimizi gerektiren bir husus var."
+    },
+    {
+      "id": 78,
+      "model": "오티스",
+      "content": "Görünüşe göre işgalciler, Abnormality muhafaza birimlerini... ancak baskının başarıyla gerçekleştirildiğini doğruladıktan <i>sonra</i> açtırmışlar."
+    },
+    {
+      "id": 79,
+      "model": "이스마엘",
+      "content": "... Bu kesinlikle şüpheli."
+    },
+    {
+      "id": 80,
+      "model": "이스마엘",
+      "content": "Yani... tam tersi olması gerekmez miydi?"
+    },
+    {
+      "id": 81,
+      "model": "이스마엘",
+      "content": "Önce muhafaza birimlerinin kilidini aç, canavarların tesiste ortalığı birbirine katmasına izin ver... sonra kaos sırasında içeri dalıp geride kalanların işini bitir. Daha kolay olan yol bu olurdu."
+    },
+    {
+      "id": 82,
+      "model": "오티스",
+      "content": "Doğru. Düşmanın stratejisi son derece alışılmadık."
+    },
+    {
+      "id": 83,
+      "model": "오티스",
+      "content": "Neden böylesine alışılmadık bir hamleye başvurduklarına dair iki makul açıklama var."
+    },
+    {
+      "id": 84,
+      "model": "오티스",
+      "content": "İlk olarak, düşman bir şaşırtma taktiğine gerek duymayacak kadar yetenekli savaşçılardan oluşuyor olabilir. "
+    },
+    {
+      "id": 85,
+      "model": "싱클레어",
+      "content": "Yani Charon'u kaçıran kamyondaki kadın kadar güçlü... başka birileri daha mı olabilir?"
+    },
+    {
+      "id": 86,
+      "model": "오티스",
+      "content": "Hım. İkinci olarak..."
+    },
+    {
+      "id": 87,
+      "model": "오티스",
+      "content": "Düşman, bir sonraki aşama önlemi olarak Abnormality'leri kafeslerinden kasıtlı olarak serbest bırakmış olabilir."
+    },
+    {
+      "id": 88,
+      "model": "돈키호테",
+      "content": "Sonraki aşama önlemi mi...? O alçakların menfur saldırılarını gizlemeye çalıştıklarını mı ima ediyorsun?!"
+    },
+    {
+      "id": 89,
+      "model": "오티스",
+      "content": "Hayır, örtbas etme ihtimali neredeyse yok. Cesetleri tertemiz yiyip bitirebilecek leşçi Abnormality'ler hakkında kesin bilgileri olmadığı sürece, düşman kurbanlarının üzerinde bu kadar belirgin yaralar bırakmazdı."
+    },
+    {
+      "id": 90,
+      "model": "오티스",
+      "content": "Amaçlarının Karargâhın ana takviye birliklerini geciktirmek ve bizim gibi olay yerine zamanında ulaşmalarını engellemek olması daha mantıklı."
+    },
+    {
+      "id": 91,
+      "model": "이스마엘",
+      "content": "Bir oyalama taktiği... Anladım. Belki de bir şey arıyorlardı?"
+    },
+    {
+      "id": 92,
+      "model": "오티스",
+      "content": "Muhtemelen. İçeri sızdıklarında akıllarında belirli bir hedef olmalıydı."
+    },
+    {
+      "id": 93,
+      "model": "홍루",
+      "content": "Bu da aradıkları şey her neyse... buralarda bir yerde olması gerektiği anlamına geliyor."
+    },
+    {
+      "id": 94,
+      "model": "홍루",
+      "content": "Kendilerine biraz zaman kazandırmak için dikkatimizi dağıtmak zorunda kalacak kadar zor bulunan ve iyi gizlenmiş bir şey."
+    },
+    {
+      "id": 95,
+      "model": "그레고르",
+      "content": "... O zaman acele etmemiz gerek."
+    }
+  ]
+}

@@ -1,0 +1,239 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "content": "Boş sohbetler sona erdiğinde, otobüs ağır ağır durdu."
+    },
+    {
+      "id": 1,
+      "content": "Varmıştık… katlarını saymanın bile epey vakit alacağı kadar yüksek bir binanın önüne."
+    },
+    {
+      "id": 2,
+      "content": "Birkaç kişi gözleri korkmuş gibi büzüldü.\n(Sinclair'i anlıyordum da Heathcliff ile Ishmael de baskı altında gibi görünüyordu.)"
+    },
+    {
+      "id": 3,
+      "content": "Birkaç kişi meraklı gözlerle etrafa bakındı…"
+    },
+    {
+      "id": 4,
+      "content": "Bazıları ise sanki kraliyet muamelesini hak ettiklerini biliyormuş gibi mağrur bir edayla yürüyordu."
+    },
+    {
+      "id": 5,
+      "place": "K Şirketi Laboratuvar Lobisi",
+      "model": "홍루",
+      "content": "Fuhu, sanırım biraz nam salmışız. Nihayet sıradan insanların yaşayacağı yerlere davet ediliyoruz."
+    },
+    {
+      "id": 6,
+      "model": "히스클리프",
+      "content": "Şunu baştan söyleyeyim… Eğer iş de ödülü de geçen seferki gibi zırvalıksa ben yokum."
+    },
+    {
+      "id": 7,
+      "content": "Heathcliff, ya Hong Lu'nun sözlerinden ya da buraya son gelişimizde başımıza gelenlerin hatırasından dişlerini gıcırdattı."
+    },
+    {
+      "id": 8,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Şirketi Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Ah, beklendiği üzere biraz geciktiniz."
+    },
+    {
+      "id": 9,
+      "model": "단테",
+      "content": "<Beklendiği üzere mi?>"
+    },
+    {
+      "id": 10,
+      "model": "오티스",
+      "content": "Bu adam…"
+    },
+    {
+      "id": 11,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Şirketi Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Sizinle yeniden karşılaşmak bir zevk. Bunun bir formalite değil, içten duygularım olduğunu bilmenizi isterim."
+    },
+    {
+      "id": 12,
+      "content": "Bir daha görmeyi hiç beklemediğim tanıdık bir yüz bizi karşıladı."
+    },
+    {
+      "id": 13,
+      "model": "히스클리프",
+      "content": "…Ben yokum. Dedim ya size."
+    },
+    {
+      "id": 14,
+      "model": "단테",
+      "content": "<Bir dur! En azından ne diyeceğini bir dinleyelim, tamam mı?>"
+    },
+    {
+      "id": 15,
+      "model": "히스클리프",
+      "content": "Bırakın beni! Çiğ tavuklarla tango yaptığın kâbuslar görmenin nasıl bir his olduğunu biliyor musunuz siz? Ha?"
+    },
+    {
+      "id": 16,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Şirketi Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Doğrusunu söylemek gerekirse, geçen seferki talebim yetkinliğinizi ölçmek için bir testti."
+    },
+    {
+      "id": 17,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Şirketi Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Ve üstün bir başarıyla geçtiniz. Tebrik ederim. Bunu da aynı şekilde içtenlikle söylüyorum."
+    },
+    {
+      "id": 18,
+      "model": "히스클리프",
+      "content": "Sen kim oluyorsun da bizi test edip not veriyorsun?! Seni—"
+    },
+    {
+      "id": 19,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Şirketi Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Bu elbette—"
+    },
+    {
+      "id": 20,
+      "model": "동랑",
+      "teller": "???",
+      "title": "???",
+      "content": "Bu elbette benim açıkgöz sekreterim Bay Samjo'nun takdiridir. Demek siz… Limbus Company'den geliyorsunuz."
+    },
+    {
+      "id": 21,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Şirketi Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Tanıştığımıza memnun oldum, ben Dongrang. Samjo'dan hakkınızda çok şey duydum; neredeyse hayranınız oldum."
+    },
+    {
+      "id": 22,
+      "model": "돈키호테",
+      "content": "Hayran mı??? Az önce hayranlığını kazandığımızı mı buyurdun?"
+    },
+    {
+      "id": 23,
+      "model": "로쟈",
+      "content": "Sadece iltifat ediyor, Don Quixote…"
+    },
+    {
+      "id": 24,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Şirketi Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Dürüst olmak gerekirse… o test benim fikrim değildi. Yani, siz laboratuvar tavuğu falan değilsiniz, rızanız dışında testlere tabi tutulmaktan daha iyisini hak ediyorsunuz."
+    },
+    {
+      "id": 25,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Şirketi Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Evet, benim önerimdi."
+    },
+    {
+      "id": 26,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Şirketi Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Bunun için haklı bir sebebim vardı, zira “Limbus Company” adlı firmanız pek tanınmayan… yeni kurulmuş olup olmadığı bile belirsiz bir kuruluş."
+    },
+    {
+      "id": 27,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Şirketi Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Sırf Bay Dongrang'ın sözüne güvenerek bilinmeyen bir kuruluşa iş emanet etme riskini alamazdık."
+    },
+    {
+      "id": 28,
+      "model": "이스마엘",
+      "content": "Öhöm… Yani bu, bizden bir iş talep ettiğiniz anlamına geliyor…"
+    },
+    {
+      "id": 29,
+      "content": "Ishmael, yüzünde oldukça gururlu bir ifadeyle bunun gerçekten doğrudan bir iş talebi olup olmadığını teyit etmek istedi."
+    },
+    {
+      "id": 30,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Şirketi Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Elbette. Çünkü hepiniz…"
+    },
+    {
+      "id": 31,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Şirketi Gıda Kaynakları Geliştirme Departmanı",
+      "content": "……."
+    },
+    {
+      "id": 32,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Şirketi Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Ah, sizi laboratuvarıma götürmeme ne dersiniz? Görecek çok eğlenceli şeyler var."
+    },
+    {
+      "id": 33,
+      "model": "단테",
+      "content": "<Konuyu böyle yüzsüzce değiştirmesi bizi daha da huzursuz edecek…>"
+    },
+    {
+      "id": 34,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Şirketi Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Affedersiniz? Gerçekten bu insanları laboratuvarınıza mı götüreceksiniz?"
+    },
+    {
+      "id": 35,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Şirketi Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Neden olmasın? Testini geçtiler, öyle değil mi Bay Samjo?"
+    },
+    {
+      "id": 36,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Şirketi Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Üstelik bugün gördüğümüz gibi, şu “Abnormality” dedikleri şeyi alt edecek beceriye de sahiplerse…"
+    },
+    {
+      "id": 37,
+      "model": "돈키호테",
+      "content": "Aha~ Kulağına çalınmış demek? Vay canına, kahramanlık nişaneleri halk arasında ne de tez yayılır! Fufu…"
+    },
+    {
+      "id": 38,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Şirketi Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Haha, bunu ifade etmenin eğlenceli bir yolu."
+    },
+    {
+      "id": 39,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Şirketi Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Ah, siz de yönetici olmalısınız… Dante'ydi, değil mi? Bir dakika konuşabilir miyiz?"
+    },
+    {
+      "id": 40,
+      "content": "Faust, Dongrang'a bir şey söylemeye çalıştı ancak o öne adım atana kadar Dongrang ile Samjo beni çoktan uzağa çekmişti."
+    }
+  ]
+}

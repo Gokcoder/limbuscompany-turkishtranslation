@@ -1,0 +1,380 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "model": "그레고르",
+      "content": "Savaş sona ermişti."
+    },
+    {
+      "id": 1,
+      "model": "그레고르",
+      "content": "Yine de kopyam hâlâ o saçma pozu, o kendinden emin ifadeyi koruyordu."
+    },
+    {
+      "id": 2,
+      "model": "그레고르",
+      "content": "Hmm, benim takınacağım türden bir yüz ifadesi değil bu."
+    },
+    {
+      "id": 3,
+      "model": "그레고르",
+      "content": "Gerçi... kolumdaki kılları gerçekte olduğu kadar iğrenç çizmeyi başarmışlar, haklarını yemeyeyim. Bunu kim çizdi?"
+    },
+    {
+      "id": 4,
+      "model": "그레고르",
+      "content": "Mizaha iyice ısınmaya başladım."
+    },
+    {
+      "id": 5,
+      "model": "그레고르",
+      "content": "Kâbusun içinde sürüklenerek geçen uzun yıllar, bende en ufak bir canlılık kırıntısına bile özlem uyandırmış olmalı."
+    },
+    {
+      "id": 6,
+      "teller": "Hoşnutsuz Vatandaş",
+      "title": "Anımsanan Kişi",
+      "content": "G Corp. pislikleri darağacına gönderilmeli. Hem de hepsi."
+    },
+    {
+      "id": 7,
+      "model": "그레고르",
+      "content": "Biri yere tükürerek mırıldanıyor."
+    },
+    {
+      "id": 8,
+      "model": "그레고르",
+      "content": "Kimden ya da neden bahsettiklerini anlamak için dönüp bakmama gerek yoktu."
+    },
+    {
+      "id": 9,
+      "model": "그레고르",
+      "content": "Bunu bilmek..."
+    },
+    {
+      "id": 10,
+      "model": "그레고르",
+      "content": "Hrk..."
+    },
+    {
+      "id": 11,
+      "model": "그레고르",
+      "content": "Midem bulandı."
+    },
+    {
+      "id": 12,
+      "teller": "Nazik Vatandaş",
+      "title": "Anımsanan Kişi",
+      "content": "Bayım, iyi misiniz?"
+    },
+    {
+      "id": 13,
+      "place": "Duman Savaşı Merkez Cephesi",
+      "model": "로쟈",
+      "content": "Hey, bir sorun mu var? Benzin solmuş."
+    },
+    {
+      "id": 14,
+      "model": "그레고르",
+      "content": "Ben... az önce metroda değil miydim?"
+    },
+    {
+      "id": 15,
+      "model": "히스클리프",
+      "content": "Ne saçmalıyorsun sen be?"
+    },
+    {
+      "id": 16,
+      "model": "로쟈",
+      "content": "Greg, hâlâ savaş alanındayız."
+    },
+    {
+      "id": 17,
+      "content": "Gregor alışkanlıkla sigara bulmak için ceplerini karıştırdı, sonra olduğu yerde donakaldı."
+    },
+    {
+      "id": 18,
+      "content": "Benim gibi o da durumu yeni idrak etmiş olmalıydı."
+    },
+    {
+      "id": 19,
+      "content": "Diğer Sinnerlar da neler olup bittiğini anlamış gibiydi."
+    },
+    {
+      "id": 20,
+      "model": "단테",
+      "content": "<Tomah her an bizi tutup uyaracak...>"
+    },
+    {
+      "id": 21,
+      "teller": "Tomah",
+      "title": "Anımsanan Asker",
+      "content": "Siz—"
+    },
+    {
+      "id": 22,
+      "model": "로쟈",
+      "content": "Bak Tomah, şu ezberlediğin repliklerden biraz sıkılmaya başladım, o yüzden bir kere söyleyeceğim: Aklımızı kaçırmadık ve o yaşlandırma bombası da bize isabet etmeyecek."
+    },
+    {
+      "id": 23,
+      "teller": "Tomah",
+      "title": "Anımsanan Asker",
+      "content": "... Hayır."
+    },
+    {
+      "id": 24,
+      "content": "Açıklama yapmak yerine yukarıyı işaret ediyor."
+    },
+    {
+      "id": 25,
+      "teller": "Tomah",
+      "title": "Anımsanan Asker",
+      "content": "Yardıma ihtiyacım var."
+    },
+    {
+      "id": 26,
+      "teller": "Tomah",
+      "title": "Anımsanan Asker",
+      "content": "Ölmek istemiyorum—"
+    },
+    {
+      "id": 27,
+      "content": "Tomah gözlerimizin önünde ezilip posaya döndü."
+    },
+    {
+      "id": 28,
+      "content": "Böyle bir durumda söylenecek tek bir şey var."
+    },
+    {
+      "id": 29,
+      "model": "단테",
+      "content": "<K-kaçın!>"
+    },
+    {
+      "id": 30,
+      "model": "오티스",
+      "content": "Tüm birlikler! Geri çekilin!"
+    },
+    {
+      "id": 31,
+      "content": "Var gücümüzle koşuyoruz ama havadaki o el son derece ısrarcı ve peşimizi bırakmaya hiç niyeti yok."
+    },
+    {
+      "id": 32,
+      "model": "히스클리프",
+      "content": "Hepimiz dümdüz ezileceğiz! Parlak bir fikrin var mı, çokbilmiş?"
+    },
+    {
+      "id": 33,
+      "model": "파우스트",
+      "content": "... Dinliyorum. Ego derinliklerinde hesaba katılması gereken çok fazla değişken var, aceleci bir yargıya varamam..."
+    },
+    {
+      "id": 34,
+      "model": "돈키호테",
+      "content": "Tereddüde mahal yoktur! Gerçek bir kahraman musibetlere boyun eğmez!"
+    },
+    {
+      "id": 35,
+      "model": "로쟈",
+      "content": "Şey... dümdüz olmuş bir bedeni toparlamak isteyeceğimi pek sanmıyorum."
+    },
+    {
+      "id": 36,
+      "model": "로쟈",
+      "content": "Ah! Kusura bakma, Dante~ Öyle demek istememiştim!"
+    },
+    {
+      "id": 37,
+      "content": "Ona ters bir cevap vermemek için kendimi zor tuttum..."
+    },
+    {
+      "id": 38,
+      "content": "Ama grubun kaçmaya odaklanabilmesi için ağzımı kapalı tutmak en mantıklı seçenek gibi görünüyordu."
+    },
+    {
+      "id": 39,
+      "content": "　"
+    },
+    {
+      "id": 40,
+      "model": "히스클리프",
+      "content": "Hâlâ düşünüyor musun? Ha?! Öyle mi, Bayan “Her Şeyi Bilen”?!"
+    },
+    {
+      "id": 41,
+      "model": "파우스트",
+      "content": "Eğer aradığınız şey anlık bir çözümse, henüz öyle bir sonuca ulaşamadım."
+    },
+    {
+      "id": 42,
+      "model": "파우스트",
+      "content": "Kesin olarak söylenebilecek tek şey, hedefimizin yakınlarda olmadığı. Aksi takdirde Dante güçlü bir tepki verirdi."
+    },
+    {
+      "id": 43,
+      "model": "단테",
+      "content": "<Ben mi?>"
+    },
+    {
+      "id": 44,
+      "model": "히스클리프",
+      "content": "Dalga mı geçiyorsun? Elindeki tek şey bu mu?"
+    },
+    {
+      "id": 45,
+      "content": "Heathcliff kaşlarını çattı, hiçbir işe yaramayan bu bilgine patlamaya hazırdı..."
+    },
+    {
+      "id": 46,
+      "content": "Ama devasa avuçla burun buruna gelince tek kelime etmeden hızlanmaya başladı."
+    },
+    {
+      "id": 47
+    },
+    {
+      "id": 48,
+      "model": "유리",
+      "teller": "Yuri",
+      "title": "8. Seviye Fixer",
+      "content": "... Gregor?"
+    },
+    {
+      "id": 49,
+      "model": "히스클리프",
+      "content": "Hop, hey, ne oluyor? Niye durduk?"
+    },
+    {
+      "id": 50,
+      "model": "그레고르",
+      "content": "... Sanırım şimdi anladım."
+    },
+    {
+      "id": 51,
+      "model": "그레고르",
+      "content": "Eğer bu dünya benim zihnimin bir ürünüyse..."
+    },
+    {
+      "id": 52,
+      "content": "Gregor derin bir nefes aldı, ardından gökyüzüne baktı."
+    },
+    {
+      "id": 53,
+      "model": "그레고르",
+      "content": "O elden kaçmamalıyız."
+    },
+    {
+      "id": 54,
+      "model": "히스클리프",
+      "content": "... Sonunda aklını mı kaçırdın yoksa?"
+    },
+    {
+      "id": 55,
+      "model": "파우스트",
+      "content": "Gregor, emin misin?"
+    },
+    {
+      "id": 56,
+      "model": "그레고르",
+      "content": "Hayatım hiçbir zaman bana ait olmadı."
+    },
+    {
+      "id": 57,
+      "model": "그레고르",
+      "content": "Zihnimin bu yansımasında direnmenin anlamsız olması gayet mantıklı."
+    },
+    {
+      "id": 58,
+      "model": "그레고르",
+      "content": "Öyleyse... kaçınılmaz olanın gerçekleşmesine izin vermek çözüm olabilir."
+    },
+    {
+      "id": 59,
+      "model": "히스클리프",
+      "content": "... Ciddi misiniz siz?"
+    },
+    {
+      "id": 60,
+      "model": "이스마엘",
+      "content": "Başka bir yolumuz varmış gibi de durmuyor. Hepimiz bitkin düştük."
+    },
+    {
+      "id": 61,
+      "model": "그레고르",
+      "content": "Hem... Tırnaklarındaki... şu desenlere bakın."
+    },
+    {
+      "id": 62,
+      "model": "그레고르",
+      "content": "Öyle bir ojeyi her yerde göremezsiniz."
+    },
+    {
+      "id": 63,
+      "model": "그레고르",
+      "content": "Eğer o el sandığım kişiye aitse, peşimizi bırakmayacaktır."
+    },
+    {
+      "id": 64,
+      "model": "그레고르",
+      "content": "Faust... Burasının kalbimdeki bir yol olduğunu söylemiştin, değil mi?"
+    },
+    {
+      "id": 65,
+      "model": "그레고르",
+      "content": "O halde şunu kesin olarak söyleyebilirim:"
+    },
+    {
+      "id": 66,
+      "model": "그레고르",
+      "content": "Az sonra çıkmaz sokağa girecek."
+    },
+    {
+      "id": 67,
+      "model": "그레고르",
+      "content": "İster kâbus olsun ister bu yol... O kadının kontrolünden bir kez bile çıkamadım."
+    },
+    {
+      "id": 68,
+      "content": "Gregor kimden bahsediyor ve kâbus derken neyi kastediyor?"
+    },
+    {
+      "id": 69,
+      "content": "Ona sormayı ne kadar istesem de..."
+    },
+    {
+      "id": 70,
+      "model": "히스클리프",
+      "content": "*iç çeker* Madem öyle, elden ne gelir."
+    },
+    {
+      "id": 71,
+      "content": "Çok geçmeden dev el gölgesini üzerimize düşürerek alçalmaya başladı."
+    },
+    {
+      "id": 72,
+      "content": "Tam bize ulaşmadan hemen önce durup bizi avucunun içine aldı."
+    },
+    {
+      "id": 73,
+      "content": "Her yer karardı."
+    },
+    {
+      "id": 74,
+      "content": "Gökyüzüne doğru kaldırılmanın verdiği baş döndürücü bir mide bulantısı hissettim."
+    },
+    {
+      "id": 75,
+      "model": "싱클레어",
+      "content": "Mğrh..."
+    },
+    {
+      "id": 76,
+      "content": "Herkes baş dönmesinden sendeleyip dururken yalnızca Faust ve ben dengemizi bulabildik."
+    },
+    {
+      "id": 77,
+      "content": "Kendimizi başka bir savaş alanında bulduk; gerçi bu seferki bize daha tanıdık gelen bir yerdi."
+    }
+  ]
+}

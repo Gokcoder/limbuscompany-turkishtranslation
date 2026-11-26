@@ -1,0 +1,266 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Orta'nın Koridoru",
+      "model": "에즈라",
+      "content": "Takım Lideri!"
+    },
+    {
+      "id": 1,
+      "model": "모제스1",
+      "content": "Hmmh... Iskaladım."
+    },
+    {
+      "id": 2,
+      "model": "베스파",
+      "content": "Elimden geldiğince dikkatini dağıtmaya çalıştım ama içgüdüsel olarak sıyrılmış gibi görünüyor."
+    },
+    {
+      "id": 3,
+      "model": "모제스1",
+      "content": "Belki de daha öngörülü bir atış denemeliydim."
+    },
+    {
+      "id": 4,
+      "model": "베스파",
+      "content": "Dürtülerin... kontrol altında mı?"
+    },
+    {
+      "id": 5,
+      "model": "모제스1",
+      "content": "Biraz zamana ihtiyacım olabilir ama... endişelenecek bir şey yok."
+    },
+    {
+      "id": 6,
+      "model": "중지제자",
+      "content": "...!"
+    },
+    {
+      "id": 7,
+      "model": "중지제자",
+      "content": "......."
+    },
+    {
+      "id": 8,
+      "model": "LCD앵두",
+      "teller": "Telsiz",
+      "content": "Çırağın sinyali bir anda kesildi! Kör noktadan gelecek bir saldırıya karşı hazırlıklı olmalısınız!"
+    },
+    {
+      "id": 9,
+      "model": "모제스1",
+      "content": "... Onun yerini tespit edebiliyor musun, Vespa?"
+    },
+    {
+      "id": 10,
+      "model": "베스파",
+      "content": "Şu an giydiği şey her neyse, onu üzerine geçirdiği an varlığı ortadan kayboldu. Veil ya da benzer bir teknolojiyle üretilmiş bir Atölye ekipmanı olabilir."
+    },
+    {
+      "id": 11,
+      "model": "중지제자",
+      "content": "Düşmanları zapt etmek için çevredeki engelleri kullanmak... cidden havalı görünüyordu!"
+    },
+    {
+      "id": 12,
+      "model": "돈키호테",
+      "content": "Ah—hay aksi! Üstünde, saygıdeğer Renk! Yukarıya bak!"
+    },
+    {
+      "id": 13
+    },
+    {
+      "id": 14,
+      "model": "베스파",
+      "content": "Ngh...!"
+    },
+    {
+      "id": 15,
+      "model": "중지제자",
+      "content": "Yakaladım onu! Baba, şimdi!"
+    },
+    {
+      "id": 16,
+      "model": "중지아비",
+      "content": "......."
+    },
+    {
+      "id": 17,
+      "model": "중지아비",
+      "content": "Aferin kızıma."
+    },
+    {
+      "id": 18,
+      "model": "중지제자",
+      "content": "Hah! Bir Renk Fixer bile bir Reli— Ha...?"
+    },
+    {
+      "id": 19,
+      "model": "베스파",
+      "content": "...!"
+    },
+    {
+      "id": 20
+    },
+    {
+      "id": 21,
+      "model": "중지제자",
+      "content": "Baba...?"
+    },
+    {
+      "id": 22,
+      "model": "중지아비",
+      "content": "Hatırlıyor musun, Ufaklık?"
+    },
+    {
+      "id": 23,
+      "model": "중지아비",
+      "content": "Burası <i>aile</i>. Bizden biri içinse <i>küçük bir fedakârlığın</i> lafı bile olmaz."
+    },
+    {
+      "id": 24,
+      "model": "돈키호테",
+      "content": "... Bu ne akıl almaz bir alçaklıktır böyle?!"
+    },
+    {
+      "id": 25,
+      "model": "돈키호테",
+      "content": "Bir düşmanı alt etmek için öz evladını kılıçtan geçirmek... Sadakat Parmağı olan sen, nasıl böylesine korkakça bir ikiyüzlülük edersin...?"
+    },
+    {
+      "id": 26,
+      "model": "모제스1",
+      "content": "*püf* Sadakatmiş, peh."
+    },
+    {
+      "id": 27,
+      "model": "모제스1",
+      "content": "Orta'nın sadakate zerre değer verdiğinden şüpheliyim."
+    },
+    {
+      "id": 28,
+      "model": "모제스1",
+      "content": "Tek umursadıkları şey gösteriş yapmak."
+    },
+    {
+      "id": 29,
+      "model": "모제스1",
+      "content": "Sadakat görüntüsü sergileyebildikleri sürece başka hiçbir şeyin önemi yok; bu başlı başına yollarına çıkanların başına nelerin geleceğine dair örtülü bir tehdit."
+    },
+    {
+      "id": 30,
+      "model": "이상다침",
+      "content": "... Tıpkı burada sergilenen sıra sıra oyuncak kutuları gibi."
+    },
+    {
+      "id": 31,
+      "model": "중지아비",
+      "content": "Ne yaptığını sanıyorsun sen, dostum? Elindeki <i>beyaz</i> renk... Küçük kızımın siyah olanı istediğini hatırladığıma oldukça eminim."
+    },
+    {
+      "id": 32,
+      "place": "U Corp. Marlin Liman Gemisi Dükkân Sokağı, Geçmiş",
+      "teller": "AVM Dükkân Sahibi",
+      "title": "???",
+      "content": "Ben... gerçekten çok özür dilerim, efendim. Efendim, lütfen... Özür dilerim. Efendim. Lütfen, lütfen affedin ben—aaaagh!"
+    },
+    {
+      "id": 33,
+      "model": "중지아비",
+      "content": "Aman, abartmayı kes be adam. Görünüşe göre renk körü olan gözlerinden sadece birini patlattım, büyütülecek bir şey yok."
+    },
+    {
+      "id": 34,
+      "model": "과거료슈3",
+      "content": "Dur artık."
+    },
+    {
+      "id": 35,
+      "model": "과거료슈3",
+      "content": "O rengi de seviyorum. O yüzden dur artık."
+    },
+    {
+      "id": 36,
+      "model": "중지아비",
+      "content": "Sen de mi beyazı seviyorsun? Vay canına... Küçük kızım sonunda babasının zevklerini mi kapıyor yoksa?"
+    },
+    {
+      "id": 37,
+      "model": "중지아비",
+      "content": "Sana yanlış rengi getirdiği için ona hâlâ haddini bildirmem gerek—"
+    },
+    {
+      "id": 38,
+      "model": "과거료슈3",
+      "content": "Birazdan trafik saati başlayacak. Trafikte sıkışıp kalacaksak araba sürmeye çıkmanın ne anlamı var ki?"
+    },
+    {
+      "id": 39,
+      "model": "과거료슈3",
+      "content": "... Ben gidiyorum. Hadi gidelim, Baba."
+    },
+    {
+      "id": 40,
+      "place": "Orta'nın Koridoru",
+      "model": "중지아비",
+      "content": "......."
+    },
+    {
+      "id": 41,
+      "model": "모제스1",
+      "content": "Yine de... sana teşekkür etmeliyim sanırım. O korkunç anıları geri çağırma konusunda... gerçekten harika bir iş çıkarıyorsun."
+    },
+    {
+      "id": 42,
+      "model": "모제스1",
+      "content": "*püf* Bir Crimson Point'lik daha gücüm var."
+    },
+    {
+      "id": 43,
+      "model": "중지제자",
+      "content": "*öksürük* *hırıltı*"
+    },
+    {
+      "id": 44,
+      "model": "에즈라",
+      "content": "Çocuğu ne yapacağız?"
+    },
+    {
+      "id": 45,
+      "model": "LCD앵두",
+      "teller": "Telsiz",
+      "content": "LCC Departmanı onun canlı yakalanmasını talep etti. Cevaplarını biliyor olabileceği pek çok soru var..."
+    },
+    {
+      "id": 46,
+      "model": "홍루다침",
+      "content": "... Ona iyileştirici bir ilaç kullanacağım."
+    },
+    {
+      "id": 47,
+      "model": "중지제자",
+      "content": "... Baba... neden böyle... Neden ben...?"
+    },
+    {
+      "id": 48,
+      "model": "돈키호테",
+      "content": "......."
+    },
+    {
+      "id": 49,
+      "model": "돈키호테",
+      "content": "... Bedenin ikiye bölünmüşken kıpırdayamayacaksın."
+    },
+    {
+      "id": 50,
+      "model": "돈키호테",
+      "content": "O hâlde, usulca yat ve tanıklık et..."
+    },
+    {
+      "id": 51,
+      "model": "돈키호테",
+      "content": "... zira sana \"havalı\" olmanın gerçek anlamını gösterecekler."
+    }
+  ]
+}

@@ -1,0 +1,660 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Wuthering Heights Salonu",
+      "model": "히스클리프꾸밈",
+      "content": "……."
+    },
+    {
+      "id": 1,
+      "content": "Linton başını kaldırıp Heathcliff'e baktı. Gözleri kan çanağına dönmüştü."
+    },
+    {
+      "id": 2,
+      "model": "린튼",
+      "content": "Az önce senin de dediğin gibi... Hiçbirimiz buraya birbirimizin 'çirkin suratını' görmeye gelmedik. Böyle yeniden bir araya gelmemiz için başka ne sebebimiz olabilir ki?"
+    },
+    {
+      "id": 3,
+      "model": "히스클리프꾸밈",
+      "content": "……."
+    },
+    {
+      "id": 4,
+      "model": "히스클리프꾸밈",
+      "content": "Bu... gerçek olamaz. Nasıl bir delilik—"
+    },
+    {
+      "id": 5,
+      "model": "외우피협회보스F",
+      "teller": "Öufi Birliği Direktörü",
+      "title": "Öufi Birliği",
+      "content": "Şimdi."
+    },
+    {
+      "id": 6,
+      "content": "Tüm bu kargaşa boyunca sessiz kalan Öufi Birliği Fixer'ları aniden söze girdi."
+    },
+    {
+      "id": 7,
+      "model": "외우피협회보스F",
+      "teller": "Öufi Birliği Direktörü",
+      "title": "Öufi Birliği",
+      "content": "Kararlaştırılan saat geldi."
+    },
+    {
+      "id": 8,
+      "model": "외우피협회보스F",
+      "teller": "Öufi Birliği Direktörü",
+      "title": "Öufi Birliği",
+      "content": "Merhumenin kan bağı bulunan akrabası Bay Hindley Earnshaw."
+    },
+    {
+      "id": 9,
+      "model": "외우피협회보스F",
+      "teller": "Öufi Birliği Direktörü",
+      "title": "Öufi Birliği",
+      "content": "Merhumenin eşi Bay Linton Edgar."
+    },
+    {
+      "id": 10,
+      "model": "외우피협회보스F",
+      "teller": "Öufi Birliği Direktörü",
+      "title": "Öufi Birliği",
+      "content": "Ve vasiyetnamede adı geçen kişi, Bay Heathcliff."
+    },
+    {
+      "id": 11,
+      "model": "외우피협회보스F",
+      "teller": "Öufi Birliği Direktörü",
+      "title": "Öufi Birliği",
+      "content": "İlgili üç tarafın da burada bulunmasıyla, merhumenin vasiyetinin tenfiz memurları olarak töreni başlatabiliriz."
+    },
+    {
+      "id": 12,
+      "model": "외우피협회보스F",
+      "teller": "Öufi Birliği Direktörü",
+      "title": "Öufi Birliği",
+      "content": "İlk işimiz Bayan Catherine'in vasiyetinin yerine getirilmesi olacaktır."
+    },
+    {
+      "id": 13,
+      "model": "외우피협회보스F",
+      "teller": "Öufi Birliği Direktörü",
+      "title": "Öufi Birliği",
+      "content": "Böylelikle Bayan Catherine'in bu vakur cenaze töreni başlamış bulunmaktadır. Merhumenin arzusu uyarınca vasiyetname, burada, Bayan Catherine'in malikânesinde, hazır bulunan herkesin huzurunda yüksek sesle okunacaktır. Öyleyse—"
+    },
+    {
+      "id": 14,
+      "model": "히스클리프꾸밈",
+      "content": "Hayır."
+    },
+    {
+      "id": 15,
+      "model": "히스클리프꾸밈",
+      "content": "Sen... dur. Bir saniye kapa çeneni."
+    },
+    {
+      "id": 16,
+      "model": "히스클리프꾸밈",
+      "content": "Kimin cenaze töreni?"
+    },
+    {
+      "id": 17,
+      "model": "히스클리프꾸밈",
+      "content": "Ve..."
+    },
+    {
+      "id": 18,
+      "model": "히스클리프꾸밈",
+      "content": "Ne... şu 'eşi' lafı da neydi?"
+    },
+    {
+      "id": 19,
+      "content": "Linton dedikleri adam, buraya geldiğimizden beri ilk kez oturduğu yerden ayağa kalktı."
+    },
+    {
+      "id": 20,
+      "model": "린튼",
+      "content": "Sen ona tek kelime bile etmeden burayı terk ettikten sonra..."
+    },
+    {
+      "id": 21,
+      "model": "린튼",
+      "content": "... Catherine derhâl bana döndü."
+    },
+    {
+      "id": 22,
+      "model": "린튼",
+      "content": "Sonra evlendik. Birlikte geçirdiğimiz her uyanık saat mutluluk ve neşeyle doluydu. En son güne, onun son nefesine kadar mutluyduk..."
+    },
+    {
+      "id": 23,
+      "model": "히스클리프꾸밈",
+      "content": "Kapa o aptal çeneni."
+    },
+    {
+      "id": 24,
+      "model": "히스클리프꾸밈",
+      "content": "Bu malikâneye adımımı attığım an..."
+    },
+    {
+      "id": 25,
+      "model": "히스클리프꾸밈",
+      "content": "... onun sesini duydum. Varlığını *hissettim*. Öyleyse ne saçmalıyorsun sen be?!"
+    },
+    {
+      "id": 26,
+      "model": "히스클리프꾸밈",
+      "content": "Bu bir oyun olmalı. Bu lanet olası herifler, kesin... Bu... Bu olamaz..."
+    },
+    {
+      "id": 27,
+      "content": "Heathcliff kelimeleri toparlamakta zorlanarak bir an duraksadı."
+    },
+    {
+      "id": 28,
+      "model": "히스클리프꾸밈",
+      "content": "... Bu iş böyle bitemez."
+    },
+    {
+      "id": 29,
+      "model": "히스클리프꾸밈",
+      "content": "Kendi gözlerimle bedenini görene kadar ağzınızdan çıkan tek bir zırvaya bile inanmayacağım! Nerede o?! Getirin onu buraya, hemen!"
+    },
+    {
+      "id": 30,
+      "model": "린튼",
+      "content": "Ne iğrenç bir manzara. En azından ölüye biraz saygı gösterebilirdin ama senin gibi birinden en asgari nezaketi bile beklemek fazlaydı sanırım— öhö."
+    },
+    {
+      "id": 31,
+      "model": "넬리",
+      "content": "Neler hissettiğini anlıyorum Heathcliff. O yüzden lütfen sakinleş ve yerine otur—"
+    },
+    {
+      "id": 32,
+      "model": "히스클리프꾸밈",
+      "content": "Çek ellerini üzerimden! Onun öldüğüne benim yerime karar veremezsiniz! Cathy'yi kendi gözlerimle görene kadar bunların hiçbirini kabul etmiyorum—"
+    },
+    {
+      "id": 33,
+      "model": "외우피협회보스F",
+      "teller": "Öufi Birliği Direktörü",
+      "title": "Öufi Birliği",
+      "content": "Uyarı. Vasiyet okuma sürecine yönelik bu müdahale devam ederse, vasiyetin eksiksiz infazını sağlamak amacıyla güç kullanmak zorunda kalabiliriz."
+    },
+    {
+      "id": 34,
+      "model": "히스클리프꾸밈",
+      "content": "Kes sesini! Hiçbir bok bildiğin yok, o yüzden kapa o lanet çeneni!"
+    },
+    {
+      "id": 35,
+      "content": "Heathcliff soluk soluğaydı. Duygularının muazzam ağırlığı onu ele geçirmişti; yanına yaklaşmaya cüret eden herkesin üzerine atılacakmış gibi görünüyordu."
+    },
+    {
+      "id": 36,
+      "content": "Onu ele geçiren şeyin keder mi yoksa öfke mi olduğunu kestirmek güçtü."
+    },
+    {
+      "id": 37,
+      "model": "힌들리",
+      "content": "Ha! Ha! Heathcliff, gidip bir aynaya baksana kendine. Ne acınası bir hâle düşmüşsün."
+    },
+    {
+      "id": 38,
+      "model": "힌들리",
+      "content": "Senin gibi ayak takımı üstüne ne kadar şık kıyafetler geçirirse geçirsin; en ufak bir kışkırtmada o düşük soyunuzun pisliği kumaşın arasından sızıveriyor işte!"
+    },
+    {
+      "id": 39,
+      "model": "힌들리",
+      "content": "Elbet Catherine'in cesedini göreceksin. Hepsi cenaze sürecinin bir parçası, o yüzden oraya varmak için bu kadar acele etme. Bana yaptıklarından sonra nasıl da huzurla uyuduğunu görmeyi sabırsızlıkla bekliyorum."
+    },
+    {
+      "id": 40,
+      "model": "외우피협회보스F",
+      "teller": "Öufi Birliği Direktörü",
+      "title": "Öufi Birliği",
+      "content": "Bay Hindley Earnshaw. Bay Heathcliff. İkinizin de derhâl yerlerinize dönmesini emrediyoruz. Bu son uyarınızdır."
+    },
+    {
+      "id": 41,
+      "model": "돈키호테",
+      "content": "Yönetici Hazretleri...! Derhâl bir şeyler yapmalıyız...! Sözleşme ihlali hâlinde Öufi Birliği Fixer'ları olaya karışanları idam dahi edebilir!"
+    },
+    {
+      "id": 42,
+      "model": "돈키호테",
+      "content": "Ne Sör Heathcliff'in idam edilmesini görmeyi arzu ederim ne de Öufi Birliği'nin onurlu Fixer'larıyla çarpışmak zorunda kalmayı..."
+    },
+    {
+      "id": 43,
+      "content": "Don Quixote'ye katılıyorum. Gereksiz bir çatışmaya dahil olmamıza... hiç gerek yok ama..."
+    },
+    {
+      "id": 44,
+      "model": "단테",
+      "content": "<Heathcliff'in bizi dinleyeceğini sanmıyorum...>"
+    },
+    {
+      "id": 45,
+      "content": "Bu kadar öfkeliyken Heathcliff'i lafla sakinleştirebilecek biri var mıdır, ondan bile emin değilim."
+    },
+    {
+      "id": 46,
+      "model": "외우피협회보스F",
+      "teller": "Öufi Birliği Direktörü",
+      "title": "Öufi Birliği",
+      "content": "İtaat etmeyi reddettiniz."
+    },
+    {
+      "id": 47,
+      "model": "히스클리프헝클어짐",
+      "content": "Kah, gahh..."
+    },
+    {
+      "id": 48,
+      "content": "Öufi Birliği Fixer'larının silahlarıyla Heathcliff'e vurmasını izlemekten başka çaremiz yoktu. Acı dolu bir feryatla dizlerinin üzerine çöktü."
+    },
+    {
+      "id": 49,
+      "model": "료슈",
+      "content": "... Y.S."
+    },
+    {
+      "id": 50,
+      "model": "이상",
+      "content": "Buyurunuz, konuşun."
+    },
+    {
+      "id": 51,
+      "model": "료슈",
+      "content": "Sen değil."
+    },
+    {
+      "id": 52,
+      "model": "이상",
+      "content": "... Niyetiniz ne olursa olsun, yine de konuşunuz."
+    },
+    {
+      "id": 53,
+      "model": "료슈",
+      "content": "Yeter, susun. Hepiniz. Bu işin tamamında bir tuhaflık var."
+    },
+    {
+      "id": 54,
+      "model": "외우피협회보스F",
+      "teller": "Öufi Birliği Direktörü",
+      "title": "Öufi Birliği",
+      "content": "Bu şahıs adına söz almak mı istiyorsunuz?"
+    },
+    {
+      "id": 55,
+      "model": "그레고르",
+      "content": "... Diyecekti ama başını belaya sokmamak için sessiz kalmaya karar verdi, ha ha ha ha ha...\n... Değil mi?"
+    },
+    {
+      "id": 56,
+      "model": "료슈",
+      "content": "Haa? Ne yapıyorsun, B.H.?"
+    },
+    {
+      "id": 57,
+      "model": "그레고르",
+      "content": "Ryōshū, Sinner yoldaşımızın böyle hırpalandığını görmenin sinir bozucu olabileceğini anlıyorum ama…"
+    },
+    {
+      "id": 58,
+      "model": "그레고르",
+      "content": "... bir kez işin içine girdin mi, barış diye bir seçenek kalmaz artık..."
+    },
+    {
+      "id": 59,
+      "model": "단테",
+      "content": "<…….>"
+    },
+    {
+      "id": 60,
+      "model": "단테",
+      "content": "<... Heathcliff'i bu kadar önemsediğini bilmiyordum, Ryōshū…>"
+    },
+    {
+      "id": 61,
+      "model": "료슈",
+      "content": "... Y.Y."
+    },
+    {
+      "id": 62,
+      "content": "Ryōshū artık ilgilenmiyormuşçasına sigarasını umursamazca silkti. Yorum yok."
+    },
+    {
+      "id": 63,
+      "model": "히스클리프헝클어짐",
+      "content": "Siz... sizi şerefsizler..."
+    },
+    {
+      "id": 64,
+      "model": "히스클리프헝클어짐",
+      "content": "Pekâlâ. Hadi birkaç kafa kıralım o zaman, ne dersiniz?"
+    },
+    {
+      "id": 65,
+      "content": "Heathcliff elinde sopasıyla sendeleyerek ayağa kalktı ve karşısında duran herkese öfkeyle baktı."
+    },
+    {
+      "id": 66,
+      "model": "외우피협회보스F",
+      "teller": "Öufi Birliği Direktörü",
+      "title": "Öufi Birliği",
+      "content": "İlk müdahalemize rağmen hâlâ itaat etmeyi reddettiğinizi görüyorum."
+    },
+    {
+      "id": 67,
+      "model": "외우피협회보스F",
+      "teller": "Öufi Birliği Direktörü",
+      "title": "Öufi Birliği",
+      "content": "Önümüzdeki bir dakika içinde silahınızı bırakmayı reddederseniz, bir sonraki aşamaya geçmekten başka çaremiz kalmayacaktır."
+    },
+    {
+      "id": 68,
+      "model": "히스클리프헝클어짐",
+      "content": "Sizin 'aşamalarınız' zerre umurumda değil. Bana Catherine'i verin, yoksa..."
+    },
+    {
+      "id": 69,
+      "model": "히스클리프헝클어짐",
+      "content": "... hiçbirimiz bu malikâneden sağ çıkamayacağız. Hepiniz, ben... hepimiz toprağın altına gireceğiz."
+    },
+    {
+      "id": 70,
+      "model": "단테",
+      "content": "<Heathcliff!>"
+    },
+    {
+      "id": 71,
+      "model": "히스클리프헝클어짐",
+      "content": "KAPA ÇENENİ, SAAT KAFA! Şimdi şirket kuralları gibi zırvaları öne sürme zamanı değil. Yolumdan çekil."
+    },
+    {
+      "id": 72,
+      "model": "단테",
+      "content": "<Ah...>"
+    },
+    {
+      "id": 73,
+      "model": "싱클레어",
+      "content": "Ben... Benim söyleyecek bir şeyim yok. Benim için bu kadar önemli biri ölseydi... benim de gözüm hiçbir şeyi görmez, kulağım hiçbir mantığı duymazdı..."
+    },
+    {
+      "id": 74,
+      "model": "로쟈",
+      "content": "Hey, Heath... Ne kadar öfkeli ve çaresiz hissettiğini anlıyorum. Ama yapamazsın—"
+    },
+    {
+      "id": 75,
+      "model": "히스클리프헝클어짐",
+      "content": "Kapa çeneni! Hiçbiriniz, suratınızın dağılmasını istemiyorsanız bana dokunmaya cüret etmeyin..."
+    },
+    {
+      "id": 76,
+      "model": "넬리",
+      "content": "... Uyku vakti, Heathcliff."
+    },
+    {
+      "id": 77,
+      "model": "히스클리프헝클어짐",
+      "content": "Gah!"
+    },
+    {
+      "id": 78,
+      "model": "이스마엘",
+      "content": "Vay..."
+    },
+    {
+      "id": 79,
+      "model": "로쟈",
+      "content": "O-onu az önce çıplak elleriyle tek seferde bayılttı mı?"
+    },
+    {
+      "id": 80,
+      "model": "로쟈",
+      "content": "Üstelik yumruk bile değildi! Sadece hafif bir dokunuştu...!"
+    },
+    {
+      "id": 81,
+      "model": "뫼르소",
+      "content": "Nefes alış verişi stabil. Başının arkasındaki sinire isabetli ve odaklanmış bir darbe vurarak bilincini kaybetmesine neden olduğu anlaşılıyor."
+    },
+    {
+      "id": 82,
+      "model": "홍루",
+      "content": "Ne kusursuz bir hamle uygulaması... Daha önce buna benzer bir şey gördüğümü kesinlikle söyleyebilirim. Bana ailemin—"
+    },
+    {
+      "id": 83,
+      "model": "돈키호테",
+      "content": "S-Sör Heathcliff tek bir amansız darbeyle alt edildi..."
+    },
+    {
+      "id": 84,
+      "model": "넬리",
+      "content": "Kendine saygısı olan her Kâhya böyle bir hamleyi bilmek zorundadır. Çocuk uyumak yerine yirmi saat boyunca mızmızlanıp durduğunda başka ne çaremiz kalıyor ki?"
+    },
+    {
+      "id": 85,
+      "model": "돈키호테",
+      "content": "G-gerçekten de, yatağıma girer girmez derhâl düşler diyarına dalabileceğimi büyük bir özgüvenle söyleyebilirim! H-hakikaten!"
+    },
+    {
+      "id": 86,
+      "model": "외우피협회보스F",
+      "teller": "Öufi Birliği Direktörü",
+      "title": "Öufi Birliği",
+      "content": "Kendi iradesiyle olmasa da, artık silah taşımadığı ve... etkisiz hâle getirildiği teyit edilmiştir."
+    },
+    {
+      "id": 87,
+      "model": "외우피협회보스F",
+      "teller": "Öufi Birliği Direktörü",
+      "title": "Öufi Birliği",
+      "content": "Ortalığın biraz sakinleşmesi için on dakikalık bir ara vereceğiz, ardından planlandığı gibi devam edeceğiz."
+    },
+    {
+      "id": 88,
+      "model": "싱클레어",
+      "content": "Şey, affedersiniz, Leydi Nelly...?"
+    },
+    {
+      "id": 89,
+      "model": "넬리",
+      "content": "Leydi Nelly mi?! Böyle unvanlara hiç gerek yok! Lütfen bana sadece Nelly deyin~"
+    },
+    {
+      "id": 90,
+      "model": "싱클레어",
+      "content": "Bay... Linton Edgar'ın getirdiği sözleşmeliler... bir zamanlar bu malikânede çalışıyorlardı, değil mi?"
+    },
+    {
+      "id": 91,
+      "model": "넬리",
+      "content": "Evet, öyle. Benim gibi Earnshaw Ailesi'nden bazı Kâhyalar, Bayan Catherine'in peşinden Efendi Linton'ın yanına gitti. Elbette Efendi Linton'ın Kâhyalarının çoğu kendi Edgar Ailesi'nden."
+    },
+    {
+      "id": 92,
+      "model": "싱클레어",
+      "content": "Yani... eğer o... bize saldırma emri verirse, Leydi Nelly de..."
+    },
+    {
+      "id": 93,
+      "model": "넬리",
+      "content": "Ah, yok artık! Saçmalık!"
+    },
+    {
+      "id": 94,
+      "model": "넬리",
+      "content": "Ben doğrudan Bayan Catherine'in hizmetindeki bir Kâhyaydım."
+    },
+    {
+      "id": 95,
+      "model": "넬리",
+      "content": "Genç Efendi Linton istediği kadar yalvarıp yakarsın, her zaman onun tarafını tutacak değilim."
+    },
+    {
+      "id": 96,
+      "model": "그레고르",
+      "content": "Yani, şey..."
+    },
+    {
+      "id": 97,
+      "model": "그레고르",
+      "content": "Bu Kâhyalar tam olarak nedir?"
+    },
+    {
+      "id": 98,
+      "model": "돈키호테",
+      "content": "Kâhyalar mı? Doğrusu bu hususta pek mâlumatlıyımdır! Onlar—"
+    },
+    {
+      "id": 99,
+      "model": "료슈",
+      "content": "Efendilerinin önünde yerlere kapanan, tasmaları sıkı tutulmuş ev köpekleri."
+    },
+    {
+      "id": 100,
+      "model": "홍루",
+      "content": "Tanıdığım en güvenilir ve sadık insanlar diyebilirim."
+    },
+    {
+      "id": 101,
+      "model": "돈키호테",
+      "content": "—Ailelere bağlı Fixer'lardır!"
+    },
+    {
+      "id": 102,
+      "model": "그레고르",
+      "content": "... Güzel. Anladım. Ne büyük yardımınız dokundu ama."
+    },
+    {
+      "id": 103,
+      "model": "단테",
+      "content": "<Eh, en azından bu sefer konudan habersiz olan tek kişi ben değilmişim, buna sevindim.>"
+    },
+    {
+      "id": 104,
+      "model": "넬리",
+      "content": "En azından bazılarınız biz Kâhyaların kim olduğunu biliyormuş. Oldukça nadir bir meslektir, dolayısıyla varlığımızı bilen kişi sayısı pek fazla değildir."
+    },
+    {
+      "id": 105,
+      "model": "로쟈",
+      "content": "Mm~ sıradan insanların çoğu için onlar hakkında bir şey bilmeyi gerektirecek pek bir sebep yok gibi."
+    },
+    {
+      "id": 106,
+      "model": "로쟈",
+      "content": "... Zenginlerin evlerinde çalışmaktan başka çaresi olmayan bir konumda değillerse tabii."
+    },
+    {
+      "id": 107,
+      "model": "그레고르",
+      "content": "Eh, aramızdan biri oldukça... tutkulu bir Fixer hayranı."
+    },
+    {
+      "id": 108,
+      "model": "넬리",
+      "content": "Kesinlikle. Ah, sevgili Heathcliff'imizin bu kadar zeki arkadaşlar edinmiş olmasına çok sevindim!"
+    },
+    {
+      "id": 109,
+      "model": "돈키호테",
+      "content": "Leydi Nelly...!"
+    },
+    {
+      "id": 110,
+      "model": "돈키호테",
+      "content": "Sana söz veriyorum ki, otobüse döner dönmez almaktan vazgeçtiğim o Kâhya figürünü ele geçireceğim! Sergi rafımın en ön sırasında dimdik ve gururla duracak...!"
+    },
+    {
+      "id": 111,
+      "content": "Don Quixote'nin gözleri, Fixer takıntısının ilk kez olumlu bir şekilde takdir edilip kabul görmesinin verdiği sevinçle âdeta parlıyordu."
+    },
+    {
+      "id": 112,
+      "model": "돈키호테",
+      "content": "İzin verin izah edeyim! Kâhyalar gerçekten de Fixer'dır; lâkin bugüne dek karşılaştığınız çoğu Fixer'dan epeyce farklıdırlar."
+    },
+    {
+      "id": 113,
+      "model": "돈키호테",
+      "content": "'Fixer' tabiri çoğunlukla bir Birlik veya Ofis bünyesinde sözleşme kabul edenler için kullanılır! Gelgelelim Kâhyalar söz konusu olduğunda bir fark vardır!"
+    },
+    {
+      "id": 114,
+      "model": "돈키호테",
+      "content": "Kâhyalar, uzun vadeli sözleşmelerle yalnızca onlara hizmet etmek üzere ailelere veya malikânelere katılırlar! Doğrusu, diğer tüm Fixer'lar gibi Kâhyalar da yalnızca tek bir kişiye hizmet etmek üzere şahsen kiralanabilirler!"
+    },
+    {
+      "id": 115,
+      "model": "넬리",
+      "content": "Şunu da belirtmek gerekir ki hizmetimiz yalnızca çatışmayla sınırlı değildir; ev idaresi ve bakım işlerini de üstleniriz."
+    },
+    {
+      "id": 116,
+      "model": "넬리",
+      "content": "Saygın bir Kâhya olabilmek için pek çok alanda yetkin olmanın şart olduğunu da eklemek gerekir~ Hiç de kolay bir meslek değildir, bilesiniz!"
+    },
+    {
+      "id": 117,
+      "model": "돈키호테",
+      "content": "Ancak öğrendiğim kadarıyla... bir Kâhya tutmak için fahiş miktarda maaş ödemek gerekir..."
+    },
+    {
+      "id": 118,
+      "model": "넬리",
+      "content": "Öyledir. Kâhyalar her daim çok meşgul olsalar da, her sözleşme yenilemesinde yüksek ücretler ve emekli maaşı gibi istikrarlı ikramiyelerle ödüllendirilirler."
+    },
+    {
+      "id": 119,
+      "model": "넬리",
+      "content": "Pek çok ünlü Birlik Fixer'ı da emekli olduktan sonra Kâhya olarak hizmet vermeye başlar."
+    },
+    {
+      "id": 120,
+      "model": "넬리",
+      "content": "Ben bir zamanlar Bayan Catherine'in ailesinin hizmetinde bir Kâhyaydım; kendisi Efendi Linton Edgar ile evlenince onun ailesinin saflarına katılmak üzere oraya devredildim."
+    },
+    {
+      "id": 121,
+      "model": "넬리",
+      "content": "Yine de oldukça barışçıl, karşılıklı bir 'tartışmanın' ardından, o hanedeki Kâhyaların lideri olan Başkâhya konumunu benim üstlenmem yönünde karara vardık."
+    },
+    {
+      "id": 122,
+      "model": "그레고르",
+      "content": "Anladım... kesinlikle barışçıl. Hı hı... Eminim gerçekten de son derece barışçıl bir yetki devri olmuştur."
+    },
+    {
+      "id": 123,
+      "model": "돈키호테",
+      "content": "Ooh... Sör Heathcliff'in bile bir zamanlar minik bir sabi olduğunu hayal etmek pek büyüleyici... Gençliğinde nasıldı acaba?"
+    },
+    {
+      "id": 124,
+      "model": "넬리",
+      "content": "Mm, o... oldukça özel bir çocuktu. O olmasaydı Başkâhya olabileceğimi sanmıyorum."
+    },
+    {
+      "id": 125,
+      "model": "넬리",
+      "content": "Ah, ne sevimli bir çocuktu~"
+    },
+    {
+      "id": 126,
+      "model": "돈키호테",
+      "content": "Şey... sevimli... elbette..."
+    }
+  ]
+}

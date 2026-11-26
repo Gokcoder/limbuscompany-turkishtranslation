@@ -1,0 +1,267 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Koridor, 3. Kat",
+      "model": "오티스",
+      "content": "......."
+    },
+    {
+      "id": 1,
+      "model": "오티스",
+      "content": "Görünüşe göre kimse—"
+    },
+    {
+      "id": 2,
+      "model": "잔느",
+      "content": "<color=#a5ab8e>—bana sohbete başlarken yüzünü göstermenin en temel nezaket kuralı olduğunu öğretmemiş? Aslında <i>öğretildi</i> ama size bizzat selam verebilmek için orada, yanınızda değilim.</color>"
+    },
+    {
+      "id": 3,
+      "model": "잔느",
+      "content": "<color=#a5ab8e>Burada, Grand Magasin'de bir müşteri değilim. \"Devler\" denilenlerden biriyim—Sisyphe'i ayakta tutan sütunlardan.</color>"
+    },
+    {
+      "id": 4,
+      "model": "오티스",
+      "content": "\"Dev\" mi dedin... Hm, o da neymiş? Bir—"
+    },
+    {
+      "id": 5,
+      "model": "잔느",
+      "content": "<color=#a5ab8e>—grup mu? Pek sayılmaz. Grand Magasin'in günlük işleyişi tamamen biz Devlerin yönetimine dayanıyor. İstediğimiz zaman ücretli izin bile alamıyoruz.</color>"
+    },
+    {
+      "id": 6,
+      "content": "<color=#a5ab8e>Ha evet, Grand Magasin'de ilerlerken bazı müşterilerin bedensiz \"Seslere\" seslendiğini duyabilirsiniz. Genelde konuşan bizizdir, yani \"Devler.\" Gerçi bazı istisnalar olabilir.</color>"
+    },
+    {
+      "id": 7,
+      "model": "오티스",
+      "content": "... Sen."
+    },
+    {
+      "id": 8,
+      "model": "오티스",
+      "content": "Zihnimi mi okuyorsun?"
+    },
+    {
+      "id": 9,
+      "model": "잔느",
+      "content": "<color=#a5ab8e>*kıkırdar* Elbette hayır. Sorular o kadar tahmin edilebilirdi ki kendimi tutamadım, hepsi bu.</color>"
+    },
+    {
+      "id": 10,
+      "model": "싱클레어",
+      "content": "Ş-şey, affedersiniz..."
+    },
+    {
+      "id": 11,
+      "content": "Sinclair çekinerek sohbete dahil oldu."
+    },
+    {
+      "id": 12,
+      "model": "싱클레어",
+      "content": "Eğer ikiniz <i>bir zamanlar</i> romantik bir ilişki içindeydiyseniz... bu demek oluyor ki..."
+    },
+    {
+      "id": 13,
+      "model": "잔느",
+      "content": "<color=#a5ab8e>Bunu tamamen gerçek anlamıyla söyledi—ilişkimiz karşılıklı bir arzuyla yanıp tutuşuyordu, yalnızca anlık tatminle söndürülebilecek türden bir arzuyla... Ve aramızda işleri <i>kızıştırmak</i> için tek bir anı bile boşa harcamazdık. Ta ki Meursault bir gün düzgün bir veda bile etmeden N Corp.'tan sonsuza dek çekip gidene kadar.</color>"
+    },
+    {
+      "id": 14,
+      "model": "잔느",
+      "content": "<color=#a5ab8e>Öyle yaptın, değil mi?</color>"
+    },
+    {
+      "id": 15,
+      "model": "뫼르소",
+      "content": "Öyle yaptım."
+    },
+    {
+      "id": 16,
+      "model": "잔느",
+      "content": "<color=#a5ab8e>Bir tur Tasfiye'den geçtiğimize göre tekrar sorayım. Beni özlediğin için mi döndün?</color>"
+    },
+    {
+      "id": 17,
+      "model": "뫼르소",
+      "content": "Eski bir sevgiliye gösterilen temel nezaket gereği..."
+    },
+    {
+      "id": 18,
+      "model": "뫼르소",
+      "content": "\"Seni özledim.\""
+    },
+    {
+      "id": 19,
+      "model": "잔느",
+      "content": "<color=#a5ab8e>Hehe, pekâlâ. Bu benim için yeterli.</color>"
+    },
+    {
+      "id": 20,
+      "model": "오티스",
+      "content": "İkinizin nasıl bir oyun oynadığını bilmiyorum ama..."
+    },
+    {
+      "id": 21,
+      "model": "오티스",
+      "content": "Eğer bir Devsen ve Devler de bu \"büyük mağazanın\" gözetmenleri gibiyse, bizi buradan serbest bırakmak senin yetkin dahilinde mi?"
+    },
+    {
+      "id": 22,
+      "model": "뫼르소",
+      "content": "... Yapamaz. Elinden gelse bile yapmayacaktır."
+    },
+    {
+      "id": 23,
+      "model": "오티스",
+      "content": "Doğru... Elbette sen bilirsin."
+    },
+    {
+      "id": 24,
+      "content": "Outis, Meursault'ya yan yan baktı."
+    },
+    {
+      "id": 25,
+      "model": "잔느",
+      "content": "<color=#a5ab8e>Demek şu yeni iş arkadaşın... hep böyle, ha? Bu kadar güvensiz.</color>"
+    },
+    {
+      "id": 26,
+      "model": "오티스",
+      "content": "......."
+    },
+    {
+      "id": 27,
+      "model": "잔느",
+      "content": "<color=#a5ab8e>Ben Grand Magasin'in bir Deviyim—Grand Magasin'i korumak ve düzenini sağlamak benim işim. Size burası hakkında hikâyeler anlatarak eşlik edebilirim ama...</color>"
+    },
+    {
+      "id": 28,
+      "model": "잔느",
+      "content": "<color=#a5ab8e>... Sadece 13'ünüzü pençe makinesinden oyuncak çeker gibi seçip alamam.</color>"
+    },
+    {
+      "id": 29,
+      "model": "오티스",
+      "content": "Hâlâ kurallara ve şartlara uymak zorundasın, öyle mi? O hâlde bize mutlak kudret yanılsamasından başka sunabileceğin hiçbir şey yok. Sıradan."
+    },
+    {
+      "id": 30,
+      "model": "단테",
+      "content": "<... Gözü her zaman üzerimizde olmayacak. Ne de olsa yönetmesi gereken bir büyük mağaza var.>"
+    },
+    {
+      "id": 31,
+      "model": "오티스",
+      "content": "Durum zihnimde netleşmeye başladı, Yönetici. Her \"Dev\" buranın belirli bir yönünü gözetmekten de sorumlu olmalı."
+    },
+    {
+      "id": 32,
+      "model": "잔느",
+      "content": "<color=#a5ab8e>Oo? Görünüşe göre sadece paranoyak biri değilmiş... Pfft, arkadaşlarının her birinin kendine özgü bir yanı var, ha?</color>"
+    },
+    {
+      "id": 33,
+      "model": "싱클레어",
+      "content": "......."
+    },
+    {
+      "id": 34,
+      "model": "싱클레어",
+      "content": "Şey... Size bir soru sorabilir miyim, Bayan Jeanne? Neden Sesinizi duymamıza izin verdiniz? Sırf Meursault'yu gördüğünüze sevindiğiniz için mi...?"
+    },
+    {
+      "id": 35,
+      "model": "잔느",
+      "content": "<color=#a5ab8e>İşteyken genellikle... yapayalnızım.</color>"
+    },
+    {
+      "id": 36,
+      "model": "잔느",
+      "content": "<color=#a5ab8e>Ne çok büyük ne de çok küçük olan bu orta büyüklükteki odanın bir köşesinde oturuyorum... ve dünyanın en normal şeyiymiş gibi Grand Magasin'in o dayanılmaz enginliğine bakıyorum.</color>"
+    },
+    {
+      "id": 37,
+      "model": "싱클레어",
+      "content": "... Ve?"
+    },
+    {
+      "id": 38,
+      "model": "잔느",
+      "content": "<color=#a5ab8e>Bilirsin işte, bazen...</color>"
+    },
+    {
+      "id": 39,
+      "model": "잔느",
+      "content": "<color=#a5ab8e>... Bazen sadece bu his hakkında biriyle konuşmak istiyorum.</color>"
+    },
+    {
+      "id": 40,
+      "model": "오티스",
+      "content": "Biraz daha açmak ister—"
+    },
+    {
+      "id": 41,
+      "model": "잔느",
+      "content": "<color=#a5ab8e>Birbirimize veda etme vakti. Beni görmek için can attığınızı biliyorum ama şimdilik biraz sabretmeye çalışın.</color>"
+    },
+    {
+      "id": 42,
+      "model": "오티스",
+      "content": "......."
+    },
+    {
+      "id": 43,
+      "model": "오티스",
+      "content": "... Hâlâ burada olduğunu biliyorum."
+    },
+    {
+      "id": 44,
+      "model": "잔느",
+      "content": "<color=#a5ab8e>... Öf, sıkıcı.</color>"
+    },
+    {
+      "id": 45,
+      "model": "오티스",
+      "content": "Senin gibilerle uğraşmaya alışkınım."
+    },
+    {
+      "id": 46,
+      "model": "잔느",
+      "content": "<color=#a5ab8e>Hey, bu kadar ciddiye alma. İşteyken böyle şakalaşma fırsatını pek sık bulamıyorum.</color>"
+    },
+    {
+      "id": 47,
+      "model": "잔느",
+      "content": "<color=#a5ab8e>Bu sefer gerçekten gidiyorum—tchao.</color>"
+    },
+    {
+      "id": 48,
+      "model": "싱클레어",
+      "content": "... Pek de gerçekçi gelmiyor."
+    },
+    {
+      "id": 49,
+      "model": "단테",
+      "content": "<Ne gerçekçi gelmiyor?>"
+    },
+    {
+      "id": 50,
+      "model": "싱클레어",
+      "content": "Bunca insan arasında Meursault'nun bir zamanlar biriyle romantik bir ilişki yaşamış olması."
+    },
+    {
+      "id": 51,
+      "model": "뫼르소",
+      "content": "İlişkimiz, geleneksel olarak \"romantik partnerlerden\" beklenenden farklı olmayan unsurlar içeriyordu."
+    },
+    {
+      "id": 52,
+      "model": "뫼르소",
+      "content": "Randevulara çıktık ve birlikte vakit geçirdik."
+    }
+  ]
+}

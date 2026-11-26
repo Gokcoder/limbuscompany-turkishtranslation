@@ -1,0 +1,114 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Tadilat Dükkânı, 3. Kat",
+      "content": "Duvarları rengârenk iplik makaraları ve kesilmiş kumaş toplarıyla kaplı yuvarlak bir odaya çıktık. Tam ortada, kollarını özenle ayarlanmış bir ritimle aşağı yukarı hareket ettirerek bir şeyler diken bir figür duruyordu."
+    },
+    {
+      "id": 1,
+      "model": "싱클레어",
+      "content": "Şey... Merhaba?"
+    },
+    {
+      "id": 2,
+      "model": "3층가위",
+      "teller": "???",
+      "title": "???",
+      "content": "Omuz dikişleri biraz fazla aşağı sarkmış... kol etekleri bir karış kısa kalmış. Bunda yapılacak çok iş var. Peki, neyin tadilatını yaptırmak istersiniz?"
+    },
+    {
+      "id": 3,
+      "model": "싱클레어",
+      "content": "Aslında bir şey düzelttirmek için burada değiliz... Sadece makas sesleri duyduk ve bir bakmaya değer olabileceğini düşündük."
+    },
+    {
+      "id": 4,
+      "model": "3층가위",
+      "teller": "???",
+      "title": "???",
+      "content": "Demek kesip ayırmanın sesiyle buraya çekildiniz. Oysa üzerinizde onarılacak bir şey yoksa, beni aramak için hiçbir sebebiniz olmamalıydı."
+    },
+    {
+      "id": 5,
+      "model": "오티스",
+      "content": "... Peki siz kimsiniz?"
+    },
+    {
+      "id": 6,
+      "model": "3층가위",
+      "teller": "Annette",
+      "title": "Tadilatçı",
+      "content": "Ben Annette, Tadilatçı. Siz de yabancılar olmalısınız."
+    },
+    {
+      "id": 7,
+      "model": "오티스",
+      "content": "... Bu, bize \"müşteri\" demiyor."
+    },
+    {
+      "id": 8,
+      "model": "단테",
+      "content": "<Hm... Belki de Grand Magasin'in diğer çalışanlarından farklıdır?>"
+    },
+    {
+      "id": 9,
+      "model": "뫼르소",
+      "content": "Harcama kadememizi yükseltmek için çeşitli giyim eşyaları satın alıyoruz. Satılık kıyafetiniz var mı?"
+    },
+    {
+      "id": 10,
+      "model": "3층가위",
+      "teller": "Annette",
+      "title": "Tadilatçı",
+      "content": "Gördüğünüz gibi, yolunuzun düştüğü bu yer diğer mağazalara hiç benzemez. Burası bir sergileme yeri değil, son hâline getirilmiş parçaların yeri de değil."
+    },
+    {
+      "id": 11,
+      "model": "3층가위",
+      "teller": "Annette",
+      "title": "Tadilatçı",
+      "content": "Burası yalnızca kıyafetlerin tadilatının yapıldığı ve yıpranmış olanların sessizce yamandığı bir yerdir."
+    },
+    {
+      "id": 12,
+      "model": "3층가위",
+      "teller": "Annette",
+      "title": "Tadilatçı",
+      "content": "Yine de elimdekilerin işlevsiz olduğu söylenemez. Yanınıza dayanıklı, yıpranmaya dirençli kumaşlardan biraz almaya ne dersiniz?"
+    },
+    {
+      "id": 13,
+      "model": "3층가위",
+      "teller": "Annette",
+      "title": "Tadilatçı",
+      "content": "Vücuda oturan giysilerin sizi yüzüstü bıraktığı yerde sizi güvende tutacaktır. Onlar saldırı manevraları için kullanışlıdır ama... konu savunmaya geldiğinde oldukça yetersiz kalırlar."
+    },
+    {
+      "id": 14,
+      "model": "단테",
+      "content": "<Bunlar gerçekten kaliteli kumaşa benziyor ama... pek de geniş bir koleksiyonu yok gibi. Bir de şu makas neden bu kadar pahalı?>"
+    },
+    {
+      "id": 15,
+      "model": "3층가위",
+      "teller": "Annette",
+      "title": "Tadilatçı",
+      "content": "Yamanması gereken bir şey olursa bana gelin. Sisyphe bünyesinde parmaklarımın dokuyamayacağı hiçbir kumaş yoktur."
+    },
+    {
+      "id": 16,
+      "model": "3층가위",
+      "teller": "Annette",
+      "title": "Tadilatçı",
+      "content": "Noirs'ın toplu kumaş siparişi üzerinde çalışırken sıraya girmeniz gerekebilir..."
+    },
+    {
+      "id": 17,
+      "model": "3층가위",
+      "teller": "Annette",
+      "title": "Tadilatçı",
+      "content": "... ama eğer varsa, arada sırada ufak tefek işlerle ilgilenmekten çekinmem."
+    }
+  ]
+}

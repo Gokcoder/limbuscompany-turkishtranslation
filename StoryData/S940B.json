@@ -1,0 +1,838 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Serçe Parmak Koridoru",
+      "model": "단테",
+      "content": "<Burada gerçekten yaşayan biri var mı...?>"
+    },
+    {
+      "id": 1,
+      "model": "뫼르소",
+      "content": "Yaşam belirtileri asgari düzeyde olsa da düzenli temizlik yapıldığına dair izler var."
+    },
+    {
+      "id": 2,
+      "model": "료슈",
+      "content": "......."
+    },
+    {
+      "id": 3,
+      "model": "료슈",
+      "content": "Hiç değişmemiş burası."
+    },
+    {
+      "id": 4,
+      "content": "Girdiğimiz mekânı tuhaf bir sessizlik kapladı."
+    },
+    {
+      "id": 5,
+      "content": "Oda tamamen sessizdi ve en ufak bir sıcaklıktan yoksundu."
+    },
+    {
+      "id": 6,
+      "content": "Ryōshū eşikten temkinli adımlarla geçti."
+    },
+    {
+      "id": 7,
+      "model": "료슈",
+      "content": "......."
+    },
+    {
+      "id": 8,
+      "model": "료슈",
+      "content": "Bu çekmeceyi açtığımda..."
+    },
+    {
+      "id": 9,
+      "model": "료슈",
+      "content": "... burada eskiden... bir okul çantası olurdu."
+    },
+    {
+      "id": 10,
+      "place": -1,
+      "model": "료슈딸",
+      "content": "Anneciğim... Anneciğim!"
+    },
+    {
+      "id": 11,
+      "model": "료슈딸",
+      "content": "Dışarıda hiç böyle şeyler gördün mü?"
+    },
+    {
+      "id": 12,
+      "model": "과거료슈3",
+      "content": "... Hayır."
+    },
+    {
+      "id": 13,
+      "model": "료슈딸",
+      "content": "Ama çooook güzel."
+    },
+    {
+      "id": 14,
+      "model": "과거료슈3",
+      "content": "Hey, şu okul çantasını çıkarsana. Bütün gün sırtında taşıdın."
+    },
+    {
+      "id": 15,
+      "model": "료슈딸",
+      "content": "Bunun adı \"ran-do-se-ru\"!"
+    },
+    {
+      "id": 16,
+      "model": "료슈딸",
+      "content": "Çünkü ben hâlâ ilkokula gidiyorum! <i>İl-ko-kul</i>!"
+    },
+    {
+      "id": 17,
+      "model": "과거료슈3",
+      "content": "Karpuz ye biraz. Tatlıdır."
+    },
+    {
+      "id": 18,
+      "model": "료슈딸",
+      "content": "......."
+    },
+    {
+      "id": 19,
+      "model": "료슈딸",
+      "content": "Yok artık. Aşırı tatlı... Bu karpuz tam bir GOAT!"
+    },
+    {
+      "id": 20,
+      "model": "과거료슈3",
+      "content": "... Hı-hı."
+    },
+    {
+      "id": 21,
+      "model": "료슈딸",
+      "content": "... Anlamadın, değil mi?"
+    },
+    {
+      "id": 22,
+      "model": "과거료슈3",
+      "content": "Hı-ıh..."
+    },
+    {
+      "id": 23,
+      "model": "료슈딸",
+      "content": "GOAT, \"Greatest Of All Time\" yani \"Tüm Zamanların En İyisi\" demek!"
+    },
+    {
+      "id": 24,
+      "model": "과거료슈3",
+      "content": "... Bence gereksiz bir kısaltma."
+    },
+    {
+      "id": 25,
+      "model": "료슈딸",
+      "content": "Yani \"IMO\" mu demek istiyorsun?"
+    },
+    {
+      "id": 26,
+      "model": "과거료슈3",
+      "content": "......."
+    },
+    {
+      "id": 27,
+      "model": "료슈딸",
+      "content": "Tamam, karar verdim. Okulda öğrendiğim her şeyi sana da öğreteceğim! Bugünden itibaren!"
+    },
+    {
+      "id": 28,
+      "model": "과거료슈3",
+      "content": "... Bilmeme gerek yok."
+    },
+    {
+      "id": 29,
+      "model": "과거료슈3",
+      "content": "Şimdi ne kadar popüler olduklarının bir önemi yok. Zamanla hepsi eskiyecek, modası geçecek ve utanç verici derecede çağ dışı kalacak zaten."
+    },
+    {
+      "id": 30,
+      "model": "료슈딸",
+      "content": "Ama anneciğim, çok eğlenceli olacak."
+    },
+    {
+      "id": 31,
+      "model": "료슈딸",
+      "content": "Hem sen kısaltma estetiğine bayılıyorsun, değil mi?"
+    },
+    {
+      "id": 32,
+      "model": "료슈딸",
+      "content": "Geri kalmak istemiyorsan bunları öğrenmelisin! Cidden, SMH!"
+    },
+    {
+      "id": 33,
+      "model": "과거료슈3",
+      "content": "... SMH?"
+    },
+    {
+      "id": 34,
+      "model": "료슈딸",
+      "content": "Açılımı... \"<b>S</b>haking... <b>M</b>y... <b>H</b>ead.\" Yani başımı sallıyorum. İşte bu kadar! Bu da SMH!"
+    },
+    {
+      "id": 35,
+      "model": "료슈딸",
+      "content": "... Veee diğerlerini de böyle kısaltıyorsun."
+    },
+    {
+      "id": 36,
+      "model": "료슈딸",
+      "content": "Bak, bak! Tamam mı?"
+    },
+    {
+      "id": 37,
+      "model": "과거료슈3",
+      "content": "Hı."
+    },
+    {
+      "id": 38,
+      "model": "료슈딸",
+      "content": "Of, SMH! Hadi bunu dene!"
+    },
+    {
+      "id": 39,
+      "model": "과거료슈3",
+      "content": "Onaylayarak M.H."
+    },
+    {
+      "id": 40,
+      "model": "료슈딸",
+      "content": "Kavrıyorsun, anneciğim!"
+    },
+    {
+      "id": 41,
+      "model": "료슈",
+      "content": "Kavramıyorum..."
+    },
+    {
+      "id": 42,
+      "place": "Serçe Parmak Koridoru",
+      "model": "료슈",
+      "content": "Anlamadım, bunu... bir kez daha... tekrarlar mısın...?"
+    },
+    {
+      "id": 43,
+      "content": "Görüler, dağılan bir sis gibi üzerimizden yavaşça kalkıyor..."
+    },
+    {
+      "id": 44,
+      "content": "... geride örümcek ağlarıyla kaplı, boş bir oda bırakıyor."
+    },
+    {
+      "id": 45,
+      "model": "소지제자",
+      "content": "Örümcek ağları..."
+    },
+    {
+      "id": 46,
+      "model": "소지제자",
+      "content": "... bir kez yapıştılar mı temizlemesi çok zor şeylerdir."
+    },
+    {
+      "id": 47,
+      "model": "오티스",
+      "content": "......."
+    },
+    {
+      "id": 48,
+      "model": "소지제자",
+      "content": "Soru sorulmadan önce yanıtını size bahşedeyim. Buraya geliş sebebinize gelince; burada hepinizin... kaybettiği bir şey yatıyor."
+    },
+    {
+      "id": 49,
+      "model": "뫼르소",
+      "content": "Hiçbir şey kaybolmadı. Bizden çalınanı geri almaya geldik."
+    },
+    {
+      "id": 50,
+      "model": "소지제자",
+      "content": "... Öyle mi?"
+    },
+    {
+      "id": 51,
+      "model": "소지제자",
+      "content": "Muzip yetişkinler, çocuklara aslında oldukça zalimce olan şakacı sorular sormayı sever."
+    },
+    {
+      "id": 52,
+      "model": "소지제자",
+      "content": "Anneni mi daha çok seviyorsun, babanı mı? Çilekli dondurmayı mı daha çok seviyorsun, çikolatalı dondurmayı mı?"
+    },
+    {
+      "id": 53,
+      "model": "소지제자",
+      "content": "Belki de efendim Yoshihide... seni hâlâ bir çocuktan farksız görüyordur."
+    },
+    {
+      "id": 54,
+      "model": "료슈",
+      "content": "Sadede gel, yoksa efendinin dilini tam olarak nasıl kaybettiğini bizzat tadacaksın."
+    },
+    {
+      "id": 55,
+      "model": "소지제자",
+      "content": "Önünüze, Yoshihide... ve yoldaşlarına... bir seçim sunuyorum."
+    },
+    {
+      "id": 56,
+      "model": "소지제자",
+      "content": "Golden Bough'lar... ve çocuk. İkisinden yalnızca biriyle dönebilecek olsaydınız..."
+    },
+    {
+      "id": 57,
+      "model": "소지제자",
+      "content": "... hangisini seçerdiniz?"
+    },
+    {
+      "id": 58,
+      "place": -1,
+      "model": "소지아비2",
+      "content": "Giderek daha çok bana benziyorsun."
+    },
+    {
+      "id": 59,
+      "model": "과거료슈3",
+      "content": "... Başka seçeneğim var mı? Sonuçta senin kanındanım."
+    },
+    {
+      "id": 60,
+      "teller": "???",
+      "title": "???",
+      "content": "......."
+    },
+    {
+      "id": 61,
+      "teller": "???",
+      "title": "???",
+      "content": "... Bya!"
+    },
+    {
+      "id": 62,
+      "model": "소지아비2",
+      "content": "......."
+    },
+    {
+      "id": 63,
+      "model": "소지아비2",
+      "content": "Demek çocuk bu."
+    },
+    {
+      "id": 64,
+      "model": "검지아비",
+      "content": "Evet, kesinlikle. Senin kanından bir çocuk... çok kıymetli bir çocuk."
+    },
+    {
+      "id": 65,
+      "model": "검지아비",
+      "content": "Yatkınlığı, zamanın akışını \"sezme\" yeteneği... akıl almaz derecede keskin. Senin onun yanında düpedüz sönük kalmana sebep oluyor, Dihui Yıldızı."
+    },
+    {
+      "id": 66,
+      "model": "소지아비2",
+      "content": "......."
+    },
+    {
+      "id": 67,
+      "model": "검지아비",
+      "content": "Şimdilik, dünyayla kendi bildiğince etkileşime girerken \"zamanı\" algılayıp deneyimlemesi için ona yeterince alan tanıyacağız."
+    },
+    {
+      "id": 68,
+      "model": "엄지아비",
+      "content": "Öf... O zaman azıcık bile işe yaraması sonsuza kadar sürecek desene."
+    },
+    {
+      "id": 69,
+      "model": "약지아비",
+      "content": "Fuhu... bu malzemeyi dövmeye ve yontmaya ne kadar özen gösterirsek, o kadar kıymetli hale gelecektir."
+    },
+    {
+      "id": 70,
+      "model": "중지아비",
+      "content": "Aa, şu velete bakın! Az önce bana gülümsedi! Gördünüz mü?"
+    },
+    {
+      "id": 71,
+      "model": "중지아비",
+      "content": "Ee... adı ne olacak?"
+    },
+    {
+      "id": 72,
+      "model": "약지아비",
+      "content": "Görünüşe göre masamızdaki bir sonraki konu bu olmalı. Şahsen adının Elisa olmasını tercih ederdim—"
+    },
+    {
+      "id": 73,
+      "model": "검지아비",
+      "content": "... Hım."
+    },
+    {
+      "id": 74,
+      "model": "검지아비",
+      "content": "\"Yoshihide\" onun için iyi bir isim olur."
+    },
+    {
+      "id": 75,
+      "model": "엄지아비",
+      "content": "... Buyruk mu öyle diyor?"
+    },
+    {
+      "id": 76,
+      "model": "검지아비",
+      "content": "Evet."
+    },
+    {
+      "id": 77,
+      "model": "엄지아비",
+      "content": "*püf* Eh, senin şu kıymetli Buyruğun ne derse o olur, değil mi? Hem Elisa gibi saçma sapan bir isimden iyidir zaten."
+    },
+    {
+      "id": 78,
+      "model": "약지아비",
+      "content": "İsim koyma zevkim hakkındaki yorumlarını kendine saklarsan memnun olurum, Valencina."
+    },
+    {
+      "id": 79,
+      "teller": "???",
+      "title": "???",
+      "content": "... Mya!"
+    },
+    {
+      "id": 80,
+      "model": "중지아비",
+      "content": "Şuna bakın... Bana kalırsa Yoshihide adını bayağı sevdi. O zaman karar verilmiştir! Bundan böyle sen Yoshihide'sin, Yoshihide!"
+    },
+    {
+      "id": 81,
+      "model": "소지아비2",
+      "content": "......."
+    },
+    {
+      "id": 82,
+      "model": "검지아비",
+      "content": "Bir süreliğine ona sen bak, Dihui Yıldızı."
+    },
+    {
+      "id": 83,
+      "model": "소지아비2",
+      "content": "Neden... ben olmak zorundayım?"
+    },
+    {
+      "id": 84,
+      "model": "검지아비",
+      "content": "Eh, çünkü o senin kanından. Gözleri dışında... neredeyse tıpatıp senin kopyan."
+    },
+    {
+      "id": 85,
+      "model": "소지아비2",
+      "content": "Sorduğum şeyin bu olmadığını biliyorsun. Neden böyle olmak zorunda olduğunu soruyorum—!"
+    },
+    {
+      "id": 86,
+      "model": "검지아비",
+      "content": "... Buraya atılmış olan bizler için \"neden\" sorusundan daha anlamsız hiçbir şey yoktur."
+    },
+    {
+      "id": 87,
+      "model": "중지아비",
+      "content": "Oooo, şunu görüyor musunuz? Şu küçük çıngırağı nasıl da kaptı, baksanıza!"
+    },
+    {
+      "id": 88,
+      "model": "엄지아비",
+      "content": "Hah... Hâlâ aynı terane mi? Sızlanmaktan hiç bıkmıyorsun, değil mi?"
+    },
+    {
+      "id": 89,
+      "model": "소지아비2",
+      "content": "... Kendi Famiglia'sının gözünden düşmüş rezil melez mi söylüyor bunu? Ağzından bir kelime daha çıkarsa..."
+    },
+    {
+      "id": 90,
+      "model": "중지아비",
+      "content": "Beyler, bayanlar! Kavga etmeyin! Bahisleri yatırmadan olmaz! Ya sen—onları durdurmayacak mısın?"
+    },
+    {
+      "id": 91,
+      "model": "검지아비",
+      "content": "Hım..."
+    },
+    {
+      "id": 92,
+      "model": "검지아비",
+      "content": "İşte böyle birbirimize dolanacağız. Her darbe, her çekişme bizi birbirimize daha da yaklaştıran bir çekim... Bağımızın ve karmamızın iç içe geçmesi, Örümcekler Evi dediğimiz bu ağı tamamlıyor."
+    },
+    {
+      "id": 93,
+      "model": "검지아비",
+      "content": "Artık nihayet bize bahşedilen bu kıymetli çocuk için her birimizin elinden gelenin en iyisini yapma vakti geldi."
+    },
+    {
+      "id": 94,
+      "model": "소지아비2",
+      "content": "......."
+    },
+    {
+      "id": 95,
+      "teller": "???",
+      "title": "???",
+      "content": "... Ma!"
+    },
+    {
+      "id": 96,
+      "model": "소지아비2",
+      "content": "Sen... "
+    },
+    {
+      "id": 97,
+      "teller": "???",
+      "title": "???",
+      "content": "... Bya!"
+    },
+    {
+      "id": 98,
+      "model": "소지아비2",
+      "content": "... Senden ilk ve son ricam şu: benim gibi olma."
+    },
+    {
+      "id": 99,
+      "model": "소지아비2",
+      "content": "Sen bana gelmeden önce, ben... yalnızca bana ait olan bir dünyada özgürlükten ve rahattan başka bir şey bilmezdim."
+    },
+    {
+      "id": 100,
+      "model": "소지아비2",
+      "content": "Ta ki dünyama zorla girip beni oradan sürükleyerek çıkarana ve bu çukura atana dek."
+    },
+    {
+      "id": 101,
+      "model": "소지아비2",
+      "content": "Ve sonra sen oldun."
+    },
+    {
+      "id": 102,
+      "model": "소지아비2",
+      "content": "Kırışıklıklar tenimi buruşmuş bir örtü gibi kapladı ve geri dönüşü olmayacak şekilde yıprandığımı fark ettim."
+    },
+    {
+      "id": 103,
+      "model": "소지아비2",
+      "content": "Sen büyüdükçe benim sefaletim de büyüyecek..."
+    },
+    {
+      "id": 104,
+      "model": "소지아비2",
+      "content": "... ta ki buruşmuş, kuruyup büzüşmüş bir kabuktan ibaret kalana dek."
+    },
+    {
+      "id": 105,
+      "model": "소지아비2",
+      "content": "Seni bu dünyaya getirmekten başka bir varoluş amacı olmayan bir kabuk..."
+    },
+    {
+      "id": 106,
+      "model": "소지아비2",
+      "content": "İşte bu yüzden asla benim gibi olmamalısın."
+    },
+    {
+      "id": 107,
+      "model": "소지아비2",
+      "content": "Benzerliğimiz arttıkça, senin beslendiğin bir gıda kaynağından başka bir şey olmadığım daha da aşikâr hale gelecek. İliğim kemiğim kuruyana dek emilecek, solup hiçe dönüşeceğim..."
+    },
+    {
+      "id": 108,
+      "model": "소지아비2",
+      "content": "Bu yüzden sakın ha benim gibi olma."
+    },
+    {
+      "id": 109,
+      "model": "소지아비2",
+      "content": "Tamam mı?"
+    },
+    {
+      "id": 110,
+      "model": "과거료슈3",
+      "content": "... *püf*"
+    },
+    {
+      "id": 111,
+      "model": "소지아비2",
+      "content": "......."
+    },
+    {
+      "id": 112,
+      "model": "소지아비2",
+      "content": "Sigaraya mı başladın?"
+    },
+    {
+      "id": 113,
+      "model": "과거료슈3",
+      "content": "Evet."
+    },
+    {
+      "id": 114,
+      "model": "소지아비2",
+      "content": "... Ateş ver."
+    },
+    {
+      "id": 115,
+      "model": "소지아비2",
+      "content": "O savaş gözü güçlendirmelerini alıp eve döndüğün gün..."
+    },
+    {
+      "id": 116,
+      "model": "소지아비2",
+      "content": "... ve tıpkı benimkiler gibi kırmızı gözlerle bana dik dik baktığında, dehşet içinde fark ettim ki..."
+    },
+    {
+      "id": 117,
+      "model": "소지아비2",
+      "content": "Bana benziyorsun."
+    },
+    {
+      "id": 118,
+      "model": "소지아비2",
+      "content": "İğrenç şey."
+    },
+    {
+      "id": 119,
+      "model": "과거료슈3",
+      "content": "... Elde değil pek."
+    },
+    {
+      "id": 120,
+      "model": "과거료슈3",
+      "content": "Ne de olsa senin çocuğunum."
+    },
+    {
+      "id": 121,
+      "place": "Serçe Parmak Koridoru",
+      "model": "료슈",
+      "content": "Bilmecelerine eşlik edecek havada değilim."
+    },
+    {
+      "id": 122,
+      "model": "소지제자",
+      "content": "Öyleyse, bu aciz kulunuzun niyetinizi ikisinden de vazgeçmeyi reddettiğiniz şeklinde anlamasına izin verir misiniz?"
+    },
+    {
+      "id": 123,
+      "model": "소지제자",
+      "content": "Korkarım efendim açgözlülerden pek hoşlanmaz..."
+    },
+    {
+      "id": 124,
+      "model": "료슈",
+      "content": "Onu bana getir."
+    },
+    {
+      "id": 125,
+      "model": "료슈",
+      "content": "Onunla konuşacağım, dinlemezse de boğazından aşağı dikey olarak ikiye yaracağım."
+    },
+    {
+      "id": 126,
+      "model": "료슈",
+      "content": "Bu da işe yaramazsa, biri çözülüp konuşana kadar Sütbabaların kafalarını tek tek ezeceğim. İnan bana, yaparım."
+    },
+    {
+      "id": 127,
+      "model": "소지아비",
+      "content": "Kafalar kesilebilir, diller koparılabilir, yüzler pelteye çevrilebilir ve uzuvlar budanabilir ama..."
+    },
+    {
+      "id": 128,
+      "model": "소지아비",
+      "content": "... bunu koparamazsın."
+    },
+    {
+      "id": 129,
+      "model": "소지아비",
+      "content": "Gerçekten de inatçı, değil mi? Bu iplik."
+    },
+    {
+      "id": 130,
+      "model": "소지아비",
+      "content": "Katılıyorum."
+    },
+    {
+      "id": 131,
+      "model": "료슈",
+      "content": "......."
+    },
+    {
+      "id": 132,
+      "model": "소지아비",
+      "content": "Görünmez, dokunulmaz, yine de inatla var..."
+    },
+    {
+      "id": 133,
+      "model": "소지아비",
+      "content": "... ve kesinlikle koparılamaz."
+    },
+    {
+      "id": 134,
+      "content": "Sütbaba elini kaldırarak kendisiyle Ryōshū'yu birbirine bağlayan kırmızı ipliği yukarı çekiyor."
+    },
+    {
+      "id": 135,
+      "content": "Eli dokunduğu anda iplik, sanki hep oradaymış gibi açıkça görünür hale geliyor."
+    },
+    {
+      "id": 136,
+      "model": "소지아비",
+      "content": "Ama tutunduğun tek şey buysa..."
+    },
+    {
+      "id": 137,
+      "model": "소지아비",
+      "content": "Seni bu yere bağlayan tek şey..."
+    },
+    {
+      "id": 138,
+      "model": "소지아비",
+      "content": "... o tek iplikse..."
+    },
+    {
+      "id": 139,
+      "model": "소지아비",
+      "content": "Onu kesip atman senin için daha iyi olmaz mı?"
+    },
+    {
+      "id": 140,
+      "model": "소지아비",
+      "content": "Bunu sana söylüyorum çünkü diğer Sütbabaların aksine, aramızda kan bağı var."
+    },
+    {
+      "id": 141,
+      "model": "소지아비",
+      "content": "Başka bir deyişle, sana özgür kalma şansı veriyorum."
+    },
+    {
+      "id": 142,
+      "model": "소지아비",
+      "content": "Çünkü artık buraya döndüğüne göre karşılaşacağın kaçınılmaz sonu biliyorum."
+    },
+    {
+      "id": 143,
+      "model": "소지아비",
+      "content": "... Tabii Evin derinliklerine inmeden önce o ipliği kesip atmazsan."
+    },
+    {
+      "id": 144,
+      "model": "소지아비",
+      "content": "Çıkış yolun bu; kendini korkunç bir kaderden kurtarmanın yolu."
+    },
+    {
+      "id": 145,
+      "model": "소지아비",
+      "content": "Yoksa..."
+    },
+    {
+      "id": 146,
+      "model": "소지아비",
+      "content": "... Golden Bough'lar senin için gerçekten o kadar önemli mi?"
+    },
+    {
+      "id": 147,
+      "model": "소지아비",
+      "content": "... Soruma verdikleri yanıt ne oldu, Ren?"
+    },
+    {
+      "id": 148,
+      "model": "소지제자",
+      "content": "... Hiçbir yanıt vermediler, Efendim. İkisini birden almak istiyor olabilirler—"
+    },
+    {
+      "id": 149,
+      "model": "소지아비",
+      "content": "Hayır."
+    },
+    {
+      "id": 150,
+      "model": "소지아비",
+      "content": "İntikam, diğer tüm meselelere karşı gözünü kör etmiş... bu kadar basit."
+    },
+    {
+      "id": 151,
+      "model": "소지아비",
+      "content": "Bu Örümcek inine dönmenin kendisini ağlara hapsedeceğini biliyordu, yine de bunu yapacak kadar aptalmış..."
+    },
+    {
+      "id": 152,
+      "model": "소지아비",
+      "content": "Başka ne açıklaması olabilir ki?"
+    },
+    {
+      "id": 153,
+      "model": "료슈",
+      "content": "Sen... anlamazsın."
+    },
+    {
+      "id": 154,
+      "model": "료슈",
+      "content": "Sefaletinden dolayı beni suçlamaktan başka bir şey yapmamış senin gibi biri..."
+    },
+    {
+      "id": 155,
+      "model": "료슈",
+      "content": "... ve sana ne zaman seslensem kinden titreyen biri."
+    },
+    {
+      "id": 156,
+      "model": "료슈",
+      "content": "Bu yüzden o kelimeyi ömrüm boyunca içime gömdüm. Sana seslenmek için kullanacağım o kelimeyi."
+    },
+    {
+      "id": 157,
+      "model": "소지아비",
+      "content": "......."
+    },
+    {
+      "id": 158,
+      "model": "료슈",
+      "content": "Benim—hatta herhangi birinin—sana öyle seslenmesine bile katlanamıyordun. Öyle ki—"
+    },
+    {
+      "id": 159,
+      "model": "소지아비",
+      "content": "... Hayır."
+    },
+    {
+      "id": 160,
+      "model": "소지아비",
+      "content": "Çünkü o kelimenin yankıları..."
+    },
+    {
+      "id": 161,
+      "model": "소지아비",
+      "content": "... benim için sefaletten başka bir şey taşımıyor."
+    },
+    {
+      "id": 162,
+      "model": "료슈",
+      "content": "......."
+    },
+    {
+      "id": 163,
+      "model": "소지아비",
+      "content": "O çocuğu bu yüzden mi buraya getirdin?"
+    },
+    {
+      "id": 164,
+      "place": -1,
+      "model": "료슈딸",
+      "content": "... neciğim!"
+    },
+    {
+      "id": 165,
+      "model": "료슈딸",
+      "content": "Anneciğim geldi!"
+    }
+  ]
+}

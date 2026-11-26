@@ -1,0 +1,380 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Hongyuan'ın Laboratuvarı, Geçmiş",
+      "model": "죄수과거",
+      "content": "Affedin bizi... affedin bizi...!"
+    },
+    {
+      "id": 1,
+      "model": "죄수과거",
+      "content": "Ben... Korkuyorum, lütfen..."
+    },
+    {
+      "id": 2,
+      "model": "죄수과거",
+      "content": "Yalvarırım, lütfen... durun... artık yeter..."
+    },
+    {
+      "id": 3,
+      "model": "어린홍루",
+      "content": "……."
+    },
+    {
+      "id": 4,
+      "model": "어린홍루",
+      "content": "B-büyükanne..."
+    },
+    {
+      "id": 5,
+      "model": "어린홍루",
+      "content": "Ne... bu ses de ne? Neden... bu insanlar neden ağlıyor? Neden çığlık atıyorlar?"
+    },
+    {
+      "id": 6,
+      "model": "과거가모",
+      "content": "Küçük Baoyu. Sana eski zamanlardan bir hikâye anlatayım."
+    },
+    {
+      "id": 7,
+      "model": "과거가모",
+      "content": "Yıllar önce, Shi ailesi bu toprakların tamamına hükmederdi."
+    },
+    {
+      "id": 8,
+      "model": "과거가모",
+      "content": "Diğer aileler bırakın bizimle göz göze gelmeyi, elimize su bile dökemezdi."
+    },
+    {
+      "id": 9,
+      "model": "과거가모",
+      "content": "Büyükbabamın Daguanyuan'ı varlığıyla şereflendirdiği günlerde hiçbir tahtırevan kıpırdamaya cesaret edemezdi. Evdeki her hizmetkâr da yalnızca ona hizmet eder, geçtiği yolları bile yüceltirdi."
+    },
+    {
+      "id": 10,
+      "model": "과거가모",
+      "content": "Sözleri mutlaktı. Her buyruğuyla Hongyuan'ın çehresini bizzat şekillendirirdi."
+    },
+    {
+      "id": 11,
+      "model": "과거가모",
+      "content": "Bana reva gördüklerini cömertlik ve şefkat sanmaya cüret etmeleri ne büyük bir maskaralık."
+    },
+    {
+      "id": 12,
+      "model": "어린홍루",
+      "content": "……."
+    },
+    {
+      "id": 13,
+      "model": "과거가모",
+      "content": "Şimdi... 4 numaralı denek nasıl tepki veriyor?"
+    },
+    {
+      "id": 14,
+      "model": "H사직원",
+      "content": "Kan tükürme ve ağır iç organ hasarı gözlemlendi. Deri katmanları da 17 numaralı duruma geçiyor."
+    },
+    {
+      "id": 15,
+      "model": "과거가모",
+      "content": "3 ve 8 numaralı reaktifleri yarı yarıya karıştırın, bir Yeryüzü Dalı saati boyunca suyunu alın ve 2 numaralı deneğe enjekte edin."
+    },
+    {
+      "id": 16,
+      "model": "과거가모",
+      "content": "Numaralandırmadan önce bileşen etiketlerini rastgele karıştırmayı unutmayın."
+    },
+    {
+      "id": 17,
+      "model": "H사직원",
+      "content": "Anlaşıldı, muhterem Jia Mu."
+    },
+    {
+      "id": 18,
+      "model": "H사직원",
+      "content": "Heishou'nun on üçüncü kolunu yaratmaya yönelik bir deney..."
+    },
+    {
+      "id": 19,
+      "model": "H사직원",
+      "content": "Sonuçları görmek için sabırsızlanıyorum."
+    },
+    {
+      "id": 20,
+      "model": "과거가모",
+      "content": "Şimdi tüm reaktiflerin kapaklarını kapatın."
+    },
+    {
+      "id": 21,
+      "model": "과거가모",
+      "content": "Şimdi göz bağlarını çözeceğim."
+    },
+    {
+      "id": 22,
+      "model": "과거가모",
+      "content": "Gözlerini aç, küçük Baoyu."
+    },
+    {
+      "id": 23,
+      "model": "어린홍루",
+      "content": "Ama..."
+    },
+    {
+      "id": 24,
+      "model": "어린홍루",
+      "content": "Ama ağlıyorlar, sanki çok acı çekiyorlar..."
+    },
+    {
+      "id": 25,
+      "model": "과거가모",
+      "content": "Evet, çekiyorlar. İşte bu yüzden gözlerini açmalısın."
+    },
+    {
+      "id": 26,
+      "model": "어린홍루",
+      "content": "……."
+    },
+    {
+      "id": 27,
+      "model": "어린홍루",
+      "content": "…!"
+    },
+    {
+      "id": 28,
+      "model": "죄수과거",
+      "content": "Affedin bizi...! Affedin bizi...!"
+    },
+    {
+      "id": 29,
+      "model": "어린홍루",
+      "content": "B-büyükanne, korkuyorum..."
+    },
+    {
+      "id": 30,
+      "model": "어린홍루",
+      "content": "Bunu görmek istemiyorum... Onların... onların canını yakıyorsunuz..."
+    },
+    {
+      "id": 31,
+      "model": "과거가모",
+      "content": "Endişelenme, küçük Baoyu, sana hiçbir zarar veremezler. Onlar sonsuz bir acıya mahkûm edilmiş şeyler. Sen korksan da üzülsen de acı çekmeye devam edecekler."
+    },
+    {
+      "id": 32,
+      "model": "과거가모",
+      "content": "Bu yüzden onlara tanıklık etmeye devam etmelisin, evlat. Hepsine iyice baktığından emin ol."
+    },
+    {
+      "id": 33,
+      "model": "어린홍루",
+      "content": "Ama... ben istemiyorum."
+    },
+    {
+      "id": 34,
+      "model": "어린홍루",
+      "content": "Dışarı çıkıp Daiyu'yla... Huan'la... oynamak istiyorum."
+    },
+    {
+      "id": 35,
+      "model": "과거가모",
+      "content": "Bir mücevher ancak yerinde sessizce oturup parıldadığında işe yarar, fazlası değil; çünkü varlığının özündeki değer budur."
+    },
+    {
+      "id": 36,
+      "model": "과거가모",
+      "content": "Bundan böyle burayı daha sık ziyaret edeceğiz, o yüzden alışsan iyi olur."
+    },
+    {
+      "id": 37,
+      "place": "Yihongyuan İçi, Geçmiş",
+      "model": "습인과거",
+      "content": "Genç efendi, bir şey mi oldu? Renginiz çok solgun görünüyor!"
+    },
+    {
+      "id": 38,
+      "model": "습인과거",
+      "content": "Bugün Leydi Daiyu ve genç efendi Jia Huan ile uçurtma uçurmaya gideceğinizi söylemiştiniz, değil mi? Leydi Daiyu'nun uçurtması ipinizi mi kopardı?"
+    },
+    {
+      "id": 39,
+      "model": "어린홍루",
+      "content": "Xiren..."
+    },
+    {
+      "id": 40,
+      "model": "어린홍루",
+      "content": "Ben... Orada çok... korkunç bir şey gördüm."
+    },
+    {
+      "id": 41,
+      "model": "어린홍루",
+      "content": "İnsanlar vardı... acı içinde... Ağlayan... insanlar. Durmadan yardım dilendiler ama kimse yardım etmedi, canlarını daha da çok yaktılar..."
+    },
+    {
+      "id": 42,
+      "model": "습인과거",
+      "content": "Neden bahsediyorsunuz, genç efendi? Hangi insanlar, nerede?"
+    },
+    {
+      "id": 43,
+      "model": "어린홍루",
+      "content": "Büyükannemin... beni götürdüğü laboratuvarda..."
+    },
+    {
+      "id": 44,
+      "model": "습인과거",
+      "content": "Orada Kong ailesine yeni bir Bolus üretiminde yardım ettiğini sanıyordum? Neden—"
+    },
+    {
+      "id": 45,
+      "model": "어린홍루",
+      "content": "Bilmiyorum... Yeni bir Heishou yapacaklarını söylediler... Ama gözlerime bir şey bağladıkları için hiçbir deneyi göremedim, sonra da bana insanların ağlamasını izlettiler..."
+    },
+    {
+      "id": 46,
+      "model": "습인과거",
+      "content": "... Bunu nasıl yaparlar."
+    },
+    {
+      "id": 47,
+      "model": "습인과거",
+      "content": "Genç efendi, bunu başka biriyle paylaştınız mı?"
+    },
+    {
+      "id": 48,
+      "model": "어린홍루",
+      "content": "Sadece seninle, Xiren... neden?"
+    },
+    {
+      "id": 49,
+      "model": "습인과거",
+      "content": "... Öyleyse bundan başka kimseye söz etmemelisiniz. Anladınız mı?"
+    },
+    {
+      "id": 50,
+      "model": "어린홍루",
+      "content": "Neden? Ama çok korkuyorum..."
+    },
+    {
+      "id": 51,
+      "model": "어린홍루",
+      "content": "Artık oraya gitmek istemiyorum..."
+    },
+    {
+      "id": 52,
+      "model": "습인과거",
+      "content": "Genç efendi, yardım etmek için elimden bir şey gelir mi bakacağım. Ne gerekiyorsa..."
+    },
+    {
+      "id": 53,
+      "model": "습인과거",
+      "content": "O yüzden lütfen, biraz daha dayanın..."
+    },
+    {
+      "id": 54,
+      "place": "Değerlendirme Arenası İçi B1",
+      "model": "홍루",
+      "content": "Şimdi dönüp düşündüğümde..."
+    },
+    {
+      "id": 55,
+      "model": "홍루",
+      "content": "Sanırım Xiren de en az benim kadar korkmuş ve çaresizdi."
+    },
+    {
+      "id": 56,
+      "model": "홍루",
+      "content": "O zamanlar ona söylememin hiçbir şeyi değiştirmeyeceğini bilmeliydim. Ne yazık ki bilemedim."
+    },
+    {
+      "id": 57,
+      "model": "로쟈",
+      "content": "Ama şimdiki Xiren..."
+    },
+    {
+      "id": 58,
+      "content": "Anılarındaki Xiren, birkaç saat önce gördüğümüz Xiren'e hiç benzemiyordu."
+    },
+    {
+      "id": 59,
+      "content": "Hong Lu buna... <i>aşınma</i> demişti."
+    },
+    {
+      "id": 60,
+      "model": "홍루",
+      "content": "Xiren benim için her zaman çok endişelenirdi. Benim kendim için endişelendiğimden bile fazla."
+    },
+    {
+      "id": 61,
+      "model": "홍루",
+      "content": "Ve tüm o endişe ile kaygı dayanılmaz hâle gelince... sanırım hiçbir şey hissetmemeye karar verdi."
+    },
+    {
+      "id": 62,
+      "model": "홍루",
+      "content": "Çünkü şu anki hâliyle Daguanyuan'a çok daha iyi uyum sağlardı."
+    },
+    {
+      "id": 63,
+      "model": "임대옥",
+      "content": "……."
+    },
+    {
+      "id": 64,
+      "model": "임대옥",
+      "content": "Ben... eski Xiren'i özlüyorum."
+    },
+    {
+      "id": 65,
+      "model": "임대옥",
+      "content": "Gerçi bu duyguda yalnız gibiyim."
+    },
+    {
+      "id": 66,
+      "model": "오티스",
+      "content": "Demek on üçüncü Heishou..."
+    },
+    {
+      "id": 67,
+      "model": "오티스",
+      "content": "... Jia Mu'nun <i>gerçek</i> deneyi olmalıydı."
+    },
+    {
+      "id": 68,
+      "model": "홍루",
+      "content": "... Evet."
+    },
+    {
+      "id": 69,
+      "model": "홍루",
+      "content": "Bana diğer deneyin 'el çabukluğu'nun bir parçası olduğunu söylemişti."
+    },
+    {
+      "id": 70,
+      "model": "그레고르",
+      "content": "Yani aynı anda iki farklı Bolus üretiyordu, ha..."
+    },
+    {
+      "id": 71,
+      "model": "홍루",
+      "content": "Daguanyuan'da hiç kimse Bolus üretme konusunda büyükannem kadar bilgili değildir."
+    },
+    {
+      "id": 72,
+      "model": "임대옥",
+      "content": "Ama Heishou yaratmak için kullanılan Bolus tarifleri o kadar karmaşık ve sıkı korunur ki dışarıdan hiç kimse tariflerini öğrenemez."
+    },
+    {
+      "id": 73,
+      "model": "임대옥",
+      "content": "Onun uzmanlığıyla, hatta Kong ailesinin desteğiyle bile Heishou Sürüsü'nün yeni bir kolunu yaratmak bambaşka bir meseleydi."
+    },
+    {
+      "id": 74,
+      "model": "임대옥",
+      "content": "Bu da bizi şu soruyu sormaya itiyor... Gerçekten yaratmak istediği şey Heishou Sürüsü'nün on üçüncü kolu muydu?"
+    }
+  ]
+}

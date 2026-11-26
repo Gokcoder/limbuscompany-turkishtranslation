@@ -1,0 +1,334 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Ego'nun Derinlikleri - La Mancha Gözü",
+      "model": "산초",
+      "content": "Hiçbir şeyden kaçmadın. Yalnızca anlık tökezlemeler yaşadın."
+    },
+    {
+      "id": 1,
+      "model": "산초",
+      "content": "Yazgısı daha en başından bu hastalıkla lanetlenmiş olan sen..."
+    },
+    {
+      "id": 2,
+      "model": "산초",
+      "content": "... sevmeyi başarabildin. Zihnin bu boğucu, kavurucu susuzluktan kıvranırken bile..."
+    },
+    {
+      "id": 3,
+      "model": "산초",
+      "content": "Bu yüzden beni ölümün kıyısından çekip kurtardın... sevgini paylaşmaya çalıştın..."
+    },
+    {
+      "id": 4,
+      "place": "Küllere Gömülü Bir Yer, Geçmiş",
+      "model": "키호테",
+      "title": "Kan İblisi",
+      "content": "Söyle bana. Neden ölümü arzuladın?"
+    },
+    {
+      "id": 5,
+      "teller": "Sancho",
+      "title": "???",
+      "content": "Çünkü acıdan kurtulmak istedim."
+    },
+    {
+      "id": 6,
+      "model": "키호테",
+      "title": "Kan İblisi",
+      "content": "Ne tuhaf. İnsanların çoğu kendi acılarından azat olmak için başkalarına acı çektirmez mi?"
+    },
+    {
+      "id": 7,
+      "teller": "Sancho",
+      "title": "???",
+      "content": "Acım bu... dinmek bilmeyen soğuktan gelirken... başkalarını incitmek neye yarar ki?"
+    },
+    {
+      "id": 8,
+      "model": "키호테",
+      "title": "Kan İblisi",
+      "content": "Ailen nerede? Kardeşlerin?"
+    },
+    {
+      "id": 9,
+      "teller": "Sancho",
+      "title": "???",
+      "content": "Doğduğum gün bile kimsem yoktu. Tek bildiğim... bu soğuk... bu yalnızlık..."
+    },
+    {
+      "id": 10,
+      "teller": "Sancho",
+      "title": "???",
+      "content": "... Bu yüzden hiç var olmamışım gibi yanıp kül olmak istiyorum."
+    },
+    {
+      "id": 11,
+      "model": "키호테",
+      "title": "Kan İblisi",
+      "content": "Öyleyse..."
+    },
+    {
+      "id": 12,
+      "model": "키호테",
+      "title": "Kan İblisi",
+      "content": "... sana yaşama arzusunu bahşetmeme izin ver."
+    },
+    {
+      "id": 13,
+      "model": "키호테",
+      "title": "Kan İblisi",
+      "content": "Sana bahşedeceğim aile daima yanında olacak. Benimle gel."
+    },
+    {
+      "id": 14,
+      "model": "키호테",
+      "title": "Kan İblisi",
+      "content": "Adımı Quixote olarak bilebilirsin."
+    },
+    {
+      "id": 15,
+      "model": "키호테",
+      "title": "Kan İblisi",
+      "content": "Ya da Don Quixote; soyluluğumun nişanesi olan 'Don' ile."
+    },
+    {
+      "id": 16,
+      "place": -1,
+      "model": "산초",
+      "content": "... ve..."
+    },
+    {
+      "id": 17,
+      "model": "산초",
+      "content": "... kalbimi yeniden attırdı..."
+    },
+    {
+      "id": 18,
+      "place": "Çobanlar Köyü, Geçmiş",
+      "model": "키호테",
+      "content": "Sancho. Böylece maceramız başlıyor."
+    },
+    {
+      "id": 19,
+      "model": "키호테",
+      "content": "Kan İblisi olsun ya da olmasın, kimseden yardım almayacağız! Bu, tüm dünyaya karşı ikimizin savaşı olacak."
+    },
+    {
+      "id": 20,
+      "model": "옛산초",
+      "title": "La Manchaland",
+      "content": "Biliyorum."
+    },
+    {
+      "id": 21,
+      "model": "키호테",
+      "content": "Sanırım yolculuğumuzda pek çok şövalyeyle karşılaşacağız; çoğu da beni düelloya davet edecektir. Vakti geldiğinde arkamı kollayacaksın, değil mi? Düşmanlarımıza korku nedir bilmeyen bir yürekle saldırmalısın."
+    },
+    {
+      "id": 22,
+      "model": "키호테",
+      "content": "Ah, nasıl da unuturum? Bu andan itibaren Kan İblisi kimliklerimizi de geride bırakmalıyız."
+    },
+    {
+      "id": 23,
+      "model": "키호테",
+      "content": "Başka bir deyişle, insanlar gibi görünmeli ve onlar gibi davranmalıyız."
+    },
+    {
+      "id": 24,
+      "model": "옛산초",
+      "title": "La Manchaland",
+      "content": "... Onu da biliyorum. Her ne kadar tuhaf görünse de Rocinante'ni bu yüzden bir at suretine büründürdün."
+    },
+    {
+      "id": 25,
+      "model": "키호테",
+      "content": "Eskiden kandan oluşan ne kadar da güzel, dalgalı bir yelesi vardı..."
+    },
+    {
+      "id": 26,
+      "model": "로시난테",
+      "teller": "Rocinante",
+      "content": "<i>Kişneme</i>..."
+    },
+    {
+      "id": 27,
+      "model": "키호테",
+      "content": "Heyhat. Rocinante bile bu görünümden hoşnut değil. Kendi doğasına hiç yakışmayan bir şekilde iç çekip soluyor..."
+    },
+    {
+      "id": 28,
+      "model": "옛산초",
+      "title": "La Manchaland",
+      "content": "Bu dillerden düşmeyen 'han'ın nerede olduğunu biliyor musun bari?"
+    },
+    {
+      "id": 29,
+      "model": "키호테",
+      "content": "Bunu öğrenmek senin sorumluluğun değil miydi?"
+    },
+    {
+      "id": 30,
+      "model": "옛산초",
+      "title": "La Manchaland",
+      "content": "Neredeyse senin kadar uzun süredir o kalede kapalı kaldım. Nereden bilebilirim ki?"
+    },
+    {
+      "id": 31,
+      "model": "키호테",
+      "content": "Gerçekten de laf anlamaz birisin. Kendinden üstün bir Soydaş'la böylesine küstahça konuşan bir Evlat ne gördüm ne de duydum."
+    },
+    {
+      "id": 32,
+      "model": "옛산초",
+      "title": "La Manchaland",
+      "content": "Hani insanlar gibi görünüp onlar gibi davranacaktık? Ne de olsa bu bir macera, öyle değil mi?"
+    },
+    {
+      "id": 33,
+      "model": "키호테",
+      "content": "Sözü açılmışken, sevgili Sancho. Az önce yolcuların konuşmasına kulak misafiri oldum; dediklerine göre insan yiyen korkunç bir ayının inine çevirdiği bir mağara varmış."
+    },
+    {
+      "id": 34,
+      "model": "옛산초",
+      "title": "La Manchaland",
+      "content": "Cidden mi, bir <i>ayı</i> mı?"
+    },
+    {
+      "id": 35,
+      "model": "옛산초",
+      "title": "La Manchaland",
+      "content": "O zavallı hayvanı üç saniye bile sürmeden yok edebilirim—"
+    },
+    {
+      "id": 36,
+      "model": "키호테",
+      "content": "Aman, yapma. Bunun neresi eğlenceli? Bu azılı canavarla, kitaplardaki Fixer'ların o yiğitçe çarpıştığı savaşlar gibi mücadele edeceğiz!"
+    },
+    {
+      "id": 37,
+      "place": -1,
+      "model": "산초",
+      "content": "O zamanki maceramız... acemice hatalar ve gözü kara bir özgüvenle doluydu, ama..."
+    },
+    {
+      "id": 38,
+      "place": "Çobanlar Köyü, Geçmiş",
+      "model": "키호테",
+      "content": "Ayı etiyle ziyafet de çekeceğiz!"
+    },
+    {
+      "id": 39,
+      "model": "키호테",
+      "content": "Bu hikâyeyi anlattığımızda Dulcinea'nın yüzündeki o şaşkın ifadeyi bir hayal etsene."
+    },
+    {
+      "id": 40,
+      "model": "옛산초",
+      "title": "La Manchaland",
+      "content": "Tiksinti ifadesi desek daha doğru olur."
+    },
+    {
+      "id": 41,
+      "place": -1,
+      "model": "산초",
+      "content": "Kalbim o günlerde hiç olmadığı kadar coşkuyla atıyordu."
+    },
+    {
+      "id": 42,
+      "place": "Bir Kale, Geçmiş",
+      "model": "키호테",
+      "content": "Gece büyük bir hızla yaklaşmakta;"
+    },
+    {
+      "id": 43,
+      "model": "키호테",
+      "content": "Lakin sen gölgeleri ikiye biçerek kendine bir yol açacaksın."
+    },
+    {
+      "id": 44,
+      "model": "키호테",
+      "content": "Eşi benzeri olmayan ailemizin hayır duası ve rızasıyla,"
+    },
+    {
+      "id": 45,
+      "model": "키호테",
+      "content": "Tüm tehlikelere meydan oku ve hepsini alt et."
+    },
+    {
+      "id": 46,
+      "model": "키호테",
+      "content": "Ve nihayet—gerçek mutluluğa eriş."
+    },
+    {
+      "id": 47,
+      "model": "키호테",
+      "content": "Böylesine su götürmez."
+    },
+    {
+      "id": 48,
+      "model": "키호테",
+      "content": "Bugünkü dâhiyane maceralarımın parıldayacağı ihtişam."
+    },
+    {
+      "id": 49,
+      "model": "바리",
+      "content": "Ki bu... bizim de maceramız."
+    },
+    {
+      "id": 50,
+      "model": "바리",
+      "content": "O sözleri hatırlıyorsun, değil mi? Bir Fixer zihnini yozlaşmadan uzak tutmalı, sözünde yalandan sakınmalı ve merhametle hareket etmelidir."
+    },
+    {
+      "id": 51,
+      "model": "바리",
+      "content": "Macerada cesaret göster, ıstırapta acıya göğüs ger."
+    },
+    {
+      "id": 52,
+      "model": "바리",
+      "content": "Ve ne olur, ezilenlere merhamet göstermeyi unutma..."
+    },
+    {
+      "id": 53,
+      "model": "바리",
+      "content": "... ve son olarak..."
+    },
+    {
+      "id": 54,
+      "model": "키호테",
+      "content": "... Peşinde hayatını ortaya koymak pahasına bile olsa hayalinin peşinden git."
+    },
+    {
+      "id": 55,
+      "model": "바리",
+      "content": "Ve kaç ay geçerse geçsin, buraya dönüp bunların hepsini konuşacağız."
+    },
+    {
+      "id": 56,
+      "model": "바리",
+      "content": "Atıldığımız tüm o harika maceraları."
+    },
+    {
+      "id": 57,
+      "place": "Ego'nun Derinlikleri - La Mancha Gözü",
+      "model": "산초",
+      "content": "Aklımı yitirecek olsam bile..."
+    },
+    {
+      "id": 58,
+      "model": "산초",
+      "content": "Tüm bunlar atlıkarıncada dönüp duran sahte bir küheylandan ibaret olsa bile… durmak istemiyorum..."
+    },
+    {
+      "id": 59,
+      "model": "키호테빛",
+      "content": "Bu amansız hastalıkla boğuşmak zorunda kalsan bile mi? Kendi kanına, Babana karşı durmak zorunda kalsan bile mi?"
+    }
+  ]
+}

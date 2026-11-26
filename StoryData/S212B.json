@@ -1,0 +1,151 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Kumarhane 2. Kat",
+      "teller": "Ağlayan Kumarbaz",
+      "title": "J Şirketi Kumarhanesi",
+      "content": "GAAH!!! YİNE Mİ!!!"
+    },
+    {
+      "id": 1,
+      "teller": "Ağlayan Kumarbaz",
+      "title": "J Şirketi Kumarhanesi",
+      "content": "Yine kaybettim, kahretsin! Bu yenilgi serisi neden bitmiyor?!"
+    },
+    {
+      "id": 2,
+      "model": "흥겨운마리아치조직원",
+      "teller": "Mariachi Alegre",
+      "title": "Los Mariachis",
+      "content": "Oye, espera, mola! Ekip, biraz müşteriyle ilgilenmemiz gerekecek!"
+    },
+    {
+      "id": 3,
+      "model": "흥겨운마리아치조직원",
+      "teller": "Mariachi Alegre",
+      "title": "Los Mariachis",
+      "content": "Sayın Müşteri, umarım kuralları unutmamışsınızdır, değil mi?"
+    },
+    {
+      "id": 4,
+      "teller": "Ağlayan Kumarbaz",
+      "title": "J Şirketi Kumarhanesi",
+      "content": "A-ama… O benim... Bütün birikimimi batırdım…"
+    },
+    {
+      "id": 5,
+      "model": "흥겨운마리아치조직원",
+      "teller": "Mariachi Alegre",
+      "title": "Los Mariachis",
+      "content": "Eğer masanın havasını bozmaya devam edersen, seninle bir pañata partisi düzenlemek zorunda kalabiliriz."
+    },
+    {
+      "id": 6,
+      "model": "그레고르",
+      "content": "(Şey, pañata partisi ne demek?)"
+    },
+    {
+      "id": 7,
+      "model": "단테",
+      "content": "<Bilmek bile istemiyorum…>"
+    },
+    {
+      "id": 8,
+      "content": "Kibar ama tehditkâr baskının ardından, ağlayan konuk oturduğu yerden ayağa kalktı."
+    },
+    {
+      "id": 9,
+      "content": "Ve ardından, görevlilerin eline tutuşturduğu bir çift marakası alıp…"
+    },
+    {
+      "id": 10,
+      "content": "… hıçkıra hıçkıra ağlayarak dans etmeye başladı…"
+    },
+    {
+      "id": 11,
+      "model": "히스클리프",
+      "content": "Bu da ne şimdi…?"
+    },
+    {
+      "id": 12,
+      "model": "경쾌한마리아치조직원",
+      "teller": "Mariachi Vivaz",
+      "title": "Los Mariachis",
+      "content": "Bu kata gelen her ziyaretçinin uyması gereken bir kural vardır—una tradición mariachi, yani bir mariachi geleneği diyebiliriz."
+    },
+    {
+      "id": 13,
+      "model": "경쾌한마리아치조직원",
+      "teller": "Mariachi Vivaz",
+      "title": "Los Mariachis",
+      "content": "Kumar bir eğlencedir, yalnızca keyif almak için yapılan bir etkinliktir; bu yüzden getirdiği hüzün ve acı dansla yüceltilmelidir."
+    },
+    {
+      "id": 14,
+      "model": "돈키호테",
+      "content": "Bu şövalyenin dansın ne demek olduğunu göstermesine izin veriniz!"
+    },
+    {
+      "id": 15,
+      "content": "Ne yazık ki, göründüklerinden çok daha acımasız yargıçlardı."
+    },
+    {
+      "id": 16,
+      "model": "흥겨운마리아치조직원",
+      "teller": "Mariachi Alegre",
+      "title": "Los Mariachis",
+      "content": "Bu olmaz."
+    },
+    {
+      "id": 17,
+      "model": "경쾌한마리아치조직원",
+      "teller": "Mariachi Vivaz",
+      "title": "Los Mariachis",
+      "content": "Hareketlerinde zerre kadar samimiyet yok."
+    },
+    {
+      "id": 18,
+      "model": "돈키호테",
+      "content": "Şövalyelik adına, ne demek istersin?!"
+    },
+    {
+      "id": 19,
+      "model": "흥겨운마리아치조직원",
+      "teller": "Mariachi Alegre",
+      "title": "Los Mariachis",
+      "content": "Dans, kalbe açılan bir penceredir."
+    },
+    {
+      "id": 20,
+      "model": "경쾌한마리아치조직원",
+      "teller": "Mariachi Vivaz",
+      "title": "Los Mariachis",
+      "content": "Berrak ve saf bir kalp olmadan tüm anlamını yitirir."
+    },
+    {
+      "id": 21,
+      "model": "돈키호테",
+      "content": "……"
+    },
+    {
+      "id": 22,
+      "model": "돈키호테",
+      "content": "…Değerlendirmenizi ziyadesiyle yakışıksız bulmaktayım."
+    },
+    {
+      "id": 23,
+      "model": "에피",
+      "teller": "Effie",
+      "title": "LCCB",
+      "content": "İşler iyice çığırından çıkıyor… Ne yapıyorsun, Saude?"
+    },
+    {
+      "id": 24,
+      "model": "소드",
+      "teller": "Saude",
+      "title": "LCCB",
+      "content": "Ah, gidişata bakılırsa şirkete sunacağımız özür beyanını hazırlıyorum sadece!"
+    }
+  ]
+}

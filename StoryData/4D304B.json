@@ -1,0 +1,437 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "N Corp.'da Bir Koridor",
+      "model": "구보",
+      "teller": "Gubo",
+      "title": "N Corp.",
+      "content": "Ayrılmaya karar verdin mi, benim budala yoldaşım?"
+    },
+    {
+      "id": 1,
+      "model": "이상",
+      "content": "Beni ikna etmek için değil, yalnızca üzerime atılmak için söylenmiş sözlerdi..."
+    },
+    {
+      "id": 2,
+      "model": "이상",
+      "content": "Canımı yakmasalar da, bir iz bırakmış olabilirler."
+    },
+    {
+      "id": 3,
+      "model": "구보",
+      "teller": "Gubo",
+      "title": "N Corp.",
+      "content": "Dönecek hiçbir yerin yokken, o sendeleyen bedeni de peşinden mi sürüklüyorsun?"
+    },
+    {
+      "id": 4,
+      "model": "구보",
+      "teller": "Gubo",
+      "title": "N Corp.",
+      "content": "Nereye gidersen git, yuva diyebileceğin bir yer bulabileceğine gerçekten inanıyor musun?"
+    },
+    {
+      "id": 5,
+      "model": "구보",
+      "teller": "Gubo",
+      "title": "N Corp.",
+      "content": "O halde dinlenmenin tadını çıkar."
+    },
+    {
+      "id": 6,
+      "model": "구보",
+      "teller": "Gubo",
+      "title": "N Corp.",
+      "content": "Alacakaranlık çöktüğünde geri döneceğim."
+    },
+    {
+      "id": 7,
+      "model": "이상",
+      "content": "Bununla birlikte, geriye kalan son yoldaşım olan Gubo ile yollarımı ayırdım."
+    },
+    {
+      "id": 8,
+      "model": "이상",
+      "content": "Tamamen yapayalnız kalmıştım."
+    },
+    {
+      "id": 9,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Doğru. Böylece hepimiz tek başımıza kaldık."
+    },
+    {
+      "id": 10,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Ancak o zaman..."
+    },
+    {
+      "id": 11,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Nihayet."
+    },
+    {
+      "id": 12,
+      "place": "K Corp. Laboratuvarı",
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Benim sıram gelmişti."
+    },
+    {
+      "id": 13,
+      "model": "싱클레어",
+      "content": "...Dongrang Bey'in cam teknolojisini K Corp.'a devrettiği kısım burası."
+    },
+    {
+      "id": 14,
+      "model": "싱클레어",
+      "content": "Kısa bir süreliğine de olsa Birlik'in yerine geçmiştik, bu yüzden neler olup bittiğini biliyoruz."
+    },
+    {
+      "id": 15,
+      "place": "Gürültülü Dokuz Edebiyatçı Birliği",
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "...Ama onlara çocuk oyuncağı demeni duymak biraz heves kırıcı doğrusu."
+    },
+    {
+      "id": 16,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Hayvanların da tıpkı bizim gibi acı çektiğini öğrendiğinde böyle konuşmayacaksın."
+    },
+    {
+      "id": 17,
+      "place": "Solgun Dokuz Edebiyatçı Birliği",
+      "model": "과거동백",
+      "teller": "Dongbaek",
+      "title": "Dokuz Edebiyatçı Birliği",
+      "content": "Dongrang, Şehir'deki herkesi kurtarmayı planlamıyorsan beceriksizce girişimlerde bulunma."
+    },
+    {
+      "id": 18,
+      "model": "과거동백",
+      "teller": "Dongbaek",
+      "title": "Dokuz Edebiyatçı Birliği",
+      "content": "Bu cılız teknolojinin ihtiyacı olan her bir kişiye yardım edecek güce sahip olduğunu düşünseydim, bunun için her şeyimi verirdim."
+    },
+    {
+      "id": 19,
+      "model": "과거동백",
+      "teller": "Dongbaek",
+      "title": "Dokuz Edebiyatçı Birliği",
+      "content": "Ama... bunun herhangi bir şeyi değiştireceğini mi sanıyorsun? Dünya yine berbat bir yer olmaya devam edecek."
+    },
+    {
+      "id": 20,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "İncinmekte hiçbir sorun yoktu. Bir şeyleri iyileştirmeye çalışarak bedenimi ve kalbimi yıpratmama gerek yoktu. Ne kadar da aptalmışım, değil mi?"
+    },
+    {
+      "id": 21,
+      "model": "과거동백",
+      "teller": "Dongbaek",
+      "title": "Dokuz Edebiyatçı Birliği",
+      "content": "O zaman kendini buna hazırlamalıydın! Memleketinde tek başına hayatta kalmaya dayanamıyorsan, dilini ısırıp ölecek cesaretin olsaydı!"
+    },
+    {
+      "id": 22,
+      "place": "K Corp. Laboratuvarı",
+      "model": "그레고르",
+      "content": "Evet, görünüşe göre Dongrang'ın..."
+    },
+    {
+      "id": 23
+    },
+    {
+      "id": 24,
+      "model": "알폰소",
+      "teller": "Alfonso",
+      "title": "K Corp.",
+      "content": "Neden şaşırdın? Wing'imizin Singularity'si hakkındaki hikâyeleri duymuş olmalısın."
+    },
+    {
+      "id": 25,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "...Yüz yüze bakmak daha farklı hissettirdi sadece. Buraya kadar geleceğimi hiç düşünmemiştim..."
+    },
+    {
+      "id": 26,
+      "model": "알폰소",
+      "teller": "Alfonso",
+      "title": "K Corp.",
+      "content": "Evet, çoğu kişi benzer tepkiler veriyor. Peki... neler yapabildiğini bana hatırlatabilir misin?"
+    },
+    {
+      "id": 27,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Ah, icat ettiğim teknolojinin açıklamasıyla başlayacak olursak..."
+    },
+    {
+      "id": 28,
+      "model": "알폰소",
+      "teller": "Alfonso",
+      "title": "K Corp.",
+      "content": "Dokuzlar Birliği'nin bir üyesi olduğunu duyduğumdan beri beklentilerim özellikle yüksek. Şu... Young-ji denen kişi hâlâ kayıp, değil mi?"
+    },
+    {
+      "id": 29,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "...Evet, öyle."
+    },
+    {
+      "id": 30,
+      "model": "알폰소",
+      "teller": "Alfonso",
+      "title": "K Corp.",
+      "content": "Eh, Birlik'in dağılması yazık olmuş... Ama aralarından birini bünyemize katmayı başarmamız büyük şans."
+    },
+    {
+      "id": 31,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Dokuzlar Birliği... her zaman cömert bir gölge sunuyor, değil mi? O zaman da, şimdi de..."
+    },
+    {
+      "id": 32,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Bu arada, bu bana geçmişte bana böyle ağlayan bir şeyi hatırlattı..."
+    },
+    {
+      "id": 33,
+      "model": "알폰소",
+      "teller": "Alfonso",
+      "title": "K Corp.",
+      "content": "Dongrang?"
+    },
+    {
+      "id": 34,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Ah... Demek istediğim, buraya gelme sebebim..."
+    },
+    {
+      "id": 35
+    },
+    {
+      "id": 36,
+      "model": "이스마엘",
+      "content": "Eskiden Dongrang'a ağlayan o şey..."
+    },
+    {
+      "id": 37,
+      "model": "이스마엘",
+      "content": "Sarı buzağıdan bahsediyor olmalı..."
+    },
+    {
+      "id": 38,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Haha. Şimdi ne yapıyorsun böyle?"
+    },
+    {
+      "id": 39,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Dokuzlar Birliği dağıldı ve oyun sona erdi. Artık Yurang değilsin."
+    },
+    {
+      "id": 40,
+      "model": "이스마엘",
+      "content": "Haklısın, sanırım fazla kaptırdım ve bir anlığına senin \"yoldaşlarından\" biriymişim gibi hissettim."
+    },
+    {
+      "id": 41,
+      "model": "이스마엘",
+      "content": "Dileğini gerçekleştirdiğini söyledin ama ne açıdan bakarsam bakayım bana pek öyle görünmedi."
+    },
+    {
+      "id": 42,
+      "model": "이스마엘",
+      "content": "O buzağıyı kurtardığında da aynı şeyi mi hissetmiştin?"
+    },
+    {
+      "id": 43,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Sözlerine dikkat eder misin? O buzağıyı bir ödül bekleyerek kurtarmadım."
+    },
+    {
+      "id": 44,
+      "model": "히스클리프",
+      "content": "Bunu bilmediğimizi mi sanıyorsun? Zavallı yaratığı ezilerek ölmeden hemen önce canın istediği için kurtardın. Sırayla ona süt içirdiğimiz günleri hatırlıyorum."
+    },
+    {
+      "id": 45,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "O zamanlar bir bedel ödemeden hayat kurtarmanın sorun olmayacağına inanıyordum."
+    },
+    {
+      "id": 46,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Görünüşe göre o gün yakma fırınında kül olan... yalnızca çalışmalarım değilmiş."
+    },
+    {
+      "id": 47,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Zihnimin özenle baktığım bahçesi de onunla birlikte yanıp kül oldu."
+    },
+    {
+      "id": 48,
+      "model": "이상",
+      "content": "Geçmişte bıraktığımız izlere dönüp baktığımızda... hepimiz büyük kayıplar vermişiz."
+    },
+    {
+      "id": 49,
+      "model": "이상",
+      "content": "Görülmesi gerekeni... görememişiz."
+    },
+    {
+      "id": 50,
+      "model": "이상",
+      "content": "Özür dilememe izin ver. Yalnızca yan gözle, kaçamak bakışlar attığım için."
+    },
+    {
+      "id": 51,
+      "model": "이상",
+      "content": "Hepimiz aynı şekilde yıkıma sürükleniyorduk ve sen de farklı değildin... O zamanlar bunu idrak edememiştim."
+    },
+    {
+      "id": 52,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "……"
+    },
+    {
+      "id": 53,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "...Acaba o inek şu an bir yerlerde huzurla otluyor mudur?"
+    },
+    {
+      "id": 54,
+      "model": "오티스",
+      "content": "Bundan eminim. Sen geri dönmesen bile seni bekliyor olacaktır."
+    },
+    {
+      "id": 55,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Beni... tanıyacağını sanmıyorum..."
+    },
+    {
+      "id": 56,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Geçmişteki halimden çok fazla değiştim."
+    },
+    {
+      "id": 57,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Evet, haklısın. Masamın üzerindeki, üstünlüğümü öven tüm o kupalar ve ödüller içi boş birer kabuktan ibaret."
+    },
+    {
+      "id": 58,
+      "model": "동랑",
+      "teller": "Her Şeyi İnkâr Eden Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Görkemle parıldasalar da... içleri bomboş. Eğer Birlik'in bir üyesi olmasaydım asla elde edemeyeceğim kabuklar bunlar."
+    },
+    {
+      "id": 59,
+      "model": "동랑",
+      "teller": "Her Şeyi İnkâr Eden Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Bu yüzden fotoğrafları severdim. Onlar... benim suretimi tüm dürüstlüğüyle barındırıyorlar."
+    },
+    {
+      "id": 60,
+      "model": "동랑",
+      "teller": "Her Şeyi İnkâr Eden Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Ne zaman gökyüzüne baksam... hiçbir şey göremiyorum. Sanki devasa bir gölgenin altındaymışım gibi..."
+    },
+    {
+      "id": 61,
+      "model": "싱클레어",
+      "content": "Dongrang Bey... kiminle konuşuyor...?"
+    },
+    {
+      "id": 62,
+      "model": "단테",
+      "content": "<Bu sefer... Konuştuğu kişi ben değilim gibi.>"
+    },
+    {
+      "id": 63,
+      "model": "돈키호테",
+      "content": "Ben... birazdan neyin vuku bulacağını biliyor olabilirim."
+    },
+    {
+      "id": 64,
+      "model": "돈키호테",
+      "content": "Bu adam Distortion'a doğru ilerliyor..."
+    },
+    {
+      "id": 65,
+      "model": "파우스트",
+      "content": "Elbette, ve Distortion... nihai durak değil, bir süreçteki basamak olabilir."
+    },
+    {
+      "id": 66,
+      "model": "싱클레어",
+      "content": "O zaman... Y-Yardım etmemizin bir yolu var mı..."
+    },
+    {
+      "id": 67,
+      "model": "파우스트",
+      "content": "Zihinsel imgelerin fiziksel biçim aldığı bu mekânda, onun yolunu kaybetmesini engellemek."
+    },
+    {
+      "id": 68,
+      "model": "파우스트",
+      "content": "Bunu yaptığımızda, önünde uzananın kendi yolu olduğunu kendiliğinden kabullenecektir."
+    },
+    {
+      "id": 69,
+      "model": "파우스트",
+      "content": "Ona ancak bu şekilde yardım edebiliriz."
+    }
+  ]
+}

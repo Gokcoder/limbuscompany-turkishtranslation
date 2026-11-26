@@ -1,0 +1,122 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Tiekan Tapınağı'na İnen Yol",
+      "model": "홍루",
+      "content": "Tiekan Tapınağı'na giden en hızlı yolu kullanmak istiyorsak buradan geçmeliyiz."
+    },
+    {
+      "id": 1,
+      "model": "단테",
+      "content": "<Yer altına iniyor gibi görünüyor... >"
+    },
+    {
+      "id": 2,
+      "model": "그레고르",
+      "content": "Aman... bunun en hızlı yol olduğundan emin misin? Şunlar orada ne halt ediyor?"
+    },
+    {
+      "id": 3,
+      "model": "히스클리프",
+      "content": "Eh, bana kalırsa tam da bu yüzden buradalar, yolumuzu kesiyorlar."
+    },
+    {
+      "id": 4,
+      "content": "Zaten kolay olacağını hiç düşünmemiştim..."
+    },
+    {
+      "id": 5,
+      "content": "Haklıymışım gibi görünüyor."
+    },
+    {
+      "id": 6,
+      "model": "사씨사병1",
+      "teller": "Cömert Klan Üyesi",
+      "content": "Olduğun yerde dur. Arkanı dön ve hemen buradan git."
+    },
+    {
+      "id": 7,
+      "model": "사씨사병1",
+      "teller": "Cömert Klan Üyesi",
+      "content": "Bundan daha cömert bir teklif alamazsınız. Dediğimi yapsanız iyi olur."
+    },
+    {
+      "id": 8,
+      "model": "이스마엘",
+      "content": "... Aile Reisi savaşı sona erdi. Sonuçları herkesin duyacağı şekilde ilan ettiler."
+    },
+    {
+      "id": 9,
+      "model": "이스마엘",
+      "content": "O hâlde kimin emriyle bize saldırıyorsunuz?"
+    },
+    {
+      "id": 10,
+      "model": "사씨사병1",
+      "teller": "Cömert Klan Üyesi",
+      "content": "Saf kız."
+    },
+    {
+      "id": 11,
+      "model": "사씨사병1",
+      "teller": "Cömert Klan Üyesi",
+      "content": "Güçlü kuvvetlerin şimdiden burada, Daguanyuan'da toplandığından haberin yok mu?"
+    },
+    {
+      "id": 12,
+      "model": "사씨사병1",
+      "teller": "Cömert Klan Üyesi",
+      "content": "O ufaklığın Xianren ile görüşebildiğinden bile şüpheliyim. Muhtemelen şimdiye yolun bir yerinde kan kaybından ölüyordur."
+    },
+    {
+      "id": 13,
+      "model": "싱클레어",
+      "content": "…!"
+    },
+    {
+      "id": 14,
+      "model": "사씨사병1",
+      "teller": "Cömert Klan Üyesi",
+      "content": "Görünüşe göre bir sürü üçüncü sınıf tip bir araya gelmeye karar vermiş, ha..."
+    },
+    {
+      "id": 15,
+      "model": "사씨사병1",
+      "teller": "Cömert Klan Üyesi",
+      "content": "O cılız güçlerinizle Aile Reisi'ni geri alabileceğinize gerçekten inanıyor musunuz?"
+    },
+    {
+      "id": 16,
+      "model": "이스마엘",
+      "content": "Kaybettiğinizi kabullenemediğiniz için bu ihanet nöbetine kapılanlar sizlersiniz."
+    },
+    {
+      "id": 17,
+      "model": "이스마엘",
+      "content": "Ayrıca 'Aile Reisi'ni geri almak' da ne demek? Onu bizden hiç almış değilsiniz ki."
+    },
+    {
+      "id": 18,
+      "model": "오티스",
+      "content": "Efendinizin adını bile gururla söyleyemiyorsunuz."
+    },
+    {
+      "id": 19,
+      "model": "오티스",
+      "content": "Davanızın haklı olduğuna inansaydınız ilk duyuracağınız şey bu olurdu. Yaptıklarınız tam anlamıyla bir hırsızın eylemleri."
+    },
+    {
+      "id": 20,
+      "model": "사씨사병1",
+      "teller": "Cömert Klan Üyesi",
+      "content": "... Hah, sizin gibi derme çatma bir güruha davamızı duyurmaya ne ihtiyacımız var?"
+    },
+    {
+      "id": 21,
+      "model": "사씨사병1",
+      "teller": "Cömert Klan Üyesi",
+      "content": "Hepsini yok edin!"
+    }
+  ]
+}

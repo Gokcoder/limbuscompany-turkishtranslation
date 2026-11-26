@@ -1,0 +1,1231 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Geçici Komuta Çadırı",
+      "model": "단테",
+      "content": "<Hm? Vergilius ve Charon'a eşlik eden şu kişiler kim?>"
+    },
+    {
+      "id": 1,
+      "model": "로쟈",
+      "content": "Kahretsin, bir el bile sallamadı, ha?"
+    },
+    {
+      "id": 2,
+      "content": "Hayır, mesele Vergilius değildi..."
+    },
+    {
+      "id": 3,
+      "model": "돈키호테",
+      "content": "Hoooagh... Hooah...!"
+    },
+    {
+      "id": 4,
+      "content": "Yanımda duran Don Quixote, yavaş yavaş hiperventilasyon geçirmeye başlıyordu."
+    },
+    {
+      "id": 5,
+      "model": "단테",
+      "content": "<Sen... iyi misin, Don Quixote?>"
+    },
+    {
+      "id": 6,
+      "model": "뫼르소",
+      "content": "Solunum düzenindeki kademeli hızlanma ilk olarak on dakika önce gözlemlendi. Sağlığı ve esenliği için gerçek bir risk oluşturmadığından bunu rapor etmedim."
+    },
+    {
+      "id": 7,
+      "model": "료슈",
+      "content": "Hiperventilasyon vakasıyla başa çıkmanın iyi bir yolunu biliyorum."
+    },
+    {
+      "id": 8,
+      "content": "Ryōshū bana, Don Quixote'yi boğmak istediğini açık ve net bir şekilde belli eden bir bakış attı. Gözlerimi kaçırmak için elimden geleni yaptım."
+    },
+    {
+      "id": 9,
+      "model": "돈키호테",
+      "content": "HA... HAA..."
+    },
+    {
+      "id": 10,
+      "model": "돈키호테",
+      "content": "HAAA... HA... HAAAGGHHHHH..."
+    },
+    {
+      "id": 11,
+      "model": "료슈",
+      "content": "Haah...."
+    },
+    {
+      "id": 12,
+      "content": "Ishmael, Ryōshū'nün yapmasını pek de istemeyeceğimiz bir şey yapmak üzere olduğunu sezerek iç çekti ve öne çıktı."
+    },
+    {
+      "id": 13,
+      "model": "이스마엘",
+      "content": "İç çek... Neler olduğunu anlatabilirim. O Fixer, Hana Birliği'nden."
+    },
+    {
+      "id": 14,
+      "model": "단테",
+      "content": "<Şey, 'Hana Birliği' tüm Fixer Birliği faaliyetlerini denetleyen yerdi, değil mi?>"
+    },
+    {
+      "id": 15,
+      "content": "Görünüşe göre Don Quixote'nin durup dururken Fixer'larla ilgili verdiği o derslerin hepsi boşa gitmemiş."
+    },
+    {
+      "id": 16,
+      "content": "Hiç pek dikkat etmemiştim ama bir şeyi yeterince duyduğunuzda... o dersler bir şekilde beyninize kazınıveriyor."
+    },
+    {
+      "id": 17,
+      "model": "엑스트라해결사1",
+      "teller": "Mırıldanan Fixer",
+      "title": "???",
+      "content": "Hana Birliği'nden bir Fixer mı...?"
+    },
+    {
+      "id": 18,
+      "content": "Bu isim tek başına bile diğer Fixer'lar arasında açıkça büyük bir ağırlık taşıyordu. Bembeyaz giyinmiş Hana Birliği Fixer'ı odaya girerken, hepsi yavaşça dönüp ona baktı."
+    },
+    {
+      "id": 19,
+      "content": "Ve..."
+    },
+    {
+      "id": 20,
+      "model": "엑스트라해결사2",
+      "teller": "Şaşkın Fixer",
+      "title": "???",
+      "content": "Red Gaze de mi...?"
+    },
+    {
+      "id": 21,
+      "model": "엑스트라해결사2",
+      "teller": "Şaşkın Fixer",
+      "title": "???",
+      "content": "Vay canına, bir Color Fixer mı? Burada...?"
+    },
+    {
+      "id": 22,
+      "model": "로쟈",
+      "content": "Hey... görünüşe göre burada bir süperstarımız daha var..."
+    },
+    {
+      "id": 23,
+      "content": "Birlikte bu kadar uzun süre yolculuk ettikten sonra bir şekilde görmeye alıştığımız Vergilius, yalnızca varlığıyla bile odadaki herkesin dikkatini üzerine çekiyordu."
+    },
+    {
+      "id": 24,
+      "content": "Bu bana hatırlattı. Duydum ki Don Quixote, otobüste Vergilius'u gördüğünde saf heyecandan kendinden geçmiş. Bir Color Fixer'ın yanında çalışacak olmanın verdiği katıksız sevinçten neredeyse bayılacakmış."
+    },
+    {
+      "id": 25,
+      "model": "이스마엘",
+      "content": "Sanırım bu beklenen bir şeydi. Vergilius, Color unvanına layık görülme onuruna erişen çok az sayıdaki Fixer'dan biri."
+    },
+    {
+      "id": 26,
+      "model": "까미유카메라",
+      "content": "Chat, bunu görüyor musunuz? Çılgınca, değil mi? Bakın, o kişi Color Fixer Red Gaze'in ta kendisi, kanlı canlı karşımızda. Öyle sıradan, Arka Sokaklar'da geçen bir operasyondan bahsetmiyoruz."
+    },
+    {
+      "id": 27,
+      "model": "까미유카메라",
+      "content": "Oyun öncesi yayınımı hatırlıyor musunuz? Size bunun bir Kentsel Kâbus'tan fazlası olması gerektiğini söylemiştim! Ah, benim için mi endişeleniyorsunuz? Millet. Dinleyin. Tek ihtiyacım olan desteğiniz..."
+    },
+    {
+      "id": 28,
+      "model": "오티스",
+      "content": "Tsk, tsk... şimdiki gençler..."
+    },
+    {
+      "id": 29,
+      "content": "Camille'in hiç durmayan gevezeliği ile Outis'in tam 3 saniyelik aralıklarla dilini şaklatması arasında, ikisinden hangisinin daha sinir bozucu olduğundan emin değildim."
+    },
+    {
+      "id": 30,
+      "content": "... Neyse ki, Camille'in maskaralıklarından giderek bıkan sadece biz değildik."
+    },
+    {
+      "id": 31,
+      "model": "한울",
+      "teller": "???",
+      "title": "Kuzey Hana Birliği",
+      "content": "Bu andan itibaren, Hana Birliği'nden önceden izin alınmış resmî iş kayıtları dışında herhangi bir kayıt faaliyetine izin verilmeyecektir."
+    },
+    {
+      "id": 32,
+      "model": "한울",
+      "teller": "???",
+      "title": "Kuzey Hana Birliği",
+      "content": "Bu emri ihlal ederken yakalanırsanız, Fixer Birliği adınıza ceza puanı işleyecektir. Ve burada toplanan bizler, çok fazla ceza puanı biriktirmenin sonuçlarının pekâlâ farkındayızdır. Fixer Lisansı'nın askıya alınması, derece düşürülmesi..."
+    },
+    {
+      "id": 33,
+      "model": "까미유카메라",
+      "content": "Eh, chat... görünüşe göre bu gecelik gösterinin sonuna geldik. Onlara yiğitçe, asil bir dövüş izleteceğim ve bir dahaki sefere görüşürüz. Ha, bir de 'Birlikte Akşam Yemeği Yemek İstediğim Fixer' yarışmasında oyunuzu vermeyi unutmayın. Gece yarısı kapanıyor!"
+    },
+    {
+      "id": 34,
+      "content": "Hana Fixer'ının soğuk açıklaması, Camille'in ve komuta çadırındaki Fixer'ların üzerine ağır bir kar tabakası gibi çöktü. Hepsi aceleyle cihazlarıyla uğraşıp onları kendi kılıflarına ve çantalarına geri koymaya çalıştı."
+    },
+    {
+      "id": 35,
+      "content": "Bununla birlikte, çadırın içindeki kargaşa hızla yatıştı."
+    },
+    {
+      "id": 36,
+      "model": "이스마엘",
+      "content": "Hak ettiler."
+    },
+    {
+      "id": 37,
+      "model": "한울",
+      "teller": "???",
+      "title": "Kuzey Hana Birliği",
+      "content": "Oradaki. Şu... görünüşe göre çenesi yerinden çıkmış kadın... sizin grubunuzun bir parçası gibi görünüyor. İyi mi?"
+    },
+    {
+      "id": 38,
+      "content": "Hana Birliği'nden gelen Fixer, Don Quixote'ye göz atarak bizim yönümüze doğru soruyor."
+    },
+    {
+      "id": 39,
+      "model": "베르길리우스",
+      "content": "... Ona aldırmayın. Böyle daha kolay."
+    },
+    {
+      "id": 40,
+      "content": "Çok geçmeden, bir P Corp. çalışanı Fixer'ların önüne doğru yürüdü."
+    },
+    {
+      "id": 41,
+      "model": "알레시오",
+      "teller": "???",
+      "title": "P Corp. Personeli",
+      "content": "Pekâlâ. La Manchaland'e karşı dördüncü tur, ha?"
+    },
+    {
+      "id": 42,
+      "model": "알레시오",
+      "teller": "???",
+      "title": "P Corp. Personeli",
+      "content": "Burada olmaktan çok memnunum. Hepinizi gördüğüme sevindim."
+    },
+    {
+      "id": 43,
+      "content": "Bizi gördüğüne çok sevinmiş biri için... başını kaldırıp bizim yönümüze bakmadı bile."
+    },
+    {
+      "id": 44,
+      "model": "알레시오",
+      "content": "Ben P Corp. Arşiv Departmanı'nda 3. Sınıf Dokümantasyon Personel Müdürüyüm. Adım Alessio."
+    },
+    {
+      "id": 45,
+      "model": "알레시오",
+      "content": "Ve o da..."
+    },
+    {
+      "id": 46,
+      "model": "한울",
+      "content": "Han-ul."
+    },
+    {
+      "id": 47,
+      "model": "싱클레어",
+      "content": "Demek... Baş Müdür Cesara brifingi bizzat vermeye gelmemiş."
+    },
+    {
+      "id": 48,
+      "model": "오티스",
+      "content": "Buralara kadar gelip çizmelerini kirletmek istememiş anlaşılan."
+    },
+    {
+      "id": 49,
+      "model": "알레시오",
+      "content": "Pekâlâ, o zaman. Brifinge geçelim, olur mu?"
+    },
+    {
+      "id": 50,
+      "content": "Biz burada durup tahminlerimizi paylaşırken, kendini Alessio olarak tanıtan çalışan monitöre çeşitli görüntüler yüklemeye başladı."
+    },
+    {
+      "id": 51,
+      "model": "히스클리프",
+      "content": "Öööğh... Dostum, gerçekten tüm bu bürokrasiden geçmek zorunda mıyız?"
+    },
+    {
+      "id": 52,
+      "model": "이상",
+      "content": "B-brifing henüz başlamadı bile, oysa..."
+    },
+    {
+      "id": 53,
+      "content": "Heathcliff yüksek sesle, abartılı bir esneme koyveriyor. Diğer Fixer'ların kınayan bakışları o kadar belirgindi ki neredeyse derimi delip geçtiğini hissedebiliyordum..."
+    },
+    {
+      "id": 54,
+      "model": "이스마엘",
+      "content": "Onu tanımıyormuş gibi yapabilir miyiz...?"
+    },
+    {
+      "id": 55,
+      "model": "단테",
+      "content": "<Ha, tüm bu insanlarla burada oturmak kendimi bir nevi Fixer gibi hissettiriyor...>"
+    },
+    {
+      "id": 56,
+      "model": "오티스",
+      "content": "Heh. Baş Yönetici, ben bu küçük çatışmayı gölgede bırakacak sayısız operasyonun liderliğini yaptım—"
+    },
+    {
+      "id": 57,
+      "model": "단테",
+      "content": "<Sayısız mı...?>"
+    },
+    {
+      "id": 58,
+      "content": "Hikâyesinin devamını duymak istiyordum ama görev brifingi gerçekten başlıyordu; merakımı sonraya ertelemeye karar verdim."
+    },
+    {
+      "id": 59,
+      "model": "알레시오",
+      "content": "Önümüzdeki üç saat içinde burada tezahür edecek olan La Manchaland, resmî olarak tanınmış bir Kentsel Kâbus sınıfı fenomendir. Düzinelerce Fixer burayı indirmeye çalışmış ve başarısız olmuştur."
+    },
+    {
+      "id": 60,
+      "model": "알레시오",
+      "content": "... Şimdi kurbanları için bir dakikalık saygı duruşunda bulunacağız."
+    },
+    {
+      "id": 61,
+      "content": "Don Quixote derhâl ciddi bir ifadeyle bakışlarını yere indirdi ama... bunu uzaktan yakından ciddiye alıyormuş gibi görünen kişilerin sayısını on parmağımla sayabilirdim."
+    },
+    {
+      "id": 62,
+      "content": "Bazı Fixer'lar kendi aralarında kurbanların sadece boyundan büyük işlere kalkışan aptallar olduğunu mırıldandı."
+    },
+    {
+      "id": 63,
+      "content": "Sonsuz saflığımla ben bile Fixer'ların hiçbirinin onları gerçekten 'kurban' olarak görmediğini anlayabiliyordum."
+    },
+    {
+      "id": 64,
+      "content": "Sessizliği hafif bir mırıltı ve boş sohbet uğultusu dolduruyor; Fixer'ların yüzünde sanki bunların hepsini daha önce duymuşlar gibi net bir bıkkınlık ifadesi var."
+    },
+    {
+      "id": 65,
+      "model": "알레시오",
+      "content": "Şimdi, dikkatinizi bu ekrana yöneltebilirsem."
+    },
+    {
+      "id": 66,
+      "content": "Ekranda düşük çözünürlüklü birkaç görüntü yüklenmeye başladı."
+    },
+    {
+      "id": 67,
+      "model": "알레시오",
+      "content": "İhtiyatlı bir tahminle, La Manchaland'in kökeninin iki yüz yıl öncesine dayandığı düşünülmektedir."
+    },
+    {
+      "id": 68,
+      "model": "알레시오",
+      "content": "Bu durum fotoğraf kanıtlarına ve fenomenden elde edilip analiz edilen binalar ile malzemelerin çürüme seviyesine dayanarak belirlenmiştir."
+    },
+    {
+      "id": 69,
+      "model": "알레시오",
+      "content": "Ancak La Manchaland, iki ay öncesine kadar halk tarafından büyük ölçüde bilinmiyordu ve görünmezdi. Ve bu 'eğlence parkını' oluşturan ham madde—"
+    },
+    {
+      "id": 70,
+      "model": "엑스트라해결사1",
+      "teller": "Mırıldanan Fixer",
+      "title": "???",
+      "content": "Tsk, bunların hepsini zaten biliyoruz. Sadede gel."
+    },
+    {
+      "id": 71,
+      "model": "알레시오",
+      "content": "Ah, şey... P Corp., bu görevin tüm katılımcılarına yeterli bilgiyi paylaşmakla yükümlüdür."
+    },
+    {
+      "id": 72,
+      "model": "엑스트라해결사1",
+      "teller": "Mırıldanan Fixer",
+      "title": "???",
+      "content": "Ve dediğim gibi, hepimizde fazlasıyla yeterli bilgi var, anlaşıldı mı?! Zaman kaybetmeyi bırakalım ve—"
+    },
+    {
+      "id": 73,
+      "model": "한울",
+      "content": "Oldukça ciddi bir yanılgı içindesiniz gibi görünüyor."
+    },
+    {
+      "id": 74,
+      "model": "한울",
+      "content": "Elbette, buradaki bazı meslektaşlarımın çoğu kişinin küçümsemeye cesaret edemeyeceği beceri ve cesarete sahip tam birer profesyonel olduğundan eminim."
+    },
+    {
+      "id": 75,
+      "model": "엑스트라해결사1",
+      "teller": "Mırıldanan Fixer",
+      "title": "???",
+      "content": "Heh..."
+    },
+    {
+      "id": 76,
+      "model": "오티스",
+      "content": "Heh..."
+    },
+    {
+      "id": 77,
+      "model": "한울",
+      "content": "Ama gerçek şu ki, çoğunuz... yemliksiniz. Çamur kadar sıradan, acınası derecede vasat, bildiğiniz ucuz, kelepir Fixer'larsınız; büyük ihtimalle tüm kariyeriniz boyunca Kentsel Kâbus görevlerine takılıp kalarak toprak dolu sefil sonlarınızla buluşacaksınız. Olabileceğiniz tek şey bu."
+    },
+    {
+      "id": 78,
+      "model": "한울",
+      "content": "... Çoğunuz, bırakın benim gibi 1. Derece Fixer'ların saflarına katılmayı, bu yol sizi kayda değer herhangi bir yere götürmeden önce yolun kenarına düşüp kalacaksınız."
+    },
+    {
+      "id": 79,
+      "model": "한울",
+      "content": "Bazılarınız, belki bir ya da ikiniz, 1. Derece'ye çıkabilir, tabii. Ama Red Gaze'in büyüklüğünün yanına yaklaşmayı hayal etmeye bile cesaret edemeyeceğinizi garanti edebilirim."
+    },
+    {
+      "id": 80,
+      "model": "한울",
+      "content": "Hm, belki de en büyük şansınız onun yanında ölme onuruna erişmek olur. Kendinizle Şehir'in zirvesindekiler arasındaki uçurumu hissederek."
+    },
+    {
+      "id": 81,
+      "content": "Gürültücü Fixer ölüm sessizliğine gömülürken, Fixer'ların yüzündeki sırıtış da hızla silindi."
+    },
+    {
+      "id": 82,
+      "model": "히스클리프",
+      "content": "Vay anasını. Demek o Hana Fixer'ı da... neredeyse rehberin seviyesinde, ha? Ya da en azından hemen onun altındaki bir yerde?"
+    },
+    {
+      "id": 83,
+      "model": "돈키호테",
+      "content": "Aha, yine de Red Gaze sıradan bir 1. Derece Fixer'ın gerisinde kalmayacaktır!"
+    },
+    {
+      "id": 84,
+      "model": "한울",
+      "content": "Öyleyse yerinizi bilin ve brifinge dikkat kesilin."
+    },
+    {
+      "id": 85,
+      "model": "알레시오",
+      "content": "İş birliğiniz için teşekkür ederim. Şimdi, bakalım..."
+    },
+    {
+      "id": 86,
+      "model": "알레시오",
+      "content": "La Manchaland'in burada aniden ortaya çıkmasının nedeni henüz açıklanabilmiş değil."
+    },
+    {
+      "id": 87,
+      "model": "알레시오",
+      "content": "Etkisi hâlâ Arka Sokaklar ile sınırlı olsa da La Manchaland'in benzersizliği, yalnızca varlığıyla bile P Corp. için somut bir tehdit oluşturuyor."
+    },
+    {
+      "id": 88,
+      "model": "휴고",
+      "teller": "Abartılı Fixer",
+      "title": "???",
+      "content": "Evet, kesinlikle dostum. Yerel konut piyasası dibe vurdu ve çakılmaya devam etti, değil mi~?"
+    },
+    {
+      "id": 89,
+      "content": "Daha önce olay yerine girmemizi engellemeye çalışıp sonra sıvışan o Fixer, yavaşça yanımıza sokulup bizimle laflamaya başladı."
+    },
+    {
+      "id": 90,
+      "content": "Çoğumuz onu görmezden geldi ama Hong Lu ona nazik bir sesle karşılık veriyor."
+    },
+    {
+      "id": 91,
+      "model": "홍루",
+      "content": "Ah, öyle mi?"
+    },
+    {
+      "id": 92,
+      "model": "휴고",
+      "teller": "Abartılı Fixer",
+      "title": "???",
+      "content": "Evet. O şey burada ilk kez ortaya çıktığında tam bir delilikti."
+    },
+    {
+      "id": 93,
+      "model": "휴고",
+      "teller": "Abartılı Fixer",
+      "title": "???",
+      "content": "Yoğun bir nüfus merkezinin tam ortasında belirdi. İki cehennem bir arada gibiydi. Tüm o çığlıklar, tüm o kan ve..."
+    },
+    {
+      "id": 94,
+      "model": "료슈",
+      "content": "İki cehennem bir arada, hm? Ne kadar da güzel bir ifade."
+    },
+    {
+      "id": 95,
+      "model": "휴고",
+      "teller": "Abartılı Fixer",
+      "title": "???",
+      "content": "Neyse ki P Corp. binaları esneklikleriyle ünlüdür, bu yüzden yeni tezahür eden fenomen boyunca hepsi bükülse de yıkılmadılar ya da dağılmadılar."
+    },
+    {
+      "id": 96,
+      "model": "휴고",
+      "teller": "Abartılı Fixer",
+      "title": "???",
+      "content": "Her neyse... La Manchaland orada aniden belirip, titreşerek eskiden orada olan tüm binaları ittiğinde, insanlar ezildi ve bir sürü bina yamuldu."
+    },
+    {
+      "id": 97,
+      "model": "휴고",
+      "teller": "Abartılı Fixer",
+      "title": "???",
+      "content": "Bu kadar yıkıcı bir olay için gerçekten çok fazla hayatta kalan oldu. Hepsi binaların içindeki insanları güvende tutan P Corp.'un Tekilliği sayesinde."
+    },
+    {
+      "id": 98,
+      "model": "휴고",
+      "teller": "Abartılı Fixer",
+      "title": "???",
+      "content": "Tezahür ettiği Bölge'de herhangi bir inşaatı sınırlamak için üç kilometre yarıçaplı bir tampon bölge kurdular ama~"
+    },
+    {
+      "id": 99,
+      "model": "그레고르",
+      "content": "... Sadece üç kilometre mi?"
+    },
+    {
+      "id": 100,
+      "model": "파우스트",
+      "content": "P Corp.'un Tekilliği'ni kullanan binalar çok yüksek bir esneklik seviyesine sahiptir; bu da onların teknolojisiyle yapılan binaların şoka tepki olarak çökme veya parçalanma olasılığının çok düşük olduğu anlamına gelir. La Manchaland'in çevresinin yerleşim bölgesiyle hafifçe kesişmesine izin vermenin yeterince güvenli olacağına karar vermiş olmaları muhtemeldir."
+    },
+    {
+      "id": 101,
+      "model": "휴고",
+      "teller": "Abartılı Fixer",
+      "title": "???",
+      "content": "Bilirsin ne derler. P Corp. her yerde güvenli bir yuva kurabilir."
+    },
+    {
+      "id": 102,
+      "model": "휴고",
+      "teller": "Abartılı Fixer",
+      "title": "???",
+      "content": "Tüm o felaket yaşandığında nasıl bir şok olduğunu hayal et işte. Tek övünç kaynakları yerle bir oldu, teknolojilerine olan güven sarsıldı... buralarda emlak piyasasının dibi görmesine şaşmamalı."
+    },
+    {
+      "id": 103,
+      "model": "휴고",
+      "teller": "Abartılı Fixer",
+      "title": "???",
+      "content": "Yani, durum o kadar kötüydü ki yerliler birleşip La Manchaland'i bastı. Pankartlarla falan."
+    },
+    {
+      "id": 104,
+      "model": "단테",
+      "content": "<Demek o pankartlar bununla ilgiliymiş, ha...>"
+    },
+    {
+      "id": 105,
+      "model": "한울",
+      "content": "Hepinizin görebileceği gibi, La Manchaland kendini gösterişli bir şekilde dekore edilmiş bir eğlence parkı olarak sunuyor."
+    },
+    {
+      "id": 106,
+      "model": "한울",
+      "content": "Raporlarda en sık duyulan tanıklıklardan biri, merkez üssünden sekiz kilometrelik bir yarıçap içinde insanların bir tür kaynaksız müzik duyduğunu belirtiyor. Müziğe kapılan birkaç meraklı sivil oraya yaklaştı. Çoğu henüz geri dönmedi."
+    },
+    {
+      "id": 107,
+      "model": "폴라",
+      "content": "'Müziğin' hipnotik özellikler taşıması mümkün müdür?"
+    },
+    {
+      "id": 108,
+      "model": "알레시오",
+      "content": "Hm, bu kesinlikle göz ardı etmeyeceğimiz bir olasılık. Çok fazla ziyaretçi açık uyarı işaretlerini ve çevre şeritlerini görmezden geldi, buna tesadüf diyemeyiz. Tedbiri elden bırakmamak adına, biz ve ilgili kişiler kulak tıkacı takacağız."
+    },
+    {
+      "id": 109,
+      "model": "혈귀사냥꾼",
+      "content": "Bu 'La Manchaland' maddeleştiğinde ne yapmamız gerekiyor?"
+    },
+    {
+      "id": 110,
+      "model": "한울",
+      "content": "Sınırlarına girdiğiniz anda, kendinizi yaklaşan çatışmaya hazırlamanız gerekecek."
+    },
+    {
+      "id": 111,
+      "model": "한울",
+      "content": "Balon dağıtan nazik pierrot'lar, patlamış mısır patlatan eğlence parkı çalışanları, sizi karşılama şarkısıyla selamlayan personel yok."
+    },
+    {
+      "id": 112,
+      "model": "로메로",
+      "content": "……."
+    },
+    {
+      "id": 113,
+      "model": "로메로",
+      "content": "... Sadece Kan İblisleri var."
+    },
+    {
+      "id": 114,
+      "model": "엑스트라해결사1",
+      "teller": "Mırıldanan Fixer",
+      "title": "???",
+      "content": "Ha? Kan İblisleri mi...? Onlar gerçek mi?"
+    },
+    {
+      "id": 115,
+      "model": "엑스트라해결사2",
+      "teller": "Şaşkın Fixer",
+      "title": "???",
+      "content": "Şu meşhur Şehrin Yıldızı, Kan Kızılı Gece'yi duymadın mı? Bazıları Kan Kızılı Gece'nin aslında çok güçlü bir Kan İblisi olduğunu söylüyor."
+    },
+    {
+      "id": 116,
+      "model": "엑스트라해결사1",
+      "teller": "Mırıldanan Fixer",
+      "title": "???",
+      "content": "Evet, insanlar bir sürü şey söylüyor. Şehir'de söylentilerin nasıl yayıldığını bilirsin. Eminim işin aslına bakınca o kadar da çılgınca bir şey değildir."
+    },
+    {
+      "id": 117,
+      "model": "혈귀사냥꾼",
+      "content": "... Hah, söylentiler mi? Kan Kızılı Gece'nin ne kadar dirençli, ne kadar yıkıcı derecede güçlü ve inatçı olduğunu asla bilemezsiniz. Sizin gibi cahillerin o şey hakkında bu kadar hafife alarak konuşmaya hakkı yok."
+    },
+    {
+      "id": 118,
+      "model": "한울",
+      "content": "……."
+    },
+    {
+      "id": 119,
+      "model": "한울",
+      "content": "Evet, içeride bulacağınız tek şey..."
+    },
+    {
+      "id": 120,
+      "model": "한울",
+      "content": "... doymak bilmez açlıklarını sizin kanınızla gidermek için dişlerini bileyen Kan Torbaları ve onları dönüştüren Kan İblisleri olacak."
+    },
+    {
+      "id": 121,
+      "model": "알레시오",
+      "content": "Ah, işte sözüm kesilmeden önce paylaşacağım ayrıntı. La Manchaland içindeki her yapıyı oluşturan ham madde... insan kanıdır. İki yüz yılı aşkın bir geçmişe sahip insan kanı."
+    },
+    {
+      "id": 122,
+      "model": "싱클레어",
+      "content": "... Kan İblisleri kandan eğlence parkı yapabiliyor mu?"
+    },
+    {
+      "id": 123,
+      "model": "로메로",
+      "content": "Oh, şimdi bunu dört gözle bekliyorum işte. Eğer içeride bulacağımız tek şey Kan İblisleriyse, acemileri kıyma yapmakta hiç vakit kaybetmeyeceklerinden eminim."
+    },
+    {
+      "id": 124,
+      "model": "로쟈",
+      "content": "Tüm Fixer'lar böyle mi konuşur? Şu adamın Kan İblisleri hakkında konuşma tarzı, bana Ishy'nin eskiden Büyük Göl hakkında konuşma tarzını çok hatırlatıyor..."
+    },
+    {
+      "id": 125,
+      "model": "이스마엘",
+      "content": "... Hey, en ufak bir hatanın hayatımıza mal olabileceği bir durumda sürekli diken üstünde olduğumuz için bizi suçlayamazsın. Tehlikelerin farkında bile olmayan başkalarının yarın yokmuş gibi uyuklamasının ne kadar sinir bozucu olduğundan bahsetmiyorum bile..."
+    },
+    {
+      "id": 126,
+      "model": "히스클리프",
+      "content": "Ihmm. Uyuklamadım. Ayağıma sürekli basan şu herif sağ olsun..."
+    },
+    {
+      "id": 127,
+      "model": "싱클레어",
+      "content": "... Mm. Mm... Bugün hava ne güzel, değil mi?"
+    },
+    {
+      "id": 128,
+      "content": "Ishmael'in oldukça zorlayıcı emriyle ayağına basan kişi Sinclair'di ama ben sessizliğimi korudum. İsteyeceğim en son şey ikisinin yine didişmeye başlamasıydı..."
+    },
+    {
+      "id": 129,
+      "model": "한울",
+      "content": "... Her neyse. Eğer La Manchaland içinde altı saat hayatta kalmayı başarırsanız, parkın kapanışını duyuran müzik çalmaya başlayacaktır. Bu bilgiyi, sağ çıkmayı başaran her Fixer ve sivilin tanıklıklarıyla çapraz doğrulamayı başardık."
+    },
+    {
+      "id": 130,
+      "model": "한울",
+      "content": "Çıkış şarkısı çalmaya başladığında, La Manchaland'den çıkmak için otuz dakikanız olacak. Bunu başaramazsanız... La Manchaland burada yeniden tezahür edene kadar içeride mahsur kalacaksınız. Bu da sizi Kan İblislerine karşı sonu gelmeyen bir savaşın içine sokacaktır."
+    },
+    {
+      "id": 131,
+      "model": "혈귀사냥꾼",
+      "content": "Tabii o kadar uzun süre hayatta kalabilen olursa..."
+    },
+    {
+      "id": 132,
+      "model": "알레시오",
+      "content": "Ayrıca bazı Fixer'ların belirli eğlence parkı oyuncaklarında kayıp kişileri teşhis ettiğine dair görgü tanığı raporları da var, ancak bu burada bulunanlar için önemli bir ayrıntı değil."
+    },
+    {
+      "id": 133,
+      "model": "한울",
+      "content": "Hayatta kalanların tanıklıklarına ve raporlarına dayanarak, dört ayrı 'Alan'dan oluşan bir La Manchaland haritası çıkarmayı başardık."
+    },
+    {
+      "id": 134,
+      "model": "한울",
+      "content": "Henüz kimse burada yer alan son Alan'a ulaşmayı başaramadı."
+    },
+    {
+      "id": 135,
+      "model": "한울",
+      "content": "Ancak, son Alan'ın kilidini açmak için her Alan'daki... yani sırasıyla Alan 1, 2 ve 3'teki belirli bir cihazın önce etkinleştirilmesi gerektiğini tespit edebildik."
+    },
+    {
+      "id": 136,
+      "model": "한울",
+      "content": "Alan 1 ve 2'deki cihazlar geçmişte etkinleştirildi, ancak henüz kimse Alan 3'tekini etkinleştirmeyi başaramadı."
+    },
+    {
+      "id": 137,
+      "model": "혈귀사냥꾼",
+      "content": "Anlaşıldı. O hâlde biraz zaman kazanmak için doğrudan Alan 3'e yönelmeliyiz, öyle değil mi?"
+    },
+    {
+      "id": 138,
+      "model": "한울",
+      "content": "Hayır. Görünüşe göre La Manchaland ortadan kaybolduğunda cihazlar sıfırlanıyor."
+    },
+    {
+      "id": 139,
+      "model": "알레시오",
+      "content": "Başka bir deyişle, bölüp yönetmemiz gerekecek. Diğer Fixer'larla takım olun, ele alacak bir Alan seçin."
+    },
+    {
+      "id": 140,
+      "model": "로메로",
+      "content": "Hm, anlıyorum. Ayrılın, kendi cihazlarımızı etkinleştirin ve son Alan'da buluşun."
+    },
+    {
+      "id": 141,
+      "model": "로메로",
+      "content": "... tabii her takımın sorumlu olduğu cihazı başarıyla etkinleştirdiği varsayılırsa."
+    },
+    {
+      "id": 142,
+      "model": "알레시오",
+      "content": "Doğru. La Manchaland sorununu çözmenin anahtarının son Alan'da yattığından şüpheleniyoruz."
+    },
+    {
+      "id": 143,
+      "model": "로메로",
+      "content": "Pfft..."
+    },
+    {
+      "id": 144,
+      "model": "한울",
+      "content": "Paylaşmak istediğiniz bir şey mi var?"
+    },
+    {
+      "id": 145,
+      "model": "로메로",
+      "content": "Komik değil mi? Son Alan'ın kilidini açmak için La Manchaland'in her bölümünde bir tür cihazı etkinleştirmeye gitmek zorunda olmamız..."
+    },
+    {
+      "id": 146,
+      "model": "로메로",
+      "content": "Bir nevi oyun gibi, değil mi? Sanki La Manchaland'in kudretine meydan okumaya cesaret edenlere geçmeleri gereken aşamalar, yerine getirmeleri gereken koşullar sunuyorlar."
+    },
+    {
+      "id": 147,
+      "model": "혈귀사냥꾼",
+      "content": "Kan İblislerinin ne düşündüğünü nereden bilebiliriz? O canavarlar doğuştan çarpıktır."
+    },
+    {
+      "id": 148,
+      "model": "폴라",
+      "content": "Hana, teyit etmek istediğimiz bir şey var."
+    },
+    {
+      "id": 149,
+      "model": "폴라",
+      "content": "Zwei Birliği burada imha ödülü için değil, müşterimizi kurtarmak için bulunuyor."
+    },
+    {
+      "id": 150,
+      "model": "까미유",
+      "content": "Mm~ Zwei ve Cinq demek istemedin mi? Beni dışarıda bırakma~"
+    },
+    {
+      "id": 151,
+      "model": "폴라",
+      "content": "... Dolayısıyla, Zwei ve Cinq'in o cihazları etkinleştirmek için üç Alan'a girmek gibi bir nedeni yok."
+    },
+    {
+      "id": 152,
+      "model": "한울",
+      "content": "... Sanırım doğruluk açısından buradan sonrasını siz devralabilirsiniz."
+    },
+    {
+      "id": 153,
+      "model": "알레시오",
+      "content": "Ah, tabii."
+    },
+    {
+      "id": 154,
+      "model": "알레시오",
+      "content": "Pekâlâ. Eminim hepinizin burada bulunmak için kendi nedenleri vardır, değil mi?"
+    },
+    {
+      "id": 155,
+      "model": "알레시오",
+      "content": "Bu nedenle, biz P Corp. olarak bir imha payı fonu oluşturduk; bu da La Manchaland'in imhasına ne kadar katkıda bulunduğunuza bağlı olarak ödül parasını dağıtacağımız anlamına geliyor."
+    },
+    {
+      "id": 156,
+      "model": "로메로",
+      "content": "... Başarılı bir sonuç alındığını varsayarsak, tabii."
+    },
+    {
+      "id": 157,
+      "model": "알레시오",
+      "content": "Eğer amacınız La Manchaland'i imha etmek değilse, kendi sözleşmelerinizi yerine getirmek için tek başınıza dolaşmakta özgürsünüz. Bu keşif gezisinin başarıyla tamamlanmasının ardından o fondan herhangi bir ödeme almayacağınızı kabul ettiğiniz sürece, dilediğinizi yapmakta serbestsiniz."
+    },
+    {
+      "id": 158,
+      "model": "알레시오",
+      "content": "Ancak, ayrıntılarından haberdar olabilmemiz için o sözleşmenin bir kopyasını da sunmanızı rica ediyoruz."
+    },
+    {
+      "id": 159,
+      "model": "폴라",
+      "content": "Anlaşıldı. Bu toplantı biter bitmez teslim edeceğim."
+    },
+    {
+      "id": 160,
+      "model": "혈귀사냥꾼",
+      "content": "Bundan bahsetmişken, bu fırsatı bir şey ilan etmek için kullanmak istiyorum. Eğer... ve herhangi biriniz hak ettiğinizden fazla ödül aşırmak için bizim sırtımızdan geçinmeye kalkarsa demek istiyorum... sizi de avlarım. Anlaşıldı mı?"
+    },
+    {
+      "id": 161,
+      "model": "로메로",
+      "content": "Hanımlar ve beyler, onun boş tehditler savurmadığına kefil olabilirim. Onu durdurabileceğime söz veremem, hmm?"
+    },
+    {
+      "id": 162,
+      "model": "싱클레어",
+      "content": "Gerçekten de çok ateşli biri..."
+    },
+    {
+      "id": 163,
+      "model": "한울",
+      "content": "... Bu sözleşmeye çok büyük paraların bağlı olduğunu anlıyorum. Ancak, birincil hedefimizin kayıpları en aza indirmek ve daha fazla kaybolma vakasını önlemek olduğunu unutmayın. O bencilliğin bir kısmını geride bırakın ve ortak iyilik için iş birliği yapın."
+    },
+    {
+      "id": 164,
+      "model": "혈귀사냥꾼",
+      "content": "... Pekâlâ, iş birliği yapacağım. Eğer böyle bir şey mümkünse tabii."
+    },
+    {
+      "id": 165,
+      "model": "한울",
+      "content": "……."
+    },
+    {
+      "id": 166,
+      "content": "Hana Fixer'ı ona karşı çıkmadı."
+    },
+    {
+      "id": 167,
+      "content": "Ağırlığını koymaktan çekinmeyecek türden biriydi... bizi kolayca iş birliği yapmaya zorlayabilirdi. Ama görünüşe göre iş o noktaya gelirse, iç çatışmaya girmemize engel olmayacaktı."
+    },
+    {
+      "id": 168,
+      "content": "... Don Quixote, onun tavsiyesini hararetle başını sallayarak onaylayan tek kişiydi."
+    },
+    {
+      "id": 169,
+      "model": "가시춘",
+      "title": "???",
+      "content": "Peki, kim kiminle gidiyor? Ve hangi Alan'a?"
+    },
+    {
+      "id": 170,
+      "content": "Brifingi sessizce dinleyen Hong Lu'nun küçük kız kardeşi Xichun, bir soruyla elini kaldırdı."
+    },
+    {
+      "id": 171,
+      "model": "한울",
+      "content": "Bireysel yeteneklerinize, potansiyelinize ve uyumunuza dair kurum içi veri analizlerimize dayanarak takımlara ve Alan'lara atanacaksınız."
+    },
+    {
+      "id": 172,
+      "model": "가시춘",
+      "title": "???",
+      "content": "Yani muhtemelen aşırı kalabalıktan kaçınmalıyız, ha."
+    },
+    {
+      "id": 173,
+      "model": "가시춘",
+      "title": "???",
+      "content": "Örneğin, başımıza bir düzine kadar kişiyi musallat etmek gibi..."
+    },
+    {
+      "id": 174,
+      "model": "한울",
+      "content": "... Aynı Alan'da çok fazla insanın yığılmasını önlemeyi amaçlıyoruz."
+    },
+    {
+      "id": 175,
+      "model": "로쟈",
+      "content": "Küçümsemesini hiç gizlemiyor, değil mi?"
+    },
+    {
+      "id": 176,
+      "model": "싱클레어",
+      "content": "Ş-şey, s-sanki onun peşimize takılmasını biz çok istiyorduk da..."
+    },
+    {
+      "id": 177,
+      "model": "홍루",
+      "content": "……."
+    },
+    {
+      "id": 178,
+      "model": "알레시오",
+      "content": "Başka sorunuz yoksa, hepinizi takımlara ve Alan eşleşmelerine atayacağım—"
+    },
+    {
+      "id": 179,
+      "model": "돈키호테",
+      "content": "DUUUURUN!"
+    },
+    {
+      "id": 180,
+      "content": "Odadaki her bir Fixer, onun gümbürdeyen kükremesiyle Don Quixote'ye bakmak için hızla döndü. Belki de sesindeki saf coşkudan dolayıydı... ya da belki de sıkıcı brifing neredeyse bitmek üzereyken o 'son bir soru'yu sormasına sinirlenmişlerdi."
+    },
+    {
+      "id": 181,
+      "model": "이스마엘",
+      "content": "Lütfen... bana bunun gerçekten yaşandığını söylemeyin."
+    },
+    {
+      "id": 182,
+      "model": "히스클리프",
+      "content": "Ooh. Hey, bu sefer beni gerçekten uyandırdı bu."
+    },
+    {
+      "id": 183,
+      "model": "그레고르",
+      "content": "Hayır, hayır. Geri uyumak için en iyi zaman bu olabilir, dostum."
+    },
+    {
+      "id": 184,
+      "model": "오티스",
+      "content": "Eskiden olsa yargısız infazla sonuçlanırdı..."
+    },
+    {
+      "id": 185,
+      "model": "알레시오",
+      "content": "Pekâlâ... Ve sorunuz nedir...?"
+    },
+    {
+      "id": 186,
+      "model": "돈키호테",
+      "content": "Dinleyin, zira brifinginizde en büyük önemi haiz bilginin eksik olduğu görülmektedir."
+    },
+    {
+      "id": 187,
+      "model": "알레시오",
+      "content": "Öyle... mi...? Şey, bir dakika lütfen."
+    },
+    {
+      "id": 188,
+      "content": "Alessio telaşla brifing sayfalarını karıştırmaya başladı."
+    },
+    {
+      "id": 189,
+      "model": "돈키호테",
+      "content": "Bu korkunç eğlence parkının kurbanları için kurtarma operasyonu ne zaman başlayacak?"
+    },
+    {
+      "id": 190,
+      "model": "돈키호테",
+      "content": "Böylesine büyük ölçekli bir operasyonun, yalnızca Zwei ve Cinq Birliği'nden Sörlerin ve Hanımefendilerin yardımıyla başarılmasının güç olabileceğine inanıyorum."
+    },
+    {
+      "id": 191,
+      "model": "폴라",
+      "content": "……."
+    },
+    {
+      "id": 192,
+      "model": "휴고",
+      "teller": "Abartılı Fixer",
+      "title": "???",
+      "content": "Şey..."
+    },
+    {
+      "id": 193,
+      "model": "까미유",
+      "content": "Hey, bu ne, oynadığın bir rol falan mı?"
+    },
+    {
+      "id": 194,
+      "model": "까미유",
+      "content": "Hiç ana akım değil, hoşuma gitti. Yine de bir rol oynamanın biraz demode olduğunu söylemeliyim. En azından izleyicilerimin böyle bir şeyden keyif almayacağını biliyorum."
+    },
+    {
+      "id": 195,
+      "model": "폴라",
+      "content": "Görünüşe göre bir yanlış anlaşılma olmuş. Sözleşmemizin ziyaretçileri kurtarmakla—hele ki hepsini kurtarmakla—hiçbir ilgisi yok. Sözleşmemiz, müşterimiz tarafından bizden talep edilen belirli bir ziyaretçiye yönelik bir arama-kurtarma operasyonudur."
+    },
+    {
+      "id": 196,
+      "model": "돈키호테",
+      "content": "O hâlde..."
+    },
+    {
+      "id": 197,
+      "model": "돈키호테",
+      "content": "... geri kalan kurbanlar için kurtarma ekibini kim oluşturacak?"
+    },
+    {
+      "id": 198,
+      "model": "까미유",
+      "content": "Hah, ciddi mi bu?"
+    },
+    {
+      "id": 199,
+      "model": "엑스트라해결사1",
+      "teller": "Mırıldanan Fixer",
+      "title": "???",
+      "content": "Bu aptallar nereden çıktı?"
+    },
+    {
+      "id": 200,
+      "model": "엑스트라해결사2",
+      "teller": "Şaşkın Fixer",
+      "title": "???",
+      "content": "Dostum, dur bakayım."
+    },
+    {
+      "id": 201,
+      "model": "이스마엘",
+      "content": "……."
+    },
+    {
+      "id": 202,
+      "model": "폴라",
+      "content": "Birini kurtarmak için özel olarak sözleşme yapmadıysanız, ödüller için kayıp şahıs ilanlarına göz atmanızı öneririm."
+    },
+    {
+      "id": 203,
+      "model": "돈키호테",
+      "content": "Lakin... arzuladığım şey ödül vaadi değildir."
+    },
+    {
+      "id": 204,
+      "model": "돈키호테",
+      "content": "Bunca yiğit Fixer burada toplanmışken, tek bir kişi bile kurtarıcı rolünü üstlenmiyor mu? Rica ederim, Zwei'ın Fixer'ı. Kendilerine \"Kalkanınız\" diyen o Zwei'dan biri değil misiniz siz—"
+    },
+    {
+      "id": 205,
+      "model": "까미유",
+      "content": "Evet, kalkanlar elbette. Onlarla resmî bir sözleşme imzalayan her kimse, onun demir kalkanı."
+    },
+    {
+      "id": 206,
+      "model": "돈키호테",
+      "content": "Yazıklar olsun, bir Fixer hayatını sığ sermaye vaatleri üzerine tehlikeye atmamalıdır! Söyleyin bana, Birliklerin Fixer'ları ne zaman onuru açgözlülük uğruna terk etti?!"
+    },
+    {
+      "id": 207,
+      "model": "까미유",
+      "content": "... Ah, hay aksi. Tamam, bu kadar oyun yeter. Kiminle konuştuğun hakkında en ufak bir fikrin var mı senin—"
+    },
+    {
+      "id": 208,
+      "model": "돈키호테",
+      "content": "Pekâlâ farkındayım, Cinq Birliği 3. Kısım'ın genç Camille'i. Aylık Fixer'lar dergisinin sık konuğu. Şu anda 'Birlikte Akşam Yemeği Yemek İstediğim Fixer'lar' yarışmasında 7. sırada."
+    },
+    {
+      "id": 209,
+      "model": "까미유",
+      "content": "H-ha, demek biliyorsun... bir dakika, sadece 7. sırada mıyım?"
+    },
+    {
+      "id": 210,
+      "model": "까미유",
+      "content": "Neyse, şu an bunun bir önemi yok. Fixer'lar hakkında bu kadar bilgiliysen, o zaman bunu da bildiğinden eminimdir."
+    },
+    {
+      "id": 211,
+      "model": "까미유",
+      "content": "Ben, Cinq Birliği'nin bir Fixer'ı olarak, boş laflarla nefes tüketecek biri değilim. Bir meseleyi çözmek veya tavrımızı ortaya koymak istediğimizde düello yaparız. Ölümüne resmî bir düello."
+    },
+    {
+      "id": 212,
+      "model": "돈키호테",
+      "content": "O hâlde..."
+    },
+    {
+      "id": 213,
+      "model": "돈키호테",
+      "content": "Seni bir düelloda alt edersem sözlerime kulak verecek misin?"
+    },
+    {
+      "id": 214,
+      "model": "까미유",
+      "content": "Ne?"
+    },
+    {
+      "id": 215,
+      "model": "돈키호테",
+      "content": "Seni bir düelloda alt edersem..."
+    },
+    {
+      "id": 216,
+      "model": "돈키호테",
+      "content": "... kaybolanlar için çıkacağımız kurtarma görevinde bize yardım edeceğine onurun üzerine yemin edecek misin?"
+    },
+    {
+      "id": 217,
+      "model": "까미유",
+      "content": "Dur. Sen ciddi ciddi beni düelloya mı..."
+    },
+    {
+      "id": 218,
+      "model": "단테",
+      "content": "<Hayır...>"
+    },
+    {
+      "id": 219,
+      "model": "돈키호테",
+      "content": "Ben, Don Quixote, ister istemez inancımdan bu kadar kolay vazgeçemem! Seni işbu vesileyle bir düelloya davet ediyorum!"
+    },
+    {
+      "id": 220,
+      "content": "İşler hızla kontrolden çıkmaya başlıyordu."
+    },
+    {
+      "id": 221,
+      "content": "Neredeyse panikleyerek Vergilius'a doğru baktım..."
+    },
+    {
+      "id": 222,
+      "model": "베르길리우스",
+      "content": "……."
+    },
+    {
+      "id": 223,
+      "content": "... ama ifadesini okuyamadım. Sadece o anlaşılmaz sessizliğiyle bize bakıyordu."
+    },
+    {
+      "id": 224,
+      "content": "... Neredeyse... sıcaklık gibi hissettiren bir sessizlik...?"
+    },
+    {
+      "id": 225,
+      "content": "Nedense, bunun beni açık bir öfkeden daha çok korkuttuğunu fark ettim."
+    },
+    {
+      "id": 226,
+      "model": "알레시오",
+      "content": "... Pekâlâ, o zaman. Brifingi burada sonlandırıyorum."
+    },
+    {
+      "id": 227,
+      "model": "뫼르소",
+      "content": "Önceki deneyimlerden yola çıkarak, şu anda gelişmekte olan durumu durdurmanın imkânsız olacağı belirlenebilir."
+    },
+    {
+      "id": 228,
+      "model": "뫼르소",
+      "content": "Göz bebekleri büyümüş. Kaşlar dik bir açıyla çatılmış. Herhangi bir dış girdiye kulak vermeyi açıkça reddediyor. Onu ikna etme girişimlerimiz anlamlı bir yanıtla karşılanmayacaktır."
+    },
+    {
+      "id": 229,
+      "model": "단테",
+      "content": "<Demek aklını kaçırmış...>"
+    },
+    {
+      "id": 230,
+      "model": "파우스트",
+      "content": "Daha önce boş arazide, meraklı gözlerin yokluğundan dolayı bundan bahsetmeyi ihmal etmiştim Dante..."
+    },
+    {
+      "id": 231,
+      "model": "파우스트",
+      "content": "... Bu vakaya katılan her Fixer'ın gözleri dikkatle üzerimizdeyken saatini çevirmeni tavsiye etmem. Özellikle de elde edilecek çok az faydanın olduğu bir düello için."
+    },
+    {
+      "id": 232,
+      "model": "파우스트",
+      "content": "Buna farklı dünyalardan Identity çağırmak veya E.G.O kullanımı da dâhildir."
+    },
+    {
+      "id": 233,
+      "model": "단테",
+      "content": "<Ş-şey, evet. Ama... içeri girdiğimizde onları kullanmayacak değiliz, değil mi? Bunda yanlış olan ne var ki—>"
+    },
+    {
+      "id": 234,
+      "content": "Tam Faust'u aksine ikna etmeye çalışırken, Don Quixote araya girdi ve kararlı bir şekilde başını iki yana salladı."
+    },
+    {
+      "id": 235,
+      "model": "돈키호테",
+      "content": "Hayır, endişelenmeyiniz. Bu gereksiz bir koltuk değneğidir."
+    },
+    {
+      "id": 236,
+      "model": "단테",
+      "content": "<N-ne... ciddi misin?!>"
+    },
+    {
+      "id": 237,
+      "model": "돈키호테",
+      "content": "Cinq Birliği'nin bir üyesine karşı yapılan düello adil ve hakkaniyetli olmalıdır! Bu kutsal savaşımda sizin gücünüzü ödünç almayı asla niyetlenmedim, Saygıdeğer Yönetici!"
+    },
+    {
+      "id": 238,
+      "model": "단테",
+      "content": "<…….>."
+    },
+    {
+      "id": 239,
+      "model": "까미유",
+      "content": "... Pekâlâ."
+    },
+    {
+      "id": 240,
+      "model": "까미유",
+      "content": "Seni yerden yere çalışımı izleyecek hayranlarımın burada olmaması kötü... Ama eminim buradaki birileri hikâyeyi ağızdan ağıza yayacaktır."
+    },
+    {
+      "id": 241,
+      "model": "까미유",
+      "content": "Acıyıp eldivenimi yere atacak değilim. En garde, petit nouveau!"
+    }
+  ]
+}

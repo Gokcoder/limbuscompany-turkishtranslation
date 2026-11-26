@@ -1,0 +1,346 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Karnaval Geçidi",
+      "content": "... Geçidin en çarpıcı kısmı yaklaşıyor olmalı. Şarkı bir kez daha değişiyor."
+    },
+    {
+      "id": 1,
+      "model": "돌시부하2",
+      "teller": "Şemsiye Tutan Kan İblisi",
+      "content": "♬Ve inşa ettik♬ ♬Kendi öz♬ (Mutlu krallığımızı!)"
+    },
+    {
+      "id": 2,
+      "model": "돌시부하2",
+      "teller": "Şemsiye Tutan Kan İblisi",
+      "content": "♬Veda et♬ ♬acıya♬ (Huzurla uyu, ey Baba!)"
+    },
+    {
+      "id": 3,
+      "model": "돌시부하2",
+      "teller": "Şemsiye Tutan Kan İblisi",
+      "content": "♬Şenlensin herkes şimdi♬ ♬Bu neşe krallığında♬"
+    },
+    {
+      "id": 4,
+      "model": "돌시부하2",
+      "teller": "Şemsiye Tutan Kan İblisi",
+      "content": "♬La Manchaland'de♬ (Gelin, hepiniz gelin!)"
+    },
+    {
+      "id": 5,
+      "model": "단테",
+      "content": "<O... Dulcinea mı...?>"
+    },
+    {
+      "id": 6,
+      "content": "Gösterişli, mor şemsiyenin altında duruyordu."
+    },
+    {
+      "id": 7,
+      "content": "Ve ayaklarının altında, bu tuhaf gösterinin ağına düşmüş, yavaş yavaş ölen biri kıvranıyordu."
+    },
+    {
+      "id": 8,
+      "content": "... Boş arazide karşılaştığımız o Kan İblisi Avcısı."
+    },
+    {
+      "id": 9,
+      "model": "가시춘",
+      "title": "???",
+      "content": "... Avcılar bile mi...?"
+    },
+    {
+      "id": 10,
+      "model": "돈키호테",
+      "content": "İŞİTİNİZ!!! Bu alçaklığa derhal son veriniz!!!"
+    },
+    {
+      "id": 11,
+      "model": "돌시네아",
+      "content": "……."
+    },
+    {
+      "id": 12,
+      "content": "Güzel, gösterişli elbisesiyle Geçide önderlik eden Kan İblisi..."
+    },
+    {
+      "id": 13,
+      "content": "... şemsiyesinin altından, maskesinin ardından bizi sessizce süzdü."
+    },
+    {
+      "id": 14,
+      "model": "돌시네아",
+      "content": "O halde konuş."
+    },
+    {
+      "id": 15,
+      "model": "돌시네아",
+      "content": "Neden durmalıyız?"
+    },
+    {
+      "id": 16,
+      "model": "돈키호테",
+      "content": "Pek basit bir cevabı olan bir sualdir bu. Hem de apaçık."
+    },
+    {
+      "id": 17,
+      "model": "돈키호테",
+      "content": "Zira işlediğiniz alçaklık haksızlıktır!"
+    },
+    {
+      "id": 18,
+      "model": "돈키호테",
+      "content": "Bu kötülük yuvası La Manchaland'in başına yıkım yağdırmaya geldik."
+    },
+    {
+      "id": 19,
+      "model": "돈키호테",
+      "content": "O yüzden kurucunuzun nerede olduğunu açıkça söyleyiniz ve hak ettiğiniz cezayı kabulleniniz!"
+    },
+    {
+      "id": 20,
+      "model": "돌시네아",
+      "content": "Anlıyorum."
+    },
+    {
+      "id": 21,
+      "model": "돌시네아",
+      "content": "Demek hâlâ o çocuksu hayal oyununu oynuyorsun."
+    },
+    {
+      "id": 22,
+      "model": "돈키호테",
+      "content": "Hayal oyunu değil bu! Kutsal maceramın bir parçasıdır."
+    },
+    {
+      "id": 23,
+      "model": "돌시네아",
+      "content": "Ah, o gözlerin..."
+    },
+    {
+      "id": 24,
+      "model": "돌시네아",
+      "content": "Onlardan hep nefret etmişimdir."
+    },
+    {
+      "id": 25,
+      "model": "돌시네아",
+      "content": "Sanki önündeki hiçbir şey ilgine değmezmiş gibi bakan o kibirli kayıtsızlık. Sanki bu dünyanın bir parçası değilmişsin de yalnızca kopuk bir gözlemciymişsin gibi."
+    },
+    {
+      "id": 26,
+      "model": "돌시네아",
+      "content": "Gözlerinin ne zaman yeniden böylesine canlı parıldayacağını uzun süre merak ettim..."
+    },
+    {
+      "id": 27,
+      "model": "돌시네아",
+      "content": "... ve şimdi nihayet onları gördüğümde... hâlâ nefret ettiğimi fark ediyorum."
+    },
+    {
+      "id": 28,
+      "model": "돌시네아",
+      "content": "Tüm o ışıltısına rağmen hâlâ aynı ölçüde iğrenç, tiksindirici... ve nefret verici."
+    },
+    {
+      "id": 29,
+      "model": "돌시네아",
+      "content": "... Her gün bir daire çizerek geçit yaptık, hep aynı rotada, hep aynı kalple."
+    },
+    {
+      "id": 30,
+      "model": "돌시네아",
+      "content": "Yeni bir günün başlamasını dileyerek..."
+    },
+    {
+      "id": 31,
+      "model": "돌시네아",
+      "content": "Geçidin Prensi rolünü oynayan Cassetti kendi krallığını kurmak için bizi terk etmiş olsa da..."
+    },
+    {
+      "id": 32,
+      "model": "돌시네아",
+      "content": "... tek bir Prenses bile konuklarımızı coşturmaya yetecektir."
+    },
+    {
+      "id": 33,
+      "model": "이스마엘",
+      "content": "... İnsanları bu müzikle hipnotize eden sen miydin?"
+    },
+    {
+      "id": 34,
+      "model": "돌시네아",
+      "content": "Yanlış soru. Çünkü ben de bir yanılsamanın büyüsüne kapılmıştım."
+    },
+    {
+      "id": 35,
+      "model": "돌시네아",
+      "content": "Sırf en önde duruyorum diye herkes beni bu geçidin hanımı, yola öncülük eden kişi sanıyor."
+    },
+    {
+      "id": 36,
+      "model": "돌시네아",
+      "content": "Çünkü ben Dulcinea'yım; en güzel... en asil olan... Bana Karnavalın Hanımı rolü verildi."
+    },
+    {
+      "id": 37,
+      "model": "돌시네아",
+      "content": "Ona öncülük etmiyorum; Geçidin bir başka gösterisinden ibaretim."
+    },
+    {
+      "id": 38,
+      "model": "료슈",
+      "content": "Hah, şimdi anlıyorum."
+    },
+    {
+      "id": 39,
+      "model": "료슈",
+      "content": "Bu, sonsuz bir döngüde birbirini ısıran kırık dökük şeylerin geçidi."
+    },
+    {
+      "id": 40,
+      "model": "돈키호테",
+      "content": "……."
+    },
+    {
+      "id": 41,
+      "model": "돌시네아",
+      "content": "Şimdi anlıyor musun?"
+    },
+    {
+      "id": 42,
+      "model": "돌시네아",
+      "content": "La Manchaland'in, başlangıçlarımızı ve sonlarımızı yeniden yaşadığımız yer olduğunu?"
+    },
+    {
+      "id": 43,
+      "model": "돌시네아",
+      "content": "Çünkü lunaparklarda mutlu olmayan şeylere yer olmadığı söylenirdi..."
+    },
+    {
+      "id": 44,
+      "model": "돌시네아",
+      "content": "Başlangıçlarımızı ve sonlarımızı sonsuza dek tekrarlamaya mahkûm edildik; hâlâ mutlu olduğumuz zamanları... Hâlâ... kendimiz olduğumuz zamanları."
+    },
+    {
+      "id": 45,
+      "model": "돌시네아",
+      "content": "Çünkü anılarımız ancak o zaman mutlulukla lekelenebilir."
+    },
+    {
+      "id": 46,
+      "model": "그레고르",
+      "content": "... Bu Bölge'ye atanan Fixer'lar... Hepsi öldü mü yani?"
+    },
+    {
+      "id": 47,
+      "model": "혈귀사냥꾼",
+      "content": "Gnnnnhhhh..."
+    },
+    {
+      "id": 48,
+      "model": "로메로다침",
+      "content": "... Hah... ha... komik, değil mi? Bizimle aynı Bölge'ye atanan diğer Fixer... bizi sırtımızdan bıçakladı..."
+    },
+    {
+      "id": 49,
+      "model": "로메로다침",
+      "content": "... ve hepimizi... ölüme mahkûm etti."
+    },
+    {
+      "id": 50,
+      "model": "로메로다침",
+      "content": "Ne kadar... acınası... Bunca gösteriş... sırf burada... sırtıma saplanan bir bıçak yüzünden ölmek içinmiş..."
+    },
+    {
+      "id": 51,
+      "model": "돌시네아",
+      "content": "Ölmek mi? Hayır, sadece Geçide katıldılar. Zira sonumuzda yer almaya layık değillerdi."
+    },
+    {
+      "id": 52,
+      "model": "돌시네아",
+      "content": "Nefretle yutulup sürüklenen, ne iyileşme ne de mutluluk arayan insanlar."
+    },
+    {
+      "id": 53,
+      "model": "돌시네아",
+      "content": "Hayattaki tek amacı ve yönü, bizden olabildiğince çoğunu katletmek olanlar."
+    },
+    {
+      "id": 54,
+      "model": "돌시네아",
+      "content": "Ne kadar çirkin, bir o kadar da acınası."
+    },
+    {
+      "id": 55,
+      "model": "돌시네아",
+      "content": "Biz yalnızca anılarımızı yeniden yaşamak istemiştik."
+    },
+    {
+      "id": 56,
+      "model": "돈키호테",
+      "content": "Bahanelerin karşısındaki tiksintimi güçlükle bastırıyorum."
+    },
+    {
+      "id": 57,
+      "content": "Don Quixote, Dulcinea'nın kederli düşüncelerini gür bir sesle böldü."
+    },
+    {
+      "id": 58,
+      "model": "돈키호테",
+      "content": "Hak ettiğiniz hükmü vermek için layıklık tartışmalarına batmamıza hacet yoktur!"
+    },
+    {
+      "id": 59,
+      "model": "돈키호테",
+      "content": "Kan İblisleri! İşittiklerime göre, sizin türünüz bir damla kan uğruna insanları katleder, her türlü sefil ve iğrenç ahlaksızlığı işlermiş."
+    },
+    {
+      "id": 60,
+      "model": "돈키호테",
+      "content": "Hepsi bundan mı ibaret? Böylesine adi bir sebep için mi?"
+    },
+    {
+      "id": 61,
+      "model": "돈키호테",
+      "content": "Böylesine çocukça, böylesine önemsiz ve değersiz bir şey için mi?"
+    },
+    {
+      "id": 62,
+      "model": "돈키호테",
+      "content": "Böylesi bayağı bir oburluk uğruna insanları yaşama hakkından mahrum bırakmaya nasıl cüret edersiniz!"
+    },
+    {
+      "id": 63,
+      "content": "Dulcinea sessiz kaldı."
+    },
+    {
+      "id": 64,
+      "content": "Bakışlarını uzaklara çevirip çok eski zamanlara dalıyor, ardından gözlerini yumuyor."
+    },
+    {
+      "id": 65,
+      "model": "돌시네아",
+      "content": "Şimdi üzerinde düşününce, belki de sana karşı hissettiğim bu duygu kıskançlıktır."
+    },
+    {
+      "id": 66,
+      "model": "돌시네아",
+      "content": "O ismi sahiplendiğin için... bizim bugüne dek arzuladığımız her şeye sahipsin."
+    },
+    {
+      "id": 67,
+      "model": "돌시네아",
+      "content": "O parıldayan, masum gözlere."
+    },
+    {
+      "id": 68,
+      "model": "돌시네아",
+      "content": "Hâlâ nefret ediyorum onlardan."
+    }
+  ]
+}

@@ -1,0 +1,886 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "LCE Araştırma Ekibi Koridoru",
+      "model": "중지제자",
+      "content": "Şey, selam oyun arkadaşlarım! Görünüşe göre sizi bulmama sadece bir oda kalmış!"
+    },
+    {
+      "id": 1,
+      "model": "중지제자",
+      "content": "Tıpkı babamın eskiden oyun oynarken bana söylediği o saklambaç şarkısı gibi!"
+    },
+    {
+      "id": 2,
+      "place": "LCE Araştırma Ekibi Güvenlik Birimi",
+      "model": "로쟈",
+      "content": "... Tamamdır! İşlem tamam. Her an bu muhafaza birimine gelebilir."
+    },
+    {
+      "id": 3,
+      "place": "LCE Araştırma Ekibi Koridoru",
+      "model": "에즈라",
+      "content": "*nefes nefese* Dedektif! Kaçan Peccatula'ları bu tarafa çektik! Görünüşe göre aralarında 3. Aşama Pecca'lar da var!"
+    },
+    {
+      "id": 4,
+      "model": "오티스",
+      "content": "Stratejimiz için gereken her şeye sahip miyiz?"
+    },
+    {
+      "id": 5,
+      "model": "로쟈",
+      "content": "Yaniii~ Bundan emin misin? Yani, bildiğimiz her şeyi sana anlattık ama... planın tamamı senin kafandan çıktı."
+    },
+    {
+      "id": 6,
+      "model": "모제스2",
+      "content": "Çapraz doğrulamadan bahsediyorsan, Gözlem Kayıtları incelememizin bu planın etkinliğini çoktan doğruladığını duymaktan memnuniyet duyacaksın. Son dakika değişikliği yapmak için bir neden görmüyorum."
+    },
+    {
+      "id": 7,
+      "model": "로쟈",
+      "content": "Tamam da, ya işler plana göre gitmezse? Ya bir aksilik çıkarsa veya... Bilirsin işte, böyle bir durumda diye bir B Planı hazırladın mı?"
+    },
+    {
+      "id": 8,
+      "model": "모제스2",
+      "content": "Hazırlamadım."
+    },
+    {
+      "id": 9,
+      "model": "로쟈",
+      "content": "... Ha?"
+    },
+    {
+      "id": 10,
+      "model": "오티스",
+      "content": "Ne etkileyici bir özgüven. Çoğu insan A Planı hakkında en ufak bir şüphesi olduğunda bile bir B Planı hazırlamaz mı?"
+    },
+    {
+      "id": 11,
+      "model": "모제스2",
+      "content": "Bu benim A Planım bile değilken neden bir B Planı olsun ki? B Planı falan yok."
+    },
+    {
+      "id": 12,
+      "model": "모제스2",
+      "content": "Hem sayıca hem de silah gücü olarak gerideyiz; zaman kazanabilmemizin tek yolu buydu."
+    },
+    {
+      "id": 13,
+      "model": "모제스2",
+      "content": "Savaş bundan farklı mıydı? Kusursuz planlamanın nadiren kusursuz uygulamaya dönüştüğünü biliyor olmalısın."
+    },
+    {
+      "id": 14,
+      "model": "오티스",
+      "content": "... Hım."
+    },
+    {
+      "id": 15,
+      "model": "로쟈",
+      "content": "Eh~ Sanırım Moses'ın bizim gibi harcayacak canları yok. Böyle bir ölüm kalım durumunda doğaçlama yapmaya cesaret edemezdi."
+    },
+    {
+      "id": 16,
+      "model": "모제스2",
+      "content": "... İşte bu kadar."
+    },
+    {
+      "id": 17,
+      "place": "LCE Araştırma Ekibi Güvenlik Birimi",
+      "model": "중지제자",
+      "content": "Bu şeyin ne olması gerekiyor? Vay, aşırı tuhaf görünüyor..."
+    },
+    {
+      "id": 18,
+      "model": "중지제자",
+      "content": "Bu bir çiçek mi...? Daha önce buna benzeyen bir şeyi doğradığımı hiç hatırlamıyorum..."
+    },
+    {
+      "id": 19,
+      "model": "중지제자",
+      "content": "Konuşabiliyormuş gibi de durmuyor, yani... Aa, yanına gelmem için el mi sallıyorsun bana?"
+    },
+    {
+      "id": 20,
+      "model": "중지제자",
+      "content": "Ooo~ Burada neler döndüğünü anladım! Zaman kazanmaya çalışıyorsun—"
+    },
+    {
+      "id": 21,
+      "model": "중지제자",
+      "content": "Ha?"
+    },
+    {
+      "id": 22,
+      "model": "머금은목화1",
+      "content": "…!"
+    },
+    {
+      "id": 23,
+      "model": "중지제자",
+      "content": "Nngh... Ne halt ediyorsun sen? Beni şişleyip kanımı son damlasına kadar emmeye mi çalışıyorsun ha?!"
+    },
+    {
+      "id": 24,
+      "model": "중지제자",
+      "content": "Anca rüyanda görürsün, aptal! Hah, çocuk oyuncağı!"
+    },
+    {
+      "id": 25,
+      "place": "LCE Araştırma Ekibi Koridoru",
+      "model": "이스마엘",
+      "content": "Az önce onu... kesip attı mı?"
+    },
+    {
+      "id": 26,
+      "model": "로쟈",
+      "content": "Bir dakika, onu öylece kesebiliyor musun?"
+    },
+    {
+      "id": 27,
+      "model": "오티스",
+      "content": "Derhal bu planda düzenlemeler yapmalıyız ki—"
+    },
+    {
+      "id": 28,
+      "model": "모제스3",
+      "content": "Hayır, bu gelişme planın bir parçası."
+    },
+    {
+      "id": 29,
+      "model": "모제스2",
+      "content": "O ezici yalnızlık her çöktüğünde, kendini çizgi romanlara ve video oyunlarına gömerek buna katlanmış olmalı."
+    },
+    {
+      "id": 30,
+      "model": "모제스2",
+      "content": "Ve bu, sözde \"babasıyla\" olan tek bağı... Oyunlara sadece bir \"eğlence\" olarak takıntılı değildi; onun için bu bir hayatta kalma meselesiydi, onu ayakta tutan şeydi. Öyleyse..."
+    },
+    {
+      "id": 31,
+      "model": "이스마엘",
+      "content": "Hmm... eğer bu doğruysa, Abnormality ile sanki bir video oyunu oynuyormuş gibi dövüşecektir."
+    },
+    {
+      "id": 32,
+      "model": "이스마엘",
+      "content": "Genel bir kural olarak, bir \"boss dövüşüne\" körlemesine dalarken başvurulan ilk strateji genellikle..."
+    },
+    {
+      "id": 33,
+      "model": "모제스3",
+      "content": "... Ayak bağı olan yan düşmanları temizlemektir."
+    },
+    {
+      "id": 34,
+      "model": "모제스3",
+      "content": "Ama o kural bu \"boss\" için geçerli değil. Yan düşmanları istediği kadar biçsin, bu sadece üzerinin daha fazla gossypium ile kaplanmasına yol açacak."
+    },
+    {
+      "id": 35,
+      "model": "모제스3",
+      "content": "Onunla daha önce dövüştünüz, değil mi? Üzeriniz gossypium ile kaplandığında..."
+    },
+    {
+      "id": 36,
+      "model": "이스마엘",
+      "content": "... Drenched Gossypium'un saldırılarını savuşturmak bile neredeyse imkânsız hale gelir."
+    },
+    {
+      "id": 37,
+      "place": "LCE Araştırma Ekibi Güvenlik Birimi",
+      "model": "이스마엘",
+      "content": "Çok fazla güç biriktirmiş olacak."
+    },
+    {
+      "id": 38,
+      "model": "머금은목화1",
+      "content": "…!"
+    },
+    {
+      "id": 39,
+      "model": "중지제자",
+      "content": "Bu bir tür dokunulmazlık aşaması falan mı? Kendine zamanla iyileşme buff'ı vermek için yan düşmanlara saplarını batırıyorsun, değil mi?"
+    },
+    {
+      "id": 40,
+      "model": "중지제자",
+      "content": "O zaman önce yan düşmanları indirmeliyim—!"
+    },
+    {
+      "id": 41,
+      "model": "중지제자",
+      "content": "Ah, kahretsin...!"
+    },
+    {
+      "id": 42,
+      "model": "머금은목화2",
+      "content": "…!"
+    },
+    {
+      "id": 43,
+      "model": "중지제자",
+      "content": "N-neler oluyor?! Kılıcım— O canavar ne zaman kırmızıya döndü...!?"
+    },
+    {
+      "id": 44,
+      "place": "LCE Araştırma Ekibi Koridoru",
+      "model": "모제스2",
+      "content": "Eğer Bakıcı Babası beklenenden daha erken ona katılsaydı bu plan işe yaramazdı. Şanslıydık."
+    },
+    {
+      "id": 45,
+      "model": "오티스",
+      "content": "... Bu Abnormality, tek başına üstesinden gelinmesi zor türden bir mücadele sunuyor. Aynı stratejiyi daha sonra Middle'ın Bakıcı Babasına karşı da kullanabiliriz."
+    },
+    {
+      "id": 46,
+      "model": "오티스",
+      "content": "Henüz tehlikeyi atlatmış değiliz ama bu oldukça zekice bir—"
+    },
+    {
+      "id": 47,
+      "model": "중지아비",
+      "content": "İşte buradasınız! Başından beri korkak tavuklar gibi buraya mı tıkıldınız ha?"
+    },
+    {
+      "id": 48,
+      "model": "오티스",
+      "content": "…?"
+    },
+    {
+      "id": 49,
+      "model": "중지아비",
+      "content": "Aa, babanın plastik maketlerini birleştirişini hiç izlemedin mi? Maket setinde böyle gereğinden fazla sivri çapak olduğunda..."
+    },
+    {
+      "id": 50,
+      "model": "이스마엘",
+      "content": "... Yere yatın!"
+    },
+    {
+      "id": 51
+    },
+    {
+      "id": 52,
+      "place": "LCE Araştırma Ekibi Güvenlik Birimi"
+    },
+    {
+      "id": 53,
+      "place": "LCE Araştırma Ekibi Koridoru",
+      "model": "중지아비",
+      "content": "……."
+    },
+    {
+      "id": 54,
+      "model": "중지아비",
+      "content": "... birleştirmeye başlamadan önce onları kesip atman gerekir."
+    },
+    {
+      "id": 55,
+      "model": "오티스",
+      "content": "... Çevredeki tüm Peccatulum'ları ve sarmaşıkları tek bir savuruşta yok etti...!"
+    },
+    {
+      "id": 56,
+      "model": "로쟈",
+      "content": "Ve tavanı da tamamen yerle bir etti..."
+    },
+    {
+      "id": 57,
+      "place": "LCE Araştırma Ekibi Güvenlik Birimi",
+      "model": "중지아비",
+      "content": "Selam~! Baba geri döndü~"
+    },
+    {
+      "id": 58,
+      "model": "중지아비",
+      "content": "Bütün gün poponun üstünde mi oturacaksın, prenses?"
+    },
+    {
+      "id": 59,
+      "place": "LCE Araştırma Ekibi Koridoru",
+      "model": "LCD앵두",
+      "content": "... Gossypium'u, çiçeklerinden tek biri bile yere inmeden yarıp geçmek..."
+    },
+    {
+      "id": 60,
+      "model": "중지아비",
+      "content": "Kas gücün varken neden kafanı yorasın ki?"
+    },
+    {
+      "id": 61,
+      "model": "중지아비",
+      "content": "Çocuğumun sizinle oynamasına izin verdiğiniz için teşekkürler. Saklambaç oynuyorsunuz, değil mi? Bir saniyeliğine onun yerini devralmamın bir sakıncası var mı?"
+    },
+    {
+      "id": 62,
+      "model": "모제스1",
+      "content": "*nefes verir*"
+    },
+    {
+      "id": 63,
+      "model": "모제스1",
+      "content": "Görünüşe göre... kendimize biraz zaman kazanmayı başardık."
+    },
+    {
+      "id": 64,
+      "model": "에즈라",
+      "content": "Nngh... İşte bu kadar! Bu herifle dövüşmek zorunda kalacağız!"
+    },
+    {
+      "id": 65,
+      "model": "에즈라",
+      "content": "Otobüs ekibi, hazır mısınız?"
+    },
+    {
+      "id": 66,
+      "model": "이스마엘",
+      "content": "Elb—"
+    },
+    {
+      "id": 67,
+      "model": "로쟈",
+      "content": "Ha...? Ishy—"
+    },
+    {
+      "id": 68,
+      "model": "오티스",
+      "content": "İkisi de bilincini kaybetti. Ne—"
+    },
+    {
+      "id": 69,
+      "model": "오티스",
+      "content": "……."
+    },
+    {
+      "id": 70,
+      "model": "에즈라",
+      "content": "Ha...?"
+    },
+    {
+      "id": 71,
+      "model": "에즈라",
+      "content": "Haaaa?"
+    },
+    {
+      "id": 72,
+      "model": "에즈라",
+      "content": "Hey... hey! Sorun ne? Arkadaşlar?"
+    },
+    {
+      "id": 73,
+      "model": "모제스1",
+      "content": "……."
+    },
+    {
+      "id": 74,
+      "model": "에즈라",
+      "content": "Seni pislik, onlara ne halt ettin? Neden hepsi birden—"
+    },
+    {
+      "id": 75,
+      "model": "중지아비",
+      "content": "Ne? Parmağımı bile kıpırdatmadım. Pekâlâ, suçu bana atmaya çalıştığın için deftere yazılıyorsun."
+    },
+    {
+      "id": 76,
+      "model": "LCD앵두",
+      "content": "... Bunun ne o adamla ne de Distortion ile bir ilgisi var..."
+    },
+    {
+      "id": 77,
+      "model": "에즈라",
+      "content": "Eee, başka ne yapabili— Ne— Burada kafayı yemek üzereyim millet! Kalkın! Hadi!"
+    },
+    {
+      "id": 78,
+      "model": "모제스1",
+      "content": "Ezra, onları sarsmak bilinçlerini geri getirmek için pek de çözüm gibi görünmüyor."
+    },
+    {
+      "id": 79,
+      "model": "에즈라",
+      "content": "... Anladım. O zaman ben o piçin dikkatini çekmeye çalışayım, o sırada—"
+    },
+    {
+      "id": 80,
+      "model": "모제스1",
+      "content": "Sakin ol. Sanırım... sanırım hepimiz buradan sağ çıkabiliriz."
+    },
+    {
+      "id": 81,
+      "model": "모제스1",
+      "content": "*nefes verir*"
+    },
+    {
+      "id": 82,
+      "place": "LCE Araştırma Ekibi Koridoru",
+      "model": "모제스1",
+      "content": "Bu Abnormality'yi yenmenin standart yöntemi... inciyi yavaş yavaş aşındırmaktır. Ama eğer biri \"inciyi\", ve yalnızca inciyi, tek bir darbeyle yok ederse..."
+    },
+    {
+      "id": 83,
+      "model": "모제스1",
+      "content": "Aeng-du. Kolların ne durumda?"
+    },
+    {
+      "id": 84,
+      "model": "LCD앵두",
+      "content": "Vücudumdan fiziksel olarak koparılana dek dinlenmeyeceğim."
+    },
+    {
+      "id": 85,
+      "model": "모제스1",
+      "content": "Ezra. Peccatula ile ağzına kadar dolu olan o odayı hatırlıyor musun?"
+    },
+    {
+      "id": 86,
+      "model": "에즈라",
+      "content": "Evet!"
+    },
+    {
+      "id": 87,
+      "model": "모제스1",
+      "content": "Pekâlâ. Öyleyse..."
+    },
+    {
+      "id": 88,
+      "content": "……."
+    },
+    {
+      "id": 89,
+      "model": "중지아비",
+      "content": "Oh be! Eğlenceli değil miydi? Görünüşe göre küçük kızım da çok şey öğrenmiş."
+    },
+    {
+      "id": 90,
+      "model": "중지아비",
+      "content": "Sizin gibi ineklerin sadece laftan ibaret olmadığını görmek güzel. Bana çektiğiniz o ilk numara gerçekten etkiliydi; o elektrikli cesetler, şey... çarpıcıydı."
+    },
+    {
+      "id": 91,
+      "model": "중지아비",
+      "content": "Üstüme fırlatacak başka oyuncağınız kaldı mı, yoksa stoklarınız tükendi mi?"
+    },
+    {
+      "id": 92,
+      "model": "모제스1",
+      "content": "Yakında dükkânı kapatmamız gerekecek ama... bırak da sana müessesenin ikramı olarak ekstra bir şey vereyim."
+    },
+    {
+      "id": 93,
+      "model": "중지아비",
+      "content": "Haa?"
+    },
+    {
+      "id": 94,
+      "model": "모제스1",
+      "content": "Stokla geri döneceğiz, o yüzden... bu arada şunun tadını çıkar."
+    },
+    {
+      "id": 95,
+      "model": "모제스1",
+      "content": "Ezra, aç şunu!"
+    },
+    {
+      "id": 96,
+      "model": "에즈라",
+      "content": "Tamamdır...!"
+    },
+    {
+      "id": 97
+    },
+    {
+      "id": 98,
+      "place": "LCE Araştırma Ekibi Koridoru",
+      "model": "에즈라",
+      "content": "Tam bir canavar... Üzerinde kaç tane güçlendirme var bunun? Özellikle bir Middle mensubu için bu kadarı aşırı..."
+    },
+    {
+      "id": 99,
+      "model": "모제스1",
+      "content": "Abnormality onu felç edici, aşındırıcı bir zehirle kapladı... ve derisini kemirsinler diye üzerine bir kova dolusu sürünen larva döktü..."
+    },
+    {
+      "id": 100,
+      "model": "모제스1",
+      "content": "... ama yine de hiçbiri ona zarar vermeyi başaramadı."
+    },
+    {
+      "id": 101,
+      "model": "중지아비2",
+      "content": "Zehir mi? Pastanın üstündeki çileğiniz gerçekten bu muydu? Oyuncak seçmekte berbatsınız."
+    },
+    {
+      "id": 102,
+      "model": "모제스1",
+      "content": "*iç çeker*"
+    },
+    {
+      "id": 103,
+      "model": "모제스1",
+      "content": "Ne baş belası bir veletsin. Çocukken de oyuncaklarına karşı bu kadar acımasız mıydın?"
+    },
+    {
+      "id": 104,
+      "model": "중지아비2",
+      "content": "Kusura bakma, şeylerden oldukça çabuk sıkılıyorum."
+    },
+    {
+      "id": 105,
+      "model": "중지아비2",
+      "content": "Ve bir şeyden sıkıldığımda onu parçalarım. Artık her şeyden sıkıldığıma göre... tereddüt etmek için hiçbir sebebim yok."
+    },
+    {
+      "id": 106,
+      "model": "모제스1",
+      "content": "……."
+    },
+    {
+      "id": 107,
+      "model": "모제스1",
+      "content": "Peki ya... Demir Konak Mk4 Model Kiti?"
+    },
+    {
+      "id": 108,
+      "model": "LCD앵두",
+      "content": "... Takım Lideri Hanım? Şu an konudan sapmanın hiç sırası değil..."
+    },
+    {
+      "id": 109,
+      "model": "에즈라",
+      "content": "Şşt, bırak da sihir gerçekleşsin...!"
+    },
+    {
+      "id": 110,
+      "model": "중지아비2",
+      "content": "... O efsanevi seriyi nereden biliyorsun?"
+    },
+    {
+      "id": 111,
+      "model": "모제스1",
+      "content": "Mk4 serisi, o oyuncak fabrikası kepenkleri indirmeden önce piyasaya sürülen son üründü. Doğal olarak stoğu son derece sınırlıydı."
+    },
+    {
+      "id": 112,
+      "model": "모제스1",
+      "content": "Ve bunun gerçek önemini anlayan tek kişi... ne yazık ki, belli bir küçük çocuktan başkası değildi."
+    },
+    {
+      "id": 113,
+      "model": "중지아비2",
+      "content": "……."
+    },
+    {
+      "id": 114,
+      "model": "모제스1",
+      "content": "Kimse, <i>hiç kimse</i> bunun senin için ne kadar önemli olduğunu umursamadı, değil mi? Dünya bir daha asla böyle bir oyuncak görmeyecekti; evde halihazırda sahip olduklarından fersah fersah öte, eşi benzeri olmayan bir sürümdü ve yine de..."
+    },
+    {
+      "id": 115,
+      "model": "LCD앵두",
+      "content": "... Tuhaf bir ifadeye büründü. Belki de belirli bir anı zihnini kemiriyordur."
+    },
+    {
+      "id": 116,
+      "model": "에즈라",
+      "content": "Dedektif onun içini gördü... ve kalbinde pusuya yatmış Distortion'ı buldu."
+    },
+    {
+      "id": 117,
+      "model": "모제스1",
+      "content": "... Ezra, şimdi!"
+    },
+    {
+      "id": 118,
+      "model": "에즈라",
+      "content": "Anlaşıldı! Güçlendirilmiş eldivenlerle bir tur daha, değil mi?"
+    },
+    {
+      "id": 119,
+      "model": "모제스1",
+      "content": "Üzerine atıl, cepheden saldırı! Onu pipomla zincirleyeceğim!"
+    },
+    {
+      "id": 120,
+      "model": "모제스1",
+      "content": "*nefes verir*"
+    },
+    {
+      "id": 121,
+      "model": "중지아비2",
+      "content": "Bu da ne... Bu mor şey ne?"
+    },
+    {
+      "id": 122,
+      "model": "중지아비2",
+      "content": "Bana şu... oyuncak kelepçeleri takmak için mi bütün o akıl oyunlarını yaptın?"
+    },
+    {
+      "id": 123,
+      "model": "모제스1",
+      "content": "Öyle abartılı bir şey değil; sadece içinde gördüklerimi... ikna edici bir şekilde dile getirdim."
+    },
+    {
+      "id": 124,
+      "model": "중지아비2",
+      "content": "Hah!"
+    },
+    {
+      "id": 125,
+      "model": "중지아비2",
+      "content": "Tsk... kurtulmaya çalışmak sadece daha da sıkıyor, ha?"
+    },
+    {
+      "id": 126,
+      "model": "에즈라",
+      "content": "Bu fırsatı elimizden geldiğince değerlendirmeliyiz... Aeng-du!"
+    },
+    {
+      "id": 127,
+      "model": "LCD앵두",
+      "content": "Anavatanın Kılıcı... Yiğitlik Bağı Akupunktur Dalışı (勇躍一刺)."
+    },
+    {
+      "id": 128,
+      "model": "LCD앵두",
+      "content": "Eğer bu kılıç, yolunu saptırmaya yönelik her türlü çabayı alt edecek kadar hızlıysa..."
+    },
+    {
+      "id": 129,
+      "model": "LCD앵두",
+      "content": "... o halde yaydan fırlamış bir ok gibi bükülmez bir yörünge hedefine şaşmadan saplanacaktır—! "
+    },
+    {
+      "id": 130,
+      "model": "중지아비2",
+      "content": "……."
+    },
+    {
+      "id": 131,
+      "model": "에즈라",
+      "content": "Graah...!"
+    },
+    {
+      "id": 132,
+      "model": "LCD앵두팔다침",
+      "content": "Bayan Ezra!"
+    },
+    {
+      "id": 133,
+      "model": "중지아비2",
+      "content": "Eldiven dikkatimi dağıtırken... hızlı kılıç başımı hedef alıyor. Oyununuz bu mu?"
+    },
+    {
+      "id": 134,
+      "model": "LCD앵두팔다침",
+      "content": "... Nasıl... kendini çözdü...?"
+    },
+    {
+      "id": 135,
+      "model": "모제스4",
+      "content": "Ngh... Şu bacağı..."
+    },
+    {
+      "id": 136,
+      "model": "중지아비2",
+      "content": "Moonlight Taşları görmeyi beklemiyordunuz, değil mi?"
+    },
+    {
+      "id": 137,
+      "model": "중지아비2",
+      "content": "Sadece şu tek bacağımı kurtarmam yeterliydi. Gerçi defteri açmak için elimin serbest olmaması kötü oldu..."
+    },
+    {
+      "id": 138,
+      "model": "모제스4",
+      "content": "Ah... kahretsin..."
+    },
+    {
+      "id": 139,
+      "model": "중지아비2",
+      "content": "Ama bana o günü tekrar yaşatmak... deftere yazılmasına bile gerek olmayan bir suç."
+    },
+    {
+      "id": 140,
+      "model": "중지아비2",
+      "content": "Ölümün hiç de hoş olmayacak, hanımefendi!"
+    },
+    {
+      "id": 141,
+      "model": "모제스4",
+      "content": "Koyu mor bile işe yaramadı... Kahretsin, o Moonlight...!"
+    },
+    {
+      "id": 142,
+      "model": "중지아비2",
+      "content": "O numaranın... benim de kafamı karıştırması mı gerekiyordu?"
+    },
+    {
+      "id": 143,
+      "model": "중지아비2",
+      "content": "Etkileyici, gerçekten. M Şirketi'nin sunduğu en kaliteli Moonlight Taşlarından birini... tamamen matlaştırdın."
+    },
+    {
+      "id": 144,
+      "model": "LCD앵두팔다침",
+      "content": "Ah... *öksürür*"
+    },
+    {
+      "id": 145,
+      "model": "LCD앵두팔다침",
+      "content": "... Kılıç kırıldı... Tek bir çizik bile atmayı başaramadım."
+    },
+    {
+      "id": 146,
+      "model": "중지아비2",
+      "content": "Sana gelince... O hızda iki kolunun da kopacağını bile bile üzerime mi atıldın?"
+    },
+    {
+      "id": 147,
+      "model": "LCD앵두팔다침",
+      "content": "Çünkü bir Salsu'nun... kendini taşıması gereken yol budur..."
+    },
+    {
+      "id": 148,
+      "model": "중지아비2",
+      "content": "... Bak, dikkatim kolayca dağılsa da, yepyeni parlak sürümlere sık sık içtenlikle kapılıp giderim."
+    },
+    {
+      "id": 149,
+      "model": "중지아비2",
+      "content": "Bu yüzden biraz övgüyü hak ettiğinizi düşünüyorum."
+    },
+    {
+      "id": 150,
+      "model": "중지아비2",
+      "content": "Sen gerçekten... cesaretin timsalisin. Şu kopmuş kollarının hâlâ o kılıcın kabzasını nasıl kavradığına bak!"
+    },
+    {
+      "id": 151,
+      "model": "중지아비2",
+      "content": "Vay canına, beni gerçekten biraz yordunuz... Böyle hileli dövüşlerin büyük hayranıyımdır."
+    },
+    {
+      "id": 152,
+      "model": "모제스4",
+      "content": "Ve bu sayede, kendimize yeterince zaman kazanmayı başardık..."
+    },
+    {
+      "id": 153,
+      "model": "중지아비2",
+      "content": "Ha, öyle mi? Bu tarafa doğru gelen bir şey duyabiliyorum. Bana birkaç canavar daha mı getirdiniz ha...?"
+    },
+    {
+      "id": 154,
+      "model": "LCD앵두팔다침",
+      "content": "Geriye... başka... Abnormality veya Distortion... *öksürür* kalmış mıydı?"
+    },
+    {
+      "id": 155,
+      "model": "에즈라",
+      "content": "... Heh. Elimizde daha da beteri var."
+    },
+    {
+      "id": 156,
+      "model": "중지아비2",
+      "content": "…!"
+    },
+    {
+      "id": 157
+    },
+    {
+      "id": 158
+    },
+    {
+      "id": 159,
+      "model": "베스파",
+      "content": "Gecikme için özür dilerim, Takım Lideri."
+    },
+    {
+      "id": 160,
+      "model": "베스파",
+      "content": "Evrak işleriyle keyiflerince oyalandılar."
+    },
+    {
+      "id": 161,
+      "model": "모제스4",
+      "content": "……."
+    },
+    {
+      "id": 162,
+      "model": "모제스4",
+      "content": "Elbette öyle yapacaklar. Hana Derneği için her zamanki işleyiş, özellikle de böyle bir şey söz konusuyken."
+    },
+    {
+      "id": 163,
+      "model": "모제스4",
+      "content": "Değerlendirmeyi geçtiğini varsayıyorum?"
+    },
+    {
+      "id": 164,
+      "model": "베스파",
+      "content": "Geçtim. Ve bir Renk olarak atandım."
+    },
+    {
+      "id": 165,
+      "model": "에즈라",
+      "content": "Yavru arı! ... Sakın—*öksürür*—bana.... Dramatik bir giriş yapmak için o duvarın arkasında beklemediğini söyleme, ha?"
+    },
+    {
+      "id": 166,
+      "model": "베스파",
+      "content": "*iç çeker* Neden böyle bir şey yapayım ki? Konumunuzla aramdaki her duvarı kesip geçerek olabildiğince hızlı bir şekilde dosdoğru buraya geldim."
+    },
+    {
+      "id": 167,
+      "model": "중지아비2",
+      "content": "... Bu işte aktif olduğum zamanlarda bile kimse gücümü alt edemedi."
+    },
+    {
+      "id": 168,
+      "model": "중지아비2",
+      "content": "Bu eğlenceli. Adın ne, dostum? Zirve dönemimde senin gibisini hiç duyduğumu sanmıyorum."
+    },
+    {
+      "id": 169,
+      "model": "베스파",
+      "content": "Ne kadar da geveze bir Parmak çöpüsün sen öyle? Hem de kokuşmuş türden..."
+    },
+    {
+      "id": 170,
+      "model": "중지아비2",
+      "content": "Hngh...!"
+    },
+    {
+      "id": 171,
+      "model": "베스파",
+      "content": "Sana adımı öğrenme şerefini bahşetmeyeceğim, Middle pisliği."
+    },
+    {
+      "id": 172,
+      "model": "에즈라",
+      "content": "Hey, Çaylak~ *öksürür* Şey... benim süper tavsiyem olan isim onaylandı mı...?"
+    },
+    {
+      "id": 173,
+      "model": "베스파",
+      "content": "... Onaylandı. Başka... seçenekler de vardı ama... *iç çeker* Evet, isim o."
+    },
+    {
+      "id": 174,
+      "model": "에즈라",
+      "content": "Heh heh... Bu harika~ O zaman—*öksürür*—canavar herif, <i>Sarı Zıpkın</i>'ın ilk avı olarak kayıtlara geçmeye hazırlan!"
+    },
+    {
+      "id": 175,
+      "model": "에즈라",
+      "content": "Söylenişinden de anlayacağın üzere, o ismi bulan kişi benim!"
+    }
+  ]
+}

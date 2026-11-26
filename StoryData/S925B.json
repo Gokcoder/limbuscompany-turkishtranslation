@@ -1,0 +1,484 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "LCE Araştırma Ekibi Koridoru",
+      "model": "단테",
+      "content": "<Hâlâ sinyal yok mu?>"
+    },
+    {
+      "id": 1,
+      "model": "그레고르",
+      "content": "... Yok. Diğerlerinin ne durumda olduğunu bilmemizin hiçbir yolu yok..."
+    },
+    {
+      "id": 2,
+      "model": "그레고르",
+      "content": "Neyse, en kötüsünü düşünmeyeceğim... Haber yoksa iyi haberdir, değil mi?"
+    },
+    {
+      "id": 3,
+      "model": "이상",
+      "content": "Bayan Alyssa... aklımı kurcalıyor. Keşke o sarmal daha da derine gömülmeden bir çözüm bulabilseydik..."
+    },
+    {
+      "id": 4,
+      "model": "검지제자2",
+      "content": "Sarmal...?"
+    },
+    {
+      "id": 5,
+      "model": "검지제자2",
+      "content": "Ah, şu Atölye yapımı silah, değil mi? Kilidini açmak için şifre gereken!"
+    },
+    {
+      "id": 6,
+      "model": "이상",
+      "content": "Öyledir... Baş belası bir şey."
+    },
+    {
+      "id": 7,
+      "model": "검지제자2",
+      "content": "Şey... Ben... Temel çalışma prensibini biliyorum ama şifreyi bilebilecek tek kişi, en başta kurbanı onunla bıçaklayan kişidir... A-ama elimden geleni yapıp inceleyeceğim!"
+    },
+    {
+      "id": 8,
+      "model": "이상",
+      "content": "……."
+    },
+    {
+      "id": 9,
+      "model": "료슈",
+      "content": "……."
+    },
+    {
+      "id": 10,
+      "model": "그레고르",
+      "content": "Ah, bu çok işimize yarar. Demek Atölye teçhizatlarına meraklısın, Sora?"
+    },
+    {
+      "id": 11,
+      "model": "검지제자2",
+      "content": "Evet! Yıllardır ilgi alanım. Muhtemelen işe alınmamın tek sebebi de bu."
+    },
+    {
+      "id": 12,
+      "model": "라비",
+      "content": "Hmm...? O zaman LCE'de ne işin var? Senin L—"
+    },
+    {
+      "id": 13,
+      "model": "료슈",
+      "content": "Hey. Çaylak."
+    },
+    {
+      "id": 14,
+      "model": "라비",
+      "content": "Efendim?"
+    },
+    {
+      "id": 15,
+      "model": "료슈",
+      "content": "Görüşümü kapatıyorsun. Sıranın en arkasına, ikile."
+    },
+    {
+      "id": 16,
+      "model": "라비",
+      "content": "Ah—kusura bakmayın."
+    },
+    {
+      "id": 17,
+      "model": "단테",
+      "content": "<…?>"
+    },
+    {
+      "id": 18,
+      "content": "Ryōshū'nun sert emri üzerine Ravi mahcup bir ifadeyle, beceriksizce geri çekildi."
+    },
+    {
+      "id": 19,
+      "content": "Normalde Gregor ile Yi Sang, yeni tanıştığımız birine karşı bu kadar kaba davrandığı için Ryōshū'yu lafla bir iki dürterdi ama mevcut durumda..."
+    },
+    {
+      "id": 20,
+      "content": "Ravi'nin geri çekilişini izlemekle yetinip onun boşalttığı yere rahatça ilerlediler."
+    },
+    {
+      "id": 21,
+      "model": "그레고르",
+      "content": "Pekâlâ Sora, benimle yürüyüp biraz meslekten konuşmaya ne dersin? Atölye teçhizatı konusunda sandığın kadar bilgili değilizdir."
+    },
+    {
+      "id": 22,
+      "model": "검지제자2",
+      "content": "G-gerçekten mi? Olur, insanlarla konuşmayı severim."
+    },
+    {
+      "id": 23,
+      "model": "라비",
+      "content": "<i>Ben</i> de öyle..."
+    },
+    {
+      "id": 24,
+      "model": "이상",
+      "content": "Ravi idi, değil mi? Sen de ilmî mizaca sahip bir araştırmacıya yakışır biçimde yeni teknolojilere aşina olmaya pek hevesli görünüyorsun."
+    },
+    {
+      "id": 25,
+      "model": "이상",
+      "content": "Sen, ben ve Dante, bu hususta fikir teatisinde bulunmalıyız."
+    },
+    {
+      "id": 26,
+      "model": "단테",
+      "content": "<Ama neden...?>"
+    },
+    {
+      "id": 27,
+      "model": "라비",
+      "content": "Ama neden...?"
+    },
+    {
+      "id": 28,
+      "model": "이상",
+      "content": "Ahh, hevesimizi paylaşmana sevindim, Dante! Gel—üçümüzün arasında derinliği ölçülemez bir akademik münazara gerçekleştirebileceğimizden pek ümitliyim."
+    },
+    {
+      "id": 29,
+      "content": "Gregor ile Sora'nın bir adım gerisinden yürürken, kendimi birdenbire Yi Sang'ın biraz tuhaf ve alelacele uydurulmuş akademik sempozyumunun içinde sürüklenirken buldum."
+    },
+    {
+      "id": 30,
+      "model": "검지제자2",
+      "content": "Hepiniz çok naziksiniz... Bana bu kadar iyi davrandığınız için t-teşekkür ederim."
+    },
+    {
+      "id": 31,
+      "model": "검지제자2",
+      "content": "İ-iyi insanları severim. İş arkadaşlarım öyle değil, b-bu yüzden sık sık dışlanmış hissediyorum. Dalgınlaşıp geride kaldığım için y-yine beni azarlayacaklarından e-eminim."
+    },
+    {
+      "id": 32,
+      "model": "그레고르",
+      "content": "Hadi ama. Yaşadıklarından sonra hayatta kalan bir araştırmacıya o kadar kötü davranacak halleri yok. Önemli bir görevi berbat etmiş falan değilsin, değil mi? Bence paçayı kurtarmış sayılırsın."
+    },
+    {
+      "id": 33,
+      "model": "단테",
+      "content": "<Orası doğru tabii...>"
+    },
+    {
+      "id": 34,
+      "content": "Gregor'un sözleri bana yüzümüze gözümüze bulaştırdığımız tüm planları—daha doğrusu <i>Saude'nin</i> planlarını—hatırlattı ve zihnimde hafif bir pişmanlık bıraktı."
+    },
+    {
+      "id": 35,
+      "model": "검지제자2",
+      "content": "Ah, l-lideriniz o olmalı."
+    },
+    {
+      "id": 36,
+      "model": "료슈",
+      "content": "İnsan okumakta berbatsın."
+    },
+    {
+      "id": 37,
+      "model": "단테",
+      "content": "<... Benden lider olmayacağını mı söylüyorsun?>"
+    },
+    {
+      "id": 38,
+      "model": "료슈",
+      "content": "Heh. Sadece bir \"liderden\" fazlası olduğunu söylüyorum."
+    },
+    {
+      "id": 39,
+      "content": "... Ryōshū'nun söylediklerinde ciddi olduğunu pek sanmıyordum ama yine de başımı salladım."
+    },
+    {
+      "id": 40,
+      "model": "이상",
+      "content": "Mm. Katılıyorum."
+    },
+    {
+      "id": 41,
+      "model": "검지제자2",
+      "content": "Tahmin etmiştim. G-gerçekten de lideriniz oymuş."
+    },
+    {
+      "id": 42,
+      "model": "검지제자2",
+      "content": "B-bir lider... pek çözülemeyen biri olmalı, evet..."
+    },
+    {
+      "id": 43,
+      "model": "검지제자2",
+      "content": "Liderin o g-gizemli havası olunca daha havalı oluyor."
+    },
+    {
+      "id": 44,
+      "model": "단테",
+      "content": "<Ö-öyle mi?>"
+    },
+    {
+      "id": 45,
+      "model": "그레고르",
+      "content": "Niye hemen utandın ki?"
+    },
+    {
+      "id": 46,
+      "model": "검지제자2",
+      "content": "A-aslında buraya katılmaya da bu yüzden karar verdim. Daha önce bir F-Fixer Ofisi'ndeydim ama keşfedildim denebilir sanırım."
+    },
+    {
+      "id": 47,
+      "model": "이상",
+      "content": "Keşfedilmek mi? Düşününce, biz 12'miz de Bayan Faust tarafından \"keşfedilmiştik\"."
+    },
+    {
+      "id": 48,
+      "model": "이상",
+      "content": "Bayan Ryōshū, siz de Bayan Faust'tan... bir söz almış mıydınız?"
+    },
+    {
+      "id": 49,
+      "model": "료슈",
+      "content": "Evet."
+    },
+    {
+      "id": 50,
+      "model": "이상",
+      "content": "İtiraf etmekten biraz hicap duyuyorum... ama zamanın kabukları üzerini örttüğüne göre yine de dile getireceğim."
+    },
+    {
+      "id": 51,
+      "model": "이상",
+      "content": "Bayan Faust'un bana vadettiği şeyin gerçekleşeceğine gerçekten inandığımı sanmıyorum... en azından tüm kalbimle."
+    },
+    {
+      "id": 52,
+      "model": "이상",
+      "content": "O vakitler bunu yalnızca uzak bir hayalden ibaret sanmıştım."
+    },
+    {
+      "id": 53,
+      "model": "이상",
+      "content": "Keşke biraz daha inancım olsaydı... belki de kendimi o batışa teslim ederek bunca zaman geçirmezdim..."
+    },
+    {
+      "id": 54,
+      "model": "이상",
+      "content": "Sen ise.... otobüse bindiğin ilk andan itibaren Bayan Faust'un sözlerinden hiç şüphe etmiş gibi görünmüyordun."
+    },
+    {
+      "id": 55,
+      "model": "료슈",
+      "content": "... Hıh."
+    },
+    {
+      "id": 56,
+      "model": "그레고르",
+      "content": "Evet... Ryōshū başta ekibin başıbozuk üyesi gibi görünüyordu ama meğer ne yaptığını en iyi bilen kişi oymuş."
+    },
+    {
+      "id": 57,
+      "content": "Geriye dönüp baktığımda, Ryōshū her ne kadar sırf adet yerini bulsun diye yapıyormuş gibi isteksiz görünse de tek bir işi bile geri çevirmemişti."
+    },
+    {
+      "id": 58,
+      "content": "Sözleşme olsun ya da olmasın... Dileğinin yerine getirileceği sözüne yarım yamalak inanmış olsaydı, Vergilius ve benimle buraya kadar geleceğini sanmıyorum."
+    },
+    {
+      "id": 59,
+      "model": "료슈",
+      "content": "En başından beri inandığımdan değil."
+    },
+    {
+      "id": 60,
+      "model": "료슈",
+      "content": "Sadece inanmamazlık edemezdim."
+    },
+    {
+      "id": 61,
+      "model": "료슈",
+      "content": "Beyaz Saç..."
+    },
+    {
+      "id": 62,
+      "model": "료슈",
+      "content": "Söze şöyle başlamıştı:"
+    },
+    {
+      "id": 63,
+      "model": "료슈",
+      "content": "\"Olağanüstü...\""
+    },
+    {
+      "id": 64,
+      "place": -1,
+      "model": "파우스트",
+      "content": "Olağanüstü..."
+    },
+    {
+      "id": 65,
+      "model": "파우스트",
+      "content": "... o ipliğin kopmamış olması. Hâlâ o tek bir tele tutunuyor olman."
+    },
+    {
+      "id": 66,
+      "model": "과거료슈3",
+      "content": "... Ne gördün de böyle konuşuyorsun?"
+    },
+    {
+      "id": 67,
+      "model": "파우스트",
+      "content": "Açtığın yaralardan ve sana açılan yaralardan akan kan... berrak, kızıl bir çizgi oluşturuyor."
+    },
+    {
+      "id": 68,
+      "model": "파우스트",
+      "content": "Orası... sadece senin açabileceğin bir mekân. Örümcek ağının tam kalbinde yer alıyor olabilir ama <i>onların</i> kilidini açmasının hiçbir yolu olmayacak."
+    },
+    {
+      "id": 69,
+      "model": "파우스트",
+      "content": "Koşulların göz önüne alındığında en ihtiyatlı seçimi yaptığını söylememe izin ver."
+    },
+    {
+      "id": 70,
+      "model": "과거료슈3",
+      "content": "……."
+    },
+    {
+      "id": 71,
+      "model": "과거료슈3",
+      "content": "Seni kim gönderdi?"
+    },
+    {
+      "id": 72,
+      "model": "과거료슈3",
+      "content": "Kendilerine \"Sütbaba\" diyen o herifleri doğraya doğraya çıktım oradan. Bunca şeyden sonra o dilini kesip atamayacağımı mı sanıyorsun?"
+    },
+    {
+      "id": 73,
+      "model": "파우스트",
+      "content": "Gayet farkındayım—buraya ulaşmak için kendi zihnini bile oydun. Amacına en ufak bir engel teşkil ettiğime karar verecek olsan beni öldürmekten çekinmezdin."
+    },
+    {
+      "id": 74,
+      "model": "파우스트",
+      "content": "Fakat artık çocuğu başka kimsenin açamayacağı bir yere sakladığına göre, sana kalan tek şey onu geri çıkarabileceğin günü beklemek."
+    },
+    {
+      "id": 75,
+      "model": "파우스트",
+      "content": "Bu bekleyiş ne çok kısa ne de çok uzun bir süreyi kapsayacak. Kadranı ayarlarken işi sağlama aldığını tahmin ediyorum—5 yıl içinde."
+    },
+    {
+      "id": 76,
+      "model": "과거료슈3",
+      "content": "……."
+    },
+    {
+      "id": 77,
+      "model": "파우스트",
+      "content": "Benimle gel, o Hane'yi yerle bir etmene... ve 2 yıl içinde kızına kavuşmana yardım edeyim."
+    },
+    {
+      "id": 78,
+      "model": "과거료슈3",
+      "content": "Bir sözleşme, öyle mi? Karşılığında kimi öldürmemi istiyorsun?"
+    },
+    {
+      "id": 79,
+      "model": "파우스트",
+      "content": "……."
+    },
+    {
+      "id": 80,
+      "model": "파우스트",
+      "content": "Öldürmeni değil. Kurtarmanı."
+    },
+    {
+      "id": 81,
+      "model": "과거료슈3",
+      "content": "Kurtarmak mı?"
+    },
+    {
+      "id": 82,
+      "model": "파우스트",
+      "content": "Sin ile yüzleş..."
+    },
+    {
+      "id": 83,
+      "model": "파우스트",
+      "content": "E.G.O'yu kurtar."
+    },
+    {
+      "id": 84,
+      "model": "파우스트",
+      "content": "Limbus Company'de hatırlaman gereken ilk cümle budur."
+    },
+    {
+      "id": 85,
+      "model": "과거료슈3",
+      "content": "... Baş döndürücü."
+    },
+    {
+      "id": 86,
+      "model": "파우스트",
+      "content": "Senin için fazla mı zor oldu?"
+    },
+    {
+      "id": 87,
+      "model": "과거료슈3",
+      "content": "... Sadece uzun zamandır içtiğim ilk sigara da ondan."
+    },
+    {
+      "id": 88,
+      "place": "LCE Araştırma Ekibi Koridoru",
+      "model": "단테",
+      "content": "<…….>."
+    },
+    {
+      "id": 89,
+      "model": "단테",
+      "content": "<Kızını sakladığın yer... gerçekten güvenli mi?>"
+    },
+    {
+      "id": 90,
+      "model": "료슈",
+      "content": "Evet."
+    },
+    {
+      "id": 91,
+      "model": "료슈",
+      "content": "Orası... dışarıdaki zamanın akışından neredeyse tamamen kopuk."
+    },
+    {
+      "id": 92,
+      "model": "단테",
+      "content": "<Zamanın akışından kopuk mu? T Corp.'un Singularity'sinden mi yapılmış?>"
+    },
+    {
+      "id": 93,
+      "model": "료슈",
+      "content": "Evet. Kendim defalarca test ettim."
+    },
+    {
+      "id": 94,
+      "model": "료슈",
+      "content": "Yaptığım sayısız deney ve ettiğim yeminler hâlâ şurada bir yerde, paramparça olmuş anılarımın arasında olmalı."
+    },
+    {
+      "id": 95,
+      "model": "료슈",
+      "content": "Bu yüzden vakti geldiğinde ya Örümcekler Hanesi bedenime dolanan ipliği takip edip bana ulaşacaktı ya da ben o ipliği takip edip onlara gidecektim, bundan emindim. Bu tek anı teli kaybolmadığı sürece... sözleşme geçerliliğini koruduğu sürece..."
+    },
+    {
+      "id": 96,
+      "model": "단테",
+      "content": "<Evet. Sözleşme... yerine getirilecek.>"
+    }
+  ]
+}

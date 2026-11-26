@@ -1,0 +1,43 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Değerlendirme Arenası B2",
+      "model": "사회자",
+      "content": "Artık gerçekten doruk noktasına ulaşıyoruz."
+    },
+    {
+      "id": 1,
+      "model": "사회자",
+      "content": "Ben konuşurken iki aday art arda elendi!"
+    },
+    {
+      "id": 2,
+      "model": "사회자",
+      "content": "Shi, Wang son Coin'ini kaybeder kaybetmez kafasını içeri göçertti. Ne dramatik bir çifte nakavt bitişi!"
+    },
+    {
+      "id": 3,
+      "model": "사회자",
+      "content": "Ve birinci sırada hâlâ... evet, Jia ailesinden Qiu var!"
+    },
+    {
+      "id": 4,
+      "model": "사씨사병1",
+      "teller": "Soğukkanlı Klan Üyesi",
+      "content": "İşte orada! İndirin şunu!"
+    },
+    {
+      "id": 5,
+      "model": "사씨사병2",
+      "teller": "Endişeli Klan Üyesi",
+      "content": "B-bu kim? Jia ailesinden değil mi...?"
+    },
+    {
+      "id": 6,
+      "model": "사씨사병1",
+      "teller": "Soğukkanlı Klan Üyesi",
+      "content": "Zaten Jia Qiu'yu asla yenemeyiz. Bari Jia Baoyu'yu saf dışı bırakalım!"
+    }
+  ]
+}

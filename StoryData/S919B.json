@@ -1,0 +1,559 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "model": "료슈딸",
+      "teller": "???",
+      "title": "???",
+      "content": "Öyle değil."
+    },
+    {
+      "id": 1,
+      "model": "료슈딸",
+      "teller": "???",
+      "title": "???",
+      "content": "Öyle kısaltılmaz!"
+    },
+    {
+      "id": 2,
+      "model": "료슈딸",
+      "teller": "???",
+      "title": "???",
+      "content": "Hayııır..."
+    },
+    {
+      "id": 3,
+      "model": "료슈딸",
+      "teller": "???",
+      "title": "???",
+      "content": "Yanlış yapıyorsun, Anneciğim!"
+    },
+    {
+      "id": 4,
+      "model": "료슈딸",
+      "teller": "???",
+      "title": "???",
+      "content": "Beni takip et yeter."
+    },
+    {
+      "id": 5,
+      "model": "료슈딸",
+      "teller": "???",
+      "title": "???",
+      "content": "Şimdi anladın mı? Sakın unutma!"
+    },
+    {
+      "id": 6,
+      "model": "검지아비",
+      "teller": "???",
+      "title": "???",
+      "content": "Ne yazık."
+    },
+    {
+      "id": 7,
+      "model": "검지아비",
+      "teller": "???",
+      "title": "???",
+      "content": "Böylesine acımasız bir keskinliğe erişene dek dövülmüş bir kılıcın..."
+    },
+    {
+      "id": 8,
+      "model": "검지아비",
+      "teller": "???",
+      "title": "???",
+      "content": "... kendi zihnini kesip atmak için kullanılması."
+    },
+    {
+      "id": 9,
+      "model": "뇌횡",
+      "content": "Bebeğin hâlâ o evde, öyle değil mi?"
+    },
+    {
+      "id": 10,
+      "content": "<i><color=#cf0000>Demek çizmeyi öğrendiğim çizgiler sınır değil, birer bağmış.</i></color>"
+    },
+    {
+      "id": 11,
+      "content": "<i><color=#cf0000>Şimdi, senin yanından kayıp giden anları yumağın dışından izliyorum.</i></color>"
+    },
+    {
+      "id": 12,
+      "content": "<i><color=#cf0000>Son, Başlangıca dokunup geçtiğinde, seni kollarıma alıp eve götüreceğim.</i></color>"
+    },
+    {
+      "id": 13,
+      "place": "LCE Araştırma Ekibi Laboratuvarı",
+      "model": "단테",
+      "content": "<... shū.>"
+    },
+    {
+      "id": 14,
+      "model": "단테",
+      "content": "<Ryōshū, iyi misin?>"
+    },
+    {
+      "id": 15,
+      "model": "료슈",
+      "content": "……."
+    },
+    {
+      "id": 16,
+      "model": "료슈",
+      "content": "... Ah."
+    },
+    {
+      "id": 17,
+      "model": "료슈",
+      "content": "İyiyim."
+    },
+    {
+      "id": 18,
+      "content": "Ryoshu gözlerini sımsıkı yumdu, ardından tekrar açtı."
+    },
+    {
+      "id": 19,
+      "content": "Bir süre önce, Laboratuvar'da..."
+    },
+    {
+      "id": 20,
+      "place": "LCE Araştırma Ekibi Laboratuvarı, Bir süre önce",
+      "model": "료슈",
+      "content": "Bakıcı Babalar sizin gibi şeyleri neden yarattı?"
+    },
+    {
+      "id": 21,
+      "model": "료슈",
+      "content": "Bana bakmanın ne kadar zahmetli olduğundan gece gündüz yakınan o insanlar... şimdi emirlerine uşak mı almışlar?"
+    },
+    {
+      "id": 22,
+      "model": "소지제자",
+      "teller": "???",
+      "content": "<i>\"Çocuklar.\"</i>"
+    },
+    {
+      "id": 23,
+      "model": "소지제자",
+      "teller": "???",
+      "content": "Biz onların çocuklarıyız."
+    },
+    {
+      "id": 24,
+      "model": "료슈",
+      "content": "... Hah."
+    },
+    {
+      "id": 25,
+      "model": "료슈",
+      "content": "Peki, siz \"çocuklar\" ne rolü oynuyorsunuz?"
+    },
+    {
+      "id": 26,
+      "model": "소지제자",
+      "teller": "???",
+      "content": "Yoshihide, Örümcekler Evi'ne döndüğün gün..."
+    },
+    {
+      "id": 27,
+      "model": "소지제자",
+      "teller": "???",
+      "content": "Biz beş çocuk, senin paramparça kestiğin ipliği birbirine bağlayacağız..."
+    },
+    {
+      "id": 28,
+      "model": "소지제자",
+      "teller": "???",
+      "content": "... ve yumağı tamamlayacağız."
+    },
+    {
+      "id": 29,
+      "model": "료슈",
+      "content": "……."
+    },
+    {
+      "id": 30,
+      "model": "소지제자",
+      "teller": "???",
+      "content": "Ev'in Bakıcı Babaları endişeden kahrolmuştu, Yoshihide."
+    },
+    {
+      "id": 31,
+      "model": "소지제자",
+      "teller": "???",
+      "content": "Eğer onların yanında geçirdiğin zamanı bile unutmuş halde eve dönecek olursan..."
+    },
+    {
+      "id": 32,
+      "model": "소지제자",
+      "teller": "???",
+      "content": "... seni yetiştirip bilemek için harcanan onca yıl boşa gitmiş gibi hissedeceklerini söylediler."
+    },
+    {
+      "id": 33,
+      "model": "료슈",
+      "content": "Hah. Ayakçılarına \"çocuklarım\" dediklerini bilmiyordum."
+    },
+    {
+      "id": 34,
+      "model": "소지제자",
+      "teller": "???",
+      "content": "Bize ne dedikleri, onlarla paylaştığımız bağın yanında önemsizdir."
+    },
+    {
+      "id": 35,
+      "model": "료슈",
+      "content": "Hayır. Bunun farklı bir <i>yankısı</i> var."
+    },
+    {
+      "id": 36,
+      "model": "료슈",
+      "content": "Çocukla ebeveyn arasındaki bağ daha kalın, daha sağlamdır. Öyle ki, bu kılıçla kendi zihnimi paramparça ettikten sonra bile... geriye hâlâ bir şeyin ipliği kalıyor."
+    },
+    {
+      "id": 37,
+      "model": "소지제자",
+      "teller": "???",
+      "content": "Yine de ustam bana der ki..."
+    },
+    {
+      "id": 38,
+      "model": "소지제자",
+      "teller": "???",
+      "content": "... geçen bunca zaman boyunca seninle yeterince ilgilenmiş."
+    },
+    {
+      "id": 39,
+      "model": "료슈",
+      "content": "... Benimle <i>ilgilenmiş</i> mi?"
+    },
+    {
+      "id": 40,
+      "place": "Örümcekler Evi'nde Bir Yer, Geçmiş",
+      "model": "소지아비2",
+      "content": "Yoshihide."
+    },
+    {
+      "id": 41,
+      "model": "소지아비2",
+      "content": "Canlı bir pranga olmak nasıl bir his?"
+    },
+    {
+      "id": 42,
+      "model": "과거료슈1",
+      "content": "... Pran... ga mı?"
+    },
+    {
+      "id": 43,
+      "model": "소지아비2",
+      "content": "Ben... dış dünyanın temiz havasını solumaktan menedildim,"
+    },
+    {
+      "id": 44,
+      "model": "소지아비2",
+      "content": "Serçe Parmağı'nın diğer üyeleri gibi ayaklarımın beni götürdüğü dağları, uçurumları özgürce gezebilmekten mahrum bırakıldım..."
+    },
+    {
+      "id": 45,
+      "model": "소지아비2",
+      "content": "Wing'lerin ve Arka Sokaklar'ın sınırlarını dokumama izin verilmesini boşuna diliyorum."
+    },
+    {
+      "id": 46,
+      "model": "과거료슈1",
+      "content": "Ne demek istediğini... anlamıyorum."
+    },
+    {
+      "id": 47,
+      "model": "소지아비2",
+      "content": "Anlamıyor musun? Diyorum ki, bunca çetin hayata senin <i>Bakıcı Baban</i> olarak buraya tıkılıp kalmak için katlanmadım."
+    },
+    {
+      "id": 48,
+      "model": "소지아비2",
+      "content": "Ee? Buna ne diyorsun, Yoshihide?"
+    },
+    {
+      "id": 49,
+      "model": "과거료슈1",
+      "content": "*burnunu çeker*"
+    },
+    {
+      "id": 50,
+      "model": "소지아비2",
+      "content": "Kes şu ağlamayı. Gözyaşı dökmeye hakkın olduğunu sana düşündüren nedir?"
+    },
+    {
+      "id": 51,
+      "model": "소지아비2",
+      "content": "Ağlamak için bir sebebi olan varsa, o da benim."
+    },
+    {
+      "id": 52,
+      "model": "소지아비2",
+      "content": "Sen benim elime itildiğinden beri, ağlamak istemediğim tek bir gün bile geçmedi."
+    },
+    {
+      "id": 53,
+      "model": "과거료슈1",
+      "content": "Dizlerim..."
+    },
+    {
+      "id": 54,
+      "model": "과거료슈1",
+      "content": "Annec—Anne, dizlerim... sıyrıldı..."
+    },
+    {
+      "id": 55,
+      "model": "소지아비2",
+      "content": "Zırlamanı gözümün önünden çek."
+    },
+    {
+      "id": 56,
+      "model": "소지아비2",
+      "content": "Sümüklü, mızmız küçük velet... İğrenç. Bu kadar hantal bir aptal olmasaydın yaralanmazdın."
+    },
+    {
+      "id": 57,
+      "model": "소지아비2",
+      "content": "Bir dahaki sefere gözlerini açık tut ve darbe gelmeden kaç."
+    },
+    {
+      "id": 58,
+      "model": "소지아비2",
+      "content": "Belki... belki senin de bir bacağın koparılsaydı..."
+    },
+    {
+      "id": 59,
+      "model": "과거료슈1",
+      "content": "……."
+    },
+    {
+      "id": 60,
+      "model": "소지아비2",
+      "content": "O zaman bu tutsaklığın felç edici azabından bir damla olsun tadardın."
+    },
+    {
+      "id": 61,
+      "place": "LCE Araştırma Ekibi Laboratuvarı, Bir süre önce",
+      "model": "료슈",
+      "content": "O kadın... benden en çok nefret edeniydi."
+    },
+    {
+      "id": 62,
+      "model": "료슈",
+      "content": "Kendi kaderi için beni suçluyordu."
+    },
+    {
+      "id": 63,
+      "model": "소지제자",
+      "teller": "???",
+      "content": "Yine de nihayetinde, Yoshihide... Onun sayesindedir ki..."
+    },
+    {
+      "id": 64,
+      "model": "소지제자",
+      "teller": "???",
+      "content": "Kılıç ustalığın böylesi bir mertebeye ulaştı—hem benim bu aciz kılıcımı hem de şu kaba herifin kılıcını savuşturabilecek kadar."
+    },
+    {
+      "id": 65,
+      "content": "Adam, Yüzük Çırağı'nın darbesini sanki Ryōshū'ya sergilenen bir gösteriymişçesine karşıladı."
+    },
+    {
+      "id": 66,
+      "model": "료슈",
+      "content": "…!"
+    },
+    {
+      "id": 67,
+      "model": "그레고르",
+      "content": "Şey, Ryōshū? Burada arada bir husumet olduğunu biliyorum ama... bu bizim fırsatımız."
+    },
+    {
+      "id": 68,
+      "model": "그레고르",
+      "content": "Birbirleriyle dövüşmekle meşgulken buradan sıvışalım. Golden Bough'u araklayanın peşine düşmemiz gerek, değil mi?"
+    },
+    {
+      "id": 69,
+      "model": "이상",
+      "content": "Nereye gittiği meçhul. Ancak... buradan derhal uzaklaşmak için fırsatımız gerçekten de bu."
+    },
+    {
+      "id": 70,
+      "model": "료슈",
+      "content": "*iç çeker*"
+    },
+    {
+      "id": 71,
+      "content": "Yüzük ve Serçe Çırakları birbirleriyle dövüşmekle meşgulken başka bir rotadan kaçtık."
+    },
+    {
+      "id": 72,
+      "place": "LCE Araştırma Ekibi Koridoru",
+      "model": "그레고르",
+      "content": "Kullandığı o teknik... ona mı aitti? Serçe Bakıcı Baba'ya?"
+    },
+    {
+      "id": 73,
+      "model": "료슈",
+      "content": "... Evet."
+    },
+    {
+      "id": 74,
+      "model": "료슈",
+      "content": "Oyup çıkardığım anılarımdan biriydi ama onunla kılıç çarpıştırmak o anıyı yeniden uyandırdı."
+    },
+    {
+      "id": 75,
+      "model": "료슈",
+      "content": "\"Bakıcı Babalar\" tekniklerinin her birini öğrenmemi istiyordu."
+    },
+    {
+      "id": 76,
+      "model": "료슈",
+      "content": "O Serçe kadını da... benden nefret ettiği kesindi ama bu, bildiklerini bana öğretmesine engel olmadı."
+    },
+    {
+      "id": 77,
+      "model": "료슈",
+      "content": "... Muhtemelen beni daha üretken, daha verimli bir katil yapmak için."
+    },
+    {
+      "id": 78,
+      "model": "료슈",
+      "content": "Beni kaybetmeleri de bu yüzden onlar için böylesine yıkıcı bir başarısızlıktı. Örümcek ağından ayrıldığımda bana döktükleri tüm emek parmaklarının arasından kayıp gitti."
+    },
+    {
+      "id": 79,
+      "model": "그레고르",
+      "content": "Hmm... Eh, sevgiyle nefret her türlü biçimde kendini gösterebiliyor demek."
+    },
+    {
+      "id": 80,
+      "model": "이상",
+      "content": "Anılarını... kendi ellerinle mi kesip attın?"
+    },
+    {
+      "id": 81,
+      "model": "료슈",
+      "content": "Evet. Kendi ellerimle."
+    },
+    {
+      "id": 82,
+      "content": "Ryōshū'nun anı parçalarından birinde yüzünde gördüğüm ifadeyi hatırladım."
+    },
+    {
+      "id": 83,
+      "content": "Serçe Bakıcı Baba'nın dilini kestiği anı..."
+    },
+    {
+      "id": 84,
+      "content": "Bizim önümüzde hiç kınından çekmediği o kılıcı o kadının ağzına sapladığı anı..."
+    },
+    {
+      "id": 85,
+      "content": "Ryōshū'nun yüzünde gördüğüm, ıstırabın ifadesiydi."
+    },
+    {
+      "id": 86,
+      "model": "료슈",
+      "content": "Bu kılıcı her çekip bir şeyi kestiğimde..."
+    },
+    {
+      "id": 87,
+      "model": "료슈",
+      "content": "Zihnimden de bir parçayı kesip atıyorum."
+    },
+    {
+      "id": 88,
+      "model": "료슈",
+      "content": "Bu kılıcı kullanmak istemememin sebebi buydu."
+    },
+    {
+      "id": 89,
+      "model": "료슈",
+      "content": "Ama öyle yapmasaydım, onu benden sonsuza dek alırlardı."
+    },
+    {
+      "id": 90,
+      "content": "Ryōshū'nun elinden bırakmak istemediği o son şey."
+    },
+    {
+      "id": 91,
+      "content": "Lei Heng'in onu gördüğü anda ağzından dökülen o kelime."
+    },
+    {
+      "id": 92,
+      "model": "단테",
+      "content": "<Bebeğin...>"
+    },
+    {
+      "id": 93,
+      "content": "Ryōshū hem kendi anılarını hem de Serçe Bakıcı Baba'nın dilini onun için kesmişti."
+    },
+    {
+      "id": 94,
+      "model": "료슈",
+      "content": "... Kanım, emanetim... kızım."
+    },
+    {
+      "id": 95,
+      "model": "단테",
+      "content": "<Lei Heng onun hâlâ orada olduğunu söyledi... Örümcekler Evi'nde.>"
+    },
+    {
+      "id": 96,
+      "model": "료슈",
+      "content": "Evet. Sadece benim bildiğim bir yerde. Kimsenin bulamayacağı... bir kasada."
+    },
+    {
+      "id": 97,
+      "model": "단테",
+      "content": "<Kızın senin için ne ifade ediyordu?>"
+    },
+    {
+      "id": 98,
+      "model": "료슈",
+      "content": "... Bu noktada naz yapmamın bir anlamı yok."
+    },
+    {
+      "id": 99,
+      "model": "료슈",
+      "content": "Tek ve biricik... en değerli şey."
+    },
+    {
+      "id": 100,
+      "model": "료슈",
+      "content": "Sahip olduğum her şey o."
+    },
+    {
+      "id": 101,
+      "content": "Anıları olmadan bile Ryōshū en ufak bir tereddüt duymadan konuştu."
+    },
+    {
+      "id": 102,
+      "content": "Kendimi, böylesi bir kesinliğe sahip olmanın ne kadar güzel olacağını düşünürken yakaladım."
+    },
+    {
+      "id": 103,
+      "model": "단테",
+      "content": "<... Anlıyorum. Bu yoldan sapmadığımız sürece, hepimiz kaybettiğimiz şeyleri eninde sonunda bulacağız.>"
+    },
+    {
+      "id": 104,
+      "model": "료슈",
+      "content": "Doğru. Bunu biliyorum."
+    },
+    {
+      "id": 105,
+      "model": "단테",
+      "content": "<Hadi, peşlerine düşelim. Asansör hâlâ bozuk olduğuna göre henüz başka bir kata kaçamamışlardır.>"
+    },
+    {
+      "id": 106,
+      "model": "단테",
+      "content": "<Golden Bough... Zayıf ama varlığını hâlâ hissedebiliyorum.>"
+    }
+  ]
+}

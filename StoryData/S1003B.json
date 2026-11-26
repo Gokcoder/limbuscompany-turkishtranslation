@@ -1,0 +1,660 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "content": "<color=#293b95>Anı, üzerinde etiket bulunan teneke bir kovanın içinde çalkalanıyor.</color>"
+    },
+    {
+      "id": 1,
+      "content": "<color=#293b95>Deneyim, birinin dilinde kalan o yakıcı tatta çözülüp gidiyor.</color>"
+    },
+    {
+      "id": 2,
+      "content": "<color=#293b95>Duvara çivilenmiş talimatlara uyarak onları paketlerin içine çekiçle çakıyorum.</color>"
+    },
+    {
+      "id": 3,
+      "content": "<color=#293b95>Bakışlarım, kabın içindeki sıvının düzenli salınımına çevrili.</color>"
+    },
+    {
+      "id": 4,
+      "content": "<color=#293b95>Bu hayatta \"ben\"in kanıtı ne olabilir ki?</color>"
+    },
+    {
+      "id": 5,
+      "content": "<color=#293b95>Anı mı? Deneyim mi?</color>"
+    },
+    {
+      "id": 6,
+      "content": "<color=#293b95>Ya ikisi de değilse...</color>"
+    },
+    {
+      "id": 7,
+      "place": "Mephistopheles'in İçi, Geçmiş",
+      "model": "베르길리우스",
+      "content": "Yine tuhaf bir soru daha, anlaşılan."
+    },
+    {
+      "id": 8,
+      "model": "베르길리우스",
+      "content": "Şimdiye dek tek bir görevin bile tam beklediğin gibi gittiği oldu mu, Dante? Bunun diğerlerinden ne farkı olsun?"
+    },
+    {
+      "id": 9,
+      "content": "Haklısın..."
+    },
+    {
+      "id": 10,
+      "content": "Ama en azından bize <i>ufak</i> bir ipucu verseydin ölür müydün, Vergilius?"
+    },
+    {
+      "id": 11,
+      "model": "베르길리우스",
+      "content": "İnsan, şirketin çalışanlarını mevcut tüm bilgileri paylaşmadan neden sürekli riskli durumlara attığını merak edebilir... Ah, kurmalı saatinin tik-taklarına sinmiş şikâyetleri neredeyse duyabiliyorum."
+    },
+    {
+      "id": 12,
+      "model": "베르길리우스",
+      "content": "Hoşuna gitsin ya da gitmesin, bir otobüs böyle işler, Dante:"
+    },
+    {
+      "id": 13,
+      "model": "베르길리우스",
+      "content": "Yolcularını duraktan durağa taşır, ancak varış noktalarına kadar değil. O son kısım her yolcunun kendi sorumluluğundadır."
+    },
+    {
+      "id": 14,
+      "model": "베르길리우스",
+      "content": "*iç çeker* Saatinin tik-takları öfkeyle hızlanıyor—peki, bu abartılı metaforları bir kenara bırakacağım artık."
+    },
+    {
+      "id": 15,
+      "model": "베르길리우스",
+      "content": "Daha açık konuşmam gerekirse..."
+    },
+    {
+      "id": 16,
+      "model": "베르길리우스",
+      "content": "... Şirket, Golden Bough'ları çevreleyen tüm sabitleri ve değişkenleri çoktan hesaba kattı, evet. Teorik olarak, her şey plana göre giderse, içeri yürüyüp Golden Bough'u alabilirdiniz... Ama bunun hiçbir anlamı olmazdı."
+    },
+    {
+      "id": 17,
+      "model": "베르길리우스",
+      "content": "Şirketin neden... maskaralıklara daha az yatkın profesyonellerden oluşan bir ekip seçme seçeneğinden vazgeçtiğini bir sorgula."
+    },
+    {
+      "id": 18,
+      "model": "카론",
+      "content": "Sessiz otobüs mü? Charon için hiç eğlenceli değil."
+    },
+    {
+      "id": 19,
+      "model": "베르길리우스",
+      "content": "Ancak sana şu kadarını söyleyebilirim:"
+    },
+    {
+      "id": 20,
+      "model": "베르길리우스",
+      "content": "5 Numaralı Sinner... bu Bölge'ye asla geri dönmemeliydi."
+    },
+    {
+      "id": 21,
+      "model": "베르길리우스",
+      "content": "Bu da demek oluyor ki burada yaşanacak olan her şey, en başından beri..."
+    },
+    {
+      "id": 22,
+      "model": "베르길리우스",
+      "content": "... tamamen öngörülemezdi."
+    },
+    {
+      "id": 23,
+      "content": "Vergilius zaten hep üstü kapalı ve dolaylı konuşur,"
+    },
+    {
+      "id": 24,
+      "content": "bu yüzden bu sefer de pek üzerinde durmadım."
+    },
+    {
+      "id": 25,
+      "content": "Eğer \"öngörülemez\" derken Sinner'ların ölmesine yol açabilecek bir şeyi kastediyorsa, bu yeni bir şey değildi. Artık gündelik bir olay haline gelmişti ve sonuçta onları geri sarıp hayata döndürme yeteneğim var."
+    },
+    {
+      "id": 26,
+      "model": "베르길리우스",
+      "content": "... Her zamanki gibi."
+    },
+    {
+      "id": 27,
+      "content": "Ama o zamanlar, en çılgın hayallerimde bile..."
+    },
+    {
+      "id": 28,
+      "content": "... Sinner'larla birlikte benim de geri sarılacağımı tahmin edemezdim."
+    },
+    {
+      "id": 29,
+      "place": "Butter Sokağı, 14. Bölge",
+      "model": "단테",
+      "content": "<Bunun olacağını biliyor muydun, Meursault?!>"
+    },
+    {
+      "id": 30,
+      "content": "Ancak bu cılız sorunun ağzımdan çıktığını duyduktan sonra Meursault bana doğru döndü."
+    },
+    {
+      "id": 31,
+      "model": "뫼르소",
+      "content": "Biliyordum, Yönetici."
+    },
+    {
+      "id": 32,
+      "content": "Her zamanki gibi yanıtı bir an bile gecikmeden, kısa geldi."
+    },
+    {
+      "id": 33,
+      "content": "Tutuklanmasına dair en ufak bir şaşkınlık belirtisi yoktu. En küçük bir bahane bile."
+    },
+    {
+      "id": 34,
+      "content": "Ve bunu kabullenmekten başka çarem yok—o böyle biri. Hep böyleydi."
+    },
+    {
+      "id": 35,
+      "model": "파우스트",
+      "content": "Bir sözleşme gibi makul ve haklı bir gerekçe olmadıkça, Şehir'in şirket yapılarıyla çatışmaya girmek kesinlikle tavsiye edilmez."
+    },
+    {
+      "id": 36,
+      "model": "히스클리프",
+      "content": "Öyle mi?! Onu sürükleyip götürürlerken biz de öylece oturup parmaklarımızla mı oynayacağız yani?!"
+    },
+    {
+      "id": 37,
+      "model": "로쟈",
+      "content": "P-peki nereye götürüyorsunuz onu?"
+    },
+    {
+      "id": 38,
+      "model": "N사해결사1",
+      "content": "Sürgün cezasının infazı için yeniden yargılama planlanacaktır."
+    },
+    {
+      "id": 39,
+      "model": "단테",
+      "content": "<Millet, önce... önce bir hepimiz sakinleşelim.>"
+    },
+    {
+      "id": 40,
+      "model": "단테",
+      "content": "<... Biri onlardan daha ayrıntılı açıklama isteyebilir mi? Meursault'nun davası ve sürgün emriyle ilgili tam olarak neler olduğunu bilmemiz gerek.>"
+    },
+    {
+      "id": 41,
+      "model": "그레고르",
+      "content": "Şey... Bir saniye... Nereden başlayıp soracağımı bile bilmiyorum..."
+    },
+    {
+      "id": 42,
+      "model": "N사해결사1",
+      "content": "Kendisini şimdi gözaltına alıyoruz. Herhangi bir itirazınız olması halinde lütfen daha sonraki bir tarihte resmi bir müzakere hakkı beyanı sununuz."
+    },
+    {
+      "id": 43,
+      "content": "Gregor hâlâ Meursault'nun davası hakkında sormak için uygun kelimeleri bulmaya çalışarak beynini zorlarken, en azından N Corp. hakkında biraz bilgisi olan Ezra öne çıktı."
+    },
+    {
+      "id": 44,
+      "model": "에즈라먼지",
+      "content": "Yok, <i>henüz</i> hiçbir şeye itiraz ettiğimiz yok... Sadece burada neler döndüğü konusunda tamamen bilgisiziz."
+    },
+    {
+      "id": 45,
+      "model": "N사해결사1",
+      "content": "Adamın kendisi size hiçbir şey söylemedi mi?"
+    },
+    {
+      "id": 46,
+      "content": "N Corp. çalışanının duygusuz yüzünde ilk kez bir şaşkınlık ifadesi belirdi."
+    },
+    {
+      "id": 47,
+      "model": "에즈라먼지",
+      "content": "Ee? Söylemedi mi?"
+    },
+    {
+      "id": 48,
+      "model": "이스마엘",
+      "content": "Hayır. Hiçbir şey—bunu ima ettiğini bile hatırlamıyorum."
+    },
+    {
+      "id": 49,
+      "model": "이상",
+      "content": "Ne yazık ki... Ishmael Hanım doğruyu söylüyor."
+    },
+    {
+      "id": 50,
+      "model": "N사해결사1",
+      "content": "Şüpheli Meursault, mahkemenin kalıcı sürgün emrine itaatsizlik ederek izinsiz şekilde N Corp.'un Bölgesi'nde kalmıştır."
+    },
+    {
+      "id": 51,
+      "model": "N사해결사1",
+      "content": "Tahliye Yönetmeliği'nin 3. Eki, diğer Bölgelere geçiş ihtimaline karşılık en fazla 6 saatlik bir konaklamaya izin vermektedir..."
+    },
+    {
+      "id": 52,
+      "model": "N사해결사1",
+      "content": "Ancak 6 saat çoktan dolmuş olup, şüphelinin ziyaret amacının transit geçiş olmadığı sonucuna varılmıştır. Sanığın bu konuda herhangi bir itirazı var mıdır?"
+    },
+    {
+      "id": 53,
+      "model": "뫼르소",
+      "content": "Yok."
+    },
+    {
+      "id": 54,
+      "model": "오티스",
+      "content": "... Bir dakika. Statüsü nasıl bir anda \"şüpheli\"den \"sanık\"a dönüştü?"
+    },
+    {
+      "id": 55,
+      "model": "N사해결사1",
+      "content": "Çünkü biz konuşurken iddianame düzenlendi."
+    },
+    {
+      "id": 56,
+      "model": "단테",
+      "content": "<……. >"
+    },
+    {
+      "id": 57,
+      "model": "오티스",
+      "content": "……."
+    },
+    {
+      "id": 58,
+      "content": "Meursault'ya dik dik bakan Outis, muhtemelen \"Budala! Bizi önceden uyaramaz mıydın?!\" diye başlayacak bir azar yağmurunu kükremek üzere gibi görünüyordu. Ama bir şekilde kendini tutmayı başardı."
+    },
+    {
+      "id": 59,
+      "model": "뉴김삿갓",
+      "content": "En azından duruşma tarihini bizimle paylaşır mısın? Dediğimiz gibi, bu mesele hakkında bize zırnık kadar bile bir şey söylemedi."
+    },
+    {
+      "id": 60,
+      "model": "이상",
+      "content": "Mahkeme salonuna izleyici olarak girmek için herhangi bir şart olup olmadığını bilmek istiyoruz."
+    },
+    {
+      "id": 61,
+      "model": "N사해결사1",
+      "content": "Duruşma bugün, 3 saat sonra başlayacaktır."
+    },
+    {
+      "id": 62,
+      "model": "N사해결사1",
+      "content": "Duruşma halka açık olmayacak ancak sanığın yakın tanıdıkları olarak, izleyici locasından koltuk için <i>şimdi</i> başvurursanız katılmanıza izin verilebilir."
+    },
+    {
+      "id": 63,
+      "model": "오티스",
+      "content": "İzleyici locası... İzleyicilerin duruşmaya müdahale etmesinin hiçbir yolu yoktur sanırım, doğru mu?"
+    },
+    {
+      "id": 64,
+      "model": "N사해결사1",
+      "content": "Doğru, genel olarak böyledir. Neden aksi yönde bir varsayımda bulunduğunuzdan... pek emin değilim gerçi, bilgim N Corp.'taki yargılama süreçleriyle sınırlı."
+    },
+    {
+      "id": 65,
+      "model": "로쟈",
+      "content": "B-bir dakika! Peki ya jüri? Jüri üyesi olarak katılamaz mıyız...?"
+    },
+    {
+      "id": 66,
+      "model": "N사해결사1",
+      "content": "Böyle bir seçenek mevcut değildir."
+    },
+    {
+      "id": 67,
+      "model": "그레고르",
+      "content": "Tamam, bu bir mahkeme ve mahkemelerde... Doğru ya, avukat olur. Bir avukat bulman gerek, değil mi? Henüz bir avukat buldun mu, Meursault?"
+    },
+    {
+      "id": 68,
+      "model": "뫼르소",
+      "content": "Hayır, bulmadım."
+    },
+    {
+      "id": 69,
+      "model": "이스마엘",
+      "content": "Ciddi misin sen? Meursault başından beri bizimleydi. Ne zaman avukat tutacaktı?!"
+    },
+    {
+      "id": 70,
+      "content": "Oldukça öfkelenmiş olan Ishmael, haberin şokunu hâlâ atlatamamış gibi görünen şaşkın Gregor'a bağırdı."
+    },
+    {
+      "id": 71,
+      "model": "그레고르",
+      "content": "D-doğru, doğru..."
+    },
+    {
+      "id": 72,
+      "model": "로쟈",
+      "content": "O zaman... onu kim savunacak? Ha, buldum—sizde mahkemenin atadığı avukat gibi bir şey yok mu?"
+    },
+    {
+      "id": 73,
+      "model": "N사해결사1",
+      "content": "Böyle bir seçenek mevcut değildir."
+    },
+    {
+      "id": 74,
+      "model": "뫼르소",
+      "content": "... Bu özel davada, bir avukatın yokluğunda sanık kendi kendini savunmayı seçebilir."
+    },
+    {
+      "id": 75,
+      "content": "Meursault, sanki tüm bu meselenin kendisiyle hiçbir ilgisi yokmuş gibi sakin ve kuru bir kayıtsızlıkla yanıt verdi."
+    },
+    {
+      "id": 76,
+      "model": "N사해결사1",
+      "content": "Olağanüstü koşullara dair bu açıklamanın yeterli olduğu kanaatindeyim."
+    },
+    {
+      "id": 77,
+      "model": "이스마엘",
+      "content": "Bekleyin, hâlâ—"
+    },
+    {
+      "id": 78,
+      "model": "N사해결사1",
+      "content": "Başka sorularınız varsa resmi bir müzakere belgesi temin etmeniz gerekecektir."
+    },
+    {
+      "id": 79,
+      "content": "Çalışan, artık uğraşacak hali kalmamış, aşırı çalışmaktan bezmiş bir memurun umursamaz tonuyla sözümüzü kesti ve Meursault'yu sürükleyerek götürmeye başladı."
+    },
+    {
+      "id": 80,
+      "content": "Meursault, kendisini yakalayanların adımlarının hızına uyarak sessizce peşlerinden yürüdü."
+    },
+    {
+      "id": 81,
+      "model": "돈키호테",
+      "content": "Durunuz, iyi insanlar...! Duruşmanın gerçekleşeceği bu adliye binası nerededir?!"
+    },
+    {
+      "id": 82,
+      "model": "N사해결사1",
+      "content": "*iç çeker*"
+    },
+    {
+      "id": 83,
+      "content": "Bize bıkkın bir bakış atan çalışan, Don Quixote'nin sorusuna yalnızca iç çekerek karşılık verdi ve hemen oradan ayrıldı."
+    },
+    {
+      "id": 84,
+      "model": "돈키호테",
+      "content": "L-lütfedin, hiç değilse bir cevap veriniz!"
+    },
+    {
+      "id": 85,
+      "model": "이스마엘",
+      "content": "T Corp.'taki Tahsildarlar da oldukça kabaydı ama... bunlar gerçekten bambaşka. Sanki onlara yük olduğumuzu pasif-agresif bir şekilde belli etmeye çalışıyorlar."
+    },
+    {
+      "id": 86,
+      "model": "이상",
+      "content": "T Corp.'ta zaman ile servet bir ve aynıydı. Tek bir saniyeyi dahi boşa harcamamak adına duyulan o hararetli telaşı sezmek mümkündü."
+    },
+    {
+      "id": 87,
+      "model": "이상",
+      "content": "Burada ise... herkes... derin bir bezginliğin batağına saplanmış gibi."
+    },
+    {
+      "id": 88,
+      "model": "뉴김삿갓",
+      "content": "Durumun nasıl gelişeceğini önce izlemenin akıllıca olacağını düşündüğüm için ağzımı kapalı tuttum..."
+    },
+    {
+      "id": 89,
+      "model": "뉴김삿갓",
+      "content": "Ama şimdi düşünüyorum da, sonrasında ekleyeceğimiz her şey daha kötü tepkilere yol açmasa bile sağır kulaklara çarpardı. O adamlar, işlerine S Corp.'un yozlaşmış kleptokratları kadar ilgisiz görünüyordu."
+    },
+    {
+      "id": 90,
+      "model": "돈키호테",
+      "content": "Yazıklar olsun, hiç değilse bir yanıt bahşedebilirlerdi...! Bu bir nezaket meselesidir..."
+    },
+    {
+      "id": 91,
+      "model": "에즈라먼지",
+      "content": "Off, boş verin onları, zahmet edip söylemezler bile. Adliyenin nerede olduğunu biliyorum—gelin, size bir harita çizeyim."
+    },
+    {
+      "id": 92,
+      "model": "뉴앵두",
+      "content": "B-bir dakika bekleyiniz, Ezra Hanım. Haritayı çizmeyi Üstat'a bırakalım. En iyisi siz dikkatinizi—"
+    },
+    {
+      "id": 93,
+      "content": "LCD üçlüsü bir kâğıt parçasına harita çizmeye çalışırken, Rodya zorlukla bastırdığı bir öfkeyle Faust'un yanına yürüdü. Sesinde buz gibi bir sertlik vardı."
+    },
+    {
+      "id": 94,
+      "model": "로쟈",
+      "content": "Vereceğin cevabı az çok tahmin ediyorum ama yine de soracağım."
+    },
+    {
+      "id": 95,
+      "model": "로쟈",
+      "content": "Bunun geleceğini biliyordun, değil mi Fau? Başından beri bu saçmalıktan haberin vardı."
+    },
+    {
+      "id": 96,
+      "model": "파우스트",
+      "content": "... Evet."
+    },
+    {
+      "id": 97,
+      "model": "로쟈",
+      "content": "En azından bizi bu konuda uyarabilirdin, sence de öyle değil mi?! Meur'ün kendi dertlerini kimseye yükleyecek biri olmadığını pekâlâ biliyorsun!"
+    },
+    {
+      "id": 98,
+      "model": "파우스트",
+      "content": "Faust'un inisiyatif almasının hiçbir amacı olmazdı."
+    },
+    {
+      "id": 99,
+      "model": "파우스트",
+      "content": "Hiç olmadı. Ve asla da olmayacak."
+    },
+    {
+      "id": 100,
+      "model": "로쟈",
+      "content": "Sen gerçekten... *iç çeker* boş ver."
+    },
+    {
+      "id": 101,
+      "content": "Rodya'nın dudaklarından fırtına gibi bir iç çekiş koptu. Faust'u daha fazla sıkıştırmanın bir yere varmayacağını anlamış gibi konudan uzaklaştı."
+    },
+    {
+      "id": 102,
+      "model": "이스마엘",
+      "content": "Eğer... eğer işler yolunda gitmezse Meursault'ya ne olacak?"
+    },
+    {
+      "id": 103,
+      "model": "돈키호테",
+      "content": "Endişeye mahal yok, zira aklıma bir plan geldi."
+    },
+    {
+      "id": 104,
+      "model": "오티스",
+      "content": "... Neymiş o plan?"
+    },
+    {
+      "id": 105,
+      "model": "돈키호테",
+      "content": "Güçlerimizi birleştirip adliyenin muhafızlarını alt edecek ve içeriye bir yol açacağız. Genç Ishmael gözcülük ederken, ben tek başıma ve pek gizlice aşağıdaki zindanlara sızacağım! Tek gereken, genç Heathcliff'in gardiyandan anahtarı aşırması ve—"
+    },
+    {
+      "id": 106,
+      "model": "싱클레어",
+      "content": "Bunu dün otobüste okuduğun çizgi romandan birebir mi arakladın?"
+    },
+    {
+      "id": 107,
+      "model": "이스마엘",
+      "content": "... Zindanlar mı? Hem de N Corp.'ta, ha? Bu kısmı nereden çıkardın Allah aşkına?"
+    },
+    {
+      "id": 108,
+      "model": "돈키호테",
+      "content": "İiik...! Şey... Kalelerin zindanlarla donatıldığını düşünmüştüm de, o yüzden..."
+    },
+    {
+      "id": 109,
+      "model": "오티스",
+      "content": "Merakıma yenik düşersem olacağı bu işte."
+    },
+    {
+      "id": 110,
+      "model": "에즈라먼지",
+      "content": "Bamboo, Aeng-du, Meursault'yu mahkemede temsil edebilecek bir avukat aramaya başlayın. Ben de Takım Lideri ile iletişime geçip durumu anlatacağım ve bizim için bir tavsiyesi var mı soracağım."
+    },
+    {
+      "id": 111,
+      "model": "그레고르",
+      "content": "Bizim için bunu gerçekten yapar mısınız? Aman ne güzel, çok büyük yardımı olur!"
+    },
+    {
+      "id": 112,
+      "model": "파우스트",
+      "content": "... Hayır, doğrusu bu oldukça zahmetli olurdu."
+    },
+    {
+      "id": 113,
+      "model": "파우스트",
+      "content": "LCD ekibinin gün içinde tamamlaması gereken başka bir görevi yok mu?"
+    },
+    {
+      "id": 114,
+      "model": "에즈라먼지",
+      "content": "Öhöm... Yani, evet, var ama şu an fena halde sıkışmış durumdasınız ve bu işin içinden çıkmak istiyorsanız alabileceğiniz tüm yardıma ihtiyacınız var."
+    },
+    {
+      "id": 115,
+      "model": "뉴김삿갓",
+      "content": "Hmm...? Öyle mi?"
+    },
+    {
+      "id": 116,
+      "model": "뉴김삿갓",
+      "content": "Hanımefendi aksini söyledi ama. Geri dönüp kendi görevimize hazırlanalım."
+    },
+    {
+      "id": 117,
+      "model": "뉴앵두",
+      "content": "Ama..."
+    },
+    {
+      "id": 118,
+      "model": "뉴김삿갓",
+      "content": "Duymadın mı, Aeng-du? \"Oldukça zahmetli\" dedi. İçinde bulundukları açmazdan tam olarak emin değilim ama anlaşılan tahtalarındaki taşlar bizim tavsiyemiz olmadan ilerlemek zorunda."
+    },
+    {
+      "id": 119,
+      "model": "뉴앵두",
+      "content": "Tavsiyemizi esirgemek istemenizin gerçek sebebi bu mu, Üstat?"
+    },
+    {
+      "id": 120,
+      "model": "파우스트",
+      "content": "……."
+    },
+    {
+      "id": 121,
+      "content": "Ezra, Kim'in sözü üzerine şaşkınlıkla kaşlarını çattı... ama sonunda iç çekerek yumuşadı. Yenilgiyle başını salladı."
+    },
+    {
+      "id": 122,
+      "model": "에즈라먼지",
+      "content": "... Peki. Bunun LCB'nin sorumluluğu olduğunu söylüyorsun—tamam. O zaman işi size bırakıyoruz ama işler sarpa sararsa bizi aramayı unutmayın, anlaşıldı mı?"
+    },
+    {
+      "id": 123,
+      "model": "파우스트",
+      "content": "... Ararız."
+    },
+    {
+      "id": 124,
+      "content": "LCD kendi görevine gitmek üzere yanımızdan ayrılırken..."
+    },
+    {
+      "id": 125,
+      "content": "Faust, diğer Sinner'ların delici bakışları arasında ağzını yavaşça açtı."
+    },
+    {
+      "id": 126,
+      "model": "파우스트",
+      "content": "Faust'un bir planı yok değil."
+    },
+    {
+      "id": 127,
+      "model": "이스마엘",
+      "content": "Eminim öyledir. Bir değişiklik yapıp bizi de bu plana dahil etsen ne güzel olurdu."
+    },
+    {
+      "id": 128,
+      "model": "이스마엘",
+      "content": "*iç çeker* Ama yapamazsın, çünkü sözleşmemizdeki bir Sinner'ın geçmişi hakkında bize kendiliğinden bilgi vermeni yasaklayan <i>o</i> madde yüzünden, değil mi?"
+    },
+    {
+      "id": 129,
+      "model": "파우스트",
+      "content": "Evet. Durum bundan ibaret görünüyor."
+    },
+    {
+      "id": 130,
+      "model": "오티스",
+      "content": "LCD'nin yardım teklifini neden reddettin?"
+    },
+    {
+      "id": 131,
+      "model": "파우스트",
+      "content": "Bu davanın doğası gereği sağlayabilecekleri anlamlı bir yardım bulunmadığından. Faust'un analizi, mahkeme salonundaki varlıklarının görevimiz için yalnızca bir engel teşkil edeceği sonucuna vardı."
+    },
+    {
+      "id": 132,
+      "model": "단테",
+      "content": "<Peki. O halde tam olarak ne planlıyor—>"
+    },
+    {
+      "id": 133,
+      "model": "파우스트",
+      "content": "... Mevcut zaman kısıtlamaları, bir brifing toplantısı yapma lüksüne izin vermeyecektir."
+    },
+    {
+      "id": 134,
+      "model": "돈키호테",
+      "content": "Duruşmanın başlamasına yalnızca 3 saat kaldı... Ah, doğrusu zamana karşı bir yarış içindeyiz."
+    },
+    {
+      "id": 135,
+      "model": "파우스트",
+      "content": "Önce... Adliyeye gidelim. Vardığımızda plan kısa süre içinde netleşecektir..."
+    },
+    {
+      "id": 136,
+      "model": "파우스트",
+      "content": "... herhangi bir ayrıntıya gerek kalmadan."
+    }
+  ]
+}

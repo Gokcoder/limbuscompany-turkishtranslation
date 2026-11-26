@@ -1,0 +1,101 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "T Corp. Sokakları",
+      "model": "히스클리프",
+      "content": "Hey."
+    },
+    {
+      "id": 1,
+      "model": "히스클리프",
+      "content": "... Güzel şapkaymış. Nereden buldun?"
+    },
+    {
+      "id": 2,
+      "model": "T사시민",
+      "teller": "Aşırı Tepkili Sivil",
+      "title": "T Corp.",
+      "content": "İİİİK!! Ö-özür dilerim! Lütfen, her şeyimi alın! İstediğiniz kadar zaman alın! İ-işte saatim!"
+    },
+    {
+      "id": 3,
+      "model": "돈키호테",
+      "content": "SÖR HEATHCLIFF…!!!"
+    },
+    {
+      "id": 4,
+      "content": "Heathcliff adamın tepesine dikilmiş, tehditkâr bir şekilde hırlıyordu... Bu açıdan bakınca tam bir ‘kötü adam’ gibi görünüyordu doğrusu."
+    },
+    {
+      "id": 5,
+      "model": "히스클리프",
+      "content": "Kızım, sadece şık giyim tarzına iltifat ediyordum! Herif aşırı tepki veriyor!"
+    },
+    {
+      "id": 6,
+      "model": "T사시민",
+      "teller": "Aşırı Tepkili Sivil",
+      "title": "T Corp.",
+      "content": "B-bu gerçekten sahip olduğum her şey…! Beni kaçırsanız bile fidye ödeyecek param yok!"
+    },
+    {
+      "id": 7,
+      "model": "T사시민",
+      "teller": "Aşırı Tepkili Sivil",
+      "title": "T Corp.",
+      "content": "L-lütfen, lütfen beni kaçırmayın! Ailem var… hepsi eve dönmemi bekliyor…!!!"
+    },
+    {
+      "id": 8,
+      "content": "Hırsızların elinden farkında olmadan kurtardığımız adam, neredeyse doğal olmayan bir biçimde titriyor ve anlamsızca çığlıklar atıyordu."
+    },
+    {
+      "id": 9,
+      "content": "… Ve biz hâlâ başka hırsızların pusu kurup üzerimize atlamayı bekliyor olabileceği karanlık ara sokaklardan çıkamamıştık..."
+    },
+    {
+      "id": 10,
+      "model": "T사갱단2",
+      "teller": "Vadesi Geçmiş T Corp. Çetesi",
+      "title": "T Corp.",
+      "content": "Bu gürültü de neyin nesi… Oo?"
+    },
+    {
+      "id": 11,
+      "model": "T사갱단2",
+      "teller": "Vadesi Geçmiş T Corp. Çetesi",
+      "title": "T Corp.",
+      "content": "Vay, vay, vay. Burada neler varmış böyle? Sanırım tam önümüze yığınla zaman yuvarlanıp gelmiş!"
+    },
+    {
+      "id": 12,
+      "model": "T사갱단2",
+      "teller": "Vadesi Geçmiş T Corp. Çetesi",
+      "title": "T Corp.",
+      "content": "On dakika! Hayır, beş dakika da alırız! Hemen sökülün bakalım!"
+    },
+    {
+      "id": 13,
+      "model": "그레고르",
+      "content": "Buradaki herkesin derdi ne ulan, niye hepsi zamanla bu kadar kafayı bozmuş?!"
+    },
+    {
+      "id": 14,
+      "model": "T사갱단2",
+      "teller": "Vadesi Geçmiş T Corp. Çetesi",
+      "title": "T Corp.",
+      "content": "Gönüllü olarak vermeyecekseniz, hepinizi öldürüp o saati kendimize almamız gerekecek!"
+    },
+    {
+      "id": 15,
+      "model": "단테",
+      "content": "<Ha? Saat mi?>"
+    },
+    {
+      "id": 16,
+      "model": "단테",
+      "content": "<… Bir dakika, ben mi?>"
+    }
+  ]
+}

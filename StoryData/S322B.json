@@ -1,0 +1,157 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "11. Bölge - LC Şubesi İç Mekânı",
+      "content": "Girdiğimiz şube tesisi, 4. Bölge'de ziyaret ettiğimiz kadar iyi korunmamıştı."
+    },
+    {
+      "id": 1,
+      "content": "Görünüşe göre N Şirketi'nin Engizitörleri bir süredir burayı üs olarak kullanıyormuş; kasabada gördüklerimize benzer çeşitli işkence aletleri, et ve makine parçaları gözüme çarptı."
+    },
+    {
+      "id": 2,
+      "teller": "İşkence Gören Protezli",
+      "title": "Calw Halkı",
+      "content": "Lütfen durun… Acıyor… Çok acıyor…!"
+    },
+    {
+      "id": 3,
+      "model": "N사심문관1",
+      "teller": "Kamçılayan Engizitör",
+      "title": "Nagel und Hammer",
+      "content": "Hah. Bu da acı çekmekten bahsediyor."
+    },
+    {
+      "id": 4,
+      "model": "N사심문관2",
+      "teller": "Sorgulayan Engizitör",
+      "title": "Nagel und Hammer",
+      "content": "Sahte bir feryat olmalı. Aldırış etme."
+    },
+    {
+      "id": 5,
+      "teller": "İşkence Gören Protezli",
+      "title": "Calw Halkı",
+      "content": "Hayır… Acı… Gerçek, yemin ederim…"
+    },
+    {
+      "id": 6,
+      "model": "N사심문관1",
+      "teller": "Kamçılayan Engizitör",
+      "title": "Nagel und Hammer",
+      "content": "Bu safsızlıkları etine takarken acımadı mı? İnsanlığını reddederken vicdanın feryat etmedi mi?"
+    },
+    {
+      "id": 7,
+      "model": "N사심문관2",
+      "teller": "Sorgulayan Engizitör",
+      "title": "Nagel und Hammer",
+      "content": "Yeter. Bu, tövbe edemeyecek kadar yoldan çıkmış."
+    },
+    {
+      "id": 8,
+      "model": "N사심문관2",
+      "teller": "Sorgulayan Engizitör",
+      "title": "Nagel und Hammer",
+      "content": "Gözyaşlarının yokluğu her şeyi anlatmıyor mu? Sadece itiraf ediyormuş gibi yapıyor."
+    },
+    {
+      "id": 9,
+      "teller": "İşkence Gören Protezli",
+      "title": "Calw Halkı",
+      "content": "Hayır, bekleyin! Gözyaşı… Gözyaşı dökebilirim! Yalvarırım, lütfen…"
+    },
+    {
+      "id": 10,
+      "model": "N사심문관1",
+      "teller": "Kamçılayan Engizitör",
+      "title": "Nagel und Hammer",
+      "content": "Doğruluğunu kontrol edebiliriz, öyle değil mi?"
+    },
+    {
+      "id": 11,
+      "model": "N사심문관2",
+      "teller": "Sorgulayan Engizitör",
+      "title": "Nagel und Hammer",
+      "content": "…Hm. Doğru, zira samimi bir keder dışavurumu insanlığa işaret eder."
+    },
+    {
+      "id": 12,
+      "teller": "İşkence Gören Protezli",
+      "title": "Calw Halkı",
+      "content": "Teşekkür ederim… Çok teşekkür ederim…"
+    },
+    {
+      "id": 13,
+      "model": "N사심문관2",
+      "teller": "Sorgulayan Engizitör",
+      "title": "Nagel und Hammer",
+      "content": "Şimdi, gözünü yerinden çıkaracağız."
+    },
+    {
+      "id": 14,
+      "model": "N사심문관1",
+      "teller": "Kamçılayan Engizitör",
+      "title": "Nagel und Hammer",
+      "content": "Kâfirce ahlaksızlıklarının sınırı yok; gözyaşı bezlerini taklit eden iğrenç cihazlar yapacak kadar ileri gittiler. Durumun böyle olmadığını kendi gerçek gözlerimizle görmeliyiz."
+    },
+    {
+      "id": 15,
+      "model": "N사심문관1",
+      "teller": "Kamçılayan Engizitör",
+      "title": "Nagel und Hammer",
+      "content": "Göz çukurunun gerçekten et ve kandan oluştuğunu doğrularsak seni serbest bırakacağız."
+    },
+    {
+      "id": 16,
+      "teller": "İşkence Gören Protezli",
+      "title": "Calw Halkı",
+      "content": "Ne… Hayır—durun!!!"
+    },
+    {
+      "id": 17,
+      "model": "로쟈",
+      "content": "…Yaşasın!"
+    },
+    {
+      "id": -1,
+      "model": "//퍽"
+    },
+    {
+      "id": 18,
+      "model": "N사심문관1",
+      "teller": "Kamçılayan Engizitör",
+      "title": "Nagel und Hammer",
+      "content": "Gah… Ngh…"
+    },
+    {
+      "id": -1,
+      "model": "//효과음",
+      "content": "Güm"
+    },
+    {
+      "id": 19,
+      "model": "N사심문관2",
+      "teller": "Sorgulayan Engizitör",
+      "title": "Nagel und Hammer",
+      "content": "…Siz kâfirler gerçekten de haşere gibisiniz."
+    },
+    {
+      "id": 20,
+      "model": "N사심문관2",
+      "teller": "Sorgulayan Engizitör",
+      "title": "Nagel und Hammer",
+      "content": "Asla yalnız değilsiniz, yüce görevimizi sürekli engelleme alışkanlığınızla gerçekten de birbirinize benziyorsunuz."
+    },
+    {
+      "id": 21,
+      "content": "Arkama baktığımda Rodya omuz silkti."
+    },
+    {
+      "id": 22,
+      "model": "로쟈",
+      "content": "Ne var? Bir kez olsun ipleri elime almak istedim."
+    }
+  ]
+}

@@ -1,0 +1,380 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Yüksek Bahisçiler Katı",
+      "model": "단테",
+      "content": "<Bu hiç iyi değil. En üst kata ulaştık ama elimizde neredeyse hiç Wishpower yok…>"
+    },
+    {
+      "id": 1,
+      "model": "로쟈",
+      "content": "Ah~ Sen hiç dert etme onu. Çünkü paylaşmak için sabırsızlandığım şeyi nihayet ortaya çıkarmanın vakti geldi."
+    },
+    {
+      "id": 2,
+      "model": "로쟈",
+      "content": "Aslında rehinci dükkânındayken birazcık Wishpower araklamıştım. Çok değil ama tam yetecek kadar vardır, değil mi?"
+    },
+    {
+      "id": 3,
+      "content": "Rodya bize yalnızca bir köşesi kalmış bir dilek çıkartması kâğıdı gösterdi."
+    },
+    {
+      "id": 4,
+      "model": "소드",
+      "teller": "Saude",
+      "title": "LCCB",
+      "content": "Bunu bize söylemek için neden son dakikaya kadar bekledin?"
+    },
+    {
+      "id": 5,
+      "model": "로쟈",
+      "content": "Senin de dediğin gibi, kumar tamamen poker suratı korumakla ilgilidir. İçimizden birinin ağzından kaçırıp işleri karıştırmasını istemezdim."
+    },
+    {
+      "id": 6,
+      "model": "로쟈",
+      "content": "Dante~ Patronluk rolünü bir saniyeliğine ödünç almamın bir sakıncası var mı?"
+    },
+    {
+      "id": 7,
+      "content": "Zaten pek de iyi bir liderlik sergileyemediğimi düşünerek başımı salladım."
+    },
+    {
+      "id": 8,
+      "content": "Rolüme bağlı kalsam bile, liderliğimde işlerin nasıl sarpa sarıp kül olduğunu düşünürsek... bu görevi bırakıp kefaret olarak diz çökmem en doğrusu olur."
+    },
+    {
+      "id": 9,
+      "model": "소드",
+      "teller": "Saude",
+      "title": "LCCB",
+      "content": "... Birkaç saat önce olsa buna şiddetle karşı çıkardım. Ama şimdi..."
+    },
+    {
+      "id": 10,
+      "model": "로쟈",
+      "content": "İyi düşündün. İşin içinde para olan hiçbir şeyde bir kez bile kaybetmedim."
+    },
+    {
+      "id": 11,
+      "model": "로쟈",
+      "content": "Pekâlâ…"
+    },
+    {
+      "id": 12,
+      "place": "Özel Oda",
+      "model": "로쟈",
+      "content": "İşte yarışmacı da geldi~"
+    },
+    {
+      "id": 13,
+      "model": "로쟈",
+      "content": "Bir dakika, son gelen ben değil miyim? Tüh be, havalı bir şekilde geç kalmak istiyordum."
+    },
+    {
+      "id": 14,
+      "teller": "???",
+      "title": "???",
+      "content": "Siz de kimsiniz…?"
+    },
+    {
+      "id": 15,
+      "model": "로쟈",
+      "content": "Adım Rodion. Bodruma erişim hakkı için kumar oynamaya geldim."
+    },
+    {
+      "id": 16,
+      "model": "아이드",
+      "teller": "???",
+      "title": "???",
+      "content": "Peh... Hahaha!"
+    },
+    {
+      "id": 17,
+      "model": "아이드",
+      "teller": "???",
+      "title": "???",
+      "content": "Tingtang Çetesi'nin o meşhur \"Wishpower Whisker\"ıyla nihayet yüz yüze tanışmak da varmış. Bir hiç için epey cüretkârsın, mekânın sahibiymişsin gibi salına salına içeri giriyorsun."
+    },
+    {
+      "id": 18,
+      "model": "로쟈",
+      "content": "Ne o, ilk günün falan mı~? Bu oyunu kimin oynadığının değil, kimin kazandığının önemli olduğunu bilecek kadar uzun süredir oynamıyor musun?"
+    },
+    {
+      "id": 19,
+      "model": "아이드",
+      "teller": "???",
+      "title": "???",
+      "content": "Eh, bu konuda beni yakaladın. Sanırım buraya kadar gelebilmek bile başlı başına bir yeterlilik sayılır."
+    },
+    {
+      "id": 20,
+      "model": "아이드",
+      "teller": "Aida",
+      "title": "Los Mariachis",
+      "content": "Memnun oldum. Ben Aida."
+    },
+    {
+      "id": 21,
+      "model": "아이드",
+      "teller": "Aida",
+      "title": "Los Mariachis",
+      "content": "Bu da…"
+    },
+    {
+      "id": 22,
+      "model": "철공회보스",
+      "teller": "Ekip Patronu",
+      "title": "Tieqiu Ekibi",
+      "content": "Vay anasını, sırtım ağrıyor."
+    },
+    {
+      "id": 23,
+      "model": "로쟈",
+      "content": "… Şu bir robot mu? Hayır, protez bir beden mi…?"
+    },
+    {
+      "id": 24,
+      "model": "철공회보스",
+      "teller": "Ekip Patronu",
+      "title": "Tieqiu Ekibi",
+      "content": "Ne bakıyorsun bana öyle? Daha önce hiç tam vücut protezi görmedin mi?"
+    },
+    {
+      "id": 25,
+      "model": "로쟈",
+      "content": "Modelin… biraz antik değil mi? Sanki biri seni doğruca müzeden alıp getirmiş gibi görünüyorsun."
+    },
+    {
+      "id": 26,
+      "model": "철공회보스",
+      "teller": "Ekip Patronu",
+      "title": "Tieqiu Ekibi",
+      "content": "Eskisi makbuldür derler. Birkaç kez yama yaptık, şimdi yenilerin çoğundan daha sağlam."
+    },
+    {
+      "id": 27,
+      "model": "철공회보스",
+      "teller": "Ekip Patronu",
+      "title": "Tieqiu Ekibi",
+      "content": "Hem o çocuk geç kalmakta niye bu kadar rahat? Kibirli velet ciddi bir işe geç gelebileceğini mi sanıyor, ha?"
+    },
+    {
+      "id": 28,
+      "teller": "???",
+      "title": "???",
+      "content": "Kusura bakmayın. Acil bir işim vardı."
+    },
+    {
+      "id": 29,
+      "model": "로쟈",
+      "content": "?!"
+    },
+    {
+      "id": 30,
+      "model": "아이드",
+      "teller": "Aida",
+      "title": "Los Mariachis",
+      "content": "Ağır bir ana karakter sendromuna mı yakalandın yoksa, Sonya? İlgiye gerçekten bu kadar mı açsın ki bizim sinirlenmemiz bile egonu besliyor?"
+    },
+    {
+      "id": 31,
+      "model": "소냐",
+      "teller": "Sonya",
+      "title": "Yurodivy",
+      "content": "Haha, öyle değil. Hatta bence \"ana karakter\" her zaman sendin, Aida."
+    },
+    {
+      "id": 32,
+      "model": "로쟈",
+      "content": "……"
+    },
+    {
+      "id": 33,
+      "model": "소냐",
+      "teller": "Sonya",
+      "title": "Yurodivy",
+      "content": "Uzun zaman oldu, Rodya."
+    },
+    {
+      "id": 34,
+      "model": "아이드",
+      "teller": "Aida",
+      "title": "Los Mariachis",
+      "content": "Ne iş? İkiniz birbirinizi tanıyor musunuz?"
+    },
+    {
+      "id": 35,
+      "model": "소냐",
+      "teller": "Sonya",
+      "title": "Yurodivy",
+      "content": "Diyelim ki o… memleketten bir arkadaşım. Öyle değil mi, Rodya?"
+    },
+    {
+      "id": 36,
+      "model": "로쟈",
+      "content": "Yani… hâlâ Yurodiviye'nin başında mısın?"
+    },
+    {
+      "id": 37,
+      "model": "소냐",
+      "teller": "Sonya",
+      "title": "Yurodivy",
+      "content": "Hmm. \"Hâlâ\" mı? Sanki dağılmışız gibi konuşuyorsun… Bizi yüzüstü bırakan tek kişi sendin."
+    },
+    {
+      "id": 38,
+      "model": "아이드",
+      "teller": "Aida",
+      "title": "Los Mariachis",
+      "content": "Hadi bakalım, bu kadar hasret gidermek yeter. Tüm oyuncular hazır olduğuna göre kuralları bir kez daha gözden geçirelim."
+    },
+    {
+      "id": 39,
+      "model": "아이드",
+      "teller": "Aida",
+      "title": "Los Mariachis",
+      "content": "Kumarhaneye teklif veren dört taraf da burada: Sonya, Aida, Tieqiu patronu ve… Tingtang Çetesi liderinin… şüpheli ama bir o kadar da yüzsüz temsilcisi."
+    },
+    {
+      "id": 40,
+      "model": "아이드",
+      "teller": "Aida",
+      "title": "Los Mariachis",
+      "content": "Bu gece dürüst bir oyun oynayacağız; hile yok, el çabukluğu yok. İş üstünde yakalanan elenir."
+    },
+    {
+      "id": 41,
+      "model": "아이드",
+      "teller": "Aida",
+      "title": "Los Mariachis",
+      "content": "Wishpower içeren her şeyin de aynı şekilde yasak olduğunu söylemeye gerek bile yok."
+    },
+    {
+      "id": 42,
+      "model": "철공회보스",
+      "teller": "Ekip Patronu",
+      "title": "Tieqiu Ekibi",
+      "content": "Ooh, hile yaptığını yakalarsam doğruca doğrama tahtasına gidersin! Seni fena benzetirim!"
+    },
+    {
+      "id": 43,
+      "model": "로쟈",
+      "content": "……"
+    },
+    {
+      "id": 44,
+      "model": "아이드",
+      "teller": "Aida",
+      "title": "Los Mariachis",
+      "content": "Toplamda üç oyun oynayacağız ve en çok fişi toplayan kazanacak. Yeterince basit mi?"
+    },
+    {
+      "id": 45,
+      "model": "아이드",
+      "teller": "Aida",
+      "title": "Los Mariachis",
+      "content": "Kazanan, Golden Bough'un bulunduğu yeraltı bölümüne inen asansöre binmeye hak kazanacak."
+    },
+    {
+      "id": 46,
+      "model": "아이드",
+      "teller": "Aida",
+      "title": "Los Mariachis",
+      "content": "Evet, bu kumarhanenin eski sahibinin ele geçirmek için can attığı, hatta bulmak uğruna bu mülkün altına koca bir tünel sistemi kazdırdığı o Golden Bough."
+    },
+    {
+      "id": 47,
+      "model": "아이드",
+      "teller": "Aida",
+      "title": "Los Mariachis",
+      "content": "Bilinmeyen sebeplerden ötürü aniden vefat etmesi ne yazık oldu, ama bu sayede biz <i>şanslı</i> dörtlü bu mekânın ortak ihalesini kazanabildik."
+    },
+    {
+      "id": 48,
+      "model": "로쟈",
+      "content": "… Şaibeli koşullar altında öldüğünü ne kadar da zarif bir şekilde ifade ettin."
+    },
+    {
+      "id": 49,
+      "model": "소냐",
+      "teller": "Sonya",
+      "title": "Yurodivy",
+      "content": "Haha, ah Rodya. Görüyorum ki o iğneleyici zekândan hiçbir şey kaybetmemişsin."
+    },
+    {
+      "id": 50,
+      "model": "로쟈",
+      "content": "… Kapa çeneni. Hem siz hepiniz Golden Bough'u nereden biliyorsunuz ki? Bunun bu kadar açık bir sır olduğunu sanmıyordum."
+    },
+    {
+      "id": 51,
+      "model": "아이드",
+      "teller": "Aida",
+      "title": "Los Mariachis",
+      "content": "Adını duyurmuş her Sendika bu hikâyelerin kokusunu almıştır. Şu aşağıda gömülü olan Golden Bough… ve sahibine getireceği zenginlik ve şöhret hakkında olanların."
+    },
+    {
+      "id": 52,
+      "model": "로쟈",
+      "content": "Öyle mi? Görünüşe göre birileri şan ve servete ilgi duymaya başlamış, ha? Yanlış hatırlamıyorsam eskiden bize hep bu tür şeylerden uzak durmamızı öğütlerdin, Sonya."
+    },
+    {
+      "id": 53,
+      "model": "소냐",
+      "teller": "Sonya",
+      "title": "Yurodivy",
+      "content": "Golden Bough, sermaye biriktirmekten çok daha büyük şeyler başarmak için kullanılabilir, Rodya. Amacımdan hiç sapmadım: baskı ve sömürü düzenini yıkmak, servetin eşitsiz dağılımını yakından gözetmek…"
+    },
+    {
+      "id": 54,
+      "model": "철공회보스",
+      "teller": "Ekip Patronu",
+      "title": "Tieqiu Ekibi",
+      "content": "Üff, Sonya yine nutuk çekmeye başlayacak. Biri şunun altındaki kürsüyü tekmeleyip devirsin."
+    },
+    {
+      "id": 55,
+      "model": "소냐",
+      "teller": "Sonya",
+      "title": "Yurodivy",
+      "content": "Kusura bakmayın. Eski günleri hatırladım da."
+    },
+    {
+      "id": 56,
+      "model": "소냐",
+      "teller": "Sonya",
+      "title": "Yurodivy",
+      "content": "Komik olan şu ki eskiden senin kumar ve zenginlik takıntını hep eleştirirdim."
+    },
+    {
+      "id": 57,
+      "model": "소냐",
+      "teller": "Sonya",
+      "title": "Yurodivy",
+      "content": "Yine de işte buradayız; aynı kumar masasının etrafında oturmuş, hedeflerimizin ucunda olduğu bu oyunda elimizdeki kartları birbirimizden saklıyoruz."
+    },
+    {
+      "id": 58,
+      "model": "소냐",
+      "teller": "Sonya",
+      "title": "Yurodivy",
+      "content": "Peki senin hedefin <i>ne</i>?"
+    },
+    {
+      "id": 59,
+      "model": "로쟈",
+      "content": "… Kazanmak."
+    },
+    {
+      "id": 60,
+      "model": "소냐",
+      "teller": "Sonya",
+      "title": "Yurodivy",
+      "content": "… Elbette."
+    }
+  ]
+}

@@ -1,0 +1,576 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Karanlık Bir Orman",
+      "model": "늑대",
+      "teller": "Kurt",
+      "title": "???",
+      "content": "Gördün mü şimdi? Bizden kaçamazsın."
+    },
+    {
+      "id": 1,
+      "model": "프롤로그단테",
+      "teller": "Ben",
+      "title": "■■■",
+      "content": "<Tam da ■■■■■■’i kazırken beni bölmeye… cüret edersiniz ha… Aklınızı kaçırmış olmalısınız…>"
+    },
+    {
+      "id": 2,
+      "model": "사자",
+      "teller": "Aslan",
+      "title": "???",
+      "content": "Ah~ Teknik olarak konuşmak gerekirse, efendimizin planının Şehir’in Tabularından hiçbirini gerçekten çiğnemediğini söyleyebilirim."
+    },
+    {
+      "id": 3,
+      "model": "사자",
+      "teller": "Aslan",
+      "title": "???",
+      "content": "Sadece… kimsenin denemeyi aklından bile geçirmeye cesaret edemediği türden bir şey, ne demek istediğimi anlıyor musun?"
+    },
+    {
+      "id": 4,
+      "model": "사자",
+      "teller": "Aslan",
+      "title": "???",
+      "content": "Vay, şuna da bak…"
+    },
+    {
+      "id": 5,
+      "model": "표범",
+      "teller": "Panter",
+      "title": "???",
+      "content": "Bu kadar hızlı başka bir kafa takmayı başarmışsın. Sizin gibiler her şeye karşı hep hazırlıklı mı olur?"
+    },
+    {
+      "id": 6,
+      "model": "프롤로그단테",
+      "teller": "Ben",
+      "title": "■■■",
+      "content": "<Kh… Hele bir ■■■■■■’i alayım… Sizin gibiler benim karşımda…>"
+    },
+    {
+      "id": 7,
+      "model": "사자",
+      "teller": "Aslan",
+      "title": "???",
+      "content": "Haha, anlaşılan o yeni kafanın ağzı yok, ha?"
+    },
+    {
+      "id": 8,
+      "model": "늑대",
+      "teller": "Kurt",
+      "title": "???",
+      "content": "Evet, tek duyabildiğim saatin tik takları. Sence içten içe çığlık atıyor mudur?"
+    },
+    {
+      "id": 9,
+      "model": "프롤로그단테",
+      "teller": "Ben",
+      "title": "■■■",
+      "content": "<Ğaaah…!>"
+    },
+    {
+      "id": 10,
+      "model": "늑대",
+      "teller": "Kurt",
+      "title": "???",
+      "content": "Hmm. Tik taklar hızlandı, demek ki hâlâ acı hissedebiliyor."
+    },
+    {
+      "id": 11,
+      "content": "Lanet olsun… Neden… ben…!"
+    },
+    {
+      "id": 12,
+      "content": "… Neden saldırıya uğruyorum?"
+    },
+    {
+      "id": 13,
+      "content": "Hiç iyi değil… Şimdiden hafıza kaybı mı…? ■■■ çok aceleye geldi…"
+    },
+    {
+      "id": 14,
+      "model": "늑대",
+      "teller": "Kurt",
+      "title": "???",
+      "content": "Hıh, şimdiden sessizleşti. Şu işi bitirelim."
+    },
+    {
+      "id": 15,
+      "model": "사자",
+      "teller": "Aslan",
+      "title": "???",
+      "content": "Buraya kimse gelmez, Kurt. Üzerimizde göz yok. Bu acele niye?"
+    },
+    {
+      "id": 16,
+      "model": "늑대",
+      "teller": "Kurt",
+      "title": "???",
+      "content": "O’nun öğretilerine uymalıyız. Vakit kaybetmek yok."
+    },
+    {
+      "id": 17,
+      "model": "사자",
+      "teller": "Aslan",
+      "title": "???",
+      "content": "Evet ama… *ah* anın tadını biraz çıkaramaz mıyız? Bu kalibrede birini ortadan kaldırma şansını bir daha yakalayamayacağız."
+    },
+    {
+      "id": 18,
+      "model": "표범",
+      "teller": "Panter",
+      "title": "???",
+      "content": "İş üstündeyken fazlasıyla duygusallaşma eğilimin var, Aslan. İşle zevki birbirine karıştırma."
+    },
+    {
+      "id": 19,
+      "model": "사자",
+      "teller": "Aslan",
+      "title": "???",
+      "content": "*hıh*"
+    },
+    {
+      "id": 20,
+      "model": "표범",
+      "teller": "Panter",
+      "title": "???",
+      "content": "Yazık—yüzünü görmeyi çok isterdim. Sanırım yıldızının nerede olduğunu bize söylemeyeceksin, değil mi?"
+    },
+    {
+      "id": 21,
+      "model": "프롤로그단테",
+      "teller": "Ben",
+      "title": "■■■",
+      "content": "<Nah söylerim. ■■■’in yerini mezara götüreceğim…>"
+    },
+    {
+      "id": 22,
+      "model": "프롤로그단테",
+      "teller": "Ben",
+      "title": "■■■",
+      "content": "<……>"
+    },
+    {
+      "id": 23,
+      "content": "Lanet olsun, ■■■ nerede olacaktı sahi? Anılarım çok hızlı siliniyor…"
+    },
+    {
+      "id": 24,
+      "model": "표범",
+      "teller": "Panter",
+      "title": "???",
+      "content": "… Doğru. Ağzı yok."
+    },
+    {
+      "id": 25,
+      "model": "표범",
+      "teller": "Panter",
+      "title": "???",
+      "content": "Yani… bu bize onu nasıl bulacağımızı söyleyemez."
+    },
+    {
+      "id": 26,
+      "model": "늑대",
+      "teller": "Kurt",
+      "title": "???",
+      "content": "İşini şimdi bitirebilir miyim?"
+    },
+    {
+      "id": 27,
+      "model": "표범",
+      "teller": "Panter",
+      "title": "???",
+      "content": "Olur… Hı?"
+    },
+    {
+      "id": 28,
+      "model": "사자",
+      "teller": "Aslan",
+      "title": "???",
+      "content": "Hey, o ses de ne? Takip edilmene izin mi verdin, Panter?!"
+    },
+    {
+      "id": 29,
+      "model": "표범",
+      "teller": "Panter",
+      "title": "???",
+      "content": "Hayır, beni takip edebilecek kimse yoktu. Belki sadece vahşi bir hayvandır?"
+    },
+    {
+      "id": 30,
+      "model": "늑대",
+      "teller": "Kurt",
+      "title": "???",
+      "content": "Sesi bildiğim hiçbir hayvana benzemiyor. Bu…"
+    },
+    {
+      "id": 31,
+      "model": "늑대",
+      "teller": "Kurt",
+      "title": "???",
+      "content": "Bir otobüs mü…?"
+    },
+    {
+      "id": 32,
+      "model": "표범",
+      "teller": "Panter",
+      "title": "???",
+      "content": "Buraya nasıl geldi ki?"
+    },
+    {
+      "id": 33,
+      "model": "사자",
+      "teller": "Aslan",
+      "title": "???",
+      "content": "Yanlış yola sapmış olmalı?"
+    },
+    {
+      "id": 34,
+      "model": "사자",
+      "teller": "Aslan",
+      "title": "???",
+      "content": "Hoo, o yanlış dönüşün bedelini oldukça ağır ödeyecekler…"
+    },
+    {
+      "id": 35,
+      "model": "사자",
+      "teller": "Aslan",
+      "title": "???",
+      "content": "…!"
+    },
+    {
+      "id": 36,
+      "model": "늑대",
+      "teller": "Kurt",
+      "title": "???",
+      "content": "… Aslan az önce geri mi püskürtüldü?"
+    },
+    {
+      "id": 37,
+      "model": "표범",
+      "teller": "Panter",
+      "title": "???",
+      "content": "…!"
+    },
+    {
+      "id": 38,
+      "model": "???",
+      "teller": "???",
+      "title": "???",
+      "content": "……"
+    },
+    {
+      "id": 39,
+      "teller": "???",
+      "title": "???",
+      "content": "Gözlerim beni yanıltmıyorsa, zafer limanına ulaşmaktan geri kalmayacaksın."
+    },
+    {
+      "id": 40,
+      "model": "프롤로그단테",
+      "teller": "Ben",
+      "title": "■■■",
+      "content": "<Sen… kimsin? O yaka kartında… Faust mı yazıyor?>"
+    },
+    {
+      "id": 41,
+      "model": "프롤로그파우스트",
+      "teller": "Faust",
+      "title": "???",
+      "content": "Karanlık bir ormanda yolunu kaybetmişsin."
+    },
+    {
+      "id": 42,
+      "model": "프롤로그단테",
+      "teller": "Ben",
+      "title": "■■■",
+      "content": "<N-ne…?>"
+    },
+    {
+      "id": 43,
+      "model": "프롤로그파우스트",
+      "teller": "Faust",
+      "title": "???",
+      "content": "Yine de korkuya kapılmadın. Neden?"
+    },
+    {
+      "id": 44,
+      "model": "프롤로그단테",
+      "teller": "Ben",
+      "title": "■■■",
+      "content": "<Çünkü…>"
+    },
+    {
+      "id": 45,
+      "model": "프롤로그단테",
+      "teller": "Ben",
+      "title": "■■■",
+      "content": "<Çünkü sadece… başımı kaldırıp yıldızı bulabilirdim.>"
+    },
+    {
+      "id": 46,
+      "model": "프롤로그파우스트",
+      "teller": "Faust",
+      "title": "???",
+      "content": "Doğru."
+    },
+    {
+      "id": 47,
+      "model": "프롤로그파우스트",
+      "teller": "Faust",
+      "title": "???",
+      "content": "Şimdi, o imgeyi zihninde canlı tut ve kalbinin şu sözleri yüksek sesle söylemesine izin ver."
+    },
+    {
+      "id": 48,
+      "model": "프롤로그파우스트",
+      "teller": "Faust",
+      "title": "???",
+      "content": "Yıldızını takip et."
+    },
+    {
+      "id": 49,
+      "model": "프롤로그단테",
+      "teller": "Ben",
+      "title": "■■■",
+      "content": "<Yıldızını… takip et.>"
+    },
+    {
+      "id": 50,
+      "content": "O anda…"
+    },
+    {
+      "id": 51,
+      "content": "Başımda ani bir gümbürtü hissettim,"
+    },
+    {
+      "id": 52,
+      "content": "ardından birden fazla zincirin içime saplandığını."
+    },
+    {
+      "id": 53,
+      "model": "프롤로그단테",
+      "teller": "Ben",
+      "title": "■■■",
+      "content": "<Guh… Hırk— Aaaargh!!!>"
+    },
+    {
+      "id": 54,
+      "model": "프롤로그파우스트",
+      "teller": "Faust",
+      "title": "???",
+      "content": "Lütfen endişelenme. Aksini hissetsen de kalbin hâlâ işlevsel."
+    },
+    {
+      "id": 55,
+      "model": "파우스트",
+      "content": "Böylelikle antlaşma mühürlendi."
+    },
+    {
+      "id": 56,
+      "model": "파우스트",
+      "content": "Dante, bugünden itibaren senin zamanına bağlıyız."
+    },
+    {
+      "id": 57,
+      "model": "프롤로그단테2",
+      "teller": "Dante",
+      "title": "Ben",
+      "content": "<Ne demek…?>"
+    },
+    {
+      "id": 58,
+      "model": "파우스트",
+      "content": "Kalplerimizin atışı artık senin yelkovanının düştüğü yere bağlı."
+    },
+    {
+      "id": 59,
+      "model": "파우스트",
+      "content": "Umarım iyi bir lider olursun."
+    },
+    {
+      "id": 60,
+      "model": "프롤로그단테2",
+      "teller": "Dante",
+      "title": "Ben",
+      "content": "<“Kalplerimiz” derken…?>"
+    },
+    {
+      "id": 61,
+      "model": "이스마엘",
+      "content": "Hepsi bu kadar mı?"
+    },
+    {
+      "id": 62,
+      "model": "이상",
+      "content": "Tek bir elma düştü."
+    },
+    {
+      "id": 63,
+      "model": "이스마엘",
+      "content": "… Bu tip hâlâ hiçbir anlam ifade etmiyor."
+    },
+    {
+      "id": 64,
+      "model": "로쟈",
+      "content": "Ammaaan~ Beklemekten ölüyordum! Sonunda biraz aksiyon görecek miyiz?"
+    },
+    {
+      "id": 65,
+      "model": "그레고르",
+      "content": "Eh, biraz ısınmaktan zarar gelmez."
+    },
+    {
+      "id": 66,
+      "model": "오티스",
+      "content": "Yerde kıvranan şu sefil şey de ne? Bu ekibin en yeni üyesi o mu olacakmış?"
+    },
+    {
+      "id": 67,
+      "model": "그레고르",
+      "content": "Şey… Ağzından çıkana dikkat etsen iyi olur… Duyduğuma göre yakında patronumuz olacakmış…"
+    },
+    {
+      "id": 68,
+      "model": "파우스트",
+      "content": "Anlık bir pusu olmalı—yine de başını gizlemeyi başarmışsın."
+    },
+    {
+      "id": 69,
+      "model": "프롤로그단테2",
+      "teller": "Dante",
+      "title": "Ben",
+      "content": "<Siz de kimsiniz? Bu otobüsün olayı ne?>"
+    },
+    {
+      "id": 70,
+      "model": "파우스트",
+      "content": "Bizler sana yardım etmeye gelen adaletin habercileriyiz ve bu da bizi dilediğimiz her yere götürebilen büyülü otobüs!"
+    },
+    {
+      "id": 71,
+      "model": "프롤로그단테2",
+      "teller": "Dante",
+      "title": "Ben",
+      "content": "<Adalet mi? Otobüs mü? Ben…>"
+    },
+    {
+      "id": 72,
+      "model": "파우스트",
+      "content": "Duymak istediğin şey bu değil miydi? Böylece kendini daha rahat hissedeceksin."
+    },
+    {
+      "id": 73,
+      "model": "파우스트",
+      "content": "Zamanla yarışıyoruz ve durum lehimize değil, bu yüzden bir kez açıklayacağım."
+    },
+    {
+      "id": 74,
+      "content": "Bir süre geçtikten sonra…"
+    },
+    {
+      "id": 75,
+      "model": "프롤로그단테2",
+      "teller": "Dante",
+      "title": "Ben",
+      "content": "<Yani… Doğru mu anlıyorum? Senin dediğini yaptığım sürece, daha önce hiç tanışmadığım bu tamamen yabancı insanlar benim yerime savaşacak mı?>"
+    },
+    {
+      "id": 76,
+      "model": "파우스트",
+      "content": "Doğru. Onlara doğru emirleri verdiğin sürece."
+    },
+    {
+      "id": 77,
+      "model": "프롤로그단테2",
+      "teller": "Dante",
+      "title": "Ben",
+      "content": "<Pekâlâ, o zaman. Şu pislikleri gebertelim,>"
+    },
+    {
+      "id": 78,
+      "model": "프롤로그단테2",
+      "teller": "Dante",
+      "title": "Ben",
+      "content": "<ve olduğum yere geri döneyim…>"
+    },
+    {
+      "id": 79,
+      "model": "프롤로그단테2",
+      "teller": "Dante",
+      "title": "Ben",
+      "content": "<Olduğum yere, ve…>"
+    },
+    {
+      "id": 80,
+      "model": "프롤로그단테2",
+      "teller": "Dante",
+      "title": "Ben",
+      "content": "<……>"
+    },
+    {
+      "id": 81,
+      "model": "프롤로그단테2",
+      "teller": "Dante",
+      "title": "Ben",
+      "content": "<Ben ne yapıyordum? Nereye geri dönmem gerekiyor ki?>"
+    },
+    {
+      "id": 82,
+      "model": "프롤로그단테2",
+      "teller": "Dante",
+      "title": "Ben",
+      "content": "<Son derece önemli bir anın tam eşiğindeydim. Asla unutmamam gereken bir şeyin…>"
+    },
+    {
+      "id": 83,
+      "model": "파우스트",
+      "content": "Sakin ol. Bu yeni kafanın hafızan üzerinde olumsuz etkileri olması son derece doğal."
+    },
+    {
+      "id": 84,
+      "model": "파우스트",
+      "content": "Önümüzdeki mücadeleye odaklan, Dante."
+    },
+    {
+      "id": 85,
+      "model": "오티스",
+      "content": "Saa… Öhöm. Size nasıl hitap etmem gerektiğinden emin değilim."
+    },
+    {
+      "id": 86,
+      "model": "오티스",
+      "content": "“Komutan Saat” uygun olur mu…? Her hâlükârda, emirlerinizi bekliyoruz!"
+    },
+    {
+      "id": 87,
+      "model": "그레고르",
+      "content": "Eh, cidden emirlere ihtiyacımız var mı? Teke tek gitmek tek yol gibi görünüyor."
+    },
+    {
+      "id": 88,
+      "model": "이스마엘",
+      "content": "Ha?! H-Hey!"
+    },
+    {
+      "id": 89,
+      "model": "히스클리프",
+      "content": "Kesin şu zırvalamayı da! Hepsini ezip geçmemiz lazım!"
+    },
+    {
+      "id": 90,
+      "model": "파우스트",
+      "content": "… Lütfen elinden geleni yap, Dante."
+    },
+    {
+      "id": 91,
+      "model": "프롤로그단테2",
+      "teller": "Dante",
+      "title": "Ben",
+      "content": "<… Sanırım başka seçeneğim yok.>"
+    }
+  ]
+}

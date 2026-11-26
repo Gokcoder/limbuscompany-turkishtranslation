@@ -1,0 +1,250 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Mephistopheles'in Kayığı",
+      "model": "단테2",
+      "content": "<Güvertede hâlâ kimseyi göremiyorum...>"
+    },
+    {
+      "id": 1,
+      "model": "돈키호테",
+      "content": "Bir lahza bekleyiniz. Ciğerlerimin tüm gücüyle öylesine kudretli bir nâra savuracağım ki, bizi duymaktan başka çareleri kalmayacak!"
+    },
+    {
+      "id": 2,
+      "model": "돈키호테",
+      "content": "DİİİNLEYİİİN!!!!!"
+    },
+    {
+      "id": 3,
+      "model": "히스클리프",
+      "content": "Kapa çeneni! Kulak zarımı patlatacaksın."
+    },
+    {
+      "id": 4,
+      "model": "그레고르",
+      "content": "Bu arada... böyle bir... yat partisine pat diye dalmamız sorun olmaz mı?"
+    },
+    {
+      "id": 5,
+      "model": "그레고르",
+      "content": "Üstelik şey... davetiyemiz falan da yok."
+    },
+    {
+      "id": 6,
+      "model": "로쟈",
+      "content": "Göğsünü kabart, Greg~ Ne kadar kalabalık, o kadar eğlenceli, değil mi? Anlayışla karşılarlar~"
+    },
+    {
+      "id": 7,
+      "model": "이스마엘",
+      "content": "Parti falan umurumda değil. Buraya bilgi toplamaya geldik. Biraz daha oyalanırsanız sizi arkada bırakırım."
+    },
+    {
+      "id": 8,
+      "model": "싱클레어",
+      "content": "Vay canına... Burası... burası gerçekten de çok gösterişli...!"
+    },
+    {
+      "id": 9,
+      "place": "Kruvaziyer",
+      "content": "Güvertenin dört bir yanına gelişigüzel saçılmış sayısız içki şişesi ve yarım bırakılmış yiyecekler vardı."
+    },
+    {
+      "id": 10,
+      "model": "뫼르소",
+      "content": "Görünüşe göre bu parti çok yakın bir zamanda ve aniden sona ermiş."
+    },
+    {
+      "id": 11,
+      "model": "돈키호테",
+      "content": "Ah! Geminin iç kısımlarından sızan bir ışık görüyorum! Rüzgâr gibi süzülüp kaynağını derhâl teftiş edeceğim!!!"
+    },
+    {
+      "id": 12,
+      "content": "Parti heyecanıyla dolup taşan Don Quixote, koşar adım kamaralara doğru fırladı."
+    },
+    {
+      "id": 13,
+      "model": "히스클리프",
+      "content": "Eh, gevezenin biri gitti... Öyleyse...!"
+    },
+    {
+      "id": 14,
+      "content": "Heathcliff, başından beri bangır bangır müzik çalan hoparlöre yumruğunu indirdi."
+    },
+    {
+      "id": 15,
+      "model": "히스클리프",
+      "content": "Lanet olsun... Oh be, dünya varmış. Kulak zarlarım patlayacak sanmıştım."
+    },
+    {
+      "id": 16,
+      "model": "단테2",
+      "content": "<…….>."
+    },
+    {
+      "id": 17,
+      "content": "Sessiz kalmayı tercih ettim. Müzik *gerçekten de* epey gürültülüydü."
+    },
+    {
+      "id": 18,
+      "model": "그레고르",
+      "content": "Eh, müzik kesilince yukarısı da fena hâlde sessizleşti."
+    },
+    {
+      "id": 19,
+      "model": "홍루",
+      "content": "Aa, bu bana dadımın eskiden anlattığı benzer bir hikâyeyi hatırlattı. Eski bir hikâye ama..."
+    },
+    {
+      "id": 20,
+      "content": "Don Quixote, yüzünde şaşkın bir ifadeyle geri döndü."
+    },
+    {
+      "id": 21,
+      "model": "돈키호테",
+      "content": "Hiçbir şey... yoktu..."
+    },
+    {
+      "id": 22,
+      "model": "로쟈",
+      "content": "Ne? Ne yoktu? Yiyecek mi? İçecek mi? İkisi de mi?"
+    },
+    {
+      "id": 23,
+      "model": "돈키호테",
+      "content": "Kimsecikler... yoktu."
+    },
+    {
+      "id": 24,
+      "model": "돈키호테",
+      "content": "Oysa... ışıklar açık bırakılmıştı... İçeride ise tek bir ruh bile görünmüyordu..."
+    },
+    {
+      "id": 25,
+      "model": "오티스",
+      "content": "Saçmalık. Daha birkaç dakika önce güvertede kalabalık bir grubun parti yaptığı açıkça ortada. Gemide nasıl kimse olmaz?"
+    },
+    {
+      "id": 26,
+      "model": "돈키호테",
+      "content": "S-sahi diyorum! Belki de... saklambaç oyunuyla meşgullerdir...?"
+    },
+    {
+      "id": 27,
+      "model": "그레고르",
+      "content": "Arkasında bunca içki şişesi bırakan bir kalabalığın, partide çocuklar gibi saklambaç oynamaktan keyif alacak türden olduğunu pek sanmıyorum..."
+    },
+    {
+      "id": 28,
+      "model": "이스마엘",
+      "content": "Ne yani, öylece sırra kadem mi bastılar? Sanki— Bir dakika, Dalgalar çoktan...?"
+    },
+    {
+      "id": 29,
+      "model": "뫼르소",
+      "content": "Geriye tek bir ihtimal kalıyor: geminin ambarı."
+    },
+    {
+      "id": 30,
+      "model": "로쟈",
+      "content": "Yani bu parti ahalisinin... bunca yenmemiş yemeği ve içkiyi bırakıp daracık bir ambara tıkıştığını mı söylüyorsun...?"
+    },
+    {
+      "id": 31,
+      "model": "홍루",
+      "content": "Aaa~ Şimdi hatırladım! Evet! Hikâye de tıpkı böyle başlıyordu!"
+    },
+    {
+      "id": 32,
+      "model": "홍루",
+      "content": "Bir zamanlar, devasa bir malikânede büyük bir parti için davetiyeler gönderilmiş. Ama davetliler vardığında malikâneyi bomboş ve ölüm sessizliğine gömülmüş hâlde bulmuşlar..."
+    },
+    {
+      "id": 33,
+      "model": "싱클레어",
+      "content": "Ş-şey, müziği tekrar açsak mı acaba?"
+    },
+    {
+      "id": 34,
+      "model": "히스클리프",
+      "content": "Radyoyu parçaladım, evlat."
+    },
+    {
+      "id": 35,
+      "model": "이스마엘",
+      "content": "Eğer bu gemiyi Dalgalar vurduysa hemen buradan çıkmalıyız, derhâl..."
+    },
+    {
+      "id": 36,
+      "model": "홍루",
+      "content": "Sonra... Güm! Güm! Hafif aralık bir kapının ardından gürültüler gelmeye başlamış...! Tabii ki araştırmak için içeri girmişler ve..."
+    },
+    {
+      "id": 37,
+      "model": "돈키호테",
+      "content": "Ve...?! Ve?!"
+    },
+    {
+      "id": 38,
+      "model": "싱클레어",
+      "content": "……."
+    },
+    {
+      "id": 39,
+      "model": "홍루",
+      "content": "... Ve işte karşılardaymış! Ölüm katılığı çökmüş cesetler gibi kaskatı bedenler, kolları öne uzatılmış, bir aşağı bir yukarı zıplıyorlarmış...!"
+    },
+    {
+      "id": 40,
+      "model": "싱클레어",
+      "content": "AY! Bu... B-ben...!!! Sanırım gidip ambara bir bakacağım!!"
+    },
+    {
+      "id": 41,
+      "model": "돈키호테",
+      "content": "Sinclair, avuçların neden böylesine sırılsıklam?"
+    },
+    {
+      "id": 42,
+      "model": "싱클레어",
+      "content": "Genetik bu...!"
+    },
+    {
+      "id": 43,
+      "content": "Sinclair, geminin ambarını bulmak için telaşla odadan ayrıldı."
+    },
+    {
+      "id": 44,
+      "model": "홍루",
+      "content": "... Ki o zamanlar pek moda olan dans da buymuş meğer~"
+    },
+    {
+      "id": 45,
+      "model": "돈키호테",
+      "content": "... Dans sanatı... hakikaten pek derin bir sanat olsa gerek..."
+    },
+    {
+      "id": 46,
+      "model": "히스클리프",
+      "content": "Eh, dağ fare doğurdu desene. Ben de gerçekten bir yere varacak sanmıştım."
+    },
+    {
+      "id": 47,
+      "model": "이상",
+      "content": "Bunun yaşayan ölülere dair bir kıssa olacağından epey emindim doğrusu."
+    },
+    {
+      "id": 48,
+      "model": "로쟈",
+      "content": "Şimdi bunu niye yaptın ki? Çocuğu korkutup kaçırdın... Nereye gitti bu?"
+    },
+    {
+      "id": 49,
+      "model": "단테2",
+      "content": "<... Gidip Sinclair'i bulayım.>"
+    }
+  ]
+}

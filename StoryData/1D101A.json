@@ -1,0 +1,50 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "4. Bölge - LC Şubesi Girişi",
+      "content": "Gregor sigarasını yakıp bir nefes çeker, ardından iç çekerek uzun bir duman bulutu üfler."
+    },
+    {
+      "id": 1,
+      "model": "이스마엘",
+      "content": "Bir güvenlik şirketinde falan iş bulsalardı bundan çok daha iyi durumda olurlardı..."
+    },
+    {
+      "id": 2,
+      "model": "오티스",
+      "content": "Tek bildikleri şey askerlikti. Yeni bir hayata başlamak için gereken değişimler onlar için bunaltıcı olmuş olmalı."
+    },
+    {
+      "id": 3,
+      "model": "그레고르",
+      "content": "Yıkılmış bir Wing'in artığı olmanın damgasının insana ne kadar inatla yapıştığını bilemezsin. Biri seni yanına alacak kadar cömert davranırsa, yapabileceğin en az şey onun çizmelerini yalamaktır..."
+    },
+    {
+      "id": 4,
+      "model": "유리",
+      "teller": "Yuri",
+      "title": "8. Seviye Fixer",
+      "content": "......"
+    },
+    {
+      "id": 5,
+      "model": "그레고르",
+      "content": "Ah... Kusura bakma. Kelimelerimi daha dikkatli seçmeliydim."
+    },
+    {
+      "id": 6,
+      "model": "유리",
+      "teller": "Yuri",
+      "title": "8. Seviye Fixer",
+      "content": "Hayır, sorun değil. Eminim G Corp.'un çöküşüyle birlikte sizin için de işler zor olmuştur."
+    },
+    {
+      "id": 7,
+      "model": "유리",
+      "teller": "Yuri",
+      "title": "8. Seviye Fixer",
+      "content": "... Bir Wing'in parçalanması pek çok insan için çalkantılı bir durumdur."
+    }
+  ]
+}

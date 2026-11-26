@@ -1,0 +1,159 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Harap Olmuş K Şirketi Laboratuvar Koridoru",
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Şirketi Gıda Kaynağı Geliştirme Departmanı",
+      "content": "Bu sıkıntılı bir durum. Diğer yerleri pek umursamam ama orası saldırıya uğrarsa büyük bir aksilik yaşanır..."
+    },
+    {
+      "id": 1,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Şirketi Gıda Kaynağı Geliştirme Departmanı",
+      "content": "Dongrang Bey, Direktör Alfonso'dan acil bir aramanız var."
+    },
+    {
+      "id": 2,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Şirketi Gıda Kaynağı Geliştirme Departmanı",
+      "content": "Eyvah... Bana bir güzel nutuk çekecek. Aramayı benim yerime sen açamaz mısın, Samjo?"
+    },
+    {
+      "id": 3,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Şirketi Gıda Kaynağı Geliştirme Departmanı",
+      "content": "Zaten açtım ama sabrı taşmak üzere."
+    },
+    {
+      "id": 4,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Şirketi Gıda Kaynağı Geliştirme Departmanı",
+      "content": "Eh, ne yapalım... Bundan kaçış yok. Müsaadenizle bir saniye."
+    },
+    {
+      "id": 5,
+      "content": "Dongrang uzaktayken, koridorun karşısında tahliye olmamış, gergin bir şekilde etrafta dolanan bir çalışan gördük."
+    },
+    {
+      "id": 6,
+      "model": "오티스",
+      "content": "Dikkatle izleyin, Yönetici. Tehlikenin ortasında böyle etrafı kolaçan eden bir ayakçı görürseniz..."
+    },
+    {
+      "id": 7,
+      "model": "오티스",
+      "content": "Bu, büyük ihtimalle elinde işe yarar bilgi olan birini bulduğunuz anlamına gelir. Ondan en iyi şekilde faydalanmak akıllıca olacaktır."
+    },
+    {
+      "id": 8,
+      "model": "오티스",
+      "content": "Hey, bu kargaşayı halletmek için taşeron firmadan gelen ajanlarız. Neler oluyor?"
+    },
+    {
+      "id": 9,
+      "model": "K사연구원1",
+      "teller": "Gergin Çalışan",
+      "title": "K Şirketi Laboratuvarı",
+      "content": "Ş-şey, Shrenne Hanım'ı arıyordum ama onu hiçbir yerde bulamıyorum. Tahliye olmasını söylemem gerek..."
+    },
+    {
+      "id": 10,
+      "model": "K사연구원1",
+      "teller": "Gergin Çalışan",
+      "title": "K Şirketi Laboratuvarı",
+      "content": "Bilgisayarını açık bırakmış... Nerede olabilir ki..."
+    },
+    {
+      "id": 11,
+      "model": "싱클레어",
+      "content": "Ah... Aslında o—"
+    },
+    {
+      "id": 12,
+      "model": "오티스",
+      "content": "Tamam, biz onu buluruz. Sen önce tahliye ol."
+    },
+    {
+      "id": 13,
+      "model": "K사연구원1",
+      "teller": "Gergin Çalışan",
+      "title": "K Şirketi Laboratuvarı",
+      "content": "Teşekkür ederim."
+    },
+    {
+      "id": 14,
+      "model": "오티스",
+      "content": "Şimdi, teröristlerin muhbiri ortadan kaldırılmışken personel hâlâ şaşkınlık içinde ve kadının bilgisayarı açık kalmış."
+    },
+    {
+      "id": 15,
+      "model": "오티스",
+      "content": "Tam bir taktiksel üstünlük elde ettik. Üstelik tek bir damla bile güç harcamadan."
+    },
+    {
+      "id": 16,
+      "content": "Muhtemelen bu başarının verdiği gururla Outis'in sesi her zamankinden çok daha heyecanlı çıkıyordu... Ama başka kimse pek umursamış gibi görünmüyordu."
+    },
+    {
+      "id": 17,
+      "model": "이스마엘",
+      "content": "Shrenne'in kullandığı bilgisayar... Şifresi \"missyouran\" idi, değil mi..."
+    },
+    {
+      "id": 18,
+      "model": "단테",
+      "content": "<Bize Ran ile yakın ilişkide olduğu, sürekli mesajlaştıkları söylenmişti...>"
+    },
+    {
+      "id": 19,
+      "model": "단테",
+      "content": "<Şansımız yaver giderse bilgisayarında bekleyen bir e-posta ya da başka bir ipucu bulabiliriz.>"
+    },
+    {
+      "id": 20,
+      "model": "단테",
+      "content": "<Umarım teknoloji özgürleştirme ittifakı hakkında da biraz fikir edinmemizi sağlar.>"
+    },
+    {
+      "id": 21,
+      "model": "오티스",
+      "content": "Ne çabuk kavradınız. Bu hiç beklenm- yani... Yöneticimden tam da beklenecek bir şey."
+    },
+    {
+      "id": 22,
+      "model": "그레고르",
+      "content": "Pekâlâ, güzel. Sorun ofise nasıl gizlice gireceğimiz... Ekibimizden kim oraya yüzsüzce dalıp şüphe çekmeden bu işi halledecek..."
+    },
+    {
+      "id": 23,
+      "model": "단테",
+      "content": "<İfadesini hiç bozmadan şüphe çekmeyecek bir Sinner seçmem gerekseydi...>"
+    },
+    {
+      "id": 24,
+      "model": "돈키호테",
+      "content": "Bu aciz şövalyeye bir şans daha verin, mutlaka başaracağım...!"
+    },
+    {
+      "id": 25,
+      "model": "단테",
+      "content": "<Meursault! Sence halledebilir misin?>"
+    },
+    {
+      "id": 26,
+      "model": "뫼르소",
+      "content": "...Emrettiğiniz sürece."
+    },
+    {
+      "id": 27,
+      "model": "단테",
+      "content": "<Evet, sana güveniyorum.>"
+    }
+  ]
+}

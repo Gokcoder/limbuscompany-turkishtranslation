@@ -1,0 +1,236 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Mephistopheles'in İçi",
+      "model": "로쟈",
+      "content": "Öğk... Greg, tanıyor musun şu tipleri?"
+    },
+    {
+      "id": 1,
+      "model": "그레고르",
+      "content": "Ha? İnsaf et... Arka Sokaklar'ın bu ücra köşesinde birini tanımamın imkânı yok―"
+    },
+    {
+      "id": 2,
+      "content": "Gregor pencereden dışarı baktığı an yüzü kaskatı kesilir."
+    },
+    {
+      "id": 3,
+      "model": "단테",
+      "content": "<... Böcek kafalılar mı?>"
+    },
+    {
+      "id": 4,
+      "content": "Karşılaştığımız diğer düşmanların aksine, kısmen böceksiydiler."
+    },
+    {
+      "id": 5,
+      "model": "로쟈",
+      "content": "Aman tanrım... Dante, iyi ki kafanın yerinde bir saat var. Onlar gibi kocaman bir böcek olsaydın sana her baktığımda öğürürdüm."
+    },
+    {
+      "id": 6,
+      "model": "이스마엘",
+      "content": "Bu... senin sahip olduğunla aynı türden bir güçlendirme değil mi, Gregor?"
+    },
+    {
+      "id": 7,
+      "model": "히스클리프",
+      "content": "O iğrenç böcek kafalarını boyunlarına <i>bilerek</i> mi naklediyorlar?"
+    },
+    {
+      "id": 8,
+      "model": "그레고르",
+      "content": "Uzak dursan iyi olur. Hastalık kapıp böceğe dönüşmek istemezsin, değil mi?"
+    },
+    {
+      "id": 9,
+      "model": "싱클레어",
+      "content": "Iyy, ciddi misin?"
+    },
+    {
+      "id": 10,
+      "model": "그레고르",
+      "content": "Şaka yapıyorum... Benim mizah anlayışım mı tuhaf yoksa ne?"
+    },
+    {
+      "id": 11,
+      "content": "Otobüs sürtünen bir gümbürtü çıkarıp sönümlenerek dururken, Gregor ensesini mahcupça kaşıdı."
+    },
+    {
+      "id": 12,
+      "model": "파우스트",
+      "content": "Eski G Şirketi çalışanlarının çoğuna, Gregor'a olduğu gibi biyomimetik güçlendirme prosedürleri uygulanmıştı."
+    },
+    {
+      "id": 13,
+      "model": "이스마엘",
+      "content": "Eskiden G Şirketi için mi çalışıyordun, Gregor? Duyduğuma göre o zamanlar..."
+    },
+    {
+      "id": 14,
+      "content": "Ishmael nahoş bir şey hatırlamış gibi kaşlarını çattı ama konuyu daha fazla uzatmadı."
+    },
+    {
+      "id": 15,
+      "content": "Gregor gülümsemeyi başardı ama sertleşmiş yüz hatları en ufak bir şekilde gevşemedi."
+    },
+    {
+      "id": 16,
+      "model": "홍루",
+      "content": "Merak ediyorum, onlar gibi insanlar geceleri nerede uyuyor acaba?"
+    },
+    {
+      "id": 17,
+      "model": "베르길리우스",
+      "content": "Çoğu için gökyüzü başlarının üzerindeki çatı, yıldızlar ise ocaklarının ışığıdır."
+    },
+    {
+      "id": 18,
+      "model": "홍루",
+      "content": "Aha, demek şair ruhlularmış!"
+    },
+    {
+      "id": 19,
+      "model": "단테",
+      "content": "<Sanırım kastettiği bu değildi...>"
+    },
+    {
+      "id": 20,
+      "model": "베르길리우스",
+      "content": "Ve görünen o ki yolumuza çıkmaya kararlılar."
+    },
+    {
+      "id": 21,
+      "model": "베르길리우스",
+      "content": "İnmeyecek misin, Gregor?"
+    },
+    {
+      "id": 22,
+      "model": "그레고르",
+      "content": "Neden özellikle beni seçtiğini söyler misin?"
+    },
+    {
+      "id": 23,
+      "model": "베르길리우스",
+      "content": "Şey, başkasının geçmişi hakkında gevezelik eden kişi olmayı pek istemem."
+    },
+    {
+      "id": 24,
+      "model": "베르길리우스",
+      "content": "Önden git, Gregor. Sebebini gayet iyi biliyorsun."
+    },
+    {
+      "id": 25,
+      "model": "그레고르",
+      "content": "... Ne aksi herifsin."
+    },
+    {
+      "id": 26,
+      "place": "4. Bölge'nin Arka Sokakları",
+      "content": "Böcek kafalı bir grup asker otobüsün yakınında toplanmıştı."
+    },
+    {
+      "id": 27,
+      "model": "그레고르",
+      "content": "Peh... Önden gitmek pek hoşuma gitmiyor."
+    },
+    {
+      "id": 28,
+      "model": "화난패잔병",
+      "teller": "Hararetli Gazi",
+      "title": "???",
+      "content": "Nesin sen? Kolun neden bizimkilere benziyor?"
+    },
+    {
+      "id": 29,
+      "model": "의아한패잔병",
+      "teller": "Şaşkın Gazi",
+      "title": "???",
+      "content": "Bir dakika... Bu yüzü daha önce görmüştüm."
+    },
+    {
+      "id": 30,
+      "model": "그레고르",
+      "content": "... Büyük ihtimalle el ilanlarında ve dergi kapaklarındadır."
+    },
+    {
+      "id": 31,
+      "model": "단테",
+      "content": "<Gregor? Onları bir yerden tanıyor musun?>"
+    },
+    {
+      "id": 32,
+      "model": "이스마엘",
+      "content": "... Şu an pek önemi yok, Yönetici. Geçmişi eşelemenin sırası değil."
+    },
+    {
+      "id": 33,
+      "model": "화난패잔병",
+      "teller": "Hararetli Gazi",
+      "title": "???",
+      "content": "O kol canımı sıkıyor... Ama neyse. Mesele şu ki geçmenize izin veremem."
+    },
+    {
+      "id": 34,
+      "model": "단테",
+      "content": "<Öyle mi? Sanırım bunu konuşarak halledemeyeceğiz...>"
+    },
+    {
+      "id": 35,
+      "model": "로쟈",
+      "content": "Her neyse, insanların görebileceği yerlere çıkmadan önce en azından şu böcek kısımlarını örtmeleri gerekmez mi?"
+    },
+    {
+      "id": 36,
+      "model": "로쟈",
+      "content": "Çocukları ağlatırlar. Parçalarını senin gibi daha az göze çarpan bir şekilde yapamazlar mıydı, Greg?"
+    },
+    {
+      "id": 37,
+      "model": "그레고르",
+      "content": "Ben özel bir vakayım. Prosedür, o “böceksi” parçaların çoğu zaman kafada çıkmasına sebep oluyor."
+    },
+    {
+      "id": 38,
+      "model": "그레고르",
+      "content": "Gerçi... kendimi şanslı saymalı mıyım emin değilim."
+    },
+    {
+      "id": 39,
+      "model": "유리",
+      "teller": "Yuri",
+      "title": "8. Derece Fixer",
+      "content": "Nedense şube tesisine ulaşmamızı engellemeye çalışıyorlar gibi."
+    },
+    {
+      "id": 40,
+      "model": "로쟈",
+      "content": "Onlar da mı Golden Bough'un peşinde?"
+    },
+    {
+      "id": 41,
+      "model": "베르길리우스2",
+      "teller": "Vergilius",
+      "content": "Belki."
+    },
+    {
+      "id": 42,
+      "model": "베르길리우스2",
+      "teller": "Vergilius",
+      "content": "Ne de olsa özü arayan çok kişi var."
+    },
+    {
+      "id": 43,
+      "model": "베르길리우스2",
+      "teller": "Vergilius",
+      "content": "... Ve eminim hepsinin kendi dilekleri vardır. Öyle değil mi?"
+    },
+    {
+      "id": 44,
+      "model": "그레고르",
+      "content": "Bana neden öyle bakıyorsun? Ben de en az diğerleri kadar şaşkınım."
+    }
+  ]
+}

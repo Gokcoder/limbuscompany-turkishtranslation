@@ -1,0 +1,125 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Mephistopheles'in İçinde",
+      "model": "유리",
+      "teller": "Yuri",
+      "title": "8. Seviye Fixer",
+      "content": "Şey, affedersiniz..."
+    },
+    {
+      "id": 1,
+      "model": "유리",
+      "teller": "Yuri",
+      "title": "8. Seviye Fixer",
+      "content": "Haritamı size gösterdiğimi hatırlamıyorum... Nereye gittiğinizi nereden biliyorsunuz?"
+    },
+    {
+      "id": 2,
+      "content": "Hiçbir yanıt gelmedi ama otobüs yine de hızla ilerlemeye devam ediyor."
+    },
+    {
+      "id": 3,
+      "model": "카론",
+      "content": "Şunu kullanarak..."
+    },
+    {
+      "id": 4,
+      "model": "카론",
+      "content": "Sezgi. Charon’un sezgisi."
+    },
+    {
+      "id": 5,
+      "model": "유리",
+      "teller": "Yuri",
+      "title": "8. Seviye Fixer",
+      "content": "Neee?!"
+    },
+    {
+      "id": 6,
+      "model": "카론",
+      "content": "Pembe saçlı, neden o tuhaf kâğıdı Charon’un yüzüne salladığını açıkla."
+    },
+    {
+      "id": 7,
+      "model": "유리",
+      "teller": "Yuri",
+      "title": "8. Seviye Fixer",
+      "content": "Çünkü sürekli garip yönlere gidiyorsunuz! Şu haritaya bir bakın. Hedefimiz buranın güneydoğusunda..."
+    },
+    {
+      "id": 8,
+      "content": "Charon, tam yüzüne sokulunca görmezden gelmeye devam edemediği haritaya isteksizce şöyle bir göz attı."
+    },
+    {
+      "id": 9,
+      "model": "카론",
+      "content": "Kalbini takip et. Gerçek yol oradadır."
+    },
+    {
+      "id": 10,
+      "model": "돈키호테",
+      "content": "Çok doğru! Hepimiz kalbimizin gösterdiği yoldan gitmeliyiz!"
+    },
+    {
+      "id": 11,
+      "model": "유리",
+      "teller": "Yuri",
+      "title": "8. Seviye Fixer",
+      "content": "... Harita okuyamadığını itiraf etmiş oldun."
+    },
+    {
+      "id": 12,
+      "model": "이스마엘",
+      "content": "Lafı ağzımdan aldın."
+    },
+    {
+      "id": 13,
+      "content": "Yuri ve Ishmael, neredeyse senkronize olmuş gibi aynı anda ellerini yüzlerine kapattılar."
+    },
+    {
+      "id": 14,
+      "model": "로쟈",
+      "content": "Ooh! Sürücümüz yeni bir arkadaş mı edindi?"
+    },
+    {
+      "id": 15,
+      "model": "카론",
+      "content": "Pembe saçlı durmadan konuşuyor. Yolu biliyorum."
+    },
+    {
+      "id": 16,
+      "model": "유리",
+      "teller": "Yuri",
+      "title": "8. Seviye Fixer",
+      "content": "Hayır, yani yanlış yöne gidiyoruz..."
+    },
+    {
+      "id": 17,
+      "model": "카론",
+      "content": "İleri bak, daha fazla engel. Vroom-vroom yapayım mı?"
+    },
+    {
+      "id": 18,
+      "model": "베르길리우스",
+      "content": "Hayır, Charon. Bir dakika bekle."
+    },
+    {
+      "id": 19,
+      "teller": "Açlıktan Kırılan Serseri",
+      "title": "4. Bölge Arka Sokakları",
+      "content": "Baksanıza! Ne güzel otobüsünüz varmış! Beni de alsanıza!"
+    },
+    {
+      "id": 20,
+      "model": "베르길리우스",
+      "content": "... Sanırım Mephistopheles'in bir porsiyon tatlıya ihtiyacı var."
+    },
+    {
+      "id": 21,
+      "model": "베르길리우스",
+      "content": "İnin aşağı... Biraz daha beslenmesi gerekiyor."
+    }
+  ]
+}

@@ -1,0 +1,669 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Güzellik Salonu, 1. Kat",
+      "model": "로쟈",
+      "content": "Neden herkes şu... parçalanmış ceset yığınına bu kadar kafayı takmış durumda? Hem o parlak ışık da neyin nesi...? Bu insanlar o cesetlerin hayattayken taktığı altınları mı yağmalıyor?"
+    },
+    {
+      "id": 1,
+      "model": "크로머언니",
+      "teller": "???",
+      "title": "???",
+      "content": "... \"Hayattayken\" mi?"
+    },
+    {
+      "id": 2,
+      "content": "Kadın, Rodya tamamen yersiz bir şey söylemiş gibi şaşkınlıkla gözlerini kırpıştırdı."
+    },
+    {
+      "id": 3,
+      "model": "크로머언니",
+      "teller": "???",
+      "title": "???",
+      "content": "Buahaha!"
+    },
+    {
+      "id": 4,
+      "model": "크로머언니",
+      "teller": "???",
+      "title": "???",
+      "content": "Komik ötesi, çok komik! \"Hayattayken\" ha — bak bunu yıllardır duymamıştım. Bak, şu altıncı kattan düşmüş, yani Müşteri Hizmetleri Merkezi'ne ulaşmaktan vazgeçmiş demek oluyor. Ya da belki bir parça Altın Post yüzünden aleyhine sonuçlanan bir arbede ya da kavga çıkmıştır."
+    },
+    {
+      "id": 5,
+      "model": "로쟈",
+      "content": "Şey... tamam... Müşteri Hizmetleri'ne ulaşmaktan vazgeçmiş... Orasını anladım sanırım ama vazgeçmek neden ta birinci kata kadar çakılmana sebep oluyor ki...?"
+    },
+    {
+      "id": 6,
+      "model": "크로머언니",
+      "teller": "???",
+      "title": "???",
+      "content": "Sorma sırası bende! Yürümek için neden bir ayağımızı diğerinin önüne atarız?"
+    },
+    {
+      "id": 7,
+      "model": "로쟈",
+      "content": "Ne...?"
+    },
+    {
+      "id": 8,
+      "model": "크로머언니",
+      "teller": "???",
+      "title": "???",
+      "content": "... İşte şu bitmek bilmeyen sorularını dinlerken benim nasıl hissettiğimi artık biliyorsun. Anladın mı şimdi?"
+    },
+    {
+      "id": 9,
+      "model": "로쟈",
+      "content": "Pek sayılmaz..."
+    },
+    {
+      "id": 10,
+      "model": "크로머언니",
+      "teller": "???",
+      "title": "???",
+      "content": "Ayrıca müşteriler öyle boş bir kabukla ya da senin bir zamanlar \"hayatta\" olduğunu söylediğin o \"ceset yığınıyla\" ilgilenmiyor — onlar göz kürelerinin peşinde ya da... şanslılarsa orada <i>olabilecek</i> Altın Post kırıntılarının."
+    },
+    {
+      "id": 11,
+      "model": "단테",
+      "content": "<Altın Post... Acaba Golden Bough'a... yakın bir şeyden mi bahsediyor?>"
+    },
+    {
+      "id": 12,
+      "model": "그레고르",
+      "content": "Bilmem... Ama ne aradığımızı karşımıza çıkan herkese davul zurnayla ilan edemeyiz."
+    },
+    {
+      "id": 13,
+      "model": "크로머언니",
+      "teller": "???",
+      "title": "???",
+      "content": "Altın Post, Sisyphe müşterilerinin <i>çoğu</i> için çok yüksek bir değer taşır. Gerçi böyle değerli şeylerle ne yapacakları konusunda herkesin kendi fikri var."
+    },
+    {
+      "id": 14,
+      "content": "Yaptığı açıklama, kafamızdaki soru işaretlerini eskisinden hiç de azaltmamıştı."
+    },
+    {
+      "id": 15,
+      "model": "크로머언니",
+      "teller": "???",
+      "title": "???",
+      "content": "Her neyse. <i>Oradan</i> nasıl çıkabildiniz siz?"
+    },
+    {
+      "id": 16,
+      "model": "로쟈",
+      "content": "\"Oradan\" mı...? Tuvaleti mi kastediyorsun?"
+    },
+    {
+      "id": 17,
+      "content": "Rodya sesini yükseltmemişti ve özellikle kayda değer bir şey de söylememişti ama cübbeli kadının buna tepkisi..."
+    },
+    {
+      "id": 18,
+      "model": "크로머언니",
+      "teller": "???",
+      "title": "???",
+      "content": "Şşt...! Her heceyi böyle yüksek sesle tane tane söylemek zorunda mısın? Kat Müdürü'nü kızdırmaya mı çalışıyorsun?"
+    },
+    {
+      "id": 19,
+      "model": "로쟈",
+      "content": "...? Ha? Ne dedim ki...?"
+    },
+    {
+      "id": 20,
+      "model": "크로머언니",
+      "teller": "???",
+      "title": "???",
+      "content": "Çeşme'den yürüyerek çıkan bir müşteri daha önce hiç görmedim. Bir kez bile. Geçirdiğim tüm o mevsimler boyunca o kapının açıldığını hiç görmedim."
+    },
+    {
+      "id": 21,
+      "model": "크로머언니",
+      "teller": "???",
+      "title": "???",
+      "content": "Siz... evet, Çeşme'den çıkagelen siz <i>yabancılar</i>... Acınası derecede pejmürde ve demode görünüyorsunuz. Öyle ki, daha kılı kırk yaran Kat Müdürleri giyim tarzınızı sorun edebilir. Doğru parçaları seçebilecek gözünüz varsa, üçüncü kattan idare eder kıyafetler alışverişi yapabilirsiniz."
+    },
+    {
+      "id": 22,
+      "model": "단테",
+      "content": "<Bir dakika. Bu kadın...>"
+    },
+    {
+      "id": 23,
+      "model": "단테",
+      "content": "<Moda anlayışımızı mı eleştiriyor!?>"
+    },
+    {
+      "id": 24,
+      "model": "이상",
+      "content": "...?!"
+    },
+    {
+      "id": 25,
+      "content": "Sebebi belirsiz bir şekilde, Yi Sang bunu duyduğuna bilhassa üzülmüş görünüyordu."
+    },
+    {
+      "id": 26,
+      "model": "이상",
+      "content": "Ö-öyle midir? Bu, giyim tercihlerimize yönelik bir sitem miydi...?"
+    },
+    {
+      "id": 27,
+      "model": "단테",
+      "content": "<N-ne diye bu kadar içerledin ki, Yi Sang...?>"
+    },
+    {
+      "id": 28,
+      "model": "크로머언니",
+      "teller": "???",
+      "title": "???",
+      "content": "Evet! Özellikle de üstündeki şu berbat ceket — omuzlarından yarı sarkık şekilde atmana bile gerek kalmadan yeterince korkunç zaten. İflah olmaz derecede rüküş. Kıyafetinin geri kalanıyla hiçbir uyumu yok."
+    },
+    {
+      "id": 29,
+      "model": "이상",
+      "content": "İtiraz etmeliyim. Memleketimde, giyim kuşam hususunda hiç de azımsanmayacak bir zevk ve ferasete sahip olduğum kabul edilirdi..."
+    },
+    {
+      "id": 30,
+      "model": "그레고르",
+      "content": "Hey, millet... Önce nerede olduğumuzu bir çözsek mi? Konuları sırayla konuşalım. Lütfen?"
+    },
+    {
+      "id": 31,
+      "model": "크로머언니",
+      "teller": "???",
+      "title": "???",
+      "content": "Elbette. Gördüğünüz üzere burası bu büyük mağazanın sefil, sıkıcı birinci katı. Güzellik Salonu'ndasınız — havayı o ekşimiş parfüm kokusu kaplamış durumda; alıyor musunuz? En sevdiğim ikinci yerdir. Halıdaki Fair Isle desenini seviyorum, bilirsiniz, hem burada her zaman izlenecek bir sürü ilginç manzara olur."
+    },
+    {
+      "id": 32,
+      "model": "이스마엘",
+      "content": "Şey..."
+    },
+    {
+      "id": 33,
+      "model": "돈키호테",
+      "content": "Ben... Ben hâlâ şaşkınlık içindeyim. Lütfedip söyleyiniz, burası ne biçim bir yerdir...?"
+    },
+    {
+      "id": 34,
+      "model": "크로머언니",
+      "teller": "???",
+      "title": "???",
+      "content": "Büyük bir mağazaya ilk gelişiniz mi? Ne o, mağarada falan mı yaşıyordunuz?"
+    },
+    {
+      "id": 35,
+      "model": "크로머언니",
+      "teller": "???",
+      "title": "???",
+      "content": "Giymek istediğiniz bir şey varsa ürünlere göz atmaktan çekinmeyin."
+    },
+    {
+      "id": 36,
+      "model": "크로머언니",
+      "teller": "???",
+      "title": "???",
+      "content": "Ha, yardımı dokunur mu bilmem ama hâlâ anlamadıysanız diye söyleyeyim..."
+    },
+    {
+      "id": 37,
+      "model": "크로머언니",
+      "teller": "???",
+      "title": "???",
+      "content": "Burası bir zamanlar..."
+    },
+    {
+      "id": 38,
+      "model": "크로머언니",
+      "teller": "???",
+      "title": "???",
+      "content": "... yeniden yükselebilmek için önce dibe vurmanız gereken bir yerdi."
+    },
+    {
+      "id": 39,
+      "model": "크로머언니",
+      "teller": "???",
+      "title": "???",
+      "content": "Şimdi ise, gördüğünüz gibi... bir kez <i>dibe vurdunuz mu</i>, işiniz biter. Her şey sona erer."
+    },
+    {
+      "id": 40,
+      "model": "돈키호테",
+      "content": "Zerre kadar faydası dokunmadı... Hâlâ ne başını ne de sonunu anlayabiliyorum bunun..."
+    },
+    {
+      "id": 41,
+      "model": "그레고르",
+      "content": "Ve bunun, kim olduğun sorusuna bir cevap olması mı gerekiyor?"
+    },
+    {
+      "id": 42,
+      "model": "크로머언니",
+      "teller": "???",
+      "title": "???",
+      "content": "Ah, ben mi?"
+    },
+    {
+      "id": 43,
+      "model": "크로머언니",
+      "teller": "???",
+      "title": "???",
+      "content": "Ay, canım. Böyle uluorta kendimi tanıtmaktan pek çekinirim, bilirsin... Ben \"Münzevi\"yim."
+    },
+    {
+      "id": 44,
+      "model": "히스클리프",
+      "content": "... Şu hatunun suratında \"arkadan bıçaklarım\" diye sırıtan yağcı bir ifade var, gün gibi ortada. Ne saçmaladığını çözmekle uğraşamayacağız, şu kadını biraz idare edip kıçımızı kaldıralım artık."
+    },
+    {
+      "id": 45,
+      "model": "이스마엘",
+      "content": "Hey, bunu tüm ekibe söylesene, ha? İkna etmen gereken kişi ben değilim, biliyorsun..."
+    },
+    {
+      "id": 46,
+      "model": "오티스",
+      "content": "Karşımıza çıktığın andan beri zırvalamaktan başka bir şey yapmadın. Tarafını netleştir: Dost musun, yoksa düşman mı?"
+    },
+    {
+      "id": 47,
+      "model": "오티스",
+      "content": "Eğer bize gerçekten yardım etme niyetindeysen bedelini söyle. Karşılıksız yardım etmek istediğine dair saçma sapan bir güvence verirsen, bunu bir aldatmaca... seni de bir düşman olarak görürüz."
+    },
+    {
+      "id": 48,
+      "model": "크로머언니",
+      "teller": "???",
+      "title": "???",
+      "content": "Tek bir şey istiyorum. Sisyphe'nin açıldığı günden şu ana dek tek bir şey istedim:"
+    },
+    {
+      "id": 49,
+      "model": "크로머언니",
+      "teller": "???",
+      "title": "???",
+      "content": "Grand Magasin'in varlığını tamamen yapıbozuma uğratmak — her bir köşesini ve bucağını, öyle ki bir daha kimse böyle bir şey yaratmaya cesaret edemesin!"
+    },
+    {
+      "id": 50,
+      "content": "Kadın, sanki bize büyük bir sır veriyormuş gibi sesini alçalttı."
+    },
+    {
+      "id": 51,
+      "model": "로쟈",
+      "content": "\"Yapıbozuma uğratmak\" mı...?"
+    },
+    {
+      "id": 52,
+      "model": "크로머언니",
+      "teller": "???",
+      "title": "???",
+      "content": "Hı-hım. Beklerken acı çekenlere ne mutlu, zira onların yapamayacağı hiçbir şey yoktur."
+    },
+    {
+      "id": 53,
+      "model": "크로머언니",
+      "teller": "???",
+      "title": "???",
+      "content": "İlginizi çekti mi? Bilmek isteyebileceğiniz bir şey var: Buraya bir kez girdiniz mi, vakti gelene kadar buradan çıkış yoktur."
+    },
+    {
+      "id": 54,
+      "model": "크로머언니",
+      "teller": "???",
+      "title": "???",
+      "content": "Endişelenmeyin, buradaki herkes bir zamanlar sizin gibiydi: Kaybolmuş, kafası karışık bir sürü çocuk."
+    },
+    {
+      "id": 55,
+      "model": "크로머언니",
+      "teller": "???",
+      "title": "???",
+      "content": "Nihayetinde... İşlerin gidişatını kabullenip alışverişe çıkarlar, çünkü burada yapacak başka hiçbir şey yoktur."
+    },
+    {
+      "id": 56,
+      "model": "히스클리프",
+      "content": "... Burada yeterince uzun süre tıkılı kalırsak, şu mezar—ceset eşeleyen herifler gibi kafayı mı sıyıracağız? Bize bunu mu söylüyorsun?"
+    },
+    {
+      "id": 57,
+      "model": "오티스",
+      "content": "Durum buysa, senin neden etkilenmediğini açıkla. \"Münzevi\" olmak sana bu ayrıcalığı mı tanıyor?"
+    },
+    {
+      "id": 58,
+      "model": "크로머언니",
+      "teller": "???",
+      "title": "???",
+      "content": "*kıkırdar*"
+    },
+    {
+      "id": 59,
+      "model": "오티스",
+      "content": "Hayır, bir dakika. Sen..."
+    },
+    {
+      "id": 60,
+      "content": "Outis'in gözleri, sanki aklına birdenbire bir şey dank etmiş gibi fal taşı gibi açıldı..."
+    },
+    {
+      "id": 61,
+      "content": "Ta ki bakışları Sinclair'e kayana kadar."
+    },
+    {
+      "id": 62,
+      "model": "싱클레어",
+      "content": "... Sanırım onun kim olduğunu biliyorum."
+    },
+    {
+      "id": 63,
+      "model": "싱클레어",
+      "content": "Kim olduğunu <i>biliyorum</i>."
+    },
+    {
+      "id": 64,
+      "content": "Sinclair kısık ama kararlı bir sesle konuştu."
+    },
+    {
+      "id": 65,
+      "content": "Yumrukları, kusma dürtüsünü bastırıyormuş gibi sıkılıydı."
+    },
+    {
+      "id": 66,
+      "model": "홍루",
+      "content": "Sinclair. Bir şey mi..."
+    },
+    {
+      "id": 67,
+      "content": "Sinclair kadına değil de yere bakarak devam etti."
+    },
+    {
+      "id": 68,
+      "model": "싱클레어",
+      "content": "Ben... Burada nasıl bir uzun vadeli oyun oynadığından emin olamıyorum..."
+    },
+    {
+      "id": 69,
+      "model": "싱클레어",
+      "content": "Ama bizi... kandırmasına izin veremeyiz..."
+    },
+    {
+      "id": 70,
+      "model": "단테",
+      "content": "<Ne demek istiyorsun, Sinclair?>"
+    },
+    {
+      "id": 71,
+      "model": "싱클레어",
+      "content": "Bizimle ilk konuştuğu andan beri bir tuhaflık olduğunu hissetmiştim..."
+    },
+    {
+      "id": 72,
+      "model": "싱클레어",
+      "content": "Ama artık kesin olarak biliyorum."
+    },
+    {
+      "id": 73,
+      "model": "료슈",
+      "content": "... Engizisyoncu."
+    },
+    {
+      "id": 74,
+      "model": "싱클레어",
+      "content": "Kromer."
+    },
+    {
+      "id": 75,
+      "content": "Sinclair'in yüzündeki ifade buza kesti, ismi söylerken sesinden zehir damlıyordu."
+    },
+    {
+      "id": 76,
+      "model": "이상",
+      "content": "Çehresini seçemesem de, her sözünün kıvrımına sinmiş belirli bir soğukluk mevcuttu..."
+    },
+    {
+      "id": 77,
+      "content": "N Corp.'tan gelen, Effie'ye işkence edip onu öldüren, Sinclair'in evini yakan ve tüm ailesini vahşice katleden o protez karşıtı fanatik."
+    },
+    {
+      "id": 78,
+      "content": "Sinclair derin bir keder ve ıstırap içinde haykırırken nasıl da keyifle sırıttığını hatırlıyorum... ta ki Demian ortaya çıkıp tek bir darbeyle onu biçene kadar."
+    },
+    {
+      "id": 79,
+      "model": "단테",
+      "content": "<...!>"
+    },
+    {
+      "id": 80,
+      "content": "Kromer'in yüz hatlarını ve o zamanlar bize bıraktığı izlenimi hatırlamaya çalışıyorum."
+    },
+    {
+      "id": 81,
+      "content": "Ve sonra, bakışlarımı tekrar önümüzdeki kadına çeviriyorum."
+    },
+    {
+      "id": 82,
+      "model": "맨얼굴크로머언니",
+      "teller": "???",
+      "title": "???",
+      "content": "Ah, sonunda fark ettin! Saatin etrafında dolanıp beklemekten yorulmaya başlamıştım!"
+    },
+    {
+      "id": 83,
+      "model": "로쟈",
+      "content": "... Ah."
+    },
+    {
+      "id": 84,
+      "model": "로쟈",
+      "content": "Evet... Benzerliği şimdi görebiliyorum..."
+    },
+    {
+      "id": 85,
+      "content": "Rodya kendi kendine mırıldandı."
+    },
+    {
+      "id": 86,
+      "model": "돈키호테",
+      "content": "Sen..."
+    },
+    {
+      "id": 87,
+      "model": "돈키호테",
+      "content": "Sen Kromer ile aynı kandan gelmektesin. Öyleyse, belki de..."
+    },
+    {
+      "id": 88,
+      "content": "Don Quixote'nin bakışlarına sessizce keskin bir soğukluk sızdı."
+    },
+    {
+      "id": 89,
+      "model": "맨얼굴크로머언니",
+      "teller": "???",
+      "title": "???",
+      "content": "Ah, ablasıyım tabii ki. Dur bir dakika, küçük kız kardeşi olduğumu düşündüğünüzü <i>söylemeyin</i> bana sakın."
+    },
+    {
+      "id": 90,
+      "model": "싱클레어",
+      "content": "......."
+    },
+    {
+      "id": 91,
+      "model": "싱클레어",
+      "content": "O sürtük... ailemi öldürdü. Babamı... Annemi... Ablamı... Herkesi benden aldı!"
+    },
+    {
+      "id": 92,
+      "model": "맨얼굴크로머언니",
+      "teller": "???",
+      "title": "???",
+      "content": "Evet, tam onluk bir hareketmiş. Küçük, iğrenç bir huyu vardı işte. Hoşuna giden herkese ve her şeye sataşırdı, kaldırabilseler de kaldıramasalar da."
+    },
+    {
+      "id": 93,
+      "model": "싱클레어",
+      "content": "Sakın küçümsemeye cüret—"
+    },
+    {
+      "id": 94,
+      "model": "맨얼굴크로머언니",
+      "teller": "???",
+      "title": "???",
+      "content": "Ama bilirsin, günün sonunda..."
+    },
+    {
+      "id": 95,
+      "model": "맨얼굴크로머언니",
+      "teller": "???",
+      "title": "???",
+      "content": "Sizinkiler onu güzelce, tertemiz ortadan kaldırdı! Ödeşmiş sayılmaz mıyız?"
+    },
+    {
+      "id": 96,
+      "model": "로쟈",
+      "content": "... Biliyor muydun?"
+    },
+    {
+      "id": 97,
+      "model": "맨얼굴크로머언니",
+      "teller": "???",
+      "title": "???",
+      "content": "Şey, küçük kardeşimin o aptalca oyununu oynarken nasıl aptalca bir sona ulaştığını duyup duymadığımı soruyorsan, evet. Bana bir rapor verildi."
+    },
+    {
+      "id": 98,
+      "model": "맨얼굴크로머언니",
+      "teller": "???",
+      "title": "???",
+      "content": "Gördüm ki yeni kurulmuş bir şirketin çalışanlarına bulaşırken geberip gitmiş — başında da tik-takları bizim gibilerin ağzının suyunu fena halde akıtan protezli bir şahsın bulunduğu bir şirketin."
+    },
+    {
+      "id": 99,
+      "model": "맨얼굴크로머언니",
+      "teller": "???",
+      "title": "???",
+      "content": "Yani sizinle tanışmayı ne kadar uzun zamandır beklediğimi tahmin edebilirsiniz."
+    },
+    {
+      "id": 100,
+      "model": "맨얼굴크로머언니",
+      "teller": "???",
+      "title": "???",
+      "content": "Dediğim gibi, dört gözle bekliyordum... o protez kafayı gövdenden koparmak için bir ilmek gibi dolanarak. Acaba vurun kellesini aşamasına geldiğimizde nasıl hoş bir ses çıkaracak?"
+    },
+    {
+      "id": 101,
+      "content": "Kendisine Kromer'in ablası diyen kadın, başıma göz dikerek dudaklarını yalayıp şapırdattı."
+    },
+    {
+      "id": 102,
+      "content": "Konuşma tarzı Kromer'inkinden daha sakindi — biraz daha ağır ve gevşekti. Yine de her kelimesinde tüylerimi diken diken eden <i>bir şey</i> vardı."
+    },
+    {
+      "id": 103,
+      "model": "단테",
+      "content": "<.......>"
+    },
+    {
+      "id": 104,
+      "model": "맨얼굴크로머언니",
+      "teller": "???",
+      "title": "???",
+      "content": "Ama merak etme, iş o noktaya gelmeyecek. Ben küçük kardeşim gibi değilim; onun zaten kırıntısı bile olmayan sabrı bir anda tükenirdi."
+    },
+    {
+      "id": 105,
+      "model": "맨얼굴크로머언니",
+      "teller": "???",
+      "title": "???",
+      "content": "Eee, ne dersiniz? Burayı yerle bir etmemde bana katılacak mısınız? Tek başınızayken pek eğlenceli olmuyor. Alışveriş gibi düşünün. Birlikteyken her şey çok daha heyecanlıdır."
+    },
+    {
+      "id": 106,
+      "model": "싱클레어",
+      "content": "... Yönetici."
+    },
+    {
+      "id": 107,
+      "model": "싱클레어",
+      "content": "Lütfen bana... şu sürtüğü öldürmem için izin verin."
+    },
+    {
+      "id": 108,
+      "model": "단테",
+      "content": "<... Ha?!>"
+    },
+    {
+      "id": 109,
+      "model": "맨얼굴크로머언니",
+      "teller": "???",
+      "title": "???",
+      "content": "Aha. Kardeşimin sizde ne gördüğünü şimdi anlıyorum. Her neyse... Çok geçmeden fikrinizi değiştireceksiniz. Neticede vitrinlere bakmakla gerçekten satın almak bambaşka iki şeydir. Farklı <i>zihniyetler</i>."
+    },
+    {
+      "id": 110,
+      "model": "맨얼굴크로머언니",
+      "teller": "???",
+      "title": "???",
+      "content": "Sisyphe'de büyük şeyler başlıyor, benim yabancılarım ve sevgili kardeşimin katilleri. Büyük, görkemli ve muhteşem şeyler. Merakla bekleyebilirsiniz."
+    },
+    {
+      "id": 111,
+      "model": "싱클레어",
+      "content": "Kapa çeneni."
+    },
+    {
+      "id": 112,
+      "content": "Sinclair, daha ben cevap bile veremeden teberini kaldırıp ileri atıldı ama..."
+    },
+    {
+      "id": 113,
+      "model": "료슈2",
+      "content": "Olmaz."
+    },
+    {
+      "id": 114,
+      "content": "... Ryōshū'nun yolunu kesmek için sessizce öne uzattığı kınına tok bir sesle çarparak durduruldu."
+    },
+    {
+      "id": 115,
+      "model": "싱클레어",
+      "content": "Bayan Ryōshū...?"
+    },
+    {
+      "id": 116,
+      "model": "료슈",
+      "content": "Sırası değil. Kafanı soğut."
+    },
+    {
+      "id": 117,
+      "model": "료슈2",
+      "content": "Hem..."
+    },
+    {
+      "id": 118,
+      "content": "Ryōshū çenesiyle Kromer'in ablasının az önce durduğu yeri işaret etti..."
+    },
+    {
+      "id": 119,
+      "model": "싱클레어",
+      "content": "Gitmiş..."
+    },
+    {
+      "id": 120,
+      "content": "... ki kadın en ufak bir ses bile çıkarmadan gözlerimizin önünden çoktan kaybolmuştu."
+    }
+  ]
+}

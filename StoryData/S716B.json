@@ -1,0 +1,531 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Fantastik Kan Atışı",
+      "model": "라만차내레이션",
+      "teller": "Anlatıcı",
+      "title": "La Manchaland",
+      "content": "Söyle bize adını, ey cesur maceracı."
+    },
+    {
+      "id": 1,
+      "place": -1,
+      "content": "<color=#84a79d>Maceranın şartı budur.</color>"
+    },
+    {
+      "id": 2,
+      "content": "<color=#84a79d>Eğer bu şartları kabul etmeye razıysan, o halde adını bana söyle.</color>"
+    },
+    {
+      "id": 3,
+      "place": "Fantastik Kan Atışı",
+      "model": "돈키호테",
+      "content": "……."
+    },
+    {
+      "id": 4,
+      "model": "돈키호테",
+      "content": "Bilesin ki benim adım... Don Quixote'dir."
+    },
+    {
+      "id": 5,
+      "model": "라만차내레이션",
+      "teller": "Anlatıcı",
+      "title": "La Manchaland",
+      "content": "Ahh..."
+    },
+    {
+      "id": 6,
+      "model": "라만차내레이션",
+      "teller": "Anlatıcı",
+      "title": "La Manchaland",
+      "content": "O ismi kullanmak ha... Sen de geri kalanımız kadar aklını kaçırmışsın..."
+    },
+    {
+      "id": 7,
+      "content": "Anons sisteminden gelen ses kısa bir tereddüt yaşadı ve ardından uzun bir sessizlik çöktü."
+    },
+    {
+      "id": 8,
+      "model": "라만차내레이션",
+      "teller": "Anlatıcı",
+      "title": "La Manchaland",
+      "content": "... Cesur maceracı Don Quixote ve arkadaşları, Fantastik Kan Atış Poligonu yarışmasında birinci oldu! Selamlar ve Tebrikler!"
+    },
+    {
+      "id": 9,
+      "model": "라만차내레이션",
+      "teller": "Anlatıcı",
+      "title": "La Manchaland",
+      "content": "Acaba ödülünüz ne olacak?! Herkesten bir trampet sesi lütfen~"
+    },
+    {
+      "id": 10,
+      "model": "라만차내레이션",
+      "teller": "Anlatıcı",
+      "title": "La Manchaland",
+      "content": "Ta-daa! İşte La Manchaland'deki gelmiş geçmiş en muhteşem eğlenceye giden yolu açan düğme~!"
+    },
+    {
+      "id": 11,
+      "model": "라만차내레이션",
+      "teller": "Anlatıcı",
+      "title": "La Manchaland",
+      "content": "La Manchaland'in gözdesi, yalnızca en cesur maceracıların yüzleşmeye cüret edebileceği o ürkütücü meydan okuma: 'Perili Köşk: Bloody Mary'!"
+    },
+    {
+      "id": 12,
+      "model": "단테",
+      "content": "<Demek bizi bir sonraki hedefimize götürecek 'cihaz' bu, ha...>"
+    },
+    {
+      "id": 13,
+      "model": "히스클리프",
+      "content": "Biraz fazla kolay değil mi bu? Öylece hem de? Üstelik düğmeyi ayağımıza kadar mı getiriyorlar?"
+    },
+    {
+      "id": 14,
+      "model": "휴고",
+      "content": "Gerçi satın aldığım bilgiye göre..."
+    },
+    {
+      "id": 15,
+      "model": "휴고",
+      "content": "İlk Alan'dan sağ çıkma ihtimali yalnızca yüzde yirmi beşmiş. Oranlar pek parlak değil ama berbat da sayılmaz."
+    },
+    {
+      "id": 16,
+      "model": "휴고",
+      "content": "Asıl önemli olan sağ çıkmış olmamız! Düğme tam karşımızda duruyor!"
+    },
+    {
+      "id": 17,
+      "model": "이스마엘",
+      "content": "Bilgiyi... satın mı aldın? Bu da ne demek oluyor?"
+    },
+    {
+      "id": 18,
+      "model": "이스마엘",
+      "content": "Brifingde duyduklarımızdan başka hayatta kalanların tanıklıkları da mı varmış yani?"
+    },
+    {
+      "id": 19,
+      "model": "휴고",
+      "content": "Ha ha... vay canına. Siz bu işte gerçekten yenisiniz, ha?"
+    },
+    {
+      "id": 20,
+      "model": "휴고",
+      "content": "La Manchaland'den sağ çıkmayı başaran Fixer'ların o kıymetli istihbaratı öylece Hana Birliği'ne teslim edeceğini mi sanıyorsunuz?"
+    },
+    {
+      "id": 21,
+      "model": "휴고",
+      "content": "Hayır, elbette etmezler. Böyle önemli istihbaratları yalnızca parası ve ilgisi olan birkaç kişiye satarlar."
+    },
+    {
+      "id": 22,
+      "model": "휴고",
+      "content": "Ayrıca 1. Alan'daki cihazı etkinleştirmek için o eğlence alanındaki tüm Kan İblislerini öldürüp liderlik tablosunda birinci olmamız gerektiğini de söylediler."
+    },
+    {
+      "id": 23,
+      "model": "오티스",
+      "content": "... Ve bunu bize söylemeyi neden ihmal ettin?"
+    },
+    {
+      "id": 24,
+      "model": "휴고",
+      "content": "Ş-şey, bir şeyler paylaşmaya başlamadan önce aramızda güven oluşması için biraz zamana ihtiyacımız olduğunu düşündüm."
+    },
+    {
+      "id": 25,
+      "model": "로쟈",
+      "content": "Eh, anlıyorum. Eminim o istihbarat pek ucuza gelmemiştir~"
+    },
+    {
+      "id": 26,
+      "model": "휴고",
+      "content": "E-evet, kesinlikle... oh be."
+    },
+    {
+      "id": 27,
+      "model": "그레고르",
+      "content": "... Görevimiz daha önce hiç bu kadar pürüzsüz gitmiş miydi?"
+    },
+    {
+      "id": 28,
+      "model": "단테",
+      "content": "<Yani... bu düğmeye basıyoruz ve buradaki işimiz bitiyor mu?>"
+    },
+    {
+      "id": 29,
+      "content": "Bu kadar kolay olması kesinlikle şüpheli ama... ne yapabiliriz ki? Basmayalım mı?"
+    },
+    {
+      "id": 30,
+      "model": "싱클레어",
+      "content": "İyimser bakacak olursak... en azından artık 1. Alan'dan çıkıp diğerlerine katılabiliriz."
+    },
+    {
+      "id": 31,
+      "model": "뫼르소",
+      "content": "Kan İblisleri ve Kan Torbaları hakkındaki bilgilerin halk arasında nadiren bulunduğunu göz önünde bulundurun."
+    },
+    {
+      "id": 32,
+      "model": "뫼르소",
+      "content": "Kan Torbalarıyla savaşmanın inceliklerine aşina olmayan biri bu yarışmaya katılsaydı, liderlik tablosunda birinci olması güçleşebilirdi."
+    },
+    {
+      "id": 33,
+      "model": "그레고르",
+      "content": "Hm... sanırım bu da doğru."
+    },
+    {
+      "id": 34,
+      "model": "오티스",
+      "content": "Hey, bizden başka hangi bilgileri saklıyorsun? Çıkar ağzından baklayı. Daha ne kadar 'güvene' ihtiyacın var?"
+    },
+    {
+      "id": 35,
+      "content": "Outis, 'güven' kelimesine tuhaf bir vurgu yaparak Hugo'yu itti; neredeyse onu tehdit ediyordu."
+    },
+    {
+      "id": 36,
+      "model": "휴고",
+      "content": "Şey, ıı. Şu ki..."
+    },
+    {
+      "id": 37,
+      "model": "휴고",
+      "content": "Burada ne pahasına olursa olsun uzak durmamız gereken üç Kan İblisi olduğunu söylüyorlar."
+    },
+    {
+      "id": 38,
+      "model": "휴고",
+      "content": "Fixer'lar onlara gözetmen Kan İblisleri diyor. Hayatta kalma şansınızı artırmak istiyorsanız onlardan kaçının. Öyle diyorlar yani."
+    },
+    {
+      "id": 39,
+      "model": "휴고",
+      "content": "Her Alan'da bir tane varmış ama neyse. En azından sözleşme şartlarında onları da öldürmemiz gerektiği yazmıyordu. Ne de olsa La Manchaland'i yok etmekle bir ilgileri yok. ... Herhalde..."
+    },
+    {
+      "id": 40,
+      "model": "휴고",
+      "content": "Demem o ki o canavarlardan uzak durmaya çalışmalıyız. Şu düğmeye basıp toz olalım—"
+    },
+    {
+      "id": 41,
+      "model": "돈키호테",
+      "content": "Böyle bir şeye gönlüm elvermez, ey Fixer."
+    },
+    {
+      "id": 42,
+      "model": "휴고",
+      "content": "Iı... elvermez mi...?"
+    },
+    {
+      "id": 43,
+      "model": "돈키호테",
+      "content": "Bu korkunç yerin masum ziyaretçileri hâlâ acı çekiyor, öyle değil mi?"
+    },
+    {
+      "id": 44,
+      "model": "돈키호테",
+      "content": "O halde önümüzde uzanan tek erdem yolu, bu mezbahaneyi gözeten o üç Kan İblisini, o canavarları alt etmek ve suçlarının bedelini ödetmektir!"
+    },
+    {
+      "id": 45,
+      "model": "휴고",
+      "content": "... Vay anasını, onu bu delilikten vazgeçirmeye çalışmayacak mısınız? O sizin arkadaşınız değil mi...?"
+    },
+    {
+      "id": 46,
+      "model": "그레고르",
+      "content": "Dostum, onu ikna etmenin zerre kadar ihtimali olduğunu düşünsek çoktan denerdik."
+    },
+    {
+      "id": 47,
+      "model": "돈키호테",
+      "content": "Dinle! Göster kendini, ey kötücül Kan İblisi! Ben, Don Quixote, seni yerle bir edeceğim!"
+    },
+    {
+      "id": 48,
+      "model": "로쟈",
+      "content": "Iım~ Peki bu üç Kan İblisinin neye benzediğine dair bize söyleyebileceğin bir şey var mı?"
+    },
+    {
+      "id": 49,
+      "model": "휴고",
+      "content": "Nngh... O istihbarat bana iki milyona patladı..."
+    },
+    {
+      "id": 50,
+      "model": "료슈",
+      "content": "……."
+    },
+    {
+      "id": 51,
+      "model": "휴고",
+      "content": "... Son derece şatafatlı maskeler takıyorlarmış..."
+    },
+    {
+      "id": 52,
+      "model": "이발사",
+      "teller": "???",
+      "content": "Pffffhahahahahahha!!"
+    },
+    {
+      "id": 53,
+      "model": "이발사",
+      "teller": "???",
+      "content": "Ne eğlenceli, ne eğlenceli! Tüm hafta geçirdiğim en eğlenceli an bu!"
+    },
+    {
+      "id": 54,
+      "model": "휴고",
+      "content": "Görünüşe göre maskeleri aşırı şatafatlı olmalarıyla göze çarpıyormuş..."
+    },
+    {
+      "id": 55,
+      "model": "료슈",
+      "content": "Üstelik epey 'şatafatlı' bir kan kokuları da olmalı."
+    },
+    {
+      "id": 56,
+      "model": "이발사",
+      "teller": "???",
+      "content": "Hanginiz Don Quixote, arkadaşlar? Gözlerim eskisi gibi görmüyor da!"
+    },
+    {
+      "id": 57,
+      "model": "홍루",
+      "content": "İşte karşımızda."
+    },
+    {
+      "id": 58,
+      "model": "휴고",
+      "content": "... Iı."
+    },
+    {
+      "id": 59,
+      "model": "이발사",
+      "teller": "???",
+      "content": "Bu benim eğlence alanımda birinci olan şu 'Don Quixote' hanginiz diye sordum? Orada mısınız?"
+    },
+    {
+      "id": 60,
+      "model": "휴고",
+      "content": "M-mas... maskesi..."
+    },
+    {
+      "id": 61,
+      "model": "이발사",
+      "teller": "???",
+      "content": "Sadece soruma cevap verin, ben de geri kalanınızın düğmeye basıp bir sonraki Alan'a geçmesine izin vereyim."
+    },
+    {
+      "id": 62,
+      "model": "이발사",
+      "teller": "???",
+      "content": "Yeter ki bana hanginizin... Don Quixote olduğunu söyleyin!"
+    },
+    {
+      "id": 63,
+      "model": "돈키호테",
+      "content": "Ben—"
+    },
+    {
+      "id": 64,
+      "model": "휴고",
+      "content": "B-burada, tam burada!"
+    },
+    {
+      "id": 65,
+      "content": "Don Quixote tam konuşmaya başladığı anda Hugo avazı çıktığı kadar bağırdı."
+    },
+    {
+      "id": 66,
+      "content": "Onun adını haykırışındaki hız, az önceki yavaş ve isteksiz tavrıyla çarpıcı bir tezat oluşturuyordu."
+    },
+    {
+      "id": 67,
+      "model": "휴고",
+      "content": "Ş-şey? Şimdi düğmeye basabilir miyim?"
+    },
+    {
+      "id": 68,
+      "model": "휴고",
+      "content": "Ha... ha ha...! Bir cihazı etkinleştiren Fixer'lar imha ödülü hesaplanırken 1,5 kat pay alır!"
+    },
+    {
+      "id": 69,
+      "model": "료슈",
+      "content": "... Hah."
+    },
+    {
+      "id": 70,
+      "model": "료슈",
+      "content": "Şimdi bas bakalım o düğmeye."
+    },
+    {
+      "id": 71,
+      "content": "Ryōshū, akıl almaz derecede keskin kınını savurup göz açıp kapayıncaya kadar adamın bileklerini kesti."
+    },
+    {
+      "id": 72,
+      "model": "휴고",
+      "content": "Hnngh... Agh..."
+    },
+    {
+      "id": 73,
+      "model": "돈키호테",
+      "content": "G-genç Ryōshū! Ne yaptın böyle?! Bir yoldaşının etine çelik indirmek ha...!"
+    },
+    {
+      "id": 74,
+      "model": "료슈",
+      "content": "O aptalı hiçbir zaman yoldaşım olarak kabul etmedim."
+    },
+    {
+      "id": 75,
+      "model": "단테",
+      "content": "<Don Quixote, seni satmaya çalışıyordu.>"
+    },
+    {
+      "id": 76,
+      "model": "돈키호테",
+      "content": "D-doğrudur, lakin..."
+    },
+    {
+      "id": 77,
+      "model": "료슈",
+      "content": "Onu gördüğüm an ihanet kokusunu aldım. ... Bu numarayı çekerken zerre kadar yaratıcılık sergileyebilecek mi diye merak edip bekledim."
+    },
+    {
+      "id": 78,
+      "model": "료슈",
+      "content": "... Ama bu bayat, pısırık ve klişeydi. Özgünlük yoksunluğuna tahammülüm yok."
+    },
+    {
+      "id": 79,
+      "model": "단테",
+      "content": "<... Yani... ilginç olsaydı yapacağını yapmasına izin mi verecektin?>"
+    },
+    {
+      "id": 80,
+      "model": "이발사",
+      "teller": "???",
+      "content": "Pfft... Hehehahahaha!"
+    },
+    {
+      "id": 81,
+      "model": "이발사",
+      "teller": "???",
+      "content": "Ah, nereden bildin? Onu bizzat ben öldürecektim! Yani, onca yer dururken bizim Alan'ımızda bu kadar pejmürde ve pasaklı birinin düğmeye basmasına nasıl izin verebilirdim ki?!"
+    },
+    {
+      "id": 82,
+      "model": "돈키호테",
+      "content": "……."
+    },
+    {
+      "id": 83,
+      "model": "이발사",
+      "teller": "???",
+      "content": "Demek. O Don Quixote sensin? Oyunumu kazanan Don Quixote?"
+    },
+    {
+      "id": 84,
+      "model": "돈키호테",
+      "content": "Elbette, o benim."
+    },
+    {
+      "id": 85,
+      "model": "이발사",
+      "teller": "???",
+      "content": "... Peki o zaman..."
+    },
+    {
+      "id": 86,
+      "model": "이발사",
+      "teller": "???",
+      "content": "... Nasıl kazandın?"
+    },
+    {
+      "id": 87,
+      "model": "돈키호테",
+      "content": "Sayısız masumu kurtardım ve senin gibi bir alçağı alt etmek için nice kötülerin arasından kılıcımla yol açtım!"
+    },
+    {
+      "id": 88,
+      "model": "이발사",
+      "teller": "???",
+      "content": "Ha... ha ha... ha..."
+    },
+    {
+      "id": 89,
+      "model": "돈키호테",
+      "content": "N... neden böylesine neşelisin?"
+    },
+    {
+      "id": 90,
+      "model": "이발사",
+      "teller": "???",
+      "content": "Ah, şey... Sadece çok mutluyum, biliyor musun?"
+    },
+    {
+      "id": 91,
+      "model": "이발사",
+      "teller": "???",
+      "content": "Ee, oyunu nasıl buldun? En sevdiğin benimki oldu, değil mi? Şuraya buraya birkaç süsleme daha, belki biraz fırfırlı dantel ekleyecektim... ama vaktim kalmadı."
+    },
+    {
+      "id": 92,
+      "model": "이발사",
+      "teller": "???",
+      "content": "Görüyorsun ya, Kan Torbaları kendi üstlerini değiştiremediği için her birini tek tek kendim giydirmek zorunda kalıyorum. Fazla karmaşık olan hiçbir şey üstlerinde duracak kadar sağlam olmuyor."
+    },
+    {
+      "id": 93,
+      "model": "돈키호테",
+      "content": "Ne korkunç bir suç itiraf ediyorsun böyle... Ben buraya senin oyunlarını oynamaya gelmedim."
+    },
+    {
+      "id": 94,
+      "model": "돈키호테",
+      "content": "İnsanları yutan bu korkunç yeri, La Manchaland'i yok etmeye geldim! İçinde sürünen kötüleri katletmeye!"
+    },
+    {
+      "id": 95,
+      "model": "이발사",
+      "teller": "???",
+      "content": "Tamam! Ama neden senin için yaptığım kıyafeti giymiyorsun?"
+    },
+    {
+      "id": 96,
+      "model": "이발사",
+      "teller": "???",
+      "content": "Ne kadar da kabasın! Eğer benim Alan'ımda takılmak istiyorsan, kendini... şundan biraz daha derli toplu hale getirmeliydin."
+    },
+    {
+      "id": 97,
+      "model": "그레고르",
+      "content": "Ne oluyor ya... Sadece bana mı öyle geliyor, yoksa konuşmaları birbiriyle hiç uyuşmuyor mu?"
+    },
+    {
+      "id": 98,
+      "model": "이스마엘",
+      "content": "Evet, kafayı sıyırmış. Şunun acısına son verelim..."
+    },
+    {
+      "id": 99,
+      "model": "이발사",
+      "teller": "???",
+      "content": "Hahaha! Kankan elbise ve kurdeleli çizmelerin sana çok yakışacağını biliyorum! Ah, seni o kadar güzel yapacağım ki!"
+    }
+  ]
+}

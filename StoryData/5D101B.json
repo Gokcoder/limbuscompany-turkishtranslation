@@ -1,0 +1,252 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "???",
+      "content": "Uyandığım anda hissettiğim şey; her yerin nemli ve soğuk, ama bazı kısımların garip bir şekilde sıcak olduğuydu."
+    },
+    {
+      "id": 1,
+      "model": "단테",
+      "content": "<Neredeyiz... biz?>"
+    },
+    {
+      "id": 2,
+      "model": "홍루",
+      "content": "Mm... Şurada nehir gibi uzun bir şey var. Eğer onu takip edersek, belki..."
+    },
+    {
+      "id": 3,
+      "model": "홍루",
+      "content": "... sonunda bir şey çıkar?"
+    },
+    {
+      "id": 4,
+      "model": "싱클레어",
+      "content": "Hong Lu... Nasıl her konuda her zaman bu kadar sakin kalabiliyorsun?"
+    },
+    {
+      "id": 5,
+      "model": "그레고르",
+      "content": "Öyle mi...? Bence bu herif hemen her şeye karşı böyle zaten."
+    },
+    {
+      "id": 6,
+      "model": "싱클레어",
+      "content": "Hayır... Demek istediğim o değil..."
+    },
+    {
+      "id": 7,
+      "model": "싱클레어",
+      "content": "Yani, sizce burası neresi...?"
+    },
+    {
+      "id": 8,
+      "model": "싱클레어",
+      "content": "Biz az önce..."
+    },
+    {
+      "id": 9,
+      "model": "오티스",
+      "content": "Gayet farkındayım."
+    },
+    {
+      "id": 10,
+      "model": "오티스",
+      "content": "Canavarın ağzına doğru kürek çektik. Kendi irademizle."
+    },
+    {
+      "id": 12,
+      "content": "Kısa bir süre önce..."
+    },
+    {
+      "id": 13,
+      "place": "Mephistopheles'in Kamaraları",
+      "model": "이스마엘",
+      "content": "Önerim şu ki... Golden Bough'u yutan Balina'nın midesine girelim."
+    },
+    {
+      "id": 14,
+      "model": "히스클리프",
+      "content": "... Aklını kaçırmışsın. O kadar çırpınmak sonunda kafayı sıyırmana sebep olmuş."
+    },
+    {
+      "id": 15,
+      "model": "이스마엘",
+      "content": "Ben oraya sadece görevim için gidiyorum. Golden Bough da tesadüfen yolumun üstünde duruyor."
+    },
+    {
+      "id": 16,
+      "model": "이스마엘",
+      "content": "Kararı size bırakıyorum. Yani yöneticiye, sonuçta en çok onun kararı önemli."
+    },
+    {
+      "id": 17,
+      "model": "이스마엘",
+      "content": "Bu Şirket de, ben de... İkimiz de sadece hedeflerimize ulaşmanın bir yolunu bulmaya çalışıyoruz. Hepsi bu."
+    },
+    {
+      "id": 18,
+      "model": "쪽빛노인",
+      "teller": "Çivit İhtiyar",
+      "title": "???",
+      "content": "……."
+    },
+    {
+      "id": 19,
+      "model": "이스마엘",
+      "content": "Hem, daha iyi bir fikri olan var mı?"
+    },
+    {
+      "id": 20,
+      "model": "이스마엘",
+      "content": "Eğer o şey Golden Bough'u yuttuysa... ve o Golden Bough gerçekten de şu lanet Solgun Balina'nın Solgunlaşma etkilerini engelliyorsa, o zaman..."
+    },
+    {
+      "id": 21,
+      "model": "이스마엘",
+      "content": "... Ondan etkilenmeden hayatta kalmayı başarabiliriz."
+    },
+    {
+      "id": 22,
+      "model": "로쟈",
+      "content": "Bu bir kumar, Ishy. Sadece..."
+    },
+    {
+      "id": 23,
+      "model": "이스마엘",
+      "content": "Evet. En iyi senin bilmen lazım. En sevdiğin şeylerden biri sonuçta."
+    },
+    {
+      "id": 24,
+      "model": "이스마엘",
+      "content": "Siz ne düşünüyorsunuz, yönetici?"
+    },
+    {
+      "id": 25,
+      "content": "Ishmael, bu planı kabul etmekten başka çarem olmadığını biliyormuş gibi beklenti dolu gözlerle bana baktı."
+    },
+    {
+      "id": 26,
+      "content": "Gözleri bana şöyle diyordu: 'Golden Bough için buralara kadar geldin. Şimdi eli boş dönmeyeceksin, değil mi?'"
+    },
+    {
+      "id": 27,
+      "model": "베르길리우스",
+      "content": "……."
+    },
+    {
+      "id": 28,
+      "model": "베르길리우스",
+      "content": "Altı saat."
+    },
+    {
+      "id": 29,
+      "model": "베르길리우스",
+      "content": "Altı saat içinde sizden bir haber alamazsam, bu görevin geri kalanını LCA devralacak."
+    },
+    {
+      "id": 30,
+      "model": "그레고르",
+      "content": "Tamam, LCA görevi devraldı diyelim, sonra... ne olacak?"
+    },
+    {
+      "id": 31,
+      "model": "베르길리우스",
+      "content": "Şöyle ki. Hepinizin Balina'nın karnına doğru kürek çekmeye karar verip içeride mahsur kaldığınız yönündeki o talihsiz haberi alırlarsa..."
+    },
+    {
+      "id": 32,
+      "model": "베르길리우스",
+      "content": "O Solgun Balina'yı nasıl paramparça edebilecekleri üzerine kendi içlerinde uzun bir tartışma yapacaklardır."
+    },
+    {
+      "id": 33,
+      "model": "베르길리우스",
+      "content": "Ardından da oldukça uzun sürecek bir çarpışma başlayacaktır."
+    },
+    {
+      "id": 34,
+      "model": "단테",
+      "content": "<Tamam, yanlış anlamadıysam... Altı saat içinde Balina'nın midesinin bir yerlerine sıkışmış olan Golden Bough'u bulamazsak, bizi de Balina'yla birlikte havaya uçurmaktan çekinmeyeceksiniz, öyle mi? Doğru mu anladım?>"
+    },
+    {
+      "id": 35,
+      "model": "파우스트",
+      "content": "Bu yorumu iletmeyeceğim."
+    },
+    {
+      "id": 36,
+      "model": "베르길리우스",
+      "content": "……."
+    },
+    {
+      "id": 37,
+      "model": "단테",
+      "content": "<Faust, sence şansımız ne?>"
+    },
+    {
+      "id": 38,
+      "model": "파우스트",
+      "content": "Şansımız sıfır değil. Ancak yok denecek kadar az."
+    },
+    {
+      "id": 39,
+      "model": "파우스트",
+      "content": "En azından şu an bilinen değişkenlerle."
+    },
+    {
+      "id": 40,
+      "model": "이스마엘",
+      "content": "Yani bir şansımız *var*."
+    },
+    {
+      "id": 41,
+      "model": "단테",
+      "content": "<... Golden Bough'u almamızı sağlayabilecek başka bir fikrin var mı?>"
+    },
+    {
+      "id": 42,
+      "model": "파우스트",
+      "content": "Hayır, şu an için yok."
+    },
+    {
+      "id": 43,
+      "model": "파우스트",
+      "content": "Yine de size söyleyebileceğim şey, başarı şansı son derece düşük olan görevleri çarpıcı bir şekilde tamamlama konusunda bir geçmişimiz olduğudur."
+    },
+    {
+      "id": 44,
+      "model": "단테",
+      "content": "<Pekâlâ, o zaman. Hadi şu işi halledelim.>"
+    },
+    {
+      "id": 45,
+      "place": "Solgun Balina'nın İçi",
+      "model": "파우스트",
+      "content": "... Hakikaten. Plansızlığın kendisi plana dönüşüyor."
+    },
+    {
+      "id": 46,
+      "model": "파우스트",
+      "content": "Bu, yeni teorimin doğruluğunu daha da pekiştiriyor."
+    },
+    {
+      "id": 47,
+      "content": "Neyse ki aşağı inerken hiçbir Sinner'ı kaybetmedik. 12'si de tıpkı planladığımız gibi buraya inmeyi başardı."
+    },
+    {
+      "id": 48,
+      "content": "Ama..."
+    },
+    {
+      "id": 49,
+      "model": "단테",
+      "content": "<Arkadaşlar, tekne—tekne nerede?>"
+    },
+    {
+      "id": 50,
+      "content": "Tekne görünürlerde yoktu."
+    }
+  ]
+}

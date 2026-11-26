@@ -1,0 +1,655 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Değerlendirme Arenası B1",
+      "model": "사회자",
+      "content": "Pekâlâ, oyun alanı daralmaya devam ediyor!"
+    },
+    {
+      "id": 1,
+      "model": "사회자",
+      "content": "Bakalım adayların durumu nasıl."
+    },
+    {
+      "id": 2,
+      "model": "사회자",
+      "content": "Şu anda önde giden yarışmacı Jia ailesinden Jia Qiu; diğer yarışmacıların Coin'lerini adeta süpürüp duruyor."
+    },
+    {
+      "id": 3,
+      "model": "임대옥",
+      "content": "Jia Mu..."
+    },
+    {
+      "id": 4,
+      "model": "임대옥",
+      "content": "... Head'i buraya mı çağırdı?"
+    },
+    {
+      "id": 5,
+      "model": "임대옥",
+      "content": "Ama... nasıl...?"
+    },
+    {
+      "id": 6,
+      "model": "이스마엘",
+      "content": "Bir saniye. Bunu duyuyor musunuz? Şuradaki geçitten geliyor."
+    },
+    {
+      "id": 7,
+      "model": "설보차",
+      "content": "Dediğim gibi... fazla vaktimiz kalmadı!"
+    },
+    {
+      "id": 8,
+      "model": "설보차",
+      "content": "Burada oyalandığınız için Baoyu zarar görürse sorumluluğu üstlenmeye hazır mısınız?!"
+    },
+    {
+      "id": 9,
+      "model": "설씨사병1",
+      "content": "Leydi Baochai, lütfen sakin olun... Görünüşe göre genç efendi Pan da elenmiş, bu yüzden şimdilik gücümüzü korumalıyız... Mevcut kuvvetimizle Jia Qiu'nun karşısına çıkmayı kesinlikle göze alamayız...!"
+    },
+    {
+      "id": 10,
+      "model": "설보차",
+      "content": "Hayır! Baoyu'nun iyi olduğunu kendi gözlerimle görmeliyim. Az önce Daiyu'yu kaybetmemiz yeterince kötüydü..."
+    },
+    {
+      "id": 11,
+      "model": "설씨사병1",
+      "content": "Ah, az önce olanlardan bahsediyorsanız, bizim tarafta Daiyu dışında beş kişiyi daha kaybettik—"
+    },
+    {
+      "id": 12,
+      "model": "설보차",
+      "content": "O farklı!"
+    },
+    {
+      "id": 13,
+      "model": "임대옥",
+      "content": "……."
+    },
+    {
+      "id": 14,
+      "model": "임대옥",
+      "content": "Bayan Baochai."
+    },
+    {
+      "id": 15,
+      "model": "설보차",
+      "content": "……."
+    },
+    {
+      "id": 16,
+      "model": "설보차",
+      "content": "Daiyu..."
+    },
+    {
+      "id": 17,
+      "model": "설보차",
+      "content": "... ve..."
+    },
+    {
+      "id": 18,
+      "model": "설보차",
+      "content": "Baoyu!"
+    },
+    {
+      "id": 19,
+      "model": "설보차",
+      "content": "Demek az önce Pan ağabeyle karşılaşan sizdiniz! Oh be, beni gerçekten endişelendirdin, Baoyu."
+    },
+    {
+      "id": 20,
+      "model": "로쟈",
+      "content": "Ama şey... hey, Bay Xue pek iyi görünmüyor, biliyorsunuz değil mi...? Galiba... nefes alamama gibi fena bir durumu var..."
+    },
+    {
+      "id": 21,
+      "model": "오티스",
+      "content": "Yalnızca ağzını tutması gereken yerde çenesini açmasının sonuçları."
+    },
+    {
+      "id": 22,
+      "model": "설보차",
+      "content": "Merak etmeyin~ Öyle kolay kolay ölmeyiz."
+    },
+    {
+      "id": 23,
+      "model": "설보차",
+      "content": "Ama belki bu sefer üzerinde farklı bir tedavi yöntemi uygularlar. Umarım bu kez onu annemin emirlerine daha itaatkâr olacak şekilde düzenlerler~"
+    },
+    {
+      "id": 24,
+      "model": "설보차",
+      "content": "Sanırım herkes bir dereceye kadar farklı ve Pan ağabey diğerleri kadar kolay ehlileştirilemiyor, biliyor musunuz?"
+    },
+    {
+      "id": 25,
+      "model": "싱클레어",
+      "content": "A... şey, anlıyorum."
+    },
+    {
+      "id": 26,
+      "model": "설보차",
+      "content": "Yara almadın ya, Baoyu?"
+    },
+    {
+      "id": 27,
+      "model": "홍루",
+      "content": "Evet, iyiyim."
+    },
+    {
+      "id": 28,
+      "model": "설보차",
+      "content": "Oh... ne büyük rahatlama. Ama..."
+    },
+    {
+      "id": 29,
+      "content": "Xue Baochai'nin yüz ifadesi aniden biraz ekşidi."
+    },
+    {
+      "id": 30,
+      "model": "설보차",
+      "content": "... Daiyu orada seninle ne yapıyor?"
+    },
+    {
+      "id": 31,
+      "model": "임대옥",
+      "content": "... Lütfen, Bayan Baochai. Bu bir yanlış anlaşılma."
+    },
+    {
+      "id": 32,
+      "model": "임대옥",
+      "content": "Beni yalnızca kaybolmuş hâlde buldu ve buradan çıkmam için cömertçe yardım etmeye karar verdi. Bundan ibaret."
+    },
+    {
+      "id": 33,
+      "model": "설보차",
+      "content": "Başka birçok adayla karşılaştınız mı?"
+    },
+    {
+      "id": 34,
+      "model": "임대옥",
+      "content": "Evet. Ama şansım yaver gittiği için şu ana kadar kendimi güvende tutabildim."
+    },
+    {
+      "id": 35,
+      "model": "설보차",
+      "content": "……."
+    },
+    {
+      "id": 36,
+      "model": "설보차",
+      "content": "Hey, Baoyu..."
+    },
+    {
+      "id": 37,
+      "model": "설보차",
+      "content": "Oyunu tam burada, şimdi bitirmeye ne dersin?"
+    },
+    {
+      "id": 38,
+      "model": "설보차",
+      "content": "Eğer maddi bir sözleşmeye bağlıysanız, sizin için bunu halledebilirim."
+    },
+    {
+      "id": 39,
+      "model": "설보차",
+      "content": "Ve bu teklif klanınızdaki herkes için de geçerli. Herkese söylüyorum, eğer buraya bir sözleşmeyle geldiyseniz, oyundan çekilmeniz için size ödedikleri miktarın sonuna üç sıfır daha eklerim."
+    },
+    {
+      "id": 40,
+      "model": "로쟈",
+      "content": "B-biz..."
+    },
+    {
+      "id": 41,
+      "model": "로쟈",
+      "content": "Biz... para gibi şeylere bağlı değiliz..."
+    },
+    {
+      "id": 42,
+      "model": "그레고르",
+      "content": "Hadi ama, gerçekten mi? Şimdi, tam burada bunun sizi sarsmasına izin mi vereceksiniz?"
+    },
+    {
+      "id": 43,
+      "content": "Yutkunup tereddüt etmesine bakılırsa, bu teklifi reddetmek onun için epey çaba gerektirmiş gibiydi."
+    },
+    {
+      "id": 44,
+      "model": "홍루",
+      "content": "Baochai abla."
+    },
+    {
+      "id": 45,
+      "model": "홍루",
+      "content": "Neden böyle bir şey önerdiğinizi sorabilir miyim?"
+    },
+    {
+      "id": 46,
+      "model": "설보차",
+      "content": "İleride neler olup bittiğinden haberin var mı?"
+    },
+    {
+      "id": 47,
+      "model": "설보차",
+      "content": "Jia Qiu, o yukarıda..."
+    },
+    {
+      "id": 48,
+      "model": "설보차",
+      "content": "Hangi aileden olduklarına bakmaksızın herkesin ağzını burnunu dağıtıyor."
+    },
+    {
+      "id": 49,
+      "model": "설보차",
+      "content": "Üç aday aynı anda üzerine saldırdı, yine de ter bile dökmeden hepsini yerle bir etti!"
+    },
+    {
+      "id": 50,
+      "model": "설보차",
+      "content": "Sahne daralmaya devam edecek, bu da eninde sonunda Jia... Qiu ağabeyle karşılaşacağın anlamına geliyor."
+    },
+    {
+      "id": 51,
+      "model": "설보차",
+      "content": "Ah, doğru. Bir de Huan ağabey var—o da kolay kolay pes etmeyecektir."
+    },
+    {
+      "id": 52,
+      "model": "홍루",
+      "content": "... Etmeyecek."
+    },
+    {
+      "id": 53,
+      "model": "설보차",
+      "content": "……."
+    },
+    {
+      "id": 54,
+      "model": "설보차",
+      "content": "Baoyu. Beni ağlarken bulduğunda bana ne dediğini hatırlıyor musun?"
+    },
+    {
+      "id": 55,
+      "place": "Daguanyuan'da Bir Yer, Bir Zaman",
+      "model": "하인2",
+      "content": "Küçük hanım... lütfen."
+    },
+    {
+      "id": 56,
+      "model": "하인2",
+      "content": "Size pazardan yeni bir kuş alırız. Sesi en tatlı, tüyleri en güzel olanından."
+    },
+    {
+      "id": 57,
+      "model": "설보차",
+      "content": "Ama ben... kafesimde beslediğim o aynı kuşu istiyorum... Benim sevdiğim kuş oydu..."
+    },
+    {
+      "id": 58,
+      "model": "과거홍루",
+      "content": "……."
+    },
+    {
+      "id": 59,
+      "model": "하인2",
+      "content": "Ah, genç efendi Baoyu?"
+    },
+    {
+      "id": 60,
+      "model": "설보차",
+      "content": "Baoyu? Daguanyuan'ın en kıymetli cevheri, Jia Mu'nun göz bebeği mücevheri burada ne arıyor?"
+    },
+    {
+      "id": 61,
+      "model": "과거홍루",
+      "content": "... Kızgınsın."
+    },
+    {
+      "id": 62,
+      "model": "설보차",
+      "content": "Kızgın değilim. Sadece üzgünüm."
+    },
+    {
+      "id": 63,
+      "model": "설보차",
+      "content": "Çok değer verdiğim kuş, su kabını doldurmak için kafesini açtığımda uçup gitti..."
+    },
+    {
+      "id": 64,
+      "model": "과거홍루",
+      "content": "Üzülme. Gelecek yıl kayısı çiçekleri yeniden açtığında kokusunu hatırlayacaktır..."
+    },
+    {
+      "id": 65,
+      "model": "과거홍루",
+      "content": "... ve çiçeklerin hatıralarını yeniden yaşamak için buraya dönecektir."
+    },
+    {
+      "id": 66,
+      "model": "설보차",
+      "content": "……."
+    },
+    {
+      "id": 67,
+      "model": "과거홍루",
+      "content": "Dolayısıyla böyle şeyler için öfkelenmeye gerek yok. Hoş kokunu boşuna harcamış olursun."
+    },
+    {
+      "id": 68,
+      "place": "Değerlendirme Arenası B1",
+      "model": "설보차",
+      "content": "Sonra gülümsedin, mücevheri andıran gözün ışıldıyordu."
+    },
+    {
+      "id": 69,
+      "model": "설보차",
+      "content": "Eskiden senin kasvetli, narin biri olduğunu düşünürdüm ama... söylediklerinde gerçekten hoşuma giden bir şey vardı."
+    },
+    {
+      "id": 70,
+      "model": "홍루",
+      "content": "……."
+    },
+    {
+      "id": 71,
+      "model": "설보차",
+      "content": "Baoyu, Jia Mu ile annemin, Daguanyuan'a dönmen hâlinde evleneceğimiz konusunda anlaştıklarını hatırlıyor musun?"
+    },
+    {
+      "id": 72,
+      "model": "설보차",
+      "content": "Bu yüzden zahmet edip odanı önceden hazırladım. Her gün o odaya bakıp ikimiz için Daguanyuan'ın hayalini kuruyorum."
+    },
+    {
+      "id": 73,
+      "model": "설보차",
+      "content": "Sonra sana orada yaptıklarımı göstereyim. Sen benimle olduğun sürece başımıza yalnızca harika şeyler gelecek."
+    },
+    {
+      "id": 74,
+      "model": "설보차",
+      "content": "Öyleyse geri dönelim."
+    },
+    {
+      "id": 75,
+      "model": "홍루",
+      "content": "... Üzgünüm."
+    },
+    {
+      "id": 76,
+      "model": "홍루",
+      "content": "Hâlâ tutmam gereken bir söz var."
+    },
+    {
+      "id": 77,
+      "model": "설보차",
+      "content": "Öyle bir şeyi... geride bırakamaz mısın?"
+    },
+    {
+      "id": 78,
+      "model": "설보차",
+      "content": "Senin gibi bir cevher, en göz kamaştırıcı şekilde parlayabileceği yere konulmayı hak ediyor, değil mi?"
+    },
+    {
+      "id": 79,
+      "model": "홍루",
+      "content": "Ben..."
+    },
+    {
+      "id": 80,
+      "model": "히스클리프",
+      "content": "Hey, sen... evleniyor musun?"
+    },
+    {
+      "id": 81,
+      "content": "Bu konuşma ona Catherine'i hatırlatmış olmalı."
+    },
+    {
+      "id": 82,
+      "content": "Heathcliff önce Hong Lu'ya, ardından Xue Baochai'ye, sonra da Lin Daiyu'ya baktıktan sonra sessizliğe gömüldü."
+    },
+    {
+      "id": 83,
+      "model": "왕대위",
+      "content": "<i><b>Ağustosböceğinin peşindeki peygamberdevesi ihtiyatlı olmalıdır...</b></i>\n(螳螂捕蟬)"
+    },
+    {
+      "id": 84,
+      "model": "왕대위",
+      "content": "<i><b>... ki arkasındaki iskete kuşuna yem olmasın.</b></i>\n(黃雀在后)"
+    },
+    {
+      "id": 85,
+      "model": "왕대위",
+      "content": "Şu anki durumunuz için ne kadar da yerinde bir özdeyiş, öyle değil mi?"
+    },
+    {
+      "id": 86,
+      "model": "히스클리프",
+      "content": "Öff... bu seferki kim?!"
+    },
+    {
+      "id": 87,
+      "model": "왕대위",
+      "content": "Zekâ yelpazesinin daha bilge ucunda yer alan, kaosun ortasında kâr arayışında olan bir aday. Adım Wang Dawei."
+    },
+    {
+      "id": 88,
+      "model": "왕대위",
+      "content": "Bu Aile Reisi savaşının en önemli unsurları istihbarat ve stratejik ittifaklar kurmaktı."
+    },
+    {
+      "id": 89,
+      "model": "왕대위",
+      "content": "Bu yüzden ben, Wang Dawei, birtakım kişisel trajediler nedeniyle katılamamış olsa da eskiden umut vadeden bir başka adayla ittifak kurdum..."
+    },
+    {
+      "id": 90,
+      "model": "왕대위",
+      "content": "... kendisi buna rağmen savaş konusunda hâlâ son derece tutkulu."
+    },
+    {
+      "id": 91,
+      "model": "사이화부활",
+      "content": "Önümde <i>diz çökün </i>ve <i>yerlere kapanın</i>, sefiller!"
+    },
+    {
+      "id": 92,
+      "model": "사이화부활",
+      "content": "Zira ben... varlığımla sizi şereflendirmek için geri döndüm!"
+    },
+    {
+      "id": 93,
+      "model": "이스마엘",
+      "content": "Cidden... yine mi bu şerefsiz? Onca şeyden sonra?"
+    },
+    {
+      "id": 94,
+      "model": "오티스",
+      "content": "Sana bu dersi daha kaç kez vermemiz gerekecek, velet?!"
+    },
+    {
+      "id": 95,
+      "model": "사이화부활",
+      "content": "Ha ha! Ne dersiymiş o?! Neyse ne. Bugünkü kadar iyi hissettiğim olmamıştı!"
+    },
+    {
+      "id": 96,
+      "model": "왕대위",
+      "content": "Wang ailemizin gizli tarifini kullanarak o alışıldık, daha yaygın hayat sigortası yönteminde birkaç düzenleme yaptık."
+    },
+    {
+      "id": 97,
+      "model": "왕대위",
+      "content": "Bu arada, bu Bolus henüz seri piyasaya sürülmedi; dolayısıyla çeşitli işlevlerini hepinizin önünde sergilemek benim için bir onurdur."
+    },
+    {
+      "id": 98,
+      "model": "싱클레어",
+      "content": "Bu adam... kiminle konuşuyor...?"
+    },
+    {
+      "id": 99,
+      "model": "돈키호테",
+      "content": "Kamerayla olsa gerek..."
+    },
+    {
+      "id": 100,
+      "model": "사회자",
+      "content": "Harika~ Ne ani, ne ilginç bir gelişme! Seyirciler çılgına dönüyor!"
+    },
+    {
+      "id": 101,
+      "model": "사회자",
+      "content": "Oho!? Görünüşe göre aday, seyircilerden birini yeterince etkilemeyi başarmış! Seyirciden bir lütuf!"
+    },
+    {
+      "id": 102,
+      "model": "사회자",
+      "content": "İşte sana özel bir ödül. Seçtiğin başka bir adaydan büyük miktarda Coin çekme şansı!"
+    },
+    {
+      "id": 103,
+      "model": "사회자",
+      "content": "Sadece adayın adını söyle, Coin'leri senin olsun!"
+    },
+    {
+      "id": 104,
+      "model": "왕대위",
+      "content": "... Heh, o zaman Jia Qiu'nun—"
+    },
+    {
+      "id": 105,
+      "model": "사회자",
+      "content": "Ancak şunu unutma ki, Coin'lerini aldığın adayın peşine düşmesini engelleyecek hiçbir şey olmayacak."
+    },
+    {
+      "id": 106,
+      "model": "왕대위",
+      "content": "—akrabası, Jia Baoyu'nun Coin'lerini alıyorum..."
+    },
+    {
+      "id": 107,
+      "model": "이스마엘",
+      "content": "Ne... ne?"
+    },
+    {
+      "id": 108,
+      "model": "홍루",
+      "content": "Kafası bayağı hızlı çalışıyor."
+    },
+    {
+      "id": 109,
+      "model": "사회자",
+      "content": "İşte adamımız, Jia ailesinden Baoyu!"
+    },
+    {
+      "id": 110,
+      "content": "Sunucunun duyurusu biter bitmez..."
+    },
+    {
+      "id": 111,
+      "model": "홍루",
+      "content": "Hop..."
+    },
+    {
+      "id": 112,
+      "content": "Hong Lu'nun belinden sarkan Coin'lerin bir kısmı desteden ayrılıp şangırtıyla yere döküldü."
+    },
+    {
+      "id": 113,
+      "model": "그레고르",
+      "content": "Ne... bu nasıl oldu ki?"
+    },
+    {
+      "id": 114,
+      "model": "이스마엘",
+      "content": "H-hayır...! Ama biz... onları bulmak için onca zahmete katlandık..."
+    },
+    {
+      "id": 115,
+      "model": "히스클리프",
+      "content": "... E geri yerden toplayamaz mıyız yani?"
+    },
+    {
+      "id": 116,
+      "model": "돈키호테",
+      "content": "Hakikaten, yüzeyindeki toz temizlendiği sürece bir sorun teşkil etmeyecektir..."
+    },
+    {
+      "id": 117,
+      "content": "Don Quixote, Coin'lerin yuvarlanıp gidişini umutsuzca izlerken mırıldandı."
+    },
+    {
+      "id": 118,
+      "model": "사회자",
+      "content": "Aha, ama bunlar <i>özel</i> Coin'ler, çünkü artık seyirci tarafından bahşedilen ödüller sayılıyorlar! Yani artık sizin değiller!"
+    },
+    {
+      "id": 119,
+      "model": "사회자",
+      "content": "Üzerini silkeleyip üflemek bir işe yaramaz, üzgünüm!"
+    },
+    {
+      "id": 120,
+      "model": "왕대위",
+      "content": "Heh heh... Yihua ağabey, buradaki işimiz bitti. Haydi bir sonrakine geçe—"
+    },
+    {
+      "id": 121,
+      "model": "사이화부활",
+      "content": "Saçmalık! İntikamım daha yeni başladı!"
+    },
+    {
+      "id": 122,
+      "model": "왕대위",
+      "content": "... Şey, hayır, burada yapmamız gereken başka işler var. Hadi, devam edelim."
+    },
+    {
+      "id": 123,
+      "model": "사이화부활",
+      "content": "Hayır! HAYIR! <i>HAYIIIR!</i>"
+    },
+    {
+      "id": 124,
+      "model": "사이화부활",
+      "content": "Jia Baoyu ile Jia Qiu'nun kellelerini ellerimde tutmadan şuradan şuraya bir adım bile kıpırdamam!"
+    },
+    {
+      "id": 125,
+      "model": "사이화부활",
+      "content": "Evet... annem beni affedecek... Sadece Qiu ağabeyin kafasını kesip eve götürmem gerek..."
+    },
+    {
+      "id": 126,
+      "model": "왕대위",
+      "content": "... Bolus onu daha da mı aptallaştırdı? Hayır, benim Bolus'um bunu yapmış olamaz..."
+    },
+    {
+      "id": 127,
+      "model": "사이화부활",
+      "content": "Ahh... yaşlanmaktan ve ölümden azade olmak... ne kadar da mest edici bir kavram!"
+    },
+    {
+      "id": 128,
+      "model": "사이화부활",
+      "content": "Sizin gibi sıradan, basit insanlar böyle bir mertebeyi hayal bile edemez..."
+    },
+    {
+      "id": 129,
+      "model": "사이화부활",
+      "content": "O yüce dünyanın tadına bir kez baktığımda, Aile Reisi tahtının başından beri önemsiz bir yanılsamadan ibaret olduğunu fark ettim."
+    },
+    {
+      "id": 130,
+      "model": "사이화부활",
+      "content": "Bana hak ettiğim saygıyı göstereceksiniz! Çünkü ben, siz sefil böceklerin bulmak için çamur ve pislik içinde süründüğünüz ölümsüzlüğe ulaştım!"
+    }
+  ]
+}

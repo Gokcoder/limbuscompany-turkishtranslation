@@ -1,0 +1,524 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "LCE Araştırma Ekibi Bileşen Deposu",
+      "model": "그레고르",
+      "teller": "Telsiz",
+      "content": "*cızzt*... nasıl... *bızzt* diğerleri... "
+    },
+    {
+      "id": 1,
+      "model": "호엔하임",
+      "content": "... Bu bileşenler onarım için gerekenleri karşılayacaktır."
+    },
+    {
+      "id": 2,
+      "model": "돈키호테",
+      "content": "... İletimleri seçmek giderek zorlaşıyor..."
+    },
+    {
+      "id": 3,
+      "model": "호엔하임",
+      "content": "Ekipler arasındaki mesafenin ne kadar açıldığını düşünürsek şaşılacak bir şey değil."
+    },
+    {
+      "id": 4,
+      "model": "돈키호테",
+      "content": "Ve sağ kalanlar... Ne yazık ki bu sektörde tek bir kimse bile görünmemekte."
+    },
+    {
+      "id": 5,
+      "model": "호엔하임",
+      "content": "Yine... pek şaşırtıcı değil. Cesetlerin hali ortada."
+    },
+    {
+      "id": 6,
+      "model": "파우스트",
+      "content": "... Faust, mevcut koşullar altında onlara yardım etmenin uygulanabilir bir yolu olmadığına inanıyor."
+    },
+    {
+      "id": 7,
+      "model": "호엔하임",
+      "content": "……."
+    },
+    {
+      "id": 8,
+      "model": "히스클리프",
+      "content": "Tsk..."
+    },
+    {
+      "id": 9,
+      "model": "돈키호테",
+      "content": "Öyle... görünmekte. Hakikaten, bu trajediye en çok üzülen sen olmalısın. Konuyu açtığım için affını dilerim."
+    },
+    {
+      "id": 10,
+      "model": "싱클레어",
+      "content": "... İşte! Ş-şimdi tek yapmamız gereken Tesis Yönetim Odası'na geri dönmek."
+    },
+    {
+      "id": 11,
+      "model": "호엔하임",
+      "content": "Doğru... Hemen bu koridorun devamında olmalı."
+    },
+    {
+      "id": 12,
+      "model": "호엔하임",
+      "content": "Asistan, dalgın dalgın volta atmak ve çaresizlikten başını kaşımak Araştırma Tesisimizde yasaklanmış davranışlardır."
+    },
+    {
+      "id": 13,
+      "model": "마튼",
+      "content": "Ha, ayrıca—öyle kaşlarını çatıp başını yana eğmek ve ekrana bakıp \"ha?\" diye ağzından kaçırmak da aynı şekilde yasaktır."
+    },
+    {
+      "id": 14,
+      "model": "히스클리프",
+      "content": "... Hayır, içimde kötü bir his var. Bir terslik var..."
+    },
+    {
+      "id": 15,
+      "model": "히스클리프",
+      "content": "…!"
+    },
+    {
+      "id": 16,
+      "model": "히스클리프",
+      "content": "Hey, dur! Henüz dışarı çıkma."
+    },
+    {
+      "id": 17,
+      "model": "히스클리프",
+      "content": "Dışarıda bi' şey var."
+    },
+    {
+      "id": 18,
+      "place": "LCE Araştırma Ekibi Koridoru",
+      "model": "약지아비",
+      "teller": "???",
+      "title": "???",
+      "content": "Hn~ Hnhnhn~ Hn~"
+    },
+    {
+      "id": 19,
+      "model": "약지아비",
+      "teller": "???",
+      "title": "???",
+      "content": "Ya da... belki kan damarlarının gevşeyip genişlemesine izin verebilirim... Evet, böyle çok daha iyi."
+    },
+    {
+      "id": 20,
+      "place": "LCE Araştırma Ekibi Bileşen Deposu",
+      "model": "싱클레어",
+      "content": "H-haklısın... Odadan çıksaydık doğrudan onunla burun buruna gelecektik."
+    },
+    {
+      "id": 21,
+      "model": "파우스트",
+      "content": "Şimdiye kadar karşılaştığımız durumlara dayanarak, bu şahsın Ring ile bağlantılı olduğu sonucuna varmak makul."
+    },
+    {
+      "id": 22,
+      "model": "히스클리프",
+      "content": "... Bir \"Nursefather\". Charon'u alıp sıvışan o kız gibi acayip güçlü olmalı."
+    },
+    {
+      "id": 23,
+      "model": "호엔하임",
+      "content": "... Sizi gidi, Monolit deneyinde beni pestil edene kadar döverkenki o özgüveniniz nerede?"
+    },
+    {
+      "id": 24,
+      "model": "히스클리프",
+      "content": "Hey, şunu öyle söylemesen olmaz mı? İnsanlar yanlış anlayacak... Hem biz senin <i>Distortion</i>'ını pestil ediyorduk. Yani, tam olarak dövmek değil de— Lanet olsun, ne demek istediğimi anladın işte, değil mi?"
+    },
+    {
+      "id": 25,
+      "model": "파우스트",
+      "content": "Sergilenen cesetlerin maruz kaldığı fiziksel travmanın boyutu... ona karşı bir çarpışmada galip gelme ihtimalinin çok düşük olduğunu gösteriyor."
+    },
+    {
+      "id": 26,
+      "model": "파우스트",
+      "content": "Faust, Dante'den tamamen kopuk olduğumuz bir anda kazanılamayacak bir savaşı başlatmayı tavsiye etmiyor."
+    },
+    {
+      "id": 27,
+      "model": "파우스트",
+      "content": "Identity'leri kullanmak seçeneklerimiz arasında olmadığından, düşmanla şimdi çatışmaya girmek yalnızca sayımızı azaltmaya yarayacaktır..."
+    },
+    {
+      "id": 28,
+      "model": "파우스트",
+      "content": "... ve düşman hakkında bu kadar az bilgiye sahipken, tedavi etme imkânımızın olmadığı ölümcül bir yara almak..."
+    },
+    {
+      "id": 29,
+      "model": "돈키호테",
+      "content": "Yönetici Hazretleri'nin döndüğünde Genç Sinclair'in soğuk, cansız bedeniyle karşılaşmasına mı sebep olacaktır?!"
+    },
+    {
+      "id": 30,
+      "model": "싱클레어",
+      "content": "Ve Don Quixote'nin de soğuk, cansız bedeniyle...!"
+    },
+    {
+      "id": 31,
+      "model": "마튼",
+      "content": "... Patron, eğer koridorda oyalanmaya devam ederse..."
+    },
+    {
+      "id": 32,
+      "model": "호엔하임",
+      "content": "Bu büyük bir sorun. Tesis Yönetim Odası'na giderken muhtemelen onunla karşılaşacağız..."
+    },
+    {
+      "id": 33,
+      "model": "히스클리프",
+      "content": "... Hey. O hurda cihazı ya da her neyse işte onu tamir etmen sence ne kadar sürer?"
+    },
+    {
+      "id": 34,
+      "model": "호엔하임",
+      "content": "Saldırının bir tesis sabotajına benzediği göz önüne alındığında... bunu sıradan bir arıza gibi ele almak yerine her bileşeni tek tek incelemem gerekecek."
+    },
+    {
+      "id": 35,
+      "model": "호엔하임",
+      "content": "Hasarın boyutunu görmeden hiçbir şeyden emin olamam... Yine de en iyi senaryoda bile onarımın kısa sürede bitmesini beklemiyorum."
+    },
+    {
+      "id": 36,
+      "model": "호엔하임",
+      "content": "... Kahretsin, Marton. Standart dışı enerji yeniden dağıtıcılarının bakım açısından bir kâbus olduğunu sana defalarca söylemedim mi?"
+    },
+    {
+      "id": 37,
+      "model": "마튼",
+      "content": "Şey, Araştırma Tesisi'nin bu sektörünü tasarlayan sizdiniz, Patron."
+    },
+    {
+      "id": 38,
+      "model": "호엔하임",
+      "content": "... Rapor teslim tarihime kalan o son haftada yapmış olmalıyım. O zamanki kısıtlı süremi en iyi şekilde değerlendirdiğimden eminim."
+    },
+    {
+      "id": 39,
+      "model": "싱클레어",
+      "content": "Kendimize biraz zaman kazandırmamız... ya da onu başka tarafa çekmemiz mümkün mü?"
+    },
+    {
+      "id": 40,
+      "model": "호엔하임",
+      "content": "Beş altı olası seçenek üzerinde duruyorum. Yine de birini önerecek olsam..."
+    },
+    {
+      "id": 41,
+      "model": "호엔하임",
+      "content": "Ona o ayakkabıları çıkarttırırız."
+    },
+    {
+      "id": 42,
+      "model": "돈키호테",
+      "content": "……."
+    },
+    {
+      "id": 43,
+      "model": "히스클리프",
+      "content": "N-ne?! Bunca başınızdan geçen olaydan sonra mı?!"
+    },
+    {
+      "id": 44,
+      "model": "호엔하임",
+      "content": "Identity'lere erişiminiz olmadan tek makul savaş seçeneği benim E.G.O ekipmanım. Ve onun da büyük ihtimalle Ring'in bir Maestro'su olan o adamı alt etme ya da öldürme şansı pek iç açıcı değil."
+    },
+    {
+      "id": 45,
+      "model": "돈키호테",
+      "content": "Gerekirse... öne çı— Ben yaparım."
+    },
+    {
+      "id": 46,
+      "model": "싱클레어",
+      "content": "D-Don Quixote...!"
+    },
+    {
+      "id": 47,
+      "model": "히스클리프",
+      "content": "Ben... Ben buna izin vermem."
+    },
+    {
+      "id": 48,
+      "model": "히스클리프",
+      "content": "Bundan daha beter belalara da bulaştık, değil mi? Tamam, o leş gibi ayakkabıları çekip çıkarmayı az düşünmedim değil... ama ona bunu yapamayız, öyle değil mi...?"
+    },
+    {
+      "id": 49,
+      "model": "돈키호테",
+      "content": "Bunu defalarca söyledim—Rocinante'nin kendi kendini temizleme işlevi her daim etkindir... Fakat bu meseleleri bir kenara bırakalım."
+    },
+    {
+      "id": 50,
+      "model": "돈키호테",
+      "content": "... Kan İblisi güçlerime bel bağlamaktan... kaçınmayı yeğlerdim, lakin başka çaremiz kalmadı."
+    },
+    {
+      "id": 51,
+      "model": "돈키호테",
+      "content": "Hem size inancım tamdır. Yoldaşlarımın beni yine geri getireceğine inancım tamdır."
+    },
+    {
+      "id": 52,
+      "model": "히스클리프",
+      "content": "Tch..."
+    },
+    {
+      "id": 53,
+      "model": "파우스트",
+      "content": "Faust, Heathcliff'in görüşünü destekliyor. Don Quixote'nin ayakkabılarını çıkarması planı reddedildi."
+    },
+    {
+      "id": 54,
+      "model": "파우스트",
+      "content": "Bu fikri desteklememek için birkaç sebep olsa da en başta geleni... Don Quixote'nin Rocinante'den inmemesi gerektiğidir."
+    },
+    {
+      "id": 55,
+      "model": "호엔하임",
+      "content": "Dizginsiz gücünün bu engeli aşmak için yetersiz kalacağını mı düşünüyorsun? Test sonuçlarına göre... sergilediği savaş yetenekleri—"
+    },
+    {
+      "id": 56,
+      "model": "파우스트",
+      "content": "Hayır, bu çıkmazı çözmek için Don Quixote'ye ayakkabılarını çıkarttırmak gerçek dışı bir senaryo değil. Ancak..."
+    },
+    {
+      "id": 57,
+      "model": "파우스트",
+      "content": "Bu akış... Dante'yi Golden Bough'ları geri alma yolculuğundan uzaklaştıracak bir seçim olurdu ve Hohenheim'ın önerisini değerlendirecek olsak bile, Don Quixote'nin ayakkabılarını çıkarması yöneticinin kararı sonucunda gerçekleşmelidir."
+    },
+    {
+      "id": 58,
+      "model": "싱클레어",
+      "content": "B-bir dakika, lütfen. Her şey çok hızlı gelişiyor... Şunları biraz daha açık anlatmaya başlasanız iyi olacak..."
+    },
+    {
+      "id": 59,
+      "model": "파우스트",
+      "content": "Örneklemek gerekirse: Don Quixote'nin dürtülerini kontrol edemeyip pervasızca Soydaşlar ve Kan Torbaları yaratmaya başlaması durumunda..."
+    },
+    {
+      "id": 60,
+      "model": "파우스트",
+      "content": "Dante'nin saati kaç kez geri sarılırsa sarılsın şu anki haline geri dönememe ihtimali var."
+    },
+    {
+      "id": 61,
+      "model": "파우스트",
+      "content": "Eğer bir Sinner yöneticinin gücüyle eski haline döndürülemezse, bu fiilen bu dünyadaki Golden Bough'ları geri almada başarısız olmakla eşdeğerdir. Böyle bir sonuç, benim açımdan şunu kanıtlamada kesin bir başarısızlık olurdu—"
+    },
+    {
+      "id": 62,
+      "model": "호엔하임",
+      "content": "Anladım. Reddedildi o halde. Bir sonraki gündem maddesine geçelim."
+    },
+    {
+      "id": 63,
+      "model": "돈키호테",
+      "content": "... Bundan emin misin? O alçağı yere serecek uygun bir imkânımız bulunmamakta."
+    },
+    {
+      "id": 64,
+      "model": "호엔하임",
+      "content": "Bu sadece durumu çözmek için önerilen bir A Planıydı. Açıkçası, kontrolümüz dışında bu kadar çok değişkenin olduğu bir ortamda ihtimaller üzerine kumar oynamaya ben de pek hevesli değildim."
+    },
+    {
+      "id": 65,
+      "model": "히스클리프",
+      "content": "Aklınızda ne plan varsa çabuk olun. O sivri burunlu ayakkabılı herifi şu an görmüyorum ama..."
+    },
+    {
+      "id": 66,
+      "model": "호엔하임",
+      "content": "... B Planı olarak—sizler cihazı tamir etmede Marton'a yardım ederken ben de bize biraz zaman kazandırırım."
+    },
+    {
+      "id": 67,
+      "model": "호엔하임",
+      "content": "Bu Şok Kırkayak E.G.O ekipmanının Uyum seviyesini yükseltirsem, kalbim durduktan sonra bile bir süre hareket edebilmeliyim."
+    },
+    {
+      "id": 68,
+      "model": "호엔하임",
+      "content": "Bunca dövüşten sonra pek de formumda sayılmam... Ama şans bizden yana olursa, yeterince yüksek voltajla onu bayıltmayı bile başarabilirim."
+    },
+    {
+      "id": 69,
+      "model": "히스클리프",
+      "content": "Hah! Bunu da hayatında doğru düzgün tek bir kavgaya bile girmemiş olan herif söylüyor..."
+    },
+    {
+      "id": 70,
+      "model": "호엔하임",
+      "content": "Daha önce E.G.O ekipmanı giyen rakiplerle dövüştünüz, değil mi? Bu ekipmanlar savaş deneyimi eksikliğini telafi edebiliyor..."
+    },
+    {
+      "id": 71,
+      "model": "히스클리프",
+      "content": "Hah... Tartışmaya gerek yok. Biz onu oyalarız, sen tamiratla ilgilen."
+    },
+    {
+      "id": 72,
+      "model": "히스클리프",
+      "content": "Nalları diksek bile... Saat Kafa er ya da geç buraya dönecektir. Bizi geri getirebilir."
+    },
+    {
+      "id": 73,
+      "model": "싱클레어",
+      "content": "Şey... O korkunç sergilerden birine dönüşsek bile... Değil mi...?"
+    },
+    {
+      "id": 74,
+      "model": "파우스트",
+      "content": "Doğru. Ancak bu sürece eşlik eden acı düzeyi, hem ilgili kişi hem de Dante için olağan sınırları fazlasıyla aşacaktır. Böyle bir gelişmeden kaçınmamız yeğdir."
+    },
+    {
+      "id": 75,
+      "model": "호엔하임",
+      "content": "Anlaşılan hepiniz tam teçhizatlı olduğumda ortaya çıkarabileceğim ateş gücünü hafife alıyorsunuz—"
+    },
+    {
+      "id": 76,
+      "model": "호엔하임",
+      "content": "Yine de bilgisiz kalmanız belki de en iyisidir."
+    },
+    {
+      "id": 77,
+      "model": "히스클리프",
+      "content": "... Sen de mi bizimle geliyorsun? Geride kalıp o şeyi tamir etmeyecek misin?"
+    },
+    {
+      "id": 78,
+      "model": "파우스트",
+      "content": "Bunu kim tasarladıysa fevkalade vasat bir iş çıkarmış. Benim gibi bir dehanın böylesine ikinci sınıf bir ekipmanı tamir etmesi yetenek israfı olurdu."
+    },
+    {
+      "id": 79,
+      "model": "호엔하임",
+      "content": "Öyle diyor işte. Ama açıklık getireyim—bu \"ikinci sınıf\" falan değil. Zaman kısıtlamaları göz önüne alındığında ulaşılabilen en iyi tasarımdı. Başka bir deyişle, o anda yapabileceğimiz <i>en</i> ideal tasarımdı."
+    },
+    {
+      "id": 80,
+      "model": "호엔하임",
+      "content": "……."
+    },
+    {
+      "id": 81,
+      "model": "호엔하임",
+      "content": "Bu meseleyi sana bırakıyorum o zaman. Geçen talihsiz maceramızda olduğu gibi, hepimiz yeniden sağ salim buluşalım."
+    },
+    {
+      "id": 82,
+      "model": "싱클레어",
+      "content": "……."
+    },
+    {
+      "id": 83,
+      "model": "돈키호테",
+      "content": "Genç Sinclair, iyi misin?"
+    },
+    {
+      "id": 84,
+      "model": "히스클리프",
+      "content": "Biz önden gidip onu oyalarız, o yüzden kafanı toplamak için biraz zamana ihtiyacın varsa..."
+    },
+    {
+      "id": 85,
+      "model": "싱클레어",
+      "content": "... Hayır."
+    },
+    {
+      "id": 86,
+      "model": "싱클레어",
+      "content": "Öylece... amaçsızca dolaşıp duramam..."
+    },
+    {
+      "id": 87,
+      "model": "싱클레어",
+      "content": "Amaçsızca... dolaşıp durmak—"
+    },
+    {
+      "id": 88,
+      "place": -1,
+      "model": "호엔하임",
+      "content": "……."
+    },
+    {
+      "id": 89
+    },
+    {
+      "id": 90
+    },
+    {
+      "id": 91
+    },
+    {
+      "id": 93,
+      "place": "LCE Araştırma Ekibi Koridoru",
+      "model": "약지아비",
+      "teller": "???",
+      "content": "Ah, elbette...!"
+    },
+    {
+      "id": 94,
+      "model": "싱클레어",
+      "content": "…!"
+    },
+    {
+      "id": 95,
+      "model": "히스클리프",
+      "content": "Lanet olsun..."
+    },
+    {
+      "id": 96,
+      "model": "약지아비",
+      "teller": "???",
+      "content": "Estetiğin şaheserlerine ulaşmış bir galerinin davetiye göndermekle uğraşmasına gerek yoktur. Ziyaretçiler kendiliğinden akın edecektir."
+    },
+    {
+      "id": 97,
+      "model": "히스클리프",
+      "content": "... Hey, sence... sence bunca yolu şu işe yaramaz zırvalıklara bakmak için mi geldik?"
+    },
+    {
+      "id": 98,
+      "model": "히스클리프",
+      "content": "Şu \"sanat\" işinden pek anlamam... Ama ben bile bunun hayatımda gördüğüm en berbat sergi olduğunu söyleyebilirim."
+    },
+    {
+      "id": 99,
+      "model": "약지아비",
+      "teller": "???",
+      "content": "Öyleyse, genç ve aptal misafirlerimiz için küratör rolünü bizzat üstlenmem gerekecek."
+    },
+    {
+      "id": 100,
+      "model": "약지아비",
+      "teller": "???",
+      "content": "Tıpkı Yoshihide'ye öğrettiğim gibi... Kiçten avangarda,"
+    },
+    {
+      "id": 101,
+      "model": "약지아비",
+      "teller": "???",
+      "content": "her bir et parçasına kazınmış sanat akımlarıyla."
+    },
+    {
+      "id": 102,
+      "model": "약지아비",
+      "teller": "???",
+      "content": "Bizzat bir Maestro'nun anlattığı bir galeri turu... Gerçekten onur duymalısınız."
+    }
+  ]
+}

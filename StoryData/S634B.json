@@ -1,0 +1,403 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "model": "히스클리프",
+      "content": "Ne halt istiyorsun?"
+    },
+    {
+      "id": 1,
+      "model": "히스클리프",
+      "content": "Hindley'den, senden, şu gizemlerinizden... her şeyden. Bıktım artık."
+    },
+    {
+      "id": 2,
+      "model": "히스클리프",
+      "content": "Eğer konuşmayacaksan, o zaman ben de..."
+    },
+    {
+      "id": 3,
+      "model": "데드레빗츠보스",
+      "teller": "???",
+      "title": "???",
+      "content": "Ahaha..."
+    },
+    {
+      "id": 4,
+      "model": "데드레빗츠보스",
+      "teller": "???",
+      "title": "???",
+      "content": "Ne, beni mi öldüreceksin?"
+    },
+    {
+      "id": 5,
+      "model": "데드레빗츠보스",
+      "teller": "???",
+      "title": "???",
+      "content": "Sen... *beni* mi öldüreceksin?"
+    },
+    {
+      "id": 6,
+      "model": "히스클리프",
+      "content": "...!"
+    },
+    {
+      "id": 7,
+      "model": "마왕히스클리프1",
+      "teller": "Heathcliff?",
+      "title": "???",
+      "content": "Sanırım tanışmaya gerek yok."
+    },
+    {
+      "id": 8,
+      "model": "마왕히스클리프1",
+      "teller": "Heathcliff?",
+      "title": "???",
+      "content": "Açıkça görüldüğü üzere ben senim. Ve cehennemden tırnaklarımla kazıyarak geri döndüm."
+    },
+    {
+      "id": 9,
+      "model": "싱클레어",
+      "content": "... A-aynı kişiden nasıl iki tane olabilir...?"
+    },
+    {
+      "id": 10,
+      "model": "파우스트",
+      "content": "Onlar... aynı kişiler değil."
+    },
+    {
+      "id": 11,
+      "model": "파우스트",
+      "content": "Bu bir Identity."
+    },
+    {
+      "id": 12,
+      "model": "오티스",
+      "content": "Identity...? O bir Identity mi?"
+    },
+    {
+      "id": 13,
+      "model": "싱클레어",
+      "content": "Yani o... Ayna Dünyalarından birindeki bir Heathcliff mi?"
+    },
+    {
+      "id": 14,
+      "model": "마왕히스클리프1",
+      "teller": "Heathcliff?",
+      "title": "???",
+      "content": "Bana meydan okuyan, yoluma çıkan herkes. Beni küçük düşüren herkes."
+    },
+    {
+      "id": 15,
+      "model": "마왕히스클리프1",
+      "teller": "Heathcliff?",
+      "title": "???",
+      "content": "Onları tek tek bulup suçlarına yaraşır ölümler tattırmaya niyetliydim."
+    },
+    {
+      "id": 16,
+      "model": "마왕히스클리프1",
+      "teller": "Heathcliff?",
+      "title": "???",
+      "content": "Ve sonunda..."
+    },
+    {
+      "id": 17,
+      "model": "마왕히스클리프1",
+      "teller": "Heathcliff?",
+      "title": "???",
+      "content": "Cathy'mi öldüren kişiyi... kendi ellerimle öldürecektim."
+    },
+    {
+      "id": 18,
+      "model": "히스클리프",
+      "content": "Benim Cathy'm mi? Onu öldüren— Kim... hayır, ne saçmalıyorsun sen be?!"
+    },
+    {
+      "id": 19,
+      "model": "마왕히스클리프1",
+      "teller": "Heathcliff?",
+      "title": "???",
+      "content": "Açık değil mi?"
+    },
+    {
+      "id": 20,
+      "model": "마왕히스클리프1",
+      "teller": "Heathcliff?",
+      "title": "???",
+      "content": "Sensin. Ve... benim."
+    },
+    {
+      "id": 21,
+      "model": "마왕히스클리프1",
+      "teller": "Heathcliff?",
+      "title": "???",
+      "content": "Hâlâ anlamıyor musun? Onun katilleri biziz."
+    },
+    {
+      "id": 22,
+      "model": "히스클리프",
+      "content": "Ne zırvalık ama... doğru düzgün konuş yoksa..."
+    },
+    {
+      "id": 23,
+      "model": "히스클리프",
+      "content": "... Bekle."
+    },
+    {
+      "id": 24,
+      "model": "히스클리프",
+      "content": "Cathy'nin ölümü hakkında ne kadar şey biliyorsun?"
+    },
+    {
+      "id": 25,
+      "model": "마왕히스클리프1",
+      "teller": "Heathcliff?",
+      "title": "???",
+      "content": "Bu dünyadaki hiç kimseye karşı içimde sevgi kalmadı. Bu dünyanın da bana verecek sevgisi yok."
+    },
+    {
+      "id": 26,
+      "model": "마왕히스클리프1",
+      "teller": "Heathcliff?",
+      "title": "???",
+      "content": "Önümde yalnızca iki yol vardı. Ölüm ya da cehennem ateşi... çünkü Cathy'nin ölümüyle zaten cehennemin en derinliklerine atılmıştım."
+    },
+    {
+      "id": 27,
+      "model": "마왕히스클리프1",
+      "teller": "Heathcliff?",
+      "title": "???",
+      "content": "Ama sen..."
+    },
+    {
+      "id": 28,
+      "model": "마왕히스클리프1",
+      "teller": "Heathcliff?",
+      "title": "???",
+      "content": "Senin çocukça maceralara atılıp onunla yapacağın o yapmacık, içten kavuşmanın hayallerini kuruşunu izledim."
+    },
+    {
+      "id": 29,
+      "model": "마왕히스클리프1",
+      "teller": "Heathcliff?",
+      "title": "???",
+      "content": "Bu yüzden bu dünyaya geldim. O saatlerin her birini yutup yok etmek için."
+    },
+    {
+      "id": 30,
+      "model": "마왕히스클리프1",
+      "teller": "Heathcliff?",
+      "title": "???",
+      "content": "Beni boyayan aynı umutsuzluğun lekesi sana da bulaşsın diye..."
+    },
+    {
+      "id": 31,
+      "model": "히스클리프",
+      "content": "Lafı dolandırmayı kes!"
+    },
+    {
+      "id": 32,
+      "model": "히스클리프",
+      "content": "Cathy'yi senin öldürdüğünü mü söylüyorsun?"
+    },
+    {
+      "id": 33,
+      "model": "마왕히스클리프1",
+      "teller": "Heathcliff?",
+      "title": "???",
+      "content": "Biz, Heathcliff. Biz öldürdük."
+    },
+    {
+      "id": 34,
+      "model": "마왕히스클리프1",
+      "teller": "Heathcliff?",
+      "title": "???",
+      "content": "Biz buyuz. Bu dünyaya böyle doğduk."
+    },
+    {
+      "id": 35,
+      "model": "마왕히스클리프1",
+      "teller": "Heathcliff?",
+      "title": "???",
+      "content": "Akılsız bir haydut. Bir serseri. Leş gibi kokan, pis bir çuval paçavrasına sarılmış bir ucube."
+    },
+    {
+      "id": 36,
+      "model": "히스클리프",
+      "content": "Akılsız bir haydut..."
+    },
+    {
+      "id": 37,
+      "model": "히스클리프",
+      "content": "... Evet."
+    },
+    {
+      "id": 38,
+      "model": "히스클리프",
+      "content": "Her zaman öyleydim."
+    },
+    {
+      "id": 39,
+      "model": "마왕히스클리프1",
+      "teller": "Heathcliff?",
+      "title": "???",
+      "content": "Söyle bana, Heathcliff."
+    },
+    {
+      "id": 40,
+      "model": "마왕히스클리프1",
+      "teller": "Heathcliff?",
+      "title": "???",
+      "content": "İlk düşüncen neydi..."
+    },
+    {
+      "id": 41,
+      "model": "마왕히스클리프1",
+      "teller": "Heathcliff?",
+      "title": "???",
+      "content": "... ölüm haberini ilk duyduğunda?"
+    },
+    {
+      "id": 42,
+      "model": "히스클리프",
+      "content": "Eğer öldürüldüyse... katillerinin peşine dünyanın öbür ucuna kadar düşer..."
+    },
+    {
+      "id": 43,
+      "model": "히스클리프",
+      "content": "... ve sonuncusuna kadar hepsini öldürürdüm. Kim olursa olsun."
+    },
+    {
+      "id": 44,
+      "model": "마왕히스클리프1",
+      "teller": "Heathcliff?",
+      "title": "???",
+      "content": "EVET!"
+    },
+    {
+      "id": 45,
+      "model": "마왕히스클리프1",
+      "teller": "Heathcliff?",
+      "title": "???",
+      "content": "Onlar gibi lanet olası bir sefilin! ... Yaşamasına izin verilmemeli. ... Katılmıyor musun?"
+    },
+    {
+      "id": 46,
+      "model": "마왕히스클리프1",
+      "teller": "Heathcliff?",
+      "title": "???",
+      "content": "Onları öldürüp cesetlerini yüz kez paramparça etsen bile yine de yetmez."
+    },
+    {
+      "id": 47,
+      "model": "마왕히스클리프1",
+      "teller": "Heathcliff?",
+      "title": "???",
+      "content": "Çünkü bu, seni bekleyen korkunç ızdırabın yanına bile yaklaşamaz."
+    },
+    {
+      "id": 48,
+      "model": "히스클리프",
+      "content": "Ve ben... Catherine'in katili benim... onu öldüren sefil benim..."
+    },
+    {
+      "id": 49,
+      "model": "마왕히스클리프1",
+      "teller": "Heathcliff?",
+      "title": "???",
+      "content": "Geleceğinde seni bitmek bilmeyen, dayanılmaz uykusuz geceler bekliyor."
+    },
+    {
+      "id": 50,
+      "model": "마왕히스클리프1",
+      "teller": "Heathcliff?",
+      "title": "???",
+      "content": "Onu göremesen de seni çağıran sesi, acı içindeki son nefesini verene dek peşini bırakmayacak ve sana işkence edecek."
+    },
+    {
+      "id": 51,
+      "model": "마왕히스클리프1",
+      "teller": "Heathcliff?",
+      "title": "???",
+      "content": "Onu duymuyor musun? Cathy, ağlıyor!"
+    },
+    {
+      "id": 52,
+      "model": "마왕히스클리프1",
+      "teller": "Heathcliff?",
+      "title": "???",
+      "content": "Sen bilmezsin ama Cathy'yi gömdükleri gün kar yağıyordu. Mezarının başında tek başıma durdum, nöbetime eşlik eden tek şey soğuk kış rüzgârıydı."
+    },
+    {
+      "id": 53,
+      "model": "마왕히스클리프1",
+      "teller": "Heathcliff?",
+      "title": "???",
+      "content": "Ah... Uluyan tipiyi hâlâ duyuyorum."
+    },
+    {
+      "id": 54,
+      "model": "마왕히스클리프1",
+      "teller": "Heathcliff?",
+      "title": "???",
+      "content": "Neredesin, sevgili Cathy?"
+    },
+    {
+      "id": 55,
+      "model": "마왕히스클리프1",
+      "teller": "Heathcliff?",
+      "title": "???",
+      "content": "Asla ulaşamayacağım bir yerden hâlâ bana kin mi besliyorsun?"
+    },
+    {
+      "id": 56,
+      "model": "마왕히스클리프1",
+      "teller": "Heathcliff?",
+      "title": "???",
+      "content": "Yanımdasın, değil mi? Toprağın altında değil—benimle, tam da bu yeryüzündesin!!!"
+    },
+    {
+      "id": 57,
+      "content": "Tıpkı Heathcliff'e benzese de bitkin, perişan ve aklını yitirmiş görünüyor. Başka bir dünyadan gelen Heathcliff, kederle Catherine'in adını haykırıyor."
+    },
+    {
+      "id": 58,
+      "model": "마왕히스클리프1",
+      "teller": "Heathcliff?",
+      "title": "???",
+      "content": "Evet, Cathy... bana azap çektir. Ta ki son nefesime kadar asla huzur bulamayayım!"
+    },
+    {
+      "id": 59,
+      "model": "히스클리프",
+      "content": "Cathy... Sen... hayır, biz...!"
+    },
+    {
+      "id": 60,
+      "model": "마왕히스클리프1",
+      "teller": "Heathcliff?",
+      "title": "???",
+      "content": "Evet. Beni bin parçaya böl."
+    },
+    {
+      "id": 61,
+      "model": "마왕히스클리프1",
+      "teller": "Heathcliff?",
+      "title": "???",
+      "content": "Acıdan deliye döneyim diye!"
+    },
+    {
+      "id": 62,
+      "model": "마왕히스클리프1",
+      "teller": "Heathcliff?",
+      "title": "???",
+      "content": "Cathy beni... azıcık da olsa affetsin diye."
+    },
+    {
+      "id": 63,
+      "model": "히스클리프",
+      "content": "DUR!!!"
+    }
+  ]
+}

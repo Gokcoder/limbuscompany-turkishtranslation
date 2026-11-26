@@ -1,0 +1,618 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Lobotomy Corp. Sondaj Gemisi Girişi",
+      "model": "단테2",
+      "content": "<Bir şekilde onları püskürtüyoruz ama...>"
+    },
+    {
+      "id": 1,
+      "model": "홍루",
+      "content": "Ortadaki şu gemi gerçekten de göze çarpıyor."
+    },
+    {
+      "id": 2,
+      "model": "홍루",
+      "content": "Bir şey bu kadar gösterişliyse genelde bir sebebi vardır, bilirsiniz."
+    },
+    {
+      "id": 3,
+      "model": "로쟈",
+      "content": "...! Ey... vah..."
+    },
+    {
+      "id": 4,
+      "model": "로쟈",
+      "content": "Ş-şu adam, tam ortada dikilen..."
+    },
+    {
+      "id": 5,
+      "content": "Rodya'nın bu kadar korku ve endişe gösterdiği nadir görülürdü."
+    },
+    {
+      "id": 6,
+      "model": "단테2",
+      "content": "<Yukarıdaki şu tuhaf tip mi? Tüm bu karmaşa başladığından beri orada öyle poz kesip duruyor.>"
+    },
+    {
+      "id": 7,
+      "model": "로쟈",
+      "content": "Poz kesmek mi? Ondan bahsetmiyorum, Dante..."
+    },
+    {
+      "id": 8,
+      "model": "로쟈",
+      "content": "Dövmelerini tanımadın mı? O..."
+    },
+    {
+      "id": 9,
+      "model": "료슈",
+      "content": "Hıh. Orta'nın bir B.A.'sı."
+    },
+    {
+      "id": 10,
+      "model": "싱클레어",
+      "content": "'B**tan Abi' de... neymiş...?"
+    },
+    {
+      "id": 11,
+      "model": "로쟈",
+      "content": "... Sanırım 'Büyük Abi' demek istedi...?"
+    },
+    {
+      "id": 12,
+      "model": "히스클리프",
+      "content": "…!"
+    },
+    {
+      "id": 13,
+      "model": "이스마엘",
+      "content": "……."
+    },
+    {
+      "id": 14,
+      "model": "단테2",
+      "content": "<…….>"
+    },
+    {
+      "id": 15,
+      "model": "단테2",
+      "content": "<Bunu şimdi sorduğum için kusura bakmayın ama...>"
+    },
+    {
+      "id": 16,
+      "model": "단테2",
+      "content": "<Orta... nedir?>"
+    },
+    {
+      "id": 17,
+      "model": "단테2",
+      "content": "<Sadece adlarının geçmesi ya da bir kez görünmeleri bile... bir sürü insanı şoke edip sindirmeye yetiyor gibi. Pilot'u resmen nasıl travmatize ettiklerini hatırlasanıza?...>"
+    },
+    {
+      "id": 18,
+      "model": "싱클레어",
+      "content": "Duyduğuma göre, Orta'nın da bir parçası olduğu Parmaklar..."
+    },
+    {
+      "id": 19,
+      "model": "싱클레어",
+      "content": "... sıradan Sendikalardan tamamen farklı bir seviyedelermiş. Daha önce hiçbiriyle yüz yüze gelmedim ama..."
+    },
+    {
+      "id": 20,
+      "model": "로쟈",
+      "content": "Hayır. Bizim gibi insanların... Onlarla asla böyle karşılaşmaması gerekirdi."
+    },
+    {
+      "id": 21,
+      "model": "료슈",
+      "content": "Hepimiz F.U.B.A.R. olacağız."
+    },
+    {
+      "id": 22,
+      "model": "료슈",
+      "content": "Son bir sigara vakti. Ölmek için güzel bir gün, değil mi?"
+    },
+    {
+      "id": 23,
+      "model": "단테2",
+      "content": "<... Ryōshū, sen bile mi...?>"
+    },
+    {
+      "id": 24,
+      "model": "이상",
+      "content": "... Eğer bir sınavdan geçmek gerekiyorsa, bunu onurla ve metanetle atlatacağız, Dante."
+    },
+    {
+      "id": 25,
+      "model": "작은형님안경",
+      "teller": "Büyük Abi",
+      "title": "Orta",
+      "content": "Pekâlâ. Isınma nasıldı bakalım?"
+    },
+    {
+      "id": 26,
+      "teller": "Küçük Kardeş",
+      "title": "Orta",
+      "content": "Büyük Abi size ısınmanız için zaman tanıyo! Kıymetini bilin!"
+    },
+    {
+      "id": 27,
+      "model": "단테2",
+      "content": "<Güneş gözlüğü mü takıyor? Bu kasvetli havada hem de...?>"
+    },
+    {
+      "id": 28,
+      "model": "오티스",
+      "content": "Tüm birlikler. Savaşa hazırlanın."
+    },
+    {
+      "id": 29,
+      "model": "오티스",
+      "content": "Baş Yönetici, bu savaş... bu düşman... daha önce karşılaştıklarımızın hiçbirine benzemeyecek. Böylesine vahim koşullar altında, komuta subayının güvenliğini sağlamak birincil hedefimiz olmalıdır."
+    },
+    {
+      "id": 30,
+      "model": "오티스",
+      "content": "Lütfen saklanacak güvenli bir yer bulun. Gözünün önünden uzak durduğunuzdan emin olun..."
+    },
+    {
+      "id": 31,
+      "model": "작은형님안경",
+      "teller": "Büyük Abi",
+      "title": "Orta",
+      "content": "Sıkıcı. Bir ısınmanın bu kadar uzun süreceğini sanmazdım."
+    },
+    {
+      "id": 32,
+      "model": "오티스",
+      "content": "Müzakere edelim! Eğer müzakere etmek istiyorsanız... dinlemeye fazlasıyla hazırız."
+    },
+    {
+      "id": 33,
+      "model": "돈키호테",
+      "content": "Onun gibi bir alçakla müzakere etmek mi...? Nasıl..."
+    },
+    {
+      "id": 34,
+      "model": "그레고르",
+      "content": "Eh, görünüşe göre şimdi canı için yalvaran taraf biziz..."
+    },
+    {
+      "id": 35,
+      "model": "로쟈",
+      "content": "Orta'dan bir Büyük Abi'nin bizzat burada olacağını h-hiç düşünmemiştim..."
+    },
+    {
+      "id": 36,
+      "model": "작은형님안경",
+      "teller": "Büyük Abi",
+      "title": "Orta",
+      "content": "Evet. Ama buradayım."
+    },
+    {
+      "id": 37,
+      "model": "작은형님안경",
+      "teller": "Büyük Abi",
+      "title": "Orta",
+      "content": "Şimdi... Orta'nın bir parçası olarak geçirdiğim onca yıl boyunca..."
+    },
+    {
+      "id": 38,
+      "model": "작은형님안경",
+      "teller": "Büyük Abi",
+      "title": "Orta",
+      "content": "Asla çiğnemediğim TEK bir demir kuralım vardı."
+    },
+    {
+      "id": 39,
+      "model": "작은형님안경",
+      "teller": "Büyük Abi",
+      "title": "Orta",
+      "content": "... Ta ki bugüne kadar."
+    },
+    {
+      "id": 40,
+      "model": "작은형님안경",
+      "teller": "Büyük Abi",
+      "title": "Orta",
+      "content": "Kişisel kasamı soymanız beni buna mecbur bıraktı!"
+    },
+    {
+      "id": 41,
+      "model": "작은아우",
+      "teller": "Küçük Kardeş",
+      "title": "Orta",
+      "content": "Vay anasını... İnanılmaz! Hangi aşağılık zihin bu kadar iğrenç bir şey yapmayı aklından geçirir...?"
+    },
+    {
+      "id": 42,
+      "model": "히스클리프",
+      "content": "... Ne? Bu mesele Twinhooks kulübünde olanlarla ilgili değil miydi?"
+    },
+    {
+      "id": 43,
+      "content": "Belinden kalın zincirlerle tutturulmuş, hacimli ve kadim bir kitap sarkıyordu. Eliyle kitabı kaldırdı."
+    },
+    {
+      "id": 44,
+      "model": "작은형님안경",
+      "teller": "Büyük Abi",
+      "title": "Orta",
+      "content": "Öyleyse bugün burada günahlarınızı ilan ediyorum, ey suçlular."
+    },
+    {
+      "id": 45,
+      "model": "작은형님안경",
+      "teller": "Büyük Abi",
+      "title": "Orta",
+      "content": "Bağışlanamaz günahlarınızı...!"
+    },
+    {
+      "id": 46,
+      "model": "로쟈",
+      "content": "Bakın, Bayan Smee ile ufak bir sürtüşme yaşadık ama..."
+    },
+    {
+      "id": 47,
+      "model": "이상",
+      "content": "... Astınız, kendisi... sağ salim ve zarar görmemiş durumda."
+    },
+    {
+      "id": 48,
+      "model": "그레고르",
+      "content": "B-bekle, hayır! Dur—"
+    },
+    {
+      "id": 49,
+      "model": "작은형님안경",
+      "teller": "Büyük Abi",
+      "title": "Orta",
+      "content": "......"
+    },
+    {
+      "id": 50,
+      "model": "작은형님안경",
+      "teller": "Büyük Abi",
+      "title": "Orta",
+      "content": "Smee mi? O da kim?"
+    },
+    {
+      "id": 51,
+      "model": "작은아우",
+      "teller": "Küçük Kardeş",
+      "title": "Orta",
+      "content": "Şey, ıı... fısır, fısır..."
+    },
+    {
+      "id": 52,
+      "model": "단테2",
+      "content": "<... Yok artık. Bilmiyor muydu...?>"
+    },
+    {
+      "id": 53,
+      "model": "이상",
+      "content": "... Araya girmem gereksiz olmuş olabilir."
+    },
+    {
+      "id": 54,
+      "model": "작은형님책",
+      "teller": "Büyük Abi",
+      "title": "Orta",
+      "content": "Pekâlâ o zaman... şey, tamam. Bakalım... O günah da üstüne eklenince..."
+    },
+    {
+      "id": 55,
+      "content": "Büyük Abi parmaklarını ıslata ıslata sayfaları çevirmeye başladı..."
+    },
+    {
+      "id": 56,
+      "model": "료슈",
+      "content": "O, 'İntikam Kitabı'. Adın bir kez o kitaba yazıldı mı... kaderine F.U.B.A.R. da yazılmış demektir. Çok komik. O kadar komik ki aklımı kaçırabilirim... Ha ha."
+    },
+    {
+      "id": 57,
+      "model": "작은형님책",
+      "teller": "Büyük Abi",
+      "title": "Orta",
+      "content": "Dinleyin. İkili bir dünyada yaşıyoruz. İpeksi bir dünya... ve dikenli bir dünya. Aralarındaki farkın farkında mısınız?"
+    },
+    {
+      "id": 58,
+      "content": "Sessizlik."
+    },
+    {
+      "id": 59,
+      "content": "\"Ne saçmalıyorsun sen Allah aşkına?\" diye patlama dürtüsü elle tutulur kadar belirgindi, ancak bilinmeyen, inanılmaz derecede sabırlı bir güç tarafından bastırıldı."
+    },
+    {
+      "id": 60,
+      "model": "작은형님책",
+      "teller": "Büyük Abi",
+      "title": "Orta",
+      "content": "İpeksi olan..."
+    },
+    {
+      "id": 61,
+      "model": "작은형님책",
+      "teller": "Büyük Abi",
+      "title": "Orta",
+      "content": "Parmakların arasından süzülüp geçtiğinde elinin etrafına nazikçe dolanan şeydir..."
+    },
+    {
+      "id": 62,
+      "model": "작은형님책",
+      "teller": "Büyük Abi",
+      "title": "Orta",
+      "content": "Dikenli olan ise... parmaklarının arasından sertçe batıp çıkan şeydir."
+    },
+    {
+      "id": 63,
+      "model": "작은형님책",
+      "teller": "Büyük Abi",
+      "title": "Orta",
+      "content": "Olabileceğin en ipeksi hâle ulaşmak için sabır, azim ve maharetli, zarif bir çift el şarttır."
+    },
+    {
+      "id": 64,
+      "model": "단테2",
+      "content": "<…….>"
+    },
+    {
+      "id": 65,
+      "model": "작은형님책",
+      "teller": "Büyük Abi",
+      "title": "Orta",
+      "content": "Anlıyor musunuz?"
+    },
+    {
+      "id": 66,
+      "model": "작은형님책",
+      "teller": "Büyük Abi",
+      "title": "Orta",
+      "content": "Bu saçı doğru formda ve kusursuz ipeksilikte tutmak için harcanan o akılalmaz çabayı şimdi anlıyor musunuz?"
+    },
+    {
+      "id": 67,
+      "model": "작은형님책",
+      "teller": "Büyük Abi",
+      "title": "Orta",
+      "content": "Bir zamanlar bir kupon vardı. Herkesin imrendiği o birebir özel saç bakımını almayı sağlayan bir kupon..."
+    },
+    {
+      "id": 68,
+      "model": "작은형님책",
+      "teller": "Büyük Abi",
+      "title": "Orta",
+      "content": "... U Corp.'un en zengin limanlarından biri olan Stingray Portship'teki üst düzey lüks bir kuaför salonunun müdüründen! Hem de aralıksız BEŞ SAAT boyunca!"
+    },
+    {
+      "id": 69,
+      "model": "작은형님책",
+      "teller": "Büyük Abi",
+      "title": "Orta",
+      "content": "Söylenenlere göre o kuponla herkes ipeksi dünyaya adım atabilirmiş! Ve kuponu olan herkes randevusuz ziyaret ayrıcalığına sahipmiş!"
+    },
+    {
+      "id": 70,
+      "model": "단테2",
+      "content": "<…….>"
+    },
+    {
+      "id": 71,
+      "model": "히스클리프",
+      "content": "Ha."
+    },
+    {
+      "id": 72,
+      "model": "단테2",
+      "content": "<Yani... onun kuaför salonu kuponlarını... çalmakla mı suçlanıyoruz?>"
+    },
+    {
+      "id": 73,
+      "model": "싱클레어",
+      "content": "Yani ona B**tan Abi dediğinde..."
+    },
+    {
+      "id": 74,
+      "model": "료슈",
+      "content": "Kızdırdın mı başından savması tam bir bela olabiliyor demek istedim."
+    },
+    {
+      "id": 75,
+      "model": "료슈",
+      "content": "Lanet olsun... Bu heriflerden uzak durmalıydık..."
+    },
+    {
+      "id": 76,
+      "model": "작은형님책",
+      "teller": "Büyük Abi",
+      "title": "Orta",
+      "content": "İpeksi dünyaya atacağım ilk adımlar olacaktı onlar."
+    },
+    {
+      "id": 77,
+      "model": "작은형님책",
+      "teller": "Büyük Abi",
+      "title": "Orta",
+      "content": "Gelgelelim o kupon hırsızı..."
+    },
+    {
+      "id": 78,
+      "model": "작은형님책",
+      "teller": "Büyük Abi",
+      "title": "Orta",
+      "content": "... beni süresiz olarak dikenli dünyada mahsur bıraktı..."
+    },
+    {
+      "id": 79,
+      "model": "작은형님책",
+      "teller": "Büyük Abi",
+      "title": "Orta",
+      "content": "Bakın. İğrenç günahlarınızın kanıtına bakın."
+    },
+    {
+      "id": 80,
+      "content": "Büyük Abi önümüze bir kâğıt parçası fırlattı."
+    },
+    {
+      "id": 81,
+      "content": "Üzerinde... bir fotoğraf vardı."
+    },
+    {
+      "id": 82,
+      "model": "단테2",
+      "content": "<... Heathcliff?>"
+    },
+    {
+      "id": 83,
+      "model": "히스클리프",
+      "content": "K-kasanın ona ait olduğunu bilmiyordum! Baksana! Üstünde renkli kedi çıkartmaları var! Bunun Orta'nın Büyük Abi'sinin kasası olduğunu tahmin etmek için zırdeli olmak lazım, değil mi?!"
+    },
+    {
+      "id": 84,
+      "model": "작은형님책",
+      "teller": "Büyük Abi",
+      "title": "Orta",
+      "content": "Herkesin... farklı zevkleri vardır; tıpkı Büyük Göl'ün sayısız, rengârenk Gölleri gibi."
+    },
+    {
+      "id": 85,
+      "model": "작은형님책",
+      "teller": "Büyük Abi",
+      "title": "Orta",
+      "content": "Farklı ve çeşitli zevklere karşı bu bariz saygısızlığınız da İntikam Kitabı'na eklenmek zorunda."
+    },
+    {
+      "id": 86,
+      "model": "로쟈",
+      "content": "Biri şu Heath'i sustursun lütfen, o kitaba daha fazla şey ekletmeden..."
+    },
+    {
+      "id": 87,
+      "model": "히스클리프",
+      "content": "Hık..."
+    },
+    {
+      "id": 88,
+      "model": "단테2",
+      "content": "<Heathcliff... Bu kuponların kime, neye ya da nereye ait olduğunu biliyor muydun bari?>"
+    },
+    {
+      "id": 89,
+      "model": "히스클리프",
+      "content": "Tabii ki hayır... Kahretsin..."
+    },
+    {
+      "id": 90,
+      "model": "돈키호테",
+      "content": "Hıçk... O hâlde bu hikâyedeki kötüler biz miyiz? Birer hırsız serseriye mi dönüştük yani? Neden böylesi bir alçaklığa cüret ettin, Heathcliff..."
+    },
+    {
+      "id": 91,
+      "model": "돈키호테",
+      "content": "Bir kuaför salonuna dönüp ikinci kez bile bakmamışsındır, öyleyse neden..."
+    },
+    {
+      "id": 92,
+      "model": "히스클리프",
+      "content": "K-kendimce sebeplerim var..."
+    },
+    {
+      "id": 93,
+      "model": "뫼르소",
+      "content": "Yine de iyi bir haber var..."
+    },
+    {
+      "id": 94,
+      "model": "뫼르소",
+      "content": "Kuponları geri verseniz bile bağışlanma ihtimaliniz son derece düşük. Hatta sıfıra sonsuz derecede yakın."
+    },
+    {
+      "id": 95,
+      "model": "뫼르소",
+      "content": "Dolayısıyla kuponları elinde tutman bu karşılaşmanın sonucunda hiçbir fark yaratmayacak, Heathcliff. Artık seninler."
+    },
+    {
+      "id": 96,
+      "model": "뫼르소",
+      "content": "Kötü haber ise..."
+    },
+    {
+      "id": 97,
+      "model": "싱클레어",
+      "content": "... Heathcliff onları kullanma fırsatı bile bulamadan hepimizin O.O.F. olacağı..."
+    },
+    {
+      "id": 98,
+      "content": "Uzun ve tutkulu konuşmasının sonuna gelmesiyle birlikte, Orta'nın Büyük Abi'si ve Don Quixote'nin ikisi de gözlerindeki yaşları sildi."
+    },
+    {
+      "id": 99,
+      "model": "작은형님책",
+      "teller": "Büyük Abi",
+      "title": "Orta",
+      "content": "Ve günahlarınızın bedeli..."
+    },
+    {
+      "id": 100,
+      "model": "작은형님책",
+      "teller": "Büyük Abi",
+      "title": "Orta",
+      "content": "Şey... Bakalım. 8. Başlık, 20. Bölüm diyor ki..."
+    },
+    {
+      "id": 101,
+      "model": "작은형님책",
+      "teller": "Büyük Abi",
+      "title": "Orta",
+      "content": "A sırası... 6. Satır... Kuaför Salonu Kuponları..."
+    },
+    {
+      "id": 102,
+      "model": "단테2",
+      "content": "<O kitapta birisi kuaför salonu kuponlarını çalarsa diye talimatlar mı var?!>"
+    },
+    {
+      "id": 103,
+      "model": "작은형님책",
+      "teller": "Büyük Abi",
+      "title": "Orta",
+      "content": "Aha! Buldum."
+    },
+    {
+      "id": 104,
+      "model": "작은형님책",
+      "teller": "Büyük Abi",
+      "title": "Orta",
+      "content": "Olaya karışan tüm tarafların eksiksiz ve mutlak imhası; kupon hırsızının ve onunla bağlantılı herkesin infazı. Derhâl yürürlüğe girer."
+    },
+    {
+      "id": 105,
+      "model": "료슈",
+      "content": "Hıh. Gerçekten de tam bir B.A."
+    },
+    {
+      "id": 106,
+      "model": "작은형님발광",
+      "teller": "Ricardo",
+      "title": "Orta'nın Büyük Abi'si",
+      "content": "Adım Ricardo, Orta'nın bir Büyük Abi'siyim. Yok olmadan önce hatırlayacağınız son şey adım olsun. Ne de olsa anılar önemlidir."
+    },
+    {
+      "id": 107,
+      "content": "Ryōshū izmaritine kadar içtiği o son sigarasını yere fırlattı..."
+    },
+    {
+      "id": 108,
+      "model": "료슈",
+      "content": "Tatmin etmedi... Bir dahaki sefere düzgün, lüks bir sigara alacağım. ... Tabii bir dahaki sefere diye bir şey olursa."
+    },
+    {
+      "id": 109,
+      "content": "Ve Büyük Abi kelimenin tam anlamıyla havaya fırladı."
+    }
+  ]
+}
