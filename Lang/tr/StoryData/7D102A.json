@@ -1,0 +1,374 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Ego'nun Derinlikleri - Labirent",
+      "content": "Sancho..."
+    },
+    {
+      "id": 1,
+      "content": "... Don Quixote'nin ıssızlığı gözlemleme emrine uyarcasına önümüzde beliren labirente girdi."
+    },
+    {
+      "id": 2,
+      "model": "가시춘",
+      "content": "……."
+    },
+    {
+      "id": 3,
+      "model": "가시춘",
+      "content": "Yani o Kan İblisi... daha önce hayatımı kurtaran o arkadaşınızla aynı kişi mi?"
+    },
+    {
+      "id": 4,
+      "model": "홍루",
+      "content": "Evet. Aynı kişi."
+    },
+    {
+      "id": 5,
+      "model": "오티스",
+      "content": "Delirdin mi? Bunların hiçbiri kafana dank etmiyor mu? Söylediği şeyler? Bu \"Don Quixote\" hiç de—"
+    },
+    {
+      "id": 6,
+      "model": "홍루",
+      "content": "Hmm... ama benim gördüğüm kadarıyla hâlâ aynı kişi."
+    },
+    {
+      "id": 7,
+      "content": "Hong Lu kendinden emin bir şekilde yanıt verir."
+    },
+    {
+      "id": 8,
+      "content": "Ya da... belki de normalde böyle konuşuyordu. Şüpheye düştüğümüzde bile, kendimizi bir yol ayrımında bulduğumuzda bile sesi her zaman o sakin özgüveni taşırdı. Öyle ki neredeyse gülünç görünürdü."
+    },
+    {
+      "id": 9,
+      "content": "Ama... geriye dönüp baktığımda, yanıldığından çok haklı çıkmıştı."
+    },
+    {
+      "id": 10,
+      "content": "... Ve umarım bugün de durum böyledir."
+    },
+    {
+      "id": 11,
+      "content": "Bu umuda inanmaya çalışıyorum."
+    },
+    {
+      "id": 12,
+      "model": "오티스",
+      "content": "Lanet olsun... hepsine lanet olsun...! Hepiniz korkak ve sünepesiniz...! O yaratık ne yapacağı belli olmayan bir hayvan gibi aniden bize saldırırsa, hepimiz—"
+    },
+    {
+      "id": 13,
+      "model": "단테",
+      "content": "<Outis.>"
+    },
+    {
+      "id": 14,
+      "model": "오티스",
+      "content": "... Evet."
+    },
+    {
+      "id": 15,
+      "content": "Outis dikleşti ve her zamanki askerî sertliğiyle bana doğru baktı. Ancak metanetli ifadesinin ardına gizlemeye çalıştığı endişe ve güvensizliği görebiliyordum."
+    },
+    {
+      "id": 16,
+      "content": "Bu kaçınılmazdı. Sebebi ne olursa olsun, Sinner'lardan bir şeyler gizlemiştim."
+    },
+    {
+      "id": 17,
+      "content": "Outis ise bilgi saklanması konusunda çok hassastır, bu yüzden bu duruma bu kadar öfkelenmesi hiç şaşırtıcı değil."
+    },
+    {
+      "id": 18,
+      "content": "Ancak konuştuğum kişi Outis olduğu için..."
+    },
+    {
+      "id": 19,
+      "model": "단테",
+      "content": "<Don Quixote'nin... yani Sancho'nun peşinden gideceğiz.>"
+    },
+    {
+      "id": 20,
+      "model": "오티스",
+      "content": "Ama bu—"
+    },
+    {
+      "id": 21,
+      "model": "단테",
+      "content": "<Kusura bakma, sözümü bitirmeme izin ver.>"
+    },
+    {
+      "id": 22,
+      "model": "오티스",
+      "content": "... Evet. Özür dilerim."
+    },
+    {
+      "id": 23,
+      "model": "단테",
+      "content": "<Tam olarak ne düşündüğünü bilemem. Zihin okuyamıyorum, biliyorsun. Ama bu durumdan memnun olmadığını biliyorum.>"
+    },
+    {
+      "id": 24,
+      "model": "오티스",
+      "content": "……."
+    },
+    {
+      "id": 25,
+      "model": "단테",
+      "content": "<Zamanı geldiğinde her şeyi açıklayabileceğim. Bu yüzden...>"
+    },
+    {
+      "id": 26,
+      "model": "단테",
+      "content": "<... zafere giden yolumuz olduğuna inandığım bu yolda bana güvenip beni takip etmeni istiyorum.>"
+    },
+    {
+      "id": 27,
+      "content": "Outis'in şikâyeti muhtemelen ağzından dökülenlerden çok daha derindir."
+    },
+    {
+      "id": 28,
+      "content": "Onu rahatsız eden sadece istihbaratın gizlenmesi değildi... Asıl endişelendiği şey, bu eksikliğin beni, kendisini ve operasyonun bizzat kendisini tehlikeye atmasıydı. İşte o böyle bir Sinner."
+    },
+    {
+      "id": 29,
+      "content": "Öyleyse çözüm tam da bu noktaya değinmek olmalı. Ona her şeyin plana göre gittiğini söylemek."
+    },
+    {
+      "id": 30,
+      "model": "단테",
+      "content": "<Şimdiye kadar yaptığımız her görevin benim Golden Bough ile rezonansa girmemle sonuçlandığını hatırlıyor musun? Ve bunları çözmenin anahtarının hep bu olduğunu?>"
+    },
+    {
+      "id": 31,
+      "model": "단테",
+      "content": "<Bu sefer de farklı olmayacak, muhteme— Hayır, farklı olmayacak, bundan eminim.>"
+    },
+    {
+      "id": 32,
+      "model": "오티스",
+      "content": "... Eğer arzunuz buysa..."
+    },
+    {
+      "id": 33,
+      "model": "오티스",
+      "content": "... bu benim için bir emirdir."
+    },
+    {
+      "id": 34,
+      "model": "단테",
+      "content": "<Seni de peşimizden sürüklediğim için üzgünüm...>"
+    },
+    {
+      "id": 35,
+      "model": "오티스",
+      "content": "... Bu operasyonun sonucu ne olursa olsun ve muhakemeniz ne kadar sağlam olursa olsun... Ben, Outis, rütbenizin size verdiği otoriteye boyun eğmedim."
+    },
+    {
+      "id": 36,
+      "model": "오티스",
+      "content": "Sizi takip etme kararım, işaret ettiğim olası riskleri anlama ve açıklama çabanıza dayanıyor. Bu yüzden... şimdi bilgeliğinize itaat ediyorum."
+    },
+    {
+      "id": 37,
+      "model": "오티스",
+      "content": "Ya da belki geçmişinize dair anılar, bilinçaltınızda şu anki davranışlarınızı etkiliyordur."
+    },
+    {
+      "id": 38,
+      "model": "단테",
+      "content": "<Yine de hiçbir şey hatırlamıyorum...>"
+    },
+    {
+      "id": 39,
+      "model": "오티스",
+      "content": "Don Quixote... Baş Yönetici... Hafıza kaybı kesinlikle çoğumuz için işleri zorlaştırdı, değil mi?"
+    },
+    {
+      "id": 40,
+      "model": "홍루",
+      "content": "Sonuçta Şehir'de insanların anılarını silmenin pek çok yolu var."
+    },
+    {
+      "id": 41,
+      "model": "가시춘",
+      "content": "... Evet. İnsanların anılarını silmenin bir sürü yolu var, üstelik bunlar sadece halka açık bilinenler."
+    },
+    {
+      "id": 42,
+      "model": "가시춘",
+      "content": "En yaygın yöntem, birinin anısını başka bir nesneye ya da kişiye aktarmaktır. Şehir'in bazı bölgelerinde bunları yerel ürün olarak bile satıyorlar."
+    },
+    {
+      "id": 43,
+      "model": "가시춘",
+      "content": "Bir diğeri ise anıları tamamen yok etmektir. Ucuzdur ama diğer anıları da etkileme riski taşıdığı için bu yöntemi yalnızca çaresiz Backstreet'ler sakinleri kullanır."
+    },
+    {
+      "id": 44,
+      "model": "가시춘",
+      "content": "Ve... şimdiye kadar bilinmeyen ve hâlâ ulaşılamaz olan son yöntemi de biliyoruz."
+    },
+    {
+      "id": 45,
+      "model": "가시춘",
+      "content": "Unutuluş Nehri... namıdiğer Lethe."
+    },
+    {
+      "id": 46,
+      "model": "가시춘",
+      "content": "Bu Nehrin sularından içmek, kişinin anılarını bilincinin ötesindeki bir perdenin ardına, tıpkı bir rüyadan kalma anılar gibi belirsiz, puslu ve silik hâle gelene dek gömmesini sağlar."
+    },
+    {
+      "id": 47,
+      "model": "홍루",
+      "content": "Demek aradığın şey buydu... Xichun."
+    },
+    {
+      "id": 48,
+      "model": "가시춘",
+      "content": "Tam olarak değil. Unutuluş Nehri'nin yakınlarında başka bir akıntı."
+    },
+    {
+      "id": 49,
+      "model": "가시춘",
+      "content": "Aradığım Nehrin, büyüklerimizin bu kadar umutsuzca peşinde koştuğu zihin ölümsüzlüğüyle bir ilgisi olduğundan şüpheleniyorum."
+    },
+    {
+      "id": 50,
+      "model": "홍루",
+      "content": "Ah. Yaşlanmaktan ve ölümden kurtulmak, değil mi?"
+    },
+    {
+      "id": 51,
+      "model": "가시춘",
+      "content": "Evet, o eski, bıktırıcı şey."
+    },
+    {
+      "id": 52,
+      "content": "Belki de... benim anılarım da böyle silinmiştir."
+    },
+    {
+      "id": 53,
+      "content": "Anılarıma dair rüya gibi bir hatırlayışım bile yok; sanki doğrudan kafamdan sökülüp atılmışlar gibi."
+    },
+    {
+      "id": 54,
+      "content": "Yani ya başka bir kişiye ya da bir nesneye aktarıldı..."
+    },
+    {
+      "id": 55,
+      "content": "... ya da bir daha asla kurtarılamayacak şekilde tamamen yok edildi."
+    },
+    {
+      "id": 56,
+      "content": "Yine de bunu kimin, nasıl ve neden yaptığına dair hiçbir fikrim yok."
+    },
+    {
+      "id": 57,
+      "model": "가시춘",
+      "content": "……."
+    },
+    {
+      "id": 58,
+      "content": "Saatim tiktaklamaya devam ederken Jia Xichun kısa bir an bana baktı, ardından dikkatini tekrar Hong Lu'ya çevirdi."
+    },
+    {
+      "id": 59,
+      "model": "가시춘",
+      "content": "İşte bu yüzden bu 'Bari'ye ait o cılız izler benim için çok önemli."
+    },
+    {
+      "id": 60,
+      "model": "가시춘",
+      "content": "Sana daha fazla ayrıntı veremem ama onları görüyorum. Onun kadim izlerini burada görebiliyorum."
+    },
+    {
+      "id": 61,
+      "model": "가시춘",
+      "content": "Hadi ama, bu senin için de önemli. Eğer varisler olarak hayatta kalmak istiyorsak, büyüklerimizin aradığı o şeyi, o ölümsüzlü—"
+    },
+    {
+      "id": 62,
+      "content": "Jia Xichun cümlesinin ortasında kendini durdurur."
+    },
+    {
+      "id": 63,
+      "model": "홍루",
+      "content": "Anlıyorum. Demek yollarımızın ayrılması gereken yer burası."
+    },
+    {
+      "id": 64,
+      "model": "가시춘",
+      "content": "Evet."
+    },
+    {
+      "id": 65,
+      "model": "로쟈",
+      "content": "Şimdiden gidiyor musun?"
+    },
+    {
+      "id": 66,
+      "model": "홍루",
+      "content": "Yol ikiye ayrılıyor ve her birimiz kendi patikasından gitmek zorunda. Veda etme vakti geldi."
+    },
+    {
+      "id": 67,
+      "model": "가시춘",
+      "content": "... Eğer arkadaşınız anılarını gerçekten Unutuluş Nehri'nin sularından içtiği için kaybettiyse..."
+    },
+    {
+      "id": 68,
+      "model": "가시춘",
+      "content": "... o hâlde zihni son derece allak bullak olmalı. O puslu, kâbus gibi görüntülerin aslında sadece rüya değil, kendi anıları olduğu gerçeğiyle yüzleşmek..."
+    },
+    {
+      "id": 69,
+      "model": "홍루",
+      "content": "... Evet. Üzücü olacak. Ve karmaşık."
+    },
+    {
+      "id": 70,
+      "model": "홍루",
+      "content": "Neticede rüyayı gören kim? O rüyada var olan ben miyim, yoksa ondan uyanmış olan ben mi?"
+    },
+    {
+      "id": 71,
+      "model": "홍루",
+      "content": "Eh. Hangisi olursa olsun, ister bir kelebek olsun ister olmasın, sanırım bir kez daha kanat çırpıp uçacaktır."
+    },
+    {
+      "id": 72,
+      "model": "홍루",
+      "content": "Bana haber verdiğin için teşekkürler, Xichun."
+    },
+    {
+      "id": 73,
+      "model": "가시춘",
+      "content": "... Evet. Sanırım buralarda vaktini sadece bulutların peşinde koşarak geçirmemişsin, ağabey."
+    },
+    {
+      "id": 74,
+      "model": "가시춘",
+      "content": "Görüşürüz. Çok yakında tekrar karşılaşacağımıza dair bir his var içimde."
+    },
+    {
+      "id": 75,
+      "model": "단테",
+      "content": "<......>"
+    },
+    {
+      "id": 76,
+      "model": "홍루",
+      "content": "Sen öyle diyorsan, Xichun, öyle olacaktır."
+    },
+    {
+      "id": 77,
+      "model": "가시춘",
+      "content": "Vedalaşmakla zahmet etme. Zaman kaybı olur."
+    }
+  ]
+}

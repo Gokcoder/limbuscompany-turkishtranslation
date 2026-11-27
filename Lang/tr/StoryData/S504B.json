@@ -1,0 +1,798 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "U Corp.'un Marlin Liman Gemisi",
+      "model": "베르길리우스",
+      "content": "Pekâlâ. Kısa bir süreliğine... yollarımızın ayrıldığı yer burası."
+    },
+    {
+      "id": 1,
+      "model": "베르길리우스",
+      "content": "Charon ve benim burada halletmemiz gereken bir işimiz var."
+    },
+    {
+      "id": 2,
+      "model": "로쟈",
+      "content": "İş mi? Neden? Bu seferki neymiş~?"
+    },
+    {
+      "id": 3,
+      "model": "베르길리우스",
+      "content": "......"
+    },
+    {
+      "id": 4,
+      "model": "베르길리우스",
+      "content": "... Biraz Deniz Kızı parfümü alacağım. Bu kadarını bilmeniz yeterli."
+    },
+    {
+      "id": 5,
+      "content": "Vergilius, tam önümüzdeki bir ilana bakarak söyledi bunu."
+    },
+    {
+      "id": 6,
+      "content": "'Doğrudan sol yüzgeçlerinden çıkarılmış şişelerce Deniz Kızı Parfümü! Özel indirim!'"
+    },
+    {
+      "id": 7,
+      "model": "돈키호테",
+      "content": "Oho! Bizim için de biraz tedarik etmeyi mi planlıyorsun? Şu 'Deniz Kızı Parfümü'nü pek bir merak ettim doğrusu. Büyük Göl'de bizi daha ne gibi acayiplikler bekliyordur kim bilir?"
+    },
+    {
+      "id": 8,
+      "model": "파우스트",
+      "content": "U Corp. halkının önemli bir gelir kaynağı Balina ve Deniz Kızı ürünleri satmaktır. Balina yağı, Deniz Kızı gözyaşları, Deniz Kızı parfümleri, Balina mutfağı ve daha niceleri buna örnek verilebilir."
+    },
+    {
+      "id": 9,
+      "model": "돈키호테",
+      "content": "Ooo! Bakınız! Şu ötede bir dondurma satıcısı görüyorum!"
+    },
+    {
+      "id": 10,
+      "model": "그레고르",
+      "content": "… Sardalya Balinası aromalı dondurma mı…? Bu sana nasıl iştah açıcı gelebiliyor?"
+    },
+    {
+      "id": 11,
+      "model": "히스클리프",
+      "content": "… Sardalyalar şekilleri biraz tuhaf olsa da gayet lezzetli bir atıştırmalıktır."
+    },
+    {
+      "id": 12,
+      "model": "돈키호테",
+      "content": "Heyhat, ben Marlin Balinası dondurmasının tadını öğrenmeye daha hevesliyim..."
+    },
+    {
+      "id": 13,
+      "model": "이상",
+      "content": "Varacağımız yere kadar bize eşlik etmeyecek misiniz, sevgili rehberimiz?"
+    },
+    {
+      "id": 14,
+      "model": "베르길리우스",
+      "content": "... Rehberiniz olarak görevimi tamamladım."
+    },
+    {
+      "id": 15,
+      "model": "베르길리우스",
+      "content": "Size doğru yönü gösteririm, sorumluluğum da orada biter. Yolun sonuna kadar size eşlik etmek benim işim değil."
+    },
+    {
+      "id": 16,
+      "model": "이상",
+      "content": "Haklı olabilirsiniz belki... lakin sözleriniz bir hayli mesafeli geliyor kulağa."
+    },
+    {
+      "id": 17,
+      "model": "베르길리우스",
+      "content": "O hâlde beni doğru duymuşsun, Yi Sang. Hiçbirinizle arkadaş olmak gibi bir niyetim yok. İstediğim de söylenemez."
+    },
+    {
+      "id": 18,
+      "model": "베르길리우스",
+      "content": "Hah. Bu ayaküstü sohbetler sizi yanlış bir izlenime sürüklemesin."
+    },
+    {
+      "id": 19,
+      "model": "베르길리우스",
+      "content": "Şimdi, Bayan Faust."
+    },
+    {
+      "id": 20,
+      "model": "파우스트",
+      "content": "Müttefiklerimiz bizi bekliyor."
+    },
+    {
+      "id": 21,
+      "model": "파우스트",
+      "content": "Sahadaki Öncü Ekip, Golden Bough'u barındıran Lobotomy Corp. Şubesi'nin konumunu bize iletecektir."
+    },
+    {
+      "id": 22,
+      "model": "파우스트",
+      "content": "Son iletişimimize göre bizi... orada bekliyor olmalılar."
+    },
+    {
+      "id": 23,
+      "place": "U Corp.'un Karanlık Köşeleri",
+      "model": "싱클레어",
+      "content": "Burası biraz ürkütücüymüş..."
+    },
+    {
+      "id": 24,
+      "model": "로쟈",
+      "content": "Burada kimseyi göremiyorum. Ne iş, Fau?"
+    },
+    {
+      "id": 25,
+      "model": "파우스트",
+      "content": "... Ses tonunuzdan benden şüphe duyduğunuzu anlayabiliyorum. Bana iletilen konum burasıydı."
+    },
+    {
+      "id": 26,
+      "model": "히스클리프",
+      "content": "Hah, yani ilk biz mi geldik? Harika be. Öncü ekipmiş? Gecikmiş ekip desek daha doğru olur, değil mi?"
+    },
+    {
+      "id": 27,
+      "model": "파우스트",
+      "content": "Küçük bir düzeltme yapmama izin verin. Planlanandan yaklaşık 1 saat 30 dakika geç vardık."
+    },
+    {
+      "id": 28,
+      "model": "오티스",
+      "content": "Hm, tuhaf. J Corp.'ta karşılaştığımız LCCB Ajanları çoktan olay yerindeydi ve..."
+    },
+    {
+      "id": 29,
+      "teller": "Sinner'lar",
+      "title": "Sinner'lar",
+      "content": "......"
+    },
+    {
+      "id": 30,
+      "content": "Eminim bu söz herkese aynı ikiliyi hatırlatmıştır."
+    },
+    {
+      "id": 31,
+      "content": "Bana da öyle."
+    },
+    {
+      "id": 32,
+      "content": "Onları bir anlığına bile düşünmek..."
+    },
+    {
+      "id": 33,
+      "model": "쌍갈고리파조직원1",
+      "teller": "???",
+      "title": "???",
+      "content": "Hırk! Horrr..."
+    },
+    {
+      "id": 34,
+      "model": "뫼르소",
+      "content": "Görünüşe göre gelişimizi beklemek yerine uykuya dalmayı yeğlemişler."
+    },
+    {
+      "id": 35,
+      "content": "……."
+    },
+    {
+      "id": 36,
+      "content": "Effie, Saude... Sizi hiç hak etmedik."
+    },
+    {
+      "id": 37,
+      "model": "쌍갈고리파조직원1",
+      "teller": "???",
+      "title": "???",
+      "content": "Öff... Hiçbirinizin saati yok mu be?! Neyiniz var sizin?!"
+    },
+    {
+      "id": 38,
+      "model": "이상",
+      "content": "Ah... Özür dileriz... Acele ederken buraya gelirken öngöremediğimiz bir aksilikle karşılaştık da..."
+    },
+    {
+      "id": 39,
+      "model": "쌍갈고리파조직원1",
+      "teller": "???",
+      "title": "???",
+      "content": "Peh, o zaman yola çıkmadan önce bunu niye hesaba katmadınız? *Esner*"
+    },
+    {
+      "id": 40,
+      "content": "Yük konteynerinin köşesinden biri uykusundan uyanıp geriniyor."
+    },
+    {
+      "id": 41,
+      "model": "단테2",
+      "content": "<Sesleri... tuhaf derecede agresif geliyor...>"
+    },
+    {
+      "id": 42,
+      "model": "홍루",
+      "content": "...!"
+    },
+    {
+      "id": 43,
+      "model": "홍루",
+      "content": "Vay, vay!"
+    },
+    {
+      "id": 44,
+      "model": "단테2",
+      "content": "<Hong Lu, dur—>"
+    },
+    {
+      "id": 45,
+      "model": "홍루",
+      "content": "Rozetiniz ters dönmüş. Dış görünüşünüze her zaman özen göstermeyi unutmayın!"
+    },
+    {
+      "id": 46,
+      "model": "쌍갈고리파조직원1",
+      "teller": "???",
+      "title": "???",
+      "content": "……."
+    },
+    {
+      "id": 47,
+      "model": "홍루",
+      "content": "Hı? Üzerinizdeki bu yapışkan kırmızı şey de ne..."
+    },
+    {
+      "id": 48,
+      "content": "Göğsünde ters asılmış bir LCCB Ajanı rozeti duruyordu."
+    },
+    {
+      "id": 49,
+      "content": "Kan içindeydi."
+    },
+    {
+      "id": 50,
+      "model": "쌍갈고리파조직원1",
+      "teller": "???",
+      "title": "???",
+      "content": "... *Esner* Bu rozetin daha dramatik bir etki yaratmasını ummuştum."
+    },
+    {
+      "id": 51,
+      "model": "쌍갈고리파조직원1",
+      "teller": "???",
+      "title": "???",
+      "content": "Dur bakalım~ Limbus Company... Öncü Ekip... Ekip Lideri."
+    },
+    {
+      "id": 52,
+      "model": "쌍갈고리파조직원1",
+      "teller": "???",
+      "title": "???",
+      "content": "Ahmak bizim bölgemizde aylak aylak dolanıyordu. Söylemeden edemeyeceğim, cesurca bir aptallıktı."
+    },
+    {
+      "id": 53,
+      "model": "료슈",
+      "content": "Hıh. Bu acınası gösteri sanata hakaretti. K.K. olmadan sadede gel."
+    },
+    {
+      "id": 54,
+      "model": "쌍갈고리파조직원1",
+      "teller": "???",
+      "title": "???",
+      "content": "Vay canına, beyler! Hem geç kalıyorsunuz hem de bu ne acele? Önce bizi bir dinleseniz ya?"
+    },
+    {
+      "id": 55,
+      "model": "쌍갈고리파조직원1",
+      "teller": "???",
+      "title": "???",
+      "content": "Siz şu... Golden... her ne zıkkımsa onu arıyorsunuz, değil mi?"
+    },
+    {
+      "id": 56,
+      "model": "오티스",
+      "content": "...!"
+    },
+    {
+      "id": 57,
+      "model": "오티스",
+      "content": "Ekip Lideri'ne ne yaptınız?"
+    },
+    {
+      "id": 58,
+      "model": "쌍갈고리파조직원1",
+      "teller": "???",
+      "title": "???",
+      "content": "Sakin olun bakalım. Delikanlı sağ salim yaşıyor."
+    },
+    {
+      "id": 59,
+      "model": "오티스",
+      "content": "O hâlde bu bir rehine pazarlığı."
+    },
+    {
+      "id": 60,
+      "model": "쌍갈고리파조직원1",
+      "teller": "Kaçıran",
+      "title": "???",
+      "content": "Bu benim ilk fidye işim değil, ne demek istediğimi anlıyorsunuzdur."
+    },
+    {
+      "id": 61,
+      "model": "쌍갈고리파조직원1",
+      "teller": "Kaçıran",
+      "title": "???",
+      "content": "Mesele basit. Parayı verin, arkadaşınızı geri alın."
+    },
+    {
+      "id": 62,
+      "model": "쌍갈고리파조직원1",
+      "teller": "Kaçıran",
+      "title": "???",
+      "content": "Parayı alamazsak, arkadaşınızı şuracıktaki yük konteynerine apar topar gömeriz."
+    },
+    {
+      "id": 63,
+      "model": "히스클리프",
+      "content": "Fidye için adam kaçırıyorlar ha... Şerefsiz herifler..."
+    },
+    {
+      "id": 64,
+      "model": "쌍갈고리파조직원1",
+      "teller": "Kaçıran",
+      "title": "???",
+      "content": "Hop, hop! Senin yerinde olsam bunu yapmazdım, delikanlı. Harekete geçmeden önce iyi düşün, ha?"
+    },
+    {
+      "id": 65,
+      "model": "쌍갈고리파조직원1",
+      "teller": "Kaçıran",
+      "title": "???",
+      "content": "En ufak bir terslikte arkadaşın nalları diker."
+    },
+    {
+      "id": 66,
+      "model": "쌍갈고리파조직원1",
+      "teller": "Kaçıran",
+      "title": "???",
+      "content": "Bana sorarsan gayet açık. Dediklerimizi yapın, siz de o arkadaşınızla neşeli maceranıza devam edin. Şu Golden... her neyse onu aramaya geri dönün."
+    },
+    {
+      "id": 67,
+      "model": "쌍갈고리파조직원1",
+      "teller": "Kaçıran",
+      "title": "???",
+      "content": "Hatta anlaşmayı tatlandırmak için size tam teşekküllü bir gurme tur rehberi bile ayarlarız."
+    },
+    {
+      "id": 68,
+      "model": "히스클리프",
+      "content": "... Seni aşağılık kurtçuk..."
+    },
+    {
+      "id": 69,
+      "model": "그레고르",
+      "content": "Tamam, tamam... Anlaşıldı. Durumu kavradım. Bize biraz tartışmak için zaman verin, olur mu?"
+    },
+    {
+      "id": 70,
+      "model": "그레고르",
+      "content": "Bakın, olayı büyütmenin bir anlamı yok. Üstümüze gereksiz dikkat çekmekten başka bir işe yaramaz."
+    },
+    {
+      "id": 71,
+      "model": "그레고르",
+      "content": "Hem fevri davranışlarımız yüzünden o LCCB Ajanı ölürse..."
+    },
+    {
+      "id": 72,
+      "model": "오티스",
+      "content": "Doğru. Bu pazarlıkta kozlar onların elinde."
+    },
+    {
+      "id": 73,
+      "model": "오티스",
+      "content": "Ancak bu ahmakların Golden Bough hakkında pek bir şey bildiklerini sanmıyorum. Muhtemelen yüklü bir fidye koparabileceklerini düşünerek onu tesadüfen kaçırdılar."
+    },
+    {
+      "id": 74,
+      "model": "돈키호테",
+      "content": "Maceramız boyunca kötücül doğaya sahip nice erkek ve kadınla karşılaşmış olsak da böylesine yüzsüz bir alçaklığa daha önce hiç rastlamamıştık..."
+    },
+    {
+      "id": 75,
+      "model": "료슈",
+      "content": "Ne kadar seviyesiz. Sebepsiz bir ucubelikten ibaret."
+    },
+    {
+      "id": 76,
+      "model": "오티스",
+      "content": "Üzerlerine doğrudan atılmak sadece arkadaşlarını peşimize takar. Yerel ve güçlü bir Sendika ile bağlantılı olabilecek arkadaşlarını."
+    },
+    {
+      "id": 77,
+      "model": "뫼르소",
+      "content": "Böyle bir durum gerçekleşirse zafer şansımız düşüktür. Bu durumu etkili bir şekilde yönetebilmek için U Corp. hakkında yeterli istihbarata sahip değiliz."
+    },
+    {
+      "id": 78,
+      "model": "로쟈",
+      "content": "Evet... Bu adamın arkasındaki Sendika'nın ne kadar büyük olduğunu bile bilmiyoruz. Ama konuşma tarzına bakılırsa... bu işi ilk kez yapmıyor gibi, değil mi?"
+    },
+    {
+      "id": 79,
+      "model": "홍루",
+      "content": "Şey... o zaman sadece küçük balık olma ihtimalleri de var, değil mi?"
+    },
+    {
+      "id": 80,
+      "model": "히스클리프",
+      "content": "Küçük balıklarsa hepsini ezip geçelim. Rehinenin kılına bile dokunamadan tepelerine bineriz!"
+    },
+    {
+      "id": 81,
+      "model": "오티스",
+      "content": "... Hayır. Bu, Sendika'larının izinin sürülemeyecek kadar küçük ve dağınık olduğu anlamına da gelebilir."
+    },
+    {
+      "id": 82,
+      "model": "히스클리프",
+      "content": "Öff..."
+    },
+    {
+      "id": 83,
+      "model": "단테2",
+      "content": "<Yani hiçbir şey bilmiyoruz... Harika.>"
+    },
+    {
+      "id": 84,
+      "model": "싱클레어",
+      "content": "Eğer parayı ödemezsek... gerçekten..."
+    },
+    {
+      "id": 85,
+      "model": "히스클리프",
+      "content": "Lanet olsun. Bunların cinsini iyi bilirim. Şehir'in her köşesinde böyle pislikler kaynar. İşler sarpa sararsa rehineyi öldürür, cesedini bile bulamayacağımız bir yere atarlar."
+    },
+    {
+      "id": 86,
+      "content": "Türlü türlü korkunç görüntü ve uğursuz tahminler zihnimizi ele geçirmeye başlıyor."
+    },
+    {
+      "id": 87,
+      "content": "Sözde kaçıranlar kendi aralarında toplanmış, kıkırdayıp gevezelik ediyorlardı. Seçeneklerimizin kısıtlı olduğunu biliyorlardı."
+    },
+    {
+      "id": 88,
+      "model": "단테2",
+      "content": "<Tamam... O zaman önce ne kadar istediklerini sorarak başlayacağım.>"
+    },
+    {
+      "id": 89,
+      "content": "Burada yabancıyız... En azından biraz bilgi toplamaya çalışmak yapabileceğim en iyi şey."
+    },
+    {
+      "id": 90,
+      "model": "이스마엘",
+      "content": "Hıh."
+    },
+    {
+      "id": 91,
+      "content": "Ishmael'in dudaklarından kısa, bıkkın bir iç çekiş döküldü. Başından beri göğsüne yasladığı zıpkının üzerinde kollarını kavuşturmuş bir hâlde burada dikiliyordu."
+    },
+    {
+      "id": 92,
+      "model": "이스마엘",
+      "content": "Onlara para mı ödeyeceksiniz? O şerefsizlere mi? Delirdiniz mi siz?"
+    },
+    {
+      "id": 93,
+      "model": "단테2",
+      "content": "<Başka ne yapabiliriz ki? Şu anda bile rehine...>"
+    },
+    {
+      "id": 94,
+      "model": "이스마엘",
+      "content": "Bahaneleriniz umurumda değil."
+    },
+    {
+      "id": 95,
+      "model": "이스마엘",
+      "content": "Benim tek umurumda olan, aklınıza gelen en iyi hareket tarzının gerçekten bu olup olmadığı."
+    },
+    {
+      "id": 96,
+      "model": "뫼르소",
+      "content": "Yönetici'nin kararlarından şüphe duymak—"
+    },
+    {
+      "id": 97,
+      "model": "이스마엘",
+      "content": "'—gereksizdir.' Evet. Her zamanki gibi ne diyeceğin belli."
+    },
+    {
+      "id": 98,
+      "model": "오티스",
+      "content": "Baş Yönetici'nin kararları emirdir. Onlardan şüphe etmek itaatsizliktir. Ishmael, ne kadar yetkin bir deniz kurdu olursan ol—"
+    },
+    {
+      "id": 99,
+      "model": "이스마엘",
+      "content": "Hah, tamam. Sen öyle diyorsan. Ama kimin umurunda? Bana bir emir vermediler. Bir şey yapmamı da yasaklamadılar. Öyleyse derdin ne senin?"
+    },
+    {
+      "id": 100,
+      "model": "이스마엘",
+      "content": "... Öylece oturup bunun yaşanmasını izleyemem."
+    },
+    {
+      "id": 101,
+      "content": "Ishmael, Kaçıranlara doğru yürüdü. Ses tonundan ve yüz ifadesinden, diğer Sinner'ların söylediklerinin zerrece umurunda olmadığı açıkça belliydi."
+    },
+    {
+      "id": 102,
+      "model": "이스마엘",
+      "content": "Sonuçlarına seve seve katlanırım..."
+    },
+    {
+      "id": 103,
+      "content": "Zıpkınını kaldırmadan önce bana kısa bir bakış attı."
+    },
+    {
+      "id": 104,
+      "model": "이스마엘",
+      "content": "... itaatsizliğimin sonuçlarına, yönetici."
+    },
+    {
+      "id": 105,
+      "content": "Ardından iyice bilenmiş zıpkınını kaçıranlardan birinin tam alnının ortasına sapladı."
+    },
+    {
+      "id": 106,
+      "model": "단테2",
+      "content": "<...?!>"
+    },
+    {
+      "id": 107,
+      "content": "Başından sonuna kadar tüm bu hamlesi öylesine mutlak bir özgüvenle doluydu ki..."
+    },
+    {
+      "id": 108,
+      "content": "... kimse onu durdurmayı aklından bile geçirmedi."
+    },
+    {
+      "id": 109,
+      "content": "Ben de durduramadım."
+    },
+    {
+      "id": 110,
+      "model": "료슈",
+      "content": "A.T.P."
+    },
+    {
+      "id": 111,
+      "content": "Ryōshū haklıydı. Kaçıranın... alnı tamamen parçalanmıştı."
+    },
+    {
+      "id": 112,
+      "model": "싱클레어",
+      "content": "Ishmael...? Az önce ne..."
+    },
+    {
+      "id": 113,
+      "model": "싱클레어",
+      "content": "N-ne yaptın sen az önce?!"
+    },
+    {
+      "id": 114,
+      "content": "Bu şaşkınlık dolu sessizlikten ilk sıyrılan Sinclair oldu."
+    },
+    {
+      "id": 115,
+      "model": "싱클레어",
+      "content": "Rehin aldıkları LCCB Ajanı... Onu az önce tehlikeye attık...! Bizim yüzümüzden, o-o...!"
+    },
+    {
+      "id": 116,
+      "content": "Sinclair zangır zangır titriyordu. Tuttuğu gözyaşlarından mı... yoksa dizginlenemeyen bir öfkeden mi olduğunu anlayamadım."
+    },
+    {
+      "id": 117,
+      "model": "싱클레어",
+      "content": "Tıpkı o zamanki gibi...! Tıpkı o zaman... Effie ve Saude'de olduğu gibi...!"
+    },
+    {
+      "id": 118,
+      "model": "싱클레어",
+      "content": "Daha sadece birkaç ay önceydi...! Sakın bana bunu çoktan atlattığını söyleme!"
+    },
+    {
+      "id": 119,
+      "model": "단테2",
+      "content": "<...!>"
+    },
+    {
+      "id": 120,
+      "content": "Sinclair'in... anıları mı?"
+    },
+    {
+      "id": 121,
+      "content": "Saude ve Effie'nin bir görüntüsünü gördüm—ikisi de gülümsüyordu. İkisi de mükemmel saha Ajanlarıydı."
+    },
+    {
+      "id": 122,
+      "content": "Ve ikisi de mükemmel Ajanlar oldukları için gözlerimizin önünde son anlarına kadar acı çektiler."
+    },
+    {
+      "id": 123,
+      "content": "Üstelik kendi eski evinde, gözlerinin önünde yavaş yavaş can vermelerini çaresizce izlemek zorunda kalmıştı..."
+    },
+    {
+      "id": 124,
+      "content": "O gün anılarına dağlanmış olmalıydı."
+    },
+    {
+      "id": 125,
+      "content": "Tekne Atölyesi'nde tanık olduğum Ishmael'in görüsünü hatırladım."
+    },
+    {
+      "id": 126,
+      "content": "... Acaba o da onun anılarına kazınmış bir an mıydı..."
+    },
+    {
+      "id": 127,
+      "model": "이스마엘",
+      "content": "......"
+    },
+    {
+      "id": 128,
+      "content": "Ishmael, Sinclair'in sorularını yanıtlamaya değer bulmamış gibiydi. Kapalı yük konteynerlerinden birine doğru yürüyüp tekmeleyerek kapağını açtı."
+    },
+    {
+      "id": 129,
+      "content": "Öleli o kadar uzun zaman olmuş ki rengi ve dokusu yaşayan bir insanınkine zar zor benzeyen bir ceset yere yığıldı."
+    },
+    {
+      "id": 130,
+      "model": "단테2",
+      "content": "<...!>"
+    },
+    {
+      "id": 131,
+      "model": "이스마엘",
+      "content": "Bu öleli en az bir hafta olmuş. Ve elbette, bizim LCCB Ajanımız değil."
+    },
+    {
+      "id": 132,
+      "content": "Ishmael cesedi tekmeleyerek sırtüstü çevirdi."
+    },
+    {
+      "id": 133,
+      "model": "이스마엘",
+      "content": "Görünüşe bakılırsa bu, Marlin Limanı'nı ziyarete gelen bir turistmiş. Sırf manzarasını görmek için Büyük Göl'e seyahat edebildiğine göre parası da bolmuş herhâlde. Korsanların istediği her türlü fidyeyi ödeyebilecek durumdaymış."
+    },
+    {
+      "id": 134,
+      "model": "이스마엘",
+      "content": "Kaçır. Haraç kes. İnfaz et. Bu Sendikalar, zamanla isimleri ve örgütlenmeleri değişse de U Corp.'ta epey bir süredir bu üç adımı tekrarlayıp duruyorlar. Haşere gibi her yerdeler."
+    },
+    {
+      "id": 135,
+      "model": "이스마엘",
+      "content": "Burada onlara 'korsan' demek daha doğru olur."
+    },
+    {
+      "id": 136,
+      "model": "이스마엘",
+      "content": "Rehineleri asla geri vermezler. Para kaynağı kuruyana kadar durmadan daha fazla fidye isterler..."
+    },
+    {
+      "id": 137,
+      "content": "Ishmael ayağıyla cesedi dürttü."
+    },
+    {
+      "id": 138,
+      "model": "이스마엘",
+      "content": "Sonra da rehineleri öldürürler. Tıpkı şunun işini bitirdikleri gibi."
+    },
+    {
+      "id": 139,
+      "model": "돈키호테",
+      "content": "... Böylesi trajediler pek bir yaygın olmalı... Bu nasıl olabilir? Neden tek bir kahraman bile çıkıp şu alçaklara dur demiyor?"
+    },
+    {
+      "id": 140,
+      "model": "돈키호테",
+      "content": "B-burası turistik bir yer sanıyordum, değil miymiş?"
+    },
+    {
+      "id": 141,
+      "model": "로쟈",
+      "content": "Şey... Bu genellikle bu küçük balıkları kollayan daha büyük bir balık olduğu anlamına gelir."
+    },
+    {
+      "id": 142,
+      "model": "돈키호테",
+      "content": "Hayır! Bunun bir önemi yok! Böylesi alçakların Şehir'de elini kolunu sallayarak dolaşmasına izin vermek...!"
+    },
+    {
+      "id": 143,
+      "model": "돈키호테",
+      "content": "Ah, Şehir'in Fixer'ları bu rezaletten henüz haberdar değildir mutlaka. Belki de diğer muhtaçların yardımına koşmakla meşguldüler, evet! Bunu başka hiçbir şey açıklayamaz!"
+    },
+    {
+      "id": 144,
+      "model": "돈키호테",
+      "content": "Adil ve onurlu Birliklerden birine bir mektup gönderecek olsak—"
+    },
+    {
+      "id": 145,
+      "model": "이스마엘",
+      "content": "Don Quixote... Lütfen."
+    },
+    {
+      "id": 146,
+      "model": "이스마엘",
+      "content": "Artık şu hayal dünyandan uyanmanın vakti gelmedi mi? 'Adalet', 'alçaklar' hakkındaki zırvalarından bıktım usandım."
+    },
+    {
+      "id": 147,
+      "model": "돈키호테",
+      "content": "Ben...!"
+    },
+    {
+      "id": 148,
+      "model": "이스마엘",
+      "content": "B-biliyor musun? Boş ver. Duvarla konuşuyor gibiyim. Zaten beni dinleyeceğin yok. Burada oturup öylece beklemek o kadar sinir bozucu ki..."
+    },
+    {
+      "id": 149,
+      "model": "이스마엘",
+      "content": "Bu uyuşukluk yüzünden... hiçbir işi vaktinde halledemiyoruz..."
+    },
+    {
+      "id": 150,
+      "model": "이스마엘",
+      "content": "Şimdiye kadar LCCB Ajanı'yla konuşmuş, ihtiyacımız olan istihbaratı almış olmalıydık...!"
+    },
+    {
+      "id": 151,
+      "content": "Ishmael'in gözleri öfke, sabırsızlık ve kaygıyla etrafta geziniyordu."
+    },
+    {
+      "id": 152,
+      "content": "Mecazi bir fırtına, duyguların birbirine karıştığı bir girdap."
+    },
+    {
+      "id": 153,
+      "model": "이스마엘",
+      "content": "......"
+    },
+    {
+      "id": 154,
+      "content": "Fırtınanın içinde çılgınca ve çaresizce savruluyordu. Onu sabit tutmayı ummam bile mümkün değildi."
+    },
+    {
+      "id": 155,
+      "model": "쌍갈고리파조직원2",
+      "teller": "Kaçıran 2",
+      "title": "???",
+      "content": "B-bunu kendi başınıza sardınız...!"
+    },
+    {
+      "id": 156,
+      "model": "쌍갈고리파조직원2",
+      "teller": "Kaçıran 2",
+      "title": "???",
+      "content": "Burası bizim sularımız! Siz köpeklerin az önce hangi Sendika'ya...!"
+    },
+    {
+      "id": 157,
+      "model": "이스마엘",
+      "content": "Evet. Madem bu işe girdik... O zaman bir an önce bitirelim."
+    }
+  ]
+}

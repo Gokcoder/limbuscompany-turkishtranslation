@@ -1,0 +1,556 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "İşaret Bakıcı Babasının Koridoru",
+      "content": "Başparmak Bakıcı Babasının yıkılan Koridorunu basan Fovistlerle işimizi hallettikten sonra, İşaret'inkine doğru yola çıktık..."
+    },
+    {
+      "id": 1,
+      "content": "...ve varış noktamızda bizi bekleyen birkaç tanıdık yüzle karşılaştık."
+    },
+    {
+      "id": 2,
+      "model": "단테",
+      "content": "<Hı...? Sizin bugün izniniz yok muydu?>"
+    },
+    {
+      "id": 3,
+      "model": "이스마엘",
+      "content": "Evet ama... Ben de geleyim dedim."
+    },
+    {
+      "id": 4,
+      "model": "싱클레어",
+      "content": "Şey... bilirsin işte... Tam bir şeyin ortasındayken bizi çağırıp duruyorsun, ben de bizzat yanında olmamızın daha pratik olabileceğine karar verdim."
+    },
+    {
+      "id": 5,
+      "model": "이상",
+      "content": "Çağrın olabilecek en... uygunsuz anda gerçekleşti."
+    },
+    {
+      "id": 6,
+      "model": "로쟈",
+      "content": "Bak, bilerek yapmadığını biliyorum ama beni çağırdığın üç seferde de bol krem şantili atıştırmalıkların üzerine eğilmiş durumdaydım."
+    },
+    {
+      "id": 7,
+      "model": "로쟈",
+      "content": "Bugün öğrendim ki bayılıp tam mideye indireceğim pastanın içinde kendi şeklimde bir çukurla uyanmak pek de dinlendirici bir mola olmuyormuş, ha ha."
+    },
+    {
+      "id": 8,
+      "model": "단테",
+      "content": "<K-kusura bakmayın...>"
+    },
+    {
+      "id": 9,
+      "model": "단테",
+      "content": "<Çağırmadan önce size bir sormam gerekirdi ama... hâlâ alışmaya çalışıyorum.>"
+    },
+    {
+      "id": 10,
+      "model": "이스마엘",
+      "content": "Tamam, şimdi de <i>fazla</i> özür diliyorsun. Kırgınlık falan yok, bilesin."
+    },
+    {
+      "id": 11,
+      "model": "이스마엘",
+      "content": "Ben biraz egzersiz yapmam gerektiği için takılıyorum peşinize, hepsi bu."
+    },
+    {
+      "id": 12,
+      "model": "앨런",
+      "content": "Ek personel görevlendirmesini takdir ediyorum. Şimdi, bir başka Koridor hakkında bildiğiniz herhangi bir bilgiyi paylaşabilir misiniz?"
+    },
+    {
+      "id": 13,
+      "model": "뉴키라",
+      "content": "Buralarda hep takılırdım, o yüzden burayı biraz bilirim."
+    },
+    {
+      "id": 14,
+      "model": "뉴키라",
+      "content": "Çok yapışkan, sinir bozucu küçük bir..."
+    },
+    {
+      "id": 15,
+      "model": "뉴키라",
+      "content": "Şey... Yok, o maskeli tip değildi. Başka bir... ımm..."
+    },
+    {
+      "id": 16,
+      "model": "뉴키라",
+      "content": "......."
+    },
+    {
+      "id": 17,
+      "model": "앨런",
+      "content": "Hatırlamadığın bir şey mi var?"
+    },
+    {
+      "id": 18,
+      "model": "단테",
+      "content": "<Ah, doğru... Kira muhtemelen Sora'yı hatırlamıyordur.>"
+    },
+    {
+      "id": 19,
+      "model": "싱클레어",
+      "content": "Sora...? Sanırım o isim bize de pek bir şey çağrıştırmıyor."
+    },
+    {
+      "id": 20,
+      "model": "싱클레어",
+      "content": "Eskiden burada yaşayan biri mi?"
+    },
+    {
+      "id": 21,
+      "model": "단테",
+      "content": "<Evet. Yani, Sora İşaret'in Çırağıydı, o yüzden muhtemelen burada yaşıyordu.>"
+    },
+    {
+      "id": 22,
+      "model": "돈키호테",
+      "content": "Hakikaten de, İşaret Çırağı... Huuh... Söyleyin hele, neden Orta, Başparmak ve Yüzük'ün birer Çırağı varken İşaret ve Serçe bundan yoksundur?"
+    },
+    {
+      "id": 23,
+      "model": "이상",
+      "content": "Hm... Beş Parmak'tan yalnızca üçünün birer Çırak tutması gerçekten de epey tuhaf olurdu."
+    },
+    {
+      "id": 24,
+      "model": "이상",
+      "content": "Anılarımı yoklasam da, kokusuz bir havanın izini sürmek gibi—görünmez ve gerçekdışı."
+    },
+    {
+      "id": 25,
+      "model": "뉴키라",
+      "content": "...Hayır, hayır. Biri <i>vardı</i>. Ama—"
+    },
+    {
+      "id": 26,
+      "model": "파우스트",
+      "content": "Serçe ve İşaret'in Çıraklarına dair temsiller... kayıp. Hayır—daha doğrusu, acımasız bir kılıç onları parçalayıp elle tutulmaz bir şekilsizliğe indirgemiş."
+    },
+    {
+      "id": 27,
+      "model": "료슈",
+      "content": "*fırt* Aynı izlenimi bir kez olsun kendim yerine başkasından duymak ne ferahlatıcı."
+    },
+    {
+      "id": 28,
+      "content": "Görünüşe göre iki Çırağı hatırlayan tek kişi ben olduğum için, ilk karşılaşmamıza dönüp Sora hakkında bildiklerimi kısaca paylaştım."
+    },
+    {
+      "id": 29,
+      "model": "뉴키라",
+      "content": "Hım... Pek de unutulacak bir karaktere benzemiyor..."
+    },
+    {
+      "id": 30,
+      "model": "단테",
+      "content": "<Şey, Arayashiki onu lime lime doğradı.>"
+    },
+    {
+      "id": 31,
+      "model": "오티스",
+      "content": "Bu, neden bir olaylar dizisini hatırlarken... aradaki kritik bir kısmın eksikmiş gibi hissettirdiğini açıklıyor."
+    },
+    {
+      "id": 32,
+      "model": "뉴키라",
+      "content": "Neredeyse gözümde canlandırabiliyorum... ürkütücü bir yalnız kurt gibi kendi kendine kıkırdıyordur ve... muhtemelen gözlük de takıyordur, değil mi? Şu animelerdeki kasvetli içe dönük tipler gibi."
+    },
+    {
+      "id": 33,
+      "model": "료슈2",
+      "content": "...Anlıyorum. Demek bu yüzden bir dokumanın her bir ipliğini koparıyormuşum gibi hissediyorum."
+    },
+    {
+      "id": 34,
+      "model": "단테",
+      "content": "<Ryōshū?>"
+    },
+    {
+      "id": 35,
+      "model": "료슈2",
+      "content": "Diyelim ki dünya iplerden ya da ipliklerden yapılmış, Saat."
+    },
+    {
+      "id": 36,
+      "model": "료슈2",
+      "content": "Her savuruşta bu kılıç, birinin varlığını oluşturmak için birbirine dolanan ipliklerin akışını kesiyor."
+    },
+    {
+      "id": 37,
+      "model": "료슈",
+      "content": "Bir nesne bir daha onarılamayacak şekilde sonsuza dek kesildiğinde, geriye ne izinin ne de şeklinin kalacağını düşünürsün..."
+    },
+    {
+      "id": 38,
+      "model": "료슈",
+      "content": "Ama şimdi sen bir kısmını bir araya getirdiğine göre, neredeyse..."
+    },
+    {
+      "id": 39,
+      "content": "Ryōshū daha fazla ayrıntıya girmek yerine, tıpkı başka bir eksik anıyı hatırlıyormuş gibi, sigarasının ucunun küle dönüşme sesi dışında yeniden sessizliğe büründü."
+    },
+    {
+      "id": 40,
+      "content": "...Sanırım kesin olarak bilmediği şeyler hakkında fazla spekülasyon yapmaktan kaçınmaya çalışıyor."
+    },
+    {
+      "id": 41,
+      "model": "뉴키라",
+      "content": "...Kahretsin, bu metayı tamamen bozuyor. Nasıl çalıştığına dair kabaca bir fikrim vardı ama ayrıntıları ilk kez duyuyorum."
+    },
+    {
+      "id": 42,
+      "model": "뉴키라",
+      "content": "Baba, kılıcını tam anlamıyla kullanabilmek için bile <i>dört</i> güçlenme aşamasından geçip mühürleri kaldırmak zorundaydı... Dürüst olmak gerekirse seninkinin bir bedeli olmalı. Senin kılıcın babanınkini tamamen güçsüz bırakıyor!"
+    },
+    {
+      "id": 43,
+      "model": "료슈2",
+      "content": "*fırt* B.M.? Zaten fazlasıyla var."
+    },
+    {
+      "id": 44,
+      "model": "뉴키라",
+      "content": "Oooo, çok doğru. Anılarını kesip atmak bayağı ağır bir bedelmiş, kusura bakma."
+    },
+    {
+      "id": 45,
+      "model": "앨런",
+      "content": "Tamam, yani... Sanırım bu Koridor hakkında verebileceğin bir bilgin yok—"
+    },
+    {
+      "id": 46,
+      "model": "뉴키라",
+      "content": "Ah, bir tane var."
+    },
+    {
+      "id": 47,
+      "model": "뉴키라",
+      "content": "Nereye çıktığını bilmiyorum ama... İşaret'ten olan adam burayı hep kullanırdı."
+    },
+    {
+      "id": 48,
+      "model": "오티스",
+      "content": "Umarım bizi bir İşaret ordusunun ortasına bırakmaz."
+    },
+    {
+      "id": 49,
+      "model": "료슈",
+      "content": "P.O.D. Nadiren büyük gruplar hâlinde toplanırlar."
+    },
+    {
+      "id": 50,
+      "model": "싱클레어",
+      "content": "\"Pek Olası Değil\" dedi."
+    },
+    {
+      "id": 51,
+      "model": "료슈",
+      "content": "......."
+    },
+    {
+      "id": 52,
+      "model": "싱클레어",
+      "content": "A-ah! Bu da ne içindi, Ryōshū?! Dur bir dakika, az önce bana o kılıç kabzasıyla mı vurdun?!"
+    },
+    {
+      "id": 53,
+      "model": "료슈",
+      "content": "...? Ben bir şey yapmadım."
+    },
+    {
+      "id": 54,
+      "content": "Ama gördüm."
+    },
+    {
+      "id": 55,
+      "content": "Ryōshū'nun kını—Araya'nın—bir şeye sinirlenmiş gibi aniden yana doğru savrulup Sinclair'i dürttüğünü gördüm."
+    },
+    {
+      "id": 56,
+      "model": "료슈",
+      "content": "S.B.Y. Zar zor yürüyene kadar K.A.A."
+    },
+    {
+      "id": 57,
+      "model": "싱클레어",
+      "content": "Y-yemin ederim bu bir \"iftira\" falan değil! Bak, o kadar sert dürttün ki kolumda iz kaldı, işte!"
+    },
+    {
+      "id": 58,
+      "content": "Şey... Buna fazla anlam yüklemek istemem ama... kın bir şeye sinirlenmiş gibi tıngırdıyordu."
+    },
+    {
+      "id": 59,
+      "content": "<i><color=#5c53e7>Onun adına yorum yapmayı kes. Bu yüzden bu saçma sapan kısaltmaları uydurmayı bırakmıyor...</i></color>"
+    },
+    {
+      "id": 60,
+      "content": "<i><color=#5c53e7>Daha da kötüleştiriyor. Bir şekilde onun adına çeviri yapmasını durdurmalıyım...</i></color>"
+    },
+    {
+      "id": 61,
+      "model": "단테",
+      "content": "<...Araya?>"
+    },
+    {
+      "id": 62,
+      "content": "Dur bir dakika, az önceki o ses... kulağa çok Araya'nınki gibi geldi..."
+    },
+    {
+      "id": 63,
+      "model": "싱클레어",
+      "content": "D-Dante, sen de gördün, değil mi?"
+    },
+    {
+      "id": 64,
+      "model": "단테",
+      "content": "<Şey...>"
+    },
+    {
+      "id": 65,
+      "model": "단테",
+      "content": "<Ryōshū bir şey yapmadı.>"
+    },
+    {
+      "id": 66,
+      "model": "싱클레어",
+      "content": "Bir dakika, gerçekten mi...? Gerçekten o değil miydi...?"
+    },
+    {
+      "id": 67,
+      "model": "단테",
+      "content": "<Değildi...>"
+    },
+    {
+      "id": 68,
+      "model": "료슈",
+      "content": "Heh... o hâlde karar verilmiştir."
+    },
+    {
+      "id": 69,
+      "content": "Sinclair'e haksızlık etmemek gerekirse, kının nasıl hareket ettiğini tüm ayrıntısıyla benden başka gören olmadı."
+    },
+    {
+      "id": 70,
+      "content": "Bu da kının onu kendi isteğiyle dürttüğünü hayal bile edemeyeceği anlamına geliyor."
+    },
+    {
+      "id": 71,
+      "content": "Görünüşe göre Sinner'lardan hiçbiri de o sesi duymamış..."
+    },
+    {
+      "id": 72,
+      "model": "뉴키라",
+      "content": "Vay be, çocuğa bayağı zorbalık ediyorsunuz ha?"
+    },
+    {
+      "id": 73,
+      "model": "히스클리프",
+      "content": "Eh... Delikanlı kafasına şöyle okkalı bir şaplağı hak edeli çok olmuştu zaten."
+    },
+    {
+      "id": 74,
+      "model": "단테",
+      "content": "<İçeri girmeliyiz. Alan'ı bekletmeyelim.>"
+    },
+    {
+      "id": 75,
+      "content": "Kira bizi neredeyse rahatsız edici derecede sıradan, o kadar özelliksiz bir ahşap kapıya yönlendirdi ki diğer Nest'lerde önünden geçtiğimiz onlarca kapıdan biriyle karıştırabilirdim."
+    },
+    {
+      "id": 76,
+      "content": "Kapıdan geçtiğimiz anda bizi bayat, küflü bir hava dalgası karşıladı..."
+    },
+    {
+      "id": 77,
+      "place": "Bir Zindan, Bir Yerlerde",
+      "model": "단테",
+      "content": "<Sanırım burası bir bodruma iniyor...>"
+    },
+    {
+      "id": 78,
+      "content": "...ve neredeyse zindanı andıran bir bodrum katına çıktık."
+    },
+    {
+      "id": 79,
+      "place": "Rien'in Zindanı",
+      "model": "뉴키라",
+      "content": "Maskeli dayının çağrı cihazı ne zaman ötse bu kapıdan geçerdi."
+    },
+    {
+      "id": 80,
+      "model": "뉴키라",
+      "content": "Yani... bunlar kim?"
+    },
+    {
+      "id": 81,
+      "model": "료슈",
+      "content": "İşaret..."
+    },
+    {
+      "id": 82,
+      "model": "수행자1",
+      "content": "……."
+    },
+    {
+      "id": 83,
+      "model": "료슈",
+      "content": "Yaşam belirtileri... Sadece birkaç saat öncesine kadar burada yaşayan insanlar varmış."
+    },
+    {
+      "id": 84,
+      "model": "료슈",
+      "content": "Burada ne işiniz var, Kâğıt Parçaları?"
+    },
+    {
+      "id": 85,
+      "model": "수행자1",
+      "content": "Yalnızca Buyruğu yerine getiriyorduk."
+    },
+    {
+      "id": 86,
+      "model": "료슈",
+      "content": "Şu Buyruklardan gına geldi artık. Gerçi en azından sizinkiler sinir bozucu bip sesleri çıkarmıyor."
+    },
+    {
+      "id": 87,
+      "content": "Bodrum, raf ömrü uzun ve bozulmayan yiyeceklerle doldurulmuştu..."
+    },
+    {
+      "id": 88,
+      "content": "...ve hücrelerin hepsi, her birinin içindeki derme çatma tuvalete benzeyen yerler dışında tamamen boştu."
+    },
+    {
+      "id": 89,
+      "model": "파우스트",
+      "content": "...Bu zindanın, bir Buyruğu tamamlamak için gerekebilecek çeşitli özelliklere sahip bireyleri hapsetmek amacıyla kullanılmış olması muhtemel."
+    },
+    {
+      "id": 90,
+      "model": "뉴키라",
+      "content": "Cidden mi?"
+    },
+    {
+      "id": 91,
+      "model": "파우스트",
+      "content": "Bu oda basit bir hapisten daha kötü bir şey için kullanılmış gibi görünüyor. Faust'un tahminlerinden biri, tutsakların... Buyruğun hoşuna gidecek şekilde beden ve zihin olarak çeşitli biçimlerde \"koşullandırıldığı\" yönünde."
+    },
+    {
+      "id": 92,
+      "model": "이스마엘",
+      "content": "Öğk... Görünüşe göre o herif de diğerleri kadar deliymiş."
+    },
+    {
+      "id": 93,
+      "model": "뉴키라",
+      "content": "Durun, durun. Şuradaki merdiven yukarı çıkıyor."
+    },
+    {
+      "id": 94,
+      "model": "뉴키라",
+      "content": "Hadi yukarıda ne olduğuna—"
+    },
+    {
+      "id": 95,
+      "model": "수행자1",
+      "content": "......."
+    },
+    {
+      "id": 96,
+      "model": "뉴키라",
+      "content": "...Sinir bozucu herifler ya. Ne halt ediyorsunuz siz?"
+    },
+    {
+      "id": 97,
+      "model": "수행자1",
+      "content": "Bu kapıdan giremezsiniz."
+    },
+    {
+      "id": 98,
+      "model": "뉴키라",
+      "content": "Ha, anladım. Kapı ağzını tıkayan bir griefer daha."
+    },
+    {
+      "id": 99,
+      "model": "료슈",
+      "content": "...Çekilin. Görmem gereken bir şey var."
+    },
+    {
+      "id": 100,
+      "model": "수행자1",
+      "content": "Buyruğun İradesi size izin vermiyor."
+    },
+    {
+      "id": 101,
+      "model": "수행자1",
+      "content": "Bu kapıdan giremezsiniz."
+    },
+    {
+      "id": 102,
+      "model": "단테",
+      "content": "<Ne yapıyoruz?>"
+    },
+    {
+      "id": 103,
+      "model": "그레고르",
+      "content": "Şey... Oraya zorla girmeye değer mi? Bizi içeri sokmamakta epey kararlı görünüyorlar."
+    },
+    {
+      "id": 104,
+      "model": "오티스",
+      "content": "...Tanrılarla—yani, Buyruklarla ilgili her şeyden olabildiğince uzak durmayı tercih ederim ama... bu bodrumda kapının nereye bağlandığına dair hiçbir ipucu yok."
+    },
+    {
+      "id": 105,
+      "model": "이스마엘",
+      "content": "Outis haklı. Bu kapının nereye çıktığını anlamak istiyorsak bir şekilde yukarı çıkmamız gerekecek."
+    },
+    {
+      "id": 106,
+      "model": "료슈",
+      "content": "Eğer Rien bu bodrumu kullanıyorduysa, o zaman..."
+    },
+    {
+      "id": 107,
+      "model": "료슈9장",
+      "content": "...Yukarıda ne olduğunu görmek istiyorum."
+    },
+    {
+      "id": 108,
+      "content": "Dürüst olmak gerekirse, bu kapının bir bodruma bağlandığını öğrenmek bile onu listeden elemek için fazlasıyla yeterli bilgi."
+    },
+    {
+      "id": 109,
+      "content": "Yine de, bunun Ryōshū'nun anılarıyla bir ilgisi varsa..."
+    },
+    {
+      "id": 110,
+      "model": "단테",
+      "content": "<Pekâlâ, o hâlde. Zorlayıp geçelim.>"
+    },
+    {
+      "id": 111,
+      "model": "오티스",
+      "content": "Emrinizi yerine getiriyorum, Baş Yönetici!"
+    },
+    {
+      "id": 112,
+      "model": "수행자1",
+      "content": "Buyruğun İradesi mutlaktır."
+    },
+    {
+      "id": 113,
+      "model": "단테",
+      "content": "<...Öyle midir gerçekten?>"
+    }
+  ]
+}

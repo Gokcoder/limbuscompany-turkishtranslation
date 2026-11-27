@@ -1,0 +1,622 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "content": "<i><color=#5bffde>Çiçekler solar, taç yapraklar dökülür, göğü örten bir çiçek sağanağı;</i></color>"
+    },
+    {
+      "id": 1,
+      "content": "<i><color=#5bffde>Renkler uçar, koku diner—peki kim tutar yasını gidişlerinin?</i></color>"
+    },
+    {
+      "id": 2,
+      "content": "<i><color=#5bffde>Bahçeye giderim, elimde çiçek tırmığı,</i></color>"
+    },
+    {
+      "id": 3,
+      "content": "<i><color=#5bffde>Adımlarımı sakınırım, ezilmesin diye saçılmış çiçek yaprakları.</i></color>"
+    },
+    {
+      "id": 4,
+      "content": "<i><color=#5bffde>Böylece şu dertli dünyada nefes alırım,</i></color>"
+    },
+    {
+      "id": 5,
+      "content": "<i><color=#5bffde>Gözlerimi yummak</i></color>"
+    },
+    {
+      "id": 6,
+      "content": "<i><color=#5bffde>Tek tesellimdir benim.</i></color>"
+    },
+    {
+      "id": 7,
+      "place": "Daguanyuan Ziyafet Salonu",
+      "model": "가모",
+      "content": "Küçük Baoyu. Eve dönüş yolculuğunda hiç durmadan yürüyüp yorulmuş olmalısın."
+    },
+    {
+      "id": 8,
+      "model": "홍루",
+      "content": "Pek acı çektiğimi söyleyemem, büyükanne. Günlerim hep görülecek yeni ve ilginç şeylerle doluydu."
+    },
+    {
+      "id": 10,
+      "model": "이스마엘",
+      "content": "Öf… Orada ne konuşuyorlar öyle?"
+    },
+    {
+      "id": 11,
+      "model": "이스마엘",
+      "content": "O kadar uzakta oturuyorlar ki söylediklerini zar zor duyuyorum. Yani, bu bir yemek 'masası' bile sayılır mı? Buradan diğer uçta kimin oturduğunu bile göremiyorum."
+    },
+    {
+      "id": 12,
+      "model": "하인3",
+      "teller": "Meşgul Görünümlü Hizmetkâr",
+      "content": "Sizi rahatsız eden bir şey mi var, değerli konuklar? Bu aciz hizmetkârınızın yardım edebileceği bir—"
+    },
+    {
+      "id": 13,
+      "model": "히스클리프",
+      "content": "Ha, beni rahatsız eden bir şey var elbette. Yemeğin ortasındayız, lütfen keser misin—"
+    },
+    {
+      "id": 14,
+      "model": "싱클레어",
+      "content": "Hayııır! Hayır, hiç de değil! Bizi rahatsız eden hiçbir şey yok…! Her şey yolunda."
+    },
+    {
+      "id": 15,
+      "model": "왕부인",
+      "content": "Şimdi… Baoyu, evladım. Beni yeni arkadaşlarınla ne zaman tanıştıracaksın?"
+    },
+    {
+      "id": 16,
+      "model": "그레고르",
+      "content": "… Eyvah. Başkalarının ebeveynlerinin yanında nasıl davranacağımı hiç bilemem… Nereye bakmalıyım? Bu… nazik bir gülümseme için uygun bir ölçü mü? Umarım fazla yapmacık durmuyorumdur—"
+    },
+    {
+      "id": 17,
+      "model": "홍루",
+      "content": "Ha ha, dert edecek bir şey yok. Burayı kendi yeriniz gibi görün ve keyfinize bakın~"
+    },
+    {
+      "id": 18,
+      "model": "로쟈",
+      "content": "Yaşasın~ Teşekkürler!"
+    },
+    {
+      "id": 19,
+      "model": "로쟈",
+      "content": "… Ama of, burası o kadar kocaman ki insanın rahatlaması imkânsız. Bir bardak su almaya giderken kaybolurum diye korkuyorum."
+    },
+    {
+      "id": 20,
+      "model": "홍루",
+      "content": "Ah, hiç endişelenmeyin~ Bunun için evin dört bir yanına kayıp kişi barınakları yerleştirdik. Hizmetkârlarımız ayda bir oraları dolaşıp talihsizce kaybolanları toplar. Tabii hâlâ hayattalarsa~"
+    },
+    {
+      "id": 21,
+      "model": "싱클레어",
+      "content": "Ha ha… Hong Lu, bu şimdiye kadar anlattığın en komik şa...kaydı herhalde, ha ha ha..."
+    },
+    {
+      "id": 22,
+      "model": "홍루",
+      "content": "Ha ha, şaka yapmıyordum ama yine de hoşunuza gitmesine sevindim~"
+    },
+    {
+      "id": 23,
+      "model": "이상",
+      "content": "Sormadan edemeyeceğim, Hong Lu, zira burada başka hiçbir kardeşini göremiyorum; bu pek tuhaf, zira bunun senin dönüşün için bir hoş geldin daveti olduğunu sanmıştım..."
+    },
+    {
+      "id": 24,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Hey, bu benim için de bir hoş geldin daveti."
+    },
+    {
+      "id": 25,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Hem, o aptal suratlarını görmek isteyeceğimizi de nereden çıkardınız? Sırf sinirlenmek için mi?"
+    },
+    {
+      "id": 26,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Birlikte yemek yiyeli neredeyse koca bir on yıl oldu."
+    },
+    {
+      "id": 27,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Ha, bir de… benimle sohbet etmeye kalkışayım bile deme. Daha önce söylediklerimi unuttun mu yoksa? Artık aramızda hiçbir şey yok. Biz düşmanız."
+    },
+    {
+      "id": 28,
+      "model": "로쟈",
+      "content": "Şey… ama konuşmayı başlatan biz miydik ki?"
+    },
+    {
+      "id": 30,
+      "model": "왕부인",
+      "content": "Ah, oğlum Baoyu'nun..."
+    },
+    {
+      "id": 31,
+      "model": "왕부인",
+      "content": "… artık kendi ayakları üzerinde fazlasıyla durabilen bir adam olarak döndüğünü görmek beni o kadar mutlu ediyor ki... Üstelik tek bir çizik bile almadan..."
+    },
+    {
+      "id": 32,
+      "model": "왕부인",
+      "content": "Peki, sevgili Baoyu…"
+    },
+    {
+      "id": 33,
+      "model": "왕부인",
+      "content": "Acele ettirmek gibi olmasın ama… tekrar ne zaman yola çıkmayı planlıyorsun?"
+    },
+    {
+      "id": 34,
+      "model": "홍루",
+      "content": "Henüz hiçbir şey kararlaştırılmadı, anne."
+    },
+    {
+      "id": 35,
+      "model": "이스마엘",
+      "content": "……."
+    },
+    {
+      "id": 36,
+      "model": "왕부인",
+      "content": "Anlıyorum… S-sadece burada kalışın uzarsa, görevlerini tamamlamadan solup gidersin diye endişeleniyorum."
+    },
+    {
+      "id": 37,
+      "model": "왕부인",
+      "content": "S-siz de öyle düşünmüyor musunuz, muhterem Jia Mu?"
+    },
+    {
+      "id": 38,
+      "model": "가모",
+      "content": "Elbette."
+    },
+    {
+      "id": 39,
+      "model": "가모",
+      "content": "Sevgili Baoyu, eşsiz hazinemiz; bu fani dünyada gereğinden fazla oyalanma; vakti geldiğinde ayrıl ve değerini yerine getir."
+    },
+    {
+      "id": 40,
+      "model": "홍루",
+      "content": "……."
+    },
+    {
+      "id": 41,
+      "model": "홍루",
+      "content": "Peki, büyükanne. Anne."
+    },
+    {
+      "id": 42,
+      "content": "Tüm bu ailevi konuşma boyunca Hong Lu'nun yüz ifadesi hiç değişmedi; o sakin, daimi gülümsemesini korudu."
+    },
+    {
+      "id": 43,
+      "content": "Yıllar süren bir yolculuğun ardından dönüşü, ailesinin onu bir an önce gönderme yönündeki apaçık baskısıyla karşılanmasına rağmen..."
+    },
+    {
+      "id": 44,
+      "content": "... sanki bu gösterişli ama içi boş karşılamayı bekliyormuş gibi, hiç etkilenmeden duruyordu."
+    },
+    {
+      "id": 45,
+      "model": "단테",
+      "content": "<…….>"
+    },
+    {
+      "id": 46,
+      "content": "Onun bu kadar edilgen tavrı karşısında, benim de bir seyirci gibi izlemekten başka çarem kalmamıştı."
+    },
+    {
+      "id": 47,
+      "content": "Birkaç saat önce..."
+    },
+    {
+      "id": 48,
+      "place": "8. Bölge'nin Backstreet'leri",
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "……."
+    },
+    {
+      "id": 49,
+      "model": "뉴소드",
+      "content": "... Tahtırevan birazdan burada olur."
+    },
+    {
+      "id": 50,
+      "model": "로쟈",
+      "content": "... T-tahtırevan mı?! Vaaay~ Çok havalı! Kulağa pek gösterişli bir araç gibi geliyor! Sence de müthiş değil mi, Greg?!"
+    },
+    {
+      "id": 51,
+      "model": "그레고르",
+      "content": "Ooo! Evet, Saude! Bizi taa k-konağa kadar götürmek için tahtırevan mıdır nedir ondan mı gönderiyorlar?!"
+    },
+    {
+      "id": 52,
+      "content": "Her zamanki komedi ikilisinin ortamı yumuşatmaya yönelik umutsuz çabaları bugün özellikle takdir edilesi; her ne kadar acınası derecede etkisiz görünseler de."
+    },
+    {
+      "id": 53,
+      "model": "뉴소드",
+      "content": "Evet. LCB ve Jia Xichun, H Corp.'un en seçkin ailelerinden birinin ikamet ettiği <ruby=Büyük Manzara Bahçesi>Daguanyuan</ruby>'a doğru yola çıkacak."
+    },
+    {
+      "id": 54,
+      "model": "단테",
+      "content": "<Bizi almaya koca bir tahtırevan gönderdiklerine göre… hımm, Hong Lu'nun ailesi onun Aile Reisi savaşına katılacağını zaten biliyor mu?>"
+    },
+    {
+      "id": 55,
+      "model": "파우스트",
+      "content": "Hayır, haberdar olmaları pek olası değil. Neticede şirketin bu emri bize iletmek için son dakikaya kadar beklemesinin en muhtemel sebebi, bilgi sızıntısı ihtimalini en aza indirmektir."
+    },
+    {
+      "id": 56,
+      "model": "파우스트",
+      "content": "Dolayısıyla tahtırevanın yalnızca Hong Lu ve Jia Xichun'un dönüşüne yönelik bir hoş geldin jesti olarak gönderildiğini varsaymak doğru olacaktır."
+    },
+    {
+      "id": 57,
+      "model": "뉴소드",
+      "content": "Bu da yalnızca davetlilerin—yani Hong Lu, Jia Xichun ve onların 'fraksiyonlarının'—Daguanyuan'a giden tahtırevana binebileceği anlamına geliyor."
+    },
+    {
+      "id": 58,
+      "model": "뉴소드",
+      "content": "Ne yazık ki bu, LCCB, Vergilius ve Charon'un bu yolculukta size eşlik edemeyeceği demek."
+    },
+    {
+      "id": 59,
+      "model": "홍루",
+      "content": "Ne yazık. Hep birlikte oraya gidebilseydik ne güzel olurdu."
+    },
+    {
+      "id": 60,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "… Ailemizin büyüklerinden tam da beklediğim kadar küçük hesapçılık. O park büyüklüğündeki devasa evde bir avuç insanı daha ağırlasalar ölürmüşler sanki? Farkı anlayacakları bile yok."
+    },
+    {
+      "id": 61,
+      "model": "뉴소드",
+      "content": "Aman, ne kadar da dokunaklı. Görünüşe göre Jia Xichun Hanım da bizi özleyeceğini düşünüyor."
+    },
+    {
+      "id": 62,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "O utanmazca sırtımdan bıçaklamanın ardından yüzüme karşı söyleyecek şeye bak."
+    },
+    {
+      "id": 63,
+      "model": "뉴소드",
+      "content": "Ahaha..."
+    },
+    {
+      "id": 64,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Yani, içinizden herhangi biri Aile Reisi savaşına katılmanın ne anlama geldiğini kavrayabiliyor mu bile?"
+    },
+    {
+      "id": 65,
+      "model": "홍루",
+      "content": "……."
+    },
+    {
+      "id": 66,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Resmî adı 'değerlendirme' iken bizim buna neden 'savaş' dediğimizi anlıyor musunuz hiç?"
+    },
+    {
+      "id": 67,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Buna bulaşarak hayatınızı tehlikeye atıyorsunuz. İçeri girdiğiniz anda, her köşe başında sizi öldürmek için fırsat kollayan insanlar tarafından takip edileceksiniz."
+    },
+    {
+      "id": 68,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Ben de dahil."
+    },
+    {
+      "id": 69,
+      "model": "단테",
+      "content": "<…….>"
+    },
+    {
+      "id": 70,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Wei'nin o sahte kezhan'da hayatınızı nasıl kurtardığını hatırlıyor musunuz? Şimdi aynı senaryoyu hayal edin, tek farkla; bu sefer sizi öldürmek için orada olan kişi Wei olabilir."
+    },
+    {
+      "id": 71,
+      "model": "웨이",
+      "title": "Xichun'un Klanı",
+      "content": "Bunun gerçekten talihsiz bir gelişme olduğunu şimdiden söylemeliyim. Sizlerden herhangi biriyle dövüşmek zorunda kalmayı istemezdim ama…"
+    },
+    {
+      "id": 72,
+      "content": "Wei bize yabancı, soğuk ve keskin bir bakışla baktı."
+    },
+    {
+      "id": 73,
+      "model": "싱클레어",
+      "content": "Ş-şey, biz de… tamamen aynı şekilde hissediyoruz, yani… Görünüşe göre bu konuda hemfikiriz… ha… ha ha..."
+    },
+    {
+      "id": 74,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Bu, benim de açık hedef olduğum anlamına geliyor. Beni tekrar sırtımdan bıçaklayabilirsiniz; bu sefer kelimenin tam anlamıyla."
+    },
+    {
+      "id": 75,
+      "model": "싱클레어",
+      "content": "Şey… hayır, asla. Böyle bir şeyi yapmayı aklımdan bile geçirmem—"
+    },
+    {
+      "id": 76,
+      "content": "Jia Xichun, Sinclair'in telaşlı yakarışlarını görmezden gelip doğrudan Hong Lu'ya baktı."
+    },
+    {
+      "id": 77,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Bu... fikrini değiştirmek için son şansın olabilir, ağabey."
+    },
+    {
+      "id": 78,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Seni fraksiyonuma katılmaya öylesine davet etmemiştim."
+    },
+    {
+      "id": 79,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Hem bu Aile Reisi savaşı. Öyle gelişigüzel 'katılmak istiyorum' deyip karar verebileceğin bir şey de—"
+    },
+    {
+      "id": 80,
+      "model": "홍루",
+      "content": "Nasıl bir hayat yaşadığını biliyorum, Xichun."
+    },
+    {
+      "id": 81,
+      "model": "홍루",
+      "content": "Tıpkı senin gibi, ben de Aile Reisi savaşı hakkında o sayısız hikâyeyi dinleyerek büyüdüm."
+    },
+    {
+      "id": 82,
+      "model": "홍루",
+      "content": "Dolayısıyla hissettiğimiz yük aynı olmalı."
+    },
+    {
+      "id": 83,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "……."
+    },
+    {
+      "id": 84,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Doğru. Demek ki pamuk ipliğine bağlı ittifakımız gerçekten burada sona eriyor."
+    },
+    {
+      "id": 85,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Eh, umurumda da değil zaten. Çıkar üzerine kurulmuş geçici bir ittifak için gereğinden fazla uzamıştı."
+    },
+    {
+      "id": 86,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "… Sadece işlerin eskiden olduğu haline geri dönüyoruz, hepsi bu."
+    },
+    {
+      "id": 87,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Benim için de sorun yok. O zaman seninle bu kadar gevezelik yeter sanırım."
+    },
+    {
+      "id": 88,
+      "model": "홍루",
+      "content": "Peki. İstediğin buysa."
+    },
+    {
+      "id": 89,
+      "model": "홍루",
+      "content": "... Ha, Xichun."
+    },
+    {
+      "id": 90,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "... Ne var."
+    },
+    {
+      "id": 91,
+      "model": "홍루",
+      "content": "... Lütfen aileye benim de katılacağımı söyleme, olur mu?"
+    },
+    {
+      "id": 92,
+      "model": "홍루",
+      "content": "Şimdilik bunu gizli tutmam söylendi."
+    },
+    {
+      "id": 93,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "... Hah."
+    },
+    {
+      "id": 94,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Şimdi sana bu iyiliği yapmam için bana tek bir sebep söyle."
+    },
+    {
+      "id": 95,
+      "content": "Sözde umursamayan biri için Xichun oldukça incinmiş görünüyordu; alt dudağını ısırarak bir anlığına Hong Lu'ya dik dik baktı…"
+    },
+    {
+      "id": 96,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "……."
+    },
+    {
+      "id": 97,
+      "content": "... ardından aniden hızla yanına yürüdü."
+    },
+    {
+      "id": 98,
+      "model": "단테",
+      "content": "<…!>"
+    },
+    {
+      "id": 99,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Bu senin kararın mı ki, ağabey?"
+    },
+    {
+      "id": 100,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Yoksa sadece onların emirlerine mi uyuyorsun?"
+    },
+    {
+      "id": 101,
+      "content": "Jia Xichun çenesiyle geri kalanımızı işaret etti."
+    },
+    {
+      "id": 102,
+      "model": "홍루",
+      "content": "Hımm... Aile Reisi savaşına katılacağım zaten kesinleşti. Nedenini hâlâ merak ediyorsan, o zaman..."
+    },
+    {
+      "id": 103,
+      "model": "홍루",
+      "content": "Xichun, benim seçimlerimin kayda değer bir anlam taşıdığına inanıyor musun?"
+    },
+    {
+      "id": 104,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "… Ha, anladım meseleyi. Yine şu saçmalıklar."
+    },
+    {
+      "id": 105,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Yani savaşa katılmanın ne anlama geldiğini zaten biliyorsun ama sana neden böyle bir soru sorduğum hakkında <i>hiçbir fikrin</i> yok, öyle mi?"
+    },
+    {
+      "id": 106,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "İyi, görünüşe göre cevabını duymama bile gerek yok. Artık seninle uğraşmanın bir anlamı kalmadı."
+    },
+    {
+      "id": 107,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "En azından şu sığ, anlamsız tavrınla ne kadar ilerleyebileceğini izlerken eğleneceğim."
+    },
+    {
+      "id": 108,
+      "model": "단테",
+      "content": "<Hey, bekle…>"
+    },
+    {
+      "id": 109,
+      "content": "Jia Xichun bu konuşmanın ardından oldukça sarsılmış görünüyordu, ben de tam bir şey söyleyecektim ki Saude'nin arkasında telsizle uğraşan Pilot telaşla bağırmaya başladı."
+    },
+    {
+      "id": 110,
+      "model": "뉴파일럿",
+      "content": "Vay! Yönetici Saude! Bu tarafa doğru gelen bir tahtırevan görüldü!"
+    },
+    {
+      "id": 111,
+      "model": "로쟈",
+      "content": "Of… Bugün biraz kafa dinlemek istiyorum, dün çok zordu. Hadi gidelim de en azından yol boyunca biraz rahatlayalım—"
+    },
+    {
+      "id": 112,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Yok öyle, buna biz biniyoruz."
+    },
+    {
+      "id": 113,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Zaten elindekileri başkalarına vermekte hiç tereddüt etmezsin, değil mi, ağabey?"
+    },
+    {
+      "id": 114,
+      "model": "로쟈",
+      "content": "Ha? Ne demek istiyorsun yahu? Hadi ama, şu işi adilce halledelim, ne bileyim… taş, kâğıt, makasla falan?"
+    },
+    {
+      "id": 115,
+      "model": "가시춘",
+      "title": "Jia Ailesi",
+      "content": "Vaaay, tabii. Hatta bir sonraki Reis'i de taş, kâğıt, makas oynayarak seçelim mi? Nasıl fikir?"
+    },
+    {
+      "id": 116,
+      "content": "Jia Xichun ayrılmadan önce bize buruk bir şekilde sırıttı. Wei ise tek kelime etmeden onu takip etti."
+    },
+    {
+      "id": 117,
+      "model": "그레고르",
+      "content": "Vay be… Ben de sonunda burada birkaç arkadaş ediniyoruz sanmıştım."
+    },
+    {
+      "id": 119,
+      "model": "괴한",
+      "content": "Bakın! Şurada tahtırevan bekleyen bir grup var! İçlerinden biri müşterinin bize bahsettiği aday olmalı!"
+    },
+    {
+      "id": 121,
+      "model": "싱클레어",
+      "content": "H-herkes, bize doğru düşmanca görünen bir grup geliyor..."
+    },
+    {
+      "id": 122,
+      "model": "오티스",
+      "content": "Diğer adayların peşine düşen tek kişi Shi Yihua olmayacaktır… Yönetici, bir sonraki tahtırevan gelmeden önce icaplarına baksak iyi olur."
+    },
+    {
+      "id": 123,
+      "model": "단테",
+      "content": "<… Evet. Elimizden ne gelir ki, değil mi?>"
+    }
+  ]
+}

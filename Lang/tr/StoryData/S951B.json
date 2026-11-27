@@ -1,0 +1,813 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "content": "Şirketin olayın ardından yapacak çok işi vardı."
+    },
+    {
+      "id": 1,
+      "content": "Saude süresiz izne ayrıldı."
+    },
+    {
+      "id": 2,
+      "content": "Alyssa uzun süreli iyileşme koğuşuna alındı."
+    },
+    {
+      "id": 3,
+      "content": "Marton'un naaşı LCE kayıpları için ayrılan morga yerleştirildi."
+    },
+    {
+      "id": 4,
+      "content": "Hohenheim, her zamanki gibi omuz silkip yarım yamalak el sallayarak uzaklaştı. Olan biten her şey hakkında onunla düzgünce konuşma fırsatımız hiç olmadı."
+    },
+    {
+      "id": 5,
+      "content": "Adını tek tek sayamadığımız başka pek çok kurban vardı."
+    },
+    {
+      "id": 6,
+      "content": "Index Sütbabası iz bırakmadan ortadan kayboldu ve bulunamadı; ancak Örümcekler Evi'nin entrikaları boşa çıkarıldığı için şirket onun artık ciddi bir tehdit olmadığına karar vermiş gibiydi..."
+    },
+    {
+      "id": 7,
+      "content": "...ve insan avını iptal etti."
+    },
+    {
+      "id": 8,
+      "content": "Ve o yanmış çatıda,"
+    },
+    {
+      "id": 9,
+      "content": "bir çocuğun acemi el yazısıyla doldurulmuş isim etiketini taşıyan kırmızı bir okul çantası bulundu..."
+    },
+    {
+      "id": 10,
+      "content": "...içinde güvenle saklanmış Golden Bough'larla birlikte."
+    },
+    {
+      "id": 11
+    },
+    {
+      "id": 12,
+      "place": "LCCB Nakliye Kamyonu",
+      "model": "료슈9장이후담배",
+      "content": "*püf*"
+    },
+    {
+      "id": 13,
+      "content": "Ryōshū yeniden sigara içmeye başladı."
+    },
+    {
+      "id": 14,
+      "content": "Araya'nın varlığına dair her iz zihninden tamamen silinmişti ve şu an için onları geri getirmenin bir yolu yoktu."
+    },
+    {
+      "id": 15,
+      "content": "Belki Ryōshū'nün kendisi de bu kaybın—içinden bir şeylerin akıp yok olduğunun—farkındaydı."
+    },
+    {
+      "id": 16,
+      "content": "Ama ne dereceye kadar? Bunu bilmemin imkânı yoktu."
+    },
+    {
+      "id": 17,
+      "content": "Kılıcının kınının neden farklı göründüğünü sormadı."
+    },
+    {
+      "id": 18,
+      "content": "Ben de ona iyi olup olmadığını sormak yerine, sadece..."
+    },
+    {
+      "id": 19,
+      "content": "Sadece onunla lafladım."
+    },
+    {
+      "id": 20,
+      "model": "단테",
+      "content": "<Görünüşe göre... Golden Bough'ları bir kez daha sağ salim geri almayı başardık.>"
+    },
+    {
+      "id": 21,
+      "model": "료슈9장이후담배",
+      "content": "Doğru."
+    },
+    {
+      "id": 22,
+      "model": "단테",
+      "content": "<Bu konuda ne hissediyorsun, Ryōshū?>"
+    },
+    {
+      "id": 23,
+      "model": "료슈9장이후담배",
+      "content": "……."
+    },
+    {
+      "id": 24,
+      "model": "료슈9장이후반담배",
+      "content": "Eh, en azından B.H.K. değildi. ... Yani fena sayılmazdı, Y.Y."
+    },
+    {
+      "id": 25,
+      "model": "싱클레어",
+      "content": "Ha, yani Büyük Hayal Kırık—ha?"
+    },
+    {
+      "id": 26,
+      "model": "싱클레어",
+      "content": "Vay canına, Ryōshū! Ötekini daha önce duymuştum, ha ha."
+    },
+    {
+      "id": 27,
+      "model": "료슈9장이후담배",
+      "content": "……."
+    },
+    {
+      "id": 28,
+      "model": "료슈9장이후반담배",
+      "content": "Bu tam B.A.H."
+    },
+    {
+      "id": 29,
+      "model": "싱클레어",
+      "content": "Ciddi misin?"
+    },
+    {
+      "id": 30,
+      "model": "료슈9장이후반담배",
+      "content": "Evet, böylesi daha iyi. Eskisine dönüyorum."
+    },
+    {
+      "id": 31,
+      "model": "싱클레어",
+      "content": "İltifattan falan mı nefret ediyorsun? Aman, sakın söyleme. Hoşuma gitti diye eskiye dönmüyorsun, değil mi? Yoksa öyle mi?"
+    },
+    {
+      "id": 32,
+      "model": "파우스트",
+      "content": "\"Dolanıklık\"..."
+    },
+    {
+      "id": 33,
+      "model": "파우스트",
+      "content": "...mekânı, mesafeyi ve her türlü kavramsallaştırma çabasını aşan bir bağdır."
+    },
+    {
+      "id": 34,
+      "model": "파우스트",
+      "content": "Dolayısıyla, bağın bir yarısı var olduğu sürece, olasılıksal olarak hiçbir şeyin tam bir çürüme durumuna girdiği söylenemez."
+    },
+    {
+      "id": 35,
+      "model": "파우스트",
+      "content": "İzi Şehir'de dolaştığı sürece, eninde sonunda..."
+    },
+    {
+      "id": 36,
+      "model": "파우스트",
+      "content": "Yeniden yüzeye çıkacaktır."
+    },
+    {
+      "id": 37,
+      "model": "단테",
+      "content": "<Bu demek oluyor ki...>"
+    },
+    {
+      "id": 38,
+      "model": "파우스트",
+      "content": "Evet. Kın varlığını sürdürdüğü sürece..."
+    },
+    {
+      "id": 39,
+      "model": "단테",
+      "content": "<Ve Otobüs yoluna devam ettiği sürece...>"
+    },
+    {
+      "id": 40,
+      "content": "Saati çevirmeye devam edeceğim."
+    },
+    {
+      "id": 41,
+      "place": -1,
+      "content": "Ve bunu yaptığımda, hepimiz aynı yıldızlı gökyüzünü göreceğiz."
+    },
+    {
+      "id": 42,
+      "content": "Şehir'de artık var olmayan yıldızlar, bir girdap gibi etrafımızda dönecek."
+    },
+    {
+      "id": 43,
+      "content": "Sinner'ları her dirilttiğimde, Ryōshū da o anda var olacak..."
+    },
+    {
+      "id": 44,
+      "content": "...unutulmuş ama yitirilemeyecek olanla—biricik kızı Araya ile—yeniden kavuşmak için."
+    },
+    {
+      "id": 45
+    },
+    {
+      "id": 46,
+      "place": "???",
+      "model": "검지아비3",
+      "content": "Yoshi... hide... Sonunda öğrendin... Arayashiki'yi nasıl kullanacağını..."
+    },
+    {
+      "id": 47,
+      "model": "검지아비3",
+      "content": "Ve o Yadigârı kullanmayı öğrenerek... bir sonraki Parmak Yay-Çanı'nda... kendini Parmaklar için en önemli kılıç hâline getirdin..."
+    },
+    {
+      "id": 48,
+      "model": "검지아비3",
+      "content": "...Seni koruyabilecek olan yuva... artık yok."
+    },
+    {
+      "id": 49,
+      "model": "검지아비3",
+      "content": "O yüzden... kendine iyi bak, tatlım."
+    },
+    {
+      "id": 50,
+      "place": "Şehrin Bir Yerinde",
+      "model": "검지아비3",
+      "content": "……."
+    },
+    {
+      "id": 51,
+      "model": "다친대행자",
+      "content": "Rien..."
+    },
+    {
+      "id": 52,
+      "model": "다친대행자",
+      "content": "Beni öldürmekle bu iş bitmeyecek..."
+    },
+    {
+      "id": 53,
+      "model": "다친대행자",
+      "content": "Vekiller... seni avlamaktan asla vazgeçmeyecek."
+    },
+    {
+      "id": 54,
+      "model": "다친대행자",
+      "content": "Bu leş kokulu lağım çukurunun pisliğinde saklanmak... seni sonsuza dek gizleyemeyecek..."
+    },
+    {
+      "id": 55,
+      "model": "검지아비3",
+      "content": "Haah... *öksürük* *öksürük*"
+    },
+    {
+      "id": 56,
+      "model": "검지아비3",
+      "content": "Ah, canım... Saçımı... yeniden boyamam gerekecek."
+    },
+    {
+      "id": 57,
+      "model": "검지아비3",
+      "content": "...Bunu mu ezberden okumam gerekiyor?"
+    },
+    {
+      "id": 58,
+      "model": "검지아비3",
+      "content": "\"Kederimden başka hiçbir şeyim yok ve istediğim...\""
+    },
+    {
+      "id": 59,
+      "model": "검지아비3",
+      "content": "Hah... Bu çok yorucu."
+    },
+    {
+      "id": 60
+    },
+    {
+      "id": 61,
+      "model": "검지아비3",
+      "content": "Ha..."
+    },
+    {
+      "id": 62,
+      "model": "검지아비3",
+      "content": "Haha..."
+    },
+    {
+      "id": 63,
+      "model": "검지아비3",
+      "content": "Hahahahaha!!"
+    },
+    {
+      "id": 64,
+      "model": "검지아비3",
+      "content": "Tatlım... Görünüşe göre..."
+    },
+    {
+      "id": 65,
+      "model": "검지아비3",
+      "content": "Unutmuşsun..."
+    },
+    {
+      "id": 66,
+      "model": "검지아비3",
+      "content": "...beni çözmeyi."
+    },
+    {
+      "id": 67
+    },
+    {
+      "id": 68,
+      "place": "???",
+      "teller": "Akılcı ve Parlak Faust",
+      "title": "Gesellschaft",
+      "content": "...Böylesi bir sözlü iletişim yoluna başvurulalı epey zaman olmuştu."
+    },
+    {
+      "id": 69,
+      "teller": "Boyun Eğmez, Atılgan ve Becerikli Faust",
+      "title": "Gesellschaft",
+      "content": "Bu ürkütücü atmosfer... Görünüşe göre bu seferki toplanma havada süzülen taşlar biçiminde. Ciddi bir gündemin tartışılması için uygun bir temsil... Ne var ki şu an bu denli ağırlık taşıyan bir konu bulunmamaktadır."
+    },
+    {
+      "id": 70,
+      "teller": "Yüce ve Vakur Faust",
+      "title": "Gesellschaft",
+      "content": "Böylesi yoğun bir anda zorla bir \"Klasik Walpurgisnacht\" toplamaya cüret eden o küstah Faust hangi Faust'tur?"
+    },
+    {
+      "id": 71,
+      "teller": "Hoş ve Kurnaz Faust",
+      "title": "Gesellschaft",
+      "content": "Faust'lar arasında bu denli cahil ve patavatsız bir Faust'un var olması akıl almaz... elbette \"Saf Faust\" hariç."
+    },
+    {
+      "id": 72,
+      "model": "파우스트",
+      "teller": "Saf Faust?",
+      "title": "Gesellschaft",
+      "content": "……."
+    },
+    {
+      "id": 73,
+      "teller": "Hoş ve Kurnaz Faust",
+      "title": "Gesellschaft",
+      "content": "Aman Tanrım. Gerçekten de oymuş."
+    },
+    {
+      "id": 74,
+      "model": "파우스트",
+      "teller": "Saf Faust?",
+      "title": "Gesellschaft",
+      "content": "Evet. Bu toplantı Saf Faust tarafından çağrılmıştır. Gesellschaft yönetiminin Yönetici Faust'larının yanıtlaması gereken bir soru bulunmaktadır."
+    },
+    {
+      "id": 75,
+      "teller": "Akılcı ve Parlak Faust",
+      "title": "Gesellschaft",
+      "content": "...Akılcı ve Parlak Faust, Saf Faust'un ne sormak istediğini bilmektedir..."
+    },
+    {
+      "id": 76,
+      "teller": "Akılcı ve Parlak Faust",
+      "title": "Gesellschaft",
+      "content": "...ve aynı şekilde söz konusu sorunun ortaya atılmasına gerçek bir gerek olmadığı gerçeğini de."
+    },
+    {
+      "id": 77,
+      "teller": "Keskin Zekâlı ve Akıllı Faust",
+      "title": "Gesellschaft",
+      "content": "*iç çeker* Faust, Saf Faust'a daha ne kadar kaşıkla mama yedirmek zorunda kalacak?"
+    },
+    {
+      "id": 78,
+      "teller": "Yüce ve Vakur Faust",
+      "title": "Gesellschaft",
+      "content": "En azından dinlenmesine izin verilsin."
+    },
+    {
+      "id": 79,
+      "model": "파우스트",
+      "teller": "Saf Faust?",
+      "title": "Gesellschaft",
+      "content": "……."
+    },
+    {
+      "id": 80,
+      "model": "파우스트",
+      "teller": "Saf Faust?",
+      "title": "Gesellschaft",
+      "content": "Örümcekler Evi'nde yakın zamanda yaşanan olaya ilişkin bilgileri inceleme girişimi, defalarca erişim reddiyle karşılandı."
+    },
+    {
+      "id": 81,
+      "model": "파우스트",
+      "teller": "Saf Faust?",
+      "title": "Gesellschaft",
+      "content": "Limbus Company'nin Karargâhının güvenliğini kasten tehlikeye atan şahsa dair istihbarata erişim talep ediliyor."
+    },
+    {
+      "id": 82,
+      "teller": "Keskin Zekâlı ve Akıllı Faust",
+      "title": "Gesellschaft",
+      "content": "Saf Faust böylesine önemsiz bir soruyu kendi başına yanıtlamayı dahi beceremedi mi? Her bir bilgi parçasını Keskin Zekâlı ve Akıllı Faust mu sağlamak zorunda?"
+    },
+    {
+      "id": 83,
+      "teller": "Yüce ve Vakur Faust",
+      "title": "Gesellschaft",
+      "content": "Bu kadar düşük erişim yetkisine sahip bir Faust'a daha fazla bilgi açıklama yükümlülüğü yoktur."
+    },
+    {
+      "id": 84,
+      "teller": "Boyun Eğmez, Atılgan ve Becerikli Faust",
+      "title": "Gesellschaft",
+      "content": "Saf Faust erişim yetkilerinin nasıl işlediğini unutmuş olamaz, değil mi?"
+    },
+    {
+      "id": 85,
+      "model": "파우스트",
+      "teller": "Saf Faust?",
+      "title": "Gesellschaft",
+      "content": "Gesellschaft'ın bilgilerini incelemek birkaç kademe daha yüksek erişim yetkisi gerektirir, evet."
+    },
+    {
+      "id": 86,
+      "model": "파우스트",
+      "teller": "Saf Faust?",
+      "title": "Gesellschaft",
+      "content": "Demek istediğim—Faust'un demek istediği şey şu ki..."
+    },
+    {
+      "id": 87,
+      "teller": "Akılcı ve Parlak Faust",
+      "title": "Gesellschaft",
+      "content": "Tamamen kasıtlı bir dil sürçmesi. Faust'tan birinci tekil şahısla söz etmek kesinlikle yasaktır."
+    },
+    {
+      "id": 88,
+      "teller": "Hoş ve Kurnaz Faust",
+      "title": "Gesellschaft",
+      "content": "Saf Faust'un öteden beri... oldukça tehlikeli bir yan sergilediği bilinmektedir."
+    },
+    {
+      "id": 89,
+      "teller": "Yüce ve Vakur Faust",
+      "title": "Gesellschaft",
+      "content": "Hmm. Saf Faust ölü Faust'ların saflarına katılmayı mı arzuluyor?"
+    },
+    {
+      "id": 90,
+      "model": "파우스트",
+      "teller": "Saf Faust?",
+      "title": "Gesellschaft",
+      "content": "*iç çeker* Elbette hayır. Faust ölü Faust'ların saflarına katılmayı arzulamıyor. Faust yalnızca merak ediyor."
+    },
+    {
+      "id": 91,
+      "teller": "Boyun Eğmez, Atılgan ve Becerikli Faust",
+      "title": "Gesellschaft",
+      "content": "Defalarca Gesellschaft'tan asalak gibi geçinmeye çalışan Saf Faust'a verilecek hiçbir bilgi yoktur."
+    },
+    {
+      "id": 92,
+      "teller": "Hoş ve Kurnaz Faust",
+      "title": "Gesellschaft",
+      "content": "Hoş ve Kurnaz Faust bir yanıt sunabilir. Ancak karşılığında, Saf Faust unvanının değiştirilmesine razı olmalıdır. Bu kabul edilebilir mi?"
+    },
+    {
+      "id": 93,
+      "model": "파우스트",
+      "teller": "Saf Faust?",
+      "title": "Gesellschaft",
+      "content": "...Kabul edilmiştir."
+    },
+    {
+      "id": 94,
+      "teller": "Hoş ve Kurnaz Faust",
+      "title": "Gesellschaft",
+      "content": "Yanıt, Limbus Company'nin İcra Kurulu Başkanı Dias'tır, Aptal Faust."
+    },
+    {
+      "id": 95,
+      "model": "파우스트",
+      "teller": "Aptal Faust?",
+      "title": "Gesellschaft",
+      "content": "...Bilgi paylaşımı için minnettarım."
+    },
+    {
+      "id": 96,
+      "teller": "Keskin Zekâlı ve Akıllı Faust",
+      "title": "Gesellschaft",
+      "content": "Aptal Faust'un en asgari düzeyde tümdengelim gerektiren bir soru için kalkıp bir Klasik Walpurgisnacht toplamaya kadar gideceğini kim düşünürdü."
+    },
+    {
+      "id": 97,
+      "teller": "Keskin Zekâlı ve Akıllı Faust",
+      "title": "Gesellschaft",
+      "content": "Yeni unvan, Aptal Faust için bundan daha uygun olamazdı."
+    },
+    {
+      "id": 98,
+      "model": "파우스트",
+      "teller": "Aptal Faust?",
+      "title": "Gesellschaft",
+      "content": "……."
+    },
+    {
+      "id": 99,
+      "teller": "Hoş ve Kurnaz Faust",
+      "title": "Gesellschaft",
+      "content": "Yoksa Aptal Faust içerledi mi? *kıkırdar* Hoşnutsuzluğunu sessizlik yoluyla ifade ediyor gibi görünüyor."
+    },
+    {
+      "id": 100,
+      "teller": "Yüce ve Vakur Faust",
+      "title": "Gesellschaft",
+      "content": "Yönetici rolünde olmayan bir Faust olarak bu denli fazla bilgi talep etmenin bedeli budur."
+    },
+    {
+      "id": 101,
+      "model": "파우스트",
+      "teller": "Aptal Faust?",
+      "title": "Gesellschaft",
+      "content": "O hâlde, eğer Faust—"
+    },
+    {
+      "id": 102,
+      "teller": "Akılcı ve Parlak Faust",
+      "title": "Gesellschaft",
+      "content": "İmkânsız varsayımlar üzerine fikir yürütmeye gerek yok."
+    },
+    {
+      "id": 103,
+      "teller": "Akılcı ve Parlak Faust",
+      "title": "Gesellschaft",
+      "content": "En çok Golden Bough'u Aptal Faust'un geri getirdiği bir gerçek olsa da, yeniden yönetici Faust konumuna getirilemez."
+    },
+    {
+      "id": 104,
+      "teller": "Boyun Eğmez, Atılgan ve Becerikli Faust",
+      "title": "Gesellschaft",
+      "content": "Yine de, eğer Aptal Faust fidanı dikip ondan bir elma hasat edecek olursa... kim bilir? Yeniden yönetici olma şansı yakalayabilir."
+    },
+    {
+      "id": 105,
+      "teller": "Hoş ve Kurnaz Faust",
+      "title": "Gesellschaft",
+      "content": "*alaycı bir nefes verir* Aptal Faust böylesi bir başarıyı gerçekten gerçekleştirebilir mi ki? Pek olası görünmüyor... Aptal Faust ne düşünüyor?"
+    },
+    {
+      "id": 106,
+      "model": "파우스트",
+      "teller": "Aptal Faust?",
+      "title": "Gesellschaft",
+      "content": "Bu..."
+    },
+    {
+      "id": 107,
+      "teller": "Yüce ve Vakur Faust",
+      "title": "Gesellschaft",
+      "content": "Yeter. Aptal Faust'a tanınan süre ve söz hakkı sona ermiştir. Aptal Faust, Gesellschaft Forumu'ndan derhâl çıkarılacaktır."
+    },
+    {
+      "id": 108,
+      "teller": "Boyun Eğmez, Atılgan ve Becerikli Faust",
+      "title": "Gesellschaft",
+      "content": "Klasik Walpurgisnacht böylelikle zorunlu olarak sona erdirilmiştir."
+    },
+    {
+      "id": 109,
+      "place": -1
+    },
+    {
+      "id": 110,
+      "place": "N Corp.",
+      "model": "넬리2",
+      "title": "N Corp. Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Müdire Hanım. Limbus Company hakkında bildireceğim bazı güncellemeler var."
+    },
+    {
+      "id": 111,
+      "model": "헤르만",
+      "teller": "Hermann",
+      "title": "N Corp.",
+      "content": "Anlat bakalım."
+    },
+    {
+      "id": 112,
+      "model": "넬리2",
+      "title": "N Corp. Yeni Dokuz Edebiyatçı Birliği",
+      "content": "İlk olarak, Limbus Company'nin Golden Bough aşılama deneyleri nihayet başarıya ulaştı. Geri alınacak yalnızca beş Bough kaldı ve..."
+    },
+    {
+      "id": 113,
+      "model": "헤르만",
+      "teller": "Hermann",
+      "title": "N Corp.",
+      "content": "Ve fidan dikilecek. Çok uzun sürmeyecek."
+    },
+    {
+      "id": 114,
+      "model": "넬리2",
+      "title": "N Corp. Yeni Dokuz Edebiyatçı Birliği",
+      "content": "İkincisi, LCB'nin 11. Sinner'ı—Sinclair'in \"İşaret\"i... kısa bir anlığına da olsa tamamen uyandı."
+    },
+    {
+      "id": 115,
+      "model": "소냐",
+      "teller": "Sonya",
+      "title": "N Corp. Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Bu gerçekten ilginç. Birkaç yıl daha sürer sanıyordum."
+    },
+    {
+      "id": 116,
+      "model": "소냐",
+      "teller": "Sonya",
+      "title": "N Corp. Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Üç çizginin tamamı belirdi mi?"
+    },
+    {
+      "id": 117,
+      "model": "넬리2",
+      "title": "N Corp. Yeni Dokuz Edebiyatçı Birliği",
+      "content": "İşaretler benim tarafımdan görülemediği için kesin bir şey söyleyemem... Ama sanmıyorum. Muhtemelen yalnızca... kısa ömürlü bir uyanıştı."
+    },
+    {
+      "id": 118,
+      "model": "헤르만",
+      "teller": "Hermann",
+      "title": "N Corp.",
+      "content": "Usta bir kâhyanın becerikliliğinin Seven Derneği 1. Kısım'daki bir Fixer'a taş çıkardığını söylerler... Bilgi toplamadaki hızın ve isabetliliğin gerçekten takdire şayan. Bilmem gereken başka bir şey var mı?"
+    },
+    {
+      "id": 119,
+      "model": "넬리2",
+      "title": "N Corp. Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Evet. Son olarak... Oğlunuzun kraliyet kanı gen faktörü de uyandı."
+    },
+    {
+      "id": 120,
+      "model": "구보",
+      "teller": "Gubo",
+      "title": "N Corp. Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Şu \"faktör\" ha... Bu, oğlunun ona verdiğin şeyi nihayet açtığı anlamına mı geliyor?"
+    },
+    {
+      "id": 121,
+      "model": "헤르만",
+      "teller": "Hermann",
+      "title": "N Corp.",
+      "content": "Hayır."
+    },
+    {
+      "id": 122,
+      "model": "헤르만",
+      "teller": "Hermann",
+      "title": "N Corp.",
+      "content": "Hamamböceği İmparatoru yalnızca bir başka ambalaj katmanından ibaret; diğerlerinden biraz daha süslü olsa da."
+    },
+    {
+      "id": 123,
+      "model": "헤르만",
+      "teller": "Hermann",
+      "title": "N Corp.",
+      "content": "Ona verdiğim o kıymetli, değerli hediyeyi henüz açmadı."
+    },
+    {
+      "id": 124,
+      "model": "헤르만",
+      "teller": "Hermann",
+      "title": "N Corp.",
+      "content": "Ama artık çok uzun sürmeyebilir. Gerçek sürpriz hediye, fidandan filizlenecek ökse otundan başlayacak."
+    },
+    {
+      "id": 125,
+      "model": "아세아",
+      "teller": "Aseah",
+      "title": "N Corp. Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Bu arada, kaptan nerede? H Corp.'tan beri onu buralarda görmedim."
+    },
+    {
+      "id": 126,
+      "model": "넬리2",
+      "title": "N Corp. Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Ah, Balina avı için zıpkınını biliyor olmalı. Onu ve mürettebatını yalnızca av başladığında çağırmamızı istedi."
+    },
+    {
+      "id": 127,
+      "model": "가환",
+      "teller": "Jia Huan",
+      "title": "N Corp. Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Hah... Bu bembeyaz binada daha ne kadar tıkılıp kalacağız?"
+    },
+    {
+      "id": 128,
+      "model": "헤르만",
+      "teller": "Hermann",
+      "title": "N Corp.",
+      "content": "...Şimdilik Xianhuang Solucanı'nı onarmaya ve buradaki etkileşimlerini yorumlamaya odaklanacağız. Gerçi yaklaşan N Corp. yönetim kurulu toplantısı sona erdiğinde koşullar hızla değişebilir."
+    },
+    {
+      "id": 129,
+      "model": "헤르만",
+      "teller": "Hermann",
+      "title": "N Corp.",
+      "content": "Sahi, Sonya... Senden rica ettiğim şeyi araştırdın mı?"
+    },
+    {
+      "id": 130,
+      "model": "소냐",
+      "teller": "Sonya",
+      "title": "N Corp. Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Evet, sızma ajanları daha dün rapor verdi. Heinrich Kromer ve Jacob—ikisinin de yönetim kurulu toplantısına katılacağı doğrulandı."
+    },
+    {
+      "id": 131,
+      "model": "헤르만",
+      "teller": "Hermann",
+      "title": "N Corp.",
+      "content": "En basit sohbetleri bile eziyete çeviren insanlarla muhatap olmak zahmetli iş... Ama bunun iyiye işaret olduğunu inkâr etmeyeceğim."
+    },
+    {
+      "id": 132,
+      "model": "소냐",
+      "teller": "Sonya",
+      "title": "N Corp. Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Genç Kromer öldürüldüğünde kılını bile kıpırdatmayan o aynı Heinrich sonunda harekete geçiyorsa... Sanırım artık eli kulağındadır."
+    },
+    {
+      "id": 133,
+      "model": "헤르만",
+      "teller": "Hermann",
+      "title": "N Corp.",
+      "content": "Öyle. Malleus Maleficarum'un kadrosunun kesinleşmesi çok sürmeyecektir."
+    },
+    {
+      "id": 134,
+      "model": "헤르만",
+      "teller": "Hermann",
+      "title": "N Corp.",
+      "content": "Şehir'in daha önce hiç görmediği türden bir protez kullanıcısı avı yakında başlayacak. Makine Tasfiyesi bile bunun yanında basbayağı uysal kalacak."
+    },
+    {
+      "id": 135,
+      "model": "헤르만",
+      "teller": "Hermann",
+      "title": "N Corp.",
+      "content": "Ve biz o kaosu kullanıp..."
+    },
+    {
+      "id": 136,
+      "model": "아세아",
+      "teller": "Aseah",
+      "title": "N Corp. Yeni Dokuz Edebiyatçı Birliği",
+      "content": "...var olan her Ayna Dünyası'nı hedef alacağız."
+    },
+    {
+      "id": 137,
+      "model": "가환",
+      "teller": "Jia Huan",
+      "title": "N Corp. Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Hah. Kaptan buna bayılacak. Tüm olası dünyalar boyunca bizzat Balina avına çıkmak gibi olacak."
+    },
+    {
+      "id": 138,
+      "model": "소냐",
+      "teller": "Sonya",
+      "title": "N Corp. Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Belki de buradaki konuşmamızı toparlayıp içeri geçmeliyiz. Vakit geldi."
+    },
+    {
+      "id": 139,
+      "model": "헤르만",
+      "teller": "Hermann",
+      "title": "N Corp.",
+      "content": "Elbette. Nelly, bir sonraki görevine kadar Limbus Company'ye göz kulak ol."
+    },
+    {
+      "id": 140,
+      "model": "넬리2",
+      "title": "N Corp. Yeni Dokuz Edebiyatçı Birliği",
+      "content": "Emredersiniz, Müdire Hanım."
+    },
+    {
+      "id": 141,
+      "model": "헤르만",
+      "teller": "Hermann",
+      "title": "N Corp.",
+      "content": "Yönetim kurulu toplantısı başladığında sözlerine ve hareketlerine dikkat et. En ufak bir yanlış adım bile dengeyi bozup bizi dezavantajlı duruma düşürebilir—ihtiyacımız olmayan bir baş ağrısı daha."
+    },
+    {
+      "id": 142,
+      "model": "구보",
+      "teller": "Gubo",
+      "title": "N Corp. Yeni Dokuz Edebiyatçı Birliği",
+      "content": "İtiraf etmeliyim ki, o meşhur Kavrayanlar'la kendi Nest'lerinde muhatap olmak zorunda kalmak epey sinir bozucu."
+    },
+    {
+      "id": 143,
+      "model": "헤르만",
+      "teller": "Hermann",
+      "title": "N Corp.",
+      "content": "Pekâlâ, o hâlde... İçeri geçelim mi?"
+    }
+  ]
+}

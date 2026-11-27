@@ -1,0 +1,390 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Mephistopheles'in Güvertesinde",
+      "model": "단테2",
+      "content": "<Aklıma takılan bir şey var da...>"
+    },
+    {
+      "id": 1,
+      "model": "단테2",
+      "content": "<Hepsinin bu kadar... emin görünmesi garip değil miydi?>"
+    },
+    {
+      "id": 2,
+      "model": "단테2",
+      "content": "<Bu yoldan gitmeye devam edersek başka bir büyük felaketle karşılaşacağımızdan?>"
+    },
+    {
+      "id": 3,
+      "model": "뫼르소",
+      "content": "Dikkate değer bir şey değil, yönetici. Bize karşı üstünlüklerine duydukları sarsılmaz inancın bir yan ürünü yalnızca."
+    },
+    {
+      "id": 4,
+      "model": "뫼르소",
+      "content": "Ancak bir tuhaflık gözlemledim. Gemilerinin gövdesinin alt kısmına çok sayıda diken yerleştirmişlerdi."
+    },
+    {
+      "id": 5,
+      "model": "오티스",
+      "content": "Bunlar başka gemilere çarpmak için değil midir? Deniz savaşlarında bu tür taktiklerin zaman zaman kullanıldığını işitmiştim."
+    },
+    {
+      "id": 6,
+      "model": "뫼르소",
+      "content": "Başka bir gemiye çarpmakta işe yarayamayacak kadar suyun altında kalacak şekilde yerleştirilmişlerdi. Metalin korozyon seviyesinden, teknenin omurgasında yoğunlaşan bu dikenlerin yakın zamanda takıldığı çıkarılabilir."
+    },
+    {
+      "id": 7,
+      "model": "오티스",
+      "content": "Teknenin omurgasını nasıl gördün...?"
+    },
+    {
+      "id": 8,
+      "model": "뫼르소",
+      "content": "Su yakından, uzaktan göründüğünden daha berraktı."
+    },
+    {
+      "id": 9,
+      "model": "홍루",
+      "content": "Mm~ Belki de bir şeyin gemiye tırmanmasını engellemeye çalışıyorlardı?"
+    },
+    {
+      "id": 10,
+      "model": "그레고르",
+      "content": "Hiçbir balığın körlemesine bir teknenin omurgasına yüzeceğini sanmam. Pencerelere çarpan kuşlar değiller sonuçta."
+    },
+    {
+      "id": 11,
+      "model": "로쟈",
+      "content": "Belki de hiçbir şey değildir~ Korsanların ne kadar batıl inançlı olabileceğini bilirsin. Ya şans tılsımı gibi bir şeyse?"
+    },
+    {
+      "id": 12,
+      "model": "그레고르",
+      "content": "Hım... Belki de Müdür Yardımcısı Pilot'un bizimle gelmesine izin vermeliydik."
+    },
+    {
+      "id": 13,
+      "model": "그레고르",
+      "content": "Bu konuda bir bilgin var mı, Frau Faust?"
+    },
+    {
+      "id": 14,
+      "model": "파우스트",
+      "content": "Konuyla ilgili yeni bir bilgi güncellenmedi."
+    },
+    {
+      "id": 15,
+      "model": "파우스트",
+      "content": "Yapabileceğimiz en iyi şey, Büyük Göl'ün hiçbir yasasını ihlal etmediğimizden emin olmaktır."
+    },
+    {
+      "id": 16,
+      "content": "Böylece Pilot'un bize verdiği değişken koordinatlarla Lobotomy Corp. Şubesi'ne olan yolculuğumuz devam etti..."
+    },
+    {
+      "id": 17,
+      "content": "... Bilinmeyenin paranoyası omuzlarımıza ağır bir yük gibi binerken."
+    },
+    {
+      "id": 18,
+      "content": "Belirsiz bir süre geçtikten sonra..."
+    },
+    {
+      "id": 19,
+      "place": "Mephistopheles Kamaraları",
+      "model": "파우스트",
+      "content": "... Outis, gemiyi iskeleye kırmamız gerekecek."
+    },
+    {
+      "id": 20,
+      "model": "오티스",
+      "content": "... Ne?"
+    },
+    {
+      "id": 21,
+      "content": "Geminin pruvasından ileriye bakan Outis hızla arkasını döndü. Faust'un söyledikleri onu hiç beklemediği bir yerden vurmuş gibiydi."
+    },
+    {
+      "id": 22,
+      "model": "오티스",
+      "content": "Hey. Bu bölgeyi düz bir hat üzerinde geçmemiz gerektiğini söylemenin üzerinden daha bir saat bile geçmedi."
+    },
+    {
+      "id": 23,
+      "model": "파우스트",
+      "content": "Hedef hızımızın gerisinde kalıyoruz. Şu anki hızımızla buradan çıkar çıkmaz bir sonraki bölgenin Dalgaları'na yakalanacağız."
+    },
+    {
+      "id": 24,
+      "model": "오티스",
+      "content": "Bu bölgenin lanet olası yasası bu mu?"
+    },
+    {
+      "id": 25,
+      "model": "파우스트",
+      "content": "Öyledir."
+    },
+    {
+      "id": 26,
+      "model": "파우스트",
+      "content": "Korsanlarla olan karşılaşmamız hızla çözülmüş olsa da yine de programın gerisinde kaldık. Değişken koordinatlar artık farklı bir rotayı işaret ediyor."
+    },
+    {
+      "id": 27,
+      "model": "오티스",
+      "content": "... Burada ne kadar zaman harcamak zorunda kalacağız?"
+    },
+    {
+      "id": 28,
+      "model": "파우스트",
+      "content": "Değişken koordinatlara göre... gerekli dolambaçlı rota bize üç gün daha kaybettirecek."
+    },
+    {
+      "id": 29,
+      "model": "오티스",
+      "content": "... Hah."
+    },
+    {
+      "id": 30,
+      "content": "Outis hoşnutsuzlukla dudağını ısırdıktan sonra aniden bana doğru döndü."
+    },
+    {
+      "id": 31,
+      "model": "오티스",
+      "content": "Baş Yönetici, dahiyane bir planım var. Yalnızca bu operasyonu hızlandırmakla kalmayıp, LCCB Ajanlarının hayatlarını güvence altına alma ve kurtarma şansımızı da artıracak bir plan."
+    },
+    {
+      "id": 32,
+      "model": "오티스",
+      "content": "Denizde üç gün daha kaybedecek olursak, sağ salim kalacaklarının pek bir garantisi yok."
+    },
+    {
+      "id": 33,
+      "model": "단테2",
+      "content": "<Peki... Plan ne?>"
+    },
+    {
+      "id": 34,
+      "model": "오티스",
+      "content": "... İlerlemeye devam ediyoruz."
+    },
+    {
+      "id": 35,
+      "content": "Bununla birlikte Outis, hız kolunu yavaşça kaldırdı."
+    },
+    {
+      "id": 36,
+      "model": "파우스트",
+      "content": "…!"
+    },
+    {
+      "id": 37,
+      "model": "이스마엘",
+      "content": "Ne?"
+    },
+    {
+      "id": 38,
+      "model": "베르길리우스",
+      "content": "... Hm."
+    },
+    {
+      "id": 39,
+      "model": "이스마엘",
+      "content": "Delirdin mi sen? Doğrudan Dalgalar'ın içine yelken açmış olacağız, farkında mısın?"
+    },
+    {
+      "id": 40,
+      "model": "오티스",
+      "content": "Dalgalar'ın ne olduğunu biliyorum, miço. Büyük Göl konusunda sandığın kadar cahil değilim. Senin de Dalgalar'a göğüs gerip onları aşma konusunda epey deneyimin var, öyle değil mi?"
+    },
+    {
+      "id": 41,
+      "model": "이스마엘",
+      "content": "Evet! Ama o zamanlar kaçınılmaz oldukları içindi! Dolambaçlı yoldan gidecek yeterli bilgimiz olmadığı içindi! Daha önce hiç bile bile Dalgalar'ın içine yelken açmadım."
+    },
+    {
+      "id": 42,
+      "model": "오티스",
+      "content": "Ama yine de üstesinden geldin, değil mi?"
+    },
+    {
+      "id": 43,
+      "model": "이스마엘",
+      "content": "......."
+    },
+    {
+      "id": 44,
+      "model": "오티스",
+      "content": "Üstelik o zamanlar seni geri döndürecek biri de yoktu. Bunun pekâlâ yapabileceğimiz bir şey olduğunu söylüyorum."
+    },
+    {
+      "id": 45,
+      "model": "오티스",
+      "content": "Üstelik görevimizi hızlandırmanın yanı sıra, Baş Yönetici'nin ve birkaç astın istediği yüksek kurtarma ihtimali de cabası."
+    },
+    {
+      "id": 46,
+      "model": "오티스",
+      "content": "Senin de ilerleyişimizin bu kadar yavaş olmasından pek memnun olmadığın açıkça görülüyordu, Ishmael. Ne oldu? Aniden üç günlük bir güneşlenme molası mı canın çekti?"
+    },
+    {
+      "id": 47,
+      "content": "Ishmael, Outis'in alaycı sözüne karşılık vermek yerine gözlerini kısarak teknenin hızla ilerlediği yöne baktı."
+    },
+    {
+      "id": 48,
+      "model": "이스마엘",
+      "content": "Gelgitler… koku… hız… renk… oradaki Göl… Bulanık ve Balık Kokulu Mavi Girdap Gölü. Dalgaları'na daha önce maruz kalmadım ama kalan çok gemi biliyorum. Birçoğu da şu an o Göl'ün dibinde yatıyor."
+    },
+    {
+      "id": 49,
+      "model": "오티스",
+      "content": "İyi. Onlara katılmadığımız sürece sorun yok."
+    },
+    {
+      "id": 50,
+      "model": "싱클레어",
+      "content": "Y-ya sadece şöyle bir göz atıp çıksak… Eğer bizim için fazla olduğunu hissedersek geldiğimiz yoldan geri döneriz… Değil mi?"
+    },
+    {
+      "id": 51,
+      "model": "이스마엘",
+      "content": "Geri dönmek mi— Bu Göl'de… geri dönmek diye bir şey yoktur!"
+    },
+    {
+      "id": 52,
+      "model": "파우스트",
+      "content": "Kararın nedir, Dante?"
+    },
+    {
+      "id": 53,
+      "model": "단테2",
+      "content": "<... Outis'in planını izlemeyi deneyelim.>"
+    },
+    {
+      "id": 54,
+      "model": "파우스트",
+      "content": "Anlaşıldı. Hedef Göl'e doğru bölge sınırları geçiliyor."
+    },
+    {
+      "id": 55,
+      "model": "이스마엘",
+      "content": "Şaka yapıyor olmalısın... Hah. Outis, haklı olsan iyi olur..."
+    },
+    {
+      "id": 56,
+      "content": "Bu sözler Ishmael'in ağzından çıkar çıkmaz gökyüzünde bir şimşek çaktı."
+    },
+    {
+      "id": 57,
+      "place": "Mephistopheles'in Güvertesinde",
+      "model": "단테2",
+      "content": "<Gök gürültüsü mü...?>"
+    },
+    {
+      "id": 58,
+      "model": "홍루",
+      "content": "... Yağmur gerçekten bastırmaya başladı."
+    },
+    {
+      "id": 59,
+      "model": "료슈",
+      "content": "Fırtınanın gözündeyiz."
+    },
+    {
+      "id": 60,
+      "model": "단테2",
+      "content": "<Durun... Ama birkaç dakika önce gökyüzü açıktı! Nasıl olur da...?>"
+    },
+    {
+      "id": 61,
+      "model": "이스마엘",
+      "content": "Dalgalar çoktan geldi bile, yönetici."
+    },
+    {
+      "id": 62,
+      "place": "Mephistopheles Kamaraları",
+      "model": "베르길리우스",
+      "content": "... Hm. Eğlenceli bir gösteriydi."
+    },
+    {
+      "id": 63,
+      "model": "베르길리우스",
+      "content": "Charon, o işlevi test etmek için iyi bir fırsat gibi görünüyor."
+    },
+    {
+      "id": 64,
+      "model": "카론",
+      "content": "Tamam. Dayanıklılık moduna geçiliyor."
+    },
+    {
+      "id": 65
+    },
+    {
+      "id": 66,
+      "content": "İşte o an gerçekler dank etmeye başladı."
+    },
+    {
+      "id": 67,
+      "content": "Başına geleceklerden habersiz, hazırlıksız bir şekilde bu Göl'e giren herkesin ve her şeyin başına ne geldiği, ne gelmekte olduğu ve ne geleceği."
+    },
+    {
+      "id": 68
+    },
+    {
+      "id": 69,
+      "place": "Mephistopheles'in Güvertesinde",
+      "model": "단테2",
+      "content": "<Ne yapmalı… Şimdi ne yapacağız, Ishmael?>"
+    },
+    {
+      "id": 70,
+      "model": "이스마엘",
+      "content": "… Büyük Göl'deki her acemi denizcinin ilk kez denize açılmadan önce duyduğu bir söz vardır."
+    },
+    {
+      "id": 71,
+      "model": "이스마엘",
+      "content": "'Dalgaları'na yabancı olduğun, bilmediğin bir Göl'de kendini bulduğunda güvenebileceğin tek bir şey vardır.'"
+    },
+    {
+      "id": 72,
+      "content": "Önümüzde devasa bir dalga doruğuna yükseliyor."
+    },
+    {
+      "id": 73,
+      "model": "료슈",
+      "content": "... B.G. Kaçınılmazı geciktirmek istiyorsanız silahlarınızı hazırlayın."
+    },
+    {
+      "id": 74,
+      "model": "이스마엘",
+      "content": "'Bu ne denizcilik maharetin, ne bir kılavuzun uzağı gören gözleri, ne de tayfanla arandaki o kırılmaz bağdır.'"
+    },
+    {
+      "id": 75,
+      "model": "이스마엘",
+      "content": "'Birçok denizci bu sınavda dayanamaz ve bunun yerine Göl'ün derinliklerine kurban olmayı seçer.'"
+    },
+    {
+      "id": 76,
+      "model": "싱클레어",
+      "content": "Ha? G-gemimize bir şey mi tırmanıyor?!"
+    },
+    {
+      "id": 77,
+      "teller": "Ishmael & Outis",
+      "title": "Sinner'lar",
+      "content": "'Dehşetin ve felaketin karşısında dimdik duracak kendi kararlılığından başka hiçbir şeye güvenme.'"
+    },
+    {
+      "id": 78,
+      "model": "이스마엘",
+      "content": "'Her ne kadar azgın Göl, senin aciz varlığının iradesine kayıtsız kalsa da.'"
+    }
+  ]
+}

@@ -1,0 +1,297 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "K Şirketi Kontrol Noktası",
+      "content": "Çıldırmış bir canavarı andıran korkunç bir güçle bize doğru bir figür yaklaştı."
+    },
+    {
+      "id": 1,
+      "model": "히스클리프",
+      "content": "Hey, bu da ne… Bize doğru koşan o şey de neyin nesi?"
+    },
+    {
+      "id": 2,
+      "model": "뫼르소",
+      "content": "Tahmini varış süresi üç saniye. Yönetici, kararınız nedir?"
+    },
+    {
+      "id": 3,
+      "model": "단테",
+      "content": "<Ben… Bilmiyorum, ne yapacağımdan emin…>"
+    },
+    {
+      "id": 4,
+      "content": "Şaşırmayan tek kişi Vergilius'tu."
+    },
+    {
+      "id": 5,
+      "content": "Daha açık olmak gerekirse, bu belli ki beklenen gelişten şaşırmamaktan ziyade hoşnutsuz görünüyordu."
+    },
+    {
+      "id": 6,
+      "model": "베르길리우스",
+      "content": "Ah, işte buradasın. K Şirketi'nin süperstarı."
+    },
+    {
+      "id": 7,
+      "content": "Kaosun ortasında, neşeli görünümlü bir adam sinir bozucu bir kahkahayla belirdi."
+    },
+    {
+      "id": 8,
+      "model": "지크프리트",
+      "teller": "???",
+      "title": "???",
+      "content": "Herkese selamlar! Burada tanık olacağınız kahramanlık destanlarını anlatmakta özgürsünüz, ancak fotoğraf ve benzeri şeyler için K Şirketi'nden izin almanız gerekecek!"
+    },
+    {
+      "id": 9,
+      "model": "지크프리트",
+      "teller": "???",
+      "title": "???",
+      "content": "Ne yazık ki yarım saat içinde bir dergi röportajına katılmam gerekiyor, bu yüzden fazla oyalanamam. Anlayışınıza sığınıyorum!"
+    },
+    {
+      "id": 10,
+      "model": "베르길리우스",
+      "content": "Ne zaman geleceğini merak ediyordum."
+    },
+    {
+      "id": 11,
+      "model": "베르길리우스",
+      "content": "Bir Wing'in emrinde maaşlı çalışan olmuşsun diye duydum, Siegfried."
+    },
+    {
+      "id": 12,
+      "model": "지크프리트",
+      "teller": "Siegfried",
+      "title": "Bir Fixer mı?",
+      "content": "Ahaha! Görüyorum ki dilin her zamanki gibi keskin, aziz dostum!"
+    },
+    {
+      "id": 13,
+      "model": "지크프리트",
+      "teller": "Siegfried",
+      "title": "Bir Fixer mı?",
+      "content": "Mor kod çağrısına yanıt olarak derhal buraya koştum ve sanırım failler senin arkadaşlarınmış!"
+    },
+    {
+      "id": 14,
+      "model": "베르길리우스",
+      "content": "Pek arkadaş sayılmazlar. Bu kargaşayla hiçbir ilgim olmadığını anladığını umuyorum."
+    },
+    {
+      "id": 15,
+      "model": "지크프리트",
+      "teller": "Siegfried",
+      "title": "Bir Fixer mı?",
+      "content": "Öyleyse…"
+    },
+    {
+      "id": 16,
+      "model": "베르길리우스",
+      "content": "Evet, onlara okkalı bir ders vermen için sana güveniyorum."
+    },
+    {
+      "id": 17,
+      "model": "히스클리프",
+      "content": "İkiniz ne mırıldanıyorsunuz öyle? Hiç hayra alamet değil."
+    },
+    {
+      "id": 18,
+      "model": "료슈",
+      "content": "Katılıyorum. Hangi taşın altından çıktı bu?"
+    },
+    {
+      "id": 19,
+      "model": "지크프리트",
+      "teller": "Siegfried",
+      "title": "Bir Fixer mı?",
+      "content": "Hahahah! Vay vay, görünen o ki aranızdan bazıları uzak diyarlardan gelmiş. Pekâlâ, bu özel günün şerefine hepinize fotoğraf çekme ayrıcalığı bahşediyorum!"
+    },
+    {
+      "id": 20,
+      "model": "오티스",
+      "content": "Bize sokaktaki hayranlarıymışız gibi davranıyor. Ne cüretle s—"
+    },
+    {
+      "id": 21,
+      "model": "돈키호테",
+      "content": "OOOOHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH!!!"
+    },
+    {
+      "id": 22,
+      "model": "단테",
+      "content": "<Don Quixote, ne oldu?>"
+    },
+    {
+      "id": 23,
+      "model": "돈키호테",
+      "content": "B-bu, bu, o, bu, b-bu, o, b-b-bu, o, BU, O, HH, O ADAM, O, KENDİSİ, TA KENDİSİ!!!!!!!!!!!!!!!!"
+    },
+    {
+      "id": 24,
+      "model": "베르길리우스",
+      "content": "Acelemiz var, mümkünse bir dakika içinde hallet şu işi. Ve şu saat kafalıyı bunun dışında tut."
+    },
+    {
+      "id": 25,
+      "model": "지크프리트",
+      "teller": "Siegfried",
+      "title": "Bir Fixer mı?",
+      "content": "Hmm… Protez, öyle mi? Pekâlâ, 50 saniye olsun!!!"
+    },
+    {
+      "id": -1,
+      "model": "//효과음",
+      "content": "Şak!"
+    },
+    {
+      "id": -1,
+      "model": "//CG",
+      "content": "Sinner'ları öldürürken selfie çeken Siegfried"
+    },
+    {
+      "id": 26,
+      "content": "Hem yetenekli bir dövüşçü hem de maharetli bir şovmen olarak, tam anlamıyla bir “kahraman” olduğunu kanıtlayışını hayranlıkla izlemekten başka bir şey yapamadım."
+    },
+    {
+      "id": 27,
+      "model": "히스클리프",
+      "content": "Khgh!"
+    },
+    {
+      "id": 28,
+      "model": "지크프리트",
+      "teller": "Siegfried",
+      "title": "Bir Fixer mı?",
+      "content": "Şimdi, bir kez daha buraya bakın! Eminim hayranlarımız buna bayılacaktır!"
+    },
+    {
+      "id": 29,
+      "model": "료슈",
+      "content": "Bu herif… lanet olasıca fazla güçlü."
+    },
+    {
+      "id": 30,
+      "model": "지크프리트",
+      "teller": "Siegfried",
+      "title": "Bir Fixer mı?",
+      "content": "Hm? Az önce ne yaptın sen? Hahahah! Eh, ne kadar da sevimli!"
+    },
+    {
+      "id": 31,
+      "model": "료슈",
+      "content": "Ah…!"
+    },
+    {
+      "id": 32,
+      "content": "Birbiri ardına Sinner'ların işini kolayca bitirdi."
+    },
+    {
+      "id": 33,
+      "content": "Vergilius bu katliamı memnun bir ifadeyle izledi."
+    },
+    {
+      "id": 34,
+      "model": "단테",
+      "content": "<……>"
+    },
+    {
+      "id": 35,
+      "model": "베르길리우스",
+      "content": "Bir Nest'te olay çıkarıp paçayı kurtarabileceklerini sanırlarsa başlarına ne geleceğini öğrenmelerinin vakti gelmişti."
+    },
+    {
+      "id": 36,
+      "model": "베르길리우스",
+      "content": "…Dante, şu an hatırlamıyor olabilirsin ama bir zamanlar önemli biriydin… tabiri caizse."
+    },
+    {
+      "id": 37,
+      "model": "단테",
+      "content": "<Öyle… Öyle miydim?>"
+    },
+    {
+      "id": 38,
+      "content": "Bunu hayal bile edemiyordum."
+    },
+    {
+      "id": 39,
+      "content": "Şu anda, her acil durumda bocalayan—Sinner'larım tarafından sürekli çiğnenip tükürülen ve çöpe atılıp görmezden gelinen güçsüz bir liderden ibaretim."
+    },
+    {
+      "id": 40,
+      "content": "Bana artık takımın saha doktoru gibi davranmaya bile başladılar; bu acınası yöneticinin geçmişte bir zamanlar birçok kişinin saygı duyduğu bir lider olduğunu düşünmek bile garip."
+    },
+    {
+      "id": 41,
+      "content": "Faust'a anılarımı geri kazanmanın başka bir yolu olup olmadığını sormak için içten bir arzu duydum."
+    },
+    {
+      "id": 42,
+      "model": "베르길리우스",
+      "content": "Ancak hafıza kaybın, yönetici olarak performansındaki tüm hataları tamamen mazur göstermez. Ne demek istediğimi anladığından eminim."
+    },
+    {
+      "id": 43,
+      "model": "단테",
+      "content": "<……>"
+    },
+    {
+      "id": 44,
+      "content": "K Şirketi kontrol noktasındaki görevlileri düşündüm."
+    },
+    {
+      "id": 45,
+      "content": "Parçalamak üzere oldukları aileye zerre kadar acımamış, her şeyi sıradan bir prosedürün parçasından ibaretmiş gibi görmüşlerdi."
+    },
+    {
+      "id": 46,
+      "content": "Her ne kadar Don Quixote adaletsizliği düzeltmek için öne atılıp başımızı belaya sokmuş olsa da…"
+    },
+    {
+      "id": 47,
+      "content": "Eğer göz yumsaydık bunun günlerce uykularımı kaçıracağını adım gibi biliyorum."
+    },
+    {
+      "id": 48,
+      "content": "Ve kargaşaya tanık olduğunda Heathcliff'in silahını damarları çıkana dek sıkıca kavradığını görünce…"
+    },
+    {
+      "id": 49,
+      "content": "Don Quixote olmasaydı bile, içimizden en az birinin müdahale edeceğini hissediyorum."
+    },
+    {
+      "id": 50,
+      "content": "Doğrusunu söylemek gerekirse, Don Quixote'yi tutmak için elimden gelen her şeyi yapmadım. Vergilius buna sebep olma suçunun bende olduğunu söylerken pek de haksız sayılmaz."
+    },
+    {
+      "id": 51,
+      "model": "단테",
+      "content": "<Kafamı geri almak pek de iyi bir fikir olmayabilirmiş, Vergilius.>"
+    },
+    {
+      "id": 52,
+      "model": "베르길리우스",
+      "content": "Ah, canım… Bir dahaki sefere mikrofon koymalarını söylemeliyim."
+    },
+    {
+      "id": 53,
+      "model": "베르길리우스",
+      "content": "…Demek istediğimi anladığını varsayıyorum."
+    },
+    {
+      "id": 54,
+      "model": "지크프리트",
+      "teller": "Siegfried",
+      "title": "Bir Fixer mı?",
+      "content": "Yaşasın! 46,5 saniye! Bir gün daha, adaletin bir kahramanlık destanı daha yazıldı!!"
+    },
+    {
+      "id": 55,
+      "model": "베르길리우스",
+      "content": "Ah, görünen o ki perdeler kapandı. Zamanı geri sarma vakti, Dante."
+    }
+  ]
+}

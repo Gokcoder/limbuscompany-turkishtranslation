@@ -1,0 +1,574 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Yeniden İnşa Edilen K Corp. Laboratuvarı",
+      "content": "Golden Bough rezonansının merkezine yaklaştığımızda, etrafa saçılmış sarı yığınlar fark ettim."
+    },
+    {
+      "id": 1,
+      "content": "Bükülen mekânla birlikte taç yaprakları dalgalanıyordu."
+    },
+    {
+      "id": 2,
+      "model": "싱클레어",
+      "content": "Demek Yi Sang'ın egosunun derinlikleri orada..."
+    },
+    {
+      "id": 3,
+      "model": "단테",
+      "content": "<Hadi, içeri girelim.>"
+    },
+    {
+      "id": 4,
+      "model": "이상",
+      "content": "……"
+    },
+    {
+      "id": 5,
+      "place": "???",
+      "model": "동랑",
+      "teller": "???",
+      "title": "???",
+      "content": "Vay canına, buraya geri döneceğimi hiç tahmin etmezdim doğrusu. Bu Golden Bough sayesinde mi? Yoksa senin sayende mi, Yi Sang?"
+    },
+    {
+      "id": 6,
+      "content": "Oraya vardığımızda Dongrang bizi neşeyle karşıladı."
+    },
+    {
+      "id": 7,
+      "model": "로쟈",
+      "content": "Ne kadar da rahat bir yer... Burası neresiydi, Yi Sang?"
+    },
+    {
+      "id": 8,
+      "model": "이상",
+      "content": "Nefes alabildiğim yegâne yer... İşte burası oydu."
+    },
+    {
+      "id": 9,
+      "model": "단테",
+      "content": "<...Masanın üzerinde kâğıt yığınları var.>"
+    },
+    {
+      "id": 10,
+      "model": "로쟈",
+      "content": "Aha... Evet, bakın, normalde..."
+    },
+    {
+      "id": 11,
+      "model": "로쟈",
+      "content": "Bunlar bizim gibi ziyaretçilerin okuması için konur."
+    },
+    {
+      "id": 12,
+      "model": "이상",
+      "content": "……"
+    },
+    {
+      "id": 13,
+      "content": "Yi Sang sessizce bir yığını eline alır. Üzerindeki harfleri sessizce okurken yüzünün ne tür düşünceler barındırdığını hayal bile edemezdim."
+    },
+    {
+      "id": 14,
+      "model": "이상",
+      "content": "Vaktiyle kaleme aldığım bir mektup... Ve yapısı... bir tiyatro oyununun senaryosunu andırıyor."
+    },
+    {
+      "id": 15,
+      "model": "뫼르소",
+      "content": "Öyleyse oyundaki her oyuncuya birer tane verildiğini varsaymak makul olur."
+    },
+    {
+      "id": 16,
+      "model": "이상",
+      "content": "Eğer öyleyse... Burası sıradan bir boşluktan ziyade, bizim gelişimizi bekleyen bir sahne olabilir."
+    },
+    {
+      "id": 17,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Görünüşe bakılırsa... Bu senaryoyu sesli okumamız gerekecek, değil mi?"
+    },
+    {
+      "id": 18,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Belki Dongbaek de çıkıp gelir, Yi Sang."
+    },
+    {
+      "id": 19,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Eğer Dongbaek ölmeden önce bu... mekâna ulaştıysa... Haha, buna ne demem gerektiğini bilemiyorum."
+    },
+    {
+      "id": 20,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Her neyse, eğer o hayattayken giriş açıldıysa... Bizimkiler gibi onun bilinci de buraya çekilmiş olabilir."
+    },
+    {
+      "id": 21,
+      "model": "이상",
+      "content": "...Dongbaek'i hangi sebeple bıçakladın?"
+    },
+    {
+      "id": 22,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Biraz fazla tereddüt etti... Ne, benden böyle bir ağıt mı duymak istemiştin?"
+    },
+    {
+      "id": 23,
+      "model": "이상",
+      "content": "...Sebebini duyacağım."
+    },
+    {
+      "id": 24,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Hayır, gerçekten... Sen de biliyordun, Yi Sang. O halde Dongbaek'in ölümü kaçınılmazdı... Onu kendi haline bıraksaydım hayatı acı içinde dağılıp gidecekti."
+    },
+    {
+      "id": 25,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "İçinde öfke kaynamasına rağmen bana saldıramamanın sebebi de bu. Pek bir şey değişmezdi."
+    },
+    {
+      "id": 26,
+      "model": "파우스트",
+      "content": "Bu sefer ego derinlikleri... öncekilerden farklı bir şekilde tezahür edebilir."
+    },
+    {
+      "id": 27,
+      "model": "파우스트",
+      "content": "Ego derinlikleri, birinin zihninin somutlaşmış mekânları veya imgeleridir."
+    },
+    {
+      "id": 28,
+      "model": "파우스트",
+      "content": "Güçlü ve karmaşık bir enerji yayar... Bu durumda Yi Sang ile derinden bağlantılı olanlar gibi, Sinner'lar dışındaki kişileri de içine çekebilir."
+    },
+    {
+      "id": 29,
+      "model": "히스클리프",
+      "content": "...Öyle mi? Açıkça söylemek gerekirse... Sahnede oynasınlar diye bir sürü palyaçoyu sürükleyip getirmiş, öyle değil mi?"
+    },
+    {
+      "id": 30,
+      "model": "파우스트",
+      "content": "Bu yalnızca bir tahmin olsa da... Evet, sanırım durum aşağı yukarı böyle. Bize verilen rollerin hakkını vermemiz gerekecek."
+    },
+    {
+      "id": 31,
+      "model": "료슈",
+      "content": "...Ya vermezsek?"
+    },
+    {
+      "id": 32,
+      "model": "파우스트",
+      "content": "Ego derinliklerinin sergilediği imge çarpılır... ve nihayetinde Golden Bough'a erişimimizi engeller. Aslının—yani Yi Sang'ın—gerçek anılarını olabildiğince yakından yeniden canlandırmalıyız."
+    },
+    {
+      "id": 33,
+      "model": "히스클리프",
+      "content": "Pekâlâ, gayet net anladım. O halde..."
+    },
+    {
+      "id": 34,
+      "model": "히스클리프",
+      "content": "Ne oluyor be-?! Ödüm koptu resmen!"
+    },
+    {
+      "id": 35,
+      "model": "이상",
+      "content": "Bana eşlik eden insanlar vardı; ister bir hevesle, ister tesadüfen... isterse de kaderle."
+    },
+    {
+      "id": 36,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Ne kadar da büyüleyici bir replik."
+    },
+    {
+      "id": 37,
+      "model": "과거동백",
+      "teller": "Dongbaek",
+      "title": "Dokuz Edebiyatçı Cemiyeti",
+      "content": "...Neden kapının önünde öyle ahmak gibi dikiliyorsun?"
+    },
+    {
+      "id": 38,
+      "model": "히스클리프",
+      "content": "...Sen bana ne dedin? Dur bir dakika... Az önce sen..."
+    },
+    {
+      "id": 39,
+      "model": "과거동백",
+      "teller": "Dongbaek",
+      "title": "Dokuz Edebiyatçı Cemiyeti",
+      "content": "Yüzüme ne diye ölü görmüş gibi bakıyorsun? Ne oldu, havalı mı görünüyorum?"
+    },
+    {
+      "id": 40,
+      "model": "싱클레어",
+      "content": "H-Haklı, Gap-ryong, öyle taşralı gibi davranma. Tavırlarının da adınla uyuşmasını mı istiyorsun?"
+    },
+    {
+      "id": 41,
+      "model": "히스클리프",
+      "content": "...? Ne saçmalıyorsun sen şimdi... Ne var?"
+    },
+    {
+      "id": 42,
+      "model": "싱클레어",
+      "content": "(Iy, ben sadece senaryodan okuyorum, Bay Heathcliff. Senaryo...! Benimkinde tam olarak bu yazıyor.)"
+    },
+    {
+      "id": 43,
+      "model": "과거동백",
+      "teller": "Dongbaek",
+      "title": "Dokuz Edebiyatçı Cemiyeti",
+      "content": "Öyle fısır fısır ne konuşuyorsunuz?"
+    },
+    {
+      "id": 44,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Biliyor musun, Dongbaek. Gap-ryong, hepimizin burada, T Corp.'ta nasıl toplanmayı başardığını düşünüyordu."
+    },
+    {
+      "id": 45,
+      "model": "히스클리프",
+      "content": "Bu cidden sinirimi bozuyor... Hey, bana o isimle seslenme."
+    },
+    {
+      "id": 46,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "İyi oyunculuk. Gerçek Gap-ryong da bize hep ona adıyla seslenmememizi söylerdi."
+    },
+    {
+      "id": 47,
+      "model": "오티스",
+      "content": "……"
+    },
+    {
+      "id": 48,
+      "model": "이상",
+      "content": "Şimdi konuşma sırası sende, Sang-heo."
+    },
+    {
+      "id": 49,
+      "model": "오티스",
+      "content": "Öhöm."
+    },
+    {
+      "id": 50,
+      "model": "오티스",
+      "content": "Ah... Şey..."
+    },
+    {
+      "id": 51,
+      "model": "오티스",
+      "content": "Bilindiği üzere, memleketimiz olan S Corp.'un bölgesi çalkantılı bir dönemden geçiyordu; pek çok şey kırılıyor ve değişiyordu."
+    },
+    {
+      "id": 52,
+      "model": "오티스",
+      "content": "İçi boş, kulağa hoş gelen sözler söyleyen hayalperest üstler ve halkı sömüren yozlaşmış memurlar yüzünden, halkın yaşamı ve ekonomisi her geçen gün daha da sarsılıp çarpıklaştı..."
+    },
+    {
+      "id": 53,
+      "model": "오티스",
+      "content": "Wingler arasında düzenlemelere veya başvurulacak pozisyonlara dair hiçbir güvence olmayınca, bilgi peşinde koşan bizim gibi araştırmacılar kendilerine yardım edecek basit bir cıvata bile bulmakta zorlanıyordu."
+    },
+    {
+      "id": 54,
+      "model": "오티스",
+      "content": "İşte o zaman Young-ji Ağabey bizi bir araya getirdi."
+    },
+    {
+      "id": 55,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Ah... Yi Sang ve Dongbaek'i çağıran bendim. Aynı kasabada büyümüştük."
+    },
+    {
+      "id": 56,
+      "model": "오티스",
+      "content": "...Doğru, Young-ji Ağabey ve Dongrang bizi bir araya getirdi."
+    },
+    {
+      "id": 57,
+      "model": "홍루",
+      "content": "Orada şunu önerdim:"
+    },
+    {
+      "id": 58,
+      "model": "홍루",
+      "content": "T Corp. denen Wing son zamanlarda kayda değer bir teknolojik büyüme kaydediyor, makine ve teknoloji icatlarını cömertçe destekliyor."
+    },
+    {
+      "id": 59,
+      "model": "홍루",
+      "content": "Bu yüzden ihtiyacımız olan her parçayı bulmak hiç sorun olmayacaktır; orada tüm halk geçimini icat yaparak sağlıyor."
+    },
+    {
+      "id": 60,
+      "model": "홍루",
+      "content": "Böylece aynı fikirdeki kişiler, her şeyi riske atarak elleri boş bir şekilde o District'e iltica etti."
+    },
+    {
+      "id": 61,
+      "model": "뫼르소",
+      "content": "Herkesin dilediği gibi... Burada araştırmalarımıza özgürce devam edebildik."
+    },
+    {
+      "id": 62,
+      "model": "뫼르소",
+      "content": "İçlerindeki renklerden feragat etmek, dışarıdan parlamamalarını sağlamak zorunda kalsak bile."
+    },
+    {
+      "id": 63,
+      "content": "Meursault'nun, ya da onun canlandırdığı Dokuz Edebiyatçı Cemiyeti üyesinin belirttiği gibi... Bu yerde hiçbir renk göremiyordum."
+    },
+    {
+      "id": 64,
+      "content": "Pencerenin hemen dışındaki çiçek bile renkten yoksundu, bulanık bir leke gibi dalgalanıyordu."
+    },
+    {
+      "id": 65,
+      "model": "파우스트",
+      "content": "T Corp.'un bölgesinde renklere sahip olmak bir tür ayrıcalıktır."
+    },
+    {
+      "id": 66,
+      "model": "싱클레어",
+      "content": "Renkleri ellerinden mi alıyorlar?"
+    },
+    {
+      "id": 67,
+      "model": "이스마엘",
+      "content": "Renkler kimliği oluşturur. Birini özgünlüğünden mahrum bırakmanın bundan daha iyi çok az yolu vardır. Öyle değil mi?"
+    },
+    {
+      "id": 68,
+      "model": "파우스트",
+      "content": "Kesinlikle."
+    },
+    {
+      "id": 69,
+      "model": "히스클리프",
+      "content": "...Ve renkler, yoksulların normalde sahip olabileceği o nadir küçük şeylerden bazılarıdır."
+    },
+    {
+      "id": 70,
+      "model": "싱클레어",
+      "content": "……"
+    },
+    {
+      "id": 71,
+      "model": "과거동백",
+      "teller": "Dongbaek",
+      "title": "Dokuz Edebiyatçı Cemiyeti",
+      "content": "Hey, Aneung, böyle çene çalmaya devam mı edeceksin?"
+    },
+    {
+      "id": 72,
+      "model": "과거동백",
+      "teller": "Dongbaek",
+      "title": "Dokuz Edebiyatçı Cemiyeti",
+      "content": "Konferans bugün. Bak, rengârenk bir eğlence yaptım."
+    },
+    {
+      "id": 73,
+      "model": "과거동백",
+      "teller": "Dongbaek",
+      "title": "Dokuz Edebiyatçı Cemiyeti",
+      "content": "Bak. Eskisinden daha iyi patlıyor, değil mi?"
+    },
+    {
+      "id": 74,
+      "model": "이스마엘",
+      "content": "Patlayıcılara olan şu takıntının sebebini merak etmeden duramıyorum... Yani, havai fişeklere, Dongbaek..."
+    },
+    {
+      "id": 75,
+      "model": "과거동백",
+      "teller": "Dongbaek",
+      "title": "Dokuz Edebiyatçı Cemiyeti",
+      "content": "Burada, havayı dolduran göz kamaştırıcı ışıklar ve bacalar yüzünden gece gökyüzünde yıldızları göremiyorsun. Memleketimde yıldızlar çok güzeldi, onları birlikte izlemek eğlenceliydi."
+    },
+    {
+      "id": 76,
+      "model": "과거동백",
+      "teller": "Dongbaek",
+      "title": "Dokuz Edebiyatçı Cemiyeti",
+      "content": "Dahası, burada hiç renk yok. Geldiğimiz yerde en azından çiçeklerin renklerini görebiliyorduk."
+    },
+    {
+      "id": 77,
+      "model": "과거동백",
+      "teller": "Dongbaek",
+      "title": "Dokuz Edebiyatçı Cemiyeti",
+      "content": "Bu yüzden... Onu bir şekilde geri getirmek istedim."
+    },
+    {
+      "id": 78,
+      "model": "과거동백",
+      "teller": "Dongbaek",
+      "title": "Dokuz Edebiyatçı Cemiyeti",
+      "content": "Bak. Her şey siyah beyaz olsa bile hâlâ görebiliyorsun, değil mi?"
+    },
+    {
+      "id": 79,
+      "model": "과거동백",
+      "teller": "Dongbaek",
+      "title": "Dokuz Edebiyatçı Cemiyeti",
+      "content": "Ateş o kadar sıcak bir renk veriyor ki."
+    },
+    {
+      "id": 80,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Biraz mahcubum. Şimdilik gösteriş yapabileceğim hiçbir şeyim yok."
+    },
+    {
+      "id": 81,
+      "model": "과거동백",
+      "teller": "Dongbaek",
+      "title": "Dokuz Edebiyatçı Cemiyeti",
+      "content": "Bu gerçekten bu kadar neşeyle itiraf edilecek bir şey mi?"
+    },
+    {
+      "id": 82,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Haha, sokaklardaki yaralı hayvanları tedavi etmek vaktimin çoğunu aldı."
+    },
+    {
+      "id": 83,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Onları kendi hallerine bırakamadım. Bana memleketimde geride bıraktığım sarı buzağıyı hatırlattılar."
+    },
+    {
+      "id": 84,
+      "model": "과거동백",
+      "teller": "Dongbaek",
+      "title": "Dokuz Edebiyatçı Cemiyeti",
+      "content": "Seni çok severdi. Sende ne bulduğunu hiç anlamıyorum."
+    },
+    {
+      "id": 85,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Annesi tarafından terk edilmişti. Yaslanacak bir sıcaklık aramak tüm canlıların sahip olduğu bir içgüdüdür."
+    },
+    {
+      "id": 86,
+      "model": "과거동백",
+      "teller": "Dongbaek",
+      "title": "Dokuz Edebiyatçı Cemiyeti",
+      "content": "Eh, artık şimdiye... yavruları olmuştur herhalde?"
+    },
+    {
+      "id": 87,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Hm, muhtemelen hayır. O buzağı erkekti."
+    },
+    {
+      "id": 88,
+      "model": "과거동백",
+      "teller": "Dongbaek",
+      "title": "Dokuz Edebiyatçı Cemiyeti",
+      "content": "……"
+    },
+    {
+      "id": 89,
+      "model": "해방연합대원",
+      "teller": "Dirilmiş? Kurtuluş İttifakı Üyesi",
+      "title": "Teknoloji Kurtuluş İttifakı",
+      "content": "Ağh... Urrgıahh..."
+    },
+    {
+      "id": 90,
+      "model": "단테",
+      "content": "<…!>"
+    },
+    {
+      "id": 91,
+      "model": "과거동백",
+      "teller": "Dongbaek",
+      "title": "Dokuz Edebiyatçı Cemiyeti",
+      "content": "Ah, baş belası... İşte yine başlıyoruz."
+    },
+    {
+      "id": 92,
+      "model": "과거동백",
+      "teller": "Dongbaek",
+      "title": "Dokuz Edebiyatçı Cemiyeti",
+      "content": "Gap-ryong, görünüşe göre meyhane sahibi birikmiş hesabını almaya yine gelmiş. Neden dışarı çıkıp onları karşılamıyorsun?"
+    },
+    {
+      "id": 93,
+      "model": "히스클리프",
+      "content": "Ne oluyor, şu serseriler... Buraya nasıl geldiler?"
+    },
+    {
+      "id": 94,
+      "model": "파우스트",
+      "content": "Golden Bough'un Yi Sang ile olan güçlü rezonansı tüm laboratuvar binasını etkiliyor."
+    },
+    {
+      "id": 95,
+      "model": "파우스트",
+      "content": "Onlar da bunun içine çekildiler, ancak Yi Sang ile hiçbir bağları yok."
+    },
+    {
+      "id": 96,
+      "model": "파우스트",
+      "content": "Oyunda kendilerine herhangi bir rol verilmediği için... bunun yerine sahneyi mahvetmeye çalışacaklar. Derinlikler istikrarsızlaştıkça durum daha da kötüleşecek."
+    },
+    {
+      "id": 97,
+      "model": "이스마엘",
+      "content": "Başka bir deyişle, oyunun olay örgüsünü ilerletmekte acele etmeliyiz."
+    },
+    {
+      "id": 98,
+      "model": "이스마엘",
+      "content": "Senaryoda yazanları okumak yerine belli bir tam budala gibi oyalanarak ne kadar çok vakit harcarsak, o kadar çok düşman bize saldıracaktır."
+    },
+    {
+      "id": 99,
+      "content": "Ishmael eklemlerini çıtlatarak hafifçe ısınmaya başladı."
+    },
+    {
+      "id": 100,
+      "model": "이스마엘",
+      "content": "O yüzden şimdilik güvertedeki düşmanlara odaklanalım."
+    }
+  ]
+}

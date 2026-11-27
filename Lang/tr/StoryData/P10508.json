@@ -1,0 +1,501 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "???",
+      "content": "Hamlemi yaptım."
+    },
+    {
+      "id": 1,
+      "model": "???",
+      "teller": "???",
+      "title": "???",
+      "content": "... Ah, öyle yapmışsın."
+    },
+    {
+      "id": 2,
+      "content": "Parıldayan beyaz bir dopo cübbe giymiş yaşlı bir adam, at kılı ve bambudan örülmüş bir şapka takan çocuğun karşısında oturuyordu."
+    },
+    {
+      "id": 3,
+      "content": "Ocak karanlık ve sönüktü; oda buz gibiydi. İkili bir mum bile yakmadan oturuyordu, tek aydınlatma kaynakları ay ışığıydı."
+    },
+    {
+      "id": 4,
+      "content": "Yine de ay dolunaydı ve parlaktı..."
+    },
+    {
+      "id": 5,
+      "content": "... tahtadaki siyah ve beyaz taşların üzerine soğuk ışığını düşürecek kadar parlaktı."
+    },
+    {
+      "id": 6,
+      "content": "Sol Devlet Müşaviri ve muhafızı, baduk oyunu üzerinden sessiz bir sohbet yürütüyordu."
+    },
+    {
+      "id": 7,
+      "model": "좌의정",
+      "teller": "Sol Devlet Müşaviri",
+      "title": "S Corp.",
+      "content": "Kusura bakma, delikanlı. Düşüncelere dalmışım."
+    },
+    {
+      "id": 8,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Muhafız",
+      "content": "Hiç sorun değil. Bu oyun için bir süre sınırı belirlemedik."
+    },
+    {
+      "id": 9,
+      "model": "좌의정",
+      "teller": "Sol Devlet Müşaviri",
+      "title": "S Corp.",
+      "content": "Ha ha ha."
+    },
+    {
+      "id": 10,
+      "content": "Yaşlı adam hafifçe kıkırdadı."
+    },
+    {
+      "id": 11,
+      "content": "Kâsedeki siyah taşlarla oynayarak bir an orada oturdu."
+    },
+    {
+      "id": 12,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Muhafız",
+      "content": "Beni dert etmeyin, Sol Devlet Müşaviri. Bu maçta yalnızca bir öğrenciyim. Sizi acele ettirmem yakışık almaz."
+    },
+    {
+      "id": 13,
+      "model": "좌의정",
+      "teller": "Sol Devlet Müşaviri",
+      "title": "S Corp.",
+      "content": "Yine de şu an oldukça sabırsızsın, değil mi?"
+    },
+    {
+      "id": 14,
+      "content": "Tık."
+    },
+    {
+      "id": 15,
+      "content": "Pürüzsüz taşların birbirine sürtünme sesi kesildi."
+    },
+    {
+      "id": 16,
+      "model": "좌의정",
+      "teller": "Sol Devlet Müşaviri",
+      "title": "S Corp.",
+      "content": "Şimdiden yedi kış geçti mi?"
+    },
+    {
+      "id": 17,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Muhafız",
+      "content": "Evet."
+    },
+    {
+      "id": 18,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Muhafız",
+      "content": "Yedi yıl dört aydır muhafızınızım, Sol Devlet Müşaviri. Zaman hızlı geçiyor."
+    },
+    {
+      "id": 19,
+      "model": "좌의정",
+      "teller": "Sol Devlet Müşaviri",
+      "title": "S Corp.",
+      "content": "Hımm."
+    },
+    {
+      "id": 20,
+      "model": "좌의정",
+      "teller": "Sol Devlet Müşaviri",
+      "title": "S Corp.",
+      "content": "Fikrini sorabilir miyim? Bakış açının benimkinden farklı olacağından eminim; ben refah içinde büyüdüm, oysa sen tırnaklarınla kazıyarak en dipten yükseldin."
+    },
+    {
+      "id": 21,
+      "content": "Çocuk yeniden taşlarla oynamaya başladı, kısa bir süre düşüncelere daldı. Ardından yumuşak bir sesle yanıt verdi."
+    },
+    {
+      "id": 22,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Muhafız",
+      "content": "Yürüdüğünüz yol karanlık ve çetin."
+    },
+    {
+      "id": 23,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Muhafız",
+      "content": "Ancak bu Nest'in ve tüylerinin iyiliği için o yolu sarsılmaz bir azimle yürüdüğünüze inanıyorum."
+    },
+    {
+      "id": 24,
+      "content": "Yaşlı adam kaşlarını çattı. Belki de çocuğun yanıtı aradığı şey değildi."
+    },
+    {
+      "id": 25,
+      "model": "좌의정",
+      "teller": "Sol Devlet Müşaviri",
+      "title": "S Corp.",
+      "content": "Muhafızım olduğun günden beri bana bir kez bile kendi fikrini söylemedin."
+    },
+    {
+      "id": 26,
+      "model": "좌의정",
+      "teller": "Sol Devlet Müşaviri",
+      "title": "S Corp.",
+      "content": "Sanırım yanımda olmandan bu yüzden memnunum."
+    },
+    {
+      "id": 27,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Muhafız",
+      "content": "Özür dilerim. Yanıtım sizi tatmin etmemiş olmalı."
+    },
+    {
+      "id": 28,
+      "model": "좌의정",
+      "teller": "Sol Devlet Müşaviri",
+      "title": "S Corp.",
+      "content": "Ha ha, özür dilemene gerek yok."
+    },
+    {
+      "id": 29,
+      "model": "좌의정",
+      "teller": "Sol Devlet Müşaviri",
+      "title": "S Corp.",
+      "content": "... Onun yerine Sağ Devlet Müşaviri'ne hizmet etseydin bir <ruby=Bulut Kılıcı>Un'geom</ruby> olma potansiyelin vardı."
+    },
+    {
+      "id": 30,
+      "model": "좌의정",
+      "teller": "Sol Devlet Müşaviri",
+      "title": "S Corp.",
+      "content": "S Corp.'ta kılıç yolunda yürüyen herkesin arzuladığı unvan bu değil midir? Nest'daki en iyilerden biri olarak tanınmak."
+    },
+    {
+      "id": 31,
+      "model": "좌의정",
+      "teller": "Sol Devlet Müşaviri",
+      "title": "S Corp.",
+      "content": "Sen bile böyle bir ayrıcalığı hiç arzulamadığın şakasını yapmazsın herhâlde."
+    },
+    {
+      "id": 32,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Muhafız",
+      "content": "Ben sizin kullanacağınız kılıcım, Sol Devlet Müşaviri. Beni seçen sizdiniz."
+    },
+    {
+      "id": 33,
+      "content": "Çocuk hemen ve kayıtsızca yanıt verir."
+    },
+    {
+      "id": 34,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Muhafız",
+      "content": "Kılıç, kendisini tutan eli izler. O el de sizsiniz, Sol Devlet Müşaviri."
+    },
+    {
+      "id": 35,
+      "model": "좌의정",
+      "teller": "Sol Devlet Müşaviri",
+      "title": "S Corp.",
+      "content": "Hah. Bu, insanın hiç düşünmeden yapacağı bir hamle değil, delikanlı."
+    },
+    {
+      "id": 36,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Muhafız",
+      "content": "Tereddüt etmek için bir neden görmedim."
+    },
+    {
+      "id": 37,
+      "model": "좌의정",
+      "teller": "Sol Devlet Müşaviri",
+      "title": "S Corp.",
+      "content": "......"
+    },
+    {
+      "id": 38,
+      "content": "Yaşlı adam—Sol Devlet Müşaviri—gülümsedi, ancak gözlerinde hafif bir keder vardı."
+    },
+    {
+      "id": 39,
+      "model": "좌의정",
+      "teller": "Sol Devlet Müşaviri",
+      "title": "S Corp.",
+      "content": "... Eğer yanıtın buysa, o hâlde... senden isteyeceğim bir şey var. Buna pek hakkım olmasa da."
+    },
+    {
+      "id": 40,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Muhafız",
+      "content": "Emrettiğiniz gibi yapacağım."
+    },
+    {
+      "id": 41,
+      "model": "좌의정",
+      "teller": "Sol Devlet Müşaviri",
+      "title": "S Corp.",
+      "content": "Gelecek hafta... bu arzuhali sunmayı planlıyorum. O zamana dek beni korumanı isteyebilir miyim?"
+    },
+    {
+      "id": 42,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Muhafız",
+      "content": "Zaten yerine getirmeye niyetli olduğum görevleri yapmamı istemenizdeki amacı anlayamıyorum."
+    },
+    {
+      "id": 43,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Muhafız",
+      "content": "... Ah, bundan sonra beni azletmeyi mi düşünüyorsunuz?"
+    },
+    {
+      "id": 44,
+      "model": "좌의정",
+      "teller": "Sol Devlet Müşaviri",
+      "title": "S Corp.",
+      "content": "Ha ha ha! İlk tanıştığımızdan beri şaka yeteneğinin geliştiğini görüyorum."
+    },
+    {
+      "id": 45,
+      "model": "좌의정",
+      "teller": "Sol Devlet Müşaviri",
+      "title": "S Corp.",
+      "content": "... Bu arzuhalde gizlice yürütülen iğrenç komplolar, menfur eylemler ve araştırmalar yazılı."
+    },
+    {
+      "id": 46,
+      "model": "좌의정",
+      "teller": "Sol Devlet Müşaviri",
+      "title": "S Corp.",
+      "content": "Arzuhalimin içeriği halka açıklanırsa... S Corp.'u köklerinden sarsacaktır."
+    },
+    {
+      "id": 47,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Muhafız",
+      "content": "......"
+    },
+    {
+      "id": 48,
+      "model": "좌의정",
+      "teller": "Sol Devlet Müşaviri",
+      "title": "S Corp.",
+      "content": "Bu arzuhalin taşıdığı güç işte budur. Ve böylesine ifşa edici bir güç, onu yok etmek isteyenleri doğurur. Suikastçıları."
+    },
+    {
+      "id": 49,
+      "model": "좌의정",
+      "teller": "Sol Devlet Müşaviri",
+      "title": "S Corp.",
+      "content": "... Bu yolu sonuna kadar görebilmem için kılıcım ol. İsteğim budur."
+    },
+    {
+      "id": 50,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "Muhafız",
+      "content": "Emriniz yerine getirilecektir."
+    },
+    {
+      "id": 51,
+      "content": "Çocuk bir an bile tereddüt etmeden yanıtladı. Etmek için bir nedeni yoktu."
+    },
+    {
+      "id": 52,
+      "content": "Çünkü amacının Sol Devlet Müşaviri'ni korumak olduğu gerçeğini asla sorgulamamıştı."
+    },
+    {
+      "id": 53,
+      "content": "... İşte bu yüzden çocuk başarısız olacağını aklının ucundan bile geçiremezdi."
+    },
+    {
+      "id": 54,
+      "content": "Çocuğun yeminine rağmen yaşlı adam can verdi."
+    },
+    {
+      "id": 55,
+      "content": "Çocuğun kılıç becerileri eşsizdi; yine de tek bir kişinin başa çıkabileceklerinin bir sınırı vardı. S Corp.'un muktedirleri, tek bir insanın asla karşı koyamayacağı kaynaklara ve entrikalara sahipti."
+    },
+    {
+      "id": 56,
+      "content": "S Corp.'ta hiç kimse yaşlı adamı kimin ya da nasıl öldürdüğünü tam olarak bilmiyordu. Asla izi sürülemeyecek bir biçimde öldürülmüştü."
+    },
+    {
+      "id": 57,
+      "content": "Ama çocuk biliyordu."
+    },
+    {
+      "id": 58,
+      "content": "Bu, yaşlı adamın siyasi düşmanının... Sağ Devlet Müşaviri'nin işiydi."
+    },
+    {
+      "id": 59,
+      "content": "Gün doğumundan önceki vakit; bu saatte tek bir ruh bile uyanık değil."
+    },
+    {
+      "id": 60,
+      "content": "Bir başka yaşlı adam uyuyordu—ancak çok geçmeden penceresinin dışından gelen bir sesle uyandı."
+    },
+    {
+      "id": 61,
+      "model": "우의정",
+      "teller": "Sağ Devlet Müşaviri",
+      "title": "S Corp.",
+      "content": "Ne... K-kimse var mı orada?"
+    },
+    {
+      "id": 62,
+      "content": "Yaşlı adam odasının sürgülü kâğıt kapısını hafifçe araladı..."
+    },
+    {
+      "id": 63,
+      "model": "우의정",
+      "teller": "Sağ Devlet Müşaviri",
+      "title": "S Corp.",
+      "content": "Ha...?!"
+    },
+    {
+      "id": 64,
+      "content": "Ve çocukla yüz yüze geldi."
+    },
+    {
+      "id": 65,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "???",
+      "content": "Sendin."
+    },
+    {
+      "id": 66,
+      "model": "우의정",
+      "teller": "Sağ Devlet Müşaviri",
+      "title": "S Corp.",
+      "content": "N-nasıl hâlâ hayattasın? Buraya nasıl girebild—"
+    },
+    {
+      "id": 67,
+      "content": "Çocuğun etrafı başları kesilmiş adamların cesetleriyle çevriliydi."
+    },
+    {
+      "id": 68,
+      "content": "Sağ Devlet Müşaviri'ne bir iblisin bakışlarıyla dik dik baktı; bir zamanlar onun muhafızları olan ölü adamların sessizliğinden başka hiçbir şey yoktu."
+    },
+    {
+      "id": 69,
+      "model": "우의정",
+      "teller": "Sağ Devlet Müşaviri",
+      "title": "S Corp.",
+      "content": "E-eğer beni kesersen, bu sadece senin kellenle kalmaz! Tüm ailen, tüm kan bağın kökünden kazınır!"
+    },
+    {
+      "id": 70,
+      "model": "우의정",
+      "teller": "Sağ Devlet Müşaviri",
+      "title": "S Corp.",
+      "content": "Kraliyet Sarayı peşine Ch'unokkun'ları salacaktır!! N-ne kadar korkunç derecede inatçı olduklarını biliyor olmalısın; bir Nest'in sınırlarının onları durdurmasına izin vermezler!"
+    },
+    {
+      "id": 71,
+      "content": "Geleneğe ve hiyerarşiye büyük önem veren bir Wing olan S Corp., kaçan veya bir Tabu'yu ihlal eden sözleşmelilerin peşine sık sık Ch'unokkun'ları salar."
+    },
+    {
+      "id": 72,
+      "content": "S Corp. bünyesinde Fixer'lara pekâlâ Ch'unokkun denebilir."
+    },
+    {
+      "id": 73,
+      "content": "Ve Kraliyet Sarayı tarafından gönderilen Ch'unokkun'ların, diğer Wing'lerin Tabu Avcıları gibi olduğu bilinir; her türlü takipçiden daha ölümcül ve daha inatçıdırlar."
+    },
+    {
+      "id": 74,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "???",
+      "content": "Seni kesmeyeceğim. Ölümün hiçbir şeyi değiştirmeyecek."
+    },
+    {
+      "id": 75,
+      "content": "Çocuğun sesi dehşet verici derecede soğuk ve soğukkanlı."
+    },
+    {
+      "id": 76,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "???",
+      "content": "Yine de bu bir uyarı olsun."
+    },
+    {
+      "id": 77,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "???",
+      "content": "Bu çürümüş kökleri topraktan söküp atabilecek birini bulursam eğer... geri döneceğime dair bir uyarı."
+    },
+    {
+      "id": 78,
+      "model": "뫼르소",
+      "teller": "Meursault",
+      "title": "???",
+      "content": "Bir kılıcın yabani otu biçtiği gibi, o acınası başını bedeninden kolayca ayırabileceğime dair bir uyarı."
+    },
+    {
+      "id": 79,
+      "model": "우의정",
+      "teller": "Sağ Devlet Müşaviri",
+      "title": "S Corp.",
+      "content": "Ne—?!"
+    },
+    {
+      "id": 80,
+      "content": "Bunun ardından çocuk, sabahın erken saatlerindeki rüzgârın içinde kayboldu."
+    },
+    {
+      "id": 81,
+      "model": "우의정",
+      "teller": "Sağ Devlet Müşaviri",
+      "title": "S Corp.",
+      "content": "Askerler!!! Nest'daki en iyi Ch'unokkun'ları bulun, hemen! O adamla en ufak bir bağı olmuş herkesi tutuklayın!"
+    },
+    {
+      "id": 82,
+      "model": "우의정",
+      "teller": "Sağ Devlet Müşaviri",
+      "title": "S Corp.",
+      "content": "Onları önümde asılmış görmek istiyorum!!!"
+    },
+    {
+      "id": 83,
+      "content": "Çocuk, Sağ Devlet Müşaviri'nin yankılanan kükremelerini ardında bıraktı ve kararlı adımlarla S Corp. sınırlarına doğru yol aldı."
+    },
+    {
+      "id": 84,
+      "content": "S Corp.'taki tüy statülerini zar zor koruyabilen, zulme uğramış yoldaşları."
+    },
+    {
+      "id": 85,
+      "content": "Blade Lineage sancağı altında kılıç kuşananlar. Bir gün, onlar da yanında olarak bu yere geri dönecekti."
+    }
+  ]
+}

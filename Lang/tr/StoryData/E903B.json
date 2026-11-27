@@ -1,0 +1,1280 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Ring Sütbabası Koridoru",
+      "content": "Son ziyaretimizden bu yana yalnızca birkaç gün geçmişti ama burası hatırladığımızdan belirgin şekilde farklı görünüyordu."
+    },
+    {
+      "id": 1,
+      "content": "O boş, buz gibi atmosfer ve uçsuz bucaksız uzanan Koridorların görüntüsü değişmemişti,"
+    },
+    {
+      "id": 2,
+      "content": "ancak Callisto'nun sözde \"sanat eserleri\" artık beyaz örtülerle kaplanmıştı ve Backdoor'ların etrafına yabancı cihazlar yerleştirilmişti."
+    },
+    {
+      "id": 3,
+      "model": "돈키호테",
+      "content": "Sorarım sizlere, oradaki o kimseler de kim ola ki?"
+    },
+    {
+      "id": 4,
+      "model": "앨런마스크",
+      "teller": "???",
+      "title": "???",
+      "content": "......."
+    },
+    {
+      "id": 5,
+      "model": "료슈",
+      "content": "Görünüşe göre şimdiden bazı tekinsiz herifler yerleşmiş bile."
+    },
+    {
+      "id": 6,
+      "content": "Tetikte duran tepkimiz üzerine Hohenheim öne çıktı ve garip giyimli figürlerden birini işaret etti."
+    },
+    {
+      "id": 7,
+      "model": "호엔하임",
+      "content": "Görünüşe göre iki taraf için de tanışma vakti gelmiş."
+    },
+    {
+      "id": 8,
+      "model": "호엔하임",
+      "content": "... Bu, Wayfarer Company'den Ekip Lideri Alan. Evin Backdoor'larına yönelik araştırmada bizimle birlikte çalışacak."
+    },
+    {
+      "id": 9,
+      "model": "단테",
+      "content": "<Wayfarer Company mi?>"
+    },
+    {
+      "id": 10,
+      "model": "파우스트",
+      "content": "Limbus Company ile ortaklık kuran ve portal teknolojisi sağlamaktan sorumlu kurumsal bir yapı. Daha önce gayriresmî olarak \"yeni\" veya \"aday\" W Corp. olarak da anıldığı olmuştur."
+    },
+    {
+      "id": 11,
+      "model": "앨런마스크",
+      "title": "Wayfarer Company",
+      "content": "Bizim çalışanlarımız da size \"yeni L Corp.\" demeye başladı. Ortak bir noktamız var, ikimiz de aynı ufkun peşinden koşuyoruz."
+    },
+    {
+      "id": 12,
+      "model": "단테",
+      "content": "<Ah...! Hatırladım. W Corp.'un yerini almaya çalışan o şirket, değil mi?>"
+    },
+    {
+      "id": 13,
+      "content": "\"Aynı ufuk.\" Muhtemelen bir Wing olarak tanınmaktan bahsediyor."
+    },
+    {
+      "id": 14,
+      "content": "Ne de olsa eski L Corp. çoktan düştü, W Corp. ise duyduğuma göre... şu noktada serbest düşüşte."
+    },
+    {
+      "id": 15,
+      "model": "호엔하임",
+      "content": "Bunlar da saha operasyonları birimimiz olan LCB Departmanı'nın Yöneticisi ve Sinner'lar ekibi. Sahadaki meselelerle bizzat ilgilenmek üzere sık sık görevlendirilirler."
+    },
+    {
+      "id": 16,
+      "model": "호엔하임",
+      "content": "Daha fazla personelleri var ama geri kalanı başka yerlerdeki diğer görevlerle meşgul. Bu araştırma çalışmasına yalnızca bir avuç kadarı katılacak."
+    },
+    {
+      "id": 17,
+      "model": "앨런마스크",
+      "title": "Wayfarer Company",
+      "content": "Anlıyorum. Saha operasyonları birimleri neredeyse her zaman eksik kadroludur zaten. Sağladığınız destek fazlasıyla yeterli."
+    },
+    {
+      "id": 18,
+      "content": "Alan anlayışla başını salladı. Adam, selamlaşmak için elini uzatmadan önce hantal kaskını çıkardı."
+    },
+    {
+      "id": 19,
+      "model": "앨런",
+      "content": "Tanıştığımıza memnun oldum. Adım Alan, 4. Kapı İhlal Ekibi'nin Lideriyim."
+    },
+    {
+      "id": 20,
+      "model": "단테",
+      "content": "<B-ben de...>"
+    },
+    {
+      "id": 21,
+      "content": "Faust benim karşılık selamımı henüz iletemeden, Alan'ın ağzından kelimeler garip, düzensiz bir ritimle döküldü—sanki tik tak seslerim onu hiç rahatsız etmiyormuş gibi. Sanki önceden ezberlediği bir metne sadık kalıyormuş gibi."
+    },
+    {
+      "id": 22,
+      "model": "앨런",
+      "content": "Hakkınızda çok güzel şeyler duydum, Limbus Company Yöneticisi Dante ve Otobüs Ekibi'nin performansı hakkında."
+    },
+    {
+      "id": 23,
+      "model": "앨런",
+      "content": "T Corp.'taki Distortion'ların bastırılmasını ürünlerinizi pazarlamak için bir koz olarak kullanmışsınız... ve kârların dudak uçuklatıcı olduğunu duydum..."
+    },
+    {
+      "id": 24,
+      "model": "단테",
+      "content": "<Ha evet, halka göre Distortion çözme uzmanları olmamız gerekiyor... Ama şu \"ürün\" kısmı da neyin nesi?>"
+    },
+    {
+      "id": 25,
+      "model": "파우스트",
+      "content": "... Yönetici bunun yalnızca bir şans meselesi olduğunu söylüyor. Ayrıca bu görevde sizinle çalışmayı dört gözle bekliyorlar."
+    },
+    {
+      "id": 26,
+      "model": "앨런",
+      "content": "Ah, tercüman siz misiniz? Öyleyse yalnızca ikiniz de müsait olduğunuzda yöneticiye danışmaya özen göstereceğim."
+    },
+    {
+      "id": 27,
+      "model": "파우스트",
+      "content": "... Elbette."
+    },
+    {
+      "id": 28,
+      "content": "Faust, Alan'ın kendisine biçtiği rolden pek memnun görünmüyordu ama yine de başını salladı."
+    },
+    {
+      "id": 29,
+      "content": "Alan, Hohenheim ile konuşmaya devam ederken o da sessizce yanıma geldi ve az önceki sorumu yanıtladı."
+    },
+    {
+      "id": 30,
+      "model": "파우스트",
+      "content": "Monolith satış projesinden bahsediyor. İtibar, T Corp.'un İcra Direktörü Bay Herbert'ın açık talebi üzerine LCB'ye atfedildi."
+    },
+    {
+      "id": 31,
+      "model": "단테",
+      "content": "<Demek... Söylenti böyle yayılmış ha.>"
+    },
+    {
+      "id": 32,
+      "model": "앨런",
+      "content": "Anlaşmaları gözden geçirdik. Şimdi, anladığım kadarıyla Backdoor'ların ötesinde ne olduğunu doğrulamamıza yardımcı olacaksınız."
+    },
+    {
+      "id": 33,
+      "model": "앨런",
+      "content": "Bu Backdoor'ların nereye bağlandığına dair elinizdeki ön bilgileri paylaşabilirseniz çok sevinirim—mümkün olduğunca detaylı olursa."
+    },
+    {
+      "id": 34,
+      "content": "Hohenheim, Kira'ya imalı bir bakış attı."
+    },
+    {
+      "id": 35,
+      "content": "Kira sinirlendiğini göstermek için meydan okurcasına başını yana eğerek karşılık verse de elindeki bilgilerin kırıntısını yine de paylaştı."
+    },
+    {
+      "id": 36,
+      "model": "뉴키라",
+      "content": "Dürüst olmak gerekirse, mesele robo-amca ve odasıysa bende neredeyse hiçbir şey yok."
+    },
+    {
+      "id": 37,
+      "model": "뉴키라",
+      "content": "Yani, Albina'nın bir şeyler kasmak için dışarı çıkarken şu kapıyı ve oradaki diğerini kullandığını görmüşlüğüm var ama..."
+    },
+    {
+      "id": 38,
+      "model": "앨런",
+      "content": "\"Kasmak\"...?"
+    },
+    {
+      "id": 39,
+      "model": "뉴키라",
+      "content": "Şey, yani... malzeme toplamak."
+    },
+    {
+      "id": 40,
+      "model": "앨런",
+      "content": "Anlıyorum. Ne tür bir malzeme?"
+    },
+    {
+      "id": 41,
+      "model": "뉴키라",
+      "content": "İnsan bağırsağı falan işte. Yığınla taşıyıp geri dönerdi."
+    },
+    {
+      "id": 42,
+      "model": "뉴키라",
+      "content": "Yani muhtemelen bir Backstreet'ler bölgesine bağlanıyorlardır."
+    },
+    {
+      "id": 43,
+      "model": "앨런",
+      "content": "Backstreet'ler... Hmm. Başka bir detay var mı?"
+    },
+    {
+      "id": 44,
+      "model": "뉴키라",
+      "content": "Kurcalamayı keser misin? Cidden sinirimi bozmaya başladın."
+    },
+    {
+      "id": 45,
+      "model": "앨런",
+      "content": "......."
+    },
+    {
+      "id": 46,
+      "model": "뉴키라",
+      "content": "Ne? Harbiden bildiğim tek şey bu."
+    },
+    {
+      "id": 47,
+      "content": "Bir anlığına Alan, Kira'ya kaskatı bir ifadeyle baktı..."
+    },
+    {
+      "id": 48,
+      "content": "... ve daha ne olduğunu idrak edemeden, Kira'nın başı Alan'ın ani bir yumruğuyla yana savruldu."
+    },
+    {
+      "id": 49,
+      "model": "뉴키라",
+      "content": "Ah!"
+    },
+    {
+      "id": 50,
+      "content": "Kira'nın sürpriz bir saldırıdan kolayca sıyrılabilecek kadar çevik olduğunu düşünmüştüm ama bu seferki onu tamamen hazırlıksız yakalamış gibiydi. Gözleri kaba bir şaşkınlıkla fal taşı gibi açılmış halde öylece durup gözlerini kırpıştırdı."
+    },
+    {
+      "id": 51,
+      "content": "Aslında onu hazırlıksız yakalamış değildi; yumruğun hareketinin kendisinde bir tuhaflık vardı. Yumruğun kalkışı, kolun uzanışı, darbenin teması... hareketler zinciri oradaydı ama hiç... normal görünmüyordu."
+    },
+    {
+      "id": 52,
+      "model": "뉴키라",
+      "content": "S-sen az önce bana mı vurdun...?"
+    },
+    {
+      "id": 53,
+      "model": "뉴키라",
+      "content": "Neyin var senin—"
+    },
+    {
+      "id": 54,
+      "content": "Kira beklenmedik darbenin etkisiyle sendelerken,"
+    },
+    {
+      "id": 55,
+      "content": "Don Quixote soğuk, keskin bir ses tonuyla konuştu."
+    },
+    {
+      "id": 56,
+      "model": "돈키호테",
+      "content": "... Sen. Bu ne biçim bir saygısızlıktır?"
+    },
+    {
+      "id": 57,
+      "model": "앨런",
+      "content": "... Ah."
+    },
+    {
+      "id": 58,
+      "model": "앨런",
+      "content": "Onca sızlanmadan sonra, bu veledin haddini hatırlatan bir derse ihtiyacı olduğunu düşündüm."
+    },
+    {
+      "id": 59,
+      "model": "앨런",
+      "content": "Şirketinizin varlığına zarar vermek gibi bir niyetim yoktu elbette. Bu durumda bu düzeyde bir uyarının uygunsuz olmayacağını varsaydım yalnızca."
+    },
+    {
+      "id": 60,
+      "model": "호엔하임",
+      "content": "......."
+    },
+    {
+      "id": 61,
+      "model": "호엔하임",
+      "content": "Ekip Lideri Alan."
+    },
+    {
+      "id": 62,
+      "model": "호엔하임",
+      "content": "Bu tür bir davranış sizin organizasyonunuzda sorun olmayabilir ama burada öyledir."
+    },
+    {
+      "id": 63,
+      "model": "호엔하임",
+      "content": "Bir daha tekrarlanacak olursa..."
+    },
+    {
+      "id": 64,
+      "model": "호엔하임",
+      "content": "Bugünkü ortak çalışmayı gecikmeksizin sonlandırmayı seçebileceğimizi bilmenizi isterim."
+    },
+    {
+      "id": 65,
+      "model": "앨런",
+      "content": "Özür dilerim. Bundan sonra bunu aklımda tutacağım."
+    },
+    {
+      "id": 66,
+      "content": "Alan tartışmaya girmeden geri çekildi ama Kira, Hohenheim'ın durumu ele alış biçiminden hiç memnun görünmüyordu."
+    },
+    {
+      "id": 67,
+      "model": "뉴키라",
+      "content": "Suratımın ortasına yumruğu geçirip elini kolunu sallayarak gidecek mi yani?"
+    },
+    {
+      "id": 68,
+      "model": "뉴키라",
+      "content": "Aşırı sinir bozucu..."
+    },
+    {
+      "id": 69,
+      "content": "Neyse ki homurdanmaları Alan'a saldırmasına kadar varmadı."
+    },
+    {
+      "id": 70,
+      "model": "단테",
+      "content": "<Az önceki o yumruk... Neydi o öyle?>"
+    },
+    {
+      "id": 71,
+      "model": "파우스트",
+      "content": "... Standart fizik yasalarına aykırı bir davranış sergiledi."
+    },
+    {
+      "id": 72,
+      "model": "파우스트",
+      "content": "Muhtemelen Wayfarer Company tarafından kullanılan bir teknoloji biçimi."
+    },
+    {
+      "id": 73,
+      "model": "호엔하임",
+      "content": "... Mevcut görevimize devam edelim."
+    },
+    {
+      "id": 74,
+      "model": "호엔하임",
+      "content": "Sinner Ryōshū. Ekip Lideri Alan'a elindeki tüm bilgileri ver."
+    },
+    {
+      "id": 75,
+      "model": "료슈2",
+      "content": "*püf*"
+    },
+    {
+      "id": 76,
+      "model": "료슈",
+      "content": "O kapı... Ring'in koruduğu bölgelerden birine açılıyor olmalı."
+    },
+    {
+      "id": 77,
+      "model": "료슈",
+      "content": "Soldaki diğer ikisi... Kanla çizilmiş bir X işaretiyle işaretlendiklerini hatırlıyorum..."
+    },
+    {
+      "id": 78,
+      "model": "료슈",
+      "content": "... ama aslında nereye açıldıkları hakkında H.F.Y. Her şey bulanık. Tsk."
+    },
+    {
+      "id": 79,
+      "model": "호엔하임",
+      "content": "Görünüşe göre sağlayabileceğimiz tüm bilgi bu kadar. Yeterli olacak mı?"
+    },
+    {
+      "id": 80,
+      "model": "앨런",
+      "content": "Artık kapıların muhtemelen algılanabilir bir alana bağlandığını biliyoruz. Bu bile Wayfarer Company'nin Backdoor haritalama sürecindeki istihbarat açısından büyük bir ilerleme."
+    },
+    {
+      "id": 81,
+      "model": "앨런",
+      "content": "Bu da o kapıların ardında insan algısının ötesinde bir mekânla karşılaşma ihtimalimizin daha düşük olduğu anlamına geliyor."
+    },
+    {
+      "id": 82,
+      "model": "앨런",
+      "content": "Pekâlâ, o halde... bağlantı doğrulamasına geçiyorum. İlk olarak hangi kapıyı test edelim?"
+    },
+    {
+      "id": 83,
+      "model": "호엔하임",
+      "content": "......."
+    },
+    {
+      "id": 84,
+      "model": "호엔하임",
+      "content": "Sinner Ryōshū'nun bahsettiğiyle başlayacağız."
+    },
+    {
+      "id": 85,
+      "model": "뉴키라",
+      "content": "Hah! Bana hiç güvenmiyorsunuz, değil mi?"
+    },
+    {
+      "id": 86,
+      "model": "뉴키라",
+      "content": "O zaman beni niye yanınızda getirdiniz ki?"
+    },
+    {
+      "id": 87,
+      "content": "Kira'nın iğnelemesini görmezden gelen Alan, kapıya çeşitli cihazlar kurmaya başladı ve çok geçmeden önümüzde zarif, beyaz bir kapı açıldı."
+    },
+    {
+      "id": 88,
+      "model": "호엔하임",
+      "content": "Gidelim mi?"
+    },
+    {
+      "id": 89,
+      "model": "돈키호테",
+      "content": "Sen de bizimle geliyor musun, Genç Hohenheim?"
+    },
+    {
+      "id": 90,
+      "model": "호엔하임",
+      "content": "Sadece bu seferlik. Saha operasyonlarını devretmenin belirli prosedürleri vardır."
+    },
+    {
+      "id": 91,
+      "model": "단테",
+      "content": "<Tamam. Bakalım içeride ne varmış.>"
+    },
+    {
+      "id": 92,
+      "place": "???",
+      "model": "단테",
+      "content": "......."
+    },
+    {
+      "id": 93,
+      "model": "단테",
+      "content": "<Bu da ne... Bir tür yaban hayatı sergisi falan mı...?>"
+    },
+    {
+      "id": 94,
+      "content": "İçeri adım attığımız anda ışıklar hepimize birden vurdu, Sinner'lar gözlerini kısıp kaşlarını çattı. Fiziksel gözlerim olmaması sayesinde heykellerle—ya da belki tahnit edilmiş hayvanlarla—dolu bir odayı seçebildim."
+    },
+    {
+      "id": 95,
+      "content": "Bir tür galeri gibi hissettiriyordu... ama o kadar sessizdi ki havanın kendisi bile tuhaf, kasvetli bir ağırlık taşıyor gibiydi."
+    },
+    {
+      "id": 96,
+      "content": "Bir an sonra birisi sessizliği bozdu—ama bu her zamanki şüphelimiz Don Quixote değildi."
+    },
+    {
+      "id": 97,
+      "model": "뉴키라",
+      "content": "Oha lan... Boyutu akıl almaz! Ş-şu \"Sekiz Birliği: Büyük Göl\" özel sayısındaki Balina!"
+    },
+    {
+      "id": 98,
+      "content": "Başından beri morali bozuk görünen Kira, sesinde biraz daha fazla enerjiyle haykırdı."
+    },
+    {
+      "id": 99,
+      "model": "뉴키라",
+      "content": "Vay be, gerçek hayatta görmek harbi bambaşka hissettiriyormuş... Ve Çivit İhtiyar elindeki o zıpkınla bu canavarları tek başına tek vuruşta indiriyor, ha?"
+    },
+    {
+      "id": 100,
+      "model": "단테",
+      "content": "<... Bu bir Büyük Göl Balinası. Ama bizim karşılaştığımıza pek benzemiyor.>"
+    },
+    {
+      "id": 101,
+      "model": "파우스트",
+      "content": "Burada çeşitli kökenlerden organizmalar tespit edilebiliyor—Singularity ile değiştirilmişler, Outskirts doğumlular..."
+    },
+    {
+      "id": 102,
+      "model": "단테",
+      "content": "<N-neredeyse canlı gibi görünüyorlar... Değiller, değil mi?>"
+    },
+    {
+      "id": 103,
+      "model": "파우스트",
+      "content": "Hayır, canlı değiller ama—"
+    },
+    {
+      "id": 104,
+      "model": "뉴키라",
+      "content": "Herhalde. Gerçi robo-amca, Ring'in canavarları canlı sergilediği hayvanat bahçeleri olduğunu söylemişti..."
+    },
+    {
+      "id": 105,
+      "model": "뉴키라",
+      "content": "Of, hareket edenleri görebilseydik çok daha eğlenceli olurdu. Buradaki her şey ölü... meh. Yine de acayip havalı duruyor ama. Ortam fena sarıyor."
+    },
+    {
+      "id": 106,
+      "content": "Soğukkanlı görünmeye çalışsa da Kira yan taraftaki devasa boynuzlu sergiye gizlice göz atıp duruyordu; saklayamadığı bir şaşkınlık içindeydi."
+    },
+    {
+      "content": "Bununla birlikte, grubumuzdaki malum bir kişinin varlığı düşünüldüğünde, belirgin bir hiperaktivite eksikliği hissettim..."
+    },
+    {
+      "id": 108,
+      "model": "돈키호테",
+      "content": "......."
+    },
+    {
+      "id": 109,
+      "model": "단테",
+      "content": "<Don Quixote?>"
+    },
+    {
+      "id": 110,
+      "model": "돈키호테",
+      "content": "Tepes Hanesi'nden... bir İkinci Soy'un gözü. Bunun burada ne işi var...?"
+    },
+    {
+      "id": 111,
+      "content": "\"Soy\" kelimesinin geçmesiyle kendimi tutamayıp Don Quixote'nin bakışlarını takip ettim."
+    },
+    {
+      "id": 112,
+      "content": "Balinanın tam karşısında başka bir tür sergi vardı—Don Quixote'nin dikkatini çeken kızıl bir göz küresinden başlayarak, insan bedeninden koparılmış gibi duran el ve kemik gibi vücut parçalarına kadar daha korkunç şeyleri barındırıyordu."
+    },
+    {
+      "id": 113,
+      "model": "료슈",
+      "content": "Burası bir Galeri..."
+    },
+    {
+      "id": 114,
+      "place": "Fovizm Galerisi, Bir Yerler",
+      "model": "료슈",
+      "content": "... Fovizm Ekolü'nün galerisi. Muhtemelen bir Ana Stüdyo, hem de... bir Maestro'nun atölyesi ve bir müzayede eviyle birlikte."
+    },
+    {
+      "id": 115,
+      "model": "호엔하임",
+      "content": "... Alan."
+    },
+    {
+      "id": 116,
+      "model": "호엔하임",
+      "content": "Kısa süre içinde çıkış yapacağız. Kilitleme dizisini başlatmaya hazırlan."
+    },
+    {
+      "id": 117,
+      "content": "Hohenheim acil telsiz iletimini daha bitiremeden..."
+    },
+    {
+      "id": 118,
+      "content": "... yakınlardaki bir yerden çok sayıda ayak sesi yaklaştı."
+    },
+    {
+      "id": 119,
+      "content": "Zeminde takırdayan ayakkabı seslerine doğru döndüğümüzde, hayvan maskeleri takmış ve doğrudan bize bakan tuhaf figürlerle karşılaştık."
+    },
+    {
+      "id": 120,
+      "model": "뉴키라",
+      "content": "......."
+    },
+    {
+      "id": 121,
+      "model": "뉴키라",
+      "content": "Bu varlık hissi... biraz babanınkine benziyor..."
+    },
+    {
+      "id": 122,
+      "model": "뉴키라",
+      "content": "İmkânı yok... Bu bizim seviyemizde temizleyebileceğimiz bir raid bossu <i>değil</i>! Buradan defolup gitmemiz lazım!"
+    },
+    {
+      "id": 123,
+      "model": "호엔하임",
+      "content": "... O kadar basit değil. Geri çekilmek burada geçerli bir çözüm değil."
+    },
+    {
+      "id": 124,
+      "model": "호엔하임",
+      "content": "Bu kapı Örümcekler Evi'ne bağlanıyor. Bir güvenlik sistemi kurmadan kaçmak takibi beraberinde getirecektir."
+    },
+    {
+      "id": 125,
+      "model": "호엔하임",
+      "content": "Alan kilitleme dizisini başlatmaya hazır olana kadar onları oyalamalıyız."
+    },
+    {
+      "id": 126,
+      "content": "Gerilim yoğunlaşırken, tuhaf bir kemik maske takan yabancılardan biri öne çıktı."
+    },
+    {
+      "id": 127,
+      "content": "Bize seslenen ses, eşit ölçüde merak ve keyif taşıyordu."
+    },
+    {
+      "id": 128,
+      "model": "에밀브누아",
+      "teller": "???",
+      "title": "???",
+      "content": "O kapıdan geldiniz..."
+    },
+    {
+      "id": 129,
+      "model": "에밀브누아",
+      "teller": "???",
+      "title": "???",
+      "content": "Demek Evin çöküşü... sadece asılsız bir söylenti değilmiş."
+    },
+    {
+      "id": 130,
+      "model": "에밀브누아",
+      "teller": "???",
+      "title": "???",
+      "content": "Ebeveynlerinin ağından düşmüş başıboş küçük bir örümcek yavrusu. Kaç yıl oldu?"
+    },
+    {
+      "id": 131,
+      "model": "료슈",
+      "content": "......."
+    },
+    {
+      "id": 132,
+      "model": "료슈",
+      "content": "Sen... Kimsin?"
+    },
+    {
+      "id": 133,
+      "model": "에밀브누아",
+      "teller": "???",
+      "title": "???",
+      "content": "Ah, doğru... Beni tanıyamaman çok normal. Eskiden eğitmenin olarak ziyarete geldiğimde farklı bir maske takardım, değil mi? Hafızam beni yanıltmıyorsa bir kurt maskesi."
+    },
+    {
+      "id": 134,
+      "model": "에밀브누아",
+      "teller": "???",
+      "title": "???",
+      "content": "Evet, canlı avın hâlâ çırpınan çiğ etini parçalamanın hissine... ve yırtıcının vahşi ama derinden yankılanan ulumasına fena halde kapıldığım dönem olmalı."
+    },
+    {
+      "id": 135,
+      "model": "료슈2",
+      "content": "... Bir yerden tanıdık geliyor."
+    },
+    {
+      "id": 136,
+      "model": "료슈2",
+      "content": "Bütün dersi ana renklerin yoğunluğunu ve canlı yaratıkların gücünü öven 3 saatlik bir vaazdan ibaret olan o Maestro'sun. Benoît mıydı?"
+    },
+    {
+      "id": 137,
+      "model": "에밀브누아",
+      "teller": "Benoît",
+      "content": "Doğru—Émile Benoît. Tavuk yumurtasından anka kuşu çıkmaz derler bir de... Her zaman geçerli değilmiş demek."
+    },
+    {
+      "id": 138,
+      "model": "에밀브누아",
+      "teller": "Benoît",
+      "content": "Görünüşe göre o zihnin hâlâ bir kuzgun kadar kurnaz... Sütbabanın aksine."
+    },
+    {
+      "id": 139,
+      "model": "료슈",
+      "content": "Tch. Kendini bir şey sanma."
+    },
+    {
+      "id": 140,
+      "model": "료슈",
+      "content": "Seni yalnızca derilerin ve bağırsakların dokusu... idare eder bir S.E. çıkardığı için hatırlıyorum."
+    },
+    {
+      "id": 141,
+      "content": "İlk bakışta Ryōshū, Maestro ile gelişigüzel bir şekilde eski günleri yâd ediyormuş gibi görünüyordu..."
+    },
+    {
+      "id": 142,
+      "content": "Ama aslında bize zaman kazandırmak için bunu bilerek uzattığına dair bir his vardı içimde."
+    },
+    {
+      "id": 143,
+      "model": "단테",
+      "content": "<Şu kilitleme dizisi denen şey, hazır olmasına ne kadar kaldı?>"
+    },
+    {
+      "id": 144,
+      "model": "돈키호테",
+      "content": "Genç Hohenheim, kilitleme dizisi..."
+    },
+    {
+      "id": 145,
+      "content": "Bir Soy'un gözünü keşfetmenin verdiği öfkeyle Ring üyelerine ateş püsküren bakışlar atan Don Quixote, önceki taşkınlıklarından en ufak bir iz bile göstermeden sözlerimi hızla Hohenheim'a iletti."
+    },
+    {
+      "id": 146,
+      "model": "호엔하임",
+      "content": "... Korkarım kilitleme dizisinin ilerleyişi ve hızı benim değil, Alan'ın elinde. Doğası gereği zaman alan bir iş—acele etmesini bekleyemeyiz."
+    },
+    {
+      "id": 147,
+      "model": "호엔하임",
+      "content": "Belki de... bu durum burayı A Planı'nı denemek için uygun bir an kılıyordur."
+    },
+    {
+      "id": 148,
+      "model": "단테",
+      "content": "<A Planı mı...?>"
+    },
+    {
+      "id": 149,
+      "model": "파우스트",
+      "content": "... Don Quixote'nin ayakkabılarını çıkarmasını içeren hiçbir öneri ciddi bir tartışmayla onurlandırılmayacaktır."
+    },
+    {
+      "id": 150,
+      "model": "파우스트",
+      "content": "Onun yerine..."
+    },
+    {
+      "id": 151,
+      "content": "Belki de Hohenheim'ın aklındaki şeyin Don Quixote'nin ayakkabılarıyla hiçbir ilgisi yoktu, çünkü Faust'un kesin reddine karşılık verecekmiş gibi ağzını açtı."
+    },
+    {
+      "id": 152,
+      "content": "Ama Faust'un bakışlarını takip edip onun nereye baktığını gördüğü an, sessizce ağzını kapattı ve tek kelime daha etmedi."
+    },
+    {
+      "id": 153,
+      "model": "호엔하임",
+      "content": "Potansiyele duyulan inanç hoşlanmadığım bir şey değildir."
+    },
+    {
+      "id": 154,
+      "model": "호엔하임",
+      "content": "Ancak buna gelince... Bu daha çok denize düşenin yılana sarılması gibi görünüyor."
+    },
+    {
+      "id": 155,
+      "content": "Bakışlarının ucunda Ryōshū'nun kılıcı—Arayashiki vardı."
+    },
+    {
+      "id": 156,
+      "model": "료슈",
+      "content": "Hmph. Zaten kullanmayı deneyecektim."
+    },
+    {
+      "id": 157,
+      "model": "료슈2",
+      "content": "Bir Maestro'nun ölümünün farklı olup olmadığını uzun zamandır görmek istiyordum."
+    },
+    {
+      "id": 158,
+      "model": "단테",
+      "content": "<Ona sadece gitmek üzere olduğumuzu söylemek... işe yaramayacak, değil mi?>"
+    },
+    {
+      "id": 159,
+      "model": "파우스트",
+      "content": "Hayır, yaramayacak. Burada bulunan her bir birey, Ring sanatçıları için oldukça büyüleyici birer örnek teşkil eder."
+    },
+    {
+      "id": 160,
+      "model": "파우스트",
+      "content": "Onlara adeta ayaklarına kadar zahmetsizce teslim edilmiş bir ilham ve malzeme nimeti gibiyiz. Zarar görmeden dönmemize izin vermeleri pek olası değil."
+    },
+    {
+      "id": 161,
+      "content": "Faust haklı. O ve Hohenheim birer dâhi, Ryōshū ise Arayashiki'nin kullanıcısı."
+    },
+    {
+      "id": 162,
+      "content": "Don Quixote yüksek nesilden bir Soy ve benim de kafamda bir Golden Bough bulunuyor."
+    },
+    {
+      "id": 163,
+      "content": "Ring'in hakkımızda ne kadar bilgiye sahip olduğu hakkında hiçbir fikrim yok..."
+    },
+    {
+      "id": 164,
+      "content": "Ama hiçbir şey bilmeseler bile bizi kolayca bırakmazlardı."
+    },
+    {
+      "id": 165,
+      "model": "단테",
+      "content": "<... Bundan emin misin, Ryōshū?>"
+    },
+    {
+      "id": 166,
+      "model": "료슈",
+      "content": "S.A.T. olsam da olmasam da fark etmez, Saat."
+    },
+    {
+      "id": 167,
+      "model": "료슈2",
+      "content": "... O kadını Lei Heng olarak düşün ve H.C.'nin malikânesinde yaptığını yap."
+    },
+    {
+      "id": 168,
+      "model": "료슈2",
+      "content": "Gerisini ben hallederim."
+    },
+    {
+      "id": 169,
+      "model": "단테",
+      "content": "<... Pekâlâ. Muhtemelen en iyi şansımız bu.>"
+    },
+    {
+      "id": 170,
+      "content": "Ryōshū'nun ne demek istediği oldukça açıktı."
+    },
+    {
+      "id": 171,
+      "content": "Golden Bough ile rezonansa gir, eşit şartlarda savaşmak için avantaj sağla, sonra zamanın akışını yavaşlatarak onları hazırlıksız yakala."
+    },
+    {
+      "id": 172,
+      "content": "Arayashiki'den gelecek bir kesik, bize gerçek bir dövüş şansı vermese bile, en azından kaçmamıza yetecek kadar Maestro'yu oyalayabilirdi."
+    },
+    {
+      "id": 173,
+      "model": "에밀브누아",
+      "teller": "Benoît",
+      "content": "Serginin bu katında yalnızca Öğrenciler ve Rehberlerin eserleri yer alıyor..."
+    },
+    {
+      "id": 174,
+      "model": "에밀브누아",
+      "teller": "Benoît",
+      "content": "Ama yeterince yakından bakarsanız, mükemmellik vadeden birkaç idare eder parça var."
+    },
+    {
+      "id": 175,
+      "model": "에밀브누아",
+      "teller": "Benoît",
+      "content": "Ve hepsinden önemlisi, burası Fovizm Ekolü'nün galerisi..."
+    },
+    {
+      "id": 176,
+      "model": "에밀브누아",
+      "content": "... ve benim. Émile Benoît'nın galerisi."
+    },
+    {
+      "id": 177,
+      "model": "에밀브누아",
+      "content": "... İşte bu yüzden mümkünse sizi gereksiz bir kavgaya girmeden almayı tercih ederdim. Yazık oldu."
+    },
+    {
+      "id": 178,
+      "model": "에밀브누아",
+      "content": "Yine de burada eşsiz bir Kalıntı'dan söz ediyoruz, üstelik sahipsiz bir tanesinden. Arayashiki'yi elde etmek bu bedele değer."
+    },
+    {
+      "id": 179,
+      "model": "료슈2",
+      "content": "*püf* Tadına bakmak istiyorsan..."
+    },
+    {
+      "id": 180,
+      "model": "료슈2",
+      "content": "......."
+    },
+    {
+      "id": 181,
+      "model": "료슈9장",
+      "content": "...?"
+    },
+    {
+      "id": 182,
+      "content": "Ryōshū kılıcını kınından çekmeye çalışırken yüzünde bir şaşkınlık ifadesi belirdi."
+    },
+    {
+      "id": 183,
+      "model": "단테",
+      "content": "<Sorun ne?>"
+    },
+    {
+      "id": 184,
+      "model": "료슈9장",
+      "content": "Nasıl...?"
+    },
+    {
+      "id": 185,
+      "model": "료슈9장",
+      "content": "Örümcekler Evi'nin Arayashiki'yi bağlamak için kullandığı kilit artık yok. Öyleyse neden..."
+    },
+    {
+      "id": 186,
+      "model": "료슈9장",
+      "content": "... neden kılıcı çekemiyorum?"
+    },
+    {
+      "id": 187,
+      "model": "에밀브누아",
+      "content": "... İşte bu beklenmedik oldu."
+    },
+    {
+      "id": 188,
+      "model": "에밀브누아",
+      "content": "Demek o Kalıntı'da ustalaştığına dair söylentiler... asılsızmış?"
+    },
+    {
+      "id": 189,
+      "model": "료슈9장",
+      "content": "...!"
+    },
+    {
+      "id": 190,
+      "content": "Maestro kolunu yalnızca gevşekçe savurmuştu ama bu bile Ryōshū'yu geri sıçratmaya yetti—yüzünden bir şaşkınlık gölgesi geçti."
+    },
+    {
+      "id": 191,
+      "content": "Yara hafif bir sıyrıktan ibaret gibi görünüyordu ama Maestro'nun düşünceli bakışları, sanki saldırı bir hipotezi kanıtlamak için yapılan bir deneymiş gibi Ryōshū'nun kolundaki kan ile kendi kanı arasında gidip geldi."
+    },
+    {
+      "id": 192,
+      "content": "... Ne düşündüğünü tahmin etmek zor değildi."
+    },
+    {
+      "id": 193,
+      "model": "료슈",
+      "content": "... Tch. Fark ettin, ha?"
+    },
+    {
+      "id": 194,
+      "model": "에밀브누아",
+      "content": "Bugün seni gördüğüm andan itibaren şüphelerim vardı."
+    },
+    {
+      "id": 195,
+      "model": "에밀브누아",
+      "content": "Örümcekler Evi bir başarı mıydı... yoksa bir başarısızlık mı?"
+    },
+    {
+      "id": 196,
+      "model": "에밀브누아",
+      "content": "Söyle bana, Yoshihide. Sence bir yılanın belirleyici gücü nedir?"
+    },
+    {
+      "id": 197,
+      "model": "료슈",
+      "content": "Şimdi ne saçmalıyorsun yine?"
+    },
+    {
+      "id": 198,
+      "model": "에밀브누아",
+      "content": "Hangi Öğrenci'ye sorsan aynı, öngörülebilir cevapları verir: ölümcül zehir, kaygan pullar... Doğrusu acınası derecede hayal kırıklığı yaratıyor."
+    },
+    {
+      "id": 199,
+      "content": "Maestro kendinden emin bir kesinlikle bize doğru ilerledi..."
+    },
+    {
+      "id": 200,
+      "content": "... sonra tavandan sarkan bej rengi bir ipi yakaladı—hayır, ona sadece ip demek yanlış olurdu. İpe <i>benzeyen</i> ama çok daha rahatsız edici hissettiren bir şeydi."
+    },
+    {
+      "id": 201,
+      "model": "에밀브누아",
+      "content": "Ben şahsen çene ve omurgaya özel bir hayranlık duyarım."
+    },
+    {
+      "id": 202,
+      "model": "에밀브누아",
+      "content": "Bir zincir gibi birbirine bağlı omurganın esnekliği; ve kemikle değil bağlarla tutturulmuş, hayvanın avını bütün halde yutmasını sağlayan çene... Belki de yapısal inceliklerine hayran olduğumu söylemeliydim."
+    },
+    {
+      "id": 203,
+      "content": "Yüzük parmağındaki üç kez dolanmış yüzük soğuk bir parıltı saçtı ve duvarlar ile tavan, aniden bir araya gelen et ve kemiklerin mide bulandırıcı vıcık ve çatırtı sesleriyle yankılanmaya başladı."
+    },
+    {
+      "id": 204,
+      "model": "단테",
+      "content": "<N-ne cehennemdir o öyle?!>"
+    },
+    {
+      "id": 205,
+      "model": "에밀브누아",
+      "content": "Bu da beni şu soruya getiriyor... Bu umut vadeden malzeme teslimatını tek bir ısırıkla almanın, yılandan şekillendirilmiş bir sanat eserinden daha iyi bir yolu olabilir mi?"
+    },
+    {
+      "id": 206,
+      "content": "Maestro kolunu bir canavarın uzun, yılansı gövdesinin içine daldırdı."
+    },
+    {
+      "id": 207,
+      "content": "Sırf varlığı bile Sütbabalarınki kadar ezici bir baskı yayıyordu, sadece çok daha ilkel ve dizginsizdi."
+    },
+    {
+      "id": 208,
+      "model": "에밀브누아",
+      "content": "Bunu bir ayrıcalık olarak görün."
+    },
+    {
+      "id": 209,
+      "model": "에밀브누아",
+      "content": "Bu eserin bir yabancıya ilk kez sergilenişi."
+    },
+    {
+      "id": 210,
+      "model": "파우스트",
+      "content": "Hohenheim. Kilitleme dizisi hâlâ hazır değil mi?"
+    },
+    {
+      "id": 211,
+      "model": "호엔하임",
+      "content": "1 dakika kaldı! Çekilin kenara!"
+    },
+    {
+      "id": 212,
+      "content": "Hohenheim'ın alelacele savurduğu E.G.O Teçhizatı'ndan gelen saldırı bir an bile dayanmadı—silah elinden fırlatıldı."
+    },
+    {
+      "id": 213,
+      "content": "Ben Sinner'lar ekibini Identity'leriyle donatmak için çabalarken, bir şey savrulan o canavarımsı uzvu yolun ortasında aniden durdurdu."
+    },
+    {
+      "id": 214,
+      "content": "Ve darbeyi karşılayan kişi..."
+    },
+    {
+      "id": 215,
+      "model": "뉴키라",
+      "content": "Hah... Siktir."
+    },
+    {
+      "id": 216,
+      "content": "... hâlâ mühürlü olan bıçaklarıyla yılansı kolu geri itmeye çalışan Kira'ydı."
+    },
+    {
+      "id": 217,
+      "model": "단테",
+      "content": "<K-Kira mı?!>"
+    },
+    {
+      "id": 218,
+      "content": "Haberim olmadan aniden fikir mi değiştirdi yoksa...?"
+    },
+    {
+      "id": 219,
+      "model": "뉴키라",
+      "content": "Kahretsin kahretsin kahretsin... Plan hiç böyle değildi..."
+    },
+    {
+      "id": 220,
+      "content": "... Elbette hayır. Bu kadar çabuk fikir değiştirmiş olamazdı,"
+    },
+    {
+      "id": 221,
+      "content": "çünkü yüzündeki ifade, tam anlamıyla katıksız bir pişmanlıktan başka bir şey olamazdı."
+    },
+    {
+      "id": 222,
+      "model": "에밀브누아",
+      "content": "Middle, hmm? ... Asıl üye gibi görünmeyen birine göre vücuduna epey bir dövme yaptırmışsın..."
+    },
+    {
+      "id": 223,
+      "model": "에밀브누아",
+      "content": "Aha, Matthias'ın yanına aldığı yeni yavru olmalısın."
+    },
+    {
+      "id": 224,
+      "model": "에밀브누아",
+      "content": "Neden yolumda duruyorsun?"
+    },
+    {
+      "id": 225,
+      "model": "뉴키라2",
+      "content": "Ne bileyim amına koyayım... Şimdiden pişman oldum zaten, tamam mı?"
+    },
+    {
+      "id": 226,
+      "model": "뉴키라2",
+      "content": "Kahretsin... Kesin beni burada yüzüstü bırakacaklar... Ben niye..."
+    },
+    {
+      "id": 227,
+      "model": "료슈",
+      "content": "Heh. İçgüdülerin devreye girmiş olmalı. Rakibin öldürme niyetini tam olarak üzerinden atamadığın için bedenin kafa kafaya çarpışmayı seçmiş."
+    },
+    {
+      "id": 228,
+      "model": "호엔하임",
+      "content": "Demek psişenin davranışsal yönü uygun bir eğitimle kontrol edilebiliyor. Beklenmedik bir veri ama kesinlikle işe yarar."
+    },
+    {
+      "id": 229,
+      "model": "뉴키라2",
+      "content": "Nnghh...! Kapa çeneni, Bayım! Zırvalamayı bırak da bıçaklarımı kullanmama izin ver!"
+    },
+    {
+      "id": 230,
+      "model": "호엔하임",
+      "content": "Yetkilendirildi ve hazır. Kilitler kaldırılıyor... Şimdi!"
+    },
+    {
+      "id": 231,
+      "content": "Kira'nın termal silahları kınlarından metalik bir şakırtıyla çıktı. Hareketin geri tepmesini kullanarak geriye doğru kaydı ve savunma duruşuna geçti."
+    },
+    {
+      "id": 232,
+      "content": "Doğal olarak bu durum Benoît'nın kolunu da o çıkmazdan kurtardı. Maestro o canavarımsı uzvuyla bir kez daha savurdu ama..."
+    },
+    {
+      "id": 233,
+      "model": "뉴키라2",
+      "content": "Ha...?"
+    },
+    {
+      "id": 234,
+      "model": "돈키호테",
+      "content": "Bir düelloda hazırlıksız bir rakibe saldırmak alçakça bir adaletsizliktir!"
+    },
+    {
+      "id": 235,
+      "model": "돈키호테",
+      "content": "İşte görün, zira sizlere çağlar boyunca yalnızca en namlı Fixer'ların sergilediği o muazzam duruştan bir kesit sunacağım...!"
+    },
+    {
+      "id": 236,
+      "content": "Bir açıklık gören Don Quixote tüm gücüyle kola çarptı ve onu yörüngesinden saptırdı..."
+    },
+    {
+      "id": 237,
+      "content": "Ancak tahmin edilebileceği üzere, Maestro'nun saldırısının saf gücü onu anında kırmızı bir et ve kemik yığınına çevirdi ve kalıntılarını kapıya doğru savurdu."
+    },
+    {
+      "id": 238,
+      "model": "앨런",
+      "content": "<i>Kilitleme dizisini başlatmaya hazır. Çıkış yaptığınız anda kapıyı mühürleyeceğim.</i>"
+    },
+    {
+      "id": 239,
+      "model": "호엔하임",
+      "content": "Herkes kapıya! Faust, Sinner #3'ün... organik kalıntılarını al!"
+    },
+    {
+      "id": 240,
+      "content": "Faust bir zamanlar Don Quixote olan şeyle birlikte çıkış yaparken, Ring Öğrencileri Kira'nın etrafını sararak çıkış yolunu kapattı. Dudaklarından boş bir kıkırdama döküldü."
+    },
+    {
+      "id": 241,
+      "model": "뉴키라2",
+      "content": "Haha... harbiden demiştim işte. Tam da bu yüzden bulaşmak istemiyordum..."
+    },
+    {
+      "id": 242,
+      "content": "Kira'yı yanımızda geri götürmek, peşinden kapıdan geçecek hatırı sayılır bir Ring gücünü de beraberinde getirmek demekti."
+    },
+    {
+      "id": 243,
+      "content": "Kira da aklı başında hiç kimsenin almak istemeyeceği bu riski fark etmiş gibiydi. Kendisini bekleyen kaderi çok iyi biliyormuşçasına yenilgiyle başını öne eğdi."
+    },
+    {
+      "id": 244,
+      "model": "뉴키라2",
+      "content": "Ne malım ya... Öylece atlarken ne düşünüyordum ki?"
+    },
+    {
+      "id": 245,
+      "model": "호엔하임",
+      "content": "Hey sen! Öyle dikilip durma! Hemen buraya gel!"
+    },
+    {
+      "id": 246,
+      "model": "뉴키라2",
+      "content": "Ha? A-ama... ben gelirsem bunlar da içeri doluşacak..."
+    },
+    {
+      "id": 247,
+      "model": "료슈",
+      "content": "Çok Ç.K. İki parçaya bölünmek mi istiyorsun yine?"
+    },
+    {
+      "id": 248,
+      "model": "뉴키라2",
+      "content": "... Bunu sonra benim üstüme yıkarsan, bedelini ödersin."
+    },
+    {
+      "id": 249,
+      "content": "Maestro'nun üzerine yeniden inen kolunu kıl payı engelleyen Kira, toplayabildiği tüm gücüyle kendini kapıya doğru fırlattı."
+    },
+    {
+      "id": 250,
+      "content": "Azımsanmayacak sayıda Öğrenci, önden giren Sinner'lar ekibinin peşinden kapı aralığından içeri daldı ama..."
+    },
+    {
+      "id": 251,
+      "place": "Ring Sütbabası Koridoru",
+      "model": "앨런",
+      "content": "Kilitleme dizisi tamamlandı. Tüm Backdoor bağlantıları kesildi."
+    },
+    {
+      "id": 252,
+      "content": "... neyse ki Alan, Maestro karşıya geçemeden iki Backdoor arasındaki bağlantıyı koparmayı başardı."
+    },
+    {
+      "id": 253,
+      "model": "료슈",
+      "content": "*püf* ... Tas kafa. Kollarını hâlâ kullanabileceğini düşünüyor musun?"
+    },
+    {
+      "id": 254,
+      "model": "뉴키라2",
+      "content": "... İyiyim."
+    },
+    {
+      "id": 255,
+      "model": "료슈2",
+      "content": "Öyle diyor."
+    },
+    {
+      "id": 256,
+      "content": "Kira bizim için savaşacak kadar güçlü bir takviye olurdu ama karşıya geçmeyi başaran Ring üyeleri oldukça büyük bir güç oluşturuyordu."
+    },
+    {
+      "id": 257,
+      "content": "Onları sadece yanımdaki Sinner'lar ile püskürtmek en iyi hareket tarzı olmazdı."
+    },
+    {
+      "id": 258,
+      "content": "Öyleyse..."
+    },
+    {
+      "id": 259,
+      "model": "단테",
+      "content": "<Millet. Şu an hepinizin müsait olduğunu varsayıyorum?>"
+    },
+    {
+      "id": 260,
+      "content": "Sinner'lar ekibine seslenir seslenmez, sesleri Hohenheim'ın telsizinden birbiri ardına geldi."
+    },
+    {
+      "id": 261,
+      "model": "이스마엘",
+      "teller": "Ishmael",
+      "title": "Telsiz",
+      "content": "Ha? Şey... Sanırım?"
+    },
+    {
+      "id": 262,
+      "model": "오티스",
+      "teller": "Outis",
+      "title": "Telsiz",
+      "content": "Emrinize hazırım, Baş Yönetici! Ben, Outis, ne zaman ve nerede olursa olsun çağrınıza yanıt vermeye hazırım—"
+    },
+    {
+      "id": 263,
+      "model": "로쟈",
+      "teller": "Rodya",
+      "title": "Telsiz",
+      "content": "Eee?! B-bir saniye, şu lokmamı bitirmem lazım...!"
+    },
+    {
+      "id": 264,
+      "model": "단테",
+      "content": "<Herkes yanıma gelsin.>"
+    }
+  ]
+}

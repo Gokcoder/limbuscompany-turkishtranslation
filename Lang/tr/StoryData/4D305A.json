@@ -1,0 +1,655 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "content": "Aradan bir süre geçtikten sonra..."
+    },
+    {
+      "id": 1,
+      "place": "K Corp. Laboratuvarı",
+      "content": "Dongrang'ın ölümüyle birlikte onunla yaptığımız sözleşme de geçersiz kılınmış oldu."
+    },
+    {
+      "id": 2,
+      "content": "Yani Golden Bough'un bize teslim edilmesinin tek yolu..."
+    },
+    {
+      "id": 3,
+      "model": "알폰소",
+      "teller": "Alfonso",
+      "title": "K Corp.",
+      "content": "Eh, sonuç olarak... pek de kötü sayılmazdı. Ama iyi olduğu da söylenemez."
+    },
+    {
+      "id": 4,
+      "model": "알폰소",
+      "teller": "Alfonso",
+      "title": "K Corp.",
+      "content": "Teröristlerin lideri—Dongbaek miydi?—öldüğüne göre örgütleri çok geçmeden dağılacaktır. Geriye kalan sorunlara gelince..."
+    },
+    {
+      "id": 5,
+      "model": "알폰소",
+      "teller": "Alfonso",
+      "title": "K Corp.",
+      "content": "Onları nasıl halledeceğimize dair bir önerim var."
+    },
+    {
+      "id": 6,
+      "model": "알폰소",
+      "teller": "Alfonso",
+      "title": "K Corp.",
+      "content": "Bugün K Corp.'ta yaşanan her şey, tek başına Dongrang adında akli dengesi bozuk, asi bir çalışan tarafından çıkarıldı..."
+    },
+    {
+      "id": 7,
+      "model": "알폰소",
+      "teller": "Alfonso",
+      "title": "K Corp.",
+      "content": "Şirket içinde haksız yere kişisel çıkar ve güç elde etme planının bir parçası olarak. Katılıyor musunuz?"
+    },
+    {
+      "id": 8,
+      "model": "이스마엘",
+      "content": "...Bu örtbas hikâyesinin sizin için sorun olmayacağından emin misiniz? Bize karşı çıkmış olabilir... ama sizin çalışanınızdı, öyle değil mi?"
+    },
+    {
+      "id": 9,
+      "model": "알폰소",
+      "teller": "Alfonso",
+      "title": "K Corp.",
+      "content": "Eh... Az önce bir telefon görüşmesiyle vedamı ettim zaten. Ne küstah bir adamdı ama."
+    },
+    {
+      "id": 10,
+      "model": "알폰소",
+      "teller": "Alfonso",
+      "title": "K Corp.",
+      "content": "Ve siz de Limbus Company'de bir yöneticisiniz... Dante, değil mi? Bir yöneticiye göre biraz fazla pasif göründünüz."
+    },
+    {
+      "id": 11,
+      "model": "알폰소",
+      "teller": "Alfonso",
+      "title": "K Corp.",
+      "content": "Eğer bir lider olmak istiyorsanız, baş gösteren her sorunu henüz tomurcukken ezmeniz gerektiğini aklınızdan çıkarmasanız iyi olur."
+    },
+    {
+      "id": 12,
+      "model": "알폰소",
+      "teller": "Alfonso",
+      "title": "K Corp.",
+      "content": "Ne kadar çabuk, o kadar iyi."
+    },
+    {
+      "id": 13,
+      "model": "단테",
+      "content": "<Canın cehenneme.>"
+    },
+    {
+      "id": 14,
+      "model": "단테",
+      "content": "<Shrenne'i susturmak için Shi Birliği'nin suikastçılarını da sen tuttun, değil mi?>"
+    },
+    {
+      "id": 15,
+      "model": "파우스트",
+      "content": "...Mesajı aldıklarını söylüyorlar."
+    },
+    {
+      "id": 16,
+      "model": "알폰소",
+      "teller": "Alfonso",
+      "title": "K Corp.",
+      "content": "...Hıh, seni aptalın teki sanmıştım ama anlaşılan boşuna başa getirilmemişsin."
+    },
+    {
+      "id": 17,
+      "model": "알폰소",
+      "teller": "Alfonso",
+      "title": "K Corp.",
+      "content": "Ah, bir şey daha var."
+    },
+    {
+      "id": 18,
+      "model": "알폰소",
+      "teller": "Alfonso",
+      "title": "K Corp.",
+      "content": "İşlerin Wing'imizin Singularity'si'ne bulaşacak kadar nasıl karmaşıklaştığını bilmiyorum ama..."
+    },
+    {
+      "id": 19,
+      "model": "알폰소",
+      "teller": "Alfonso",
+      "title": "K Corp.",
+      "content": "O gözyaşı döken şey..."
+    },
+    {
+      "id": 20,
+      "model": "알폰소",
+      "teller": "Alfonso",
+      "title": "K Corp.",
+      "content": "K Corp.'un bizzat Singularity'si ve bilinmesine kesinlikle izin veremeyeceğimiz gizli bir detaydı."
+    },
+    {
+      "id": 21,
+      "model": "파우스트",
+      "content": "Limbus Company, soruşturma sırasında elde edilen gizli bilgileri dışarıya sızdırmaz. İsterseniz, bunun için bir sözleşme düzenleyebiliriz..."
+    },
+    {
+      "id": 22,
+      "model": "알폰소",
+      "teller": "Alfonso",
+      "title": "K Corp.",
+      "content": "Ha. Ha. İmzaladığınız bir sözleşmenin gözünüzün önünde değersiz kâğıt yığınlarına dönüşmesini gördükten sonra bunu ciddiyetle teklif mi ediyorsunuz?"
+    },
+    {
+      "id": 23,
+      "model": "알폰소",
+      "teller": "Alfonso",
+      "title": "K Corp.",
+      "content": "Bir kâğıt parçasının beni bağlamasına izin veremem."
+    },
+    {
+      "id": 24,
+      "model": "알폰소",
+      "teller": "Alfonso",
+      "title": "K Corp.",
+      "content": "Hafızalarınızı sildireceğim."
+    },
+    {
+      "id": 25,
+      "model": "료슈",
+      "content": "SYNC. Anılarımla oyna da seni lime lime doğrayayım."
+    },
+    {
+      "id": 26,
+      "model": "베르길리우스",
+      "content": "...Yönteminize uyacağız, hanımefendi."
+    },
+    {
+      "id": 27,
+      "model": "료슈",
+      "content": "Seni pislik..."
+    },
+    {
+      "id": 28,
+      "model": "알폰소",
+      "teller": "Alfonso",
+      "title": "K Corp.",
+      "content": "Eh, madem her şeyi unutmak üzeresiniz, bir şeyi düzelteyim..."
+    },
+    {
+      "id": 29,
+      "model": "알폰소",
+      "teller": "Alfonso",
+      "title": "K Corp.",
+      "content": "Gördüğünüz şey asıl gözyaşı döken şey değildi; o bir yavru varlık."
+    },
+    {
+      "id": 30,
+      "model": "알폰소",
+      "teller": "Alfonso",
+      "title": "K Corp.",
+      "content": "Böylesine değerli bir varlığı gerçek bir yetkinliği olmayan bir araştırmacının ellerine bırakamazdık, öyle değil mi?"
+    },
+    {
+      "id": 31,
+      "model": "알폰소",
+      "teller": "Alfonso",
+      "title": "K Corp.",
+      "content": "O ufak tefek şeyin Wing'imizin gururu olduğuna inanmanız beni üzerdi."
+    },
+    {
+      "id": 32,
+      "model": "알폰소",
+      "teller": "Alfonso",
+      "title": "K Corp.",
+      "content": "...Gerçi bunu düşünecek bir fırsatınız da olmayacak ya."
+    },
+    {
+      "id": 33,
+      "content": "Ryōshū'nun tehditkâr gözdağına rağmen..."
+    },
+    {
+      "id": 34,
+      "content": "K Corp.'un üst düzey yetkilileri ve Fixer'ları gibi görünen kişilerin soğuk talimatlarını takip ederek hafıza silme prosedüründen geçirildik ve Sinner'ların zihninden o gözyaşı döken şeye dair tüm hatıralar silindi."
+    },
+    {
+      "id": 35,
+      "content": "Biz ayrılırken Alfonso, gözyaşlarının gelecekte nasıl kullanılacağını dört gözle beklememizi söyledi..."
+    },
+    {
+      "id": 36,
+      "content": "Sinner'lar, laboratuvarda bir şey gördüklerini hatırlıyordu ama hiçbiri onun ne olduğunu, gözyaşlarının nasıl toplandığını veya HP mermilerinin nasıl yapıldığını anımsayamıyordu."
+    },
+    {
+      "id": 37
+    },
+    {
+      "id": 38,
+      "place": "Mephistopheles'in Güvertesinde",
+      "model": "단테",
+      "content": "<Bu arada, Yi Sang...>"
+    },
+    {
+      "id": 39,
+      "model": "단테",
+      "content": "<Nereye uçmak istemiştin?>"
+    },
+    {
+      "id": 40,
+      "model": "이상",
+      "content": "Bana vereceği hislerle yetinmiş olurdum."
+    },
+    {
+      "id": 41,
+      "model": "단테",
+      "content": "<Peki ya şimdi?>"
+    },
+    {
+      "id": 42,
+      "model": "이상",
+      "content": "...Hm. Bu hususta bir yorumda bulunmayacağım."
+    },
+    {
+      "id": 43,
+      "content": "Ancak fark etmedikleri bir şey vardı..."
+    },
+    {
+      "id": 44,
+      "content": "Hafıza silme işlemi, gizemli bir sebepten ötürü bende işe yaramamıştı."
+    },
+    {
+      "id": 45,
+      "content": "Acaba Sinner'ların silinen anılarını da tıpkı saati kullanarak yaralarını geri sardığım gibi bir şekilde geri getirebilir miydim?"
+    },
+    {
+      "id": 46,
+      "content": "Aklımdan bu düşünce geçti ama ne yazık ki..."
+    },
+    {
+      "id": 47,
+      "content": "Bunu nasıl yapacağımı bilmiyordum ve bunun mümkün olup olmadığından bile emin değildim."
+    },
+    {
+      "id": 48,
+      "content": "Tek bir şeyden emindim."
+    },
+    {
+      "id": 49,
+      "content": "Silmeye çalıştıkları anıları hâlâ koruyor olmam değerli olmalıydı... Bu yüzden sessiz kalmaya karar verdim."
+    },
+    {
+      "id": 50,
+      "model": "이상",
+      "content": "Lakin, yönetici, şunu ifade etmek isterim."
+    },
+    {
+      "id": 51,
+      "model": "이상",
+      "content": "Bundan böyle... geride bıraktıklarımla yüzleşmeyi planlıyorum."
+    },
+    {
+      "id": 52,
+      "model": "이상",
+      "content": "Dokuzlar Birliği'nin ardında bıraktığı hatalarla ve bana kalan vazifelerle."
+    },
+    {
+      "id": 53,
+      "model": "이상",
+      "content": "Dolayısıyla, icap ederse elimden geldiğince direnmek arzusundayım."
+    },
+    {
+      "id": 54,
+      "model": "이상",
+      "content": "Artık rüzgârın estiği yöne eğilmeyeceğim... Beni savurmasına ya da yere sermesine izin vermeyeceğim."
+    },
+    {
+      "id": 55,
+      "model": "이상",
+      "content": "Eğreti durup sızmaktansa..."
+    },
+    {
+      "id": 56,
+      "model": "이상",
+      "content": "Gitmeyi tasarladığım yolda yürümeye niyetliyim."
+    },
+    {
+      "id": 57,
+      "model": "이상",
+      "content": "Bu gayretimde bana yardımcı olur musun, Dante?"
+    },
+    {
+      "id": 58,
+      "model": "단테",
+      "content": "<……>"
+    },
+    {
+      "id": 59,
+      "model": "단테",
+      "content": "<Elbette.>"
+    },
+    {
+      "id": 60,
+      "content": "Doğru ya. Anıları ellerinden alınsa bile, bu durum kalplerinde sıkıca kök salmış olan kararlılığı kemirip yok edemez."
+    },
+    {
+      "id": 61,
+      "content": "Peki ya benim elimde kalan kararlılık nedir?"
+    },
+    {
+      "id": 62,
+      "content": "Daha ne kadarını hatırlamalı ve nelere tanıklık etmeliyim?"
+    },
+    {
+      "id": 63,
+      "content": "Bunları düşünerek karşı tarafta oturan Vergilius'a baktım."
+    },
+    {
+      "id": 64,
+      "model": "베르길리우스",
+      "content": "...Çünkü tüm bunları hatırlamak ve bunlara tanıklık etmek, yöneticinin görevlerinden biri olacaktı."
+    },
+    {
+      "id": 65,
+      "model": "단테",
+      "content": "<Söylediklerimi duydun mu?>"
+    },
+    {
+      "id": 66,
+      "model": "파우스트",
+      "content": "Dante söylediklerini duyup duymadığınızı soruyor."
+    },
+    {
+      "id": 67,
+      "model": "베르길리우스",
+      "content": "...Alışıldık tıkırtıları duyamadım, bu yüzden bir şey söyleyip söylemediğini bilmemin bir yolu yok."
+    },
+    {
+      "id": 68,
+      "model": "베르길리우스",
+      "content": "Elbette sözlerini duyamıyorum, Yönetici Dante. Sadece boş bir laftı. Yüzündeki ifade bunu gerektiriyor gibiydi."
+    },
+    {
+      "id": 69,
+      "content": "Yüz ifadelerim mi varmış...?"
+    },
+    {
+      "id": 70
+    },
+    {
+      "id": 71,
+      "place": "K Corp. Laboratuvarı",
+      "model": "알폰소",
+      "teller": "Alfonso",
+      "title": "K Corp.",
+      "content": "O dinmeyen gözyaşlarının anlamı köpürüp coşmak olsun."
+    },
+    {
+      "id": 72,
+      "model": "알폰소",
+      "teller": "Alfonso",
+      "title": "K Corp.",
+      "content": "Sizin dileğiniz de bizimki de..."
+    },
+    {
+      "id": 73,
+      "model": "알폰소",
+      "teller": "Alfonso",
+      "title": "K Corp.",
+      "content": "Her zamanki gibi elimizden gelenin en iyisiyle gerçekleştiriliyor."
+    },
+    {
+      "id": 74
+    },
+    {
+      "id": 75,
+      "model": "이상",
+      "content": "<color=#d4e1e8>Nasılsınız, iyi misiniz?</color>"
+    },
+    {
+      "id": 76,
+      "model": "이상",
+      "content": "<color=#d4e1e8>Ne zaman bir aynaya baksam, kendimi ona selam verirken buluyorum.</color>"
+    },
+    {
+      "id": 77,
+      "model": "이상",
+      "content": "<color=#d4e1e8>Derler ki bir selam, ancak karşılıklı verildiğinde tabiidir...</color>"
+    },
+    {
+      "id": 78,
+      "model": "이상",
+      "content": "<color=#d4e1e8>Fakat tek taraflı oluşunu dert etmiyorum, zira bir gün iletileceğine inanıyorum.</color>"
+    },
+    {
+      "id": 79,
+      "model": "이상",
+      "content": "<color=#d4e1e8>Artık olduğum yerde çakılıp kalmamaya karar verdim.</color>"
+    },
+    {
+      "id": 80,
+      "model": "이상",
+      "content": "<color=#d4e1e8>Nihayetinde her şey değişmeden kalacak olsa bile...</color>"
+    },
+    {
+      "id": 81,
+      "model": "이상",
+      "content": "<color=#d4e1e8>Ben de değişmeyeceğim.</color>"
+    },
+    {
+      "id": 82,
+      "model": "이상",
+      "content": "<color=#d4e1e8>Benim için gereğinden fazla endişelenmenize lüzum yok. Artık yanımda yeni yoldaşlarım var.</color>"
+    },
+    {
+      "id": 83,
+      "model": "이상",
+      "content": "<color=#d4e1e8>Onların bu hususta ne düşüneceğinden emin olamasam da... ben onları öyle görmeye niyetliyim.</color>"
+    },
+    {
+      "id": 84,
+      "model": "이상",
+      "content": "<color=#d4e1e8>Sözlerimi noktalarken...</color>"
+    },
+    {
+      "id": 85,
+      "model": "이상",
+      "content": "<color=#d4e1e8>Son bir kelam etmeme müsaade edin.</color>"
+    },
+    {
+      "id": 86,
+      "model": "이상",
+      "content": "<color=#d4e1e8>Ömrünüz boyunca huzurun yoldaşlığından ayrılmamanız dileğiyle.</color>"
+    },
+    {
+      "id": 87,
+      "model": "이상",
+      "content": "<color=#d4e1e8>Saygılarımla, Yi Sang.</color>"
+    },
+    {
+      "id": 88
+    },
+    {
+      "id": 89
+    },
+    {
+      "id": 90,
+      "place": "K Nest'i'nın Ara Sokakları",
+      "model": "단테",
+      "content": "<Yemek konusunda gerçekten çok ciddiler.>"
+    },
+    {
+      "id": 91,
+      "model": "단테",
+      "content": "<Dışarıda yemek yerken bu kadar mutlu görünebilmeleri beni hayrete düşürüyor.>"
+    },
+    {
+      "id": 92,
+      "content": "Biraz temiz hava almak için restorandan dışarı çıktım."
+    },
+    {
+      "id": 93,
+      "model": "데미안",
+      "teller": "Demian",
+      "title": "???",
+      "content": "……"
+    },
+    {
+      "id": 94,
+      "model": "단테",
+      "content": "<Sen... Geldiğini fark etmedim bile... Ne zamandır buradasın?>"
+    },
+    {
+      "id": 95,
+      "model": "데미안",
+      "teller": "Demian",
+      "title": "???",
+      "content": "Seni tekrar görmeye geleceğimi söylemiştim."
+    },
+    {
+      "id": 96,
+      "model": "데미안",
+      "teller": "Demian",
+      "title": "???",
+      "content": "İnsanlar neden sadece bakmakla yetinemiyor?"
+    },
+    {
+      "id": 97,
+      "model": "데미안",
+      "teller": "Demian",
+      "title": "???",
+      "content": "Sadece hayranlıkla izlemek, kokusunu içine çekmek ve anın tadını çıkarmak yeterli olmalı; ama onlar onu görüş alanlarına hapsederken içlerinde açgözlülük ve takıntı büyütüyor, kendi kendilerini yiyip bitiriyorlar."
+    },
+    {
+      "id": 98,
+      "model": "데미안",
+      "teller": "Demian",
+      "title": "???",
+      "content": "Ayna da öyle—ilk başta sadece basit bir keyif için yaratılmıştı."
+    },
+    {
+      "id": 99,
+      "model": "데미안",
+      "teller": "Demian",
+      "title": "???",
+      "content": "Onu, örneğin yüzlerce farklı aroması olan bir cips paketine benzetebilirsin."
+    },
+    {
+      "id": 100,
+      "model": "데미안",
+      "teller": "Demian",
+      "title": "???",
+      "content": "Ama sonra birinin aklına bir fikir geldi."
+    },
+    {
+      "id": 101,
+      "model": "데미안",
+      "teller": "Demian",
+      "title": "???",
+      "content": "'Ya o muhtemelen sonsuz cips paketinin içine uzanıp bende olmayanı almanın bir yolu varsa...? Ya bu şekilde hepimiz tüm aromalara sahip olabilirsek...?'"
+    },
+    {
+      "id": 102,
+      "model": "데미안",
+      "teller": "Demian",
+      "title": "???",
+      "content": "Bu hırsızlık sayılmazdı. En azından yetişkinlerin koyduğu kurallara göre."
+    },
+    {
+      "id": 103,
+      "model": "데미안",
+      "teller": "Demian",
+      "title": "???",
+      "content": "Aslında bu, benden çalmaktır."
+    },
+    {
+      "id": 104,
+      "model": "단테",
+      "content": "<……>"
+    },
+    {
+      "id": 105,
+      "model": "데미안",
+      "teller": "Demian",
+      "title": "???",
+      "content": "Gökyüzünde sayısız yıldız var. Ama hepsi aynı değil. Başka biri onlara baksaydı, soluk ışık kütlelerinden başka bir şey olmayabilirlerdi."
+    },
+    {
+      "id": 106,
+      "model": "데미안",
+      "teller": "Demian",
+      "title": "???",
+      "content": "Ama o parıltıyı baş döndürücü derecede büyüleyici bulan biri, yıldızlardan birini aldı..."
+    },
+    {
+      "id": 107,
+      "model": "데미안",
+      "teller": "Demian",
+      "title": "???",
+      "content": "Ve karanlığı kovarak herkesin görebileceği kadar yüksek bir yere astı."
+    },
+    {
+      "id": 108,
+      "model": "데미안",
+      "teller": "Demian",
+      "title": "???",
+      "content": "Tüm insanlar sevinçten havalara uçtu."
+    },
+    {
+      "id": 109,
+      "model": "데미안",
+      "teller": "Demian",
+      "title": "???",
+      "content": "Şimdi, sana bir soru."
+    },
+    {
+      "id": 110,
+      "model": "데미안",
+      "teller": "Demian",
+      "title": "???",
+      "content": "Kendisi tarafından soyulmuş olan bana ve şimdi sonsuza dek karanlığı aydınlatmaya zorlanan o yıldıza ne olacak?"
+    },
+    {
+      "id": 111,
+      "model": "단테",
+      "content": "<Ben…>"
+    },
+    {
+      "id": 112,
+      "model": "데미안",
+      "teller": "Demian",
+      "title": "???",
+      "content": "Arkadaşlarının kullandığı ayna da hiç farklı değil. Ne kadar da zalim bir teknoloji parçası."
+    },
+    {
+      "id": 113,
+      "model": "데미안",
+      "teller": "Demian",
+      "title": "???",
+      "content": "Cevap için acele etme. Sadece bana daha sonra bir koyun çiziver."
+    },
+    {
+      "id": 114,
+      "model": "데미안",
+      "teller": "Demian",
+      "title": "???",
+      "content": "Şu an hatırlamıyor olabilirsin... ama söz vermiştin."
+    },
+    {
+      "id": 115,
+      "content": "Tam bir şey söylemeye çalışıyordum ki ardında yalnızca hafif bir yalnızlık hissi bırakarak ortadan kayboldu."
+    },
+    {
+      "id": 116,
+      "content": "Sanki ait olduğu yere dönmüş gibi hiçbir yerde görünmüyordu. Ne cevap vermeye çalıştığımı bile hatırlayamadım."
+    },
+    {
+      "id": 117
+    },
+    {
+      "id": 118
+    }
+  ]
+}

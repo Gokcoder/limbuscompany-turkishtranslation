@@ -1,0 +1,332 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Kalbin Önündeki Buluşma Alanı",
+      "model": "에이해브",
+      "content": "Kafan... Ne tuhaf bir gücü var. Tıpkı her bir Balina'nın kendine özgü tuhaflıkları gibi."
+    },
+    {
+      "id": 1,
+      "model": "퀴케그",
+      "content": "... Pequod mürettebatı battı. Tam kalbin önünde."
+    },
+    {
+      "id": 2,
+      "model": "퀴케그",
+      "content": "Senin yüzünden."
+    },
+    {
+      "id": 3,
+      "content": "Kaptan'dan en ufak bir şaşkınlık ya da utanç belirtisi beklemek hataydı..."
+    },
+    {
+      "id": 4,
+      "content": "... mürettebatını ölüme gönderdiği ortaya çıktığında."
+    },
+    {
+      "id": 5,
+      "model": "에이해브",
+      "content": "Hahahaha!"
+    },
+    {
+      "id": 6,
+      "model": "에이해브",
+      "content": "Evet, öyle diyebilirsin. Mürettebatımı feda ettiğimi pekâlâ iddia edebilirsin."
+    },
+    {
+      "id": 7,
+      "model": "에이해브",
+      "content": "Şimdiye kadar Denizkızlarına dönüşmüş hâlde Balina'nın bağırsaklarında dolaşıyor olmalılar. Şanslı olanlar muhtemelen asidin içinde çamura dönmüştür."
+    },
+    {
+      "id": 8,
+      "model": "그레고르",
+      "content": "Ama neden..."
+    },
+    {
+      "id": 9,
+      "model": "에이해브",
+      "content": "Bu kalbi dünyadaki her şeyden daha iyi bilirim. Kendi bedenimden bile daha iyi bilirim. İçinden geçtiğimiz pankreas, sonu gelmeyen dolambaçlı bir labirent! Ve eğer uzuvlarımız eriyip gitseydi, sizin gibi onları geri kazanmanın hiçbir yolu olmazdı."
+    },
+    {
+      "id": 10,
+      "model": "에이해브",
+      "content": "Kayıplar ne olursa olsun, kalbe giden en ideal yolu hesaplamak zorundaydım. Pratikliğin peşinden giderken işlenmiş hiçbir adaletsizlik görmüyorum."
+    },
+    {
+      "id": 11,
+      "model": "에이해브",
+      "content": "Son nefeslerini verirken bile onları cesaretlendirdim, onlara gururlarını ve büyüklüklerini hatırlattım."
+    },
+    {
+      "id": 12,
+      "model": "에이해브",
+      "content": "Başka çare kalmadığında ise, korku onları ele geçirmeden önce ölmelerini sağladım."
+    },
+    {
+      "id": 13,
+      "model": "에이해브",
+      "content": "Mürettebatım ve ben biriz, yeminle birbirimize bağlıyız! Ne pahasına olursa olsun Solgun Balina'yı avlayacağımıza dair o sözle!"
+    },
+    {
+      "id": 14,
+      "model": "에이해브",
+      "content": "Öyle değil miyiz, Ishmael?! Şimdi, biz..."
+    },
+    {
+      "id": 15,
+      "model": "이스마엘",
+      "content": "... Kalbe doğru... yelken mi açacağız?"
+    },
+    {
+      "id": 16,
+      "model": "에이해브",
+      "content": "Aynen öyle! Lakin yelken açmadan önce yapbozun son bir parçasına daha ihtiyacımız var."
+    },
+    {
+      "id": 17,
+      "content": "Ahab yeniden bana doğru dönüp alev alev yanan gözleriyle bana dik dik bakıyor."
+    },
+    {
+      "id": 18,
+      "model": "에이해브",
+      "content": "Bough'un o parçası."
+    },
+    {
+      "id": 19,
+      "model": "단테",
+      "content": "<Sen ne...>"
+    },
+    {
+      "id": 20,
+      "model": "에이해브",
+      "content": "Ben, Kaptan Ahab, kandırılamam! O saat kafanın içindeki şey... o Golden Bough'un bir parçası, değil mi? Solgunlaşma etkilerini bertaraf eden şey işte o Altın parça! Senin ve mürettebatının onun etkilerinden zarar görmeden kalabilmenizin sebebinin bu olduğunu varsaymakta yanılıyor muyum?!"
+    },
+    {
+      "id": 21,
+      "model": "에이해브",
+      "content": "Yakında, değer verdiğimiz her şey uğruna vereceğimiz son savaş başlayacak. Ve zafer için hiç kimseye aman vermeyeceğim."
+    },
+    {
+      "id": 22,
+      "model": "에이해브",
+      "content": "Şehrin, dünyanın tüm kötülüklerinin fışkırdığı bu Balina'nın kalbinde neler olacağını kimse bilmiyor."
+    },
+    {
+      "id": 23,
+      "model": "에이해브",
+      "content": "Ve çatışmada deneyimsiz olan tek kişinin sen olduğu gün gibi ortada değil mi?"
+    },
+    {
+      "id": 24,
+      "model": "에이해브",
+      "content": "Ya ölürsen...? Mürettebatının başına ne gelecek?"
+    },
+    {
+      "id": 25,
+      "model": "에이해브",
+      "content": "Balina'nın kalbini yok edemeden acınası bir sonla karşılaşırsan, mürettebatının kaderi ne olacak!"
+    },
+    {
+      "id": 26,
+      "model": "단테",
+      "content": "<Bu...>"
+    },
+    {
+      "id": 27,
+      "model": "에이해브",
+      "content": "Senin mürettebatın ve benimkiler de dahil olmak üzere buradaki herkes, birkaç saat içinde Denizkızına dönüşecek."
+    },
+    {
+      "id": 28,
+      "model": "단테",
+      "content": "<Yani... benden ne halt etmemi istiyorsun?>"
+    },
+    {
+      "id": 29,
+      "model": "에이해브",
+      "content": "Ver şunu. Kafanın içindeki o altın parçayı."
+    },
+    {
+      "id": 30,
+      "model": "에이해브",
+      "content": "Ve kendi adım üzerine yemin ederim ki, bu Balina'nın içinde mahsur kalan herkesin sağ salim dış dünyaya çıkmasını bizzat sağlayacağım."
+    },
+    {
+      "id": 31,
+      "model": "스타벅",
+      "content": "Kaptan haksız sayılmaz, biliyorsunuz..."
+    },
+    {
+      "id": 32,
+      "model": "단테",
+      "content": "<Ha. Sanırım bu... biraz mantıklı.>"
+    },
+    {
+      "id": 33,
+      "model": "에이해브",
+      "content": "Herkesin hayatta kalmasını sağlamak için... tek bir fedakârlık yeter. Mürettebattaki her bir kişiye kadar."
+    },
+    {
+      "id": 34,
+      "model": "돈키호테",
+      "content": "Ben... Bundan nefret ederim! Yönetici Hazretleri'nin başını sana teslim etmeyeceğim...!"
+    },
+    {
+      "id": 35,
+      "model": "에이해브",
+      "content": "Öyleyse ne? Kalbini yok edemeyip hep birlikte Denizkızına mı dönüşelim? Hikâyenizin böyle bitmesini mi istiyorsunuz?"
+    },
+    {
+      "id": 36,
+      "model": "돈키호테",
+      "content": "Bu..."
+    },
+    {
+      "id": 37,
+      "model": "에이해브",
+      "content": "Dostlarım. Dışarıda, bu Solgun Balina'nın etinin ötesinde, dönüşünüzü bekleyen bir şey yok mu?"
+    },
+    {
+      "id": 38,
+      "model": "에이해브",
+      "content": "Sırf işe yaramaz bir saatin hayatını kurtarmak için canınızı ortaya koymak, sizin hayaliniz olamaz."
+    },
+    {
+      "id": 39,
+      "model": "에이해브",
+      "content": "Sizi ileriye iten bir şey olmalı! Bu Balina'dan kurtulduğunuzda sonuna kadar götürmeniz gereken bir arzu, bir hedef, bir görev olmalı!!!"
+    },
+    {
+      "id": 40,
+      "content": "Kaptan Ahab kalplerimizi yarıp geçiyor, onları azar azar çatlatıyor ve oraya yuvalanıyor."
+    },
+    {
+      "id": 41,
+      "content": "Kısa bir an için bile olsa, Sinner'lar bile onun konuşmasından etkilenmiş olabilir."
+    },
+    {
+      "id": 42,
+      "content": "Ve o kısacık an, tıpkı bir kayanın çatlakları arasında donan su gibi, o düşüncenin kalbe yayılması için yeterlidir."
+    },
+    {
+      "id": 43,
+      "content": "Eminim her zaman yaptığı şey buydu."
+    },
+    {
+      "id": 44,
+      "content": "Ve birdenbire, her şey doruğa ulaştığında... paramparça olacak."
+    },
+    {
+      "id": 45,
+      "content": "Ishmael. Mürettebatı. Ahab'ın onlara yaptığı şey buydu..."
+    },
+    {
+      "id": 46,
+      "model": "단테",
+      "content": "<Şimdi söyleyeceklerimi ona ilet, Faust.>"
+    },
+    {
+      "id": 47,
+      "model": "파우스트",
+      "content": "Anlaşıldı."
+    },
+    {
+      "id": 48,
+      "model": "단테",
+      "content": "<Sinner'ların sorumluluğunu sen almayacaksın.>"
+    },
+    {
+      "id": 49,
+      "model": "단테",
+      "content": "<Hem kafam ezilirse Sinner'lara ne olacağını kimse bilmiyor.>"
+    },
+    {
+      "id": 50,
+      "model": "단테",
+      "content": "<Ektiğin şüphelerin geleceğimize yön vermesine izin vermeyeceğim.>"
+    },
+    {
+      "id": 51,
+      "model": "단테",
+      "content": "<Çünkü onların Yöneticisi benim.>"
+    },
+    {
+      "id": 52,
+      "model": "히스클리프",
+      "content": "Ooh…"
+    },
+    {
+      "id": 53,
+      "model": "에이해브",
+      "content": "Hıh, tahmin edilebilir. Şimdi de hayatın için mi yalvarıyorsun?"
+    },
+    {
+      "id": 54,
+      "model": "단테",
+      "content": "<Ayrıca... ölmek istemiyorum.>"
+    },
+    {
+      "id": 55,
+      "model": "파우스트",
+      "content": "……."
+    },
+    {
+      "id": 56,
+      "content": "Fedakârlık. Bizi pençesine aldığında o kadar boş hissettirmesin diye ölüme verilmiş yaldızlı bir isim."
+    },
+    {
+      "id": 57,
+      "content": "Sinner'ların binlerce kez öldüğünü gördüm. Ve onları öldüren o aynı acıyı sayısız kez paylaştım."
+    },
+    {
+      "id": 58,
+      "content": "Her bir ölümlerinin ağırlığını hissettim... bu yüzden onları üzerine 'fedakârlık' etiketi yapıştırılmış süslü bir kutuya sarmaya gönlüm elvermiyor."
+    },
+    {
+      "id": 59,
+      "content": "Bunun yerine, katlanıyorum. Sonsuza dek."
+    },
+    {
+      "id": 60,
+      "content": "Ortak mücadelemize değer katan, çektiğimiz acılara anlam kazandıran şey... biziz. Yükü paylaşıyor ve savaşlarımıza kendi anlamlarımızı yüklüyoruz."
+    },
+    {
+      "id": 61,
+      "content": "Herkes kendi hayallerine ulaşabilsin diye."
+    },
+    {
+      "id": 62,
+      "content": "Bu yüzden bu mücadele bir fedakârlık değil."
+    },
+    {
+      "id": 63,
+      "content": "Ölüme kendi isteğimle yürümeyeceğim."
+    },
+    {
+      "id": 64,
+      "model": "이스마엘",
+      "content": "Ahab... Gerçekten hiç değişmemişsin. ... Hayır, daha da iğrenç birine dönüşmüşsün."
+    },
+    {
+      "id": 65,
+      "model": "이스마엘",
+      "content": "Çabaladım, çırpındım ama yine de... Bizi bir kez daha avucunun içine aldın…"
+    },
+    {
+      "id": 66,
+      "model": "이스마엘",
+      "content": "Gemimize el koyup beni yeniden mürettebatından biri hâline getirdin…"
+    },
+    {
+      "id": 67,
+      "model": "에이해브",
+      "content": "Sessizlik!!! Kapa çeneni. Bu... hayati derecede önemli bir an."
+    },
+    {
+      "id": 68,
+      "content": "Ahab sözlerini bitirirken kalbe giden yol açıldı."
+    }
+  ]
+}

@@ -1,0 +1,568 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "LCE Araştırma Ekibi Koridoru",
+      "model": "호엔하임",
+      "content": "Unutmayın. Golden Bough'lar koruma kabı içinde tutulur. Taşırken ekstra özen gösterin..."
+    },
+    {
+      "id": 1,
+      "model": "그레고르",
+      "content": "Tamam, tamam. Biz de o parlak dalları geri almak için canımızı dişimize taktık. Onları sağa sola fırlatmayacak kadar kıymetlerini biliyoruz."
+    },
+    {
+      "id": 2,
+      "content": "Gregor'un sözleri, uyarısını tekrar tekrar dile getirmeye devam eden Hohenheim'ı hiç caydırmadı."
+    },
+    {
+      "id": 3,
+      "model": "에즈라",
+      "content": "Pekâlâ... Laboratuvar şu tarafta... Tesis Yönetim Odası da..."
+    },
+    {
+      "id": 4,
+      "content": "Ezra, Moses ile birlikte gelen LCD ekibi üyelerine rehberlik etmek için uygun rotaları çıkarıyordu..."
+    },
+    {
+      "id": 5,
+      "content": "...diğerleri ise gölgelerde pusuya yatmış olabilecek tehlikelere karşı tetikte kalarak koridorda sessizce ilerliyordu."
+    },
+    {
+      "id": 6,
+      "model": "로쟈",
+      "content": "B-bu da neydi?"
+    },
+    {
+      "id": 7,
+      "model": "에즈라",
+      "content": "Yukarıdan bir duvar iniyor... Ha...? Hey! Dikkat edin millet!"
+    },
+    {
+      "id": 8,
+      "content": "Koridor bir anda tam bir kaosa sürüklendi."
+    },
+    {
+      "id": 9,
+      "model": "이스마엘",
+      "content": "Sinclair! Bu tarafa!"
+    },
+    {
+      "id": 10,
+      "model": "싱클레어",
+      "content": "Ha...? Yetişemiyorum... Çok uzak...!"
+    },
+    {
+      "id": 11,
+      "model": "단테",
+      "content": "<Herkes iyi mi?>"
+    },
+    {
+      "id": 12,
+      "model": "뫼르소",
+      "content": "Görünüşe göre bir Abnormality muhafaza ihlali durumu için tasarlanmış karantina sistemi az önce devreye girdi."
+    },
+    {
+      "id": 13,
+      "content": "Hemen yakında duran Meursault, tekdüze bir sesle yanıt verdi."
+    },
+    {
+      "id": 14,
+      "content": "Ve tam da onun dediği gibi, etrafıma baktığımda..."
+    },
+    {
+      "id": 15,
+      "model": "그레고르",
+      "content": "Ucuz atlattık... O duvar az kalsın bizi kâğıt gibi dümdüz edecekti."
+    },
+    {
+      "id": 16,
+      "model": "이상",
+      "content": "Felaketle aramızda yalnızca bir nefeslik mesafe vardı."
+    },
+    {
+      "id": 17,
+      "model": "료슈",
+      "content": "... Pespaye şey."
+    },
+    {
+      "id": 18,
+      "model": "단테",
+      "content": "<Şey...>"
+    },
+    {
+      "id": 19,
+      "model": "료슈",
+      "content": "Tam bir Z.K."
+    },
+    {
+      "id": 20,
+      "content": "Tam da daha kötü olamaz diye düşünürken, oldu işte."
+    },
+    {
+      "id": 21,
+      "model": "싱클레어",
+      "content": "Zaman... Kaybı... Bu arada Ryōshū nerede?!"
+    },
+    {
+      "id": 22,
+      "model": "돈키호테",
+      "content": "Yönetici Hazretleri!! Neredesiniz?!"
+    },
+    {
+      "id": 23,
+      "content": "Sinclair ve Don Quixote duvarın diğer tarafından çaresizce sesleniyordu..."
+    },
+    {
+      "id": 24,
+      "model": "홍루",
+      "content": "Hey, sanırım Dante'den ilk kez bu kadar tamamen ayrı düşüyoruz."
+    },
+    {
+      "id": 25,
+      "model": "로쟈",
+      "content": "Of. O zaman yaralanma lüksümüz bile yok."
+    },
+    {
+      "id": 26,
+      "model": "이스마엘",
+      "content": "Etrafta hiç Abnormality görünmüyor..."
+    },
+    {
+      "id": 27,
+      "model": "마튼",
+      "content": "Şimdi de güvenlik duvarı kontrollerini ele geçirmişler... Bizi resmen bölünmeye zorladılar."
+    },
+    {
+      "id": 28,
+      "model": "오티스",
+      "content": "... Endişelenmeyin, Baş Yönetici. Bu sadece ufak bir aksilik. Şimdilik bu birimin komutasını devralmama izin verin."
+    },
+    {
+      "id": 29,
+      "model": "이스마엘",
+      "content": "Alo? İlk endişelendiğin şey <i>bu</i> mu? Dante için daha çok kaygılanman gerekmez mi...?"
+    },
+    {
+      "id": 30,
+      "model": "호엔하임",
+      "content": "... Bu durum epey çetrefilli bir hâl almaya başladı."
+    },
+    {
+      "id": 31,
+      "content": "Hohenheim derin bir iç çekti."
+    },
+    {
+      "id": 32,
+      "model": "에즈라",
+      "content": "İyi misiniz, Ekip Lideri?"
+    },
+    {
+      "id": 33,
+      "model": "모제스",
+      "content": "İyiyim. En azından aramızda yaralı yok."
+    },
+    {
+      "id": 34,
+      "content": "On ca plandan sonra tamamen rastgele ekiplere ayrılmış olduk."
+    },
+    {
+      "id": 35,
+      "model": "모제스",
+      "content": "... Önce her tarafta kimlerin olduğunu kontrol edelim."
+    },
+    {
+      "id": 36,
+      "model": "단테",
+      "content": "<Tamam... Burada ben, Meursault, Gregor ve Yi Sang varız. Bir de Ryōshū.>"
+    },
+    {
+      "id": 37,
+      "model": "에즈라",
+      "content": "Bizim tarafta... Dedektif, Bayan Aeng-du ve ben varız. Bir de, şey..."
+    },
+    {
+      "id": 38,
+      "model": "홍루",
+      "content": "... Ishmael, Rodya ve ben. Outis de burada."
+    },
+    {
+      "id": 39,
+      "model": "호엔하임",
+      "content": "Bizde ise... Marton, Asistan, LCE ekibi üyeleri... ve geri kalanlar."
+    },
+    {
+      "id": 40,
+      "model": "돈키호테",
+      "content": "\"Geri kalanlar\" mı? Kimlerden bahsedersin acep?"
+    },
+    {
+      "id": 41,
+      "model": "파우스트",
+      "content": "Bu, kendisinden üstün olanları kabullenmekte bilhassa zorlanan kişilerin kullandığı bir ifadedir."
+    },
+    {
+      "id": 42,
+      "model": "싱클레어",
+      "content": "... Ben, Don Quixote ve Faust."
+    },
+    {
+      "id": 43,
+      "content": "Güçlerimizi birleştirsek bile o güvenlik duvarını yolumuzdan çekmemiz mümkün değildi."
+    },
+    {
+      "id": 44,
+      "model": "마튼",
+      "content": "Hmm... ana erişim kartı da çalışmıyor. Kilitlemeyi geçersiz kılabilmesi gerekirdi ama..."
+    },
+    {
+      "id": 45,
+      "content": "LCE'nin de kendi tarafında pek şansı yaver gitmiyordu..."
+    },
+    {
+      "id": 46,
+      "model": "오티스",
+      "content": "Küçük bir sapma yaşandı... Ama elden bir şey gelmez. Plana göre ilerleyin."
+    },
+    {
+      "id": 47,
+      "model": "오티스",
+      "content": "LCD dâhil bu birim, tesis içindeki tüm düşman unsurları tek tek etkisiz hâle getirecek."
+    },
+    {
+      "id": 48,
+      "model": "마튼",
+      "content": "Güvenlik kameralarını onarmayı bitirir bitirmez izi bulmanıza yardım edeceğiz."
+    },
+    {
+      "id": 49,
+      "model": "오티스",
+      "content": "Anlaşıldı. LCE ve Hohenheim'ın ekibi Tesis Yönetim Odası'nı emniyete alıp elektriği geri getirmeye öncelik verecek..."
+    },
+    {
+      "id": 50,
+      "model": "오티스",
+      "content": "Baş Yönetici'nin ekibi ise Golden Bough'yu geri almak için laboratuvara ilerlesin."
+    },
+    {
+      "id": 51,
+      "model": "로쟈",
+      "content": "Of... Çatışacak ekibe düşeceğim belliydi zaten... Ne dert ama... *iç çeker*"
+    },
+    {
+      "id": 52,
+      "model": "에즈라",
+      "content": "Pekâlâ, gidiyoruz o zaman~!"
+    },
+    {
+      "id": 53,
+      "model": "오티스",
+      "content": "Öncülüğü ben alacağım. Geri kalanlar, beni takip edin."
+    },
+    {
+      "id": 54,
+      "content": "Ve bununla birlikte, Outis ile LCD ekibinin ayak sesleri karşı tarafta uzaklaşıp silindi..."
+    },
+    {
+      "id": 55,
+      "model": "호엔하임",
+      "content": "Biz de harekete geçmeliyiz. Gerçi Tesis Yönetim Odası'na elektriği geri getirmek için sadece Marton ile Asistanımın yeterli olacağını düşünüyorum."
+    },
+    {
+      "id": 56,
+      "model": "파우스트",
+      "content": "Buradaki elektrik üretimi ve dağıtımında düzgün bir yapı eksikliği var gibi görünüyor. Tesisin bu tür öngörülemeyen acil durumlarla başa çıkacak bir yedek mekanizmadan yoksun olması esef verici."
+    },
+    {
+      "id": 57,
+      "model": "호엔하임",
+      "content": "Sorumluluklarımın genişliği göz önüne alındığında, tesisin tasarımından sorumlu olamayacak kadar meşgul olmam son derece doğal... Ancak, bağımsız olarak ele alındığında laboratuvarın kendi yapısı—"
+    },
+    {
+      "id": 58,
+      "model": "히스클리프",
+      "content": "*iç çeker*"
+    },
+    {
+      "id": 59,
+      "model": "돈키호테",
+      "content": "Böylesi ehemmiyetsiz bir mesele için tasalanma, genç Heathcliff!"
+    },
+    {
+      "id": 60,
+      "model": "싱클레어",
+      "content": "Haklı. Üçümüz bir aradayken önümüze çıkan her engelin üstesinden gelebiliriz... Muhtemelen..."
+    },
+    {
+      "id": 61,
+      "content": "Hohenheim ile diğer Sinner'ların sesleri de giderek arka planda kayboldu."
+    },
+    {
+      "id": 62,
+      "model": "단테",
+      "content": "<Biz de... yola koyulsak mı artık?>"
+    },
+    {
+      "id": 63,
+      "model": "그레고르",
+      "content": "Golden Bough'yu hissedersen haber ver, Yönetici Dostum."
+    },
+    {
+      "id": 64,
+      "model": "단테",
+      "content": "<Tamam.>"
+    },
+    {
+      "id": 65,
+      "model": "그레고르",
+      "content": "Heh, grubun iki tiryakisi aynı ekibe düştü... Şu tesadüfe bak."
+    },
+    {
+      "id": 66,
+      "model": "료슈",
+      "content": "......."
+    },
+    {
+      "id": 67,
+      "model": "그레고르",
+      "content": "Diğerlerinin şu çalışma koşullarına bir fırt çekmeden nasıl dayandığını asla anlayamayacağım..."
+    },
+    {
+      "id": 68,
+      "model": "뫼르소",
+      "content": "Hı."
+    },
+    {
+      "id": 69,
+      "model": "뫼르소",
+      "content": "Benim de içtiğim bir dönem oldu. Fakat bu alışkanlığı sürdürmek için hiçbir neden bulamadım."
+    },
+    {
+      "id": 70,
+      "model": "그레고르",
+      "content": "Öyle mi? Oldu mu sahiden? Ne içiyordun?"
+    },
+    {
+      "id": 71,
+      "model": "뫼르소",
+      "content": "\"Sigara\" kategorisine giren çoğu şeyi."
+    },
+    {
+      "id": 72,
+      "model": "그레고르",
+      "content": "Vay be... Bir yıl boyunca çizgiden hiç şaşmadığını izledikten sonra seni dümdüz, kuralcı bir adam sanmıştım."
+    },
+    {
+      "id": 73,
+      "model": "뫼르소",
+      "content": "Hem genel olarak doğru kabul edilen hem de yanlış kabul edilen faaliyetlerin her iki kategorisinde de bulundum."
+    },
+    {
+      "id": 74,
+      "model": "이상",
+      "content": "Eski Dokuz Edebiyatçı Birliği'ndeki günlerimde, yoldaşlarımın ısrarı üzerine o maddeden birkaç \"fırt\" çekme fırsatım olmuştu bir keresinde."
+    },
+    {
+      "id": 75,
+      "model": "이상",
+      "content": "O ilk ve tek seferdi. Herkes kahkahalara boğuldu, lakin ben tütün içmekte hiçbir keyif bulamadım."
+    },
+    {
+      "id": 76,
+      "model": "그레고르",
+      "content": "Hah... İlk deneyenlerde hep öyle olur. Epey ağır gelmiştir, değil mi? "
+    },
+    {
+      "id": 77,
+      "model": "이상",
+      "content": "Peki ya siz, Bayan Ryōshū? Sigara içmeye ilk ne zaman başladınız?"
+    },
+    {
+      "id": 78,
+      "content": "Her bir çift göz Ryōshū'nun yüzünü süzdü,"
+    },
+    {
+      "id": 79,
+      "content": "ancak o kendi hikâyesini anlatmaya tenezzül etmedi; ne bir huzursuzluk ne de bir endişe belirtisi gösterdi."
+    },
+    {
+      "id": 80,
+      "content": "Yüzünde gördüğümüz şey tarif edilemez bir coşku, heyecan ve her ne kadar tuhaf görünse de iliklere işleyen bir öfkeydi."
+    },
+    {
+      "id": 81,
+      "model": "료슈",
+      "content": "... Kim bilir."
+    },
+    {
+      "id": 82,
+      "model": "료슈",
+      "content": "Veletliğimden beri etrafım hep sigara dumanıyla çevriliydi."
+    },
+    {
+      "id": 83,
+      "model": "그레고르",
+      "content": "... *nefes çeker* Başka türlüsünü tahmin etmezdim zaten."
+    },
+    {
+      "id": 84,
+      "model": "그레고르",
+      "content": "Bu sefer sıra sende, öyle değil mi?"
+    },
+    {
+      "id": 85,
+      "model": "료슈",
+      "content": "Evet. İnsanı güldürecek kadar bariz hem de."
+    },
+    {
+      "id": 86,
+      "model": "이상",
+      "content": "……."
+    },
+    {
+      "id": 87,
+      "model": "이상",
+      "content": "Nasıl hissediyorsunuz, Bayan Ryōshū?"
+    },
+    {
+      "id": 88,
+      "model": "이상",
+      "content": "Karşınızda dikilen geçmişle yüzleşmek nasıl bir duygu?"
+    },
+    {
+      "id": 89,
+      "model": "료슈",
+      "content": "Basit..."
+    },
+    {
+      "id": 90,
+      "model": "료슈",
+      "content": "Heyecan verici."
+    },
+    {
+      "id": 91,
+      "model": "료슈",
+      "content": "*alaycı bir nefes* Tüm o bekleyiş sonunda karşılığını verdi."
+    },
+    {
+      "id": 92,
+      "model": "그레고르",
+      "content": "Fark ettim de... bütün bu olaylar başladığından beri hiç yakmadın, Ryōshū."
+    },
+    {
+      "id": 93,
+      "model": "료슈",
+      "content": "Doğru."
+    },
+    {
+      "id": 94,
+      "model": "료슈",
+      "content": "Alışmaya çalışıyorum... uzak durmaya."
+    },
+    {
+      "id": 95,
+      "content": "Bu sırada, nakliye kamyonunda..."
+    },
+    {
+      "id": 96,
+      "place": "LCCB Nakliye Kamyonu",
+      "model": "엄지아비",
+      "content": "Red Gaze. Bütün insanlar arasında bir tek <i>senin</i> elinde böyle bir şey olacağını hiç düşünmezdim."
+    },
+    {
+      "id": 97,
+      "model": "다친베르길리우스",
+      "content": "……."
+    },
+    {
+      "id": 98,
+      "model": "엄지아비",
+      "content": "Komik, değil mi? Kudretli ve heybetli Red Gaze şu... şu ufacık baş belası yükü elinden kaçırıyor ve bir anda kılıcını bile doğru dürüst savurmaya korkar hâle geliyor."
+    },
+    {
+      "id": 99,
+      "model": "엄지아비",
+      "content": "Anlamadığımdan değil. Ne kenara itebildiğin ne de gebertebildiğin istenmeyen bir yükün bakımının üzerine yıkılması... Bunun nasıl bir şey olduğunu çok iyi bilirim."
+    },
+    {
+      "id": 100,
+      "model": "엄지아비",
+      "content": "Gerçi... sanırım o zamanlar o ufaklığı gerçekten istemiştim... ama bu kadar baş belası olacağını hiç beklemezdim."
+    },
+    {
+      "id": 101,
+      "model": "엄지아비",
+      "content": "Lucio biraz araştırma yaptı... görünen o ki şu yerden bitmeyle uzaktan yakından hiçbir bağın yokmuş... Yoksa onun için özel bir kullanım alanın mı var? "
+    },
+    {
+      "id": 102,
+      "model": "엄지아비",
+      "content": "Ona bir şey için ihtiyacın olduğu apaçık... O ölü ağırlığı peşinde sürüklemene izin vermen başka türlü açıklanamaz."
+    },
+    {
+      "id": 103,
+      "model": "엄지아비",
+      "content": "Belki de tıpkı benim Bilet'im... ya da şuradaki Ders Kitabı gibidir? Öldürüp kurtulmayı tercih edeceğin, ama hasretini çektiğin geleceği gerçekleştirmek için mecbur olduğun bir baş belası."
+    },
+    {
+      "id": 104,
+      "model": "엄지아비",
+      "content": "Haha. Ortak yönümüz epey fazlaymış, öyle değil mi?"
+    },
+    {
+      "id": 105,
+      "model": "엄지제자",
+      "content": "......."
+    },
+    {
+      "id": 106,
+      "model": "다친베르길리우스",
+      "content": "......."
+    },
+    {
+      "id": 107,
+      "model": "다친베르길리우스",
+      "content": "... Sen."
+    },
+    {
+      "id": 108,
+      "model": "다친베르길리우스",
+      "content": "Bu anlamsız zırvalıklarla beni neden kışkırttığını biliyorum."
+    },
+    {
+      "id": 109,
+      "model": "다친베르길리우스",
+      "content": "Dostların görevde ve sen de onay işareti gelene kadar yollarına çıkmadığımdan emin olmaya çalışıyorsun."
+    },
+    {
+      "id": 110,
+      "model": "다친베르길리우스",
+      "content": "Ancak... kılıcımın şu an senin boğazını yarmıyor olması..."
+    },
+    {
+      "id": 111,
+      "model": "엄지제자",
+      "content": "Khh...!"
+    },
+    {
+      "id": 112,
+      "model": "다친베르길리우스",
+      "content": "Küçük uşağının kellesini almayacağım anlamına gelmez."
+    },
+    {
+      "id": 113,
+      "model": "다친베르길리우스",
+      "content": "Bunu aklından çıkarma."
+    },
+    {
+      "id": 114,
+      "model": "엄지아비",
+      "content": "... Bu ilginç olacak. Elinden geleni ardına koyma."
+    },
+    {
+      "id": 115,
+      "model": "엄지아비",
+      "content": "Bilet'im için binbir zahmetle hazırladığım Ders Kitabı'nın... bir Color Fixer karşısında ne kadar dayanacağını merak ediyorum. Sen etmiyor musun?"
+    }
+  ]
+}

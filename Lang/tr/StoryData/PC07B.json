@@ -1,0 +1,874 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Faro Muerto, Açıklık",
+      "model": "아이린",
+      "teller": "Engizitör",
+      "content": "Sen…"
+    },
+    {
+      "id": 1,
+      "model": "메이어스",
+      "content": "On yıllar önce... devasa bir dalga Iberia'yı kasıp kavurdu."
+    },
+    {
+      "id": 2,
+      "model": "메이어스",
+      "content": "Dalgaların taşıdığı Seaborn'ların Iberia'nın görkemli medeniyetini bu hale getirmesi uzun sürmedi."
+    },
+    {
+      "id": 3,
+      "model": "파우스트",
+      "content": "Dalgalar... o zamanki Derin Sessizlik bu köyü de şimdiki haline getirmiş olmalı."
+    },
+    {
+      "id": 4,
+      "model": "이스마엘",
+      "content": "Buna Derin \"Sessizlik\" denmesinin özel bir sebebi var mı? Böyle bir felaket için pek uygun bir ad gibi durmuyor."
+    },
+    {
+      "id": 5,
+      "model": "메이어스",
+      "content": "Çünkü dalgalar gelmeden önce deniz ölümüne sessizleşmişti."
+    },
+    {
+      "id": 6,
+      "model": "메이어스",
+      "content": "Sessizlik önce denizdeki gemileri, sonra Iberia şehirlerini, ardından da… Iberialıları yuttu…"
+    },
+    {
+      "id": 7,
+      "model": "메이어스",
+      "content": "Bu tarif edilemez felaket karşısında kimse tek kelime edemedi."
+    },
+    {
+      "id": 8,
+      "model": "아이린",
+      "teller": "Engizitör",
+      "content": "Ne… siz tam olarak nesiniz?"
+    },
+    {
+      "id": 9,
+      "model": "아이린",
+      "teller": "Engizitör",
+      "content": "Sıradan hiçbir Iberia vatandaşı paylaştığınız bu bilgilerin hiçbirine vakıf olmamalı."
+    },
+    {
+      "id": 10,
+      "model": "메이어스",
+      "content": "Derinlik Kilisesi de Derin Sessizlik'in ardından gelen bu kaostan gerçekten çok iyi faydalanıyor."
+    },
+    {
+      "id": 11,
+      "model": "메이어스",
+      "content": "Denizden gelen Ægir'lermiş gibi davranıp Iberia halkını kandırıyor ve topraklarına kaos ekiyorlar."
+    },
+    {
+      "id": 12,
+      "model": "그레고르",
+      "content": "Demek bu yüzden önüne gelen Ægir'i tutukluyorlar. Mantığı anlayabiliyorum ama… hmm."
+    },
+    {
+      "id": 13,
+      "model": "메이어스",
+      "content": "Yani... Engizitör'ün bizi tutuklamak istemesi anlaşılabilir bir durum."
+    },
+    {
+      "id": 14,
+      "model": "아이린",
+      "teller": "Engizitör",
+      "content": "…….."
+    },
+    {
+      "id": 15,
+      "model": "아미야",
+      "content": "Dante."
+    },
+    {
+      "id": 16,
+      "model": "단테",
+      "content": "<Bu hiç iyi değil. Bunları paylaşmak Engizisyon için bir tür... tabu falanmış gibi görünüyor.>"
+    },
+    {
+      "id": 17,
+      "content": "Engizitör sessizce Mayors'a dikti gözlerini."
+    },
+    {
+      "id": 18,
+      "content": "Gözlerinde öfke ve kafa karışıklığı izleri vardı ama…"
+    },
+    {
+      "id": 19,
+      "model": "아미야",
+      "content": "Korkuyor."
+    },
+    {
+      "id": 20,
+      "content": "… bir tehdidin karşısında duyulan türden bir korkuydu bu."
+    },
+    {
+      "id": 21,
+      "content": "Dehşete kapılmış birinin korkusu değil, hayır—yok etmesi gereken bir şeyle aniden yüzleşen birinin korkusu."
+    },
+    {
+      "id": 22,
+      "model": "아이린",
+      "teller": "Engizitör",
+      "content": "Baş Engizitör bana bir keresinde, 'çok fazla şey bilen' bir Ægir ile karşılaşırsam Iberia'ya faydası dokunma ihtimalinin çok küçük de olsa var olduğunu söylemişti."
+    },
+    {
+      "id": 23,
+      "model": "돈키호테",
+      "content": "D-dur! Ateşli silahını sallayarak masumları tehdit ediyorsun!"
+    },
+    {
+      "id": 24,
+      "model": "아이린",
+      "teller": "Engizitör",
+      "content": "Ama çoğu denizin cazibesine kapılmıştır."
+    },
+    {
+      "id": 25,
+      "model": "아이린",
+      "teller": "Engizitör",
+      "content": "Bu yüzden hiç şüphesiz onlar bizim düşmanımızdır."
+    },
+    {
+      "id": 26,
+      "model": "단테",
+      "content": "<... İçimde kötü bir his var.>"
+    },
+    {
+      "id": 27,
+      "model": "아이린",
+      "teller": "Engizitör",
+      "content": "Yolumdan çekil, yabancı. Son uyarım."
+    },
+    {
+      "id": 28,
+      "model": "단테",
+      "content": "<… Kaçın!>"
+    },
+    {
+      "id": 29,
+      "content": "Her zamanki gibi durumu çabucak kavrayan Rodya, Mayors'ı omzuna atıp köylülerin yanından koşarak geçti..."
+    },
+    {
+      "id": 30,
+      "content": "… Sinner'lar da Engizitör'ün dikkatini dağıtmak için dört bir yana dağıldı."
+    },
+    {
+      "id": 31,
+      "content": "Engizitör ateşli silahını çekiyor..."
+    },
+    {
+      "id": 32,
+      "content": "Ve tüm bu karmaşanın ortasında Don Quixote, bir an bile tereddüt etmeden Engizitör'ün üzerine atıldı."
+    },
+    {
+      "id": 33,
+      "model": "단테",
+      "content": "<D-Don Quixote!?>"
+    },
+    {
+      "id": 34,
+      "model": "돈키호테",
+      "content": "Bir adım daha atmayacaksın! Adaletin Fixer'ı olarak onlara zulmetmene göz yummayacağım!"
+    },
+    {
+      "id": 35,
+      "model": "돈키호테",
+      "content": "Şüphesiz ki bu, kaçınılmış değil yalnızca ertelenmiş bir muharebedir! Bu clash kaçınılmaz!"
+    },
+    {
+      "id": 36,
+      "model": "아이린",
+      "teller": "Engizitör",
+      "content": "…….."
+    },
+    {
+      "id": 37,
+      "content": "O kriz anında, bu durumun geri dönülmez biçimde bize yeni bir düşman kazandırmasına saniyeler kala—"
+    },
+    {
+      "id": 38,
+      "model": "켈시",
+      "teller": "???",
+      "title": "???",
+      "content": "Mon3tr."
+    },
+    {
+      "id": 39,
+      "model": "Mon3tr",
+      "teller": "Mon3tr",
+      "title": "???",
+      "content": "…!"
+    },
+    {
+      "id": 40,
+      "content": "İkisinin arasında canavar şekline bürünmüş devasa bir obsidyen kristalleşme patlayarak ortaya çıktı."
+    },
+    {
+      "id": 41,
+      "model": "아이린",
+      "teller": "Engizitör",
+      "content": "Gah! Bu seferki de kim?!"
+    },
+    {
+      "id": 42,
+      "model": "켈시",
+      "content": "Bu anlamsız çekişme bu kadar yeter."
+    },
+    {
+      "id": 43,
+      "model": "아미야",
+      "content": "Dr. Kal'tsit!"
+    },
+    {
+      "id": 44,
+      "model": "단테",
+      "content": "<Onu tanıyor musun?>"
+    },
+    {
+      "id": 45,
+      "model": "아미야",
+      "content": "Evet, kendisi Dr. Kal'tsit—Rhodes Island Tıp Departmanı'nın..."
+    },
+    {
+      "id": 46,
+      "model": "아미야",
+      "content": "Ah, Dr. Kal'tsit, arkanızda!"
+    },
+    {
+      "id": 47,
+      "model": "Mon3tr",
+      "teller": "Mon3tr",
+      "title": "???",
+      "content": "Grrrr…"
+    },
+    {
+      "id": 48,
+      "model": "아이린",
+      "teller": "Engizitör",
+      "content": "…….."
+    },
+    {
+      "id": 49,
+      "model": "켈시",
+      "content": "Önce ateş edip sonra konuşmak mı? Adetiniz bu mu?"
+    },
+    {
+      "id": 50,
+      "model": "켈시",
+      "content": "Müzakereler sona erdi. Bu andan itibaren Rhodes Island, Engizisyon'un yetkisi altında Iberia topraklarında yasal olarak faaliyet göstermektedir."
+    },
+    {
+      "id": 51,
+      "content": "Engizitör o ateşli silaha benzeyen silahıyla bir el ateş etti ama Kal'tsit'in çağırdığı canavar atışı savuşturmayı başardı..."
+    },
+    {
+      "id": 52,
+      "content": "... ve silahtan fırlayan gülle geceyi geçirdiğimiz binanın duvarını delip geçtikten sonra arkasındaki birkaç binayı daha deldi."
+    },
+    {
+      "id": 53,
+      "content": "Bu, Sinner'ların ve köylülerin olduğu yerde donup kalmasına yetti."
+    },
+    {
+      "id": 54,
+      "model": "이상",
+      "content": "… Bu... bir binayı delip geçti."
+    },
+    {
+      "id": 55,
+      "model": "이상",
+      "content": "Duvarları Baş'ın dış duvar standartlarına göre daha zayıf olsa da bu kadar çok duvarı delip geçmesi..."
+    },
+    {
+      "id": 56,
+      "model": "료슈",
+      "content": "Puff... Ne kadar da keskin bir nokta atışı."
+    },
+    {
+      "id": 57,
+      "model": "싱클레어",
+      "content": "Ş-şimdi etkilenmiş gibi dikilmenin sırası değil!"
+    },
+    {
+      "id": 58,
+      "model": "이상",
+      "content": "Bir ateşli silahın bu kadar delici güce sahip olması tabu ihlalidir."
+    },
+    {
+      "id": 59,
+      "model": "오티스",
+      "content": "... Şehir'de değiliz. Bunun yüzünden aklınızı kaçırmayın. Tabular... burada geçerli değil."
+    },
+    {
+      "id": 60,
+      "model": "이상",
+      "content": "Aklım bunun doğru olduğunu bilse de yüreğim sakinleşmekte zorlanıyor."
+    },
+    {
+      "id": 61,
+      "model": "파우스트",
+      "content": "Bu tartışma şimdilik yeter."
+    },
+    {
+      "id": 62,
+      "model": "파우스트",
+      "content": "Yetki alanı buraya kadar uzanmayan bir tabu üzerine kafa yormak yerine, elimizdeki durumu dikkatle gözlemleyip kavramamız yerinde olacaktır."
+    },
+    {
+      "id": 63,
+      "model": "그레고르",
+      "content": "Evet, yani... durum biraz daha iyiye gitti, değil mi?"
+    },
+    {
+      "id": 64,
+      "model": "로쟈",
+      "content": "Amiya'nın arkadaşıysa bizim de müttefikimizdir. Hem baksana, aşırı güçlü görünen bir protezi...? Protez teçhizat gibi bir şeyi de var."
+    },
+    {
+      "id": 65,
+      "model": "Mon3tr",
+      "teller": "Mon3tr",
+      "title": "???",
+      "content": "…?"
+    },
+    {
+      "id": 66,
+      "model": "켈시",
+      "content": "Öyle mi düşünüyorsun?"
+    },
+    {
+      "id": 67,
+      "model": "켈시",
+      "content": "Hayal kırıklığı için özür dilerim ama kimsenin tarafında değilim. Başka bir deyişle, senin 'müttefik' tanımlaman pek doğru olmayabilir."
+    },
+    {
+      "id": 68,
+      "model": "켈시",
+      "content": "Ancak illa bağlılığımı tanımlamam gerekirse… şunu bilmeni isterim ki en yakın etiket \"Engizitör Irene'nin müttefiki\" olduğumdur."
+    },
+    {
+      "id": 69,
+      "model": "아미야",
+      "content": "Dr. Kal'tsit…"
+    },
+    {
+      "id": 70,
+      "model": "켈시",
+      "content": "Amiya. Yabancılar."
+    },
+    {
+      "id": 71,
+      "model": "켈시",
+      "content": "Ne kadar inkâr etmek isteseniz de Engizitör'ün şüpheleri doğru."
+    },
+    {
+      "id": 72,
+      "model": "켈시",
+      "content": "Bu sonuca varırken izlediği sürecin adaletsiz olduğu söylenebilirse de sonucun kendisi şüphesiz ki doğru."
+    },
+    {
+      "id": 73,
+      "model": "아미야",
+      "content": "Yani… gerçekten Derinlik Kilisesi ile bağlantılılar mı?"
+    },
+    {
+      "id": 74,
+      "model": "켈시",
+      "content": "Bunu ifade etmenin bir yolu bu. Daha kesin konuşmak gerekirse Derinlik Kilisesi ile bağlantılı değiller—onlar Derinlik Kilisesi'nin <i>ta kendisi</i>. Belki de bu köyün kendisi, cemaatlerinin harap olmuş bir kilisesidir."
+    },
+    {
+      "id": 75,
+      "model": "메이어스",
+      "content": "Köyümüz, bir kilise mi? Binalarımıza bir bakın, nerede toplanabilirdik ki...?"
+    },
+    {
+      "id": 76,
+      "model": "단테",
+      "content": "<... Senin düşüncen ne, Faust?>"
+    },
+    {
+      "id": 77,
+      "model": "파우스트",
+      "content": "Kararı analiz edebileceğimiz pek fazla veri yok."
+    },
+    {
+      "id": 78,
+      "model": "파우스트",
+      "content": "Ancak Amiya'nın meslektaşının Engizitör ile aynı argümanı öne sürmesi..."
+    },
+    {
+      "id": 79,
+      "model": "파우스트",
+      "content": "... sanığın savunmasını şüpheli hale getiriyor."
+    },
+    {
+      "id": 80,
+      "model": "돈키호테",
+      "content": "Y-yine de genç Mayors'ın bize yalan söylediğine inanmakta güçlük çekiyorum…"
+    },
+    {
+      "id": 81,
+      "model": "히스클리프",
+      "content": "Dur bi' dakika, o Engizisyon mudur nedir onlarla bayağıdır çene çalıyorsun. Başından beri onlarla iş birliği yapmadığını nereden bileceğiz?"
+    },
+    {
+      "id": 82,
+      "model": "켈시",
+      "content": "Anlaşıldı, hepiniz gerçekten… tamamen karanlıktasınız. Hepinizin boyut kapısının çok ötesindeki bir yerden geldiği düşünülürse beklenen bir sonuç."
+    },
+    {
+      "id": 83,
+      "model": "켈시",
+      "content": "Neyse ki bunu bilmenize zaten gerek yok; hakikat, yolunu şaşırmış bir grup yabancının kabulüne ihtiyaç duymadan değişmeden kalır."
+    },
+    {
+      "id": 84,
+      "model": "켈시",
+      "content": "Hem yakında—"
+    },
+    {
+      "id": 85,
+      "model": "파비우스",
+      "title": "Faro Muerto",
+      "content": "Üzgünüm. Görünüşe göre sizi de bu belanın içine çektik."
+    },
+    {
+      "id": 86,
+      "model": "돈키호테",
+      "content": "Ah, hiç öyle şeyler söyleme! Gözlerimizin önünde böylesi bir adaletsizliğin işlenmesine göz yummayacağız!"
+    },
+    {
+      "id": 87,
+      "model": "파비우스",
+      "title": "Faro Muerto",
+      "content": "Köy Engizisyon tarafından çoktan tespit edildi… ve Engizisyon yanında bir müttefik bile getirmiş. Sözlerin bu çatışmayı çözmesi pek olası görünmüyor."
+    },
+    {
+      "id": 88,
+      "model": "파비우스",
+      "title": "Faro Muerto",
+      "content": "Ama size söz veriyoruz, yapılanların sorumluluğunu üstleneceğiz. Sıcaklığınızdan ve nezaketinizden fazlasıyla faydalandık, bunu yapmamak olmaz."
+    },
+    {
+      "id": 89,
+      "content": "Köy muhtarı, müşfik bir bakışla kıyafetinin içinden bir hançer çıkarıyor…"
+    },
+    {
+      "id": 90,
+      "content": "… ve ben Kal'tsit'in ne söylemek üzere olduğunu hemen anladım."
+    },
+    {
+      "id": 91,
+      "model": "싱클레어",
+      "content": "Sorumluluk üstlenmek mi? O kadar ileri gitmene gerek— gah…!"
+    },
+    {
+      "id": 92,
+      "model": "히스클리프",
+      "content": "Vay anasını…!"
+    },
+    {
+      "id": 93,
+      "model": "파비우스",
+      "content": "Artık denize doğru yola çıkıyoruz. Yine de sizi burada bırakmaya gönlümüz elvermediğinden… bu yolculukta bize katılmanızı, kan kardeşimiz olmanızı istemek zorundayım."
+    },
+    {
+      "id": 94,
+      "model": "메이어스",
+      "content": "Ne—Ne yapıyorsunuz?! Durun!"
+    },
+    {
+      "id": 95,
+      "content": "Beklenmedik—ya da belki de içimde büyüyen bu dehşeti inkâr ediyordum—pusu bununla da bitmedi."
+    },
+    {
+      "id": 96,
+      "model": "이스마엘",
+      "content": "Hngh…!"
+    },
+    {
+      "id": 97,
+      "model": "오티스",
+      "content": "Kahretsin, Engizitör haklıymış…!?"
+    },
+    {
+      "id": 98,
+      "model": "뫼르소",
+      "content": "…….."
+    },
+    {
+      "id": 99,
+      "content": "Köylüler aniden kıyafetlerinin altına sakladıkları silahlarla Sinner'ları bıçaklamaya başladı,"
+    },
+    {
+      "id": 100,
+      "content": "ve görünüşe göre bana doğru da geliyorlardı."
+    },
+    {
+      "id": 101,
+      "model": "아미야",
+      "content": "Agh!"
+    },
+    {
+      "id": 102,
+      "model": "단테",
+      "content": "<Amiya, solunda!>"
+    },
+    {
+      "id": 103,
+      "content": "Amiya siyah kurdele benzeri bir hayaletimsi yapı oluşturup bana doğru uçan hançeri savuşturdu,"
+    },
+    {
+      "id": 104,
+      "content": "ama başka bir köylü bu açıktan faydalanıp içeri daldı."
+    },
+    {
+      "id": 105,
+      "content": "Krrrrk."
+    },
+    {
+      "id": 106,
+      "content": "Üzerimize saldıran köylünün sırtından içler ürperten, kütürdeyen bir ses geldi."
+    },
+    {
+      "id": 107,
+      "model": "단테",
+      "content": "<B-biri onları fırlatıp attı.>"
+    },
+    {
+      "id": 108,
+      "model": "스카디",
+      "content": "Bu kadar geç kalmak istemezdim."
+    },
+    {
+      "id": 109,
+      "model": "아미야",
+      "content": "Skadi… Durumu sana özetleyeyim—"
+    },
+    {
+      "id": 110,
+      "model": "스카디",
+      "content": "Durumu biliyorum. Az önce araştırmaya gittiğim şey bu balık kokusuydu."
+    },
+    {
+      "id": 111,
+      "model": "단테",
+      "content": "<P…peki ya Sinner'lar?>"
+    },
+    {
+      "id": 112,
+      "content": "İlk pusudan sağ çıkmayı başaran Amiya ve benim aksime, Sinner'lar pek iyi durumda değildi."
+    },
+    {
+      "id": 113,
+      "content": "En azından tek tesellimiz, Engizitör ile Kal'tsit'in durumu hızla kavraması ve ardından gelen karşılıklarının köylüleri Sinner'lardan uzaklaştırmış olmasıydı."
+    },
+    {
+      "id": 114,
+      "model": "로쟈",
+      "content": "Nasıl...? Hiçbir... düşmanlık ya da... saldırganlık sezmedim..."
+    },
+    {
+      "id": 115,
+      "model": "파비우스",
+      "content": "Ne tuhaf bir söz. Size karşı neden bir kin besleyelim ki? Sizi neden öldürmek isteyelim?"
+    },
+    {
+      "id": 116,
+      "model": "파비우스",
+      "content": "Size zarar vermeye çalışmıyoruz. Yalnızca size denize daha uygun bir biçim vermeye çalışıyoruz."
+    },
+    {
+      "id": 117,
+      "model": "파비우스",
+      "content": "Ta ki… önümüz kesilene kadar."
+    },
+    {
+      "id": 118,
+      "model": "이상",
+      "content": "Özür dilerim, acemiliğimiz size zahmet verdi, Engizitör."
+    },
+    {
+      "id": 119,
+      "model": "아이린",
+      "content": "… Olanlar yüzünden büyük bir mesele çıkarmayacağım. Asıl affedilemez olan, bu kâfirlerin Engizisyon'dan kaçmak için yabancıların cehaletinden faydalanmaya çalışması."
+    },
+    {
+      "id": 120,
+      "model": "아이린",
+      "content": "… Ve… Yabancı olsanız bile, Iberia topraklarında kaybedilen her can benim sorumluluğumdadır. Bu benim hatam. İşlerin bu noktaya gelmesine… üzgünüm."
+    },
+    {
+      "id": 121,
+      "model": "이상",
+      "content": "…?"
+    },
+    {
+      "id": 122,
+      "model": "이스마엘",
+      "content": "Bir dakika, kaybedilen canlar mı? Hâlâ hayattayız, biliyorsun. Böyle bir bıçak yarasını üzerimizden atabiliriz—"
+    },
+    {
+      "id": 123,
+      "model": "켈시",
+      "content": "Bu çok talihsiz bir durum, yabancı."
+    },
+    {
+      "id": 124,
+      "model": "단테",
+      "content": "<Ha? Ne?>"
+    },
+    {
+      "id": 125,
+      "model": "켈시",
+      "content": "Arkadaşların ya ölecek ya da Seaborn'a dönüşecek."
+    },
+    {
+      "id": 126,
+      "model": "켈시",
+      "content": "Onları bıçaklayan hançerlere Deniz Dehşetlerinin eti sürülmüştü."
+    },
+    {
+      "id": 127,
+      "model": "켈시",
+      "content": "Bu olduğunda çoğu ölür. Hayatta kalanlarsa… onların hücreleri tarafından ele geçirilir ve sıradan bir deniz canavarından başka bir şeye dönüşmezler."
+    },
+    {
+      "id": 128,
+      "model": "단테",
+      "content": "<N-ne!? Bu…>"
+    },
+    {
+      "id": 129,
+      "model": "단테",
+      "content": "<... pek de… büyük bir sorun değil mi?>"
+    },
+    {
+      "id": 130,
+      "content": "Herkes Sinner'ların işi bitmiş gibi davranıyordu ama…"
+    },
+    {
+      "id": 131,
+      "content": "Hey, saati çevirerek bunu halledebilirim. O kadar da kötü değil."
+    },
+    {
+      "id": 132,
+      "content": "Tek endişem, tamamen Seaborn'a dönüştükten sonra onları geri getirmeye çalışırsam ne olacağını bilmememdi…"
+    },
+    {
+      "id": 133,
+      "content": "Golden Bough, Balina'nın Solgunlaştırma etkileriyle başa çıkmaya yardımcı olmuştu ama Seaborn dönüşümleriyle nasıl etkileşime gireceği hakkında hiçbir fikrim yoktu."
+    },
+    {
+      "id": 134,
+      "model": "단테",
+      "content": "<Dönüşmeden önce onları öldürmeliyiz.>"
+    },
+    {
+      "id": 135,
+      "model": "아미야",
+      "content": "Bunun senin için çok zor olduğunu biliyorum ama ön— <i>Ne?</i>"
+    },
+    {
+      "id": 136,
+      "model": "단테",
+      "content": "<Bununla sizi zahmete soktuğum için özür dilerim ama arkadaşlarımı öldürebilir misiniz? Ah, bir de... mümkünse bildiğiniz en acısız yoldan?>"
+    },
+    {
+      "id": 137,
+      "model": "아미야",
+      "content": "…….."
+    },
+    {
+      "id": 138,
+      "model": "단테",
+      "content": "<Ah, pardon. Son kısım biraz fazla mı oldu?>"
+    },
+    {
+      "id": 139,
+      "model": "아미야",
+      "content": "B-bekle, hemen pes etme! Onları Rhodes Island'a geri götürürsek yardım etmek için bir şeyler yapabiliriz."
+    },
+    {
+      "id": 140,
+      "model": "단테",
+      "content": "<Iıı... bunu nasıl açıklamalıyım…? Çocuklar, siz—>"
+    },
+    {
+      "id": 141,
+      "model": "로쟈",
+      "content": "Dante… ne demek istediğini biliyorum ama... ha ha, şu an gerçekten yapamam."
+    },
+    {
+      "id": 142,
+      "model": "뫼르소",
+      "content": "Mm. Pusudan beri gücüm hızla tükendi."
+    },
+    {
+      "id": 143,
+      "model": "홍루",
+      "content": "Biraz karıncalanma da var, belki de bir tür felç edici karışım kullanmışlardır?"
+    },
+    {
+      "id": 144,
+      "model": "단테",
+      "content": "<…….>."
+    },
+    {
+      "id": 145,
+      "model": "단테",
+      "content": "<B-bu seferlik bana güvenin yeter. Sizi temin ederim ki onlardan vazgeçiyor değilim.>"
+    },
+    {
+      "id": 146,
+      "model": "아미야",
+      "content": "Ama—"
+    },
+    {
+      "id": 147,
+      "model": "켈시",
+      "content": "Amiya. Yabancının konuşmasını anlayabiliyor musun?"
+    },
+    {
+      "id": 148,
+      "model": "아미야",
+      "content": "Evet, evet… Sadece… oldukça zor bir ricada bulunuyorlar…"
+    },
+    {
+      "id": 149,
+      "model": "아미야",
+      "content": "Seaborn'a dönüşmeden önce tüm arkadaşlarını öldürmemi istiyorlar…"
+    },
+    {
+      "id": 150,
+      "model": "스카디",
+      "content": "Tamam."
+    },
+    {
+      "id": 151,
+      "content": "Ve biz daha ne olduğunu anlayamadan, Skadi hiçbiri direnmeyen Sinner'ların başlarını çoktan vurmuştu."
+    },
+    {
+      "id": 152,
+      "content": "Amiya, Skadi'nin bu kadar hızlı harekete geçmesi karşısında şaşkına dönmüş görünüyordu."
+    },
+    {
+      "id": 153,
+      "model": "아이린",
+      "content": "N-ne yapıyorsun sen?!"
+    },
+    {
+      "id": 154,
+      "model": "아미야",
+      "content": "Skadi!?"
+    },
+    {
+      "id": 155,
+      "model": "단테",
+      "content": "<Bu gözünüzü korkutmasın. Bizim işler böyle yürür.>"
+    },
+    {
+      "id": 156,
+      "content": "Saat dönüyor."
+    },
+    {
+      "id": 157,
+      "content": "Kesilen başlar başsız gövdelere doğru sürünüp kan iplikleriyle birleşiyor…"
+    },
+    {
+      "id": 158,
+      "content": "Hissedilen şey bir tersine çevirme; sanki Sinner'lar ve ben dünyanın geri kalanından koparılıp tecrit içinde geri sarılıyoruz."
+    },
+    {
+      "id": 159,
+      "content": "Bu geri sarma bizi zamanda geriye mi götürüyor, yoksa kavramın kendisine mi meydan okuyoruz?"
+    },
+    {
+      "id": 160,
+      "content": "Bu acı, sıradan bir baş kesilme hissinden katbekat daha kötü; acı doğrudan kalpte."
+    },
+    {
+      "id": 161,
+      "content": "Ölümün akışı tersine dönerken hissediyorum…"
+    },
+    {
+      "id": 162,
+      "content": "… derin, ezici bir yalnızlık."
+    },
+    {
+      "id": 163,
+      "model": "단테",
+      "content": "<…….>."
+    },
+    {
+      "id": 164,
+      "model": "아미야",
+      "content": "Yaraları… kayboluyor."
+    },
+    {
+      "id": 165,
+      "model": "켈시",
+      "content": "Diriliş, ruh göçü ya da zamanın tersine çevrilmesi…?"
+    },
+    {
+      "id": 166,
+      "model": "켈시",
+      "content": "Kafa karıştırıcı. Bu teknolojiyi yorumlayabilecek hiçbir bilgiye sahip değilim. Bedeli… acının geri saran kişiye aktarılması gibi görünüyor."
+    },
+    {
+      "id": 167,
+      "model": "켈시",
+      "content": "... Ancak böylesine büyük bir güç için bu oldukça küçük bir bedel gibi duruyor; gerçi bunun 'güç' olarak sınıflandırılıp sınıflandırılamayacağı tartışması daha sonra ele alınmalı."
+    },
+    {
+      "id": 168,
+      "model": "단테",
+      "content": "<…….>."
+    },
+    {
+      "id": 169,
+      "content": "Titremeyi durduramıyordum—buz gibi yalnızlıktan tüm uzuvlarım zangır zangır titriyordu. Yine de toparlanmak için bir an durdum ve Sinner'lara emir verdim."
+    },
+    {
+      "id": 170,
+      "model": "단테",
+      "content": "<Akıllarından ne geçiyordu bilmiyorum ama…>"
+    },
+    {
+      "id": 171,
+      "model": "단테",
+      "content": "<... onları yere serdiğimizde öğrenebiliriz.>"
+    },
+    {
+      "id": 172,
+      "model": "오티스",
+      "content": "Yönetici Müşavir'i kandırmaya ve canına kastetmeye mi cüret ediyorsunuz…?"
+    },
+    {
+      "id": 173,
+      "model": "돈키호테",
+      "content": "Hazır olun! Zira adaletle alay etmenin bedelini şimdi ödeyeceksiniz!"
+    },
+    {
+      "id": 174,
+      "model": "로쟈",
+      "content": "Evet, bunu öylece geçiştiremeyiz, değil mi?"
+    },
+    {
+      "id": 175,
+      "model": "파비우스",
+      "content": "Ne talihsizlik."
+    },
+    {
+      "id": 176,
+      "model": "파비우스",
+      "content": "Hepinizin çok iyi birer kan kardeşi olacağını umuyordum."
+    }
+  ]
+}

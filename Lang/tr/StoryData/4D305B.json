@@ -1,0 +1,240 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Demek iş buraya kadar geldi. Muhtemelen yakında ölürüm."
+    },
+    {
+      "id": 1,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Böylesine huzurlu bir yerde..."
+    },
+    {
+      "id": 2
+    },
+    {
+      "id": 3,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "...Ne."
+    },
+    {
+      "id": 4,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Ha, haha..."
+    },
+    {
+      "id": 5,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Haklısın, beni tanımıyor."
+    },
+    {
+      "id": 6,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Şu an içim boş kabuklarla dolu olabilir ama biliyorum..."
+    },
+    {
+      "id": 7,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Az kaldı. Yakında... içimi dolduracak kendi teknolojimi yaratacağım."
+    },
+    {
+      "id": 8,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Yeniden bir ekip toplayacağım... yeni bir sekreter işe alacağım... Yapılacak çok şey olacak."
+    },
+    {
+      "id": 9,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Yani... sana artık ihtiyacım olacağını sanmıyorum."
+    },
+    {
+      "id": 10,
+      "place": "K Corp. Laboratuvarı",
+      "model": "알폰소",
+      "teller": "Alfonso",
+      "title": "K Corp.",
+      "content": "...Dongrang? Beni daha ne kadar bekleteceksin acaba?"
+    },
+    {
+      "id": 11,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Ah, gecikme için özür dilerim. Memleketimde bıraktığım bir şey aklıma geldi de..."
+    },
+    {
+      "id": 12,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Ama fark ettim ki artık geride bıraktıklarımı değil, bundan sonra kazanacaklarımı düşünme vakti."
+    },
+    {
+      "id": 13,
+      "model": "알폰소",
+      "teller": "Alfonso",
+      "title": "K Corp.",
+      "content": "Herkesin bir anlık aptallığı olabilir."
+    },
+    {
+      "id": 14,
+      "model": "알폰소",
+      "teller": "Alfonso",
+      "title": "K Corp.",
+      "content": "Pekâlâ, o zaman... Durmaksızın gözyaşı üretmenin bir yolunu biliyorsun, öyle mi?"
+    },
+    {
+      "id": 15,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Belirli bir kotaya ulaşmak için insanlara işkence ediliyor... sonra gözyaşlarıyla iyileştiriliyorlar... sonra tekrar işkence ediliyor..."
+    },
+    {
+      "id": 16,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Gözyaşlarının bir kısmını sürekli buna harcamak tam bir israf."
+    },
+    {
+      "id": 17,
+      "model": "알폰소",
+      "teller": "Alfonso",
+      "title": "K Corp.",
+      "content": "Doğru, bu yüzden ikame olarak çeşitli Wing'lerden ve Backstreet Sendikalarından görüntüler ithal ediyoruz."
+    },
+    {
+      "id": 18,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Görsel-işitsel kayıtlar için giderek daha yüksek fiyatlar istiyorlar, değil mi?"
+    },
+    {
+      "id": 19,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Diğer gruplar da hayal meyal de olsa buna açıkça ihtiyacımız olduğunu fark etmeye başlıyor. K Corp.'da tam olarak ne için kullanıldığını bilmeseler bile."
+    },
+    {
+      "id": 20,
+      "teller": "Aklını Kaçırmış Çalışan",
+      "title": "K Corp.",
+      "content": "Hii... hıhii... hıh..."
+    },
+    {
+      "id": 21,
+      "teller": "Aklını Kaçırmış Çalışan",
+      "title": "K Corp.",
+      "content": "Lütfen... şimdi bir parmağımı kırabilir misiniz?"
+    },
+    {
+      "id": 22,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Bakın. Bu sandalyeye bağlı astınız da aklını yitirmiş gibi görünüyor."
+    },
+    {
+      "id": 23,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "……."
+    },
+    {
+      "id": 24,
+      "model": "뒤틀린다친동랑",
+      "teller": "Her Şeyi İnkâr Eden Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Gözlerimi kapatmamalıyım."
+    },
+    {
+      "id": 25,
+      "model": "뒤틀린다친동랑",
+      "teller": "Her Şeyi İnkâr Eden Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Bayan Carmen... Sanırım durum tam olarak öyle değil. Yol bitmedi ve nihayet nereye gitmem gerektiğini net bir şekilde görüyorum."
+    },
+    {
+      "id": 26,
+      "model": "이상",
+      "content": "Dongrang... bunca yolu dolaşıp geldikten sonra... nihayet bu yola mı döndün?"
+    },
+    {
+      "id": 27,
+      "model": "뒤틀린다친동랑",
+      "teller": "Her Şeyi İnkâr Eden Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "O göze baktığımda... artık eskiden hissettiğim acımayı hissetmiyorum."
+    },
+    {
+      "id": 28,
+      "model": "뒤틀린다친동랑",
+      "teller": "Her Şeyi İnkâr Eden Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Onun yerine... Şunu görüyor musun? Birlik'in o meşhur cam penceresinin sırtından geçinerek yapılmış soluk bir taklidi... Şimdi K Corp.'un Singularity'sinin itibarını göklere çıkaran bayrak hâline geldi."
+    },
+    {
+      "id": 29,
+      "model": "이상",
+      "content": "...Evet, gayet iyi görüyorum."
+    },
+    {
+      "id": 30,
+      "model": "뒤틀린다친동랑",
+      "teller": "Her Şeyi İnkâr Eden Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Young-ji Abi gitti, Dongbaek çiçek yatağına döndü..."
+    },
+    {
+      "id": 31,
+      "model": "뒤틀린다친동랑",
+      "teller": "Her Şeyi İnkâr Eden Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Geriye kalan tek şey Young-ji'nin camının asalak bir mutasyonu..."
+    },
+    {
+      "id": 32,
+      "model": "뒤틀린다친동랑",
+      "teller": "Her Şeyi İnkâr Eden Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Hiçbir şey olmayı başaramamış, benim o derme çatma cam kopyam."
+    },
+    {
+      "id": 33,
+      "model": "뒤틀린다친동랑",
+      "teller": "Her Şeyi İnkâr Eden Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Dünyayı değiştiremeyen teknoloji ne işe yarar ki?"
+    },
+    {
+      "id": 34,
+      "model": "뒤틀린다친동랑",
+      "teller": "Her Şeyi İnkâr Eden Dongrang",
+      "title": "Çiçeklenmiş E.G.O::Farmwatch",
+      "content": "Bu yüzden benim gibi umursamayı bırakmanı istiyorum. Bırak bizim yerimize ıstırabımız ve kederimiz için o ağlasın."
+    }
+  ]
+}

@@ -1,0 +1,728 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Butter Sokağı, 14. Bölge",
+      "model": "료슈",
+      "content": "Hiç zorlamadı. Tam bir Z.K..."
+    },
+    {
+      "id": 1,
+      "model": "그레고르",
+      "content": "Oh... Neyse, en azından teke tekte pek iyi dövüşçü değillermiş..."
+    },
+    {
+      "id": 2,
+      "model": "뫼르소",
+      "content": "Service des Clous, çatışma odaklı bir departman değildir. Acil durumlar için hepsi temel dövüş eğitimi almış olsa da, bu tarz doğrudan çatışmalara hazırlıklı değillerdir."
+    },
+    {
+      "id": 3,
+      "model": "그레고르",
+      "content": "Evet, fark ettim. Evrak çantalarıyla sürekli fotoğrafımızı çekip durdular—sanırım asıl iş tanımları bu...?"
+    },
+    {
+      "id": 4,
+      "model": "히스클리프",
+      "content": "*hıh* *hıh* E ne diye çekip duruyorlar o zaman? Arkamızdan sapık sürüsü gibi fısıldaşıp duruyorlar..."
+    },
+    {
+      "id": 5,
+      "model": "이스마엘",
+      "content": "Üstlerine sunacakları rapora eklemek için fotoğraf topluyorlardır, bahse girerim."
+    },
+    {
+      "id": 6,
+      "model": "이스마엘",
+      "content": "Hm, bu işe bir şekilde bulaştığımızı düşünmelerini bir nebze anlayabiliyorum. Ne zaman bir izin peşine düşseler karşılarına biz çıktık. Pek şaşırtıcı bir mantık değil."
+    },
+    {
+      "id": 7,
+      "model": "뫼르소",
+      "content": "......."
+    },
+    {
+      "id": 8,
+      "content": "Meursault, diğer Sinner'ların bir adım gerisinde durmuş, onlar bir açıklama bulmaya çalışırken sessizce izliyordu."
+    },
+    {
+      "id": 9,
+      "content": "Ne düşünüyor? Söylemek istediği şey ne? Yoksa... zihninde hiçbir önyargı olmadan sadece düşünüyor, gözlem mi yapıyor?"
+    },
+    {
+      "id": 10,
+      "content": "Sessizliği her zamanki ketumluğundan farklı olmamalıydı ama sanki bir tesadüf ya da anlık bir hisle..."
+    },
+    {
+      "id": 11,
+      "model": "단테",
+      "content": "<Hey, Meursault?>"
+    },
+    {
+      "id": 12,
+      "content": "... Kısa ama belirgin bir tuhaflık hissine kapıldım ve onunla konuşma ihtiyacı duydum."
+    },
+    {
+      "id": 13,
+      "model": "뫼르소",
+      "content": "Evet, Yönetici."
+    },
+    {
+      "id": 14,
+      "model": "단테",
+      "content": "<Söylemek istediğin bir şey varsa... ama söyleyip söylememen gerektiğinden emin değilsen, çekinmeden bana söyle.>"
+    },
+    {
+      "id": 15,
+      "model": "뫼르소",
+      "content": "Evet, Yönetici. Böyle bir durum ortaya çıkarsa emrettiğiniz gibi yapacağım."
+    },
+    {
+      "id": 16,
+      "content": "... Her zamanki gibi cevabı heves kırıcı derecede kısa ve netti,"
+    },
+    {
+      "id": 17,
+      "content": "sanki bu tür durumlar için verilecek spesifik cevabın bu olduğunu söyleyen kendine ait bir kuralı varmış gibi."
+    },
+    {
+      "id": 18,
+      "model": "단테",
+      "content": "<Şey... Tamam da, ben aslında <i>şu andan</i> bahsediyorum. Şu an söyleyeceğin bir şey var mı?>"
+    },
+    {
+      "id": 19,
+      "model": "뫼르소",
+      "content": "Hayır, yok."
+    },
+    {
+      "id": 20,
+      "content": "Soruma karşılık bir şey saklamaya çalışıyor ya da kelimelerini özenle seçiyor gibi görünmüyordu. Cevabı sadece buydu: bir cevap, fazlası değil."
+    },
+    {
+      "id": 21,
+      "content": "Evet, bir tepkiler listesine yazılmış hazır bir cevap—bana öyle geldi. Sanki bu spesifik cevap, bu tür durumlar için elindeki tek seçenekmiş gibi."
+    },
+    {
+      "id": 22,
+      "content": "Onu cevap vermeye zorlamanın beni hiçbir yere götürmeyeceği açıktı, bu yüzden..."
+    },
+    {
+      "id": 23,
+      "content": "... kısa bir \"peki, öyle diyorsan\" ile ondan uzaklaşıp diğer Sinner'lara katılmak üzere hareketlendim."
+    },
+    {
+      "id": 24,
+      "content": "Bunu yaparken, dilimin ucunda birkaç kelime takılı kaldı, dışarı çıkmak ister gibi... Ben de bıraktım."
+    },
+    {
+      "id": 25,
+      "model": "단테",
+      "content": "<Neye baktığını bilmek güzel olurdu...>"
+    },
+    {
+      "id": 26,
+      "model": "뫼르소",
+      "content": "... Buna dair,"
+    },
+    {
+      "id": 27,
+      "content": "Diye konuştu."
+    },
+    {
+      "id": 28,
+      "model": "뫼르소",
+      "content": "Bir yargıda bulunamam."
+    },
+    {
+      "id": 29,
+      "model": "단테",
+      "content": "<Ne?>"
+    },
+    {
+      "id": 30,
+      "model": "뫼르소",
+      "content": "Bunun sebebi, bakışlarımın hedefindeki şeyin kesin tanımının ve doğasının sizin için olduğu kadar benim için de meçhul olmasıdır."
+    },
+    {
+      "id": 31,
+      "model": "뫼르소",
+      "content": "Eğer bir nesneyi veya düşmanı işaret ederseniz, mevcut bilgime dayanarak sözlü bir açıklama sağlayabilirim. Böyle bir bilgiye ihtiyacınız varsa, lütfen sorunuzu buna göre yeniden ifade edin."
+    },
+    {
+      "id": 32,
+      "content": "O an ona tekrar sorsaydım, bu sorgulamanın derinliklerine inmeye çalışsaydım, birlikte yolculuk ettiğimiz koca bir yılın ardından bile tamamen gizemini koruyan Meursault'nun ruhuna dair küçücük bir ipucu yakalayabilir miydim?"
+    },
+    {
+      "id": 33,
+      "content": "... Sanırım bunun yargısına varmak da bana düşmez."
+    },
+    {
+      "id": 34,
+      "model": "뫼르소",
+      "content": "Yönetici."
+    },
+    {
+      "id": 35,
+      "model": "단테",
+      "content": "<Iı... Evet?>"
+    },
+    {
+      "id": 36,
+      "model": "뫼르소",
+      "content": "Yeni bir çatışma yaklaşıyor. Daha önce talimat verdiğiniz üzere, yaklaşan bir çatışmayı size bildirmiş bulunuyorum."
+    },
+    {
+      "id": 37,
+      "model": "에즈라",
+      "content": "Hey! Patron Saat! Bütün dövüşü biz yaparken sen bütün gün orada dikilecek misin? Şu binadan dışarı akın ediyorlar!"
+    },
+    {
+      "id": 38,
+      "model": "오티스",
+      "content": "Demek o binaya doğru gidiyorlarmış... Önümüzdeki yol açık görünüyor, İcra Yöneticisi! Şu düşmanları etkisiz hale getirip yukarı çıkalım."
+    },
+    {
+      "id": 39,
+      "model": "단테",
+      "content": "<Ah, a-anlaşıldı! Hemen geliyorum!>"
+    },
+    {
+      "id": 40,
+      "content": "Çatışmadaki kısa durgunluk sona erdi..."
+    },
+    {
+      "id": 41,
+      "content": "... ve tam da Meursault'nun öngördüğü zamanda gelen düşmanlarla çarpışarak binanın içine girdik."
+    },
+    {
+      "id": 42,
+      "place": "???, 14. Bölge",
+      "model": "히스클리프",
+      "content": "Lanet olsun, alt katta dövüştüğümüz herifler kesin grubun en zayıflarıydı...!"
+    },
+    {
+      "id": 43,
+      "model": "로쟈",
+      "content": "N Corp.'un maaşlı çalışanları nasıl bu kadar çok olabiliyor...?! Bunların sonu gelmiyor!"
+    },
+    {
+      "id": 44,
+      "model": "홍루",
+      "content": "Haha... Neticede burası bir Wing, ne de olsa."
+    },
+    {
+      "id": 45,
+      "model": "N사해결사1",
+      "content": "Taboo ihlalcileri bunlar mı...? Failin tek başına çalıştığını sanıyordum?"
+    },
+    {
+      "id": 46,
+      "model": "N사해결사2",
+      "content": "Hayır, sonraki raporlardakiler olduklarından oldukça eminim..."
+    },
+    {
+      "id": 47,
+      "content": "N Corp. Fixer'ları da en az bizim kadar şaşkın görünüyordu."
+    },
+    {
+      "id": 48,
+      "content": "Burada bir düzine kadar kişiden oluşan büyük bir grup değil, tek bir Taboo ihlalcisi bulmayı bekledikleri benim açımdan açıkça belliydi..."
+    },
+    {
+      "id": 49,
+      "model": "N사해결사1",
+      "content": "Organize bir Taboo ihlaliyle ilgilenmek için bizim gibi yemleri göndermek de neyin nesi? Buraya Taboo Avcılarını göndermeleri gerekirdi..."
+    },
+    {
+      "id": 50,
+      "model": "N사해결사2",
+      "content": "Sence neden bize toplu yakın dövüş içeren Konserve Deneyim tüketmemizi söylediler? Mevcut insan gücümüzün bununla başa çıkmaya yeteceğini düşünmüş olmalılar."
+    },
+    {
+      "id": 51,
+      "model": "N사해결사1",
+      "content": "Ondan pek emin değilim..."
+    },
+    {
+      "id": 52,
+      "model": "N사해결사2",
+      "content": "Durun, ek bir rapor yok muydu? İçlerinden birinin—"
+    },
+    {
+      "id": 53,
+      "content": "Aniden..."
+    },
+    {
+      "id": 54,
+      "content": "Bir <i>tık</i> sesiyle, oda bir tür makinenin metalik vızıltısıyla uğuldamaya başladı."
+    },
+    {
+      "id": 55,
+      "content": "Ve onun ne olduğunu hemen anladım."
+    },
+    {
+      "id": 56,
+      "model": "단테",
+      "content": "<... Distortion.>"
+    },
+    {
+      "id": 57,
+      "content": "Köhne odanın ortasında, daha önce görüp görmediğimden emin olmadığım bir cihaz duruyordu."
+    },
+    {
+      "id": 58,
+      "content": "Dış yüzeyi, önceki çatışmalarda Ch'unokkun'ların yüzlerinde gördüğümüz tuhaf şekillerle kaplıydı ve bu da tam şeklini kavramayı zorlaştırıyordu."
+    },
+    {
+      "id": 59,
+      "content": "Üzerine monte edilmiş yuvarlak nesne, miadını doldurmuş bir şeyin donuk, yıpranmış iniltisiyle yavaşça dönmeye başladı..."
+    },
+    {
+      "id": 60,
+      "model": "오티스",
+      "content": "Askerler!"
+    },
+    {
+      "id": 61,
+      "model": "오에",
+      "teller": "Outis ve Ezra",
+      "title": "LCB ve LCD",
+      "content": "Gözlerinizi koruyun!!!"
+    },
+    {
+      "id": 62,
+      "content": "Cihaz soluk bir ışık huzmesi yaymaya başladığı an, Outis emredici bir sesle gürledi."
+    },
+    {
+      "id": 63,
+      "model": "싱클레어",
+      "content": "Gah...!"
+    },
+    {
+      "id": 64,
+      "content": "Ucundan bile görmemek için ben de hızla başımı çevirdim."
+    },
+    {
+      "id": 65,
+      "place": "Projeksiyon Odası, 14. Bölge",
+      "model": "오티스",
+      "content": "... Cihaz kaydedilmiş bir video oynatıyor olabilir, İcra Yöneticisi."
+    },
+    {
+      "id": 66,
+      "model": "오티스",
+      "content": "Buna kısa bir bakış atmak bile Taboo ihlali teşkil edebilir."
+    },
+    {
+      "id": 67,
+      "model": "N사해결사1",
+      "content": "L-lanet...!"
+    },
+    {
+      "id": 68,
+      "model": "N사해결사2",
+      "content": "B-ben gördüm. İşim bitti benim..."
+    },
+    {
+      "id": 69,
+      "content": "Tam birkaç talihsiz kişinin sesine panik çökmeye başlamışken..."
+    },
+    {
+      "id": 70,
+      "model": "뉴김삿갓",
+      "content": "Aman, aman... Millet, bu biraz utanç verici bir hal almaya başladı."
+    },
+    {
+      "id": 71,
+      "content": "... (mecazi anlamda) kapalı gözlerimin ardındaki karanlığı uykulu bir ses böler."
+    },
+    {
+      "id": 72,
+      "model": "뉴앵두",
+      "content": "Ustam?!"
+    },
+    {
+      "id": 73,
+      "model": "뉴김삿갓",
+      "content": "Gözlerini aç, Aeng-du. Herkesin nesi var? Gözünüze toz mu kaçtı?"
+    },
+    {
+      "id": 74,
+      "model": "이스마엘",
+      "content": "Senin derdin ne be?! N Corp.'ta kaydedilmiş bir videoyu saniyenin onda biri kadar bile izleyen herkesin—"
+    },
+    {
+      "id": 75,
+      "model": "뉴김삿갓",
+      "content": "... Elbette biliyorum. Ama yine de izledim."
+    },
+    {
+      "id": 76,
+      "model": "뉴김삿갓",
+      "content": "Gözlerinizi açın, saygıdeğer dostlarım. Bu hareketli görüntü \"kaydedilmiş\" değil."
+    },
+    {
+      "id": 77,
+      "model": "N사해결사2",
+      "content": "... Bir dakika, haklı. Bu video bir kayıt değil."
+    },
+    {
+      "id": 78,
+      "content": "Muhtemelen Kim'in yorumundan cesaret alan ya da videoyu görmenin ihlalcileri etkisiz hale getirirken yaşanan kazaen maruz kalma kapsamında mazur görülebileceğine inanan N Corp. çalışanları da gözlerini açıp kendi aralarında mırıldanmaya başladı."
+    },
+    {
+      "id": 79,
+      "model": "N사해결사1",
+      "content": "O şey... bizimle mi konuşuyor?"
+    },
+    {
+      "id": 80,
+      "content": "Sonunda duvarın bir kenarına konik bir ışık huzmesi yansıtan makineye iyice bakmama izin verdim."
+    },
+    {
+      "id": 81,
+      "content": "Ve siyah bir arka plan üzerinde beyaz kelimelerle ilettiği mesajı şuydu:"
+    },
+    {
+      "id": 82,
+      "content": "<color=#ffffff><i>\"Demek izimi buraya kadar sürdünüz.\"</color></i>"
+    },
+    {
+      "id": 83,
+      "content": "<color=#ffffff><i>\"Buraya sığınmak için onca şey atlattıktan sonra... Yine de burayı bulmayı başardılar...\"</color></i>"
+    },
+    {
+      "id": 84,
+      "content": "<color=#ffffff><i>\"Hepiniz gerçeğine zerrece aldırmadan, körü körüne sahte deneyim üstüne sahte deneyim tüketiyorsunuz...\"</color></i>"
+    },
+    {
+      "id": 85,
+      "model": "N사해결사1",
+      "content": "Vaka numarası TC3224. Kategori 3 ihlali şüphesi altındasınız."
+    },
+    {
+      "id": 86,
+      "model": "N사해결사1",
+      "content": "Kendinizi gösterin ve yasa dışı kayıtlarınızı teslim edin. İtaat ederseniz—"
+    },
+    {
+      "id": 87,
+      "model": "뉴김삿갓",
+      "content": "... Aptalların yokluğunda akılsızca soytarılıktan başka nedir ki ahmaklık?"
+    },
+    {
+      "id": 88,
+      "model": "뉴김삿갓",
+      "content": "Kalıcı sanrılar dışında her şeyden yoksun bırakılmış oyuk kap, aletlerin inatçı azarlamalarına bir yankı homurtusu bile bahşetmez."
+    },
+    {
+      "id": 89,
+      "model": "그레고르",
+      "content": "Bu herif ne saçmalıyor?"
+    },
+    {
+      "id": 90,
+      "model": "N사해결사1",
+      "content": "Resmi görevimizi engellemeye niyetliyseniz, güç kullanmaktan çekinmeyiz—!"
+    },
+    {
+      "id": 91,
+      "content": "<i>Çın!</i>"
+    },
+    {
+      "id": 92,
+      "content": "Bamboo-hatted Kim arkasını bile dönmeden kılıcını kaldırdı ve N Corp. çalışanının çivi şeklindeki silahını savuşturdu."
+    },
+    {
+      "id": 93,
+      "model": "뉴김삿갓",
+      "content": "Sadece gönlümden geçtiği gibi konuşuyorum, sevgili dostlarım. Bu kadar hiddetlenmeye lüzum yok."
+    },
+    {
+      "id": 94,
+      "model": "뉴김삿갓",
+      "content": "Tek söylemek istediğim, bu ucubenin... bilinci olmadığı."
+    },
+    {
+      "id": 95,
+      "content": "<color=#ffffff><i>\"Buraya sığınmak için onca şey atlattıktan sonra... Yine de burayı bulmayı başardılar...\"</color></i>"
+    },
+    {
+      "id": 96,
+      "content": "<color=#ffffff><i>\"Hepiniz gerçeğine zerrece aldırmadan, körü körüne sahte deneyim üstüne sahte deneyim tüketiyorsunuz...\"</color></i>"
+    },
+    {
+      "id": 97,
+      "model": "오티스",
+      "content": "Aynı cümleleri durmadan tekrarlıyor..."
+    },
+    {
+      "id": 98,
+      "model": "뉴김삿갓",
+      "content": "Şimdi bu beni düşündürüyor. Distortion'a uğradığımda ben de mi bu kadar kendimden geçmiştim? Tüm sözlerin ve aklın ötesinde miydim?"
+    },
+    {
+      "id": 99,
+      "model": "뉴김삿갓",
+      "content": "Yani, bu sorunun cevabını bilen biri varsa... o da sizlersiniz, değil mi?"
+    },
+    {
+      "id": 100,
+      "content": "Kim başka bir şey söylemedi. Bir yandan N Corp. çalışanlarının saldırılarını zahmetsizce savuştururken, bir yandan da bize delici bir bakış attı..."
+    },
+    {
+      "id": 101,
+      "content": "... sanki bize gerçeği söyletmek için kışkırtıyor gibiydi."
+    },
+    {
+      "id": 102,
+      "model": "뉴김삿갓",
+      "content": "Eh... Sormanın pek bir anlamı yok sanırım."
+    },
+    {
+      "id": 103,
+      "model": "뉴김삿갓",
+      "content": "... Ben de bu ucubeden farksızım. Tıpkı onun bu tertibatı kullanması gibi, ben de gerçekten bildiğim tek şeyi—kılıcı kullanmış olmalıyım; basit bir alet tarafından yutulan akılsız bir iblise dönüşüp dostu da düşmanı da pervasızca biçerek."
+    },
+    {
+      "id": 104,
+      "model": "뉴앵두",
+      "content": "......."
+    },
+    {
+      "id": 105,
+      "model": "에즈라",
+      "content": "... Hey, Çömez. Hâlâ o konuyu mu dert ediyorsun?"
+    },
+    {
+      "id": 106,
+      "model": "뉴김삿갓",
+      "content": "Gözlerimi kaçırmaya çalıştım, gerçekten çalıştım. Ama böyle bir aldırmazlığı söylemek yapmaktan daha kolay."
+    },
+    {
+      "id": 107,
+      "model": "뉴김삿갓",
+      "content": "O Distortion'a uğramış varlık bana hiç çekinmeden şunları gösterirken nasıl yapabilirim ki— *iç çeker*"
+    },
+    {
+      "id": 108,
+      "model": "뉴김삿갓",
+      "content": "İnsanın kalbinin derinliklerini izinsizce yansıtmanın ne kadar kaba olduğunu bilmiyor mu? Bu yasa dışı falan olmalı. Yasa dışı diyorum!"
+    },
+    {
+      "id": 109,
+      "model": "뉴김삿갓",
+      "content": "Bir müşteriyi haraç kesme işindeki bir hayduta, hareket halindeki bir arabanın önündeki sıradan bir karıncayı direksiyon kıran bir sürücüye dönüştürmek..."
+    },
+    {
+      "id": 110,
+      "model": "뉴김삿갓",
+      "content": "... ustalarının gözleri önünde ölü takipçileri canlandırmak—tam anlamıyla vicdansızlık. Bazılarının diyeceği gibi, cehennem kadar kaba. Zavallı kalbim neredeyse göğsümden fırlayacaktı, senin sayende."
+    },
+    {
+      "id": 111,
+      "content": "<color=#ffffff><i>\"Hepiniz gerçeğine zerrece aldırmadan, körü körüne sahte deneyim üstüne sahte deneyim tüketiyorsunuz...\"</color></i>"
+    },
+    {
+      "id": 112,
+      "model": "뫼르소",
+      "content": "......."
+    },
+    {
+      "id": 113,
+      "content": "O saliselik anda, Meursault'nun kaşlarının seğirdiğini gördüğümü sandım."
+    },
+    {
+      "id": 114,
+      "model": "뫼르소",
+      "content": "Bir çatışma yaklaşıyor, Yönetici."
+    },
+    {
+      "id": 115,
+      "content": "... Belki de sadece yaklaşan bir çatışmayı hissetmeye verilen doğal bir tepkiydi?"
+    },
+    {
+      "id": 116,
+      "content": "<i>*PAT!*</i>"
+    },
+    {
+      "id": 117,
+      "place": "Distortion'a Uğramış Butter Sokağı, 14. Bölge",
+      "content": "Kör edici bir parıltı ve ardından patlayıcı bir gürültü. Görüşüm anında bembeyaz oldu ve geri gelmesi de epey bir zaman aldı."
+    },
+    {
+      "id": 118,
+      "content": "Geri geldiğinde ise..."
+    },
+    {
+      "id": 119,
+      "content": "Görüş alanıma giren ilk şey S Corp.'un özellikle huzursuz edici bir manzarası, ardından da küçük bir Ch'unokkun ordusuyla çevrili Bamboo-hatted Kim oldu."
+    },
+    {
+      "id": 120,
+      "model": "뉴앵두",
+      "content": "USTAM!"
+    },
+    {
+      "id": 121,
+      "model": "뉴김삿갓",
+      "content": "Böyle devam edersen bağırmaktan beni sağır edeceksin, Aeng-du."
+    },
+    {
+      "id": 122,
+      "model": "뉴김삿갓",
+      "content": "İkimizin de bu tür manzaralara alışmasının vakti gelmedi mi?"
+    },
+    {
+      "id": 123,
+      "model": "뉴앵두",
+      "content": "Ustam, hâlâ bu kâbuslardan soğuk terler içinde uyanıyorum..."
+    },
+    {
+      "id": 124,
+      "model": "뉴앵두",
+      "content": "Sizi bağlayıp sürükleyerek götürebileceklerinden korkarak..."
+    },
+    {
+      "id": 125,
+      "model": "뉴김삿갓",
+      "content": "Eh, bu o kadar da kötü değil, öyle değil mi? Şimdilik sadece bunlar var. Az öncekinin aksine—"
+    },
+    {
+      "id": 126,
+      "content": "Bir parıltı daha."
+    },
+    {
+      "id": 127,
+      "place": "Projeksiyon Odası, 14. Bölge",
+      "model": "N사해결사2",
+      "content": "Ne... o neydi? Her yer karardı..."
+    },
+    {
+      "id": 128,
+      "model": "N사해결사1",
+      "content": "Neler olduğunu anlamıyorum ama önce ilk iş: Buradaki herkesi etkisiz hale getirip görevimizi tekrar rayına oturtmalıyız—"
+    },
+    {
+      "id": 129,
+      "content": "<color=#ffffff><i>[Projeksiyon Ayarlanıyor…]</color></i>"
+    },
+    {
+      "id": 130,
+      "model": "뉴김삿갓",
+      "content": "... *iç çeker* Tam da bu yüzden bütün gün uzaklara sapıp avarelik ediyordum ve..."
+    },
+    {
+      "id": 131,
+      "model": "파우스트",
+      "content": "... Demek mekanizması buymuş."
+    },
+    {
+      "id": 132,
+      "model": "단테",
+      "content": "<Faust?>"
+    },
+    {
+      "id": 133,
+      "content": "Faust'a ne demek istediğini sorma şansı bulamadan kelimeler hızla değişmeye başladı."
+    },
+    {
+      "id": 134,
+      "content": "<color=#ffffff><i>\"Yalanların içinde huzur bulanlara: Bakışlarınızı en çok hak edeni veriyorum.\"</color></i>"
+    },
+    {
+      "id": 135,
+      "content": "<i>*PAT!*</i>"
+    },
+    {
+      "id": 136,
+      "place": "Distortion'a Uğramış Butter Sokağı, 14. Bölge",
+      "model": "뉴김삿갓",
+      "content": "……."
+    },
+    {
+      "id": 137,
+      "model": "히스클리프",
+      "content": "Saçmalık, bu gidişle gün bitmeden kör olacağım."
+    },
+    {
+      "id": 138,
+      "model": "단테",
+      "content": "<... Değişti.>"
+    },
+    {
+      "id": 139,
+      "model": "히스클리프",
+      "content": "... Değişti mi?"
+    },
+    {
+      "id": 140,
+      "model": "뫼르소",
+      "content": "Önceki durumun aksine, Distortion'lardan biri diğerlerinden farklı."
+    },
+    {
+      "id": 141,
+      "content": "Meursault'nun tespit ettiği gibi, bu seferki Ch'unokkun grubunda farklı bir şey vardı—yanlarında başka biri daha bulunuyordu."
+    },
+    {
+      "id": 142,
+      "content": "Etkileyici bir zırh kuşanmış, en az kendi boyu kadar uzun bir kılıç tutan bir savaşçı."
+    },
+    {
+      "id": 143,
+      "model": "뉴김삿갓",
+      "content": "O zırh... ve Sal Circle'ın büyük bir hwando'su..."
+    },
+    {
+      "id": 144,
+      "model": "뉴김삿갓",
+      "content": "... Bu şekilde yeniden bir araya gelmek..."
+    },
+    {
+      "id": 145,
+      "model": "뉴앵두",
+      "content": "…!"
+    },
+    {
+      "id": 146,
+      "model": "임경업뒤틀림",
+      "teller": "???",
+      "content": "......."
+    },
+    {
+      "id": 147,
+      "content": "Savaşçı bel koruyucusundan sarkan bir yayı çekti ve bir ok yerleştirdi..."
+    },
+    {
+      "id": 148,
+      "model": "임경업뒤틀림",
+      "teller": "???",
+      "content": "... Ok."
+    },
+    {
+      "id": 149,
+      "model": "뉴김삿갓",
+      "content": "Sanırım beni yakalayan sen olsaydın, işler böyle ilerleyecekti."
+    },
+    {
+      "id": 150,
+      "model": "뉴김삿갓",
+      "content": "... Askeri Komiser Im Gyeong-eop. Nasılsın, dostum?"
+    },
+    {
+      "id": 151,
+      "model": "임경업뒤틀림",
+      "teller": "Im Gyeong-eop",
+      "content": "İşaret okunun fırlatılışıyla! Zanlıları yakalayın!"
+    },
+    {
+      "id": 152,
+      "content": "Savaşçı gerdiği oku bıraktı ve ok delici bir ıslıkla göğe yükseldi..."
+    },
+    {
+      "id": 153,
+      "content": "... ve havayı yaran o sesi işaret kabul eden Ch'unokkun'lar üzerimize akın etmeye başladı."
+    }
+  ]
+}

@@ -1,0 +1,790 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Derinliklerin Mirror Dungeon'ı",
+      "model": "단테",
+      "content": "<Ah, zindan...>"
+    },
+    {
+      "id": 1,
+      "content": "Zorlu bir savaşın ardından, nihayet Bamboo-hatted Kim'i dizlerinin üzerine çöktürmeyi başardığımızda..."
+    },
+    {
+      "id": 2,
+      "place": "Yong-jin Binası 6. Kat Ofis",
+      "content": "Ego'nun derinlikleri bir serap gibi dağılmaya başladı."
+    },
+    {
+      "id": 3,
+      "content": "Monolit çoktan Ego'nun Derinlikleri'nden çıkmış, ofisin tam ortasına geri dönmüştü."
+    },
+    {
+      "id": 4,
+      "content": "Ofis tam da içeri girdiğimizdeki hâline benzemeye başlamışken, taşıdığım telsiz yeniden cızırdamaya başladı."
+    },
+    {
+      "id": 5,
+      "teller": "Telsiz",
+      "title": "LCD?",
+      "content": "Selam! Beni duyabiliyor musun? Duyuyorsan bir 'tik-tak' yap bakayım!"
+    },
+    {
+      "id": 6,
+      "model": "단테",
+      "content": "<Tik-tak.>"
+    },
+    {
+      "id": 7,
+      "model": "이스마엘",
+      "content": "Çok komik, Dante. Az önce ölümcül bir karşılaşmadan kıl payı kurtulduğumuzu biliyorsun, değil mi?"
+    },
+    {
+      "id": 8,
+      "content": "Şey, benden bunu yapmamı istedi..."
+    },
+    {
+      "id": 9,
+      "teller": "Telsiz",
+      "title": "LCD?",
+      "content": "Harika! Gerçekten pek vaktimiz kalmadı. Monolit kısa süreliğine de olsa dengelenmiş göründüğüne göre, sana onu nasıl kilitleyeceğini öğreteyim."
+    },
+    {
+      "id": 10,
+      "teller": "Telsiz",
+      "title": "LCD?",
+      "content": "Çok oyalanma, yoksa o Distortion bir Abnormality'ye dönüşecek! Talimatlarımı harfiyen takip et ve geri kalma! Her şey hassasiyet ve hıza bağlı!"
+    },
+    {
+      "id": 11,
+      "model": "그레고르",
+      "content": "Durumun ne kadar, şey, vahim olduğuna bakılırsa fazlasıyla neşeli görünüyor..."
+    },
+    {
+      "id": 12,
+      "content": "Telsizden gelen talimatları izledim ve avuçlarımı Monolit'e uzattım."
+    },
+    {
+      "id": 13,
+      "model": "단테",
+      "content": "<Oo... parmaklarımla dokununca içinden bir ışık çıktı.>"
+    },
+    {
+      "id": 14,
+      "content": "Telsizden gelen ses bütün bu olanlar karşısında epey kayıtsızdı ama sanki benim baktığım şeyi birebir görebiliyormuş gibi konuşuyordu."
+    },
+    {
+      "id": 15,
+      "teller": "Telsiz",
+      "title": "LCD?",
+      "content": "Tamam, oradan dümdüz aşağı. Evet, iyi gidiyorsun. Şimdi sola kaydır... yavaş ol, acele etme."
+    },
+    {
+      "id": 16,
+      "content": "Doğru yapıp yapmadığımı merak etmeden edemiyordum... ama yine de onun yönlendirmelerini takip edip elimle Monolit'in üzerinde ışıktan bir iz çizdim."
+    },
+    {
+      "id": 17,
+      "model": "김삿갓",
+      "teller": "Bamboo-hatted Kim",
+      "title": "Blade Lineage Ustası",
+      "content": "Aagh..."
+    },
+    {
+      "id": 18,
+      "model": "앵두",
+      "teller": "Aeng-du",
+      "title": "Blade Lineage",
+      "content": "Ustam!"
+    },
+    {
+      "id": 19,
+      "content": "Parıldayan siyah filizler Bamboo-hatted Kim'in bedeninden çekilmeye başladı. Acaba Distortion da geri çekiliyor olabilir mi...?"
+    },
+    {
+      "id": 20,
+      "teller": "Telsiz",
+      "title": "LCD?",
+      "content": "İyi iş! Dedektif, seviyeler dengeleniyor!"
+    },
+    {
+      "id": 21,
+      "teller": "Telsiz",
+      "title": "LCD?",
+      "content": "Ah, sana Dedektif demekten bir türlü vazgeçemiyorum, değil mi? Kusura bakma, eski alışkanlıklar kolay ölmüyor, bilirsin..."
+    },
+    {
+      "id": 22,
+      "content": "Görünüşe göre bu iletişimin diğer tarafındaki başka birine rapor veriyor."
+    },
+    {
+      "id": 23,
+      "teller": "Telsiz",
+      "title": "LCD?",
+      "content": "İyi iş çıkardınız, otobüs tayfası! LCA bir dakikaya orada olur, o yüzden yerinizden kımıldamayın!"
+    },
+    {
+      "id": 24,
+      "model": "단테",
+      "content": "<Ha? LCA mı? Az önceki o kaba Artçı Ekip'teki kadın değildir umarım...?>"
+    },
+    {
+      "id": 25,
+      "teller": "Ezra",
+      "title": "LCD",
+      "content": "Her neyse! Yardımınız için teşekkürler millet! LCD Distortion Özel Görev Ekibi'nden Ezra, tamam, bağlantı kesiliyor!"
+    },
+    {
+      "id": 26,
+      "content": "Hiçbirimiz tek kelime edemeden telsiz kapandı. Yine."
+    },
+    {
+      "id": 27,
+      "content": "Ve 5 saniye bile geçmeden..."
+    },
+    {
+      "id": 28,
+      "model": "로쟈",
+      "content": "Vay canına! Gerçekten akın akın geliyorlar, değil mi?"
+    },
+    {
+      "id": 29,
+      "model": "파우스트",
+      "content": "LCA... özel operasyon birimi."
+    },
+    {
+      "id": 30,
+      "model": "LCA특작팀",
+      "teller": "Ketum Çalışan",
+      "title": "LCA",
+      "content": "Emirler. Güvenli nesne alımı başlatılıyor."
+    },
+    {
+      "id": 31,
+      "model": "단테",
+      "content": "<Şey, tamam. Nesne dediğiniz şey—>"
+    },
+    {
+      "id": 32,
+      "model": "LCA특작팀",
+      "teller": "Çevik Çalışan",
+      "title": "LCA",
+      "content": "Gözaltı Hedefi T-276 teyit edildi ve güvenceye alındı."
+    },
+    {
+      "id": 33,
+      "model": "단테",
+      "content": "<Pekâlâ, görünüşe göre buradaki işimiz bitti.>"
+    },
+    {
+      "id": 34,
+      "content": "Üniformalı birlikler içeri dalıp Monolit'e çeşitli aletler bağlamaya başladığında tek kelime etmeme bile gerek kalmadı (gerçi zaten beni duyamazlardı)."
+    },
+    {
+      "id": 35,
+      "model": "LCA특작팀",
+      "teller": "Ketum Çalışan",
+      "title": "LCA",
+      "content": "Sorun. T-276-01 teyit edilemedi. Konum talep ediliyor."
+    },
+    {
+      "id": 36,
+      "model": "히스클리프",
+      "content": "Ne saçmalıyorsun sen?"
+    },
+    {
+      "id": 37,
+      "model": "LCA특작팀",
+      "teller": "Ketum Çalışan",
+      "title": "LCA",
+      "content": "... İfade yenileniyor. Distortion'a uğramış şahıs nerede?"
+    },
+    {
+      "id": 38,
+      "model": "이상",
+      "content": "Ah, kimi aradığınızı biliyorum. Monolit'in yanında oturuyor—"
+    },
+    {
+      "id": 39,
+      "model": "돈키호테",
+      "content": "Ha? N-nereye kayboldu o?"
+    },
+    {
+      "id": 40,
+      "model": "뫼르소",
+      "content": "Aeng-du adlı şahıs onu şu koltuğun arkasına sürükledi. Olayın yaklaşık zamanı: üç dakika önce."
+    },
+    {
+      "id": 41,
+      "model": "단테",
+      "content": "<... Arka planda önemli bir şey olduğunu fark edersen bize söylemeni istememiş miydim...?>"
+    },
+    {
+      "id": 42,
+      "model": "뫼르소",
+      "content": "... Benzer bir olay meydana gelirse derhal rapor vereceğim."
+    },
+    {
+      "id": 43,
+      "content": "İşte o an LCA ajanlarının gözle görülür biçimde huzursuzlanmaya başladığını fark ettim."
+    },
+    {
+      "id": 44,
+      "model": "LCA특작팀",
+      "teller": "Ketum Çalışan",
+      "title": "LCA",
+      "content": "Uyarı. T-276-01 yakınındaki bir varlıktan anormal tepki tespit edildi."
+    },
+    {
+      "id": 45,
+      "content": "Ve o ajan koşup koltuğu tekmeleyerek devirdiğinde..."
+    },
+    {
+      "id": 46,
+      "model": "앵두",
+      "teller": "Aeng-du",
+      "title": "Blade Lineage",
+      "content": "Ah... Ahh...!"
+    },
+    {
+      "id": 47,
+      "model": "이상",
+      "content": "Bayan Aeng-du!"
+    },
+    {
+      "id": 48,
+      "content": "... Aeng-du oradaydı, kollarını sıkıca Bamboo-hatted Kim'e dolamıştı."
+    },
+    {
+      "id": 49,
+      "content": "Elindeki kılıç ise ustasının etine derince saplanmıştı."
+    },
+    {
+      "id": 50,
+      "model": "앵두",
+      "teller": "Aeng-du",
+      "title": "Blade Lineage",
+      "content": "Ben... senin acı dolu geçmişini bilmem. Neler yaşadığını ayrıntısıyla bilmem mümkün değil."
+    },
+    {
+      "id": 51,
+      "model": "앵두",
+      "teller": "Aeng-du",
+      "title": "Blade Lineage",
+      "content": "Ama... Ama...! Bu, kendi yoldaşlarını biçmen için haklı bir sebep, bir bahane olamaz...!"
+    },
+    {
+      "id": 52,
+      "model": "이상",
+      "content": "Bayan Aeng-du! O adam kendinde değildi!"
+    },
+    {
+      "id": 53,
+      "model": "앵두",
+      "teller": "Aeng-du",
+      "title": "Blade Lineage",
+      "content": "Eğer kılıç ustamı ele geçirip onu bir canavara dönüştürdüyse... o hâlde onun işini bizzat ben bitireceğim... bunu benim yapmam gerek..."
+    },
+    {
+      "id": 54,
+      "model": "앵두",
+      "teller": "Aeng-du",
+      "title": "Blade Lineage",
+      "content": "... Hayır. Hiç de değil."
+    },
+    {
+      "id": 55,
+      "model": "앵두",
+      "teller": "Aeng-du",
+      "title": "Blade Lineage",
+      "content": "Bunların hepsi... bahane. Hepsi bundan ibaret."
+    },
+    {
+      "id": 56,
+      "model": "앵두",
+      "teller": "Aeng-du",
+      "title": "Blade Lineage",
+      "content": "Eğer ustam bize o tuhaf 'davetiyeyi' getirmeseydi..."
+    },
+    {
+      "id": 57,
+      "model": "앵두",
+      "teller": "Aeng-du",
+      "title": "Blade Lineage",
+      "content": "En başından yuvamız olan S Corp.'tan kaçmamıza sebep olmasaydı...!"
+    },
+    {
+      "id": 58,
+      "model": "앵두",
+      "teller": "Aeng-du",
+      "title": "Blade Lineage",
+      "content": "Ah... Evet. Seni duyuyorum. Sesin nihayet... daha da netleşiyor..."
+    },
+    {
+      "id": 59,
+      "model": "LCA특작팀",
+      "teller": "Ketum Çalışan",
+      "title": "LCA",
+      "content": "Mutasyon. Hedef varlığın Distortion'a uğradığı teyit edildi."
+    },
+    {
+      "id": 60,
+      "model": "LCA특작팀",
+      "teller": "Ketum Çalışan",
+      "title": "LCA",
+      "content": "Şüphe. Monolit yeniden etkinleştirme sürecinin 1. Aşaması devreye girmiş olabilir."
+    },
+    {
+      "id": 61,
+      "content": "Onu öylece bırakamayız! Distortion'a uğrayacak...!"
+    },
+    {
+      "id": 62,
+      "model": "단테",
+      "content": "<Meursault! Bayan Aeng-du'yu bayılt!>"
+    },
+    {
+      "id": 63,
+      "model": "뫼르소",
+      "content": "... Hmph!"
+    },
+    {
+      "id": 64,
+      "model": "앵두",
+      "teller": "Aeng-du",
+      "title": "Blade Lineage",
+      "content": "Ah..."
+    },
+    {
+      "id": 65,
+      "content": "LCA ajanları daha hiçbir şey yapamadan Meursault, Aeng-du'ya sert bir darbe indirdi."
+    },
+    {
+      "id": 66,
+      "model": "LCA특작팀",
+      "teller": "Ketum Çalışan",
+      "title": "LCA",
+      "content": "... Dengelendi. Hedefin bilincini kaybetmesiyle Distortion etkisiz hâle getirildi."
+    },
+    {
+      "id": 67,
+      "model": "LCA특작팀",
+      "teller": "Ketum Çalışan",
+      "title": "LCA",
+      "content": "T-276-01 numaralı hedefte bıçak yarası teyit edildi. Yara kritik değil. Alım ve nakil için bir engel teşkil etmeyecektir."
+    },
+    {
+      "id": 68,
+      "model": "뫼르소",
+      "content": "Emrettiğiniz üzere görevi yerine getirdim."
+    },
+    {
+      "id": 69,
+      "model": "단테",
+      "content": "<Haah... Teşekkür ederim.>"
+    },
+    {
+      "id": 70,
+      "model": "로쟈",
+      "content": "Vay... Az önce ne oldu öyle...?"
+    },
+    {
+      "id": 71,
+      "model": "단테",
+      "content": "<Buna da mı Monolit'in etkisi sebep oldu?>"
+    },
+    {
+      "id": 72,
+      "model": "파우스트",
+      "content": "Makul bir açıklama. Monolit düzgün bir şekilde mühürlendi, ancak geride kalan etkisi ona sızmış gibi görünüyor."
+    },
+    {
+      "id": 73,
+      "teller": "Ezra",
+      "title": "LCD",
+      "content": "Oh! OH! Hey! Az önce oradaki seviyeler fena hâlde çıldırdı!"
+    },
+    {
+      "id": 74,
+      "content": "Telsiz kendi kendine yeniden cızırdamaya başladı."
+    },
+    {
+      "id": 75,
+      "model": "LCA특작팀",
+      "teller": "Ketum Çalışan",
+      "title": "LCA",
+      "content": "Telsiz talep ediliyor. LCD'nin mesajını ben alacağım."
+    },
+    {
+      "id": 76,
+      "model": "단테",
+      "content": "<Şey, tamam.>"
+    },
+    {
+      "id": 77,
+      "model": "LCA특작팀",
+      "teller": "Ketum Çalışan",
+      "title": "LCA",
+      "content": "Anlaşıldı. Lütfen konuşun."
+    },
+    {
+      "id": 78,
+      "teller": "Ezra",
+      "title": "LCD",
+      "content": "Ha? Ah! Siz LCA'sınız, değil mi? Ben LCD'den Ezra, tanıştığımıza—"
+    },
+    {
+      "id": 79,
+      "model": "LCA특작팀",
+      "teller": "Ketum Çalışan",
+      "title": "LCA",
+      "content": "Anlaşıldı. Durum raporu başlatılıyor."
+    },
+    {
+      "id": 80,
+      "teller": "Ezra",
+      "title": "LCD",
+      "content": "Biliyor musun? İnsanların sözünü kesmeyi bilen tek kişi sen değilsin. 'Durum raporunu' çoktan aldım ben, tamam mı? Ona ihtiyacım yok."
+    },
+    {
+      "id": 81,
+      "teller": "Ezra",
+      "title": "LCD",
+      "content": "Orada iki kişi var, değil mi? İkisini de buraya getirin işte."
+    },
+    {
+      "id": 82,
+      "model": "LCA특작팀",
+      "teller": "Ketum Çalışan",
+      "title": "LCA",
+      "content": "Olumsuz. Kesin emirler gereği alım hedefleri yalnızca—"
+    },
+    {
+      "id": 83,
+      "teller": "Ezra",
+      "title": "LCD",
+      "content": "Hadi ama, biraz esnek olun yahu~?"
+    },
+    {
+      "id": 84,
+      "model": "LCA특작팀",
+      "teller": "Ketum Çalışan",
+      "title": "LCA",
+      "content": "Endişe. Tek başına Monolit bile zaptedilmesi zor bir nesne olacaktır."
+    },
+    {
+      "id": 85,
+      "teller": "Ezra",
+      "title": "LCD",
+      "content": "Ayy~ Sorun değil. Bizim biricik dedekt— yani, bizim biricik LCD Ekip Liderimiz icabına bakacağını söyledi."
+    },
+    {
+      "id": 86,
+      "teller": "Ezra",
+      "title": "LCD",
+      "content": "Hem o Monolit yok mu? Dedektif ve ben onu daha önce de başarıyla ele geçirmiştik."
+    },
+    {
+      "id": 87,
+      "teller": "Ezra",
+      "title": "LCD",
+      "content": "AYRICA, ikisinin de Kütüphane'den geri dönenlerden olduğu düşünülürse... ikisinin de Distortion'ın eşiğinden çekilip alındığı düşünülürse... kayıtlarımız için kesinlikle çok faydalı olacaktır, sence de öyle değil mi?"
+    },
+    {
+      "id": 88,
+      "model": "LCA특작팀",
+      "teller": "Ketum Çalışan",
+      "title": "LCA",
+      "content": "Anlaşıldı. Ancak—"
+    },
+    {
+      "id": 89,
+      "model": "히스클리프",
+      "content": "Ne oluyor be? Onları şaibeli insan deneyleri falan için mi kaçırıyoruz?"
+    },
+    {
+      "id": 90,
+      "teller": "Ezra",
+      "title": "LCD",
+      "content": "Taaamam, T Corp.'ta adam kaçırma olaylarına dair korkutucu söylentiler dolaştığını biliyorum ama... burada yaptığımız şeyin bununla uzaktan yakından alakası yok, tamam mı? Bizi o Backstreet'ler söylentilerindeki tiplerle bir tutmazsan sevinirim."
+    },
+    {
+      "id": 91,
+      "teller": "Ezra",
+      "title": "LCD",
+      "content": "Tabii, siz onları orada bırakabilirsiniz. Ama biz onları almazsak Distortion'a uğrayıp öldürülürler. Hem kim bilir? Bunun kokusunu alan Kurokumo Klanı ya da Thumb bile gelip onları toplayabilir."
+    },
+    {
+      "id": 92,
+      "model": "히스클리프",
+      "content": "Sanırım haklısın..."
+    },
+    {
+      "id": 93,
+      "teller": "Ezra",
+      "title": "LCD",
+      "content": "Her neyse... Onları getirdiğinizden emin olun! İkisini. De. Tamam mı~?"
+    },
+    {
+      "id": 94,
+      "model": "LCA특작팀",
+      "teller": "Ketum Çalışan",
+      "title": "LCA",
+      "content": "... Anlaşıldı. Alım işlemi şimdi gerçekleştiriliyor."
+    },
+    {
+      "id": 95,
+      "content": "Görüşme kesildi. Ajanlar ikilinin etrafını sardı, onları bağladı ve kapıdan çıkıp gözden kayboldu. Bütün bunlar tek bir akıcı, talimli hareketle gerçekleşmişti."
+    },
+    {
+      "id": 96,
+      "content": "Ne zaman olduğunu bilmiyorum ama o LCA ajanı LCD'nin çağrısını yanıtladığında Monolit'i çoktan almışlardı bile."
+    },
+    {
+      "id": 97,
+      "model": "로쟈",
+      "content": "Pekâlâ, yani... görev tamamlandı, ha?"
+    },
+    {
+      "id": 98,
+      "model": "단테",
+      "content": "<Sanırım öyle.>"
+    },
+    {
+      "id": 99,
+      "model": "LCA특작팀",
+      "teller": "Ketum Çalışan",
+      "title": "LCA",
+      "content": "Uyarı. Yönetici için önerilen eylem: olay yerinden derhal tahliye.\\nThumb'ın an meselesi olan gelişi: yüksek ihtimal."
+    },
+    {
+      "id": 100,
+      "model": "료슈",
+      "content": "Demek Middle'dan sonra sırada Thumb var. Heh, o kibirli suratlarının alacağı şekli görmek için neler vermezdim."
+    },
+    {
+      "id": 101,
+      "model": "이스마엘",
+      "content": "Sanırım bize Thumb bizi suçüstü yakalamadan önce buradan toz olmamızı söylüyor..."
+    },
+    {
+      "id": 102,
+      "model": "LCA특작팀",
+      "teller": "Ketum Çalışan",
+      "title": "LCA",
+      "content": "Düzeltme. Limbus Company bu göreve başladığımız anda zaten Thumb ile kaçınılmaz bir çarpışma rotasına girmişti."
+    },
+    {
+      "id": 103,
+      "model": "이스마엘",
+      "content": "... Mantıklı. Parçaları birleştirip yaşananlara bizim de karıştığımızı anlamaları an meselesi."
+    },
+    {
+      "id": 104,
+      "model": "이스마엘",
+      "content": "Sadece Middle'la değil... Thumb'la da başa çıkabileceğimizden emin misiniz?"
+    },
+    {
+      "id": 105,
+      "model": "LCA특작팀",
+      "teller": "Ketum Çalışan",
+      "title": "LCA",
+      "content": "... Önemsiz."
+    },
+    {
+      "id": 106,
+      "model": "LCA특작팀",
+      "teller": "Ketum Çalışan",
+      "title": "LCA",
+      "content": "Limbus Company için bir düşman dosttur, bir dost da düşmandır."
+    },
+    {
+      "id": 107,
+      "model": "LCA특작팀",
+      "teller": "Ketum Çalışan",
+      "title": "LCA",
+      "content": "Gecikildi. Önce olay yerinden tahliye olunuyor."
+    },
+    {
+      "id": 108,
+      "content": "Bu gizemli mesajın ardından LCA ajanı hızla olay yerinden çekildi."
+    },
+    {
+      "id": 109,
+      "content": "Bir şeyler biliyor ama ne olduğunu bize söylemeyecek. En azından konuşma tarzından edindiğim izlenim buydu."
+    },
+    {
+      "id": 110,
+      "content": "Bu kadar kısa sürede şirketin pek çok departmanıyla tanışmış oldum—LCA, LCD ve LCCA..."
+    },
+    {
+      "id": 111,
+      "content": "Eski bir soru yeniden zihnimde belirdi. Şimdiye dek yürüttüğümüz görevlerle meşgul olurken unuttuğum bir şeydi bu."
+    },
+    {
+      "id": 112,
+      "content": "Uğruna çalıştığım bu şirket hakkında gerçekten pek bir şey bilmiyorum."
+    },
+    {
+      "id": 113,
+      "content": "Bir de bu gizemli 'Hermann' ve bir o kadar kafa karıştırıcı olan 'Demian' var."
+    },
+    {
+      "id": 114,
+      "content": "Belki de büyük resimde gerçekten hiçbir şey bilmiyorumdur. Belki de bildiklerim, ipleri elinde tutanların sahip olduğu bilginin yanında bir tutam kırıntıdan ibarettir."
+    },
+    {
+      "id": 115,
+      "content": "Yolculuğumuzda epey ilerlediğimizi sanıyordum ama..."
+    },
+    {
+      "id": 116,
+      "content": "Uzak gelecekte bu yolculuğun kayıtlarına dönüp baksam... kitabın henüz onuncu sayfasında bile olmayacağımızı hissetmeye başlamıştım."
+    },
+    {
+      "id": 117,
+      "content": "Zihnim daha da karışmış bir hâlde, Sinner'lar ile birlikte otobüse doğru yürümeye başladım."
+    },
+    {
+      "id": 118,
+      "place": "Mephistopheles'in İçi",
+      "model": "로쟈",
+      "content": "Vay be, bu kadar kısa sürede gerçekten bir sürü kişiyle karşılaştık, değil mi?"
+    },
+    {
+      "id": 119,
+      "model": "이스마엘",
+      "content": "Şey, bu şirketin işleyişi hakkında daha fazla şey öğrendiğim için oldukça mutluyum."
+    },
+    {
+      "id": 120,
+      "content": "Otobüse döndüğümüzde Sinner'ların her biri az önce yaşananlar hakkında çene çalmaya başladı."
+    },
+    {
+      "id": 121,
+      "model": "싱클레어",
+      "content": "... Acaba Aeng-du ve Bamboo-hatted Kim'e ne olacak?"
+    },
+    {
+      "id": 122,
+      "model": "오티스",
+      "content": "Bu, bizim vakıf olduğumuz bir bilgi gibi görünmüyor. Hepimiz aynı şirket altında çalışsak da, LCD'nin bizimle paylaştığı tek şey irtibat kişimizin adıydı: 'Ezra'."
+    },
+    {
+      "id": 123,
+      "model": "돈키호테",
+      "content": "O-o zaman Limbus Company gerçekten insan deneyleri için insanları mı kaçır—"
+    },
+    {
+      "id": 124,
+      "model": "그레고르",
+      "content": "... Öyle durup dururken insanlar üzerinde deney yapmaya başlamazsın. Öyle kendiliğinden olan bir şey değildir bu. O LCD'li kadının ne dediğini hatırlıyor musun? Söylentiler sadece söylentiden ibarettir."
+    },
+    {
+      "id": 125,
+      "content": "Gregor, sanki geçmişten gelen nahoş anılar zihnine hücum etmiş gibi kaşlarını çattı. Sigara çıkarmak için ceplerini yokladı."
+    },
+    {
+      "id": 126,
+      "model": "단테",
+      "content": "<... LCD bir yana, LCA gerçekten... çok tuhaf duruyor. Diğer departmanlarla kıyaslandığında bile... Sanki tamamen farklı bir şirketten gelmiş gibiler.>"
+    },
+    {
+      "id": 127,
+      "content": "Otobüse doğru dönerken, olup biten her şey hakkındaki düşüncelerimi yavaş yavaş toparlamaya başladım."
+    },
+    {
+      "id": 128,
+      "content": "Bunu yapmanın benim için pek de verimli bir uğraş olmadığını biliyordum."
+    },
+    {
+      "id": 129,
+      "model": "단테",
+      "content": "<... Faust, sorularımın hiçbirine cevap vermeyeceksin, değil mi?>"
+    },
+    {
+      "id": 130,
+      "model": "파우스트",
+      "content": "Özür dilerim. Şu an itibarıyla LCB departmanını ilgilendirmeyen herhangi bir bilgiyi açıklamam mümkün değil."
+    },
+    {
+      "id": 131,
+      "model": "단테",
+      "content": "<Haah...>"
+    },
+    {
+      "id": 132,
+      "model": "베르길리우스",
+      "content": "Görünüşe göre yönetici ya da Sinner fark etmeksizin bu otobüse binmenin ön koşulu sabırsızlık."
+    },
+    {
+      "id": 133,
+      "content": "Vergilius iç çekerek mırıldandı. (Saat) kafamı avuçlarımın arasına gömdüğümü görmüş olmalıydı."
+    },
+    {
+      "id": 134,
+      "model": "베르길리우스",
+      "content": "Yolculuğun seni kaçınılmaz olarak tüm sorularının cevaplarına ulaştıracaktır, Dante."
+    },
+    {
+      "id": 135,
+      "model": "베르길리우스",
+      "content": "Sadece yolu takip et, her şey açığa çıkacaktır. Acele etmen için hiçbir sebep yok."
+    },
+    {
+      "id": 136,
+      "model": "베르길리우스",
+      "content": "Ayrıca..."
+    },
+    {
+      "id": 137,
+      "content": "Vergilius'un bakışları, kısa bir anlığına başımın hemen üzerine sabitlendi."
+    },
+    {
+      "id": 138,
+      "content": "... Acaba alevime mi bakıyor?"
+    },
+    {
+      "id": 139,
+      "model": "베르길리우스",
+      "content": "... Bir şey yok."
+    },
+    {
+      "id": 140,
+      "model": "베르길리우스",
+      "content": "Hah, belki de sabırsızlığın bana da bulaşıyordur. Sanırım ben de yol boyunca öğreneceğim."
+    },
+    {
+      "id": 141,
+      "content": "Vergilius alaycı bir şekilde homurdandı, kendi kendine anlaşılmaz bir şeyler mırıldandı ve ardından benden uzaklaştı. Bu konuşmayı sürdürmeye hiç niyeti olmadığı açıktı."
+    },
+    {
+      "id": 142,
+      "model": "베르길리우스",
+      "content": "Gidelim, Charon."
+    },
+    {
+      "id": 143,
+      "model": "카론",
+      "content": "Vroom-vroom zamanını bekliyordum."
+    },
+    {
+      "id": 144,
+      "model": "카론",
+      "content": "T Corp.'un meşhur tepelerine sürüyoruz."
+    },
+    {
+      "id": 145,
+      "model": "히스클리프",
+      "content": "……."
+    },
+    {
+      "id": 146,
+      "content": "Böylece..."
+    },
+    {
+      "id": 147,
+      "content": "... otobüs bir kez daha yola koyuldu; bazen gürültülü, bazen ölüm sessizliğinde."
+    }
+  ]
+}

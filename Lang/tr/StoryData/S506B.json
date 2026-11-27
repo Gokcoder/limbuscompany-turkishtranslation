@@ -1,0 +1,340 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "content": "Korsanın kanıyla işaretlenen konum bizi şuraya götürdü..."
+    },
+    {
+      "id": 1,
+      "place": "Marlin Limanı Kulüp Girişi",
+      "content": "... Bir kulübün girişi. Kapıların ardından yankılanan hafif bir müzik sesi duyulabiliyordu."
+    },
+    {
+      "id": 2,
+      "model": "단테2",
+      "content": "<Yani... burası mı?>"
+    },
+    {
+      "id": 3,
+      "model": "로쟈",
+      "content": "... İçimizden daha önce böyle gürültülü, gösterişli, lüks bir dans kulübüne giden oldu mu?"
+    },
+    {
+      "id": 4,
+      "model": "그레고르",
+      "content": "Şey, tahmin etmem gerekirse... Bahsimi senden yana kullanırdım."
+    },
+    {
+      "id": 5,
+      "model": "로쟈",
+      "content": "Hadi ama~ Böyle gösterişli bir bar mı? Benim Backstreet'ler'ımda?"
+    },
+    {
+      "id": 6,
+      "model": "로쟈",
+      "content": "Orada pek iş yapabileceğinden şüpheliyim, hı?"
+    },
+    {
+      "id": 7,
+      "model": "로쟈",
+      "content": "İnsanlar bazen Backstreet'ler'da gizli partiler düzenlerdi ama Sonya nedense hep yakalardı~"
+    },
+    {
+      "id": 8,
+      "model": "단테2",
+      "content": "<Peki, bunları neden konuşuyoruz?>"
+    },
+    {
+      "id": 9,
+      "model": "로쟈",
+      "content": "Görmüyor musun, Dante? Kapıda fedailer var."
+    },
+    {
+      "id": 10,
+      "model": "쌍갈고리파조직원3",
+      "teller": "Fedai",
+      "title": "???",
+      "content": "Hoş geldiniz; bugün yanınızda kaç kişi var?"
+    },
+    {
+      "id": 11,
+      "model": "클럽손님",
+      "teller": "Konuk",
+      "title": "U Corp.",
+      "content": "İki. Hadi ama dostum. Beni hatırlamıyor musun? Listede varım."
+    },
+    {
+      "id": 12,
+      "model": "쌍갈고리파조직원3",
+      "teller": "Fedai",
+      "title": "???",
+      "content": "Ah... kusura bakmayın. Buyurun, girin. "
+    },
+    {
+      "id": 13,
+      "model": "로쟈",
+      "content": "Bakın, bakın! İçeri almadan önce konuklarla ilgili bir şeyi kontrol ediyorlar. Bir şekilde oraya çaktırmadan sızmamız lazım..."
+    },
+    {
+      "id": 14,
+      "model": "그레고르",
+      "content": "Neyse, Rodya elendiğine göre... Sıradaki..."
+    },
+    {
+      "id": 15,
+      "model": "히스클리프",
+      "content": "Ha? Ne, ben mi?"
+    },
+    {
+      "id": 16,
+      "model": "히스클리프",
+      "content": "Ne saçmalıyorsun lan sen? Kafanı kırarım senin!"
+    },
+    {
+      "id": 17,
+      "model": "로쟈",
+      "content": "Mm~ Senin yerinde olsam bunu iltifat sayardım, Heath~"
+    },
+    {
+      "id": 18,
+      "model": "히스클리프",
+      "content": "Öhöm... B-ben mi gideyim?"
+    },
+    {
+      "id": 19,
+      "model": "히스클리프",
+      "content": "Khm. Hayal kırıklığına uğrattığım için üzgünüm ama benim Sendikam müzik ve danstan ziyade... kan, sadakat, o tarz şeylerle ilgiliydi."
+    },
+    {
+      "id": 20,
+      "model": "히스클리프",
+      "content": "Ben süslü kulüpçülerden çok, küçük bir meyhane ya da eski bir pub adamıyım. Kafayı bulmak, eski püskü masalarda içmek... Evet, bana göre olan bu."
+    },
+    {
+      "id": 21,
+      "model": "료슈",
+      "content": "Ben."
+    },
+    {
+      "id": 22,
+      "model": "료슈",
+      "content": "Müzik: Korku ve acı çığlıkları. Lüks: Kanla kırmızıya boyanmış duvarlar. Dans: Eklemleri ezilmiş, dans etmeye zorlanan insanlar..."
+    },
+    {
+      "id": 23,
+      "model": "그레고르",
+      "content": "Evet, bu... bir kulüp değil."
+    },
+    {
+      "id": 24,
+      "model": "그레고르",
+      "content": "Eh, o zaman aklıma başka kimse gelmiyor..."
+    },
+    {
+      "id": 25,
+      "model": "뫼르소",
+      "content": "Ben böyle bir kulübe gittim."
+    },
+    {
+      "id": 26,
+      "model": "뫼르소",
+      "content": "Hem de oldukça sık."
+    },
+    {
+      "id": 27,
+      "model": "단테2",
+      "content": "<......>"
+    },
+    {
+      "id": 28,
+      "model": "그레고르",
+      "content": "... Ş-şaka yapıyorsun."
+    },
+    {
+      "id": 29,
+      "model": "뫼르소",
+      "content": "Yapmıyorum. Bunu kabul etmenin sizin için neden zor olduğunu anlayamıyorum."
+    },
+    {
+      "id": 30,
+      "model": "뫼르소",
+      "content": "Hayatın zevklerini arayarak gezindiğim dönemlerde uğradığım yerlerden sadece biriydi."
+    },
+    {
+      "id": 31,
+      "model": "뫼르소",
+      "content": "İşleyişlerine dair üstünkörü bir gözlem, buranın aslında özel bir kulüp olduğunu ortaya koyuyor. Genel kural olarak, ziyaretçilerin girişten önce fedailerin iznini alması gerekiyor."
+    },
+    {
+      "id": 32,
+      "model": "뫼르소",
+      "content": "Fedailerin çoğu ortalamanın üzerinde cüsseye sahip ve muhtemelen silahlıdır."
+    },
+    {
+      "id": 33,
+      "model": "뫼르소",
+      "content": "Fedaileri geçmenin kilit unsurları..."
+    },
+    {
+      "id": 34,
+      "model": "이스마엘",
+      "content": "Haklı olurdun... eğer burası sıradan bir kulüp olsaydı."
+    },
+    {
+      "id": 35,
+      "model": "로쟈",
+      "content": "Ishy...?"
+    },
+    {
+      "id": 36,
+      "content": "Ishmael yanımızdan geçip kulübün girişine doğru yürüdü."
+    },
+    {
+      "id": 37,
+      "model": "이스마엘",
+      "content": "Burası bir Sendika liderinin evi. Sormanız gereken soru şu... bu mekâna girmenin *diğer* yolları neler?"
+    },
+    {
+      "id": 38,
+      "model": "이스마엘",
+      "content": "Ve cevabın bir Sendika üyesinde yattığına eminim."
+    },
+    {
+      "id": 39,
+      "model": "이스마엘",
+      "content": "Yeterince kolay, değil mi?"
+    },
+    {
+      "id": 40,
+      "model": "쌍갈고리파조직원3",
+      "teller": "Fedai",
+      "title": "???",
+      "content": "Sormamda sakınca yoksa, sizi buraya ne getirdi?"
+    },
+    {
+      "id": 41,
+      "model": "이스마엘",
+      "content": "Ben..."
+    },
+    {
+      "id": 42,
+      "model": "쌍갈고리파조직원3",
+      "teller": "Fedai",
+      "title": "???",
+      "content": "...?"
+    },
+    {
+      "id": 43,
+      "model": "이스마엘",
+      "content": "Ben... Queequeg'in... arkadaşıyım."
+    },
+    {
+      "id": 44,
+      "model": "쌍갈고리파조직원3",
+      "teller": "Fedai",
+      "title": "???",
+      "content": "Sen... kimin arkadaşısın?"
+    },
+    {
+      "id": 45,
+      "model": "이스마엘",
+      "content": "Queequeg."
+    },
+    {
+      "id": 46,
+      "model": "이스마엘",
+      "content": "Bu ismi tanıdın, değil mi?"
+    },
+    {
+      "id": 47,
+      "content": "Bu ismin anılmasıyla birlikte fedainin ifadesi kayıtsızlıktan inanamamaya dönüştü."
+    },
+    {
+      "id": 48,
+      "model": "쌍갈고리파조직원3",
+      "teller": "Fedai",
+      "title": "???",
+      "content": "Bekle..."
+    },
+    {
+      "id": 49,
+      "model": "쌍갈고리파조직원3",
+      "teller": "Fedai",
+      "title": "???",
+      "content": "$@$#@$@#…."
+    },
+    {
+      "id": 50,
+      "content": "Fedai telsize bir şeyler fısıldıyor."
+    },
+    {
+      "id": 51,
+      "model": "단테2",
+      "content": "<Gerçekten bizi içeri alacak mı?>"
+    },
+    {
+      "id": 52,
+      "model": "쌍갈고리파조직원3",
+      "teller": "Fedai",
+      "title": "???",
+      "content": "Gerçekten bu Queequeg'in arkadaşı mısın?"
+    },
+    {
+      "id": 53,
+      "model": "이스마엘",
+      "content": "... Öyleysem ne olmuş?"
+    },
+    {
+      "id": 54,
+      "model": "쌍갈고리파조직원3",
+      "teller": "Fedai",
+      "title": "???",
+      "content": "Queequeg nerede?"
+    },
+    {
+      "id": 55,
+      "model": "이스마엘",
+      "content": "……."
+    },
+    {
+      "id": 56,
+      "model": "쌍갈고리파조직원3",
+      "teller": "Fedai",
+      "title": "???",
+      "content": "Patron soruyor."
+    },
+    {
+      "id": 57,
+      "model": "이스마엘",
+      "content": "Demek öyle... yani Patronunuz kulüpte, ha."
+    },
+    {
+      "id": 58,
+      "model": "쌍갈고리파조직원3",
+      "teller": "Fedai",
+      "title": "???",
+      "content": "Tekrar soruyorum. Queeq nerede..."
+    },
+    {
+      "id": 59,
+      "teller": "The Twinhooks?",
+      "title": "???",
+      "content": "The Twinhooks yolda. Tekrar ediyorum. Biz..."
+    },
+    {
+      "id": 60,
+      "model": "단테2",
+      "content": "<Gizlice içeri sızmaya çalıştığımızı sanıyordum?!>"
+    },
+    {
+      "id": 61,
+      "model": "이스마엘",
+      "content": "Hayır."
+    },
+    {
+      "id": 62,
+      "model": "이스마엘",
+      "content": "Sadece Patronlarının içeride olup olmadığını öğrenmek istedim. Onlardan istediğimiz tüm istihbaratı alabilmeliyiz."
+    }
+  ]
+}

@@ -1,0 +1,528 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "WARP Treni Birinci Sınıf Kabini",
+      "model": "단테",
+      "content": "<Şimdiden geldik mi...?>"
+    },
+    {
+      "id": 1,
+      "model": "단테",
+      "content": "<Vay canına, hiç abartı değilmiş... Her şey gerçekten de göz açıp kapayıncaya kadar oldu bitti.>"
+    },
+    {
+      "id": 2,
+      "content": "Faust her zamanki gibi bana o alışıldık, her türlü duygusal ifadeden tamamen yoksun bakışını atıyordu."
+    },
+    {
+      "id": 3,
+      "content": "Sanırım bu yüzden bir şeylerin ters gittiğini hemen fark edemedim."
+    },
+    {
+      "id": 4,
+      "model": "파우스트",
+      "content": "Hayır, henüz varış noktamıza ulaşmadık."
+    },
+    {
+      "id": 5,
+      "model": "단테",
+      "content": "<Ha?>"
+    },
+    {
+      "id": 6,
+      "content": "Ama nihayet kendime gelip bu tuhaf cevabı sindirecek vakit bulduğumda, başımı kaldırıp tekrar yüzüne baktım..."
+    },
+    {
+      "id": 7,
+      "content": "... ve ifadesinin her zamankinden mikroskobik derecede de olsa daha huzursuz olduğunu fark ettim."
+    },
+    {
+      "id": 8,
+      "model": "단테",
+      "content": "<Yani... bu tren hâlâ \"gidiyor\" mu?>"
+    },
+    {
+      "id": 9,
+      "model": "파우스트",
+      "content": "Evet."
+    },
+    {
+      "id": 10,
+      "model": "단테",
+      "content": "<O zaman... neredeyiz?>"
+    },
+    {
+      "id": 11,
+      "model": "파우스트",
+      "content": "... Şu anda tanımlanamayan bir boyutta mahsur kalmış durumdayız sanırım. Koordinatlar: bilinmiyor."
+    },
+    {
+      "id": 12,
+      "content": "Bu kuru bir şekilde kurulan cümlenin içine tıkıştırılmış sayısız imanın yarattığı saf dehşetle refleks olarak derin bir nefes aldım."
+    },
+    {
+      "id": 13,
+      "content": "O an geçtikten sonra aklıma gelen ilk şey, tam da o kadar endişelendiğimiz şeyin başımıza gelmek üzere olduğuydu."
+    },
+    {
+      "id": 14,
+      "model": "단테",
+      "content": "<... Anlıyorum.>"
+    },
+    {
+      "id": 15,
+      "content": "Ama kısa süre sonra sakinleştiğimi hissettim."
+    },
+    {
+      "id": 16,
+      "content": "Evet, bu kesinlikle Faust'un planının bir parçası olmalıydı. Muhtemelen bunun geleceğini kilometrelerce öteden görmüştü."
+    },
+    {
+      "id": 17,
+      "content": "Eminim birazdan beni bu durumdan kurtaracak planının her bir küçük detayını gururla anlatacaktır."
+    },
+    {
+      "id": 18,
+      "model": "단테",
+      "content": "<Ama bunların hepsi planın bir parçası, değil mi? Faust?>"
+    },
+    {
+      "id": 19,
+      "model": "파우스트",
+      "content": "…………."
+    },
+    {
+      "id": 20,
+      "content": "... Bu, Faust'tan gelen alışılmadık derecede uzun bir sessizlikti."
+    },
+    {
+      "id": 21,
+      "model": "파우스트",
+      "content": "Yarı haklısınız, ama yarı yanılıyorsunuz."
+    },
+    {
+      "id": 22,
+      "content": "Faust bununla birlikte beni belli belirsiz ürkütücü bilgilerin kaotik akıntısında debelenmeye bırakıp Sinner'ları uyandırmak için her bir kapsülün yanına uğramaya başladı."
+    },
+    {
+      "id": 23,
+      "model": "그레고르",
+      "content": "Ooo, şimdiden geldik mi? Vay canına, gerçekten de göz açıp kapayıncaya—"
+    },
+    {
+      "id": 24,
+      "model": "파우스트",
+      "content": "Hayır."
+    },
+    {
+      "id": 25,
+      "model": "로쟈",
+      "content": "Ooo, bu da ne? Gerçekten şimdiden geldik mi? Hakikaten de göz açıp kapayıncaya—"
+    },
+    {
+      "id": 26,
+      "model": "파우스트",
+      "content": "Hayır."
+    },
+    {
+      "id": 27,
+      "model": "싱클레어",
+      "content": "Vay, ş-şimdiden geldik mi? Sanırım gerçekten de boşuna endişeleniyormu—"
+    },
+    {
+      "id": 28,
+      "model": "파우스트",
+      "content": "Hayır."
+    },
+    {
+      "id": 29,
+      "model": "이상",
+      "content": "Ş—"
+    },
+    {
+      "id": 30,
+      "model": "파우스트",
+      "content": "Hayır."
+    },
+    {
+      "id": 31,
+      "model": "이상",
+      "content": "Henüz tek bir kelime bile etmedim..."
+    },
+    {
+      "id": 32,
+      "content": "Renklerimize yeniden kavuşmamızla ilgili kısa bir sevinç gösterisi, ufak bir tezahürat, ardından içinde bulunduğumuz çıkmaza dair düz bir ses tonuyla yapılan bir açıklama ve sonrasında uzun, anlamlı bir sessizlik...\\n... yaklaşık on kez art arda yaşanışını izleme şerefine nail olduğum bir olaylar silsilesiydi bu..."
+    },
+    {
+      "id": 33,
+      "model": "파우스트",
+      "content": "Dante. Şaşkınlığınızı anlıyorum, ancak... mevcut durumumuz hakkında bir açıklama yapılması gerekiyor olabilir."
+    },
+    {
+      "id": 34,
+      "content": "... Ve bu da bizi şu ana getiriyor."
+    },
+    {
+      "id": 35,
+      "model": "이스마엘",
+      "content": "Doğru anlamış mıyım bakalım..."
+    },
+    {
+      "id": 36,
+      "model": "이스마엘",
+      "content": "Bu tren hâlâ gidiyor..."
+    },
+    {
+      "id": 37,
+      "model": "히스클리프",
+      "content": "Ve biz de bilinmeyen bir boyutta sürükleniyoruz, öyle mi...?"
+    },
+    {
+      "id": 38,
+      "model": "돈키호테",
+      "content": "Ooo... bunda pek bir dramatik hava sezmekteyim."
+    },
+    {
+      "id": 39,
+      "model": "그레고르",
+      "content": "En önemlisi... Bunun olacağını zaten bildiğini mi söylüyorsun, Faust?"
+    },
+    {
+      "id": 40,
+      "model": "파우스트",
+      "content": "... Evet."
+    },
+    {
+      "id": 41,
+      "model": "이스마엘",
+      "content": "Haaaaah..."
+    },
+    {
+      "id": 42,
+      "model": "그레고르",
+      "content": "Ne... ne haltlar dönüyor sende? Ha?"
+    },
+    {
+      "id": 43,
+      "content": "Sinner'lar teker teker öfkelerini dile getirmeye başlar."
+    },
+    {
+      "id": 44,
+      "content": "Elbette bu, Faust ve Vergilius'un gelecekte yaşanacaklara dair bazı ayrıntıları bilerek ve isteyerek gizlediği ilk sefer değildi."
+    },
+    {
+      "id": 45,
+      "model": "그레고르",
+      "content": "Gerçekten ciddi misin? İşler sarpa sardığında öylece geri çekilip şu kapıdan dışarı atlayabileceğimiz bir durum değil bu!"
+    },
+    {
+      "id": 46,
+      "model": "뫼르소",
+      "content": "Kapıyı açmak, fiziksel bedenin neredeyse anında yok olmasıyla sonuçlanacaktır."
+    },
+    {
+      "id": 47,
+      "model": "로쟈",
+      "content": "Hey, Fau... en azından her zaman yaptığın gibi ne yapacağımızı bildiğini söyle. Bir planın var, değil mi?"
+    },
+    {
+      "id": 48,
+      "model": "파우스트",
+      "content": "……."
+    },
+    {
+      "id": 49,
+      "model": "로쟈",
+      "content": "... Değil mi?"
+    },
+    {
+      "id": 50,
+      "content": "Nadiren söyleyecek söz bulamazken gördüğüm Faust... yanıt vermekte alışılmadık derecede yavaştı."
+    },
+    {
+      "id": 51,
+      "model": "히스클리프",
+      "content": "Hı. Nesi var bunun? Kız bugün tamamen dağılmış görünüyor."
+    },
+    {
+      "id": 52,
+      "content": "Bana yan gözle bir bakış atıyor."
+    },
+    {
+      "id": 53,
+      "content": "... Sinner'ların önünde konuşamayacağı bir şey olmalı."
+    },
+    {
+      "id": 54,
+      "model": "단테",
+      "content": "<... Arkadaşlar, bir saniye duralım.>"
+    },
+    {
+      "id": 55,
+      "content": "Beklenmedik bir şeyin olduğunu söyledi..."
+    },
+    {
+      "id": 56,
+      "content": "Diğer Sinner'ların öfkesi tamamen anlaşılabilirdi. Bu sürekli iletişimsizliğin Faust'a olan güvenimize zarar vermesi de gayet mantıklıydı."
+    },
+    {
+      "id": 57,
+      "model": "단테",
+      "content": "<Tamam. Durumu en baştan gözden geçireceğiz, anlaştık mı?>"
+    },
+    {
+      "id": 58,
+      "content": "Ama olayları kendi hâline bırakmak herkesi Faust'a karşı tamamen düşman edebilirdi, hem de bir daha düzelmemek üzere."
+    },
+    {
+      "id": 59,
+      "content": "Hem..."
+    },
+    {
+      "id": 60,
+      "model": "파우스트",
+      "content": "……."
+    },
+    {
+      "id": 61,
+      "content": "... Faust'un bizi sırf gıcıklık olsun diye yolculuğun ortasında uyandırdığını sanmıyorum."
+    },
+    {
+      "id": 62,
+      "content": "Öncelikle Sinner'ları sakinleştirmem gerek. Sonra Faust'tan ne olduğunu anlatmasını isteyeceğim. Bir sorun varsa, ilerledikçe çözer ve hallederiz."
+    },
+    {
+      "id": 63,
+      "model": "단테",
+      "content": "<Neler olduğunu anlat bize, Faust. Her şeyi. Hem de hepimizin anlayabileceği bir şekilde.>"
+    },
+    {
+      "id": 64,
+      "model": "단테",
+      "content": "<Önce onu bir dinleyelim. Sizin için de uygun mu?>"
+    },
+    {
+      "id": 65,
+      "model": "이스마엘",
+      "content": "... Siz öyle diyorsanız. Uyarım."
+    },
+    {
+      "id": 66,
+      "model": "히스클리프",
+      "content": "... Pekâlâ. Sinirlenmenin pek bir işe yaradığı yok zaten."
+    },
+    {
+      "id": 67,
+      "model": "파우스트",
+      "content": "Teşekkür ederim. O hâlde..."
+    },
+    {
+      "id": 68,
+      "content": "Bir süre sonra..."
+    },
+    {
+      "id": 69,
+      "content": "Faust'un açıklamasının özeti şöyleydi."
+    },
+    {
+      "id": 70,
+      "content": "Bu sorunun kaynağı, her zamanki gibi, belirli bir sözleşmeyi ve Limbus Company üst yönetiminin tek taraflı bir kararını içeriyordu."
+    },
+    {
+      "id": 71,
+      "content": "Limbus Company'nin son dönemdeki Distortion sözleşmesi yönetimi tanıtımlarından haberdar olan W Corp...."
+    },
+    {
+      "id": 72,
+      "content": "... bir Distortion'ın neden olduğundan şüphelenilen gizemli ve tekrarlayan bir dizi olayı çözmek için bizimle sözleşme yapmaya karar vermiş. Elbette kendi başlarına çözmeye çalışıp defalarca başarısız olduktan sonra."
+    },
+    {
+      "id": 73,
+      "model": "파우스트",
+      "content": "Distortion'ların kendileri muhtemelen W Corp. için bir sorun teşkil etmiyordu. Eldeki bilgilere dayanarak, tren varır varmaz hepsinin etkisiz hâle getirileceği ve dönüşmüş tüm yolcuların insan formlarına döndürüleceği söylenebilir."
+    },
+    {
+      "id": 74,
+      "model": "파우스트",
+      "content": "Ancak..."
+    },
+    {
+      "id": 75,
+      "content": "Asıl sorun, yolcuların ortadan kaybolmasıydı."
+    },
+    {
+      "id": 76,
+      "model": "돈키호테",
+      "content": "Yolcular... sırra kadem mi basmış?! Heyhat, bu trenlerde böyle bir şey imkânsız değil midir?"
+    },
+    {
+      "id": 77,
+      "model": "파우스트",
+      "content": "Kesin nedenini ve sonucunu belirlememiz gereken sorun budur."
+    },
+    {
+      "id": 78,
+      "model": "단테",
+      "content": "<W Corp. işe başlamamız için herhangi bir bilgi paylaştı mı?>"
+    },
+    {
+      "id": 79,
+      "model": "파우스트",
+      "content": "... Bu yanlış anlaşılmanın en belirgin nedeni bu gibi görünüyor."
+    },
+    {
+      "id": 80,
+      "content": "W Corp.'un, Singularity'lerinin sırlarını ifşa etmekten çekindikleri için trenler hakkında hiçbir şey paylaşmayı reddettiğini açıkladı."
+    },
+    {
+      "id": 81,
+      "content": "Şimdi düşününce, bu meseleyi halletmek için neden Limbus Company gibi yeni yetme bir şirkete başvurdukları da anlaşılıyor..."
+    },
+    {
+      "id": 82,
+      "content": "Identity Kartları'nın sunduğu bilgilere erişimimiz olmasaydı nereden başlayacağımızı bile bilmezdik."
+    },
+    {
+      "id": 83,
+      "content": "Faust açıklamalarına devam etmeden önce üzerinde W Corp. logosu bulunan bir anahtar karta benzer bir şey çıkardı."
+    },
+    {
+      "id": 84,
+      "model": "파우스트",
+      "content": "Ancak bize, kış uykusu kapsüllerini dilediğimiz zaman açıp kapatabilen bu ana kart verildi."
+    },
+    {
+      "id": 85,
+      "model": "파우스트",
+      "content": "Sözleşme yerine getirilir getirilmez kendi kapsüllerimize dönebilir ve yolculuğun geri kalanını en başından planladığımız şekilde güvenle tamamlayabiliriz."
+    },
+    {
+      "id": 86,
+      "model": "히스클리프",
+      "content": "Bu lanet olası Wing'ler... her biri zırdeli bunların."
+    },
+    {
+      "id": 87,
+      "model": "홍루",
+      "content": "Hmm~ Önemli parçalar olmadan bulmacayı tamamlamamızı istemeleri biraz kabaca bence..."
+    },
+    {
+      "id": 88,
+      "model": "홍루",
+      "content": "En azından T Corp.'da İcra Direktörleri yardımcımız olarak bize eşlik etmişti, üstelik bir sürü yeni şeyi de nazikçe açıklamıştı."
+    },
+    {
+      "id": 89,
+      "model": "싱클레어",
+      "content": "B-Bayan Faust'un kendisi de iki arada bir derede kalmış gibi görünüyor..."
+    },
+    {
+      "id": 90,
+      "content": "Bazı Sinner'lar açıklamalarından sonra iç çekerek de olsa durumu daha kabullenici karşıladı."
+    },
+    {
+      "id": 91,
+      "model": "그레고르",
+      "content": "... Haah. Bize en azından bir ipucu verseydin daha iyi olurdu."
+    },
+    {
+      "id": 92,
+      "model": "이스마엘",
+      "content": "Evet. Seni anlıyorum ama dışarıda söylediğin ve yaptığın her şeyi izleyen biri yok sonuçta, değil mi?"
+    },
+    {
+      "id": 93,
+      "model": "파우스트",
+      "content": "Bu konu..."
+    },
+    {
+      "id": 94,
+      "model": "이스마엘",
+      "content": "Haaah..."
+    },
+    {
+      "id": 95,
+      "content": "... Ama herkes içindekileri söylemeden bu konuyu kapatmaya niyetli değildi."
+    },
+    {
+      "id": 96,
+      "model": "파우스트",
+      "content": "... Bir dahaki sefere görüşlerinizi dikkate alacağım."
+    },
+    {
+      "id": 97,
+      "model": "단테",
+      "content": "<……. >"
+    },
+    {
+      "id": 98,
+      "content": "... Onun için yapabileceğim tek şey de bu kadar. Eylemlerinin Sinner'ları hayal kırıklığına uğrattığı inkâr edilemez bir gerçek."
+    },
+    {
+      "id": 99,
+      "content": "Yine de söz konusu kişi Faust. Bizi bu durumdan çıkaracak yedek planlarının da yedek planları olduğuna eminim."
+    },
+    {
+      "id": 100,
+      "model": "오티스",
+      "content": "Hım. Peki sıradaki gündemimiz nedir?"
+    },
+    {
+      "id": 101,
+      "model": "로쟈",
+      "content": "Evet~ Olan oldu, değil mi? Hem bu metal kutunun içinde binlerce yıl çürümek zorunda da değiliz."
+    },
+    {
+      "id": 102,
+      "model": "파우스트",
+      "content": "... Bu, öncelikle Dante ile görüşmem gereken bir konu."
+    },
+    {
+      "id": 103,
+      "content": "Görüşmek mi?"
+    },
+    {
+      "id": 104,
+      "content": "Ama birileriyle bir şeyleri \"görüşmek\" Faust'a hiç yakışan bir hareket değil."
+    },
+    {
+      "id": 105,
+      "model": "단테",
+      "content": "<... Neyi görüşüyoruz, Faust?>"
+    },
+    {
+      "id": 106,
+      "model": "파우스트",
+      "content": "Daha alçak bir sesle konuşmalıyız, Dante."
+    },
+    {
+      "id": 107,
+      "model": "단테",
+      "content": "<Ne... neden fısıldaşıyoruz...?>"
+    },
+    {
+      "id": 108,
+      "content": "Bu gizemli tavrı, zaten sarsılmış olan güven duygumu daha da kötüleştirdi..."
+    },
+    {
+      "id": 109,
+      "model": "파우스트",
+      "content": "... Gesellschaft ile olan bağlantım... yani Faust ile olan bağlantı, kesildi."
+    },
+    {
+      "id": 110,
+      "model": "단테",
+      "content": "<... Pardon, ne?>"
+    },
+    {
+      "id": 111,
+      "model": "파우스트",
+      "content": "Ben... şu anda Faust'un bilgisine erişemiyorum."
+    },
+    {
+      "id": 112,
+      "content": "Ve işte böylece, içimdeki o uğursuz his doğru çıkmış oldu."
+    }
+  ]
+}

@@ -1,0 +1,388 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "model": "뫼르소",
+      "title": "Dieci 4. Bölüm Müdürü",
+      "content": "... Bu oldukça doğrudan bir soru."
+    },
+    {
+      "id": 1,
+      "model": "뫼르소",
+      "title": "Dieci 4. Bölüm Müdürü",
+      "content": "'Enformasyon'un aksine, 'bilgi' birikimi iki ekstra adım gerektirir: algılama ve anlama. Kişi, edindiği enformasyona farklı bakış açıları uygulamalı, onu kendine mal etmelidir; ancak o zaman bilgiye dönüşür."
+    },
+    {
+      "id": 2,
+      "content": "Hışırdayan kâğıt sesleri kütüphaneyi dolduruyor."
+    },
+    {
+      "id": 3,
+      "content": "Çocuk, not defterine bir şeyler karalayan röportajcıya yanıt verirken gözlerini kitabının sayfalarından ayırmıyor."
+    },
+    {
+      "id": 4,
+      "teller": "Röportajcı",
+      "title": "???",
+      "content": "Yani bir şeye sadece bir kez bakmak veya onu bir kez dinlemek yetmiyor... Hım! Tam olarak doğrudan sayılmaz ama ne demek istediğinizi anladım sanırım!"
+    },
+    {
+      "id": 5,
+      "teller": "Röportajcı",
+      "title": "???",
+      "content": "Ve gece geç saatlerdeki çalışma oturumlarının amacı da... daha derin bir anlayış kazanmak... şey. Yani, daha fazla bilgi edinmek için mi?"
+    },
+    {
+      "id": 6,
+      "content": "Röportajcı, çocuğun ağzından çıkan her kelimeyi ayrıntılı bir şekilde not aldı. İyi bir öğrenci gibi ona sürekli sorular sormayı da ihmal etmedi."
+    },
+    {
+      "id": 7,
+      "content": "Çocuğun verdiği her ayrıntılı yanıtla birlikte röportajcı giderek daha da heyecanlandı."
+    },
+    {
+      "id": 8,
+      "content": "Nihayet bir kez olsun röportaj yaptığı kişiden gerçek yanıtlar alabiliyordu, bu yüzden bu röportajdan olabildiğince verim almaya niyetliydi. Özellikle de diğer görüştüğü kişiler sorularına pek... sıcak bakmadığı için."
+    },
+    {
+      "id": 9,
+      "content": "Hatta içten içe sevinç gözyaşları döküyor bile olabilirdi."
+    },
+    {
+      "id": 10,
+      "model": "뫼르소",
+      "title": "Dieci 4. Bölüm Müdürü",
+      "content": "Hım. Bu, uygulamamıza bakılabilecek pek çok açıdan yalnızca biri. Eksik olsa da büyük ihtimalle yanlış değil."
+    },
+    {
+      "id": 11,
+      "teller": "Röportajcı",
+      "title": "???",
+      "content": "Eksik mi? Yani başka nedenler de mi—"
+    },
+    {
+      "id": 12,
+      "model": "뫼르소",
+      "title": "Dieci 4. Bölüm Müdürü",
+      "content": "Bu gece geç saatlerdeki çalışma oturumları aynı zamanda telafi oturumu işlevi görür. Bir sözleşme sırasında kaybedilen bilgileri yenilemek için en iyi zamandır."
+    },
+    {
+      "id": 13,
+      "model": "뫼르소",
+      "title": "Dieci 4. Bölüm Müdürü",
+      "content": "Kaybedileni yeniden öğrenme sürecinde yeni bilgiler edinilebilir; Dieci Birliği'nin gece çalışma oturumlarının özü budur."
+    },
+    {
+      "id": 14,
+      "teller": "Röportajcı",
+      "title": "???",
+      "content": "Doğru, şimdi anladım. Daha önce çalıştığınız şeyleri pekiştirmek önemli olsa da tamamen yeni şeyler öğrenmeyi de ihmal etmemelisiniz. İşte bu gerçekten bilgece bir söz."
+    },
+    {
+      "id": 15,
+      "teller": "Röportajcı",
+      "title": "???",
+      "content": "Peki... işler nasıl gidiyor?"
+    },
+    {
+      "id": 16,
+      "content": "Odanın bir yerinden hışırdayan bir cips paketi sesi yankılandı."
+    },
+    {
+      "id": 17,
+      "content": "Kaşlarında belli belirsiz bir seğirme oldu. Röportajcı gülmesini gizlemek için elini ağzına kapatmaktan kendini alamadı."
+    },
+    {
+      "id": 18,
+      "content": "Çocuk gözlerini kısarak bu gürültüyü çıkarmaya cüret eden suçluyu bulmak için odayı tarıyor... ardından bıkkınlıkla ufak bir inilti koyuveriyor."
+    },
+    {
+      "id": 19,
+      "model": "뫼르소",
+      "title": "Dieci 4. Bölüm Müdürü",
+      "content": "Belirli eksikliklere rağmen... hedeflenen ilerlemeyi kaydediyoruz."
+    },
+    {
+      "id": 20,
+      "teller": "Röportajcı",
+      "title": "???",
+      "content": "Ha ha, bunun hiç de kolay olamayacağını biliyorum."
+    },
+    {
+      "id": 21,
+      "content": "Röportajcı, not defterine şu gözlemi karaladıktan sonra kendi kendine hafifçe kıkırdadı: \"Oldukça soğuk, ama beklenenden daha az kasıntı.\""
+    },
+    {
+      "id": 22,
+      "teller": "Röportajcı",
+      "title": "???",
+      "content": "Sıradaki soru. Dieci Birliği hakkındaki bir diğer yaygın izlenim de Emanetler ve Harabeler'i içeren sözleşmelerde uzmanlaşmış bir Birlik olduğu yönünde. Bu sözleşmelere dair kişisel bir görüşünüz var mı?"
+    },
+    {
+      "id": 23,
+      "model": "뫼르소",
+      "title": "Dieci 4. Bölüm Müdürü",
+      "content": "Ben yalnızca beni kanatları altına alanların iradesini yerine getiriyorum."
+    },
+    {
+      "id": 24,
+      "model": "뫼르소",
+      "title": "Dieci 4. Bölüm Müdürü",
+      "content": "Yine de yanıtımı duymak isterseniz... Mm, mevcut bilgilere dayanarak yeterli bir yanıt oluşturabilirim."
+    },
+    {
+      "id": 25,
+      "model": "뫼르소",
+      "title": "Dieci 4. Bölüm Müdürü",
+      "content": "Her Emanet'in kullanımında ve mekanizmalarında kendine özgü nitelikleri vardır; doğal olarak, onları kullanmak derin bir çalışma ve analiz gerektirir. Bu, bol miktarda birinci sınıf bilgi edindiğimiz bir süreçtir ve..."
+    },
+    {
+      "id": 26,
+      "model": "뫼르소",
+      "title": "Dieci 4. Bölüm Müdürü",
+      "content": "... hatta Harabeler'in eşsiz atmosferini bizzat deneyimlememizi sağlar. Onları en önde gelen eğitim alanlarından biri olarak değerlendiriyorum."
+    },
+    {
+      "id": 27,
+      "teller": "Röportajcı",
+      "title": "???",
+      "content": "Eğitim alanı olarak Harabeler, ha... Doğrusu bu oldukça özgün ama etkileyici bir bakış açısı."
+    },
+    {
+      "id": 28,
+      "content": "Röportajcının notlarında \"Ne hakkında konuştuğuna dair hiçbir fikrim yok ama kulağa oldukça etkileyici geliyor\" yazsa da, çocuğa dönüp her şeyi anlamış gibi kocaman gülümsedi."
+    },
+    {
+      "id": 29,
+      "teller": "Röportajcı",
+      "title": "???",
+      "content": "Pekâlâ, o zaman. Son soru ve sizi rahat bırakacağım. Bir Fixer olarak uzun vadeli hedefleriniz var mı, Müdür? Belki de peşinde olduğunuz, çok arzuladığınız bir bilgi vardır...?"
+    },
+    {
+      "id": 30,
+      "model": "뫼르소",
+      "title": "Dieci 4. Bölüm Müdürü",
+      "content": "Hedefim, Aziz'in huzuruna kabul edilmektir."
+    },
+    {
+      "id": 31,
+      "teller": "Röportajcı",
+      "title": "???",
+      "content": "Aziz mi...? Nasıl biridir?"
+    },
+    {
+      "id": 32,
+      "model": "뫼르소",
+      "title": "Dieci 4. Bölüm Müdürü",
+      "content": "Dieci Birliği'nin her ana şubesinde bir Aziz bulunur. Hepsi bilge kişilerdir; akıl almaz derecede muazzam bilgi hazinelerine sahip bireylerdir."
+    },
+    {
+      "id": 33,
+      "teller": "Röportajcı",
+      "title": "???",
+      "content": "Oooo... Anladım, demek örnek aldığınız insanlar var! Onların huzuruna kabul edilmeyi bile bu kadar büyüttüğünüze göre, gerçekten çok meşgul olmalılar?"
+    },
+    {
+      "id": 34,
+      "model": "뫼르소",
+      "title": "Dieci 4. Bölüm Müdürü",
+      "content": "Mm. Şu an itibarıyla onlarla görüşemeyeceğimi söylemek doğru olur."
+    },
+    {
+      "id": 35,
+      "teller": "Röportajcı",
+      "title": "???",
+      "content": "Yani yerine getirmeniz gereken bir tür... koşul mu var?"
+    },
+    {
+      "id": 36,
+      "model": "뫼르소",
+      "title": "Dieci 4. Bölüm Müdürü",
+      "content": "Çalışmalarımda sebat etmeyi sürdürmeli ve bilgi hazinemi büyütmeliyim."
+    },
+    {
+      "id": 37,
+      "teller": "Röportajcı",
+      "title": "???",
+      "content": "Ha ha, o zaman huzurlarına kabul edilmeniz sadece an meselesi olmalı."
+    },
+    {
+      "id": 38,
+      "teller": "Röportajcı",
+      "title": "???",
+      "content": "Pekâlâ, görünüşe göre hepsi bu kadar. Artık—"
+    },
+    {
+      "id": 39,
+      "content": "Tam röportajcı not defterini cebine geri koyarken kütüphanenin koridorlarında yüksek sesli bir alarm çaldı."
+    },
+    {
+      "id": 40,
+      "content": "Bir kütüphaneci çocuğa doğru koşup kulağına bir şeyler fısıldadı. Çocuk buna karşılık sakince başını salladı."
+    },
+    {
+      "id": 41,
+      "content": "Çocuğun görece soğukkanlılığı, röportajcının paniğiyle keskin bir tezat oluşturuyordu."
+    },
+    {
+      "id": 42,
+      "model": "뫼르소",
+      "title": "Dieci 4. Bölüm Müdürü",
+      "content": "Görünüşe göre birileri Kutsal Emanet'imizin peşinde bu kuruma izinsiz girmiş."
+    },
+    {
+      "id": 43,
+      "teller": "Röportajcı",
+      "title": "???",
+      "content": "Kutsal... Emanet mi?"
+    },
+    {
+      "id": 44,
+      "content": "Yüksek rütbeli Fixer'lar Dieci Birliği'nin Kutsal Emanetleri hakkında bir şeyler duymuş olabilir ama..."
+    },
+    {
+      "id": 45,
+      "content": "... Röportajcı'nın bilgisi yalnızca söylentilerden ibaretti. Çocuğun neden bahsettiğinden emin olamayarak başını yana eğdi."
+    },
+    {
+      "id": 46,
+      "content": "Röportajcı sessizce oturmuş, bir yanıt bekleyerek çocuğa bakıyordu. Ancak çocuk, onun beklentilerine karşılık vereceğine dair hiçbir belirti göstermedi."
+    },
+    {
+      "id": 47,
+      "teller": "Röportajcı",
+      "title": "???",
+      "content": "Kim olabilir ki...? Bir Birliğe baskın düzenlemek..."
+    },
+    {
+      "id": 48,
+      "model": "뫼르소",
+      "title": "Dieci 4. Bölüm Müdürü",
+      "content": "Yeni bir Sendika daha Kutsal Emanet'imize göz dikmiş durumda. Bu baskının onların işi olduğunu varsayıyorum."
+    },
+    {
+      "id": 49,
+      "model": "뫼르소",
+      "title": "Dieci 4. Bölüm Müdürü",
+      "content": "Örgütlerinin simgesi olan kırmızı maskeler takıyorlar; onları teşhis etmek pek zor olmayacaktır."
+    },
+    {
+      "id": 50,
+      "content": "Çocuk yerinden kalktı ve şallarını yumruğunun etrafına sardı."
+    },
+    {
+      "id": 51,
+      "content": "Röportajcının etrafta gezinen gözleri, çok geçmeden yerini çocuk için duyduğu bir endişe bakışına bıraktı."
+    },
+    {
+      "id": 52,
+      "content": "Eğer bir Birlik ofisine girecek kadar gözü karalarsa... o zaman sıradan Backstreet serserileri olmadıkları muhtemeldir."
+    },
+    {
+      "id": 53,
+      "teller": "Röportajcı",
+      "title": "???",
+      "content": "L-lütfen dikkatli olun."
+    },
+    {
+      "id": 54,
+      "model": "뫼르소",
+      "title": "Dieci 4. Bölüm Müdürü",
+      "content": "Endişelenmeye gerek yok. Son zamanlarda oldukça çalışkandım."
+    },
+    {
+      "id": 55,
+      "content": "Sendika fedaisi elinde bir anahtarla gergin bir şekilde etrafına bakıyor."
+    },
+    {
+      "id": 56,
+      "teller": "Fedai",
+      "title": "???",
+      "content": "Lanet olsun, bunun Kutsal Emanetlerden biri olması gerekiyordu... ama bu bir Emanet bile değil!"
+    },
+    {
+      "id": 57,
+      "content": "Eh, elbette. Çünkü Dieci Birliği'nin gerçek Kutsal Emanetleri Azizleri tarafından ve yalnızca Azizleri tarafından tutulur."
+    },
+    {
+      "id": 58,
+      "content": "Diğer kütüphanecilerin kullandığı anahtarlar ve şallar... gerçek Kutsal Emanetlerin yalnızca basitleştirilmiş sürümleridir."
+    },
+    {
+      "id": 59,
+      "model": "뫼르소",
+      "title": "Dieci 4. Bölüm Müdürü",
+      "content": "Kutsal Emanet'in lütfunu Emanet'in kendisiyle karıştırdınız ve yanlış bilginin yolunuzu çizmesine izin verdiniz."
+    },
+    {
+      "id": 60,
+      "teller": "Fedai",
+      "title": "???",
+      "content": "Eh, battı balık yan gider... Canı cehenneme, bunu kullanarak...!"
+    },
+    {
+      "id": 61,
+      "content": "Fedai elindeki anahtarla ileri atılıyor ama çocuk gözünü bile kırpmıyor."
+    },
+    {
+      "id": 62,
+      "content": "Böylesine özenle çalışılmış bilginin göz kamaştırıcı ışığı, çocuğun yumruğunda toplanıyor..."
+    },
+    {
+      "id": 63,
+      "content": "Ve bina çok geçmeden parçalanan zeminin ağır gürültüsüyle yankılanıyor."
+    },
+    {
+      "id": 64,
+      "content": "Ortalık biraz sakinleştiğinde..."
+    },
+    {
+      "id": 65,
+      "content": "Röportajcı odadan dikkatlice dışarı çıktı, ancak şaşırtıcı bir manzarayla karşılaştı."
+    },
+    {
+      "id": 66,
+      "teller": "Röportajcı",
+      "title": "???",
+      "content": "……."
+    },
+    {
+      "id": 67,
+      "content": "Önünde, yıkılmış zemine boylu boyunca serilmiş çok sayıda Sendika üyesi ve onların ortasında hiçbir yara almamış hâlde dimdik duran çocuk vardı. Röportajcı hemen not defterini çıkarıp önündeki sahneyi harıl harıl karalamaya başlar."
+    },
+    {
+      "id": 68,
+      "content": "Az önce röportaj yaptığı, özellikle de iştahı bir hayli açık olan o çocuk, ona Dieci Birliği'nin sadece bir eğitim kurumundan ibaret olmadığını söylemişti. Fakat..."
+    },
+    {
+      "id": 69,
+      "content": "... bunu duymakla bizzat görmek iki farklı şeydi."
+    },
+    {
+      "id": 70,
+      "content": "İstilacı Sendika üyeleri de bunu zor yoldan öğreniyordu."
+    },
+    {
+      "id": 71,
+      "content": "Röportajcı, bir Birlik ofisine saldıracak kadar cüretkâr oldukları düşünüldüğünde sendika üyelerinin kollarında bir kozları olduğunu varsaymış olsa da..."
+    },
+    {
+      "id": 72,
+      "content": "... Sendika üyelerinin gözden kaçırdığı bir şey vardı."
+    },
+    {
+      "id": 73,
+      "content": "O da Dieci Birliği'nin cılız âlimlerden oluşan bir Birlik olmadığı..."
+    },
+    {
+      "id": 74,
+      "model": "뫼르소",
+      "title": "Dieci 4. Bölüm Müdürü",
+      "content": "Karşıma çıkmayı seçtiği için bu düşmana bilgeliği yumruklarımla öğrettim."
+    },
+    {
+      "id": 75,
+      "content": "... aksine, bitmek bilmeyen engin bilgi ve deneyimle bilenmiş güçlü bir yumruk olduğuydu."
+    }
+  ]
+}

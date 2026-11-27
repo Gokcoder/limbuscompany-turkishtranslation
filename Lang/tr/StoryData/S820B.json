@@ -1,0 +1,373 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "model": "홍루",
+      "content": "<i><color=#5bffde>Ey bahçenin keder taşıyıcısı, çiçek cenazesinin ağıtçısı</i></color>"
+    },
+    {
+      "id": 1,
+      "model": "홍루",
+      "content": "<i><color=#5bffde>Elinde çiçek tırmığı, gözlerinde yaşlar,</i></color>"
+    },
+    {
+      "id": 2,
+      "model": "홍루",
+      "content": "<i><color=#5bffde>Çiçekli dallara kanlı gözyaşları kazırsın.</i></color>"
+    },
+    {
+      "id": 3,
+      "model": "홍루",
+      "content": "<i><color=#5bffde>Dün gece bahçeden bir keder şarkısı duydum,</i></color>"
+    },
+    {
+      "id": 4,
+      "model": "홍루",
+      "content": "<i><color=#5bffde>Göçüp giden bir çiçekle bir kuş için yakılmış bir ağıt.</i></color>"
+    },
+    {
+      "id": 5,
+      "model": "홍루",
+      "content": "<i><color=#5bffde>Giden baharı tutmaya kâr etmedi hiçbir şey,</i></color>"
+    },
+    {
+      "id": 6,
+      "model": "홍루",
+      "content": "<i><color=#5bffde>Teslim oldum artık, dinmeyen bu sonsuz acıya kulak vererek.</i></color>"
+    },
+    {
+      "id": 7
+    },
+    {
+      "id": 8,
+      "content": "<color=#9a2d30>Şimdi anladın mı evlat? Yapabileceğin hiçbir şey yok.</color>"
+    },
+    {
+      "id": 9,
+      "content": "<color=#9a2d30>Bu yüzden...</color>"
+    },
+    {
+      "id": 10,
+      "place": "Hongyuan'da Bir Yer",
+      "content": "Sessiz, rüzgârsız kumların içinde..."
+    },
+    {
+      "id": 11,
+      "content": "... geride hiçbir şey bırakmamaya kararlı, acımasız ve durdurulamaz bir güç tarafından silinip süpürülmüş, yerle bir edilmiş bir binanın ıssız harabelerinden başka hiçbir şey yoktu."
+    },
+    {
+      "id": 12,
+      "content": "<i>Kong ailesinin başına yıkımın geldiği günü hatırla,</i>"
+    },
+    {
+      "id": 13,
+      "content": "<i>ki bu yıkımı ağır suçlarıyla kendi başlarına getirdiler.</i>"
+    },
+    {
+      "id": 14,
+      "content": "<i>Hongyuan yasalarını çiğnemek bir trajedi değildir; bu yüzden acımayı değil, yalnızca aşağılanmayı ve hor görülmeyi hak eder.</i>"
+    },
+    {
+      "id": 15,
+      "content": "<i>Bu tarihî mekân, karmanın kaçınılmazlığının bir anıtı olarak ayakta durmaktadır.</i>"
+    },
+    {
+      "id": 16,
+      "model": "이스마엘",
+      "content": "Demek burası…"
+    },
+    {
+      "id": 17,
+      "model": "이스마엘",
+      "content": "... yok edilen Kong ailesinin... binası mı?"
+    },
+    {
+      "id": 18,
+      "content": "Ishmael, binanın üzerindeki plaketi okuduktan sonra Hong Lu'ya sordu."
+    },
+    {
+      "id": 19,
+      "place": "Kong Ailesi Binasının Harabeleri",
+      "model": "홍루",
+      "content": "Evet, öyle."
+    },
+    {
+      "id": 20,
+      "model": "홍루",
+      "content": "Ve artık kullanılmıyor."
+    },
+    {
+      "id": 21,
+      "model": "싱클레어",
+      "content": "O hâlde bu binanın içindeki herkes…"
+    },
+    {
+      "id": 22,
+      "model": "그레고르",
+      "content": "……."
+    },
+    {
+      "id": 23,
+      "model": "싱클레어",
+      "content": "Böyle yok edilmeyi hak edecek... ne tür 'suçlar' işlemiş olabilirler ki...?"
+    },
+    {
+      "id": 24,
+      "model": "오티스",
+      "content": "Bu denli büyük bir binayı böylesine eksiksiz bir şekilde yerle bir edebilecek bir şey varsa, bu... basit bir Sendika ya da Fixer çatışması olamaz. Ardında bu harabeleri bırakması için burada savaştan aşağı kalır yanı olmayan bir şeyler yaşanmış olmalı."
+    },
+    {
+      "id": 25,
+      "model": "홍루",
+      "content": "Haklısın. Şehir için bile sıradışıydı."
+    },
+    {
+      "id": 26,
+      "model": "홍루",
+      "content": "Çünkü buraya Baş gelmişti."
+    },
+    {
+      "id": 27,
+      "content": "Hong Lu, karmaşık bir sorunun en bariz cevabını veriyormuş gibi yanıtlar."
+    },
+    {
+      "id": 28,
+      "model": "파우스트",
+      "content": "……."
+    },
+    {
+      "id": 29,
+      "model": "싱클레어",
+      "content": "Baş... mı."
+    },
+    {
+      "id": 30,
+      "model": "이스마엘",
+      "content": "Demek Kong ailesi… bir Tabu'yu çiğnedi..."
+    },
+    {
+      "id": 31,
+      "model": "홍루",
+      "content": "... Ve Tabu'yu ihlal eden her neyse onun en ufak bir izini bile silmek, geride kalan her şeyi temizlemek için Süpürücüler geldi."
+    },
+    {
+      "id": 32,
+      "content": "Sırf adının anılması bile Sinner'ları bu kadar sindirebiliyorsa, Baş… gerçekten de korkunç bir varlık olmalı. Bu gerçeğin ağırlığıyla amaçsızca dolanırken…"
+    },
+    {
+      "id": 33,
+      "model": "사회자",
+      "content": "Değerlendirmenin 2. turuna hoş geldiniz, sefalar getirdiniz, cesur yarışmacılar!"
+    },
+    {
+      "id": 34,
+      "content": "… Hoparlörlerden yükselen, bedensiz ama gür ve heyecanlı bir ses sessizliği bozdu."
+    },
+    {
+      "id": 35,
+      "model": "사회자",
+      "content": "Önceki sunucumuzun olası taraflılığı hakkında çok sayıda şikâyet geldiğinden, ikinci turun başlamasıyla birlikte sunuculuğu benim devralacağımı anlayışla karşılamanızı rica ediyorum..."
+    },
+    {
+      "id": 36,
+      "content": "… Görünüşe göre şu Jia Zheng sunucu koltuğundan şutlanmış."
+    },
+    {
+      "id": 37,
+      "model": "히스클리프",
+      "content": "Hey, bir dakika durun. Yukarıdakiler..."
+    },
+    {
+      "id": 38,
+      "model": "히스클리프",
+      "content": "Hah… Sakın bana canlı seyircimiz olduğunu söylemeyin."
+    },
+    {
+      "id": 39,
+      "content": "Başta harap bir çatı gibi görünen yerin, aslında seyirci koltuklarının kurulduğu alan olduğu ortaya çıktı. Tek bir boş koltuk bile göremeyeceğim kadar ağzına kadar doluydu."
+    },
+    {
+      "id": 40,
+      "model": "파우스트",
+      "content": "Koltukların diziliş biçimi göz önüne alındığında, gerçekten de seyirci olduklarını varsaymak makul olacaktır."
+    },
+    {
+      "id": 41,
+      "model": "사회자",
+      "content": "İlk turda bazı talihsiz aksaklıklar yaşandı, evet ama olsun. Aile Reisi Değerlendirmesini canlı ve bizzat izlemek için ömürde bir kez ele geçecek bir fırsat bu! Değer mi, değmez mi?"
+    },
+    {
+      "id": 42,
+      "model": "사회자",
+      "content": "Mümkün olduğunca çok insana, yazılmakta olan bu tarihe tanıklık etme fırsatı vermek istedik."
+    },
+    {
+      "id": 43,
+      "model": "사회자",
+      "content": "Pekâlâ o zaman! Oyunu tam anlamıyla başlatmadan önce, lütfen yarışmacılara kocaman bir alkış ve tezahürat gönderin! Bu meydan okumaya en iyi hâlleriyle çıksınlar!"
+    },
+    {
+      "id": 44,
+      "teller": "Seyirciler",
+      "title": "Daguanyuan",
+      "content": "EVEEEETTT!!"
+    },
+    {
+      "id": 45,
+      "model": "히스클리프",
+      "content": "Vay anasını, ne rezalet ama."
+    },
+    {
+      "id": 46,
+      "model": "히스클리프",
+      "content": "Biz burada aşağıda ecel terleri dökerken onlar kıçlarının üstüne oturmuş mısır mı patlatıyorlar?"
+    },
+    {
+      "id": 47,
+      "model": "홍루",
+      "content": "Eminim bütün gece bahis oynamışlardır."
+    },
+    {
+      "id": 48,
+      "model": "홍루",
+      "content": "Gerçi pek çoğunun bize oynadığını sanmam~"
+    },
+    {
+      "id": 49,
+      "model": "료슈",
+      "content": "Buna pişman olacaklar."
+    },
+    {
+      "id": 50,
+      "model": "이스마엘",
+      "content": "Bu arada... hâlâ kapalı alandayız, değil mi? Asansörle yukarı çıkmış olsak bile bodrumun derinliklerine inmemiş miydik? Tepemizde nasıl mavi bir gökyüzü var...?"
+    },
+    {
+      "id": 51,
+      "content": "Hong Lu hâlâ Hongyuan'ın yeraltı bölgesinde olduğumuzu açıkladı ama..."
+    },
+    {
+      "id": 52,
+      "content": "... tepelerindeki soluk mavi gökyüzüne bakınca Sinner'ların çoğu buna inanmakta güçlük çekiyordu."
+    },
+    {
+      "id": 53,
+      "model": "파우스트",
+      "content": "Bu uygulama Hongyuan'ın varlıklı sınıfıyla sınırlı olsa da pek çoğu odalarının içine yapay ortamlar kurmaya başladı. Aslında Daguanyuan içinde de buna çok benzer şekilde dekore edilmiş birkaç bina vardır."
+    },
+    {
+      "id": 54,
+      "model": "홍루",
+      "content": "Evet, büyükleri ziyarete gidilen yol da benzer şekilde dekore edilmiştir. Her zaman böyle güneşli ve yemyeşil."
+    },
+    {
+      "id": 55,
+      "model": "홍루",
+      "content": "Ve gerçek dışarıdan bile daha çok dışarıdaymış gibi hissettiriyor."
+    },
+    {
+      "id": 56,
+      "model": "로쟈",
+      "content": "Peki şu... şey ne?"
+    },
+    {
+      "id": 57,
+      "content": "Rodya'nın baktığı şeyin bir şemsiye olduğunu fark ettim. Öylesine rastgele bir yere dikilmişti ki gerçekten birinin altında oturması için oraya konduğundan şüphe ettim."
+    },
+    {
+      "id": 58,
+      "model": "홍루",
+      "content": "Ah, o bir güneş şemsiyesi."
+    },
+    {
+      "id": 59,
+      "model": "로쟈",
+      "content": "Ş-şemsiyenin ne olduğunu biliyorum tamam mı...? O eski şeyin orada tek başına ne işi var diye soruyorum."
+    },
+    {
+      "id": 60,
+      "model": "홍루",
+      "content": "Mm…"
+    },
+    {
+      "id": 61,
+      "content": "Hong Lu düşünerek başını yana eğdi."
+    },
+    {
+      "id": 62,
+      "model": "홍루",
+      "content": "Pençeler'i getiren gerçekten büyük bir zat, olan bitenin tamamını o koltuktan izledi."
+    },
+    {
+      "id": 63,
+      "model": "홍루",
+      "content": "Dört hane o şemsiyeyi orada bıraktı çünkü..."
+    },
+    {
+      "id": 64,
+      "model": "홍루",
+      "content": "... kalıcı bir hatırlatıcı olmasını istediler. Kalan haneler için de bir uyarı."
+    },
+    {
+      "id": 65,
+      "model": "싱클레어",
+      "content": "Hatırlatıcı mı? ... Neyin hatırlatıcısı?"
+    },
+    {
+      "id": 66,
+      "model": "홍루",
+      "content": "Bize izin verilmeyen şeylerin peşine düşmememiz gerektiğinin."
+    },
+    {
+      "id": 67,
+      "model": "홍루",
+      "content": "Haddimizi bilmemiz, hak ettiğimiz hayatı yaşamamız ve bu dünyadan hak ettiğimiz şekilde göçmemiz gerektiğinin."
+    },
+    {
+      "id": 68,
+      "model": "홍루",
+      "content": "... Öyle dedi büyükler."
+    },
+    {
+      "id": 69,
+      "model": "홍루",
+      "content": "Artık içeri girelim mi?"
+    },
+    {
+      "id": 70,
+      "content": "Hepimiz bu yabancı ortamda sudan çıkmış balık gibi şaşkın şaşkın bakınırken,"
+    },
+    {
+      "id": 71,
+      "content": "Hong Lu, sıradan bir gezintiye çıkmış gibi rahatça önümüzden binanın içine yürüdü."
+    },
+    {
+      "id": 72,
+      "model": "단테",
+      "content": "<Her şeyi aile büyüklerinden duyduğunu söyledin ama...>"
+    },
+    {
+      "id": 73,
+      "model": "단테",
+      "content": "<... burada olan her şeyi gördün, değil mi? Tamamını.>"
+    },
+    {
+      "id": 74,
+      "content": "Hong Lu duraksadı, sonra arkasını döndü."
+    },
+    {
+      "id": 75,
+      "model": "홍루",
+      "content": "……."
+    },
+    {
+      "id": 76,
+      "model": "홍루",
+      "content": "Evet, muhtemelen gördüm."
+    },
+    {
+      "id": 77,
+      "content": "Gülümsemesinin gerçekte ne anlama geldiğini giderek daha az anlayabiliyorum."
+    }
+  ]
+}

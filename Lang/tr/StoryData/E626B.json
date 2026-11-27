@@ -1,0 +1,709 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Mephistopheles'in İçinde",
+      "model": "단테",
+      "content": "<Demek bu geçit doğrudan Mephistopheles'e çıkıyor...?>"
+    },
+    {
+      "id": 1,
+      "model": "카세티혈귀",
+      "teller": "Cassetti",
+      "title": "Kan İblisi",
+      "content": "Her şey burada başladı... Bu... bu aptal otobüs beni uykumdan uyandırdı!"
+    },
+    {
+      "id": 2,
+      "model": "카세티혈귀",
+      "teller": "Cassetti",
+      "title": "Kan İblisi",
+      "content": "Keşke bu otobüs yük vagonunu tamamen doldurmasaydı... Geçit Törenini bu kadar erken başlatmayı planlamıyordum... hatta bir Soydaş yaratmayı bile..."
+    },
+    {
+      "id": 3,
+      "model": "다친파우스트",
+      "content": "... Dante."
+    },
+    {
+      "id": 4,
+      "model": "단테",
+      "content": "<Hm?>"
+    },
+    {
+      "id": 5,
+      "model": "다친파우스트",
+      "content": "Bağlantı yeniden kuruldu."
+    },
+    {
+      "id": 6,
+      "content": "Bağlantı mı...?"
+    },
+    {
+      "id": 7,
+      "content": "Sözlerinin aniliği beni bir anlığına düşüncelerimden kopardı. Şaşkınlıkla başımı yana eğip ona baktım; o ise gözlerini Kan İblisi'nden ayırmadan daha da kısık bir fısıltıyla yanıt verdi."
+    },
+    {
+      "id": 8,
+      "model": "다친파우스트",
+      "content": "Mephistopheles'e binmek... Faust ile olan bağlantımı yeniden kurdu."
+    },
+    {
+      "id": 9,
+      "model": "단테",
+      "content": "<…!>"
+    },
+    {
+      "id": 10,
+      "model": "단테",
+      "content": "<Bunun işe yarayacağını biliyor muydun?>"
+    },
+    {
+      "id": 11,
+      "model": "다친파우스트",
+      "content": "Hayır. Daha önce de belirttiğim gibi, bu kendi belirsiz hipotezime dayanan saf, hesaplanamaz bir kumardı."
+    },
+    {
+      "id": 12,
+      "model": "다친파우스트",
+      "content": "Bu başarı, Bayan Rodya'nın kumara olan ilgisini bir nebze anlamama yardımcı oluyor."
+    },
+    {
+      "id": 13,
+      "content": "Faust'un dudaklarında şaka yaparken belli belirsiz bir gülümseme beliriyor, ardından siliniyor."
+    },
+    {
+      "id": 14,
+      "model": "다친파우스트",
+      "content": "Bağlantı yeniden kurulduğuna göre, Gesellschaft yönetimindeki Faust'lara WARP trenlerinin iç kısımlarında bağlantının koptuğuna dair bilgiyi listelemeyi ihmal ettikleri için şikâyette bulunmak isterdim, ancak..."
+    },
+    {
+      "id": 15,
+      "model": "다친파우스트",
+      "content": "... bu duruma bir çözüm bulmak öncelikli. Bu ihmallerinin kasıtlı olduğuna inanmak için pek çok nedenim var ama... umarım durum böyle değildir."
+    },
+    {
+      "id": 16,
+      "content": "Faust sakince Kan İblisi'ne doğru ilerledi."
+    },
+    {
+      "id": 17,
+      "model": "다친파우스트",
+      "content": "... Uzlaşmamızın ayrıntılarını görüşelim. Ana kart karşılığında neyi kabul etmeye hazırsın?"
+    },
+    {
+      "id": 18,
+      "model": "카세티혈귀",
+      "teller": "Cassetti",
+      "title": "Kan İblisi",
+      "content": "Eğer sıradan birileri olsaydınız, hepinizi birer Kan Torbası'na dönüştürüp kanınızın son damlasına kadar içmek isterdim... lakin sizler alelade insanlara benzemiyorsunuz..."
+    },
+    {
+      "id": 19,
+      "model": "카세티혈귀",
+      "teller": "Cassetti",
+      "title": "Kan İblisi",
+      "content": "Arzum, bu krallığımın gizliliğini olabildiğince uzun süre korumaktır. Sizin arzunuz da buradan ayrılmak, öyle değil mi?"
+    },
+    {
+      "id": 20,
+      "model": "카세티혈귀",
+      "teller": "Cassetti",
+      "title": "Kan İblisi",
+      "content": "Bu anahtar kartı size teslim ettiğimde... ve sizler birinci sınıf koltuklarınıza döndüğünüzde... hiçbir şey olmamış gibi burada sonsuza dek mutlu yaşayacağız!"
+    },
+    {
+      "id": 21,
+      "model": "카세티혈귀",
+      "teller": "Cassetti",
+      "title": "Kan İblisi",
+      "content": "Tren vardığında da trenden inersiniz. Her şey olması gerektiği haline geri döner. Anlaşma için nasıl fikir?"
+    },
+    {
+      "id": 22,
+      "model": "다친파우스트",
+      "content": "Hiçbir şey olmamış gibi..."
+    },
+    {
+      "id": 23,
+      "model": "단테",
+      "content": "<... Faust, peki ya en başta sözleşme imzaladığımız iş ne olacak...?>"
+    },
+    {
+      "id": 24,
+      "model": "다친파우스트",
+      "content": "Varışta anılarımız ve savaşa dair tüm izler tamamen silinecek. İster başarı ister başarısızlık olsun, haberi iletmenin hiçbir yolu olmayacak."
+    },
+    {
+      "id": 25,
+      "model": "다친파우스트",
+      "content": "Onu yenebilecek imkânımız olsaydı, en azından W Şirketi sözleşmemizin başarılı olduğunu olaydan sonra bize bildirirdi. Ancak..."
+    },
+    {
+      "id": 26,
+      "model": "다친파우스트",
+      "content": "... bu mevcut senaryo elimizde gösterecek hiçbir şey, en ufak bir ipucu bile bırakmayacak ve sözleşme başarısızlıkla sonuçlanacak."
+    },
+    {
+      "id": 27,
+      "model": "다친파우스트",
+      "content": "Bununla birlikte, sözleşmeden daha öncelikli olan şey sizin ve Sinner'ların psikolojik istikrarıdır."
+    },
+    {
+      "id": 28,
+      "model": "단테",
+      "content": "<……. >"
+    },
+    {
+      "id": 29,
+      "content": "Her zaman başarılı olduğumuz söylenemezdi, bu yüzden kabullenebileceğim bir durumdu. Ama..."
+    },
+    {
+      "id": 30,
+      "model": "단테",
+      "content": "<Peki ya... bu trendeki diğer yolcular? Ve gelecekteki yolcular?>"
+    },
+    {
+      "id": 31,
+      "content": "Bu tür kaçınılmaz adaletsizliklerle ne zaman karşılaşsak Don Quixote'nin yüzünde beliren ifadeyi hatırlıyorum."
+    },
+    {
+      "id": 32,
+      "model": "다친파우스트",
+      "content": "……."
+    },
+    {
+      "id": 33,
+      "content": "Faust yanıt vermiyor."
+    },
+    {
+      "id": 34,
+      "content": "Yine de bu yanıtsızlık, başlı başına bir yanıttı."
+    },
+    {
+      "id": 35,
+      "model": "단테",
+      "content": "<... Onların... ölmesine göz mü yumacağız?>"
+    },
+    {
+      "id": 36,
+      "content": "Masum hayatlar kaybedilecek. Ancak onların hayatlarını kendi güvenliğimizin önüne koyamayız."
+    },
+    {
+      "id": 37,
+      "content": "Bu Faust'un... ve şirketin politikası olmalı."
+    },
+    {
+      "id": 38,
+      "content": "Yine de…"
+    },
+    {
+      "id": 39,
+      "model": "돈키호테다침",
+      "content": "Ben... buna izin vermeyeceğim..."
+    },
+    {
+      "id": 40,
+      "model": "단테",
+      "content": "<D-Don Quixote...>"
+    },
+    {
+      "id": 41,
+      "content": "Yaralarının yürümesini bırak sürünmesine bile izin vermeyecek kadar ağır olduğunu sanıyordum ama... saf iradesiyle acıya göğüs gererek yük vagonuna ulaşmayı başarmıştı."
+    },
+    {
+      "id": 42,
+      "model": "돈키호테다침",
+      "content": "Buna... müsamaha göstermeyeceğim... Bu alçak sefilin yaşamasına... ve yaptığı her şeye göz yummamıza... izin veremeyiz..."
+    },
+    {
+      "id": 43,
+      "model": "카세티혈귀",
+      "teller": "Cassetti",
+      "title": "Kan İblisi",
+      "content": "B-bu o...! Yine o...!"
+    },
+    {
+      "id": 44,
+      "model": "카세티혈귀",
+      "teller": "Cassetti",
+      "title": "Kan İblisi",
+      "content": "N-ne, bu trenin içinde kelimenin tam anlamıyla bir sonsuzluk boyunca kalmak mı istiyorsun? Ben... bunun neyle ilgili olduğunu biliyorum! Her şey bu anahtara bağlı, değil mi? Şunu ortadan ikiye kırdığım anda, bunun içinde çağlar boyu—"
+    },
+    {
+      "id": 45,
+      "model": "돈키호테다침",
+      "content": "Umurumda... değil... Sana çağlar boyu sürecek bir kefaret ödetmek anlamına gelse dahi... memnuniyetle kabul ederim... Alçaklığının cezasız kalmasına göz yummaktansa böylesi çok daha yeğdir... Burası senin ebedî yargı yerin olsun..."
+    },
+    {
+      "id": 46,
+      "content": "Faust ile birlikte Don Quixote'yi tuttuk. Normalde ellerimizden kurtulacak kadar güçlü olurdu ama sırf buraya kadar yürüyerek bile sınırlarını çoktan aşmıştı."
+    },
+    {
+      "id": 47,
+      "model": "돈키호테다침",
+      "content": "Faust... bırak beni...! Onun yaşamasına izin vermemelisin, Yönetici Hazretleri...!"
+    },
+    {
+      "id": 48,
+      "model": "단테",
+      "content": "<Don Quixote... O anahtarı yok etmesine izin vermek, Sinner'ları binlerce yıllık işkenceye mahkûm etmek anlamına gelir.>"
+    },
+    {
+      "id": 49,
+      "model": "돈키호테다침",
+      "content": "O hâlde bin yılları... bir zamanlar dergilerde okuduğum en heyecanlı hikâyelerle doldururum. Birlikte çabaladığımız sürece, ne kadar tarif edilemez olursa olsun... hiçbir zaman dilimi üstesinden gelemeyeceğimiz kadar büyük olmayacaktır..."
+    },
+    {
+      "id": 50,
+      "model": "다친파우스트",
+      "content": "Elbette önerinin bir çözüm olmadığının farkındasındır, Don Quixote."
+    },
+    {
+      "id": 51,
+      "model": "돈키호테다침",
+      "content": "O-o zaman başka bir yol olmalı...? Yok mu...?"
+    },
+    {
+      "id": 52,
+      "model": "돈키호테다침",
+      "content": "İkiniz de büyük bir bilgeliğe sahipsiniz... Faust, Yönetici Hazretleri... Kötüye adaleti getirip Sinner'ların da zarar görmeyeceği bir yol gerçekten yok mu...?"
+    },
+    {
+      "id": 53,
+      "model": "다친파우스트",
+      "content": "……."
+    },
+    {
+      "id": 54,
+      "content": "Çırpınışı zayıflamaya başlıyor. Ama bu bir kabulleniş değildi. Bu bir yıkılmışlıktı."
+    },
+    {
+      "id": 55,
+      "model": "단테",
+      "content": "<B-bekle! Don Quixote, HAYIR!>"
+    },
+    {
+      "id": 56,
+      "content": "Kargaşanın ortasında Kan İblisi'nin sessizce bize doğru yaklaştığını fark edemedik; son saniyede Don Quixote'yi bıraktık..."
+    },
+    {
+      "id": 57,
+      "content": "... bir saniye geç kalmıştık."
+    },
+    {
+      "id": 58,
+      "model": "카세티혈귀",
+      "teller": "Cassetti",
+      "title": "Kan İblisi",
+      "content": "Ah, Peder... günahlarımı bağışla, zira iznin olmadan bir başkasını daha yaratmak üzereyim..."
+    },
+    {
+      "id": 59,
+      "model": "카세티혈귀",
+      "teller": "Cassetti",
+      "title": "Kan İblisi",
+      "content": "Sen benim bir sonraki Soydaşım olacaksın...!"
+    },
+    {
+      "id": 60,
+      "content": "Cassetti anlamsız çığlıklar atarak Don Quixote'nin üzerine atılıyor ve daha biz bir şey yapamadan dişlerini boynuna geçiriyor."
+    },
+    {
+      "id": 61,
+      "model": "단테",
+      "content": "<…!>"
+    },
+    {
+      "id": 62,
+      "model": "다친파우스트",
+      "content": "... Ah, çözümün bu olacağını beklememiştim..."
+    },
+    {
+      "id": 63,
+      "model": "단테",
+      "content": "<Faust...? Ne demek istiyorsun... \"çözüm\" derken...?>"
+    },
+    {
+      "id": 64,
+      "model": "다친파우스트",
+      "content": "... Geçmişte gördüğüm ve az önce tekrar incelediğim bu bilgiye göre, bu..."
+    },
+    {
+      "id": 65,
+      "model": "다친파우스트",
+      "content": "Hım. ... Dante. Arkama siper al ve kesinlikle kıpırdama."
+    },
+    {
+      "id": 66,
+      "model": "다친파우스트",
+      "content": "Ve lütfen, diğer Sinner'ların az sonra yaşanacaklardan tek kelime bile duymaması gerektiğini unut—"
+    },
+    {
+      "id": 67,
+      "model": "돈키호테다침",
+      "content": "Oh."
+    },
+    {
+      "id": 68,
+      "content": "Don Quixote hafifçe havaya yükseliyor; ayakkabılarının bağcıkları kendi kendine çözülüp ayaklarından sıyrılıyor."
+    },
+    {
+      "id": 69,
+      "content": "Koşu ayakkabılarının yere düşüşünü şaşkınlıkla izliyor."
+    },
+    {
+      "id": 70,
+      "content": "Ve..."
+    },
+    {
+      "id": 71,
+      "model": "돈키호테다침",
+      "content": "AAAAAAAAGGGHHHHHHHH!"
+    },
+    {
+      "id": 72,
+      "model": "돈키호테다침",
+      "content": "GAAAAAAAAAAHHHHHHHH! ROCINANTE!!!!!!!!!!"
+    },
+    {
+      "id": 73,
+      "content": "Zihnimin bulanık arka planında dönüp duran bu soru hep vardı."
+    },
+    {
+      "id": 74,
+      "place": "Mephistopheles'in İçinde, Geçmiş",
+      "model": "단테",
+      "content": "<O koşu ayakkabılarına karşı neden hep bu kadar... korumacısın, Don Quixote?>"
+    },
+    {
+      "id": 75,
+      "model": "돈키호테",
+      "content": "Hm? Koşu ayakkabıları mı? Ah..."
+    },
+    {
+      "id": 76,
+      "model": "돈키호테",
+      "content": "Aziz Rocinante'mizden mi söz ediyorsun?"
+    },
+    {
+      "id": 77,
+      "model": "단테",
+      "content": "<Şey... evet, onlardan.>"
+    },
+    {
+      "id": 78,
+      "model": "돈키호테",
+      "content": "Ben! İyi günde kötü günde, bollukta ve kıtlıkta sevgili Rocinante ile çarpıştım. Kederde ve neşede, başıma ne kadar acımasız imtihanlar gelirse gelsin, var olduğu günden beri yanı başımda sadık bir küheylan oldu."
+    },
+    {
+      "id": 79,
+      "content": "Onları ne zaman aldığını... bilmiyor mu?"
+    },
+    {
+      "id": 80,
+      "model": "돈키호테",
+      "content": "Ah, Yönetici Hazretleri! Neden sen de Rocinante'yi selamlamadın? Bunu yapmak için pek uğurlu bir fırsat olabilir!"
+    },
+    {
+      "id": 81,
+      "model": "단테",
+      "content": "<Yok, ben böyle iyiyim...>"
+    },
+    {
+      "id": 82,
+      "model": "돈키호테",
+      "content": "Aha, bu kadar çekingen olma! Haydi, çekinme!"
+    },
+    {
+      "id": 83,
+      "model": "카론",
+      "content": "Kokuyor gibi. Küçük kız tik-tak'a kokulu şeyle işkence ediyor."
+    },
+    {
+      "id": 84,
+      "model": "돈키호테",
+      "content": "Kokmuyorlar bir kere! Ne kadar yıpranmış görünürlerse görünsünler, Rocinante tertemiz durumda...! Ayrıca, bana \"küçük kı—\" diye hitap etmeyeceksin!"
+    },
+    {
+      "id": 85,
+      "model": "카론",
+      "content": "Tahliye. Tahliye."
+    },
+    {
+      "id": 86,
+      "place": "Dante'nin Odası, Geçmiş",
+      "model": "단테",
+      "content": "<Don Quixote, bana o koşu ayakkabı— yani Rocinante'yi giyerek uyuduğunu söyleme.>"
+    },
+    {
+      "id": 87,
+      "model": "돈키호테",
+      "content": "Oho, senin gibi muhterem birinin, Yönetici Hazretleri, Rocinante'nin nasıl olduğunu sorma nezaketini göstereceğinden hep emindim!"
+    },
+    {
+      "id": 88,
+      "content": "Bu soruyu, onu pijamalarıyla... ve Rocinante'yi giymiş hâlde koridorlarda dolaşırken gören diğer Sinner'ların sayısız görgü tanıklığına dayanarak sorduğumdan bahsetmedim."
+    },
+    {
+      "id": 89,
+      "model": "돈키호테",
+      "content": "Hakikaten, Rocinante ile ben uykuda dahi birbirimize bağlı kalırız! İkimizi ayırmak mümkün değildir!"
+    },
+    {
+      "id": 90,
+      "model": "돈키호테",
+      "content": "Ne ihtiyaçtan ne de arzudan bağlıyız; biz sadece dertte ve kıvançta birbirimize kenetlenmişizdir."
+    },
+    {
+      "id": 91,
+      "content": "Şimdi düşününce, Don Quixote'nin her bir Identity'si de o koşu ayakkabısı çiftini, \"Rocinante\"yi giyiyor."
+    },
+    {
+      "id": 92,
+      "model": "단테",
+      "content": "<Onları hiç... çıkardığın oldu mu?>"
+    },
+    {
+      "id": 93,
+      "model": "돈키호테",
+      "content": "Çıkarmak mı? Tühh, ne demek istiyorsun? Yani... Rocinante'yi bedenimden ayırmak gibi mi? Ne kadar da tuhaf bir imada bulunuyorsun!"
+    },
+    {
+      "id": 94,
+      "place": -1,
+      "content": "O koşu ayakkabılarını çıkarmak akıl almaz bir fikirmiş gibi şaşkın gözlerle bana bakıyor."
+    },
+    {
+      "id": 95,
+      "content": "Onlar sadece en sevdiği koşu ayakkabılarından çok daha fazlasıydı. Bu konudaki tavrı da sağduyudan tamamen kopuktu ama kendindeki hiçbir tuhaflığın farkında değildi..."
+    },
+    {
+      "id": 96,
+      "content": "Rocinante, Don Quixote için ne ifade ediyor?"
+    },
+    {
+      "id": 97,
+      "content": "O şey aslında ne?"
+    },
+    {
+      "id": 98,
+      "place": "Mephistopheles'in İçinde",
+      "model": "단테",
+      "content": "<Gnnngh…!>"
+    },
+    {
+      "id": 99,
+      "content": "Ezici derecede güçlü bir basınç aniden patlayarak her yöne yayılıyor..."
+    },
+    {
+      "id": 100,
+      "content": "... ve metalik kan kokusu otobüsü boğarak her köşesini mide bulandırıcı dehşetiyle dolduruyor."
+    },
+    {
+      "id": 101,
+      "content": "... Ardından, karanlık."
+    },
+    {
+      "id": 102,
+      "model": "카세티혈귀",
+      "teller": "Cassetti",
+      "title": "Kan İblisi",
+      "content": "H-hayır... bu... imkânsız..."
+    },
+    {
+      "id": 103,
+      "content": "Her şeyi yutan karanlıkta tek ışığımız ses."
+    },
+    {
+      "id": 104,
+      "model": "카세티혈귀",
+      "teller": "Cassetti",
+      "title": "Kan İblisi",
+      "content": "Sen... sen... İkinci Soydaş'sın... Nasıl... Varlığını hissetmiş olmalıydım...!"
+    },
+    {
+      "id": 105,
+      "content": "Sanırım belli belirsiz bir... parıltı gördüm."
+    },
+    {
+      "id": 106,
+      "content": "Kırmızıydı... ve bir tür uzun kürk süsleme takmıştı."
+    },
+    {
+      "id": 107,
+      "content": "Ve o parıltının arasından... sanırım... kırmızı gözler gördüm."
+    },
+    {
+      "id": 108,
+      "model": "실루엣돈키호테",
+      "teller": "Don Quixote?",
+      "title": "???",
+      "content": "Soyuna ihanet günahını işledin. Hadsiz."
+    },
+    {
+      "id": 109,
+      "content": "Bu sesi tanıyorum. Ama tanımıyorum da. Daha önce hiç böylesine alçak, heybetli bir tonda duymamıştım."
+    },
+    {
+      "id": 110,
+      "content": "Kendinden aşağı varlığa doğru konuşuyor."
+    },
+    {
+      "id": 111,
+      "content": "Büzüşmüş ve diz çökmüş olan Kan İblisi titriyor... acınası."
+    },
+    {
+      "id": 112,
+      "model": "카세티혈귀",
+      "teller": "Cassetti",
+      "title": "Kan İblisi",
+      "content": "Merhamet et, ey yüce ata. İkinci Soydaş'ın merhametine sığınıyorum, İkinci Soydaş'ın merhametine sığınıyorum, yalvarı—"
+    },
+    {
+      "id": 113,
+      "model": "실루엣돈키호테",
+      "teller": "Don Quixote?",
+      "title": "???",
+      "content": "Küstah solucan."
+    },
+    {
+      "id": 114,
+      "model": "카세티혈귀",
+      "teller": "Cassetti",
+      "title": "Kan İblisi",
+      "content": "Kahhh..."
+    },
+    {
+      "id": 115,
+      "content": "Kızıl kan damlacıkları Kan İblisi'nin ağzının etrafında yavaşça yükseliyor... ardından pıhtılaşıp ağzını mühürlüyor."
+    },
+    {
+      "id": 116,
+      "model": "실루엣돈키호테",
+      "teller": "Don Quixote?",
+      "title": "???",
+      "content": "O ağzından sürünerek çıkacak hiçbir söz kulaklarıma değmez."
+    },
+    {
+      "id": 117,
+      "model": "실루엣돈키호테",
+      "teller": "Don Quixote?",
+      "title": "???",
+      "content": "Hayır..."
+    },
+    {
+      "id": 118,
+      "model": "실루엣돈키호테",
+      "teller": "Don Quixote?",
+      "title": "???",
+      "content": "Kan akışına karşı gelmeye kalkışarak soyuna ihanet günahını işlemek, atana karşı böylesine bir iğrençliğe cüret etmek... Varlığını sürdürme küstahlığına göz yumamam."
+    },
+    {
+      "id": 119,
+      "model": "카세티혈귀",
+      "teller": "Cassetti",
+      "title": "Kan İblisi",
+      "content": "Mmh! Mmppfh! Mmmphhh!!!"
+    },
+    {
+      "id": 120,
+      "model": "실루엣돈키호테",
+      "teller": "Don Quixote?",
+      "title": "???",
+      "content": "Pıhtılaş... ve sonra eriyip git."
+    },
+    {
+      "id": 121,
+      "content": "Cassetti'nin bedeni kaygan bir kan akıntısına dönüşerek sıvılaşmaya başlıyor; formu kesilip parçalanarak yere damlıyor."
+    },
+    {
+      "id": 122,
+      "content": "Tıpkı Don Quixote'nin çok sevdiği o dondurma gibi hızla ama ağır ağır eriyor—kavurucu güneşin altında ısınmış zeminde birikinti oluşturuyor."
+    },
+    {
+      "id": 123,
+      "model": "단테",
+      "content": "<……. >"
+    },
+    {
+      "id": 124,
+      "model": "실루엣돈키호테",
+      "teller": "Don Quixote?",
+      "title": "???",
+      "content": "... Ah."
+    },
+    {
+      "id": 125,
+      "model": "실루엣돈키호테",
+      "teller": "Don Quixote?",
+      "title": "???",
+      "content": "Sen."
+    },
+    {
+      "id": 126,
+      "content": "Don Quixote, şok dalgasıyla savrulup hâlâ yerde yatan bana dönüp baktı."
+    },
+    {
+      "id": 127,
+      "content": "Ve gizemli bir acıma bakışıyla bir şeyler mırıldandı."
+    },
+    {
+      "id": 128,
+      "model": "실루엣돈키호테",
+      "teller": "Don Quixote?",
+      "title": "???",
+      "content": "Demek... vaat edilen saat sensin..."
+    },
+    {
+      "id": 129,
+      "content": "Pek anlayamadığım bir şey."
+    },
+    {
+      "id": 130,
+      "model": "실루엣돈키호테",
+      "teller": "Don Quixote?",
+      "title": "???",
+      "content": "Rocinante'yi, bana..."
+    },
+    {
+      "id": 131,
+      "content": "Rocinante..."
+    },
+    {
+      "id": 132,
+      "model": "실루엣돈키호테",
+      "teller": "Don Quixote?",
+      "title": "???",
+      "content": "... Senden istirham ediyorum."
+    },
+    {
+      "id": 133,
+      "model": "단테",
+      "content": "<……. >"
+    },
+    {
+      "id": 134,
+      "content": "Dikkatlice uzanıp ayakkabılarını aldım..."
+    },
+    {
+      "id": 135,
+      "content": "Ve onları tek tek çıplak ayaklarına geçirdim."
+    },
+    {
+      "id": 136,
+      "model": "실루엣돈키호테",
+      "teller": "Don Quixote?",
+      "title": "???",
+      "content": "Ah... bir gün..."
+    },
+    {
+      "id": 137,
+      "content": "Nefesi kesildi, sendeledi ve..."
+    },
+    {
+      "id": 138,
+      "content": "... yere yığıldı."
+    }
+  ]
+}

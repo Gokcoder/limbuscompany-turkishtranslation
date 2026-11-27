@@ -1,0 +1,860 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Örümcekler Evi İleri Üssü",
+      "content": "Hohenheim bizi kablolarla, sıra sıra ekranlarla ve karmaşık semboller ile şekillerle dolu diyagramlarla kaplı bir araştırma laboratuvarına benzeyen bir yere getirdi."
+    },
+    {
+      "id": 1,
+      "model": "단테",
+      "content": "<Örümcekler Evi'nde böyle bir yer olduğunu bilmiyordum...>"
+    },
+    {
+      "id": 2,
+      "model": "파우스트",
+      "content": "Burası, Örümcek Ateşi Operasyonu'nun ardından Limbus Company tarafından inşa edilmiş bir ileri üs. Ev'in düşüşünden önce mevcut değildi."
+    },
+    {
+      "id": 3,
+      "model": "파우스트",
+      "content": "Operasyon sırasında gözlemlenen düzensiz olguların araştırılması ve ek Backdoor incelemeleri için tasarlandı."
+    },
+    {
+      "id": 4,
+      "model": "단테",
+      "content": "<Düzensiz olgular mı?>"
+    },
+    {
+      "id": 5,
+      "model": "파우스트",
+      "content": "... Bir örnek vermek gerekirse:"
+    },
+    {
+      "id": 6,
+      "model": "파우스트",
+      "content": "\"11 Numaralı Sinner'ın İşaretinin Ortaya Çıkışı ile Olası Geleceğin Tezahürü Arasındaki İlişkinin Mekânsal Analizi\" gibi araştırma konuları."
+    },
+    {
+      "id": 7,
+      "model": "단테",
+      "content": "<Anlıyorum...>"
+    },
+    {
+      "id": 8,
+      "content": "Etrafıma bakındığımda Sinclair'ı ve onun etrafını sarmış bir grup araştırmacıyı gördüm—az önce onu sürükleyip götüren o aynı insanları."
+    },
+    {
+      "id": 9,
+      "content": "Yanlarında da... ya gösteriyi izlemek ya da iş sonrası soluklanırken biraz vakit öldürmek için peşlerine takılmış bir Sinner güruhu vardı."
+    },
+    {
+      "id": 10,
+      "model": "파우스트",
+      "content": "Hohenheim. İnceleme ne kadar sürecek?"
+    },
+    {
+      "id": 11,
+      "model": "호엔하임",
+      "content": "Hmm. Sinclair'ın biyometrik değerlendirmesi tamamlandığına göre analiz cihazı artık Kalıntı için uygun olmalı."
+    },
+    {
+      "id": 12,
+      "model": "호엔하임",
+      "content": "Bu da işlemin en geç... şu andan itibaren bir saat içinde biteceği anlamına geliyor."
+    },
+    {
+      "id": 13,
+      "content": "\"Bir saat\" lafı geçince kın yeniden tıkırdadı."
+    },
+    {
+      "id": 14,
+      "content": "... Neden ya da nasıl bilmiyorum... ama sallanış biçimi... neredeyse titreyen bir çocuk gibiydi."
+    },
+    {
+      "id": 15,
+      "model": "호엔하임",
+      "content": "Yine hareket ediyor."
+    },
+    {
+      "id": 16,
+      "model": "호엔하임",
+      "content": "Gel bakalım, Ryōshū. İşleme bizzat tanıklık etmek isteyeceğini tahmin ediyorum."
+    },
+    {
+      "id": 17,
+      "model": "료슈",
+      "content": "İyi."
+    },
+    {
+      "id": 18,
+      "content": "Ryōshū ve Hohenheim kenara doğru yöneldiler—muhtemelen inceleme hemen başlayacaktı."
+    },
+    {
+      "id": 19,
+      "model": "단테",
+      "content": "<O zaman Sinclair'ın yanına gitme vakti... Bir saniye.>"
+    },
+    {
+      "id": 20,
+      "content": "Soru yağmuruna tutulan Sinclair'a doğru ilerlerken, bir sütunun arkasındaki beklenmedik bir silüet gözüme çarptı."
+    },
+    {
+      "id": 21,
+      "content": "Gelen Vespa Crabro'ydu; sırtına eğri büğrü el yazısıyla dolu büyük bir kâğıt bantlanmıştı."
+    },
+    {
+      "id": 22,
+      "model": "단테",
+      "content": "<\"Atıştırmalık... hırsızı\" mı?>"
+    },
+    {
+      "id": 23,
+      "model": "싱클레어",
+      "content": "Ah. Yönetici."
+    },
+    {
+      "id": 24,
+      "model": "카론",
+      "content": "... Charon'un atıştırmalıkları. Bay Sırık hepsini yiyip bitirmiş."
+    },
+    {
+      "id": 25,
+      "model": "베스파",
+      "content": "... Üzgünüm ama sanırım ortada bir yanlış anlaşılma var..."
+    },
+    {
+      "id": 26,
+      "model": "카론",
+      "content": "Verg. Kıçını tekmele."
+    },
+    {
+      "id": 27,
+      "model": "베르길리우스",
+      "content": "*iç çeker*"
+    },
+    {
+      "id": 28,
+      "model": "베르길리우스",
+      "content": "... Bu mesele birbirimizi suçlamaya değmeyeceği gibi, onları masanın üzerinde başıboş bıraktığı için Charon'un da bunda payı var."
+    },
+    {
+      "id": 29,
+      "model": "베르길리우스",
+      "content": "Yine de bir dahaki sefere daha dikkatli olmanı tercih ederim... Yoksa beni zor durumda bırakacaksın."
+    },
+    {
+      "id": 30,
+      "model": "베스파",
+      "content": "... Anlaşıldı."
+    },
+    {
+      "id": 31,
+      "model": "베르길리우스",
+      "content": "... Charon."
+    },
+    {
+      "id": 32,
+      "model": "카론",
+      "content": "Charon, Süper Somurtma Modu devrede. Yarım gün boyunca konuşmuyor."
+    },
+    {
+      "id": 33,
+      "model": "베르길리우스",
+      "content": "\"Süper Geçiş Acı Şekeri\" konuşlandırılıyor."
+    },
+    {
+      "id": 34,
+      "model": "카론",
+      "content": "... Bıp, bıp. Mod devre dışı."
+    },
+    {
+      "id": 35,
+      "model": "베스파",
+      "content": "Mm... Uygun bir rica mıdır emin değilim ama artık sırtımdaki kâğıdı çıkarabilir miyim...? Benim için biraz... rahatsız edici de."
+    },
+    {
+      "id": 36,
+      "model": "카론",
+      "content": "Charon bu sefer affediyor. Bir dahaki sefere, merhamet yok."
+    },
+    {
+      "id": 37,
+      "model": "베르길리우스",
+      "content": "... Şu radyo kanalını bir daha dinlemediğinden emin olsam iyi olacak."
+    },
+    {
+      "id": 38,
+      "content": "Charon, Vespa'nın sırtındaki \"Atıştırmalık Hırsızı\" yazısını sökerken Vergilius anlaşılmaz bir ifadeyle izledi."
+    },
+    {
+      "id": 39,
+      "model": "베르길리우스",
+      "content": "Bunu aklında tutsan iyi olur... Böylece elimde kalan o azıcık şeker hakkını böylesi önemsiz saçmalıklara harcadığımı düşünmek zorunda kalmam."
+    },
+    {
+      "id": 40,
+      "model": "베스파",
+      "content": "... Teşekkür ederim."
+    },
+    {
+      "id": 41,
+      "content": "Vespa kibarca teşekkür etti ama çoktan başka bir tabaktan bir şeyler alıp ağzına tıkmaya başlamıştı bile."
+    },
+    {
+      "id": 42,
+      "model": "로쟈",
+      "content": "B-bir dakika bekle... Onu sonraya saklıyordum!"
+    },
+    {
+      "id": 43,
+      "model": "베스파",
+      "content": "... Yemek seçtiğini varsaymıştım."
+    },
+    {
+      "id": 44,
+      "model": "로쟈",
+      "content": "Eh, artık biliyorsun! Ama bakıyorum da hâlâ benim payımı mideye indiriyorsun!"
+    },
+    {
+      "id": 45,
+      "model": "로쟈",
+      "content": "Öf...! <i>Benim</i> atıştırmalığımı da aldı, Verg! Kıçını tekmele!"
+    },
+    {
+      "id": 46,
+      "model": "베르길리우스",
+      "content": "... Rodion. Rodion Romanovich."
+    },
+    {
+      "id": 47,
+      "model": "베르길리우스",
+      "content": "Her bir Sinner'a ayrılan toplam atıştırmalık bütçesinin yarısının senin abur cubur masraflarına aktarıldığının farkındayım... Ve şimdi LCE'nin erzaklarına da mı dadanıyorsun?"
+    },
+    {
+      "id": 48,
+      "model": "로쟈",
+      "content": "Sakin ol~ Bunun üzerine tamamen anlaşıldı, tamam mı~?"
+    },
+    {
+      "id": 49,
+      "model": "로쟈",
+      "content": "Hem o başka, bu başka!"
+    },
+    {
+      "id": 50,
+      "model": "베르길리우스",
+      "content": "*iç çeker*"
+    },
+    {
+      "id": 51,
+      "content": "Vergilius'un alnındaki çizgiler bugün her zamankinden daha derin görünüyordu..."
+    },
+    {
+      "id": 52,
+      "content": "Onu bu bitmek bilmeyen atıştırmalık kaynaklı baş ağrısı döngüsünden kurtarmak ve kendi içimi kemiren merakımı gidermek umuduyla rehberimize yaklaştım ve tik-taklarımla onun kasvetli sessizliğini bozdum."
+    },
+    {
+      "id": 53,
+      "model": "단테",
+      "content": "<... Sinclair'ın İşareti hakkında bir şey öğrenebildik mi?>"
+    },
+    {
+      "id": 54,
+      "model": "파우스트",
+      "content": "Dante, İşaret üzerine yapılan araştırmanın sonucunu soruyor."
+    },
+    {
+      "id": 55,
+      "model": "베르길리우스",
+      "content": "Araştırmacılardan haber aldım... ama kayda değer pek bir şey çıkmadı."
+    },
+    {
+      "id": 56,
+      "model": "파우스트",
+      "content": "İşaretin gözlemlenmesi şimdiye dek yalnızca iki kişiyle sınırlı kaldı: Yönetici ve Sinclair. Olguya erişimin kısıtlı olması nedeniyle, şu ana kadar doğrulanabilen tek bilgi varlığı oldu."
+    },
+    {
+      "id": 57,
+      "model": "파우스트",
+      "content": "Gözlemlenemeyen bir şeyi araştırmak ister istemez zor olacaktır."
+    },
+    {
+      "id": 58,
+      "content": "... Faust haklı. Sinclair dışında hiçbir Sinner İşareti gerçekten göremiyor."
+    },
+    {
+      "id": 59,
+      "content": "Aynı durum araştırmacılar için de geçerli. Sonya bile bunu yalnızca seçilmiş birkaç kişinin algılayabileceğini söylemişti."
+    },
+    {
+      "id": 60,
+      "model": "파우스트",
+      "content": "İşaret taşıyan daha fazla kişi olsaydı, kapsamı daraltmak adına istatistiksel örneklerin karşılaştırmalı analizi için daha geniş bir havuzumuz olurdu..."
+    },
+    {
+      "id": 61,
+      "model": "파우스트",
+      "content": "Ancak kayıtlar uygun bir referans bulunmadığını gösteriyor. Şu an için araştırma çabaları, düzensiz olguların savaşın gerçekleştiği konuma bağlı olup olmadığı gibi değişkenleri azaltmakla sınırlı."
+    },
+    {
+      "id": 62,
+      "model": "단테",
+      "content": "<\"İşaret taşıyan kişiler\" derken... Demian ve Sansón gibi insanları mı kastediyorsun?>"
+    },
+    {
+      "id": 63,
+      "model": "로쟈",
+      "content": "Durun bir saniye, o zaman o herifler de Sinclair'ın yaptığını yapabilir mi? Aşırı güçlü bir gelecek benliklerini çekip her şeyi yerle bir edebilirler mi?"
+    },
+    {
+      "id": 64,
+      "model": "로쟈",
+      "content": "Sonya bile mi...?"
+    },
+    {
+      "id": 65,
+      "content": "Rodya'nın morali bozulmadan önce araya girip bu konuyu kapatmalıyım."
+    },
+    {
+      "id": 66,
+      "model": "단테",
+      "content": "<Öyle sanmıyorum. Ishmael ve Faust'un o zamanlar aktardığına göre...>"
+    },
+    {
+      "id": 67,
+      "model": "이스마엘",
+      "content": "Doğru. Gelecekten gelen Sinclair her İşaretin farklı bir güç taşıdığını söylemişti sanırım."
+    },
+    {
+      "id": 68,
+      "model": "이스마엘",
+      "content": "Belki de, bilirsiniz... Demian'ın Kromer'ın işini bitirmek için kullandığı o katmanlı ışık halkaları ya da Sansón'un bizi kendi \"hikâyesine\" sürüklemesi... bunlar olabilir."
+    },
+    {
+      "id": 69,
+      "model": "돈키호테",
+      "content": "... Evet, bu pekâlâ akla yatkın görünmekte."
+    },
+    {
+      "id": 70,
+      "model": "단테",
+      "content": "<Yani bunların hiçbiri henüz doğrulayabileceğimiz bilgiler değil.>"
+    },
+    {
+      "id": 71,
+      "model": "파우스트",
+      "content": "Doğru. Sizin de belirttiğiniz üzere, bu konudaki herhangi bir tartışma çılgınca tahminlerin ötesine geçemez. Henüz hiçbir şey kanıtlanmadı—dolayısıyla şu aşamada korku gereksiz bir tepki olacaktır."
+    },
+    {
+      "id": 73,
+      "model": "이상",
+      "content": "Hmm..."
+    },
+    {
+      "id": 74,
+      "model": "이상",
+      "content": "Bu en iyi ihtimalle varsayıma dayanıyor, ancak öyle görünüyor ki araştırmacılar Sinclair'ın gelecekteki benliğinin ardında bıraktığı izlerden bir hipotez çıkarmaya çalışıyorlar."
+    },
+    {
+      "id": 75,
+      "model": "히스클리프",
+      "content": "Ha, şu mesele... İşaretin bir tür Singularity ya da ona benzer bir şey olabileceği kısmı, değil mi?"
+    },
+    {
+      "id": 76,
+      "model": "뫼르소",
+      "content": "Hipotezin tam konumu, İşaretin işleyişine dair temel ilkelerin Singularity'ler veya Kalıntılar ile eşdeğer olabileceği yönündeydi."
+    },
+    {
+      "id": 77,
+      "model": "뫼르소",
+      "content": "Ancak Sinclair'dan eyleme geçirilebilir bir kanıt elde edilemediği için, şu anda bu hipotezi doğrulamanın bir yolu bulunmuyor."
+    },
+    {
+      "id": 78,
+      "model": "단테",
+      "content": "<Anlıyorum... Demek Sinclair'ı o araştırma için sürükleyip götürmelerinden bir şey çıkmadı.>"
+    },
+    {
+      "id": 79,
+      "model": "싱클레어",
+      "content": "Ah, siz de \"sürüklenip götürüldüğümü\" düşündünüz ama yine de buna göz yumdunuz, öyle mi...?"
+    },
+    {
+      "id": 80,
+      "model": "단테",
+      "content": "<Ah...! Hayır, yani demek istediğim...>"
+    },
+    {
+      "id": 81,
+      "model": "싱클레어",
+      "content": "Haha... Şaka yapıyorum. Sadece ortama ayak uydurmayı deneyeyim dedim."
+    },
+    {
+      "id": 82,
+      "content": "Eski Sinclair böyle şaka yapmayı aklının ucundan bile geçirmezdi... Son zamanlarda gerçekten değişti—iyi yönde, sanırım?"
+    },
+    {
+      "id": 83,
+      "model": "단테",
+      "content": "<Peki... Endişelenmemiz gereken bir şey oldu mu?>"
+    },
+    {
+      "id": 84,
+      "model": "이스마엘",
+      "content": "Her ihtimale karşı yakınında durdum. Ciddi bir şey çıkmadı."
+    },
+    {
+      "id": 85,
+      "model": "이스마엘",
+      "content": "Sadece biraz kan, ufak bir deri örneği aldılar... Ha, bir de İşaretin elektrik uyarımına tepki verip vermediğini kontrol ediyorlardı."
+    },
+    {
+      "id": 86,
+      "model": "싱클레어",
+      "content": "Evet. Ve, şey... ah! Birkaç anket de doldurmam gerekti."
+    },
+    {
+      "id": 87,
+      "model": "싱클레어",
+      "content": "\"Lütfen savaştan hatırladıklarınızı tam olarak yaşandığı gibi anlatın\" ya da \"Bilincinizi yeniden kazandığınızda hissettiğiniz duyumları listeleyin\" gibi şeyler."
+    },
+    {
+      "id": 88,
+      "model": "이상",
+      "content": "Ve... o ana dair anıların henüz geri dönmedi mi?"
+    },
+    {
+      "id": 89,
+      "model": "싱클레어",
+      "content": "Hayır... Aslında bir daha geri gelirler mi bilmiyorum. Faust onların yalnızca gelecekteki benliğimde var olduğunu söyledi, yani..."
+    },
+    {
+      "id": 90,
+      "model": "싱클레어",
+      "content": "Bir dakika, ama gelecekteki benliğimin o anılara sahip olabilmesi için... en başta onları benim taşımam gerekmez mi? Şey... hangisi önce gelir?"
+    },
+    {
+      "id": 91,
+      "model": "이상",
+      "content": "Görünüşe göre bir paradoks. Hm... bu durumda..."
+    },
+    {
+      "id": 92,
+      "model": "파우스트",
+      "content": "O Sinclair, pek çok olası gelecek arasındaki yalnızca bir dal."
+    },
+    {
+      "id": 93,
+      "model": "이상",
+      "content": "Eğer gelecek, durmaksızın çatallanarak sınırsız dallara ayrılıyorsa... o zaman belirli bir geleceği oluşturan bilgi bütünü, tozdan bile daha geçici zerrelere dağılır; yönünü tersine çevirip şu an var olan benliğe giden yolu asla bulamayacak kadar küçülür... Öne sürülen teori bu mudur?"
+    },
+    {
+      "id": 94,
+      "model": "파우스트",
+      "content": "Kesinlik değil, ancak makul bir yorum."
+    },
+    {
+      "id": 95,
+      "model": "히스클리프",
+      "content": "Başladınız yine, sadece sizin tayfanın anladığı o saçmalıklara..."
+    },
+    {
+      "id": 96,
+      "model": "히스클리프",
+      "content": "Hey. Hatırlasa da hatırlamasa da o gelecekten gelen herif bunun içinden çıktı, değil mi?"
+    },
+    {
+      "id": 97,
+      "model": "히스클리프",
+      "content": "O zaman bir parçası hâlâ içeride bir yerlerde kalmış olmalı, ha? Kas hafızası falan gibi, belki o zamanki numaralardan bazılarını hâlâ yapabilir..."
+    },
+    {
+      "id": 98,
+      "model": "싱클레어",
+      "content": "O zamanki numaralar mı...?"
+    },
+    {
+      "id": 99,
+      "model": "히스클리프",
+      "content": "Duyduğuma göre orada bayağı iyi iş çıkarmışsın. Hatta o... zil zurna sarhoş moruktan kaptığın numarayı bile çekmişsin, doğru mu?"
+    },
+    {
+      "id": 100,
+      "model": "이스마엘",
+      "content": "Sadece o da değil. Şu \"Mang (望)\" tekniğini de oldukça zahmetsizce kullanıyordu."
+    },
+    {
+      "id": 101,
+      "model": "히스클리프",
+      "content": "Ne?! Şu parlayan halka şeyini mi?!"
+    },
+    {
+      "id": 102,
+      "model": "이스마엘",
+      "content": "Aynen, o parlayan halka şeyini. Silahının etrafına dolanmış iki tane vardı."
+    },
+    {
+      "id": 103,
+      "model": "싱클레어",
+      "content": "Parlayan halka şeyini ben mi kullandım?!"
+    },
+    {
+      "id": 104,
+      "model": "단테",
+      "content": "<.......>"
+    },
+    {
+      "model": "싱클레어",
+      "content": "... B-bunu ilk kez duyuyorum..."
+    },
+    {
+      "id": 105,
+      "model": "로쟈",
+      "content": "... Pekâlâ, nedir bu parlayan halka şeyi tam olarak? Bilen var mı?"
+    },
+    {
+      "id": 106,
+      "model": "싱클레어",
+      "content": "Şey... Belki fiziksel kapasiteyi artıran bir tekniktir?"
+    },
+    {
+      "id": 107,
+      "model": "로쟈",
+      "content": "Yani, seni epey sert yapan o gösterişli aura işin bir parçası herhalde. Ama bundan daha fazlası olmalı, değil mi...?"
+    },
+    {
+      "id": 109,
+      "model": "히스클리프",
+      "content": "Bilemem... Parmakların kendi üyelerine aktardığı gizli bir şey olabilir. Teknik, teçhizat... öyle bir şey işte."
+    },
+    {
+      "id": 110,
+      "model": "히스클리프",
+      "content": "Baksanıza—şu siyah şapkalı lider, o Lei Heng pisliği... ve dövüştüğümüz Sütbabalar. Hepsi Parmaklardan değil mi?"
+    },
+    {
+      "id": 111,
+      "model": "이상",
+      "content": "Hm... bu fikir çözülüyor gibi görünüyor... zira LCD arasında bile onu kullanmayı başaranlar vardı."
+    },
+    {
+      "id": 112,
+      "model": "이스마엘",
+      "content": "Vergilius da öyle."
+    },
+    {
+      "model": "히스클리프",
+      "content": "Hm... yani ne, sadece harbi sağlam piçler mi kullanabiliyor bunu? Sosyetik, üst düzey bir numara falan mı?"
+    },
+    {
+      "id": 113,
+      "content": "Kimse özellikle yönlendirmeden, Sinner'lar bakışlarını yavaşça Vergilius ile Vespa'ya çevirdi."
+    },
+    {
+      "id": 114,
+      "model": "베스파",
+      "content": "Hm..."
+    },
+    {
+      "id": 115,
+      "model": "베스파",
+      "content": "Ben de onu yalnızca takım liderimden öğrendim. Shin (心) hakkında duyusal bir kavrayışım var ama çok derin bir şey bildiğimi iddia edemem."
+    },
+    {
+      "model": "베스파",
+      "content": "Ancak paylaşabileceğim birkaç söylenti var, gerçi hepsi de sağlam bir kaynaktan yoksun."
+    },
+    {
+      "id": 116,
+      "model": "싱클레어",
+      "content": "Söylentiler mi...?"
+    },
+    {
+      "id": 117,
+      "model": "베스파",
+      "content": "Seçkin Fixer'lar ve Birlik liderliği arasında dolaşıyordu."
+    },
+    {
+      "id": 118,
+      "model": "베스파",
+      "content": "Shin adında bir gücün var olduğu—pahalı bakım masrafları ödemeden bedeni güçlendirebildiği söyleniyordu."
+    },
+    {
+      "id": 119,
+      "model": "돈키호테",
+      "content": "Fixer'lar arasında bir söylenti mi dersin?"
+    },
+    {
+      "id": 120,
+      "model": "베스파",
+      "content": "Evet. Hatta onu ortaya çıkarma tekniği—aslında nasıl yapılacağına dair ipuçları—kulaktan kulağa yayıldı."
+    },
+    {
+      "id": 121,
+      "model": "뉴키라",
+      "content": "Ha evet, mantıklı. Şu son derginin ek videosundaki Süper Çaylak Köşesi var ya? Eleman onunla resmen şov yapıyordu—silahına parlak bir Mang dolayıp tam anlamıyla hava basıyordu!"
+    },
+    {
+      "id": 122,
+      "model": "돈키호테",
+      "content": "Hm? Öyle görünür ki gözlerim henüz bir videoda böylesi bir mucizeye tanıklık etme şerefine erişemedi..."
+    },
+    {
+      "id": 123,
+      "model": "뉴키라",
+      "content": "Dur, ciddi misin? Son sayıda var. Resmen arka kapağındaki video kasetin içinde. Belki gözünden kaçmıştır?"
+    },
+    {
+      "id": 124,
+      "model": "돈키호테",
+      "content": "Video... \"kaseti\" mi? Şey..."
+    },
+    {
+      "id": 125,
+      "model": "돈키호테",
+      "content": "Heyhat, şey... Nice haftalardır Mephi'den ayrı düştüğüm için, yalnızca önceki kroniği değil, en sonuncusunu da okuma şansından mahrum kaldım..."
+    },
+    {
+      "id": 126,
+      "model": "돈키호테",
+      "content": "Kh... Vah bana...! Döndüğümde, gece boyunca o maceracı Fixer'ların asil kahramanlıklarıyla ziyafet çekeceğim...!"
+    },
+    {
+      "id": 127,
+      "content": "Don Quixote dramatik bir şekilde tam bir çaresizlik sarmalına girerken, Outis bakışlarını şüpheyle kısarak konuşmaya girdi."
+    },
+    {
+      "id": 128,
+      "model": "오티스",
+      "content": "... Hatırladığım kadarıyla, Shin örtüsü kullanıcılarına yüksek derecede fiziksel güçlendirme sağlıyor."
+    },
+    {
+      "id": 129,
+      "model": "오티스",
+      "content": "Erzak olmadan takviye diye bir şey yoktur. Bu büyüklükte hiçbir güç, onu kullanmanın gerektirdiği eşdeğer bir bedel olmadan gelmez."
+    },
+    {
+      "id": 130,
+      "model": "베르길리우스",
+      "content": "O güç..."
+    },
+    {
+      "id": 131,
+      "model": "베르길리우스",
+      "content": "... tezahür etmek için duyguya ve iradeye dayanır. Çıktısı, protez ve güçlendirmeler gibi tutarlı değildir."
+    },
+    {
+      "id": 132,
+      "model": "베르길리우스",
+      "content": "Ve nasıl kullanıldığına bağlı olarak, talep ettiği \"bedel\" sizin kullandığınız E.G.O ile kıyaslanabilecek seviyelere ulaşabilir."
+    },
+    {
+      "id": 133,
+      "model": "이상",
+      "content": "... Yani zihin üzerinde bir yük oluşturduğunu söylüyorsunuz."
+    },
+    {
+      "id": 134,
+      "model": "베스파",
+      "content": "İsterseniz size temellerini anlatabilirim."
+    },
+    {
+      "id": 135,
+      "model": "오티스",
+      "content": "... Gözlemlediğim kadarıyla, hatırı sayılır bir güce sahip olanlara mahsus bir teknik gibi görünüyordu. Şu anki seviyemizde... bundan faydalanabileceğimizi varsaymak mantıksız olmaz mı?"
+    },
+    {
+      "id": 136,
+      "model": "베스파",
+      "content": "Bu konuda... Takım Liderimiz yoğun bir araştırma yürütüyordu,"
+    },
+    {
+      "id": 137,
+      "model": "베스파",
+      "content": "ve ona göre, fiziksel gücün kendisinin Shin öğrenme ve kullanma yeteneği üzerinde pek bir etkisi yok."
+    },
+    {
+      "id": 138,
+      "model": "베르길리우스",
+      "content": "......."
+    },
+    {
+      "id": 139,
+      "model": "베르길리우스",
+      "content": "Sarı Zıpkın'ın da dediği gibi,"
+    },
+    {
+      "id": 140,
+      "model": "베르길리우스",
+      "content": "özünde, doğru eğitim yöntemini bildiği sürece hemen hemen herkesin öğrenebileceği bir güçtür."
+    },
+    {
+      "id": 141,
+      "model": "베스파",
+      "content": "......."
+    },
+    {
+      "id": 142,
+      "content": "\"Sarı Zıpkın\" sözü Vergilius'un dudaklarından döküldüğü an Vespa'nın kaşları belirgin bir şekilde seğirdi."
+    },
+    {
+      "id": 143,
+      "content": "Evet, kendi unvanının pek hayranı değil gibi görünüyor. \"Sarı Zıpkın\"... Hmm."
+    },
+    {
+      "id": 144,
+      "content": "Eh, yakışıyor bence... Kıyafetlerinde o sarı şeritler var ve zıpkın da kullanıyor. Buna itiraz edebilir mi?"
+    },
+    {
+      "id": 145,
+      "model": "베르길리우스",
+      "content": "Abartmam gerekirse, Sinner Yi Sang'ın sözleşme öncesi hali bile bunu öğrenmeyi başarabilirdi."
+    },
+    {
+      "id": 146,
+      "model": "이상",
+      "content": "... N-neden benim bu benliğim kıyaslama noktası olarak seçilmek zorunda?"
+    },
+    {
+      "id": 147,
+      "model": "히스클리프",
+      "content": "Yani... buradaki en... çıtkırıldım kişi sensin de ondan."
+    },
+    {
+      "id": 148,
+      "model": "싱클레어",
+      "content": "Üzerine alınma..."
+    },
+    {
+      "id": 149,
+      "model": "이상",
+      "content": "Ahhh..."
+    },
+    {
+      "id": 150,
+      "model": "베르길리우스",
+      "content": "Yine de, herkesin kolaylıkla kavrayabileceği bir güç olduğunu varsaymak hata olur."
+    },
+    {
+      "id": 151,
+      "model": "베르길리우스",
+      "content": "\"Sinner'lar\" olarak sözleşmeyle bağlı olduğunuz sürece... onu kullanma yeteneğiniz ciddi ölçüde kısıtlanacaktır,"
+    },
+    {
+      "id": 152,
+      "model": "베르길리우스",
+      "content": "tabii belirli Identity'lere bel bağlamazsanız ya da olağanüstü bir durumla karşılaşmazsanız."
+    },
+    {
+      "id": 153,
+      "model": "히스클리프",
+      "content": "Tch… Yazık olmuş. İşe yarardı."
+    },
+    {
+      "id": 154,
+      "model": "뉴키라",
+      "content": "... Hey, peki ya ben? Ben de öğrenebilir miyim?"
+    },
+    {
+      "id": 155,
+      "content": "Parmaklarıyla oynayıp duran Kira, soruyu daha fazla içinde tutamamış gibi kolunu kaldırıp sordu."
+    },
+    {
+      "id": 156,
+      "content": "Düşününce... Orta Parmak Sütbabası hiç Shin ya da Mang kullanmadı."
+    },
+    {
+      "id": 157,
+      "model": "뉴키라",
+      "content": "Babam bana bunu nasıl kullanacağımı hiç öğretmedi... Böyle aptalca bir koltuk değneği olmadan da güçlenebileceğimi söylerdi hep."
+    },
+    {
+      "id": 158,
+      "model": "베스파",
+      "content": "Hah! Sana öğretmediğinden değil. <i>Öğretemezdi</i>."
+    },
+    {
+      "id": 159,
+      "model": "베스파",
+      "content": "Muhtemelen kendi günahları üzerine bir kez bile düşünmemiş bir adamdı. Onun gibi bir pislik, en başta böyle bir gücü kavramaktan bile aciz olurdu."
+    },
+    {
+      "id": 160,
+      "model": "뉴키라",
+      "content": "......."
+    },
+    {
+      "id": 161,
+      "content": "Konu ne zaman Parmaklara gelse Vespa'nın yanıtları her seferinde zehirli bir nefretle damlıyor."
+    },
+    {
+      "id": 162,
+      "content": "Kira da bunu fark etmiş olmalı ya da belki sadece karşılık verecek doğru kelimeleri bulamadı."
+    },
+    {
+      "id": 163,
+      "content": "Her iki durumda da dilini tuttu; ifadesi, hayal kırıklığı ile üzüntüye fazlaca benzeyen bir şeyin karışımına büründü."
+    },
+    {
+      "id": 164,
+      "model": "베르길리우스",
+      "content": "Bunu bir evet-hayır sorusuna indirgemek istiyorsan... o zaman evet. Şans senden yana olduğu sürece öğrenebilirsin."
+    },
+    {
+      "id": 165,
+      "model": "베르길리우스",
+      "content": "Tabii, şirketin senin... varlığını sürdürmene müsamaha göstermeye karar verdiğini varsayarsak."
+    },
+    {
+      "id": 166,
+      "model": "뉴키라",
+      "content": "... Anladığımı zaten söylemiştim."
+    },
+    {
+      "id": 167,
+      "model": "베르길리우스",
+      "content": "Şu anki haliyle, infazı bekleyen bir dosyadan başka bir şey değilsin. Açık konuşmak gerekirse, bir müttefikten ziyade bir tehdide daha yakınsın."
+    },
+    {
+      "id": 168,
+      "model": "베르길리우스",
+      "content": "Yönetici ve Sinner'lar sana hoşgörülü davranıyor diye rehavete kapılma. Çizgiden çıkarsan, bedelini ödeyen sen olursun."
+    },
+    {
+      "id": 169,
+      "content": "Vergilius'un söylediklerinde itiraz edebileceğim hiçbir şey yoktu."
+    },
+    {
+      "id": 170,
+      "content": "Kira, Örümcekler Evi'nin bir üyesiydi. Onlarca LCE araştırmacısını katletti..."
+    },
+    {
+      "id": 171,
+      "content": "... ve bize bir daha hatırlamak istemeyeceğimiz pek çok anı bıraktı."
+    },
+    {
+      "id": 172,
+      "content": "Şimdilik sadece... birlikte çalışıyoruz. Bu karara karşı çıkmamamız, ona karşı kötü hisler beslemediğimiz anlamına gelmiyor."
+    },
+    {
+      "id": 173,
+      "content": "Kira'yı düşünceleriyle baş başa bırakan Sinner'lar, kendi işlerine—atıştırmalıklara, boş sohbetlere ve LCE etrafında olup bitenlere dair konuşmalara—geri döndüler."
+    },
+    {
+      "id": 174,
+      "model": "호엔하임",
+      "content": "İnceleme tamamlandı."
+    },
+    {
+      "id": 175,
+      "model": "호엔하임",
+      "content": "Sonuçları hep birlikte duymanızda bir sakınca olacağını sanmıyorum."
+    },
+    {
+      "id": 176,
+      "content": "Ve biz daha ne olduğunu anlamadan, Hohenheim ile Ryōshū geri döndüler."
+    }
+  ]
+}

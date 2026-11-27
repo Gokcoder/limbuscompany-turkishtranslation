@@ -1,0 +1,624 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Daguanyuan Köşkü",
+      "model": "단테",
+      "content": "<Tadı nasıl? Xichun'un bize verdiği çay yapraklarıyla demlediklerini söylediler. Adı Baihao Yinzhen'miş... öyle bir şeydi sanırım?>"
+    },
+    {
+      "id": 1,
+      "model": "홍루",
+      "content": "Mm~ Boğazdan kolayca kayıp giden hoş bir çay. Yine de Xiren'inki kadar iyi değil."
+    },
+    {
+      "id": 2,
+      "model": "단테",
+      "content": "<... Öyle mi?>"
+    },
+    {
+      "id": 3,
+      "content": "Daguanyuan'ın serin rüzgârı bu köşkün altından eser."
+    },
+    {
+      "id": 4,
+      "content": "Büyük bir olayı daha sağ salim atlattığımıza göre, her zamanki gibi Sinner'lar ile birkaç danışma görüşmesi yapmayı planlıyordum. Ama..."
+    },
+    {
+      "id": 5,
+      "content": "... Mephistopheles'in ne zaman döneceğinden emin olamadığım için görüşmeleri dışarıda yapmaya karar verdim."
+    },
+    {
+      "id": 6,
+      "content": "Eh... arada sırada mekân değişikliği fena olmaz."
+    },
+    {
+      "id": 7,
+      "model": "단테",
+      "content": "<Bu sohbete katılmayı ne kadar istesem de... bu şeyin ağzı yok.>"
+    },
+    {
+      "id": 8,
+      "model": "홍루",
+      "content": "Ah... bu senin için hassas bir konu olmalı, Dante."
+    },
+    {
+      "id": 9,
+      "model": "홍루",
+      "content": "Bu hissi daha önce de dile getirmiştin, hatırlıyor musun? Ne zaman birlikte bir şeyler atıştırsak buna benzer şeyler söylerdin."
+    },
+    {
+      "id": 10,
+      "model": "홍루",
+      "content": "WARP trenindeki ikram yemeğini de Rodya'ya vermiştin, hem... hm, o zamanlar tadını merak etmiş olmalısın."
+    },
+    {
+      "id": 11,
+      "model": "단테",
+      "content": "<Ş-şey, bilirsin... o kadar da kötü değil.>"
+    },
+    {
+      "id": 12,
+      "model": "홍루",
+      "content": "Ben olsam pişmanlık ve hüzün duyardım sanırım. Neredeyse trajik bir durum gibi..."
+    },
+    {
+      "id": 13,
+      "content": "Hong Lu, Daguanyuan'ın Hiyerarklarını bağlayan döngüyü koparıp Xianren'leri tapınaklarına mühürlediğinden beri..."
+    },
+    {
+      "id": 14,
+      "content": "... yüzünde daha önce hiç görmediğim pek çok ifade belirmeye başladı."
+    },
+    {
+      "id": 15,
+      "content": "Üstelik son zamanlarda, eski hâlinin olduğu gibi kabullenip geçeceği konularda bile duygularını ve düşüncelerini ifade etmeye özellikle çabaladığı izlenimine kapılıyorum."
+    },
+    {
+      "id": 16,
+      "content": "Eski bir bendin yıkılıp taze kaynak sularının özgürlüğe akması gibi..."
+    },
+    {
+      "id": 17,
+      "model": "홍루",
+      "content": "Sana bir ağız veremem ama tatları en ince ayrıntısına kadar anlatacağım konusunda bana güvenebilirsin. Bu yüzden ne zaman istersen sormaktan çekinme~"
+    },
+    {
+      "id": 18,
+      "model": "단테",
+      "content": "<Evet, teşekkürler.>"
+    },
+    {
+      "id": 19,
+      "content": "Ve dürüst olmak gerekirse, bunun iyi bir şey olduğunu düşünüyorum. Özellikle de her şeyden çok, Hong Lu'nun bu anlardan usulca keyif aldığını hissedebildiğim için."
+    },
+    {
+      "id": 20,
+      "content": "Sanırım danışma notlarıma onun için gönül rahatlığıyla 'çok olumlu değişimler yaşıyor' diye yazabilirim—"
+    },
+    {
+      "id": 21,
+      "model": "홍루",
+      "content": "Gerçi bunların ne kadarı sana geçer bilemiyorum... ne de olsa muhtemelen yemeklerin tadını bile hatırlamıyorsundur~"
+    },
+    {
+      "id": 22,
+      "content": "... bunu 'çok olumlu değişimlere ulaşma yolunda ilk adımı attı' olarak değiştireyim en iyisi."
+    },
+    {
+      "id": 23,
+      "model": "싱클레어",
+      "content": "Ş-şey, affedersiniz! Yönetici!"
+    },
+    {
+      "id": 24,
+      "content": "Tam o sırada Sinclair koşa koşa köşke, yanımıza geldi."
+    },
+    {
+      "id": 25,
+      "model": "단테",
+      "content": "<... Neler oluyor?>"
+    },
+    {
+      "id": 26,
+      "model": "싱클레어",
+      "content": "G-görüşmenin ortasında olduğunuzu biliyorum ama, şey... girişin orada ev kadar kocaman bir kamyon var da..."
+    },
+    {
+      "id": 27,
+      "model": "싱클레어",
+      "content": "Demem o ki, gelip bunu görmeniz gerekebilir!"
+    },
+    {
+      "id": 28,
+      "place": "Daguanyuan Ön Kapıları",
+      "model": "히스클리프",
+      "content": "Hey, Saat Kafa."
+    },
+    {
+      "id": 29,
+      "model": "단테",
+      "content": "<Bu...?>"
+    },
+    {
+      "id": 30,
+      "content": "Kamyon gerçekten de devasaydı—Sinclair'in kopardığı bunca yaygarayı kesinlikle hak ediyordu. Ama..."
+    },
+    {
+      "id": 31,
+      "model": "그레고르",
+      "content": "Vay be... şuna da bakın hele, değil mi?"
+    },
+    {
+      "id": 32,
+      "content": "... bana kalırsa diğer Sinner'lar bu durumdan pek de endişelenmiş gibi görünmüyordu."
+    },
+    {
+      "id": 33,
+      "model": "단테",
+      "content": "<Burada her şey yolunda mı...? Umarım Daguanyuan'a yeni bir saldırı değildir...>"
+    },
+    {
+      "id": 34,
+      "model": "히스클리프",
+      "content": "Ha? Yok, değil. Yani... ilk başta biz de ondan şüphelendik ama sorun yok."
+    },
+    {
+      "id": 35,
+      "model": "이스마엘",
+      "content": "Otobüsteki kimse gözlem yapmayı bilmiyor da ondan. Her şey ayrıntılarda gizli, anlıyor musunuz?"
+    },
+    {
+      "id": 36,
+      "model": "이스마엘",
+      "content": "Bakın, tam orada. Şirket logosu."
+    },
+    {
+      "id": 37,
+      "model": "단테",
+      "content": "<... Nerede?>"
+    },
+    {
+      "id": 38,
+      "model": "이스마엘",
+      "content": "Cidden mi? Tam orada, şu köşede işte."
+    },
+    {
+      "id": 39,
+      "content": "Ishmael sesindeki belirgin bıkkınlıkla aracın üzerindeki bir yeri işaret etti. İşaret ettiği şeye gözlerimi kısarak dikkatle baktım..."
+    },
+    {
+      "id": 40,
+      "content": "... ve aracın üzerine boyanmış Limbus Company logosunu seçmeyi başardım."
+    },
+    {
+      "id": 41,
+      "content": "Avuç içi kadardı."
+    },
+    {
+      "id": 42,
+      "model": "이스마엘",
+      "content": "Ben onu gösterdiğimde kamyonu milyon parçaya ayırmalarına <i>ramak</i> kalmıştı."
+    },
+    {
+      "id": 43,
+      "model": "그레고르",
+      "content": "Doğrusu, onun ne olduğunu seçebilmene bile şaşırdım... Bana bir lekeden başka bir şeye benzemiyor gibi geldi. Yaş ilerleyince ilk giden şey gerçekten de gözler oluyor galiba."
+    },
+    {
+      "id": 44,
+      "model": "로쟈",
+      "content": "Yaniii~ bu kadar küçük ve göze çarpmayan bir şey yapmaları biraz da onların suçu, değil mi ama?"
+    },
+    {
+      "id": 45,
+      "model": "뉴소드",
+      "content": "Çünkü halka açık bir araç değil."
+    },
+    {
+      "id": 46,
+      "content": "Saude ellerini silkeleyerek ve birkaç homurtuyu duymazdan gelerek aramıza katıldı."
+    },
+    {
+      "id": 47,
+      "model": "뉴소드",
+      "content": "Bu, LCE Departmanı'nın kullandığı bir araştırma aracı. Daha önce bir kez binmiştiniz, hatırladınız mı?"
+    },
+    {
+      "id": 48,
+      "model": "뫼르소",
+      "content": "... Mm. Kamyonun kaplama panelinin malzemesinden ve renginden yola çıkarak, bunun düzenli kontrol için kullanılan aynı taşıma aracı olduğu sonucuna varılabilir."
+    },
+    {
+      "id": 49,
+      "model": "뉴소드",
+      "content": "Aynen öyle."
+    },
+    {
+      "id": 50,
+      "model": "뉴소드",
+      "content": "Siz onu kullanıp LCE'ye sağ salim ulaştığınızdan beri biz de LCC üssünü taşımak için kullanıyoruz."
+    },
+    {
+      "id": 51,
+      "model": "히스클리프",
+      "content": "... Bir dakika, yani biz sizin kobaylarınız mıydık?"
+    },
+    {
+      "id": 52,
+      "model": "뉴소드",
+      "content": "VE bilin bakalım ne oldu! Tam bugün, başka bir ekibi nakletmek için kamyonu açtığımızda..."
+    },
+    {
+      "id": 53,
+      "model": "히스클리프",
+      "content": "Hey, beni görmezden gelme!"
+    },
+    {
+      "id": 54,
+      "content": "Saude, Heathcliff'in sorusuna cevap vermek yerine..."
+    },
+    {
+      "id": 55,
+      "place": -1,
+      "content": "... kamyona doğru yürüyüp arka kapılarını ardına kadar açtı."
+    },
+    {
+      "id": 56,
+      "place": "LCE Araştırma Aracı",
+      "content": "İçeride, o zamanlar gördüğümüz aynı makine yığınını ve..."
+    },
+    {
+      "id": 57,
+      "model": "단테",
+      "content": "<Hey, bu ışık...>"
+    },
+    {
+      "id": 58,
+      "content": "... artık aşina olduğumuz o yeşil ışığı gördük."
+    },
+    {
+      "id": 59,
+      "model": "파우스트",
+      "content": "... Anlıyorum."
+    },
+    {
+      "id": 60,
+      "model": "파우스트",
+      "content": "Saude, o zamandan beri bu araçta başka bir değişiklik yapıldı mı?"
+    },
+    {
+      "id": 61,
+      "model": "뉴소드",
+      "content": "Hm... şey, ayrıntılarından emin değilim ama LCE'nin baş araştır—"
+    },
+    {
+      "id": 62,
+      "model": "파우스트",
+      "content": "Hohenheim."
+    },
+    {
+      "id": 63,
+      "model": "뉴소드",
+      "content": "Evet, o. İkiniz... yakın tanışıyor musunuz?"
+    },
+    {
+      "id": 64,
+      "model": "파우스트",
+      "content": "Pek sayılmaz. Ancak ufak ama sayıca çok olan hatalarını akılda tutmaya özen gösteririm."
+    },
+    {
+      "id": 65,
+      "content": "... Kulağa garip bir şekilde mutlu geliyor."
+    },
+    {
+      "id": 66,
+      "model": "뉴소드",
+      "content": "Neyse, bize verdiği araştırma raporuna göre araç, Limbus Company'nin diğer departmanlarında da genel kullanıma imkân tanıyacak şekilde modifiye edilmiş."
+    },
+    {
+      "id": 67,
+      "model": "뉴소드",
+      "content": "LCB'nin otobüsü—Mephistopheles, değil mi? Raporda o otobüsün Arka Kapısı referans alınarak bu araca çeşitli işlevler eklendiğinden bahsediliyordu. Ve..."
+    },
+    {
+      "id": 68,
+      "model": "파우스트",
+      "content": "Bu da söz konusu olgunun neden burada gerçekleştiğini açıklıyor..."
+    },
+    {
+      "id": 69,
+      "model": "파우스트",
+      "content": "Walpurgis Night."
+    },
+    {
+      "id": 70,
+      "model": "돈키호테",
+      "content": "Lakin... otobüs koltuklarında oturmazken bu nasıl mümkün olabilir?"
+    },
+    {
+      "id": 71,
+      "model": "파우스트",
+      "content": "Teorik olarak imkânsız değil."
+    },
+    {
+      "id": 72,
+      "model": "파우스트",
+      "content": "Motorunu oluşturan teknolojinin bazı temel parçaları Hohenheim ile paylaşılmıştı; motorun etkisinin oraya da aktarılması ihtimal dahilindedir."
+    },
+    {
+      "id": 73,
+      "model": "파우스트",
+      "content": "... Ancak bu aracı tam olarak hangi yolla etkilediğinin incelenmesi gerekiyor."
+    },
+    {
+      "id": 74,
+      "model": "이상",
+      "content": "Yokluğumuzu ve akabinde otobüsten ayrı düşüşümüzü idrak etmiş gibi görünüyor..."
+    },
+    {
+      "id": 75,
+      "model": "이상",
+      "content": "Ola ki bir Golden Bough'un varlığına tepki veriyor olabilir mi...?"
+    },
+    {
+      "id": 76,
+      "model": "파우스트",
+      "content": "Şu anda Mephistopheles'in içinde Vergilius, Charon ve Pilot dahil olmak üzere çeşitli LCCB üyeleri bulunmaktadır. Dolayısıyla..."
+    },
+    {
+      "id": 77,
+      "model": "파우스트",
+      "content": "... eğer çok uzağa gittilerse, tahminin doğru olabilir."
+    },
+    {
+      "id": 78,
+      "model": "파우스트",
+      "content": "Ya da... Etrafımızı saran koşullar ne olursa olsun Walpurgis Night ile karşılaşmamızı sağlayan bir akış mevcuttur... belki de."
+    },
+    {
+      "id": 79,
+      "content": "Faust düşünceli bir şekilde uzaklara bakarak kendi kendine konuştuktan sonra, hafif bir kabullenmişlikle yeniden bize döndü."
+    },
+    {
+      "id": 80,
+      "model": "파우스트",
+      "content": "Yolu göster, Dante."
+    },
+    {
+      "id": 81,
+      "place": -1,
+      "model": "파우스트",
+      "content": "Bizi bulduğuna göre, hakkıyla gözlemlenmesi gerekir."
+    },
+    {
+      "id": 82,
+      "place": "L Corp. Karargâh Koridoru",
+      "model": "홍루",
+      "content": "Aha, biliyordum işte! Sıra eski L Corp.'ta!"
+    },
+    {
+      "id": 83,
+      "model": "단테",
+      "content": "<Ha? \"Biliyordum\" derken neyi kastediyorsun?>"
+    },
+    {
+      "id": 84,
+      "model": "홍루",
+      "content": "Ah, Heathcliff bir sonraki Walpurgis Night konumunun neresi olacağı üzerine bahis açtı."
+    },
+    {
+      "id": 85,
+      "model": "단테",
+      "content": "<... Bahis mi?>"
+    },
+    {
+      "id": 86,
+      "model": "히스클리프",
+      "content": "Tamam, tamam! Ne demiştim? Pamuk eller cebe, sizi mankafalar."
+    },
+    {
+      "id": 87,
+      "model": "싱클레어",
+      "content": "Iıh... bana örüntülerin değişme vaktinin geldiğini söylemiştin!"
+    },
+    {
+      "id": 88,
+      "model": "로쟈",
+      "content": "Olamaz... ama tam da ihtimallere karşı bahis oynanacak zamandı!"
+    },
+    {
+      "id": 89,
+      "model": "단테",
+      "content": "<……. >"
+    },
+    {
+      "id": 90,
+      "content": "Görünüşe göre bahis, bu Walpurgis Night'ın bizi Kütüphane'ye mi yoksa Lobotomy Corp. Karargâhı'na mı götüreceği üzerineydi."
+    },
+    {
+      "id": 91,
+      "model": "단테",
+      "content": "<Hey... burası geçmişte gördüğümüz diğer eski L Corp. koridorlarından biraz farklı görünüyor."
+    },
+    {
+      "id": 92,
+      "model": "돈키호테",
+      "content": "Sen de hissettin mi, Yönetici Hazretleri? Hoh... tanıdık ama... bir o kadar da yabancı, hakikaten."
+    },
+    {
+      "id": 93,
+      "model": "이상",
+      "content": "Adeta bir tiyatro sahnesi gibi..."
+    },
+    {
+      "id": 94,
+      "model": "이스마엘",
+      "content": "Daha da genişlemiş gibi... Hâlâ aynı uzun ve dar koridor ama biraz daha geniş."
+    },
+    {
+      "id": 95,
+      "model": "파우스트",
+      "content": "Bu Karargâhta kaç günün geçtiği bilinmese de..."
+    },
+    {
+      "id": 96,
+      "model": "돈키호테",
+      "content": "Mm? Lütuf buyurup söylediğini tekrar eder misin?"
+    },
+    {
+      "id": 97,
+      "model": "파우스트",
+      "content": "Ah... hayır. Bu konu, doğruluğu daha da netleştiğinde sonra tartışılabilir."
+    },
+    {
+      "id": 98,
+      "model": "파우스트",
+      "content": "Buranın mevcut durumunu paylaşmak gerekirse..."
+    },
+    {
+      "id": 99,
+      "place": "L Corp. Karargâhı Merkez Komuta Koridoru",
+      "model": "파우스트",
+      "content": "... Kendimizi belli bir güne ait Lobotomy Corp. Karargâhı'nda... tam olarak Merkez Komuta'da buluyoruz."
+    },
+    {
+      "id": 100,
+      "model": "파우스트",
+      "content": "Orta katmanın tam merkezi."
+    },
+    {
+      "id": 101,
+      "model": "이스마엘",
+      "content": "O hâlde şimdiye kadar ziyaret ettiklerimiz üst katmanda olmalı."
+    },
+    {
+      "id": 102,
+      "model": "파우스트",
+      "content": "Doğru. Lobotomy Corporation Karargâhı'nın departmanlarının zaman geçtikçe kademeli olarak açıldığı söylenir."
+    },
+    {
+      "id": 103,
+      "model": "오티스",
+      "content": "... Hm. Raporlara göre Karargâh çöküp o ışığı gökyüzüne fırlattığında..."
+    },
+    {
+      "id": 104,
+      "model": "파우스트",
+      "content": "... Hakikaten. Görünüşe göre her ziyaretimizde kendimizi burada zamanın daha ileri bir noktasında buluyoruz. Mevcut 'gün' kesin olarak tespit edildiği anda..."
+    },
+    {
+      "id": 105,
+      "model": "오티스",
+      "content": "... o günü bizzat deneyimlememiz bile mümkün olabilir."
+    },
+    {
+      "id": 106,
+      "model": "파우스트",
+      "content": "Belki. O hâlde—"
+    },
+    {
+      "id": 107,
+      "content": "BİİP—BİİP—BİİP—"
+    },
+    {
+      "id": 108,
+      "model": "그레고르",
+      "content": "Eh... pek uzun sürmedi. Yine bir 'Ordeal' ya da benzeri bir şeyle ilgilenmek için buradayız, değil mi?"
+    },
+    {
+      "id": 109,
+      "model": "이스마엘",
+      "content": "Hey, şikâyetçi değilim. Jia Xichun Daguanyuan'ın geleceğine karar verilecek o büyük konferansa gittiğinden beri boş boş oturup hiçbir şey yapmıyorduk zaten."
+    },
+    {
+      "id": 110,
+      "model": "오티스",
+      "content": "Tsk, ama vaktimiz çok dar... Kaybedilen zamanı telafi etmek için daha yoğun bir eğitim programı hazırlamalıyım."
+    },
+    {
+      "id": 111,
+      "model": "료슈",
+      "content": "Hangisi olursa olsun... heh. E.Ğ.L. olacak."
+    },
+    {
+      "id": 112,
+      "model": "티페리트",
+      "teller": "???",
+      "title": "???",
+      "content": "Ne zırvalayıp duruyor bunlar?"
+    },
+    {
+      "id": 113,
+      "model": "로쟈",
+      "content": "Sephirah da sahneye çıktı... Bu seferki sinirli biri."
+    },
+    {
+      "id": 114,
+      "model": "티페리트",
+      "title": "Merkez Komuta Sephirah'ı",
+      "content": "Evet! Ne sandınız, Merkez Komuta anons sisteminden Tiphereth'in sesinden başka bir ses mi çıkacaktı?"
+    },
+    {
+      "id": 115,
+      "model": "티페리트",
+      "title": "Merkez Komuta Sephirah'ı",
+      "content": "Tiphereth, çalışanların kafası karışmış. Lütfen onlara durumu açıkla."
+    },
+    {
+      "id": 116,
+      "model": "로쟈",
+      "content": "Ha...? İki tane mi var?"
+    },
+    {
+      "id": 117,
+      "model": "티페리트",
+      "title": "Merkez Komuta Sephirah'ı",
+      "content": "Evet, ben de Tiphereth'im."
+    },
+    {
+      "id": 118,
+      "model": "파우스트",
+      "content": "Merkez Komuta, diğer departmanların aksine oldukça büyük bir alana sahiptir; A ve B olmak üzere iki bölge hâlinde yönetilmesini gerektirecek kadar büyüktür. Bu departmanı yöneten iki ayrı Sephirot bulunmasının sebebinin bu olduğu söylenir."
+    },
+    {
+      "id": 119,
+      "model": "티페리트",
+      "title": "Merkez Komuta Sephirah'ı",
+      "content": "Evet, ikimizin arasında bile yük çok ağır... Bu yüzden daha titiz olmak size düşüyor!"
+    },
+    {
+      "id": 120,
+      "model": "히스클리프",
+      "content": "He, he... çıkarın şu Ordeal'ı artık. Bu sefer neyi yok ediyoruz?"
+    },
+    {
+      "id": 121,
+      "model": "티페리트",
+      "title": "Merkez Komuta Sephirah'ı",
+      "content": "Dedim ya, ne zırvalayıp duruyorsunuz siz?!"
+    },
+    {
+      "id": 122,
+      "model": "티페리트",
+      "title": "Merkez Komuta Sephirah'ı",
+      "content": "Bir Abnormality muhafaza ihlali yaşandı...! Diğer herkes öbür taraftaki karmaşayı bastırmaya çalıştığı için tüm şirket batmak üzere!"
+    },
+    {
+      "id": 123,
+      "content": "Tam o anda, şirketin dört bir yanında çınlayan alarm birdenbire kesildi..."
+    },
+    {
+      "id": 124,
+      "model": "티페리트",
+      "title": "Merkez Komuta Sephirah'ı",
+      "content": "... Olamaz. İkinci Uyarı."
+    },
+    {
+      "id": 125,
+      "model": "티페리트",
+      "title": "Merkez Komuta Sephirah'ı",
+      "content": "Of... Harika, yaptığınıza bakın, sizi tembel sürüsü! Hemen karargâhımıza gelin! Şu mavi varlığı halledin!"
+    }
+  ]
+}

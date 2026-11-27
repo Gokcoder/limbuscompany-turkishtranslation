@@ -1,0 +1,964 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Tahtırevan İçi",
+      "model": "가마꾼",
+      "content": "Şimdi <ruby=Büyük Çiçek Salonu>Dahuating</ruby>'e(大花廳) giriyoruz!"
+    },
+    {
+      "id": 1,
+      "content": "Tahtırevan taşıyıcısının gür sesli duyurusuyla birlikte Daguanyuan içindeki yeni bir yere vardığımızı anlamamız uzun sürmedi."
+    },
+    {
+      "id": 2,
+      "model": "히스클리프",
+      "content": "Daha fazla bina mı...? Hem şu Dahuating ne demek oluyor ki?"
+    },
+    {
+      "id": 3,
+      "model": "홍루",
+      "content": "Hımm~ Büyük Çiçek Salonu demek, yani ziyafetler için bir yer diyebiliriz sanırım?"
+    },
+    {
+      "id": 4,
+      "model": "그레고르",
+      "content": "Ha... Demek ziyafetleri şu... köy büyüklüğündeki 'mekânda' veriyorsunuz...?"
+    },
+    {
+      "id": 5,
+      "model": "싱클레어",
+      "content": "Ş-şuradaki bir göl mü?"
+    },
+    {
+      "id": 6,
+      "model": "홍루",
+      "content": "Yok canım, o bir gölet~"
+    },
+    {
+      "id": 7,
+      "model": "그레고르",
+      "content": "G-gölet mi...? Vay canınaaa..."
+    },
+    {
+      "id": 8,
+      "model": "홍루",
+      "content": "Vardığımızda Xichun ve benim için bir karşılama partisi düzenlenmiş olacak."
+    },
+    {
+      "id": 9,
+      "model": "홍루",
+      "content": "Aha! Rodya, bu sefer tıka basa doyabileceksin. Uzun zaman oldu, değil mi~?"
+    },
+    {
+      "id": 10,
+      "model": "로쟈",
+      "content": "Uzun zamandır bu kadar heyecanlandığımı hatırlamıyorum…"
+    },
+    {
+      "id": 11,
+      "model": "이스마엘",
+      "content": "Vay... Şuradaki bir gemi mi? Bir <i>geminiz</i> mi var?"
+    },
+    {
+      "id": 12,
+      "model": "홍루",
+      "content": "Aha, evet~ Bazen kayıkla gezmeye çıkardık."
+    },
+    {
+      "id": 13,
+      "model": "홍루",
+      "content": "Ha, bir de Xichun'un binası hemen şu göletin karşı kıyısında!"
+    },
+    {
+      "id": 14,
+      "model": "단테",
+      "content": "<Her birinizin kendine ait bir binası mı var?>"
+    },
+    {
+      "id": 15,
+      "model": "홍루",
+      "content": "Evet, öyle. Bu yüzden Hongyuan'dan ilk ayrıldığımda koca bir ailenin aynı çatı altında yaşaması fikri bana çok büyüleyici gelmişti."
+    },
+    {
+      "id": 16,
+      "model": "돈키호테",
+      "content": "Ah… Ailenizin birbirini görmesi pek güç olsa gerek."
+    },
+    {
+      "id": 17,
+      "model": "홍루",
+      "content": "İşte tam da bu yüzden her birimizin ayrı binası var ya."
+    },
+    {
+      "id": 18,
+      "model": "이스마엘",
+      "content": "... Biz şu an aynı şeyden mi bahsediyoruz?"
+    },
+    {
+      "id": 19,
+      "model": "돈키호테",
+      "content": "Eyvahlar olsun! Meğer bunca zamandır genç Hong Lu'nun ikametgâhında neşeyle vacaciones'imizin tadını çıkarabilirmişiz?!"
+    },
+    {
+      "id": 20,
+      "model": "홍루",
+      "content": "Bu pek mümkün olmazdı, Don Quixote. Evden ayrılırken büyükannem ve büyüklerim bana şunu iyice tembihlemişti..."
+    },
+    {
+      "id": 21,
+      "model": "홍루",
+      "content": "... \"Adımların vakti geldiğinde seni eninde sonunda eve geri getirecektir; bu yüzden geri dönene dek dünyadan görebildiğin kadarını gör, yalnızca tanıklık et.\""
+    },
+    {
+      "id": 22,
+      "model": "홍루",
+      "content": "... O günün ne zaman geleceğini merak ediyordum… ama zaman gerçekten de parmaklarımızın arasından kayıp gitti ve bir anda... beni buraya getirdi."
+    },
+    {
+      "id": 23,
+      "content": "Çoğu Sinner'lar sırasının gelmesini hoş karşılamamıştı. Hatta bazıları bundan dehşete düşmüştü."
+    },
+    {
+      "id": 24,
+      "content": "Bazen hayatları boyunca kaçtıkları şeyle yüzleşmek zorunda kalıyorlardı."
+    },
+    {
+      "id": 25,
+      "content": "Bazıları içinse bir zamanlar unutulmuş ya da yitirilmiş önemli şeyler dönüşlerini bekliyordu."
+    },
+    {
+      "id": 26,
+      "content": "Ama isteksiz olmaları hiç de şaşırtıcı değil doğrusu."
+    },
+    {
+      "id": 27,
+      "content": "Anılarımı geri kazanma fırsatı durup dururken önüme atılsaydı, özellikle de oraya istemeye istemeye sürükleniyor olsaydım, bunu kollarımı açarak karşılayacağımı sanmıyorum."
+    },
+    {
+      "id": 28,
+      "content": "Fakat sırasının geldiği bundan daha aşikâr olamayacak olmasına rağmen Hong Lu her zamanki gibi sakindi."
+    },
+    {
+      "id": 29,
+      "content": "Ne olursa olsun her zaman mesafeli kalmayı başarmıştır. Belki bu sefer de farklı olmayacaktır."
+    },
+    {
+      "id": 30,
+      "content": "Ama yine de... bu kadar aceleci bir yargıya varabilir miyim?"
+    },
+    {
+      "id": 31,
+      "model": "가마꾼",
+      "content": "Jia ailesinin Genç Efendisi Baoyu geri döndü!"
+    },
+    {
+      "id": 32,
+      "content": "Tahtırevan taşıyıcısının varışımızı duyuran gür, tok sesiyle birlikte kapı yeniden açıldı."
+    },
+    {
+      "id": 33,
+      "model": "홍루",
+      "content": "İşte geldik. Hepiniz çok yorulmuş olmalısınız! Buyurun, buyurun~"
+    },
+    {
+      "id": 34,
+      "content": "Sergilenen akıl almaz ihtişam karşısında hâlâ afallamış haldeki Sinner'ları geride bırakan Hong Lu, tahtırevandan hafifçe atlayıp süzülerek binaya girdi."
+    },
+    {
+      "id": 35,
+      "model": "이상",
+      "content": "Ne kadar da…"
+    },
+    {
+      "id": 36,
+      "model": "이상",
+      "content": "... ne heyecan ne de ürpertiyle gölgelenen, hafif adımlarla yürüyor…"
+    },
+    {
+      "id": 37,
+      "model": "싱클레어",
+      "content": "Değil mi...?"
+    },
+    {
+      "id": 38,
+      "model": "히스클리프",
+      "content": "Zengin züppenin korkacak bir şeyi yok çünkü bu tarz sosyetik şatafata alışkın, hepsi bu."
+    },
+    {
+      "id": 39,
+      "model": "돈키호테",
+      "content": "Doğrusu bu, onun ailesini yeniden görmeyi arzulayan o küçücük yanının zarif bir dışavurumu olabilir!"
+    },
+    {
+      "id": 40,
+      "content": "Hepimiz tahtırevandan indikten sonra..."
+    },
+    {
+      "id": 41,
+      "place": "Daguanyuan - Dahuating Ziyafet Salonu",
+      "model": "이상",
+      "content": "Kendimi ezici enginlikler ve muazzam büyüklükteki nesnelerle kuşatılmış buluyorum..."
+    },
+    {
+      "id": 42,
+      "model": "이스마엘",
+      "content": "Bunların tam olarak kaç tane hizmetkârı var ya…?"
+    },
+    {
+      "id": 43,
+      "model": "홍루",
+      "content": "Ha, büyükannem Xu saati(戌時) geldiğinde bizi ziyaret edecek."
+    },
+    {
+      "id": 44,
+      "model": "홍루",
+      "content": "Ziyafet de o zaman başlar sanırım."
+    },
+    {
+      "id": 45,
+      "model": "단테",
+      "content": "<'Xu saati'...?>"
+    },
+    {
+      "id": 46,
+      "model": "파우스트",
+      "content": "'Xu saati', 19:00 ile 21:00 arasındaki zaman dilimini ifade eder. Bu, doğunun belirli bölgelerinde kullanılan özgün bir saat sistemidir."
+    },
+    {
+      "id": 47,
+      "model": "파우스트",
+      "content": "Ayrıca..."
+    },
+    {
+      "id": 48,
+      "model": "파우스트",
+      "content": "... Hong Lu'nun büyükannesi Jia Mu'nun, Daguanyuan'ın Aile Reisi olduğunu unutmamak en doğrusu olacaktır. Onu Hongyuan'ın hükümdarı olarak görmek yanlış bir değerlendirme olmaz."
+    },
+    {
+      "id": 49,
+      "model": "오티스",
+      "content": "Akraban... bir Wing'in başıymış demek."
+    },
+    {
+      "id": 50,
+      "model": "홍루",
+      "content": "Evet. Gerçi yakında o konumu bir sonraki varise devredecek."
+    },
+    {
+      "id": 51,
+      "model": "오티스",
+      "content": "Neden şimdi? Tam da bu zamanda tahttan çekilerek ne elde etmeyi amaçlıyor?"
+    },
+    {
+      "id": 52,
+      "content": "Muhtemelen her hamlenin ardında gizli bir niyet gören Outis, sorguladı."
+    },
+    {
+      "id": 53,
+      "model": "홍루",
+      "content": "Zamanının eninde sonunda geleceğini, bu sorumluluğu çok uzun süre taşıdığını söyleyip duruyordu."
+    },
+    {
+      "id": 54,
+      "model": "이스마엘",
+      "content": "Bahse girerim senin de Aile Reisi savaşına katılacağını duyunca epey şaşıracaktır."
+    },
+    {
+      "id": 55,
+      "model": "홍루",
+      "content": "Hehe, orasını bilemem. Belki de iyi karşılar."
+    },
+    {
+      "id": 56,
+      "model": "홍루",
+      "content": "Katılmakla uğraşmam için hiçbir zaman bir sebep olmadı ama... katılmamam için de bir sebep yoktu."
+    },
+    {
+      "id": 57,
+      "model": "단테",
+      "content": "<…….>."
+    },
+    {
+      "id": 58,
+      "model": "싱클레어",
+      "content": "Ha? Hey, Xichun ve Wei şuradalar. Görünüşe göre ikisi de sağ salim varmış."
+    },
+    {
+      "id": 59,
+      "content": "Bizden önce varmış olan Jia Xichun bize şöyle bir göz attı… ardından abartılı bir umursamazlıkla bakışlarını kaçırdı."
+    },
+    {
+      "id": 60,
+      "model": "싱클레어",
+      "content": "X-Xichun bize sırtını döndü…"
+    },
+    {
+      "id": 61,
+      "model": "이스마엘",
+      "content": "Eh, ortamın aşırı gerginleşmesi pek uzun sürmedi…"
+    },
+    {
+      "id": 62,
+      "model": "돈키호테",
+      "content": "Oo, genç Xichun'un yanına oturmak için bu fırsatı derhal değerlendirmeliyiz!"
+    },
+    {
+      "id": 63,
+      "model": "그레고르",
+      "content": "Çok geç... Yanına yaklaşmamız sonsuza dek yasaklandı..."
+    },
+    {
+      "id": 64,
+      "model": "돈키호테",
+      "content": "Lakin ne sebeple...?"
+    },
+    {
+      "id": 65,
+      "model": "파우스트",
+      "content": "Artık Jia Xichun'un fraksiyonundan değiliz."
+    },
+    {
+      "id": 66,
+      "model": "파우스트",
+      "content": "Düşmanlığı beklenen bir durum."
+    },
+    {
+      "id": 67,
+      "model": "뫼르소",
+      "content": "Şartlar değişti."
+    },
+    {
+      "id": 68,
+      "model": "뫼르소",
+      "content": "Biz ve onlar. İçeridekiler ve dışarıdakiler."
+    },
+    {
+      "id": 69,
+      "model": "오티스",
+      "content": "Aldatmaca ve ihanet, savaşın doğal birer parçasıdır."
+    },
+    {
+      "id": 70,
+      "model": "오티스",
+      "content": "Bugünün müttefiki yarın pekâlâ düşmana dönüşebilir…"
+    },
+    {
+      "id": 71,
+      "model": "이스마엘",
+      "content": "Bu da \"Hiç arkadaşım yok\" demenin ne komik bir yoluymuş…"
+    },
+    {
+      "id": 72,
+      "model": "오티스",
+      "content": "Sen az önce ne—"
+    },
+    {
+      "id": 73,
+      "model": "홍루",
+      "content": "Ah, işte annemle babam da orada."
+    },
+    {
+      "id": 74,
+      "model": "히스클리프",
+      "content": "B-bir dakika, öylece yanlarına mı yürüyoruz? Yuh be, bari isimlerini söyleseydin!"
+    },
+    {
+      "id": 75,
+      "model": "홍루",
+      "content": "Aha. Babamın adı Jia ailesinden Zheng. Daguanyuan'da ise anneme Leydi Wang derler."
+    },
+    {
+      "id": 76,
+      "model": "홍루",
+      "content": "Ayrılışımdan bu yana sizi ilk kez selamlıyorum."
+    },
+    {
+      "id": 77,
+      "place": "Daguanyuan - Dahuating Ziyafet Salonu",
+      "model": "가정",
+      "content": "……."
+    },
+    {
+      "id": 78,
+      "model": "홍루",
+      "content": "Jia ailesinden Baoyu eve döndü."
+    },
+    {
+      "id": 79,
+      "model": "가정",
+      "content": "... Erken geldin."
+    },
+    {
+      "id": 80,
+      "model": "왕부인",
+      "content": "Bao… Canım Baoyu… çok uzun yıllar geçti…"
+    },
+    {
+      "id": 81,
+      "model": "왕부인",
+      "content": "Bunca zaman sonra seni tekrar görmek, ben... yüzünü görmek o kadar güzel ki."
+    },
+    {
+      "id": 82,
+      "model": "왕부인",
+      "content": "Ah… Ne diyeceğimi bilemiyorum…"
+    },
+    {
+      "id": 83,
+      "content": "Babası Jia Zheng'in gözleri bizimle Hong Lu arasında gergin bir şekilde gidip geliyor."
+    },
+    {
+      "id": 84,
+      "content": "Bu sırada annesi, sanki son derece derinden sarsıcı bir şeyin huzurundaymış gibi onu sakınarak, nazikçe kucaklıyor. Bu... kavuşmanın saf sevincinden daha fazlasıydı."
+    },
+    {
+      "id": 85,
+      "content": "Demek Hong Lu'nun anne ve babası bunlar..."
+    },
+    {
+      "id": 86,
+      "model": "홍루",
+      "content": "Misafirperverliğiniz için çok teşekkür ederim. Masraftan hiç kaçınmamışsınız doğrusu."
+    },
+    {
+      "id": 87,
+      "model": "왕부인",
+      "content": "Peki… yanında getirdiğin bu insanlar kimler…?"
+    },
+    {
+      "id": 88,
+      "model": "홍루",
+      "content": "Sayıca pek fazla olmasalar da, dışarıdaki dünyada edindiğim arkadaşlarım."
+    },
+    {
+      "id": 89,
+      "model": "이스마엘",
+      "content": "... En azından bizi tanıdığım malum biri gibi 'uşakları' olarak tanıtmıyor."
+    },
+    {
+      "id": 90,
+      "model": "히스클리프",
+      "content": "Hey, o dediğin—! Öh… öhöm."
+    },
+    {
+      "id": 91,
+      "content": "Hong Lu'nun annesi yavaşça dönüp bize bakıyor."
+    },
+    {
+      "id": 92,
+      "content": "Yani, bunu söylemek biraz tuhaf ama…"
+    },
+    {
+      "id": 93,
+      "content": "… nedense, sanki her birimize tek tek tepeden bakıyor gibi hissettirdi."
+    },
+    {
+      "id": 94,
+      "model": "왕부인",
+      "content": "Hepinizle tanıştığıma çok memnun oldum. Baoyu her zaman çok dik başlı bir çocuk olmuştur… Eminim yolculuklarınızda ona eşlik etmek sizi epey uğraştırmıştır. Umarım her şeye rağmen onu bağrınıza basmaya devam ede—"
+    },
+    {
+      "id": 95,
+      "model": "이스마엘",
+      "content": "Dik başlı mı? Hong Lu mu?"
+    },
+    {
+      "id": 96,
+      "model": "가정",
+      "content": "Hımmm..."
+    },
+    {
+      "id": 97,
+      "model": "왕부인",
+      "content": "……."
+    },
+    {
+      "id": 98,
+      "content": "Her ne dediyse, bunu duyduklarına pek memnun olmuş gibi görünmüyorlar..."
+    },
+    {
+      "id": 99,
+      "model": "왕부인",
+      "content": "Canım Baoyu…"
+    },
+    {
+      "id": 100,
+      "model": "왕부인",
+      "content": "Neden arkadaşlarının sana o isimle hitap etmesine izin veriyorsun? Saygıdeğer Xianren'in, büyüklerimizin sana bahşettiği o asil, kutlu ismine ne oldu...?"
+    },
+    {
+      "id": 101,
+      "model": "히스클리프",
+      "content": "Ne? N'oluyor buna böyle…?"
+    },
+    {
+      "id": 102,
+      "content": "Hong Lu elini uzattı ve annesinin şiddetle titreyen ellerini nazikçe ama kayıtsız bir tavırla tuttu."
+    },
+    {
+      "id": 103,
+      "model": "홍루",
+      "content": "Elbette öyle yaparım, anne."
+    },
+    {
+      "id": 104,
+      "model": "홍루",
+      "content": "Çünkü o isim gerçekten de fazla asil."
+    },
+    {
+      "id": 105,
+      "model": "왕부인",
+      "content": "Ah...! Ha, ha. Evet. Herhangi bir avamın öyle pervasızca ağzına alabileceği bir isim değil o…"
+    },
+    {
+      "id": 106,
+      "model": "왕부인",
+      "content": "Elbette, elbette…"
+    },
+    {
+      "id": 107,
+      "model": "그레고르",
+      "content": "Aa, senin de mi eski bir adın ve yeni bir adın var?"
+    },
+    {
+      "id": 108,
+      "model": "로쟈",
+      "content": "E hatırlamıyor musun~? P Corp.'tayken Wei, Hong Lu'ya 'genç efendi Baoyu' demişti."
+    },
+    {
+      "id": 109,
+      "model": "이스마엘",
+      "content": "Ayrıca, H Corp.'a vardığımız günkü o düellodan önce kendini nasıl tanıttığını hatırlıyor musun? Kendini 'Jia ailesinden Baoyu' olarak tanıtmıştı. O zamanlar koşullar gereği takma ad kullandığını sanmıştım gerçi."
+    },
+    {
+      "id": 110,
+      "model": "히스클리프",
+      "content": "Şey... bizim gerçek adını söylememiz onun 'asaletini' ucuzlatacak değil ya, her neyse... tsk."
+    },
+    {
+      "id": 111,
+      "model": "홍루",
+      "content": "Hehe, altı üstü bir isim, yani istediğiniz kadar söyleyebilirsiniz, sahip olduğu değerden hiçbir şey kaybetmez. Ha, ama bazı insanlar gerçekten de kaybettiğine inanıyor sanırım."
+    },
+    {
+      "id": 112,
+      "model": "가정",
+      "content": "O ismi kullanmaktan kaçınman… akıllıca olmuş."
+    },
+    {
+      "id": 113,
+      "model": "왕부인",
+      "content": "Doğru, doğru. Kıymetli isminin avam halk arasında bilinmesine izin vermek, karanlıktaki bıçakların saldırmasına davetiye çıkarmaktır. Burada bile öyle..."
+    },
+    {
+      "id": 114,
+      "model": "파우스트",
+      "content": "Annenizin dediği gibi. Gerçek isminiz bilinseydi, H Corp. ile uzaktan yakından bağlantısı olan herhangi biri sizi kolaylıkla Hongyuan ile ilişkilendirebilirdi."
+    },
+    {
+      "id": 115,
+      "model": "이상",
+      "content": "Çoğu ismin, sahiplerinin kökenlerinin birer mahfazası olduğu söylenir."
+    },
+    {
+      "id": 116,
+      "model": "이상",
+      "content": "City'nin doğu bölgesinde ebeveynler çocuklarına isim verirken onlara bir anlam yüklerler; bu, çocuklarının dünyadaki yeri ve işlevi için duydukları dileği taşır."
+    },
+    {
+      "id": 117,
+      "model": "료슈",
+      "content": "… Sen. Adının anlamı ne?"
+    },
+    {
+      "id": 118,
+      "model": "홍루",
+      "content": "Benim adım… Benim adım yalnızca anne ve babamın değil, çok daha fazla kişinin dileklerinin birleşimidir."
+    },
+    {
+      "id": 119,
+      "model": "홍루",
+      "content": "Kıymetli bir yeşimle doğduğum anlamına geliyor."
+    },
+    {
+      "id": 120,
+      "model": "이스마엘",
+      "content": "Jia Baoyu…"
+    },
+    {
+      "id": 121,
+      "model": "료슈",
+      "content": "Tch, berbat. Hong Lu daha iyi."
+    },
+    {
+      "id": 122,
+      "model": "싱클레어",
+      "content": "<size=80%>En azından fısıldamaya çalış!</size>"
+    },
+    {
+      "id": 123,
+      "model": "히스클리프",
+      "content": "Iğh, ben zengin züppeye canım nasıl isterse öyle seslenirim. Eğer bir gün ona 'genç efendi Baoyu~' ya da öyle yalaka bir zırvalıkla hitap etmeye zorlanırsam, rehberden bir iki yumruk yemeyi yeğlerim."
+    },
+    {
+      "id": 124,
+      "content": "Hizmetkârların bize diktiği dehşet dolu bakışları üzerimizde <i>hissedebiliyordum</i>."
+    },
+    {
+      "id": 125,
+      "model": "홍루",
+      "content": "Hehe. Benim için sorun değil, o yüzden lütfen istediğiniz gibi bana Hong Lu demeye devam edin."
+    },
+    {
+      "id": 126,
+      "model": "하인1",
+      "content": "Lütfen yerlerinize buyurun, saygıdeğer misafirler. Yemekler birazdan servis edilecektir."
+    },
+    {
+      "id": 127,
+      "model": "하인1"
+    },
+    {
+      "id": 128,
+      "model": "하인1"
+    },
+    {
+      "id": 129,
+      "model": "히스클리프",
+      "content": "Hey... bütün bunlar da ne böyle?"
+    },
+    {
+      "id": 130,
+      "model": "이스마엘",
+      "content": "Gerçekten bütün bunları yememizi mi bekliyorlar?"
+    },
+    {
+      "id": 131,
+      "model": "단테",
+      "content": "<... Daha önce yemekler tarafından gözümün korkutulduğunu hiç sanmıyorum.>"
+    },
+    {
+      "id": 132,
+      "content": "Masada kelimenin tam anlamıyla bir yemek dağı vardı—bu yemeklerin amacının bize makul miktarda yiyecek sunmaktan ziyade servetlerini sergilemek olup olmadığını merak etmeye başlamıştım."
+    },
+    {
+      "id": 133,
+      "model": "로쟈",
+      "content": "Ne ziyafet ama! Ta... tabak tazeletebiliyorum, değil mi? Ehehe..."
+    },
+    {
+      "id": 134,
+      "model": "하인1",
+      "content": "Ha? Şey, evet..."
+    },
+    {
+      "id": 135,
+      "model": "단테",
+      "content": "<Her neyse, şuradaki boş koltukların olayı ne? Hâlâ gelmesini beklediğimiz bazı misafirler için zaman mı öldürüyoruz...?>"
+    },
+    {
+      "id": 136,
+      "model": "홍루",
+      "content": "Hımm…"
+    },
+    {
+      "id": 137,
+      "model": "홍루",
+      "content": "Sanmıyorum. Muhtemelen Daguanyuan'ın bir yerlerindeki büyük kardeşlerim için ayrılmış koltuklardır. Sadece katılmak istememişlerdir herhalde."
+    },
+    {
+      "id": 138,
+      "model": "홍루",
+      "content": "Sonuçta bu beni karşılamak için verilen bir ziyafet. Katılmanın zaman kaybı olduğuna inanıyorlardır eminim."
+    },
+    {
+      "id": 139,
+      "model": "그레고르",
+      "content": "Vay be, şunu kaçırmak için gerçekten bayağı yoğun bir programları olmalı…"
+    },
+    {
+      "id": 140,
+      "model": "하인1",
+      "content": "Saygıdeğer varlıkları Jia Mu bizleri şereflendiriyorlar!"
+    },
+    {
+      "id": 141,
+      "model": "하인2",
+      "content": "Saygıdeğer varlıkları Jia Mu bizleri şereflendiriyorlar!"
+    },
+    {
+      "id": 142,
+      "content": "Bu duyuruyla birlikte, mutlak bir sessizlik ziyafetin hareketli uğultusunu bir çırpıda yuttu..."
+    },
+    {
+      "id": 143,
+      "content": "Oturanlar hızla ayağa kalkıp eğilirken, ayakta duranlar dört ayak üzerine diz çöktü; sırtları o kadar bükülmüştü ki alınları neredeyse yere değiyordu."
+    },
+    {
+      "id": 144,
+      "content": "Ve aralarından yürüyerek çıkan, sırf varlığıyla bile kalabalığı tam ortasından ikiye yaran o kadın..."
+    },
+    {
+      "id": 145,
+      "model": "홍루",
+      "content": "Ha, işte büyükannem geldi."
+    },
+    {
+      "id": 146,
+      "content": "... Hong Lu'nun büyükannesi, H Corp.'un Aile Reisi ve İcra Kurulu Başkanıydı."
+    },
+    {
+      "id": 147,
+      "content": "Jia Mu'nun varlığı aynı anda hem sıcak ve şefkatli, hem de aşılmaz bir dağın vücut bulmuş hali gibi muazzam ve eziciydi."
+    },
+    {
+      "id": 148,
+      "teller": "Kalabalık",
+      "title": "Daguanyuan",
+      "content": "Varlığınızla bizleri şereflendirdiniz, saygıdeğer Jia Mu."
+    },
+    {
+      "id": 149,
+      "model": "왕부인",
+      "content": "Varlığınızla bizleri şereflendirdiniz, saygıdeğer Jia Mu."
+    },
+    {
+      "id": 150,
+      "model": "로쟈",
+      "content": "N-ne? Biz de eğilmeli miyiz?"
+    },
+    {
+      "id": 151,
+      "model": "그레고르",
+      "content": "Yüzünün yarısı kâsenin içindeyken bundan daha fazla eğilebileceğini sanmıyorum, o yüzden sorun yok... herhalde...?"
+    },
+    {
+      "id": 152,
+      "model": "싱클레어",
+      "content": "E-etrafı Heishou'larla da çevrili sanırım."
+    },
+    {
+      "id": 153,
+      "model": "단테",
+      "content": "<Millet, aptalca bir şey yapmadığımız sürece her şey yolunda gidecek…>"
+    },
+    {
+      "id": 154,
+      "content": "Herkes huşu ve tevazuu içinde Jia Mu'nun önünde eğilirken..."
+    },
+    {
+      "id": 155,
+      "content": "... yalnızca Hong Lu eğilmeden dosdoğru Jia Mu'ya baktı."
+    },
+    {
+      "id": 156,
+      "content": "Sonra yerinden kalktı ve ona doğru yürüdü."
+    },
+    {
+      "id": 157,
+      "model": "홍루",
+      "content": "Uzun zaman oldu, büyükanne."
+    },
+    {
+      "id": 158,
+      "model": "하인4",
+      "teller": "Jia Mu'nun Hizmetkârı",
+      "title": "Daguanyuan",
+      "content": "Lütfen yukarı çıkınız, genç efendi Baoyu."
+    },
+    {
+      "id": 159,
+      "content": "Görünüşe göre yanında durabilmek için bile özel bir izin gerekiyordu; zira Hong Lu'nun ona yaklaşmasına ancak hizmetkârın onay vermesinin ardından izin verildi."
+    },
+    {
+      "id": 160,
+      "model": "가모",
+      "content": "Küçük Baoyu."
+    },
+    {
+      "id": 161,
+      "model": "가모",
+      "content": "Eve dönüş yolculuğunda yorulup durmadan zahmet çekmiş olmalısın."
+    },
+    {
+      "id": 162,
+      "model": "홍루",
+      "content": "Hiç de değil, büyükanne. Bana çok iyi davranan herkes sayesinde pek çok yeni şey öğrenebildim."
+    },
+    {
+      "id": 163,
+      "model": "가모",
+      "content": "Öğrenme sanatında ustalaşmak isteseydin, hangi alan olursa olsun hiçbir üstat erişemeyeceğimiz bir yerde olmazdı; irfan salonlarında onlardan çok şey öğrenebilirdin."
+    },
+    {
+      "id": 164,
+      "model": "가모",
+      "content": "Ne var ki kâğıt sayfalarından öğretilen dünya bundan ibarettir—kâğıt üzerindeki sözcüklerden."
+    },
+    {
+      "id": 165,
+      "model": "가모",
+      "content": "Biz diledik ki sen, sevgili Baoyu, fani dünyayı daha iyi tanıyasın ve sana bahşedilen zamanı parmaklarının arasından akıp gitmeye bırakmayasın."
+    },
+    {
+      "id": 166,
+      "model": "홍루",
+      "content": "Bu fırsatın hak ettiğimden çok daha fazlası olduğunu biliyorum, büyükanne."
+    },
+    {
+      "id": 167,
+      "model": "가모",
+      "content": "Yine de dönüşünü takdir ediyorum; bu büyük sorumluluktan çekilmemden evvel huzuruma dönmeye tenezzül ettin."
+    },
+    {
+      "id": 168,
+      "model": "돈키호테",
+      "content": "Hakikaten de görünüşe göre genç Hong Lew, bir nevi gran churismo olarak Limbews Chompany'ye yazılmış! Hıhım."
+    },
+    {
+      "id": 169,
+      "model": "로쟈",
+      "content": "Gran çürismo mu? O da neymişh?"
+    },
+    {
+      "id": 170,
+      "model": "오티스",
+      "content": "… İkiniz ağzınız doluyken gevezelik etmeyi kesebilir misiniz?"
+    },
+    {
+      "id": 171,
+      "model": "돈키호테",
+      "content": "Peeeeek seçkin ailelerin genç efendileri, kamusal faaliyetlerine başlamadan evvel ekseriyetle büyük bir tura—yani dilerseniz bu geleneğe 'gran turismo' da diyebilirsiniz—dünyaya gönderilirler!"
+    },
+    {
+      "id": 172,
+      "model": "뫼르소",
+      "content": "Hım. Amaç, kitaplardan edinilemeyecek çeşitli deneyimleri öğrenmek ve dış dünyaya aşina olmaktır."
+    },
+    {
+      "id": 173,
+      "model": "가모",
+      "content": "Duyduğuma göre yakın zamanda dışarıda Xichun ile karşılaşmışsın?"
+    },
+    {
+      "id": 174,
+      "model": "홍루",
+      "content": "Karşılaştım."
+    },
+    {
+      "id": 175,
+      "model": "가모",
+      "content": "Zeki bir çocuktur. Aile Reisi Değerlendirmelerinin zorluklarını göğüslemeye iyi hazırlanmıştır diye tahmin ediyorum."
+    },
+    {
+      "id": 176,
+      "model": "홍루",
+      "content": "Katılıyorum. Xichun'un sınavların üstesinden akıllıca geleceğinden eminim."
+    },
+    {
+      "id": 177,
+      "model": "가모",
+      "content": "Elbette."
+    },
+    {
+      "id": 178,
+      "model": "가모",
+      "content": "Peki, saygıdeğer büyükleri ziyaret ettin mi?"
+    },
+    {
+      "id": 179,
+      "model": "홍루",
+      "content": "... Yakında edeceğim."
+    },
+    {
+      "id": 180,
+      "model": "가모",
+      "content": "Leydi Wang, sen de buraya çık."
+    },
+    {
+      "id": 181,
+      "model": "왕부인",
+      "content": "Lütfunuzla, Jia Mu, elbette..."
+    },
+    {
+      "id": 182,
+      "content": "Hong Lu'nun annesi aceleyle Jia Mu'nun durduğu yere çıktı."
+    },
+    {
+      "id": 183,
+      "model": "가모",
+      "content": "Biricik oğlunun evinden ayrılıp çitlerin ötesindeki dünyada dolaşması yüreğine büyük keder veriyor olmalı."
+    },
+    {
+      "id": 184,
+      "model": "왕부인",
+      "content": "H-hayır, elbette vermiyor, Jia Mu…"
+    },
+    {
+      "id": 185,
+      "model": "왕부인",
+      "content": "Ah, ben sadece oğlum Baoyu'nun..."
+    },
+    {
+      "id": 186,
+      "model": "왕부인",
+      "content": "… artık kendi başının çaresine fazlasıyla bakabilen bir adam olarak dönmesine çok sevindim... Üstelik tek bir çizik bile almadan..."
+    },
+    {
+      "id": 187,
+      "model": "왕부인",
+      "content": "Öyleyse, sevgili Baoyu…"
+    },
+    {
+      "id": 188,
+      "model": "왕부인",
+      "content": "Acele ettirmek gibi olmasın ama… tekrar ne zaman yola çıkmayı planlıyorsun?"
+    },
+    {
+      "id": 189,
+      "model": "홍루",
+      "content": "Henüz hiçbir şey kararlaştırılmadı, anne."
+    },
+    {
+      "id": 190,
+      "model": "왕부인",
+      "content": "Anlıyorum… B-ben sadece burada kalışın uzarsa, belki de vazifelerin tamamlanmadan solup gidersin diye endişeleniyorum."
+    },
+    {
+      "id": 191,
+      "model": "왕부인",
+      "content": "Vazifelerini tamamla ve çabuk dön ki, Jia Mu'nun bizim için lütufkârca yaptığı o… anlaşma yerine getirilsin, hım?"
+    },
+    {
+      "id": 192,
+      "model": "가모",
+      "content": "Elbette."
+    },
+    {
+      "id": 193,
+      "model": "가모",
+      "content": "Kaybetme, unutma."
+    },
+    {
+      "id": 194,
+      "model": "가모",
+      "content": "Sen ailemizin biricik yeşimisin."
+    },
+    {
+      "id": 195,
+      "model": "가모",
+      "content": "Sevgili Baoyu, eşsiz hazinemiz, bu fani dünyada gereğinden fazla oyalanma; vakti geldiğinde ayrıl ve değerini yerine getir."
+    },
+    {
+      "id": 196,
+      "model": "홍루",
+      "content": "……."
+    },
+    {
+      "id": 197,
+      "model": "홍루",
+      "content": "Tamam, büyükanne. Anne."
+    }
+  ]
+}

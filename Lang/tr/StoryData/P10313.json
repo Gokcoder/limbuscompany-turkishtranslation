@@ -1,0 +1,721 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Heishou Sürüsü - Wei Kolu",
+      "content": "Oh, ooh...!"
+    },
+    {
+      "id": 1,
+      "content": "Binaların birbirinin üzerine yığılıp iç içe geçtiği, tepedeki yapay gökyüzünün yalnızca en dar aralıklardan görülebildiği Hongyuan'ın Backstreet'leri."
+    },
+    {
+      "id": 2,
+      "content": "Çocuk bakışlarını yukarı çevirip parıldayan gözlerini uzaktaki gök kubbeye dikti."
+    },
+    {
+      "id": 3,
+      "content": "Ancak görüş alanına yalnızca gökyüzü değil, cüssesini büyütmek için sayısız oda ve duvar yığınını yutmuş devasa bir kale de girdi."
+    },
+    {
+      "id": 4,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Heishou Sürüsü - Wei Kolu",
+      "content": "Bunu görüyor musun, ey Tavşanların Üstadı? Ötedeki şu kale, ne kadar da görkemli!"
+    },
+    {
+      "id": 5,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Heishou Sürüsü - Wei Kolu",
+      "content": "Hakikaten, efendimizin bahsettiği o menzilin suretidir bu... Oraya doğru yol almalıyız...!"
+    },
+    {
+      "id": 6,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Heishou Sürüsü - Mao Kolu Üstadı",
+      "content": "O hâlde bulmak için çevreyi aramamıza gerek kalmaması sevindirici."
+    },
+    {
+      "id": 7,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Heishou Sürüsü - Mao Kolu Üstadı",
+      "content": "Efendimizin getirmemizi emrettiği Psychoment kullanıcısı kalenin içinde olmalı."
+    },
+    {
+      "id": 8,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Heishou Sürüsü - Wei Kolu",
+      "content": "Lakin bu... bu... Aaah..."
+    },
+    {
+      "id": 9,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Heishou Sürüsü - Wei Kolu",
+      "content": "Hapşu! *burnunu çeker* Burası Hongyuan'ın Backstreet'lerden başkası değildir."
+    },
+    {
+      "id": 10,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Heishou Sürüsü - Wei Kolu",
+      "content": "Önümüzde yükselen şu kale—ihtişamını sergilemek için böylesine geniş ve yüksek inşa edilmiş!"
+    },
+    {
+      "id": 11,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Heishou Sürüsü - Wei Kolu",
+      "content": "Doğrusu, efendimizin aradığı adalet şampiyonunun böylesine debdebeli bir meskende ikamet edeceğinden şüphe ederim!"
+    },
+    {
+      "id": 12,
+      "teller": "Dövüş Horozu",
+      "title": "Heishou Sürüsü - You Kolu",
+      "content": "... Adil olup olmamaları ne fark eder? Efendimiz konuştu. Biz sadece itaat ederiz."
+    },
+    {
+      "id": 13,
+      "teller": "Öküz Beyi",
+      "title": "Heishou Sürüsü - Chou Kolu",
+      "content": "Efendimiz ayrıca oraya hazine dolu 32 tahtırevan taşımamızı da emrediyor."
+    },
+    {
+      "id": 14,
+      "teller": "Öküz Beyi",
+      "title": "Heishou Sürüsü - Chou Kolu",
+      "content": "Elbette o kalede değeri sırtımızdaki yükün ağırlığına denk birisi vardır."
+    },
+    {
+      "id": 15,
+      "content": "Heishou'lar zaman zaman tasma tutucularının emirlerini sorgulayabilirler, ancak itaatsizlik fikri asla akıllarından geçmeyecek tek şeydir. Bu, büyük çoğunluğu için geçerlidir."
+    },
+    {
+      "id": 16,
+      "content": "Ayrıca kendi sürü arkadaşlarına karşı bile kayıtsız olma eğilimindedirler; diğer Heishou Sürüleriyle dostane bir sohbete girmeye ise hiç yanaşmazlar."
+    },
+    {
+      "id": 17,
+      "content": "Belki de bu soğuk bakışlı Heishou'ların birlikte seyahat etmekle görevlendirilmiş olmalarına rağmen birbirlerine karşı bu kadar mesafeli ve tepkisiz kalmalarının nedeni budur."
+    },
+    {
+      "id": 18,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Heishou Sürüsü - Wei Kolu",
+      "content": "Hehe... Rocinante, bu macerada da yine sana güveniyorum!"
+    },
+    {
+      "id": 19,
+      "content": "Diğer Heishou'ların bu tavrına alışmış görünen çocuk, bunun yerine ayakkabılarıyla sohbet etmeye başladı..."
+    },
+    {
+      "id": 20,
+      "content": "Ta ki çocuğun dikkatini çekmek için hafifçe boğazını temizleyen Mao Kolu Üstadı ona bir açıklama lütfedene kadar."
+    },
+    {
+      "id": 21,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Heishou Sürüsü - Mao Kolu Üstadı",
+      "content": "Hiç adalet yolunda yürümemiş olanlar bile efendimizin sancağı altında insanlık ve doğruluk Yolu'nda aydınlanacaktır."
+    },
+    {
+      "id": 22,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Heishou Sürüsü - Wei Kolu",
+      "content": "...!"
+    },
+    {
+      "id": 23,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Heishou Sürüsü - Wei Kolu",
+      "content": "Sözüm ona, siz asil Üstatlar bizlerden çok daha ilerisini görüyorsunuz! Niyaz ederim, efendimizin öğretilerine kulak veren herkesin birer adalet timsaline dönüştüğü söylenir... Bu hakikaten doğ—aaah... aaah..."
+    },
+    {
+      "id": 24,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Heishou Sürüsü - Wei Kolu",
+      "content": "Aeee... aaah... *burnunu çeker* Hapşırığım içimde kaldı."
+    },
+    {
+      "id": 25,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Heishou Sürüsü - Mao Kolu Üstadı",
+      "content": "......."
+    },
+    {
+      "id": 26,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Heishou Sürüsü - Wei Kolu",
+      "content": "Her neyse... doğruyu mu söylüyordun?"
+    },
+    {
+      "id": 27,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Heishou Sürüsü - Mao Kolu Üstadı",
+      "content": "Evet. Efendimizin Yolu'nu takip et, adalet vakti geldiğinde bulunacaktır."
+    },
+    {
+      "id": 28,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Heishou Sürüsü - Mao Kolu Üstadı",
+      "content": "Hmm... Efendimizin geçen gün Heishou'ları toplayıp daha sade bir dille de olsa öğretilerini aktardığını hatırlıyorum."
+    },
+    {
+      "id": 29,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Heishou Sürüsü - Wei Kolu",
+      "content": "Ah... O zamandan bahsediyorsun... biz Wei'lerin hiçbir şey duymadığı o günden."
+    },
+    {
+      "id": 30,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Heishou Sürüsü - Wei Kolu",
+      "content": "O günün amansız ayazı kulaklarımızı kıpkırmızı dondurmuştu da tek bir kelime dahi işitememiştik..."
+    },
+    {
+      "id": 31,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Heishou Sürüsü - Mao Kolu Üstadı",
+      "content": "... Koyunların soğuğa karşı hassas olduğunun farkındayım, ancak bu havada bu kadar kat kat giysiyle sıcaktan bunalmıyor musun?"
+    },
+    {
+      "id": 32,
+      "content": "Hongyuan'ın Backstreet'leri, Bolusları üretmek için yakılan büyük ateşlerin ısısını ve ara sokaklardan gelip geçenlerin vücut sıcaklığını içine hapseder."
+    },
+    {
+      "id": 33,
+      "content": "Elbette sokaktaki yüz kişiye sorsan hepsinden aynı yanıtı alamazsın; zira neyin sıcak neyin soğuk sayıldığı kişiden kişiye değişir."
+    },
+    {
+      "id": 34,
+      "content": "Ama ısının biriktiği bu yerde, havanın dondurucu soğuk olduğunu söyleyecek tek kişi muhtemelen çocuk olurdu—tıpkı koğuşlarına tıkılmış olan kendi Sürü arkadaşları gibi."
+    },
+    {
+      "id": 35,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Heishou Sürüsü - Wei Kolu",
+      "content": "Soğuk... Çok, pek çok soğuk."
+    },
+    {
+      "id": 36,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Heishou Sürüsü - Wei Kolu",
+      "content": "Ayaz kemiklerime işliyor... Hakikaten, çok geçmeden donmuş bir heykele dönüşeceğimden korkarım..."
+    },
+    {
+      "id": 37,
+      "content": "Çocuk sanki bir kar tarlasının ortasına bırakılmış gibi titremeye devam etti."
+    },
+    {
+      "id": 38,
+      "content": "Ve bu... Hongyuan'ın Koyun Sürüsü'nün kökenini aldığı gizemli bir Dış Bölge yaratığının da paylaştığı aynı özellik olan Wei Bolusu'nun etkilerinden biridir."
+    },
+    {
+      "id": 39,
+      "content": "Söz konusu yaratık, soğuğa olan hassasiyeti nedeniyle derisinden aniden kalın yün katmanları çıkarabilir—daha doğrusu <i>fışkırtabilir</i>."
+    },
+    {
+      "id": 40,
+      "content": "Ve bu özellikle birlikte, çocuğun ve Sürü arkadaşlarının sahip olduğu sert, sağlam boynuzlar da Wei Bolusu'nun etkisine işlenmiş bir başka fiziksel niteliğidir."
+    },
+    {
+      "id": 41,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Heishou Sürüsü - Mao Kolu Üstadı",
+      "content": "... Wei'lerin soğuğa dayanıklılığının beklediğimden çok daha düşük olduğunu keşfettim. Her gün yeni bir şey öğreniyorum."
+    },
+    {
+      "id": 42,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Heishou Sürüsü - Wei Kolu",
+      "content": "Sefaletime yoldaşlık ettiğin için minnettarım... Ah, böyle bir günde bir fincan sıcak çaya asla hayır demezdim..."
+    },
+    {
+      "id": 43,
+      "content": "Backstreet'ler boyunca uzanan gösterişli tabelaları harıl harıl inceleyen çocuk, dükkânlardan biri gözüne çarpınca olduğu yerde durdu."
+    },
+    {
+      "id": 44,
+      "content": "Sıcak havaya rağmen içeri giren müşteriler olmalıydı,"
+    },
+    {
+      "id": 45,
+      "content": "çünkü mantıcı, ardına kadar açık kapılarından dışarı taşan buharla sıcağa sıcaklık katıyordu."
+    },
+    {
+      "id": 46,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Heishou Sürüsü - Wei Kolu",
+      "content": "*koklar* Ooh! Şu da...!"
+    },
+    {
+      "id": 47,
+      "content": "İnsan boyunu aşacak şekilde üst üste dizilmiş buharlı pişiricilerin görüntüsüne büyülenen çocuk, neşeyle yolun karşısına sekerek geçti..."
+    },
+    {
+      "id": 48,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Heishou Sürüsü - Wei Kolu",
+      "content": "Iı... Şey..."
+    },
+    {
+      "id": 49,
+      "content": "... ancak kısa süre sonra keyfi kaçmış bir hâlde ayaklarını sürüyerek geri döndü; eli, dolgulu giysilerinin üzerinde beceriksizce aranıyordu."
+    },
+    {
+      "id": 50,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Heishou Sürüsü - Wei Kolu",
+      "content": "N-ne olur, buradaki herhangi bir kul bana yalnızca beş mantı alabilir mi...? Sadece beş tane..."
+    },
+    {
+      "id": 51,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Heishou Sürüsü - Mao Kolu Üstadı",
+      "content": "Kendin al."
+    },
+    {
+      "id": 52,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Heishou Sürüsü - Wei Kolu",
+      "content": "... Bu giysiler beni öyle sıkı sarıyor ki. Cebime uzanamıyorum."
+    },
+    {
+      "id": 53,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Heishou Sürüsü - Wei Kolu",
+      "content": "Hakikaten, tek bir katını dahi çıkaracak olsam... derhâl bu acımasız soğuktan helak olurum..."
+    },
+    {
+      "id": 54,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Heishou Sürüsü - Mao Kolu Üstadı",
+      "content": "......."
+    },
+    {
+      "id": 55,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Heishou Sürüsü - Mao Kolu Üstadı",
+      "content": "Sana biraz alabilirim ama daha sıcak hissetmene yardımcı olacağından şüpheliyim."
+    },
+    {
+      "id": 56,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Heishou Sürüsü - Mao Kolu Üstadı",
+      "content": "Yemeğinin sağlayacağı her türlü ısı, Wei Bolusu'nun etkisiyle anında söndürülecektir."
+    },
+    {
+      "id": 57,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Heishou Sürüsü - Wei Kolu",
+      "content": "*titrer* Evet, bilirim... lakin ruhum elbette... Hapşu!"
+    },
+    {
+      "id": 58,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Heishou Sürüsü - Wei Kolu",
+      "content": "Bu arada, nereye gidiyorsun, Sör Horoz?"
+    },
+    {
+      "id": 59,
+      "teller": "Dövüş Horozu",
+      "title": "Heishou Sürüsü - You Kolu",
+      "content": "... Hana dönüyorum. Görev başladığında beni çağırın."
+    },
+    {
+      "id": 60,
+      "teller": "Dövüş Horozu",
+      "title": "Heishou Sürüsü - You Kolu",
+      "content": "Dövüş olmayan yerde eğlence de yoktur."
+    },
+    {
+      "id": 61,
+      "teller": "Öküz Beyi",
+      "title": "Heishou Sürüsü - Chou Kolu",
+      "content": "Dükkânın sunabileceği bütün mantıların bile biz öküz beylerinin açlığını bastırabileceğini sanmıyorum."
+    },
+    {
+      "id": 62,
+      "teller": "Öküz Beyi",
+      "title": "Heishou Sürüsü - Chou Kolu",
+      "content": "Kendi akşam yemeğimizi bir kezhanda yiyip hana döneceğiz."
+    },
+    {
+      "id": 63,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Heishou Sürüsü - Wei Kolu",
+      "content": "Ehhh...? Kış nefesi gibi soğuksunuz, her biriniz... Vazifemiz gecenin karanlık saatlerinde başlayacak. O vakit görüşürüz...!"
+    },
+    {
+      "id": 64,
+      "content": "Öküz ve horoz tek bir yanıt vermeden ayrıldı."
+    },
+    {
+      "id": 65,
+      "content": "İkisi gözden kaybolur kaybolmaz çocuk, ne kadar çekingen olsa da Mao Kolu Üstadı'na yüzsüzce yalvardı:"
+    },
+    {
+      "id": 66,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Heishou Sürüsü - Wei Kolu",
+      "content": "... Öhöm. Leydi Üstat... O hâlde senden şu lütfu istirham ediyorum..."
+    },
+    {
+      "id": 67,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Heishou Sürüsü - Mao Kolu Üstadı",
+      "content": "......."
+    },
+    {
+      "id": 68,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Heishou Sürüsü - Wei Kolu",
+      "content": "Eğer... eğer beş tane çoksa, o vakit belki iki...? H-hayır, bir! Bana yalnızca tek bir mantı al, minnetim seninledir!"
+    },
+    {
+      "id": 69,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Heishou Sürüsü - Mao Kolu Üstadı",
+      "content": "Ben... cimri değilim. Lütfen dilediğin kadar mantı ye."
+    },
+    {
+      "id": 70,
+      "content": "Bir süre sonra..."
+    },
+    {
+      "id": 72,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Heishou Sürüsü - Wei Kolu",
+      "content": "Ooh, kale! Beklentilerimin de ötesinde!"
+    },
+    {
+      "id": 73,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Heishou Sürüsü - Wei Kolu",
+      "content": "V-ve hâlâ fazlasıyla soğuk, doğrusu..."
+    },
+    {
+      "id": 74,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Heishou Sürüsü - Wei Kolu",
+      "content": "N-ne olur söyleyin, bu... ayazı hisseden tek kişi ben miyim?"
+    },
+    {
+      "id": 75,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Heishou Sürüsü - Mao Kolu Üstadı",
+      "content": "Hava kısa bir yürüyüşün bile boğucu geleceği kadar sıcaktı... ve şimdi aniden kar yağıyor."
+    },
+    {
+      "id": 76,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Heishou Sürüsü - Wei Kolu",
+      "content": "Seferimizin gece çöktüğünde başlayacağını bilirim... lakin kaleyi <i>şimdi</i> yerle bir etmek akıllıca mıdır?"
+    },
+    {
+      "id": 77,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Heishou Sürüsü - Mao Kolu Üstadı",
+      "content": "Sorun olmayacaktır. Bu kale... onaylanmış bir yerleşim alanı değil."
+    },
+    {
+      "id": 78,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Heishou Sürüsü - Mao Kolu Üstadı",
+      "content": "Şehir Tabusu'nun ihlali sayılmayacaktır."
+    },
+    {
+      "id": 79,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Heishou Sürüsü - Wei Kolu",
+      "content": "Hakikaten, horozların Süpürücüleri uzakta tutacak olması büyük bir teselli..."
+    },
+    {
+      "id": 80,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Heishou Sürüsü - Wei Kolu",
+      "content": "Lakin böylesine muazzam bir kaleyi... 10 koyun tek başına çarçabuk yıkabilmeyi umamaz."
+    },
+    {
+      "id": 81,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Heishou Sürüsü - Mao Kolu Üstadı",
+      "content": "Endişelenme. Kalenin tamamını yıkmana gerek yok. Mao Kolu, kırılması gereken duvarlara kadar size rehberlik edecek."
+    },
+    {
+      "id": 82,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Heishou Sürüsü - Mao Kolu Üstadı",
+      "content": "Ve ihtiyaç doğarsa Chou Kolu da görevinizde size yardımcı olacaktır."
+    },
+    {
+      "id": 83,
+      "teller": "Öküz Beyi",
+      "title": "Heishou Sürüsü - Chou Kolu",
+      "content": "... İleride bir yol olmadan tahtırevanları teslim edemeyiz."
+    },
+    {
+      "id": 84,
+      "teller": "Öküz Beyi",
+      "title": "Heishou Sürüsü - Chou Kolu",
+      "content": "Şu duvarlar... itiyoruz ama yerlerinden kıpırdamıyorlar."
+    },
+    {
+      "id": 85,
+      "content": "X Şirketi'nin alaşımları ve P Şirketi'nin inşaat teknolojisi."
+    },
+    {
+      "id": 86,
+      "content": "Şehir'in koruyucu teknolojileri, yıkıcı olanlarla el ele ilerlemiştir."
+    },
+    {
+      "id": 87,
+      "content": "Ancak... yalnızca toplumun en üst kademelerinde yer alan, buna denk muazzam bir servet ve nüfuza sahip olanlar bu teknolojilerin nimetlerinden faydalanabilir."
+    },
+    {
+      "id": 88,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Heishou Sürüsü - Wei Kolu",
+      "content": "... Yalnızca kar ve kayadan yapılmış... lakin darbelerimize Singularity'ler tarafından korunan yapılar gibi direniyor."
+    },
+    {
+      "id": 89,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Heishou Sürüsü - Wei Kolu",
+      "content": "Hiçbir Wing'de ya da şirkette makamı olmayan birinin böyle bir kaleye sahip olması ve havayı kendi iradesine göre bükmesi... Böyle bir şey nasıl mümkün olabilir?"
+    },
+    {
+      "id": 90,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Heishou Sürüsü - Mao Kolu Üstadı",
+      "content": "Tam olarak öyle. İşte bu yüzden efendimizin onlara ihtiyacı var—"
+    },
+    {
+      "id": 91,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Heishou Sürüsü - Mao Kolu Üstadı",
+      "content": "Psychoment kullanıcılarına."
+    },
+    {
+      "id": 92,
+      "content": "Ve E.G.O ile Distortion'ların Şehir'de böylesine köklü bir değişime yol açabilmesinin nedeni de budur."
+    },
+    {
+      "id": 93,
+      "content": "Yalnızca kalplerinin çağrısına kulak vererek... tek bir sikkesi bile olmayanlar kendilerini koruyacak gücü kazanabiliyorlardı."
+    },
+    {
+      "id": 94,
+      "content": "Ama..."
+    },
+    {
+      "id": 95,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Heishou Sürüsü - Mao Kolu Üstadı",
+      "content": "... Bunun üstesinden gelebilecek misin?"
+    },
+    {
+      "id": 96,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Heishou Sürüsü - Wei Kolu",
+      "content": "Hmm..."
+    },
+    {
+      "id": 97,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Heishou Sürüsü - Wei Kolu",
+      "content": "Hmmmm..."
+    },
+    {
+      "id": 98,
+      "content": "Ne yazık ki insan iradesi teknolojinin zirvelerini her zaman aşamaz."
+    },
+    {
+      "id": 99,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Heishou Sürüsü - Wei Kolu",
+      "content": "... Öyle sanıyorum. Niyaz ederim, efendimizin buyruğunu işitelim!"
+    },
+    {
+      "id": 100,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Heishou Sürüsü - Mao Kolu Üstadı",
+      "content": "Pekâlâ... Efendimizin fermanı şudur."
+    },
+    {
+      "id": 101,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "Heishou Sürüsü - Mao Kolu Üstadı",
+      "content": "\"Wei Kolu'nun Heishou'ları... tasma tutucunun emrine boyun eğecek ve yolu açacaktır.\""
+    },
+    {
+      "id": 102,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Heishou Sürüsü - Wei Kolu",
+      "content": "...!"
+    },
+    {
+      "id": 103,
+      "content": "Sözler çocuğun kulaklarına değer değmez, mide bulandırıcı bir çatırtıyla kollarından boynuzlar fışkırmaya başladı."
+    },
+    {
+      "id": 104,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Heishou Sürüsü - Wei Kolu",
+      "content": "Hrrk... Gah...!"
+    },
+    {
+      "id": 105,
+      "content": "Boynuzlar ardından uzayıp kıvrılarak çocuğun ellerindeki kuşatma silahına saplandı ve onu kollarına sıkıca bağladı."
+    },
+    {
+      "id": 106,
+      "content": "Yüzü acıyla buruşurken bile çocuğun gözleri etrafında huzursuzca geziniyordu..."
+    },
+    {
+      "id": 107,
+      "content": "Tıpkı Sürü arkadaşlarınınki gibi."
+    },
+    {
+      "id": 108,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Heishou Sürüsü - Wei Kolu",
+      "content": "Efendimizin buyruğu... yaklaşıyor."
+    },
+    {
+      "id": 109,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Heishou Sürüsü - Wei Kolu",
+      "content": "D-dinleyin...! Giderek yaklaşıyor! A-acele etmeliyiz!"
+    },
+    {
+      "id": 110,
+      "content": "Tasma tutucu bir emir verdiğinde, koyunlar arkalarından bir şeyin kendilerini kovaladığı hissine kapılır."
+    },
+    {
+      "id": 111,
+      "content": "Emre <i>mutlaka</i> itaat edilmelidir. Yaklaşan dehşetten <i>mutlaka</i> kaçılmalıdır."
+    },
+    {
+      "id": 112,
+      "content": "Zihinlerini yönlendiren yalnızca bu iki düşünce kaldığında, koyun sürüsü nihayet ileri atılıp yoluna çıkan her şeyi ezip parçalayabilir."
+    },
+    {
+      "id": 113,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Heishou Sürüsü - Wei Kolu",
+      "content": "İleri... Koçbaşı Boynuzları(衝破角)!"
+    },
+    {
+      "id": 114,
+      "teller": "Koyun Sürüsü",
+      "title": "Heishou Sürüsü - Wei Kolu",
+      "content": "Koçbaşı Boynuzları! İleri!"
+    },
+    {
+      "id": 115,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Heishou Sürüsü - Wei Kolu",
+      "content": "Parçalan...! *güm*"
+    },
+    {
+      "id": 116,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Heishou Sürüsü - Wei Kolu",
+      "content": "Ezil...! *güm*"
+    },
+    {
+      "id": 117,
+      "content": "Tek bir noktaya odaklanan muazzam bir güç duvarı gürültüyle yere indirdi. Çocuk ağır nefesler alarak yavaşça ilerledi..."
+    },
+    {
+      "id": 118,
+      "content": "Boynuzları ise derisinin altında kıvrılmaya devam ediyordu."
+    },
+    {
+      "id": 119,
+      "content": "Engel ne kadar çetinse güçleri de o kadar kabarıyordu. Hiçbir şey Wei'lerin yürüyüşünü durduramazdı."
+    },
+    {
+      "id": 120,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Heishou Sürüsü - Wei Kolu",
+      "content": "İleriye koşmalıyım..."
+    },
+    {
+      "id": 121,
+      "model": "돈키호테",
+      "teller": "Don Quixote",
+      "title": "Heishou Sürüsü - Wei Kolu",
+      "content": "Daha ileri, çok daha ileri."
+    }
+  ]
+}

@@ -1,0 +1,457 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "İşgal Edilmiş K Şirketi Laboratuvarı",
+      "model": "K사안내방송",
+      "teller": "Anons",
+      "title": "K Şirketi Laboratuvarı",
+      "content": "Bir patlama tespit edildi. Lütfen hızlıca masalarınızın altına girerek kendinizi tehlikeden koruyun."
+    },
+    {
+      "id": 1,
+      "model": "기술해방연합기계2",
+      "teller": "Ürkütücü Makine",
+      "title": "???",
+      "content": "……"
+    },
+    {
+      "id": 2,
+      "model": "마리르",
+      "teller": "???",
+      "title": "???",
+      "content": "Tüh... Yanlışlıkla ateş aldı."
+    },
+    {
+      "id": 3,
+      "model": "K사안내방송",
+      "teller": "Anons",
+      "title": "K Şirketi Laboratuvarı",
+      "content": "İkinci bir patlama tespit edildi. Lütfen yanınızdaki yenilenme ampulünü etkinleştirin ve..."
+    },
+    {
+      "id": 4,
+      "model": "K사안내방송",
+      "teller": "Anons",
+      "title": "K Şirketi Laboratuvarı",
+      "content": "Lütfen 18 saniye içinde gelecek olan K Şirketi güvenlik personelini bekleyin, eyin, eyin..."
+    },
+    {
+      "id": 5,
+      "model": "란",
+      "teller": "???",
+      "title": "???",
+      "content": "Hep aynı anons. Merak ediyorum da, böyle yayınlar neden hep bu kadar sakin seslerle yapılır ki?"
+    },
+    {
+      "id": 6,
+      "model": "란",
+      "teller": "???",
+      "title": "???",
+      "content": "Biraz nefes nefese kalıp paniklemek insanları tahliye etmekte daha etkili olmaz mıydı?"
+    },
+    {
+      "id": 7,
+      "model": "란",
+      "teller": "???",
+      "title": "???",
+      "content": "Bak işte, bütün o teknoloji ve bilim saçmalıklarıyla bu kadar kafayı bozmak, duygulara karşı empatinizi köreltiyor."
+    },
+    {
+      "id": 8,
+      "model": "마리르",
+      "teller": "???",
+      "title": "???",
+      "content": "...Çok konuşuyorsun. Sessiz ol."
+    },
+    {
+      "id": 9,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Şirketi Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Herkes iyi mi? Değilseniz bir yenilenme numunesi alın. Normalde çapraz uyumluluk testi gerekir ama acil bir durumdayız..."
+    },
+    {
+      "id": 10,
+      "model": "그레고르",
+      "content": "...Hiç istifini bozmamış görünüyorsun. Terör saldırısı normalde herkesi kaosa sürüklemez mi?"
+    },
+    {
+      "id": 11,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Şirketi Gıda Kaynakları Geliştirme Departmanı",
+      "content": "İlk saldırı gerçekten herkesi panikletmişti. Patlama tespit anonsları da yoktu üstelik. Bay Samjo epey bir süre masasının altında saklandı..."
+    },
+    {
+      "id": 12,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Şirketi Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Sürekli söylediğim gibi, saldırı lobide gerçekleşti ve ben sadece masanın altına düşen bir not defterini almaya çalışıyordum."
+    },
+    {
+      "id": 13,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Şirketi Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Bu durumu ciddiye almalısınız, Bay Dongrang. Nest'in tam ortasındaki bir K Şirketi laboratuvarına saldırı düzenlenmesi olağan bir durum değil."
+    },
+    {
+      "id": 14,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Şirketi Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Elbette, araştırmacıların bulunduğu kata kadar ulaşmayı başardılar. Ah, sanırım sol ayak bileğimi burktum, Samjo."
+    },
+    {
+      "id": 15,
+      "content": "Samjo'nun Dongrang'ın vücuduna bir yenilenme ampulü enjekte edişini izledim."
+    },
+    {
+      "id": 16,
+      "model": "오티스",
+      "content": "Lobotomy Şirketi şubesini işgal eden teröristler bunlar mı?"
+    },
+    {
+      "id": 17,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Şirketi Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Evet. İti an çomağı hazırla."
+    },
+    {
+      "id": 18,
+      "model": "싱클레어",
+      "content": "Terör örgütünün bir parçası mı bunlar? Pek de iyi eğitimli savaşçılara benzemiyorlar..."
+    },
+    {
+      "id": 19,
+      "model": "히스클리프",
+      "content": "Şuna da bak, artık bu işlerden anlar olmuşsun ha, evlat?"
+    },
+    {
+      "id": 20,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Şirketi Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Doğal olarak. Doğrudan çatışmaya girenler onlar değil."
+    },
+    {
+      "id": 21,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Şirketi Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Tıpkı Bay Dongrang gibi zayıf ve çelimsiz göründüklerini fark etmek için tek bir bakış yeterli olmalı."
+    },
+    {
+      "id": 22,
+      "model": "히스클리프",
+      "content": "Kavgaya girmeyen zengin züppelerin bile her ihtimale karşı vücut güçlendirici takviyeler yaptırdığını gördüm. Sadece zayıf numarası yapmadıklarından emin misin?"
+    },
+    {
+      "id": 23,
+      "model": "파우스트",
+      "content": "Durum illa öyle olmak zorunda değil. Vücudu güçlendirme yöntemleri ne kadar çeşitliyse, bazıları da bundan fiziksel veya zihinsel olarak tiksinti duyabilir."
+    },
+    {
+      "id": 24,
+      "model": "파우스트",
+      "content": "Bazı Nest'ler, nitelikli değillerse sakinlerinin belirli bir güç seviyesinin üzerinde prosedürler yaptırmasını bile yasaklar."
+    },
+    {
+      "id": 25,
+      "model": "로쟈",
+      "content": "Aşağıdakilerin ayaklanıp yönetici sınıfı devirmesini istemiyorlar, ha?"
+    },
+    {
+      "id": 26,
+      "model": "파우스트",
+      "content": "Bu ihtimalleri inkâr edemem. Her Nest'in kendine göre sebepleri olmalı."
+    },
+    {
+      "id": 27,
+      "model": "파우스트",
+      "content": "Ama temelde konuşmak gerekirse, güçlendirme prosedürleri yüksek performanslı araçlar gibidir. Niteliksiz bir sürücü, başa çıkabileceğinin üzerinde bir güç çıkışına sahip bir aracı kullanmaya kalkışırsa..."
+    },
+    {
+      "id": 28,
+      "model": "파우스트",
+      "content": "Nest'teki düzen katmanları kısa sürede dağılır, bu yüzden bunun yaşanmasını engellemek isterler."
+    },
+    {
+      "id": 29,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Şirketi Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Hararetli açıklamanı böldüğüm için kusura bakma ama acım gerçekti, haberin olsun."
+    },
+    {
+      "id": 30,
+      "content": "Çok geçmeden, unutulmaz ayak seslerinin ritmiyle birlikte tanıdık kıyafetler giymiş insanlar göründü."
+    },
+    {
+      "id": 31,
+      "model": "돈키호테",
+      "content": "İyk!"
+    },
+    {
+      "id": 32,
+      "model": "싱클레어",
+      "content": "K-Kontrol noktasındakiler..."
+    },
+    {
+      "id": 33,
+      "model": "이스마엘",
+      "content": "Ve şimdi de bizim güvenilir müttefiklerimiz oldular."
+    },
+    {
+      "id": 34,
+      "model": "단테",
+      "content": "<Şu robotlar... Cidden düşmanca görünüyorlar...>"
+    },
+    {
+      "id": 35,
+      "model": "마리르",
+      "teller": "???",
+      "title": "Terör Örgütü mü?",
+      "content": "Beş saniye içinde kanama. En az 12 santimetre uzunluğunda omurga hasarı. Koroner artere doğrudan darbe. Kafatasının parçalanması."
+    },
+    {
+      "id": 36,
+      "model": "마리르",
+      "teller": "???",
+      "title": "Terör Örgütü mü?",
+      "content": "Bu adımlar, düşmanın gereksiz acı çekmeden anında ölmesini sağlayacaktır."
+    },
+    {
+      "id": 37,
+      "model": "란",
+      "teller": "???",
+      "title": "Terör Örgütü mü?",
+      "content": "Bunu yapabilir ama asıl amacı kendilerini yenileyemesinler diye beyni tamamen yok etmek değil miydi?"
+    },
+    {
+      "id": 38,
+      "model": "란",
+      "teller": "???",
+      "title": "Terör Örgütü mü?",
+      "content": "Hey, sakıncası yoksa bu seni hemen öldürmezse ölü taklidi yapabilir misin? Dostum bütün gece uyanık kalıp anında öldürme fonksiyonunu geliştirdi de."
+    },
+    {
+      "id": 39,
+      "model": "마리르",
+      "teller": "???",
+      "title": "Terör Örgütü mü?",
+      "content": "Sessiz ol."
+    },
+    {
+      "id": 40,
+      "model": "란",
+      "teller": "???",
+      "title": "Terör Örgütü mü?",
+      "content": "Bak~ Demiştim sana. O geri tepme mesafesiyle sadece oksipital loba kadar ulaşır. Bunu gerçekten deneyerek mi öğrenmen gerekiyordu?"
+    },
+    {
+      "id": 41,
+      "model": "마리르",
+      "teller": "???",
+      "title": "Terör Örgütü mü?",
+      "content": "Lanet olsun... Temporal lobun tamamından geçmesi gerekiyordu."
+    },
+    {
+      "id": 42,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Şirketi Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Onlara yenilemeyiz, bizim de kendi robotlarımız var. Her an burada olmalılar..."
+    },
+    {
+      "id": 43,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Şirketi Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Aha, işte orada! Yenilenme ampulü uygulama dronu."
+    },
+    {
+      "id": 44,
+      "model": "이스마엘",
+      "content": "Onlara sahip olmak bayağı kullanışlı olmalı. Personel yaralanır yaralanmaz ampulleri enjekte ediyorlar mı?"
+    },
+    {
+      "id": 45,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Şirketi Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Evet, kafaları kopmadığı... ve altın süre geçip beyinleri durmadan önce ampul enjekte edildiği sürece... Pratikte ölümsüzler."
+    },
+    {
+      "id": 46,
+      "teller": "K Şirketi Güvenliği",
+      "title": "K Şirketi",
+      "content": "...Kğh."
+    },
+    {
+      "id": 47,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Şirketi Gıda Kaynakları Geliştirme Departmanı",
+      "content": "İç organlardaki delikler gibi yaralanmalar..."
+    },
+    {
+      "id": 48,
+      "teller": "K Şirketi Güvenliği",
+      "title": "K Şirketi",
+      "content": "...Körğh!"
+    },
+    {
+      "id": 49,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Şirketi Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Veya kırık kemikler saniyeler içinde iyileştirilebilir."
+    },
+    {
+      "id": 50,
+      "model": "이스마엘",
+      "content": "Yine de... Acıya karşı bağışıklıkları olamaz. Bu konuda nasıl bu kadar sakin kalabiliyorlar..."
+    },
+    {
+      "id": 51,
+      "model": "이스마엘",
+      "content": "Hemen yanlarındaki bir meslektaşları biçilirken gözlerini bile kırpmıyorlar."
+    },
+    {
+      "id": 52,
+      "model": "뫼르소",
+      "content": "Doğal bir davranış."
+    },
+    {
+      "id": 53,
+      "model": "뫼르소",
+      "content": "Eğer tüm yaralar saniyeler içinde iyileştirilebiliyorsa, buna dair her türlü yargı ikincil kalacaktır."
+    },
+    {
+      "id": 54,
+      "model": "홍루",
+      "content": "Eğer durum buysa... Sonunda biz de böyle mi olacağız?"
+    },
+    {
+      "id": 55,
+      "model": "뫼르소",
+      "content": "Böyle şeyleri düşünmek için bir sebep görmüyorum."
+    },
+    {
+      "id": 56,
+      "model": "홍루",
+      "content": "Sadece merak etmiştim."
+    },
+    {
+      "id": 57,
+      "model": "란",
+      "teller": "???",
+      "title": "Terör Örgütü mü?",
+      "content": "Bu arada... Üzerlerinde yabancı kıyafetler olan bu yeni yüzler de kim? Kendini tanıtmak isteyen var mı?"
+    },
+    {
+      "id": 58,
+      "model": "마리르",
+      "teller": "???",
+      "title": "Terör Örgütü mü?",
+      "content": "Bizi ilgilendirmez."
+    },
+    {
+      "id": 59,
+      "model": "란",
+      "teller": "???",
+      "title": "Terör Örgütü mü?",
+      "content": "Doğru. Ama öylece karşı karşıya durmak da biraz tuhaf oluyor. Birinin konuşması lazım, değil mi?"
+    },
+    {
+      "id": 60,
+      "model": "이스마엘",
+      "content": "...Neden bir terör örgütüne kendimizi tanıtalım ki?"
+    },
+    {
+      "id": 61,
+      "model": "마리르",
+      "teller": "???",
+      "title": "Terör Örgütü mü?",
+      "content": "Biz sıradan bir terör örgütü değiliz. Sözlerine dikkat et."
+    },
+    {
+      "id": 62,
+      "model": "란",
+      "teller": "???",
+      "title": "Terör Örgütü mü?",
+      "content": "Kulağa gelişinden nefret etmiyorum. Dört yaşındayken sahip olduğum inançlarla örtüşüyor. On bir yaşında atomlar üzerine yazdığım makale ödül kazanınca bir yüksek lisans okulunun çağrısına yanıt vermek zorunda kalmıştım..."
+    },
+    {
+      "id": 63,
+      "model": "마리르",
+      "teller": "???",
+      "title": "Teknoloji Kurtuluş İttifakı",
+      "content": "Kapa çeneni. Biz Teknoloji Kurtuluş İttifakı'yız."
+    },
+    {
+      "id": 64,
+      "model": "홍루",
+      "content": "Tam olarak hangi teknolojileri kurtaracaksınız? Teknoloji özgürlük mü arzular?"
+    },
+    {
+      "id": 65,
+      "model": "싱클레어",
+      "content": "Belki de... laboratuvardaki hayvanlardan bahsediyorlardır... Sanırım?"
+    },
+    {
+      "id": 66,
+      "model": "란",
+      "teller": "???",
+      "title": "Teknoloji Kurtuluş İttifakı",
+      "content": "Şunu duydun mu? Bizi hayvan koruyucusu falan mı sanıyor?"
+    },
+    {
+      "id": 67,
+      "model": "란",
+      "teller": "???",
+      "title": "Teknoloji Kurtuluş İttifakı",
+      "content": "Kusura bakma ama o işin modası geçeli çok oldu. Sağlıklı yağda kızartılmış mutlu tavuklar için savaşmak adına gece gündüz makine monte ettiğimizi mi sanıyorsun?"
+    },
+    {
+      "id": 68,
+      "model": "란",
+      "teller": "???",
+      "title": "Teknoloji Kurtuluş İttifakı",
+      "content": "Bu aralar X-32 tipi cıvata bulmak o kadar zor ki, başka Nest'lerden sipariş etmek zorunda kalıyoruz. Ne kadar vergi eklendiğinden haberin var mı?"
+    },
+    {
+      "id": 69,
+      "model": "파우스트",
+      "content": "C-9 cıvatasını döküp iki saat arayla tavlayarak X-32 tipi cıvataların yerine kullanabilirsiniz."
+    },
+    {
+      "id": 70,
+      "model": "마리르",
+      "teller": "???",
+      "title": "Teknoloji Kurtuluş İttifakı",
+      "content": "Çok bilmişlik taslayarak bizi alt edemeyeceksin..."
+    },
+    {
+      "id": 71,
+      "model": "란",
+      "teller": "???",
+      "title": "Teknoloji Kurtuluş İttifakı",
+      "content": "Ah... Ha... Hayır, haklı olabilir... İşe yarayabilir."
+    },
+    {
+      "id": 72,
+      "model": "그레고르",
+      "content": "Düşmanlara neden tavsiye verdiğinizi sorabilir miyiz, Bayan Faust?"
+    },
+    {
+      "id": 73,
+      "model": "파우스트",
+      "content": "Anlamazsınız. Araştırmacıların hayattan daha değerli bir ilkesi vardır."
+    }
+  ]
+}

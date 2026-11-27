@@ -1,0 +1,1076 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Distortion Bölgesi - Yıkım Kararlı Bina, 14. Bölge",
+      "model": "단테",
+      "content": "<Pekâlâ. Yani...>"
+    },
+    {
+      "id": 1,
+      "content": "Çoğu zaman ilk izlenimler değişmeye meyillidir."
+    },
+    {
+      "id": 2,
+      "content": "Hatırladığım Bamboo-hatted Kim; kendi derinliklerinde boğulmuş, güçsüzlüğü yüzünden kendini suçlayan, bitkin ve ağır bir sese sahip bir adamdı..."
+    },
+    {
+      "id": 3,
+      "content": "Ancak o zamanlar Distortion'a uğramış ve kendi içine kapanmış hâldeydi, bu yüzden asıl kişiliğinin biraz farklı olabileceğini düşünmüştüm."
+    },
+    {
+      "id": 4,
+      "content": "Ama <i>bu</i> sadece \"biraz\" değil."
+    },
+    {
+      "id": 5,
+      "model": "단테",
+      "content": "<Kişiliği beklentilerimin yanından bile geçmiyor...>"
+    },
+    {
+      "id": 6,
+      "model": "단테",
+      "content": "<Yani bana bu adamın Bamboo-hatted Kim olduğunu mu söylüyorsunuz?>"
+    },
+    {
+      "id": 7,
+      "model": "싱클레어",
+      "content": "Aynen. Ezra'ya tekrar teyit ettirdik, gerçekten de aynı kişiymiş."
+    },
+    {
+      "id": 8,
+      "model": "뉴김삿갓",
+      "content": "Vay be, kafandaki şu ateş hiç sıcak değil mi? Büyüleyici şey..."
+    },
+    {
+      "id": 9,
+      "model": "단테",
+      "content": "<Şey... Tamam, tekrar kontrol edebilir miyiz? Ne olur ne olmaz...>"
+    },
+    {
+      "id": 10,
+      "model": "단테",
+      "content": "<Savaştığımız o asık suratlı, ciddi adamın bu olduğuna gerçekten aklım almıyor! Şu yaptığına bir bakın. Şömine rafındaki bir süs eşyasını inceler gibi yüzümü... yüzümü ovuşturup duruyor!>"
+    },
+    {
+      "id": 11,
+      "model": "뉴김삿갓",
+      "content": "Epey bir tik-tak sesi geliyor...! Size konuşuyormuş gibi gelen şey bu olsa gerek, ha?"
+    },
+    {
+      "id": 12,
+      "model": "파우스트",
+      "content": "... Daha fazla teyit gereksiz olacaktır, Dante. Bu şahıs, Bamboo-hatted Kim olarak tanımlanan kişiyle kesin olarak aynıdır."
+    },
+    {
+      "id": 13,
+      "model": "뉴김삿갓",
+      "content": "Neden bu kadar şüphelendiğinize dair hiçbir fikrim yok..."
+    },
+    {
+      "id": 14,
+      "model": "뉴김삿갓",
+      "content": "Aeng-du, dışarıdaki insanlara benim hakkımda tam olarak ne anlatıyorsun sen? Hepsi hayalet görmüş gibi bakıyor."
+    },
+    {
+      "id": 15,
+      "model": "뉴앵두",
+      "content": "Onlara sizin yiğit ve heybetli bir savaşçı olduğunuzu söyledim, Üstadım."
+    },
+    {
+      "id": 16,
+      "model": "뉴김삿갓",
+      "content": "Öhöm... Ama pek de övgü dolu şeyler duymuş gibi görünmüyorlar."
+    },
+    {
+      "id": 17,
+      "model": "뉴김삿갓",
+      "content": "İşte, duymuyor musunuz? Tik-takların altındaki o hafif hayal kırıklığı tınısını."
+    },
+    {
+      "id": 18,
+      "model": "단테",
+      "content": "<*iç çeker*>"
+    },
+    {
+      "id": 19,
+      "model": "뉴앵두",
+      "content": "Ayrıca onlara az konuşan, fakat emri altındaki takipçilerine büyük bir şefkat besleyen bir adam olduğunuzu da söyledim."
+    },
+    {
+      "id": 20,
+      "model": "뉴김삿갓",
+      "content": "... Aeng-du."
+    },
+    {
+      "id": 21,
+      "model": "뉴앵두",
+      "content": "Buyurun, Üstadım?"
+    },
+    {
+      "id": 22,
+      "model": "뉴김삿갓",
+      "content": "Bu baştan aşağı yalan. \"Az konuşan\" ifadesi benim gibi geveze bir adam için kesinlikle söylenecek bir şey değil, sence de öyle değil mi?"
+    },
+    {
+      "id": 23,
+      "model": "뉴앵두",
+      "content": "Yine de yalan söylemedim. Tavırlarınız bir örgüt liderine göre biraz sığ ve belki de daha az incelikli olsa da, tanımadığınız kimselerle konuşurken çok daha mesafeli ve ketumsunuzdur, öyle değil mi?"
+    },
+    {
+      "id": 24,
+      "model": "뉴앵두",
+      "content": "Kişi kim olursa olsun, çevresindekilerde ya takdir ya da hoşnutsuzluk uyandıracaktır, bu yüzden... ikincisine davetiye çıkarabilecek gerçeklerden söz etmekten kaçındım. Üstadımın itibarını lekeleyebilecek herhangi bir şeyi ima etmek bile onun adına—ve dolayısıyla kendi adıma—tükürmekten farksız olurdu."
+    },
+    {
+      "id": 25,
+      "model": "뉴김삿갓",
+      "content": "Kendi insanlarımın önünde kurum satmak için hiçbir sebebim yoktu. Her neyse... Oho, yani şu kısmı kapatırsam hiçbir şey göremiyorsun, öyle mi? Söyle bakalım—kaç parmak gösteriyorum?"
+    },
+    {
+      "id": 26,
+      "model": "단테",
+      "content": "<Onlar benim \"gözlerim\" <i>değil</i>, biliyorsun değil mi...>"
+    },
+    {
+      "id": 27,
+      "model": "오티스",
+      "content": "\"Kendi insanların\", ha. Demek artık Limbus Company'ye ait olduğunu kabullenmiş ve benimsemişsin."
+    },
+    {
+      "id": 28,
+      "model": "돈키호테",
+      "content": "LCE'ye neden bir ziyaret gerçekleştirmedin ki? Hakikaten, kişinin zihni huzurun yokluğuyla muzdarip olduğunda, açık havaya ve dokunulası çimenliklere çıkmak kalpteki fırtınayı dindirir!"
+    },
+    {
+      "id": 29,
+      "model": "오티스",
+      "content": "Şirketin bir varlığından, şirketin çıkarları doğrultusunda hareket etmesi beklenir. Ancak her nedense Spider Pyre Operasyonu sırasında seni savaş alanında çarpışırken görmedim."
+    },
+    {
+      "id": 30,
+      "model": "오티스",
+      "content": "Görevdeki yokluğunun hesabını vermen gerekecek."
+    },
+    {
+      "id": 31,
+      "content": "Outis, Kim'e sanki resmî bir soruşturma yürütüyormuş gibi hitap etti; her kelimesi düz ve sertti. Yakın zamanda gardını indirmeye hiç niyeti olmadığı belliydi."
+    },
+    {
+      "id": 32,
+      "model": "뉴김삿갓",
+      "content": "Ne görevi...? Ha, <i>haa.</i> Şu mesele..."
+    },
+    {
+      "id": 33,
+      "content": "Kim nihayet daha ciddi bir tavır takınmaya niyetlenmiş gibiydi. Yüzümü incelemeyi bırakıp Outis'e döndü..."
+    },
+    {
+      "id": 34,
+      "content": "... gerçi eli hâlâ başımın üzerindeydi."
+    },
+    {
+      "id": 35,
+      "model": "뉴김삿갓",
+      "content": "Pekâlâ. Belli ki burada beklentiler konusunda bir kopukluk var..."
+    },
+    {
+      "id": 36,
+      "model": "뉴김삿갓",
+      "content": "Bana bak, sen..."
+    },
+    {
+      "id": 37,
+      "model": "뉴김삿갓",
+      "content": "Ben öyle zor, zahmetli işlere pek gelmem... ne demek istediğimi anlıyorsunuz, değil mi?"
+    },
+    {
+      "id": 38,
+      "content": "... Asıl kopukluk, o ağırbaşlı ifadesiyle ağzından dökülen kelimeler arasındaydı."
+    },
+    {
+      "id": 39,
+      "model": "오티스",
+      "content": "Ne...?"
+    },
+    {
+      "id": 40,
+      "model": "뉴김삿갓",
+      "content": "Gelip size nasıl bir adam olduğumdan bahsedeyim. Karşınızda, sadece başka hiçbir çaresi kalmadığında—hem de surat asarak—işini yapmaya zorlanan mahallenin tembeli duruyor. Aeng-du'nun görünüşe göre tanıttığı gibi büyük bir şahsiyet değilim millet."
+    },
+    {
+      "id": 41,
+      "model": "뉴김삿갓",
+      "content": "Ve hayatımı sürekli tehlikeye atan işlere sürüklenmekten artık kurtulmayı çok isterim..."
+    },
+    {
+      "id": 42,
+      "model": "이스마엘",
+      "content": "İyi de, işsiz kalmayı tercih ediyorsan en başından LCD'ye neden katıldın ki...? Yok, boş ver. Muhtemelen kalmaya zorlamışlardır."
+    },
+    {
+      "id": 43,
+      "model": "뉴김삿갓",
+      "content": "Çabuk kavrıyorsun. Önce Distortion'lar hakkında bir sürü saçmalık sıraladılar, sonra da bana \"şirkete ait kaynak\" mı ne deyip zorla işe aldılar."
+    },
+    {
+      "id": 44,
+      "model": "뉴김삿갓",
+      "content": "Geçen gün de yine, ııı, neydi adı, Golden Bough mu...? Evet, önemli bir sunumu dinlemem için beni başka bir departmana tura davet ettiler..."
+    },
+    {
+      "id": 45,
+      "model": "뉴앵두",
+      "content": "Ve ben de kabul ettim. Bakış açımı genişletmek için güzel bir fırsat olacağını düşündüm."
+    },
+    {
+      "id": 46,
+      "model": "뉴김삿갓",
+      "content": "Aeng-du, canım, görevlerine olan bağlılığının güneşten bile parlak parladığı zamanlar oluyor. Bu tavrını o kadar göz kamaştırıcı buluyorum ki sana bakarken gözlerimi kısmak zorunda kalıyorum."
+    },
+    {
+      "id": 47,
+      "model": "뉴김삿갓",
+      "content": "Kim bilir, belki de bu bambu şapkayı bu yüzden takıyorumdur. Gözlerimi o muazzam ışıltından korumak için."
+    },
+    {
+      "id": 48,
+      "model": "뉴앵두",
+      "content": "Gözlerinizi korumak için bir kalkana ihtiyacınız olduğunu mu söylüyorsunuz?"
+    },
+    {
+      "id": 49,
+      "model": "뉴앵두",
+      "content": "Leydi Ezra, Üstadım için bir çift güneş gözlüğü talebinde bulunabilir miyim? Tabii bütçeye fazla yük olmayacaksa..."
+    },
+    {
+      "id": 50,
+      "model": "에즈라",
+      "content": "İşte. Tam olarak bunu! Sana yapmamanı söyleyip durduğum şey tam da bu! Onun söylediği her saçma şeye he deyip ikmal talebine dönüştüremezsin. Küçük masraflar birike birike büyür, biliyor musun? Fırsatın varken kumbarada ne varsa biriktirmen lazım—yoksa beş parasız kalırsın."
+    },
+    {
+      "id": 51,
+      "model": "뉴앵두",
+      "content": "Yeniden değerlendirme şansı gerçekten yok mudur...?"
+    },
+    {
+      "id": 52,
+      "model": "에즈라",
+      "content": "Hayır dediysem hayır."
+    },
+    {
+      "id": 53,
+      "model": "뉴앵두",
+      "content": "Öyleyse lütfen benim yerime satın alın. Masrafını bizzat karşılayacağım."
+    },
+    {
+      "id": 54,
+      "model": "에즈라",
+      "content": "Olm—dur bir dakika, ne?"
+    },
+    {
+      "id": 55,
+      "model": "뉴앵두",
+      "content": "Zavallı üstadım büyük bir rahatsızlık içinde, ancak ben tüccarların tatlı dilinin ve tezgâh labirentinin arasından sıyrılıp en iyi ürünü bulacak ne bilgeliğe ne de bilgiye sahibim... bu yüzden sizden bu iyiliği istirham etmek zorundayım."
+    },
+    {
+      "id": 56,
+      "model": "에즈라",
+      "content": "... Başıma ağrılar sokuyorsun be kızım."
+    },
+    {
+      "id": 57,
+      "model": "뉴앵두",
+      "content": "Sizin ve ekibinizin bu tür alışverişlere yabancı olmadığınızı biliyorum. Böylesi bir tedariki rüzgâr hızıyla tamamlayacağına güvenebileceğim başka kimse yok..."
+    },
+    {
+      "id": 58,
+      "model": "에즈라",
+      "content": "*iç çeker* Biliyor musun, söylediklerimi boş ver. İstediğini alıveririm artık..."
+    },
+    {
+      "id": 59,
+      "model": "뉴앵두",
+      "content": "Hanımefendiyi duydunuz, Üstadım. Çektiğiniz ıstırap yakında dinecek."
+    },
+    {
+      "id": 60,
+      "model": "뉴김삿갓",
+      "content": "... T-tabii."
+    },
+    {
+      "id": 61,
+      "model": "뉴앵두",
+      "content": "Sözünüzü kestiğim için özür dilerim. Lütfen devam edin."
+    },
+    {
+      "id": 62,
+      "model": "뉴앵두",
+      "content": "Sizi başka bir departmanı gezmeye davet ettikleri kısımda kalmıştınız."
+    },
+    {
+      "id": 63,
+      "content": "... Aeng-du'nun sözleri dudaklarından dökülür dökülmez, gözlerinde tam olarak adını koyamadığım bir şey parladı—ama sırtımdan aşağı bir ürperti gönderen tuhaf bir yoğunluktu bu."
+    },
+    {
+      "id": 64,
+      "model": "뉴김삿갓",
+      "content": "Iıı... Evet. O gün burada uzanıp biraz televizyon izleyecektim. Hım..."
+    },
+    {
+      "id": 65,
+      "model": "싱클레어",
+      "content": "Eh... Bugün işe gelebildiğine sevindim, sanırım?"
+    },
+    {
+      "id": 66,
+      "model": "뉴김삿갓",
+      "content": "Ödenmesi gereken bir borç var diyelim."
+    },
+    {
+      "id": 67,
+      "model": "뉴앵두",
+      "content": "... En azından şirkete gerçekten borçlu olduğumuzu anlıyorsun."
+    },
+    {
+      "id": 68,
+      "model": "뉴김삿갓",
+      "content": "Iıı... Evet. Öyle sanırım."
+    },
+    {
+      "id": 69,
+      "content": "Kim cevap verirken bakışları Aeng-du'nun protez kollarında takılı kaldı."
+    },
+    {
+      "id": 70,
+      "model": "싱클레어",
+      "content": "Ah, Aeng-du Hanım, kollarınız..."
+    },
+    {
+      "id": 71,
+      "content": "Sinclair, ancak Kim'in bakışlarını takip ettikten sonra Aeng-du'nun yepyeni protez kollarını fark etmiş gibiydi."
+    },
+    {
+      "id": 72,
+      "content": "Onu en son gördüğümüzde Aeng-du iki kolunu da kaybetmişti... ve Ezra'nın ona sabırla bekleyip ne tür bir protez istediğini seçmesini söylediğini hatırlıyorum. O kollar muhtemelen bunlar."
+    },
+    {
+      "id": 73,
+      "model": "이스마엘",
+      "content": "Sadece kolları da değil. Kıyafetleri bile değişmiş. Ve o kılıç..."
+    },
+    {
+      "id": 74,
+      "model": "뉴앵두",
+      "content": "Hım. Operasyon sona erer ermez bu kolları yenileriyle taktırdım. LCD ekiplerinden birindeki lütufkâr ev sahipleri onları önceden hazırlamışlardı."
+    },
+    {
+      "id": 75,
+      "content": "Aeng-du, belirgin bir memnuniyetle koyu metalik bileklerini sergiler gibi havaya kaldırdı."
+    },
+    {
+      "id": 76,
+      "content": "Kolu boyunca sabitlenmiş parçalar tıkırdayıp şakırdayarak bir anlığına açıldı, ardından düzgünce yerlerine katlandı."
+    },
+    {
+      "id": 77,
+      "model": "돈키호테",
+      "content": "Oho!! Mekanik eklemlerle bütünleşmiş ne zarif bir akıcılık! Sanki bizzat şanlı Siegfried'in o muazzam protezini seyrediyorum!"
+    },
+    {
+      "id": 78,
+      "content": "... Aynen. Bu alametifarikası tepki olmasaydı gösteri sönük kalırdı."
+    },
+    {
+      "id": 79,
+      "model": "싱클레어",
+      "content": "Bunlar Schwarz Industries'in N7 serisine çarpıcı derecede benziyor... Ama o modelin üretimi durduruldu sanıyordum..."
+    },
+    {
+      "id": 80,
+      "model": "에즈라",
+      "content": "Yok, onlarınki değil. LCD'nin Fenomen Çözümleme Ekibi tarafından geliştirilen prototiplerden biri, deneme amaçlı taktılar!"
+    },
+    {
+      "id": 81,
+      "model": "에즈라",
+      "content": "Bunun gibisini başka yerde bulabileceğini sanmam. Distortion'lardan türetilen bir teknolojiye dayanıyorlar."
+    },
+    {
+      "id": 82,
+      "model": "싱클레어",
+      "content": "Ah! Ben..."
+    },
+    {
+      "id": 83,
+      "model": "싱클레어",
+      "content": "Anlıyorum..."
+    },
+    {
+      "id": 84,
+      "content": "Kısa bir an için Sinclair'in gözleri, onu eski bir anıya götüren bir şey görmüş gibi parladı... Sonra aynı hızla sustu; söylemek istediği her neyse göğsünde düğümlenip kaldı."
+    },
+    {
+      "id": 85,
+      "model": "뉴앵두",
+      "content": "Sizi rahatsız eden bir şey mi var, Sinclair Efendi?"
+    },
+    {
+      "id": 86,
+      "content": "Sinclair'in o hassas anısını neyin tetiklediğini anlamak zor değildi. Ve yüzüne neden bir gölge düşürdüğünü de."
+    },
+    {
+      "id": 87,
+      "content": "Ama..."
+    },
+    {
+      "id": 88,
+      "model": "싱클레어",
+      "content": "... Özür dilerim. Sadece çok eskiden kalma bir şeyi hatırlattı."
+    },
+    {
+      "id": 89,
+      "model": "싱클레어",
+      "content": "Babam vefat etmeden önce protezlerle uğraşırdı—bunu o zamanlar gördüğüm modelin birebir aynısı sandım."
+    },
+    {
+      "id": 90,
+      "model": "뉴앵두",
+      "content": "... Anlaşılan düşüncesizlik ettim. Bu kollar içinizde acı bir anıyı canlandırdı. Bunun için özür dilerim."
+    },
+    {
+      "id": 91,
+      "model": "싱클레어",
+      "content": "Haha... Sorun değil. Şimdi iyiyim."
+    },
+    {
+      "id": 92,
+      "content": "Sinclair'in sesinde hâlâ hafif bir titreme vardı, ama altında daha önce olmayan bir kararlılık yatıyordu."
+    },
+    {
+      "id": 93,
+      "content": "Gerçekten de çok büyümüştü."
+    },
+    {
+      "id": 94,
+      "model": "에즈라",
+      "content": "Kılıcı seçtiğim için bizzat bana teşekkür edebilirsiniz! Onunla birlikte oradaydım."
+    },
+    {
+      "id": 95,
+      "model": "뉴앵두",
+      "content": "Leydi Ezra'ya silah işlevi görebilecek herhangi bir bıçağın yeterli olacağını bildirmiştim, fakat o mallara göz gezdirmekte ısrar etti. O gün Atölye sokağında yürürken, bu hayatta görmeyi umabileceğim her türden kılıcı görme fırsatına eriştiğimi söyleyebilirim."
+    },
+    {
+      "id": 96,
+      "model": "에즈라",
+      "content": "Aman, abartma. Kızım, sadece 4 saat yürüdük. Hiçbir şey değil ki o."
+    },
+    {
+      "id": 97,
+      "model": "뉴김삿갓",
+      "content": "......"
+    },
+    {
+      "id": 98,
+      "content": "Herkes Aeng-du'nun yeni kıyafetini ve ekipmanını incelemeye dalmışken, Kim sessizce kalabalıktan sıyrılıp bir köşeye çömelmişti."
+    },
+    {
+      "id": 99,
+      "content": "Yere saçılmış şeyleri karıştırıp topluyordu... Ceplerine mi atıyor onları?"
+    },
+    {
+      "id": 100,
+      "model": "단테",
+      "content": "<Her neyse... Burası nasıl bir yer böyle? Bütün bu eşyalar da ne?>"
+    },
+    {
+      "id": 101,
+      "model": "이스마엘",
+      "content": "Şu an harabeden farksız ama... şurada flaş ışıkları ve bez arka plan var. Belki eskiden bir fotoğraf stüdyosuydu?"
+    },
+    {
+      "id": 102,
+      "place": "Terk Edilmiş Fotoğraf Laboratuvarı, 14. Bölge",
+      "model": "단테",
+      "content": "<Ah. Bu, etrafta neden bu kadar çok fotoğraf yapıştırılı olduğunu açıklayabilir.>"
+    },
+    {
+      "id": 103,
+      "model": "싱클레어",
+      "content": "Iıı... Muhtemelen? En azından şu şey kesinlikle bir fotoğraf makinesine benziyor..."
+    },
+    {
+      "id": 104,
+      "content": "Sinclair küçük, silindirik bir nesne alıp ellerinde evirip çevirerek merakla inceledi."
+    },
+    {
+      "id": 105,
+      "model": "싱클레어",
+      "content": "Sizce bu nedir? Pil falan mı acaba..."
+    },
+    {
+      "id": 106,
+      "model": "싱클레어",
+      "content": "A! İçinde bir tür şerit var. Şunu bir çekip çıkarayım—"
+    },
+    {
+      "id": 107,
+      "model": "오티스",
+      "content": "Hayır, o..."
+    },
+    {
+      "id": 108,
+      "model": "뫼르소",
+      "content": "...!"
+    },
+    {
+      "id": 109,
+      "content": "Outis bir şey fark etmiş gibi Sinclair'e keskin bir uyarı bağırdı..."
+    },
+    {
+      "id": 110,
+      "content": "Ama sözünü bile bitiremeden Meursault'un eli hızla uzandı ve şerit dışarı çekilmeden önce Sinclair'in bileğini kavradı."
+    },
+    {
+      "id": 111,
+      "model": "싱클레어",
+      "content": "N-ne? Ne yaptım ki?!"
+    },
+    {
+      "id": 112,
+      "model": "뫼르소",
+      "content": "Güneş ışığına maruz kalmak bu nesnelere zarar verir."
+    },
+    {
+      "id": 113,
+      "model": "싱클레어",
+      "content": "A-ama birazını çektim bile...!"
+    },
+    {
+      "id": 114,
+      "model": "뫼르소",
+      "content": "Geri sarılabilir. Silindirin üzerindeki tırtıklı kısmı dikkatlice çevirin."
+    },
+    {
+      "id": 115,
+      "model": "뫼르소",
+      "content": "Şu anda açığa çıkan kısma güneş ışığının ulaşmasını engelliyorum. Hasar konusunda endişeye gerek yok."
+    },
+    {
+      "id": 116,
+      "model": "싱클레어",
+      "content": "Ha, tamam... Şunu kastediyorsun, değil mi? Dönen kısım burası mı? Evet, içeri girdi."
+    },
+    {
+      "id": 117,
+      "model": "뫼르소",
+      "content": "Hım."
+    },
+    {
+      "id": 118,
+      "content": "Meursault sessizce başını sallayarak nesneyi Sinclair'in elinden aldı."
+    },
+    {
+      "id": 119,
+      "model": "오티스",
+      "content": "Görünüşe göre... bir film rulosu."
+    },
+    {
+      "id": 120,
+      "model": "오티스",
+      "content": "Dışında bir şey yazıyor... \"Deney #4\"?"
+    },
+    {
+      "id": 121,
+      "model": "뫼르소",
+      "content": "Filmli bir fotoğraf makinesi için kompakt bir rulo gibi görünüyor."
+    },
+    {
+      "id": 122,
+      "model": "오티스",
+      "content": "Daha önce kullanmış gibisin."
+    },
+    {
+      "id": 124,
+      "model": "뫼르소",
+      "content": "Evet."
+    },
+    {
+      "id": 125,
+      "content": "Meursault'un cevabı başka hiçbir açıklama olmadan geldi, ancak masadaki fotoğraf makinesini ayarlayış biçimi kesinlikle ilk kez dokunan birininki gibi değildi."
+    },
+    {
+      "id": 126,
+      "model": "오티스",
+      "content": "Hım. Savaş sırasında filmli makinelerle çekilmiş fotoğraflar içeren bir rapor almıştım bir keresinde."
+    },
+    {
+      "id": 127,
+      "model": "오티스",
+      "content": "N Corp. tarafından kullanılan film rulolarının sahtesini yapmak özellikle zordur—gizli operasyonlarda istihbarat toplamak için sıkça kullanılırlardı. Duyduğuma göre film, ışığı doğrudan ortamın üzerine sabitliyormuş."
+    },
+    {
+      "id": 128,
+      "model": "에즈라",
+      "content": "......."
+    },
+    {
+      "id": 129,
+      "content": "Ezra, Outis'e bakarken yüzünden tuhaf bir ifade gelip geçti. Belki de dikkatini çeken şey \"savaş\" lafının geçmesiydi..."
+    },
+    {
+      "id": 130,
+      "model": "에즈라",
+      "content": "Neyse, tek parça hâlinde yeniden toplanmayı başardık! Hadi şu Distortion'larla başa çıkmak için bir plan yapalım millet! Hım. Nereden başlasak?"
+    },
+    {
+      "id": 131,
+      "content": "... ardından bir sonraki nefeste her zamanki neşeli hâline dönüp sohbeti konudan uzaklaştırdı."
+    },
+    {
+      "id": 132,
+      "place": "Bir Büro Binası, Geçmiş",
+      "model": "모제스4",
+      "content": "<i>Hem Ezra hem de ben... ikimiz de hâlâ kendi kendimize dayattığımız o yanılgıdan kurtulmaya çalışıyoruz.</i>"
+    },
+    {
+      "id": 133,
+      "place": "Terk Edilmiş Fotoğraf Laboratuvarı, 14. Bölge",
+      "content": "O hiç eksilmeyen neşeli tavrına rağmen Ezra da en az Gregor'unkiler kadar yıkıcı travmatik anılar taşıyor olabilir..."
+    },
+    {
+      "id": 134,
+      "model": "이상",
+      "content": "Hım...? Hâlâ aydınlatılmayı bekleyen bir şey mi var?"
+    },
+    {
+      "id": 135,
+      "model": "단테",
+      "content": "<Ha? Evet, bir dakika... haklısın. Distortion'ı zaten temizlemedik mi?>"
+    },
+    {
+      "id": 136,
+      "content": "Yakınlarda artık başka bir Distortion izi hissedemiyordum... ve başka yerlerdeki diğer Sinner ekiplerinin de şu anda aktif bir çatışma içinde olduğu pek söylenemezdi."
+    },
+    {
+      "id": 137,
+      "model": "파우스트",
+      "content": "Dante, Distortion bastırma işleminin aslında çoktan tamamlanıp tamamlanmadığını soruyor."
+    },
+    {
+      "id": 138,
+      "model": "에즈라",
+      "content": "Ah, henüz değil. Az önce dövüştüğümüz şu tipler var ya? Onlar sadece Distortion'a yakalanmışlar—aslında kendileri Distortion'a uğramamış. Distortion'ın \"Bükülme Noktası\"na henüz yaklaşmadık bile."
+    },
+    {
+      "id": 139,
+      "model": "단테",
+      "content": "<\"Bükülme Noktası\" mı...?>"
+    },
+    {
+      "id": 140,
+      "model": "에즈라",
+      "content": "Iıı... Her neyse, Ekip Lideri ortada yokken bir \"Bükülme Noktası\" bulmak biraz zaman alacak... Belki sizin yardımınızla o kadar da zor olmaz..."
+    },
+    {
+      "id": 141,
+      "content": "Ezra, sanki eline parçalarının yarısı eksik bir bulmaca kutusu tutuşturulmuş gibi bıkkın bir ifadeyle gözlerini odada gezdirdi."
+    },
+    {
+      "id": 142,
+      "model": "오티스",
+      "content": "\"Bükülme Noktası\" derken, bir grafikte eğriliğin yöneliminin değiştiği noktayı mı kastediyorsunuz?"
+    },
+    {
+      "id": 143,
+      "model": "이상",
+      "content": "Hım... Mevcut bağlamı akla getirdiğimizde, bu matematiksel bir terimden ziyade Distortion'ın meydana geldiği noktayı—yani saiki, niyeti yahut zihnin \"büküldüğü\" o ânı ifade eden özel bir çok anlamlı terim olsa gerek."
+    },
+    {
+      "id": 144,
+      "model": "에즈라",
+      "content": "Aynen, aşağı yukarı öyle. Bahsettiğim \"Bükülme Noktası\" tam da buydu. Bizim departmanda bu terimi bir Distortion'ın \"kaynağı\", arkasındaki \"Bükücü\" ya da \"sebep\"... işte o tarz şeyler anlamında kullanıyoruz."
+    },
+    {
+      "id": 145,
+      "model": "에즈라",
+      "content": "Bilirsiniz, asıl sebebi bilmeden Distortion'ı tedavi etmek zordur~ Yüzeyde gördüğünüz belirtileri istediğiniz kadar tedavi edin, kök sebebi bulamazsanız Distortion asla çözülmez."
+    },
+    {
+      "id": 146,
+      "model": "에즈라",
+      "content": "Gerçi sizin pek öyle şeyler aramanıza gerek kalmıyor sanırım, ha? Saat Patronunuz onların derinliklerine falan bir kapı açıyor, değil mi?"
+    },
+    {
+      "id": 147,
+      "model": "오티스",
+      "content": "... Derinlikler Zindanı'nı mı kastediyorsunuz?"
+    },
+    {
+      "id": 148,
+      "model": "에즈라",
+      "content": "Aynen, onu! Tam olarak onu."
+    },
+    {
+      "id": 149,
+      "model": "에즈라",
+      "content": "Bizim açımızdan Distortion'lar gerçekten çok zahmetli, zaman alan baş belaları. Bükülme Noktası'nı bir şekilde tespit etmeyi başarmak bir yana, onu iyileştirmek bambaşka bir dert."
+    },
+    {
+      "id": 150,
+      "model": "에즈라",
+      "content": "Ama siz doğrudan birinin kalbine dalıp içeride ne varsa pestilini çıkarıyorsunuz, sonra da ta-da~! Hasta taburcu edilmeye hazır! İşler böyle yürüyor, değil mi? Öf... Yalan söylemeyeceğim, bunu duyduğumda o kadar kıskandım ki neredeyse kolumu ısıracaktım."
+    },
+    {
+      "id": 151,
+      "model": "돈키호테",
+      "content": "Hakikaten, sizin ekibinizin de düşmanı alt ettikten sonra bizim âdetimiz olduğu üzere Distortion'ları çözmeye koyulacağını sanmıştım... Öyle değil miydi?"
+    },
+    {
+      "id": 152,
+      "model": "에즈라",
+      "content": "Tabii ki değil! İlk başta bu kadar basit olsaydı kim neden Distortion bastırma talebiyle bize gelsin ki?"
+    },
+    {
+      "id": 153,
+      "model": "에즈라",
+      "content": "Ama evet, çoğu zaman millet önce kaba kuvvetle halletmeye çalışır, işler sarpa sarınca da şirkete ya da bizim Dedektiflik bürosuna talep gönderir."
+    },
+    {
+      "id": 154,
+      "model": "싱클레어",
+      "content": "Bu demek oluyor ki bu seferki müşteri..."
+    },
+    {
+      "id": 155,
+      "model": "에즈라",
+      "content": "Bildin. Görünüşe göre Butter Sokağı sakinleri aralarında para toplayıp Zwei gibi her türlü kurumu ve çatışma odaklı Fixer Bürolarını tutmuş... ama hiçbiri işi doğru düzgün halledemeyince görev bize paslanmış."
+    },
+    {
+      "id": 156,
+      "model": "오티스",
+      "content": "Yani... bu tür fotoğraflarla bağlantılı Distortion olayı sokaklarda bir yerlerde hâlâ kontrolsüzce devam ediyor."
+    },
+    {
+      "id": 157,
+      "model": "에즈라",
+      "content": "Aynen öyle. Bu yüzden... bir şeyler bulmamız lazım. İpucu sayılabilecek herhangi bir şey..."
+    },
+    {
+      "id": 158,
+      "content": "Ezra yerde yatan insanlara karmaşık bir ifadeyle baktı."
+    },
+    {
+      "id": 159,
+      "content": "Düzenli kül grisi takım elbiseler, üniformalarının yakasındaki ve evrak çantalarındaki logo..."
+    },
+    {
+      "id": 160,
+      "model": "단테",
+      "content": "<Hey, o N Corp.'un logosu değil mi?>"
+    },
+    {
+      "id": 161,
+      "content": "Sahi, Meursault da eskiden..."
+    },
+    {
+      "id": 162,
+      "place": "Calw - Kasaba Meydanı, Geçmiş",
+      "model": "뫼르소",
+      "content": "<i>... Bir zamanlar N Corp. bünyesinde çalışıyordum.</i>"
+    },
+    {
+      "id": 163,
+      "model": "그레고르",
+      "content": "<i>Ne…? O insanlarla mı çalışıyordun?</i>"
+    },
+    {
+      "id": 164,
+      "place": "Terk Edilmiş Fotoğraf Laboratuvarı, 14. Bölge",
+      "content": "Evet, eskiden N Corp.'ta çalıştığından bahsetmişti. Belki bize biraz fikir verebilir..."
+    },
+    {
+      "id": 165,
+      "model": "단테",
+      "content": "<Bunların kim olduğunu biliyor musun, Meursault?>"
+    },
+    {
+      "id": 166,
+      "model": "뫼르소",
+      "content": "Evet, Yönetici."
+    },
+    {
+      "id": 167,
+      "model": "뫼르소",
+      "content": "Bunlar N Corp. 2. Sınıf Personel üyeleri. Yanlarındaki kameralı evrak çantalarına bakılırsa, Service des Clous'nun Pinframe Ekibi mensubu olmaları muhtemel."
+    },
+    {
+      "id": 168,
+      "content": "Meursault bilgiyi, sanki zihnindeki rafın arkasına çoktan tasnif edip yerleştirdiği bir dosyadan çıkarıyormuş gibi ezbere sıraladı."
+    },
+    {
+      "id": 169,
+      "model": "단테",
+      "content": "<Pekâlâ, \"Pinframe Ekibi\", ha. Onlar hakkında bize anlatabileceğin bir şey var mı?>"
+    },
+    {
+      "id": 170,
+      "model": "뫼르소",
+      "content": "Evet."
+    },
+    {
+      "id": 171,
+      "model": "뫼르소",
+      "content": "N Corp.'un bilgi toplama ve işleme ile ilgili pek çok saha departmanından biridir. Başlıca görevleri arasında N Corp.'un iç bilgilerinin idaresi, N Corp.'un iç istihbaratının analizi, N Corp.'un iç bilgilerinin tasnif edilip düzenlenmesi ve sektörler arası—"
+    },
+    {
+      "id": 172,
+      "model": "단테",
+      "content": "<B-bu kadarı yeterli...>"
+    },
+    {
+      "id": 173,
+      "model": "뫼르소",
+      "content": "......."
+    },
+    {
+      "id": 174,
+      "model": "에즈라",
+      "content": "Vay~ Konuşan ansiklopedi falan mı bu? Evet, kıskanılacak bir şey daha... Arada bir onu ödünç alsak sorun olur mu sizce?"
+    },
+    {
+      "id": 175,
+      "model": "이스마엘",
+      "content": "Ekibimizin ansiklopedisini öylece ödünç alıp götürürseniz bizim için biraz sıkıntı olabilir..."
+    },
+    {
+      "id": 176,
+      "content": "Görünüşe göre onun bir ansiklopedi olduğu konusunda herkes hemfikir..."
+    },
+    {
+      "id": 177,
+      "model": "에즈라",
+      "content": "Her neyse, ansiklopediniz haklı. N Corp.'un Pinframe Ekibi'ndenler. Daha önce N Corp.'un Nest'inde birkaç kez görmüştüm."
+    },
+    {
+      "id": 178,
+      "model": "에즈라",
+      "content": "Ama Nest işleriyle uğraşmaktan zaten başını kaşıyamayan insanlar neden ta böyle köhne bir Arka Sokağa kadar gelsin ki? Hım... Bir tahminin var mı?"
+    },
+    {
+      "id": 179,
+      "model": "뫼르소",
+      "content": "......."
+    },
+    {
+      "id": 180,
+      "model": "뫼르소",
+      "content": "Bunu tespit etmem mümkün değil."
+    },
+    {
+      "id": 181,
+      "model": "에즈라",
+      "content": "Ha?"
+    },
+    {
+      "id": 182,
+      "model": "뫼르소",
+      "content": "İki bilgi parçası arasındaki olası bağlantı yelpazesi son derece geniştir. Buraya gelmiş olabilecekleri ilgili her nedeni sıralamak kayda değer miktarda zaman gerektirecektir."
+    },
+    {
+      "id": 183,
+      "model": "뫼르소",
+      "content": "Dolayısıyla, bu soruya kesin bir yanıt sunmayacağım."
+    },
+    {
+      "id": 184,
+      "model": "에즈라",
+      "content": "...?"
+    },
+    {
+      "id": 185,
+      "content": "Ezra, sözsüz bir \"Bu herif hep böyle mi?\" bakışıyla beni delip geçmen benden hiçbir cevap alamaz, haberin olsun..."
+    },
+    {
+      "id": 186,
+      "content": "Çünkü çatışma durumları dışında kafasının içinde neler döndüğünü hâlâ çözebilmiş değilim."
+    },
+    {
+      "id": 187,
+      "content": "Pekâlâ, o zaman..."
+    },
+    {
+      "id": 188,
+      "model": "단테",
+      "content": "<Pekâlâ, o zaman Meursault, belki bunu cevaplamak daha kolay olur? Nesnel bir bakış açısından—>"
+    },
+    {
+      "id": 189,
+      "content": "Ve işte o an, olacağını asla hayal edemeyeceğim bir şeyi fark ettim."
+    },
+    {
+      "id": 190,
+      "content": "Meursault'un gözleri irileşti; bakışları bana öyle bir güçle kilitlendi ki içindeki o hafif titremeyi neredeyse hissedebiliyordum."
+    },
+    {
+      "id": 191,
+      "content": "Buna eşlik eden delici bir bakış..."
+    },
+    {
+      "id": 192,
+      "model": "뫼르소",
+      "content": "Nesnel bakış açısı diye bir şey yoktur,"
+    },
+    {
+      "id": 193,
+      "model": "뫼르소",
+      "content": "Yönetici."
+    },
+    {
+      "id": 194,
+      "content": "... keskin bir ton ve neredeyse azarlamaya varan bir bakış."
+    },
+    {
+      "id": 195,
+      "model": "단테",
+      "content": "<Şey...>"
+    },
+    {
+      "id": 196,
+      "model": "뫼르소",
+      "content": "Belirli bir yargı nesnelliğe sonsuz derecede yakın görünebilir, ancak nihayetinde istisnasız her şey özneldir."
+    },
+    {
+      "id": 197,
+      "content": "Bir anlığına düşüncelere dalarak sustum."
+    },
+    {
+      "id": 198,
+      "content": "Bunun bir nedeni Meursault'un tepkisinin beni hazırlıksız yakalamış olmasıydı, ama aynı zamanda bu yanıtın onun neden kendi adına yargıda bulunmayı her zaman reddettiğiyle bağlantılı olup olmadığını da merak ettim."
+    },
+    {
+      "id": 199,
+      "content": "Ve eğer bunun, hemen köşede olduğunu bildiğim kendi sırasıyla bir ilgisi varsa..."
+    },
+    {
+      "id": 200,
+      "model": "단테",
+      "content": "<Anladım. Öyleyse bu insanların neden ta Backstreet'lere kadar gelmek zorunda kaldığına dair sence en olası üç öznel nedeni söyle.>"
+    },
+    {
+      "id": 201,
+      "content": "... Onun aslında kim olduğunu elimden geldiğince anlamam gerekiyor."
+    },
+    {
+      "id": 202,
+      "content": "Çünkü her zamanki gibi basit bir \"Ha. Anladım, kusura bakma.\" deyip geçiştirirsem onu gerçekten tanımak için bir daha ne zaman fırsat bulacağımı asla bilemem."
+    },
+    {
+      "id": 203,
+      "model": "뫼르소",
+      "content": "Evet, Yönetici."
+    },
+    {
+      "id": 204,
+      "model": "뫼르소",
+      "content": "Görevlerinin şunlardan biri veya tamamı olduğunu varsayıyorum: N Corp.'un Tabu'sunu ihlal eden bir veya birden fazla video kaydının ele geçirilmesi; ihlalcinin derhal ortadan kaldırılması; Backstreet'lerde N Corp.'un Nest'i ile iş birliği yapan bir muhbirle temas kurulması; veya Nest tarafından aranan bir ya da birden fazla şahsın teşhis edilip tutuklanması."
+    },
+    {
+      "id": 205,
+      "model": "싱클레어",
+      "content": "Tabu mu...? Yani bu insanlar Tabu Avcısı olabilir mi?"
+    },
+    {
+      "id": 206,
+      "model": "에즈라",
+      "content": "Yok canım, imkânı yok. Her ufak ihlal için Tabu Avcılarını göndermezler, biliyorsun~"
+    },
+    {
+      "id": 207,
+      "model": "에즈라",
+      "content": "Yani, Wing'ler genelde küçük Tabu ihlallerini taşeron Fixer Bürolarına ya da sorumlu departmanın çalışanlarına bırakır. Bence buradaki tipler N Corp.'un kendi personeli!"
+    },
+    {
+      "id": 208,
+      "model": "뉴앵두",
+      "content": "......"
+    },
+    {
+      "id": 209,
+      "model": "싱클레어",
+      "content": "Şey, Aeng-du Hanım? Ceplerinde ne arıyorsunuz...?"
+    },
+    {
+      "id": 210,
+      "model": "뉴앵두",
+      "content": "Eşyalarını karıştırıyorum; giysilerinin yeninde veya kıvrımında gizlenmiş olabilecek aydınlatıcı ipuçları arıyorum. Leydi Moses, önündekine tek bir bakışta gerçeği ayırt etme sanatıyla kutsanmıştır, fakat benim gözlerim böylesi bir maharete yabancıdır."
+    },
+    {
+      "id": 211,
+      "model": "에즈라",
+      "content": "Ben de bir bakayım! Hım, bu bir personel kartı, ve... tamam, bu da cüzdanmış, şunu yerine koyalım. Hırsız durumuna düşmek istemeyiz..."
+    },
+    {
+      "id": 212,
+      "model": "에즈라",
+      "content": "Aha! Bu olabilir. Bir emir tezkeresi!"
+    },
+    {
+      "id": 213,
+      "content": "Ezra, N Corp. personelinin paltosundan bir kâğıt çıkarıp içeriğini yüksek sesle okudu."
+    },
+    {
+      "id": 214,
+      "model": "에즈라",
+      "content": "\"Görev Detayları: 3. Kategori Tabu İhlali gerçekleştiren şahsın ortadan kaldırılması. Adres: Butter Sokağı...\""
+    },
+    {
+      "id": 215,
+      "model": "에즈라",
+      "content": "... Burası orası!"
+    },
+    {
+      "id": 216,
+      "model": "단테",
+      "content": "<Bu da demek oluyor ki...>"
+    },
+    {
+      "id": 217,
+      "model": "이스마엘",
+      "content": "Bu da bütün bunların bir şeye işaret ediyor olabileceği anlamına geliyor. Eskiden bu stüdyoda kim çalışıyorduysa, Distortion olayıyla bağlantılı olabilir."
+    },
+    {
+      "id": 218,
+      "model": "에즈라",
+      "content": "Evet. Sen söyleyince fark ettim de, o şak diye dönüşme olayı olduğunda gerçekten biraz fotoğraf makinesi flaşı gibi hissettirmişti..."
+    },
+    {
+      "id": 219,
+      "model": "에즈라",
+      "content": "Pekâlâ, burayı didik didik ederek başlayalım. Şüpheli bir şey bulursanız bana haber verin!"
+    },
+    {
+      "id": 220,
+      "model": "돈키호테",
+      "content": "Oho...! Nihayet, bir dedektif olarak sahneye çıkacağım o kutlu saat geldi çattı, doğrusu!"
+    },
+    {
+      "id": 221,
+      "content": "Don Quixote, T Corp.'ta dedektifçilik oynayamadığı için içerlemiş olmalı—nerede sakladığını bilmiyorum ama o zamanlar Rodya, Ryōshū ve Hong Lu'ya verilen dedektif aksesuarlarını hemen çıkarıverdi..."
+    },
+    {
+      "id": 222,
+      "model": "돈키호테",
+      "content": "Hakikaten, bugünün geleceğini öngörmüştüm!"
+    },
+    {
+      "id": 223,
+      "content": "... Neyse ki Outis, Don Quixote'un bu yersiz maskaralığına son vermekte hiç vakit kaybetmedi. Ondan gelen sert bir azar, boynu bükük şövalye maceraperestimizin kostümü geri tıkıştırmasına yetti."
+    },
+    {
+      "id": 224,
+      "content": "Pekâlâ, o zaman... Biz de harekete geçsek iyi olur..."
+    }
+  ]
+}

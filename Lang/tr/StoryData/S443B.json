@@ -1,0 +1,224 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Corp. Gıda Kaynağı Geliştirme Departmanı",
+      "content": "Daha önce görmüş olabileceğiniz gibi... o kişi Marile. Aslında onunla bir keresinde B Corp.'un iş görüşmesinde karşılaşmıştım."
+    },
+    {
+      "id": 1,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynağı Geliştirme Departmanı",
+      "content": "Gerçekten mi? Samjo... Sen de mi B Corp.'a başvurdun?"
+    },
+    {
+      "id": 2,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Corp. Gıda Kaynağı Geliştirme Departmanı",
+      "content": "...Elbette öncelikli tercihim K Corp.'tu... Benim gibi sıradan bir adam, birinin kabul etmesi umuduyla her Wing'e başvuru göndermek zorunda."
+    },
+    {
+      "id": 3,
+      "content": "Marile'in etrafında cesetler vardı... \"Dehşet verici\" kelimesi bile durumlarını tarif etmeye yetmezdi."
+    },
+    {
+      "id": 4,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Corp. Gıda Kaynağı Geliştirme Departmanı",
+      "content": "……"
+    },
+    {
+      "id": 5,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Corp. Gıda Kaynağı Geliştirme Departmanı",
+      "content": "Aman Tanrım, affedersiniz, tuvalete gitmem gerek..."
+    },
+    {
+      "id": 6,
+      "content": "Samjo benzi atmış bir hâlde elini ağzına kapattı ve koşarak uzaklaştı."
+    },
+    {
+      "id": 7,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynağı Geliştirme Departmanı",
+      "content": "Araştırmacılarımız... hiç karşılık verememiş olmalılar."
+    },
+    {
+      "id": 8,
+      "model": "마리르",
+      "teller": "Marile",
+      "title": "Teknoloji Kurtuluş İttifakı",
+      "content": "K Corp. çalışanları da tek bir yumruk bile sallamayan meslektaşlarımı döverek öldürmekte pek bir sakınca görmemiş gibiydi."
+    },
+    {
+      "id": 9,
+      "model": "오티스",
+      "content": "Patronunuzu arıyoruz. Nerede?"
+    },
+    {
+      "id": 10,
+      "model": "마리르",
+      "teller": "Marile",
+      "title": "Teknoloji Kurtuluş İttifakı",
+      "content": "Benim bilmek istediğim şey ise sizin nasıl hâlâ hayatta olduğunuz."
+    },
+    {
+      "id": 11,
+      "model": "히스클리프",
+      "content": "Ha, şu sinir bozucu ölüm makinelerini mi diyorsun? Başa çıkamayacağımız şeyler değillerdi. Ama o bomba... biraz can yakmadı değil."
+    },
+    {
+      "id": 12,
+      "model": "마리르",
+      "teller": "Marile",
+      "title": "Teknoloji Kurtuluş İttifakı",
+      "content": "Hayır. O bomba yok etmek için değildi. Bir araçtı."
+    },
+    {
+      "id": 13,
+      "model": "마리르",
+      "teller": "Marile",
+      "title": "Teknoloji Kurtuluş İttifakı",
+      "content": "Ran ve Shrenne'in planında beklenmedik bir değişken ortaya çıktı. Siz nesiniz?"
+    },
+    {
+      "id": 14,
+      "content": "Faust sessizliğini bozdu."
+    },
+    {
+      "id": 15,
+      "model": "파우스트",
+      "content": "Teknolojinin olmadığı bir çağa dönseniz bile aradığınız huzuru bulamayacaksınız."
+    },
+    {
+      "id": 16,
+      "model": "파우스트",
+      "content": "İnsanlar teknolojinin getirdiği lükse bir kez alıştıktan sonra geçmişteki yaşama dayanamazlar. Zenginler arasında Backstreet'ler gezilerinin moda olduğu zamanı düşünün."
+    },
+    {
+      "id": 17,
+      "model": "파우스트",
+      "content": "Bu deneyimi yalnızca kendi hayatlarına bir kez daha bakıp sahip oldukları her şeye şükretmek için kullanırlar. Fırsat verilse bile daha az gösterişli bir çağda yaşayacak olan çok azdır."
+    },
+    {
+      "id": 18,
+      "model": "마리르",
+      "teller": "Marile",
+      "title": "Teknoloji Kurtuluş İttifakı",
+      "content": "...Yani? Çok konuşan insanları sevmem. Size bir şeyleri açıklamaya da meraklı değilim."
+    },
+    {
+      "id": 19,
+      "model": "파우스트",
+      "content": "Çok konuşan biri değilim. Ve hiçbir alanda açıklamaya ihtiyacım yok. Sadece bakış açıları arasındaki farkı merak ettim."
+    },
+    {
+      "id": 20,
+      "model": "마리르",
+      "teller": "Marile",
+      "title": "Teknoloji Kurtuluş İttifakı",
+      "content": "...Hiçbirimiz WARP trenlerine binmeyiz."
+    },
+    {
+      "id": 21,
+      "model": "마리르",
+      "teller": "Marile",
+      "title": "Teknoloji Kurtuluş İttifakı",
+      "content": "Şehir'in sunduğu etlerden de yemeyiz."
+    },
+    {
+      "id": 22,
+      "model": "마리르",
+      "teller": "Marile",
+      "title": "Teknoloji Kurtuluş İttifakı",
+      "content": "Gerçeği bildiğinizde, Backstreet'ler gezisi gibi sığ bir şeyi aklınızdan bile geçirmezsiniz."
+    },
+    {
+      "id": 23,
+      "model": "홍루",
+      "content": "Hmm... Ailemdeki büyükler benden çok daha büyük şeyleri biliyor olmalılar ama onları kullanmakta hiç sorun yaşamıyorlardı sanki?"
+    },
+    {
+      "id": 24,
+      "model": "마리르",
+      "teller": "Marile",
+      "title": "Teknoloji Kurtuluş İttifakı",
+      "content": "Kitleler cahildir. Gözlerinin önüne serseniz bile inanmazlar."
+    },
+    {
+      "id": 25,
+      "model": "히스클리프",
+      "content": "Vardığın sonuç bu mu yani?"
+    },
+    {
+      "id": 26,
+      "model": "히스클리프",
+      "content": "Her şeyi ortadan kaldırıp milleti o bomboş dünyada mı yaşatacaksın?"
+    },
+    {
+      "id": 27,
+      "model": "마리르",
+      "teller": "Marile",
+      "title": "Teknoloji Kurtuluş İttifakı",
+      "content": "Anlamazsın—"
+    },
+    {
+      "id": 28,
+      "model": "히스클리프",
+      "content": "Yok, gayet iyi anladığımı düşünüyorum."
+    },
+    {
+      "id": 29,
+      "model": "히스클리프",
+      "content": "Dışarıda güzellikle konuşunca anlamayan bir sürü herif var."
+    },
+    {
+      "id": 30,
+      "model": "히스클리프",
+      "content": "Benim gibilerle ancak yüzlerinde birkaç morluk ve yara izi çıktıktan sonra empati kurmaya başlarlar."
+    },
+    {
+      "id": 31,
+      "model": "히스클리프",
+      "content": "İnsanın içinden her şeyi yerle bir etmek geliyor."
+    },
+    {
+      "id": 32,
+      "model": "마리르",
+      "teller": "Marile",
+      "title": "Teknoloji Kurtuluş İttifakı",
+      "content": "……"
+    },
+    {
+      "id": 33,
+      "model": "마리르",
+      "teller": "Marile",
+      "title": "Teknoloji Kurtuluş İttifakı",
+      "content": "Eğer bir gün yeni üyeler alırsak..."
+    },
+    {
+      "id": 34,
+      "model": "마리르",
+      "teller": "Marile",
+      "title": "Teknoloji Kurtuluş İttifakı",
+      "content": "Eğitim geçmişini gereksinimler arasından çıkarmayı deneyeceğim."
+    },
+    {
+      "id": 35,
+      "model": "이스마엘",
+      "content": "Heathcliff bize hangi okullara gittiğinden hiç bahsetmemiş olsa da... Nereden geldiğini anlayabiliyorum."
+    },
+    {
+      "id": 36,
+      "model": "이스마엘",
+      "content": "Yine de sınırı çok aşıyorsun."
+    }
+  ]
+}

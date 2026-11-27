@@ -1,0 +1,639 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "İzleme Odası",
+      "model": "싱클레어",
+      "content": "Görmek için çok karanlık... O da ne?"
+    },
+    {
+      "id": 1,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Kargaşa yüzünden bir süreliğine durduruldu, değil mi?"
+    },
+    {
+      "id": 2,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Evet, davetsiz misafirler yukarı çıkabilir diye... Yönetici Alfonso şimdilik operasyonu durdurma emri verdi..."
+    },
+    {
+      "id": 3,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Olmaz, olmaz, bu hiç olmaz. O kısacık anda oluşacak kayıplar muazzam olur, Samjo."
+    },
+    {
+      "id": 4,
+      "model": "로쟈",
+      "content": "Boş ver onu... O şey de NE?!"
+    },
+    {
+      "id": 5,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Ah, bakın... Bu şey bizim yerimize ağlıyor."
+    },
+    {
+      "id": 6,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Bu yüzden ona her zaman minnet ve acımayla bakarım."
+    },
+    {
+      "id": 7,
+      "model": "동백",
+      "teller": "???",
+      "title": "???",
+      "content": "Şimdi anladım... Ran'ın bana bahsettiği şey buymuş."
+    },
+    {
+      "id": 8,
+      "content": "Umutsuzca aradığımız birinin sesi duyuldu."
+    },
+    {
+      "id": 9,
+      "content": "Kaynağı tam önümüzdeydi."
+    },
+    {
+      "id": 10,
+      "content": "Ayağa kalkarken yarı saydam bir tür perde düşüyor gibiydi..."
+    },
+    {
+      "id": 11,
+      "content": "Ve Dongbaek bize bakıyordu."
+    },
+    {
+      "id": 12,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Ahh~ Nasıl olduğunu merak edip duruyordum, artık cevabı biliyorum."
+    },
+    {
+      "id": 13,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Güvenliğimizin nasıl bu kadar kolay aşıldığını, izini nasıl sürekli kaybettiğimizi ve nasıl durmadan ortadan kaybolduğunu..."
+    },
+    {
+      "id": 14,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Elinde 'perde' varmış. Ah, ne kadar da basitmiş, neden daha önce aklıma gelmedi ki?"
+    },
+    {
+      "id": 15,
+      "model": "히스클리프",
+      "content": "'Perde' mi? O da neymiş... Peh, siz herifler yine sadece kendi bildiğiniz şeylerden konuşmaya başladınız, ha?"
+    },
+    {
+      "id": 16,
+      "model": "이스마엘",
+      "content": "Şehirde pekâlâ yaşayabilirsin ama belli ki Fixer olmaya pek uygun değilsin."
+    },
+    {
+      "id": 17,
+      "model": "파우스트",
+      "content": "Çoğu insan hayatlarındaki her bir teknolojinin kaynağını çözmeye ya da anlamaya çalışırken zorlanır, bu yüzden çabalamaktan vazgeçer ve sadece başını sallayıp geçer."
+    },
+    {
+      "id": 18,
+      "model": "파우스트",
+      "content": "Biliyormuş gibi yapmak. Şehirdeki hayatını katlanılabilir kılmak için elzem bir beceridir."
+    },
+    {
+      "id": 19,
+      "model": "이스마엘",
+      "content": "…Öhöm."
+    },
+    {
+      "id": 20,
+      "model": "동백",
+      "teller": "Dongbaek",
+      "title": "Teknoloji Özgürleştirme İttifakı",
+      "content": "……"
+    },
+    {
+      "id": 21,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Yalnızca ünlü Fixer'ların, Wing yöneticilerinin ya da en zengin kesimlerin karşılayabileceği pahalı, Singularity temelli bir eşya... Onu nasıl elde ettiğini sorsam bile bana cevap vermeyeceksin, değil mi?"
+    },
+    {
+      "id": 22,
+      "model": "동백",
+      "teller": "Dongbaek",
+      "title": "Teknoloji Özgürleştirme İttifakı",
+      "content": "Gördüğüm şey, yenilenme ampullerinin ardındaki gerçek mi?"
+    },
+    {
+      "id": 23,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "...Evet, doğru. Yok etmeye bu kadar kafayı taktığın ampullerin kaynağı."
+    },
+    {
+      "id": 24,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Ne demek... Yok etmek mi?"
+    },
+    {
+      "id": 25,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Sana bir soru sorayım: Bu ampullerin kaç hayat kurtarabileceğini bilmiyor musun?"
+    },
+    {
+      "id": 26,
+      "model": "동백",
+      "teller": "Dongbaek",
+      "title": "Teknoloji Özgürleştirme İttifakı",
+      "content": "Bu yenilenme ampulleri bedeni yalnızca yenilemekle kalmıyor."
+    },
+    {
+      "id": 27,
+      "model": "동백",
+      "teller": "Dongbaek",
+      "title": "Teknoloji Özgürleştirme İttifakı",
+      "content": "Bu gözyaşları kurtarabildiği kadar kolayca öldürebilir de."
+    },
+    {
+      "id": 28,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Hah... Bu gözyaşlarının insanları öldürdüğünü mü ima etmeye çalışıyorsun?"
+    },
+    {
+      "id": 29,
+      "model": "동백",
+      "teller": "Dongbaek",
+      "title": "Teknoloji Özgürleştirme İttifakı",
+      "content": "Bunun defalarca yaşandığını gördükten sonra bile bana inanmayacaksan, sana söyleyecek başka sözüm yok."
+    },
+    {
+      "id": 30,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Pekâlâ o zaman, bu havuzun içine girip ne kadar güvenli olduklarını kanıtlarsam kabullenecek misin?"
+    },
+    {
+      "id": 31,
+      "model": "동백",
+      "teller": "Dongbaek",
+      "title": "Teknoloji Özgürleştirme İttifakı",
+      "content": "Ne?"
+    },
+    {
+      "id": 32,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Asılsız iddialarınla Bay Dongrang'a iftira atma. Bu teknoloji sayesinde sayısız insan ölümcül durumlardan kurtuldu."
+    },
+    {
+      "id": 33,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Bana da bir keresinde enjekte edilmişti."
+    },
+    {
+      "id": 34,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Dalarken boynum kırılmıştı ama yenilenme ampulü ölümün eşiğinden dönmeme yardım etti. Yetişkin olur olmaz K Corp.'a başvurmamın sebeplerinden biriydi bu, gerçi konumuz bu değil."
+    },
+    {
+      "id": 35,
+      "model": "로쟈",
+      "content": "N-Ne yapıyorsunuz, Bay Samjo?"
+    },
+    {
+      "id": 36,
+      "model": "옷벗은삼조",
+      "teller": "Samjo",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Çocukluk hayalim Nest'te profesyonel bir yüzücü olmaktı. Bu yükseklikten hiç sorunsuz dalabilirim."
+    },
+    {
+      "id": 37,
+      "model": "로쟈",
+      "content": "Ben beyzbol yıldızı olmak sanıyordum..."
+    },
+    {
+      "id": 38,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Haha, yine abartıyorsun, Samjo. Zahmet etmene gerek yok. Sorun değil, sen burada kal."
+    },
+    {
+      "id": 39,
+      "model": "옷벗은삼조",
+      "teller": "Samjo",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Hiç zahmet değil. Ampulün üzerinde bizzat siz çalıştınız."
+    },
+    {
+      "id": 40,
+      "model": "옷벗은삼조",
+      "teller": "Samjo",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Bay Dongrang, Yönetici Alfonso... ve sayısız araştırmacı K Corp.'un yenilenme ampullerini mükemmelleştirmek için yıllarca çalıştı."
+    },
+    {
+      "id": 41,
+      "model": "옷벗은삼조",
+      "teller": "Samjo",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Burada olabilmemin tek sebebi bu teknolojiye güvenmem. Onunla gurur duyuyorum."
+    },
+    {
+      "id": 42,
+      "model": "옷벗은삼조",
+      "teller": "Samjo",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Bir dakika içinde dönerim."
+    },
+    {
+      "id": 43,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "...Dur, Samjo?"
+    },
+    {
+      "id": 44,
+      "content": "Samjo gözlüklerini çıkardı ve gözyaşlarıyla dolu kazanın içine atladı."
+    },
+    {
+      "id": 45,
+      "content": "Daldığı yerden küçük kabarcıklar yükseldi, ancak birkaç saniye sonra kazandan hiçbir ses gelmez oldu."
+    },
+    {
+      "id": 46,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Ah..."
+    },
+    {
+      "id": 47,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Eyvah, ne büyük zahmet. Samjo işlenmemiş gözyaşlarından hiç haberdar değildi."
+    },
+    {
+      "id": 48,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Bedenini kurtaramayacağız. Yine de... Sonuna kadar bizimle gurur duymaya devam etmesi sevindirici."
+    },
+    {
+      "id": 49,
+      "model": "싱클레어",
+      "content": "...Az önce ne dedin sen?"
+    },
+    {
+      "id": 50,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Bay Samjo'nunki mütevazı bir geçmişten gelen bir başarı öyküsüydü. O tür insanları severim."
+    },
+    {
+      "id": 51,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Nitelikleri Wing'lerin gereksinimlerinin çok altında olmasına rağmen Wing'ler tarafından işe alınan tipler, işverenlerine sadık olma eğilimindedir."
+    },
+    {
+      "id": 52,
+      "model": "히스클리프",
+      "content": "Ne? Nest doğumlu değil miydi o..."
+    },
+    {
+      "id": 53,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Doğru ya, Nest'ten olmanın sana Wing'lere bedava geçiş hakkı sağlamadığını biliyorsun, değil mi?"
+    },
+    {
+      "id": 54,
+      "model": "이상",
+      "content": "……"
+    },
+    {
+      "id": 55,
+      "model": "싱클레어",
+      "content": "Neler oluyor? Bay Samjo neden geri dönmüyor?"
+    },
+    {
+      "id": 56,
+      "model": "이상",
+      "content": "İşlenmemiş sıvı ne yapar, Dongrang?"
+    },
+    {
+      "id": 57,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Gözyaşlarının işlevi, şeyleri başlangıçtaki hallerine geri döndürmektir."
+    },
+    {
+      "id": 58,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Şu anda mevcut olan yenilenme ampulleri, sayısız arıtma sürecinin bir ürünüdür."
+    },
+    {
+      "id": 59,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Kolunu kaybetmiş biri ampulü aldığında, başlangıçtaki hali olarak o kola sahip olduğunu hatırlayacaktır."
+    },
+    {
+      "id": 60,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Kafasında çöküntü olan biri ampulü aldığında, kafası başlangıçta nasıl olduğunu hatırladığı şekle geri döndürülecektir."
+    },
+    {
+      "id": 61,
+      "model": "그레고르",
+      "content": "Peki ya Lobotomy şubesindeki... böcek gibi ölen o insanlar..."
+    },
+    {
+      "id": 62,
+      "model": "이상",
+      "content": "Hepsi bir nevi trans halindeydi, tabiri caizse."
+    },
+    {
+      "id": 63,
+      "model": "이상",
+      "content": "Mühürlü, başka türlü tamamen sessiz olan bir odada 'sen bir böceksin' diyen sesi defalarca çalarak... bilinçaltına böcek imgesi aşılanır."
+    },
+    {
+      "id": 64,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Aynen öyle. Onu insan kavramlarına dair fikirlerle arıtma ve seyreltme aşamasıyla daha da etkili hale gelir."
+    },
+    {
+      "id": 65,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Ancak, herhangi bir yorumlamadan yoksun tek bir damla gözyaşı birine dokunduğunda..."
+    },
+    {
+      "id": 66,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Ta en başa... insanlığın ilk formuna geri döndürülürler."
+    },
+    {
+      "id": 67,
+      "model": "그레고르",
+      "content": "İlk... formu mu?"
+    },
+    {
+      "id": 68,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Ya da o hale geri dönmene yardımcı olur mu demeliyim?"
+    },
+    {
+      "id": 69,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Her ne kadar çabalasa da... bir insanı tam olarak o hale ulaştırmayı başarabiliyor gibi görünmüyor."
+    },
+    {
+      "id": 70,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Sonuç olarak acıyı ortadan kaldırıyor ama, neyse..."
+    },
+    {
+      "id": 71,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Eee, tatmin oldun mu, Dongbaek? Haklıydın ve Samjo muhtemelen gözyaşı kazanının içinde insanlığın ilk formuna ya da ona benzer bir şeye dönüştü. Tebrikler. Şimdi, gerçekten ne istiyorsun?"
+    },
+    {
+      "id": 72,
+      "model": "동백",
+      "teller": "Dongbaek",
+      "title": "Teknoloji Özgürleştirme İttifakı",
+      "content": "……"
+    },
+    {
+      "id": 73,
+      "model": "동백",
+      "teller": "Dongbaek",
+      "title": "Teknoloji Özgürleştirme İttifakı",
+      "content": "Singularity. Kavram yakıcıyı kullanarak onu ve onunla ilgili her şeyi kalıcı olarak yok etmek."
+    },
+    {
+      "id": 74,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Kavram yakıcı, ha. Onu yine mi kullanacaksın?"
+    },
+    {
+      "id": 75,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Peki, Dongbaek... Diyelim ki gerçekten bir hiçlik çağına geri dönmeyi başardın... Sonrasında ne olacak?"
+    },
+    {
+      "id": 76,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Ağaç kesmek, kulübeler inşa etmek, deriden kıyafetler yapmak... İstediğin hayat bu mu?"
+    },
+    {
+      "id": 77,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Öldürdüğün ağaçların ve hayvanların yitip giden canları için yas tutmak mı?"
+    },
+    {
+      "id": 78,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Bak, Dongbaek... Böyle bir tavırla... ilkel bir acemiden başka bir şey olamayacaksın. İstediğinin bu olduğundan gerçekten emin misin?"
+    },
+    {
+      "id": 79,
+      "model": "동백",
+      "teller": "Dongbaek",
+      "title": "Teknoloji Özgürleştirme İttifakı",
+      "content": "Sen... eskiden de şimdi de hep aptalca sorular sorarsın."
+    },
+    {
+      "id": 80,
+      "model": "동백",
+      "teller": "Dongbaek",
+      "title": "Teknoloji Özgürleştirme İttifakı",
+      "content": "Aşağılık yaratıcılarından kurtulmak için aşağılık teknolojileri birer araç olarak kullanmaya karar verdik."
+    },
+    {
+      "id": 81,
+      "model": "동백",
+      "teller": "Dongbaek",
+      "title": "Teknoloji Özgürleştirme İttifakı",
+      "content": "Bu yüzden, hayal ettiğimiz gelecekte kimse kalamaz."
+    },
+    {
+      "id": 82,
+      "model": "동백",
+      "teller": "Dongbaek",
+      "title": "Teknoloji Özgürleştirme İttifakı",
+      "content": "Bu sayede özgür kalabiliriz. Hayatta kalma takıntısından."
+    },
+    {
+      "id": 83,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynakları Geliştirme Departmanı",
+      "content": "Haha, ne saçmalıyorsun sen? Demek bir gelecek falan hayal etmiyormuşsun; sadece geçmişi bırakamıyorsun."
+    },
+    {
+      "id": 84,
+      "model": "이상",
+      "content": "İkiniz de... Kesin şunu."
+    },
+    {
+      "id": 85,
+      "model": "이상",
+      "content": "Eski husumetlerin gözlerimin önünde tekrarlanmasını istemiyorum."
+    },
+    {
+      "id": 86,
+      "model": "동백",
+      "teller": "Dongbaek",
+      "title": "Teknoloji Özgürleştirme İttifakı",
+      "content": "Yi Sang, iyi görünüyorsun."
+    },
+    {
+      "id": 87,
+      "model": "그레고르",
+      "content": "Rahatlamış gibi söylüyorsun. Onun..."
+    },
+    {
+      "id": 88,
+      "model": "동백",
+      "teller": "Dongbaek",
+      "title": "Teknoloji Özgürleştirme İttifakı",
+      "content": "Haklısın. Ölmesini istedim."
+    },
+    {
+      "id": 89,
+      "model": "동백",
+      "teller": "Dongbaek",
+      "title": "Teknoloji Özgürleştirme İttifakı",
+      "content": "Ama eminim o da aynısını dilemiştir."
+    },
+    {
+      "id": 90,
+      "model": "동백",
+      "teller": "Dongbaek",
+      "title": "Teknoloji Özgürleştirme İttifakı",
+      "content": "Kalbine saplanırken direnmezdi bile."
+    },
+    {
+      "id": 91,
+      "model": "동백",
+      "teller": "Dongbaek",
+      "title": "Teknoloji Özgürleştirme İttifakı",
+      "content": "Hoş değildi. Sanki senin dileğini yerine getiriyormuşum gibi hissettirdi."
+    },
+    {
+      "id": 92,
+      "model": "이상",
+      "content": "……"
+    },
+    {
+      "id": 93,
+      "model": "그레고르",
+      "content": "Bana sorarsanız ikinizin de tahtaları eksik. Biri tereddüt ediyor diye onu uçurumdan aşağı itmenin haklı çıkarılabileceğini mi sanıyorsunuz?"
+    },
+    {
+      "id": 94,
+      "model": "동백",
+      "teller": "Dongbaek",
+      "title": "Teknoloji Özgürleştirme İttifakı",
+      "content": "Tered— Haah, o zaman bizzat kendisinden duymaya ne dersiniz?"
+    },
+    {
+      "id": 95,
+      "model": "이상",
+      "content": "...Söyleyecek sözüm yok."
+    },
+    {
+      "id": 96,
+      "model": "동백",
+      "teller": "Dongbaek",
+      "title": "Teknoloji Özgürleştirme İttifakı",
+      "content": "O halde bu konuşma bitmiştir."
+    },
+    {
+      "id": 97,
+      "model": "동백",
+      "teller": "Dongbaek",
+      "title": "Teknoloji Özgürleştirme İttifakı",
+      "content": "Açıkçası bittiğine sevindim."
+    },
+    {
+      "id": 98,
+      "model": "동백여우각성",
+      "teller": "Dongbaek",
+      "title": "Teknoloji Özgürleştirme İttifakı",
+      "content": "Bu fırsatı değerlendirip iki eski yoldaşımı kendi ellerimle öldüreceğim."
+    },
+    {
+      "id": 99,
+      "model": "동백여우각성",
+      "teller": "Dongbaek",
+      "title": "Teknoloji Özgürleştirme İttifakı",
+      "content": "Sonra da Singularity'yi ele geçirip yakacağım."
+    }
+  ]
+}

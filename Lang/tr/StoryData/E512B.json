@@ -1,0 +1,447 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Mephistopheles'in İçi",
+      "model": "앵두",
+      "teller": "???",
+      "title": "Kılıç Soyu",
+      "content": "Neresi...?"
+    },
+    {
+      "id": 1,
+      "model": "료슈",
+      "content": "T.B."
+    },
+    {
+      "id": 2,
+      "model": "홍루",
+      "content": "Otobüse hoş geldin~ Ah, biz de—"
+    },
+    {
+      "id": 3,
+      "model": "앵두",
+      "teller": "???",
+      "title": "Kılıç Soyu",
+      "content": "Bir Odachi...?! Hah!"
+    },
+    {
+      "id": 4,
+      "content": "Kılıç Soyu'ndan olan kadın yüzüstü yattığı yerden fırlayıp yanındaki kılıcı kaptı. Her an çekmeye hazır bir şekilde kılıcının kabzasını kavradı."
+    },
+    {
+      "id": 5,
+      "model": "앵두",
+      "teller": "???",
+      "title": "Kılıç Soyu",
+      "content": "Kimliğinizi açıklayın! Kurokumo Klanı'ndan mısınız?!"
+    },
+    {
+      "id": 6,
+      "model": "료슈",
+      "content": "Hayır."
+    },
+    {
+      "id": 7,
+      "model": "싱클레어",
+      "content": "Şey, yani, biz—"
+    },
+    {
+      "id": 8,
+      "model": "앵두",
+      "teller": "???",
+      "title": "Kılıç Soyu",
+      "content": "Öyleyse o kadın neden bir Odachi taşıyor?!"
+    },
+    {
+      "id": 9,
+      "model": "료슈",
+      "content": "Tsk. Dinlemeyecek. Onu öldürmeliyiz."
+    },
+    {
+      "id": 10,
+      "model": "단테",
+      "content": "<Ryōshū!>"
+    },
+    {
+      "id": 11,
+      "model": "료슈",
+      "content": "Beni iki sebepten sinir ediyor."
+    },
+    {
+      "id": 12,
+      "model": "료슈",
+      "content": "Bir. Dinlemeyi reddedip bu konuşmayı gereğinden fazla uzattı."
+    },
+    {
+      "id": 13,
+      "model": "료슈",
+      "content": "İki. Onların... hurda metallerini benim kılıcımla kıyaslama cüretini gösterdi."
+    },
+    {
+      "id": 14,
+      "model": "료슈",
+      "content": "Onun İ.B.'sine devam <i>etmemem</i> için bir sebep var mı, Saat?"
+    },
+    {
+      "id": 15,
+      "model": "단테",
+      "content": "<Evet, var! Ölürse bize hiçbir şey anlatamaz.>"
+    },
+    {
+      "id": 16,
+      "model": "료슈",
+      "content": "...Tsk."
+    },
+    {
+      "id": 17,
+      "content": "Ryōshū genellikle en beklenmedik anlarda duygu patlamaları yaşıyor... ama en azından rica ettiğimde sözümü dinliyor. Bu da içimi rahatlatıyor."
+    },
+    {
+      "id": 18,
+      "model": "앵두",
+      "teller": "???",
+      "title": "Kılıç Soyu",
+      "content": "S-sanırım kılıcın onlarınkine pek benzemiyor... Üniformanız da kesinlikle farklı."
+    },
+    {
+      "id": 19,
+      "model": "앵두",
+      "teller": "???",
+      "title": "Kılıç Soyu",
+      "content": "Ya sen... kimsin? Oldukça gürültülü bir saat takıyorsun... Başka türlü iletişim kuramıyor musun?"
+    },
+    {
+      "id": 20,
+      "model": "이상",
+      "content": "Kendileri yöneticimizdir. Çıkardığı sesler kulaklarınıza ulaşmayacaktır."
+    },
+    {
+      "id": 21,
+      "model": "앵두",
+      "teller": "???",
+      "title": "Kılıç Soyu",
+      "content": "... Hım."
+    },
+    {
+      "id": 22,
+      "model": "앵두",
+      "teller": "???",
+      "title": "Kılıç Soyu",
+      "content": "... Sesinin taşıdığı kokuyu tanıyorum. Bu... tanıdık."
+    },
+    {
+      "id": 23,
+      "model": "이상",
+      "content": "İkamet ettiğim Bölgelerde dahi benim gibi konuşan kimselere rastlamamıştım..."
+    },
+    {
+      "id": 24,
+      "model": "앵두",
+      "teller": "???",
+      "title": "Kılıç Soyu",
+      "content": "Gerçekten de senin gibi konuşan. Yine de sözcük seçiminde bir aşinalık seziyorum."
+    },
+    {
+      "id": 25,
+      "model": "앵두",
+      "teller": "???",
+      "title": "Kılıç Soyu",
+      "content": "19. Bölge'den olmalısın... S Şirketi'nden, öyle değil mi?"
+    },
+    {
+      "id": 26,
+      "model": "이상",
+      "content": "... Kaçmış olsam da memleketim orasıdır."
+    },
+    {
+      "id": 27,
+      "model": "앵두",
+      "teller": "???",
+      "title": "Kılıç Soyu",
+      "content": "Anlıyorum... demek sen de yuvanı ardında bıraktın."
+    },
+    {
+      "id": 28,
+      "model": "앵두",
+      "teller": "???",
+      "title": "Kılıç Soyu",
+      "content": "Yoldaşlarım da çoğunlukla bizimle aynı kaderi paylaşır."
+    },
+    {
+      "id": 29,
+      "content": "Belki de aynı memleketten biriyle karşılaşmak işe yaramıştı; kadın gözle görülür şekilde gevşedikten sonra yakındaki bir sandalyeye yığıldı. Nefes alış verişi güçleşmişti."
+    },
+    {
+      "id": 30,
+      "model": "이상",
+      "content": "Adım Yi Sang. Aldığınız yaralara müdahale ettim."
+    },
+    {
+      "id": 31,
+      "model": "앵두",
+      "teller": "???",
+      "title": "Kılıç Soyu",
+      "content": "Ah... Demek nezaketine rağmen böylesine kabaca davrandım—lütfen özürlerimi kabul et."
+    },
+    {
+      "id": 32,
+      "model": "앵두",
+      "teller": "Aeng-du",
+      "title": "Kılıç Soyu",
+      "content": "Bana Aeng-du de. Kılıçlarla iş gören Soy'dan bir Salsu'yum."
+    },
+    {
+      "id": 33,
+      "model": "로쟈",
+      "content": "Ooo... Dante, belki bu sefer konuşma işini Yi Sang'a bırakabiliriz?"
+    },
+    {
+      "id": 34,
+      "model": "단테",
+      "content": "<Hıhı, görünüşe göre arkamıza yaslanıp bu işi ona bırakabiliriz.>"
+    },
+    {
+      "id": 35,
+      "content": "Rodya'nın fısıltılarına hızlıca karşılık vererek başımı salladım."
+    },
+    {
+      "id": 36,
+      "model": "앵두",
+      "teller": "Aeng-du",
+      "title": "Kılıç Soyu",
+      "content": "Eğer 19. Bölge'den, S Şirketi topraklarından geliyorsan... kim olduğumuzdan haberdar olmalısın."
+    },
+    {
+      "id": 37,
+      "model": "이상",
+      "content": "Bir nebze haberdarım, lakin sokakların hikâyelerine pek aşina olduğum söylenemez."
+    },
+    {
+      "id": 38,
+      "model": "이상",
+      "content": "Kılıç Soyu'nun ne bir efendiye ne de bir toprağa bağlı olduğunu işitmiştim; peki nereden kaçmaktasınız?"
+    },
+    {
+      "id": 39,
+      "model": "앵두",
+      "teller": "Aeng-du",
+      "title": "Kılıç Soyu",
+      "content": "Tamamını anlatmak için fazla uzun bir hikâye. Söyleyebileceğim tek şey, gelişebileceğimiz bir toprak aramaktan başka çaremiz kalmadığıdır."
+    },
+    {
+      "id": 40,
+      "model": "이상",
+      "content": "Peşinizdekilerin ayrıntılarını bize lütfederseniz, belki de yardım edebileceğimiz bir husus vardır."
+    },
+    {
+      "id": 41,
+      "model": "앵두",
+      "teller": "Aeng-du",
+      "title": "Kılıç Soyu",
+      "content": "……."
+    },
+    {
+      "id": 42,
+      "content": "Aeng-du hepimize şöyle bir göz gezdirdi. Gözleri ezici bir yorgunlukla ağırlaşmış gibiydi."
+    },
+    {
+      "id": 43,
+      "model": "앵두",
+      "teller": "Aeng-du",
+      "title": "Kılıç Soyu",
+      "content": "Hm, eğer sen ve arkadaşların bu düşman grubunu alt edecek kadar maharetliyseniz... o halde hepiniz oldukça yetenekli olmalısınız."
+    },
+    {
+      "id": 44,
+      "model": "앵두",
+      "teller": "Aeng-du",
+      "title": "Kılıç Soyu",
+      "content": "Kurokumo Klanı başımıza ödül koydu. Ustamız, yoldaşlarım... hepimizin."
+    },
+    {
+      "id": 45,
+      "model": "히스클리프",
+      "content": "Dur bir dakika, o zaman bu sıradan bir çekişme değil...? Her zamanki bölge savaşlarından daha kişiselmiş gibi duruyor."
+    },
+    {
+      "id": 46,
+      "model": "앵두",
+      "teller": "Aeng-du",
+      "title": "Kılıç Soyu",
+      "content": "... Her zaman olduğu gibi, 19. Bölge yozlaşmayla ve halkın yaşamını bozan kargaşayla dolu."
+    },
+    {
+      "id": 47,
+      "model": "앵두",
+      "teller": "Aeng-du",
+      "title": "Kılıç Soyu",
+      "content": "Sadece talim yapıp dövüş sanatları yolunda yürümekten başka bir şey arzulamayan biz kılıç ehli kadın ve erkeklerin, artık 'Salpippyeo Agroindustries'... yani S Şirketi olarak bilinen Wing'i değiştirmek için yapabileceği pek bir şey yok."
+    },
+    {
+      "id": 48,
+      "model": "앵두",
+      "teller": "Aeng-du",
+      "title": "Kılıç Soyu",
+      "content": "Eski bir deyiş vardır... tapınağından nefret eden bir keşişin orayı terk etmekten başka ne çaresi vardır? Böylece biz de yuvamızdan ayrıldık."
+    },
+    {
+      "id": 49,
+      "model": "이상",
+      "content": "Demek S Şirketi halkı hâlâ ıstırap çekiyor."
+    },
+    {
+      "id": 50,
+      "model": "앵두",
+      "teller": "Aeng-du",
+      "title": "Kılıç Soyu",
+      "content": "Yeni bir yuva arayışıyla yola çıkmıştık... lakin kolay bir yolculuk olmadı."
+    },
+    {
+      "id": 51,
+      "model": "앵두",
+      "teller": "Aeng-du",
+      "title": "Kılıç Soyu",
+      "content": "Çoğu toprak zaten başkaları tarafından yurt edinilmişti; yerleşebilmemiz için çatışma kaçınılmazdı."
+    },
+    {
+      "id": 52,
+      "model": "앵두",
+      "teller": "Aeng-du",
+      "title": "Kılıç Soyu",
+      "content": "O çatışmaların ortasında, ustamızın bize bir... 'davetiye' getirdiğini hatırlıyorum. Bir tür 'Kütüphane'ye giriş davetiyesi."
+    },
+    {
+      "id": 53,
+      "model": "베르길리우스",
+      "content": "……."
+    },
+    {
+      "id": 54,
+      "content": "Bizden uzaktaki bir sandalyede bacak bacak üstüne atmış sessizce oturan Vergilius, gözle görülür bir tepki verdi."
+    },
+    {
+      "id": 55,
+      "content": "'Kütüphane' kelimesinin Vergilius'tan her zaman gerçek bir tepki aldığını hatırlıyorum sanırım."
+    },
+    {
+      "id": 56,
+      "model": "이상",
+      "content": "'Hatırlıyorum' derken... Kendi anılarını ifade etmek için oldukça tuhaf bir üslup."
+    },
+    {
+      "id": 57,
+      "model": "앵두",
+      "teller": "Aeng-du",
+      "title": "Kılıç Soyu",
+      "content": "Hm. Kurokumo Klanı'nın pençelerinden kurtulma umuduyla Kütüphane'ye vardık..."
+    },
+    {
+      "id": 58,
+      "model": "앵두",
+      "teller": "Aeng-du",
+      "title": "Kılıç Soyu",
+      "content": "... ancak kendimizi yalnızca bir başka savaş alanına sürüklemiş olduk. Kolayca yenildik."
+    },
+    {
+      "id": 59,
+      "model": "앵두",
+      "teller": "Aeng-du",
+      "title": "Kılıç Soyu",
+      "content": "Sonra, uyandığımızda kendimizi birdenbire T Şirketi'nin Backstreet'lerde mahsur kalmış bulduk. Böylesi bir deneyimin tuhaflığı ancak aynı ölçüde garip bir ifadeyle anlatılabilir."
+    },
+    {
+      "id": 60,
+      "model": "앵두",
+      "teller": "Aeng-du",
+      "title": "Kılıç Soyu",
+      "content": "... Ah! Usta Bambu Şapkalı Kim!"
+    },
+    {
+      "id": 61,
+      "content": "Cümlesinin ortasında gözleri aniden büyüdü. Aeng-du oturduğu yerden fırladı."
+    },
+    {
+      "id": 62,
+      "model": "앵두",
+      "teller": "Aeng-du",
+      "title": "Kılıç Soyu",
+      "content": "Sanırım ustamız hâlâ orada...! Aceleyle Yong-jin Binası'na gitmeliyiz!"
+    },
+    {
+      "id": 63,
+      "model": "이상",
+      "content": "Bu denli acele etmeyin! Böylesi ani hareketler sardığım yaraları—"
+    },
+    {
+      "id": 64,
+      "model": "앵두",
+      "teller": "Aeng-du",
+      "title": "Kılıç Soyu",
+      "content": "Öğh..."
+    },
+    {
+      "id": 65,
+      "model": "로쟈",
+      "content": "Hıı?! N-ne oluyor be! Öldü mü?"
+    },
+    {
+      "id": 66,
+      "model": "파우스트",
+      "content": "Kan takviyesi olmaksızın tansiyonun aniden yükselmesinin bayılmaya yol açması şaşırtıcı değil. Yalnızca bilincini kaybetti."
+    },
+    {
+      "id": 67,
+      "model": "로쟈",
+      "content": "Oh..."
+    },
+    {
+      "id": 68,
+      "model": "이스마엘",
+      "content": "Haklıydınız, yönetici. Elinde işimize yarayacak bazı bilgiler varmış."
+    },
+    {
+      "id": 69,
+      "model": "오티스",
+      "content": "Yong-jin Binası... O halde orada göreceğimiz bir işimiz var demektir."
+    },
+    {
+      "id": 70,
+      "model": "단테",
+      "content": "<Hmm... Belki, ama emin değilim. Bunun görevimizle bir ilgisi var mı, varsa da ne, bilmiyorum.>"
+    },
+    {
+      "id": 71,
+      "content": "Ya da belki de ilgilenmemiz gereken yer o 'Kütüphane'—"
+    },
+    {
+      "id": 72,
+      "model": "카론",
+      "content": "Tehlike, tehlike."
+    },
+    {
+      "id": 73,
+      "model": "카론",
+      "content": "Mephi'nin yolunda bir sürü insan. Kılıç sallıyorlar. Siyah kıyafetler."
+    },
+    {
+      "id": 74,
+      "model": "카론",
+      "content": "Yolcular, dışarı çıkın. Mephi'yi koruyun."
+    },
+    {
+      "id": 75,
+      "model": "오티스",
+      "content": "Hm... Yönetici Efendi, görünüşe göre bunlar Kurokumo Klanı'nın takviye kuvvetleri."
+    },
+    {
+      "id": 76,
+      "model": "단테",
+      "content": "<Eh, elden ne gelir...>"
+    },
+    {
+      "id": 77,
+      "content": "Bunu daha sonra düşünmek zorunda kalacağız. Şimdilik takviye kuvvetlerin icabına bakalım."
+    }
+  ]
+}

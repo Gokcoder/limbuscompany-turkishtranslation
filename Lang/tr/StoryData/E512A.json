@@ -1,0 +1,554 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Mephistopheles'in İçinde",
+      "content": "Otobüse saldıran Kurokumo Klanı üyelerini etkisiz hâle getirdikten sonra otobüse geri döndük..."
+    },
+    {
+      "id": 1,
+      "model": "카이만",
+      "teller": "???",
+      "title": "???",
+      "content": "……."
+    },
+    {
+      "id": 2,
+      "content": "Ve karşımıza hiç tanımadığımız bir yüz çıktı. Otobüsümüzün en ön koltuğunda bir kadın oturuyordu."
+    },
+    {
+      "id": 3,
+      "model": "오티스",
+      "content": "İlginç, rehber."
+    },
+    {
+      "id": 4,
+      "model": "오티스",
+      "content": "Önceden danışılmadan otobüse hiçbir misafirin alınmayacağı konusunda ikimizin de oldukça net olduğunu düşünüyorum. Hatta bu konuşma bir saat bile önce değildi."
+    },
+    {
+      "id": 5,
+      "model": "베르길리우스",
+      "content": "Evet, öyleydi. Tam olarak 'yabancılar' olmayacaktı."
+    },
+    {
+      "id": 6,
+      "model": "베르길리우스",
+      "content": "Kim olduğu gün gibi ortada değil mi?"
+    },
+    {
+      "id": 7,
+      "content": "Göğsünde 'CLEAR' logosunun işlendiği tanıdık bir üniforma giydiğini fark ettim."
+    },
+    {
+      "id": 8,
+      "model": "단테",
+      "content": "<LCCB'den misiniz...?>"
+    },
+    {
+      "id": 9,
+      "model": "카이만",
+      "teller": "???",
+      "title": "LCCA",
+      "content": "LCCA. Artçı Ekip, Saat yönetici."
+    },
+    {
+      "id": 10,
+      "content": "Doğru... Omzunda kırmızı bir amblem taşıdığını görebiliyordum."
+    },
+    {
+      "id": 11,
+      "model": "이스마엘",
+      "content": "Ha? Dur bir dakika, söylediklerini duyabiliyor mu?"
+    },
+    {
+      "id": 12,
+      "model": "카이만",
+      "teller": "???",
+      "title": "LCCA",
+      "content": "Hayır. Tık-tak yorumlama konusunda da pek yeteneğim yoktur. Ama bana baktıkları o boş, aptalca ifadeden anlamak pek zor değildi."
+    },
+    {
+      "id": 13,
+      "model": "이스마엘",
+      "content": "İnsan biraz lafını tartma nezaketi—"
+    },
+    {
+      "id": 14,
+      "content": "Ishmael kaşlarını çattı, tam kadını azarlayacaktı ki... öksürüp kendini topladı. Belki de birden eski tavrını hatırlamıştı."
+    },
+    {
+      "id": 15,
+      "model": "카이만",
+      "teller": "Caiman",
+      "title": "LCCA Ekip Lideri",
+      "content": "Ben Ekip Lideri Caiman. Limbus Company Clearance Artçı Ekibi, Normal Operasyonlar 2. Birim."
+    },
+    {
+      "id": 16,
+      "model": "단테",
+      "content": "<Artçı Ekip'ten birini daha önce hiç yakından gördüğümü sanmıyorum.>"
+    },
+    {
+      "id": 17,
+      "model": "히스클리프",
+      "content": "Hah, tabii ki görmemişsindir. O heriflerin tek yaptığı, bütün zor işi biz hallettikten sonra gelip ganimetleri toplamak."
+    },
+    {
+      "id": 18,
+      "model": "카이만",
+      "teller": "Caiman",
+      "title": "LCCA Ekip Lideri",
+      "content": "Bazı şeyleri netleştireyim, Backstreet'ler iti."
+    },
+    {
+      "id": 19,
+      "model": "히스클리프",
+      "content": "Ne...?"
+    },
+    {
+      "id": 20,
+      "model": "카이만",
+      "teller": "Caiman",
+      "title": "LCCA Ekip Lideri",
+      "content": "Artçı Ekip, siz nankör hayat israflarının arkasında bıraktığı pisliği temizlemekle görevlidir. Gelip ganimetleri toplamak mı? Hayır, biz o leş gibi pisliğinizi halının altına süpürmek gibi son derece zor bir işi yapıyoruz."
+    },
+    {
+      "id": 21,
+      "model": "이스마엘",
+      "content": "Hayat israfları mı...? Bizi böyle mi görüyorsunuz?"
+    },
+    {
+      "id": 22,
+      "model": "카이만",
+      "teller": "Caiman",
+      "title": "LCCA Ekip Lideri",
+      "content": "Ah, hepsi bu kadar değil. Hayat israfları, çarpışan arabalar, dünyanın en pahalı otobüsü, etten kalkanlar, hak ettiklerinden fazla şansa sahip manyaklar ve daha neler neler. Gerçi şu an için pek de alakalı bir sohbet konusu gibi görünmüyor."
+    },
+    {
+      "id": 23,
+      "model": "히스클리프",
+      "content": "Seni küçük... Şu ses tonunu değiştirsen iyi olur. Hemen."
+    },
+    {
+      "id": 24,
+      "model": "카이만",
+      "teller": "Caiman",
+      "title": "LCCA Ekip Lideri",
+      "content": "Bana bunun için tek bir sebep verirsen değiştiririm. Ne yazık ki, değişmem için bana geçerli bir neden sunulmadıkça bildiğim yoldan şaşmamak kişisel felsefemdir."
+    },
+    {
+      "id": 25,
+      "model": "카이만",
+      "teller": "Caiman",
+      "title": "LCCA Ekip Lideri",
+      "content": "Elbette, ne olursa olsun Golden Bough'ları toplamak sizin işiniz. Ama arkalarını toplamak zorunda olan insanları zerre kadar umursamayan bir grup yarım akıllı aptala zerre saygı kırıntısı bulmakta çok zorlanıyorum."
+    },
+    {
+      "id": 26,
+      "model": "베르길리우스",
+      "content": "Bu kadarı yeter, Ekip Lideri Caiman."
+    },
+    {
+      "id": 27,
+      "model": "카이만",
+      "teller": "Caiman",
+      "title": "LCCA Ekip Lideri",
+      "content": "Hm, pekâlâ. Buraya onları azarlamak için gönderilmedim."
+    },
+    {
+      "id": 28,
+      "model": "카이만",
+      "teller": "Caiman",
+      "title": "LCCA Ekip Lideri",
+      "content": "Merkez ofisten gelen emirleri iletmek için buradayım."
+    },
+    {
+      "id": 29,
+      "content": "Caiman bir zarf çıkardı, açtı ve içinden bir kâğıt çekti. Yüksek sesle okumaya başladı."
+    },
+    {
+      "id": 30,
+      "model": "카이만",
+      "teller": "Caiman",
+      "title": "LCCA Ekip Lideri",
+      "content": "'LCB: T Corp. Golden Bough geri alma operasyonu öncesinde ek görev ataması.'"
+    },
+    {
+      "id": 31,
+      "model": "카이만",
+      "teller": "Caiman",
+      "title": "LCCA Ekip Lideri",
+      "content": "'1. Bölgedeki Distortion'ı ortadan kaldırın ve/veya emniyete alın.'"
+    },
+    {
+      "id": 32,
+      "model": "카이만",
+      "teller": "Caiman",
+      "title": "LCCA Ekip Lideri",
+      "content": "'2. Aynı alandan siyah dikilitaş şeklindeki eser olan \"Monolith\"i geri alın.'"
+    },
+    {
+      "id": 33,
+      "model": "단테",
+      "content": "<'Monolith' mi? Bu da neyin nesi şimdi...?>"
+    },
+    {
+      "id": 34,
+      "model": "싱클레어",
+      "content": "Distortion mı...? Yani çoktan Distortion'a uğradıklarını mı söylüyorsun?"
+    },
+    {
+      "id": 35,
+      "model": "카이만",
+      "teller": "Caiman",
+      "title": "LCCA Ekip Lideri",
+      "content": "Bilmiyorum. Limbus Company Clearance bu ek operasyonun bir parçası değil. T Corp.'ta başka bir işle ilgilendiğim için bu bilgiyi size iletmem emredildi, hepsi bu."
+    },
+    {
+      "id": 36,
+      "model": "오티스",
+      "content": "Tek ve yegâne görevimizin Golden Bough'ları geri almak olduğunu sanıyordum. Ne zamandan beri ayakçı Fixer'lık yapmak bizim işimiz oldu?"
+    },
+    {
+      "id": 37,
+      "model": "카이만",
+      "teller": "Caiman",
+      "title": "LCCA Ekip Lideri",
+      "content": "Şimdiden beri. Ayrıca, sıradan bir ayakçı ile sizin ekibiniz arasında ne fark var anlamıyorum. Tek yaptığınız Golden Bough'ları alıp teslim etmek değil mi?"
+    },
+    {
+      "id": 38,
+      "model": "로쟈",
+      "content": "... Taaabi, sanırım Artçı Ekip senin gibi huysuzlarla dolu, ha~?"
+    },
+    {
+      "id": 39,
+      "content": "Rodion, içi Caiman'larla dolu bir departman hayal ediyormuş gibi homurdandı."
+    },
+    {
+      "id": 40,
+      "content": "Caiman şikâyet eden Sinner'lara sessizce şöyle bir göz gezdirdi, ardından bana yaklaştı."
+    },
+    {
+      "id": 41,
+      "model": "카이만",
+      "teller": "Caiman",
+      "title": "LCCA Ekip Lideri",
+      "content": "... Saat Yönetici."
+    },
+    {
+      "id": 42,
+      "model": "단테",
+      "content": "<... Evet?>"
+    },
+    {
+      "id": 43,
+      "model": "카이만",
+      "teller": "Caiman",
+      "title": "LCCA Ekip Lideri",
+      "content": "Ne dediğini zaten duyamıyorum, o yüzden sadece dinle."
+    },
+    {
+      "id": 44,
+      "model": "카이만",
+      "teller": "Caiman",
+      "title": "LCCA Ekip Lideri",
+      "content": "Görünüşe göre hepiniz olaylardan bihaber olduğunuz için, sana ve emrindekilere bazı şeyleri nazikçe açıklamama izin ver."
+    },
+    {
+      "id": 45,
+      "content": "Caiman kollarını kavuşturdu ve sanki bir ders vermeye hazırlanıyormuş gibi otobüs koltuğuna yaslandı."
+    },
+    {
+      "id": 46,
+      "model": "카이만",
+      "teller": "Caiman",
+      "title": "LCCA Ekip Lideri",
+      "content": "LCB'nin birincil hedefi Golden Bough'ları geri almak, evet. Bunu inkâr edemem."
+    },
+    {
+      "id": 47,
+      "model": "카이만",
+      "teller": "Caiman",
+      "title": "LCCA Ekip Lideri",
+      "content": "Ama etrafta böbürlenerek herkese Limbus Company'nin 'Golden Bough'ları geri alma' konusunda uzmanlaştığını söylemek... aptalca olurdu, sence de öyle değil mi?"
+    },
+    {
+      "id": 48,
+      "model": "카이만",
+      "teller": "Caiman",
+      "title": "LCCA Ekip Lideri",
+      "content": "Üstelik pek de kârlı bir iş olduğu söylenemez. Tabii eğer öyleyse bile."
+    },
+    {
+      "id": 49,
+      "model": "이스마엘",
+      "content": "Öyle olsa gerek. Bir süredir şirketin mali durumunu merak ediyordum. Bütçemiz nereden geliyor ki?"
+    },
+    {
+      "id": 50,
+      "model": "카이만",
+      "teller": "Caiman",
+      "title": "LCCA Ekip Lideri",
+      "content": "Şirketin mali durumuyla ilgilenmene hiç gerek yok. İstediğimizi yapacak fazlasıyla sermayemiz var. Ancak şirketin asıl eksikliğini çektiği şey..."
+    },
+    {
+      "id": 51,
+      "model": "카이만",
+      "teller": "Caiman",
+      "title": "LCCA Ekip Lideri",
+      "content": "... kamuoyu nezdindeki itibarı ve bir 'dava'."
+    },
+    {
+      "id": 52,
+      "model": "단테",
+      "content": "<Bir dava...>"
+    },
+    {
+      "id": 53,
+      "model": "카이만",
+      "teller": "Caiman",
+      "title": "LCCA Ekip Lideri",
+      "content": "Limbus Company davasını 'Distortion'larda bulmaya karar verdi. Henüz hiçbir büyük örgüt Distortion fenomeni vakalarını yönetme sorumluluğunu üstlenmedi."
+    },
+    {
+      "id": 54,
+      "content": "Faust bir süre önce bana Distortion'ların Şehir'de ortaya çıkmasının üzerinden çok zaman geçmediğini söylemişti..."
+    },
+    {
+      "id": 55,
+      "model": "카이만",
+      "teller": "Caiman",
+      "title": "LCCA Ekip Lideri",
+      "content": "Limbus Company, aynı zamanda Distortion fenomeni için bir araştırma merkezi görevi gören profesyonel bir Distortion önleme ve kontrol şirketi olarak itibarını inşa ediyor. Bu da gerçek sonuçlar üretmemiz gerektiği anlamına geliyor. Hem de birden fazla açıdan."
+    },
+    {
+      "id": 56,
+      "model": "홍루",
+      "content": "Bu Distortion salgınıyla uğraşmanın epey zahmetli olabildiğini duymuştum~"
+    },
+    {
+      "id": 57,
+      "model": "카이만",
+      "teller": "Caiman",
+      "title": "LCCA Ekip Lideri",
+      "content": "Henüz kimse bu 'Distortion'ların gerçekte ne olduğunu düzgünce tanımlayamadı. Bu da pek çok kişinin bu yeni fenomenle körlemesine uğraşmaya yanaşmadığı anlamına geliyor."
+    },
+    {
+      "id": 58,
+      "model": "카이만",
+      "teller": "Caiman",
+      "title": "LCCA Ekip Lideri",
+      "content": "Bazılarının öncelikli olarak Distortion'larla ilgilenen bir Birlik kurmaya hazırlandığını duyduk ama o sadece bir Birlik. Biz ise bununla kurumsal düzeyde ilgilenmeyi hedefliyoruz."
+    },
+    {
+      "id": 59,
+      "model": "히스클리프",
+      "content": "İyi de bunların bizimle ne alakası var? Ne diye yolumuzdan sapıp o Distortion'larla kapışalım ki?"
+    },
+    {
+      "id": 60,
+      "model": "카이만",
+      "teller": "Caiman",
+      "title": "LCCA Ekip Lideri",
+      "content": "Sizinle alakası şu: Emir en tepeden geldi. Şirketimizin en yüksek makamından. Gecekondularda size emirlere nasıl uyulacağını öğretmiyorlar mı?"
+    },
+    {
+      "id": 61,
+      "model": "히스클리프",
+      "content": "... Hah, bu kadarı yetti. Bu otobüsten sağ çıkamayacaksın."
+    },
+    {
+      "id": 62,
+      "model": "카이만",
+      "teller": "Caiman",
+      "title": "LCCA Ekip Lideri",
+      "content": "Yönetici."
+    },
+    {
+      "id": 63,
+      "content": "Caiman, öfkeden köpürdüğü açıkça belli olan Heathcliff'i görmezden gelip yüzünü bana döndü."
+    },
+    {
+      "id": 64,
+      "model": "카이만",
+      "teller": "Caiman",
+      "title": "LCCA Ekip Lideri",
+      "content": "Emrindekilere karşı benim tavrım... ve şirketin onlara karşı tavrı..."
+    },
+    {
+      "id": 65,
+      "model": "카이만",
+      "teller": "Caiman",
+      "title": "LCCA Ekip Lideri",
+      "content": "Bunların hepsi senin yapacağın seçimlere bağlı. Ve liderliğine."
+    },
+    {
+      "id": 66,
+      "content": "Bununla birlikte kolunun altından bir zarf çıkarıp uzattı."
+    },
+    {
+      "id": 67,
+      "model": "카이만",
+      "teller": "Caiman",
+      "title": "LCCA Ekip Lideri",
+      "content": "Yine de günün sonunda seçim senin."
+    },
+    {
+      "id": 68,
+      "model": "카이만",
+      "teller": "Caiman",
+      "title": "LCCA Ekip Lideri",
+      "content": "Adamların tamamen haksız değil; eğer sadece birincil göreviniz olan Golden Bough'lara odaklanmak istiyorsanız, pekâlâ. Şirket seni ve etten kalkanlarını kapı dışarı edecek değil ya."
+    },
+    {
+      "id": 69,
+      "model": "카이만",
+      "teller": "Caiman",
+      "title": "LCCA Ekip Lideri",
+      "content": "... Ama şunu bil ki Şirketin Sinner'lara yönelik muamelesi, burada ne yapmaya karar verdiğine bağlı olarak değişebilir."
+    },
+    {
+      "id": 70,
+      "model": "단테",
+      "content": "<……. >"
+    },
+    {
+      "id": 71,
+      "content": "Vergilius gözleri kapalı bir hâlde sessizce dinliyor."
+    },
+    {
+      "id": 72,
+      "model": "카이만",
+      "teller": "Caiman",
+      "title": "LCCA Ekip Lideri",
+      "content": "Şimdi, müsaadenizle. Red Gaze, artık gitme vaktim geldi. Bir dahaki sefere kadar."
+    },
+    {
+      "id": 73,
+      "model": "베르길리우스",
+      "content": "Pekâlâ. Ama bir dahaki sefere... diline biraz daha dikkat etmeni tercih ederim."
+    },
+    {
+      "id": 74,
+      "model": "베르길리우스",
+      "content": "Bu 'etten kalkanlar' hâlâ benim rehberliğim altında. Bu yüzden beni de... rahatsız etmemeye çalış, hm?"
+    },
+    {
+      "id": 75,
+      "model": "카이만",
+      "teller": "Caiman",
+      "title": "LCCA Ekip Lideri",
+      "content": "Şey... bu yöneticinin ne yapacağına bağlı, değil mi?"
+    },
+    {
+      "id": 76,
+      "model": "카이만",
+      "teller": "Caiman",
+      "title": "LCCA Ekip Lideri",
+      "content": "İzninizle."
+    },
+    {
+      "id": 77,
+      "content": "Arkasında yalnızca o tuhaf sessizliği bırakarak gitti."
+    },
+    {
+      "id": 78,
+      "model": "히스클리프",
+      "content": "... Gitti mi? Lanet olası herif..."
+    },
+    {
+      "id": 79,
+      "content": "O kısa sessizlik anının ardından herkes sanki ağzındaki tıkaç yeni çıkarılmış gibi iç çekip söylenmeye başladı."
+    },
+    {
+      "id": 80,
+      "model": "그레고르",
+      "content": "... Bütün bunları dinlerken damarım çatlayacaktı neredeyse. Haah~ Yaşlandıkça huyumun yumuşadığını sanırdım."
+    },
+    {
+      "id": 81,
+      "model": "단테",
+      "content": "<Yine de... işleri kavgaya dökmediğiniz için iyi iş çıkardınız, millet.>"
+    },
+    {
+      "id": 82,
+      "model": "홍루",
+      "content": "Mm~ Ama bence yanlış bir şey söylemedi."
+    },
+    {
+      "id": 83,
+      "model": "뫼르소",
+      "content": "Konuşma tarzını oldukça kullanışlı buldum. Satır aralarını gereksiz yere okumaya hiç ihtiyaç yoktu. Onu anlamakta ve düşüncelerimi buna göre düzenlemekte pek zorluk çekmedim."
+    },
+    {
+      "id": 84,
+      "model": "이스마엘",
+      "content": "... Hah, olaylara böyle de bakılabilir sanırım."
+    },
+    {
+      "id": 85,
+      "model": "이스마엘",
+      "content": "Her neyse, bu konuda pek söz hakkımız olmadığı konusunda haklı. Şirket bizden işimizi yapmamızı istiyorsa, işimizi yaparız."
+    },
+    {
+      "id": 86,
+      "model": "오티스",
+      "content": "Benim de ekleyecek bir şeyim yok; emirlere uymakta hiçbir sakınca görmüyorum."
+    },
+    {
+      "id": 87,
+      "model": "단테",
+      "content": "<Evet, size katılıyorum...>"
+    },
+    {
+      "id": 88,
+      "content": "Geride bıraktığı zarfı açarken Sinner'ların moralini düzeltmek için elimden geleni yaptım."
+    },
+    {
+      "id": 89,
+      "content": "İçinde kayda değer pek bir şey yoktu. Eski moda bir telsiz, bir sürü imzalı ve mühürlü evrak..."
+    },
+    {
+      "id": 90,
+      "content": "Ve..."
+    },
+    {
+      "id": 91,
+      "model": "단테",
+      "content": "<Ha?>"
+    },
+    {
+      "id": 92,
+      "content": "Görev konumu..."
+    },
+    {
+      "id": 93,
+      "content": "... Yong-jin Binası."
+    },
+    {
+      "id": 94,
+      "model": "베르길리우스",
+      "content": "Hm... Gidelim, Charon."
+    },
+    {
+      "id": 95,
+      "model": "카론",
+      "content": "Yong... Jin mi? Doğru mu, Verg? Anlaşıldı. Hissediyorum. Bızt bızt."
+    },
+    {
+      "id": 96,
+      "model": "카론",
+      "content": "Başlıyoruz. Vroom-vroom."
+    },
+    {
+      "id": 97,
+      "content": "Şaşırmamalarına bakılırsa hem Charon hem de Vergilius nereye gideceğimizi zaten biliyordu..."
+    },
+    {
+      "id": 98,
+      "content": "Ve otobüs yola koyuldu."
+    }
+  ]
+}

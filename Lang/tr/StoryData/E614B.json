@@ -1,0 +1,428 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Saat Kulesi",
+      "model": "단테",
+      "content": "<Yani...>"
+    },
+    {
+      "id": 1,
+      "model": "단테",
+      "content": "<Bu gerçekten işe yarayacak mı?>"
+    },
+    {
+      "id": 2,
+      "model": "단테",
+      "content": "<Buna pek plan denemez, daha çok son 10 dakikada uydurduğumuz bir şey gibi ama yine de...>"
+    },
+    {
+      "id": 3,
+      "model": "탐정료슈",
+      "content": "Tch. Sinir bozucu."
+    },
+    {
+      "id": 4,
+      "model": "탐정로쟈",
+      "content": "... Şşt, saklanalım."
+    },
+    {
+      "id": 5,
+      "model": "시간살인마",
+      "content": " ……."
+    },
+    {
+      "id": 6,
+      "model": "탐정홍루",
+      "content": "Selam. Sizi bekliyordum."
+    },
+    {
+      "id": 7,
+      "model": "단테",
+      "content": "<…….>"
+    },
+    {
+      "id": 8,
+      "model": "탐정로쟈",
+      "content": "... Az önce Yırtıcı'ya 'Selam' mı dedi...?"
+    },
+    {
+      "id": 9,
+      "model": "시간살인마",
+      "content": "Ne ilginç... Buraya geleceğimi bilmekle kalmamış, bir de selam verecek kadar nezaket göstermişsin, öyle mi?"
+    },
+    {
+      "id": 10,
+      "model": "시간살인마",
+      "content": "Anlaşıldı. Bunca zamandır peşimizdeydiniz."
+    },
+    {
+      "id": 11,
+      "model": "탐정홍루",
+      "content": "Hehe, elbette. Bunca zaman burnumuzun dibindeydiniz, değil mi?"
+    },
+    {
+      "id": 12,
+      "model": "시간살인마",
+      "content": "Dedektifçilik oynayan o ahmaklardan birisin, değil mi? Zaman öldürüyorsun..."
+    },
+    {
+      "id": 13,
+      "model": "탐정홍루",
+      "content": "Haklısınız. Söylesenize, zamanımı en iyi şekilde nasıl değerlendireceğimi bana da öğretebilir misiniz?"
+    },
+    {
+      "id": 14,
+      "model": "시간살인마",
+      "content": "Zamanını bize ver, belki söyleriz."
+    },
+    {
+      "id": 15,
+      "model": "시간살인마",
+      "content": "Ne, otuz saat mi? Bu ne biçim bir şaka lan? Bu kadarı yetmez."
+    },
+    {
+      "id": 16,
+      "model": "시간살인마",
+      "content": "Şu heriflerden kaçarken kaybettiğimiz onca saati düşünün! O vakti başkalarından daha fazla saat sökmek için harcayabilirdik. Bence ondan 300 saat almamız en adili olur."
+    },
+    {
+      "id": 17,
+      "model": "시간살인마",
+      "content": "Katılıyorum. Nest'in uşaklarından biri... T Corp.'un o pis saat zincirleriyle iş tutuyor... Bunu hak ediyor. Onu serbest bırakırsak başımıza daha fazla bela açar. Bize karşı gelenlerin başına ne geldiğini gösterelim onlara."
+    },
+    {
+      "id": 18,
+      "model": "시간살인마",
+      "content": "Destekliyorum. On iki parçaya tam bölünecek miktarda saat çıkarmaya çalışalım."
+    },
+    {
+      "id": 19,
+      "model": "시간살인마",
+      "content": "Boş verin, saplayabildiğimiz kadar derine saplayalım! Fabrikadaki o şişko zenginin aynısını yaşamak istemiyoruz, değil mi? Tam merkezini hedefliyoruz. Bu herifin yüz saatlik bir sıyrıkla elimizden kaçmasına izin vermeyeceğiz!"
+    },
+    {
+      "id": 20,
+      "model": "시간살인마",
+      "content": "Sessizlik. Zamana ben karar vereceğim. Saplayabildiğimiz kadar derine saplayıp ondan bin saat sökeceğiz. Bu, hepimizin keyifle paylaşması için fazlasıyla yeterli olacaktır."
+    },
+    {
+      "id": 21,
+      "model": "시간살인마",
+      "content": "Eh, önümüzdeki bin saat boyunca tat alma duyumuzu kaybedeceğiz sanırım. Bin saatlik yükü aramızda eşit bölüşeceksek... evet, bana uyar."
+    },
+    {
+      "id": 22,
+      "model": "단테",
+      "content": "<Ha... sanki içeride birden fazla kişilik var da sırayla konuşuyorlar gibi...>"
+    },
+    {
+      "id": 23,
+      "content": "Aniden garip davranmaya başlayan tek kişi suçlu değildi. Hong Lu da öyleydi."
+    },
+    {
+      "id": 24,
+      "content": "Yüzü, bir şeyleri bırakmaya hazırmışçasına dingin bir ifadeye büründü. \n... Ya da belki... bu bir özgürleşme ifadesiydi."
+    },
+    {
+      "id": 25,
+      "model": "탐정홍루",
+      "content": "Bin saat..."
+    },
+    {
+      "id": 26,
+      "model": "탐정홍루",
+      "content": "Bin saat göz açıp kapayıncaya kadar geçecek mi yani?"
+    },
+    {
+      "id": 27,
+      "model": "시간살인마",
+      "content": "Evet. Ve hiç acı olmayacak. Sadece uyandığında seni bekleyen umutsuzluk olacak."
+    },
+    {
+      "id": 28,
+      "model": "탐정홍루",
+      "content": "Öyleyse... hoşuma gitti."
+    },
+    {
+      "id": 29,
+      "model": "탐정홍루",
+      "content": "Söküp alın zamanımı."
+    },
+    {
+      "id": 30,
+      "model": "단테",
+      "content": "<…!>"
+    },
+    {
+      "id": 31,
+      "model": "탐정로쟈",
+      "content": "O... bunu ciddi söylemedi, değil mi?"
+    },
+    {
+      "id": 32,
+      "model": "탐정료슈",
+      "content": "Zamanı yırtan bir ustura, öyle mi?"
+    },
+    {
+      "id": 33,
+      "model": "T사대표",
+      "teller": "Asistan",
+      "title": "T Corp.",
+      "content": "Demek zamanı çeken gücün özü buymuş. Gerçi bu bir icat falan değil, bir Distortion'mış..."
+    },
+    {
+      "id": 34,
+      "model": "T사대표",
+      "teller": "Asistan",
+      "title": "T Corp.",
+      "content": "Vay canına, yine de son derece büyüleyici! Demek bir Distortion böyle bir güç bahşedebiliyor? İnsanların ancak hayal edebileceği güçler..."
+    },
+    {
+      "id": 35,
+      "model": "시간살인마",
+      "content": "…!"
+    },
+    {
+      "id": 36,
+      "model": "탐정홍루",
+      "content": "……."
+    },
+    {
+      "id": 37,
+      "content": "Sanki dünyanın kendisi durma noktasına gelmiş gibi uzun bir sessizliğin ardından..."
+    },
+    {
+      "id": 38,
+      "model": "시간살인마",
+      "content": "Neden... zamanını söküp alamıyoruz?"
+    },
+    {
+      "id": 39,
+      "model": "탐정홍루",
+      "content": "Anlıyorum. Her şey plana göre gitti. Her şey... o kadar aynı ki."
+    },
+    {
+      "id": 40,
+      "model": "탐정홍루",
+      "content": "Gözümü kırptım ama dünya her zamanki gibi tanıdık ve değişmemiş."
+    },
+    {
+      "id": 41,
+      "model": "시간살인마",
+      "content": "N-ne...?!"
+    },
+    {
+      "id": 42,
+      "model": "시간살인마",
+      "content": "Dosdoğru tuzağa düştük, sizi sersem aptallar! Anlamıyor musunuz?!"
+    },
+    {
+      "id": 43,
+      "model": "탐정료슈",
+      "content": "Dedektifler. G.A.T."
+    },
+    {
+      "id": 44,
+      "model": "단테",
+      "content": "<Oh... içim rahatladı. Bir an gerçekten endişelenmiştim...>"
+    },
+    {
+      "id": 45,
+      "content": "Yaklaşık 30 dakika önce..."
+    },
+    {
+      "id": 46,
+      "place": "T Corp. Ara Sokağı, 30 Dakika Önce",
+      "model": "T사대표",
+      "teller": "Asistan",
+      "title": "T Corp.",
+      "content": "Daha önce de söylediğim gibi... Zamansal Ölçek Darağacı bozuk değil. Bu hataya siz sebep oldunuz."
+    },
+    {
+      "id": 47,
+      "model": "T사대표",
+      "teller": "Asistan",
+      "title": "T Corp.",
+      "content": "Zamanınız—ve bu on ikiniz için de geçerli—zaten başka birinin zamanına bağlıydı."
+    },
+    {
+      "id": 48,
+      "model": "단테",
+      "content": "<Başka birinin zamanı mı...? Ben mi?>"
+    },
+    {
+      "id": 49,
+      "model": "T사대표",
+      "teller": "Asistan",
+      "title": "T Corp.",
+      "content": "... Bu da zamanınızı 'asması' gereken Zamansal Ölçek Darağacı'nda çoklu referans hatasına yol açtı."
+    },
+    {
+      "id": 50,
+      "model": "탐정로쟈",
+      "content": "Yani demek istediğiniz... biz Dante'nin zamanı içinde yaşadığımız için... darağacı bizim zamanımızı 'asamadı' mı?"
+    },
+    {
+      "id": 51,
+      "model": "단테",
+      "content": "<Hiç haberim yoktu...>"
+    },
+    {
+      "id": 52,
+      "model": "탐정홍루",
+      "content": "Eh, tüm bunlar bizim için bile yeni bir bilgiyse..."
+    },
+    {
+      "id": 53,
+      "model": "탐정홍루",
+      "content": "... o zaman Zaman Yırtıcısı'nın da bunu bilmesine imkân yoktur."
+    },
+    {
+      "id": 54,
+      "model": "탐정홍루",
+      "content": "Yani Zaman Yırtıcısı gelip benim zamanımı benden sökmeye çalıştığında..."
+    },
+    {
+      "id": 55,
+      "model": "탐정홍루",
+      "content": "... işte o zaman Rodya ve Ryōshū, o harika hallerinizle dalıp suçluyu tutuklayabilirsiniz."
+    },
+    {
+      "id": 56,
+      "content": "... İşte bu tuzak da böyle ortaya çıktı."
+    },
+    {
+      "id": 57,
+      "model": "단테",
+      "content": "<Peki ya... gerçekten soruyorum, ya...>"
+    },
+    {
+      "id": 58,
+      "model": "단테",
+      "content": "<... ya Zaman Yırtıcısı, Hong Lu'nun zamanını sökmeyi başarırsa?>"
+    },
+    {
+      "id": 59,
+      "model": "탐정홍루",
+      "content": "Endişelenmeyin, Dante."
+    },
+    {
+      "id": 60,
+      "model": "탐정홍루",
+      "content": "Her şey yoluna girecek."
+    },
+    {
+      "id": 61,
+      "model": "T사대표",
+      "teller": "Asistan",
+      "title": "T Corp.",
+      "content": "Haah... Arızalı bir Saat Kulesi haberi yayılınca bu yaygara ne kadar sürer acaba?"
+    },
+    {
+      "id": 62,
+      "model": "T사대표",
+      "teller": "Asistan",
+      "title": "T Corp.",
+      "content": "İnsanların sözde hiç şaşmayan Saat Kulesi kurumuna duyduğu güvenin yerle bir oluşunu izlemek ne kadar da eğlenceli olurdu, değil mi? Çok keyifli bir gösteri olacak."
+    },
+    {
+      "id": 63,
+      "model": "단테",
+      "content": "<... Arızalanmamak için elimden geleni yapacağım.>"
+    },
+    {
+      "id": 64,
+      "model": "T사대표",
+      "teller": "Asistan",
+      "title": "T Corp.",
+      "content": "Tik tak... tik tak..."
+    },
+    {
+      "id": 65,
+      "model": "T사대표",
+      "teller": "Asistan",
+      "title": "T Corp.",
+      "content": "Hey, teselli ödülü. Eskiden saat sesinden gerçekten nefret ederdim."
+    },
+    {
+      "id": 66,
+      "model": "T사대표",
+      "teller": "Asistan",
+      "title": "T Corp.",
+      "content": "Ne zaman başladı bilmiyorum ama bu sesi bitmek bilmeyen bir acı döngüsüyle bağdaştırmaya başlamıştım. Sanki bir gün akrep ve yelkovan şeklindeki bir bıçağın beni ortadan ikiye böleceğine dair bir... önsezi gibi. Bir zaman bıçağı da diyebilirsiniz."
+    },
+    {
+      "id": 67,
+      "model": "T사대표",
+      "teller": "Asistan",
+      "title": "T Corp.",
+      "content": "Ama senin sesin...? Biraz farklı. Bana yeni, bambaşka bir şeylerin hayalini kurduran türden bir ses. Ve bu... acı değil."
+    },
+    {
+      "id": 68,
+      "model": "T사대표",
+      "teller": "Asistan",
+      "title": "T Corp.",
+      "content": "İşte bu yüzden teşekkürlerimi sunmak istemiştim."
+    },
+    {
+      "id": 69,
+      "model": "단테",
+      "content": "<Tam olarak ne için teşekkür ettiğinden emin değilim... ama biri ondan benim için bir şey isteyebilir mi?>"
+    },
+    {
+      "id": 70,
+      "model": "탐정홍루",
+      "content": "Dante'nin bir ricası var."
+    },
+    {
+      "id": 71,
+      "model": "T사대표",
+      "teller": "Asistan",
+      "title": "T Corp.",
+      "content": "Tabii, söyle bakalım."
+    },
+    {
+      "id": 72,
+      "model": "단테",
+      "content": "<Büyük bir kavganın ne zaman patlak vereceğini sezecek kadar tecrübe edindim sanırım... ve şu an tam olarak bir şeylerin olmak üzere olduğunu hissediyorum.>"
+    },
+    {
+      "id": 73,
+      "model": "단테",
+      "content": "<O yüzden diğer Sinner'ları bize geri verme vaktin geldi.>"
+    },
+    {
+      "id": 74,
+      "place": "Yine Saat Kulesi",
+      "model": "이스마엘",
+      "content": "Bizi bunca zaman gerçekten hapiste tutup tam suçluyu yakalamadan hemen önce serbest bıraktıklarına inanamıyorum..."
+    },
+    {
+      "id": 75,
+      "model": "이스마엘",
+      "content": "Eee nasıldı bakalım, yönetici? Sadece üç Sinner ile maceraya atılmak. Güzel miydi?"
+    },
+    {
+      "id": 76,
+      "model": "오티스",
+      "content": "Umarım dersinizi almışsınızdır ve yokluğum... derinden hissedilmiştir."
+    },
+    {
+      "id": 77,
+      "model": "싱클레어",
+      "content": "Ahh, o nezarethanede oturmaktan her yerim ağrıdı. Bir daha öyle bir yere hiç gitmek istemiyorum..."
+    },
+    {
+      "id": 78,
+      "model": "히스클리프2",
+      "content": "Ee, Zaman Yırtıcısı denen herif bu mu şimdi?"
+    },
+    {
+      "id": 79,
+      "model": "파우스트",
+      "content": "Alt etmemiz gereken bir Distortion."
+    }
+  ]
+}

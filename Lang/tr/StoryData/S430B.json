@@ -1,0 +1,521 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "K Corp. Laboratuvar Lobisi",
+      "content": "Lobiye döner dönmez, paniğe kapılmış çalışanların Dongrang ve Samjo'nun önünden koşuşturduğunu gördük."
+    },
+    {
+      "id": 1,
+      "model": "K사연구원3",
+      "teller": "Acele Eden Araştırmacı",
+      "title": "K Corp. Laboratuvarı",
+      "content": "Dongrang Bey... Bir dakika lütfen...!"
+    },
+    {
+      "id": 2,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynağı Geliştirme Departmanı",
+      "content": "Haha, hepinizin benzi solmuş. Ah, bir saniye müsaade edin."
+    },
+    {
+      "id": 3,
+      "model": "단테",
+      "content": "<Durum oldukça gergin görünüyor. Böylece dikilip durmak biraz tuhaf...>"
+    },
+    {
+      "id": 4,
+      "content": "Ben lobide kendi kendime anlamsız şeyler mırıldanarak dolanırken, Don Quixote bir rafa doğru seğirtti."
+    },
+    {
+      "id": 5,
+      "model": "돈키호테",
+      "content": "Oho, bunlar ne tür kitaplardır böyle? Resimleri pek de parlak ışıldıyor!"
+    },
+    {
+      "id": 6,
+      "content": "Neşeli bir mırıltı çıkararak bir hikâye kitabı aldı."
+    },
+    {
+      "id": 7,
+      "content": "Açtığı kitaba göz ucuyla baktım."
+    },
+    {
+      "id": 8,
+      "content": "Yi Sang da bir şeyden rahatsız olmuşçasına bakışlarını kitaba çevirdi..."
+    },
+    {
+      "id": 9,
+      "content": "Çok geçmeden altın rengi bir pus yayıldı."
+    },
+    {
+      "id": 10,
+      "content": "<i>Bir zamanlar, herkes başını eğmiş gözlerini yere dikmişken, gökyüzüne bakan biri varmış.</i>"
+    },
+    {
+      "id": 11,
+      "content": "<i>Gözlerinde ışıldayan yıldızlar varmış.</i>"
+    },
+    {
+      "id": 12,
+      "content": "<i>Kimsenin dönüp bakmadığı isimsiz yıldızları birbirine bağlayarak,</i>"
+    },
+    {
+      "id": 13,
+      "content": "<i>Onlara isimler vermiş ve gönlünce hikâyeler uydurmuş.</i>"
+    },
+    {
+      "id": 14,
+      "content": "<i>Hikâyeler sonu gelmeyen iplik çileleri gibidir;</i>"
+    },
+    {
+      "id": 15,
+      "content": "<i>Anlamsızlıktan bir anlam bulma çabasıyla çekilip birbirine örülürler.</i>"
+    },
+    {
+      "id": 16,
+      "content": "<i>Dünyadaki mutlu ve hüzünlü her türlü hikâye gece göğünde dönüp durmuş.</i>"
+    },
+    {
+      "id": 17,
+      "content": "<i>Derken bir gün, o kişinin ailesi ağır bir hastalığa yakalanmış, yaşamları sonuna yaklaşmış.</i>"
+    },
+    {
+      "id": 18,
+      "content": "<i>Diğer günler gibi, o kişi de hissettiği kederi gökyüzüne anlatmış.</i>"
+    },
+    {
+      "id": 19,
+      "content": "<i>Ve sonra...</i>"
+    },
+    {
+      "id": 20,
+      "content": "<i>Kişinin başına bir damla su düşmüş.</i>"
+    },
+    {
+      "id": 21,
+      "content": "<i>Başını kaldırıp baktığında, takımyıldızının kendisiyle konuştuğunu görmüş.</i>"
+    },
+    {
+      "id": 22,
+      "content": "<i>'Bana isim veren ve bir hikâye bahşeden sevgili insan, senin sayende yeryüzüne indim ve zamanın akışıyla sürüklenip dünyayı tümüyle hissettim.'</i>"
+    },
+    {
+      "id": 23,
+      "content": "<i>'Yıldızların dilekleri gerçekleştirebildiğini biliyor muydun?'</i>"
+    },
+    {
+      "id": 24,
+      "content": "<i>'Dökeceğim gözyaşları senin acını dindirecek.'</i>"
+    },
+    {
+      "id": 25,
+      "content": "<i>Ardından, bir buçuk gün boyunca dünyaya yağmur yağmış.</i>"
+    },
+    {
+      "id": 26,
+      "content": "<i>Yağmura yakalanan herkes tamamen iyileşmiş.</i>"
+    },
+    {
+      "id": 27,
+      "content": "<i>O kişinin hasta ailesi de sağlığına kavuşmuş.</i>"
+    },
+    {
+      "id": 28,
+      "content": "<i>O zamandan beri, o kişi ve ailesi ile birlikte şehirdeki tüm sakinler her gece gökyüzüne bakıp mutluluktan söz etmişler.</i>"
+    },
+    {
+      "id": 29,
+      "model": "이스마엘",
+      "content": "Bu her şeyi açıklıyor. K Nest'i'nda her yıl belli bir ayın gecesinde şemsiyesiz dışarı çıkıp yağmurun altında durma geleneği olduğunu okumuştum..."
+    },
+    {
+      "id": 30,
+      "model": "이스마엘",
+      "content": "...Sakın bana yine bunda yalnız olduğumu söylemeyin? Şimdiye kadar hiçbiriniz K Corp.'un Nest ve Backstreet'ler rehber broşürüne göz atmadınız mı? Kimse mi?"
+    },
+    {
+      "id": 31,
+      "model": "로쟈",
+      "content": "Ah, şu şey... Benimkini birkaç böceği ezmek için kullanmıştım... Yani... yenisini almam gerekecek..."
+    },
+    {
+      "id": 32,
+      "model": "이스마엘",
+      "content": "Şimdi şaka yapmanın sırası gibi mi görünüyor, Rodya?!"
+    },
+    {
+      "id": 33,
+      "content": "Rodya hiç de şaka yapıyor gibi görünmüyordu ama Ishmael bunun farkında değilmiş gibiydi."
+    },
+    {
+      "id": 34,
+      "model": "싱클레어",
+      "content": "Bu arada, o hikâye... Yenilenme ampulünün yaptığı şeye benziyor, değil mi?"
+    },
+    {
+      "id": 35,
+      "model": "싱클레어",
+      "content": "Seni sağlığına kavuşturan o yağmur..."
+    },
+    {
+      "id": 36,
+      "model": "그레고르",
+      "content": "Evet, yani... Yıldızların döktüğü yağmurlardan yapıldığını mı söylemeye çalışıyorsun?"
+    },
+    {
+      "id": 37,
+      "model": "로쟈",
+      "content": "Durun, en başında sulu bir şey değil de nanobot değil miydi o?"
+    },
+    {
+      "id": 38,
+      "model": "단테",
+      "content": "<Sen ne düşünüyorsun, Faust?>"
+    },
+    {
+      "id": 39,
+      "model": "파우스트",
+      "content": "Ben bir bilim insanıyım. Metaforlar yerine gerçeklere dayalı yargıları tercih ederim."
+    },
+    {
+      "id": 40,
+      "model": "파우스트",
+      "content": "Bu... sözde yıldız ve bulut analizi ile yorumu, Yi Sang'ın daha aşina olduğu bir alan olabilir."
+    },
+    {
+      "id": 41,
+      "model": "파우스트",
+      "content": "O da benim gibi bir araştırmacı ama pek aynı sayılmayız."
+    },
+    {
+      "id": 42,
+      "model": "이상",
+      "content": "……"
+    },
+    {
+      "id": 43,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynağı Geliştirme Departmanı",
+      "content": "Acele etsek iyi olur. Durum oldukça ciddi görünüyor."
+    },
+    {
+      "id": 44,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynağı Geliştirme Departmanı",
+      "content": "Duyduğuma göre bu sefer deneylerin yapıldığı odalara kadar baskın düzenlemeyi başarmışlar."
+    },
+    {
+      "id": 45,
+      "model": "돈키호테",
+      "content": "Hmm? Böylesine vahim bir durum için burası fazla huzurlu görünmüyor mu? Kaçan tek bir kişi bile görmüyorum!"
+    },
+    {
+      "id": 46,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Corp. Gıda Kaynağı Geliştirme Departmanı",
+      "content": "Görünüşe göre bir tahliye emri verilmiş. Ancak geçen sefer de tanık olduğunuz gibi, bu hafta yaşanan ilk acil durum değil bu. Tekrar tahliye olmanın 70 saatlik haftalık çalışma politikasını aksatmasından endişe ediyor olabilirler."
+    },
+    {
+      "id": 47,
+      "model": "단테",
+      "content": "<Böyle bir yerde çalışmak hiç kolay değilmiş, ha...>"
+    },
+    {
+      "id": 48,
+      "model": "오티스",
+      "content": "Anlamıyorum. Bu saldırı nasıl mümkün oldu? Davetsiz misafirlerin fark edilmeden odaya sızmasına izin verecek bir yapı gibi görünmüyordu."
+    },
+    {
+      "id": 49,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynağı Geliştirme Departmanı",
+      "content": "Vaktimiz daralıyor, o yüzden yukarı çıkarken açıklarım."
+    },
+    {
+      "id": 50,
+      "model": "료슈",
+      "content": "İtirazım var."
+    },
+    {
+      "id": 51,
+      "model": "료슈",
+      "content": "Seninle gelmemiz için tek bir sebep söyle."
+    },
+    {
+      "id": 52,
+      "model": "뫼르소",
+      "content": "Doğrudur. Sözleşme yerine getirildi."
+    },
+    {
+      "id": 53,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynağı Geliştirme Departmanı",
+      "content": "Orası öyle. Ama Dal'ı size ne kadar vermek istesem de gözlerimizin önünde elimizden alındı."
+    },
+    {
+      "id": 54,
+      "model": "료슈",
+      "content": "Hıh... ÇÖPLER..."
+    },
+    {
+      "id": 55,
+      "model": "로쟈",
+      "content": "Bu... gerçekten doğru mu? Hey... Sözleşmede tam olarak ne yazıyor?"
+    },
+    {
+      "id": 56,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Corp. Gıda Kaynağı Geliştirme Departmanı",
+      "content": "Hm... Bir şey diyemem, hukuki meselelerde pek bilgili sayılmam..."
+    },
+    {
+      "id": 57,
+      "content": "Samjo her zamanki gibi karşılık vermek yerine birden gözlüklerini silmekle meşgul olmaya başladı."
+    },
+    {
+      "id": 58,
+      "model": "료슈",
+      "content": "S.A."
+    },
+    {
+      "id": 59,
+      "model": "싱클레어",
+      "content": "Samjo Bey... Cevap istiyor..."
+    },
+    {
+      "id": 60,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Corp. Gıda Kaynağı Geliştirme Departmanı",
+      "content": "Hı?"
+    },
+    {
+      "id": 61,
+      "model": "료슈",
+      "content": "S.A...!"
+    },
+    {
+      "id": 62,
+      "model": "싱클레어",
+      "content": "S-Samjo... Bu sefer sana saldıracağını söylüyor...!"
+    },
+    {
+      "id": 63,
+      "model": "료슈",
+      "content": "Yanlış. Ona hemen şimdi saldıracağımı söyledim."
+    },
+    {
+      "id": 64,
+      "model": "삼조",
+      "teller": "Samjo",
+      "title": "K Corp. Gıda Kaynağı Geliştirme Departmanı",
+      "content": "B-Bu bir acil durum, acil durum!!! Çabuk yukarı çıkmalısınız!"
+    },
+    {
+      "id": 65,
+      "model": "단테",
+      "content": "<Ş-Şimdilik acele edelim, Ryōshū...>"
+    },
+    {
+      "id": 66,
+      "model": "료슈",
+      "content": "SANGRIA'yı göstereceğim... Yemin ederim."
+    },
+    {
+      "id": 67,
+      "content": "Samjo bizi apar topar yukarı gönderdi."
+    },
+    {
+      "id": 68,
+      "place": "Harap Olmuş K Corp. Laboratuvar Koridoru",
+      "content": "Saatler önce tertemiz ve sakin olan koridor..."
+    },
+    {
+      "id": 69,
+      "content": "Şimdi çığlıklarla ve kaçışan insanlarla dolu tam bir kargaşaya dönüşmüştü."
+    },
+    {
+      "id": 70,
+      "content": "Bir araştırmacı ağlayarak kurtuluş ittifakı üyesi gibi görünen birine tutunuyordu."
+    },
+    {
+      "id": 71,
+      "model": "K사연구원2",
+      "teller": "Ölmekte Olan Araştırmacı",
+      "title": "K Corp. Gıda Kaynağı Geliştirme Departmanı",
+      "content": "Yardım edin... Dongrang Bey... Lütfen, kurtarın beni..."
+    },
+    {
+      "id": 72,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynağı Geliştirme Departmanı",
+      "content": "Personelim... yardım için yalvarıyor, onu bırakmayı düşünmez misiniz?"
+    },
+    {
+      "id": 73,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynağı Geliştirme Departmanı",
+      "content": "İstediğiniz istihbaratsa, size veririm. Yarın personel yemeğine çıkmayı planlıyorduk, rezervasyon yaptığımız restoranda da öyle lezzetli etler var ki."
+    },
+    {
+      "id": 74,
+      "model": "동랑",
+      "teller": "Dongrang",
+      "title": "K Corp. Gıda Kaynağı Geliştirme Departmanı",
+      "content": "Yarın bizi bekleyen kokunun ızgaradaki et yerine cenazedeki tütsü çubuklarından gelmesi epey talihsiz olurdu. Sizce de öyle değil mi?"
+    },
+    {
+      "id": 75,
+      "model": "기술해방연합1",
+      "teller": "İttifak Üyesi",
+      "title": "Teknoloji Özgürleştirme İttifakı",
+      "content": "İstihbarat mı? Ona ihtiyacımız yok."
+    },
+    {
+      "id": 76,
+      "model": "히스클리프",
+      "content": "Hah, şimdi silahsız mı geliyorsunuz? Sizin yerinize dövüşen robotlarınıza ne oldu sizi ezikler?"
+    },
+    {
+      "id": 77,
+      "model": "기술해방연합1",
+      "teller": "İttifak Üyesi",
+      "title": "Teknoloji Özgürleştirme İttifakı",
+      "content": "Robotlarımızı getirmemize de gerek yok."
+    },
+    {
+      "id": 78,
+      "model": "기술해방연합1",
+      "teller": "İttifak Üyesi",
+      "title": "Teknoloji Özgürleştirme İttifakı",
+      "content": "Burada gayet kullanışlı görünen bir sürü var."
+    },
+    {
+      "id": 79,
+      "model": "오티스",
+      "content": "...Yoksa...?"
+    },
+    {
+      "id": 80,
+      "model": "검문소경비2",
+      "teller": "2. Sınıf İmha Personeli",
+      "title": "K Corp.",
+      "content": "Teröristleri imha etme emri aldık. Hedef: tüm parçalar."
+    },
+    {
+      "id": 81,
+      "model": "이스마엘",
+      "content": "Püf. Sayıca onlardan çok üstünüz. Biraz adaletsiz olabilir ama... onları yenmekte pek zorlanmayacağız gibi görünüyor."
+    },
+    {
+      "id": 82,
+      "model": "기술해방연합1",
+      "teller": "İttifak Üyesi",
+      "title": "Teknoloji Özgürleştirme İttifakı",
+      "content": "Ran Hanım'ın uzmanlığı makineleri ele geçirmekti."
+    },
+    {
+      "id": 83,
+      "model": "기술해방연합1",
+      "teller": "İttifak Üyesi",
+      "title": "Teknoloji Özgürleştirme İttifakı",
+      "content": "Dövüşmekten ziyade sistem sızma konusunda daha deneyimliydi."
+    },
+    {
+      "id": 84,
+      "model": "K사앰플기계",
+      "teller": "Ampul Yardımcısı",
+      "title": "K Corp.",
+      "content": "Hoş geldiniz. K Corp.'da güvenliğinize her şeyin üstünde değer veririz."
+    },
+    {
+      "id": 85,
+      "model": "검문소경비",
+      "teller": "2. Sınıf İmha Personeli",
+      "title": "K Corp.",
+      "content": "Hı, bir dakika... Bu da ne..."
+    },
+    {
+      "id": 86,
+      "model": "K사앰플기계",
+      "teller": "Ampul Yardımcısı",
+      "title": "K Corp.",
+      "content": "Herkesin güvenliği için, savaştan kaçmaya çalışan firarilere yönetmelik kuralları uyarınca çürüme ampulü enjekte edilecektir. Çatışma alanının 120 metrelik yarıçapından çıkarsanız ampul fırlatılacaktır; sınıra 49 metre uzaklıktasınız."
+    },
+    {
+      "id": 87,
+      "model": "검문소경비",
+      "teller": "2. Sınıf İmha Personeli",
+      "title": "K Corp.",
+      "content": "...Kahretsin..."
+    },
+    {
+      "id": 88,
+      "model": "해킹당한K사앰플기계",
+      "teller": "Ampul Yardımcısı",
+      "title": "K Corp.",
+      "content": "Önümüzdeki 5 saniye içinde düşmana saldırmazsanız, yönetmelik kuralları uyarınca çürüme ampulü uygulanacaktır. Kalan süreniz 4 saniye."
+    },
+    {
+      "id": 89,
+      "model": "단테",
+      "content": "<Bir dakika, şimdi \"düşman\"... biz miyiz?>"
+    },
+    {
+      "id": 90,
+      "model": "검문소경비",
+      "teller": "2. Sınıf İmha Personeli",
+      "title": "K Corp.",
+      "content": "Lanet olsun... Başka çarem yok..."
+    },
+    {
+      "id": 91,
+      "model": "뫼르소",
+      "content": "…!"
+    },
+    {
+      "id": 92,
+      "model": "돈키호테",
+      "content": "Neden...!"
+    },
+    {
+      "id": 93,
+      "model": "검문소경비",
+      "teller": "2. Sınıf İmha Personeli",
+      "title": "K Corp.",
+      "content": "Ben... çürüme ampulü yemek istemiyorum. Yaşamak istiyorum..."
+    },
+    {
+      "id": 94,
+      "model": "해킹당한K사앰플기계",
+      "teller": "Ampul Yardımcısı",
+      "title": "K Corp.",
+      "content": "Mevcut durum: firari tespit edilmedi, tüm durumlar yeşil. Lütfen yenilenme ampulleri için sıraya geçin."
+    },
+    {
+      "id": 95,
+      "model": "뫼르소",
+      "content": "…Anlıyorum."
+    },
+    {
+      "id": 96,
+      "model": "오티스",
+      "content": "Kendi hayatlarını bizimkilerle tartıyorlar, tıpkı bizim yaptığımız gibi. Lütfen çatışmamıza izin verin."
+    },
+    {
+      "id": 97,
+      "model": "단테",
+      "content": "<...Anlaşıldı.>"
+    }
+  ]
+}

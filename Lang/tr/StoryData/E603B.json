@@ -1,0 +1,589 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Yerel Zaman Tahsilat Bürosu",
+      "content": "Üzerimize salınan bu akıl almaz miktardaki Zaman Vergisi'nin ardındaki gerçek, beklediğimden çok daha basitti."
+    },
+    {
+      "id": 1,
+      "model": "T사사무직",
+      "teller": "2. Sınıf Büro Personeli",
+      "title": "T Corp.",
+      "content": "Yaklaşık bir hafta önce, 'Uğultulu Tepeler' malikânesinde büyük çaplı, izinsiz bir zamansal sızıntı fenomeni gözlemlendi... bu da muazzam miktardaki zaman sızıntısı nedeniyle sizi kademeli Zaman Kullanım Vergisi diliminde birkaç basamak birden yukarı fırlattı."
+    },
+    {
+      "id": 2,
+      "model": "그레고르",
+      "content": "Zamansal sızıntı fenomeni mi?"
+    },
+    {
+      "id": 3,
+      "model": "T사사무직",
+      "teller": "2. Sınıf Büro Personeli",
+      "title": "T Corp.",
+      "content": "Belirli bir fiziksel alandaki zaman akışının yavaşlamasını ifade eder. Sizin durumunuzda ise sabit bir yavaşlama alanı bile değildi... epey bir süre boyunca malikânenin her yerinde dolaşmış. Bu süreçte yaklaşık dört saatlik bir zaman ölçümü yaptık."
+    },
+    {
+      "id": 4,
+      "model": "히스클리프2",
+      "content": "... Ne zırvalıyor bu kadın Allah aşkına?"
+    },
+    {
+      "id": 5,
+      "model": "이상",
+      "content": "Belirli bir alanda zamanın akışının yavaşlaması... Ah."
+    },
+    {
+      "id": 6,
+      "model": "이상",
+      "content": "Malikânede o adamın peşindeyken Dante'nin bize sürat bahşettiği andan söz ediyor olmalı."
+    },
+    {
+      "id": 7,
+      "model": "뫼르소",
+      "content": "İmkânsız. Yöneticinin yeteneği otuz dakikadan az bir süre etkindi. Dört saatlik ölçümünüzün bir hesaplama hatası olması kuvvetle muhtemel."
+    },
+    {
+      "id": 8,
+      "model": "이상",
+      "content": "……."
+    },
+    {
+      "id": 9,
+      "model": "이상",
+      "content": "Ah, hayır. Malikâneden ayrılırken hissettiğimiz o tuhaf duyguyu göz önüne alırsak... hesaplamalarında bir hata olmamış olması pek muhtemel."
+    },
+    {
+      "id": 10,
+      "model": "이상",
+      "content": "Hatırlıyor musun, Dante? Malikâneyi geride bırakırken..."
+    },
+    {
+      "id": 11,
+      "content": "Birkaç gün önce..."
+    },
+    {
+      "id": 12,
+      "place": "Mephistopheles'in İçi, Geçmiş",
+      "model": "뫼르소",
+      "content": "... Mm."
+    },
+    {
+      "id": 13,
+      "model": "돈키호테",
+      "content": "Aha! Meursault, günlük rutininle ilgili bir aksaklık mı var acep?"
+    },
+    {
+      "id": 14,
+      "content": "Uğultulu Tepeler malikânesindeki olayın ardından Mephistopheles'e henüz dönmüştük."
+    },
+    {
+      "id": 15,
+      "model": "히스클리프",
+      "content": "……."
+    },
+    {
+      "id": 16,
+      "content": "Heathcliff'in yüzündeki açıkça görülen keder nedeniyle Sinner'ların çoğu kendi kabuğuna çekilmişti. Ancak... Don Quixote'nin her zamanki gibi neşeli sesi, sessizliği durmaksızın yarıp geçiyordu."
+    },
+    {
+      "id": 17,
+      "model": "뫼르소",
+      "content": "Bir anormallik tespit ettim."
+    },
+    {
+      "id": 18,
+      "model": "이상",
+      "content": "…?"
+    },
+    {
+      "id": 19,
+      "model": "뫼르소",
+      "content": "Bize akşam gazetesi değil, sabah gazetesi dağıtılmalıydı. Bu durum, malikânede geçirdiğimiz süreyle tutarsızlık gösteriyor."
+    },
+    {
+      "id": 20,
+      "model": "돈키호테",
+      "content": "Hm? Belki de masumane bir hatadır?"
+    },
+    {
+      "id": 21,
+      "model": "뫼르소",
+      "content": "Bu otobüsün yolcusu olduğumdan beri sabah gazeteleri daima belirlenen sabah saatlerinde, akşam gazeteleri ise daima belirlenen akşam saatlerinde teslim edilmiştir."
+    },
+    {
+      "id": 22,
+      "model": "뫼르소",
+      "content": "Hata yapmış olma ihtimalleri tamamen göz ardı edilemez. Ancak bunun gerçekleşme olasılığı son derece düşüktür."
+    },
+    {
+      "id": 23,
+      "model": "이스마엘",
+      "content": "Aa, şimdi bakınca... bu gün doğumu değil, gün batımıymış. Renk olmadığı için anlayamadım."
+    },
+    {
+      "id": 24,
+      "model": "돈키호테",
+      "content": "Olamaz! Bu, yarının erken saatleri olmalı, öyle değil mi...?!"
+    },
+    {
+      "id": 25,
+      "model": "이상",
+      "content": "Ah, bu tutarsızlığın nasıl ortaya çıktığına dair bir fikrim olabilir."
+    },
+    {
+      "id": 26,
+      "model": "히스클리프",
+      "content": "... Doğru ya. TT4 Protokolü."
+    },
+    {
+      "id": 27,
+      "model": "단테",
+      "content": "<... O da ne?>"
+    },
+    {
+      "id": 28,
+      "model": "히스클리프",
+      "content": "Zamansal Hız Senkronizasyon Cihazı... ya da öyle bir şey."
+    },
+    {
+      "id": 29,
+      "model": "히스클리프",
+      "content": "Bir keresinde reklamını görmüştüm. \"Tüm zaman senkronizasyonu ihtiyaçlarınız için lüks bir çözüm. Birlikte eşit derecede keyifli saatlerin tadını çıkarın.\"... ya da öyle bir saçmalık işte."
+    },
+    {
+      "id": 30,
+      "model": "돈키호테",
+      "content": "Ooho...? Tek bir cümlede bu kadar karmaşık kelimeler kullanmak hiç sana göre değil, Sör Heathcliff! Rica etsem birisi bunu daha yalın bir dille açıklayabilir mi?"
+    },
+    {
+      "id": 31,
+      "model": "히스클리프",
+      "content": "... Haaaaaah..."
+    },
+    {
+      "id": 32,
+      "model": "이상",
+      "content": "Tee... TT4 Protokolü'nün etkisi altındaki tüm bireyler için zamanın hızını eşitlemeye yarayan bir aygıttır."
+    },
+    {
+      "id": 33,
+      "model": "돈키호테",
+      "content": "Aha...! Doğrusu, zaman bakımından bu kadar varlıklı birinin nasıl olup da bizimle aynı hızda hareket edip konuştuğunu pek garipsemiştim!"
+    },
+    {
+      "id": 34,
+      "model": "뫼르소",
+      "content": "Hm. Öyleyse bu bilgiyle, malikâne içinde deneyimlediğimiz zamanın dış dünyadan daha hızlı bir oranda aktığı sonucuna varılabilir."
+    },
+    {
+      "id": 35,
+      "model": "뫼르소",
+      "content": "Bu, sabah gazetesi yerine neden akşam gazetesinin çıkarıldığına dair tutarlı bir açıklamadır."
+    },
+    {
+      "id": 36,
+      "model": "베르길리우스",
+      "content": "Güzel. Merakınız giderildiğine göre, yeni bir işe girişmekle ilgili kimsenin bir sorunu yoktur herhâlde?"
+    },
+    {
+      "id": 37,
+      "model": "파우스트",
+      "content": "LCA, bir Distortion'ın izini sürmemiz için yeni bir talep gönderdi. Daha ayrıntılı bilgiye gelince—"
+    },
+    {
+      "id": 38,
+      "place": "Yerel Zaman Tahsilat Bürosu",
+      "model": "단테",
+      "content": "<... Demek yeteneğimi TT4 Protokolü içindeyken etkinleştirmem...>"
+    },
+    {
+      "id": 39,
+      "model": "이상",
+      "content": "Mm... Evet, doğrusu öyle. Zaten hızlandırılmış bir zaman akışına müdahale etmek gibiydi; dışarıdan bir gözlemcinin bakış açısından, gerçekte harcanandan daha fazla zaman 'sızmış' gibi görünmüş olmalı."
+    },
+    {
+      "id": 40,
+      "model": "T사사무직",
+      "teller": "2. Sınıf Büro Personeli",
+      "title": "T Corp.",
+      "content": "Bu adam ne konuştuğunu biliyor. Ayrıca zamanı yalnızca kişisel ölçekte manipüle etmediniz. Daha önce de söylediğim gibi, fiziksel bir alandaki zamanın akışını etkilediniz."
+    },
+    {
+      "id": 41,
+      "model": "T사사무직",
+      "teller": "2. Sınıf Büro Personeli",
+      "title": "T Corp.",
+      "content": "Şunu da hatırlatayım, sabit bir alan bile değildi. O malikânenin her yerinde dolaştı. Dürüst olmak gerekirse bu durum tamamen emsalsiz."
+    },
+    {
+      "id": 42,
+      "model": "히스클리프2",
+      "content": "Doğru... Bunu yalnızca malikâneye bir sürü misafir geldiği özel günlerde falan açarlardı... çünkü Allah'ın cezası şey aşırı pahalıydı."
+    },
+    {
+      "id": 43,
+      "model": "T사사무직",
+      "teller": "2. Sınıf Büro Personeli",
+      "title": "T Corp.",
+      "content": "Yani... şişmiş vergi diliminizdeki Zaman Vergisi'nin, o zamansal manipülasyonun kapsadığı fiziksel alandan doğan hacim başına ek vergiyle çarpımı... evet, hepsinin toplanıp bu akıl dışı sayıya ulaşmasına şaşmamalı."
+    },
+    {
+      "id": 44,
+      "model": "그레고르",
+      "content": "Böyle bir şeyin olacağını nereden bilebilirdik ki..."
+    },
+    {
+      "id": 45,
+      "model": "T사사무직",
+      "teller": "2. Sınıf Büro Personeli",
+      "title": "T Corp.",
+      "content": "Her neyse. Bu Zaman Vergisi borcunu kapatmak için iki ödeme seçeneğiniz var."
+    },
+    {
+      "id": 46,
+      "model": "히스클리프2",
+      "content": "Hey, seçenekler mi? Ne seçeneği...? On milyar Ahn'lık çuvallar ağaçta yetişmiyor ya, değil mi?"
+    },
+    {
+      "id": 47,
+      "model": "T사사무직",
+      "teller": "2. Sınıf Büro Personeli",
+      "title": "T Corp.",
+      "content": "Birinci seçenek: nakit ödeme. İkinci seçenek: zamanla ödeme."
+    },
+    {
+      "id": 48,
+      "model": "로쟈",
+      "content": "Evet, o mesele. Hem ne demek oluyor ki bu? \"Zamanla ödemek\" mi?"
+    },
+    {
+      "id": 49,
+      "model": "T사사무직",
+      "teller": "2. Sınıf Büro Personeli",
+      "title": "T Corp.",
+      "content": "Şu anlama geliyor... ah."
+    },
+    {
+      "id": 50,
+      "content": "Sorularımızı gözle görülür bir bezginlikle yanıtlamak üzere olan çalışan, bir alarm sesiyle aniden irkildi."
+    },
+    {
+      "id": 51,
+      "model": "T사사무직",
+      "teller": "2. Sınıf Büro Personeli",
+      "title": "T Corp.",
+      "content": "... Anlaşıldı."
+    },
+    {
+      "id": 52,
+      "model": "T사사무직",
+      "teller": "2. Sınıf Büro Personeli",
+      "title": "T Corp.",
+      "content": "Az önce bu olayla ilgili acil durum toplantısını yapmaya hazır olduklarına dair bir telefon aldım. Limbus Company, şirketinizi temsil etmek üzere toplantıya iki kişi gönderebilir."
+    },
+    {
+      "id": 53,
+      "model": "단테",
+      "content": "<Ah...>"
+    },
+    {
+      "id": 54,
+      "model": "베르길리우스",
+      "content": "Tik-taklayıp telaşlanmana gerek yok, Dante. Bu toplantı gibi karmaşık meselelerle ilgilenmek benim sorumluluklarımdan biri."
+    },
+    {
+      "id": 55,
+      "model": "베르길리우스",
+      "content": "Bu olaya yönelik olası çözümleri görüşmek üzere onlara katılacağım, bu yüzden lütfen Sinner'ları kontrol altında tut. Sen hariç, Bayan Faust. Benimle geliyorsun."
+    },
+    {
+      "id": 56,
+      "model": "파우스트",
+      "content": "Anlaşıldı."
+    },
+    {
+      "id": 57,
+      "model": "베르길리우스",
+      "content": "Ben yokken bir başka rezalet daha çıkarın da..."
+    },
+    {
+      "id": 58,
+      "model": "베르길리우스",
+      "content": "... bundan sonra yaşanacaklardan yalnızca Ryōshū keyif alsın. Beklerken bunu aklınızdan çıkarmayın."
+    },
+    {
+      "id": 59,
+      "model": "료슈",
+      "content": "Oho..."
+    },
+    {
+      "id": 60,
+      "model": "단테",
+      "content": "<……. >"
+    },
+    {
+      "id": 61,
+      "model": "이스마엘",
+      "content": "Eh, gittiler galiba...? Bize daha fazla soru sorma şansı bile vermediler."
+    },
+    {
+      "id": 62,
+      "model": "로쟈",
+      "content": "Bizi burada öylece bırakıp gidiyorlar mı...? Ama bütün bu karmaşa esasen bizim başımıza ne geleceğiyle ilgili değil mi?"
+    },
+    {
+      "id": 63,
+      "model": "홍루",
+      "content": "Yani... pek ciddi bir şey değil ama..."
+    },
+    {
+      "id": 64,
+      "model": "홍루",
+      "content": "Meursault'nun darağacında ne işi var?"
+    },
+    {
+      "id": 65,
+      "model": "단테",
+      "content": "<Ne?>"
+    },
+    {
+      "id": 66,
+      "model": "단테",
+      "content": "<Meursault, orada yukarıda ne yapıyorsun?!>"
+    },
+    {
+      "id": 67,
+      "model": "뫼르소",
+      "content": "Burada durmam söylendi, ben de öyle yaptım."
+    },
+    {
+      "id": 68,
+      "model": "로쟈",
+      "content": "Bunu yapmanı... kim söyledi?"
+    },
+    {
+      "id": 69,
+      "model": "T사대표",
+      "teller": "Çalışan?",
+      "title": "T Corp.",
+      "content": "Ben söyledim, ben! Sadece sizin ve arkadaşlarınızın şu ufak Zaman Vergisi sorununa yardımcı olmaya çalışıyordum."
+    },
+    {
+      "id": 70,
+      "model": "단테",
+      "content": "<Tüm çalışanların acil durum toplantısında olması gerekmiyor muydu?>"
+    },
+    {
+      "id": 71,
+      "model": "T사대표",
+      "teller": "Çalışan?",
+      "title": "T Corp.",
+      "content": "Vay canına, bacaklı bir saat! Ne kadar da büyüleyici. Birisi seni yaklaşan fuarda değerlendirilmek üzere sunsa, katılım kupasına bile layık görülebilirsin!"
+    },
+    {
+      "id": 72,
+      "model": "T사대표",
+      "teller": "Çalışan?",
+      "title": "T Corp.",
+      "content": "Bana bir keresinde talihsiz bir adamın hem pusula görevi gören hem de epey trajik ve kritik bir tasarım hatasına sahip bir saat sunduğu zamanı hatırlattın: ya saati öğrenebiliyordun ya da yolunu bulabiliyordun, ama asla ikisini birden yapamıyordun! Yönleri mi söyleyecek, yoksa saati mi? İkisinden sadece biriydi, bu da seni zamanda kaybolmuş ve sokaklarda mahsur kalmış bir hâlde bırakıyordu! Bu hiç iyi değildi, hiç değil. Günün sonunda bir pusulaya bantlanmış bir saatten farkı yok, öyle değil mi?"
+    },
+    {
+      "id": 73,
+      "model": "로쟈",
+      "content": "Şey..."
+    },
+    {
+      "id": 74,
+      "model": "T사대표",
+      "teller": "Çalışan?",
+      "title": "T Corp.",
+      "content": "Ah, doğru ya! TT5-2 Protokolü bu ofis alanında deneysel kapasitede çalışıyor, sakın unutmayın! Günlük Standart Zaman'a senkronize olmayan herkes bunu biraz kafa karıştırıcı bulabilir, o yüzden bunu da aklınızda bulundurun."
+    },
+    {
+      "id": 75,
+      "model": "이스마엘",
+      "content": "N-ne...?"
+    },
+    {
+      "id": 76,
+      "model": "T사대표",
+      "teller": "Çalışan?",
+      "title": "T Corp.",
+      "content": "İşte bu, TT5-2 Protokolü'nü hayatında bir kez bile duymamış birinin bakışı, değil mi? TT5-2 Protokolü, adından da anlaşılacağı üzere, TT4 Protokolü'nde mevcut olan zamansal verimlilik sorununu gidermeye yönelik bir icattır. Yalnızca birkaç seçkin T Corp. ofisinde test sürüşleri yapılıyor, yani bu yeni parlak şey hakkındaki izlenimlerinizi bırakma isteği duyarsanız, şu panoya birkaç kelime karalamaktan çekinmeyin— bir dakika, şu 3 yıldızlı yorumu kim yazmış?"
+    },
+    {
+      "id": 77,
+      "content": "T Corp. Personeli olduğunu varsaydığımız adam, dışarıdan sıfır katkıyla tek taraflı bir sohbeti sürdürmekte oldukça mahir görünüyordu."
+    },
+    {
+      "id": 78,
+      "content": "Zaten hiçbirimizin onun konuşma hızına yetişebileceği de yoktu."
+    },
+    {
+      "id": 79,
+      "model": "T사대표",
+      "teller": "Çalışan?",
+      "title": "T Corp.",
+      "content": "Her neyse, hazırsanız... başlayalım bakalım!"
+    },
+    {
+      "id": 80,
+      "model": "뫼르소",
+      "content": "Hazırım."
+    },
+    {
+      "id": 81,
+      "model": "단테",
+      "content": "<Durun, şuna benzeyen bir şey için hazır olmanın gerçekten iyi bir fikir olup olmadığından emin değilim—>"
+    },
+    {
+      "id": 82,
+      "content": "Ürkütücü makineden uzanan ip, Meursault'nun boğazına dolanıp sıkılaştı."
+    },
+    {
+      "id": 83,
+      "model": "싱클레어",
+      "content": "Z… Zaman Vergimizi zamanla ödemek bu anlama mı geliyor? Darağacından asılmak mı…?"
+    },
+    {
+      "id": 84,
+      "model": "T사대표",
+      "teller": "Çalışan?",
+      "title": "T Corp.",
+      "content": "Lütfen ona tam ve verilmiş adıyla hitap edin: Zamansal Ölçekli Darağacı. Borcunuz olan tam zaman miktarını ölçer ve o zamanı doğrudan içinizden çekip alır. Asıl adı bu değildi tabii; yaklaşık elli sekiz kelime veya harf uzunluğundaki 'aşırı uzun adı' hakkında fazla yaygara ve gürültü koparılmıştı."
+    },
+    {
+      "id": 85,
+      "model": "단테",
+      "content": "<… Birisi ona Meursault'ya ne olacağını sorabilir mi?>"
+    },
+    {
+      "id": 86,
+      "model": "뫼르소",
+      "content": "……."
+    },
+    {
+      "id": 87,
+      "model": "싱클레어",
+      "content": "… O şey Meursault'yu öldürecek mi?!"
+    },
+    {
+      "id": 88,
+      "model": "T사대표",
+      "teller": "Çalışan?",
+      "title": "T Corp.",
+      "content": "Öldürmek mi? Saçmalık! Kendisi çok nazik bir makinedir! Bu düpedüz akıl dışı. Ancak..."
+    },
+    {
+      "id": 89,
+      "model": "이상",
+      "content": "Bu şekilde söylenen bir 'ancak'... çoğu zaman başımıza çok daha büyük talihsizliklerin geleceğine delalet eder..."
+    },
+    {
+      "id": 90,
+      "model": "T사대표",
+      "teller": "Çalışan?",
+      "title": "T Corp.",
+      "content": "... Doğrusu ne olacağından pek emin değilim. Sanırım arkadaşınızdan on milyar Ahn değerinde zaman çekip alacak?"
+    },
+    {
+      "id": 91,
+      "model": "오티스",
+      "content": "Lafı dolandırmayı bırak. Bu ne demek oluyor şimdi?"
+    },
+    {
+      "id": 92,
+      "model": "싱클레어",
+      "content": "... On milyar saat boyunca öylece asılı mı kalacak yoksa...?"
+    },
+    {
+      "id": 93,
+      "model": "돈키호테",
+      "content": "Hı?!"
+    },
+    {
+      "id": 94,
+      "model": "T사대표",
+      "teller": "Çalışan?",
+      "title": "T Corp.",
+      "content": "Şey, tam olarak değil. Size T Corp.'un günlük minimum dört saatlik zaman garantisi politikası adlı son derece cömert sisteminden bahsedeyim! Ne kadar da cömert, değil mi? İşler en kötüden de kötüye gitse bile, her vatandaş en az dört saatlik günlerin tadını çıkarma hakkına sahiptir. T Corp. Kamu Refahı Konseyi'ne göre, bir günde insanın hayatta kalmasını garanti edecek mutlak minimum saat sayısı dörttür. Burada kilit kelime 'hayatta kalmak'."
+    },
+    {
+      "id": 95,
+      "model": "단테",
+      "content": "<……. >"
+    },
+    {
+      "id": 96,
+      "model": "T사대표",
+      "teller": "Çalışan?",
+      "title": "T Corp.",
+      "content": "Vay canına! Görünüşe göre arkadaşınızdan on milyar kırk milyon Ahn değerinde zaman çekmek biraz fazla gelmiş. Bakın, “ölçüm hatası” yazıyor. Bu çok nadir olur."
+    },
+    {
+      "id": 97,
+      "model": "이스마엘",
+      "content": "... Bir dakika, ne olacağını bile bilmeden kolu çektin mi yani? Sırf meraktan mı?"
+    },
+    {
+      "id": 98,
+      "model": "T사대표",
+      "teller": "Çalışan?",
+      "title": "T Corp.",
+      "content": "Hm? Elbette! On milyar Ahn'lık Zaman Vergisi borcu tarihte eşi benzeri görülmemiş bir borç miktarı, bu yüzden ne olacağını görmem lazımdı. Piyangodan birincilik kazansanız bile on milyar Ahn kazanmaya yaklaşamazsınız, ki bu vergiler öncesi hâli. Dürüst olmam gerekirse hepinizin yeri bir tarih müzesi!"
+    },
+    {
+      "id": 99,
+      "model": "T사대표",
+      "teller": "Çalışan?",
+      "title": "T Corp.",
+      "content": "Ayrıca, daha önce 150 saatten fazla Zaman Vergisi borcu olup da darağacına kendi isteğiyle çıkan birini görmemiştim. Bundan fazlası olan herkes genelde kaçmayı seçer ve kendini daha da derin bir borç çukuruna gömer.\\nDemem o ki, on milyar Ahn'lık Zaman Vergisi bataklığındaki birinin öylece yürüyüp oraya çıkmasını hiç beklemiyordum!"
+    },
+    {
+      "id": 100,
+      "model": "단테",
+      "content": "<Bu adamın derdi ne?>"
+    },
+    {
+      "id": 101,
+      "model": "돈키호테",
+      "content": "Uyan, Meursault! Yalvarırım, böylesi bir makineye teslim olma!"
+    },
+    {
+      "id": 102,
+      "model": "뫼르소",
+      "content": "……. "
+    },
+    {
+      "id": 103,
+      "model": "돈키호테",
+      "content": "Hoaa?! Y-yara almadın mı?"
+    },
+    {
+      "id": 104,
+      "model": "뫼르소",
+      "content": "Mm. İyiyim."
+    },
+    {
+      "id": 105,
+      "model": "그레고르",
+      "content": "Şey, şimdilik şu darağacından insen diyorum, Meursault?"
+    },
+    {
+      "id": 106,
+      "model": "베르길리우스",
+      "content": "……."
+    },
+    {
+      "id": 107,
+      "model": "파우스트",
+      "content": "……."
+    },
+    {
+      "id": 108,
+      "content": "Tam bu olay yaşanırken geri dönen Vergilius ve Faust, ikisi de bize dostane olmaktan çok uzak ifadelerle dik dik bakıyordu..."
+    }
+  ]
+}

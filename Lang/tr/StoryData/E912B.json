@@ -1,0 +1,862 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Serçe Parmak Dadıbabası'nın Koridoru",
+      "content": "Rien'in odasından ayrıldıktan sonra, İşaret Parmağı'nın Koridoru'nu bir süre araştırdık..."
+    },
+    {
+      "id": 1,
+      "content": "... ama Ryōshū'nun anılarını bir araya getirmemize yardımcı olabilecek hiçbir şey bulamadık."
+    },
+    {
+      "id": 2,
+      "model": "앨런",
+      "content": "Harika iş. Şimdi geriye sadece Serçe Parmak Dadıbabası'nın Koridoru kaldı..."
+    },
+    {
+      "id": 3,
+      "model": "앨런",
+      "content": "... Ama o odada keşfedebileceğimiz hiç Arka Kapı yoktu. Bitişikteki Koridor'da sayısız kapı daha vardı ancak yönergemiz, hepsine birden hemen dalmamızı biraz zorlaştırıyor."
+    },
+    {
+      "id": 4,
+      "model": "앨런",
+      "content": "Bu da buradaki işimizin bittiği anlamına geliyor. Yardımların için teşekkürler, Dante."
+    },
+    {
+      "id": 5,
+      "model": "단테",
+      "content": "<Ah, tamam... Yardımcı olabildiysek ne güzel.>"
+    },
+    {
+      "id": 6,
+      "model": "파우스트",
+      "content": "Dante, yardımcı olmaktan mutluluk duyduklarını söyler."
+    },
+    {
+      "id": 7,
+      "model": "앨런",
+      "content": "Pekâlâ, o zaman. Tanıştığımıza memnun oldum."
+    },
+    {
+      "id": 8,
+      "content": "Kısa bir el sıkışma faslının ardından Alan ileri üsse geri döndü."
+    },
+    {
+      "id": 9,
+      "content": "Muhtemelen bizim de aynısını yapmamız gerekirdi ama..."
+    },
+    {
+      "id": 10,
+      "model": "단테",
+      "content": "<Yine de etrafa biraz göz atmak ister misiniz?>"
+    },
+    {
+      "id": 11,
+      "model": "료슈2",
+      "content": "... Elbette."
+    },
+    {
+      "id": 12,
+      "content": "... burada sadece kapıları kontrol etmekten daha fazlasını yapmamız gerektiği için, biraz daha kalıp Serçe Parmak'ın Koridoru'nu araştırmaya karar verdik."
+    },
+    {
+      "id": 13,
+      "content": "Serçe Parmak Dadıbabası'nın odasının... tuhaf bir yapısı vardı."
+    },
+    {
+      "id": 14,
+      "content": "Açtığımız her kapı, şekil olarak bir öncekine tıpatıp benzeyen bir odaya çıkıyordu."
+    },
+    {
+      "id": 15,
+      "content": "Ve epeyce oda geçtiğimizden emin olmama rağmen, bir şekilde kendimizi yine başlangıç noktasında bulduk."
+    },
+    {
+      "id": 16,
+      "model": "이스마엘",
+      "content": "Her oda arasında onları birbirinden ayırt etmeye yarayan ufak tasarım farklılıkları var ama... her ayrıntıya çok dikkatli bakmadıkça hangisinin hangisi olduğunu anlamak zor."
+    },
+    {
+      "id": 17,
+      "model": "단테",
+      "content": "<Şu an neredeyiz?>"
+    },
+    {
+      "id": 18,
+      "model": "뉴키라",
+      "content": "Mutfak mı?"
+    },
+    {
+      "id": 19,
+      "model": "료슈",
+      "content": "...? Bunu nereden biliyorsun?"
+    },
+    {
+      "id": 20,
+      "model": "뉴키라",
+      "content": "Daha önce buraya gelmiştim. Birlikte Fixer klipleri izleme sözü verip beni ekince, ben de bir uğrayayım dedim."
+    },
+    {
+      "id": 21,
+      "model": "뉴키라",
+      "content": "Sizin de tanıştığınız biriydi sanırım, şey..."
+    },
+    {
+      "id": 22,
+      "model": "뉴키라",
+      "content": "Şeydi... ımm..."
+    },
+    {
+      "id": 23,
+      "model": "료슈",
+      "content": "Arayashiki tarafından kesilip koparılan bir başkası olmalı."
+    },
+    {
+      "id": 24,
+      "model": "뉴키라",
+      "content": "Lanet olsun... Haklı olabilirsin."
+    },
+    {
+      "id": 25,
+      "model": "단테",
+      "content": "<Adı Ren'di. Serçe Parmak Çırağı.>"
+    },
+    {
+      "id": 26,
+      "content": "Tik-takladım ama buradaki kimsenin buna söyleyecek bir sözü yok gibiydi. Sanırım bu çok normal; ne de olsa onun varlığı benden başka kimsenin zihninde kayıtlı değildi."
+    },
+    {
+      "id": 27,
+      "model": "그레고르",
+      "content": "Yani, K Corp.'tayken daha önce yemek yaptığını söylediğinde... bundan bahsediyordun, ha?"
+    },
+    {
+      "id": 28,
+      "model": "료슈2",
+      "content": "*puf* Aynen."
+    },
+    {
+      "id": 29,
+      "model": "료슈2",
+      "content": "Burada yoğun bir mutfak sanatı icra ederdim."
+    },
+    {
+      "id": 30,
+      "model": "단테",
+      "content": "<... Şey, kının titriyor.>"
+    },
+    {
+      "id": 31,
+      "model": "료슈2",
+      "content": "Yorumlar övgü doluydu. Biri İ.D.L. demişti, yani \"İnanılmaz Derecede Leziz!\""
+    },
+    {
+      "id": 32,
+      "content": "Kın —yani Araya— Ryōshū'nun bu iddiasını yalanlamak için canla başla, meydan okurcasına iki yana sallanıp duruyordu."
+    },
+    {
+      "id": 33,
+      "content": "Harbiden berbat olmalıymış, ha..."
+    },
+    {
+      "id": 34,
+      "model": "그레고르",
+      "content": "Tsk... Bana sorarsanız, ona inanmakta epey zorlanıyorum."
+    },
+    {
+      "id": 35,
+      "model": "싱클레어",
+      "content": "Genelde ne yapardın?"
+    },
+    {
+      "id": 36,
+      "model": "료슈2",
+      "content": "... Beslenme çantası."
+    },
+    {
+      "id": 37,
+      "model": "료슈",
+      "content": "Çocukların ilkokula götürebileceği türden... bir beslenme çantası. Ahtapot şeklinde kesilmiş sosisler ve tamagoyaki ile."
+    },
+    {
+      "id": 38,
+      "model": "이스마엘",
+      "content": "\"Yoğun mutfak sanatı\" demek için biraz fazla basit değil mi?"
+    },
+    {
+      "id": 39,
+      "model": "료슈",
+      "content": "Z.Y."
+    },
+    {
+      "id": 40,
+      "model": "료슈",
+      "content": "Bilmiyor muydun? Okul beslenme çantası rekabetinin eşi benzeri yoktur."
+    },
+    {
+      "id": 41,
+      "place": "Ryōshū'nun Odası, Geçmiş",
+      "model": "아라야공백",
+      "content": "Yani ahtapot sosis, tamagoyaki ve bir de..."
+    },
+    {
+      "id": 42,
+      "model": "과거료슈3",
+      "content": "... Neden bir ahtapottan sosis yapıyoruz?"
+    },
+    {
+      "id": 43,
+      "model": "아라야공백",
+      "content": "Hayır hayır, ahtapot şeklinde kesilmiş sosis demek istiyorum!"
+    },
+    {
+      "id": 44,
+      "model": "과거료슈3",
+      "content": "Ve neden... sosisleri ahtapot şeklinde kesiyoruz?"
+    },
+    {
+      "id": 45,
+      "model": "아라야공백",
+      "content": "Çünkü çok şirin oluyor, ondan!"
+    },
+    {
+      "id": 46,
+      "place": -1,
+      "model": "과거료슈3",
+      "content": "……."
+    },
+    {
+      "id": 47,
+      "model": "과거료슈3",
+      "content": "... Böyle bir şey mi?"
+    },
+    {
+      "id": 48,
+      "model": "료슈딸2",
+      "content": "Ne... ne bu böyle...?"
+    },
+    {
+      "id": 49,
+      "model": "과거료슈3",
+      "content": "Ahtapot şeklinde oyulmuş sosis. Tek bir vantuzu bile atlamadım."
+    },
+    {
+      "id": 50,
+      "model": "료슈딸2",
+      "content": "Ama ya... Gerçek bir ahtapot gibi olsun demedim ki! Şirin olması lazım, tamam mı?"
+    },
+    {
+      "id": 51,
+      "model": "과거료슈3",
+      "content": "... Boğazdan aşağı indikten sonra hepsi A.Ş. değil mi...? Niye bu kadar önemli?"
+    },
+    {
+      "id": 52,
+      "model": "료슈딸2",
+      "content": "Ama... Anneciğim, okul beslenme çantası rekabetinin eşi benzeri yoktur."
+    },
+    {
+      "id": 53,
+      "model": "과거료슈3",
+      "content": "... A.D."
+    },
+    {
+      "id": 54,
+      "model": "료슈딸2",
+      "content": "... Hı? Yine o tuhaf kısaltmalarından yapıyorsun, değil mi?"
+    },
+    {
+      "id": 55,
+      "model": "과거료슈3",
+      "content": "\"Anlamış Değilim\" demek."
+    },
+    {
+      "id": 56,
+      "model": "료슈딸2",
+      "content": "*iç çeker* Böyle durumlarda \"BLMYRM\" dersin anne! Pes doğrusu!"
+    },
+    {
+      "id": 57,
+      "content": "Bunlar, Ryōshū ve Araya'nın paylaştığı en mutlu anılardan bazıları olmalı."
+    },
+    {
+      "id": 58,
+      "content": "Sinner'lar, ben ve bir kın hâlinde bile olsa Araya, bunları eksiksizce hayal edebiliyor veya hatırlayabiliyorduk..."
+    },
+    {
+      "id": 59,
+      "content": "... ama Ryōshū için o anıların en önemli kısmı hâlâ kesilip atılmış durumdaydı."
+    },
+    {
+      "id": 60,
+      "content": "Yine de, bu yerleri gezerek onun anılarını parça parça birleştirmeye devam edebilirsek..."
+    },
+    {
+      "id": 61,
+      "place": "Serçe Parmak Dadıbabası'nın Koridoru",
+      "model": "단테",
+      "content": "<Yukarı katta ne olduğuna da bakmak ister misiniz?>"
+    },
+    {
+      "id": 62,
+      "content": "Ancak ben daha sorumu sorar sormaz, Sinner'ların adımları aynı anda durdu."
+    },
+    {
+      "id": 63,
+      "model": "뉴키라",
+      "content": "... Bekle."
+    },
+    {
+      "id": 64,
+      "model": "히스클리프",
+      "content": "Dur bakalım, Saat Kafa. Kapıyı henüz açma."
+    },
+    {
+      "id": 65,
+      "content": "Arkama baktığımda Kira ve Heathcliff'i elleri silahlarında, dövüşmeye hazır bir hâlde gördüm..."
+    },
+    {
+      "id": 66,
+      "model": "뫼르소",
+      "content": "Bu taraftan, Yönetici."
+    },
+    {
+      "id": 67,
+      "content": "... ve bunun ne anlama geldiğini fark eden Meursault, beni sıranın en arkasına çekti."
+    },
+    {
+      "id": 68,
+      "content": "Ve yalnızca birkaç saniye içinde..."
+    },
+    {
+      "id": 69,
+      "model": "료슈",
+      "content": "Demek o eniklere yol gösteren biri varmış. Örümcek Evi'ne sadece yem göndermeyecekleri belliydi."
+    },
+    {
+      "id": 70,
+      "model": "료슈",
+      "content": "*puf* Islak köpek gibi kokuyor."
+    },
+    {
+      "id": 71,
+      "content": "... devasa bir pençenin tırnakları az önce durduğumuz yeri yarıp geçti."
+    },
+    {
+      "id": 72,
+      "model": "털루포",
+      "teller": "???",
+      "title": "???",
+      "content": "......."
+    },
+    {
+      "id": 73,
+      "model": "단테",
+      "content": "<Kurt maskesi mi...?>"
+    },
+    {
+      "id": 74,
+      "model": "털루포",
+      "teller": "???",
+      "title": "???",
+      "content": "Gerçekten de Maestro Émile Benoît'nın dediği gibiymiş; burası çoktan işgal edilmiş."
+    },
+    {
+      "id": 75,
+      "model": "털루포",
+      "teller": "???",
+      "title": "???",
+      "content": "Yol tarifinde bana yardımcı olma nezaketini gösterirseniz..."
+    },
+    {
+      "id": 76,
+      "model": "털루포",
+      "teller": "???",
+      "title": "???",
+      "content": "... Üstat Callisto'nun sanatının bulunduğu yer burası mı?"
+    },
+    {
+      "id": 77,
+      "content": "Soru, farklı bir Koridor'a açılan kapılardan birinden beliren bir kadından geldi. Kurt maskesi takıyordu ve şimdiye kadar karşılaştığımız Fovistlerin aksine, nezaket kurallarına uygun konuşup davranmaya özen gösteriyor gibiydi."
+    },
+    {
+      "id": 78,
+      "content": "Fakat sesindeki ince şiddet tınısı, bu sahte kibarlık havasını hemen ele veriyordu."
+    },
+    {
+      "id": 79,
+      "model": "뉴키라",
+      "content": "Doğru adreste olduğundan emin misin, hanımefendi?"
+    },
+    {
+      "id": 80,
+      "model": "뉴키라",
+      "content": "Robot amcanın, şey... zımbırtıları Ev'in bu kısmında değil. Başka bir Koridor bul."
+    },
+    {
+      "id": 81,
+      "model": "털루포",
+      "teller": "???",
+      "title": "???",
+      "content": "Hm... Evet, farkındayım."
+    },
+    {
+      "id": 82,
+      "model": "털루포",
+      "teller": "???",
+      "title": "???",
+      "content": "Ama ben buraya, seri üretim çöplerle kolayca karıştırılabilecek eserlerini aramaya gelmedim."
+    },
+    {
+      "id": 83,
+      "content": "Yüzü maskeyle gizlenmiş olsa da yoğun bakışlarını hissedebiliyordum..."
+    },
+    {
+      "id": 84,
+      "content": "... ve gözlerinin doğrudan Ryōshū'ya dikildiğine hiç şüphe yoktu."
+    },
+    {
+      "id": 85,
+      "content": "Aniden, Rien'in Koridor'dan kaçmadan hemen önce söyledikleri aklıma geldi."
+    },
+    {
+      "id": 86,
+      "model": "단테",
+      "content": "<... Bizi fazla rahat gözlemlemelerine izin verdik.>"
+    },
+    {
+      "id": 87,
+      "model": "싱클레어",
+      "content": "Ne? Bu ne demek—"
+    },
+    {
+      "id": 88,
+      "model": "단테",
+      "content": "<Fovistler çok önemli istihbaratlar doğrulama fırsatı buldu; Örümcek Evi'nin düştüğü ve Arayashiki'nin şu an Ryōshū'nun elinde olduğu gerçeği de buna dâhil.>"
+    },
+    {
+      "id": 89,
+      "model": "단테",
+      "content": "<... Ryōshū'yu kendileri için istiyorlar; \"tamamlanmış\" olsun ya da olmasın, şu anki hâliyle Ryōshū'yu.>"
+    },
+    {
+      "id": 90,
+      "model": "료슈",
+      "content": "*puf* Ne kadar da..."
+    },
+    {
+      "id": 91,
+      "model": "료슈2",
+      "content": "... ilginç. Bu seferlik."
+    },
+    {
+      "id": 92,
+      "model": "털루포",
+      "content": "Benim adım Rufo."
+    },
+    {
+      "id": 93,
+      "model": "루포",
+      "content": "Beş Parmak'ın arzuladığı kılıç Yoshihide, Üstat Callisto'nun son ve ölümünden sonraki başyapıtı..."
+    },
+    {
+      "id": 94,
+      "model": "루포",
+      "content": "Bir Fovizm Doçenti olarak, sizi galerimize bizzat eşlik etme onurunu bana bahşetmenizi rica ediyorum."
+    },
+    {
+      "id": 95,
+      "model": "료슈",
+      "content": "*puf* ... İster miyim sence?"
+    },
+    {
+      "id": 96,
+      "model": "료슈",
+      "content": "O estetikten yoksun H.M.'li tiplerle takılmanın bir anlamını göremiyorum."
+    },
+    {
+      "id": 97,
+      "content": "Beklendiği üzere Ryōshū, Rufo'nun teklifini kısa ve keskin bir yanıtla reddetti,"
+    },
+    {
+      "id": 98,
+      "content": "ve Araya da Doçent'e doğru öfkeyle tıngırdadı."
+    },
+    {
+      "id": 99,
+      "model": "루포",
+      "content": "Öyleyse... Korkarım elimde kalan tek seçenek, her zamanki refakat yöntemimize başvurmak olacak."
+    },
+    {
+      "id": 100,
+      "model": "단테",
+      "content": "<... Şansımız ne kadar?>"
+    },
+    {
+      "id": 101,
+      "model": "뉴키라",
+      "content": "Bilmem, muhtemelen benim tavan yapmış istatistiklerimden bile daha dişlidir."
+    },
+    {
+      "id": 102,
+      "model": "이스마엘",
+      "content": "Gerçekten mi?"
+    },
+    {
+      "id": 103,
+      "model": "파우스트",
+      "content": "... Yüzüğünün şekli, onun Fovizm Ekolü'nün bir Doçenti olduğunu gösteriyor. Konumu, Başparmak'tan bir Capo veya Orta Parmak'tan bir Büyük Kardeş ile kıyaslanabilir."
+    },
+    {
+      "id": 104,
+      "model": "돈키호테",
+      "content": "Doğrusu bu, onu Ricardo'nun kudretini bile aşabilecek, hatta... talihsiz bir tesadüfle Lei Heng'e bile denk olabilecek bir düşman kılar..."
+    },
+    {
+      "id": 105,
+      "model": "료슈",
+      "content": "Lei Heng kadar güçlü olabileceğinden şüpheliyim."
+    },
+    {
+      "id": 106,
+      "model": "료슈",
+      "content": "... şansımız Y.Y.D.F."
+    },
+    {
+      "id": 107,
+      "model": "뉴키라",
+      "content": "Yarısı, Ya Da Fazlası mı? Bu ihtimalleri sevdim."
+    },
+    {
+      "id": 108,
+      "model": "료슈",
+      "content": "Yarısının <i>Yarısı</i> ya Da Fazlası."
+    },
+    {
+      "id": 109,
+      "model": "뉴키라",
+      "content": "Dostum, cidden mi?"
+    },
+    {
+      "id": 110,
+      "model": "료슈",
+      "content": "*puf*"
+    },
+    {
+      "id": 111,
+      "model": "료슈2",
+      "content": "\"Modası geçmiş,\" \"gözden düşmüş.\""
+    },
+    {
+      "id": 112,
+      "model": "료슈2",
+      "content": "Bunca zaman sonra neden bir \"gözden düşmüşün\" sanatının peşine düşülsün ki?"
+    },
+    {
+      "id": 113,
+      "model": "루포",
+      "content": "Bu, en başından beri büyük bir şaşkınlıkla karşılanan bir karardı."
+    },
+    {
+      "id": 114,
+      "model": "루포",
+      "content": "Böylesine mühim bir projeyi Callisto gibi birinin ellerine teslim etmek... Doğrusu herkes bunun domuzların önüne inci atmaktan farksız bir aptallık olduğu konusunda hemfikir."
+    },
+    {
+      "id": 115,
+      "model": "루포",
+      "content": "Ve bu değerlendirmede oldukça haklıydılar. Ev'den çıkarılan külliyatı, sanattan ziyade birer aletti; Atölye Ustalarının bir araya getireceği türden şeyler."
+    },
+    {
+      "id": 116,
+      "model": "루포",
+      "content": "Kendine saygısı olan hiçbir Maestro böylesi sıradanlıklar yaratıp da bunlara \"sanat\" demez."
+    },
+    {
+      "id": 117,
+      "model": "루포",
+      "content": "Şimdi, sizin de onun diğer eserlerinden farksız olacağınızı varsaydığım için sizden af dilemeliyim..."
+    },
+    {
+      "id": 118,
+      "model": "루포",
+      "content": "Ancak bu odanın üst katında gördüklerim bakış açımı tamamen değiştirdi."
+    },
+    {
+      "id": 119,
+      "model": "루포",
+      "content": "Kavrulmuş Koridor, duvarları ve zemini sanki çıldırmış bir canavar parçalayıp geçmişçesine yaraladığınız o vahşet..."
+    },
+    {
+      "id": 120,
+      "model": "루포",
+      "content": "Ardında böyle izler bırakabilecek tek bir alet vardır."
+    },
+    {
+      "id": 121,
+      "model": "료슈",
+      "content": "En azından sanattan az çok anlıyormuşsun."
+    },
+    {
+      "id": 122,
+      "model": "루포",
+      "content": "Yoshihide, size soruyorum: Hiç daha yüce bir güzelliğe sahip bir sanatın peşinden gitmeyi düşündünüz mü?"
+    },
+    {
+      "id": 123,
+      "model": "루포",
+      "content": "Bu, kendisine \"Korporizm\" adını veren o köhne kalıntıdan uzaklaşan bir deneyim olacak; insan bedeni takıntısıyla öylesine kısıtlanmış bir akım ki, sunabileceği tüm anlamı tükettiğinde kendi üzerine boş tanımlar yığmaya başladı."
+    },
+    {
+      "id": 124,
+      "model": "루포",
+      "content": "Fovizm, geleneksel kalıpları kırmış bir akımdır. Özgürce dolaşan bir canavar gibi dizginsizce, zihne meydan okuyan sorular sormaya cüret ederiz: \"İnsan\" nedir? \"Şeyler\" nelerdir? Kökenin izini sürmek ne demektir? \"<ruby=vahşi canavar>le Fauve</ruby>\" dediğimiz şeyi nasıl tanımlarız? İşte biz Fovları verimli yaratıcılık alanına yönlendiren konular bunlardır."
+    },
+    {
+      "id": 125,
+      "model": "루포",
+      "content": "O Yadigâr'ın kullanıcısı olarak siz de akımımızın saflarına katılırsanız... bu durum eserinizi öylesine amansız bir renk yelpazesiyle katmanlandıracaktır ki, tarihin sayfalarında unutulmaz bir iz bırakmaya yazgılı olacaktır."
+    },
+    {
+      "id": 126,
+      "model": "루포",
+      "content": "Başka bir deyişle, size sunabileceğimiz şey, Callisto gibi bir öğretmenden öğrenmiş olabileceğiniz her şeyden çok daha değerli olacaktır."
+    },
+    {
+      "id": 127,
+      "model": "료슈",
+      "content": "*puf* Onu hiçbir zaman öğretmenim saymadım. En azından gerçek bir öğretmen olarak."
+    },
+    {
+      "id": 128,
+      "model": "료슈2",
+      "content": "Kan ve et katliamının ortasında güzellik bulmak, kendi başıma öğrendiğim bir dersti."
+    },
+    {
+      "id": 129,
+      "model": "료슈2",
+      "content": "Ve evet, senin akımın hakkında yeterince şey biliyorum."
+    },
+    {
+      "id": 130,
+      "model": "료슈",
+      "content": "Belki Ekolünüz tarafından yaratılan eserlerden bazılarını, en azından Yüzük'ün sanatı içinde kabul edilebilir bulmuşumdur... ya da bulmamışımdır. Hatırlamıyorum."
+    },
+    {
+      "id": 131,
+      "model": "루포",
+      "content": "Öyleyse, kabul edecek misiniz...?"
+    },
+    {
+      "id": 132,
+      "model": "료슈",
+      "content": "Ama bilmiyorum."
+    },
+    {
+      "id": 133,
+      "model": "료슈2",
+      "content": "Senin sanatını benim peşinden gittiğim sanattan daha \"yüce\" kılan şeyin ne olduğunu bilmiyorum."
+    },
+    {
+      "id": 134,
+      "model": "루포",
+      "content": "Peşinden... gittiğiniz sanat mı?"
+    },
+    {
+      "id": 135,
+      "model": "료슈",
+      "content": "Gördüğünü iddia ettiğin o manzara sana bir ipucu vermedi mi?"
+    },
+    {
+      "id": 136,
+      "model": "루포",
+      "content": "Oh, verdi. Anlıyorum."
+    },
+    {
+      "id": 137,
+      "model": "루포",
+      "content": "Sanatınız ilk bakışta dizginsiz bir kaostan ibaret gibi görünebilir, ancak yakından incelendiğinde tüm sahneyi birleştiren dikiş olarak keskinliğini kullanan vahşi, baskın bir gücü açığa çıkarıyor."
+    },
+    {
+      "id": 138,
+      "model": "루포",
+      "content": "Kılıç işçiliğiniz de böylesine çok katmanlılık sergiliyor. Salt keskinlik genellikle sıradanlığı beraberinde getirir, oysa siz her kesiğin ucunu kavurarak bu sınırı aşmışsınız—gerçekten de eşsiz bir estetik anlayış."
+    },
+    {
+      "id": 139,
+      "model": "루포",
+      "content": "O sahneye sinmiş sanatsal değerin tüm boyutlarını yeterince kavradığıma inanıyorum—"
+    },
+    {
+      "id": 140,
+      "model": "료슈",
+      "content": "*puf*"
+    },
+    {
+      "id": 141,
+      "model": "료슈2",
+      "content": "Hayır, kavramamışsın."
+    },
+    {
+      "id": 142,
+      "model": "료슈2",
+      "content": "Senin gibi aşağılık ressamlar, groteskte yatan güzelliği fark edemeyecek kadar vasatsınız."
+    },
+    {
+      "id": 143,
+      "model": "료슈2",
+      "content": "Gözlerine yansıyan cehennemi resmetmekten öteye gidemiyor ve o sığlığa cehennemin güzelliği adını veriyorsunuz."
+    },
+    {
+      "id": 144,
+      "model": "료슈2",
+      "content": "Bir anda tutulan bir çığlığa yoğunlaşmış keder, aklın boyunduruğundan kurtulmuş öfke, biçilmişlerin gözlerindeki sönmekte olan umutsuzluk parıltısı..."
+    },
+    {
+      "id": 145,
+      "model": "료슈2",
+      "content": "Bu duyguların her birinin ne ifade ettiğine hiç kafa yormuyor, bunun yerine gördüğün şeyin yüzeysel niteliklerine saplanıp kalıyorsun. Sana aksini öğreteyim."
+    },
+    {
+      "id": 146,
+      "model": "료슈",
+      "content": "İyi dinle, çünkü sana bir daha böyle uzun uzadıya bir ders vermeyeceğim."
+    },
+    {
+      "id": 147,
+      "content": "Ryōshū kınını hazırladı."
+    },
+    {
+      "id": 148,
+      "model": "료슈9장",
+      "content": "Puantilistler, Fovistler, Süprematistler, Blaue-Reiter'lar, Kübistler..."
+    },
+    {
+      "id": 149,
+      "model": "료슈9장",
+      "content": "Yüzük'ün galerilerinden payıma düşeni gezdim, yorumlarını dinledim."
+    },
+    {
+      "id": 150,
+      "model": "료슈9장",
+      "content": "Ama hiçbiri hoşuma gitmedi."
+    },
+    {
+      "id": 151,
+      "model": "료슈9장",
+      "content": "Sizin sanatınız sembollerin altına gömülmüş, boş kabukların yamalarıyla sıvanmış aşırı karmaşık bir tanımlar yığını."
+    },
+    {
+      "id": 152,
+      "model": "료슈9장",
+      "content": "Sen de sanatın da gereğinden fazla konuşuyorsunuz."
+    },
+    {
+      "id": 153,
+      "model": "료슈9장",
+      "content": "Tıpkı Callisto'nunki gibi. Sürekli başka akımlardan bir şeyler aşırmaya çalışıyor, olmayan yere anlam zorluyordu."
+    },
+    {
+      "id": 154,
+      "model": "료슈9장",
+      "content": "Fazlalık kolaydır. Herkes yapabilir."
+    },
+    {
+      "id": 155,
+      "model": "료슈9장",
+      "content": "Çoğunun ötesinde olan şey... onu özlü kılmaktır—kısaltma sanatı."
+    },
+    {
+      "id": 156,
+      "model": "루포",
+      "content": "Yazık ki her şey tek tek kısaltılıp yok edilirse, geriye yokluğunda hiçbir şey kalmaz..."
+    },
+    {
+      "id": 157,
+      "model": "루포",
+      "content": "... geride kalan boşluğu anlamdan tamamen yoksun bırakır."
+    },
+    {
+      "id": 158,
+      "model": "료슈9장",
+      "content": "Hayır. Geriye kalan şey o boşluktur."
+    },
+    {
+      "id": 159,
+      "model": "료슈9장",
+      "content": "Ve başka hiçbir yerde bulunamayacak şeyler barındırır."
+    },
+    {
+      "id": 160,
+      "model": "루포",
+      "content": "Nedir bu, bir... Minimalist manifesto mu?"
+    },
+    {
+      "id": 161,
+      "model": "료슈9장",
+      "content": "Hayır, benim estetiğim sadelik arayışının ötesine geçer."
+    },
+    {
+      "id": 162,
+      "model": "료슈9장",
+      "content": "Ben sanatsal kusursuzluğun doğal filizlenmesinin peşindeyim—daha fazla kısaltmanın imkânsız olduğu bir mükemmellik hâlinin."
+    },
+    {
+      "id": 163,
+      "model": "료슈9장",
+      "content": "S.A.N.G.R.I.A."
+    },
+    {
+      "id": 164,
+      "model": "루포",
+      "content": "......."
+    },
+    {
+      "id": 165,
+      "model": "루포",
+      "content": "Biraz soyut değil mi? Fazla uzak, fazla yavan; anlamlı, çarpıcı niteliklerden belirgin şekilde yoksun."
+    },
+    {
+      "id": 166,
+      "model": "루포",
+      "content": "Sanatınızı Fovizminkinin üstüne çıkaran şey tam olarak nedir?"
+    },
+    {
+      "id": 167,
+      "model": "료슈",
+      "content": "*puf* Ressamlar."
+    },
+    {
+      "id": 168,
+      "model": "료슈2",
+      "content": "Salt kelimelerin ikna edemeyeceği türden inatçılarızdır."
+    },
+    {
+      "id": 169,
+      "model": "루포",
+      "content": "Hakikaten de sanattan daha öznel bir disiplin yoktur."
+    },
+    {
+      "id": 170,
+      "model": "루포",
+      "content": "Doğasına dair tartışmalar günlerce sürebilir, ancak bu, görülmemiş sanatların günün sonunda anlamsız, iddialı birer yanılsama olduğu gerçeğini değiştirmeyecektir."
+    },
+    {
+      "id": 171,
+      "model": "료슈9장",
+      "content": "Öyleyse sanırım onu doğrudan gözlerinin içine kazımam gerekecek."
+    },
+    {
+      "id": 172,
+      "model": "루포",
+      "content": "Lütfen buyurun, gerçi estetiğimin saf canlılığı karşısında gölgede kalmasından korkarım."
+    },
+    {
+      "id": 173,
+      "model": "루포",
+      "content": "Le Fauvisme'in bir Doçenti olarak, sizi eleştiri seansıma bizzat davet ediyorum."
+    }
+  ]
+}

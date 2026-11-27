@@ -1,0 +1,537 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "T Corp. Ara Sokakları",
+      "content": "Takımın morali bozulduğunda havayı yumuşatan hep Rodya olurdu ama..."
+    },
+    {
+      "id": 1,
+      "model": "탐정로쟈",
+      "content": "……."
+    },
+    {
+      "id": 2,
+      "content": "Aramızdaki hava o kadar garip ve soğuk bir hâl almıştı ki neredeyse parmaklarımın ucunda bir ürperti hissetmeye başlamıştım.\\n... Sanırım Rodya depresif bir ruh hâlindeyken olan şey bu..."
+    },
+    {
+      "id": 3,
+      "content": "Otobüste olsaydık ya da Yi Sang veya Gregor burada olsaydı, en azından buzları eritmek için bir şeyler yapmaya çalışırlardı. Ama ne Ryōshū ne de Hong Lu böyle buz gibi bir havadan pek etkilenecek tiplerdi, bu yüzden soruşturmamıza ağır adımlarla devam ettik."
+    },
+    {
+      "id": 4,
+      "model": "단테",
+      "content": "<Hah, görünüşe göre fail onu bir işin ortasında yakalamış.>"
+    },
+    {
+      "id": 5,
+      "model": "탐정료슈",
+      "content": "Biçici'yi tanıyordu."
+    },
+    {
+      "id": 6,
+      "model": "단테",
+      "content": "<Nereden anladın?>"
+    },
+    {
+      "id": 7,
+      "model": "탐정료슈",
+      "content": "Gözlerine bakarak. Belli değil mi?"
+    },
+    {
+      "id": 8,
+      "model": "탐정료슈",
+      "content": "Gözlerindeki o bakış... tanıdığı bir fare tarafından öldürülen insanların gözlerindeki o bakış."
+    },
+    {
+      "id": 9,
+      "model": "단테",
+      "content": "<Tam olarak ölmüş sayılmaz aslında...>"
+    },
+    {
+      "id": 10,
+      "model": "탐정홍루",
+      "content": "Hm, gerçi bu ceset en son gördüğümüzden biraz farklı görünüyor."
+    },
+    {
+      "id": 11,
+      "model": "단테",
+      "content": "<Ceset de değil ya, neyse; nedir bu?>"
+    },
+    {
+      "id": 12,
+      "model": "탐정홍루",
+      "content": "Fail atkısından bir parça koparmış."
+    },
+    {
+      "id": 13,
+      "model": "탐정홍루",
+      "content": "Belki de giyim tarzını hiç beğenmemiştir?"
+    },
+    {
+      "id": 14,
+      "model": "탐정로쟈",
+      "content": "Yurodiviye başkalarının gözünde aptallar gibi yaşamalıdır. Ta ki onlara görünmeyen bir yolu görebilelim."
+    },
+    {
+      "id": 15,
+      "model": "단테",
+      "content": "<... Rodya?>"
+    },
+    {
+      "id": 16,
+      "model": "탐정로쟈",
+      "content": "Sonya'nın bir keresinde söylediği bir şeydi. Atkının büyük bir hırsı gizleyen bir boyunduruk olduğunu, böyle hayalleri olanların bağlı kalması gerektiğini söylemişti bana."
+    },
+    {
+      "id": 17,
+      "model": "T사대표",
+      "teller": "Asistan",
+      "title": "T Corp.",
+      "content": "Ama senin o atkıyı taktığını hiç görmüyorum."
+    },
+    {
+      "id": 18,
+      "model": "탐정로쟈",
+      "content": "Ha ha... pek benim tarzım değil."
+    },
+    {
+      "id": 19,
+      "model": "탐정홍루",
+      "content": "O hâlde atkıyı ikiye kesmek şu anlama geliyor olmalı..."
+    },
+    {
+      "id": 20,
+      "model": "탐정로쟈",
+      "content": "... katilin eski bir Yurodiviye üyesi olduğu. Sığınaklarına geri dönüp etrafa sormamız lazım."
+    },
+    {
+      "id": 21,
+      "content": "Bir süre sonra..."
+    },
+    {
+      "id": 22,
+      "place": "Yurodiviye Sığınağı Girişi",
+      "model": "유로지비멤버2",
+      "teller": "Öfkeli Aktivist",
+      "title": "20. Bölge Yurodivy",
+      "content": "Lanet olsun... Biçici bizim patronu mu haklamış...?!"
+    },
+    {
+      "id": 23,
+      "model": "유로지비멤버2",
+      "teller": "Öfkeli Aktivist",
+      "title": "20. Bölge Yurodivy",
+      "content": "Ha? Yakın zamanda ayrılan biri olup olmadığını mı soruyorsunuz?"
+    },
+    {
+      "id": 24,
+      "model": "유로지비멤버2",
+      "teller": "Öfkeli Aktivist",
+      "title": "20. Bölge Yurodivy",
+      "content": "Şey, resmen 'ayrıldı' sayılmazlar ama tamamen ortadan kaybolan bazıları vardı."
+    },
+    {
+      "id": 25,
+      "model": "유로지비멤버2",
+      "teller": "Öfkeli Aktivist",
+      "title": "20. Bölge Yurodivy",
+      "content": "T Corp.'taki fazla zamanı çalıp herkes arasında eşitçe paylaştırmak isteyen biri mi...?"
+    },
+    {
+      "id": 26,
+      "model": "유로지비멤버2",
+      "teller": "Öfkeli Aktivist",
+      "title": "20. Bölge Yurodivy",
+      "content": "Evet, böyle bir şey söyleyen bir delikanlıyı hatırlıyorum. Küçük kardeşi öldüğünde biraz... tuhaflaşmıştı."
+    },
+    {
+      "id": 27,
+      "model": "탐정로쟈",
+      "content": "Bu plana uymak isteyen biri çıktı mı peki?"
+    },
+    {
+      "id": 28,
+      "model": "유로지비멤버2",
+      "teller": "Öfkeli Aktivist",
+      "title": "20. Bölge Yurodivy",
+      "content": "Eminim isteyenler vardır ama yapmamalıyız. Biz Yurodiviye'yiz; Aziz bize işaret verene kadar zamanımızı beklemeliyiz."
+    },
+    {
+      "id": 29,
+      "model": "탐정로쟈",
+      "content": "... Öyle mi?"
+    },
+    {
+      "id": 30,
+      "model": "탐정료슈",
+      "content": "Nerede o?"
+    },
+    {
+      "id": 31,
+      "model": "유로지비멤버2",
+      "teller": "Öfkeli Aktivist",
+      "title": "20. Bölge Yurodivy",
+      "content": "Hiçbir fikrim yok. En son duyduğuma göre \"Sizi her zaman izliyor olacağım\" gibi bir şey söylemiş. Ürpertici, değil mi? Ama bu hâlâ T Corp. sınırları içinde bir yerlerde takıldığı anlamına geliyordur herhâlde."
+    },
+    {
+      "id": 32,
+      "model": "유로지비멤버2",
+      "teller": "Öfkeli Aktivist",
+      "title": "20. Bölge Yurodivy",
+      "content": "... Şey, patronumuz normale dönecek, değil mi?"
+    },
+    {
+      "id": 33,
+      "place": "T Corp.'un Karanlık Ara Sokakları",
+      "model": "단테",
+      "content": "<Her zaman izliyor olacak, ha...>"
+    },
+    {
+      "id": 34,
+      "model": "탐정료슈",
+      "content": "Haah..."
+    },
+    {
+      "id": 35,
+      "model": "탐정료슈",
+      "content": "Saat."
+    },
+    {
+      "id": 36,
+      "model": "단테",
+      "content": "<Hm?>"
+    },
+    {
+      "id": 37,
+      "model": "탐정료슈",
+      "content": "Bir infazdan sonra her zaman bir sigara yakarım."
+    },
+    {
+      "id": 38,
+      "model": "단테",
+      "content": "<Ama sen zaten hep sigara içiyorsun.>"
+    },
+    {
+      "id": 39,
+      "model": "탐정료슈",
+      "content": "Çünkü sigaranın tamamen yanıp bitmesi yaklaşık dört dakika sürer..."
+    },
+    {
+      "id": 40,
+      "model": "탐정료슈",
+      "content": "Ölmekte olan gözlerindeki yaşam ışığının yavaşça sönüşünü izleyebiliyorum. Tadını gerçekten güzelleştiriyor."
+    },
+    {
+      "id": 41,
+      "model": "탐정료슈",
+      "content": "Dört dakika. Bu sigaranın tamamen yanıp bitmesinin tam dört dakika sürdüğünü biliyorum."
+    },
+    {
+      "id": 42,
+      "model": "탐정료슈",
+      "content": "Ama o Saat Kulesi'nde sadece iki dakika geçti."
+    },
+    {
+      "id": 43,
+      "model": "탐정로쟈",
+      "content": "Ha? Bu hiç mantıklı değil."
+    },
+    {
+      "id": 44,
+      "model": "탐정로쟈",
+      "content": "Nasıl... nasıl kimse Saat Kulesi'nin bozuk olduğunu fark etmemiş?"
+    },
+    {
+      "id": 45,
+      "model": "탐정료슈",
+      "content": "Bu arada, bu yeni bir gelişme değil."
+    },
+    {
+      "id": 46,
+      "model": "탐정료슈",
+      "content": "Şu küçük dedektifçilik oyunumuzun başladığı andan tam şu ana kadar, ben sigaramı bitirdiğimde Saat Kulesi her seferinde yalnızca iki dakika ölçtü."
+    },
+    {
+      "id": 47,
+      "model": "T사대표",
+      "teller": "Asistan",
+      "title": "T Corp.",
+      "content": "Hm, biri bunun insanların çaresizliği öğrenmiş olmasından kaynaklandığını söylememiş miydi?"
+    },
+    {
+      "id": 48,
+      "place": "T Corp. Saat Fabrikası Geçmişi",
+      "model": "범블",
+      "teller": "Bumble",
+      "title": "T Corp.",
+      "content": "Bir süredir bir şeyin bitmesini bekliyorum-ıh. Bir şeyi beklerken aynı zamanda gün içinde çok fazla boş zamana sahip olmanın ne kadar zahmetli olduğunu biliyor musun-ah? Çok ama çok sıkıcı-ıh!"
+    },
+    {
+      "id": 49,
+      "place": "T Corp. Ara Sokakları Geçmişi",
+      "model": "T사2등급",
+      "teller": "2. Sınıf Tahsilat Personeli",
+      "title": "T Corp.",
+      "content": "Bana kalırsa tam bir baş belası. Burada nöbet tutmak, bütün bu durdur-ve-ara işleri... Çok sıkıcı."
+    },
+    {
+      "id": 50,
+      "place": "T Corp.'un Karanlık Ara Sokakları",
+      "model": "탐정로쟈",
+      "content": "Hey, Asistan... Biçici saldırdığında ilk iki kurban ne yapıyordu?"
+    },
+    {
+      "id": 51,
+      "model": "T사대표",
+      "teller": "Asistan",
+      "title": "T Corp.",
+      "content": "Bakalım... biri on üç aromalı bir lolipop şeker alırken saldırıya uğramış, diğeri ise başkahramanı bir T Corp. mucidi olan bir çizgi roman okuyormuş. Bence oldukça eğlenceli bir okuma."
+    },
+    {
+      "id": 52,
+      "model": "탐정로쟈",
+      "content": "T Corp.'ta çok fazla... Saat Kulesi var mı?"
+    },
+    {
+      "id": 53,
+      "model": "T사대표",
+      "teller": "Asistan",
+      "title": "T Corp.",
+      "content": "Tüm T Corp. genelinde toplam on iki tane. Ama bu bölgede sadece bir tane var."
+    },
+    {
+      "id": 54,
+      "model": "탐정로쟈",
+      "content": "Zaman Biçici sadece bu Saat Kulesi'nin yakınlarında saldırdı, değil mi...?"
+    },
+    {
+      "id": 55,
+      "model": "T사대표",
+      "teller": "Asistan",
+      "title": "T Corp.",
+      "content": "Tam isabet, dedektif."
+    },
+    {
+      "id": 56,
+      "model": "탐정로쟈",
+      "content": "Ya Saat Kulesi'ni yavaşlattıysa..."
+    },
+    {
+      "id": 57,
+      "model": "탐정로쟈",
+      "content": "... ve bölgedeki herkese o aşırı bezginlik hissini yaşattıysa...?"
+    },
+    {
+      "id": 58,
+      "model": "T사대표",
+      "teller": "Asistan",
+      "title": "T Corp.",
+      "content": "Bezginlik... Anlıyorum. Demek mesele buymuş. Sadece sıkılan insanların zamanını biçebiliyor."
+    },
+    {
+      "id": 59,
+      "model": "탐정료슈",
+      "content": "Saat Kulesi."
+    },
+    {
+      "id": 60,
+      "model": "탐정료슈",
+      "content": "Duman üflemek için bana güzel bir manzara sunacaktır."
+    },
+    {
+      "id": 61,
+      "model": "T사대표",
+      "teller": "Asistan",
+      "title": "T Corp.",
+      "content": "Ah, bahsetmeyi unuttuğum bir şey var. Tutuklama yapmak için gerçek kanıtlara ihtiyacınız olduğunu biliyorsunuz, değil mi? Dedektifler?"
+    },
+    {
+      "id": 62,
+      "model": "탐정로쟈",
+      "content": "Ha?"
+    },
+    {
+      "id": 63,
+      "model": "T사대표",
+      "teller": "Asistan",
+      "title": "T Corp.",
+      "content": "Onları suçüstü yakalamanız gerekiyor. Canınız istedi diye etrafta insanları tutuklayıp duramazsınız, hı?"
+    },
+    {
+      "id": 64,
+      "model": "탐정로쟈",
+      "content": "Ne yani, sırf onları suçüstü yakalayabilmek için bize saldırmalarına mı izin vereceğiz?"
+    },
+    {
+      "id": 65,
+      "model": "탐정로쟈",
+      "content": "Bilmiyor musun? Adam kelimenin tam anlamıyla içindeki zamanı söküp alabiliyor."
+    },
+    {
+      "id": 66,
+      "model": "탐정로쟈",
+      "content": "Küçük bir hata yaparsan haftalar, aylar, hatta... yıllar sonra uyanabilirsin."
+    },
+    {
+      "id": 67,
+      "model": "탐정로쟈",
+      "content": "Dante'nin bunu... geri sarabileceği türden bir şey olup olmadığını bile bilmiyoruz."
+    },
+    {
+      "id": 68,
+      "model": "T사대표",
+      "teller": "Asistan",
+      "title": "T Corp.",
+      "content": "Evet, hepsi çok trajik. Ama bu yine de sorumluluklarınızın bir parçası."
+    },
+    {
+      "id": 69,
+      "model": "탐정로쟈",
+      "content": "Sen... faili yakalamayı umursuyor musun ki?"
+    },
+    {
+      "id": 70,
+      "model": "탐정로쟈",
+      "content": "Yoksa tek umursadığın şey zamanı nasıl biçtiğini öğrenmek mi?"
+    },
+    {
+      "id": 71,
+      "model": "T사대표",
+      "teller": "Asistan",
+      "title": "T Corp.",
+      "content": "Yine tam isabet, baş dedektif."
+    },
+    {
+      "id": 72,
+      "model": "T사대표",
+      "teller": "Asistan",
+      "title": "T Corp.",
+      "content": "Haah... Bir zamanlar T Corp.'ta içini dışını bilmediğim hiçbir icat olmadığını düşünürdüm."
+    },
+    {
+      "id": 73,
+      "model": "T사대표",
+      "teller": "Asistan",
+      "title": "T Corp.",
+      "content": "Görüyorsunuz ya, T Corp. sınırları içinde var olan her bir makinenin mekanizmasına dair karmaşık bilgiye sahibim."
+    },
+    {
+      "id": 74,
+      "model": "T사대표",
+      "teller": "Asistan",
+      "title": "T Corp.",
+      "content": "Hatta nezarethanedeki o arkadaşınızın buradayken icat ettiği tuhaf düzeneği bile biliyorum."
+    },
+    {
+      "id": 75,
+      "model": "T사대표",
+      "teller": "Asistan",
+      "title": "T Corp.",
+      "content": "O icadın T Corp. Patent Kurumu'na bağlı kalmasını istemedim, hayır. Tüm Şehir'e yayılışını izlemek istedim. Backstreet'lerden kaçarken onu durdurmak için pek çaba sarf etmememin sebebi de buydu. Tembelliğimden değildi, bilesiniz!"
+    },
+    {
+      "id": 76,
+      "model": "T사대표",
+      "teller": "Asistan",
+      "title": "T Corp.",
+      "content": "Yani sorunuza cevap vermem gerekirse—hayır. Dokuz Edebiyatçı Birliği vakasında olduğu gibi, faili yakalayıp yakalamamamız umurumda değil. Sadece zamanı nasıl biçtiğinin ardındaki kesin mekanizmayı merak ediyorum. Bir mucidin doğası böyledir."
+    },
+    {
+      "id": 77,
+      "model": "탐정료슈",
+      "content": "Katılıyorum."
+    },
+    {
+      "id": 78,
+      "model": "탐정로쟈",
+      "content": "Böyle insanlarla nasıl bir iş halledeceğim ben ya..."
+    },
+    {
+      "id": 79,
+      "model": "탐정홍루",
+      "content": "Affedersiniz, Bay Asistan?"
+    },
+    {
+      "id": 80,
+      "model": "탐정홍루",
+      "content": "Size sormak istediğim bir şey var."
+    },
+    {
+      "id": 81,
+      "model": "탐정홍루",
+      "content": "Meursault, Zaman Terazisi Darağacı'nda durduğunda... makine çok yüksek sesle bip sesi çıkarmamış mıydı?"
+    },
+    {
+      "id": 82,
+      "model": "T사대표",
+      "teller": "Asistan",
+      "title": "T Corp.",
+      "content": "Ah, şu ketum arkadaşınız mı? Evet, çıkarmıştı."
+    },
+    {
+      "id": 83,
+      "model": "탐정홍루",
+      "content": "Eğer T Corp.'ta var olan her bir makinenin mekanizmasına dair karmaşık bilgiye sahipseniz... o zaman neden arızalandığını da biliyor musunuz?"
+    },
+    {
+      "id": 84,
+      "model": "T사대표",
+      "teller": "Asistan",
+      "title": "T Corp.",
+      "content": "Hı-hı, elbette."
+    },
+    {
+      "id": 85,
+      "model": "탐정홍루",
+      "content": "Darağacı neden Meursault'tan on milyar Ahn değerindeki zamanı alamadı? Gerçekten bozuk olduğu için miydi?"
+    },
+    {
+      "id": 86,
+      "model": "T사대표",
+      "teller": "Asistan",
+      "title": "T Corp.",
+      "content": "Neden bahsediyorsunuz? Benim tasarımım olan makinelerin herhangi bir arıza vermesi istatistiksel olarak imkânsızdır. Genellikle."
+    },
+    {
+      "id": 87,
+      "model": "탐정홍루",
+      "content": "O hâlde o hatanın kaynağı Meursault... ya da hepimiz olmalıyız, değil mi? Makine değil...?"
+    },
+    {
+      "id": 88,
+      "model": "단테",
+      "content": "<…?>"
+    },
+    {
+      "id": 89,
+      "model": "T사대표",
+      "teller": "Asistan",
+      "title": "T Corp.",
+      "content": "Harika, kesinlikle harika! Sadece baş dedektif gibi görünmekle kalmıyor, aynı zamanda tam bir baş dedektif gibi davranıyorsunuz. Beni bile kandırabilirdiniz!"
+    },
+    {
+      "id": 90,
+      "model": "탐정홍루",
+      "content": "Tüm övgüler Leydi Agatha'ya ait. Ne de olsa bir baş dedektifin niteliklerinden birinin dipsiz bir merak zihni olduğunu söyleyen oydu. Fuhu."
+    },
+    {
+      "id": 91,
+      "content": "Zaman Vergisi'nden muaf tutulmamızın şartının Faili yakalamak olduğunu sanıyordum...? 5. Sınıf Denetçi endişelerimi gidermek istermiş gibi tekrar konuşmaya başladığında aklımdan geçen buydu."
+    },
+    {
+      "id": 92,
+      "model": "T사대표",
+      "teller": "Asistan",
+      "title": "T Corp.",
+      "content": "Elbette iş birliği yapmayacağımı söylemiyorum. Hatta sizin için biraz basit kaçsa da bir plan bile hazırlamış olabilirim."
+    },
+    {
+      "id": 93,
+      "model": "T사대표",
+      "teller": "Asistan",
+      "title": "T Corp.",
+      "content": "Şimdi, dikkatle dinleyin..."
+    }
+  ]
+}

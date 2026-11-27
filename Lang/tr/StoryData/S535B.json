@@ -1,0 +1,276 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Mephistopheles'in Sandalı",
+      "content": "Daha önce tartıştığımız gibi, Indigo Elder'dan farklı bir rota izledik. Planımız doğrultusunda ilk olarak ayrı varış noktalarına ulaşacaktık."
+    },
+    {
+      "id": 1,
+      "model": "단테2",
+      "content": "<... Orada bir şey yüzüyor.>"
+    },
+    {
+      "id": 2,
+      "content": "Göl suyunun koyu griye döndüğü sınırı geçtikten kısa bir süre sonra, gölden soluk bir şeyin belirdiğini fark ettik."
+    },
+    {
+      "id": 3,
+      "model": "싱클레어",
+      "content": "Şunlar... Ada mı? Bir sürü var..."
+    },
+    {
+      "id": 4,
+      "model": "오티스",
+      "content": "Resif olabilirler. Belki de bu Göl'ün sınavı budur... Elimizden geldiğince onlardan kaçınarak yol almak."
+    },
+    {
+      "id": 5,
+      "model": "싱클레어",
+      "content": "Eh, kayalığa benzedikleri kesin. Ama... Resif denmeyecek kadar büyükler."
+    },
+    {
+      "id": 6,
+      "model": "이상",
+      "content": "Bir şey sezebiliyor musun, Dante?"
+    },
+    {
+      "id": 7,
+      "model": "이상",
+      "content": "Bu tür engellerle dolu bir alana çıkmayan bir rota bulmaya çalışabiliriz, ancak bu bizi bilinmeyen bir yola girmeye zorlar. Bu da planın mahvolmasına yol açabilir."
+    },
+    {
+      "id": 8,
+      "model": "단테2",
+      "content": "<Hmm...>"
+    },
+    {
+      "id": 9,
+      "model": "파우스트",
+      "content": "Golden Bough'un en genel yönünü bile sezebiliyorsan lütfen bana ilet. Konumunu yaklaşık olarak belirlemek için bunu kullanabilirim."
+    },
+    {
+      "id": 10,
+      "model": "파우스트",
+      "content": "Indigo Elder'ın sağladığı ek veriler de artık elimizde olduğuna göre, belirli bir doğruluk payını garanti edebilirim."
+    },
+    {
+      "id": 11,
+      "model": "히스클리프",
+      "content": "Ha? En başından beri bizim sihirli pusulamız olamaz mıydın sanki, saat kafa?"
+    },
+    {
+      "id": 12,
+      "model": "파우스트",
+      "content": "Bunu yalnızca önünde çok az engel bulunan Büyük Göl'ün kendine özgü koşulları altında yapabiliyorlar."
+    },
+    {
+      "id": 13,
+      "model": "파우스트",
+      "content": "Şehir'in kentsel alanları hem yüksek hem alçak yapılarla ve yeraltına kadar uzanan binalarla doludur. Yüksek nüfus yoğunluğu da durumu karmaşıklaştırır. Dante'nin Golden Bough'u yalnızca yakın mesafede algılayabildiği ve yolumuzda aşılması imkânsız engeller olabileceği düşünüldüğünde, bu hissi orada pek işe yaramayacaktır."
+    },
+    {
+      "id": 14,
+      "model": "히스클리프",
+      "content": "Cık. Yani başka herhangi bir yerde bildiğimiz sıradan saat kafadan ibaret."
+    },
+    {
+      "id": 15,
+      "model": "단테2",
+      "content": "<Ha, demek bu yüzden... Bu yüzden burada çok uzaktayken bile Golden Bough'u hissedebilmiştim...>"
+    },
+    {
+      "id": 16,
+      "content": "Parmağımı kaldırıp bu belirsiz hissin geldiği genel yönü işaret ettim."
+    },
+    {
+      "id": 17,
+      "model": "파우스트",
+      "content": "Onaylandı. Gemiyi o yöne çevireceğiz."
+    },
+    {
+      "id": 18,
+      "content": "Ishmael, Faust'un sözleri üzerine tek kelime etmeden dümeni kırdı."
+    },
+    {
+      "id": 19,
+      "content": "Adaya... ya da resife giderek yaklaştık. Sinner'ların üzerine ağır bir sessizlik çöktü."
+    },
+    {
+      "id": 20,
+      "model": "이스마엘",
+      "content": "... Ah."
+    },
+    {
+      "id": 21,
+      "content": "Ta ki Ishmael ani bir farkındalıkla nefesini tutana kadar."
+    },
+    {
+      "id": 22,
+      "model": "이스마엘",
+      "content": "Bu o Göl."
+    },
+    {
+      "id": 23,
+      "content": "Ishmael'in yüzünde anlam verilemeyen bir ifade vardı."
+    },
+    {
+      "id": 24,
+      "content": "Belki de dizginlenmemiş bir sevinç gördüm. Çok uzun zamandır aradığı şeyi bulmanın sevincini. Yüz kaslarının kendi kendine seğirmeye başlamasına neden olan, her şeyini ele geçiren ezici bir mutluluk."
+    },
+    {
+      "id": 25,
+      "content": "Belki de aşırı bir korku gördüm. Kaçınılmaz, yazgısında olan bir dehşetin karşısındaki korkuyu. Göl'ün sıçrayan dalgaları titreyen yüzüne çarpıp yanaklarından aşağı süzüldü. Ya da belki de dehşetten terliyordu."
+    },
+    {
+      "id": 26,
+      "model": "파우스트",
+      "content": "Ishmael, bizimle paylaşacağın yeni bir bilgin var mı?"
+    },
+    {
+      "id": 27,
+      "model": "이스마엘",
+      "content": "... Evet. Buradan... Buradan sonra ne yapacağımı biliyorum. Tam olarak ne yapacağımı biliyorum."
+    },
+    {
+      "id": 28,
+      "model": "이스마엘",
+      "content": "Outis, buradan önümüzde ne olduğunu net göremiyorum. Gördüklerini bana tam olarak anlat. Sayılarını, boyutlarını, her şeyini."
+    },
+    {
+      "id": 29,
+      "model": "오티스",
+      "content": "... Çılgın akıntılardan kaçınıp bu kayaların etrafında güvenli bir yol bulmaya mı çalışıyorsun? Anlaşıldı."
+    },
+    {
+      "id": 30,
+      "content": "Outis başını kararlılıkla salladıktan sonra önümüzdeki yola bakmak için yerinden kalktı. Gemi sallanırken dengesini korudu."
+    },
+    {
+      "id": 31,
+      "model": "오티스",
+      "content": "Yaklaşık 350 metre ileride. Ufak, düz desenli, parıldayan bir kaya. Onun yaklaşık 500 metre ilerisinde orta büyüklükte bir kaya var. Üzerinde göze çarpan bir çıkıntı bulunuyor."
+    },
+    {
+      "id": 32,
+      "model": "이스마엘",
+      "content": "Devam et."
+    },
+    {
+      "id": 33,
+      "model": "오티스",
+      "content": "Hm. Oradan çok da uzak olmayan bir yerde yüzeyi pürüzlü, gözenekli büyük bir ada var... Ah, yakından bakınca üç... dört benzer adadan oluşan bir takımada gibi duruyor."
+    },
+    {
+      "id": 34,
+      "model": "이스마엘",
+      "content": "Güzel."
+    },
+    {
+      "id": 35,
+      "content": "Ishmael, zihninde bir şeyler yerine oturmuş gibi dümen mekanizması ve motorun güç kollarıyla oynamaya başladı."
+    },
+    {
+      "id": 36,
+      "model": "오티스",
+      "content": "... Güzel. İlk kayayı geçtik."
+    },
+    {
+      "id": 37,
+      "model": "홍루",
+      "content": "Dokusu normal bir kayanınkinden biraz... farklıydı, değil mi?"
+    },
+    {
+      "id": 38,
+      "model": "료슈",
+      "content": "İ.Ö. O bir kaya dokusu değil. Toprak bile değil."
+    },
+    {
+      "id": 39,
+      "model": "오티스",
+      "content": "İkinciyi de az önce geçtik."
+    },
+    {
+      "id": 40,
+      "model": "히스클리프",
+      "content": "Hey, dokusunda ne tuhaflık var ki? Şu koca oğlanla uzun olanın arkasından göremiyorum."
+    },
+    {
+      "id": 41,
+      "model": "료슈",
+      "content": "Hıh. Oradaki... canlı, nefes alan bir şey."
+    },
+    {
+      "id": 42,
+      "model": "히스클리프",
+      "content": "Ne?"
+    },
+    {
+      "id": 43,
+      "model": "오티스",
+      "content": "... Bekle... Miço! Gemiyi nereye sürdüğüne dikkat et! Bu gidişle şu üçüncü kayaya çarpacağız!"
+    },
+    {
+      "id": 44,
+      "model": "이스마엘",
+      "content": "Benim de yapacağım şey bu, Outis. İneceğimiz yer orası."
+    },
+    {
+      "id": 45,
+      "model": "히스클리프",
+      "content": "O kaya mı? Şu oradaki ürkütücü, gözenekli kaya mı?"
+    },
+    {
+      "id": 46,
+      "model": "히스클리프",
+      "content": "Hey, boş vaktinde gidip kayaya çarpmakta özgürsün ama hepimizi yanında götürme! Orada değil insan, tek bir ağaç bile yok. Ne cehenneme oraya demir atıyoruz?!"
+    },
+    {
+      "id": 47,
+      "model": "이스마엘",
+      "content": "Büyük Göl'de kafanı başka türlü çalıştırman gerekir, Heathcliff."
+    },
+    {
+      "id": 48,
+      "model": "히스클리프",
+      "content": "Neden bahsediyor—"
+    },
+    {
+      "id": 49,
+      "content": "Şiddetli bir sarsıntı ve sandalın bir şeye sürtünerek kayarken çıkardığı kulak tırmalayıcı ses Heathcliff'in sözünü kesti."
+    },
+    {
+      "id": 50,
+      "model": "히스클리프",
+      "content": "Nereye gittiğini biliyor musun sen be kadın?!"
+    },
+    {
+      "id": 51,
+      "model": "료슈",
+      "content": "... Ah, evet, biliyor. Huhu."
+    },
+    {
+      "id": 52,
+      "model": "싱클레어",
+      "content": "Durun, o beyaz renk... Ishmael?"
+    },
+    {
+      "id": 53,
+      "model": "이스마엘",
+      "content": "Evet. Bunlar ada ya da kaya değil."
+    },
+    {
+      "id": 54,
+      "content": "Ada sandığımız şeyler bir anda gürleyerek deprem gibi yer sarsıntılarıyla titremeye başladı."
+    },
+    {
+      "id": 55,
+      "model": "이스마엘",
+      "content": "Bunların... hepsi bir Balina'nın parçası."
+    },
+    {
+      "id": 56,
+      "content": "Devasa bir yaratık uzun bir uykudan uyanırken ürperir."
+    }
+  ]
+}

@@ -1,0 +1,512 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "T Corp. Ara Sokakları",
+      "model": "돈키호테",
+      "content": "Heh. Heh. Heh. Heh."
+    },
+    {
+      "id": 1,
+      "content": "Don Quixote, elindeki gazeteyi gürültülü ve rahatsız edici bir şekilde karıştırırken araya birkaç manidar kıkırdama sıkıştırıyor."
+    },
+    {
+      "id": 2,
+      "content": "Ne yazık ki bunun ne anlama geldiğini artık çok iyi biliyorum."
+    },
+    {
+      "id": 3,
+      "content": "Ve..."
+    },
+    {
+      "id": 4,
+      "model": "돈키호테",
+      "content": "Ohoh, ohohoho...!"
+    },
+    {
+      "id": 5,
+      "content": "... en uygun anda onu fark edene kadar dikkatimi çekmeye çalışmaya devam edecek."
+    },
+    {
+      "id": 6,
+      "model": "단테",
+      "content": "<Tamam, Don Quixote. Pekâlâ... Ne oldu?>"
+    },
+    {
+      "id": 7,
+      "model": "돈키호테",
+      "content": "Hooah... Yönetici Efendi, Limbus Company gibi Şehir'in yeni filizlenen şirketlerinin etrafımızdaki sürekli değişen dünyaya daima pürdikkat kesilmesi gerektiğini bilir misin?"
+    },
+    {
+      "id": 8,
+      "model": "돈키호테",
+      "content": "Tez buraya gelesin! Gazetelerini oku Yönetici Efendi ve Şehir'deki olaylardan haberdar ol! Tıpkı Meursault ile ben, Don Quixote'nin her sabah şafak sökmeden yaptığı gibi!"
+    },
+    {
+      "id": 9,
+      "model": "그레고르",
+      "content": "Dostum, he de geç işte, ne olacak? Eminim Meursault'nun şu sabah rutinlerinden birinden bahsediyordur. Bilirsin işte... şu gazeteli olanından?"
+    },
+    {
+      "id": 10,
+      "model": "단테",
+      "content": "<Aha, gazete rutini. Hani şafak sökmeden uyanıp sandalyeye kurulduğu, bir bacağını diğerinin üzerine tam 90 derecelik bir 'dört rakamı bacak kilidi' pozisyonunda atıp sabah gazetesini dikkatle okuduğu rutin mi?>"
+    },
+    {
+      "id": 11,
+      "model": "그레고르",
+      "content": "Aynen o. Sanırım üzerinde bayağı bir iz bırakmış. Bahse girerim bir hafta içinde eski haline döner."
+    },
+    {
+      "id": 12,
+      "model": "돈키호테",
+      "content": "Bana kulak ver! Beni dinliyor musun?!?!"
+    },
+    {
+      "id": 13,
+      "model": "단테",
+      "content": "<Şey... evet, kesinlikle. Ee, ne var ne yok? Ne oldu, bir makalede bizden mi bahsedilmiş yoksa?>"
+    },
+    {
+      "id": 14,
+      "model": "돈키호테",
+      "content": "Oho! Nasıl da bildin?"
+    },
+    {
+      "id": 15,
+      "model": "단테",
+      "content": "<Bir dakika, cidden mi?>"
+    },
+    {
+      "id": 16,
+      "model": "돈키호테",
+      "content": "Elbette, elbette! Gözlerini üçüncü sayfayla şenlendir! Gerçi ön sayfada yer alma şansımızın elimizden alınmış olması pek esef verici..."
+    },
+    {
+      "id": 17,
+      "model": "로쟈",
+      "content": "Haa?! Üçüncü sayfa mı?! Adımızı gerçekten duyurmaya başlıyoruz ha?"
+    },
+    {
+      "id": 18,
+      "content": "Girdikleri her ortamda tüm dikkati üzerlerine çekmeleri garanti olan iki Sinner, Don Quixote ve Rodya konuşuyordu. Diğer Sinner'ların da kargaşayı merak edip etrafımıza toplanması an meselesiydi."
+    },
+    {
+      "id": 19,
+      "model": "돈키호테",
+      "content": "Öhöm, öhöm… T Corp.'taki Gizemli Kayboluşlara Dramatik Bir Son!"
+    },
+    {
+      "id": 20,
+      "model": "돈키호테",
+      "content": "ŞOK EDİCİ! Bu gizemli vakanın faillerinin saygın Edgar Ailesi'nden başkası olmadığı ortaya çıktı ve bu durum halkı dehşete düşürdü—"
+    },
+    {
+      "id": 21,
+      "model": "히스클리프2",
+      "content": "……."
+    },
+    {
+      "id": 22,
+      "model": "단테",
+      "content": "<Ş-şey, sanırım o kısmı duymamıza gerek yok. Başka ne yazıyor?>"
+    },
+    {
+      "id": 23,
+      "model": "돈키호테",
+      "content": "Khm... O sırada bölgede yolunu kaybetmiş olan birkaç başıboş görgü tanığının ufak yardımları ve olay yerindeki T Corp. 3. Sınıf Tahsilat Personelinin takdire şayan kahramanlıklarıyla—"
+    },
+    {
+      "id": 24,
+      "model": "이상",
+      "content": "Mm, 'başıboş görgü tanıkları' öyle mi...? Aceba bu hususi tabir bizlere mi işaret etmektedir?"
+    },
+    {
+      "id": 25,
+      "model": "오티스",
+      "content": "... 'Görgü tanıkları' mı? Sanki orada zar zor varmışız gibi davranıyorlar."
+    },
+    {
+      "id": 26,
+      "model": "싱클레어",
+      "content": "Şirketimizin adından bile bahsetmemişler..."
+    },
+    {
+      "id": 27,
+      "model": "로쟈",
+      "content": "Aman be! O Zaman Tahsildarları orada bile değildi!"
+    },
+    {
+      "id": 28,
+      "model": "뫼르소",
+      "content": "Bu, haber medyasının beklenen davranış aralığı dahilindedir."
+    },
+    {
+      "id": 29,
+      "model": "돈키호테",
+      "content": "Ş-şey, belki de bu makaleyi okuduktan sonra bizimle röportaj yapmak isteyenler çıkacaktır, ne dersiniz...?"
+    },
+    {
+      "id": 30,
+      "model": "이스마엘",
+      "content": "Tabii, röportaj için 'başıboş görgü tanıkları' ararken pek eğleneceklerinden eminim. Çok açıklayıcı olmuş."
+    },
+    {
+      "id": 31,
+      "model": "단테",
+      "content": "<Kimsenin bize pek aldırış edeceğini sanmıyorum, Don Quixote. Boşuna hayal kırıklığına uğrama ve—>"
+    },
+    {
+      "id": 32,
+      "content": "Büyük bir grup halinde orada epey bir süre dikilip makale hakkında gevezelik ediyorduk ki... birisi yavaş ama akıcı adımlarla aramıza girdi."
+    },
+    {
+      "id": 33,
+      "model": "T사2등급",
+      "teller": "2. Sınıf Tahsilat Görevlisi",
+      "title": "T Corp.",
+      "content": "Affedersiniz. Acaba Limbus Company çalışanları mısınız?"
+    },
+    {
+      "id": 34,
+      "model": "그레고르",
+      "content": "... Sizler de kimsiniz...?"
+    },
+    {
+      "id": 35,
+      "model": "T사2등급",
+      "teller": "2. Sınıf Tahsilat Görevlisi",
+      "title": "T Corp.",
+      "content": "Ziyaretimizin sebebinden halihazırda haberdar olduğunuzdan eminim."
+    },
+    {
+      "id": 36,
+      "model": "돈키호테",
+      "content": "Ooho! Hoş geldiniz! Gelişinizi uzun zamandır hasretle bekliyordum!"
+    },
+    {
+      "id": 37,
+      "model": "돈키호테",
+      "content": "Haydi, haydi! Nereden başlayalım?"
+    },
+    {
+      "id": 38,
+      "model": "로쟈",
+      "content": "Vay canına, cidden bizimle röportaj yapmaya mı gelmiş?"
+    },
+    {
+      "id": 39,
+      "model": "단테",
+      "content": "<İmkânı yok... Don Quixote boş yere kafayı yemiyor muydu yani...?>"
+    },
+    {
+      "id": 40,
+      "model": "파우스트",
+      "content": "Herhangi bir... röportaj... yapılacağı bana bildirilmemişti..."
+    },
+    {
+      "id": 41,
+      "model": "로쟈",
+      "content": "Aaa, böyle bir zamanda Verg nereye kayboldu ki~? Heath'in imaj yenilemesinden kalan saç jölesini nereye koymuştum ben...?"
+    },
+    {
+      "id": 42,
+      "model": "돈키호테",
+      "content": "Öhöm, öhöm... Başlayabilirsiniz."
+    },
+    {
+      "id": 43,
+      "model": "T사2등급",
+      "teller": "2. Sınıf Tahsilat Görevlisi",
+      "title": "T Corp.",
+      "content": "Pekâlâ, o zaman..."
+    },
+    {
+      "id": 44,
+      "model": "돈키T3",
+      "teller": "Don Quixote & T Corp. Personeli",
+      "title": "LCB & T Corp.",
+      "content": "Doğrusu, orada başardığımız işlerin tüm övgüsünü tek başıma üstlenemeeem!\\n\\nVergi ödemenizi taksitle mi yapacaksınız?"
+    },
+    {
+      "id": 45,
+      "model": "T사2등급",
+      "teller": "2. Sınıf Tahsilat Görevlisi",
+      "title": "T Corp.",
+      "content": "Hı?"
+    },
+    {
+      "id": 46,
+      "model": "돈키호테",
+      "content": "Ha?"
+    },
+    {
+      "id": 47,
+      "content": "Tamam, burada kesinlikle aynı telden çalmıyoruz..."
+    },
+    {
+      "id": 48,
+      "model": "T사2등급",
+      "teller": "2. Sınıf Tahsilat Görevlisi",
+      "title": "T Corp.",
+      "content": "Bizler T Corp.'un Zaman Tahsilat Bürosu'ndan Vergi Tahsildarlarıyız; şu anda gecikmiş Zaman Verginizi tahsil etme görevindeyiz."
+    },
+    {
+      "id": 49,
+      "model": "이상",
+      "content": "Bu gibiler asla hayırlı haberler getirmez zaten..."
+    },
+    {
+      "id": 50,
+      "model": "이스마엘",
+      "content": "Bir dakika, Zaman Vergisi mi...? Hayır, bu hiç mantıklı değil..."
+    },
+    {
+      "id": 51,
+      "model": "이스마엘",
+      "content": "T Corp. Nest göçmenlik sürecinden geçerken Zaman Vergimizi eksiksiz ödemiştik. Vergilius demişti ki—"
+    },
+    {
+      "id": 52,
+      "content": "Birkaç gün önce, Mephistopheles'in içinde..."
+    },
+    {
+      "id": 53,
+      "place": "Mephistopheles'in İçi, Geçmiş",
+      "model": "이스마엘",
+      "content": "Her birimizin taşıması için birer saat almamız gerekmediğinden emin misiniz?"
+    },
+    {
+      "id": 54,
+      "model": "이스마엘",
+      "content": "Bunu muhtemelen zaten biliyorsunuzdur ama T Corp.'ta…."
+    },
+    {
+      "id": 55,
+      "model": "베르길리우스",
+      "content": "... herkes bir saat taşımak zorundadır, evet. Kuralları biliyorum."
+    },
+    {
+      "id": 56,
+      "model": "베르길리우스",
+      "content": "Ama her kuralın biraz daha esneklik sunan bir alternatife açık kapısı vardır. Elbette bunun o broşürde yazılı olduğunu sanmıyorum."
+    },
+    {
+      "id": 57,
+      "model": "베르길리우스",
+      "content": "T Corp.'ta kısa süreli kalmak isteyen yabancılar, T Corp.'un kurallarına uymak için zahmete girmek yerine, kalış sürelerine uygun Zaman Vergisini ödeyerek ilgili yükümlülüklerden muaf tutulabilirler."
+    },
+    {
+      "id": 58,
+      "model": "베르길리우스",
+      "content": "Tahmin edebileceğiniz üzere, 20. Bölge dışında doğan herkesin kendisine bir saat verilebilmesi için sayısız prosedürden geçmesi gerekir."
+    },
+    {
+      "id": 59,
+      "model": "베르길리우스",
+      "content": "Bu yüzden T Corp. sınırlarına girmeden önce otuz günlük Zaman Vergisini peşinen ödemeyi seçtik."
+    },
+    {
+      "id": 60,
+      "model": "오티스",
+      "content": "Etkileyici... Ucuza mal olmamıştır."
+    },
+    {
+      "id": 61,
+      "model": "돈키호테",
+      "content": "Ah, yine de ben de bir saat takmak isterdim... tıpkı Leydi Outis gibi..."
+    },
+    {
+      "id": 62,
+      "model": "오티스",
+      "content": "Bunun bir moda aksesuarı olmadığını açıkça belirtmemiş miydim?!"
+    },
+    {
+      "id": 63,
+      "model": "베르길리우스",
+      "content": "Geçmişte de belirttiğim üzere, şirketin bütçe kaygısı bulunmamaktadır. Bu tür masrafları karşılamaları olağandır."
+    },
+    {
+      "id": 64,
+      "model": "이스마엘",
+      "content": "Hm... Nihayet gerçek, profesyonel bir şirket gibi işlemeye başlıyoruz ha?"
+    },
+    {
+      "id": 65,
+      "place": "T Corp. Ara Sokakları",
+      "model": "단테",
+      "content": "<Evet. Ufak bir hesaplama hatası falan olmuş olmalı. Belki de ödememiz gereken tutardan biraz eksik kalmışızdır?>"
+    },
+    {
+      "id": 66,
+      "model": "이스마엘",
+      "content": "Ama buraya geleli otuz gün bile olmadı."
+    },
+    {
+      "id": 67,
+      "model": "히스클리프2",
+      "content": "Şey… Eminim muhtemelen ufak bir yuvarlama hatasından ibaret olan bu açığı kapatmak için şunların eşyalarını rehin verebiliriz. Çocuk oyuncağı."
+    },
+    {
+      "id": 68,
+      "content": "Heathcliff çenesiyle Sinclair ve Hong Lu'yu işaret ederek mırıldandı."
+    },
+    {
+      "id": 69,
+      "model": "싱클레어",
+      "content": "Mmm... Eğer Zaman Vergisini ödemeye yardımcı olacaksa, olur tabii..."
+    },
+    {
+      "id": 70,
+      "model": "홍루",
+      "content": "Ah, belki? Gerçi ayrılırken yanıma pek bir şey almamıştım ama..."
+    },
+    {
+      "id": 71,
+      "model": "그레고르",
+      "content": "Pekâlâ, hasarı görelim bakalım. Ne kadar 'Zaman Vergisi' borcumuz varmış?"
+    },
+    {
+      "id": 72,
+      "model": "T사2등급",
+      "teller": "2. Sınıf Tahsilat Görevlisi",
+      "title": "T Corp.",
+      "content": "... Khm."
+    },
+    {
+      "id": 73,
+      "model": "T사2등급",
+      "teller": "2. Sınıf Tahsilat Görevlisi",
+      "title": "T Corp.",
+      "content": "Şu anda..."
+    },
+    {
+      "id": 74,
+      "model": "T사2등급",
+      "teller": "2. Sınıf Tahsilat Görevlisi",
+      "title": "T Corp.",
+      "content": "... 10.040.000.000 Ahn gecikmiş Zaman Vergisi borcunuz bulunmaktadır."
+    },
+    {
+      "id": 75,
+      "model": "단테",
+      "content": "<NE?!>"
+    },
+    {
+      "id": 76,
+      "model": "로쟈",
+      "content": "Ah, ha ha ha... Kulaklarım mı ağırlaştı ne? Şey duydum, bir on... bir kırk... gerisi de kafamın üstünden uçup gitti sanki?"
+    },
+    {
+      "id": 77,
+      "model": "홍루",
+      "content": "O kadar para için... Ah, önce bizim eve kısa bir uğramamız gerekebilir!"
+    },
+    {
+      "id": 78,
+      "model": "싱클레어",
+      "content": "Başka ne seçeneklerimiz var, eğer... yani, vergiyi ödeyemezsek?"
+    },
+    {
+      "id": 79,
+      "model": "T사2등급",
+      "teller": "2. Sınıf Tahsilat Görevlisi",
+      "title": "T Corp.",
+      "content": "'Vergiyi ödeyememek' bir seçenek değildir. Tek seçenekleriniz şunlardır: ödemenizi zamanla veya parayla yapmak. Elbette faiziyle birlikte."
+    },
+    {
+      "id": 80,
+      "model": "그레고르",
+      "content": "'Zamanla ödeme yapmak' da neyin nesi be...?"
+    },
+    {
+      "id": 81,
+      "content": "Şimdi düşününce... Birinin daha önce 'zamanla ödemekten' bahsettiğini hatırlıyorum. Tam olarak ne demek istediklerini öğrenmeye hiç zahmet etmemiştim gerçi..."
+    },
+    {
+      "id": 82,
+      "model": "단테",
+      "content": "<Yi Sang? Heathcliff? Bu konuda bir şey biliyor musunuz...?>"
+    },
+    {
+      "id": 83,
+      "model": "이상",
+      "content": "Hm..."
+    },
+    {
+      "id": 84,
+      "model": "이상",
+      "content": "Bu Nest'te ikamet ettiğim süre boyunca ödemelerimi bir kez olsun aksatmadım..."
+    },
+    {
+      "id": 85,
+      "model": "이상",
+      "content": "Dolayısıyla, Zaman Vergisinin ödenemediği bir durumda nelerin cereyan ettiğine vakıf değilim."
+    },
+    {
+      "id": 86,
+      "model": "히스클리프2",
+      "content": "Malikânede de vergi gibi pis işlere hiç bulaşmadım. Backstreet'ler'daki günlerimdeyse bu tür karmaşık zırvalarla bizim yerimize Patron uğraşırdı. Gerçi parayı denkleştiremedikleri için sürüklenerek götürülen birkaç zavallıyı görmüşlüğüm var."
+    },
+    {
+      "id": 87,
+      "model": "단테",
+      "content": "<Pekâlâ, o zaman...>"
+    },
+    {
+      "id": 88,
+      "content": "Pek de yardımcı olmayan cevaplarının ardından zihnim hemen ikisinden daha fazlasını bileceğini umduğum Faust'a kaymaya başladı. Ve tam o sırada Outis aniden ve meydan okurcasına bizimle Tahsildarların arasına dikildi."
+    },
+    {
+      "id": 89,
+      "model": "오티스",
+      "content": "Bu tamamen mantıksız. Nasıl bir baştan savma hesaplama bu saçma rakama yol açtı?"
+    },
+    {
+      "id": 90,
+      "model": "T사2등급",
+      "teller": "2. Sınıf Tahsilat Görevlisi",
+      "title": "T Corp.",
+      "content": "T Corp.'taki vergi hesaplamaları her zaman olağanüstü derecede makuldür."
+    },
+    {
+      "id": 91,
+      "model": "T사2등급",
+      "teller": "2. Sınıf Tahsilat Görevlisi",
+      "title": "T Corp.",
+      "content": "Saat işliyor. Adil ödemelerinizi yapacak ne imkânınız ne de niyetiniz olduğunu varsaysam doğru olur mu?"
+    },
+    {
+      "id": 92,
+      "model": "싱클레어",
+      "content": "Durun, durun... Bunu tırmandırmamıza gerek yok. Bir mola alabilir miyiz?"
+    },
+    {
+      "id": 93,
+      "model": "이상",
+      "content": "Kelime seçiminiz pek... hikmetsiz olabilir..."
+    },
+    {
+      "id": 94,
+      "model": "오티스",
+      "content": "Cebinizde on milyar Ahn olduğunda işleri tırmandırmak istemediğiniz hakkında istediğiniz kadar ağlayıp sızlanın. Aksi takdirde fikrinizin zerre değeri yok gözümde."
+    },
+    {
+      "id": 95,
+      "model": "오티스",
+      "content": "Yok mu? O zaman çenenizi kapatın ve yolumuza çıkmaya cüret eden şu engeli hallederken ayağımızın altından çekilin."
+    },
+    {
+      "id": 96,
+      "model": "료슈",
+      "content": "Ne heyecan verici. On milyar Ahn'lık bir ölüm..."
+    },
+    {
+      "id": 97,
+      "model": "T사2등급",
+      "teller": "2. Sınıf Tahsilat Görevlisi",
+      "title": "T Corp.",
+      "content": "... Tam olarak on milyar kırk milyon Ahn."
+    }
+  ]
+}

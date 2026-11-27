@@ -1,0 +1,326 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "P Corp. Backstreet'leri, Çadırın Dışı",
+      "content": "Cesara'nın tarifleri bizi Backstreet'ler'daki boş bir arsaya getirdi."
+    },
+    {
+      "id": 1,
+      "model": "히스클리프",
+      "content": "... Bu da neyin nesi şimdi?"
+    },
+    {
+      "id": 2,
+      "model": "히스클리프",
+      "content": "Bildiğim Backstreet'ler'ın o daracık ara sokaklarına hiç benzemiyor. Bu koca boş arsanın burada ne işi var?"
+    },
+    {
+      "id": 3,
+      "model": "로쟈",
+      "content": "Değil mi? Tuhaf, Backstreet'ler'da bu kadar büyük bir arazinin boş bırakıldığı pek görülmez."
+    },
+    {
+      "id": 4,
+      "model": "싱클레어",
+      "content": "Binaların yanında da nedense bir sürü pankart asılı."
+    },
+    {
+      "id": 5,
+      "model": "베르길리우스",
+      "content": "Bayan Faust ile ben yetkili kişiyle görüşeceğiz. Geri kalanınız bu sırada etrafı kolaçan edin."
+    },
+    {
+      "id": 6,
+      "model": "베르길리우스",
+      "content": "Sakın bir belaya..."
+    },
+    {
+      "id": 7,
+      "model": "베르길리우스",
+      "content": "... Biz dönene kadar çok büyük bir bela çıkarmayın."
+    },
+    {
+      "id": 8,
+      "model": "돈키호테",
+      "content": "Bize itimat edebilirsin!"
+    },
+    {
+      "id": 9,
+      "content": "... O yokken başımızı belaya sokmayacağımıza dair o cılız umudundan bile vazgeçmiş."
+    },
+    {
+      "id": 10,
+      "model": "그레고르",
+      "content": "Pekâlâ, bakalım elimizde ne varmış..."
+    },
+    {
+      "id": 11,
+      "content": "Boş arsa, kimsenin yanlışlıkla içeri girmesini önlemek için her türlü uyarı tabelası ve güvenlik şeridiyle çevrilmişti..."
+    },
+    {
+      "id": 12,
+      "content": "... Tam altından eğilip geçmek için şeritleri tutmaya uzanmıştık ki..."
+    },
+    {
+      "id": 13,
+      "model": "휴고",
+      "teller": "???",
+      "title": "???",
+      "content": "Ahbap, hey! Ahbap!!!"
+    },
+    {
+      "id": 14,
+      "content": "... bir ses yankılandı ve bizi olduğumuz yerde durdurdu."
+    },
+    {
+      "id": 15,
+      "model": "싱클레어",
+      "content": "He? ... Yani, ne var?"
+    },
+    {
+      "id": 16,
+      "model": "휴고",
+      "teller": "Abartılı Fixer",
+      "title": "???",
+      "content": "Tamam, neyin içine daldığınızı bilmiyor gibi göründüğünüz için size iyi davranacağım. Burası yasak bölge, tamam mı? Yasak!"
+    },
+    {
+      "id": 17,
+      "model": "휴고",
+      "teller": "Abartılı Fixer",
+      "title": "???",
+      "content": "Sadece benim gibi ve burada toplanan diğerleri gibi Fixer'lara özel, anladınız mı? F-İ-X-E-R. Sivillerin operasyon alanına girmesi yasak! Vay canına, şu P Corp. tayfası çevre güvenliği konusunda amma savsakmış."
+    },
+    {
+      "id": 18,
+      "model": "싱클레어",
+      "content": "Bir dakika, bunu söylerken neden bana baktın? Neden—"
+    },
+    {
+      "id": 19,
+      "model": "돈키호테",
+      "content": "Oo, güvenliğimiz için mi endişeleniyorsun? Tasalanma, iyi adam! Tasalanma!"
+    },
+    {
+      "id": 20,
+      "model": "돈키호테",
+      "content": "Fixer olmayabiliriz, lakin içinde yanan o cesur adalet ateşi bizim yüreğimizde de aynı parlaklıkta yanmaktadır! Andolsun ki bunu görmek uğruna ölümü bile göze almaya hazırız!"
+    },
+    {
+      "id": 21,
+      "content": "Don Quixote kendinden emin bir şekilde uyarı şeridinin üzerinden atlayıp boş arsaya doğru koşuşturdu."
+    },
+    {
+      "id": 22,
+      "model": "휴고",
+      "teller": "Abartılı Fixer",
+      "title": "???",
+      "content": "H-hey...! Nereye daldığının farkında mısın sen—"
+    },
+    {
+      "id": 23,
+      "model": "돈키호테",
+      "content": "Dinleyin! Biz de tıpkı sizin gibi bir sözleşme üzerine geldik! La Manchaland'in kökünü kazıma sözleşmesi için!"
+    },
+    {
+      "id": 24,
+      "model": "해결사들",
+      "teller": "Fixer Kalabalığı",
+      "title": "???",
+      "content": "……."
+    },
+    {
+      "id": 25,
+      "content": "Boş arsadaki herkesin dönüp bize baktığını neredeyse duyabiliyordum."
+    },
+    {
+      "id": 26,
+      "content": "Gözlerindeki bakışa pek dostane denemezdi; hatta gelişimizden duydukları tedirginlik apaçık ortadaydı."
+    },
+    {
+      "id": 27,
+      "content": "Tam o sırada, devasa bir silah taşıyan Fixer'lardan biri bize doğru adımladı."
+    },
+    {
+      "id": 28,
+      "model": "혈귀사냥꾼",
+      "teller": "Ürkütücü Fixer",
+      "title": "???",
+      "content": "Av için mi buradasınız? Sizi veletler?"
+    },
+    {
+      "id": 29,
+      "model": "휴고",
+      "teller": "Abartılı Fixer",
+      "title": "???",
+      "content": "Şey... ımm... Ah, ah be! Kafam işte, silahlarımın bakımını yapmayı unutmuşum. Bununla uğraşacak vaktim yok! Ben en iyisi, şey, gidip onu halledeyim şimdi! Görüşürüz!"
+    },
+    {
+      "id": 30,
+      "content": "Belli ki boyundan büyük işlere kalkışan o sinir bozucu herif, dev cüsseli Fixer lafa girince apar topar uzaklaştı..."
+    },
+    {
+      "id": 31,
+      "content": "... diğer Fixer'lar da birazdan ne olacağını biliyorlarmış gibi başlarını iki yana salladılar."
+    },
+    {
+      "id": 32,
+      "model": "혈귀사냥꾼",
+      "teller": "Ürkütücü Fixer",
+      "title": "???",
+      "content": "Belli ki bir Birlik'e bağlı Fixer değilsiniz, adı sanı azıcık bile duyulmuş bir Ofis'ten olmadığınız da apaçık ortada..."
+    },
+    {
+      "id": 33,
+      "model": "혈귀사냥꾼",
+      "teller": "Ürkütücü Fixer",
+      "title": "???",
+      "content": "Bu çapulcu beleşçilerden daha kaç tanesini aramıza alacağız? Birkaç tane daha kabul edersek, ödül parasından payımıza kala kala tek bir Ahn düşecek."
+    },
+    {
+      "id": 34,
+      "model": "히스클리프",
+      "content": "... Şimdiden kaşınan şu lanet heriflerle uğraşacağız, öyle mi?"
+    },
+    {
+      "id": 35,
+      "model": "돈키호테",
+      "content": "Kıyafetlerindeki amblemlerde açıkça \"Fanghunt Ofisi\" yazıyor, lakin... diş avlamak demek oluyor ki..."
+    },
+    {
+      "id": 36,
+      "model": "혈귀사냥꾼",
+      "teller": "Ürkütücü Fixer",
+      "content": "Daha önce kanlı canlı birini gördünüz mü hiç?"
+    },
+    {
+      "id": 37,
+      "model": "돈키호테",
+      "content": "Rica ederim, neyi gördük mü?"
+    },
+    {
+      "id": 38,
+      "model": "혈귀사냥꾼",
+      "teller": "Ürkütücü Fixer",
+      "content": "Kan İblislerini."
+    },
+    {
+      "id": 39,
+      "model": "이스마엘",
+      "content": "Kan İblisleri mi? Bir dakika, bu sözleşmede Kan İblisleriyle mi uğraşıyoruz?"
+    },
+    {
+      "id": 40,
+      "model": "뫼르소",
+      "content": "Bu sözleşmede herhangi bir Kan İblisi unsurunun bulunduğuna dair bilgilendirilmedik."
+    },
+    {
+      "id": 41,
+      "model": "혈귀사냥꾼",
+      "teller": "Ürkütücü Fixer",
+      "content": "Şu hale bak. Hepsi de zır cahil amatörler."
+    },
+    {
+      "id": 42,
+      "model": "혈귀사냥꾼",
+      "teller": "Ürkütücü Fixer",
+      "content": "Sizin gibi aptalların sırf biraz para ve şöhret uğruna bir sözleşmeyi kapmak için koşturmasını izlemek kanımı kaynatıyor. Sadece ava engel olmakla kalmıyor, bu işin bütün keyfini de kaçırıyorsunuz."
+    },
+    {
+      "id": 43,
+      "model": "로쟈",
+      "content": "Ne dedin sen? Gözünü parada tutmanın nesi yanlışmış?"
+    },
+    {
+      "id": 44,
+      "model": "싱클레어",
+      "content": "Rodya, sanırım onlar sadece sözleşme ödülü için burada değiller..."
+    },
+    {
+      "id": 45,
+      "model": "오티스",
+      "content": "Hm, evet. Bu vaka onlar için özel bir anlam taşıyor gibi görünüyor. İnançlarının peşinden giden ahmaklarla uğraşmak, para hırsıyla hareket eden basit kafalılardan çok daha zahmetlidir."
+    },
+    {
+      "id": 46,
+      "model": "혈귀사냥꾼",
+      "content": "Kan İblisleriyle uğraşmanın ne demek olduğunu bile bilmeyen bu aptallarla aynı operasyonda yer almayı reddediyorum."
+    },
+    {
+      "id": 47,
+      "model": "료슈",
+      "content": "K.Ş.L.Ç."
+    },
+    {
+      "id": 48,
+      "model": "혈귀사냥꾼",
+      "content": "Siz amatörlere yüz vermekten kaçınmak istesem de merakıma yenik düştüğümü itiraf edeceğim. Az önce bana ne dedi o?"
+    },
+    {
+      "id": 49,
+      "model": "싱클레어",
+      "content": "Kapa şu lanet çeneni, seni kibirli—!"
+    },
+    {
+      "id": 50,
+      "model": "료슈",
+      "content": "... \"Kapa şu laf çukurunu, çirkin\" demek istedi."
+    },
+    {
+      "id": 51,
+      "model": "싱클레어",
+      "content": "Oo...!"
+    },
+    {
+      "id": 52,
+      "model": "홍루",
+      "content": "Görünüşe göre bu yoruma biraz kişisel duygularını da katmışsın~"
+    },
+    {
+      "id": 53,
+      "model": "료슈",
+      "content": "Ama seninki de fena değildi. Heh."
+    },
+    {
+      "id": 54,
+      "model": "싱클레어",
+      "content": "H-her neyse! Bu bizim ilk Kan İblisi sözleşmemiz değil, biliyor musunuz? Çok sayılmasa da daha önce onlarla uğraştık! S-sizin tarafınızdan böyle küçümsenmeyi hak etmiyoruz! Hiçbirimiz!"
+    },
+    {
+      "id": 55,
+      "model": "싱클레어",
+      "content": "……."
+    },
+    {
+      "id": 56,
+      "model": "싱클레어",
+      "content": "... En azından dövüşmek söz konusu olduğunda..."
+    },
+    {
+      "id": 57,
+      "model": "로쟈",
+      "content": "Harika bir cevaptı ama o tereddütten dolayı birkaç puan kırıyorum..."
+    },
+    {
+      "id": 58,
+      "model": "혈귀사냥꾼",
+      "content": "Demek bu ilk işiniz değil, ha? O zaman gösterin bakalım neyiniz var. Bakalım sadece lafta mısınız, yoksa gerçek bir av için hazır 'gerçek avcılar' mısınız."
+    },
+    {
+      "id": 59,
+      "model": "히스클리프",
+      "content": "Ne— Haah... Dostum, cidden bunu yapacak mıyız? Burada mı? Daha içeri adımımızı bile atmadan? İzinlerimiz falan her şeyimiz var diyorum!"
+    },
+    {
+      "id": 60,
+      "model": "혈귀사냥꾼",
+      "content": "Bebeklik etme. Seni ağlayarak eve göndermeye yetecek kadar canını yakacağım. Kırık bir kol ve bacak seni ikna eder mi?"
+    },
+    {
+      "id": 61,
+      "model": "혈귀사냥꾼",
+      "content": "Eve giden trende bize teşekkür edeceksiniz. Bir kol ve bir bacağın, bir Kan İblisi tarafından vahşice kanınızın emilmesinden çok daha kabul edilebilir kayıplar olduğunu söyleyebilirim."
+    }
+  ]
+}

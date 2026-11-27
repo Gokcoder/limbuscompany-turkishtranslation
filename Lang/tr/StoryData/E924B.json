@@ -1,0 +1,660 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "content": "<color=#ffffff><i>\"Herkes böyle yaşıyorsa, o zaman benim hayatım... fotoğraflarım da...\"</color></i>"
+    },
+    {
+      "id": 1,
+      "place": "Derinliklerin Mirror Dungeon'ı",
+      "model": "단테",
+      "content": "<Demek burası da S Corp.... değil mi?>"
+    },
+    {
+      "id": 2,
+      "model": "이상",
+      "content": "Memleketimi andırıyor... ancak buradaki manzara, hatıralarımda yer edenlerden çok daha iç karartıcı."
+    },
+    {
+      "id": 3,
+      "content": "\"İç karartıcı\" demek yerindeydi. Dungeon'ın girişinden S Corp. sokaklarına adım attığımızda bizi, S Corp. temalı bir perili köşkte görmeyi bekleyeceğim türden çarpık ve tekinsiz bir manzara karşıladı."
+    },
+    {
+      "id": 4,
+      "model": "돈키호테",
+      "content": "İnsan yaşamına pek de elverişli olmayan, evvelce sanılandan çok daha harabe bir diyar burası. Hakikaten bu topraklarda insanların mesken tuttuğunu mu söylersin?"
+    },
+    {
+      "id": 5,
+      "model": "료슈",
+      "content": "Gerçekten mi? Bence gayet havalı bir havası var."
+    },
+    {
+      "id": 6,
+      "model": "로쟈",
+      "content": "Havası batsın, burada gözümü bile kırpabileceğimi sanmıyorum."
+    },
+    {
+      "id": 7,
+      "model": "뉴김삿갓",
+      "content": "Ezilenlerin hayatı binbir dert ve on katı çileyle kuşatılmıştı. Mesken tuttukları sokaklar da bu hakikati yansıtıyor."
+    },
+    {
+      "id": 8,
+      "model": "뉴김삿갓",
+      "content": "Buradaki halkın yaşamaya devam etme iradesini nasıl bulabildiğini nice kez hayretle tefekkür etmiştim."
+    },
+    {
+      "id": 9,
+      "content": "... Kim'in yüzüne çökmeye başlayan gölge, etrafına bakınırken hâlâ orada duruyordu."
+    },
+    {
+      "id": 10,
+      "content": "Eğer Distortion, Kim'in dediği gibi baktığı kişilerin derinliklerini açığa çıkarıyorsa..."
+    },
+    {
+      "id": 11,
+      "content": "Belki de S Corp., Kim'in gözlerine tam olarak böyle yansıyordur."
+    },
+    {
+      "id": 12,
+      "model": "뉴김삿갓",
+      "content": "Göklerin lekesiz bir maviye büründüğü ve Danışman'dan bir emir gelmediği günlerde, şu <ruby=saz damlı ev>choga</ruby>'nın çatısına tırmanır, sırtüstü uzandığımda altımdaki sazların hışırtısını hissederdim."
+    },
+    {
+      "id": 13,
+      "model": "뉴김삿갓",
+      "content": "... Buranın yalnızca bana ait bir sığınak olduğunu sanırdım, lakin bu aynalı dünyada benden önce yürüyen bir başkası varmış."
+    },
+    {
+      "id": 14,
+      "content": "Onunla birlikte choga'nın sazdan çatısına doğru başımı kaldırıp baktım."
+    },
+    {
+      "id": 15,
+      "content": "Altında..."
+    },
+    {
+      "id": 16,
+      "model": "뉴김삿갓",
+      "content": "Karanlık bir tünelden geçtim... Ve şimdi kendimi, başımı gövdemden ayıracak olan kişinin karşısında görüyorum."
+    },
+    {
+      "id": 17,
+      "content": "Binanın yanında dimdik duran, saman çatıdaki adama meydan okurcasına yukarı bakan bir silüet vardı."
+    },
+    {
+      "id": 18,
+      "model": "뉴김삿갓",
+      "content": "... Im Gyeong-eop."
+    },
+    {
+      "id": 19,
+      "place": "S Corp. Backstreet'leri, Geçmiş",
+      "model": "임경업",
+      "content": "... Evde misin?"
+    },
+    {
+      "id": 20,
+      "model": "김삿갓과거",
+      "content": "......."
+    },
+    {
+      "id": 21,
+      "model": "임경업",
+      "content": "Evde misin, diye sordum."
+    },
+    {
+      "id": 22,
+      "model": "김삿갓과거",
+      "content": "... Ne tuhaf bir ziyaretçim var böyle."
+    },
+    {
+      "id": 23,
+      "model": "김삿갓과거",
+      "content": "Evin beyini arıyorsan neden ön kapıdan seslenmiyorsun? Yanlış ağaca havlayan bir köpek gibi davranma—hiç yakışık almıyor."
+    },
+    {
+      "id": 24,
+      "model": "임경업",
+      "content": "Köpek mi...? Ciddi misin sen..."
+    },
+    {
+      "id": 25,
+      "model": "임경업",
+      "content": "Orada, çatıda yayıldığını <i>görebiliyorum</i>. Kör gibi kapıyla konuşacak değilim ya."
+    },
+    {
+      "id": 26,
+      "model": "김삿갓과거",
+      "content": "Bugün bir tür büyüye mi tutuldu acaba?"
+    },
+    {
+      "id": 27,
+      "model": "김삿갓과거",
+      "content": "Böylesine tuhaf bir hadisenin peş peşe iki kez vuku bulması... Bana sorarsan, büyücü bir ruhun işi."
+    },
+    {
+      "id": 28,
+      "model": "임경업",
+      "content": "Birinin halini hatırını sormanın nesi \"büyülü\"ymüş?"
+    },
+    {
+      "id": 29,
+      "model": "김삿갓과거",
+      "content": "Tuhaf değil mi? Saygıdeğer şirketimizin yüce ve asil bir Askerî Komiseri'nin, sırf aşağılık bir paralı askerin \"halini hatırını sormak\" için bizzat ayağına kadar gelmesi?"
+    },
+    {
+      "id": 30,
+      "model": "임경업",
+      "content": "... Beni tanıyor musun?"
+    },
+    {
+      "id": 31,
+      "model": "김삿갓과거",
+      "content": "Heh heh... Şakadan da ne güzel anlıyor!"
+    },
+    {
+      "id": 32,
+      "model": "김삿갓과거",
+      "content": "Savaşçı Zırhı kuşanmış halde ilerliyor, yine de şiddet beklemiyor... İki elli dev bir kılıcı iblis yakşa gibi savuruyor, yine de düşmanca bir niyet beslemiyor..."
+    },
+    {
+      "id": 33,
+      "model": "김삿갓과거",
+      "content": "Eee, meşhur Im ailesinden İlkeli Askerî Komiser Gyeong-eop'tan başka kim olabilir ki!"
+    },
+    {
+      "id": 34,
+      "model": "임경업",
+      "content": "Abartılı konuşmayı pek seviyorsun anlaşılan. \"İlkeli\" gibi böylesine görkemli bir unvanla övülmeyi hak edecek kadar asil değilim—"
+    },
+    {
+      "id": 35,
+      "model": "김삿갓과거",
+      "content": "Ah ah, iltifat değildi. Bakın Komiser, buna \"kinayeli övgü\" derler; sizi över gibi yapıp yeriyorum, zira o pek kıymetli ilkelerinize öylesine bağlısınız ki, onlara ihanet etmektense mantıksız davranmayı yeğlersiniz."
+    },
+    {
+      "id": 36,
+      "model": "김삿갓과거",
+      "content": "İkinci Derece rütbeli bir subayda bu tür bir atışmaya girecek nüktedanlık yok mudur?"
+    },
+    {
+      "id": 37,
+      "model": "임경업",
+      "content": "......."
+    },
+    {
+      "id": 38,
+      "model": "김삿갓과거",
+      "content": "Yoksa, dedikleri gibi \"haddimi mi aştım\"?"
+    },
+    {
+      "id": 39,
+      "place": "Derinliklerin Mirror Dungeon'ı",
+      "model": "이스마엘",
+      "content": "... Siz ikiniz <i>arkadaşsınız</i>, değil mi?"
+    },
+    {
+      "id": 40,
+      "model": "뉴김삿갓",
+      "content": "Bu ilk karşılaşmamızdı. Yani hayır, tam o anda değildik."
+    },
+    {
+      "id": 41,
+      "model": "이스마엘",
+      "content": "Biliyorum, sadece onun yerinde olsaydım, böylesine berbat bir ilk izlenimden sonra seninle asla arkadaş olmazdım diyorum."
+    },
+    {
+      "id": 42,
+      "model": "이스마엘",
+      "content": "Sürekli damarıma basan biriyle arkadaş olmayı hayal bile edemiyorum..."
+    },
+    {
+      "id": 43,
+      "model": "홍루",
+      "content": "Hehe, belki de. Ama insanlar dikenli karakterlerden hoşlanıyorlarsa böyle kişiliklerde dostluk <i>bulabiliyor</i>!"
+    },
+    {
+      "id": 44,
+      "model": "홍루",
+      "content": "Bizim aramızda da dostların var, değil mi?"
+    },
+    {
+      "id": 45,
+      "model": "이스마엘",
+      "content": "... *öhö* Şey... tamam, haklısın. Sanırım benim de insanların damarına basma huyum var biraz..."
+    },
+    {
+      "id": 46,
+      "model": "이스마엘",
+      "content": "Ama yine de! Umarım benim konuşma tarzımı onun şu ukala, laf sokan, kelime oyunlarıyla dolu—"
+    },
+    {
+      "id": 47,
+      "model": "뉴김삿갓",
+      "content": "Şey... İçinde yaşadığımız dünya uçsuz bucaksız ve çeşit çeşit insanla dolu. Etrafının bu kadar nev-i şahsına münhasır karakterle çevrili olmasını şans say."
+    },
+    {
+      "id": 48,
+      "model": "뉴김삿갓",
+      "content": "Aynı şans sayesinde o da şakamı iyi karşıladı ve kafamı kesmeye çalışmakla karşılık vermedi."
+    },
+    {
+      "id": 49,
+      "place": "S Corp. Backstreet'leri, Geçmiş",
+      "model": "임경업",
+      "content": "Haddini aştığın <i>doğru</i>, evet... Ama aşacağını biliyordum, o yüzden mesele etmeyeceğim. Yine de itiraf etmeliyim ki, sivri dilin hakkındaki söylentiler seni anlatmakta yetersiz kalıyormuş."
+    },
+    {
+      "id": 50,
+      "model": "임경업",
+      "content": "Sokaklarda Kim <ruby=bambu yağmur şapkası>Lib</ruby> dedikleri bir adamdan söz edilir. Bir zamanlar Kalem yolundan gitmeye niyetlenmiş, ancak atalarının günahlarını fark edince kendini Backstreet'lere sürgün etmiş bir adam."
+    },
+    {
+      "id": 51,
+      "model": "임경업",
+      "content": "Yine de sırf irade gücü, sıkılmış dişler ve yaralı bir yürekle, Kılıç yolunda Nest'e giden başka bir patika bulmuş. Hem de Sağ Devlet Danışmanı'nın yeminli muhafızı olarak."
+    },
+    {
+      "id": 52,
+      "model": "임경업",
+      "content": "O kişi sensin, değil mi?"
+    },
+    {
+      "id": 53,
+      "model": "김삿갓과거",
+      "content": "Bunca abartılı övgüye rağmen hakikat şu ki, insan doğramayı geçerli bir yaşam biçimi olarak buldum, hepsi bu."
+    },
+    {
+      "id": 54,
+      "model": "김삿갓과거",
+      "content": "Varsa iltifatlarınızı Sağ Devlet Danışmanı'na yöneltin lütfen. Ben yalnızca doğru ellere düşmüş bir kasap bıçağından ibaretim."
+    },
+    {
+      "id": 55,
+      "model": "임경업",
+      "content": "Ah, ah. İltifat değil. Sadece sokaktaki söylenti."
+    },
+    {
+      "id": 56,
+      "model": "김삿갓과거",
+      "content": "Ha... Çabuk öğreniyorsun."
+    },
+    {
+      "id": 57,
+      "model": "김삿갓과거",
+      "content": "Adımı öyle süslü okumayı da bırak lütfen. Bu kibirli pozların sana doğuştan geldiğini sanmanı izlemek zaten yeterince acı verici. Basit tut ve sadece \"Bambu Şapkalı Kim\" de, teşekkürler."
+    },
+    {
+      "id": 58,
+      "model": "임경업",
+      "content": "Ha ha... Ve çizginin dışına taşmaya devam ediyor."
+    },
+    {
+      "id": 59,
+      "model": "김삿갓과거",
+      "content": "Çizgide kalmaktansa soğuk ve ölü bir ceset olmayı yeğlerim. Bana biraz merhamet gösterin, ey yüce kişi."
+    },
+    {
+      "id": 60,
+      "model": "임경업",
+      "content": "Buraya kadar sırf her ufak kabahatini ve görgüsüzlüğünü cezalandırmak için gelseydim, bu sürükleyici sohbet bizi buraya getirmeden önce seni yere serer, ikiye üç parçaya bölerdim."
+    },
+    {
+      "id": 61,
+      "model": "김삿갓과거",
+      "content": "Hım!"
+    },
+    {
+      "id": 62,
+      "model": "임경업",
+      "content": "O yüzden çizginin dışında gezinmeye gönül rahatlığıyla devam et. Ama karşılığında, birkaç sorumu yanıtlar mısın?"
+    },
+    {
+      "id": 63,
+      "model": "임경업",
+      "content": "Bir süredir seni uzaktan izliyorum da..."
+    },
+    {
+      "id": 64,
+      "model": "김삿갓과거",
+      "content": "Gerçekten mi? Birini gizlice takip etmek pek ilkeli bir davranış değil."
+    },
+    {
+      "id": 65,
+      "place": "Derinliklerin Mirror Dungeon'ı",
+      "model": "히스클리프",
+      "content": "... Ondan sonra sana sağlam bir kötek atmadığına emin misin?"
+    },
+    {
+      "id": 66,
+      "model": "뉴김삿갓",
+      "content": "Hayır. Gerçekten bir muamma, değil mi?"
+    },
+    {
+      "id": 67,
+      "model": "뉴김삿갓",
+      "content": "Hem bana \"çizginin dışında gezinmeye devam etmem\" için serbestlik tanımıştı. Böylesi bir nezaket teklifini vicdanen geri çeviremezdim. Gerçi hiçbir zaman çevirmem ya."
+    },
+    {
+      "id": 68,
+      "model": "그레고르",
+      "content": "Kelimelerle aran gerçekten iyi... Dinleyicinin sinirine dokunmanın yolunu iyi biliyorsun, ha?"
+    },
+    {
+      "id": 69,
+      "model": "이상",
+      "content": "Belki de; lakin böylesi şakalar, sıkı bir karşılıklı bağa sahip dostluklar arasında beklenmez mi?"
+    },
+    {
+      "id": 70,
+      "model": "이스마엘",
+      "content": "Henüz pek arkadaş gibi görünmüyorlar ama..."
+    },
+    {
+      "id": 71,
+      "model": "이스마엘",
+      "content": "Pekâlâ, seni neden izlediğini anlatmak ister misin?"
+    },
+    {
+      "id": 72,
+      "model": "뉴김삿갓",
+      "content": "Ah... Eski bir eğlence olan taş atma işiyle meşguldüm."
+    },
+    {
+      "id": 73,
+      "model": "이상",
+      "content": "Ah, şu <ruby=taş atma oyunu>Sukjeon?</ruby> oyunundan mı bahsediyorsun?"
+    },
+    {
+      "id": 74,
+      "model": "뉴김삿갓",
+      "content": "Onu Dano şenliklerine sakla. Ben gelip geçenlere taş atıyordum."
+    },
+    {
+      "id": 75,
+      "model": "돈키호테",
+      "content": "Yazıklar olsun sana! Bu pek yanlış bir ameldir, beyefendi!"
+    },
+    {
+      "id": 76,
+      "model": "뉴김삿갓",
+      "content": "Sanırım öyle...? Bilhassa <ruby=kemik>Ppeyo</ruby> ve <ruby=et>Sal</ruby> ahalisi bundan pek hoşnutsuz oldu. Hoşnutsuzluklarını da gizlemeye hiç çalışmadılar."
+    },
+    {
+      "id": 77,
+      "model": "뉴김삿갓",
+      "content": "Lakin <ruby=kan>Pi</ruby> ve ezilenler bir dereceye kadar beni destekledi. İçlerini rahatlattığını düşündüler."
+    },
+    {
+      "id": 78,
+      "model": "뉴김삿갓",
+      "content": "Hoh, ne acayip. O vakit bu doğru bir amel midir, yoksa doğru olmayan bir amel midir?"
+    },
+    {
+      "id": 79,
+      "model": "돈키호테",
+      "content": "Hımm...? Ppyeo...? Sal...? Tasvir ettiğin bu şeyler de ne ola ki?"
+    },
+    {
+      "id": 80,
+      "model": "뉴앵두",
+      "content": "S Corp.'un diğer adının Salpippyeo Tarım Endüstrileri olduğu herkesçe bilinen bir gerçektir."
+    },
+    {
+      "id": 81,
+      "model": "뉴앵두",
+      "content": "Şehrin genel tarım ve hayvancılık endüstrisinde uzmanlaşmış bir Wing olarak, sorumluluklarının enginliği ve derinliği böyle bir iş bölümünü zorunlu kılmıştır."
+    },
+    {
+      "id": 82,
+      "model": "뉴앵두",
+      "content": "Dolayısıyla 19. Bölge, endüstrinin farklı kollarından sorumlu üç Saray Dairesi'ne ayrılmıştır: sırasıyla et, kan ve kemik anlamına gelen Sal, Pi ve Ppyeo."
+    },
+    {
+      "id": 83,
+      "model": "이상",
+      "content": "Sal, pirinç ve diğer tahılların ekiminden; Ppyeo, et ve hayvancılıktan sorumludur..."
+    },
+    {
+      "id": 84,
+      "model": "이상",
+      "content": "... Pi ise her ikisinin de teknolojik boyutlarından sorumludur."
+    },
+    {
+      "id": 85,
+      "model": "뉴앵두",
+      "content": "Bir zamanlar S Corp.'ta ter dökmüş bir bilim insanı ve araştırmacı olarak, Pi'nin maruz kaldığı zulmü bizzat hissetmiş olmalısın."
+    },
+    {
+      "id": 86,
+      "model": "뉴앵두",
+      "content": "Bu üçlünün denge için tasarlandığına, istendiğinde birbirine destek olacağına ve gerektiğinde birbirini dizginleyeceğine inanılırdı. Bir zamanlar adil ve sürdürülebilir bir S Corp. inşa etme vaadiydi bu."
+    },
+    {
+      "id": 87,
+      "model": "뉴앵두",
+      "content": "Ne yazık ki geçmişin asil niyetleri artık lekelenmiş durumda; üçlü, açgözlülüğün kör ettiği, üçgenin zirvesini ele geçirmek için onura değil ihanete ve kahpeliğe bel bağlayan üç kavgacı vurguncu çetesine yozlaştı."
+    },
+    {
+      "id": 88,
+      "model": "뉴앵두",
+      "content": "Etin müridi Baş Devlet Danışmanı makamını kapar ve halk açlıktan kırılırken pirinci tekeline alır;"
+    },
+    {
+      "id": 89,
+      "model": "이상",
+      "content": "Bir zamanlar Sağ Devlet Danışmanı olan kemiğin müridi, Sal'a yaltaklanır ve Sol Devlet Danışmanı koltuğuna yükselir;"
+    },
+    {
+      "id": 90,
+      "model": "뉴앵두",
+      "content": "Böylesi hayasız bir kumpas halkın kendi gönlünce toprağı sürmesine bile izin vermeyince, sokaklar acı dolu ıstırap feryatlarıyla dolar taşar."
+    },
+    {
+      "id": 91,
+      "model": "이상",
+      "content": "Böylece halk, çengele asılı kanı süzülen birer besi hayvanına dönerken, kemik ve et birer bir deri kalmış ölü gibi işbirliği yapar."
+    },
+    {
+      "id": 92,
+      "model": "뉴김삿갓",
+      "content": "Et ile kemiğin ayrılmasını talep edip ikisini de dize getirecek olan kimdir?"
+    },
+    {
+      "id": 93,
+      "model": "뉴김삿갓",
+      "content": "... S Corp. sokaklarında yürürken sıkça duyulan bir şiir."
+    },
+    {
+      "id": 94,
+      "model": "돈키호테",
+      "content": "Hoh... Oho..."
+    },
+    {
+      "id": 95,
+      "model": "돈키호테",
+      "content": "O halde taşlarınla hedef aldığın kimseler..."
+    },
+    {
+      "id": 96,
+      "model": "뉴김삿갓",
+      "content": "İnsan değillerdi. Sıçanlardı."
+    },
+    {
+      "id": 97,
+      "model": "돈키호테",
+      "content": "Sıçanlar mı...?"
+    },
+    {
+      "id": 98,
+      "place": "S Corp. Backstreet'leri, Geçmiş",
+      "model": "김삿갓과거",
+      "content": "Ah evet, Danışman sıçanlardan nefret eder. Onları ezmek istiyorsan uzaktan durdurmak çok daha iyidir."
+    },
+    {
+      "id": 99,
+      "model": "임경업",
+      "content": "Tesadüfen bu sıçanların... halkın hakkı olanı daha iyi aşırmak için Kraliyet Sarayı'na sızma gibi bir alışkanlığı olabilir mi?"
+    },
+    {
+      "id": 100,
+      "model": "김삿갓과거",
+      "content": "... Kesinlikle ağır bir kleptomani hastalığından muzdaripler."
+    },
+    {
+      "id": 101,
+      "model": "임경업",
+      "content": "Yani tam bir klepto<i>sıçan</i> olduğunu bilerek, sırf yere kapaklanıp tökezlesin diye bilerek ayağına taş attın öyle mi?"
+    },
+    {
+      "id": 102,
+      "model": "김삿갓과거",
+      "content": "Eh, etrafta cirit atan sıçanlar görünce kendimi tutamayıp böyle tepki verdim işte."
+    },
+    {
+      "id": 103,
+      "model": "임경업",
+      "content": "... Pffft."
+    },
+    {
+      "id": 104,
+      "model": "김삿갓과거",
+      "content": "Komik bulduğun bir şey mi var? Varsa söyle, şu sıralar iyi bir kahkahaya ihtiyacım var."
+    },
+    {
+      "id": 105,
+      "model": "임경업",
+      "content": "Sadece tüm kalbimle minnettarlığımı sunuyorum, hepsi bu."
+    },
+    {
+      "id": 106,
+      "model": "임경업",
+      "content": "Yolsuzluğu açığa çıkanlar kızıl Ohra bağlarını tereddütsüz kabul etmelidir. O pahalı protezleriyle kaçmaya cüret etmeleri... Adamlarım onları yakalamakta epey zorlanıyordu... ta ki şimdiye dek."
+    },
+    {
+      "id": 107,
+      "model": "김삿갓과거",
+      "content": "Eh, eğer niyetin buysa, yakınlarda bir yere bir şükran nişanesi bırakabilirsin. Belki <i>tesadüfen</i> yerden alırım... <i>Gerçek</i> haşerelerle kaynayan zindanlara atılmak istemem."
+    },
+    {
+      "id": 108,
+      "model": "임경업",
+      "content": "Ah, ben de tam olarak öyle yapacaktım."
+    },
+    {
+      "id": 109,
+      "model": "김삿갓과거",
+      "content": "...?"
+    },
+    {
+      "id": 110,
+      "model": "임경업",
+      "content": "Peki, ne zaman kılıç olmayı bırakıp yeniden insan olacaksın?"
+    },
+    {
+      "id": 111,
+      "model": "김삿갓과거",
+      "content": "Ne?"
+    },
+    {
+      "id": 112,
+      "model": "임경업",
+      "content": "Mesain ne zaman bitiyor?"
+    },
+    {
+      "id": 113,
+      "model": "임경업",
+      "content": "Gördüğüm kadarıyla, Sağ Devlet Danışmanı için görev başındayken diline bir damla bile içki sürecek türden biri değilsin."
+    },
+    {
+      "id": 114,
+      "model": "임경업",
+      "content": "Tekrar insan olduğunda bu choga'ya dön. Teşekkür niyetine sana bir içki ısmarlayacağım."
+    },
+    {
+      "id": 115,
+      "model": "김삿갓과거",
+      "content": "... Hah!"
+    },
+    {
+      "id": 116,
+      "place": "Derinliklerin Mirror Dungeon'ı",
+      "model": "뉴김삿갓",
+      "content": "Eğlenceli biriymiş, hım?"
+    },
+    {
+      "id": 117,
+      "model": "뉴앵두",
+      "content": "Hocam, o zaman sık sık sevgiyle bahsettiğiniz şu \"dostunuz\"—"
+    },
+    {
+      "id": 118,
+      "model": "뉴김삿갓",
+      "content": "Doğru. S Corp.'ta geride bıraktığım bir içki arkadaşı olarak ondan birkaç kez bahsetmemiş miydim?"
+    },
+    {
+      "id": 119,
+      "model": "뉴김삿갓",
+      "content": "İtiraf etmeliyim ki bu ilişkiyi son derece ilginç buldum—\"Sal\" fraksiyonundan bir Askerî Komiser'in, \"Pi\" fraksiyonundan olan Sağ Devlet Danışmanı'nın korumasıyla samimiyet kurmasını."
+    },
+    {
+      "id": 120,
+      "model": "뉴앵두",
+      "content": "Y-yine de o \"dostunuzun\" S Corp.'un bir Askerî Komiseri'nden başkası olmadığını bilmiyordum...!"
+    },
+    {
+      "id": 121,
+      "content": "Aeng-du'nun gözleri şaşkınlıkla irileşmiş, sesi farkında olmadan yükselmişti."
+    },
+    {
+      "id": 122,
+      "model": "뉴앵두",
+      "content": "İkinci Derece bir yetkiliyle, üstelik Wing'in yüksek rütbeli çalışanlarına komuta eden bir askerî subayla bağlarınız olduğunu yeni duyuyorum..."
+    },
+    {
+      "id": 123,
+      "model": "뉴김삿갓",
+      "content": "Şey, ben de Birinci Derece olan Sağ Devlet Danışmanı'nın hizmetindeydim <i>hani</i>, malum."
+    },
+    {
+      "id": 124,
+      "model": "뉴앵두",
+      "content": "Ş-şey, orası doğru olabilir ama..."
+    },
+    {
+      "id": 125,
+      "model": "뉴김삿갓",
+      "content": "... Yine de yanında böylesine güçlü bir dostu olan benim, nasıl olup da S Corp.'tan sürgün edildiğimi bilmek istiyorsun, değil mi?"
+    },
+    {
+      "id": 126,
+      "model": "뉴앵두",
+      "content": "... Evet. Böylesine mühim meseleler hakkındaki sessizliğiniz yüzünden sizi başkalarına ketum biri olarak tanıtır olmuştum, Hocam."
+    },
+    {
+      "id": 127,
+      "model": "뉴앵두",
+      "content": "Blade Lineage'ı yuvamız bellemiştik, zira S Corp. bize Lineage'dan başka bir yuva sunmamıştı. Ama siz, Hocam..."
+    },
+    {
+      "id": 128,
+      "model": "뉴김삿갓",
+      "content": "... Anlatmaktansa göstermeyi yeğlerim. İlerleyelim mi?"
+    },
+    {
+      "id": 129,
+      "model": "뉴김삿갓",
+      "content": "Bu efsunlu mekân, iyi ya da kötü tüm geçmişimi gün yüzüne çıkarmaya kararlı görünüyor. Zamanı gelince her şey açığa çıkacaktır."
+    },
+    {
+      "id": 130,
+      "content": "Kim, yoluna devam etmeden önce gözlerinde bir tutam yalnızlıkla etrafına bakındı."
+    },
+    {
+      "id": 131,
+      "content": "... Tek kelime etmeden peşinden gittik."
+    }
+  ]
+}

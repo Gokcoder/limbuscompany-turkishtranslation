@@ -1,0 +1,470 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "8. Bölge Backstreet'leri",
+      "model": "단테",
+      "content": "<Hı? Bu uğursuz metalik ses de ne…?>"
+    },
+    {
+      "id": 1,
+      "model": "이상",
+      "content": "Çanların sesi… Normalde berraklığıyla öne çıkan, başka hiçbirine benzemeyen bir tınıya sahip çanlar."
+    },
+    {
+      "id": 2,
+      "model": "이상",
+      "content": "Bu çan bulanık çalıyor, sanki ufuktaki bir uğursuzluğun habercisiymiş gibi..."
+    },
+    {
+      "id": 3,
+      "model": "홍루",
+      "content": "Vay canına~ Bu çan, eve döndüğümü ne de güçlü bir şekilde hatırlatıyor~"
+    },
+    {
+      "id": 4,
+      "model": "홍루",
+      "content": "Arada bir çalan çandır bu. Tınısını Hongyuan'ın her yerinden duyabilirsiniz."
+    },
+    {
+      "id": 5,
+      "model": "뉴소드",
+      "content": "……."
+    },
+    {
+      "id": 6,
+      "model": "뉴소드",
+      "content": "Bugün Yeniden Yapılanma Günü(再積日)."
+    },
+    {
+      "id": 7,
+      "model": "이스마엘",
+      "content": "Ha? Ama Yeniden Yapılanma Günü zaten—"
+    },
+    {
+      "id": 8,
+      "content": "Arkamızda vahşi bir sahne gözler önüne serilirken cümlesini tamamlayamadan susup kalıyor."
+    },
+    {
+      "id": 9,
+      "model": "이스마엘",
+      "content": "Vay canına… millet, bunu görüyor musunuz?"
+    },
+    {
+      "id": 10,
+      "model": "이스마엘",
+      "content": "Binaların hepsi… yer değiştirmeye başlıyor…"
+    },
+    {
+      "id": 11,
+      "content": "Ishmael'in dediği gibiydi; karmaşık bir ray ağına bağlı olan binalar ya yerden yükseliyor ya da toprağın içine batıyordu."
+    },
+    {
+      "id": 12,
+      "model": "뫼르소",
+      "content": "Çevredeki her binada hareketlilik gözlemlendi. Her şey değişiyor."
+    },
+    {
+      "id": 13,
+      "model": "이상",
+      "content": "Dün gece gözlemlediğimiz yapıların yerel yer değiştirmesi... bu kadar kapsamlı değildi."
+    },
+    {
+      "id": 14,
+      "model": "뉴소드",
+      "content": "Dün gece gördüğünüz şey, alanın genel olarak daha sorunsuz yeniden dağıtılması için bazı binaları yerlerine iten bir Yeniden Yapılanma Günü önsezisi olmalı."
+    },
+    {
+      "id": 15,
+      "model": "뉴소드",
+      "content": "Şimdi bu… işte asıl mesele bu."
+    },
+    {
+      "id": 16,
+      "model": "이스마엘",
+      "content": "Ha… tüm o karmaşa sadece bir önsezi miydi?"
+    },
+    {
+      "id": 17,
+      "model": "뉴소드",
+      "content": "Mevcut Hongyuan'dan çok, çok daha önce burada olan eski H Corp.'un bir kalıntısı. Bu yapı bir süredir burada, dolayısıyla Singularity'sinin doğasını veya amacını tam olarak bilemiyoruz ama şu anda…"
+    },
+    {
+      "id": 18,
+      "model": "뉴소드",
+      "content": "… mevcut H Corp.’un yeniden yapılanma standartlarına göre yer değiştiriyorlar."
+    },
+    {
+      "id": 19,
+      "content": "♬Dünyanın düzeni değişir bir gecede♬"
+    },
+    {
+      "id": 20,
+      "content": "♬Yine de didinip duranların korkacak bir şeyi yoktur hiç♬"
+    },
+    {
+      "id": 21,
+      "content": "♬Ne mutlu değil mi, bu gece başını sokacak bir yerin olması♬"
+    },
+    {
+      "id": 22,
+      "content": "♬Talihi yaver gitmeyenler için katlanılacak gerçektir bu yalnızca♬"
+    },
+    {
+      "id": 23,
+      "content": "♬Tek çare sessizce çekilmek, kaderine razı olmaktır insan gibi♬"
+    },
+    {
+      "id": 24,
+      "content": "♬Bekle gelecek ayı, düşün bakalım nasıl kurtarırsın paçayı♬"
+    },
+    {
+      "id": 25,
+      "content": "♬Bugün kaç kişi düşecek aşağı, kaç kişi kalacak yerinde?♬"
+    },
+    {
+      "id": 26,
+      "content": "♬Tutunma her şeye öyle sımsıkı♬"
+    },
+    {
+      "id": 27,
+      "content": "♬Yoksa ne zaman bırakacağını unutur, uçman gerektiğinde görmezden gelirsin gerçeği♬"
+    },
+    {
+      "id": 28,
+      "model": "이상",
+      "content": "Tahliye edilenler için yeniden düzenlemenin sonucu, sonsuz bir düşüştür..."
+    },
+    {
+      "id": 29,
+      "model": "이상",
+      "content": "Yardım etmek için elimizden bir şey gelmezken izlemek ne kadar da üzücü bir manzara."
+    },
+    {
+      "id": 30,
+      "model": "싱클레어",
+      "content": "Bu da… H Corp.’un tuhaflıklarından bir diğeri mi?"
+    },
+    {
+      "id": 31,
+      "model": "뉴소드",
+      "content": "Hım, bilmem. Diğer Nest'lerin da kendi zenginlik ölçüleri yok muydu?"
+    },
+    {
+      "id": 32,
+      "model": "이상",
+      "content": "Mm... T Corp.'un zamanı para birimi olarak kullanması gibi mi?"
+    },
+    {
+      "id": 33,
+      "model": "뉴소드",
+      "content": "Aynen öyle. H Corp.'un zenginlik ve para birimi ölçüsü, bir kişinin sahip olduğu alan miktarına dayanır ve buna 'oda' adını verdikleri bir ölçekle değer biçerler."
+    },
+    {
+      "id": 34,
+      "model": "이상",
+      "content": "Id est: kişinin alanının ölçüsü, servetinin ölçüsüdür."
+    },
+    {
+      "id": 35,
+      "model": "뉴소드",
+      "content": "Kesinlikle. Bu yüzden ayda bir kez, her kişinin emeğinin değeri ve gelirinin miktarı ölçülerek kendilerine ne kadar alan tahsis edileceği belirlenir."
+    },
+    {
+      "id": 36,
+      "model": "그레고르",
+      "content": "Yani beni durduk yere evimden atabilirler mi...?"
+    },
+    {
+      "id": 37,
+      "model": "그레고르",
+      "content": "Bu ne biçim... Nasıl bir saçma kural bu böyle...?"
+    },
+    {
+      "id": 38,
+      "model": "뉴소드",
+      "content": "Şey, bizim gibi dışarıdan gelenlere öyle görünebilir ama…"
+    },
+    {
+      "id": 39,
+      "model": "뉴소드",
+      "content": "… bu yeniden dağıtımların arkasındaki hesaplamalar titizlikle tasarlanmıştır ve uzun zamandır buradadır, bu yüzden bana kalırsa herkes bunları hayatlarının doğal bir parçası olarak kabullenmiş durumda."
+    },
+    {
+      "id": 40,
+      "model": "싱클레어",
+      "content": "Bunun yaşanışına... bizzat şahit oldun mu peki, Hong Lu?"
+    },
+    {
+      "id": 41,
+      "model": "싱클레어",
+      "content": "Bu ‘Yeniden Yapılanma Günü’ne’..."
+    },
+    {
+      "id": 42,
+      "model": "홍루",
+      "content": "… Oldum."
+    },
+    {
+      "id": 43,
+      "model": "홍루",
+      "content": "Bazen odamın korkuluklarının arkasından şehir manzarasını izlerdim."
+    },
+    {
+      "id": 44,
+      "model": "홍루",
+      "content": "Benden çok, çok uzakta gerçekleşirdi ama her şeyi gayet net görebilirdim."
+    },
+    {
+      "id": 45,
+      "content": "Sakince anılarına dalarken yüz ifadesi dingin ve hareketsiz kalıyor."
+    },
+    {
+      "id": 46,
+      "content": "Tıpkı o zamanlar, yanından geçip giden sıradan manzarayı izlediği anlardaki gibiydi."
+    },
+    {
+      "id": 47,
+      "model": "홍루",
+      "content": "Eski evim Daguanyuan, Yeniden Yapılanma Günleri konusunda hiç endişelenmezdi. Bazı günler daha fazla oda alırdık ama asla, hiçbir zaman küçülmezdik."
+    },
+    {
+      "id": 48,
+      "model": "홍루",
+      "content": "Bu yüzden bu Yeniden Yapılanma Günlerinden hiç etkilenmedim. Onlara sadece yüksekteki odamdan, altımda olup biterken tanıklık ettim."
+    },
+    {
+      "id": 49,
+      "model": "히스클리프",
+      "content": "Sen, sen… hah, neyse. Elinden bir şey gelebileceğinden şüpheliyim ama…"
+    },
+    {
+      "id": 50,
+      "model": "히스클리프",
+      "content": "… Öylece ellerini kavuşturup tüm bu rezaleti izledin—"
+    },
+    {
+      "id": 51,
+      "content": "... Heathcliff'in sesi kesildi ama dişlerini sıktığını görebiliyordum."
+    },
+    {
+      "id": 52,
+      "model": "뉴파일럿",
+      "content": "A! Bir tahtırevan daha geliyor!"
+    },
+    {
+      "id": 53,
+      "model": "뉴소드",
+      "content": "İşte aracınız da geldi. Sanırım yeterince sohbet ettik, hadi sizi yola çıkaralım artık."
+    },
+    {
+      "id": 54,
+      "model": "이스마엘",
+      "content": "... <i>Bu</i> mu tahtırevan?"
+    },
+    {
+      "id": 55,
+      "model": "뉴소드",
+      "content": "Evet. Görünüşe göre büyük bir kalabalığı rahatça oturtacak kadar geniş bir tahtırevan göndermişler bize~"
+    },
+    {
+      "id": 56,
+      "model": "가마꾼",
+      "content": "Genç efendi Jia Baoyu ve on iki şerefli misafiri, doğru mudur?"
+    },
+    {
+      "id": 57,
+      "model": "뉴소드",
+      "content": "Mm~ tam olarak söylemek gerekirse on üç kişi değil mi?"
+    },
+    {
+      "id": 58,
+      "model": "단테",
+      "content": "<... Şey, ama ben Saude'nin davetli olmadığını sanıyordum?>"
+    },
+    {
+      "id": 59,
+      "model": "가마꾼",
+      "content": "Hop, hop, sakin olun bakalım. Bana genç efendi Baoyu’nun grubunun sadece on iki kişiden oluştuğu söylenmişti?"
+    },
+    {
+      "id": 60,
+      "content": "Bunu duyan Saude, ona doğru sert adımlarla yürümeye başladı ve tahtırevan taşıyıcısının korkuyla büzülmesine neden oldu."
+    },
+    {
+      "id": 61,
+      "model": "가마꾼",
+      "content": "Y-yavaş ol biraz, hanımefendi…"
+    },
+    {
+      "id": 62,
+      "model": "뉴소드",
+      "content": "Biz on iki <i>kişiyiz</i>, ne var bunda?"
+    },
+    {
+      "id": 63,
+      "model": "뉴소드",
+      "content": "Yani, şu <i>şeyin</i> sana bir klanın normal, katkı sağlayan bir üyesi gibi göründüğünü söyleme sakın?"
+    },
+    {
+      "id": 64,
+      "model": "단테",
+      "content": "<Ne?>"
+    },
+    {
+      "id": 65,
+      "content": "Saude aniden omuzlarımdan kavrayıp beni bir ürünmüşüm gibi taşıyıcının önüne çıkardı."
+    },
+    {
+      "id": 66,
+      "model": "가마꾼",
+      "content": "Şey… Yani, bunun epey eşsiz bir kafası varmış, Hongyuan civarında buna benzer bir şey gördüğümü pek sanmıyorum... ama bu sadece bir protez değil mi? Bir… saat şeklinde, sanırım, ama yine de…"
+    },
+    {
+      "id": 67,
+      "model": "뉴소드",
+      "content": "Yani, sana bir şey sorayım. Aklı başında birinin, paraya sıkışmış olsa bile kafasının olması gereken yere neden bir saat takacağını hayal edebiliyor musun?"
+    },
+    {
+      "id": 68,
+      "model": "가마꾼",
+      "content": "Yok artık, hanımefendi. Asla. Hongyuan'da bu… uyduruk işten çok daha kullanışlı biyo-modifikasyonlar var. Aklı başında kimse yapmaz bunu."
+    },
+    {
+      "id": 69,
+      "model": "뉴소드",
+      "content": "Tam olarak öyle, değil mi? Neler olduğunu bilmiyorum ama buradaki arkadaşın başı fena halde derde girmiş gibi görünüyor. Böyle dürüst bir insanın başına böyle bir talihsizliğin gelebildiği bir dünyada yaşamamız ne yazık."
+    },
+    {
+      "id": 70,
+      "model": "가마꾼",
+      "content": "Vay canına… görünüşe göre bu fena dolandırılmış. Hem de pis bir dolandırıcılık—bunu hangi Backstreet'lerden aldıysa, yapan tam bir alçak olmalı. Tüh, tüh..."
+    },
+    {
+      "id": 71,
+      "model": "뉴소드",
+      "content": "Üstelik bak, saati bile doğru değil ve bu zavallının bilinci zar zor yerinde! Baksana, ağzı bile olmadığı için tek yapabildiği şu garip tik-tak seslerini çıkarmak!"
+    },
+    {
+      "id": 72,
+      "content": "... Bunlar duyunca insanın içini acıtan sözlerdi ama onları ciddiye almamaya karar verdim. Ne yapmaya çalıştığı oldukça açıktı."
+    },
+    {
+      "id": 73,
+      "model": "단테",
+      "content": "<Birisi... Saude'ye söylesin... başım dönmeye başladı...>"
+    },
+    {
+      "id": 74,
+      "model": "가마꾼",
+      "content": "Hay Allah! Şaka yapmıyormuşsun... kim bu kadar korkunç bir şeyi yapabilir ki...?"
+    },
+    {
+      "id": 75,
+      "model": "뉴소드",
+      "content": "Genç efendi Baoyu'nun bu kadar iyi kalpli olması büyük bir nimet. Bu <i>insanoğlunu</i> bir oyuncak ya da aletmiş gibi satan saatçi dükkanının önünden öylece geçip gidemedi, o yüzden kafasını düzgün bir şeyle değiştirmek için onu yanına aldı. Hongyuan'da böyle bir şey için fazlasıyla kaynak vardır, değil mi?"
+    },
+    {
+      "id": 76,
+      "model": "가마꾼",
+      "content": "Ah, şey, haksız değilsiniz... Yakacak paranız olduğu sürece bütün vücudunuzu değiştirmek bile çocuk oyuncağı..."
+    },
+    {
+      "id": 77,
+      "model": "단테",
+      "content": "<Ne…? Yeni bir kafa mı? Bana mı?>"
+    },
+    {
+      "id": 78,
+      "model": "뉴소드",
+      "content": "Değil mi? Ne demek istediğimi anladın mı? İşte bu yüzden sana genç efendi Baoyu'nun grubunda sadece on iki kişi olduğu söylendi. Bendeniz de dahil."
+    },
+    {
+      "id": 79,
+      "model": "가마꾼",
+      "content": "Ş-şey, ne demek istediğinizi anlıyorum. Ama öylece—"
+    },
+    {
+      "id": 80,
+      "model": "뉴소드",
+      "content": "—hepimizi içeri alamazsınız, evet. Genç efendimiz içinde bulunduğunuz ahlaki ikilemi tamamen anlıyor. Bu yüzden size şu küçücük, minicik teşekkür hediyesini sunmak isteriz..."
+    },
+    {
+      "id": 81,
+      "content": "Saude cebinden birkaç banknot çıkardı ve ustaca tahtırevan taşıyıcısının cebine kaydırdı."
+    },
+    {
+      "id": 82,
+      "model": "가마꾼",
+      "content": "Aman hanımefendi, gerçekten yapmamalısınız bunu… Gerçekten olmaz..."
+    },
+    {
+      "id": 83,
+      "model": "뉴소드",
+      "content": "Ha, bir şey daha var. Bunu sana söylememe gerek olmadığından eminim ama... eğer bundan tek kelime dışarı sızarsa, işler ikimiz için de epey karışabilir. Bunun olmasına gerek yok, değil mi?"
+    },
+    {
+      "id": 84,
+      "model": "가마꾼",
+      "content": "Öhöm. Hiç şüphesiz, hanımefendi. Sonuçta bunu tamamen kalbimin iyiliğinden yapıyorum! Ezilmişler için bedava bir yolculuğun lafı mı olur, ha?"
+    },
+    {
+      "id": 85,
+      "model": "히스클리프",
+      "content": "Bana kalırsa herif bunu sırf cüzdanı kabarsın diye yapıyor..."
+    },
+    {
+      "id": 86,
+      "model": "뉴소드",
+      "content": "Tamam, tamam. Orada dedikodu yapmayı bırakın da binin artık."
+    },
+    {
+      "id": 87,
+      "model": "단테",
+      "content": "<Bekle, bekle... Pilot'u burada tek başına mı bırakıyoruz?>"
+    },
+    {
+      "id": 88,
+      "content": "Pilot, onun yönüne baktığımı fark etmiş gibiydi. Bir telsizle uğraşmayı bırakıp bize el salladı."
+    },
+    {
+      "id": 89,
+      "model": "뉴파일럿",
+      "content": "A! Beni hiç merak etmeyin, oraya sağ salim gidin! Dışarıda halletmem gereken birkaç iş var!"
+    },
+    {
+      "id": 90,
+      "place": "Palanquin Interior",
+      "model": "이상",
+      "content": "Bu tasarım, bir tahtırevandan ziyade... gösterişli bir limuzini andırıyor."
+    },
+    {
+      "id": 91,
+      "model": "로쟈",
+      "content": "Aaa bakın, bir şişe şampanya... bunu kafama dikebilir miyim?!"
+    },
+    {
+      "id": 92,
+      "model": "오티스",
+      "content": "Elbette hayır! Görev sırasında içki içmek—"
+    },
+    {
+      "id": 93,
+      "model": "뉴소드",
+      "content": "Tamam."
+    },
+    {
+      "id": 94,
+      "content": "Saude hızlı bir el çırpışıyla, tahtırevanın beklenmedik derecede gösterişli görünümünün yarattığı gürültü patırtıya derhal son verdi."
+    },
+    {
+      "id": 95,
+      "content": "Tavırları tamamen soğukkanlı ve aklı başında bir stratejistin tavrına dönüşmüştü; daha bir dakika önce taşıyıcıyla hararetli bir sohbete tutuşan kişiden eser yoktu..."
+    },
+    {
+      "id": 96,
+      "model": "뉴소드",
+      "content": "İşe koyulma vakti, millet."
+    }
+  ]
+}

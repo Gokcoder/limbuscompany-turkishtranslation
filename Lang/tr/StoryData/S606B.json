@@ -1,0 +1,641 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Wuthering Heights Yolu",
+      "content": "Wuthering Heights malikanesi ufukta belirdiği an iki şey değişti."
+    },
+    {
+      "id": 1,
+      "model": "히스클리프",
+      "content": "Ayna… Bana bir ayna lazım. Kimsede ayna var mı? Hadi ama, yok mu kimsede?"
+    },
+    {
+      "id": 2,
+      "model": "이상",
+      "content": "Sana ne oldu böyle, Heathcliff… B-bu ayna—"
+    },
+    {
+      "id": 3,
+      "content": "Biri, aniden yoğun bir endişeye kapılan Heathcliff'ti…"
+    },
+    {
+      "id": 4,
+      "content": "Diğeri ise birdenbire kararıp fırtınalı bir hal alan havaydı."
+    },
+    {
+      "id": 5,
+      "place": "Mephistopheles'in İçi",
+      "model": "단테",
+      "content": "<… Ne korkunç bir gürültü.>"
+    },
+    {
+      "id": 6,
+      "model": "홍루",
+      "content": "Buranın havası hep bu kadar berbat mıydı?"
+    },
+    {
+      "id": 7,
+      "model": "히스클리프",
+      "content": "Hep böyle… rüzgarlıydı, evet. Neredeyse dinmeyen bir fırtına gibi."
+    },
+    {
+      "id": 8,
+      "model": "히스클리프",
+      "content": "Peki ya bu gök gürültüsü ve şimşekler...?"
+    },
+    {
+      "id": 9,
+      "model": "히스클리프",
+      "content": "Eh, gök gürültüsü olsa da olmasa da Wuthering Heights'ın havası hep bu kadar berbattı."
+    },
+    {
+      "id": 10,
+      "model": "이스마엘",
+      "content": "Bu kadar uzaktan bile bu denli büyük göründüğüne göre cidden devasa bir malikane olmalı."
+    },
+    {
+      "id": 11,
+      "model": "카론",
+      "content": "Charon iyi göremiyor. Doğru yer mi emin değil. Ama geldik."
+    },
+    {
+      "id": 12,
+      "model": "카론",
+      "content": "Şimşek güm ediyor. Gözler acıyor."
+    },
+    {
+      "id": 13,
+      "content": "Bu malikane, gizemlerle dolu karanlık, gotik bir hikayeden fırlamış gibi görünüyordu. Pencerelerinden yankılanan tüyler ürpertici bir çığlık duymayı yarı yarıya bekliyordum."
+    },
+    {
+      "id": 14,
+      "model": "단테",
+      "content": "<Yani yine Vergilius'un ‘otobüsten inmesini’ mi bekliyoruz?>"
+    },
+    {
+      "id": 15,
+      "model": "그레고르",
+      "content": "Ne zaman öyle olmadı ki, yönetici dostum...?"
+    },
+    {
+      "id": 16,
+      "model": "이스마엘",
+      "content": "Yani, bir Lobotomy Corp. Şubesi'ni kazmıyoruz ya da Wing'lerden birine girmiyoruz, değil mi? Altı üstü bir malikane, bizimle gelmesine ne engel var anlamıyorum."
+    },
+    {
+      "id": 17,
+      "model": "베르길리우스",
+      "content": "Hadi, otobüsten inin."
+    },
+    {
+      "id": 18,
+      "model": "베르길리우스",
+      "content": "Charon ve ben—"
+    },
+    {
+      "id": 19,
+      "model": "로쟈",
+      "content": "—görevimiz bitene kadar dışarıda bekleyeceksiniz, öyle mi?"
+    },
+    {
+      "id": 20,
+      "model": "베르길리우스",
+      "content": "……."
+    },
+    {
+      "id": 21,
+      "content": "Sinner'ların hiçbiri Vergilius'a duyduğu hoşnutsuzluğu gizlemiyordu. Hatta bazıları kollarını kavuşturmuş dikiliyordu."
+    },
+    {
+      "id": 22,
+      "model": "베르길리우스",
+      "content": "Yüz ifadelerinize bakılırsa… belli ki hepinizin birden söyleyecek bir şeyi var."
+    },
+    {
+      "id": 23,
+      "model": "돈키호테",
+      "content": "Ben… elbette hayır. Öhöm. Ben... Size karşı gelmeye asla cüret edemem."
+    },
+    {
+      "id": 24,
+      "content": "Eh, belki her Sinner değil."
+    },
+    {
+      "id": 25,
+      "content": "Çok şey atlattık, türlü türlü badirelerden sağ çıktık. Vergilius yanımızda olsaydı kolayca üstesinden gelinebilecek badirelerden."
+    },
+    {
+      "id": 26,
+      "content": "Yani..."
+    },
+    {
+      "id": 27,
+      "model": "이스마엘",
+      "content": "Vergilius."
+    },
+    {
+      "id": 28,
+      "content": "Görünüşe göre Ishmael temsilcimiz olarak öne çıkmaya karar verdi."
+    },
+    {
+      "id": 29,
+      "model": "이스마엘",
+      "content": "Kendini bize ‘rehberimiz’ olarak tanıtmıştın, değil mi?"
+    },
+    {
+      "id": 30,
+      "model": "이스마엘",
+      "content": "Yolculuğun başında herkesi ortaya atıp otobüs şoförüyle kendi başına çekip giden nasıl bir 'rehber'dir? Nereye gidiyorsunuz ki siz?"
+    },
+    {
+      "id": 31,
+      "model": "베르길리우스",
+      "content": "……."
+    },
+    {
+      "id": 32,
+      "model": "이스마엘",
+      "content": "Durduk yere diklendiğimi sanma, bunu açıkça belirtmek istiyorum."
+    },
+    {
+      "id": 33,
+      "model": "이스마엘",
+      "content": "Sana güvenmek istediğim için soruyorum."
+    },
+    {
+      "id": 34,
+      "model": "이스마엘",
+      "content": "Sonuçta teknik olarak hepimiz aynı gemideyiz. İş arkadaşıyız. En azından nereye gittiğimizi söyleyebilirsin bence."
+    },
+    {
+      "id": 35,
+      "content": "Vergilius bir an sessiz kaldı. Kaşları her zamanki kadar çatık değildi… bu da bana, bunları duyduğuna sandığım kadar alınmadığını gösteren tek işaretti."
+    },
+    {
+      "id": 36,
+      "model": "베르길리우스",
+      "content": "… Tıpkı bireysel sözleşmelerle bu şirkete katılan siz Sinner'lar gibi…"
+    },
+    {
+      "id": 37,
+      "model": "베르길리우스",
+      "content": "Ben de bir sözleşme imzaladım. Uymam gereken belirli maddeleri ve şartları olan bir sözleşme."
+    },
+    {
+      "id": 38,
+      "model": "돈키호테",
+      "content": "Ha? Şirket, sizin gibi pek şanlı bir Renge de mi sözleşme imzalattı?"
+    },
+    {
+      "id": 39,
+      "model": "베르길리우스",
+      "content": "Elbette imzaladım. Yoksa bu otobüste neden size bakıcılık yapayım? Bedavaya çalışacak biri değilim."
+    },
+    {
+      "id": 40,
+      "model": "베르길리우스",
+      "content": "Sözleşmemin her bir maddesini size tek tek anlatmakla uğraşmak istemiyorum, anlatmam da gerekmiyor…"
+    },
+    {
+      "id": 41,
+      "model": "베르길리우스",
+      "content": "... Ama Ishmael, konuşmanda 'güven' kelimesini kullanman oldukça hoşuma gitti. Bu yüzden en azından kısa bir açıklamayı hak ettiğinize inanıyorum."
+    },
+    {
+      "id": 42,
+      "model": "베르길리우스",
+      "content": "Golden Bough'ları bizzat geri almam yasak, size doğrudan herhangi bir destek sağlamama da izin verilmiyor. Sözleşme, her şeyi yöneticiye ve Sinner'lara bırakmamı şart koşuyor."
+    },
+    {
+      "id": 43,
+      "model": "그레고르",
+      "content": "Neden… cehennemin dibine böyle bir sözleşme imzaladın ki…?"
+    },
+    {
+      "id": 44,
+      "model": "베르길리우스",
+      "content": "Her zamanki gibi, bana 'neden' diye sormanın bir anlamı yok."
+    },
+    {
+      "id": 45,
+      "model": "베르길리우스",
+      "content": "Sözleşmeler, tarafı olmayanlar tarafından nadiren tam olarak anlaşılır."
+    },
+    {
+      "id": 46,
+      "model": "베르길리우스",
+      "content": "Ama..."
+    },
+    {
+      "id": 47,
+      "model": "베르길리우스",
+      "content": "Size söyleyebileceğim şey şu ki… siz Sinner'lardan bir görev için bu otobüsten inmenizi istediğimde..."
+    },
+    {
+      "id": 48,
+      "model": "베르길리우스",
+      "content": "... Sanırım bir bakıma, bunu… eskisinden daha rahat bir içle söylüyorum."
+    },
+    {
+      "id": 49,
+      "model": "베르길리우스",
+      "content": "Sözleşmemdeki her maddenin şartlarını yerine getirme arzum yüzünden, yöneticinin geri dönülmez bir şekilde… zarar görmesinden artık endişe duymuyorum. Böyle bir şey olsaydı elimde hiçbir şey kalmazdı."
+    },
+    {
+      "id": 50,
+      "model": "단테",
+      "content": "<…….>"
+    },
+    {
+      "id": 51,
+      "model": "단테",
+      "content": "<Az önce bize eskisinden daha çok güvendiğini mi itiraf etti…?>"
+    },
+    {
+      "id": 52,
+      "model": "로쟈",
+      "content": "Böyle bir şeyi ona tekrarlatma, Dante~"
+    },
+    {
+      "id": 53,
+      "model": "로쟈",
+      "content": "Özellikle de biri gizli, gerçek duygularını ifade etmek için bunca zahmete girmişken."
+    },
+    {
+      "id": 54,
+      "model": "로쟈",
+      "content": "Hem..."
+    },
+    {
+      "id": 55,
+      "model": "히스클리프",
+      "content": "B-bir dakika..."
+    },
+    {
+      "id": 56,
+      "model": "히스클리프",
+      "content": "Oraya bu halde GİTMİYORUM."
+    },
+    {
+      "id": 57,
+      "model": "히스클리프",
+      "content": "Yok, yapamam bunu. Hey, çevir otobüsü geri!"
+    },
+    {
+      "id": 58,
+      "model": "카론",
+      "content": "Mephi U dönüşü yapmaz."
+    },
+    {
+      "id": 59,
+      "model": "히스클리프",
+      "content": "Kahretsin… Bu buruşuk paçavralarla malikaneye geri dönmem ben!"
+    },
+    {
+      "id": 60,
+      "content": "Ha, doğru ya… Onu şık kıyafetlerle giydirmek için yaptığımız tüm o ince planlar suya düşmüştü."
+    },
+    {
+      "id": 61,
+      "model": "단테",
+      "content": "<Hey, o *kadar* da kötü görünmüyorsun...>"
+    },
+    {
+      "id": 62,
+      "model": "히스클리프",
+      "content": "Bu paçavralarla geri dönersem, o herifler—"
+    },
+    {
+      "id": 63,
+      "model": "이스마엘",
+      "content": "... O 'herifler'? Kimmiş onlar?"
+    },
+    {
+      "id": 64,
+      "model": "히스클리프",
+      "content": "Beni sürekli tepeden tırnağa süzüp, beni aşağılamak için tutunacak bir toz zerresi, tek bir kusur bulmaya çalışan herifler…"
+    },
+    {
+      "id": 65,
+      "model": "료슈",
+      "content": "O zaman gözlerini oy."
+    },
+    {
+      "id": 66,
+      "model": "오티스",
+      "content": "Oho, bu oldukça zekice bir çözüm olurdu."
+    },
+    {
+      "id": 67,
+      "model": "히스클리프",
+      "content": "Siz neler diyorsunuz…"
+    },
+    {
+      "id": 68,
+      "content": "Görünüşe göre bunu ciddiye alan tek kişi Heathcliff."
+    },
+    {
+      "id": 69,
+      "model": "로쟈",
+      "content": "Fuhu..."
+    },
+    {
+      "id": 70,
+      "model": "홍루",
+      "content": "Huhu..."
+    },
+    {
+      "id": 71,
+      "model": "히스클리프",
+      "content": "Ne derdiniz var ulan ikinizin? Kesin şu kıkırdamayı!"
+    },
+    {
+      "id": 72,
+      "model": "로쟈",
+      "content": "İyi ki tam da bu durum için hazırlıklı gelmişiz~!"
+    },
+    {
+      "id": 73,
+      "model": "로쟈",
+      "content": "Heath'in bu baştan yaratma işini kendi başına kıvırabileceğini hayal bile edemiyordum zaten."
+    },
+    {
+      "id": 74,
+      "model": "홍루",
+      "content": "Rodya ile ben, Nest'e girmeden önce Backstreet'ler'da biraz alışveriş yaptık."
+    },
+    {
+      "id": 75,
+      "model": "로쟈",
+      "content": "Nest'te daha etkileyici bir şeyler çıkar diye bunları göstermek için bekliyorduk ama uzaktan yakından ilgi çekici hiçbir şey bulamamanın verdiği hayal kırıklığıyla… daha önce aldıklarımızla idare edeceğiz artık."
+    },
+    {
+      "id": 76,
+      "model": "히스클리프",
+      "content": "Durun bir saniye lan. İkiniz tek başınıza sıvıştığınızda… Yok artık. Geri getirdiğiniz tek şey koca bir sepet kurabiye değil miydi?"
+    },
+    {
+      "id": 77,
+      "model": "로쟈",
+      "content": "O kurabiyeler yemdi, Heath! Gerçi bir kısmı günlük rızkım olarak mideme indi tabii… heh."
+    },
+    {
+      "id": 78,
+      "model": "홍루",
+      "content": "Evde kullandığım özel markaları bulamasam da… bunlar düzgün bir tarz değişimi için fazlasıyla yeterli olacaktır."
+    },
+    {
+      "id": 79,
+      "model": "베르길리우스",
+      "content": "Hım."
+    },
+    {
+      "id": 80,
+      "model": "로쟈",
+      "content": "Verg, hadi ama. Bir kereliğine işleri hoş ve neşeli tutamaz mıyız, hı? Üniforması dışında bir şey giymesine izin ver. Sadece bugünlük."
+    },
+    {
+      "id": 81,
+      "model": "로쟈",
+      "content": "Yani, kimse eski aşkıyla iş kıyafetleriyle buluşmak istemez, değil mi?"
+    },
+    {
+      "id": 82,
+      "model": "베르길리우스",
+      "content": "……."
+    },
+    {
+      "id": 83,
+      "model": "히스클리프",
+      "content": "Ş-şey, rehberin böyle bir şeye göz yumacağını hiç san—"
+    },
+    {
+      "id": 84,
+      "model": "베르길리우스",
+      "content": "Peki."
+    },
+    {
+      "id": 85,
+      "model": "히스클리프",
+      "content": "Ne...?!"
+    },
+    {
+      "id": 86,
+      "model": "베르길리우스",
+      "content": "Arka Kapı ile ilgili başka bir başıboşluk olayını teşvik etmek zorunda kalmamayı tercih ederim."
+    },
+    {
+      "id": 87,
+      "model": "히스클리프",
+      "content": "Cidden mi?! Rehber…!!!"
+    },
+    {
+      "id": 88,
+      "content": "Heathcliff, Vergilius'a kocaman sarılacakmış gibi titredi."
+    },
+    {
+      "id": 89,
+      "model": "홍루",
+      "content": "Şimdi, Heathcliff, gözlerini kapat..."
+    },
+    {
+      "id": 90,
+      "model": "홍루",
+      "content": "Rahatla… ve her şeyi bize bırak. Kendini o meşhur şeftali çiçeği pınarındaymış gibi hayal et."
+    },
+    {
+      "id": 91,
+      "model": "히스클리프",
+      "content": "Dur, saçıma öyle dokun—"
+    },
+    {
+      "id": 92,
+      "model": "히스클리프",
+      "content": "……."
+    },
+    {
+      "id": 93,
+      "model": "히스클리프",
+      "content": "Vay canına..."
+    },
+    {
+      "id": 94,
+      "model": "히스클리프",
+      "content": "Hey, hiç de fena olmamışsın..."
+    },
+    {
+      "id": 95,
+      "content": "……."
+    },
+    {
+      "id": 96,
+      "model": "홍루SD",
+      "teller": "Hong Lu",
+      "title": "Sinner #6",
+      "content": "Şşt~ Heathcliff baştan yaratılıyor!"
+    },
+    {
+      "id": 97,
+      "content": "Bir süre sonra..."
+    },
+    {
+      "id": 98,
+      "model": "히스클리프꾸밈",
+      "content": "Öhöm..."
+    },
+    {
+      "id": 99,
+      "model": "단테",
+      "content": "<…….>"
+    },
+    {
+      "id": 100,
+      "model": "히스클리프꾸밈",
+      "content": "Şey… Sanırım saçta biraz aşırıya kaçmışsınız."
+    },
+    {
+      "id": 101,
+      "model": "로쟈",
+      "content": "Sakın dokunma! Hong Lu'nun bunun için ne kadar uğraştığından haberin var mı senin?"
+    },
+    {
+      "id": 102,
+      "model": "이스마엘",
+      "content": "... Sopası nereye gitti?"
+    },
+    {
+      "id": 103,
+      "model": "로쟈",
+      "content": "Yüzyılın buluşması bu! Eski aşkına elinde koca bir haydut sopasıyla merhaba demesine izin veremezdik ya~"
+    },
+    {
+      "id": 104,
+      "model": "돈키호테",
+      "content": "Sör Heathcliff... her zamankinden biraz daha merhametli görünmekte. Belki de bana bir kase dondurrrrma alması için istirhamda bulunsam talebimi kabul eder..."
+    },
+    {
+      "id": 105,
+      "model": "싱클레어",
+      "content": "Ve artık en ufak bir ses çıkardığımda bana yumruk atmak üzereymiş gibi de görünmüyor!"
+    },
+    {
+      "id": 106,
+      "model": "히스클리프꾸밈",
+      "content": "……."
+    },
+    {
+      "id": 107,
+      "model": "히스클리프꾸밈",
+      "content": "Evlat, lütfen… lütfen Catherine'in önünde uzaktan yakından buna benzer bir şeyden bahsetme…"
+    },
+    {
+      "id": 108,
+      "model": "베르길리우스",
+      "content": "Vay be. Kıyafet gerçekten insanı değiştiriyormuş. Bu buluşmanın nasıl geçtiğini bana mutlaka anlat; o hikayeyi dinlemeyi dört gözle bekliyor olacağım."
+    },
+    {
+      "id": 109,
+      "model": "히스클리프꾸밈",
+      "content": "Öhöm… o-olur."
+    },
+    {
+      "id": 110,
+      "model": "단테",
+      "content": "<Peki, Heathcliff?>"
+    },
+    {
+      "id": 111,
+      "content": "Bu soruyu bir süredir sormayı düşünüyordum. Cevabını bilmek istiyordum… ama bir türlü ona sormaya cesaret edememiştim."
+    },
+    {
+      "id": 112,
+      "model": "단테",
+      "content": "<Wuthering Heights'ı neden terk ettin? Hayatının aşkı orada yaşamıyor mu?>"
+    },
+    {
+      "id": 113,
+      "content": "Otobüsün içinde harıl harıl hareket edip inmeye hazırlanan Heathcliff, aniden duraksadı."
+    },
+    {
+      "id": 114,
+      "model": "히스클리프꾸밈",
+      "content": "... Umursamıyordum. Dayakları, aç bırakılmaları, eziyeti, bana bir hizmetkar gibi, kendilerinden aşağı bir şeymişim gibi davranmalarını..."
+    },
+    {
+      "id": 115,
+      "model": "히스클리프꾸밈",
+      "content": "Sanki fazlalıkmışım, atılacak kirli bir çöpmüşüm gibi muamele görmeyi dert etmiyordum."
+    },
+    {
+      "id": 116,
+      "model": "히스클리프꾸밈",
+      "content": "Ama… Catherine'in söylediklerini duyduğumda..."
+    },
+    {
+      "id": 117,
+      "model": "히스클리프꾸밈",
+      "content": "… O malikanede kalmak için artık hiçbir sebebim olmadığını anladım."
+    },
+    {
+      "id": 118,
+      "content": "Heathcliff daha fazla ayrıntıya girmedi."
+    },
+    {
+      "id": 119,
+      "content": "Belki de istemediğinden değil, anlatmaya dili varmadığındandı..."
+    },
+    {
+      "id": 120,
+      "content": "Ne söyleyeceğini sormaya cesaret edemedim, bu yüzden karşılık olarak sadece başımı salladım."
+    },
+    {
+      "id": 121,
+      "model": "단테",
+      "content": "<Anlıyorum… >"
+    },
+    {
+      "id": 122,
+      "model": "카론",
+      "content": "……."
+    },
+    {
+      "id": 123,
+      "model": "로쟈",
+      "content": "Ooo, görünüşe göre Charon'un yeni tarzın hakkında söyleyecek bir şeyi var!"
+    },
+    {
+      "id": 124,
+      "model": "카론",
+      "content": "Hı-hım, Charon'un söyleyecek bir şeyi var. Büyük bir şey."
+    },
+    {
+      "id": 125,
+      "model": "로쟈",
+      "content": "Harika, süper! Hadi bakalım, Charon! Ne düşünüyorsun~?"
+    },
+    {
+      "id": 126,
+      "model": "카론",
+      "content": "Yağlı ve vıcık vıcık görünüyor. Charon yağlı sevmez."
+    },
+    {
+      "id": 127,
+      "model": "히스클리프꾸밈",
+      "content": "……."
+    },
+    {
+      "id": 128,
+      "model": "로쟈",
+      "content": "Ah… Bunun… böyle olacağını düşünmemiştim… ha ha…"
+    },
+    {
+      "id": 129,
+      "content": "Charon'un sözleri ona fena dokunmuş olmalı."
+    },
+    {
+      "id": 130,
+      "content": "Charon'un yorumuyla hevesi fena halde kırılan Heathcliff'i otobüsten inmeye ikna etmek epey zaman aldı."
+    }
+  ]
+}

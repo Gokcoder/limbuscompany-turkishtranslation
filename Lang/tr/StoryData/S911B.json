@@ -1,0 +1,587 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "LCE Araştırma Ekibi Yayın Sektörü Girişi",
+      "model": "싱클레어",
+      "content": "Sanırım bu taraftan."
+    },
+    {
+      "id": 1,
+      "model": "이스마엘",
+      "content": "Hmm. Işıkları açık olan tek yer burası... \"Yayın Sektörü\" yazıyor."
+    },
+    {
+      "id": 2,
+      "model": "로쟈",
+      "content": "Biri bana... buraya gelmenin doğru bir karar olduğunu söyleyebilir mi?"
+    },
+    {
+      "id": 3,
+      "model": "뫼르소",
+      "content": "Bu sektöre çıkan yol dışında diğer tüm güzergâhlar kapalıydı."
+    },
+    {
+      "id": 4,
+      "model": "그레고르",
+      "content": "Görünüşe göre... öyle ya da böyle yolumuz buraya çıkacakmış."
+    },
+    {
+      "id": 5,
+      "model": "단테",
+      "content": "<Bu kadar karanlıkken bir şey görmek çok zor...>"
+    },
+    {
+      "id": 6,
+      "model": "이스마엘",
+      "content": "Elektriğin çoğu kesik olduğuna göre kapı kilitli olmamalı."
+    },
+    {
+      "id": 7,
+      "model": "에즈라",
+      "teller": "Hoparlör",
+      "title": "Yayın Sektörü",
+      "content": "Durun."
+    },
+    {
+      "id": 8,
+      "model": "에즈라",
+      "teller": "Hoparlör",
+      "title": "Yayın Sektörü",
+      "content": "Bir adım daha yaklaşırsanız... bizi mecbur bırakacaksınız!"
+    },
+    {
+      "id": 9,
+      "content": "Hoparlörden yankılanan tanıdık bir ses, keskin bir uyarıda bulundu."
+    },
+    {
+      "id": 10,
+      "model": "에즈라",
+      "teller": "Hoparlör",
+      "title": "Yayın Sektörü",
+      "content": "Bu alanın tamamı güvenlik mayınlarıyla döşeli. Mayın tarlasını bir şekilde aşmayı başarsanız bile geri kalanımızla yüzleşmek zorunda kalacaksınız. Uyarıyorum—buradaki her birimiz savaşa hazır!"
+    },
+    {
+      "id": 11,
+      "model": "에즈라",
+      "teller": "Hoparlör",
+      "title": "Yayın Sektörü",
+      "content": "Bizden daha güçlü olduğunuzu düşünüyorsanız, kendini imha cihazlarımız var. İçleri... süper mini testere dişleri... şarapnel dolu bombalar..."
+    },
+    {
+      "id": 12,
+      "model": "에즈라",
+      "teller": "Hoparlör",
+      "title": "Yayın Sektörü",
+      "content": "Bir saniye—burada ne yazıyor böyle? \"Bu... bo...\"? Bu ne be? Ben de kendi el yazımı kötü sanırdım!"
+    },
+    {
+      "id": 13,
+      "model": "마튼",
+      "teller": "Hoparlör",
+      "title": "Yayın Sektörü",
+      "content": "Hah. Şurada... \"Bu bombayı fırlatmak, patlama noktasından 100 metre yarıçapındaki bir alanı kapsayan bir patlamaya yol açacaktır...\""
+    },
+    {
+      "id": 14,
+      "model": "에즈라",
+      "teller": "Hoparlör",
+      "title": "Yayın Sektörü",
+      "content": "Hey! Bu bir Tabu ihlali, biliyorsun değil mi? En azından gerçekten inandırıcı bir şeyler uydurmaya çalış!"
+    },
+    {
+      "id": 15,
+      "model": "에즈라",
+      "teller": "Hoparlör",
+      "title": "Yayın Sektörü",
+      "content": "H-her neyse! Hemen arkanızı dönüp gidin, yoksa hepinizi kendimizle birlikte bu tesisin altına gömeriz!"
+    },
+    {
+      "id": 16,
+      "model": "싱클레어",
+      "content": "Her şeyi duyabiliyoruz, haberiniz olsun..."
+    },
+    {
+      "id": 17,
+      "model": "파우스트",
+      "content": "Bombanın bir blöf olması kuvvetle muhtemel. Patlayıcı kategorisine giren her bomba... Baş'ın belirlediği kurallar gereği bir nesneye veya yüzeye \"yerleştirilmelidir\"."
+    },
+    {
+      "id": 18,
+      "model": "이상",
+      "content": "Mm. Patlamaya dair o böbürlenme de akla ziyan. Böylesi geniş bir yarıçap... nice yasakları ve sınırları çiğneyecektir muhakkak."
+    },
+    {
+      "id": 19,
+      "model": "에즈라",
+      "teller": "Hoparlör",
+      "title": "Yayın Sektörü",
+      "content": ".... Tabii, ama mayınlar konusunda blöf yapmıyordum. Bir adım daha atın... aşırı yüklü elektrik akımları sizi ızgaraya çevirecek."
+    },
+    {
+      "id": 20,
+      "content": "Mikrofonun arkasındaki ses giderek sinirlenirken bir yandan da daha tanıdık gelmeye başladı. Bunu daha önce bir yerde duyduğuma oldukça emindim..."
+    },
+    {
+      "id": 21,
+      "model": "그레고르",
+      "content": "Alyssa'nın söylediğine göre Hohenheim buralarda bir yerde olmalı."
+    },
+    {
+      "id": 22,
+      "model": "호엔하임",
+      "teller": "Hoparlör",
+      "title": "Yayın Sektörü",
+      "content": "Bekle. Az önce \"Alyssa\" mı dediniz?"
+    },
+    {
+      "id": 23,
+      "model": "파우스트",
+      "content": "O ses... Görünüşe göre yanılmamışız."
+    },
+    {
+      "id": 24,
+      "content": "İşte <i>bu</i> sesi kesinlikle tanıyordum."
+    },
+    {
+      "id": 25,
+      "model": "호엔하임",
+      "teller": "Pek Hoş Karşılamayan Bir Ses",
+      "title": "???",
+      "content": "Duymayı pek arzulamadığım o ses bana diyor ki..."
+    },
+    {
+      "id": 26,
+      "model": "호엔하임",
+      "teller": "Pek Hoş Karşılamayan Bir Ses",
+      "title": "???",
+      "content": "Bu şahısların içeri alınmasında bir sakınca yokmuş."
+    },
+    {
+      "id": 27,
+      "model": "파우스트",
+      "content": "Faust'un duymayı pek arzulamadığı o ses, Faust'a bu kişilere yaklaşmanın güvenli olduğunu söylüyor."
+    },
+    {
+      "id": 28,
+      "content": "Ağır bir küt sesi, ve ardından..."
+    },
+    {
+      "id": 29,
+      "content": "Yayın Sektörünün kapıları ağır ağır aralandı, fakat içeride saklananlara henüz doğru dürüst bakamadan..."
+    },
+    {
+      "id": 30,
+      "place": "LCE Araştırma Ekibi Yayın Sektörü",
+      "model": "에즈라",
+      "teller": "???",
+      "title": "???",
+      "content": "Ne...?! Sizler! Daha önce söyleseydiniz ya!"
+    },
+    {
+      "id": 31,
+      "model": "에즈라",
+      "content": "Beni hatırladınız mı?"
+    },
+    {
+      "id": 32,
+      "model": "싱클레어",
+      "content": "Aa! Bayan Ezra!"
+    },
+    {
+      "id": 33,
+      "content": "La Manchaland görevimizden önce bize Bloodfiend'ler hakkında yığınla bilgi vermek için görüntülü arama yapan Ezra ile yüz yüze geldik."
+    },
+    {
+      "id": 34,
+      "model": "에즈라",
+      "content": "Duyduğuma göre La Manchaland'de günü kurtarmışsınız!"
+    },
+    {
+      "id": 35,
+      "model": "에즈라",
+      "content": "Hem de tamamen bendeniz sayesinde, bahse girerim. Ee, ekibinizdeki o Olağanüstü Bloodfiend'in hangisi olduğunu söylemek ister misiniz?"
+    },
+    {
+      "id": 36,
+      "model": "싱클레어",
+      "content": "Hı? Ne? Şey... O konu..."
+    },
+    {
+      "id": 37,
+      "model": "모제스2",
+      "content": "Şimdilik nezaket faslını geçsek iyi olur, Ezra."
+    },
+    {
+      "id": 38,
+      "content": "Ardından ortaya çıkan kişi Moses'tı."
+    },
+    {
+      "id": 39,
+      "content": "Onu da görüntülü aramada görmüştüm... Hafızam beni yanıltmıyorsa LCD Ekip Lideri."
+    },
+    {
+      "id": 40,
+      "model": "이스마엘",
+      "content": "... Bizi o saçma sapan bomba hikâyesiyle tehdit eden sen miydin, Ezra?"
+    },
+    {
+      "id": 41,
+      "model": "에즈라",
+      "content": "Yani, başka ne seçeneğim vardı ki? Buradaki tek sağ kalanların biz olduğumuza inanmaya başlamıştık, derken... bam! Hiç yoktan bir düzine kadar ayak sesi bu sektöre doğru koşmaya başladı... Ekranların hepsi bozuk olduğu için kim olduğunuzu bile kontrol edemedik."
+    },
+    {
+      "id": 42,
+      "content": "Ezra çenesiyle Yayın Sektöründeki boş güvenlik ekranlarını işaret etti."
+    },
+    {
+      "id": 43,
+      "model": "에즈라",
+      "content": "Bilginiz olsun, şuradaki Bay Dahi güvenlik kameralarını tamir etmeye çalışıyor. Gerçi elektrik kesintisi yüzünden biraz zaman alacağını söyledi..."
+    },
+    {
+      "id": 44,
+      "model": "호엔하임",
+      "content": "Yollarımızın tekrar hayırlı bir iş için kesişeceğini beklemiyordum ama kesinlikle böyle bir durumda karşılaşacağımızı da hayal etmemiştim."
+    },
+    {
+      "id": 45,
+      "content": "Ezra'nın işaret ettiği monitör dizisinin altında, hatırladığımızdan bile daha bitkin görünen Hohenheim'ı bulduk; bir yığın güç devresiyle uğraşırken bize soğuk, isteksiz bir baş selamı verdi."
+    },
+    {
+      "id": 46,
+      "model": "마튼",
+      "content": "Merhaba. Aranızda yaralı olmadığını gördüğüme rahatladım."
+    },
+    {
+      "id": 47,
+      "content": "Marton öne çıkıp Hohenheim'ın es geçtiği selamı bize verdi."
+    },
+    {
+      "id": 48,
+      "model": "호엔하임",
+      "content": "Her neyse, yerimizi size bildirenin Alyssa olduğunu mu söylüyorsunuz? Hmm. Eğer yanınızda değilse, ya ağır yaralıdır ya da çoktan ölmüştür."
+    },
+    {
+      "id": 49,
+      "model": "이스마엘",
+      "content": "Şey... Ağır yaralı, evet. Ama ona yardım etmenin bir yolunu arıyoruz."
+    },
+    {
+      "id": 50,
+      "content": "Ishmael, kendi astının akıbeti hakkındaki bu soğuk kesinliğe şaşırmış gibi Hohenheim'a beti benzi atmış bir bakış attı."
+    },
+    {
+      "id": 51,
+      "model": "호엔하임",
+      "content": "\"Arıyorsunuz\", öyle mi? Sanki hazine avı oyunu oynuyormuşsunuz gibi konuşuyorsunuz."
+    },
+    {
+      "id": 52,
+      "model": "호엔하임",
+      "content": "Acısını oracıkta dindirmek daha iyi olabilirdi."
+    },
+    {
+      "id": 53,
+      "model": "히스클리프",
+      "content": "Ne...? İşleri nasıl hallettiğimizi görmedin mi? Hâlâ bir şansı var. Hemen havlu atmaya kalkma."
+    },
+    {
+      "id": 54,
+      "model": "마튼",
+      "content": "Lütfen yanlış anlamayın. Bu saldırganlardan bazıları... Kurbanlarına işkence etmekten zevk alıyor gibi görünüyor. Patronumuzu bu kadar gergin tutan da bu..."
+    },
+    {
+      "id": 55,
+      "model": "마튼",
+      "content": "Saldırı başladığında patronla ikimiz laboratuvarın yakınındaydık. Etrafta pek çalışan yoktu ve Yayın Sektörü de hemen yakındaydı."
+    },
+    {
+      "id": 56,
+      "model": "마튼",
+      "content": "Tek parça halinde buraya sığınabilmemizin muhtemelen tek sebebi bu."
+    },
+    {
+      "id": 57,
+      "model": "돈키호테",
+      "content": "... Muhakkak ki genç Alyssa metanetle dayanacaktır."
+    },
+    {
+      "id": 58,
+      "model": "돈키호테",
+      "content": "Geri dönüp onu ölümün pençesinden kurtarmaya ant içtik."
+    },
+    {
+      "id": 59,
+      "model": "마튼",
+      "content": "... Teşekkür ederim. Eminim Alyssa... verdiğiniz söze tutunuyordur."
+    },
+    {
+      "id": 60,
+      "model": "에즈라",
+      "content": "Şey, bu duygusal anı böldüğüm için kusura bakmayın... ama siz buradaysanız, o Renkli Fixer da yoldadır, değil mi?!"
+    },
+    {
+      "id": 61,
+      "model": "에즈라",
+      "content": "Nerede kaldı ki şimdi? Saldırganları bulmaya çoktan gitmiş midir acaba..."
+    },
+    {
+      "id": 62,
+      "model": "모제스2",
+      "content": "... Ezra."
+    },
+    {
+      "id": 63,
+      "content": "İçeri girdiğimizden beri Outis'e dik dik bakan Moses, bakışlarını Ezra'ya çevirdi."
+    },
+    {
+      "id": 64,
+      "model": "에즈라",
+      "content": "Ekip Lideri! Eğer Red Gaze ile tekrar bir araya gelebilirsek, minik arımız olmadan bile fazlasıyla savaşma şansımız olacağını düşünüyorum!"
+    },
+    {
+      "id": 65,
+      "model": "모제스2",
+      "content": "Evet. Ama... görünüşe göre Red Gaze onlarla birlikte değil."
+    },
+    {
+      "id": 66,
+      "model": "모제스2",
+      "content": "Yüzlerindeki ifade bile bunu doğrulamaya yetiyor."
+    },
+    {
+      "id": 67,
+      "model": "에즈라",
+      "content": "Neee?! Onun olmadan burada ne işiniz var sizin?!"
+    },
+    {
+      "id": 68,
+      "content": "Ezra, Vergilius'un yanımızda olmadığını fark ettiği an yüzü asıldı; sesi, evine izinsiz dalan davetsiz misafirlere çığlık atan bir ev sahibinin sesi gibi üzerimize çöktü."
+    },
+    {
+      "id": 69,
+      "model": "이스마엘",
+      "content": "Yani... İsteğimizle kendi başımıza gelmiş değiliz ki..."
+    },
+    {
+      "id": 70,
+      "model": "그레고르",
+      "content": "Rehber dostumuzu bir saldırgan oyalıyor... Ryōshū onun adının \"Thumb Nursefather\" olduğunu söylüyor... Örümcekler Evi'ndenmiş..."
+    },
+    {
+      "id": 71,
+      "model": "모제스2",
+      "content": "Ve muhtemelen o da zorlu bir rakip... tıpkı tesise saldıranlar gibi."
+    },
+    {
+      "id": 72,
+      "model": "오티스",
+      "content": "... Dövüş yeteneği küçümsenecek gibi değil."
+    },
+    {
+      "id": 73,
+      "model": "모제스2",
+      "content": "Argos Birliği'nden Euryalos ile kıyaslarsak nasıl?"
+    },
+    {
+      "id": 74,
+      "model": "오티스",
+      "content": "Hmm... Aşağı yukarı aynı seviyede derim..."
+    },
+    {
+      "id": 75,
+      "model": "오티스",
+      "content": "Bir dakika. Sen... Eğer o isimleri biliyorsan, bu demek oluyor ki..."
+    },
+    {
+      "id": 76,
+      "content": "Moses, Outis'e bir yanıt verme zahmetinde bulunmadı. Bunun yerine gözlerini kapattı, kısa bir düşünceye dalmış gibiydi..."
+    },
+    {
+      "id": 77,
+      "content": "... ve çok geçmeden, düşüncelerini toparlamış gibi eldeki konuya geri döndü."
+    },
+    {
+      "id": 78,
+      "model": "모제스3",
+      "content": "... Charon—rehin mi alındı?"
+    },
+    {
+      "id": 79,
+      "model": "싱클레어",
+      "content": "Ha? Bunu nereden bildiniz...?"
+    },
+    {
+      "id": 80,
+      "model": "모제스3",
+      "content": "Saldırgandan tekil olarak bahsettiniz. Belki sadece bir dil sürçmesiydi ama az sayıda değilse bile tek bir düşman olduğundan şüpheleniyorum."
+    },
+    {
+      "id": 81,
+      "model": "모제스3",
+      "content": "Dahası... Otobüs şoförü olmadan buraya gelmiş olmanıza rağmen, hiç biriniz Red Gaze'in saldırganı çabucak alt edip size katılabileceğinden pek emin görünmüyorsunuz."
+    },
+    {
+      "id": 82,
+      "model": "오티스",
+      "content": "……."
+    },
+    {
+      "id": 83,
+      "model": "에즈라",
+      "content": "İşte bizim Ekip Lideri! Tek bir bakışı bile her şeyi çözmesine yetiyor."
+    },
+    {
+      "id": 84,
+      "model": "에즈라",
+      "content": "Her neyse, buraya gelirken kimseyle karşılaştınız mı?"
+    },
+    {
+      "id": 85,
+      "model": "이스마엘",
+      "content": "Sadece birkaç peccatula ve manken... Bir dakika. Neden soruları <i>biz</i> sormuyoruz?"
+    },
+    {
+      "id": 86,
+      "content": "Ishmael, soru yağmuru arasında konuşmanın kontrolünü güçlükle ele geçirmeyi başardı."
+    },
+    {
+      "id": 87,
+      "model": "이스마엘",
+      "content": "İkiniz de LCD'densiniz. LCE'nin bulunduğu bu karargâhta ne işiniz var?"
+    },
+    {
+      "id": 88,
+      "model": "에즈라",
+      "content": "Şey, o konu hakkında..."
+    },
+    {
+      "id": 89,
+      "model": "에즈라",
+      "content": "LCE'nin bugün önemli bir ilerleme raporu sunması gerekiyordu."
+    },
+    {
+      "id": 90,
+      "model": "에즈라",
+      "content": "Görünüşe göre <i>çooook</i> da önemli bir sunummuş! Katılımın zorunlu olduğuna dair milyonlarca hatırlatma alıp durduk... Değil mi, Ekip Lideri? Sanki herkes bizim departmanın ne kadar <i>çooook</i> meşgul olduğunu görmezden geliyor!"
+    },
+    {
+      "id": 91,
+      "model": "호엔하임",
+      "content": "Senin tabirini ödünç aldığım için üzgünüm ama gerçekten de <i>çooook</i> önemli bir sunum."
+    },
+    {
+      "id": 92,
+      "model": "에즈라",
+      "content": "Evet, senin için öyle olabilir. Ama benim departmanım da <i>çooook çooook</i>..."
+    },
+    {
+      "id": 93,
+      "model": "단테",
+      "content": "<Bir dakika... Şu an meselenin özü bu değil bence...>"
+    },
+    {
+      "id": 94,
+      "model": "모제스2",
+      "content": "Sunum gerçekleşmedi. Bu nedenle şu anda önemini değerlendiremiyoruz."
+    },
+    {
+      "id": 95,
+      "model": "모제스2",
+      "content": "Her halükârda, biz LCD üyelerinin burada, LCE Departmanında bulunmasını gerektiren şey bu etkinlikti."
+    },
+    {
+      "id": 96,
+      "model": "모제스2",
+      "content": "Ve bir şey daha var... Sizi LCD'nin en yeni üyesiyle tanıştırayım."
+    },
+    {
+      "id": 97,
+      "model": "에즈라",
+      "content": "Evet, ekibimiz büyüdü! Alın bakalım!"
+    },
+    {
+      "id": 98,
+      "model": "모제스2",
+      "content": "Daha önce tanıştığınız söylenmişti."
+    },
+    {
+      "id": 99,
+      "content": "Karşı taraftan tanıdık bir silüet öne çıktı—bunca yer arasında burada karşılaşmayı hiç beklemediğimiz biri."
+    },
+    {
+      "id": 100,
+      "model": "LCD앵두",
+      "content": "Ne yazık ki hep böyle zorlukların ortasında buluşmak zorunda kalıyoruz. Umarım iyisinizdir?"
+    },
+    {
+      "id": 101,
+      "model": "홍루",
+      "content": "Bayan Aeng-du! Çok uzun zaman oldu."
+    },
+    {
+      "id": 102,
+      "model": "홍루",
+      "content": "Bay Bamboo-hatted Kim... hâlâ iyileşme sürecinde mi?"
+    },
+    {
+      "id": 103,
+      "model": "LCD앵두",
+      "content": "Mm. Hocamın bedeni... çoktan iyileşti, ancak zihninin eski dinginliğine kavuşması biraz zaman alacak. Bekleyiş ne kadar sürerse sürsün, buna katlanmalıyım."
+    },
+    {
+      "id": 104,
+      "model": "LCD앵두",
+      "content": "Vakti geldiğinde iyileşeceğine inancım tam. O zamana kadar, işlediğim günahın kefaretini sessizlik içinde ödeyeceğim..."
+    },
+    {
+      "id": 105,
+      "content": "... Aeng-du, Monolit'in Distortion etkisi altındayken kılıcını Bamboo-hatted Kim'e saplamasından bahsediyor gibiydi."
+    },
+    {
+      "id": 106,
+      "model": "싱클레어",
+      "content": "Yine de LCD'deki hayata iyi uyum sağlamış gibi görünmene sevindim."
+    },
+    {
+      "id": 107,
+      "content": "Sinclair, Aeng-du'nun yüzünden gelip geçen gölgeyi fark etti ve havayı yumuşatmak için hemen söze girdi."
+    },
+    {
+      "id": 108,
+      "model": "LCD앵두",
+      "content": "Sığındım demek daha doğru olur, ama yine de derinden minnettarım. Hocamın ve benim yuva diyebileceğimiz hiçbir yer kalmadı..."
+    },
+    {
+      "id": 109,
+      "model": "LCD앵두",
+      "content": "Ama bir gün... biz..."
+    },
+    {
+      "id": 110,
+      "model": "LCD앵두",
+      "content": "... S Corp.'a birlikte döneceğiz."
+    },
+    {
+      "id": 111,
+      "model": "이스마엘",
+      "content": "Görünüşe göre o da uyum sağlamak için elinden geleni yapıyor."
+    },
+    {
+      "id": 112,
+      "model": "그레고르",
+      "content": "Nereden başlarsan başla, yeni bir yere alışmak her zaman zordur."
+    },
+    {
+      "id": 113,
+      "model": "모제스2",
+      "content": "Artık hepimiz birbirimizle tanışıp kaynaştığımıza göre..."
+    },
+    {
+      "id": 114,
+      "model": "모제스2",
+      "content": "Eldeki meseleye geçelim."
+    }
+  ]
+}

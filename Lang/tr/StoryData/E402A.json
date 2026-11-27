@@ -1,0 +1,237 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "21. Bölge Backstreet'leri",
+      "model": "히스클리프",
+      "content": "Hah… Bu böcek-yengeç bozuntuları da neyin nesi böyle?!"
+    },
+    {
+      "id": 1,
+      "model": "그레고르",
+      "content": "Hey, dur bakalım… Bana niye öyle bakıyorsun? Nereden bileyim ben?"
+    },
+    {
+      "id": 2,
+      "model": "히스클리프",
+      "content": "Sana aval aval baktığım falan yok! Paranoyaksın sen, o kadar! Şu herifin yanında böcekten bile bahsedemiyoruz..."
+    },
+    {
+      "id": 3,
+      "model": "그레고르",
+      "content": "Öff…"
+    },
+    {
+      "id": 4,
+      "model": "이스마엘",
+      "content": "...Onlar çöp yengeci."
+    },
+    {
+      "id": 5,
+      "model": "단테2",
+      "content": "<Neymişler?>"
+    },
+    {
+      "id": 6,
+      "content": "Ishmael birdenbire araya girdi."
+    },
+    {
+      "id": 7,
+      "model": "이스마엘",
+      "content": "Çöp yengeçleri. Kabuklarının üzerine o tarz çöp ve hurdaları toplayıp hem yuva hem de silah olarak kullanırlar."
+    },
+    {
+      "id": 8,
+      "model": "이스마엘",
+      "content": "Baş belası yaratıklardır… Su kenarında çalışanlara pusu kurar, bölgede dolaşanlara saldırırlar; sayıları da günden güne artıyor…"
+    },
+    {
+      "id": 9,
+      "model": "이스마엘",
+      "content": "Ama onlar Büyük Göl'ün sayısız ufaklıklarından sadece biri. Asıl önemli ve çok daha hain olan şeyse..."
+    },
+    {
+      "id": 10,
+      "model": "단테2",
+      "content": "<I-Ishmael?>"
+    },
+    {
+      "id": 11,
+      "content": "Bu durumun daha fazla uzamasına izin vermemek için tam Ishmael'i yoklayacaktım ki…"
+    },
+    {
+      "id": 12,
+      "model": "미카",
+      "teller": "???",
+      "title": "???",
+      "content": "Selam millet~ İşbaşı yapmışsınız bile, ha?"
+    },
+    {
+      "id": 13,
+      "content": "İş tulumu giymiş birkaç kişi uzaktan bize doğru yaklaşıyor gibiydi."
+    },
+    {
+      "id": 14,
+      "model": "무기레인",
+      "teller": "???",
+      "title": "???",
+      "content": "Mika, Mika! Onlar bizim değerli müşterilerimiz. Tavırlarına dikkat et…"
+    },
+    {
+      "id": 15,
+      "model": "미카",
+      "teller": "Mika",
+      "title": "???",
+      "content": "Ha… Tamam, öyle olsun bakalım?"
+    },
+    {
+      "id": 16,
+      "model": "료슈",
+      "content": "Şu Ç.P.'ler de kim?"
+    },
+    {
+      "id": 17,
+      "model": "싱클레어",
+      "content": "Sanırım onlara Çulsuz Paçavralar diyor…"
+    },
+    {
+      "id": 18,
+      "model": "미카",
+      "teller": "Mika",
+      "title": "???",
+      "content": "Rain, bize çulsuz paçavra diyorlar… Gerçekten kibar davranmak zorunda mıyım?"
+    },
+    {
+      "id": 19,
+      "model": "무기레인",
+      "teller": "Rain",
+      "title": "???",
+      "content": "Şşşt, şşşt…"
+    },
+    {
+      "id": 20,
+      "model": "오티스",
+      "content": "Düşman olabilirler. Siz ikiniz! Kimliğinizi açıklayın!"
+    },
+    {
+      "id": 21,
+      "model": "무기레인",
+      "teller": "Rain",
+      "title": "???",
+      "content": "Bizim hakkımızda hiç bilgilendirilmediniz mi…?"
+    },
+    {
+      "id": 22,
+      "model": "오티스",
+      "content": "Hayır, hiç bilgilendirilmedik. Bu yüzden ikinizden de şüpheleniyorum—kulağa makul gelen ama doğrulanamayan kimlikler uyduruyorsunuz... Tıpkı casuslar gibi."
+    },
+    {
+      "id": 23,
+      "model": "미카",
+      "teller": "Mika",
+      "title": "???",
+      "content": "Afedersin ama gerçek casuslar daha planlı bir yaklaşımla gelmez miydi…?"
+    },
+    {
+      "id": 24,
+      "model": "파우스트",
+      "content": "Doğrudur. Outis, onlar bu sefer bize yardım edecek olan iş birlikçilerimiz."
+    },
+    {
+      "id": 25,
+      "model": "오티스",
+      "content": "Öhöm… O zaman bir dahaki sefere daha erken söyleyin."
+    },
+    {
+      "id": 26,
+      "model": "파우스트",
+      "content": "Tanıştığımıza memnun oldum, Mika, Rain. Biz LCB'yiz, diğer adıyla Limbus Company Otobüs Departmanı."
+    },
+    {
+      "id": 27,
+      "model": "미카",
+      "teller": "Mika",
+      "title": "???",
+      "content": "Otobüs… Doğru ya. O kişi de aynısını söylemişti—siz şu otobüs tayfasısınız."
+    },
+    {
+      "id": 28,
+      "model": "파우스트",
+      "content": "LCC Before Ekibinin buraya daha önce geldiği bilgisi verildi. \"O kişi\" derken kastettiğiniz…"
+    },
+    {
+      "id": 29,
+      "model": "무기레인",
+      "teller": "Rain",
+      "title": "???",
+      "content": "Pardon, kartvizite bir daha bakayım… LCC…B. Tamam, her şey yerli yerinde."
+    },
+    {
+      "id": 30,
+      "model": "미카",
+      "teller": "Mika",
+      "title": "???",
+      "content": "Artık anlaştığımıza göre, bu sohbete dükkânda devam etmeye ne dersiniz? Şu otobüse de bir göz atalım."
+    },
+    {
+      "id": 31,
+      "model": "미카",
+      "teller": "Mika",
+      "title": "???",
+      "content": "Burası konuşmak için biraz garip bir yer, öyle değil mi?"
+    },
+    {
+      "id": 32,
+      "model": "단테2",
+      "content": "<Biz... onların müşterisi miyiz?>"
+    },
+    {
+      "id": 33,
+      "model": "그레고르",
+      "content": "Tamam... Burada ne işimiz olduğunu anlatmak ister misiniz?"
+    },
+    {
+      "id": 34,
+      "model": "파우스트",
+      "content": "Varış noktamız olan U Corp, çeşitli deniz yapılarından oluşan bir Nest. Bu nedenle Mephistopheles mevcut haliyle oraya ulaşamaz."
+    },
+    {
+      "id": 35,
+      "model": "이스마엘",
+      "content": "Ve… Büyük Göl'ün çevresi sağı solu belli olmayan bir yerdir."
+    },
+    {
+      "id": 36,
+      "model": "이스마엘",
+      "content": "Bu değişkenliğe dayanabilecek… bir gemiye ihtiyacınız olacak."
+    },
+    {
+      "id": 37,
+      "model": "베르길리우스",
+      "content": "Aynen öyle. Bu yüzden otobüsü modifiye etmek için elverişli bir dükkânla sözleşme yapma yoluna gittik."
+    },
+    {
+      "id": 38,
+      "model": "그레고르",
+      "content": "Ha… Elverişli mi dedin...?"
+    },
+    {
+      "id": 39,
+      "model": "베르길리우스",
+      "content": "…Hıh. Hadi içeri girelim."
+    },
+    {
+      "id": 40,
+      "model": "로쟈",
+      "content": "Şey… Son ekip yemeğimiz bütçeyi gerçekten o kadar sarstı mı ya? İstediğimiz kadar yiyebileceğimizi sanıyordum."
+    },
+    {
+      "id": 41,
+      "content": "Rodya'nın da dediği gibi, şu biraz harabe haldeki dükkâna bakınca şirketin mali durumunu merak etmeden edemedim…"
+    },
+    {
+      "id": 42,
+      "content": "Ama bu konuşmadan hayırlı bir sonuç çıkmayacağı için bu düşünceyi şimdilik rafa kaldırmaya karar verdim."
+    }
+  ]
+}
