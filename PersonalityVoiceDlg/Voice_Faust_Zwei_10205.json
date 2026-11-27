@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10205_1",
+      "desc": "Identity Edinme",
+      "dlg": "Talep alındı. Ben Faust. Koruma hedefinin konumuna ilerliyorum."
+    },
+    {
+      "id": "lobby_morning_10205_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Güvenli bir sabah. Her zaman olduğu gibi, yerel tesislerin güvenliğini sağlamaya kararlıyız. İyi günler."
+    },
+    {
+      "id": "lobby_noon_10205_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Öğle devriyesi sırasında herhangi bir sorun tespit edilmediğini bildirmek için rapor veriyorum. Ah... Yemek yiyip yemediğimiz konusunda endişelenmenize gerek yok. Faust yemeğini yerken ortağı devriye görevini üstlenir.\\nAh, söz konusu ortak için de endişelenmenize gerek yok; Faust, 4. Bölüm'den olağanüstü bir bireyle çalışmaktadır. Yine de Faust hâlâ daha üstündür."
+    },
+    {
+      "id": "lobby_night_10205_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Gece saatlerinde... Lütfen Faust'un yakınında kalın. Daralan görüş alanı koruma manevralarını geciktirebilir."
+    },
+    {
+      "id": "smalltalk_10205_1",
+      "desc": "Sohbet #1",
+      "dlg": "Bölge koruması, personelin tüm sözleşme alanına konuşlandırılması gerektiğinden bireysel yeteneğin yanı sıra önemli ölçüde insan gücü gerektirir. Hizmet maliyetli olsa da... sağlanan ek güvenlik bu bedele fazlasıyla değer."
+    },
+    {
+      "id": "smalltalk_10205_2",
+      "desc": "Sohbet #2",
+      "dlg": "Bölge koruma sözleşmelerinde sivil kıyafetler giymeye özen gösteririz. Müşterilerimize zarar vermek isteyenleri tespit etmek için göz önünde gizlenmek daha iyidir."
+    },
+    {
+      "id": "smalltalk_10205_3",
+      "desc": "Sohbet #3",
+      "dlg": "Tüm Zwei ajanları bölge koruma sözleşmelerini kabul etmez. Elbette bölge koruma sözleşmeleri 4. Bölüm'ün tek uzmanlık alanı da değildir."
+    },
+    {
+      "id": "smalltalk_10205_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Normalde bu sözleşmeler, müşteri birden fazla koruma hedefi talep ettiğinde imzalanır.\\nDolayısıyla... müşterilerimizi sıklıkla birden çok tehdide karşı savunmak zorunda kalırız. Faust da öyle."
+    },
+    {
+      "id": "smalltalk_10205_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "İşimin yorucu olup olmadığını mı soruyorsunuz? Bu tür ayrıntılar değerlendirmemin bir parçası değildir. Faust yalnızca koruma hedeflerinin güvenliğini düşünür."
+    },
+    {
+      "id": "neglect_10205_1",
+      "desc": "Boşta",
+      "dlg": "Başka bir şey yoksa, bir sonraki planlı devriyeme çıkmak istiyorum."
+    },
+    {
+      "id": "gacksung_10205_1",
+      "desc": "Uptie",
+      "dlg": "Evet, kesinlikle. Daha seçkin ajanlara daha büyük sorumluluklar verilmesi son derece doğaldır. Sizinle çalışmayı dört gözle bekliyorum."
+    },
+    {
+      "id": "formation_10205_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Beklemede."
+    },
+    {
+      "id": "battleentry_10205_1",
+      "desc": "Aşamaya Giriş",
+      "dlg": "Koruma talebi alındı."
+    },
+    {
+      "id": "battle_select_10205_1",
+      "desc": "Savaşta Seçilme",
+      "dlg": "Diğer bölgeler ilgimi mi gerektiriyor?"
+    },
+    {
+      "id": "battle_endcommand_10205_1",
+      "desc": "Saldırıya Başlama",
+      "dlg": "Korumak için harekete geçiliyor."
+    },
+    {
+      "id": "battle_enemy_break_10205_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Hareketsiz bırakıldınız."
+    },
+    {
+      "id": "battle_break_10205_1",
+      "desc": "Stagger",
+      "dlg": "Ngh..."
+    },
+    {
+      "id": "battle_kill_10205_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Düşman unsurlar etkisiz hale getirildi."
+    },
+    {
+      "id": "battle_dead_10205_1",
+      "desc": "Ölüm",
+      "dlg": "Endişelen... meyin. Meslektaşlarım... koruyacaktır..."
+    },
+    {
+      "id": "choice_success_p_10205_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Basit bir problem."
+    },
+    {
+      "id": "choice_fail_n_10205_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Bu, Faust'un güçlü yönleriyle örtüşmedi."
+    },
+    {
+      "id": "battle_clear_10205_1",
+      "desc": "Zafer Sesi",
+      "dlg": "Koruma talebi yerine getirildi. Devriyeye dönülüyor."
+    },
+    {
+      "id": "battle_clear_ex_10205_1",
+      "desc": "Ek Koşullar Tamamlandı",
+      "dlg": "Bu bölgedeki tüm olası sorunları hallettik. Bugünkü devriyemizi burada sonlandıralım."
+    },
+    {
+      "id": "battle_defeat_10205_1",
+      "desc": "Yenilgi Ağıtı",
+      "dlg": "Sorun... değil. Zwei'da başka kalkanlar da var. Lütfen sözleşmemizi feshetme kararınızı yeniden gözden geçirin..."
+    }
+  ]
+}

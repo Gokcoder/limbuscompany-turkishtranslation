@@ -1,0 +1,303 @@
+{
+  "dataList": [
+    {
+      "id": 90105401,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Soruyu kim yanıtlayacak?",
+      "successDesc": [
+        "Bu bir ördek. Ördeğin yorgun, düşük gagası apaçık orada duruyor."
+      ],
+      "failureDesc": [
+        "Cevap yeterince kendinden emin değildi. Ördek sandığın tavşan kaçıp gitti."
+      ]
+    },
+    {
+      "id": 90105402,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Soruyu kim yanıtlayacak?",
+      "successDesc": [
+        "Bu bir tavşan. Uzun kulakları hiç şüphesiz onun bir tavşan olduğunu gösteriyor."
+      ],
+      "failureDesc": [
+        "Cevap yeterince kendinden emin değildi. Tavşan sandığın ördek kaçıp gitti."
+      ]
+    },
+    {
+      "id": 90105801,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Soruyu kim yanıtlayacak?",
+      "successDesc": [
+        "'Gerçekten mi?'\n\n'Ne yapmalıyız? Binlerce ışık yılı boyunca uzanan bir yörüngede birlikte dönüp duracağız.'\n\n'Onlara acıyorsan...'\n\n'Ve ben de yalnızca bir başkasının yörüngesinde dönüp duruyorsam...'\n\n'Sanırım hepimiz acınası varlıklarız.'"
+      ],
+      "failureDesc": [
+        "'Doğru.'\n\n'Çok zor.'\n\nYörüngelere bağlı şeyler onaylarcasına cıvıldamaya başlar.\n\n'Kapa çeneni!'\n\n'Bana kendinizi bağlayan sizlersiniz!'\n\n'Hayır, beni içine sen çektin!'\n\nBağlı olanlarla bağlayan şey tartışmaya başlar.\n\nUzlaşma için hiçbir umut yoktur."
+      ]
+    },
+    {
+      "id": 90105802,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "'Doğru. Daha hafif olmak istemiştim.'\n\n'Ama şuna bak.'\n\n'Kendilerini bana bağlayan bu şeyler yüzünden hâlâ genişliyorum.'\n\n'Öyleyse... ağırlığımı biraz olsun hafifletir misin?'"
+      ],
+      "failureDesc": [
+        "'Bekle... çok fazla gürültü var... çok fazla gevezelik...'\n\n'Herkes sussun, kendinizi bana bağlamayı bırakın'\n\nVarlığın etrafındaki yörüngeler büyüdükçe büyüdü, ta ki sesi artık duyulmaz olana dek."
+      ]
+    },
+    {
+      "id": 90106101,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim adım atacak?",
+      "successDesc": [
+        "Diğer kemik yığınlarının arasında bir iskelet bulursun. Sana ulaşmaya çalışan bu olabilir. Doğru iskelet olup olmadığını bilmenin bir yolu yok. Belki de yalnızca bir kemik yığınından ibaret olan şeye anlam yüklemişsindir."
+      ],
+      "failureDesc": [
+        "O sesin kaynağını bulmak için elinden geleni yaptın ama nafile. Tüm et ve deri zamanın kumlarıyla aşınıp gitmiş, geriye yalnızca birbirinden ayırt edilemeyen kemikler kalmış. Fakat bedensiz ses hâlâ dinmiyor."
+      ]
+    },
+    {
+      "id": 90106102,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Sesi görmezden gel. Yürümeye devam et.",
+      "successDesc": [
+        "Yalnızca kemiklerin arasından ıslık çalan anlamsız bir rüzgâr sesi.\n\nBoşluğun sesi. Buraya gömüldüğümüzde bizim kemiklerimizin arasından da esecek olan o aynı rüzgâr."
+      ],
+      "failureDesc": [
+        "Sesten uzaklaşırken, {0} ayaklarının altında bir şey fark eder.\nAşağı baktığımızda etrafımızın birkaç kemik tümseğiyle çevrili olduğunu gördük."
+      ]
+    },
+    {
+      "id": 90106103,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Diğer kemik yığınlarını kim inceleyecek?",
+      "successDesc": [
+        "{0}, kulaklarımıza fısıldıyor gibi görünen başka bir kemik parçasına rastlar.\nAncak çok geçmeden fısıltının etrafımızı saran her bir kemik parçasından geldiğini fark ederiz.\nGerçekten bizimle mi konuşuyorlar, yoksa bu yere sinmiş uğursuz korkunun yol açtığı işitsel bir halüsinasyon mu?\n\nTek bir kemik alırız elimize, ama beraberinde birbirini delen, kıran ve saran dolaşık bir kemik öbeğini de sürükleyip getirir.\nÖylesine birbirine girip düğümlenmişlerdir ki ilk şekillerinin ne olduğunu anlamak artık imkânsızdır."
+      ],
+      "failureDesc": [
+        "{0}, kulaklarımıza fısıldıyor gibi görünen başka bir kemik parçasına rastlar.\nAncak çok geçmeden fısıltının etrafımızı saran her bir kemik parçasından geldiğini fark ederiz.\nGerçekten bizimle mi konuşuyorlar, yoksa bu yere sinmiş uğursuz korkunun yol açtığı işitsel bir halüsinasyon mu?\n\nBu nahoş hissin verdiği dürtüyle {0}, kemik parçasını bırakıp kemik tümseklerinden hızla uzaklaştı."
+      ]
+    },
+    {
+      "id": 90106601,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "Tek bir nefes fazlasıyla yetti.\n\nVar oluşlarından bu yana ilk kez, canları yanmadan diledikleri kadar nefes alıp verebildiler.\n\nYaşadıkları her saniye acı doluydu. Bunu kimse asla anlayamayacak."
+      ],
+      "failureDesc": [
+        "Ağzına hava üflemek bir işe yaramadı.\n\nÇok geçmeden bir öksürük sesi duyuldu.\n\nBelki de kurtuluş yakındır."
+      ]
+    },
+    {
+      "id": 90106801,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kumaşı kim tanımlayacak?",
+      "successDesc": [
+        "İyileştirmek için yapılmış sargılar.\n\nAma bu sargılar çözülür çözülmez kan kaybından ölecek.\n\nBiçimini koruyabilmek için... bağlı kalmak zorunda."
+      ],
+      "failureDesc": [
+        "Sargılarla sarılmış yaralar azar azar çürüyüp gidiyor; iyileştiklerine dair hiçbir belirti yok.\n\nBu sargılar o korkunç yaraları iyileştirmeye değil, yalnızca gizlemeye yarıyor."
+      ]
+    },
+    {
+      "id": 90106802,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "Hapsetmek için yapılmış zincirler.\n\nÖzgür kalmak için zincirlere karşı sonsuza dek çırpınacak.\n\nOtoritesini geri kazanmak için. Zincirlerle bağlanmış, söylenmemiş sözleri haykırmak için."
+      ],
+      "failureDesc": [
+        "Bir kez çırpındı, sonra hareketleri sonsuza dek durdu.\n\nBelki de kumaşı zincir olarak tanımladığın içindi. Ya da belki gerçekten zincirlerle bağlanmışlardı. Bunu kimse asla bilemeyecek."
+      ]
+    },
+    {
+      "id": 90106901,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "El sıkışmak... yalnızlığı paylaşmaktır.\n\nEl ne sıcaktı ne de yumuşak, ama onu uzun, çok uzun bir süre tuttun.\n\nBu küçük jestin onun ellerini, yalnızlığını bir nebze olsun doldurmasını umarak."
+      ],
+      "failureDesc": [
+        "Elleri zaten tokalaşmalarla dolup taşmış durumda.\n\nSenin sunduğun tek bir el sıkışma bu varlık için hiçbir anlam ifade etmiyor."
+      ]
+    },
+    {
+      "id": 90106902,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "Sayısız tokalaşmasının ardındaki gerçek arzu anlamsız bir arzudur.\n\nBu yüzden bitmek bilmeyen bir tokalaşma akışı talep eden el bile bazen bunların yanından akıp gitmesine izin vermeyi öğrenmelidir.\n\nÇünkü bir gün hepimiz avuçlarımız bomboş geri dönmek zorundayız."
+      ],
+      "failureDesc": [
+        "Bir şey elinde tırmık izleri bıraktı.\n\nYalnızlığın bıraktığı yaralar.\n\nGeçici bir andan doğmuş olsa da bu yara bir süre daha kalacak."
+      ]
+    },
+    {
+      "id": 90107301,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "'Öyleyse lütfen yolumuzu aydınlat.'\n\n'Lambanın ışığı söndüğünde, zifiri karanlıktan başka hiçbir şey kalmadığında...'\n\n'... doğru yerde olduğumuzu anlayacağız.'\n\n'Başka hiçbir ışık olmadığında görülebilen ışıklar vardır.'\n\n'Orada o rengi göreceksin. Bir zamanlar terk edilmiş her şeyin birbirine karışmış rengini.'"
+      ],
+      "failureDesc": [
+        "'Hâlâ karanlıktan korkuyorsun, değil mi?'\n\n'Bu floresan lamba söndüğünde, bir daha asla ulaşamayacağın yüzeyi özleyeceğini biliyorum'\n\n'O yüzden hazır olduğunda geri dön.'"
+      ]
+    },
+    {
+      "id": 90107302,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "'Hatırlıyorum. Sıcacık güneşin altında uçsuz bucaksız çimenliklerde koşmayı hep istemiştim.'\n\n'Sadece resimlerde gördüğüm o engin okyanusu yüzerek geçmeyi.'\n\n'Hayalim buydu.'\n\n'Tek hayalim.'\n\n'Şimdi, eğer cılız bir pırıltı olarak bile parlamak istediğin bir rüyayı hatırlarsan...'"
+      ],
+      "failureDesc": [
+        "Floresan ışık hâlâ cılız bir şekilde titriyor.\n\n'Sorun değil. Gideceğimiz yerde...'\n\n'Hiçbir ışığa ihtiyacımız yok.'"
+      ]
+    },
+    {
+      "id": 90107401,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "'Anlıyorum.'\n\n'Efendim tablodan silindiyse, anılar... ben ne yapacağım?'\n\n'Ya... bir gün... bir efendim olduğundan bile şüphe etmeye başlarsam...'\n\nKoridorda artık yalnızca efendisiz bir tablo kalmıştır."
+      ],
+      "failureDesc": [
+        "'Bu olamaz.'\n\n'Geçip giden zamana bakma, tabloya odaklan.'\n\n'Bunca şeye göğüs germek zorunda kalan efendimin yüzüne.'\n\nBir süre orada oturup tabloya bakmak zorunda kaldın."
+      ]
+    },
+    {
+      "id": 90107402,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "'Efendimin yüzü ne kadar da zarif değil mi? Gözleri ne kadar derin. Bakışları ne kadar asil.'\n\n'Teşekkür ederim. Hatırlamaya başlıyorum. Senin gözlerinden yansıyan efendimin yüzünü.'"
+      ],
+      "failureDesc": [
+        "'Efendimin çehresini gerçekten görebiliyor olsaydın... yüzün böyle bir ifade almazdı.'\n\n'Ve o etkilenmemiş, cansız gözler efendimin yüzünü gören birinin bakışları olamaz.'\n\nÇok geçmeden istenmeyen misafir ilan edildik ve malikâneden kovulduk."
+      ]
+    },
+    {
+      "id": 90107403,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "'Aman Tanrım...'\n\n{0}, portrenin tozunu almayı teklif etti.\nVarlık telaşla bizden uzaklaşmaya çalıştı...\n... ama Sinner yine de uzanıp portrenin tozunu nazikçe aldı ve yüzeyi tertemiz olana dek sildi.\n\n'Portreyi temizlediğine göre artık onu net görebildiğinden eminim.'\n'Teşekkür ederim. Efendim... o da mutlu olacaktır.'"
+      ],
+      "failureDesc": [
+        "'Aman Tanrım...'\n\n{0}, portrenin tozunu almak için varlığın üzerine yürüdü.\n\n'Efendimin portresine böylesine kaba ve pervasızca elini SÜREMEZSİN!'\n\nBelki de yaklaşımımız fazla aceleciydi.\nVarlık bize 'kaba, gürültücü misafirler' olduğumuzu haykırarak bizi malikâneden dışarı attı."
+      ]
+    },
+    {
+      "id": 90108401,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "Başını eğer ve dua edersin. Borazan sesleri duyulur. Yine de başını kaldırmaz, yalnızca o sesi içine çekersin. Çünkü dualar böyle olmalıdır."
+      ],
+      "failureDesc": [
+        "Başını eğip gözlerini kapatmış olman dua ettiğin anlamına gelmez."
+      ]
+    },
+    {
+      "id": 90108402,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "Yarı saydam kolları ve başı kaybolur. Boşluktan koyu kırmızı kan akar. Yavaş, kurşun gibi ağır akışı, birinin gözyaşlarını andırmaktadır."
+      ],
+      "failureDesc": [
+        "Heykelde büyük bir çatlak belirir. Uğursuzca titremeye başlar. Gelecek olanı kabullenmekten başka çare yoktur."
+      ]
+    },
+    {
+      "id": 90108501,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Bu meydan okumayı kim üstlenecek?",
+      "successDesc": [
+        "Gerçeği söyle.\n\nYanıt verirsin: Belgede 409 numaralı odadaki hastayla ilgili sırrın saklanması gerektiği yazıyor.\n\n'Biliyordum...!'\n\n'Ama o hasta... o...'\n\n'AAAAAAGGGGHHHHH!'"
+      ],
+      "failureDesc": [
+        "Gerçeği söylemeye çalışırsın ama o silüet sana inanmaz.\n\n'Bana yalan söyleme. 409 numaralı odadaki hasta...!'\n\nSilüet duygularına hâkim olamaz; etrafındaki her şeyi yıkarak sağa sola saldırmaya başlar."
+      ]
+    },
+    {
+      "id": 90108502,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "'Biliyordum.'\n\n'Bana yalan söylediler...'\n\n'O şerefsizler bana yalan söyledi!!!'"
+      ],
+      "failureDesc": [
+        "Silüet kâğıdı buruşturup öfkeli adımlarla bir yerlere doğru yürüyüp gider."
+      ]
+    },
+    {
+      "id": 90109101,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "Elini uzatır ve geri savrulmadan önce onu yerinde tutarsın.\n\nÇan cılız bir sesle çınlar.\n\nBoğuk ve zayıf bir ses.\n\nArtık eskisi kadar güçlü bir şekilde geri sekmemesine rağmen ileri geri sallanmaya devam eder."
+      ],
+      "failureDesc": [
+        "Onu sıkıca yerinde tuttun. Belki de fazla sıkı; bir daha asla dengesini kaybetmeyecek.\n\nVe bir daha asla ileri geri sallanmayacak.\n\nÇan artık çalmıyor.\n\nGeriye yalnızca dişliler ve çarklar kaldı."
+      ]
+    },
+    {
+      "id": 90109102,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "Onu daha da itersin, çan neredeyse yere değecek kadar eğilir.\n\nAma devrilmez.\n\nBunun yerine her zamankinden daha sert bir şekilde geri seker ve gür bir sesle çalar. Şimdiye dek duyduğun tüm çanlardan daha yüksek bir sesle."
+      ],
+      "failureDesc": [
+        "Çanı fazla ileri ittin. Devrilip ağır bir gürültüyle yere düşer.\n\nArtık bir daha ayağa kaldırılamaz.\n\nBir kez düştükten sonra eski işlevi asla geri kazanılamaz."
+      ]
+    }
+  ]
+}

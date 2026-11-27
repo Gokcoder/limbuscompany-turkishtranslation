@@ -1,0 +1,68 @@
+{
+  "dataList": [
+    {
+      "id": 97110401,
+      "title": "LCE, The Ring'in Sanat Eserini Kurtarıyor - Korporist Parça",
+      "eventDesc": "",
+      "behaveDesc": "Gidip kim alacak?",
+      "successDesc": [
+        "{0}, yığının içine uzanıp kemiklerden ve kas dokusundan yapılmış bir şey çıkarıyor.\n\n<Bu...>\n\nGörünüşe bakılırsa kırık bir sanat eseri; muhtemelen Korporistlerin işi.\n\nBelki de eseri bir kaidenin üzerine koymak, ona bir zamanlar sahip olduğu değeri geri kazandırır."
+      ],
+      "failureDesc": [
+        "{0}, yığının içine uzanıp kemiklerden ve kas dokusundan yapılmış bir şeyi kavrıyor.\n\n<Ah... D-dikkat et!>\n\n{0} hızla elini geri çekip güvenli bir mesafeye uzaklaşıyor.\n\n... Kıl payı kurtulduk; bir anlığına üst üste yığılmış numuneler devrilip Sinner'ları altına gömmekle tehdit etti.\n\nİşe yarayıp yaramayacağından bile emin olmadığımız bir şeyi almak için zarar görmeyi göze almaya pek değmez gibi."
+      ]
+    },
+    {
+      "id": 97110402,
+      "title": "LCE, The Ring'in Sanat Eserini Kurtarıyor - Fovist Parça",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Gidip kim alacak?",
+      "successDesc": [
+        "{0}, yığının içine uzanıp post ve sivri dişlerden yapılmış bir şey çıkarıyor.\n\n<Bu...>\n\nGörünüşe bakılırsa kırık bir sanat eseri; muhtemelen Fovistlerin işi.\n\nBelki de eseri bir kaidenin üzerine koymak, ona bir zamanlar sahip olduğu değeri geri kazandırır."
+      ],
+      "failureDesc": [
+        "{0}, yığının içine uzanıp post ve sivri dişlerden yapılmış bir şeyi kavrıyor.\n\n<Ah... D-dikkat et!>\n\n{0} hızla elini geri çekip güvenli bir mesafeye uzaklaşıyor.\n\n... Kıl payı kurtulduk; bir anlığına üst üste yığılmış numuneler devrilip Sinner'ları altına gömmekle tehdit etti.\n\nİşe yarayıp yaramayacağından bile emin olmadığımız bir şeyi almak için zarar görmeyi göze almaya pek değmez gibi."
+      ]
+    },
+    {
+      "id": 97110501,
+      "title": "The Ring'in Fovizm Ekolü Galerisi",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "{0}, kaideyi alıyor.\n\nGaleri sakinliğini koruyor; sessizliğini yalnızca yumuşak, yatıştırıcı müzik bozuyor."
+      ],
+      "failureDesc": [
+        "\"Galeri henüz açılmadı. Burada ne işiniz var?!\"\n\nÇınlayan bir haykırış yumuşak müziği yararak yankısıyla salonu dolduruyor.\n\n... Görünüşe göre savaşmaktan başka çaremiz yok."
+      ]
+    },
+    {
+      "id": 97110601,
+      "title": "The Middle'ın Sessiz Koridoru",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "{0}, muştayı almak için elini uzatıyor.\n\nHer bir parmağı özenle açtıktan sonra {0}, nihayet The Middle'ın sembolü kazınmış muştayı çekip çıkarmayı başarıyor."
+      ],
+      "failureDesc": [
+        "{0}, muştayı almak için elini uzatıyor.\n\nAncak {0} parmakları tek tek açmaya çalışırken vitrinler sarsılıp takırdamaya başlıyor.\n\n\"Ha...? Dikkat et...!\"\n\nRaflar ağırlığa dayanamayıp {0}'ın üzerine çökerken diğer Sinner'ların uyarısı yarıda kesiliyor.\n\n... Görünüşe bakılırsa muşta, parmaklar doğru sırayla açılmazsa rafları devirecek şekilde tuzaklanmış.\n\nMuşta artık enkazın altında, çıkarılamayacak kadar derine gömülüp kayboldu."
+      ]
+    },
+    {
+      "id": 97110701,
+      "title": "The Ring'in Fovizm Ekolü Galerisi",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "{0}, kaideyi alıyor.\n\nGaleri sakinliğini koruyor; sessizliğini yalnızca yumuşak, yatıştırıcı müzik bozuyor."
+      ],
+      "failureDesc": [
+        "\"Hey sen! Galerimizde ne işin var?!\"\n\nÇınlayan bir haykırış yumuşak müziği yararak yankısıyla salonu dolduruyor.\n\n... Görünüşe göre savaşmaktan başka çaremiz yok."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_11216_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Ooh... Burnuma gelen Ssanghwa-cha kokusu mu? Bugün aroması da tadı da yerinde, hoşuma gitti. Şuna bak, yumurta sarısı yine tam ortada duruyor—çok güzel."
+    },
+    {
+      "id": "lobby_morning_11216_1",
+      "desc": "Sabah Selamlaması",
+      "dlg": "Bu sabah erkenden iş başı yapmışsın, ha Sinclair? Dünkü sözleşme gece geç saatlere kadar sürdü diye bugün geç başlayacağımızı duyurmuştum sanıyordum.\\nGünaydın, Frau Faust. Thousand Needles sözleşmesi sorunsuz halloldu mu?"
+    },
+    {
+      "id": "lobby_noon_11216_1",
+      "desc": "Öğle Selamlaması",
+      "dlg": "Öğle yemeğini dışarıda yiyebilirsin—ben burada, ofiste bir şeyler atıştırırım. Hm? Evet, sadece bir sonraki sözleşmemizin lojistiğini gözden geçirmem gerekiyor. Neyden bahsettiğimi biliyorsun, değil mi? Şu davetiye meselesi."
+    },
+    {
+      "id": "lobby_night_11216_1",
+      "desc": "Akşam Selamlaması",
+      "dlg": "<i>Oooooof</i>... Bu yaşımda uzun süre oturur halde bile kalamıyorum. Böyle masa başında tıkılıp kaldığım günlerde, akşam yemeği vakti gelene kadar belim kopacakmış gibi oluyor.\\nSen de artık paydos edip eve gitsen nasıl olur, Frau Faust? O rezonatörün nereden geldiğini bulmana yardım ederim.\\n<color=#ffb1b4>Benim için endişelenmenize gerek yok, Herr Gregor.</color>\\n- Yok, yani... Sen hâlâ burada otururken kapıyı kilitleyip eve gidemem, değil mi?"
+    },
+    {
+      "id": "smalltalk_11216_1",
+      "desc": "Sohbet #1",
+      "dlg": "Hm? Ha, bu ölüm ilanı mı? Aldırma. Zaten bu \"arkadaştan\" pek hazzetmezdim. Aptal eski dost... Her şeye hep tek boyutlu bakardı."
+    },
+    {
+      "id": "smalltalk_11216_2",
+      "desc": "Sohbet #2",
+      "dlg": "O günlerde... Bu kadar hoş kokulu bir Ssanghwa-cha'nın ya da bu denli yumuşak bir buharın lüksü hayal bile edebileceğimin ötesindeydi. Tek hatırladığım gözlerimi ve boğazımı yakan dumanın pis kokusu... bir de <i>insanların</i> kokusu—kötü anlamda."
+    },
+    {
+      "id": "smalltalk_11216_3",
+      "desc": "Sohbet #3",
+      "dlg": "Onur, statü... İkiniz de böyle şeylere fazla takılmasanız iyi olur. Tam olarak kelimelere dökemiyorum ama City'nin refahını neyin ayakta tuttuğunu düşündükçe içime tuhaf, korkunç bir mide bulantısı çöküyor.\\nOlanların ya da gördüklerimin her detayını hatırlamıyorum ama beden yaşadıklarını unutmaz. Dile getiremediğim her neyse, iyi bir şeye bağlı olamaz, kesinlikle hayır."
+    },
+    {
+      "id": "smalltalk_11216_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Söyle bakalım, bugüne kadar kaç kişiyi öldürdüğünü bir düşünsene... ve kendi hayatının onlarınkinden daha değerli olup olmadığını sor kendine."
+    },
+    {
+      "id": "smalltalk_11216_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Yaşlı bir beden, yaşlandığı kadar tecrübe barındırır. Ne derler bilirsin, değil mi?\\n\"Hayatta kalanlar güçlü olanlar değildir... güçlü olanlar hayatta kalanlardır.\""
+    },
+    {
+      "id": "neglect_11216_1",
+      "desc": "Boşta",
+      "dlg": "*höp* *iç çekiş* ... Vay be, bu çocuk çay demleme konusunda resmen Color Fixer seviyesinde..."
+    },
+    {
+      "id": "gacksung_11216_1",
+      "desc": "Uptie",
+      "dlg": "... *püf* Eh, ellerini bu kadar kana buladıktan sonra huzurlu bir son beklemiyordun herhalde.\\nSıkı dur çaylak. İşler ciddileşmek üzere."
+    },
+    {
+      "id": "formation_11216_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Hazır mıyız, ekip?"
+    },
+    {
+      "id": "battleentry_11216_1",
+      "desc": "Aşama Girişi",
+      "dlg": "Öyleyse girelim."
+    },
+    {
+      "id": "battle_select_11216_1",
+      "desc": "Savaşta İncelendiğinde",
+      "dlg": "Beni dert ederek vakit kaybetme—içine odaklan. Gerçekten önemli olan şeyleri gözden kaçırmak istemezsin."
+    },
+    {
+      "id": "battle_endcommand_11216_1",
+      "desc": "Saldırı Başlatma",
+      "dlg": "İlk ışık gibi..."
+    },
+    {
+      "id": "battle_enemy_break_11216_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Hm, yorulmuş olmalısın."
+    },
+    {
+      "id": "battle_break_11216_1",
+      "desc": "Stagger Durumu",
+      "dlg": "Sadece... şöyle bir <i>gayretle</i> dişimi sıkmam lazım."
+    },
+    {
+      "id": "battle_kill_11216_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Ne kadar da cılız bir güruh."
+    },
+    {
+      "id": "battle_dead_11216_1",
+      "desc": "Ölüm",
+      "dlg": "Hepimizin... aynı kaderi paylaşmasına... gerek yok."
+    },
+    {
+      "id": "choice_success_p_11216_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Bunu senin yerine benim gibi yaşlı bir adamın yapmasına gerçekten gerek var mıydı, Evlat?"
+    },
+    {
+      "id": "choice_fail_n_11216_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Ihm... Valla, şu yeni teknoloji işlerine bir türlü aklım ermiyor."
+    },
+    {
+      "id": "battle_clear_11216_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Cesaretinize büyük saygı duyuyorum—özellikle o ilk birkaç Clash'ten sonra aradaki farkı görmüşken savaşmaya devam etmek büyük yürek ister.\\nBu küçük Ofis ailesine bıraktığınız yaralar bize değerli bir ders verdi."
+    },
+    {
+      "id": "battle_clear_ex_11216_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Bu adamlar kötü bir günündeydi herhalde... Bu kadar kolay olacağını bilseydim bu sözleşmeyi alırken hiç tereddüt etmezdim.\\n<color=#ffb1b4>Fırsat varken diğer kişilerin Kitaplarını da güvence altına alalım mı?</color>\\nOlur, neden olmasın. Hazır buradayken biraz ek gelir fena olmaz. Ha, son Zwei kitabına kadar hepsini topladığınızdan emin olun. Onlar iyi para eder."
+    },
+    {
+      "id": "battle_defeat_11216_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Bunun... böyle biteceğini hep biliyordum. Hayata pek bir bağlılığım yok ama... sadece çocuğun geleceği için endişeleniyorum..."
+    }
+  ]
+}

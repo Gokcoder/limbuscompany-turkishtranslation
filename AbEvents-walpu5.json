@@ -1,0 +1,82 @@
+{
+  "dataList": [
+    {
+      "id": 97103801,
+      "title": "",
+      "prevDesc": "",
+      "eventDesc": "",
+      "behaveDesc": "Kim yaklaşacak?",
+      "successDesc": [
+        "'Hım. Şüpheleniyor musun? Ne hoş bir değişiklik.'\n'Pekâlâ. O halde teklifimi değiştirmeme izin ver. Sana bedelsiz fazladan bir atış bahşedeceğim."
+      ],
+      "failureDesc": [
+        "Bu öneriyi epey aşağılayıcı bulmuşçasına bir an sessiz kaldı, ardından namluyu doğrudan {0}'a doğrulttu.\n\nVe tetiği çekti.\n\n{0} hızla siper aldı ama mermi yine de içinden delip geçti.\n\n'Hatırlamıyor musun?'\n\n'Bu, ne olursa olsun asla ıskalamayan büyülü bir mermi.'"
+      ]
+    },
+    {
+      "id": 97103802,
+      "title": "",
+      "prevDesc": "",
+      "eventDesc": "",
+      "behaveDesc": "Kim kullanacak?",
+      "successDesc": [
+        "'Son merminin ne yaptığını bile bile silahı kendin mi ateşlemek istiyorsun?'\n\n'Bu tavrını oldukça takdir ediyorum, lakin henüz... erkencisin.'\n\n'Bunun yerine sana şunu ödünç vermeme izin ver.'"
+      ],
+      "failureDesc": [
+        "'Son merminin ne yaptığını bile bile silahı kendin mi ateşlemek istiyorsun?'\n\n'Doğrusu, belki de sıradaki sen olacaksın.'\n\n'Eğer bu tüfeği gerçekten kuşanmak istiyorsan, o zaman... peşinden sürüklediğin o ayak bağlarından kurtulsan çok daha iyi edersin.'\n\nDerhal tetiği çekti ve {0} hariç tüm Sinner'ları delip geçti."
+      ]
+    },
+    {
+      "id": 97103901,
+      "title": "",
+      "prevDesc": "",
+      "eventDesc": "",
+      "behaveDesc": "Kim oturacak?",
+      "successDesc": [
+        "{0}, sandalyeye takılı hâlde hâlâ dönmekte olan bir dişli fark etti.\n\n{0} uzanıp dişliyi çıkardı ve sandalye aniden titremeye başladı.\n\nSandalye, biçimini kaybederek çok geçmeden paramparça oldu."
+      ],
+      "failureDesc": [
+        "{0}, sandalyeye takılı hâlde hâlâ dönmekte olan bir dişli fark etti.\n\n{0}, şüphelerine rağmen sandalyeye oturdu...\n\nVe dişli derhal beynini parçalayıp etrafa saçmaya başladı.\n\nDiğer Sinner'lar hızla {0}'ı sandalyeden kaldırdı ama artık çok geçti."
+      ]
+    },
+    {
+      "id": 97104001,
+      "title": "",
+      "prevDesc": "",
+      "eventDesc": "Masanın üzerinde geride kalmış birkaç eşya var.",
+      "behaveDesc": "Kim inceleyecek?",
+      "successDesc": [
+        "{0}, masanın üzerinde ateşli silaha benzeyen bir şeye denk geldi.\n\nBelli ki bu silaha yedek olarak bile ihtiyaç duymamışlar; belki bizim elimizde daha iyi bir işe yarar."
+      ],
+      "failureDesc": [
+        "Masanın üzerinde işe yarar bir şey yok gibi görünüyor.\n\n{0} bize bulduğu birkaç eşyayı gösterdi ama hepsi de işe yaramayacak kadar karmaşık görünüyordu."
+      ]
+    },
+    {
+      "id": 97104101,
+      "title": "",
+      "prevDesc": "",
+      "eventDesc": "",
+      "behaveDesc": "Kim CQB temellerini öğrenmeye çalışacak?",
+      "successDesc": [
+        "{0} dersi dikkatle dinledi.\n\nElbette çoğunu zaten biliyorduk ama daha önce haberdar olmadığımız bazı teknikler de vardı.\n\nBelki de {0}'ın azmini takdire şayan bulmuşlardır.\n\nEğitim çavuşuna benzeyen biri {0}'ın yanına yürüyüp ona bir tür talimat kılavuzu uzattı."
+      ],
+      "failureDesc": [
+        "Konular beklenenden daha zor olmalı.\n\n{0} dersin ortasında çoktan güzel bir şekerlemeye dalmıştı."
+      ]
+    },
+    {
+      "id": 97104102,
+      "title": "",
+      "prevDesc": "",
+      "eventDesc": "",
+      "behaveDesc": "Kim savaş sanatını öğrenecek?",
+      "successDesc": [
+        "Dersin içeriği aslında oldukça basitti.\n\nGörünüşe göre {0} de aynı fikirdeydi, zira dersi neredeyse hiç dinlemiyormuş gibi görünüyordu."
+      ],
+      "failureDesc": [
+        "Dersin içeriği aslında oldukça basitti.\n\nAncak {0} bunu epey sıkıcı bulmuş olmalı.\n\nEğitim çavuşuna benzeyen biri, dikkat dağınıklığını fark ederek {0}'a yaklaştı.\n\nEğitmen, {0}'a bir tür iletişim cihazı uzatarak temellerden yeniden başlamasını önerdi."
+      ]
+    }
+  ]
+}

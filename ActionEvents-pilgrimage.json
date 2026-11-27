@@ -1,0 +1,286 @@
+{
+  "dataList": [
+    {
+      "id": 128801,
+      "title": "The Last Knight'ın Gelişi",
+      "desc": "<i>Bir gün, ektiği buğday taneleri filizlenmedi.\nBir gün, nefeslerinin arasında yaşamın kokusunu hissetmeyi bıraktı.</i>\n\n<i>Böylece akıntılara karşı at sürer, dalgaların peşine düşer.\nDalgaları arar, onları kınar ve nihayetinde yıkımlarını getirir.</i>\n\nAmiya'nın derinliklerinden süzülüp gelen silik anılar gözlerimin önünde kısaca parlar\nve Seaborn şövalye, yüzeye çıkan Sea Terror'lara karşı devasa mızrağını savurur.\n\nSanki tiksintiyle ürperir ama durmaz.\n\n\"İlerlemeyi engelliyor ve toprakları kaplıyorsunuz.\"\n\"Bu kabul edilemez.\"\n\"Burası... kara.\"\n\nŞövalye ve Sea Terror'lar pek de aynı tarafta gibi görünmüyor.\nBelki de burada diplomasi geçerli bir çözüm olabilir?",
+      "options": [
+        {
+          "message": "Gürleyen kükremeyi bastırıp şövalyeyle konuşmayı dene.",
+          "messageDesc": "",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Şövalye sadece bir düşman, fazlası değil.",
+          "messageDesc": "",
+          "result": [
+            "<i>Deniz, şövalyenin kükremesine sessizlikle karşılık verir.\nBizim yanıtımız da şövalyenin sessizliğiyle karşılanacaktır.</i>"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 128802,
+      "title": "The Last Knight'ın Gelişi",
+      "desc": "Sinner'ların şövalyeye yönelik amansız saldırısı yavaşlamaya başlar.\n\nŞövalyeyle hiçbir ortak noktamız olmasa da...\nZayıf ışığın altında sinsi bir biçimde, kükremesine buz gibi bir yalnızlık eşlik eder.\n\n<i>Onun gözünde dalga mıyız, yoksa kaya mı?\nDeniz eteklerimizi ıslatır, bu soruyu yanıtlamamıza hiç vakit bırakmaz.</i>",
+      "options": [
+        {
+          "message": "Birinin, taş kesilmiş Sinner'ların yanında dimdik durması gerek.",
+          "messageDesc": "",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Şövalyenin üzerine hücum etmeliyiz.",
+          "messageDesc": "",
+          "result": [
+            "<i>Şövalyenin mızrak hücumu, durdurulamaz bir dalga gibi fırtınayı yararak geçer.\nYalnızlık paylaşılamadı.</i>"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 128803,
+      "title": "The Last Knight'ın Gelişi",
+      "desc": "Şövalye, şiddetle kişneyen küheylanının üzerinde at sürer.\nMızrağı göğe kalkmış hâlde, dalgaları yararak denizin üzerinde dörtnala koşar.\n\n\"Bu gidişle başaramayacağız...\"\n\"Onu oyalayın, lütfen... bir saniyeliğine bile olsa.\"\n\nIrene el topunu şövalyeye doğrultur.\nNişanı ve iradesi dalgalarla aynı frekansta salınır.\n\n<i>Toparlanmak için yalnızca bir ana ihtiyacımız var.\nDalgaları devirin.\nMızrağına değil, bacaklarına saldırın.</i>",
+      "options": [
+        {
+          "message": "Şövalyenin hücumunu durdurmalıyız.",
+          "messageDesc": "",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Durumu daha dikkatli gözlemlemeliyiz.",
+          "messageDesc": "",
+          "result": [
+            "Tiz ve güçlü bir feryat yankılanır.\nŞövalyenin küheylanı bir şeye karşı uyarı veriyor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 129701,
+      "name": "Mayors, the Yearning Flotsam'ın ilk Seçim Olayı",
+      "subDesc": "사용 안하는 텍스트",
+      "desc": "Mayors'ın Umutsuzluğu.\n\nİnsanların kötü niyetinin tiksinçliği.\n\nVe içinde bulunan ışıktan gelen cılız umut.\n\nHer türlü duygu ve anı Amiya'nın derinliklerinin yüzeyine çıkar, ardından yeniden batar.\n\nAynı düşünceler filtresiz bir şekilde benim içime de sızar.\n\n\"... İnsanların işlediği günahlar öylece yok olmayacak.\"\n\n\"İnsanlığın kötü niyeti de engellenmeden yayılmaya devam edecek.\"\n\n\"Ama Bayan Mayors'ın onu söndürmek için çağırmaya çalıştığı gelgitler...\"\n\n\"... insanlığı, medeniyetlerini ve geldikleri City'yi yutacak.\"\n\n\"Yani... bunun doğru yol olduğunu sanmıyorum.\"\n\n\"Dante ve Limbus Company çalışanları reddettiği sürece hayır.\"\n\nBu, E.G.O'yu geri aldığım zamanki gibi değil.\n\nIşığın yerinde, bir zerre karanlık gölge düşürüyor.",
+      "options": [
+        {
+          "message": "Karanlığa uzan.\t\t\t\t\t\t\t\t\t\t\t",
+          "messageDesc": "İçimden tuhaf bir güç akıyor.",
+          "result": [
+            "İçimden tuhaf bir güç akıp Sinner'lara doğru yayılıyor.\t\t\t\t\t\t\t\t\t\t\t"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 129702,
+      "name": "Mayors, the Yearning Flotsam'ın ikinci Seçim Olayı",
+      "subDesc": "사용 안하는 텍스트",
+      "desc": "Gelgitler, Mayors'ın geçmişine açılan pencereleri sürükleyip götürür ve çok geçmeden onları görüş alanının ötesinde yutar.\n\nAdeta Mayors ile Derinlikler Zindanı—hayır, okyanusun kendisi tek bir bütüne dönüşüyor gibidir.\n\n\"Otobüs ekibinin karşılaştığı Distortion'ların büyük çoğunluğu, genel olarak 'organik varlık' şeklinde tanımlanan bir biçim almıştır.\"\n\n\"Ancak, bireyin arzularına göre değişebileceğinden, bir Distortion'ın biçiminin bu sınırı aşarak farklı bir şekil almasını engelleyen hiçbir şey yoktur.\"\n\n\"Eğer onun Distortion'ının durdurulmadan şiddetlenmesine izin verilirse, eninde sonunda şu an üzerinde durduğumuz bu alanı bile aşındırabilir.\"\n\nNefeslenmek için biraz durduğumuz sırada, titreyen derinliklerden birinden fırlayan birkaç küçük makine yere yuvarlandı.\n\nAnılarına baktığımızda Mayors'ın evinde gördüğümüz o gizemli makinelerden biri olmalı.\n\nMakineler, sanki dalgalar onları bozmuş gibi gürültüyle vızıldamaya devam ediyordu...\n\nYanlarındaki yuvalara takılı çeşitli aygıtlar olduğunu gördük.\n\n\"Pahalı görünüyorlar, yine de ne kadar... çoklar.\"\n\n\"Eh, bilirsin işte. Belki de her yeni son teknoloji Workshop ekipmanını toplamaya kafayı takmış şu Fixer tiplerden birine benziyordur.\"\n\n\"Hım, şurada... \"Little Handy\" yazıyor.\"\n\n\"Bu, Engizisyoncu'nun getirdiği \"Azizin Eli\" ile tuhaf bir şekilde benzer bir yapıya sahip.\"\n\n\"Aaa! O hâlde bu fevkalâde harika-lâde makine savaşlarımızda bize yardımcı olacak mıdır?!\"\n\nRhodes Island'ın elleri zaten Sea Terror dalgasına karşı hattı tutmakla fazlasıyla dolu görünüyor.\n\nMuhtemelen sadece birini alıp diğerlerini onlara yardım etmesi için bırakmalıyız.\n\nSinner'larla kısa bir tartışmanın ardından makinelerden yalnızca birini almaya karar verdik.",
+      "options": [
+        {
+          "message": "\"Vahşi Doğada Hayatta Kalma Modülü\" takılı olanı al",
+          "messageDesc": "Maksimum HP ve HP İyileştirme Artışı kazan",
+          "result": [
+            "\"Vahşi Doğada Hayatta Kalma Modülü algılandı. Hayatta kalma komutu etkinleştiriliyor.\"\n\nNasıl çalıştığını pek anlamadım ama kulağa kesinlikle faydalı geliyor."
+          ]
+        },
+        {
+          "message": "\"Ev İşleri Asistanı Modülü\" takılı olanı al",
+          "messageDesc": "Azizin Eli'nin etkilerini güçlendirir",
+          "result": [
+            "\"Ev İşleri Asistanı Modülü algılandı. Azizin Eli devriye moduna geçiriliyor.\"\n\nNasıl çalıştığını pek anlamadım ama kulağa kesinlikle faydalı geliyor."
+          ]
+        },
+        {
+          "message": "\"Artımlı Hareket Yazılımı\" takılı olanı al",
+          "messageDesc": "Stagger'a karşı koruma etkileri kazan",
+          "result": [
+            "\"Artımlı Hareket Yazılımı algılandı. Abluka komutu etkinleştiriliyor.\"\n\nNasıl çalıştığını pek anlamadım ama kulağa kesinlikle faydalı geliyor."
+          ]
+        },
+        {
+          "message": "\"Mini Dekontaminasyon Kiti\" takılı olanı al",
+          "messageDesc": "Nethersea Brand'in Sinner'lar üzerindeki etkisini dengeleyen bir etki kazan",
+          "result": [
+            "\"Mini Dekontaminasyon Kiti algılandı. Nethersea brand toksisitesi nötralize ediliyor.\"\n\nNasıl çalıştığını pek anlamadım ama kulağa kesinlikle faydalı geliyor."
+          ]
+        },
+        {
+          "message": "\"Harici Yükseltme Modülü\" takılı olanı al",
+          "messageDesc": "Geçici güç artışı kazan",
+          "result": [
+            "\"Harici Yükseltme Modülü algılandı. Saldırı komutu etkinleştiriliyor.\"\n\nNasıl çalıştığını pek anlamadım ama kulağa kesinlikle faydalı geliyor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971074,
+      "title": "Iberia'lılar ve Ægir'li",
+      "desc": "Köy meydanında bir kargaşa var gibi görünüyor.\n\nKöylüler, açıkça tehditkâr bir niyetle birinin etrafını sarmış.\n\n\"Kötü büyücü gitti, peki bu felaket neden bitmiyor? Açıkla!\"\n\n\"Dürüst ol! Iberia'nın gelişmesini izlemeye katlanamadın, değil mi?! O felaket olmasaydı, biz...\"\n\n\"B-bakın, lütfen. Ben sadece... Ben sadece birkaç araştırma notu paylaşmaya geldim—\"\n\n\"Ne, şu deniz canavarlarıyla nasıl savaşılacağını mı? Ah, şimdi mi bize yardım etmek aklına geldi? Son dakika haberi: Çok geç kaldın! Bu kâğıt parçalarının bize hiçbir faydası dokunmaz.\"\n\nYerliler, felaketi buraya Ægir'lilerin getirdiğine kesin olarak inanıyor.",
+      "options": [
+        {
+          "message": "Olay yerinden uzaklaş.",
+          "messageDesc": "Özel bir etkisi yok",
+          "result": [
+            "Bir Ægir olarak var olmak bile suç hâline gelmiş.\n\nBiz yabancıyız—olanlar hakkında yeterince bilgimiz yokken araya girmek bize düşmez.\n\nAma tereddüdümüz tek başına bir yanıttı; tek taraflı şiddet Ægir'liyi vurdu.\n\nYardım etmek için koştuk ama Ægir'linin kalbi çoktan çiğnenip bir kenara atılmıştı. Yere saçılmış araştırma notları gibi yerden toplanabilecek bir şey değil bu.\n\nBiz en sonunda ayrılana dek yapayalnız Ægir'linin gözleri umutsuzca boşluğa baktı."
+          ]
+        },
+        {
+          "message": "Buna bir son vermeliyiz.",
+          "messageDesc": "Sonraki seçimin sonucuna bağlı olarak Anahtar Kelimesiz bir E.G.O Gift kazan",
+          "result": [
+            "Kalabalığın bize doğru döndüğünü hissedebiliyorum.\n\n\"Profound Silence'ı kötü bir büyücü başlattı.\"\n\"Bizim için çalışıyormuş gibi davrandı ama meğer Iberia'nın refahını kıskandığından yapmış.\"\n\"Bizi durdurmaya çalışmayın, yabancılar.\"\n\"Tıpkı o büyücü gibi onlar da denizden geldiler.\"\n\nOnlar itiraz ederken, köylülerin aç ve perişan bakışları Sinner'ların gözüne çarptı.\n\nBoş bir kumaş bohçasını kucaklayan bir köylü.\nKendisine çok büyük gelen bir asa ve şapka tutan bir çocuk.\n\n\"... Hepsi çok şey kaybetmiş.\"\n\n\"Ve kalbindeki o boşluk insanı kör eder.\"\n\n\"Duygularını dizginlemeyi katlanılmaz hâle getirir.\"\n\nAcıyla başa çıkma biçimleri bu.\n\nIberia'yı bütünüyle yutan o büyük felakette ne bir duygu ne de bir niyet vardı.\n\nBu yüzden acılarını bileyip, tıpkı felaketin kendisi gibi denizden gelenlere karşı başıboş bir öfkeye dönüştürüyorlar.\n\n\"Bu da demek oluyor ki... birinin onların öfkesini hakiki düşmanlara yönlendirmesi gerek.\"\n\n<Irene?>\n\n\"Geri çekilin, vatandaşlar.\"\n\n\"Bu Ægir'linin suç işlediğini tespit etsek bile, cezasını infaz etmek Engizisyon'un yetki alanına girer.\"\n\n\"Eğer Ægir'li masumsa... eylemlerinize müsaade edilemeyeceğini bilin.\"\n\nGörünüşe göre Irene, Ægir'liden yavaşça uzaklaşan kalabalığı biraz olsun düşündürmeyi başarmıştı...\n\nSonunda tamamen dağılıp gittiler."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 97107401,
+      "title": "Iberia'lılar ve Ægir'li - #2",
+      "desc": "\"Teşekkür ederim.\"\n\n\"... Gördüğünüz üzere, ben Ægir'den geliyorum.\"\n\n\"Profound Silence'tan bu yana, karada yaşayanlara yardım etmek için kendimi Seaborn'ları ve nethersea brand'i incelemeye adadım.\"\n\n\"Meslektaşlarımın hepsi nereye gitti bilmiyorum ama...\"\n\n\"Artık bunun ne anlamı var ki?\"\n\n\"Yardımımı istemiyorlar, o hâlde onlara neden yardım edeyim ki?\"\n\nIberia'da yaşadıklarından dolayı cesareti kırılmış görünüyor.",
+      "options": [
+        {
+          "message": "Onlar istemiyor olabilir ama yardımına ihtiyacı olan birileri mutlaka vardır.",
+          "messageDesc": "Gloom ve Envy Avantaj kontrolü. Geçersen Anahtar Kelimesiz bir E.G.O Gift kazanırsın.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Sanırım Ægir'e geri dönmelisin.",
+          "messageDesc": "Özel bir etkisi yok",
+          "result": [
+            "\"Memleketteki durum—yani Ægir'deki durum da pek parlak değil.\"\n\n\"Şimdilik onları geri püskürtmeyi başardık ama... Neredeyse sınırımıza dayandık.\"\n\n\"Eğer biz ve karada yaşayanlar birbirimize yardım edebilirsek, belki... Neyse, artık bu pek mümkün görünmüyor.\"\n\nUmutsuz bir bakışla araştırma notlarına bakar.\n\n\"Sanırım Ægir'e dönmenin bir yolunu bulmaya çalışacağım.\"\n\n\"Tehlikeli ama... orası hâlâ benim evim.\"\n\nÆgir'li, araştırma notlarını yerden aldıktan sonra sendeleyerek yavaşça uzaklaşır."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971075,
+      "title": "Iberia'nın Görkemli Geçmişi",
+      "desc": "İçine batık gemi kalıntılarının ve altın hazinelerin vurduğu bir mağarayla karşılaşırız.\n\nHer türlü yabancı heykel ve parıldayan altın sikkeler var...\n\nBurada koca bir hazine yığını duruyor.\n\n\"Hey, buradaki kayıtlarda bunun bir zamanlar Terra'nın dört bir yanına yelken açan bir gemi olduğu yazıyor.\"\n\n\"Iberia'nın altın çağında fetih için inşa edilmiş bir gemi olmalı.\"\n\n\"Bakın, burada bunun Sargon'da yapılmış altın bir kadeh olduğu yazıyor.\"\n\n\"Yüksek, mağrur yelkenlerden oluşan bir armadayı, benzersiz teknolojik yenilikleri ve... malum bir kralın açgözlülüğünü birleştirince ortaya bu çıkıyor.\"\n\n\"Bu... artık geri almayı zar zor umabileceğimiz türden bir görkem.\"\n\nBu eşyalar dışarıda son derece değerli olurdu ama hiçbiri şu anki durumumuz için pek faydalı görünmüyor.\n\nNe olur ne olmaz diye bakmaya devam etmeli miyiz?",
+      "options": [
+        {
+          "message": "Bu kadar bakındığımız yeter. Devam edelim.",
+          "messageDesc": "Özel bir etkisi yok",
+          "result": [
+            "Yeterince baktık."
+          ]
+        },
+        {
+          "message": "Bakmaya devam et.",
+          "messageDesc": "Gluttony ve Gloom Avantaj kontrolü. Geçersen Anahtar Kelimesiz bir E.G.O Gift kazanırsın.",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971076,
+      "title": "Deniz Feneri Bekçilerinin ve Profound Silence'ın Hikâyesi",
+      "desc": "Dik bir kıyı uçurumunun tepesinde...\n\nYaşlı bir adam, fırtınanın içinden uzak okyanusa doğru bakıyor.",
+      "options": [
+        {
+          "message": "Yaklaş.",
+          "messageDesc": "Sonraki seçimin sonucuna bağlı olarak Anahtar Kelimesiz bir E.G.O Gift kazan",
+          "result": [
+            "Yaşlı adama burada ne yaptığını soruyoruz, o da babacan bir gülüşle arkasını dönüyor.\n\n\"Bir zamanlar deniz feneri bekçisiydim. Iberia'nın Gözü'nün ışığını karanlık denize taşırdım.\"\n\n\"Bu yüzden denize bakıyor, kabaran dalgaların ötesindeki deniz fenerini izliyorum.\""
+          ]
+        },
+        {
+          "message": "Ayrıl.",
+          "messageDesc": "Özel bir etkisi yok",
+          "result": [
+            "Yaşlı adamı orada bırakıp yürüyerek uzaklaştık.\n\nArkamı döndüğümde, uçurumda yaşlı adamdan eser yoktu."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 97107601,
+      "title": "Deniz Feneri Bekçilerinin ve Profound Silence'ın Hikâyesi - #2",
+      "desc": "Yaşlı adamın işaret ettiği yere bakıyorum ama orada hiçbir deniz feneri göremiyorum.\n\nYalnızca kayalıkları acımasızca döven yüksek, köpüklü dalgalar var.\n\n\"O günleri çok özlüyorum. Engin okyanusu aydınlattığım o görkemli günleri.\"\n\n\"Derin Sessizlik gelip geçtikten sonra Iberia fazlasıyla... sessiz, fazlasıyla karanlık oldu.\"\n\nYaşlı adamın parmakları elindeki anahtarları nazikçe okşuyor, gözleri özlemle dolu.",
+      "options": [
+        {
+          "message": "Yaşlı adama uçurumdan uzaklaşmasını söyle; burası çok tehlikeli.",
+          "messageDesc": "Özel bir etkisi yok",
+          "result": [
+            "\"Ha ha ha...\"\n\n\"Endişelenmeyin. Deniz feneri, üzerinde durduğumuz şu kayalıktan bile daha yüksekti.\"\n\n\"Bu yükseklik bir fener bekçisi için hiçbir şeydir, dostlar.\"\n\n\"Yine de... vakit geç oluyor. Artık geri dönmeliyim.\"\n\n\"Yolunuz açık olsun.\"\n\nYaşlı adama veda edip kayalıklardan aşağı inerken arkamızdan gelen dalga şıpırtısını duydum.\n\nYaşlı adam kayalıkta hiçbir yerde görünmüyordu."
+          ]
+        },
+        {
+          "message": "Anahtarın deniz fenerine ait olup olmadığını sor.",
+          "messageDesc": "Sloth & Gloom Avantaj kontrolü. Başarılı olursa Anahtar Kelimesiz bir E.G.O Gift kazanılır.",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971077,
+      "title": "Burada Derinlik Kilisesi, Iberia'lıları Deniz Dehşetlerine dönüştürmek için yardım adı altında Deniz Dehşetlerinden yapılmış yiyecekler dağıtıyor",
+      "desc": "Yıkık dökük bir binanın önünde bekleyen uzun bir insan kuyruğu var.\n\nİçeride kapüşonlu kişiler gelenlere bir şeyler dağıtıyor.\n\n\"Okyanusun lütuflarına şükürler olsun.\"\n\n\"Yok, yok. Biz yalnızca açlığınızı bir nebze olsun dindirmenize yardım etmek istiyoruz. ... Hım?\"\n\n\"Sizi buralarda daha önce görmedik. Belli ki buraya gelmek için uzun bir yol kat etmişsiniz—hoş geldiniz, hoş geldiniz.\"\n\n\"Kusura bakmayın millet—anlayış gösterin lütfen, kendileri buralarda yeniler.\"\n\nKapüşonlu kişiler bizi içeri çekti.\n\n\"Pek bir şey değil ama... umarız açlığınızı bastırmaya yeter.\"\n\nKurutulmuş balık, ha... Amiya ve Irene bunlara \"yüzgeçli canavar\" diyordu.",
+      "options": [
+        {
+          "message": "Önce diğer insanların almasına izin ver.",
+          "messageDesc": "Özel bir etkisi yok",
+          "result": [
+            "Yiyeceğimize aç gözlerle bakan insanlar vardı, bu yüzden sessizce onlara verdik.\n\nSanki birkaç öğünden fazlasını kaçırmışlar gibi yiyeceği iştahla mideye indirmeye başladılar.\n\nYavaşlamazlarsa hastalanacaklar...\n\nKalmak için bir sebebimiz olmadığından binadan ayrıldık.\n\nUzaklaşırken kapüşonlu kişilerin bize dik dik baktığını hissettim, ensemde hafif bir ürperti vardı ama...\n\nadımlarımızı hızlandırıp gözden kaybolmayı başardık."
+          ]
+        },
+        {
+          "message": "Onları çantamıza atıp yemiş gibi yap.",
+          "messageDesc": "Anahtar Kelimesiz bir E.G.O Gift kazanmak için Gloom & Pride Avantaj kontrolü yap.",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971078,
+      "title": "Deniz Dehşetleriyle Savaşa Tutuşmuş Bir Engizitör",
+      "desc": "Beyaz binaların arasından esen okyanus rüzgârının içinde,\n\nbiri elindeki fenerle dikilmiş etrafına bakıyor; fenerin ışığı yığılmış deniz canavarı cesetlerini aydınlatıyor.\n\nIrene'in kıyafetiyle olan açık benzerliklere bakılırsa... o da bir Engizitör olmalı.\n\n\"Sivillerin burada, ön cephede ne işi var?\"",
+      "options": [
+        {
+          "message": "Tahliyemize bir Engizitör öncülük ediyor.",
+          "messageDesc": "Wrath & Gloom Avantaj kontrolü. Başarılı olursa Anahtar Kelimesiz bir E.G.O Gift kazanılır.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Engizitörlere yardım etmek için buradayız.",
+          "messageDesc": "Özel bir etkisi yok",
+          "result": [
+            "\"Düşünceniz için minnettarım.\"\n\n\"Ancak bir sivilin görevi hayatta kalmak ve Iberia'nın yeniden doğuşuna katkıda bulunmaktır.\"\n\n\"Denizin ta kendisine karşı cepheyi tutmak için kendinizi ön saflarda feda etmenize gerek yok... çünkü bu, Engizitörlerin görevidir.\"\n\nBunun üzerine Engizitör bizi hızla oradan uzaklaştırdı."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971079,
+      "title": "Distortion'a Uğramış Mayors ile olan boss savaşı öncesi son düğüm. Müttefikleri iyileştirir ve diriltir.",
+      "desc": "City'yi simgeleyen bir gemiye benzeyen yapının merkezinde,\n\no göz kamaştırıcı, altın rengi ışığın tam ortasında... Mayors olmalı.\n\n\"Burada kısa bir mola verelim.\"\n\n\"İyi misiniz, Doctor?\"\n\n\"Sadece biraz... soluklanmam gerek...\"\n\n\"Fuhu... Kondisyonunuzu biraz geliştirseniz iyi olur, yoksa Bayan Amiya sizi sırtında taşımak zorunda kalabilir.\"\n\n\"Evet, şey... geri döndüğümüzde Kal'tsit'in önerdiği gibi egzersiz yapmaya başlayacağım.\"\n\n\"Hıh. Baş Yönetici, eğer iş o noktaya gelirse sırtında taşıma konusunda bana güvenebilirsiniz.\"\n\n<İyiyim.>\n\nBelki de Mayors'ın ütopya vizyonuna ve ışığın merkezine bu kadar yakın olmamız bir şeyleri etkilemişti...\n\nYakınımızdaki Seaborn'lar bize saldırmadan yalnızca şöyle bir bakıp geçtiler.\n\nBize bakışlarında garip bir şey vardı... sanki bizim için endişeleniyor gibiydiler—Sinner'lar tuhaf bir hisle bakışlarını kaçırmaktan kendilerini alamadılar.\n\n\"Keder... pişmanlık hissediyorum... Belki de bu duygular, tüm bu süre boyunca kıvrandığı o anların bir inkârıdır.\"\n\n\"Bayan Mayors'ı gerçekten geri getirebilir miyiz?\"\n\n<Geri dönmesine yardım edeceğiz. Sonuçta bunun için buradayız.>\n\n<Pekâlâ, devam etmeden önce biraz dinlenelim.>",
+      "options": [
+        {
+          "message": "Kendimizi toplamak için biraz durakla, ardından devam et.",
+          "messageDesc": "",
+          "result": [
+            "Yeterince dinlendikten sonra kırılan ışığa doğru yolumuza devam ediyoruz."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "dataList": [
+    {
+      "id": 853901,
+      "title": "Sürüklenen Tilki",
+      "prevDesc": "O yırtık pırtık şemsiyeler gerçekten o tilkiyi koruyabilir mi?",
+      "eventDesc": "Sürüklenen Tilki'nin etrafına eski şemsiyeler dizilmiş.\n\nEski, yıpranmış, delik deşik şemsiyeler.\n\nŞemsiyeler tilkiyi korumaya çalışarak Wing'ler bilir ne zamandır orada dikiliyormuş gibi görünüyor ama bu işi pek de iyi becerebildikleri söylenemez.\n\n\"…….\"\n\nDerken, bir Sinner yavaşça ona doğru yürüdü.\n\nTilki yaklaşan Sinner'ı fark etti; ancak ne hırlıyor ne de sevinçle gevşiyor.\n\nHer zamanki yerini koruyarak kıpırdamadan duruyor.",
+      "behaveDesc": "Tilkiye kim yaklaştı?",
+      "successDesc": [
+        "[{0}], yıpranmış bir şemsiyenin altına girmeden önce tilkiye doğru yürüdü.\n\nŞemsiye olmasına rağmen sayısız yağmur damlasının içinden süzülmesine izin veriyordu.\n\nÜrpertici rüzgarlar ve nemli hava, şemsiyenin altındaki Sinner'ın tenini yalıyor.\n\n\"…….\"\n\nAncak [{0}], başını gökyüzüne bakmak için kaldırıp derin bir gülümseme takındı.\n\nSanki yağmurun bir gün dineceğini biliyormuş gibi."
+      ],
+      "failureDesc": [
+        "[{0}], yıpranmış bir şemsiyenin altına girmeden önce tilkiye doğru yürüdü.\n\nŞemsiye olmasına rağmen sayısız yağmur damlasının içinden süzülmesine izin veriyordu.\n\nÜrpertici rüzgarlar ve nemli hava, şemsiyenin altındaki Sinner'ın tenini yalıyor.\n\n\"…Haah.\"\n\n[{0}], derin bir iç çekişle omuzlarını düşürdü.\n\nUzaktan fark etmesi kolay olmayabilir,\n\nfakat şemsiyenin altındaki kişinin hissettiği kasvet ve rutubetin birikimi olmalıydı."
+      ]
+    },
+    {
+      "id": 854101,
+      "title": "Şok Kırkayağı",
+      "prevDesc": "Kırkayak çöreklenmek istercesine kıvranıyor.",
+      "eventDesc": "Şok Kırkayağı'nın gövdesi tek bir noktada çöreklenmeye başlıyor.\n\"Görünüşe göre elektrik toplanıyor.\"\nSinner'ın da işaret ettiği gibi, çöreklenmiş gövdesinin merkezinden kıvılcımlar sıçrıyor.\nOnu durdurmak iyi bir fikir olabilir.",
+      "behaveDesc": "Onu kim durdurabilecek?",
+      "successDesc": [
+        "[{0}], Şok Kırkayağı'nın kabuğuna vurdu.\n\n\"Ohh...!\"\n\nSert görünümlü zırhında bir çatlak açıldı.\n\nKırkayağı gerçekten durdurmuş olabilir mi?\n\nBu nadir bir fırsat olsa gerek."
+      ],
+      "failureDesc": [
+        "[{0}], Şok Kırkayağı'nın kabuğuna vurdu.\n\nNe yazık ki...\n\nBiriken güç dışarı fışkırmış olabilir mi?\n\nGök gürültüsünü andıran bir patlamayla birlikte Kırkayağın merkezinden devasa kıvılcım sağanakları fırladı.\n\nDoğal olarak [{0}], şok dalgasıyla savruldu.\n\nNeyse ki darbe Sinner'ı yalnızca uzağa itti ve pek zarar vermedi...\n\nAma Kırkayak epey öfkeli görünüyor.\n\nKendimizi hazırlasak iyi olur, değil mi?"
+      ]
+    },
+    {
+      "id": 854201,
+      "title": "Peri Beyefendi",
+      "prevDesc": "Havayı neredeyse sarhoş edebilecek baş döndürücü bir koku kaplıyor.",
+      "eventDesc": "Peri Beyefendi neşeli bir kahkahayla konuştu.\n\n\"Huhu... Bu kadarının mideye indirileceğini hiç düşünmemiştim.\"\n\nKısa bir hıçkırık da duyuldu.\n\n\"İtiraf edeyim, beni biraz hazırlıksız yakaladı... Sadece birazcık.\"\n\nPeri ardından elindeki kadehi ağzına götürdü.\n\n\"Hey! Bu şey ayılmaya mı çalışıyor?\"\n\n\"Şu alçağı sersemletmeye devam etmeliyiz!\"\n\n…Görünüşe göre perinin kadehten içmesine engel olmak gerekiyor.",
+      "behaveDesc": "Beyefendiden kadehi kim alacak?",
+      "successDesc": [
+        "[{0}], beyefendinin dağ gibi göbeğinin önünde dikildi.\n\n\"Ah, ayrıcalıklı bir misafir olsanız bile bunu sizinle paylaşamam.\"\n\n[{0}] kadehi istemek yerine yalnızca perinin gözlerinin içine baktı.\n\n\"...Öhöm.\"\n\nTek bir kasını bile oynatmadan, tamamen hareketsiz.\n\n\"...T-Tamam, tamam! Size... birazcık verebilirim.\"\n\n[{0}] başını iki yana salladı.\n\n\"Bana... hepsini vermemi mi söylüyorsunuz?\"\n\nSinner başıyla onayladı.\n\n\"Siz...\"\n\n\"Fuu, haha. Pekala, kaybettim. Bu sizin olabilir.\"\n\n[{0}] kadehi alırken nihayet hafifçe gülümsedi."
+      ],
+      "failureDesc": [
+        "[{0}], beyefendinin dağ gibi göbeğinin önünde dikildi.\n\n\"Ah, ayrıcalıklı bir misafir olsanız bile bunu sizinle paylaşamam.\"\n\n[{0}] kadehi istemek yerine yalnızca perinin gözlerinin içine baktı.\n\n\"...Öhöm.\"\n\nTek bir kasını bile oynatmadan, tamamen hareketsiz.\n\n\"...Öyle dikilmek cevabımı değiştirmeyecek, biliyorsunuz değil mi?\"\n\nGür bir kahkahanın ardından peri, kadehin içindekilerin tamamını tek dikişte midesine indirdi.\n\n\"Sizi ne kadar önemsesem de elimdeki her şeyi veremem, öyle değil mi? Haha.\"\n\nYenilgiye uğrayan [{0}] geri döndü."
+      ]
+    },
+    {
+      "id": 854401,
+      "title": "Kimse Ağlamasın Diye",
+      "prevDesc": "Lanetli ahşap bebek hareket etmeyi kesti.\nNeler oluyor olabilir?",
+      "eventDesc": "Ahşap bebek hiçbir şey olmuyormuş gibi olduğu yerde durdu.\n\nBaşı, tılsımlarını inceliyormuş gibi hafifçe aşağı eğilmişti...\n\nYa da belki Sinner'ların tılsımlarına bakıyordu.\n\n\"…….\"\n\nSinner'lar büyülenmişçesine ahşap bebeğe doğru yürümeye başladılar.\n\nSanki daha birkaç an önce dövüştüklerini unutmuşlardı.\n\nVe bedenlerine dolanmış tılsımları çıkarmaya başladılar.\n\nTam olarak neler oluyor olabilir?",
+      "behaveDesc": "Tılsımları toplayıp kim geri verecek?",
+      "successDesc": [
+        "[{0}] sökülen tılsımları topladı ve ahşap bebeğin önünde durdu.\n\nSessizce bakıyor gibi görünüyor.\n\nYa da belki Sinner'ın vicdanı ona öyle hissettiriyordu.\n\nTılsımları ait oldukları yere geri koyma arzusu.\n\n[{0}] tılsım destesini uzatmak için kolunu kaldırdı...\n\nTılsımlar bir mıknatısla çekilmişçesine bebeğe doğru uçtu.\n\n\"Kimse ağlamasın diye...\"\n\nBu sözleri mırıldandıktan sonra [{0}] yerine geri döndü."
+      ],
+      "failureDesc": [
+        "[{0}] sökülen tılsımları topladı ve ahşap bebeğin önünde durdu.\n\n\"…….\"\n\nBebek hafifçe gıcırdadı, ardından [{0}] kişisine doğru bir el uzattı.\n\nTılsımları geri alacağını düşünen [{0}] desteyi uzattı,\n\n\"Ah!\"\n\nAhşap el yönünü değiştirdi ve Sinner'ın bedenine dokundu.\n\nO anda [{0}] üzerindeki tüm tılsımlar kıvranmaya başladı ve yapışkan bir kana dönüşerek eridi.\n\n…Bu hiç hayra alamet değil, öyle değil mi?"
+      ]
+    },
+    {
+      "id": 854501,
+      "title": "Uzun Bacaklı Peri",
+      "prevDesc": "Gökyüzü yine örtülmüş gibi görünüyor. Neden sürekli bu gölgeyi düşürüyor?",
+      "eventDesc": "Perinin büyüttüğü devasa bitki, uzunluğu kadar kalındı da.\n\nBunun avantajları da yok değildi.\n\nBir binanın sütununun arkasına saklanır gibi, bir Sinner perinin görüş alanından kaçmayı başardı.\n\nArdından Sinner gövdeye dikkatlice vurdu.",
+      "behaveDesc": "Gövdeye kim vurdu?",
+      "successDesc": [
+        "Gövdeye tutuna tutuna tırmanan [{0}], elini ayağını kullanarak bitkinin yukarısına çıktı.\n\nSinner o kadar yükseğe tırmandı ki, diğerleri ve peri ufacık noktalar gibi görünüyordu.\n\nBitki sonsuz uzunlukta gibi görünse de bir sonu vardı.\n\nNihayet [{0}], en tepedeki devasa yaprağın üzerine çıktı.\n\nSonra Sinner dikkatlice kenara doğru yürüdü...\n\nVe yaprakta bir delik açarak birikmiş suyun perinin başına dökülmesini sağladı.\n\nPeri şaşkınlık içinde epey telaşlanıyor."
+      ],
+      "failureDesc": [
+        "Gövdeye tutuna tutuna tırmanan [{0}], elini ayağını kullanarak bitkinin yukarısına çıktı.\n\nSinner o kadar yükseğe tırmandı ki, diğerleri ve peri ufacık noktalar gibi görünüyordu.\n\nBitki sonsuz uzunlukta gibi görünse de bir sonu vardı.\n\nNihayet [{0}], en tepedeki devasa yaprağın üzerine çıktı.\n\nAma belki de Sinner yaprağın üzerinde biriken su miktarını hesaba katamamıştı...\n\n[{0}] yaprağa adımını atar atmaz ayağı kaydı ve dosdoğru yere çakıldı.\n\n...Sinner'ın ölmemiş olması bir şans sayılabilir."
+      ]
+    },
+    {
+      "id": 854901,
+      "title": "Peri Feneri",
+      "prevDesc": "Turkuaz renkli peri, dalın ucunda yeniden belirdi.",
+      "eventDesc": "O periye tekrar saldırmak gerçek formunu ortaya çıkaracak.\n\nBu varlıkla ilk karşılaşmanız değil. İlk seferki kadar zor olmayacak.\n\nSinner'lar da aynı fikirde görünüyor.\n\nPeri, yalnızca ara sıra titreşen kanatlarının bozduğu neredeyse mutlak bir hareketsizlik içinde orada öylece oturuyordu. Sanki geleceğinizi biliyormuş gibi.",
+      "behaveDesc": "Yeme kim karşılık verecek?",
+      "successDesc": [
+        "[{0}] periye doğru atıldı.\n\nHavaya hafifçe sıçradıktan sonra Sinner silahını periye doğru savurdu.\n\n\"!!!\"\n\nPeri çığlık atıyor gibi göründü ama ağzından tek bir ses çıkmadı.\n\nBelki de hiç çığlık atmıyordu. Belki de yalnızca dalların hışırtısıydı.\n\n\"Gözler ortaya çıkıyor…\"\n\n\"Çekil oradan! Yine başlıyoruz.\"\n\nGölgelerin arasından parlayan sayısız göz birer birer açılıyor.\n\nHer an üzerimize atlayacakmış gibi salınıyorlar.\n\nPeki… Şimdi ne olacak?"
+      ],
+      "failureDesc": [
+        "[{0}] periye doğru atıldı.\n\nHavaya hafifçe sıçradıktan sonra Sinner silahını periye doğru savurdu.\n\nAma…\n\n\"O şey sıyrılabiliyor mu…?!”\n\nElbette bu kadar kolay olmayacaktı. Bir yemin sabit kalacağını varsaymak gaflete düşmektir.\n\nPeri de hafifçe havalanmış, kendisine saldırmaya cüret eden Sinner'a dik dik bakıyordu.\n\n\"Ç-çekil oradan! Yine hareket etmeye başlıyor!\"\n\n[{0}] uzaklaşmaya çalıştı ama asıl gövdesi çoktan Sinner'ın bacaklarına dolanmıştı.\n\nPeki… Şimdi ne olacak?"
+      ]
+    },
+    {
+      "id": 855001,
+      "title": "Yolunu Şaşırmış Yolcu",
+      "prevDesc": "Yine başka bir boyutta mı saklanıyor?",
+      "eventDesc": "Bu dövüşün gidişatına bakılırsa yakında boyut yarıklarından birinden çıkacak.\n\nBir sonraki çıkış noktasını sezgilerimizle tahmin edebilirsek, boyut yarığından tam olarak çıkmadan önce ona ölümcül bir darbe indirebiliriz.",
+      "behaveDesc": "Bir sonraki çıkış noktasını kim sezebilir?",
+      "successDesc": [
+        "Çok geçmeden varlık, [{0}] tarafından seçilen boyut yarığından sürünerek çıkmaya başladı.\n\n\"!\"\n\nÇıkmadan önce Sinner'ın varlığını sezmiş olsa da,\n\n[{0}] silahını savurmadan önce karşılık verecek vakti bulamadı.\n\nVarlık güvenli bölgesine geri kaçarken boyut yarığını aceleyle kapattı. Bu durum boyut yarığını dengesizleştirmiş gibi görünüyor.\n\nFırsat bu fırsat."
+      ],
+      "failureDesc": [
+        "Çok geçmeden varlık boyut yarığından sürünerek çıkmaya başladı.\n\n…Ne yazık ki [{0}] tarafından seçilenin tam tersi yöndeki yarıktan.\n\n[{0}] hızla arkasına dönüp silahını savurdu… ama varlık daha hızlıydı.\n\nÇok geçmeden güçlü bir saldırının Sinner'ı vurduğunu söylemeye gerek bile yok."
+      ]
+    },
+    {
+      "id": 855501,
+      "title": "Buharlı Nakliye Makinesi",
+      "prevDesc": "Işık, geçmişin tortularını yıkayıp götürüyor.",
+      "eventDesc": "Buharlı Nakliye Makinesi'nin gövdesinin merkezindeki vakum tüpleri parlıyor.\n\nVakum tüplerinde gösterilen sayılar yavaşça, ya da hızla azalmaya başladı…\n\nVe kırık, paslı şasisi kendini yeniden inşa etmeye koyuldu.\n\nBuharlı Nakliye Makinesi ilk üretildiği ana mı geri döndü?\n\nYaşadığı her şeyi geride bırakarak.\n\nMakine ne kadar eskirse, o kadar çok parçasını yeniden inşa etmesi gerekecek.\n\nBelki de birisi vakum tüplerine uzanabilirse… Buharlı Nakliye Makinesi durdurulabilir?",
+      "behaveDesc": "Vakum tüplerine kim uzanacak?",
+      "successDesc": [
+        "[{0}], Buharlı Nakliye Makinesi'ne doğru kararlı adımlarla yürüdü.\n\nGörünüşe göre Buharlı Nakliye Makinesi derin bir odaklanma içindeydi. Sinner ne kadar yaklaşırsa yaklaşsın makine tamamen hareketsiz duruyordu.\n\n[{0}] vakum tüplerine uzanmakta tereddüt etmedi.\n\n\"Ooh!!\"\n\n\"Sayılar…!\"\n\nGörünüşe göre [{0}] yaratıcılığını konuşturmuş ve vakum tüplerine bağlı elektrotlardan birinin yerini değiştirmişti.\n\nBu işe yaramış gibi görünüyor; sayıların azalması durdu.\n\nBuharlı Nakliye Makinesi, sanki az önce ne olduğunu yeni fark etmiş gibi gıcırdayarak yeniden hareketlenmeye başladı, ancak faili çoktan uzaklaşmıştı."
+      ],
+      "failureDesc": [
+        "[{0}], Buharlı Nakliye Makinesi'ne doğru kararlı adımlarla yürüdü.\n\nGörünüşe göre Buharlı Nakliye Makinesi derin bir odaklanma içindeydi. Sinner ne kadar yaklaşırsa yaklaşsın makine tamamen hareketsiz duruyordu.\n\n[{0}] vakum tüplerine uzanmakta tereddüt etmedi.\n\n\"Dur, dikkat et—!\"\n\nBelki de Buharlı Nakliye Makinesi bizi kandırmıştı. Belki de tam zamanında kendini yeniden inşa etmeyi bitirmişti.\n\nHangisi olursa olsun, makine [{0}] kişisinin bileğini kaptı…\n\nVe üzerine yakıcı bir buhar püskürttü.\n\n… [{0}] kişisinin toparlanması biraz zaman alacak."
+      ]
+    },
+    {
+      "id": 85560101,
+      "title": "Güllerin İşareti",
+      "prevDesc": "",
+      "eventDesc": "",
+      "behaveDesc": "Taç yaprakları hangi renge boyamak istersin?",
+      "successDesc": [
+        "\"Ah, ne kadar da hoş.\"\n\n\"Üstelik ne kadar da canlı!\"\n\n\"Günahın ne güzel bir {0} tonundaymış.\"\n\n\"Bahçeye gerçekten harika bir ekleme yaptın.\"\n\n\"{0} rengi mi?! Onu hemen yanı başıma dikeceğim.\"\n\n\"Öyleyse… Biraz daha oynayalım mı?\"\n\n\"Açtıracağımız daha fazla günahkar çiçekle bu bahçe korkunç derecede güzelleşecek!\""
+      ],
+      "failureDesc": [
+        "\"Mm, hala çok soluk.\"\n\n\"Seninki gibi yavan çiçeklere ihtiyacımız yok.\"\n\n\"Ne büyük hayal kırıklığı~\"\n\nBununla birlikte sessizliğe gömüldüler.\n\nGörünüşe göre bundan pek hoşlanmadılar."
+      ]
+    }
+  ]
+}

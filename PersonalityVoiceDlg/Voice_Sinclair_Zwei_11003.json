@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_11003_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Elimden gelen her şeyle sizi koruyacağım, Yönetici! Ah, şey… Çok fazla öne gitmeyin…"
+    },
+    {
+      "id": "lobby_morning_11003_1",
+      "desc": "Sabah Selamı",
+      "dlg": "İyi uyudunuz mu? Efendim? Ah, neden bu kadar erken kalktığımı mı merak ediyorsunuz? Zwei'lar böyledir işte."
+    },
+    {
+      "id": "lobby_noon_11003_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Öğle yemeği vakti. Genelde yanımda taşıması kolay yiyecekler yerim. Sanırım eğitim günlerimden kalma bir alışkanlık."
+    },
+    {
+      "id": "lobby_night_11003_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Geceleri gözümü dört açmalıyım. Ne zaman pusu kurulacağı hiç belli olmaz."
+    },
+    {
+      "id": "smalltalk_11003_1",
+      "desc": "Sohbet #1",
+      "dlg": "Yıkıcı bir darbe indiremesem bile… sizin yerinize bir darbe göğüsleyebilirim."
+    },
+    {
+      "id": "smalltalk_11003_2",
+      "desc": "Sohbet #2",
+      "dlg": "Vah, ödümü kopardınız…! Kusura bakmayın, arkamdan sessizce yaklaşılmasından pek hoşlanmıyorum da."
+    },
+    {
+      "id": "smalltalk_11003_3",
+      "desc": "Sohbet #3",
+      "dlg": "Don Quixote ile ortak eğitime ilk başladığımda epey zorlanıyordum… Ama artık onun tuhaflıklarına iyice alıştım."
+    },
+    {
+      "id": "smalltalk_11003_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Geçmişte… ne yapacağımı bilemediğim için çok değerli insanlar kaybettim. O deneyim bana çaresizliği öğretti. Şu an elimden gelenin en iyisini yapmamı sağlayan da bu."
+    },
+    {
+      "id": "smalltalk_11003_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Kaçak olmaktansa kırık bir kalkan olmayı tercih ederim. …Bir başkasını daha kaybetmenin acısını yaşamak istemiyorum."
+    },
+    {
+      "id": "neglect_11003_1",
+      "desc": "Boşta",
+      "dlg": "Yönetici…? Bir yere gitmeyi planlıyorsanız lütfen önceden haber verin… Meraktan ölüyorum."
+    },
+    {
+      "id": "gacksung_11003_1",
+      "desc": "Uptie",
+      "dlg": "Daha da çok çalışacağım! Sizi hayal kırıklığına uğratmayacağıma emin olabilirsiniz."
+    },
+    {
+      "id": "formation_11003_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Yılmaz bir kalkan olmak için."
+    },
+    {
+      "id": "battleentry_11003_1",
+      "desc": "Sahne Girişi",
+      "dlg": "Sizi tüm gücümle koruyacağım!"
+    },
+    {
+      "id": "battle_select_11003_1",
+      "desc": "Savaşta İnceleme",
+      "dlg": "Diğerlerini güvende tutmak için elimden geleni yapacağım!"
+    },
+    {
+      "id": "battle_endcommand_11003_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Bu taraftan!"
+    },
+    {
+      "id": "battle_enemy_break_11003_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Şimdi tam sırası!"
+    },
+    {
+      "id": "battle_break_11003_1",
+      "desc": "Stagger",
+      "dlg": "Ah!"
+    },
+    {
+      "id": "battle_kill_11003_1",
+      "desc": "Düşman Alt Edildi",
+      "dlg": "Başardım!"
+    },
+    {
+      "id": "battle_allydead_11003_1",
+      "desc": "Müttefik Ölümü",
+      "dlg": "Seni koruyamadım…"
+    },
+    {
+      "id": "choice_success_p_11003_1",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Bana güvendiğiniz için teşekkür ederim!"
+    },
+    {
+      "id": "choice_fail_n_11003_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Zararı uzak tutamadım…"
+    },
+    {
+      "id": "battle_clear_11003_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Sanırım layıkıyla bir koruyucu olma yolunda ilerliyorum."
+    },
+    {
+      "id": "battle_clear_ex_11003_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Elimden gelen her şeyi yaptım ve çabamın karşılığını aldığım için mutluyum."
+    },
+    {
+      "id": "battle_defeat_11003_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Diğerlerini koruyamadım. Bu sefer her şeyin farklı olacağını sanmıştım…"
+    }
+  ]
+}

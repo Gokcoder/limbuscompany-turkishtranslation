@@ -1,0 +1,144 @@
+{
+  "dataList": [
+    {
+      "id": "get_10710_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Bir kez daha geri döndüm. Catherine'le... ve malikânenin o lanetli sefilleriyle yüzleşmeye."
+    },
+    {
+      "id": "lobby_morning_10710_1",
+      "desc": "Sabah Selamlaması",
+      "dlg": "Ormanın sabahına erkenden uyanıyorum. Hele ki güneş bir kâbusun üzerine doğarken; o kâbusta Catherine... solup gidiyor. Ve ben her seferinde..."
+    },
+    {
+      "id": "lobby_noon_10710_1",
+      "desc": "Öğle Selamlaması",
+      "dlg": "Şimdiye o süt çocuğu 'Genç Efendi'ye öğle çayı olarak bir fincan siyah çay ikram ediyorlardır. Heh heh... Gövdesinden parçalayıp kopardığım kolunun güdüğü... eminim sızlıyordur."
+    },
+    {
+      "id": "lobby_night_10710_1",
+      "desc": "Akşam Selamlaması",
+      "dlg": "Beni akşam ziyafetlerine bir kez olsun davet etmeseler de Catherine mutfaktan aldığı yiyeceklerle hep yanıma gelirdi.\n... Artık hepsi geçmiş günlerin anlamsız hatıralarından ibaret."
+    },
+    {
+      "id": "smalltalk_10710_1",
+      "desc": "Sohbet #1",
+      "dlg": "Bir cep saati, öyle mi? Güzel. 'Vadedilen' saat yaklaşıyor... Seni gözümün önünde tutacağım. Ne de olsa sabır hiçbir zaman Catherine'in güçlü yanı olmadı.\n... Yine de bunca değişmişken beni karşılamaya gönlü elverir mi, bilmiyorum."
+    },
+    {
+      "id": "smalltalk_10710_2",
+      "desc": "Sohbet #2",
+      "dlg": "Burası bir orman için epey sessiz, değil mi...? Bunun sebebi buradaki tüm canlıları kendime ait kılmış olmam.\nO sessizlikte Catherine'e dair anılar geri dönüyor... ve ben bir taş gibi dibe batmaya başlıyorum."
+    },
+    {
+      "id": "smalltalk_10710_3",
+      "desc": "Sohbet #3",
+      "dlg": "Gençliğimde bana kol kanat geren bir kadın vardı. Oysa şimdi burada durmuş, çok geçmeden kılıcımı onunkiyle çarpıştırmaya hazırlanıyorum.\nAma bu kez, vaktiyle onun bana yaptığı gibi ben onu kanatlarım altına alacağım."
+    },
+    {
+      "id": "smalltalk_10710_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Hah, öfkenin dizginleri ele almasına izin vermenin o yoğun coşkusunu hissediyor musun?!\nBurada her türlü derin düşüncenin hiçbir hükmü yok; ne senin için ne de benim için. Geriye kalan tek şey, fırtınaların dövdüğü bu tepelerin zirvesinde bu işi bir kerede ve sonsuza dek halletmek!\nFırtına dindiğinde burada kim ayakta kalacak, merak ediyorum doğrusu."
+    },
+    {
+      "id": "smalltalk_10710_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Gazap kılıcımın keskin ucu hedefinden şaşmaz. Varoluş alevimin en büyük yakıtı budur.\nKalbimi kıran sana... ve buluşmamızın beşiği Wuthering Heights'a mutlak yıkımı getireceğim!"
+    },
+    {
+      "id": "neglect_10710_1",
+      "desc": "Bekleme",
+      "dlg": "... Benim hayatım, Catherine'imin bu dünyadan göçtüğü gün sona erdi."
+    },
+    {
+      "id": "gacksung_10710_1",
+      "desc": "Uptie İşlemi",
+      "dlg": "Vadedilen ziyafetin şafağı, av günü doğuyor. Wuthering Heights'ın yıkımının yaklaştığını... saçlarımın ucuna kadar hissedebiliyorum."
+    },
+    {
+      "id": "formation_10710_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Bu uluyan ses... fırtına olmalı. Catherine, o ağlıyor..."
+    },
+    {
+      "id": "battleentry_10710_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Ey Vahşi Av..."
+    },
+    {
+      "id": "battle_select_10710_1",
+      "desc": "Savaşta Seçilme 1",
+      "dlg": "(Çılgınca Kahkaha)"
+    },
+    {
+      "id": "battle_select_10710_2",
+      "desc": "Savaşta Seçilme 2",
+      "dlg": "(Çılgınca Kahkaha)"
+    },
+    {
+      "id": "battle_select_10710_3",
+      "desc": "Savaşta Seçilme 3",
+      "dlg": "(Çılgınca Kahkaha)"
+    },
+    {
+      "id": "battle_endcommand_10710_1",
+      "desc": "Saldırı Başlatma",
+      "dlg": "... İnfazına hazırlan...!"
+    },
+    {
+      "id": "battle_enemy_break_10710_1",
+      "desc": "Düşman Stagger Oldu",
+      "dlg": "Fırtınanın içinde..."
+    },
+    {
+      "id": "battle_break_10710_1",
+      "desc": "Stagger",
+      "dlg": "Tekrar! Fırtına dinene kadar tekrar ve tekrar!"
+    },
+    {
+      "id": "battle_kill_10710_1",
+      "desc": "Öldürme 1",
+      "dlg": "... Mezarında ebediyen uyuyacaksın."
+    },
+    {
+      "id": "battle_kill_10710_2",
+      "desc": "Öldürme 2",
+      "dlg": "... Çığlık atacaksın."
+    },
+    {
+      "id": "battle_kill_10710_3",
+      "desc": "Öldürme 3",
+      "dlg": "... Paramparça edileceksin."
+    },
+    {
+      "id": "battle_dead_10710_1",
+      "desc": "Ölüm",
+      "dlg": "Ölümde bile... ben..."
+    },
+    {
+      "id": "choice_success_p_10710_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Av uğruna..."
+    },
+    {
+      "id": "choice_fail_n_10710_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Av başarısız oldu... mühim değil. Bu acı yalnızca pençelerimi bileyecek."
+    },
+    {
+      "id": "battle_clear_10710_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Hayır, henüz tamamlanmadı. Vahşi Av'ım, ileri marş! Aşk haykırışım Catherine'e ulaşana dek...!"
+    },
+    {
+      "id": "battle_clear_ex_10710_1",
+      "desc": "Ek Koşul Sağlandı",
+      "dlg": "Bitti! Artık o uğultulu fırtınada titremeyeceğim, Catherine'in rüyasının beni kederle boğmasına bir daha asla katlanmayacağım, asla! Ben...! Ben... son verdim... öyle değil mi?"
+    },
+    {
+      "id": "battle_defeat_10710_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Ne acınası bir rezalet... mühim değil. Geri döneceğim. Wuthering Heights'ı dişlerimin arasında ezeceğim güne dek tekrar ve tekrar geri döneceğim."
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "dataList": [
+    {
+      "id": "announcer_cheer_57_1",
+      "dlg": "Her zaman olduğu gibi, bana verilen görevde yalnızca elimden gelenin en iyisini yapacağım.\\nYönetici... şu anda elinizden gelenin en iyisini yapıyor musunuz?"
+    },
+    {
+      "id": "announcer_cheer_57_2",
+      "dlg": "......."
+    },
+    {
+      "id": "announcer_specialcheer_57_1",
+      "dlg": "Saati şimdi geri sarmalısınız, Yönetici."
+    },
+    {
+      "id": "announcer_specialcheer_57_2",
+      "dlg": "Saati geri saramayacak kadar bitkinseniz komutayı bırakmanızı, geri çekilmenizi ve dinlenmenizi öneririm."
+    },
+    {
+      "id": "announcer_enemy_break_57_1",
+      "dlg": "Düşman Stagger oldu."
+    },
+    {
+      "id": "announcer_ally_break_57_1",
+      "dlg": "Bir Sinner düştü. Korumaya ihtiyacı olabilir."
+    },
+    {
+      "id": "announcer_killenemy_57_1",
+      "dlg": "Düşman ortadan kaldırıldı."
+    },
+    {
+      "id": "announcer_ally_dead_57_1",
+      "dlg": "Bir Sinner öldürüldü. İstenmeyen bir kayıp."
+    },
+    {
+      "id": "announcer_enemy_adv_57_1",
+      "dlg": "Bunun acı verici ve zorlu olduğuna katılıyorum. Yine de bu şiddetli savaşta... keyif buluyorum."
+    },
+    {
+      "id": "announcer_ally_adv_57_1",
+      "dlg": "Bu savaşta verdiğiniz her kararın yerinde olduğu kanıtlandı. Dolayısıyla bir sonraki kararınızı bekliyorum, Yönetici."
+    },
+    {
+      "id": "announcer_ally_advex_57_1",
+      "dlg": "Bir yargıya varmak için yeterli dayanak yok ancak öznel olarak konuşmak gerekirse... bu savaşa devam etmeye değer olduğuna inanıyorum, Yönetici."
+    },
+    {
+      "id": "announcer_danger_57_1",
+      "dlg": "Az zaman kaldı. Bir karar vermekte zorlanıyorsanız bunu bana bırakabilirsiniz."
+    },
+    {
+      "id": "announcer_enemy_specialskill_57_1",
+      "dlg": "Soldaki zeminden 2 titreşim. 31 bakış zayıf noktalarımızı tarıyor.\\nYönetici, yoğun bir saldırı gerçekleşmek üzere."
+    },
+    {
+      "id": "announcer_enemy_specialgimmick_57_1",
+      "dlg": "Bu durum hem deneyimimizin hem de hafızamızın ötesinde olsa bile şu ana odaklanarak onu anlayabilmeliyiz."
+    },
+    {
+      "id": "announcer_advatk_physical_57_1",
+      "dlg": "Zayıf noktayı doğru tespit ettiniz."
+    },
+    {
+      "id": "announcer_disadvatk_physical_57_1",
+      "dlg": "Verimsiz olması, yanlış olduğu anlamına gelmez. Bir şeye \"verimsiz\" demek, başlı başına öznel bir yaklaşımdır."
+    },
+    {
+      "id": "announcer_advatk_attr_57_1",
+      "dlg": "Bu verimliydi."
+    },
+    {
+      "id": "announcer_disadvatk_attr_57_1",
+      "dlg": "Tercih ettiğiniz yöntem buysa ortada bir sorun olmamalıdır."
+    },
+    {
+      "id": "announcer_enemy_specialbuff_57_1",
+      "dlg": "Dünya mantıksızlıktan bir kez bile kaçamamıştır. Şu an da farklı olmayacaktır."
+    },
+    {
+      "id": "announcer_enemy_specialdebuff_57_1",
+      "dlg": "Delirmiş olmalılar."
+    },
+    {
+      "id": "announcer_ally_specialbuff_57_1",
+      "dlg": "Bu yardımın ardındaki mantığı... anlamak güç."
+    },
+    {
+      "id": "announcer_ally_specialdebuff_57_1",
+      "dlg": "Katlanmamız gereken acı arttı."
+    },
+    {
+      "id": "announcer_enemy_destroy_57_1",
+      "dlg": "Bir düşman parçası yok edildi."
+    },
+    {
+      "id": "announcer_enemy_destroy_57_2",
+      "dlg": "Düşmanın bastırılması sorunsuz ilerliyor. Bir parçayı kırdığınıza göre, özelliklerine dair değerlendirmenize dayanarak bir sonraki planı oluşturun, Yönetici."
+    },
+    {
+      "id": "announcer_round_takebigdmg_57_1",
+      "dlg": "Ne yazık ki Yönetici, birkaç Sinner yaralandı."
+    },
+    {
+      "id": "announcer_round_takebigdmg_57_2",
+      "dlg": "Bu deneyimin ışığında genel stratejimizin gözden geçirilmesi gerektiğine inanıyorum... Siz ne düşünüyorsunuz, Yönetici?"
+    },
+    {
+      "id": "announcer_round_givebigdmg_57_1",
+      "dlg": "Kritik hasar verildi."
+    },
+    {
+      "id": "announcer_round_givebigdmg_57_2",
+      "dlg": "... Düşman hâlâ savaşma iradesini koruyor."
+    },
+    {
+      "id": "announcer_multikillenemy_57_1",
+      "dlg": "Bir Sinner birden fazla düşmanı ortadan kaldırdı."
+    },
+    {
+      "id": "announcer_battle_win_57_1",
+      "dlg": "İyi iş çıkardınız, Yönetici."
+    },
+    {
+      "id": "announcer_battle_defeat_57_1",
+      "dlg": "Kaya yalnızca tekrar aşağı yuvarlandı. Başarısız olduğumuz sonucuna varmak için henüz erken. Tekrar tırmanacak mısınız, Yönetici?"
+    },
+    {
+      "id": "announcer_equip_57_1",
+      "dlg": "5 numaralı Sinner, Meursault. Kayda başlıyorum. Özel bir emir verilmedi ancak sıram geldiğinde bunu denemeyi hep istemiştim."
+    }
+  ]
+}

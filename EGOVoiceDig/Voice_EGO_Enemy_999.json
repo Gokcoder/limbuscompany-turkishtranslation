@@ -1,0 +1,249 @@
+{
+  "dataList": [
+    {
+      "id": "battle_8099_s4_1-02",
+      "desc": "Skill Etkinleştirme",
+      "dlg": "Bu kadar oyun yeter."
+    },
+    {
+      "id": "battle_8099_s2_2-01",
+      "desc": "Skill Etkinleştirme",
+      "dlg": "Tam ve mutlak..."
+    },
+    {
+      "id": "battle_8099_s2_2-02",
+      "desc": "Skill Etkinleştirme",
+      "dlg": "İmha!"
+    },
+    {
+      "id": "battle_ak_8105_1-02",
+      "desc": "Skill Etkinleştirme",
+      "dlg": "Ben bu Göl'ün... City'nin Kaptanı'yım...\nBu canavarın kalbini ele geçirecek ve kötülüğü kökünden kesip atacağım!"
+    },
+    {
+      "id": "battle_selection1_8105_1",
+      "desc": "Skill Etkinleştirme",
+      "dlg": "Evet... Kalbimi yarıp aç ve kafatasımı deş, Ishmael!"
+    },
+    {
+      "id": "battle_selection2_8105_1",
+      "desc": "Skill Etkinleştirme",
+      "dlg": "Bir kez Ahab olan... sonsuza dek Ahab kalacaktır...!"
+    },
+    {
+      "id": "battle_sacrifice_8106_1",
+      "desc": "Aşama Başlangıcı",
+      "dlg": "Şimdi, benim yerime kendini kazı!"
+    },
+    {
+      "id": "battle_sacrifice_8106_2",
+      "desc": "Aşama Başlangıcı",
+      "dlg": "Vakit nihayet geldi, sevgili mürettebatım!"
+    },
+    {
+      "id": "battle_order_attack_8106",
+      "desc": "Destek Saldırısı",
+      "dlg": "Beni koruyun!"
+    },
+    {
+      "id": "battle_order_defence_8106",
+      "desc": "Destek Savunması",
+      "dlg": "Hemen beni savunun!"
+    },
+    {
+      "id": "battle_entry_10001_1",
+      "desc": "Skill Etkinleştirme",
+      "dlg": "Yolunu kaybettiğinde,\nhangi yöne gideceğini artık bilemediğinde..."
+    },
+    {
+      "id": "battle_entry_10001_2",
+      "desc": "Skill Etkinleştirme",
+      "dlg": "Rehber sana yolu gösterecektir,"
+    },
+    {
+      "id": "battle_entry_10001_3",
+      "desc": "Skill Etkinleştirme",
+      "dlg": "Dante."
+    },
+    {
+      "id": "battle_8173_phaseclear_2",
+      "desc": "",
+      "dlg": "Ne kadar iğrenç."
+    },
+    {
+      "id": "battle_8173_phaseclear_3",
+      "desc": "",
+      "dlg": "Bizi hiçbir huzur beklemiyor."
+    },
+    {
+      "id": "battle_8173_kill_1",
+      "desc": "",
+      "dlg": "Hayır, daha fazla acı çekmelisin!"
+    },
+    {
+      "id": "battle_8173_kill_2",
+      "desc": "",
+      "dlg": "Bu havayı solumayı bile hak etmiyoruz."
+    },
+    {
+      "id": "battle_8173_kill_3",
+      "desc": "",
+      "dlg": "Bu sefil ölümü kucakla."
+    },
+    {
+      "id": "battle_8173_skill_1",
+      "desc": "",
+      "dlg": "Yıkım anı yakın."
+    },
+    {
+      "id": "battle_8173_skill_2",
+      "desc": "",
+      "dlg": "Herkes acının en derin uçurumunda kıvransın!"
+    },
+    {
+      "id": "battle_8173_phase_1_1",
+      "desc": "",
+      "dlg": "Neredesin...? Kollarıma gel, Catherine!"
+    },
+    {
+      "id": "battle_8173_phase_1_2",
+      "desc": "",
+      "dlg": "Heathcliff!"
+    },
+    {
+      "id": "battle_8173_phase_1_3",
+      "desc": "",
+      "dlg": "Nere... neredesin... Sesini duyabiliyorum. Ah, lütfen..."
+    },
+    {
+      "id": "battle_8173_phase_2",
+      "desc": "",
+      "dlg": "Azap içinde uyanasın, sevgili Catherine'im."
+    },
+    {
+      "id": "battle_8173_phase_3",
+      "desc": "",
+      "dlg": "Lütfen, Catherine. Karşıma çık ve beni paramparça et.\nSon nefesimi verirken gözlerini göreyim."
+    },
+    {
+      "id": "7SV-016",
+      "desc": "",
+      "dlg": "Artık dörtnala koşmayı bırakabilirsin."
+    },
+    {
+      "id": "7SV-017",
+      "desc": "",
+      "dlg": "Böylesine kırılgan ruhlarla nasıl bir maceraya atılabilirsin ki?"
+    },
+    {
+      "id": "S703V-1312",
+      "desc": "",
+      "dlg": "Benim adım... Quixote!"
+    },
+    {
+      "id": "S703V-1313",
+      "desc": "",
+      "dlg": "Ben, Don Quixote, şerefim üzerine ilan ederim ki:\nbu mızrak o içi boş, çocukça düşe son verecek!"
+    },
+    {
+      "id": "S703V-1314",
+      "desc": "",
+      "dlg": "Benim adım Sancho!"
+    },
+    {
+      "id": "S703V-1314-1",
+      "desc": "",
+      "dlg": "Ve ben, Sancho, şerefim üzerine ilan ederim ki:\nbu mızrak o irin bağlamış, miskin düşe son verecek!"
+    },
+    {
+      "id": "7SV-104-01",
+      "desc": "",
+      "dlg": "Ne kadar imkânsız olursa olsun..."
+    },
+    {
+      "id": "7SV-104-02",
+      "desc": "",
+      "dlg": "O düşe ulaşana dek..."
+    },
+    {
+      "id": "7SV-104-03",
+      "desc": "",
+      "dlg": "Sonuna dek zorlamaya—"
+    },
+    {
+      "id": "7SV-104-04",
+      "desc": "",
+      "dlg": "Hayır... Asla kırılmadan, asla duraksamadan sonuna dek dörtnala koşacağım!!"
+    },
+    {
+      "id": "8SV-033",
+      "desc": "",
+      "dlg": "Açık konuşayım millet. Beni buraya kadar zorlamanız harbiden etkileyici."
+    },
+    {
+      "id": "8SV-033-1",
+      "desc": "",
+      "dlg": "Ama... Yoshihide..."
+    },
+    {
+      "id": "8SV-033-2",
+      "desc": "",
+      "dlg": "...Gerçekten kazanmak istiyorduysan o kılıcı kesinlikle kınından çekmeliydin!"
+    },
+    {
+      "id": "8SV-043",
+      "desc": "",
+      "dlg": "Huzurumda onur duyun, zira siz...\n... bu Bolus'un gücüne tanıklık eden ilk kişilersiniz."
+    },
+    {
+      "id": "HONGLU_EMOTION_HAPPY",
+      "desc": "",
+      "dlg": "Mutluluk"
+    },
+    {
+      "id": "HONGLU_EMOTION_ANGRY",
+      "desc": "",
+      "dlg": "Öfke"
+    },
+    {
+      "id": "HONGLU_EMOTION_SAD",
+      "desc": "",
+      "dlg": "Keder"
+    },
+    {
+      "id": "HONGLU_EMOTION_JOY",
+      "desc": "",
+      "dlg": "Neşe"
+    },
+    {
+      "id": "9SV-BAT14-02-1",
+      "desc": "",
+      "dlg": "Endişeyle bekledim"
+    },
+    {
+      "id": "9SV-BAT14-02-2",
+      "desc": "",
+      "dlg": "Çaresizce umdum"
+    },
+    {
+      "id": "9SV-BAT14-02-3",
+      "desc": "",
+      "dlg": "Hesapsızca suçladım"
+    },
+    {
+      "id": "9SV-BAT14-02-4",
+      "desc": "",
+      "dlg": "Ve böylece, bu an da...\nkesilip atılacak."
+    },
+    {
+      "id": "9SV-BAT2-07-07",
+      "desc": "",
+      "dlg": "Kızıl Nokta."
+    },
+    {
+      "id": "9SV-BAT1-13",
+      "desc": "",
+      "dlg": "... Onu biçeceğim."
+    }
+  ]
+}

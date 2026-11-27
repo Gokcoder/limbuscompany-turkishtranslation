@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10909_1",
+      "desc": "Identity Edinme",
+      "dlg": "Haah... Zamanımı bu iğrenç renkli ete harcadığıma inanamıyorum. Keşke büyürken hiç renk görmeseydim diyorum."
+    },
+    {
+      "id": "lobby_morning_10909_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Sıradan bir gün daha, ha. ... Yine de günaydın.\nUmarım bugün yeni bir şeyler getirir."
+    },
+    {
+      "id": "lobby_noon_10909_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Hâlâ öğlen mi? Pff, ne ağır ilerleyen bir gün.\nBiliyor musun, şimdiye biraz daha özel bir zamanda yaşıyor olurum sanmıştım. Ama... bu sıkıcı, tekdüze hayata bakılırsa, galiba daha çok yolum var."
+    },
+    {
+      "id": "lobby_night_10909_1",
+      "desc": "Akşam Selamı",
+      "dlg": "T Corp.'da ne kadar uzun kalırsam, geceden o kadar keyif almaya başlıyorum. Nedenini bilmek ister misin?\nGün ışığı solduğunda... heh, bu koyu sepya dünya biraz daha katlanılır oluyor."
+    },
+    {
+      "id": "smalltalk_10909_1",
+      "desc": "Sohbet #1",
+      "dlg": "Beni renklerin olduğu yerlerde çağırsan olur mu, Dante?\nBu mat pencereden senin dünyanı net göremiyorum ama... kendimi daha iyi hissettiriyor."
+    },
+    {
+      "id": "smalltalk_10909_2",
+      "desc": "Sohbet #2",
+      "dlg": "Burası göründüğünden daha hiyerarşik. O kendini beğenmiş üstler iyi niyetli eleştiriyi hiç kaldıramıyor, ne demek istediğimi anlıyor musun? Tam bir mızmız sürüsü.\nGerçi şimdiki ortağım ve patronum biraz daha esnek. Umarım onun gibi insanlarla daha sık görevlendirilirim."
+    },
+    {
+      "id": "smalltalk_10909_3",
+      "desc": "Sohbet #3",
+      "dlg": "Zaman Tahsildarıyım ama... birinin çok fazla Zaman Vergisi borcu varsa ya da kodaman biriyse, peşine genelde daha yüksek rütbeli personeli gönderirler. Eğer bir Tabu'yu çiğnemişlerse... eh, peşlerine Tabu Avcılarını salarlar.\nYani benim yaptığım tek şey birkaç üst araması, kayıtsız icat devriyeleri ve... evet, sanırım bütün angarya işler bana kalıyor."
+    },
+    {
+      "id": "smalltalk_10909_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "T Corp., T Corp. Tahsildarlarının standart saatlerine aylık ek zaman ödeneği tanımlıyor. Sözde vergi kaçakçılarını yakalarken kullanmamız için ekstra zaman sağlayacakmış.\nHm? Yok canım, yanından bile geçmiyor tabii. Üst Sınıf personele çok daha fazla zaman verildiğini duydum ama... neyse artık. Şimdilik kendi cep saatimden harcamak zorunda kalacağım galiba."
+    },
+    {
+      "id": "smalltalk_10909_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Hey, bana öyle bakma. Çok basit: Ucundan azıcık tırtıklayabilmek için onlardan fazladan üç saat vergi topluyorum o kadar. Cep harçlığı gibi bir şey yani.\nSıkı çalışıyorum, bu yüzden kendime biraz zaman ayırmakta epey haklıyım bence. Hadi ama, bizim de hep zamanımız tükeniyor, biliyorsun."
+    },
+    {
+      "id": "neglect_10909_1",
+      "desc": "Boşta",
+      "dlg": "Beni bekletme. Benim zamanımla senin zamanın... aynı değerde değil."
+    },
+    {
+      "id": "gacksung_10909_1",
+      "desc": "Uptie",
+      "dlg": "Direnmenin anlamı yok. Gelecekten zaman çektiğim için senden hep bir adım önde olacağım."
+    },
+    {
+      "id": "formation_10909_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Bugün onlardan ne kadar zaman koparacağım acaba."
+    },
+    {
+      "id": "battleentry_10909_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Mesai başlıyor."
+    },
+    {
+      "id": "battle_select_10909_1",
+      "desc": "Savaşta Seçildi",
+      "dlg": "Biraz daha hızlı konuşabilir misin? Resmen zamanımı boşa harcıyorsun."
+    },
+    {
+      "id": "battle_endcommand_10909_1",
+      "desc": "Saldırı Başlatma",
+      "dlg": "Bu uzun sürmeyecek."
+    },
+    {
+      "id": "battle_enemy_break_10909_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Ödemelerini yapacak ne gücün ne de niyetin varsa..."
+    },
+    {
+      "id": "battle_break_10909_1",
+      "desc": "Stagger Oldu",
+      "dlg": "Ah..."
+    },
+    {
+      "id": "battle_kill_10909_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "... o zaman zamanını tamamen kurutmaktan başka çarem kalmıyor."
+    },
+    {
+      "id": "battle_dead_10909_1",
+      "desc": "Ölüm",
+      "dlg": "Ha... ha... demek böyle... böyle bitiyor...?"
+    },
+    {
+      "id": "choice_success_p_10909_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Haah... Zamanım olduğu sürece bu iş çocuk oyuncağı."
+    },
+    {
+      "id": "choice_fail_n_10909_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "... Hey, bunun için yeterli zamanım yoktu."
+    },
+    {
+      "id": "battle_clear_10909_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Eh, beklediğimden daha uzun sürdü. Ama birinin yapması gerekiyordu."
+    },
+    {
+      "id": "battle_clear_ex_10909_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Vay... Her şeyi hesaba katarsak bence oldukça iyi bir performanstı. Acaba sonunda biraz takdir görür müyüm?"
+    },
+    {
+      "id": "battle_defeat_10909_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Bu görevde başarısız olduk ama kendine çok yüklenme. Yine... acele etmeden tekrar deneriz. En baştan."
+    }
+  ]
+}

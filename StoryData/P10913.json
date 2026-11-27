@@ -1,0 +1,464 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "content": "Tak, tak."
+    },
+    {
+      "id": 1,
+      "content": "Çocuğun yalnızca ayak sesleri bile ezici bir melankoli hissi yayıyor."
+    },
+    {
+      "id": 2,
+      "content": "Her bir adımı, bu kafa karıştırıcı düşünceleri ve elle tutulur hoşnutsuzluğu Refah Ekibi'nin koridorlarına sinsi sinsi işliyor gibi."
+    },
+    {
+      "id": 3,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Refah Ekibi Ajanı",
+      "content": "……."
+    },
+    {
+      "id": 4,
+      "content": "Bir zamanlar aşina olduğu ve sık sık uğradığı Muhafaza Birimi'nin önünden geçerken bu his daha da bariz, daha da istilacı bir hâl alıyor."
+    },
+    {
+      "id": 5,
+      "content": "'Neden ben seçilmedim? Neden beni seçmedin?' diye haykırıyor sanki o içerlemiş kalbi."
+    },
+    {
+      "id": 6,
+      "teller": "Patavatsız Çalışan",
+      "title": "Refah Ekibi Ajanı",
+      "content": "Selam, Bayan Rodion. Yine yoğun bir gün, değil mi?"
+    },
+    {
+      "id": 7,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Refah Ekibi Ajanı",
+      "content": "……."
+    },
+    {
+      "id": 8,
+      "teller": "Patavatsız Çalışan",
+      "title": "Refah Ekibi Ajanı",
+      "content": "Bayan Rodion?"
+    },
+    {
+      "id": 9,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Refah Ekibi Ajanı",
+      "content": "Ha? Ah! S-selam. Kusura bakma, şey... bir şey düşünüyordum da. Ha ha."
+    },
+    {
+      "id": 10,
+      "teller": "Patavatsız Çalışan",
+      "title": "Refah Ekibi Ajanı",
+      "content": "İyi olduğuna emin misin? Duyduğuma göre son zamanlarda çok fazla sabahlıyormuşsun."
+    },
+    {
+      "id": 11,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Refah Ekibi Ajanı",
+      "content": "Gerçekten o kadar yorgun mu görünüyorum ya... evet, yönetici son zamanlarda beni bir sürü Muhafaza Birimi'ne atayıp duruyor."
+    },
+    {
+      "id": 12,
+      "teller": "Patavatsız Çalışan",
+      "title": "Refah Ekibi Ajanı",
+      "content": "Vay be... Belki bu konuyu Bay Chesed'le konuşmalısın? Yani, <i>Refah</i> Ekibi çalışanının refahını bu kadar ihmal etmeleri biraz saçma, değil mi?"
+    },
+    {
+      "id": 13,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Refah Ekibi Ajanı",
+      "content": "Sephirot'un bile hesap verdiği biri var, biliyorsun. Hangi Abnormality üzerinde çalışacağımıza karar vermek tamamen yöneticinin elinde."
+    },
+    {
+      "id": 14,
+      "teller": "Patavatsız Çalışan",
+      "title": "Refah Ekibi Ajanı",
+      "content": "Orası... doğru."
+    },
+    {
+      "id": 15,
+      "teller": "Patavatsız Çalışan",
+      "title": "Refah Ekibi Ajanı",
+      "content": "Bende de tam tersi bir durum var. Sürekli aynı Abnormality'ye atanıp duruyordum... üstelik o kadar ilginç bile değildi. Çoğu zaman tek kelime etmiyor ya da sadece sızlanıp inliyor, bu yüzden genellikle konuşan taraf ben oluyordum."
+    },
+    {
+      "id": 16,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Refah Ekibi Ajanı",
+      "content": "……."
+    },
+    {
+      "id": 17,
+      "teller": "Patavatsız Çalışan",
+      "title": "Refah Ekibi Ajanı",
+      "content": "Ve ne zaman bir şey söylese hiç mantıklı olmuyordu, bilirsin işte? Eskiden bir... bir... olduğuyla ilgili şeyler saçmalıyordu."
+    },
+    {
+      "id": 18,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Refah Ekibi Ajanı",
+      "content": "Bir Şövalye."
+    },
+    {
+      "id": 19,
+      "teller": "Patavatsız Çalışan",
+      "title": "Refah Ekibi Ajanı",
+      "content": "Aa, evet, aynen öyle!"
+    },
+    {
+      "id": 20,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Refah Ekibi Ajanı",
+      "content": "Yine... O-01-73'ü yönetmeye mi gidiyorsun?"
+    },
+    {
+      "id": 21,
+      "teller": "Patavatsız Çalışan",
+      "title": "Refah Ekibi Ajanı",
+      "content": "Yok... o Abnormality bana... bir şey verdiğinden beri, bilmiyorum, yönetici bana artık hiç yönetim görevi vermiyor."
+    },
+    {
+      "id": 22,
+      "teller": "Patavatsız Çalışan",
+      "title": "Refah Ekibi Ajanı",
+      "content": "Şikâyet ettiğimden değil, son zamanlarda gerçekten çok yorgundum ama... umarım işten kasıtlı olarak dışlanmıyorumdur."
+    },
+    {
+      "id": 23,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Refah Ekibi Ajanı",
+      "content": "... Ha ha. O zaman benimle programları değişmek ister misin?"
+    },
+    {
+      "id": 24,
+      "teller": "Patavatsız Çalışan",
+      "title": "Refah Ekibi Ajanı",
+      "content": "Ah, mümkün değil. Sen ekibin örnek çalışanısın, Bayan Rodion. Senin o sıkışık programında hayatta kalmayı hayal bile edemem. Benim çapım yetmez ona..."
+    },
+    {
+      "id": 25,
+      "teller": "Patavatsız Çalışan",
+      "title": "Refah Ekibi Ajanı",
+      "content": "Ah, kusura bakma. Oturup sohbet etmeyi çok isterdim ama gerçekten gitmem lazım artık. Yani..."
+    },
+    {
+      "id": 26,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Refah Ekibi Ajanı",
+      "content": "Tabii... git bakalım."
+    },
+    {
+      "id": 27,
+      "teller": "Patavatsız Çalışan",
+      "title": "Refah Ekibi Ajanı",
+      "content": "Sana da kolay gelsin!"
+    },
+    {
+      "id": 28,
+      "content": "... Çocuk, yavaşça uzaklaşan çalışanın olduğu yöne doğru boş gözlerle bakakalır."
+    },
+    {
+      "id": 29,
+      "content": "Baktığı şey çalışan değildi."
+    },
+    {
+      "id": 30,
+      "content": "Başının üzerinde süzülen o şeydi..."
+    },
+    {
+      "id": 31,
+      "content": "... bir mühür, bir Abnormality'nin armağanı."
+    },
+    {
+      "id": 32,
+      "content": "Bu, Kutsama."
+    },
+    {
+      "id": 33,
+      "content": "Gururlu bir şövalyenin, korumaya söz verdiklerine bahşettiği Kutsama."
+    },
+    {
+      "id": 34,
+      "content": "Kutsama, Abnormality'lere veya Sınamalara karşı verilen savaşlarda çalışana son derece etkili bir koruma sağlayabilir, ancak..."
+    },
+    {
+      "id": 35,
+      "content": "... bunlar çocuk için önemsiz ayrıntılardır."
+    },
+    {
+      "id": 36,
+      "content": "Önemli olan tek şey kendisinin <i>seçilmemiş</i> olmasıdır. 'Onun benden ne fazlası var ki zaten? Bunu hak etmek için benden daha iyi ne yaptı?' Aşağılık duygusuna kapılan zihni, bu türden sorularla sonu gelmez bir sarmala sürüklenir."
+    },
+    {
+      "id": 37,
+      "content": "Bu yüzden, sanki onu bakışlarıyla delip geçmek istermiş gibi ters ters bakar."
+    },
+    {
+      "id": 38,
+      "content": "... Bu çocuk, Refah Ekibi ilk açıldığında başka bir ekipten buraya nakledilmişti."
+    },
+    {
+      "id": 39,
+      "content": "Yöneticinin kararının ardındaki sebep açıktı."
+    },
+    {
+      "id": 40,
+      "content": "Yeni bir WAW Risk Seviyesi Abnormality ortaya çıkmıştı: Umutsuzluk Şövalyesi."
+    },
+    {
+      "id": 41,
+      "content": "O-01-73'ü yönetmek için yeterli yetkinliğe sahip bir çalışan gerekiyordu."
+    },
+    {
+      "id": 42,
+      "content": "Ve o gerçekten de oldukça yetkindi. İşe başlayalı epey olmuştu ve hâlâ hayatta olması bile değerinin yeterli bir kanıtıydı."
+    },
+    {
+      "id": 43,
+      "content": "Böylece O-01-73'ü yöneten ilk çalışan o oldu."
+    },
+    {
+      "id": 44,
+      "content": "İkisini eşleştirme kararının olumlu yanları vardı; Abnormality'nin E.G.O ekipmanı oldukça iyiydi ve çocuk için başa çıkması nispeten kolay bir Abnormality'ydi."
+    },
+    {
+      "id": 45,
+      "content": "Ancak olumsuz yanı şuydu ki... çocuğun özellikle suskun olan bu insansı Abnormality O-01-73 ile başa çıkmasını kolay bulan sebebi, tüm düşüncelerini onunla paylaşmakta kendini özgür hissetmesiydi."
+    },
+    {
+      "id": 46,
+      "content": "Ve bu da onda, ikisinin... ruh ikizi olduğu, arkadaş oldukları fikrinin gelişmesine yol açtı."
+    },
+    {
+      "id": 47,
+      "content": "Onun yerinde olduğunuzu düşünün; o arkadaşlığın nişanesi olan Kutsama'dan mahrum bırakıldığınızı, üstelik o nişanenin bambaşka birine verildiğini izlediğinizi hayal edin."
+    },
+    {
+      "id": 48,
+      "content": "Belki de duyuları o soğuk, iç karartıcı his tarafından aşındırılacak kadar uzun süre o E.G.O ekipmanının içinde kalmıştır."
+    },
+    {
+      "id": 49,
+      "content": "Bu, şu an yaşadığı her neyse ondan daha iyi olurdu."
+    },
+    {
+      "id": 50,
+      "content": "Çünkü o zaman çocuk, o Abnormality'ye karşı bu ihanet duygusunu asla hissetmek zorunda kalmazdı."
+    },
+    {
+      "id": 51,
+      "content": "... Ancak yöneticinin kararı oldukça ince hesaplanmıştı."
+    },
+    {
+      "id": 52,
+      "content": "Oldukça sıra dışı biri olan çocuğun Kutsama'ya ihtiyacı yoktu. Kariyerinin henüz başındaki acemi bir çalışanın hayatta kalma şansını artırmak için ona verilmesi daha doğruydu."
+    },
+    {
+      "id": 53,
+      "content": "Kutsama'yı almasını önlemek için çocuğu sürekli farklı Abnormality'lere atamasının sebebi de buydu."
+    },
+    {
+      "id": 54,
+      "content": "Biliyor. Daha bir Muhafaza Birimi'ne atamadan önce bile bu Abnormality hakkında bilinebilecek her şeyi zaten biliyor."
+    },
+    {
+      "id": 55,
+      "content": "... Neyse, devam edelim. Bu ayrıntının zaten pek bir önemi yok."
+    },
+    {
+      "id": 56,
+      "content": "Önemli olan, yöneticinin kendi düşünce sürecini çocuğa açıklamasının hiçbir yolu olmamasıydı."
+    },
+    {
+      "id": 57,
+      "content": "Çocuktan çok daha az yetkin olan diğer çalışan, bu şirketin acımasız koşullarında buz gibi bir cesede dönüştü..."
+    },
+    {
+      "id": 58,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Refah Ekibi Ajanı",
+      "content": "... Görüşmeyeli epey oldu."
+    },
+    {
+      "id": 59,
+      "content": "Ve Abnormality kaçtığında, birini korumaya çalışırken parçalanmış o boş gururuyla, buz gibi bakışlı bir çalışanla—hayır, eski dostuyla karşılaştı."
+    },
+    {
+      "id": 60,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Refah Ekibi Ajanı",
+      "content": "O kadar çarpılmışsın ki selamımı bile alamıyorsun."
+    },
+    {
+      "id": 61,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Refah Ekibi Ajanı",
+      "content": "O çocuğu koruyamadığın için yine o sıkıcı, eski, işe yaramaz kendinden nefret etme hâline mi büründün? Ne de olsa senin olayın bu, yaptığın tek şey bu."
+    },
+    {
+      "id": 62,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Refah Ekibi Ajanı",
+      "content": "... O zaman neden beni seçmedin ki?"
+    },
+    {
+      "id": 63,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Refah Ekibi Ajanı",
+      "content": "Ben o çocuk gibi gitmezdim. En azından o kadar anlamsız bir şekilde değil."
+    },
+    {
+      "id": 64,
+      "content": "Feryat eden bir çığlık mekânın ta kendisini yırtıp geçer; bu bir yanıt mı, yoksa sözlerinin yaraladığı bir öfkenin dışavurumu mu?"
+    },
+    {
+      "id": 65,
+      "content": "Süzülen kılıçlar çok geçmeden etrafında toplanır."
+    },
+    {
+      "id": 66,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Refah Ekibi Ajanı",
+      "content": "Beni o bilenmiş kılıçlarınla şişe mi geçireceksin?"
+    },
+    {
+      "id": 67,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Refah Ekibi Ajanı",
+      "content": "... Pekâlâ."
+    },
+    {
+      "id": 68,
+      "content": "Çocuk hazırlık olarak kendi kılıcını kaldırır."
+    },
+    {
+      "id": 69,
+      "content": "Abnormality'nin etrafında süzülenlerle aynı kılıcı."
+    },
+    {
+      "id": 70,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Refah Ekibi Ajanı",
+      "content": "Yine de... Beni seçmemiş olman hâlâ içimi derinden acıtıyor."
+    },
+    {
+      "id": 71,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Refah Ekibi Ajanı",
+      "content": "Ama sonsuza kadar somurtup duramayacağımı anladım."
+    },
+    {
+      "id": 72,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Refah Ekibi Ajanı",
+      "content": "Başım fena hâlde kalabalık... korumam gereken bir sürü çalışan var. Bir yığın çaylak daha yeni işe alındı, biliyorsun."
+    },
+    {
+      "id": 73,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Refah Ekibi Ajanı",
+      "content": "Üst katmanların durumu daha da beter. Bayan Malkuth ezici iş yükünden sonunda kafayı yemek üzereymiş anlaşılan. Son zamanlarda giderek daha tuhaf davranmaya başladığını söylüyorlar."
+    },
+    {
+      "id": 74,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Refah Ekibi Ajanı",
+      "content": "O yüzden yukarı çıkıp onlara yardım etmem lazım."
+    },
+    {
+      "id": 75,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Refah Ekibi Ajanı",
+      "content": "Seninle oyalanıp harcayacak daha fazla vaktim yok."
+    },
+    {
+      "id": 76,
+      "content": "Çocuk kararlılıkla alt dudağını ısırır ve dövüş pozisyonu alır."
+    },
+    {
+      "id": 77,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Refah Ekibi Ajanı",
+      "content": "Evet, zerre kadar gururum kalmadı. Ama bu omuzlarımdaki yükün büyümesini durdurmuyor, değil mi?"
+    },
+    {
+      "id": 78,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Refah Ekibi Ajanı",
+      "content": "O yüzden... En azından bu sorumluluğun hakkını vereceğim."
+    },
+    {
+      "id": 79,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Refah Ekibi Ajanı",
+      "content": "Eve dönelim, O-01-73."
+    },
+    {
+      "id": 80,
+      "content": "... Çocuk muhtemelen bu bastırma girişiminden sağ çıkacaktır. Hatta başaracaktır da."
+    },
+    {
+      "id": 81,
+      "content": "Ancak çektiği acı devam edecek ve bu kasvet hissi onu içten içe yiyip bitirecektir."
+    },
+    {
+      "id": 82,
+      "content": "E.G.O ekipmanıyla olan olağanüstü yüksek uyumu onu daha güçlü kılar ama daha derin bir aşınmaya da kapı aralar..."
+    },
+    {
+      "id": 83,
+      "content": "... ve onu ne kadar uzun süre giyerse, Abnormality'nin sesi zihninde o kadar yankılanacak ve ona işkence edecektir."
+    },
+    {
+      "id": 84,
+      "content": "Bu kaçınılmazdır. Yine de..."
+    },
+    {
+      "id": 85,
+      "content": "... Kendini paralarcasına çalışacak ve kendisine verilen görevlerin sorumluluğunu üstlenmek için savaşmaya devam edecektir."
+    },
+    {
+      "id": 86,
+      "content": "Çünkü onun zihninde... eğer böyle bir şey mümkünse bile, <i>seçilmesinin</i> tek yolu budur."
+    },
+    {
+      "id": 87,
+      "content": "... Pek de yakışıyor, değil mi?"
+    },
+    {
+      "id": 88,
+      "content": "O çarpık düşünceleri... bu buz gibi, soğuk şirkete o kadar yakışıyor ki."
+    }
+  ]
+}

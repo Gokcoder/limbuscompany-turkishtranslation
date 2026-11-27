@@ -1,0 +1,19 @@
+{
+  "dataList": [
+    {
+      "id": 130802,
+      "name": "Faelantern",
+      "subDesc": "",
+      "desc": "\"B-bir dakika. Bu şeye neler oluyor? Mirror Dungeon'da karşılaştığımız varlıkla aynıymış gibi hissettirmiyor!\"\n\"... Daha derine inecek olursak, Refraction Railway'de karşılaştığımızı andırıyor gibi görünüyor.\"\n\n\"... Hohenheim bu konuya biraz ilgi duysa da...\"\n\n\"O merakını gerçeğe dönüştürecek kadar büyük bir dahi değil.\"\n\"O zaman bu nasıl oluyor olabilir ki...?\"\n\n\"Bekle—biri bunu buraya bırakmış.\"\n\"Hm. Bir nottan yırtılmış bir sayfaya benziyor. Daha kolay fark edilsin diye floresan boyayla kaplanmış.\"\n\nBunu bırakan kişi bizim geleceğimizi bilemezdi. Muhtemelen olası sağ kalanlar için bırakılmış bir not.\nOkumamak için bir sebep yok.\n\n- Gözlem Kaydı: Düzensizlikler\nYazan: Moses, LCD Saha Soruşturma ve Muhakeme Ekibi Lideri\n\nBu varlık, saldırı sırasında muhafaza ünitesinden aniden kaçtı.\nBu notu okuyanlar, söz konusu varlığın daha önce gözlemlenmemiş bazı düzensizlikler sergilediği konusunda uyarılmalıdır.",
+      "options": [
+        {
+          "message": "Kaydı okumaya devam et",
+          "messageDesc": "",
+          "result": [
+            "Araştırma Tesisi içindeki çok sayıda çalışan öldürüldüğünde, Faelantern muhafazadan kaçtı.\n\nLCE'nin Abnormality kontrol protokolleri uyarınca böyle bir kaçışın yalnızca doğuştan düşük yatkınlığa sahip bir çalışanın LCE E.G.O::Faelantern ile %75'i aşan bir Uyumlanma seviyesi sergilemesi ya da yönetim çalışmasının sonucunun \"Çok İyi\"nin üzerinde belirlenmesi durumunda gerçekleştiği bilinmektedir.\n\nKaçışı etrafındaki ölümlerle tetiklenen Faelantern, büyülediği kurbanları tek tek avlama şeklindeki beklenen davranış örüntüsünden saparak bunun yerine birden fazla hedefi aynı anda tüketmeye başladı.\nMuhtemelen varlık, besin rezervlerinin hızla tükendiğini fark etmiş olmalı.\n\nEzra yem... düzeltme: Ezra cezbedici birimi (LCB Gözlem Günlüğü'nde \"Mavi Peri\" olarak adlandırılan) iki kez yok ettikten sonra, Faelantern'ın saldırganlığı önemli ölçüde arttı. O noktadan sonra Ezra artık büyüsünden etkilenmiyordu.\n\nBu gözlemlere dayanarak, \"Mavi Peri\"yi en az 7 saniye boyunca gözlemleyen ve ardından hemen başını yok eden herkesin onun etkisine karşı bağışıklık kazandığına dair bir hipotez kurabildim. Bu etki yalnızca onu yok eden birey için geçerli olduğundan bu bilgi çoğu araştırmacının pek işine yaramayabilir; ancak ihtiyaç doğması halinde başvurulabilmesi için bunu not düşüyorum.\n\nEk Not: Faelantern yalnızca tek bir birey tespit ettiğinde onu büyülemeye çalışmadı; bunun yerine sadece onu izleyecek kadar temkinli göründü. Yine de sınırlı örneklem boyutu nedeniyle daha fazla doğrulama gerekecektir.\n\n\"Bayağı faydalı ipuçları varmış.\"\n\"Eh... Şimdi onunla nasıl başa çıkacağımıza dair kabaca bir fikrim var sanırım.\"\n\n<... Pekâlâ. Bilgi için bu kayda başvuralım ve onu tekrar bastırmayı deneyelim.>"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "dataList": [
+    {
+      "id": "get_10401_1",
+      "desc": "Identity Edinme",
+      "dlg": "Ryōshū. Tanıştığımıza memnun oldum, şūphesiz. …Peh."
+    },
+    {
+      "id": "lobby_morning_10401_1",
+      "desc": "Sabah Selamlaması",
+      "dlg": "Bu saatte ne diye dolanıp duruyorsun? Pil mi arıyorsun?"
+    },
+    {
+      "id": "lobby_noon_10401_1",
+      "desc": "Öğle Selamlaması",
+      "dlg": "Evet, öğle yemeğinden sonra uyuşukluğu atmak için bir sigara gibisi yok."
+    },
+    {
+      "id": "lobby_night_10401_1",
+      "desc": "Akşam Selamlaması",
+      "dlg": "Buradaki seyirciler sıkıcı. Gerçek bir sanat eseri gözlerini açmalı."
+    },
+    {
+      "id": "smalltalk_10401_1",
+      "desc": "Sohbet #1",
+      "dlg": "Değer biçmeye değer bir sanat görmeyeli uzun zaman oldu. Bugünlerde gördüğüm tek şey ucuz taklitler. Hıh."
+    },
+    {
+      "id": "smalltalk_10401_2",
+      "desc": "Sohbet #2",
+      "dlg": "Benimle takılmak istiyorsan en azından yanında bir çakmak taşı, saat."
+    },
+    {
+      "id": "smalltalk_10401_3",
+      "desc": "Sohbet #3",
+      "dlg": "Saatin kaç olduğunu söylemeyeceksen beni rahatsız etme."
+    },
+    {
+      "id": "neglect_10401_1",
+      "desc": "Bekleme",
+      "dlg": "Önce benimle konuşup sonra çekip gidiyorsun… Bu âdeti nereden öğrendin?"
+    },
+    {
+      "id": "formation_10401_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Onlara sanatın ne olduğunu göstereyim."
+    },
+    {
+      "id": "battleentry_10401_1",
+      "desc": "Aşamaya Giriş",
+      "dlg": "Umarım biraz gerçek sanat görebilirim."
+    },
+    {
+      "id": "battle_select_10401_1",
+      "desc": "Savaşta Seçilme",
+      "dlg": "Ateşin var mı?"
+    },
+    {
+      "id": "battle_endcommand_10401_1",
+      "desc": "Saldırıya Başlama",
+      "dlg": "Sana usulünce sanat göstereceğim."
+    },
+    {
+      "id": "battle_enemy_break_10401_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Acele etme. Daha bitmedi."
+    },
+    {
+      "id": "battle_break_10401_1",
+      "desc": "Stagger Durumu",
+      "dlg": "Cık!"
+    },
+    {
+      "id": "battle_kill_10401_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Daha güzel olabilirdi."
+    },
+    {
+      "id": "battle_allydead_10401_1",
+      "desc": "Müttefik Ölümü",
+      "dlg": "Görmekten hoşlandığım bir şey değil."
+    },
+    {
+      "id": "choice_success_p_10401_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Ortaya güzel bir iş çıktı."
+    },
+    {
+      "id": "choice_fail_n_10401_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Söyleneni yaptım."
+    },
+    {
+      "id": "battle_clear_10401_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Terlemedim bile. Beni heyecanlandırmak için bundan fazlası gerek."
+    },
+    {
+      "id": "battle_clear_ex_10401_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Bu kadarı seni coşturmaya yetiyorsa gerçek bir sanatçı değilsin."
+    },
+    {
+      "id": "battle_defeat_10401_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "ARDINDAN.\nSanatsal başarısızlık heyecanı gürültüyle ezerken, tüm yollar uzayıp gider."
+    }
+  ]
+}

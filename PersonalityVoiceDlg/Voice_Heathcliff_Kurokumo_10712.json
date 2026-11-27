@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10712_1",
+      "desc": "Identity Edinme",
+      "dlg": "Çember olup kibar kibar laklak mı edeceğiz burada? Syndicate'lerin buluşması bu be, lanet olsun... Kapışma ne zaman başlıyor peki?"
+    },
+    {
+      "id": "lobby_morning_10712_1",
+      "desc": "Sabah Karşılaması",
+      "dlg": "Güneş doğdu, kıçınızı kaldırma vakti. 'Bizim' mekanların etrafında sürtecek kadar aptal biri var mı diye devriyeye çıkayım diyorum. Hazır çıkmışken biraz haraç da toplarım."
+    },
+    {
+      "id": "lobby_noon_10712_1",
+      "desc": "Öğlen Karşılaması",
+      "dlg": "Hey, sen oradaki. Evet, sen. Bizim bölgeye gün ortasında böyle sallana sallana girmek için ya deli ya da zırdeli olman—\nHa, dur bir dakika. Dövmelerime mi bakıyordun? E baştan söylesene şunu be! İyi, bir göz at bakalım. Ama sadece birazcık. Şimdi de efendi gibi siktir olup git."
+    },
+    {
+      "id": "lobby_night_10712_1",
+      "desc": "Akşam Karşılaması",
+      "dlg": "Hah... halinizden anlıyorum elbette beyler. İşten sonra birkaç kadeh yuvarlamakta bir sakınca yok, değil mi?\nAma içtikten sonra doğruca yatağa gitseniz iyi olur. İçinizden biri zilzurna sarhoşken bir halt yerse, Kaptan'ın kulağına bile gitmeden kafatasınızı kırarım."
+    },
+    {
+      "id": "smalltalk_10712_1",
+      "desc": "Sohbet #1",
+      "dlg": "Duydun mu? Toplantıya Doğu'nun On Kılıcı'ndan üçü katılacakmış.\nTsk, o Thumb piçleri bileğini kesmeseydi bizim Reis de onlardan biri olacaktı."
+    },
+    {
+      "id": "smalltalk_10712_2",
+      "desc": "Sohbet #2",
+      "dlg": "Tek elimi niye cebimde tutuyorum? Hey, eski Syndicate lafını duymadın mı? Donunda her zaman bir numara saklayacaksın, anladın mı?\nNe? Don değil, yen miymiş? ... Aman, bana ne fark eder be, kıl kuyruk herif."
+    },
+    {
+      "id": "smalltalk_10712_3",
+      "desc": "Sohbet #3",
+      "dlg": "Şuradaki Teppu Ailesi, şu Nekomata Mafyası... ve... hey, öteki taraftaki herifler de Kyokushin Klanı'ndan. Ha? İsimlerinin hepsini nereden mi biliyorum?\nBileceğim tabii! Bizim Kaptan, o hatun, ne zamandır kafamın etini yiyip duruyor bu herifler hakkında."
+    },
+    {
+      "id": "smalltalk_10712_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Hey, şu güçlendirme dövmelerime bir baksana. Kaptan sağ olsun yeni yaptırdım bunları. Şuradaki bulut desenlerine bak... üstelik acayip işe yarıyor.\nEskiden kolumu koparacak darbe şimdi ufak bir çizik bırakıyor sadece, fena değil mi?"
+    },
+    {
+      "id": "smalltalk_10712_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Ne...? Birkaç ufaklık Kaptan'a düello mu teklif etmiş? Hah, o salaklar Ishmael'i yeni Kaptan diye küçümsemiş olmalı...\nNeyse, bizim dert edeceğimiz bir şey yok. Sadece biraz ceset temizlemeye hazırlansak yeter."
+    },
+    {
+      "id": "neglect_10712_1",
+      "desc": "Bekleme",
+      "dlg": "<i>Haaah...</i> Ne var? Sadece ciddi bir şey olduğunda uyandır beni, tamam mı?"
+    },
+    {
+      "id": "gacksung_10712_1",
+      "desc": "Uptie",
+      "dlg": "Hoooh...! Başka dayak yemek isteyen var mı?"
+    },
+    {
+      "id": "formation_10712_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Sonunda be!"
+    },
+    {
+      "id": "battleentry_10712_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Hangi Syndicate'tenlerse görelim bakalım şu aptal suratlarını."
+    },
+    {
+      "id": "battle_select_10712_1",
+      "desc": "Savaşta Seçilme",
+      "dlg": "Pff... bir soluklanayım."
+    },
+    {
+      "id": "battle_endcommand_10712_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Hepsini gebertin!"
+    },
+    {
+      "id": "battle_enemy_break_10712_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Bu cehennem gibi yakacak."
+    },
+    {
+      "id": "battle_break_10712_1",
+      "desc": "Stagger Yedi",
+      "dlg": "Ah."
+    },
+    {
+      "id": "battle_kill_10712_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Sıradaki! Çabuk olun!"
+    },
+    {
+      "id": "battle_dead_10712_1",
+      "desc": "Ölüm",
+      "dlg": "Yeterince biçtim bunları... Gerisini size bırakıyorum..."
+    },
+    {
+      "id": "choice_success_p_10712_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Gördün mü? Boşuna Wakashu olmadık."
+    },
+    {
+      "id": "choice_fail_n_10712_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "... Demiştim sana, kesip biçmek dışındaki işlerde biraz acemiyim diye."
+    },
+    {
+      "id": "battle_clear_10712_1",
+      "desc": "Zafer Narası",
+      "dlg": "Hey, hey. Bu kadar yeter. Finger bow-bell yaklaşıyor—büyük abiler buluştuğunda ortamı fazla germeyelim."
+    },
+    {
+      "id": "battle_clear_ex_10712_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Elinize sağlık beyler. Kaptan'ı ben hallederim, temizliği bitirince hep beraber hamama gidip bir güzel yıkanalım."
+    },
+    {
+      "id": "battle_defeat_10712_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Lanet olsun, amma rezil bir iş oldu bu... Hey, şu pisliği temizlemeden geri dönmüyorum. Kaptan'a söyleyin... bir sonraki toplantıdan önce dönmüş olacağım."
+    }
+  ]
+}

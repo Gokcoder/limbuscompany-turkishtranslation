@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10608_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Oho~ Demek böyle yazılıyormuş~"
+    },
+    {
+      "id": "lobby_morning_10608_1",
+      "desc": "Sabah Selamlaması",
+      "dlg": "Ah, hoş geldiniz! Sizinle karşılaştığıma çok sevindim. Bugünkü sabah seminerinde öğrendiklerimi size mutlaka anlatmalıyım~"
+    },
+    {
+      "id": "lobby_noon_10608_1",
+      "desc": "Öğle Selamlaması",
+      "dlg": "Öğle yemeğinizi yediniz mi? Bugün bir yemek kitabı okudum ve yeni bir tarif öğrendim~ Elimden çıkan bir şeyler tatmak ister misiniz? Benden olsun!"
+    },
+    {
+      "id": "lobby_night_10608_1",
+      "desc": "Akşam Selamlaması",
+      "dlg": "Aramızdan çoğunun gecenin geç saatlerine kadar ders çalışmayı sevdiğini biliyorum ama ben işi ağırdan almayı tercih ederim~ Güzel, uzun bir dinlenmenin ardından bilgiyi sünger gibi emebiliyorum. Çalışırken hızınızı iyi ayarlamak önemlidir!"
+    },
+    {
+      "id": "smalltalk_10608_1",
+      "desc": "Sohbet #1",
+      "dlg": "Eminim bu 'anahtar' hakkında daha fazla şey öğrenmek istersiniz. Hmm~ Nasıl anlatsam? Bir aracı...? Bilgi için bir kap...? Daha önce kullanmamış birine açıklaması biraz zor."
+    },
+    {
+      "id": "smalltalk_10608_2",
+      "desc": "Sohbet #2",
+      "dlg": "Olaylara bu anahtarın içinden bakmak, normalde görülmeyen şeyleri açığa çıkarır. ... Ah! Kusura bakmayın, daha açık olmalıydım~ 'Anahtarlar'ın bir parçası olmayan kişiler için hiçbir şeyi açığa çıkarmıyor~"
+    },
+    {
+      "id": "smalltalk_10608_3",
+      "desc": "Sohbet #3",
+      "dlg": "Ah~ Yumrukların da kendilerine göre dertleri olduğunu duymuştum. Eh, hakikatin kilidini açacak o araç olmadan Birlik işlerini yürütmeye çalışmak pek kolay olmasa gerek~"
+    },
+    {
+      "id": "smalltalk_10608_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Ah, sizi hazırlıksız mı yakaladım? Anahtarım büyüyüp küçülebiliyor... işte böyle! İçine ne kadar çok bilgi doldurursanız... o kadar güçleniyor."
+    },
+    {
+      "id": "smalltalk_10608_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Evet. Sizce de silah kullanmak, çarpışmaya girmenin daha... aydınlanmış bir yolu değil mi? Silahların sadece etrafa yumruk savurmaktan daha çeşitli kullanım alanları olmalı, değil mi?"
+    },
+    {
+      "id": "neglect_10608_1",
+      "desc": "Boşta",
+      "dlg": "Hmm, sıradaki kitap olarak hangisini okusam...?"
+    },
+    {
+      "id": "gacksung_10608_1",
+      "desc": "Uptie Yapılıyor",
+      "dlg": "Güzel düşünce. Bırakın da anahtarım aydınlanmanıza rehberlik etsin."
+    },
+    {
+      "id": "formation_10608_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Bir anahtar mı arıyorsunuz?"
+    },
+    {
+      "id": "battleentry_10608_1",
+      "desc": "Aşamaya Giriş",
+      "dlg": "Hakikati açığa çıkarmak için."
+    },
+    {
+      "id": "battle_select_10608_1",
+      "desc": "Savaşta Seçildiğinde",
+      "dlg": "Evet~ Sizi dinliyorum!"
+    },
+    {
+      "id": "battle_endcommand_10608_1",
+      "desc": "Saldırı Başlatılıyor",
+      "dlg": "Cehaletin gölgesini aydınlığa kavuşturmak için."
+    },
+    {
+      "id": "battle_enemy_break_10608_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Mühürlenmiş akıl..."
+    },
+    {
+      "id": "battle_break_10608_1",
+      "desc": "Stagger Durumu",
+      "dlg": "Ah..."
+    },
+    {
+      "id": "battle_kill_10608_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "... Aydınlığa çıkarılacak."
+    },
+    {
+      "id": "battle_dead_10608_1",
+      "desc": "Ölüm",
+      "dlg": "Şey... Sanırım yemek tarifleriyle ilgili bilgiler... pek de işe yaramadı..."
+    },
+    {
+      "id": "choice_success_p_10608_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Bu konuya aşinayım!"
+    },
+    {
+      "id": "choice_fail_n_10608_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Bunun ne olduğuna dair... hiçbir fikrim yok~"
+    },
+    {
+      "id": "battle_clear_10608_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Şimdi~ Bence bu iş gayet güzel halloldu! Şey... daha fazlasını mı bekliyordunuz?"
+    },
+    {
+      "id": "battle_clear_ex_10608_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Oh~ hah! Her şey pürüzsüzce temizlendi! Ah... Sanırım beynim de pürüzsüzce temizlendi... Neyse, dert değil! Her zaman yeniden öğrenebilirim!"
+    },
+    {
+      "id": "battle_defeat_10608_1",
+      "desc": "Yenilgi Yakınması",
+      "dlg": "Mm... Belki de bilgi toplarken ağımı daha geniş atmalıydım... Tek bir konuya bu kadar dalmamalıydım herhalde."
+    }
+  ]
+}

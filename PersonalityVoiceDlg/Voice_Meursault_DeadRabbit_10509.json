@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10509_1",
+      "desc": "Identity Edinme",
+      "dlg": "... Böyle çiseleyen bir günde hiç misafir beklemiyordum. \nSen nesin, alkole bulanmış bir av köpeği mi?"
+    },
+    {
+      "id": "lobby_morning_10509_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Güneş doğdu. Kendi sokaklarınızda çalışın. Yönetilmesi gerekeni yönetin, alınması gerekeni alın."
+    },
+    {
+      "id": "lobby_noon_10509_1",
+      "desc": "Öğlen Selamı",
+      "dlg": "Öğle yemeği için... evet. Bize koruma ücreti borcu olan bara gideceğiz. Orada tükettiğimiz yemek tutarı kadar koruma ücretinden indirim yapmamız hepimizin yararına olacaktır."
+    },
+    {
+      "id": "lobby_night_10509_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Gece vakti sokaklar çatışmaya elverişlidir. Savaşa hazırlanın; bölgemize sülük gibi yapışanları sokaklardan temizleyeceğiz."
+    },
+    {
+      "id": "smalltalk_10509_1",
+      "desc": "Sohbet #1",
+      "dlg": "Sokaklarda dolaşan söylentiye göre... biz Dead Rabbits bir çeteye göre 'nazik'mişiz. Bu bakış açısını anlamakta güçlük çekiyorum.\nSöylediklerine göre koruma parası aldıkları kişileri gerçekten koruyan pek fazla çete yokmuş. Tuhaf. Ben bunu yalnızca gereksiz kan dökmeden gelecekteki varlıklarımızı korumaya yönelik akıllıca bir iş kararı olarak görüyorum."
+    },
+    {
+      "id": "smalltalk_10509_2",
+      "desc": "Sohbet #2",
+      "dlg": "Saflarımıza yeni bir üye katıldı. Lağım gibi kokmuyordu, bu yüzden sokaklarda pek vakit geçirmemiş birinin burada ne işi olduğunu anlamıyorum.\nAncak gözleri... gözlerinde zehir gördüm. İşe yaradığı sürece bizimle kalmasına izin vermeyi düşünüyorum."
+    },
+    {
+      "id": "smalltalk_10509_3",
+      "desc": "Sohbet #3",
+      "dlg": "Dövüşten önce atkılarımızı fırlatmak Dead Rabbits'in eski bir geleneğidir. Tavşan kulakları gibi bağlanan bu atkı, savaşa sıçrayarak girerkenki şevkimizi simgeler."
+    },
+    {
+      "id": "smalltalk_10509_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Epey... zaman geçti. Başka bir çeteyle yaşanacak bir çatışma örgütümüzün yararına olacaktır.\nUzun süredir başkalarının zamanını gasp edenlerin zamanını almak, koruma ücreti toplamaktan daha verimlidir."
+    },
+    {
+      "id": "smalltalk_10509_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Heathcliff... miydi? Fena değil. Ancak bir şeyi aşırı telafi etmeye çalışıyor olabileceğini fark ettim. Sanki varlığının bir değeri olduğunu kanıtlamak ister gibiydi.\n... Sanırım onu beklediğimden daha uzun süre göreceğim."
+    },
+    {
+      "id": "neglect_10509_1",
+      "desc": "Boşta",
+      "dlg": "Her zaman ağırdan alın. Zaman... her zaman yeniden kazanılabilir."
+    },
+    {
+      "id": "gacksung_10509_1",
+      "desc": "Uptie",
+      "dlg": "Yakında zaman kazanmamız gerekecek. Sokaklarımızda başka çetelerin dolaşıyor olması oldukça yerinde. Bunu biraz fazladan zaman elde etmek için mükemmel bir fırsat olarak görüyorum."
+    },
+    {
+      "id": "formation_10509_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Biraz... zaman kazanma vakti."
+    },
+    {
+      "id": "battleentry_10509_1",
+      "desc": "Aşama Girişi",
+      "dlg": "Dead Rabbits'in zamanı geldi."
+    },
+    {
+      "id": "battle_select_10509_1",
+      "desc": "Savaşta Görüntüleme",
+      "dlg": "Şu anda pek fazla zamanım yok."
+    },
+    {
+      "id": "battle_endcommand_10509_1",
+      "desc": "Saldırı Başlatma",
+      "dlg": "Onları hırpalayacağım."
+    },
+    {
+      "id": "battle_enemy_break_10509_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Halüsinasyon olarak tavşanlar mı görüyorsun? Beyin sarsıntısı geçirmiş olmalısın."
+    },
+    {
+      "id": "battle_break_10509_1",
+      "desc": "Stagger Oldu",
+      "dlg": "Hm..."
+    },
+    {
+      "id": "battle_kill_10509_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Elindeki fazla zamanı alacağım."
+    },
+    {
+      "id": "battle_dead_10509_1",
+      "desc": "Ölüm",
+      "dlg": "Bu günün... geleceğini biliyordum... Son nefesime kadar... ağırdan alacağım..."
+    },
+    {
+      "id": "choice_success_p_10509_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Yalnızca bir zaman meselesiydi."
+    },
+    {
+      "id": "choice_fail_n_10509_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Bunun sorumluluğunu üstleneceğim."
+    },
+    {
+      "id": "battle_clear_10509_1",
+      "desc": "Zafer Narası",
+      "dlg": "Bu çatışmadan pek fazla zaman kazanamamış olsak da güçlerini başarıyla kendi bünyemize kattık. Etki alanımız genişliyor."
+    },
+    {
+      "id": "battle_clear_ex_10509_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Hm... iyi dövüştünüz. Yeni üyemiz de oldukça hoşuma gitti. Sanırım yolumuza çıkan daha fazla başvuruyu kabul etmeye başlayabiliriz."
+    },
+    {
+      "id": "battle_defeat_10509_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Bazen zaman kaybettiğimiz olur. ... Sorun değil. Saatimizde biraz zaman kaldığı sürece... iyi olacağız."
+    }
+  ]
+}

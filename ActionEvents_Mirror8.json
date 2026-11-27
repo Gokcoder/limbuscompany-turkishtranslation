@@ -1,0 +1,137 @@
+{
+  "dataList": [
+    {
+      "id": 971115,
+      "name": "Le Rouge Günlük Giyim Salonu, 1. Kat",
+      "desc": "\"Lanet olsun! Moda yine değişmiş!\"\n\nBir Rouge satış görevlisi elindeki listeyi tararken askılardan kıyafetleri çekip birbiri ardına yere fırlatıyor.\n\n\"Fosforlu ekose daha yeni demode olmuştu. Şimdi de puantiye mi? Hah!\"\n\nGörünüşe göre artık o kıyafetlerin hiçbirine ihtiyaçları yok... Belki onları ellerinden alabiliriz?",
+      "options": [
+        {
+          "message": "Modası geçmiş kıyafetleri alıp alamayacağımızı sor.",
+          "messageDesc": "Lust & Gluttony Avantaj kontrolü. Geçilirse Anahtar Kelimesiz bir E.G.O Gift kazanılır (başarısız olunursa çatışma başlar)",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Görmezden gel.",
+          "messageDesc": "Özel bir etkisi yok",
+          "result": [
+            "Tuhaf. Modalarının geçtiğini öğrendikten sonra, az önce gayet iyi görünen kıyafetler birden biraz zevksiz gelmeye başladı.\n\nBelki de almaya değmezmiş."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971116,
+      "name": "Sous Chef",
+      "desc": "\"Gelin bu sezonun Et Sodasını deneyin, duydunuz mu?\"\n\nSous Chef, fokurdayan bir soda çeşmesinin yanında önümüzü kesiyor.\n\n\"Camemblack Kılıçbalığı... taze larva, hatta bir balıkçının sandalyesi bile... *höpürt* İçine her türlü nadir-nadir malzemeyi kattım, duydunuz mu?\"\n\n\"İlk gelişiniz mi? O zaman bardağı sadece 3 göz küresi, duydunuz mu? İnanılmaz uygun, duydunuz mu? Özel indirim, duydunuz mu? Ömürde bir kez gelecek fırsat, duydunuz mu?\"\n\nGerçekten de beklenenden ucuz... Denesek mi?",
+      "options": [
+        {
+          "message": "Bir bardak soda iste.",
+          "messageDesc": "Lust & Gluttony Avantaj kontrolü. Geçilirse Anahtar Kelimesiz bir E.G.O Gift kazanılır",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Yine de... pek mide kaldıracak gibi görünmüyor.",
+          "messageDesc": "Tüm müttefikler HP kaybeder",
+          "result": [
+            "\"Bu kadar emek verip yaptığım Et Sodasını öylece reddedemezsiniz, duydunuz mu?!\"\n\nSous Chef iki eline kaba saba birer satır alıp çılgınca savurmaya başlıyor.\n\n\"Görünüşe göre lezzetleri sizin içinize işlemem gerekecek, duydunuz mu? Sıradaki malzemem siz olacaksınız, duydunuz mu?!\"\n\nTabana kuvvet kaçıyoruz ama o ufak satır kasırgasından yara almadan kurtulmak mümkün olmuyor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971117,
+      "name": "Le Noir, 3. Kat",
+      "desc": "\"Bu sezonun yeni gelenleriyle ilgilenir misiniz?\"\n\nMaison du Noir'ı gezerken tepeden tırnağa siyah kumaşlara sarınmış bir grup satış görevlisi yanımıza yaklaştı.\n\n\"Kaliteden anlıyorsunuz. Şu parçaya bakın—çözgü ve atkı dengesi fevkalade.\"\n\n\"Sıkı bir dokuma, ancak en ufak bir sertlik yok. Kumaşın yumuşaklığını kusursuzca ortaya çıkarıyor.\"\n\n\"İnç başına 32 dikiş. Bodrum katlarında yuvarlansanız bile aşındıramazsınız. Bu sağlamlık, imza tarzımızın ruhuna işlenmiştir.\"\n\n\"Le Rouge'ların birbirine diktiği o kaba et parçaları bu başyapıtla asla boy ölçüşemez.\"\n\n\"Ee? Satın alacak mısınız?\"",
+      "options": [
+        {
+          "message": "Göz küresi cüzdanımız boş olmasına rağmen Le Noir'ın estetiğine hitap ederek pazarlık yapmayı dene.",
+          "messageDesc": "Sloth & Envy Avantaj kontrolü. Geçilirse bir Tremor E.G.O Gift kazanılır",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Hiç göz küremiz olmadığını söyle.",
+          "messageDesc": "Tüm müttefikler SP kaybeder",
+          "result": [
+            "\"Hm... göz küresi yok mu?\"\n\nLe Noir satış görevlisi uzattığımız madeni paralara göz ucuyla bile zor bakıyor.\n\n\"Bu da ne, çocuk oyunu mu? Yanınızda taşımayı layık gördüğünüz çocukça bir oyuncak mı?\"\n\n\"Açıkça görülüyor ki Maison du Noir'ın hitap etmesi gereken müşteri profili değilsiniz.\"\n\n\"Vaktimi yeterince boşa harcadınız. Çıkış şu tarafta.\""
+          ]
+        },
+        {
+          "message": "Ama Boutique du Rouge'un koleksiyonu daha şık görünüyor sanki...?",
+          "messageDesc": "Lust & Gluttony Avantaj kontrolü. Geçilirse bir Tremor E.G.O Gift kazanılır",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971118,
+      "name": "One-leg, Four-legs",
+      "desc": "Le Noir'ın Ayakkabı Salonu'na girdiğimizde, One-leg'in Four-legs'i yerden yere vurduğunu görüyoruz.\n\n\"Seni iğrenç, aşağılık ufaklık. Uzuvlarının yere çarparken çıkardığı o bayağı ses midemi bulandırıyor. En kötüsü de birbirlerine ne kadar tiksindirici derecede yakın olmaları.\"\n\n\"Lütfen affet beni... One-leg...\"\n\n\"Sus. O kadar işe yaramaz bacağı sürüklemen yetmezmiş gibi, şimdi de kulaklarımı işe yaramaz sözlerle dolduruyorsun, seni ucube.\"\n\n\"......\"\n\n\"Bu sefer bahanen yok mu? Hah! Yan dükkândaki o sefil Le Rouge'ları işe alırım daha iyi. Şansları yaver gitmemiş olabilir ama yine de senin türünden iyidirler.\"\n\n\"İkisi bir araya gelse yerde sürtünen bacak sayıları seninle aynı olurdu, üstelik senden iki kat daha fazla iş çıkarırlardı!\"\n\nFour-legs, bitmek bilmeyen hakaretler karşısında korkuyla titriyor.\n\n\"N-ne denli zalimane bir muamele, hakikaten...\"\n\n\"Lanet olsun, sırf şunu dinlerken bile tepemin tası atıyor...\"\n\n... Bunu izlemek gitgide zorlaşıyor.\n\nNe yapmalıyız?",
+      "options": [
+        {
+          "message": "Four-legs'i savun.",
+          "messageDesc": "Sloth & Envy Avantaj kontrolü. Geçilirse Anahtar Kelimesiz bir E.G.O Gift kazanılır",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Durumu görmezden gel ve yoluna devam et.",
+          "messageDesc": "Özel bir etkisi yok",
+          "result": [
+            "Karışmak muhtemelen bizi burada epey oyalayacaktı.\n\nİkisinin de dikkatini çekmeden yanlarından sıvışıyoruz.\n\nBiz uzaklaşırken bile One-leg'in azarlamaları dinecek gibi görünmüyor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971119,
+      "name": "Palette ve Putty",
+      "desc": "Odanın dört bir yanındaki teknelere her renkten fosforlu boyalar akıyor.\n\nAralarında Palette, kabarık saçlarıyla yeri süpürürken bir yandan da Putty'nin bacaklarını her açıdan inceliyor.\n\n\"Diz eklemlerine boya kalıntısı dolup yapışmış. Çok rahatsız edici olmalı, Abla.\"\n\n\"......\"\n\n\"Kazıyıp çıkaramıyorum bile... Çoktan aralara sızıp sertleşmiş. Sanırım tamamını değiştirmemiz gerekecek.\"\n\n\"Hey, oradaki. Bir dakikan var mı?\"\n\n\"Arkadaki depodan ablama yeni bir diz getirebilir misin? Kendim giderdim ama tam boyama işinin ortasındayım. Başından ayrılamam.\"",
+      "options": [
+        {
+          "message": "Gidip getirmeyi teklif et.",
+          "messageDesc": "Envy Avantaj kontrolü. Geçilirse bir Charge E.G.O Gift kazanılır (başarısız olunursa çatışma başlar)",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Bizim de meşgul olduğumuzu söyle.",
+          "messageDesc": "Özel bir etkisi yok",
+          "result": [
+            "\"... Evet. Sanırım buralarda başkasına yardım edecek boş vakti olan pek müşteri yok.\"\n\n\"Putty Abla, şu partiyi bitirir bitirmez gidip birlikte değiştirelim.\"\n\n\"......\"\n\nPutty'nin eklemlerinden gelen hafif gıcırtı koridorda yankılanırken ikisini geride bırakıyoruz."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971120,
+      "name": "Annette",
+      "desc": "\"Omuz dikişleri bir parça fazla sarkmış... kol etekleri bir karış kısa kalmış. Bunda yapılacak çok iş var. Peki, siz neyi tadil ettirmek—Aha. Siz <i>kırt-kırt</i> yapmaya geldiniz.\"\n\nTadilatçı, odanın ortasında kesmekte olduğu kumaştan başını kaldırıyor.\n\n\"Bir şeyi kesip atmak için makas ödünç almaya mı ihtiyacınız var?\"\n\n\"Hm... O halde karşılığında, birinizin kafasını yarıp içini biraz karıştırmamın sakıncası var mı?\"",
+      "options": [
+        {
+          "message": "Kabul et.",
+          "messageDesc": "Envy Avantaj kontrolü. Geçilirse bir Charge E.G.O Gift kazanılır.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Reddet.",
+          "messageDesc": "Özel bir etkisi yok",
+          "result": [
+            "\"Yazık. O zaman size veremem.\"\n\nTadilatçı hemen işinin başına dönüyor. Bize bir daha cevap verecek gibi görünmüyor."
+          ]
+        }
+      ]
+    }
+  ]
+}

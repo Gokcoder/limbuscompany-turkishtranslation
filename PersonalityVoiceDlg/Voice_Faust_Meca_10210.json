@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10210_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Bu planda sayısız eksiklik ve başarısızlık noktası bulunsa da, Faust onu mutlak ve şaşmaz bir kusursuzluğa ulaştıracaktır."
+    },
+    {
+      "id": "lobby_morning_10210_1",
+      "desc": "Sabah Selamlaması",
+      "dlg": "Sabah bir fincan kahve için her zaman bir kol ayrılabilir. Ne de olsa kullanılabilecek üç kol daha var."
+    },
+    {
+      "id": "lobby_noon_10210_1",
+      "desc": "Öğleden Sonra Selamlaması",
+      "dlg": "Kurumsal kredi kartını kullandıktan sonra fişleri teslim etmeyi lütfen unutmayın.\nÇalışanlar fişlerini teslim etmemeye devam ederse bu Ofis artık öğle yemeği bütçesi sağlamayabilir."
+    },
+    {
+      "id": "lobby_night_10210_1",
+      "desc": "Akşam Selamlaması",
+      "dlg": "Protez beden, gün doğumundan gün batımına kadar çalıştırılsa dahi kas ağrısı hissetmez.\n... Ancak gıcırdamayı önlemek için düzenli bakım gerekebilir."
+    },
+    {
+      "id": "smalltalk_10210_1",
+      "desc": "Sohbet #1",
+      "dlg": "Eğer bir gün bedeninizin başınızdan fazlasını protezlerle değiştirmeyi düşünürseniz, Tres Association onaylı G10 model protez bacaklar iyi bir tavsiye olacaktır.\nYüksek performanslı bir yürüme tertibatı, yüksek riskli durumlardan hızla uzaklaşmak için oldukça kullanışlıdır."
+    },
+    {
+      "id": "smalltalk_10210_2",
+      "desc": "Sohbet #2",
+      "dlg": "WARP treni gidiş-dönüş bileti özel fonlarla satın alındı ve Faust birinci sınıf bir koltuk ayırttı.\nEkonomi sınıfı yerine neden birinci sınıf bilet alındığını henüz bilmiyorum; ancak Faust bunun nedenini biliyor olmalı."
+    },
+    {
+      "id": "smalltalk_10210_3",
+      "desc": "Sohbet #3",
+      "dlg": "Tam vücut protezi değerlendirildi, evet. ... Ancak daha yüksek kaliteli protezler için gereken yükseltme bütçesi ve buna bağlı riskler, bu planı sürdürmek için fazla büyüktü.\nFaust, bu bedeni yavaş yavaş giderek daha güçlü bir kısmi proteze doğru yükseltmenin daha verimli olacağına inandı."
+    },
+    {
+      "id": "smalltalk_10210_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Yeterli bütçeye, alışmak için gereken zamana ve güvenilir bir atölyenin işçiliğine sahip olduğu sürece bu boyutta bir büyük kılıç herhangi bir birey tarafından kullanılabilir.\nElbette nasıl bir dövüş stili benimsemek istediği her bireyin kendi tercihidir."
+    },
+    {
+      "id": "smalltalk_10210_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Protez bedenlere nadiren ağrı reseptörü yerleştirilir. Dolayısıyla bizim gibi protez beden kullanan Fixer'lar acıdan veya yaralanmadan korkmaz.\n... Ancak bir protezi onarmak, eti iyileştirmekten çok daha pahalıdır."
+    },
+    {
+      "id": "neglect_10210_1",
+      "desc": "Boşta",
+      "dlg": "Birini çağırıp ona hitap etmemek son derece verimsiz bir eylemdir."
+    },
+    {
+      "id": "gacksung_10210_1",
+      "desc": "Uptie",
+      "dlg": "Sözleşme hedefi halledildi. Bu sözleşme seferi için yapılan titiz hazırlık kesinlikle meyvesini verdi."
+    },
+    {
+      "id": "formation_10210_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Tüm hazırlıklar tamamlandı. Yola çıkalım."
+    },
+    {
+      "id": "battleentry_10210_1",
+      "desc": "Aşama Girişi",
+      "dlg": "Model 40Y-3 tamamen şarj edildi. Konuşlanmaya hazır."
+    },
+    {
+      "id": "battle_select_10210_1",
+      "desc": "Savaşta Seçildiğinde",
+      "dlg": "Planı unuttunuz mu?"
+    },
+    {
+      "id": "battle_endcommand_10210_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Saldırı menzili doğrulandı."
+    },
+    {
+      "id": "battle_enemy_break_10210_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Verimli bir şekilde..."
+    },
+    {
+      "id": "battle_break_10210_1",
+      "desc": "Stagger",
+      "dlg": "Ah..."
+    },
+    {
+      "id": "battle_kill_10210_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "... bertaraf edildi."
+    },
+    {
+      "id": "battle_dead_10210_1",
+      "desc": "Ölüm",
+      "dlg": "Sigortam... var..."
+    },
+    {
+      "id": "choice_success_p_10210_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Faust'un hesaplamalarına göre."
+    },
+    {
+      "id": "choice_fail_n_10210_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Bir hata oluştu."
+    },
+    {
+      "id": "battle_clear_10210_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Faust'un bilgisinin rehberliğinde elde edilen öngörülebilir bir zafer."
+    },
+    {
+      "id": "battle_clear_ex_10210_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Bu sözleşme planlanandan çok daha önce tamamlandı. Payın büyük kısmı Faust'a ve benim uzmanlığıma ait olsa da sizin çabanız da kabul edilebilir bir düzeydeydi."
+    },
+    {
+      "id": "battle_defeat_10210_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Bu sefer başarısızlıkla sonuçlandı. Sefere yeniden hazırlanmadan önce hızlı bir geri çekilme ve protez değişimi gereklidir."
+    }
+  ]
+}

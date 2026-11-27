@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_11002_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Söyleyin… Neyi kesmem gerekiyor?"
+    },
+    {
+      "id": "lobby_morning_11002_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Sabah havasında kılıcımı savurmak kadar insanı tazeleyen bir şey yok."
+    },
+    {
+      "id": "lobby_noon_11002_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Yönetici, öğle yemeğinizi genelde kiminle yersiniz? Şey… Ben genelde tek başıma yerim. Öyle daha rahat ediyorum."
+    },
+    {
+      "id": "lobby_night_11002_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Dışarısı karanlık. Ayı kesebilseydim gökyüzü daha aydınlık olurdu. …Şaka yapıyorum tabii."
+    },
+    {
+      "id": "smalltalk_11002_1",
+      "desc": "Sohbet #1",
+      "dlg": "Yaptığınız işten memnun musunuz, Yönetici? İşiniz sizi tatmin ediyor mu?"
+    },
+    {
+      "id": "smalltalk_11002_2",
+      "desc": "Sohbet #2",
+      "dlg": "Ah, merhaba, Yönetici! Ben de nöbet tutuyordum. Bana katılacak mısınız…? Hım… Tabii! Buyurun."
+    },
+    {
+      "id": "smalltalk_11002_3",
+      "desc": "Sohbet #3",
+      "dlg": "Rodya Hanım'a imreniyorum. Hiçbir şeyi fazla derinlemesine düşünmüyor ve kalbinin sesini dinlemekte hiç zorlanmıyor. Benim asla yapamayacağım bir şey."
+    },
+    {
+      "id": "smalltalk_11002_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Bana kılıç savururken hiç tereddüt etmemem gerektiği öğretildi. Ama kendimi sorgulamaktan alamıyorum… başkalarının canını bu kadar kolay almak gerçekten doğru mu diye…"
+    },
+    {
+      "id": "smalltalk_11002_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Ancak birini gerçekten kestiğimde… içimi büyük bir heyecan kaplıyor. Sanırım doğam böyle."
+    },
+    {
+      "id": "neglect_11002_1",
+      "desc": "Boşta Bekleme",
+      "dlg": "Ha? Yönetici, nereye gittiniz? Bu bir çeşit şaka mı?"
+    },
+    {
+      "id": "gacksung_11002_1",
+      "desc": "Uptie Etme",
+      "dlg": "Daha keskin bir kılıç olacağım."
+    },
+    {
+      "id": "formation_11002_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Tereddüt etmeden."
+    },
+    {
+      "id": "battleentry_11002_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Bu, keskinliğimi artırmama yardımcı olacak, değil mi…?"
+    },
+    {
+      "id": "battle_select_11002_1",
+      "desc": "Savaşta Seçildiğinde",
+      "dlg": "Lütfen kılıcıma güvenin…"
+    },
+    {
+      "id": "battle_endcommand_11002_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Tereddüt etmeyeceğim…!"
+    },
+    {
+      "id": "battle_enemy_break_11002_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Bir dahakine onları kesebileceğim, değil mi?"
+    },
+    {
+      "id": "battle_break_11002_1",
+      "desc": "Stagger Durumu",
+      "dlg": "Hng…!"
+    },
+    {
+      "id": "battle_kill_11002_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Onu biçtim!"
+    },
+    {
+      "id": "battle_allydead_11002_1",
+      "desc": "Müttefik Ölümü",
+      "dlg": "Benimle böyle şaka yapmayın…"
+    },
+    {
+      "id": "choice_success_p_11002_1",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Hiç tereddüdünüz yok!"
+    },
+    {
+      "id": "choice_fail_n_11002_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Bu akıl almaz bir şeydi…"
+    },
+    {
+      "id": "battle_clear_11002_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Biraz gergindim… ama iyi sonuçlandığını görmek güzel."
+    },
+    {
+      "id": "battle_clear_ex_11002_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Başkalarını öldürmek… sandığımdan daha keyifliymiş."
+    },
+    {
+      "id": "battle_defeat_11002_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "En kritik anda tereddüdümün beni geri çekmesine izin verdim. Benim hatam."
+    }
+  ]
+}

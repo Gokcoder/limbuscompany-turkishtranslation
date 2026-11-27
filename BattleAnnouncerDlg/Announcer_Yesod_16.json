@@ -1,0 +1,132 @@
+{
+  "dataList": [
+    {
+      "id": "announcer_cheer_16_1",
+      "dlg": "Çalışanlarınızın üniforma denetimlerini tamamladınız mı? Geçen seferki gibi kolları iliklenmemiş halde Bastırma işlemine katılan bir başka çalışan daha görürsem..."
+    },
+    {
+      "id": "announcer_cheer_16_2",
+      "dlg": "'Tezahüratlar', iradesi zayıf olanların medet umduğu birer yatıştırmadan ibarettir. Bilgi Ekibi ise daha... kayda değer bir şey için çabalar, değil mi?"
+    },
+    {
+      "id": "announcer_specialcheer_16_1",
+      "dlg": "Çoğu çalışanın şu anda yoğun bir stres altında olduğunu anlıyorum. Bu savaşı bir an önce sona erdirelim."
+    },
+    {
+      "id": "announcer_specialcheer_16_2",
+      "dlg": "Şu \"neşelen\" ifadesi kadar anlamsız ve verimsiz bir söz daha yoktur. Bu yüzden onu söylemeyi reddediyorum."
+    },
+    {
+      "id": "announcer_enemy_break_16_1",
+      "dlg": "Bastırma hedefi köşeye sıkıştı. Düzgün bir darbeyle son derece etkili bir sonuç alabilirsiniz."
+    },
+    {
+      "id": "announcer_enemy_break_16_2",
+      "dlg": "Varlık onu yere sermemizi bekliyor. Şu işi verimli bir şekilde halledelim."
+    },
+    {
+      "id": "announcer_ally_break_16_1",
+      "dlg": "Evet, yaralı çalışanlar olduğunun farkındayım. Lütfen o yarım yamalak empati duygunuzu bir kenara bırakın."
+    },
+    {
+      "id": "announcer_ally_break_16_2",
+      "dlg": "Çalışanlardan biri soğukkanlılığını kaybetti. Bu zayıflığı düşmana belli etmemeye dikkat edin."
+    },
+    {
+      "id": "announcer_killenemy_16_1",
+      "dlg": "Bastırma hedefi alt edildi. Kalan varlıklarla da aynı etkinlikte ilgilenelim."
+    },
+    {
+      "id": "announcer_ally_dead_16_1",
+      "dlg": "Personelde bazı kayıplar verdik. Mevcut aciliyet, birbirimizi suçlamaktan daha öncelikli. Acele edelim."
+    },
+    {
+      "id": "announcer_enemy_adv_16_1",
+      "dlg": "Varlıklar şu anda bize karşı üstünlük sağlamış durumda. Güçler arasında bu denli bir uçurum beklemiyordum; bunu öngörebilecek yeterli bilgiye sahip değildik."
+    },
+    {
+      "id": "announcer_ally_adv_16_1",
+      "dlg": "Onlara karşı üstünlük sağladık. El kitabında yazılı kuralları ihlal eden birkaç çalışanı şimdiden görüyorum... ancak bu konunun üzerine daha sonra gideceğim."
+    },
+    {
+      "id": "announcer_danger_16_1",
+      "dlg": "Bir çalışan ölüm tehlikesiyle karşı karşıya. Lütfen odaklanın."
+    },
+    {
+      "id": "announcer_enemy_specialskill_16_1",
+      "dlg": "Varlıklar çalışanlarımıza güçlü bir darbe indirdi. Ağır hasar alacağımızı öngörüyorum."
+    },
+    {
+      "id": "announcer_enemy_specialgimmick_16_1",
+      "dlg": "Mevcut stratejilerini okumak güç. Lütfen odaklanın ve hareketlerini dikkatle gözlemleyin."
+    },
+    {
+      "id": "announcer_advatk_physical_16_1",
+      "dlg": "O varlığa vurmanın doğru yolu buydu. İstihbaratın gücü budur."
+    },
+    {
+      "id": "announcer_disadvatk_physical_16_1",
+      "dlg": "Verimsiz bir darbeydi. Görüyorum ki bazı çalışanlar düşman kayıtlarına göz atmayı bile açıkça ihmal etmiş."
+    },
+    {
+      "id": "announcer_advatk_attr_16_1",
+      "dlg": "Zayıf noktalarına yönelik isabetli bir darbe. Buraya hazırlıklı geldiğinizi görüyorum."
+    },
+    {
+      "id": "announcer_disadvatk_attr_16_1",
+      "dlg": "Bu varlığa karşı etkili bir saldırı türü değildi. Lütfen, biz 'Bilgi' Ekibiyiz. Bundan faydalanın."
+    },
+    {
+      "id": "announcer_enemy_specialbuff_16_1",
+      "dlg": "Görünüşe göre varlığın belirli bir avantajı var. Gözümüzü ondan ayırmayalım."
+    },
+    {
+      "id": "announcer_enemy_specialdebuff_16_1",
+      "dlg": "Varlık belirli bir dezavantaja sahip. Şimdi bu fırsatı kendi lehimize nasıl kullanabileceğimizi düşünelim."
+    },
+    {
+      "id": "announcer_ally_specialbuff_16_1",
+      "dlg": "Üstünlük bizde. Baskıyı sürdürürsek zafer pek de uzak olmayabilir."
+    },
+    {
+      "id": "announcer_ally_specialdebuff_16_1",
+      "dlg": "Varlık... bir şey yaptı. Bu savaş öngördüğümden daha uzun sürebilir."
+    },
+    {
+      "id": "announcer_enemy_destroy_16_1",
+      "dlg": "Bir varlığın parçası kırıldı. En azından el kitabını okumuş olduğunuzu görüyorum."
+    },
+    {
+      "id": "announcer_enemy_destroy_16_2",
+      "dlg": "Parçası kırılmış bir varlık var. Diğer parçalarını da hızla yok edin."
+    },
+    {
+      "id": "announcer_enemy_destroy_16_3",
+      "dlg": "Varlığın bir parçası kırıldı. Koşullar bizim için bundan daha ideal olamazdı."
+    },
+    {
+      "id": "announcer_round_takebigdmg_16_1",
+      "dlg": "Çalışanlardan biri ölümcül şekilde yaralandı. Her zaman tekrarlamaktan geri durmadığım gibi, tüm ölümler anlamsızdır. Şimdi bu kayıpları azaltmanın bir yolunu bulsanız iyi olur."
+    },
+    {
+      "id": "announcer_round_takebigdmg_16_2",
+      "dlg": "Çalışanlardan biri kritik durumda. Daha büyük kayıplar vermeden varlığı bastırın."
+    },
+    {
+      "id": "announcer_round_givebigdmg_16_1",
+      "dlg": "Varlığa başarılı ve ölümcül bir darbe indirdiniz. Önümüzdeki savaşlarda da böylesine keskin taktikler sergilemeye devam etmenizi umuyorum."
+    },
+    {
+      "id": "announcer_round_givebigdmg_16_2",
+      "dlg": "Varlığa aynı ölümcül darbeyi indirmeyi deneyin."
+    },
+    {
+      "id": "announcer_multikillenemy_16_1",
+      "dlg": "Ah, gözlerime inanamıyorum; herkese parlak bir örnek teşkil edebilecek bir çalışan varmış. Varlıklarla başa çıkmanın son derece verimli bir yoluydu; Bilgi Ekibinin üstün yeteneklerine yakışan bir başarı."
+    },
+    {
+      "id": "announcer_equip_16_1",
+      "dlg": "Ben Bilgi Ekibinden Yesod. Düşmanlarımızı hızla Bastırmak için en verimli istihbarattan faydalanalım."
+    }
+  ]
+}

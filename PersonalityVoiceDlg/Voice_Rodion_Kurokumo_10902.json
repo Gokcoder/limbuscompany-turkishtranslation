@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10902_1",
+      "desc": "Identity Edinme",
+      "dlg": "Ben her şeyi ikiye bölmeye geldim. İster insan olsun, ister akan su, ister süzülen bulutlar, isterse atan bir kalp."
+    },
+    {
+      "id": "lobby_morning_10902_1",
+      "desc": "Sabah Selamlaması",
+      "dlg": "Benim günüm gece başlar~ Yani kısacası… Beni bu saatte uyandırma."
+    },
+    {
+      "id": "lobby_noon_10902_1",
+      "desc": "Öğle Selamlaması",
+      "dlg": "N'aber, Dante! Öğle yemeğinde ne yedin? Umarım benimkinden daha iyi bir yemek yememişsindir."
+    },
+    {
+      "id": "lobby_night_10902_1",
+      "desc": "Akşam Selamlaması",
+      "dlg": "Bugün bayağı yüklü bir haraç topladım~ Şimdi bunu nerede harcasam acaba? Hihi."
+    },
+    {
+      "id": "smalltalk_10902_1",
+      "desc": "Sohbet #1",
+      "dlg": "Kılıcım fena halde keskindir. Üstelik epey de fevridir. Yani diyorum ki, kırk yılda bir senin emirlerini duymazdan gelebiliiiir. Ben değil, kılıcım. Fuhu."
+    },
+    {
+      "id": "smalltalk_10902_2",
+      "desc": "Sohbet #2",
+      "dlg": "Hey~ Şu çocuk yakamı bir türlü bırakmıyor, biliyor musun? Dövüş tarzım fazla acımasızmış da bilmem neymiş… Keskin kılıcımın karşısında düşmanlarım fazla yumuşak kalıyorsa benim suçum ne. Of, ne baş belası."
+    },
+    {
+      "id": "smalltalk_10902_3",
+      "desc": "Sohbet #3",
+      "dlg": "Haberin olsun da~ Sıkıldığım an buradan çekip giderim. Beni durdurmayı aklından bile geçirme~"
+    },
+    {
+      "id": "smalltalk_10902_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Backstreet'leri seviyorum~ Tam kıvamında kirli—gösterişli kılıç ustalığımı parlatmak için kusursuz, mütevazı bir sahne."
+    },
+    {
+      "id": "smalltalk_10902_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Dünyada çok fazla cimri tip var. Bütün o parayı kasada kilitleyip tutmak paranın varoluş amacına aykırı. …O yüzden gel şu istiflenmiş nakdin gerçek amacını bulmasına yardım edelim."
+    },
+    {
+      "id": "neglect_10902_1",
+      "desc": "Boşta",
+      "dlg": "Mmm~ Beni bekletmenin bedeli birazcık tuzlu olur. Ödeyebilecek misin bakalım?"
+    },
+    {
+      "id": "gacksung_10902_1",
+      "desc": "Uptie Yapma",
+      "dlg": "Benim gibi sokaklarda yaşayan birine ekstra iyilik yapmanın zerre kadar faydası olmayacak. Burada kalıcı değilim sonuçta… Ama yine de bir şeyler koparmak fena değilmiş."
+    },
+    {
+      "id": "formation_10902_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Ödeme vakti~"
+    },
+    {
+      "id": "battleentry_10902_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Evet, Dante, bu sefer kimi doğrayayım?"
+    },
+    {
+      "id": "battle_select_10902_1",
+      "desc": "Savaşta Görüntülendi",
+      "dlg": "Aman, işimi yaparken rahatsız edilmekten hiç hoşlanmam~"
+    },
+    {
+      "id": "battle_endcommand_10902_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Kurbanlarımın biraz dişli olmasını severim~"
+    },
+    {
+      "id": "battle_enemy_break_10902_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Pek de yumuşak sayılmazsın, ha?"
+    },
+    {
+      "id": "battle_break_10902_1",
+      "desc": "Stagger",
+      "dlg": "Hıngh…"
+    },
+    {
+      "id": "battle_kill_10902_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Hamur gibi dağıldı."
+    },
+    {
+      "id": "battle_allydead_10902_1",
+      "desc": "Müttefik Ölümü",
+      "dlg": "Öf. Sakın kimseye çok sert olduğunu falan kanıtlamaya kalkışma~"
+    },
+    {
+      "id": "choice_success_p_10902_1",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Böyle bir işte hiç çuvallamadım!"
+    },
+    {
+      "id": "choice_fail_n_10902_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Peh~ Bu seferki fiyasko oldu."
+    },
+    {
+      "id": "battle_clear_10902_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Bayağı özensiz bir işti. Daha eğlenceli bir şeyin yok mu?"
+    },
+    {
+      "id": "battle_clear_ex_10902_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Gördün mü, kesemeyeceğim hiçbir şey yok."
+    },
+    {
+      "id": "battle_defeat_10902_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Bazen işler yolunda gitmez işte~ Kılıcımın suçu değil."
+    }
+  ]
+}

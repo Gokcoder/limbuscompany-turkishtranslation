@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_11106_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Şimdi düelloyu kabul et. Ya da olduğun o aşağılık korkak gibi kaç."
+    },
+    {
+      "id": "lobby_morning_11106_1",
+      "desc": "Sabah Selamlaması",
+      "dlg": "Umarım geceniz hoş geçmiştir. Kısa kestiğim bu selamlama için özür dilerim. İlgilenmem gereken işlerim var."
+    },
+    {
+      "id": "lobby_noon_11106_1",
+      "desc": "Öğle Selamlaması",
+      "dlg": "Aha, demek burada yemek yemeyi planlıyorsunuz. Burası sade, hızlı ama yüksek kaliteli alakart yemekleriyle iyi bilinir. Şimdi izninizle, ayrılmam gerekiyor."
+    },
+    {
+      "id": "lobby_night_11106_1",
+      "desc": "Akşam Selamlaması",
+      "dlg": "Anlaşılan gece için çekiliyorsunuz. İyi dinlenmeler."
+    },
+    {
+      "id": "smalltalk_11106_1",
+      "desc": "Sohbet #1",
+      "dlg": "Buna devriye demezdim... hayır. Ara sokaklar, yerlerine düello yapmamızı isteyenlerle dolu. Ben sadece potansiyel müşteriler arıyorum."
+    },
+    {
+      "id": "smalltalk_11106_2",
+      "desc": "Sohbet #2",
+      "dlg": "Muharebede her hamle elbette kritik öneme sahiptir... Ancak benim kanaatime göre, her şeyden üstün tek bir hamle vardır.\\nTek bir Clash, rakibimi delip geçecek kararlı bir hamle."
+    },
+    {
+      "id": "smalltalk_11106_3",
+      "desc": "Sohbet #3",
+      "dlg": "Aynı anda birden fazla düşmanla savaşmak düello tarzımıza aykırıdır, evet.\\nAncak dar bir ara sokağa sıkıştırılırlarsa, işlerini çabucak bitirmekte hiç zorlanmayacağımdan oldukça eminim."
+    },
+    {
+      "id": "smalltalk_11106_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "İnsan her savaşta kılıcını savurup duramaz. Bazen yakın mesafe muharebesini tercih eden, kılıçlarımızın hantallaşacağı kadar dibimize giren düşmanlarla karşılaşırız.\\nBöyle durumlar için elimin altında bir numara bulundurmam gerekir."
+    },
+    {
+      "id": "smalltalk_11106_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Bir düellocu için en büyük fırsat, rakibin öfkeyle üzerine atıldığı andır.\\nKendi enerjimin çoğunu harcamadan o kuvveti doğrudan kendisine karşı yönlendirebilirim."
+    },
+    {
+      "id": "neglect_11106_1",
+      "desc": "Bekleme",
+      "dlg": "Görüşülecek başka bir meseleniz yoksa ben izninizi isteyeyim."
+    },
+    {
+      "id": "gacksung_11106_1",
+      "desc": "Uptie İşlemi",
+      "dlg": "Evet, tarafınızdan takdir edilmek bir onurdur. Sizi hayal kırıklığına uğratmayacağım."
+    },
+    {
+      "id": "formation_11106_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Her zaman hazırım."
+    },
+    {
+      "id": "battleentry_11106_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Öne çık, rakibim!"
+    },
+    {
+      "id": "battle_select_11106_1",
+      "desc": "Savaşta Seçilme",
+      "dlg": "... Şu an biraz meşgulüm."
+    },
+    {
+      "id": "battle_endcommand_11106_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Mükemmel bir mesafe."
+    },
+    {
+      "id": "battle_enemy_break_11106_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Hıh, tahmin edilebilir."
+    },
+    {
+      "id": "battle_break_11106_1",
+      "desc": "Stagger Olma",
+      "dlg": "Ah..."
+    },
+    {
+      "id": "battle_kill_11106_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Ah, zaferim."
+    },
+    {
+      "id": "battle_dead_11106_1",
+      "desc": "Ölüm",
+      "dlg": "Gah... ne... yazık..."
+    },
+    {
+      "id": "choice_success_p_11106_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Hm, bu oldukça basitti."
+    },
+    {
+      "id": "choice_fail_n_11106_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "... Böyle bir şeyle düello etmeyi beklemiyordum..."
+    },
+    {
+      "id": "battle_clear_11106_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Adil bir düelloydu. Hepsi bu kılıcın önünde sessizliğe büründü."
+    },
+    {
+      "id": "battle_clear_ex_11106_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Kesinlikle söyleyebilirim ki bu düellonun bir tablosu yapılsa şaheserden aşağı kalmazdı."
+    },
+    {
+      "id": "battle_defeat_11106_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Sanırım düzgün bir düellocu, yenildiğinde bunu... kabullenmesini bilmeli."
+    }
+  ]
+}

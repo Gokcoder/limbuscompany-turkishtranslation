@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10413_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Korumam gereken kişiyi koruyamamışken, kesip biçeceğim başka ne kaldı? <i>Sen</i> biliyor musun? ... Doğru ya, ben de öyle düşünmüştüm."
+    },
+    {
+      "id": "lobby_morning_10413_1",
+      "desc": "Sabah Selamı",
+      "dlg": "B.O.D.Y... Sadece Yılda Bir Gün. Her şeyin yıkılıp dağılması için tek bir gün yeter; ister geçmiş günlerin ihtişamı olsun, ister Aile Reisi adaylığı. Bu yüzden sabahların uzamaması en iyisidir. Geçici bir hiçlik olacağını bildiğim şeye bakıp durmak... midemi bulandırıyor."
+    },
+    {
+      "id": "lobby_noon_10413_1",
+      "desc": "Öğleden Sonra Selamı",
+      "dlg": "Ömrümün sonuna dek elimde kılıçla, başkalarının hizmetinde savaşarak yaşayacağım. Ve Hongyuan'ın gök tavanındaki o sahte ışık her yanıp söndüğünde...\nBaşarısız olduğum o muhafızlık görevini hatırlayacağım."
+    },
+    {
+      "id": "lobby_night_10413_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Bu gece kimin için çalışacağım? Ücretin önemi yok.\n... Daguanyuan'ın duvarlarına sürtünecek kadar hırsa susamış bir ahmak olsa iyi olur.\nOrtak bir hedef işleri kolaylaştırır."
+    },
+    {
+      "id": "smalltalk_10413_1",
+      "desc": "Sohbet #1",
+      "dlg": "Yeni Aile Reisi'ni öven şarkılar şimdiden Hongyuan'ın pazar meydanlarında dolaşmaya başlamış. Gülünç... Keşke efendimin boğazının ne vahşice yarıldığını görmek için orada olsalardı."
+    },
+    {
+      "id": "smalltalk_10413_2",
+      "desc": "Sohbet #2",
+      "dlg": "Savrulan bir kılıç bile iyiliğin karşılığını vermeyi bilir. Bunu... unutmam. Anılarımın... geri kalanının aksine."
+    },
+    {
+      "id": "smalltalk_10413_3",
+      "desc": "Sohbet #3",
+      "dlg": "Shi ve Wang Ailelerinin adayları... Beni Reis'e yaklaştıracak gerçek bir gücü olmayan piyonlar. Daha derine inmek istiyorsam... kapısını çalmam gereken yer Xue Ailesi."
+    },
+    {
+      "id": "smalltalk_10413_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Yeniden Yapılanma Günü... Benim o ahmak efendim onu reforme etmek istediğini söylerdi. Daguanyuan'dan biri için fazla... radikaldi. İlericiydi.\nYeni başa geçen bu aptalsa o görüşü hiç paylaşmıyor gibi... Toprağa verdiğim efendim bu maskaralığa ne derdi acaba."
+    },
+    {
+      "id": "smalltalk_10413_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Demek sayı üstünlüğüyle beni alt edebileceklerini sandılar... Bu seferki sıçanlarmış, ha?\nHah... gelin bakalım. Adımın Heishou'nun arkasına saklanan o korkakları titrettiğini bilmek güzel."
+    },
+    {
+      "id": "neglect_10413_1",
+      "desc": "Boşta",
+      "dlg": "Solmuş çiçeği toprağa gömdüm... Ama ben öldüğümde, beni gömecek... kimse kalmayacak."
+    },
+    {
+      "id": "gacksung_10413_1",
+      "desc": "Uptie",
+      "dlg": "Hizmet edecek bir efendim olmadan amaçsızca savruluyorum, yine de yoluma çıkmakta ısrar ediyorlar... Hah. Daguanyuan, mızrağımın ucuna yön verenin mezardaki o beden olduğunu pekâlâ biliyor."
+    },
+    {
+      "id": "formation_10413_1",
+      "desc": "Konuşlanma",
+      "dlg": "Bir süre benimle yürü. Nereye gidiyorsun?"
+    },
+    {
+      "id": "battleentry_10413_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Yollarımız kesişiyor. Sana el uzatacağım."
+    },
+    {
+      "id": "battle_select_10413_1",
+      "desc": "Savaşta Seçilme",
+      "dlg": "Arkamdan ayrılmak pek akıllıca bir seçim değil."
+    },
+    {
+      "id": "battle_endcommand_10413_1",
+      "desc": "Saldırı Başlatma",
+      "dlg": "Memnuniyetle."
+    },
+    {
+      "id": "battle_enemy_break_10413_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Acımadan üstlerine çullan..."
+    },
+    {
+      "id": "battle_break_10413_1",
+      "desc": "Stagger",
+      "dlg": "... Hah."
+    },
+    {
+      "id": "battle_kill_10413_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Savrulup git, bir daha asla bulunamamak üzere."
+    },
+    {
+      "id": "battle_dead_10413_1",
+      "desc": "Ölüm",
+      "dlg": "Tek pişmanlığım... o ahmak efendimin intikamını alamadan... ölmek."
+    },
+    {
+      "id": "choice_success_p_10413_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Sadece parasını aldığım işi yapıyorum."
+    },
+    {
+      "id": "choice_fail_n_10413_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "... Bana mızrak kullanmak dışında bir iş yaptırma."
+    },
+    {
+      "id": "battle_clear_10413_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Pek memnun görünmüyorsun... Biliyorum. Övülmeye değer bir sonuç değil. ... Paranı almayacağım. Karşılığında, o gün geldiğinde yanımda dur—Daguanyuan'daki o gaspçının kafasını uçuracağım gün."
+    },
+    {
+      "id": "battle_clear_ex_10413_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Beni hizmetinde tut.\nHongyuan'ın bunca kılıcı arasında aklını kaçırmış biri gibi görünebilirim, ama yakında Heishou'dan bile fersah fersah üstün olduğumu göreceksin. Ve sen bunu fark ettiğinde... hedefe çoktan ulaşılmış olacak—hem seninkine hem benimkine."
+    },
+    {
+      "id": "battle_defeat_10413_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Görünüşe göre... mızrağım keskinliğini yitirmiş. O gün de onu koruyamamama şaşmamalı... Hah. Yakında görüşürüz, ahmak efendim."
+    }
+  ]
+}

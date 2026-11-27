@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10305_1",
+      "desc": "Identity Edinme",
+      "dlg": "Aha! Düello ortağım sen misin?!"
+    },
+    {
+      "id": "lobby_morning_10305_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Günaydın! Hıhım, hakikaten parlak bir gün daha. Bakalım, belki de neşeli bir gezintiye çıkarım?"
+    },
+    {
+      "id": "lobby_noon_10305_1",
+      "desc": "Öğlen Selamı",
+      "dlg": "Hım... Öğle vakti kalabalığı sahiden dışarı döküyor. Aha! Şu öteye bak! Yoksa bir arbede mi?!"
+    },
+    {
+      "id": "lobby_night_10305_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Akşam yemeğini yedin mi? Yakınlarda senin için pek hoş bir restoran buldum! Akşam menülerinde hayli leziz bir sufle var. Bana eşlik eder misin?"
+    },
+    {
+      "id": "smalltalk_10305_1",
+      "desc": "Sohbet #1",
+      "dlg": "Oyalanmamalıyım! City çekişmelerle dolu ve pek çok kişi kendi yerine silah kuşanacak birilerini arıyor!"
+    },
+    {
+      "id": "smalltalk_10305_2",
+      "desc": "Sohbet #2",
+      "dlg": "Sokaklarda gezinip zihnimi dağıtmak, mesleğimin mühim bir parçasıdır!"
+    },
+    {
+      "id": "smalltalk_10305_3",
+      "desc": "Sohbet #3",
+      "dlg": "Eldivenimi yere atmak, düello niyetimin vakur ve onurlu bir ilanıdır! Düello adabının vazgeçilmez bir parçasıdır bu."
+    },
+    {
+      "id": "smalltalk_10305_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Rica ederim, şaşırmadan edemiyorum… Eldivenimin çarptığı kimseler neden öfkeden kıpkırmızı kesiliyor?\nOnları böyle köpürten nedir acaba…? Belki de yürekleri onurlu bir düelloya hiç uygun değildir."
+    },
+    {
+      "id": "smalltalk_10305_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Bir Direktörün konumu, yoldaşlarımınkinden farksızdır! Doğrusu, onlara astım bile demem.\nTecrübe bakımından yalnızca cüzi bir fazlam var, hepsi bu. Hem kim bilir, belki aramıza muharebe maharetinde beni bile aşan bir yeni gelen katılır!"
+    },
+    {
+      "id": "neglect_10305_1",
+      "desc": "Bekleme",
+      "dlg": "(Mırıldanır)"
+    },
+    {
+      "id": "gacksung_10305_1",
+      "desc": "Uptie Etme",
+      "dlg": "Aha! Takdir edilmek, onurla taçlandırılmaktır! Teşekkür ederim!"
+    },
+    {
+      "id": "formation_10305_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Aha, bir düello talebi!"
+    },
+    {
+      "id": "battleentry_10305_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Belki de dar bir ara sokak benim lehime olur..."
+    },
+    {
+      "id": "battle_select_10305_1",
+      "desc": "Savaşta İncelenme",
+      "dlg": "Düello ederken benimle konuşmak pek akıl kârı değildir."
+    },
+    {
+      "id": "battle_endcommand_10305_1",
+      "desc": "Saldırıya Başlama",
+      "dlg": "Allez!"
+    },
+    {
+      "id": "battle_enemy_break_10305_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Teslim oluyor musun?"
+    },
+    {
+      "id": "battle_break_10305_1",
+      "desc": "Stagger Olma",
+      "dlg": "Tsk..."
+    },
+    {
+      "id": "battle_kill_10305_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Pek eğlenceli bir düelloydu!"
+    },
+    {
+      "id": "battle_dead_10305_1",
+      "desc": "Ölüm",
+      "dlg": "Aah... Ne... utanç verici bir gösteriydi..."
+    },
+    {
+      "id": "choice_success_p_10305_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Adeta hareket halinde bir şiir!"
+    },
+    {
+      "id": "choice_fail_n_10305_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Ahh, bu... Affını dilerim."
+    },
+    {
+      "id": "battle_clear_10305_1",
+      "desc": "Zafer Narası",
+      "dlg": "Coşkulu bir düelloydu! Sizler de yabana atılır değildiniz, lakin... Hım, bir sonraki meydan okumanızı dört gözle bekliyorum."
+    },
+    {
+      "id": "battle_clear_ex_10305_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Harikulade! Maharetim karşısında yenik düştünüz, gerçi kıl payıyla."
+    },
+    {
+      "id": "battle_defeat_10305_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Ugh... Ne büyük bir rezalet...!"
+    }
+  ]
+}

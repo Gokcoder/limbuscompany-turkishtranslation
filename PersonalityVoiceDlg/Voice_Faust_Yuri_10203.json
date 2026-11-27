@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10203_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Ben Faust, tanıştığımıza memnun oldum."
+    },
+    {
+      "id": "lobby_morning_10203_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Çevremi dikkatle gözlemleme alışkanlığı edindim. Şu anki varış noktanızı da not ettim."
+    },
+    {
+      "id": "lobby_noon_10203_1",
+      "desc": "Öğlen Selamı",
+      "dlg": "Günün bir vaktini hepimizin rahatlayabileceği şekilde ayırmak faydalıdır. Akıl sağlığı yönetimi şaşırtıcı derecede zor olabiliyor."
+    },
+    {
+      "id": "lobby_night_10203_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Karanlığa alışkınım. Bir keresinde elektriği olmayan dar bir odada tek başıma 59 gün kalmıştım."
+    },
+    {
+      "id": "smalltalk_10203_1",
+      "desc": "Sohbet #1",
+      "dlg": "Eski iş yerim yer altındaydı. Sahip olduğumuz tek şey soğuk bir yapay ışıktı."
+    },
+    {
+      "id": "smalltalk_10203_2",
+      "desc": "Sohbet #2",
+      "dlg": "Dünyadaki yasaların ve varlıkların çoğunu kavramaya çabalasam da… Bazı şeyler basitçe anlaşılmak için değildir."
+    },
+    {
+      "id": "smalltalk_10203_3",
+      "desc": "Sohbet #3",
+      "dlg": "…Eski işimde de bir yönetici vardı. Yine de şimdiki gibi onunla doğrudan konuşma fırsatım hiç olmamıştı. Bu benim için yeni bir durum… ama fena değil."
+    },
+    {
+      "id": "smalltalk_10203_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Bir gün önce birlikte yemek yediğim iş arkadaşlarımın cesetlerini sık sık temizlemek zorunda kalırdım. Burada… en azından böyle şeyler yaşamıyorum. Evet, buranın pek de fena olmadığını söyleyebilirim."
+    },
+    {
+      "id": "smalltalk_10203_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Dayanılmaz acılar, akıl almaz canavarlar, ölen meslektaşlar… Korktuğum şeyler bunlar değil. Asıl korktuğum şey…"
+    },
+    {
+      "id": "neglect_10203_1",
+      "desc": "Boşta",
+      "dlg": "Ani bir ortadan kayboluş, sıkça görülür."
+    },
+    {
+      "id": "gacksung_10203_1",
+      "desc": "Uptie Yapılıyor",
+      "dlg": "Sanırım bir kez daha biraz çaba göstereceğim."
+    },
+    {
+      "id": "formation_10203_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Hazırım."
+    },
+    {
+      "id": "battleentry_10203_1",
+      "desc": "Aşama Girişi",
+      "dlg": "Umarım bu iyi gider."
+    },
+    {
+      "id": "battle_select_10203_1",
+      "desc": "Savaşta İncelendi",
+      "dlg": "Yanlış yapılan neydi?"
+    },
+    {
+      "id": "battle_endcommand_10203_1",
+      "desc": "Saldırı Başlatılıyor",
+      "dlg": "Şu an korku yok."
+    },
+    {
+      "id": "battle_enemy_break_10203_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Sıradaki sensin."
+    },
+    {
+      "id": "battle_break_10203_1",
+      "desc": "Stagger Durumu",
+      "dlg": "Ah!"
+    },
+    {
+      "id": "battle_kill_10203_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "O kadar da korkutucu değildi."
+    },
+    {
+      "id": "battle_allydead_10203_1",
+      "desc": "Müttefik Ölümü",
+      "dlg": "En azından yanımızda olman güzeldi."
+    },
+    {
+      "id": "choice_success_p_10203_1",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Hazırlık işleri kolaylaştırır."
+    },
+    {
+      "id": "choice_fail_n_10203_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Buna fazlasıyla alışkınım."
+    },
+    {
+      "id": "battle_clear_10203_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Bu, verdiğim en zorlu savaştan çok uzak."
+    },
+    {
+      "id": "battle_clear_ex_10203_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Faust her zaman yetkin olmuştur."
+    },
+    {
+      "id": "battle_defeat_10203_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Bir şansımız daha olması büyük talih."
+    }
+  ]
+}

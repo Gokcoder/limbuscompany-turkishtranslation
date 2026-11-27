@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_11005_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Her şeyi—hepsini yakacağım… ve tüm o iğrenç hayatımı da."
+    },
+    {
+      "id": "lobby_morning_11005_1",
+      "desc": "Sabah Selamlaması",
+      "dlg": "Demek sensin. İyi uyudun mu? Bana gelince… gözüme uyku girmedi."
+    },
+    {
+      "id": "lobby_noon_11005_1",
+      "desc": "Öğle Selamlaması",
+      "dlg": "Canım yemek istemiyor. Sen maskeni çıkarıp güzel bir yemek yemelisin."
+    },
+    {
+      "id": "lobby_night_11005_1",
+      "desc": "Akşam Selamlaması",
+      "dlg": "Hiç rüya görmekten korktuğun oldu mu? …Keşke senin gibi olsaydım."
+    },
+    {
+      "id": "smalltalk_11005_1",
+      "desc": "Sohbet #1",
+      "dlg": "Hayatımın iğrenç varlıklarla iç içe geçmiş olduğunu fark ettiğimden beri, her bir anım kendi başına bir kâbus gibi peşimi bırakmıyor."
+    },
+    {
+      "id": "smalltalk_11005_2",
+      "desc": "Sohbet #2",
+      "dlg": "Onları yakıp kül ettim… Gözlerimin önünde küle dönüşlerini izledim, yine de hâlâ bana azap çektiriyorlar."
+    },
+    {
+      "id": "smalltalk_11005_3",
+      "desc": "Sohbet #3",
+      "dlg": "…O haklı—daha fazla arındırma gerçekleştirmeliyim… İşte o zaman zihnim kesin olarak arınacaktır."
+    },
+    {
+      "id": "smalltalk_11005_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Bugün on altı tanesini şişe geçirdim. Yarın iki katını çivileyip yakacağım. Huhu… Devam ettikçe eğlenceli hale geliyor, değil mi?"
+    },
+    {
+      "id": "smalltalk_11005_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Pisliği ateşle temizleme gücü… Gerçekten de onu dinlemek kesinlikle iyi bir fikirdi."
+    },
+    {
+      "id": "neglect_11005_1",
+      "desc": "Bekleme",
+      "dlg": "…Söyleyecek bir şeyin yoksa, artık onu görmeye gidebilir miyim?"
+    },
+    {
+      "id": "gacksung_11005_1",
+      "desc": "Uptie",
+      "dlg": "Bu pek de özel hissettirmiyor. Ben… seçilmiş kişi olarak… her zaman yetenekliydim."
+    },
+    {
+      "id": "formation_11005_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Onları zorla kazıklara geçireceğim."
+    },
+    {
+      "id": "battleentry_11005_1",
+      "desc": "Sahne Girişi",
+      "dlg": "Toprakları ateşle arındırmak ve yeni, temiz bir dünya kurmak için."
+    },
+    {
+      "id": "battle_select_11005_1",
+      "desc": "Savaşta İncelenme",
+      "dlg": "Şu an meşgulüm."
+    },
+    {
+      "id": "battle_endcommand_11005_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Ateşe."
+    },
+    {
+      "id": "battle_enemy_break_11005_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "…Güzel."
+    },
+    {
+      "id": "battle_break_11005_1",
+      "desc": "Stagger Oldu",
+      "dlg": "Hık!"
+    },
+    {
+      "id": "battle_kill_11005_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "…Alevler içinde yok ol."
+    },
+    {
+      "id": "battle_dead_11005_1",
+      "desc": "Ölüm",
+      "dlg": "Cevap… bu değil miydi…?"
+    },
+    {
+      "id": "choice_success_p_11005_1",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Bu hiç de zahmetli değildi."
+    },
+    {
+      "id": "choice_fail_n_11005_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Tsk, bunun işe yaramayacağını biliyordum."
+    },
+    {
+      "id": "battle_clear_11005_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Sanırım… onun takdirini kazanacak kadar iyi iş çıkardım."
+    },
+    {
+      "id": "battle_clear_ex_11005_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Bu çok doğal. Çünkü ben… seçilmiş kişiyim… Öyle değil mi?"
+    },
+    {
+      "id": "battle_defeat_11005_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Scheiße, nasıl oldu da—? Grrgh…"
+    }
+  ]
+}

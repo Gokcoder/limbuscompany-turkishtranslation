@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10408_1",
+      "desc": "Identity Edinimi",
+      "dlg": "H.K.K. Sen kendine Kâhya mı diyorsun? Göstereceğim, o yüzden çeneni kapa ve izle. Her şey Hız, Kesinlik ve Kararlılıkta biter..."
+    },
+    {
+      "id": "lobby_morning_10408_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Kâhyalar güne her zaman Efendilerinden iki saat önce başlamalıdır. Hepsini yataktan kaldır, gerekirse döverek bile olsa."
+    },
+    {
+      "id": "lobby_noon_10408_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Mutfak ekibi ne halt ediyor? İşverenlerimizin öğle yemeği 5 dakika gecikti. Bu kesinlikle kabul edilemez. Biraz daha gecikirse hepinizin B.Y.K.K. İstediğiniz bu mu?"
+    },
+    {
+      "id": "lobby_night_10408_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Çatal ve bıçaklarınızın iyice bilendiğinden emin olun. Kâhya olmanın asıl keyifli yanı 'gece nöbeti' görevlerinde yaşanır... heh."
+    },
+    {
+      "id": "smalltalk_10408_1",
+      "desc": "Sohbet #1",
+      "dlg": "Şahsen gerektiğinden fazla konuşmaktan nefret ederim ama... bu özensiz iş sağlam bir azarı hak ediyor.\nHaah... Baş Kâhyalık cidden yorucu bir iş."
+    },
+    {
+      "id": "smalltalk_10408_2",
+      "desc": "Sohbet #2",
+      "dlg": "Şu çantanın içindeki dağınıklığa bak. Acil bir durumda takımlarını nasıl bulacaksın? İnanılmaz...\nÇantanı nasıl düzenleyeceğini bir kez daha göstereceğim. Tüm süreci baştan sona. Yedinci kez..."
+    },
+    {
+      "id": "smalltalk_10408_3",
+      "desc": "Sohbet #3",
+      "dlg": "Av yaklaşıyor. Bu seferki hedefimiz... pekâlâ, eski bir tanıdığım olması hoşuma gitmiyor...\nTsk. Ama bunu bizzat kendim halletmeliyim. Hey sen. Gregor ile iletişime geçebildin mi?"
+    },
+    {
+      "id": "smalltalk_10408_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Geri çekilin! O... Tsk, açıklaması zor. Malikaneye dönün ve temizlik işlerinizi bitirin. O etkisizden de beter saldırılarınızın zaten bir faydası yok.\n... Onunla kendim ilgileneceğim."
+    },
+    {
+      "id": "smalltalk_10408_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Demek tekrar böyle karşılaşıyoruz... Ne tuhaf bir his. Baş Kâhya olarak söylemeliyim ki, umduğum türden bir kavuşma getirmedin.\nYine de sana unutamayacağın bir eve dönüş partisi vereceğim. Heh."
+    },
+    {
+      "id": "neglect_10408_1",
+      "desc": "Bekleme",
+      "dlg": "Dalmayı bırak da bıçaklarını bile. Haah... kendimi daha kaç kez tekrar etmeliyim?"
+    },
+    {
+      "id": "gacksung_10408_1",
+      "desc": "Uptie",
+      "dlg": "Pekâlâ. Buna bir son vermenin vakti geldi, Heathcliff. Çünkü sen... benim halletmem gereken 'ev işi'msin."
+    },
+    {
+      "id": "formation_10408_1",
+      "desc": "Konuşlandırma",
+      "dlg": "O aptal Efendinin emirleri doğrultusunda hazırım."
+    },
+    {
+      "id": "battleentry_10408_1",
+      "desc": "Sahne Girişi",
+      "dlg": "Av takımları hazır."
+    },
+    {
+      "id": "battle_select_10408_1",
+      "desc": "Savaşta Seçim",
+      "dlg": "Şu aptalca kabadayılığı bırak da arkama geç, seni ahmak Efendi."
+    },
+    {
+      "id": "battle_endcommand_10408_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Muharebe karşılamasına çıkıyorum."
+    },
+    {
+      "id": "battle_enemy_break_10408_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Gözlerini yummaya hazırlan..."
+    },
+    {
+      "id": "battle_break_10408_1",
+      "desc": "Stagger Yedi",
+      "dlg": "Tch…"
+    },
+    {
+      "id": "battle_kill_10408_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Git rüyanın tadını çıkar. Şimdi."
+    },
+    {
+      "id": "battle_dead_10408_1",
+      "desc": "Ölüm",
+      "dlg": "Öhü... O aptal Efendimi... korumalıyım..."
+    },
+    {
+      "id": "choice_success_p_10408_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Hmph, ev işleri tamamlandı."
+    },
+    {
+      "id": "choice_fail_n_10408_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Neyse, bu zaten benim görevlerimin dışındaydı. Kararının sonuçlarına katlan."
+    },
+    {
+      "id": "battle_clear_10408_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "'Ev işleri' bittiyse... birazdan dönelim. Çok geçe kalmayın. Sabah görevlerinin özensiz yapıldığını görürsem B.K.K."
+    },
+    {
+      "id": "battle_clear_ex_10408_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Başarılı bir muharebe karşılamasıydı. Hareketlerin fena sayılmazdı... Şimdi diğer 'ev işleri'ne dönelim."
+    },
+    {
+      "id": "battle_defeat_10408_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Bu av başarısız oldu... Ele alınması gereken çok şey var. Sadece Kâhyalar değil, aynı zamanda... o aptal Efendi de. Yeniden eğitilmeleri gerekecek."
+    }
+  ]
+}

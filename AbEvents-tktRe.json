@@ -1,0 +1,56 @@
+{
+  "dataList": [
+    {
+      "id": 1081401,
+      "title": "Günlük Yaşam",
+      "prevDesc": "",
+      "eventDesc": "",
+      "behaveDesc": "Kim yastık arayacak?",
+      "successDesc": [
+        "{0}, elinde bir şey taşıyarak geri döndü.\n\nBu peluş bir yastık.\n\n\"Kendimiz yakalamaya çalışmak yerine, düşen kişinin şu şeyin üzerine düşmesini sağlamaya çalışalım...\"\n\nDiğer Sinner'lar hızla hareket ederek alandaki tüm tehlikeli nesneleri ortadan kaldırdı.\n\nSonunda {0}, sivilin düşüşünü yumuşatmak için yastığı tam olması gereken noktaya yerleştirdi.\n\n... Nihayetinde düşen sivil yumuşak bir şekilde yastığa çarptı. Kulağa oldukça rahat geliyordu."
+      ],
+      "failureDesc": [
+        "{0}, elinde bir şey taşıyarak geri döndü.\n\nBu peluş bir yastık.\n\nAma...\n\n\"Hey, neyin var senin? Bu şey fazla küçük!\"\n\nAncak birinin gövdesini örtecek kadar büyük.\n\n\"Ş-şey, düşüşlerini yumuşatacak hiçbir şey olmamasından yeğdir!\"\n\nHer halükârda dışarı çıkıp başka bir seçenek arayacak kadar vaktimiz yoktu. Sinner'lar, düşüşü bedenleriyle yumuşatmak için halka şeklinde dizilmeye karar verdi.\n\n... Nitekim kişi de sonunda düştü.\n\nDarbe birkaç beden arasında paylaştırıldı ve o küçücük yastık en azından kişinin sırtını korumayı başardı, fakat...\n\n... her şey bittiğinde Sinner'ların çoğu ya kırık kollarla ya da çatlamış omurgalarla sendeleyerek etrafta dolanıyordu."
+      ]
+    },
+    {
+      "id": 1081501,
+      "title": "T Corp. Tahsildarı",
+      "prevDesc": "",
+      "eventDesc": "",
+      "behaveDesc": "Kim gidip geçiş izni alacak?",
+      "successDesc": [
+        "\"Geçiş iznini buradan alabilirsiniz.\"\n\nDanışma görevlisinin talimatı üzerine {0}, geçiş izni başvuru formunu hiç sorgulamadan doldurdu.\n\n\"Lütfen buradaki boşlukları ve şuradakileri de doldurun.\"\n\n{0}, görevi yiğitçe yerine getirdi.\n\n\"Ve özel ziyaret amacınız için geçiş ücreti tam burada belirtilmiştir.\"\n\n\"Iıı...\"\n\n{0}, dehşet içinde bize baktı.\n\n\"Amaaa, bu seferki Zaman Piyangosu talihlisi, sivillerin geçiş izinlerini ödemek için kazancını bağışladı. Ne cömert bir ruh, değil mi?\"\n\n\"Şimdi lütfen bu rozeti takın. Buradaki işiniz bittiğinde iade etmeyi unutmayın.\"\n\nTek bir Ahn bile ödemeden kendimize bir geçiş izni almayı başardık."
+      ],
+      "failureDesc": [
+        "Bir geçiş izni almaya karar verdik ama kapı çoktan kapanmıştı.\n\n\"Zaman, Ahn'dan daha kıymetlidir. Bir dahaki sefere kapanış saatimizden önce geliniz.\"\n\nDanışma masasında bizi yalnızca gelişigüzel karalanıp tutturulmuş bu yazı karşıladı."
+      ]
+    },
+    {
+      "id": 1081601,
+      "title": "Yurodiviye",
+      "prevDesc": "",
+      "eventDesc": "",
+      "behaveDesc": "Buluşma tarifini kim okuyacak?",
+      "successDesc": [
+        "{0} afişteki tarifi çözüp buluşma noktasına ulaşırken biz de saklanmaya devam ettik.\n\nBir süre sonra {0}, bir yabancıyla kısa bir konuşma yaptıktan sonra bir tür mekanik dişliye benzeyen bir şeyle yanımıza döndü."
+      ],
+      "failureDesc": [
+        "{0} afişteki tarifi çözüp buluşma noktasına ulaşırken biz de saklanmaya devam ettik.\n\nAma...\n\n... {0} ile buluşmaya kimse gelmedi.\n\nİşte o anda arkamızdan atkılı bir grup insanın yaklaştığını hissettik.\n\n\"Katılmak isteyenlerden tek başlarına gelmelerini istediğimizden oldukça eminim... nesiniz siz, T Corp.'un tazıları mı?\"\n\n... Görünüşe göre dövüş kaçınılmaz."
+      ]
+    },
+    {
+      "id": 1081701,
+      "title": "Yurodiviye",
+      "prevDesc": "",
+      "eventDesc": "",
+      "behaveDesc": "Kim onlara katılıyormuş gibi yapacak?",
+      "successDesc": [
+        "{0}, ileri doğru yürümeden önce başıyla bana işaret verdi.\n\n\"Çok akıllıca bir karar! Beynini çıkarıp seni aramıza alalım.\"\n\n\"Şimdi, zamanımız kısıtlı olduğundan şunu al ve—\"\n\n{0}, ellerindeki şeyi kaptığı gibi hızlı adımlarla yanımıza geri yürümeye başladı.\n\n\"... Ha?\"\n\n\"S-sözümüzü bitirmemize izin vermelisin! Sen...\"\n\n\"Aptal mısınız hepiniz?! Kandırıldık!\"\n\nArkamızdan gelen sesleri görmezden gelerek yolumuza devam ettik."
+      ],
+      "failureDesc": [
+        "{0}, ileri doğru yürümeden önce başıyla bana işaret verdi.\n\nFarklı sesler yankılanmaya başladı.\n\n\"Dur bir dakika, onlara nasıl güveneceğiz?\"\n\n\"Hadi gidelim artık! Önümüze gelen her herifi öyle kafamıza göre aramıza alamayız...\"\n\n\"Üzgünüm; bu konuşmayı hiç yapmamışız gibi unutun. Görünüşe göre teklifimiz kendi aramızda bile doğru düzgün bir anlaşmaya varılmadan, aceleyle yapılmış.\"\n\n{0} derdini anlatmaya devam etti ama...\n\n\"Eğer bizi unutmayacaksanız... zamanınızı almak zorunda kalabiliriz.\"\n\nBizi geride bırakmakta oldukça kararlı görünüyorlardı; hiç tereddüt etmeden yanımızdan geçip gittiler."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "dataList": [
+    {
+      "id": "get_11201_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Mm… Ben Gregor. Şey, uyumadığım sürece benimle konuşmaktan çekinme."
+    },
+    {
+      "id": "lobby_morning_11201_1",
+      "desc": "Sabah Selamlaması",
+      "dlg": "Fena bir sabah değil, öyle değil mi?"
+    },
+    {
+      "id": "lobby_noon_11201_1",
+      "desc": "Öğle Selamlaması",
+      "dlg": "Hadi ama, meşgul olduğunu biliyorum da arada bir şeyler yemen lazım."
+    },
+    {
+      "id": "lobby_night_11201_1",
+      "desc": "Akşam Selamlaması",
+      "dlg": "Yoğun bir gündü yine, değil mi? İyi iş çıkardın."
+    },
+    {
+      "id": "smalltalk_11201_1",
+      "desc": "Sohbet #1",
+      "dlg": "Eee, boş zamanlarında genelde ne yaparsın, Yönetici Dostum? Sana bir dal sigara verirdim ama… pek işine yaramaz herhâlde."
+    },
+    {
+      "id": "smalltalk_11201_2",
+      "desc": "Sohbet #2",
+      "dlg": "En sevmediğim şeyler mi? Şu uzun antenli, koyu kabuklu yaratıklar. Özellikle de suda bile ölmeyi reddeden o böceklerin inadından nefret ediyorum."
+    },
+    {
+      "id": "smalltalk_11201_3",
+      "desc": "Sohbet #3",
+      "dlg": "Hey, Yönetici Dostum, yanında gözlük temizleyici var mı…? Neyse, sorduğumu unut. Gözlük takmak zorunda olmadığına şükret sen."
+    },
+    {
+      "id": "smalltalk_11201_4",
+      "desc": "Sohbet #4",
+      "dlg": "Hafıza kaybı yaşayan bir dosta söylenecek en hoş şey değil biliyorum ama…\\nBazen, olmasa da olur dediğim birkaç anım olduğunu düşünüyorum. Ne dediğimi anlıyor musun? Hiç gelmeyecek bir savaşın sonunu beklemek gibi."
+    },
+    {
+      "id": "smalltalk_11201_5",
+      "desc": "Sohbet #5",
+      "dlg": "Kesip atmaya her kalkıştığımda bu şey yeniden uzayıp dururdu. Kolumdan bahsediyorum. Yoksa bacak mı demeliyim…\\nArtık neredeyse aileden biri gibi oldu. Yani, sevsem de sevmesem de bununla yaşamak zorunda olduğumu kabullenmem gerekti."
+    },
+    {
+      "id": "neglect_11201_1",
+      "desc": "Boşta",
+      "dlg": "Hı? Yönetici Dostum? Nereye sıvıştın öyle?"
+    },
+    {
+      "id": "formation_11201_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Pekâlâ, elimden geleni yapacağım."
+    },
+    {
+      "id": "battleentry_11201_1",
+      "desc": "Aşamaya Giriş",
+      "dlg": "Gideyim mi? Benden bunu mu istiyorsun…? Ah… Pekâlâ, sanırım tüm gücümü ortaya koyacağım."
+    },
+    {
+      "id": "battle_select_11201_1",
+      "desc": "Savaşta Seçildi",
+      "dlg": "Ne var? Söyleyeceğin bir şey mi var?"
+    },
+    {
+      "id": "battle_endcommand_11201_1",
+      "desc": "Saldırıya Başlarken",
+      "dlg": "Pekâlâ, başlıyorum!"
+    },
+    {
+      "id": "battle_enemy_break_11201_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Vay, bayağı temiz bir vuruştu."
+    },
+    {
+      "id": "battle_break_11201_1",
+      "desc": "Stagger Oldu",
+      "dlg": "Ah, kahretsin…"
+    },
+    {
+      "id": "battle_kill_11201_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Çocuk oyuncağıydı."
+    },
+    {
+      "id": "battle_allydead_11201_1",
+      "desc": "Müttefik Ölümü",
+      "dlg": "Haydaa… Sana iş çıktı desenize, ha, Yönetici Dostum?"
+    },
+    {
+      "id": "choice_success_p_11201_1",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Şuna bak, Yönetici Dostum! Bayağı temiz iş çıkardım, değil mi?"
+    },
+    {
+      "id": "choice_fail_n_11201_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Sana söylediğime eminim… Elimden gelenin en iyisi buydu."
+    },
+    {
+      "id": "battle_clear_11201_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Oh~ Bir şekilde alt ettik onları. İyi işti, Yönetici Dostum."
+    },
+    {
+      "id": "battle_clear_ex_11201_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Madalya falan almam. Ama sigara dersen, seve seve kabul ederim."
+    },
+    {
+      "id": "battle_defeat_11201_1",
+      "desc": "Yenilgi Ağıtı",
+      "dlg": "Kusura bakma. Aklımı pek toparlayamadım. Öyle günlerden biri işte, sanırım."
+    }
+  ]
+}

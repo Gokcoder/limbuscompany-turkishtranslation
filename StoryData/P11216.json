@@ -1,0 +1,938 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "content": "Aldığım her nefeste, etrafımdaki keskin ve yakıcı hava boğazımı dağlıyordu."
+    },
+    {
+      "id": 1,
+      "content": "Dört bir yandan acı, keder ve korku çığlıkları yükseliyor; yoğun duman tabakası havadaki oksijeni sömürürken tarifi imkânsız başka dehşetler duyularımı altüst ediyordu."
+    },
+    {
+      "id": 2,
+      "content": "Duman her şeye nüfuz etmişti—kanların sıçradığı, şarapnellerin saçıldığı, kılıçların çarpıştığı ve mermilerin hem dostların hem düşmanların yanından vızıldayarak geçtiği savaş meydanlarında bile o uğursuz sis, sızacak çatlakları buluyordu."
+    },
+    {
+      "id": 3,
+      "content": "... Biz onun pis kokusuna \"insan kokusu\" derdik."
+    },
+    {
+      "id": 4,
+      "model": "그레고르",
+      "title": "Dawn Office Temsilcisi",
+      "content": "Ooo, günlük dozum da geldi!"
+    },
+    {
+      "id": 5,
+      "model": "싱클레어",
+      "title": "Dawn Office Fixer'ı",
+      "content": "Ah, masanıza bırakayım, Usta... Sıcak—elinizi yakmayın."
+    },
+    {
+      "id": 6,
+      "model": "그레고르",
+      "title": "Dawn Office Temsilcisi",
+      "content": "Dinle, Evlat. Bana böyle bebekmişim gibi davranmana hiç gerek yok."
+    },
+    {
+      "id": 7,
+      "content": "O dumanın hafızamda son izini bırakmasının üzerinden yıllar geçti ve şimdi kendi öğrencilerimi yetiştirip eğittiğim küçük bir Fixer Office'inin başındayım."
+    },
+    {
+      "id": 8,
+      "content": "Acaba gençliğim beni şu anki halimle görse ne düşünürdü?"
+    },
+    {
+      "id": 9,
+      "content": "Böyle bir hayatı hiç hayal edebilir miydi?"
+    },
+    {
+      "id": 10,
+      "content": "Serin, klimalı bir odada oturup öğrencimin demlediği hoş, ılık bir fincan ssanghwa-cha yudumladığım şu sıradan, huzurlu hayatı?"
+    },
+    {
+      "id": 11,
+      "model": "파우스트",
+      "title": "Dawn Office Fixer'ı",
+      "content": "Haklısın, Sinclair. Kariyer hedeflerin açısından, çabalarının odağını bir çay demleyicisinden ziyade bir Fixer'ın sorumluluklarına daha çok yakışan görevlere yönlendirmen en iyisi olacaktır."
+    },
+    {
+      "id": 12,
+      "model": "파우스트",
+      "title": "Dawn Office Fixer'ı",
+      "content": "Ssanghwa-cha demlemek, her sabah amirinin ruh halini dikkatle analiz edip damak zevkine hangi malzemelerin uyacağını seçmeye vakit ayıracağın kadar önemli bir görev olamaz herhalde."
+    },
+    {
+      "id": 13,
+      "model": "싱클레어",
+      "title": "Dawn Office Fixer'ı",
+      "content": "Ş-şey... Yine de bu konuda oldukça iyi olduğumu düşünüyorum, o yüzden..."
+    },
+    {
+      "id": 14,
+      "content": "Öğrencilerimin nihayetinde ıvır zıvır sayılabilecek konular yüzünden birbirlerine pasif-agresif laf sokmalarını izlerken arada bir içten bir kahkaha atabildiğim bu sakin hayatı hayal edebilir miydi?"
+    },
+    {
+      "id": 15,
+      "model": "그레고르",
+      "title": "Dawn Office Temsilcisi",
+      "content": "......."
+    },
+    {
+      "id": 16,
+      "content": "Hayır, nasıl edebilirdi ki?"
+    },
+    {
+      "id": 17,
+      "content": "Ne de olsa bir anlık dikkatsizliğin bile kesin ölüm anlamına geldiği bir yerde kendini nasıl hayallere kaptırabilirdi?"
+    },
+    {
+      "id": 18,
+      "model": "싱클레어",
+      "title": "Dawn Office Fixer'ı",
+      "content": "Ha doğru ya, şu kontratından yeni döndün, değil mi? Şehir Efsanesi sınıfı talep..."
+    },
+    {
+      "id": 19,
+      "model": "파우스트",
+      "title": "Dawn Office Fixer'ı",
+      "content": "Evet, \"Bin İğne\" ile ilgili talebi tamamladım."
+    },
+    {
+      "id": 20,
+      "model": "싱클레어",
+      "title": "Dawn Office Fixer'ı",
+      "content": "Vay canına, çok etkileyicisin... Şehir Efsanesi sınıfı bir talebi tek başına mı çözdün...?"
+    },
+    {
+      "id": 21,
+      "model": "파우스트",
+      "title": "Dawn Office Fixer'ı",
+      "content": "Hedef, sonlara doğru daha agresif bir direniş sergileyerek giderek artan ciddi bir tehdit oluşturdu ama— Ah."
+    },
+    {
+      "id": 22,
+      "model": "파우스트",
+      "title": "Dawn Office Fixer'ı",
+      "content": "Kontratla ilgili bir sorum olacaktı, Herr Gregor."
+    },
+    {
+      "id": 23,
+      "model": "그레고르",
+      "title": "Dawn Office Temsilcisi",
+      "content": "*höpürtü* ... Ah, bana mı? Nedir?"
+    },
+    {
+      "id": 24,
+      "model": "파우스트",
+      "title": "Dawn Office Fixer'ı",
+      "content": "\"Bin İğne\" adının da işaret ettiği üzere, olay yerinde bir miktar siyah iğne toplayıp incelemek için bolca fırsatım oldu."
+    },
+    {
+      "id": 25,
+      "model": "그레고르",
+      "title": "Dawn Office Temsilcisi",
+      "content": "... Üzerlerinde şu sembollerden vardı, değil mi?"
+    },
+    {
+      "id": 26,
+      "model": "파우스트",
+      "title": "Dawn Office Fixer'ı",
+      "content": "Doğru. Tam olarak söylemek gerekirse sarı parıltılı semboller. Desenleri, ürünlerini damgalayan çeşitli Workshop'ların kullandığı sembollerle karşılaştırılarak analiz edildi ancak birebir bir eşleşme saptanmadı."
+    },
+    {
+      "id": 27,
+      "model": "그레고르",
+      "title": "Dawn Office Temsilcisi",
+      "content": "Hımm. Stigma'nın ürün damgalamasını taklit etmek bu aralar pek moda. Ürünlerini işaretleyen... savaş sonrasında sembollerini bırakan Workshop'larda bir artış var..."
+    },
+    {
+      "id": 28,
+      "model": "그레고르",
+      "title": "Dawn Office Temsilcisi",
+      "content": "Bir an endişelenmiştim—belki de iyice paragözleşip etraftaki her türlü manyağa sponsor olmaya başlamışlardır diye... Ama bununla birlikte içimden bir yük kalktı."
+    },
+    {
+      "id": 29,
+      "content": "Eskisi kadar kötü olmasa da City, sahip olduğu sıcaklığı saatler geçtikçe kaybediyor; son zamanlarda sakinlerinin üzerine tabiri caizse bir kış çökmeye başlıyor."
+    },
+    {
+      "id": 30,
+      "content": "City'nin sunabileceği en kötü şeylerden payıma düşeni gördüğümü sanırdım ama gün geçtikçe giderek daha tuhaf ve uçuk olaylar beni yeniden sarsıp şaşırtmanın bir yolunu buluyor. Ortada birazcık sıcaklık kaldıysa bile, derecesi hızla \"buz gibi\"nden başka türlü tarif edilemeyecek bir noktaya düşüyordu."
+    },
+    {
+      "id": 31,
+      "content": "Yine de içimdeki iyimser, her şeyin o kadar da kötü olmadığını, topluca aşmamamız gereken çizgiye henüz tam olarak ulaşmadığımızı söylüyor... ve ben de bunda teselli buluyorum."
+    },
+    {
+      "id": 32,
+      "content": "Gerçi hiç belli olmaz. Belki de oralarda bir yerlerde çoktan ipin ucunu kaçırmış, o çizgiyi aşıp daha da öteye geçmiş insanlar vardır ama..."
+    },
+    {
+      "id": 33,
+      "content": "... öğrencilerimle sahip olduğum şu sıcak, küçük yerimizi işgal ederek bunu benim meselem haline getirmedikleri sürece, bu tür şeylere pek kafa yormak istemiyorum doğrusu."
+    },
+    {
+      "id": 34,
+      "model": "싱클레어",
+      "title": "Dawn Office Fixer'ı",
+      "content": "Şey, sponsorluklar mı...? Workshop'ların böyle şeyler yaptığını bilmiyordum."
+    },
+    {
+      "id": 35,
+      "model": "파우스트",
+      "title": "Dawn Office Fixer'ı",
+      "content": "... Bilmiyor muydun? Hım, tuhaf. Herr Gregor, Workshop sponsorlu Fixer'ların tam anlamıyla vitrin yüzüdür."
+    },
+    {
+      "id": 36,
+      "model": "싱클레어",
+      "title": "Dawn Office Fixer'ı",
+      "content": "Neee?!"
+    },
+    {
+      "id": 37,
+      "model": "그레고르",
+      "title": "Dawn Office Temsilcisi",
+      "content": "Bilmediği için Sinclair'i suçlayamazsın. Eski günlerden dem vurup durmak gibi bir alışkanlığım yok sonuçta..."
+    },
+    {
+      "id": 38,
+      "model": "파우스트",
+      "title": "Dawn Office Fixer'ı",
+      "content": "Pek sevdiğin \"benim zamanımda\" diye başlayan her cümlenin, \"eski günlerden dem vurup durmak\" ifadesinin geleneksel tanımına girdiğini öne sürebilirim."
+    },
+    {
+      "id": 39,
+      "model": "그레고르",
+      "title": "Dawn Office Temsilcisi",
+      "content": "Öhöm..."
+    },
+    {
+      "id": 40,
+      "model": "싱클레어",
+      "title": "Dawn Office Fixer'ı",
+      "content": "O halde, bize biraz geçmişinden bahsedebilir misin?"
+    },
+    {
+      "id": 41,
+      "model": "싱클레어",
+      "title": "Dawn Office Fixer'ı",
+      "content": "Çok saygın bir Fixer olduğunu biliyorum, Usta, ama bu ünü tam olarak neler yaparak kazandığını dinleme fırsatım hiç olmamıştı."
+    },
+    {
+      "id": 42,
+      "model": "그레고르",
+      "title": "Dawn Office Temsilcisi",
+      "content": "Hımm..."
+    },
+    {
+      "id": 43,
+      "content": "Evet. Belki de o günlerin hikâyeleri... laf arasında geçiştirilerek, neşeli bir sohbette paylaşılırsa daha iyi olur."
+    },
+    {
+      "id": 44,
+      "content": "Hem... artık üzerinden yeterince zaman geçti zaten."
+    },
+    {
+      "id": 45,
+      "model": "그레고르",
+      "title": "Dawn Office Temsilcisi",
+      "content": "Bu işe ilk girdiğim günden beri kariyerim boyunca Stigma Workshop silahları kullandım. Şimdi, iyi günde kötü günde bana yoldaşlık edecek bir silah bulmaya çalışırken göz attığım tüm o Workshop silahları arasında en iyileri bunlar mıydı diye sorarsan... Hayır, pek de öyle sayılmazlardı."
+    },
+    {
+      "id": 46,
+      "model": "싱클레어",
+      "title": "Dawn Office Fixer'ı",
+      "content": "Şey... O zaman neden Stigma Workshop silahı seçmeye karar verdiniz, Usta?"
+    },
+    {
+      "id": 47,
+      "model": "그레고르",
+      "title": "Dawn Office Temsilcisi",
+      "content": "Eh, incecik, açlıktan nefesi kokan cüzdanımın da payı vardı diyebilirim... Ama daha da önemlisi, piyasadaki büyük isimli Workshop'lar kapılarını çalan herkesi öylece içeri almaz. Müşteri kitleni daha \"seçkin\" tutmalısın, ne demek istediğimi anlıyorsundur."
+    },
+    {
+      "id": 48,
+      "model": "그레고르",
+      "title": "Dawn Office Temsilcisi",
+      "content": "Başka bir deyişle, daha tanınmış Workshop'lar adı sanı duyulmamış 9. Derece bir Fixer'dan sipariş almaya pek hevesli değildi; parası olsa bile—ki yoktu."
+    },
+    {
+      "id": 49,
+      "model": "그레고르",
+      "title": "Dawn Office Temsilcisi",
+      "content": "Neyse ki benim şansıma, Stigma Workshop o zamanlar daha niş bir kitleye hitap eden, nispeten az bilinen bir yerdi... bu da benim gibi bir aceminin oldukça yüksek kaliteli bir silah satın almasına hiç burun kıvırmamaları anlamına geliyordu."
+    },
+    {
+      "id": 50,
+      "model": "그레고르",
+      "title": "Dawn Office Temsilcisi",
+      "content": "Her neyse, ortaklık tesadüfi olsa da iki tarafın da kazandığı bir anlaşmaya dönüştü. Ben başarılı kontratları üst üste dizmeye devam ettim, Stigma Workshop da bunun getirdiği şöhreti ve yeni bir müşteri akınını topladı..."
+    },
+    {
+      "id": 51,
+      "model": "그레고르",
+      "title": "Dawn Office Temsilcisi",
+      "content": "... Ve minnettarlıklarının bir göstergesi olarak, silahıma kişiye özel yükseltmeler sunacak kadar cömert davrandılar..."
+    },
+    {
+      "id": 52,
+      "model": "싱클레어",
+      "title": "Dawn Office Fixer'ı",
+      "content": "Aha! Demek bu yüzden bütün silahlarımız..."
+    },
+    {
+      "id": 53,
+      "model": "그레고르",
+      "title": "Dawn Office Temsilcisi",
+      "content": "Çabuk kavrıyorsun, Evlat! Stigma Workshop'ın senin gibi çiçeği burnunda bir çırağın kaliteli silahlarından birini kuşanmasına izin vermesi hep benim bağlantılarım sayesinde."
+    },
+    {
+      "id": 54,
+      "model": "파우스트",
+      "title": "Dawn Office Fixer'ı",
+      "content": "... Görünüşe göre Office Temsilcimiz kendini övmekten pek sıkılmıyor... Yine de bu iddianın doğruluğunu inkâr etmek mümkün değil."
+    },
+    {
+      "id": 55,
+      "model": "그레고르",
+      "title": "Dawn Office Temsilcisi",
+      "content": "Neyse~ Duman Savaşı'nda paçamı az kurtarmadılar."
+    },
+    {
+      "id": 56,
+      "model": "싱클레어",
+      "title": "Dawn Office Fixer'ı",
+      "content": "Duman Savaşı..."
+    },
+    {
+      "id": 57,
+      "model": "그레고르",
+      "title": "Dawn Office Temsilcisi",
+      "content": "Eminim her savaşta aynıdır ama sahadaki piyadeler için önemli olan tek şey hayatta kalmaktı."
+    },
+    {
+      "id": 58,
+      "model": "그레고르",
+      "title": "Dawn Office Temsilcisi",
+      "content": "Hayatta kalmayı garanti etmenin en kesin yolu savaştan olabildiğince uzak durmak olurdu ama... benim gibi Nest doğumlu Fixer'lar için bu bir seçenek değildi."
+    },
+    {
+      "id": 59,
+      "model": "그레고르",
+      "title": "Dawn Office Temsilcisi",
+      "content": "Bazı savaş alanları o kadar korkunçtu ki Association Fixer'ları bile kırık, arızalı silahlarla ve yıpranmış kıyafetlerle çarpışma üstüne çarpışmada debelenmek zorunda kalıyordu."
+    },
+    {
+      "id": 60,
+      "model": "그레고르",
+      "title": "Dawn Office Temsilcisi",
+      "content": "Ama ben Stigma Workshop sponsorluğunda olduğum için, kılıcımın her bakıma ihtiyacı olduğunda bunu ücretsiz sağlıyorlar, üstüne bir dizi yükseltme bile ekliyorlardı."
+    },
+    {
+      "id": 61,
+      "model": "그레고르",
+      "title": "Dawn Office Temsilcisi",
+      "content": "O zamanlar da..."
+    },
+    {
+      "id": 62,
+      "content": "Bir müfrezenin parçasıydım—ki bu, Savaş'ta ateşe ve sıcağa karşı en ufak bir hazırlığı bile bulunan, alelacele bir araya getirilmiş bir grup Fixer için belki de fazlaca görkemli bir isimdi."
+    },
+    {
+      "id": 63,
+      "content": "Olsa olsa derme çatma bir asker güruhuyduk ama tek yapmamız gerekenin bir çift kanadı yakıp kül etmek olduğu düşünülürse, aramızda yersiz bir özgüven havası estiğini inkâr edemem."
+    },
+    {
+      "id": 64,
+      "content": "Fakat o gün, o tepede..."
+    },
+    {
+      "id": 65,
+      "teller": "Güvenilir Bölüm Direktörü",
+      "title": "Liu Association",
+      "content": "Burada geri çekilmiyoruz! Hattı ileri itin!"
+    },
+    {
+      "id": 66,
+      "teller": "Soğukkanlı Fixer",
+      "title": "Liu Association",
+      "content": "İstila bölgesi temizlendi! Yeniden toplanın ve Bölüm Direktörü ile buluşup—"
+    },
+    {
+      "id": 67,
+      "teller": "İlham Verici Fixer",
+      "title": "Liu Association",
+      "content": "Görevlendirilen tüm Office Fixer'larına sesleniyorum, bunu birlikte başarabiliriz! Sağ alev duvarımızın takviyeye ihtiyacı var!"
+    },
+    {
+      "id": 68,
+      "content": "Öngörü sınırında kaçınma yeteneklerine ve tek bir darbeyle neredeyse kesin anlık ölüm getiren saldırı gücüne sahip bir ucube."
+    },
+    {
+      "id": 69,
+      "content": "G Corp.'un belirleyici silahlarından biriydi ve onunla başa çıkmak için özellikle Liu Association seçilmişti."
+    },
+    {
+      "id": 70,
+      "content": "Muhtemelen her bir Liu Fixer'ından tek tek daha güçlüydüm ama..."
+    },
+    {
+      "id": 71,
+      "teller": "Soğukkanlı Fixer",
+      "title": "Liu Association",
+      "content": "Bir çift kanat küle döndü! Bir hamle daha yaparsak—"
+    },
+    {
+      "id": 72,
+      "teller": "Güvenilir Bölüm Direktörü",
+      "title": "Liu Association",
+      "content": "Gardınızı düşürmeyin, Ekip. Teyakkuzda kalın."
+    },
+    {
+      "id": 73,
+      "model": "그레고르",
+      "title": "Fixer",
+      "content": "Ha, gerçekten bir şansımız varmış gibi görünüyor."
+    },
+    {
+      "id": 74,
+      "content": "... söz konusu Liu Fixer'ları olduğunda bireysel başarıyı ölçmenin pek bir anlamı yoktu."
+    },
+    {
+      "id": 75,
+      "content": "Topyekûn bir savaş başladığı anda, tek bir organizmadan—Bölüm Direktörü'nün komutası altında düşman kuvvetlerini yarıp geçen bir ejderhadan—farksız bir akışkanlıkla bir araya geldiler..."
+    },
+    {
+      "id": 76,
+      "content": "ve çok geçmeden alevleri tüm savaş alanına hâkim oldu."
+    },
+    {
+      "id": 77,
+      "content": "Bir anlığına durum o kadar elverişli göründü ki takviyeye ihtiyaç duymadan bu düşmanı alt edebileceğimizi ummaya başladım..."
+    },
+    {
+      "id": 78,
+      "content": "... ve gidişata bakılırsa bu düşman kesinlikle köşeye sıkışmıştı—biraz daha çabayla zaferi söküp alabilecektik."
+    },
+    {
+      "id": 79,
+      "teller": "Güvenilir Bölüm Direktörü",
+      "title": "Liu Association",
+      "content": "Düşman irtifası düştü ama hızı sabit kalıyor."
+    },
+    {
+      "id": 80,
+      "teller": "Soğukkanlı Fixer",
+      "title": "Liu Association",
+      "content": "Düzensiz hareketleri de hiç yavaşlamadı, Direktör. Allah'ın belası böcek..."
+    },
+    {
+      "id": 81,
+      "teller": "Güvenilir Bölüm Direktörü",
+      "title": "Liu Association",
+      "content": "Bir şekilde tüm kanatlarını yakmayı başarsak bile havadaki dikey manevra kabiliyeti pek azalmayacaktır."
+    },
+    {
+      "id": 82,
+      "teller": "Güvenilir Bölüm Direktörü",
+      "title": "Liu Association",
+      "content": "... Anlaşıldı. Bu operasyonun amacı havadan yüksek hızla kaçmasını engellemekti."
+    },
+    {
+      "id": 83,
+      "content": "Fakat sağduyuya dayanarak kurabileceğimiz hangi olası senaryo varsa..."
+    },
+    {
+      "id": 84,
+      "content": "... bir Wing'in belirleyici silahı için geçerli değildi."
+    },
+    {
+      "id": 85,
+      "teller": "Sineklerin Efendisi",
+      "title": "G Corp.",
+      "content": "Liu'nun meşhur alevi <i>bu</i> mu?"
+    },
+    {
+      "id": 86,
+      "teller": "Sineklerin Efendisi",
+      "title": "G Corp.",
+      "content": "Hayal ettiğimden daha yavaşmış."
+    },
+    {
+      "id": 87,
+      "content": "Kükreyen, geçit vermez görünen ateş duvarı dans ederken titreşti ve istemeden en ufak bir açıklığı ortaya çıkardı—ve canavarın gözleri iki Liu Fixer'ına kilitlendi."
+    },
+    {
+      "id": 88,
+      "content": "Ve göz açıp kapayıncaya kadar yok olup gittiler."
+    },
+    {
+      "id": 89,
+      "content": "Fixer'ların çoğu ne olduğunu idrak bile edemeden,"
+    },
+    {
+      "id": 90,
+      "content": "formasyonda büyümeye başlayan yarığı kapatmak için umutsuzca koştum..."
+    },
+    {
+      "id": 91,
+      "model": "그레고르",
+      "title": "Fixer",
+      "content": "... Hey! Tam üstünde! Yukarı savur!"
+    },
+    {
+      "id": 92,
+      "teller": "Güvenilir Bölüm Direktörü",
+      "title": "Liu Association",
+      "content": "Gah?!"
+    },
+    {
+      "id": 93,
+      "teller": "Sineklerin Efendisi",
+      "title": "G Corp.",
+      "content": "Savurdun ama... tuhaf bir gecikmeyle. En sevdiğin o muydu?"
+    },
+    {
+      "id": 94,
+      "teller": "Güvenilir Bölüm Direktörü",
+      "title": "Liu Association",
+      "content": "Seni... Seni şerefsiz!"
+    },
+    {
+      "id": 95,
+      "teller": "Soğukkanlı Fixer",
+      "title": "Liu Association",
+      "content": "Direktör, o canavarın sizi kışkırtmasına izin vermeyin! Sakinleşin ve yeni— Aaagh!"
+    },
+    {
+      "id": 96,
+      "content": "Bir çatlak açılmaya başladığında, büyüyüp kocaman bir yarığa dönüşmesi kaçınılmazdır."
+    },
+    {
+      "id": 97,
+      "content": "Organik, akışkan bir devinimle tek vücut olarak hareket edilmediğinde alevler sönük közlere dağılır—artık bir alev ejderhası olarak birleşemezler."
+    },
+    {
+      "id": 98,
+      "content": "Canavar gidişatı tersine çevirdi; yalnızca kendi görüşünü değil, bizimkini de perdeleyen ateş ve ısı pusunun arkasına gizlendi. Savaş alanına dağılmış sıradan yetenekteki Fixer'lar, bu ucube için yalnızca birer rehine ya da canlı kalkan işlevi gördü."
+    },
+    {
+      "id": 99,
+      "content": "Kanatlarını yakma şeklindeki ilk hedefimizi bile tamamlayamadan..."
+    },
+    {
+      "id": 100,
+      "teller": "Güvenilir Bölüm Direktörü",
+      "title": "Liu Association",
+      "content": "Haha..."
+    },
+    {
+      "id": 101,
+      "teller": "Güvenilir Bölüm Direktörü",
+      "title": "Liu Association",
+      "content": "G Corp. piçleri... Ne halt... yarattınız siz böyle...?"
+    },
+    {
+      "id": 102,
+      "teller": "Gergin Meslektaş",
+      "title": "Liu Association",
+      "content": "Direktör!!!"
+    },
+    {
+      "id": 103,
+      "content": "... Sineklerin Efendisi ejderhanın başının üzerine çöktü ve onu ezerek posaya çevirdi."
+    },
+    {
+      "id": 104,
+      "content": "Kuvvetlerimizin tamamen yok olmasına dakikalar kalmıştı. Bir şey yapmalıydım—bu yüzden hattın en önüne koştum ve birlikleri topladım."
+    },
+    {
+      "id": 105,
+      "model": "그레고르",
+      "title": "Fixer",
+      "content": "Burada, benim yanımda toplanın!"
+    },
+    {
+      "id": 106,
+      "model": "그레고르",
+      "title": "Fixer",
+      "content": "Kim olduğumu biliyorsunuz! Ayaküstü tanışmıştık bile, hatırladınız mı?!"
+    },
+    {
+      "id": 107,
+      "model": "그레고르",
+      "title": "Fixer",
+      "content": "Artık hepiniz benim komutanız altındasınız! Tamamen bana destek vermeye odaklanın, yemin ederim o lanet haşerenin kalan kanatlarını da küle çevireceğim!"
+    },
+    {
+      "id": 108,
+      "teller": "Gergin Meslektaş",
+      "title": "Liu Association",
+      "content": "... Sen bizim Bölüm Direktörümüz değilsin. En iyi onunla çalışırız. Onun yerini doldurabileceğinden şüpheliyim."
+    },
+    {
+      "id": 109,
+      "model": "그레고르",
+      "title": "Fixer",
+      "content": "Belki, ama sen ve ben—seçenekler içinde yüzüyor sayılmayız, değil mi?"
+    },
+    {
+      "id": 110,
+      "teller": "Gergin Meslektaş",
+      "title": "Liu Association",
+      "content": "Hayır, sanırım sayılmayız."
+    },
+    {
+      "id": 111,
+      "teller": "Gergin Meslektaş",
+      "title": "Liu Association",
+      "content": "... Pekâlâ, seninle yürüyeceğiz. Önderlik et."
+    },
+    {
+      "id": 112,
+      "content": "Dünya alevler içindeydi ve biz yanan bir kafese hapsolmuştuk."
+    },
+    {
+      "id": 113,
+      "content": "Yukarıdaki gökyüzü zifiri karanlıktan ibaretti. Yangınlardan çıkan dumanla insan kokan duman birbirine karışarak, uygun kelimelerle tarif etmekte zorlanacağım korkunç, kızıl bir zehirli fırtına gözü oluşturmuştu."
+    },
+    {
+      "id": 114,
+      "content": "Ama artık tepedeki lider bendim. Ve böylece, elimden geldiğince ejderhanın başını taklit ettim."
+    },
+    {
+      "id": 115,
+      "content": "Bölüm Direktörü'nün yerini doldurabilecek adam olmayabilirdim ve sadece doğaçlama idare ediyordum—ama akışıma uyan ve tam doğru anlarda alev patlamaları salan küçük bir Fixer ordusunu arkama alarak, ateş gücüm iki katına çıktı."
+    },
+    {
+      "id": 116,
+      "content": "İstila bölgesinin yanan meydanında, batan güneşin kızıllığında tek başıma parlıyordum."
+    },
+    {
+      "id": 117,
+      "content": "Liu Fixer'ları arkamdayken, efsanevi Vermilion Cross'un kendisiyle bile boy ölçüşebilecekmişim gibi hissettim ama..."
+    },
+    {
+      "id": 118,
+      "model": "그레고르",
+      "title": "Fixer",
+      "content": "Hıııh...!"
+    },
+    {
+      "id": 119,
+      "content": "Ama cesetler üst üste yığılmaya devam etti."
+    },
+    {
+      "id": 120,
+      "content": "Belirli bir seviyenin ötesinde, kaç tane güçlendirmeye sahip olduğun ya da ekipmanının kaçıncı derece olduğu gibi basit rakamlar sonucu belirlemiyor."
+    },
+    {
+      "id": 121,
+      "content": "İşte o noktada daha önce göz ardı edilen diğer etkenler devreye giriyor—eğitim düzenleri, bunlara harcadıkları çabanın niteliği,"
+    },
+    {
+      "id": 122,
+      "content": "dövüşçüler arasındaki eşleşme, savaş alanı ve sana üstünlük sağlayabilecek ya da sağlamayacak koşullar."
+    },
+    {
+      "id": 123,
+      "model": "그레고르",
+      "title": "Fixer",
+      "content": "Bir gün batımına göre epey uzun dayandık, değil mi? Bu zifiri karanlık gecede bile savaşmaya devam ettik..."
+    },
+    {
+      "id": 124,
+      "content": "Sonunda, o ucube düşmanın karşısında ayakta kalan tek kişi bendim."
+    },
+    {
+      "id": 125,
+      "content": "Sineklerin Efendisi, sanki sonsuz bir enerji kaynağından besleniyormuş gibi en ufak bir nefes nefese kalma belirtisi bile göstermiyordu."
+    },
+    {
+      "id": 126,
+      "content": "Durum epey umutsuz görünüyordu ama o zamanlar gençtim. İçimde hâlâ o gençliğe özgü asilik damarı yanıyordu..."
+    },
+    {
+      "id": 127,
+      "content": "... Çünkü oturup ölümün beni almasına izin vermeye hazır değildim."
+    },
+    {
+      "id": 128,
+      "content": "Ben de içimde kalan tüm gücü—tüm kas hafızasını, o ana kadar yaptığım tüm antrenmanları—topladım ve hepsini elimde sıktım."
+    },
+    {
+      "id": 129,
+      "model": "그레고르",
+      "title": "Fixer",
+      "content": "... Hey, Sinek ahbap. Zamanın farkında mısın bilmiyorum ama..."
+    },
+    {
+      "id": 130,
+      "model": "그레고르",
+      "title": "Fixer",
+      "content": "Güneş yakında ufuktan başını uzatacak. Baksana, o kapkara geceye en soluk mavi nasıl da sızmaya başladı..."
+    },
+    {
+      "id": 131,
+      "model": "그레고르",
+      "title": "Şafak Vaktinin Fixer'ı",
+      "content": "... şafak vaktini müjdeliyor."
+    },
+    {
+      "id": 132,
+      "content": "Kızgın kılıç, uzak gökyüzünün altında önümdeki boşluğu yararken güzel bir desen çiziyor."
+    },
+    {
+      "id": 133,
+      "content": "Ama kılıcımın menzili canavara vurmak için çok kısa kalıyor."
+    },
+    {
+      "id": 134,
+      "content": "Kolaylıkla yana sıyrılıyor ve aşındırıcı bir sıvı seli kusuyor..."
+    },
+    {
+      "id": 135,
+      "content": "... Ve sıvı tam kılıç tutan koluma inip etimi ve kemiğimi yiyip eritiyor."
+    },
+    {
+      "id": 136,
+      "model": "그레고르",
+      "title": "Şafak Vaktinin Fixer'ı",
+      "content": "Ne derler bilirsin... Gecenin en karanlık anı şafaktan hemen öncesidir diye."
+    },
+    {
+      "id": 137,
+      "model": "그레고르",
+      "title": "Şafak Vaktinin Fixer'ı",
+      "content": "Ama burası şimdi epey aydınlık, öyle değil mi?"
+    },
+    {
+      "id": 138,
+      "content": "Sıvının yayıldığını, omuzumdan kalçama kadar gövdemi yiyip bitirdiğini hissedebiliyordum."
+    },
+    {
+      "id": 139,
+      "content": "Ama aynı anda, en saf kararlılığımın ve kılıcımın yardığı boşluk da sanki alevle eriyormuş gibi parçalanıp yok oluyor..."
+    },
+    {
+      "id": 140,
+      "content": "... ve kılıcımın çizdiği yayın en ucuna değen sineğin kanatları dağılıp gidiyor, kesilen parçaları eriyip dökülüyor."
+    },
+    {
+      "id": 141,
+      "teller": "Sineklerin Efendisi",
+      "title": "G Corp.",
+      "content": "Bak <i>bunu</i> hiç beklemiyordum..."
+    },
+    {
+      "id": 142,
+      "teller": "Sineklerin Efendisi",
+      "title": "G Corp.",
+      "content": "Ama şimdi ne yapacaksın? Görünüşe göre artık seçeneğin kalmadı."
+    },
+    {
+      "id": 143,
+      "model": "그레고르",
+      "title": "Şafak Vaktinin Fixer'ı",
+      "content": "Böyle olacağını pek hayal etmemiştim ama... en azından gün doğumuna yetiştiler."
+    },
+    {
+      "id": 144,
+      "model": "그레고르",
+      "title": "Şafak Vaktinin Fixer'ı",
+      "content": "Takviyeme merhaba de... ve kendi ölümüne."
+    },
+    {
+      "id": 145,
+      "teller": "Sineklerin Efendisi",
+      "title": "G Corp.",
+      "content": "...!"
+    },
+    {
+      "id": 146,
+      "teller": "???",
+      "title": "???",
+      "content": "... Zayıf."
+    },
+    {
+      "id": 147,
+      "content": "Çarpışma çetin geçse de günün sonunda başarabildiğimiz tek şey kaçış yolunu kesmek olmuştu."
+    },
+    {
+      "id": 148,
+      "content": "Ve Komuta'nın göndermeye karar verdiği \"takviye\" yalnızca tek bir savaşçıydı. Öngörülemez hareketlerle ve görünüşe göre dipsiz bir dayanıklılık kuyusuyla donanmış bu aşılmaz düşmanla yüzleşmek için <i>tek bir</i> savaşçı."
+    },
+    {
+      "id": 149,
+      "content": "Bunu fark etmemin üzerime bir hayal kırıklığı dalgası ve derin bir beyhudelik hissi salmadığını söylesem yalan olur..."
+    },
+    {
+      "id": 150,
+      "teller": "???",
+      "title": "???",
+      "content": "Hey."
+    },
+    {
+      "id": 151,
+      "teller": "???",
+      "title": "???",
+      "content": "Benim kim olduğumu bilmiyor musun?"
+    },
+    {
+      "id": 152,
+      "content": "... ama bu cephede tek bir çatışmaya bile girmiş hiç kimse, rüzgârda dalgalanan puro dumanı eşliğinde savaş alanına doğru yürüyen o kadını tanımamazlık edemezdi."
+    },
+    {
+      "id": 153,
+      "content": "Color Fixer unvanının gözde adaylarından biri olan 1. Derece Fixer'ı, bir Sottocapo'nun yükselen sağ kolunu ve aynı derecede parlak geleceklere sahip diğerlerini acımasızca biçen o vahşi düello silsilesinden sağ çıkan kişiydi o—"
+    },
+    {
+      "id": 154,
+      "content": "—ve birbiri ardına her savaştan galip çıkmıştı. Başka türden bir başka canavar."
+    },
+    {
+      "id": 155,
+      "model": "그레고르",
+      "title": "Şafak Vaktinin Fixer'ı",
+      "content": "... Elbette biliyorum. Nasıl dövüştüğünü gördüm."
+    },
+    {
+      "id": 156,
+      "content": "Her şeyi onun ellerine bıraktıktan sonra arka hatlardaki karargâhımıza döndüm ve yaralarımı tedavi ettirdim."
+    },
+    {
+      "id": 157,
+      "content": "Ve izleyicilerin kulakları sağır eden tezahüratları eşliğinde, Sineklerin Efendisi'ne karşı verdiği savaşın onlarca kat yavaşlatılmış bir kaydını izleme fırsatı buldum—videonun bu iki savaşçının birbirlerinin etrafında nasıl hızla süzülüp savrulduğunu yakalayabilmesinin tek yolu buydu."
+    },
+    {
+      "id": 158,
+      "content": "O kayıtta, \"takviye\"nin Sineklerin Efendisi'nin başını vurmayı başardığı ve onu henüz öldüğünü bile fark edemeden anında katlettiği görülüyordu."
+    },
+    {
+      "id": 159,
+      "content": "Meğer Sineklerin Efendisi'ni kendi ölümünü idrak edemeden öldürürsen, Kurtçuk Prens'i doğurma fırsatı bulamıyormuş."
+    },
+    {
+      "id": 160,
+      "content": "Kurtçuk Prens'e karşı koymak için yaptığımız onca hazırlığın boşa gitmesi yazık olmuştu ama..."
+    },
+    {
+      "id": 161,
+      "content": "... Sineklerin Efendisi'nin sırtına dağlanmış Stigma Workshop sembolü ve katliamdan sağ kurtulmayı başaran Liu Fixer'larının tanık raporları sayesinde, o operasyonun başarısındaki en büyük pay sahiplerinden biri olarak tanındım."
+    },
+    {
+      "id": 162,
+      "model": "파우스트",
+      "title": "Dawn Office Fixer'ı",
+      "content": "... regor."
+    },
+    {
+      "id": 163,
+      "model": "파우스트",
+      "title": "Dawn Office Fixer'ı",
+      "content": "... Herr Gregor?"
+    },
+    {
+      "id": 164,
+      "model": "그레고르",
+      "title": "Dawn Office Temsilcisi",
+      "content": "... Ah, kusura bakma. Anılara dalıp gitmişim... Haha."
+    },
+    {
+      "id": 165,
+      "model": "그레고르",
+      "title": "Dawn Office Temsilcisi",
+      "content": "Neyse... Görünüşe göre o canavarın kanatlarını yakmak Stigma Workshop için muazzam bir reklam olmuş."
+    },
+    {
+      "id": 166,
+      "model": "그레고르",
+      "title": "Dawn Office Temsilcisi",
+      "content": "Kıymetimi bilseniz iyi olur gençler, çünkü yarı emekli halimle bile Office'imize hâlâ silah sponsorluğu sunmalarının tek sebebi benim. O zaman kurduğum bağlantıların bize Liu Association'ın bağlı Office'i konumunu kazandırdığından bahsetmiyorum bile."
+    },
+    {
+      "id": 167,
+      "model": "싱클레어",
+      "title": "Dawn Office Fixer'ı",
+      "content": "Vay canına... Gerçekten harikasınız, Usta...!"
+    },
+    {
+      "id": 168,
+      "model": "그레고르",
+      "title": "Dawn Office Temsilcisi",
+      "content": "Harika mı? Hadi oradan... Asla tam olarak iyileşmeyen kırık dökük bir bedene sahip, miadı dolmuş bir Fixer'ım sadece."
+    },
+    {
+      "id": 169,
+      "model": "파우스트",
+      "title": "Dawn Office Fixer'ı",
+      "content": "Sineklerin Efendisi'nin aşırı aşındırıcı sıvısının yol açtığı hasarların, oldukça yüksek saflıktaki bir K Corp. ampulüyle bile iyileştirilmesi zor olurdu. Sinirlerinin tam olarak yenilenememiş olması muhtemeldir."
+    },
+    {
+      "id": 170,
+      "model": "그레고르",
+      "title": "Dawn Office Temsilcisi",
+      "content": "Evet, sanırım öyle... Yine de \"üstün cesaret\" için aldığım o tek ampul sayesinde bunca zamandan sonra hâlâ hayatta ve ayaktayım. Unutmayın, benim zamanımda o ampuller çok daha nadirdi."
+    },
+    {
+      "id": 171,
+      "model": "싱클레어",
+      "title": "Dawn Office Fixer'ı",
+      "content": "Vay... Hım, o belirleyici silahı katleden hanımefendinin şimdilerde haberlerde hiç çıkmaması biraz tuhaf ama."
+    },
+    {
+      "id": 172,
+      "model": "그레고르",
+      "title": "Dawn Office Temsilcisi",
+      "content": "Uzun zamandır ben de ondan pek haber almadım... Öyle pisi pisine ölecek bir tipe de hiç benzemiyordu hani. Muhtemelen rahat bir koltuğa kurulmuş, bizim gibi garibanlara tepeden bakarak keyfini sürüyordur."
+    },
+    {
+      "id": 173,
+      "model": "그레고르",
+      "title": "Dawn Office Temsilcisi",
+      "content": "Neyse... \"Eski günlerden dem vurmak\" için bu kadarı nasıl? Doydunuz mu?"
+    },
+    {
+      "id": 174,
+      "content": "Bir sonraki Kontratımızla ilgili olarak bugün bir süredir masamda duran kâğıt parçasını elime alırken neşeli bir laf atıyorum."
+    },
+    {
+      "id": 175,
+      "model": "파우스트",
+      "title": "Dawn Office Fixer'ı",
+      "content": "O... son zamanlarda Fixer sektörünü çalkalayan nesne mi?"
+    },
+    {
+      "id": 176,
+      "model": "그레고르",
+      "title": "Dawn Office Temsilcisi",
+      "content": "Doğru bildin. Bir sonraki kontratımız bununla ilgili olacak... Zwei'dan bir okul arkadaşımın ölümünün de bu kontratla bağlantılı olduğunu söylediler."
+    },
+    {
+      "id": 177,
+      "model": "싱클레어",
+      "title": "Dawn Office Fixer'ı",
+      "content": "Olamaz... Başınız sağ olsun, Usta. Neler yaşadığınızı tahmin bile edemiyorum."
+    },
+    {
+      "id": 178,
+      "model": "그레고르",
+      "title": "Dawn Office Temsilcisi",
+      "content": "Yüreğimde yara falan yok, Evlat. O heriften zaten hiç hazzetmezdim."
+    },
+    {
+      "id": 179,
+      "model": "그레고르",
+      "title": "Dawn Office Temsilcisi",
+      "content": "Asıl soru şu... peki <i>sen</i> bu nesne hakkında bir şey duydun mu, Sinclair?"
+    },
+    {
+      "id": 180,
+      "model": "그레고르",
+      "title": "Dawn Office Temsilcisi",
+      "content": "Kütüphane'nin Davetiyesi dedikleri bir şey."
+    }
+  ]
+}

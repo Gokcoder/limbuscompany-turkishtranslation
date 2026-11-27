@@ -1,0 +1,63 @@
+{
+  "dataList": [
+    {
+      "id": 863201,
+      "name": "",
+      "subDesc": "",
+      "desc": "Devasa kafatası yüksek bir gıcırtıyla başını kaldırıyor; tekinsiz bir kıkırtı yankılanıyor.\n\nSakinleşen havanın altında patlayıcı bir enerji titreşiyor; kafatası güçlü bir saldırı başlatmaya hazırlanıyor.\n\nAncak kendini fazla zorlamış olmalı;\n\ngövdesi çatlayıp sarsılıyor ve bize bir açık veriyor.\n\nBize saldırmasını beklemek yerine gövdesindeki bu açığa saldırmak daha iyi olabilir.\n\nNe yapmalıyız?",
+      "options": [
+        {
+          "message": "Gövdeye saldır.",
+          "messageDesc": "Abnormality'nin Dirençlerini zayıflatmak ancak Kritik Hasarını artırmak için bunu seçin",
+          "result": [
+            "Ön saftaki Sinner'lar hızla açığa atılıp Abnormality'nin gövdesine vurdu.\n\nGövdesindeki çatlak daha da genişleyerek bir yarığa dönüşüyor.\n\nO an, kemiklerin ardındaki zifiri karanlıktan bana dikilmiş bir çift göz hissettim."
+          ]
+        },
+        {
+          "message": "Bekle ve gör.",
+          "messageDesc": "Müttefiklere Protection uygulamak için bunu seçin",
+          "result": [
+            "Tam saldırmak üzereyken, dinmeyen nefes akışının arasından gölgelerin içindeki figürün gözlerini fark ettim.\n\nBelki de gerçek tehdit koruyucu iskelet değil, o figürdür.\n\nAnlık bir sezgi elimi durduruyor. Bu konuda aceleci davranmamalıyız; savunmamızı koruyalım ve durumun nasıl gelişeceğini görelim."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 863301,
+      "name": "",
+      "subDesc": "",
+      "prevDesc": "뭔가 넣어봄",
+      "desc": "Gül, kan selini kana kana içip kızıl bir parıltıya bürünüyor.\n\nAma bu kan tufanı bile yeterli olmadı.\n\nParlak gözleri, taç yaprakların arasından Sinner'a öfkeyle dikiliyor.",
+      "options": [
+        {
+          "message": "Onları görmezden gel.",
+          "messageDesc": "Abnormality'nin saldırı gücünü artırırken savunmasını düşürmek için bunu seçin",
+          "result": [
+            "Ona kan vermemeye karar verdik.\n\nGörünüşe göre hoşnutsuzluk öfkeyi doğuruyor.\n\nGül keskin dikenlerini kaldırıp Sinner'ların üzerine atılıyor."
+          ]
+        },
+        {
+          "message": "Her Sinner ona bir miktar kan verir.",
+          "messageDesc": "Müttefiklerin HP'sini tüketerek Abnormality'nin saldırı gücünü düşürmek ve savunmasını artırmak için bunu seçin",
+          "result": [
+            "Gül, Sinner'ların kanını içtikten sonra bir nebze tatmin olmuş görünüyor.\n\nGül parıldayan öfkeli bakışlarını geri çekiyor ve taç yaprakları büzülüp kapanıyor."
+          ]
+        },
+        {
+          "message": "Her Sinner ona orta miktarda kan verir.",
+          "messageDesc": "Müttefiklerin HP'sini tüketerek Abnormality'nin saldırı gücünü düşürmek ve savunmasını artırmak için bunu seçin",
+          "result": [
+            "Gül, Sinner'ların kanını içtikten sonra bir nebze tatmin olmuş görünüyor.\n\nGül parıldayan öfkeli bakışlarını geri çekiyor ve taç yaprakları büzülüp kapanıyor."
+          ]
+        },
+        {
+          "message": "Sinner'lara kanı temizlet.",
+          "messageDesc": "Bloodfeast'i kısmen ortadan kaldırmak, Abnormality'nin saldırı gücünü artırmak ve savunmasını düşürmek için bunu seçin",
+          "result": [
+            "Sinner'lar etrafta telaşla koşuşturarak alandan temizleyebildikleri kadar çok kanı temizledi.\n\nDaha da büyük bir kan kıtlığıyla karşı karşıya kalınca...\n\n... dikenleri tehditkâr bir şekilde yükselirken taç yaprakları tekinsizce titremeye başlıyor."
+          ]
+        }
+      ]
+    }
+  ]
+}

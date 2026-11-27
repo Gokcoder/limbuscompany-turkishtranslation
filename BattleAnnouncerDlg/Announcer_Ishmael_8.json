@@ -1,0 +1,120 @@
+{
+  "dataList": [
+    {
+      "id": "announcer_cheer_8_1",
+      "dlg": "Pekâlâ, doğrudan yüzleşelim. Bu ufak dalgalanmanın üstesinden geliriz!"
+    },
+    {
+      "id": "announcer_cheer_8_2",
+      "dlg": "Yolumuz açık diyebilirim. Rüzgâr da hafif esiyor."
+    },
+    {
+      "id": "announcer_specialcheer_8_1",
+      "dlg": "Vay canına, darmadağın oluyoruz. Bunun iyi bir plan olduğundan emin misiniz?"
+    },
+    {
+      "id": "announcer_specialcheer_8_2",
+      "dlg": "Şey... Söz bana düşmez biliyorum ama bence gemiyi geri çevirsek iyi olur."
+    },
+    {
+      "id": "announcer_enemy_break_8_1",
+      "dlg": "Şuradaki, fırtınadaki şamandıra gibi sallanan var ya. Bir numaralı hedefimiz o.... İşini bitirelim."
+    },
+    {
+      "id": "announcer_ally_break_8_1",
+      "dlg": "Ah... Bazı müttefiklerimizin ilgilenilmeye ihtiyacı var, yönetici."
+    },
+    {
+      "id": "announcer_killenemy_8_1",
+      "dlg": "Başarılı bir avdı. Saldırıyı sürdürelim ve bu avı bitirelim."
+    },
+    {
+      "id": "announcer_ally_dead_8_1",
+      "dlg": "Haah... Yönetici, saati çevirme vakti geldi."
+    },
+    {
+      "id": "announcer_enemy_adv_8_1",
+      "dlg": "Böyle devam edersek hepimiz alabora olacağız! Anlıyor musunuz?"
+    },
+    {
+      "id": "announcer_ally_advex_8_1",
+      "dlg": "Hah. Vay be. Görünüşe göre bir şekilde başaracağız... Bastırmaya devam edelim."
+    },
+    {
+      "id": "announcer_danger_8_1",
+      "dlg": "Son şans. İyi düşünün... Pişman olacağınız bir şey yapmayın."
+    },
+    {
+      "id": "announcer_enemy_specialskill_8_1",
+      "dlg": "Yer sarsılıyor... Tıpkı vurmadan önce güç toplayan Dalgalar gibi..."
+    },
+    {
+      "id": "announcer_enemy_specialgimmick_8_1",
+      "dlg": "Bunun kokusu tıpkı... Dalgalar vurmadan önceki gibi."
+    },
+    {
+      "id": "announcer_advatk_physical_8_1",
+      "dlg": "Bu etkili oldu. Neyin işe yaradığını aklımızda tutmaya çalışalım."
+    },
+    {
+      "id": "announcer_disadvatk_physical_8_1",
+      "dlg": "... Bakın, o... Şey. Boş verin..."
+    },
+    {
+      "id": "announcer_advatk_attr_8_1",
+      "dlg": "Kusursuz bir emir...! Düşmanı açık bir kitap gibi okuyorsunuz."
+    },
+    {
+      "id": "announcer_disadvatk_attr_8_1",
+      "dlg": "Şey... Eminim kendi sebepleriniz vardır ama ne olabilecekleri konusunda pek fikrim yok..."
+    },
+    {
+      "id": "announcer_enemy_specialbuff_8_1",
+      "dlg": "Oldukça... dinç görünüyorlar. Belki de onları canlandıracak bir şey almışlardır."
+    },
+    {
+      "id": "announcer_enemy_specialdebuff_8_1",
+      "dlg": "... Heh, suratlarına bakın. Sanki bir şey onları çürümüş mürekkebe bulamış gibi. İyi iş."
+    },
+    {
+      "id": "announcer_ally_specialbuff_8_1",
+      "dlg": "Herkes enerjik görünüyor. Hadi gidip işlerini bitirelim."
+    },
+    {
+      "id": "announcer_ally_specialdebuff_8_1",
+      "dlg": "Hm... Ne yaptılar bilmiyorum ama herkesin yüzünde berbat bir... hm. Biraz savunmada kalalım."
+    },
+    {
+      "id": "announcer_enemy_destroy_8_1",
+      "dlg": "Parça kırıldı! İyi iş. Bir geminin direğini kırmak gibiydi."
+    },
+    {
+      "id": "announcer_enemy_destroy_8_2",
+      "dlg": "Bir parçayı kırdığınıza göre işler biraz daha kolaylaşacak."
+    },
+    {
+      "id": "announcer_round_takebigdmg_8_1",
+      "dlg": "Ah...! Beklediğimden daha sertti."
+    },
+    {
+      "id": "announcer_round_takebigdmg_8_2",
+      "dlg": "Az önceki Dalgalar müttefiklerimizden birini ağır yaraladı. Bununla ilgili bir şey yapmalısınız..."
+    },
+    {
+      "id": "announcer_round_givebigdmg_8_1",
+      "dlg": "Ooh...! Ah, şey... Öhöm. Harika bir vuruş."
+    },
+    {
+      "id": "announcer_round_givebigdmg_8_2",
+      "dlg": "Etkileyici bir savaş maharetiydi. Bu gidişle hiçbir Balina erişemeyeceğimiz yerde kalmaz."
+    },
+    {
+      "id": "announcer_multikillenemy_8_1",
+      "dlg": "Bütün bunlar... tek bir vuruşla mı...?"
+    },
+    {
+      "id": "announcer_equip_8_1",
+      "dlg": "Cidden mi yani? İşten hemen sonra mı...? Gerçi bir maceranın rotacısı olmaktan nefret ettiğim de söylenemez."
+    }
+  ]
+}

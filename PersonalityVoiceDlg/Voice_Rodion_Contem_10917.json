@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10917_1",
+      "desc": "Identity Edinme",
+      "dlg": "Omuz dikişleri biraz fazla sarkmış... kol etekleri bir karış kısa kalmış. Yakandan sarkan o gevşek ipliği de kesip alsak çok daha temiz durur.\nFuhu~ Bu müşteride epey iş var. Ee, önce hangi kısmın tadilatını yaptırmak istersin?"
+    },
+    {
+      "id": "lobby_morning_10917_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Ah, ışık sonunda ön kapıya ulaştı—Two-piece çekilmiş olmalı. Bu da demek oluyor ki... dükkânı açmamı dört gözle bekleyen tüm Noir müşterileri birazdan buraya akın edecek.\n... Noir'lar yabancılardan pek hoşlanmaz. İhtiyacın olanı al ve fırsatın varken yoluna devam et."
+    },
+    {
+      "id": "lobby_noon_10917_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Güneş bu saatte özellikle yumuşak hissediliyor. Saçlarımı ve omuzlarımı öylesine tatlı tatlı ısıtıyor ki gözlerimi zor açık tutuyorum...\nDikkat etmezsem uyuklayıp dükkâna birilerinin geldiğini bile unutabilirim."
+    },
+    {
+      "id": "lobby_night_10917_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Bu sezonun randevuları çoktan doldu. Hâlâ bir yırtığı yamayabilir ya da basit bir şey dikebilirim ama... kaliteli kumaş peşindeysen beklemeyi göze alman gerekecek.\nBurada ikinci sınıf iplikten başka pek bir şey kalmadı; ne kadar usta olursan ol, ondan zarif ve şık kumaşlar çıkaramazsın."
+    },
+    {
+      "id": "smalltalk_10917_1",
+      "desc": "Sohbet #1",
+      "dlg": "Gördüğün üzere, tesadüfen girdiğin bu yer diğer mağazalara hiç benzemez. Burası bir sergi alanı değil, bitmiş parçaların satıldığı bir yer de değil. Burada, sessizce oturup yamadığım kumaşları satıyorum. Sökülmeye dayanıklı, sağlam bir kumaş ister misin? Yok eğer zevkine uymazsa, şekil verilmeye hazır daha hafif, ekose bir kumaş da bulabilirim sana."
+    },
+    {
+      "id": "smalltalk_10917_2",
+      "desc": "Sohbet #2",
+      "dlg": "Bazı iplikler çözülemeyecek kadar düğümlenmiş. Bazılarıysa araya makası sokacak yer kalmayacak kadar sıkışmış. Bu mağaza, kimsenin kırpmaya zahmet etmediği gevşek uçlarla ve tiftiklerle dolu. Ne zaman birini görsem, elim makasa gidiyor... O gevşek uç her neyse artık."
+    },
+    {
+      "id": "smalltalk_10917_3",
+      "desc": "Sohbet #3",
+      "dlg": "Altın Reçine'den sızan ışık şu günlerde daha fazla mürit çekmeye başladı. Le Noir'ın o sert Sesi'nin verebildiğinden daha fazlasına mı ihtiyaç duydular acaba...?\nGerçi, parmakların soğuktan donarken hiçbir şey güneş ışığı kadar sıcak ve rahatlatıcı gelmez."
+    },
+    {
+      "id": "smalltalk_10917_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Ah, o kırmızılıların haberlerini duydum. *kıkırdar* İçlerini diktikleri iplik öylesine göze batan bir kızıl ki niyetleri dışarıdan bile belli oluyor... bundan daha bariz olamazdı herhâlde.\nEr ya da geç beni kesip biçmeye gelecekler—Altın Kumaş'ıma göz diktiler, hem makasımın yaratabileceği tüm o giysilerden ne kadar korktuklarını fark etmemek için aptal olmam gerekir."
+    },
+    {
+      "id": "smalltalk_10917_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Grand Magasin içindeki her bir giysiye giren kumaş—ister arzulansın ister nefret edilsin—tek bir iplikle başlar. İpliği temin et, gerisini tamamlamak için tek ihtiyacımız olan bir çivi. Ve elbette benim makas bıçaklarım."
+    },
+    {
+      "id": "neglect_10917_1",
+      "desc": "Bekleme",
+      "dlg": "... İşte, bitti gitti. Özenli bir sürfile dikişi attım. Kenarı uzun bir süre daha sökülmez."
+    },
+    {
+      "id": "gacksung_10917_1",
+      "desc": "Uptie",
+      "dlg": "Yırtılmış ya da yanmış—kusurlu olanı bana getir, parmaklarımla onu yeniden bütün kılayım. Henüz doğmamış olanları bile... ve uykuya dalanları."
+    },
+    {
+      "id": "formation_10917_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Gözlerinde o <i>kırt-kırt!</i> kesme arzusunu görebiliyorum. Neye makas vurmamı istediğini söylesene?"
+    },
+    {
+      "id": "battleentry_10917_1",
+      "desc": "Aşama Girişi",
+      "dlg": "Kesilip atılmaya hazır mısın?"
+    },
+    {
+      "id": "battle_select_10917_1",
+      "desc": "Savaşta Seçilme",
+      "dlg": "... Dikişi kolaylaştırmak için şunun üzerine hangi kumaş yamasını koysam?"
+    },
+    {
+      "id": "battle_endcommand_10917_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "İplikten iğneye."
+    },
+    {
+      "id": "battle_enemy_break_10917_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Dokusu boyunca kesip at..."
+    },
+    {
+      "id": "battle_break_10917_1",
+      "desc": "Stagger Durumu",
+      "dlg": "... Hayat tek bir ipliğe bağlı."
+    },
+    {
+      "id": "battle_kill_10917_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "... dikişi tamamlamak için."
+    },
+    {
+      "id": "battle_dead_10917_1",
+      "desc": "Ölüm",
+      "dlg": "Demek şimdi her şey sökülüyor... son ipliğine kadar..."
+    },
+    {
+      "id": "choice_success_p_10917_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Söylemiştim, değil mi? Bir kumaşı düzgünce katladım mı, öyle kolay kolay sökülmez."
+    },
+    {
+      "id": "choice_fail_n_10917_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Görünüşe göre kalıp oturmamış. Birkaç tadilat yapmam gerekecek."
+    },
+    {
+      "id": "battle_clear_10917_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Pek yaygara koparmadan sessizce gittin. Demek kesilip atılmaya gerçekten hazırmışsın, hı?\nGeride bıraktığın parçalara gelince... Hım, tabii. Onları güzelce, tertemiz birleştirip dikerim.\nNoir'lar buna bayılacaktır."
+    },
+    {
+      "id": "battle_clear_ex_10917_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Kumaş yakışacak şekilde kesildi, iğneye de iplik geçirildi... Şimdi geriye sadece yerine dikmek, kenarlarına sürfile çekmek ve bitişi gizli dikişle kapatmak kaldı.\nBaşka bir şeyin tadilatına ihtiyacın olursa yine gelip beni bul. Ama bir dahaki sefere... daha fazla göz küresi isterim, tamam mı?"
+    },
+    {
+      "id": "battle_defeat_10917_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "... Epey iyisin. Beni kesip attığına göre, Noir'ların kumaşlarımı bir daha temin etme ihtimalini de ortadan kaldırdın.\nO gözlerin böylesine şiddetli bir nabza tanık oldu... O yüzden eminim... benden geriye ne kaldıysa onu iyi değerlendireceksin."
+    }
+  ]
+}

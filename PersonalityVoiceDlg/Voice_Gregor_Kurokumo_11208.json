@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_11208_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Vay be, bu şarap bayağı iyiymiş~ Bir şişe daha lütfen... Heheheh."
+    },
+    {
+      "id": "lobby_morning_11208_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Akşamdan kalmalık mı? Ne akşamdan kalmalığı~? Hiç ayılmadığım sürece bütün gün keyfim yerinde olur, ha? Ne dersin?"
+    },
+    {
+      "id": "lobby_noon_11208_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Hadi ama, bugün izinlisin, değil mi? İzin gününde gündüz vakti içmek serbesttir! Gel şuraya, otur. Pardon! Buraya bir çift yemek çubuğuyla bir tek kadeh alabilir miyiz?"
+    },
+    {
+      "id": "lobby_night_11208_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Ihh... Geceleri dışarısı bayağı gürültülü oluyor, ha?\nAh, selam! Dışarıda her şey yolunda mı? O zaman gel de bana katıl~ Sana bir içki ısmarlayalı epey oldu, değil mi?"
+    },
+    {
+      "id": "smalltalk_11208_1",
+      "desc": "Sohbet #1",
+      "dlg": "Bir Syndicate üyesi olmanın pek bir olayı yok~ Sadece söyleneni yap ve söyleneni öldür! Bunu yapmaya devam et, kendine birkaç adam bul, falan filan. Ne demek istediğimi anlıyor musun?"
+    },
+    {
+      "id": "smalltalk_11208_2",
+      "desc": "Sohbet #2",
+      "dlg": "Ha, şu, şey... Blade Rummage... yok. Blunder Lineage... mıydı neydi?\nHı, bu gece onlara mı saldırıyoruz? Peh... zaman ne çabuk geçiyor, değil mi?"
+    },
+    {
+      "id": "smalltalk_11208_3",
+      "desc": "Sohbet #3",
+      "dlg": "Hey, hey! Gerçekten savaş öncesi bir yudum içmeden mi savaşa gireceksin? Hadi ama, büyük dövüşten önce bir kâse içki paylaşıp biraz ekip ruhu oluşturalım! Oraya kupkuru gitmene gönlüm el vermez, değil mi?"
+    },
+    {
+      "id": "smalltalk_11208_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Anladım. Demek S Corp.'tan gelen serseriler bunlarmış?\nÇocuklar hazır mı? Güzel, kimin bölgesine bastıklarını hatırlatalım şunlara. Saldırın!"
+    },
+    {
+      "id": "smalltalk_11208_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Cidden hâlâ zil zurna sarhoş musun? Ben ne dedim? Her zaman ne derim? İçmen gereken yerde iç, ayılman gereken yerde ayıl.\nHah... Kısa keseceğim. Her zamanki işinin iki katını çıkar, kızmayayım. Hadi, yürü!"
+    },
+    {
+      "id": "neglect_11208_1",
+      "desc": "Boşta",
+      "dlg": "Hımm~ Vay be, şimdiden ayılmaya başladım bile. Önden başlasam senin için sakıncası yoktur, değil mi?"
+    },
+    {
+      "id": "gacksung_11208_1",
+      "desc": "Uptie",
+      "dlg": "Ooh... Zihnim hiç olmadığı kadar berrak dostum. Bir de şu enfes sigarayla...\nOrtalığı dağıtmaya... fiziksel olarak en iyi formumdayım diyebilirim."
+    },
+    {
+      "id": "formation_11208_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Ha? Çıkıyor muyuz? Şimdi mi?"
+    },
+    {
+      "id": "battleentry_11208_1",
+      "desc": "Aşamaya Giriş",
+      "dlg": "Öhöm, hah! Tamam, şimdi tamamen ayıldım!"
+    },
+    {
+      "id": "battle_select_11208_1",
+      "desc": "Savaşta İncelendi",
+      "dlg": "Dedim ya, hem konuşup hem dövüşmem! ... Eee, ne var?"
+    },
+    {
+      "id": "battle_endcommand_11208_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Tek seferde!"
+    },
+    {
+      "id": "battle_enemy_break_11208_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Neyin var, niye böyle yalpalamaya başladın?"
+    },
+    {
+      "id": "battle_break_11208_1",
+      "desc": "Stagger'landı",
+      "dlg": "Ah..."
+    },
+    {
+      "id": "battle_kill_11208_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Amma hayal kırıklığıymış be."
+    },
+    {
+      "id": "battle_dead_11208_1",
+      "desc": "Ölüm",
+      "dlg": "Son düşüncem... gerçekten de... evde bıraktığım... o içki mi olacak...?"
+    },
+    {
+      "id": "choice_success_p_11208_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Aa! Hey, işe yaradı! Ödül alacak mıyım?"
+    },
+    {
+      "id": "choice_fail_n_11208_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Kusura bakma, benim hatam... Elim biraz titriyor da, bilirsin~"
+    },
+    {
+      "id": "battle_clear_11208_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Eh, en azından tam bir felaket değildi...\nBeyler. Evet, size diyorum. Gerçekten, cidden elinizden gelenin en iyisi bu muydu?"
+    },
+    {
+      "id": "battle_clear_ex_11208_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Hım~ İşte buna tatmin edici bir sonuç derim! Harika, o zaman bu akşam ekipçe içme gecesi! Patrik'in kartını alıp dönene kadar bekleyin.\nHiçbirinizin bunu pas geçmesine izin yok, anlaşıldı mı?"
+    },
+    {
+      "id": "battle_defeat_11208_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "... Bu gece kimseye akşam yemeği yok. Ofise dönüp hazırda bekleyin çünkü hepinize iyi bir ders vereceğim. Gününü görmeye hazır olun, sizi işe yaramaz herifler...!"
+    }
+  ]
+}

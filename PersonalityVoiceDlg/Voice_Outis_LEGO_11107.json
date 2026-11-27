@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_11107_1",
+      "desc": "Identity Edinme",
+      "dlg": "Ateş hattıma girmeyin. Tabii Şeytan'ın Kurşunu'nun hedefi olmak istemiyorsanız."
+    },
+    {
+      "id": "lobby_morning_11107_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Bu sabahın dinginliğine pek alışmayın. Az sonra başıboş bir kurşun, bir muhafaza ünitesinin camlarını tuzla buz edecektir."
+    },
+    {
+      "id": "lobby_noon_11107_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Görünüşe göre diğer departmanlar yaralarını ve berelerini madalya gibi taşıyor. Son derece anlamsız bir gösteriş. Bizim departmanımızda... yalnızca hayatta kalmak bile fazlasıyla yeterli bir ödüldür."
+    },
+    {
+      "id": "lobby_night_11107_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Işıklar sönerse tam teyakkuzda olmalıyız. O şey... nişangâhından bizi izliyor olmalı. Karanlıkta bile."
+    },
+    {
+      "id": "smalltalk_11107_1",
+      "desc": "Sohbet #1",
+      "dlg": "Yerimi burada bulmasaydım, belki de başka bir Wing'in askeri olurdum.\\nTüm personel dehşet içinde kaçışmaya başladığında, namlusu kıpkırmızı parlayan silahımı sıkıca kavradım ve kimyasal dumanın kasvetli karanlığında hedefimi aradım."
+    },
+    {
+      "id": "smalltalk_11107_2",
+      "desc": "Sohbet #2",
+      "dlg": "Eğitim Ekibi Kaptanı olarak tek bir tavsiyem var. Burada insan aklına ASLA güvenmemelisiniz. Benimkine bile."
+    },
+    {
+      "id": "smalltalk_11107_3",
+      "desc": "Sohbet #3",
+      "dlg": "Ekibimden bazıları bana bir kahramanmışım gibi hayranlık duyuyor. Bazıları ise soğukkanlı bir katil olduğumu düşünüp benden korkuyor. Gülünç, değil mi? Tek yaptığım yöneticinin emirlerini harfiyen yerine getirmekti."
+    },
+    {
+      "id": "smalltalk_11107_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Eskiden öldürdüğüm şeylerin... 'tanımı' konusunda tereddüt ederdim. Çünkü hedeflerimi belli şekillerde tanımlayacak olursam... kurşunun kalplerini delip kafataslarını parçalayacağı düşüncesi nişan almamı sarsardı...\\nBu yüzden danışmak için Bayan Hod'un yanına gittim. Orada hepsinin yalnızca... birer hedef olduğunu kavradım. Ne bir eksik, ne bir fazla."
+    },
+    {
+      "id": "smalltalk_11107_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Evet, farkındayım. Bu şarjörün en dibinde üzerinde adımın yazılı olduğu bir kurşun bekliyor. Beni acısız bir kesinlikle yere serecek.\\n... Tıpkı nişangâhıma aldığım herkese yaptığım gibi."
+    },
+    {
+      "id": "neglect_11107_1",
+      "desc": "Bekleme",
+      "dlg": "Bu kurşunun da vergiye tabi olup olmadığını merak ediyor insan. Bir Abnormality tarafından üretildiği için istisna mı sayılıyor? Yoksa Lobotomy Corporation her hâlükârda bunun için de vergi ödüyor mu?"
+    },
+    {
+      "id": "gacksung_11107_1",
+      "desc": "Uptie Ediliyor",
+      "dlg": "Bana o sözleşmeyi sunduğu günü hatırlıyorum."
+    },
+    {
+      "id": "formation_11107_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Her zaman hazırım."
+    },
+    {
+      "id": "battleentry_11107_1",
+      "desc": "Aşamaya Giriş",
+      "dlg": "Kovanların yere düşme vakti geldi."
+    },
+    {
+      "id": "battle_select_11107_1",
+      "desc": "Savaşta Seçildiğinde",
+      "dlg": "Nişangâhımdalar. Emrinizi çabuk bildirin."
+    },
+    {
+      "id": "battle_endcommand_11107_1",
+      "desc": "Saldırı Başlatılıyor",
+      "dlg": "Kusursuz atış için."
+    },
+    {
+      "id": "battle_enemy_break_11107_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Tam isabet."
+    },
+    {
+      "id": "battle_break_11107_1",
+      "desc": "Stagger Olunduğunda",
+      "dlg": "Ah..."
+    },
+    {
+      "id": "battle_kill_11107_1",
+      "desc": "Düşman Öldürüldüğünde",
+      "dlg": "Endişelenme. Hiç acı çekmeyeceksin."
+    },
+    {
+      "id": "battle_dead_11107_1",
+      "desc": "Ölüm",
+      "dlg": "... Sözleşme burada sona ermeyecek..."
+    },
+    {
+      "id": "choice_success_p_11107_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Elbette. Bu kurşunlar asla şaşmaz."
+    },
+    {
+      "id": "choice_fail_n_11107_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Siz ıskalanmış bir atış görseniz de ben bir kaçınılmazlık görüyorum. Zira sözleşmenin doğası budur."
+    },
+    {
+      "id": "battle_clear_11107_1",
+      "desc": "Zafer Nidaları",
+      "dlg": "Kurşunlar yenilenmeye devam edecek, ben de tetiği çekmeye devam edeceğim."
+    },
+    {
+      "id": "battle_clear_ex_11107_1",
+      "desc": "Ek Koşullar Sağlandığında",
+      "dlg": "Yönetici ateş etmemi emrederse... kurşun hedefi delip geçecektir. Nerede olursa olsun, ne olursa olsun ya da kim olursa olsun. Hatta... sevdiklerim bile olsa."
+    },
+    {
+      "id": "battle_defeat_11107_1",
+      "desc": "Yenilgi Sözü",
+      "dlg": "Belki de nişangâhımda hâlâ bir nebze tereddüt kalmıştı."
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "dataList": [
+    {
+      "id": "announcer_cheer_32_1",
+      "dlg": "Bugünü de adaleti yerine getirdiğimiz bir gün yapalım! Şimdi hep beraber~ <i>Arcana... Beats!</i>"
+    },
+    {
+      "id": "announcer_cheer_32_2",
+      "dlg": "Major... hım, hayır. Sanırım Minor Arcana'lar kadar güçlüler? Yine de dikkatli olun. Minor Arcana'lar bile beklenenden güçlü olabiliyor. Sizi destekliyorum!"
+    },
+    {
+      "id": "announcer_specialcheer_32_1",
+      "dlg": "Durun! Bu gidişle hepiniz Arcana tarafından aşındırılacaksınız... Yeter, çıkın buradan! Ben— Y-yani... Iıh, burada gerçekten yapabileceğim hiçbir şey yok mu...?"
+    },
+    {
+      "id": "announcer_specialcheer_32_2",
+      "dlg": "Iıh... Yalan söylemeyeceğim, durum pek iyi görünmüyor. Ama siz pes etmediğiniz sürece adalet ne olursa olsun kötülüğe karşı zafer kazanacaktır...!"
+    },
+    {
+      "id": "announcer_enemy_break_32_1",
+      "dlg": "Bunu başarabileceğinizi biliyordum! Bu kötüleri yenmek çocuk oyuncağı olacak!"
+    },
+    {
+      "id": "announcer_ally_break_32_1",
+      "dlg": "Hayır... Bu gidişle Arcana'lar onları ele geçirecek... Dostları olarak onları korumalısınız!"
+    },
+    {
+      "id": "announcer_killenemy_32_1",
+      "dlg": "Harika iş! Ha? Ne demek istiyorsun? Kötüleri öldürmeden adaleti sağlayamazsın, değil mi? Onlar için üzülmeye hiç gerek yok."
+    },
+    {
+      "id": "announcer_ally_dead_32_1",
+      "dlg": "Y-yine yutuldu... ama o kadar çok çabalıyordum ki... Neden hep böyle oluyor?"
+    },
+    {
+      "id": "announcer_enemy_adv_32_1",
+      "dlg": "Ama... hiç kaçmadığımız sürece adaletin galip gelmesi gerekmiyor muydu...? Ben de... eninde sonunda herkes gibiyim, öyle mi? O zaman... ben ne işe... yarıyorum ki...?"
+    },
+    {
+      "id": "announcer_ally_adv_32_1",
+      "dlg": "Heh heh, sevginin ezici gücüyle tüm Arcana'ların arındırılacağı artık gün gibi ortada! Hadi ama, size çok büyük yardımım dokundu, değil mi?"
+    },
+    {
+      "id": "announcer_ally_advex_32_1",
+      "dlg": "Oh be... kıl payı kurtulduk. Bir anlığına başaramayacağız diye endişelenmiştim...\\nAma hep birlikte tek yürek olup üstesinden geldik! Çok teşekkürler, millet!"
+    },
+    {
+      "id": "announcer_danger_32_1",
+      "dlg": "Arcana'ların son Spread'i kaldı. Şimdiye kadar iyi idare ettik ama kader son anda oyunbozanlık yapmayı sever... Sonuna kadar dikkatimizi elden bırakmayalım!"
+    },
+    {
+      "id": "announcer_enemy_specialskill_32_1",
+      "dlg": "Seviyeler yükseliyor... Olamaz, başından beri Major Arcana mıydılar? Hissedebiliyorum, bir sonraki saldırı yıkıcı olacak...!"
+    },
+    {
+      "id": "announcer_enemy_specialgimmick_32_1",
+      "dlg": "Iıh... Senpai'lerim gibi karmaşık işlerde pek iyi değilim, bu yüzden burada size pek yardımcı olamıyorum ama... Onların buldukları ipuçlarını gözden geçirerek bir çözüm bulmaya çalışacaklarını biliyorum. Belki siz de öyle yapmalısınız?"
+    },
+    {
+      "id": "announcer_advatk_physical_32_1",
+      "dlg": "Başardınız! Hehe~ Ben de aynısını yapardım!"
+    },
+    {
+      "id": "announcer_disadvatk_physical_32_1",
+      "dlg": "Mm... Sanırım bu işe yaramıyor... Belki de sadece daha fazla sevgi gücüne ihtiyacınız vardır?"
+    },
+    {
+      "id": "announcer_advatk_attr_32_1",
+      "dlg": "Kaderin çağrısını hissedebiliyorum! Kesinlikle doğru saldırı türünü seçtiniz!"
+    },
+    {
+      "id": "announcer_disadvatk_attr_32_1",
+      "dlg": "Eeh...? Bu... bir işe yaradı mı bilmiyorum...? Of, keşke senpai'lerim burada olup bize yardım etseydi! O-orada neyin yanlış gittiğini bilmiyorum ama... belki daha sert vurmayı denemelisiniz?"
+    },
+    {
+      "id": "announcer_enemy_specialbuff_32_1",
+      "dlg": "O Arcana Spread'i güçlü bir telkinle büyülenmiş olmalı. Dikkat edin!"
+    },
+    {
+      "id": "announcer_enemy_specialdebuff_32_1",
+      "dlg": "Tersine mi dönmüş...? Öyle olmalı. Kötülerin de böyle bir durumu beklediğini hiç sanmıyorum. Şimdi tam sırası!"
+    },
+    {
+      "id": "announcer_ally_specialbuff_32_1",
+      "dlg": "Bunu hissediyor musunuz? Herkese yardım etmek için az önce bir büyü söyledim... Ah! Görünüşe göre işe yarıyor. Hadi savaşalım!"
+    },
+    {
+      "id": "announcer_ally_specialdebuff_32_1",
+      "dlg": "Neler... oluyor? Hepiniz biraz moralsiz görünüyorsunuz... Sakın kendi aranızda kavga ettiğinizi söylemeyin...? Hayır, dostlar kavga etmemeli..."
+    },
+    {
+      "id": "announcer_enemy_destroy_32_1",
+      "dlg": "Spread'in merkezindeki Arcanum'u yok ettiniz! Artık zayıflamaya başlayacak... harika!"
+    },
+    {
+      "id": "announcer_enemy_destroy_32_2",
+      "dlg": "O parçayı kırarak kötüleri zor durumda bıraktınız! Topyekûn saldırı zamanı! Hadi gidelim, sevgi ve adalet adına...!"
+    },
+    {
+      "id": "announcer_round_takebigdmg_32_1",
+      "dlg": "Iıh... İyi... misiniz? O saldırı sanki tüm mekânı sarstı— Size isabet mi etti? Hah... B-bir şey değil! Başımızı dik tutup devam edelim!"
+    },
+    {
+      "id": "announcer_round_takebigdmg_32_2",
+      "dlg": "Arcana'lar beklediğimden çok daha çetin ama... ezici kötülere karşı mücadele etmek Magical Girl'lerin kaderidir! Moralinizi bozmayın!"
+    },
+    {
+      "id": "announcer_round_givebigdmg_32_1",
+      "dlg": "Bu şahaneydi! Sevgi ve ışık gücünüz, karanlığın kötücül Arcana'sına karşı zafer kazandı! Artık zafer an meselesi!"
+    },
+    {
+      "id": "announcer_round_givebigdmg_32_2",
+      "dlg": "Biliyor musunuz, biz Magical Girl'lerin her zaman daha fazla kişiye ihtiyacı oluyor, yani... sizin için de uygunsa bize yardım edebilir misiniz... Ah, boş verin. 'Seçim' olmadan bu mümkün değil, o yüzden benim elimde olan bir şey değil... Şey, bu biraz üzücü, değil mi?"
+    },
+    {
+      "id": "announcer_multikillenemy_32_1",
+      "dlg": "Hehe, bu neredeyse benim Arcana Slave'im kadar güçlüydü! Tek seferde birden fazla kötüyü yok eden süper güçlü bir saldırı... işte gerçek bir nihai hamle budur, harika! Acaba ben de bunu yaparken bu kadar havalı görünüyor muyumdur?"
+    },
+    {
+      "id": "announcer_battle_win_32_1",
+      "dlg": "Bir kötü daha~ Alt edildi! Yine harika bir performans sergilediniz, millet! Yarın da beni çağıracağınıza söz verin, tamam mı? Fuhu, dünyanın daha huzurlu bir yer hâline geldiğini görmek ne güzel bir his. Hım~ Acaba yarın da böyle sakin olur mu?"
+    },
+    {
+      "id": "announcer_battle_defeat_32_1",
+      "dlg": "Çok işe yaramazım, şu Arcana'ların bile hakkından gelemiyorum... Hayır, belki de... belki de— Belki de seçilmiş kişi olan ben orada olmadığım içindir...? Keşke orada olsaydım..."
+    },
+    {
+      "id": "announcer_equip_32_1",
+      "dlg": "Sevgi ve Adalet adına~ İşte Magical Girl geliyor! Arcana'larla başa çıkmak için yardıma ihtiyacınız olursa tam buradayım! Adalet'in gücü, birlikte çalıştıkça daha da büyür! Hadi başlayalım!"
+    }
+  ]
+}

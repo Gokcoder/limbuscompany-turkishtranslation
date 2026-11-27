@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10804_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Ishmael konuşuyor. Yardımcı olabileceğim bir şey var mı?"
+    },
+    {
+      "id": "lobby_morning_10804_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Ah, sabah rutinimi… yapıyordum. Karşımıza çıkacaklar için vücudumu ısıtmam gerekiyor."
+    },
+    {
+      "id": "lobby_noon_10804_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Her zaman dengeli beslenmeye özen gösteririm. Gerçek profesyoneller yemek seçmez."
+    },
+    {
+      "id": "lobby_night_10804_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Sorunsuz bir gün geçirdiniz mi, Yönetici? Görünüşe göre nihayet dinlenebileceğim."
+    },
+    {
+      "id": "smalltalk_10804_1",
+      "desc": "Sohbet #1",
+      "dlg": "Verimli görev planlaması ve keşif konusunda herkesten daha çok şey bilirim."
+    },
+    {
+      "id": "smalltalk_10804_2",
+      "desc": "Sohbet #2",
+      "dlg": "Bir yöneticinin sahip olması gereken temel niteliklerden biri, ekibinin en iyi üyelerinden yararlanabilme becerisidir."
+    },
+    {
+      "id": "smalltalk_10804_3",
+      "desc": "Sohbet #3",
+      "dlg": "Görevleri yürütürken, malum birileri gibi hiç düşünmeden ileri atılmaktan daha kötü bir şey yoktur. Her değişkeni önceden öngörmeniz gerekir."
+    },
+    {
+      "id": "smalltalk_10804_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Biliyorum—bazen ön planlama konusunda takıntılı olabildiğimi biliyorum.\\nAncak kendimi savunmak gerekirse, küçük bir hatanın bile uyumsuzluğa ve bunun sonucunda tamamen yok olmaya yol açabileceğinin gayet farkında olmalısınız."
+    },
+    {
+      "id": "smalltalk_10804_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Bazen… yetenekleriniz bana güven veriyor, Yönetici. Ama aynı zamanda içimde boş bir his bırakıyor.\\nEski takım arkadaşlarımı düşününce—onlara düzgün bir cenaze töreni bile yapılamadı…"
+    },
+    {
+      "id": "gacksung_10804_1",
+      "desc": "Uptie",
+      "dlg": "Terfi mi? Evet, bundan haberim vardı. …Sanırım size biraz teşekkür borçluyum."
+    },
+    {
+      "id": "neglect_10804_1",
+      "desc": "Boşta",
+      "dlg": "Of… Yine diğerlerinin arkasını toplamaya mı gittiniz?"
+    },
+    {
+      "id": "formation_10804_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Görev onaylandı, şimdi beklemedeyim."
+    },
+    {
+      "id": "battleentry_10804_1",
+      "desc": "Aşama Girişi",
+      "dlg": "Hazırlıklar tamamlandı. Emir bekleniyor."
+    },
+    {
+      "id": "battle_select_10804_1",
+      "desc": "Savaşta Seçildiğinde",
+      "dlg": "…Anlaşıldı."
+    },
+    {
+      "id": "battle_endcommand_10804_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Hedefle çatışmaya giriliyor."
+    },
+    {
+      "id": "battle_enemy_break_10804_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Hedef etkisiz hale getirildi."
+    },
+    {
+      "id": "battle_break_10804_1",
+      "desc": "Stagger Oldu",
+      "dlg": "Ah!"
+    },
+    {
+      "id": "battle_kill_10804_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Hedef imhası doğrulandı."
+    },
+    {
+      "id": "battle_allydead_10804_1",
+      "desc": "Müttefik Ölümü",
+      "dlg": "…Sıhhiye, bizim bir sağlık ekibimiz yok muydu?"
+    },
+    {
+      "id": "choice_success_p_10804_1",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Öhöm, her şeyin yolunda olduğunu bildiriyorum."
+    },
+    {
+      "id": "choice_fail_n_10804_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Görev durumu… başarısız."
+    },
+    {
+      "id": "battle_clear_10804_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Görev tamamlandı. Prosedür gereği üsse dönülüyor. Tamam."
+    },
+    {
+      "id": "battle_clear_ex_10804_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Bu bana bir madalya kazandırabilir… Ah, bu yayını dikkate almayın! Görev tamamlandı. I-Ishmael, tamam!"
+    },
+    {
+      "id": "battle_defeat_10804_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Yöntemim kusursuzdu. Başarısız olmamızın nedenini arıyorsanız, lütfen başka yerde arayın."
+    }
+  ]
+}

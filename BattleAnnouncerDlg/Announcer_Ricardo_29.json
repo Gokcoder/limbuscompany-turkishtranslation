@@ -1,0 +1,134 @@
+{
+  "dataList": [
+    {
+      "id": "announcer_cheer_29_1",
+      "dlg": "Ah, ne kadar ipeksi, ne kadar yumuşak... Dostum, bugün saçlarım zirvede. Yatağın ipeksi tarafından kalktığım gün hiçbir şey ters gitmez."
+    },
+    {
+      "id": "announcer_cheer_29_2",
+      "dlg": "Birinin adını İntikam Kitabı'na nasıl yazdırabildiğini aklım almıyor. Middle, kıçında parmakla dolaşanlardan değil... yani, Thumb gibi. Index gibi şifreli de takılmıyoruz... E, o zaman dertleri ne bunların?"
+    },
+    {
+      "id": "announcer_specialcheer_29_1",
+      "dlg": "İyi misin orada? Kahvaltına biri sıçmış gibi bir halin var."
+    },
+    {
+      "id": "announcer_specialcheer_29_2",
+      "dlg": "Bak, olmuyorsa olmuyordur. İnat etmeyi bırak da geri çekil, ben ya da diğer kıdemliler devreye girip halledelim şunu."
+    },
+    {
+      "id": "announcer_enemy_break_29_1",
+      "dlg": "Kendini şanslı sanıyorsan söyleyeyim, yere serilmen asıl cezan değildi."
+    },
+    {
+      "id": "announcer_ally_break_29_1",
+      "dlg": "Kahretsin, şimdiden bayıldın ha. Şimdi bu kin İntikam Kitabı'na yazılacak... Yakında intikamını alacağım."
+    },
+    {
+      "id": "announcer_killenemy_29_1",
+      "dlg": "Günahları tek bir canla ödenemeyecek kadar ağır... Tamamdır, buradaki herkesi infaz ediyoruz! Şu köşede sinmiş duran tipler de dahil!"
+    },
+    {
+      "id": "announcer_ally_dead_29_1",
+      "dlg": "Middle'a bulaşmayacaksın! Hepsini yazın, hafızanıza kazıyın ve infaz edin."
+    },
+    {
+      "id": "announcer_enemy_adv_29_1",
+      "dlg": "Middle asla unutmaz, hiçbir zaman. Bugün burada aileme yaptıkları her bir rezilliği aklıma kazıyacağım... ve bedelini ödemelerini sağlayacağım!"
+    },
+    {
+      "id": "announcer_ally_adv_29_1",
+      "dlg": "... Artık dayanamıyorum. Sıkıntıdan patlamak üzereyim; şunların işini çabuk bitirin."
+    },
+    {
+      "id": "announcer_ally_advex_29_1",
+      "dlg": "Middle asla unutmaz... Hadi ama, City'de yaşıyorsun, değil mi? Yaşadığın yere biraz daha dikkat etmeliydin. Yoksa blöf yaptığımızı mı sandın... ha?"
+    },
+    {
+      "id": "announcer_danger_29_1",
+      "dlg": "Bu sorunu senin yerine ben halledebilirdim ama... Büyük Abla'nın karışmamam yönündeki ricasına karşı gelemem. Ama... eğer bu savaşta düşecek olursan... onlara bedelini ödeteceğim. Söz veriyorum."
+    },
+    {
+      "id": "announcer_enemy_specialskill_29_1",
+      "dlg": "Ana gösteriyi nasıl kızıştıracaklarını iyi biliyorlar ha... tsk. Çocuklar, önce şu pisliğin üstüne çullanın!"
+    },
+    {
+      "id": "announcer_enemy_specialgimmick_29_1",
+      "dlg": "O da neydi be? Daha önce hiç böyle bir şey görmemiştim... City gerçekten garip saçmalıklarla dolu."
+    },
+    {
+      "id": "announcer_advatk_physical_29_1",
+      "dlg": "İşte bu be! Şimdi oldu!"
+    },
+    {
+      "id": "announcer_disadvatk_physical_29_1",
+      "dlg": "Evlat... kavgada her şey yumruktan ibaret değil. Bacakların da var, hatırladın mı? Arada tekme atmayı da unutma."
+    },
+    {
+      "id": "announcer_advatk_attr_29_1",
+      "dlg": "Az önceki o saldırı mı? Tam anlamıyla ipeksi bir şaheser."
+    },
+    {
+      "id": "announcer_disadvatk_attr_29_1",
+      "dlg": "Ağırlıksız, cazibesiz... ne kadar da kaba saba, diken gibi bir yumruk."
+    },
+    {
+      "id": "announcer_enemy_specialbuff_29_1",
+      "dlg": "Başlık 72, Bölüm 3, Sıra D, Satır 4. Tanınmayan güçlendirme prosedürlerinin kullanımıyla sağlanan araçlarla bir Middle üyesini tehdit etmek. Ceza: Ölene kadar dövülmek."
+    },
+    {
+      "id": "announcer_enemy_specialdebuff_29_1",
+      "dlg": "Ne sandın, Middle'ın intikam politikasını kuru bir tehdit mi? İntikamımızı alacaksak her şeyi yaparız."
+    },
+    {
+      "id": "announcer_ally_specialbuff_29_1",
+      "dlg": "Haah... sizler gerçekten başkasınız, biliyor musunuz? Sizi bu kadar gaza getiren neydi? Bundan sonra yapılacak Balina barbeküsü sözü mü?"
+    },
+    {
+      "id": "announcer_ally_specialdebuff_29_1",
+      "dlg": "Ne... üstündeki o garip şey de ne? Çıkar şunu. Size yerden tuhaf şeyler toplamayı bırakın dememiş miydim?"
+    },
+    {
+      "id": "announcer_enemy_destroy_29_1",
+      "dlg": "İşte buuu! Pestillerini çıkarın!"
+    },
+    {
+      "id": "announcer_enemy_destroy_29_2",
+      "dlg": "Middle'ı kızdıranların başına ne geldiğini gördünüz işte. Tamamen yok oluş."
+    },
+    {
+      "id": "announcer_round_takebigdmg_29_1",
+      "dlg": "Haha! Bu bayağı iyiydi! Kendinize eğlenceli bir rakip bulmuşsunuz çocuklar."
+    },
+    {
+      "id": "announcer_round_takebigdmg_29_2",
+      "dlg": "Umarım bundan sonra hepiniz hâlâ ayaktasınızdır. Onlara Middle'a bulaşmanın ne demek olduğunu göstermeliyiz!"
+    },
+    {
+      "id": "announcer_round_givebigdmg_29_1",
+      "dlg": "Oohh evet! Cezanın sınırlarını Başlık 13, Bölüm 2 maddelerine uydurmanın çok zekice bir yolu. Heh."
+    },
+    {
+      "id": "announcer_round_givebigdmg_29_2",
+      "dlg": "Orada harika iş çıkardınız! Şimdi işi güzelce bitirin, ben de İntikam Kitaplarınıza sınırlı üretim bir kedi çıkartması bahşedeyim!"
+    },
+    {
+      "id": "announcer_multikillenemy_29_1",
+      "dlg": "Ha ha! Oh, evet. Bu iş harika be!"
+    },
+    {
+      "id": "announcer_equip_29_1",
+      "dlg": "Aslında bizzat arbedenin ortasında olmayı tercih ederdim ama... Ben, Ricardo, Büyük Abla'nın ricasıyla artık bu görevi üstleniyorum!"
+    },
+    {
+      "id": "announcer_wait_29_1",
+      "dlg": "Siz çocukları doğudaki kıdemlilerimi görmeye götürmeliyim. Onların özgün tekniklerini tekrar görmeyi ve sizi biraz değerlendirmeden geçirmeyi çok isterim.",
+      "isHide": true
+    },
+    {
+      "id": "announcer_multikillally_29_1",
+      "dlg": "Lanet olsun… bu bana o şerefsizi hatırlattı. Bir süre önce, kuduz köpek kılıklı bir herif durup dururken güney şubemizi basıp kıdemlilerimizi sağa sola bakmadan doğramaya başladı.\\nDört bir yandaki tüm Middle o günü hâlâ hatırlıyor—ve intikamımızı alacağız... ne olursa olsun...",
+      "isHide": true
+    }
+  ]
+}

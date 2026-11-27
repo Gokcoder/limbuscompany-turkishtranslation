@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10108_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Ben Yi Sang. İlim mabedinde bulunduğunuzdan, lütfen sükûnetinizi muhafaza ediniz."
+    },
+    {
+      "id": "lobby_morning_10108_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Ah, demek güneş doğdu... Hımm. İçime bir nebze yorgunluk çöktüğünü hissediyorum. Biraz istirahat etmeliyim..."
+    },
+    {
+      "id": "lobby_noon_10108_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Azık mı arıyorsunuz...? Bu mekân dâhilinde yemek yemek memnudur. Şayet karnınız açlık hissetmeye başlarsa, şu ilerideki çıkıştan sağa dönünüz. Orada bir kafeterya bulacaksınız."
+    },
+    {
+      "id": "lobby_night_10108_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Hım. Hakikaten, buraya doğru yürürken güneşin ufkun ardına çekildiğini fark ettim. Lakin solgun ay ışığı altında irfanın daha tabii bir şekilde geldiği söylenir. Öyleyse şimdi okumaya koyulsam iyi olacak."
+    },
+    {
+      "id": "smalltalk_10108_1",
+      "desc": "Sohbet #1",
+      "dlg": "Bilgi her daim azami seviyede biriktirilmelidir. Güç uğruna yakılmaları gereken anlar... hiçbir ikaz olmaksızın zuhur eder."
+    },
+    {
+      "id": "smalltalk_10108_2",
+      "desc": "Sohbet #2",
+      "dlg": "Burada on bin yıllık bir bilgi birikimi mahfuzdur. Aşina olunmayan bir mevzuya derinden dalmak için bundan daha münasip neresi olabilir ki? Mübalağa etmeme müsaade ederseniz... Burada bir ebediyet geçirmekten başka hiçbir şey arzulamazdım."
+    },
+    {
+      "id": "smalltalk_10108_3",
+      "desc": "Sohbet #3",
+      "dlg": "Bu Dernek, gidecek yeri olmayanları da bünyesine kabul eder. İlim taliplerinin sayısı birer birer artmaktadır. Sırf öğrenme ve anlama eyleminden haz duyanların çoğalması, herkes için bir nimet değil midir?"
+    },
+    {
+      "id": "smalltalk_10108_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Yumruklar'ın bir mensubu olarak eğreti durduğumu mu söylüyorsunuz? Hım, insan merak edebilir. Yine de aralarında doğrudan bir münasebet olduğunu savunuyorum; öğrenmek ellerimle yazmaktır. Düşmanlarımı bertaraf etmek ise onları ellerimle yere sermektir. Aradaki fark hakikaten kâğıt kadar incedir."
+    },
+    {
+      "id": "smalltalk_10108_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Güçlerimi kullanmak, biriktirdiğim bilgiyi yakmak demektir... lakin buna aldırış etmiyorum. Tekrar etmenin, öğrenme sürecinin en sürükleyici kısmı olduğunun farkında mısınız?"
+    },
+    {
+      "id": "neglect_10108_1",
+      "desc": "Bekleme",
+      "dlg": "Hımm..."
+    },
+    {
+      "id": "gacksung_10108_1",
+      "desc": "Uptie",
+      "dlg": "Öyle mi... O halde tetkiklerimde rehavete kapılmamalıyım. Sebat edeceğim."
+    },
+    {
+      "id": "formation_10108_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Artık yola koyulalım."
+    },
+    {
+      "id": "battleentry_10108_1",
+      "desc": "Aşamaya Giriş",
+      "dlg": "Bilginin idrakine varmak için."
+    },
+    {
+      "id": "battle_select_10108_1",
+      "desc": "Savaşta İncelenme",
+      "dlg": "Sormak istediğiniz bir husus var mı?"
+    },
+    {
+      "id": "battle_endcommand_10108_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Izdırap, idrake giden yolu döşer!"
+    },
+    {
+      "id": "battle_enemy_break_10108_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Aydınlanmaya giden yol pek meşakkatlidir."
+    },
+    {
+      "id": "battle_break_10108_1",
+      "desc": "Stagger",
+      "dlg": "Ah..."
+    },
+    {
+      "id": "battle_kill_10108_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Bunu nihayete erdirelim."
+    },
+    {
+      "id": "battle_dead_10108_1",
+      "desc": "Ölüm",
+      "dlg": "Beni ölümden kurtaracak olan bilgiyi... unutmuş olmalıyım..."
+    },
+    {
+      "id": "choice_success_p_10108_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Kitaplarımda okuduğum üzere."
+    },
+    {
+      "id": "choice_fail_n_10108_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Hım... Kaynaklarımı yeniden gözden geçirmeliyim."
+    },
+    {
+      "id": "battle_clear_10108_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Muzaffer olduk. Lakin... bilgimdeki bu yeni boşluklar ziyadesiyle can sıkıcı. Geri dönüp kaynaklarımı tekrar gözden geçirmeliyim."
+    },
+    {
+      "id": "battle_clear_ex_10108_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "El, anahtardan daha kudretlidir. Bu idraki onlara vurarak bellettiğimden eminim. Ve... Hım. Bundan sonra ne söylemeyi planladığımı hatırlayamıyorum."
+    },
+    {
+      "id": "battle_defeat_10108_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Hayal kırıklığına uğramış olmalısınız. Görünen o ki tetkiklerim kâfi gelmedi... İrfanımda daha da derinlere inmeliyim."
+    }
+  ]
+}

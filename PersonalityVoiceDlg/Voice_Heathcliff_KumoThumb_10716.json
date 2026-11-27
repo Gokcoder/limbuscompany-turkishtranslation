@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10716_1",
+      "desc": "Identity Edinimi",
+      "dlg": "... Ama beni yanına aldı, başımı sokacak bir çatı verdi. Karnımı doyurdu. Bana şu... lanet olası inanılmaz kılıç dövüşü stilini öğretti—benim gibi aşağılık bir serserinin asla öğrenme şansı bulamayacağı türden bir şeyi.\nBunu biliyorum. Kahretsin, biliyorum ama... hayatımın geri kalanı böyle mi geçecek?"
+    },
+    {
+      "id": "lobby_morning_10716_1",
+      "desc": "Sabah Selamı",
+      "dlg": "İçeride güzelce sızmış, değil mi? Eh... 4 saat daha kalkacağını sanmam—şişelerce sert içkiyi kafaya dikersen olacağı budur. Her şeyi çarçabuk temizlemeliyim, belki akşamdan kalmalığı için pastırmalı sandviç hazırlamaya vaktim kalır...\n*iç çeker* Ne halt ediyorum ben? Geçen sefer \"kötü\" bir sandviç yüzünden beni bir güzel pataklamıştı zaten... Hiç yoktan başımı belaya sokmaya gerek yok."
+    },
+    {
+      "id": "lobby_noon_10716_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Nereye gitti bu kadın? Eğitim seansıma başlayacağını söylediği saat tam da şimdi olmalı... Yoksa o pek muhterem merkez tümeninden bir göreve mi çıktı?\n... Yok, benim düşünmemem gerek. Söylendiği gibi, o dönene kadar beklemede kalacağız anlaşılan..."
+    },
+    {
+      "id": "lobby_night_10716_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Hay lanet, güneş batıyor mu şimdiden...? Eve geç kaldım diye Usta beni köpek gibi döver herhalde... *iç çeker*"
+    },
+    {
+      "id": "smalltalk_10716_1",
+      "desc": "Sohbet #1",
+      "dlg": "Sadece sönük bir taklitten ibaret olsam bile fark etmez. Zaten Palermitan Stili'nde güçlenmek için eğitim almıyorum.\nUsta bana havla derse havlarım. Isır derse ısırırım ve o söyleyene kadar da bırakmam... Ben buyum. Tek olmam gereken şey bir av köpeği."
+    },
+    {
+      "id": "smalltalk_10716_2",
+      "desc": "Sohbet #2",
+      "dlg": "Usta sürekli başımın etini yiyor \"Ticket\" diye, onun benden her zaman nasıl daha iyi bir öğrenci olduğunu anlatıp duruyor... Ama o Ticket denen kadının Sinclair'e öğrettiği teknikler—bunlar Usta'nın Palermitan Stili falan değil. Neler oluyor be?\n... Neyse, bunları kurcalamak bana düşmez, değil mi? Benim tek yapmam gereken o kaçak Yoshihide'nin stilini kopyalamak. Doğru, sadece söyleneni yap... <i>harfiyen</i> söyleneni."
+    },
+    {
+      "id": "smalltalk_10716_3",
+      "desc": "Sohbet #3",
+      "dlg": "Yoshihide'nin iş birliği yaptığı şirketin adını ve maaş bordrolarındaki Fixer Ofislerinin listesini ele geçirdim. Ama izninizle—bir tuhaflık var, Usta. Bu istihbarat, elde etmek için ödediğim bedele kıyasla fazla detaylı. Bunu öğrenmemizi isteyerek bilerek sızdırmış olabilirler mi—\n<color=#923838>Ee? Ne olmuş yani? Belli ki dikkatsiz davranmışlar, şanslıyız işte! Şu \"içgüdü\" zırvalarından ve o saçmalıklardan sızlanmayı kes artık. Kaldırma o lanet kafanı, dediğim gibi eğitime devam et.</color>\nAnlaşıldı, Usta."
+    },
+    {
+      "id": "smalltalk_10716_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Çıraklar arasından... Ishmael tahtalı köyü boyladı, Sinclair taraf değiştirdi ve geriye sadece... Bayan Don Quixote ile Faust kaldı. Eğer buradan kurtulacaksam ya da onu öldüreceksem... en iyi zaman şimdi.\nHayır, henüz değil. Şu saldırıyı püskürttükten sonra daha iyi bir fırsatım olabilir. Evet, o zamana kadar iyice bitkin düşmüş olur. Şimdilik Usta'ya yardım etmeye odaklan..."
+    },
+    {
+      "id": "smalltalk_10716_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Dayaklar, aşağılamalar, hor görmeler... Hepsine katlanabilirdim. Her zaman yaptığım gibi dişimi sıkıp geçip gitmelerini beklemem yeterdi.\nTüm bunlara rağmen ustamı öldürmeye karar verdim çünkü... çünkü sonunda bir şeyi fark ettim. Onun bu eziyetinin... hiç bitmeyeceğini."
+    },
+    {
+      "id": "neglect_10716_1",
+      "desc": "Boşta",
+      "dlg": "Belki onu şimdi öldürebilirim. Belki de fırsatım budur."
+    },
+    {
+      "id": "gacksung_10716_1",
+      "desc": "Uptie",
+      "dlg": "Teke tek düellolarda benim Palermitan Stili'min avantajı vardır."
+    },
+    {
+      "id": "formation_10716_1",
+      "desc": "Diziliş",
+      "dlg": "Onurlu dövüşün adabı gereği... Her seferinde tek bir aptal herif."
+    },
+    {
+      "id": "battleentry_10716_1",
+      "desc": "Aşama Girişi",
+      "dlg": "Yemin ederim, şu savaş biter bitmez..."
+    },
+    {
+      "id": "battle_select_10716_1",
+      "desc": "Savaşta Görüntülenme",
+      "dlg": "<i>Daha üstün bir rakiple karşılaştığında, saldırısının gücünü kilitle ve yönünü değiştir... Sayıca az kaldığında duruşunu alçalt ve...</i>"
+    },
+    {
+      "id": "battle_endcommand_10716_1",
+      "desc": "Saldırıya Başlama",
+      "dlg": "Kılıcımın çizdiği yayları izleyin de hafızanız biraz tazelensin."
+    },
+    {
+      "id": "battle_enemy_break_10716_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Pekâlâ, rolüme sadık kalmalıyım."
+    },
+    {
+      "id": "battle_break_10716_1",
+      "desc": "Stagger Olma",
+      "dlg": "*nefes verir*"
+    },
+    {
+      "id": "battle_kill_10716_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Ve daha önce yaşananları yeniden canlandır."
+    },
+    {
+      "id": "battle_dead_10716_1",
+      "desc": "Ölüm",
+      "dlg": "Hepsi... henüz... tamamlanmadığım için..."
+    },
+    {
+      "id": "choice_success_p_10716_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Emrettiğiniz üzere tamamlandı."
+    },
+    {
+      "id": "choice_fail_n_10716_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "... En içten özürlerimi sunarım, Usta."
+    },
+    {
+      "id": "battle_clear_10716_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "*nefes verir* Ne demiştim size? Diğer stiller, Palermitan stilinin bir düelloda ne kadar hızlı ivmelendiğine yetişemez.\nHer bir duruşu bin—o da yetmediyse on bin—kez tekrarladım. Kaybetmeyeceğim... hele <i>sana</i> asla."
+    },
+    {
+      "id": "battle_clear_ex_10716_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "... Benim gibi hainler insan olarak anılmayı hak etmiyor, öyle değil mi? Hayır, elbette etmiyor. Kurtarıcısını sırtından bıçaklayan nankör, hayırsız bir canavardan başka neyim ki?\nAma bunun için bana kin tutmazsın, değil mi Usta? Çünkü sen ölmeyi hak eden berbat bir insandın."
+    },
+    {
+      "id": "battle_defeat_10716_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Böyle geberip gitmeden önce en azından bir şansımı denemeliydim..."
+    }
+  ]
+}

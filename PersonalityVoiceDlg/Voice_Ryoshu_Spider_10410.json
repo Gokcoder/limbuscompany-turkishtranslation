@@ -1,0 +1,134 @@
+{
+  "dataList": [
+    {
+      "id": "get_10410_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Gözlerindeki bu yeni bakış hoşuma gitti. Nihayet senin avın *olmadığımı* anladın."
+    },
+    {
+      "id": "lobby_morning_10410_1",
+      "desc": "Sabah Selamlaması",
+      "dlg": "Yıldızsız, aysız bir tavandan sonsuza dek sarkmak, bitmeyen bir gecede yaşamak gibi olsa gerek.\\n... Tsk, gerçi konuşacak son kişi benim herhalde."
+    },
+    {
+      "id": "lobby_noon_10410_1",
+      "desc": "Öğlen Selamlaması",
+      "dlg": "Mor Öğlen, ha? Yine ortalığın cehenneme dönmesini izlemek için güzel bir fırsat gibi. Heh, şu gizemli, sanatsal açıdan ilham verici dikilitaşı tekrar görmeyi dört gözle bekliyorum."
+    },
+    {
+      "id": "lobby_night_10410_1",
+      "desc": "Akşam Selamlaması",
+      "dlg": "Yakında o muhafaza odasında 'kayıplara karışan' aptalların seslerini duymaya başlarız. Uykuya dalmak için ne hoş bir ninni, değil mi?"
+    },
+    {
+      "id": "smalltalk_10410_1",
+      "desc": "Sohbet #1",
+      "dlg": "Yine kozalar mı? Hayal kırıklığı. Gösterinin tadını çıkarmak için biraz daha vaktim olur sanmıştım. Onları kurtarmaya zahmet edeceğimden değil elbette."
+    },
+    {
+      "id": "smalltalk_10410_2",
+      "desc": "Sohbet #2",
+      "dlg": "Bunca kozayı sırf yavrularını beslemek için mi örüyordun...?\\nHıh. İçgüdünün lanetinden başka bir şey değil."
+    },
+    {
+      "id": "smalltalk_10410_3",
+      "desc": "Sohbet #3",
+      "dlg": "Şu yeşil teneke muhtemelen hâlâ Enkephalin kafasındadır.\\nGüvenlik Ekibi hakkında bir sorun varsa git sırt çantası gibi tabut taşıyan şu iç karartıcı herife sor."
+    },
+    {
+      "id": "smalltalk_10410_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Spiderhead ile olan uyumumun Skullface'i de kullanmama olanak tanıması hoşuma gidiyor... ama bitmek bilmeyen gevezelikleri sinir bozmaya başladı.\\nBiri durmadan benden yemek diye tutturuyor, diğeri ise iki dakikada bir bana 'iyilik' ve 'adalet' dersi veriyor..."
+    },
+    {
+      "id": "smalltalk_10410_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Savaşmayacaksanız asansörde tıkılıp kalın, korkaklar.\\nSavaşmaya niyetiniz varsa birleşin ve kıpırdamadan durun. Bir dakika bile yerinizde duramadığınız için yönetici ıskalarsa... o zaman D.Ü.Z. olmaya hazır olun."
+    },
+    {
+      "id": "neglect_10410_1",
+      "desc": "Boşta",
+      "dlg": "Bu sessizlik... O aptal yönetici şimdiden İnfaz Mermilerini boşaltmaya mı başladı?"
+    },
+    {
+      "id": "gacksung_10410_1",
+      "desc": "Uptie",
+      "dlg": "Hiç bu kadar iyi ehlileştirilmiş bir E.G.O gördün mü? Bu çok gözlü olan elimde o kadar doğal duruyor ki."
+    },
+    {
+      "id": "formation_10410_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Harekete geçme vakti, Skullface ve Spiderhead. Şunları dümdüz edelim."
+    },
+    {
+      "id": "battleentry_10410_1",
+      "desc": "Sahne Girişi 1",
+      "dlg": "Kapa çeneni, S.F. Kimin kafatasını patlatacağıma ben karar veririm."
+    },
+    {
+      "id": "battleentry_10410_2",
+      "desc": "Sahne Girişi 2",
+      "dlg": "Sabret, S.H. Yakında sana yiyecek bir şeyler vereceğim."
+    },
+    {
+      "id": "battle_select_10410_1",
+      "desc": "Savaşta Seçildiğinde",
+      "dlg": "Bu gözlere fazla uzun bakma. Seni transına hapsederse yardım etmem."
+    },
+    {
+      "id": "battle_endcommand_10410_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Kafatasının yarılmasına hazır ol."
+    },
+    {
+      "id": "battle_enemy_break_10410_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Ziyafet için ne güzel bir sofra, değil mi S.H?"
+    },
+    {
+      "id": "battle_break_10410_1",
+      "desc": "Stagger Durumu 1",
+      "dlg": "Biliyorum. Kapa çeneni."
+    },
+    {
+      "id": "battle_break_10410_2",
+      "desc": "Stagger Durumu 2",
+      "dlg": "Agh..."
+    },
+    {
+      "id": "battle_kill_10410_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Günahlarımın hesabını ben kendim veririm, S.F."
+    },
+    {
+      "id": "battle_dead_10410_1",
+      "desc": "Ölüm",
+      "dlg": "Gözler kapanıyor... ve ışıklar... sönüyor..."
+    },
+    {
+      "id": "choice_success_p_10410_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Bu sanat eseri yakından incelenmeye değerdi."
+    },
+    {
+      "id": "choice_fail_n_10410_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Yönetici. Gözlem Kayıtlarını okudun mu bari?"
+    },
+    {
+      "id": "battle_clear_10410_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Hah, görünüşe göre diğer departmanlar bayağı meşgulmüş. Dönüş yolunda bir sanat galerisinin tadını çıkarmayı dört gözle bekliyorum."
+    },
+    {
+      "id": "battle_clear_ex_10410_1",
+      "desc": "Ek Koşul Sağlandı",
+      "dlg": "Kendinizi kandırmayın, S.F, S.H. Sizi kullandığım için güçlü değilim. Güçlü olduğum *için* sizi kullanıyorum."
+    },
+    {
+      "id": "battle_defeat_10410_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Yakında trompetlerin tatlı melodilerini ve ardından gelen çığlıkların armonisini duyacağız. Sevgili yönetici bu pisliği temizlerken canından bezip duracak. Bunu keyifle izlemeyi bekliyorum... heh."
+    }
+  ]
+}

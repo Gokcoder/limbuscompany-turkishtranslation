@@ -1,0 +1,120 @@
+{
+  "dataList": [
+    {
+      "id": "announcer_cheer_20_1",
+      "dlg": "Kusur bulduğum şey cesaretin değil. Yine de en ufak bir plan bile yapmadan doğrudan üzerlerine atılmayı düşünüyorsan... hem de yine... müsaadenle ben kenara çekileyim."
+    },
+    {
+      "id": "announcer_cheer_20_2",
+      "dlg": "Karşımıza ne tür bir sınav... çıkarsa çıksın... biz asla...! Yok, pes ediyorum. Bunu yapmayı reddediyorum, bu replik gülünç derecede çocukça."
+    },
+    {
+      "id": "announcer_specialcheer_20_1",
+      "dlg": "Ne yani, 'kenardan sana tezahürat yapmamı' falan mı bekliyorsun? ... Ihh... öh... Y-yaşasın, b-bunu başarabilirsin."
+    },
+    {
+      "id": "announcer_specialcheer_20_2",
+      "dlg": "Ailemiz bizi bunu yaparken görseydi hepsi çok, hem de çok endişelenirdi. Dulcinea ise bunu sadece gülünç bulurdu herhâlde."
+    },
+    {
+      "id": "announcer_enemy_break_20_1",
+      "dlg": "Onları öylece bırakmayı düşünmüyorsun, değil mi? İşlerini tamamen bitir."
+    },
+    {
+      "id": "announcer_ally_break_20_1",
+      "dlg": "Gardını düşürmeyi bırakmalısın... Ama içinde daha fazlası olduğunu biliyorum. Haydi bir kez daha deneyelim."
+    },
+    {
+      "id": "announcer_killenemy_20_1",
+      "dlg": "Kasvetli bir savaş daha sona eriyor."
+    },
+    {
+      "id": "announcer_ally_dead_20_1",
+      "dlg": "... Seni insanların gözünden uzak bir yere çekeceğim, o yüzden çabucak yenilen ve savaş meydanına dön. Bu macerayı burada sonlandırmayı planlamıyorsun, değil mi?"
+    },
+    {
+      "id": "announcer_enemy_adv_20_1",
+      "dlg": "Bu nasıl akılsızca bir savaş stratejisi...? Yok, ben neden soruyorum ki? Kitaplardaki o gülünç hikâyelerden birini yeniden canlandırmaya çalışıyorsun, değil mi? Ömrümden yüzyıllar eksiltiyorsun, Baba."
+    },
+    {
+      "id": "announcer_ally_adv_20_1",
+      "dlg": "Endişelenmeyeceğim, zira zaferinden çoktan emin olmalısın."
+    },
+    {
+      "id": "announcer_danger_20_1",
+      "dlg": "Bu sözleşmeyi tamamlamak için pek vaktimiz yok. Burada gereğinden fazla oyalanırsak muhtemelen teslim tarihine yetişemeyeceğiz.\\n... Sana başka bir sözleşme almamız gerektiğini söylemiştim."
+    },
+    {
+      "id": "announcer_enemy_specialskill_20_1",
+      "dlg": "Bu sıradan bir düşman değil... Bu sefer gardını düşürme ve saldırı düzenlerine dikkat kesil."
+    },
+    {
+      "id": "announcer_enemy_specialgimmick_20_1",
+      "dlg": "Bu, devlere karşı verdiğimiz savaşı andırıyor. Odaklan, tabii yine seni pataklayıp havaya savurmalarını istemiyorsan. Bu sefer seni yakalamak için orada olmayacağım."
+    },
+    {
+      "id": "announcer_advatk_physical_20_1",
+      "dlg": "Etkili bir darbe. Belki de bu saldırı açısını tekrar denemelisin."
+    },
+    {
+      "id": "announcer_disadvatk_physical_20_1",
+      "dlg": "Baba, o silah bu düşmana karşı etkisiz... hah..."
+    },
+    {
+      "id": "announcer_advatk_attr_20_1",
+      "dlg": "Zayıf noktalarına isabetli bir darbe. Görüyorum ki Fixer'ların tekniklerine çabucak alışmışsın."
+    },
+    {
+      "id": "announcer_disadvatk_attr_20_1",
+      "dlg": "... Lütfen bir daha bu kadar beceriksizce saldırılar deneme. Koruman gereken bir itibarın var... en azından ben izlerken."
+    },
+    {
+      "id": "announcer_enemy_specialbuff_20_1",
+      "dlg": "Onlarla biraz fazla haylazca alay etmiş olabilirsin... Ciddi görünüyorlar."
+    },
+    {
+      "id": "announcer_enemy_specialdebuff_20_1",
+      "dlg": "... Görünüşe göre o gülünç konuşma tarzının da kendine göre faydaları varmış, Baba.\\nDüşman aklını yitirecek kadar öfkelenmiş görünüyor."
+    },
+    {
+      "id": "announcer_ally_specialbuff_20_1",
+      "dlg": "... Bunu nereden buldun? Gerçekten işe yarar bir şey bulduğuna inanamıyorum. Haydi şimdi bundan faydalanalım."
+    },
+    {
+      "id": "announcer_ally_specialdebuff_20_1",
+      "dlg": "Bu da ne şimdi...? Seni kandırıp sahte bir Yadigâr mı sattılar? Yine mi?"
+    },
+    {
+      "id": "announcer_enemy_destroy_20_1",
+      "dlg": "İyi kesim. Kılıç kullanma becerin artık neredeyse Nicolina'nınki kadar usta."
+    },
+    {
+      "id": "announcer_enemy_destroy_20_2",
+      "dlg": "Gerçek gücümüzü serbest bıraksak onları üç saniyede yok edebiliriz, ama teker teker karşılarına dikilmeyi de tuhaf bir şekilde... keyifli buluyorum."
+    },
+    {
+      "id": "announcer_round_takebigdmg_20_1",
+      "dlg": "Gardınızı düşürmemeniz konusunda sizi defalarca uyarmadım mı...?"
+    },
+    {
+      "id": "announcer_round_takebigdmg_20_2",
+      "dlg": "Bu tür zorluklarla ve çilelerle yüzleşip onların üstesinden gelen bir Fixer olma hayallerini... kabullenebilirim. Ama lütfen kendimizi bile bile bu tür çilelerin içine sokmayı bırakabilir misin?"
+    },
+    {
+      "id": "announcer_round_givebigdmg_20_1",
+      "dlg": "İşte bu, gerçek gücüne biraz daha yakın. Her gün böyle yapsak olmaz mı?"
+    },
+    {
+      "id": "announcer_round_givebigdmg_20_2",
+      "dlg": "Sanırım yine kahramanlık hikâyeleriyle handakilerin başının etini yiyecek...\\nHm. Bu da Bari ile paylaşmaya değer bir başka hikâye olmuş olabilir."
+    },
+    {
+      "id": "announcer_multikillenemy_20_1",
+      "dlg": "... Görünüşe göre bu maceramız bu sefer oldukça güzel bir sonuca ulaşacak. ... Öhöm, hm. Bir şey yok."
+    },
+    {
+      "id": "announcer_equip_20_1",
+      "dlg": "La Manchaland anlatımı için yaptıklarımdan sonra benden daha fazlasını mı istiyorsun? Bu ne saçma— Hah... Yapacağım. Bu bir ret değildi."
+    }
+  ]
+}

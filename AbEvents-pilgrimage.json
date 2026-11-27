@@ -1,0 +1,121 @@
+{
+  "dataList": [
+    {
+      "id": 12880101,
+      "title": "Son Şövalye'nin Gelişi",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Bu gürleyen kükremeyi bastırıp şövalyeyle konuşmayı kim deneyecek?",
+      "successDesc": [
+        "\"…….\"\n\n<i>Biz deniz değiliz.\nOnun dalgaları değiliz.</i>\n\n<i>Şövalyenin devasa mızrağı şüpheyle sendeliyor.\nOnun için anlam taşıyan tek şey dalgalar.</i>"
+      ],
+      "failureDesc": [
+        "Mızrakla delinen Sinner {0}, aceleyle geri çekiliyor.\n\n<i>Gözleri sisle kör olmuş, kulakları sözlerimize kapalı.\nKurmalı bir saat gibi, Şövalye mızrağını bir kez daha kaldırıyor.\nYoluna çıkan her şeyi delip geçiyor.</i>"
+      ]
+    },
+    {
+      "id": 12880201,
+      "title": "Donmuş Sinner'lar",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Taş kesilmiş Sinner'ların yanında kim dimdik duracak?",
+      "successDesc": [
+        "Sinner {0}'ın sıcaklığı, diğer Sinner'ların içindeki kararlılık ateşini yeniden harlıyor.\n\nO anda Irene lambasını kaldırıp ışığını şövalyenin üzerine saçıyor.\nIberia'nın alevi yolumuzu aydınlatıyor.\n\n<i>Şövalyenin aksine, biz yalnız değiliz.\nBu yüzden dondurucu yalnızlığa tek başımıza katlanmak zorunda kalmadık.</i>"
+      ],
+      "failureDesc": [
+        "<i>Şövalyenin mızraklı hücumu, durdurulamaz bir dalga gibi fırtınayı yarıp geçiyor.\nYalnızlık paylaşılamadı.</i>"
+      ]
+    },
+    {
+      "id": 12880301,
+      "title": "Son Şövalye ve Rocinante",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Şövalyenin hücumuna kim dur diyebilir?",
+      "successDesc": [
+        "Sinner {0} önüne atıldığında şövalyenin amansız hücumu kısa bir an sekteye uğruyor.\n\nEngizitör bu anlık fırsatı hemen değerlendiriyor—\nEl topundan göz kamaştırıcı bir kıvılcım fırlıyor ve şövalye bineğinden savruluyor."
+      ],
+      "failureDesc": [
+        "Sinner {0}, Şövalyenin önüne atılıyor ve bunun bedelini ağır ödüyor.\n\n<i>Ne yöne dönsek, dört bir yanımız denizin uçsuz bucaksız ufuklarıyla kuşatılmış durumda.\nVe nerede deniz varsa, Şövalye orada dörtnala koşar.\nŞövalyenin dörtnala hücumu durdurulamaz.</i>"
+      ]
+    },
+    {
+      "id": 12880302,
+      "title": "Son Şövalye ve Rocinante",
+      "eventDesc": "Yalnız Şövalyenin altında koyu bir gölge birikiyor.\nAşağıdan, birbirine sürtünen kaynayan etlerin fısıltılı hışırtısı duyuluyor.\n\n\"... Şövalyeyi alt etmek için mi toplanmışlar?\"\n\"İlk başta onu kendilerinden biri sanıp toplanmış olmalılar, ta ki şunu fark edene dek...\"\n\"... şövalyenin yüce iradeye ihanet ettiğini.\"\n\nŞövalye suyun yüzeyinden sıçrıyor, ancak deniz onu tekrar aşağı çekmek için şiddetle kabarıyor.\nDalgalar yükseklere tırmanıyor, şövalyeyi kemirerek onu yeniden suyun yüzeyine çarpıyor.\n\nAma o, kabaran dalgaları basamak yaparak bir kez daha sıçrıyor.\nO, denize ait değil.\n\n<i>Yüce iradeye karşı dimdik duruyor, başı ebedi bir meydan okumayla yukarıda.\nYılmaz Şövalye su dağlarının üzerinden geçerek üzerimize hücum ediyor.</i>",
+      "prevDesc": "",
+      "behaveDesc": "Tiz ve güçlü bir çığlık yankılanıyor.\nŞövalyenin bineği bir şey için uyarı veriyor.",
+      "successDesc": [
+        "Sinner {0}, şövalyenin hücumunu durduruyor.\nArdından... dalgalar vurmaya başlıyor.\n\nBir, iki, üç kez...\nAma Backstreet'lerdeki Gecenin aksine, dalgaların ardı arkası kesilmiyor.\n\n<i>O, dalgalara her zaman meydan okudu ve sonsuza dek de böyle yapmaya yazgılı.\nŞövalyenin battığı güne dek, dalgalar denizi sarsmaya devam edecek.</i>"
+      ],
+      "failureDesc": [
+        "Sinner {0}, şövalyenin önüne atılıyor ve bunun bedelini ağır ödüyor.\n\n<i>Şövalye dalgalara karşı at sürüyor ve karaya ulaşıyor.\nKara yurdu. Hiç filizlenmemiş tohumlar. Yolu ışıldıyor—hayır, akıl almaz derecede yüce.</i>\n\n<i>O yolda, geçmiş bir çağın efsanesinden başka bir şey kalmıyor.\nDalgalar üzerine kaç kez çarparsa çarpsın, asla zincire vurulamayacak.</i>"
+      ]
+    },
+    {
+      "id": 97107402,
+      "title": "Iberia'lılar ve Ægir - #3",
+      "eventDesc": "Öyle olabilir ama yardımına ihtiyacı olan birileri mutlaka vardır.",
+      "prevDesc": "",
+      "behaveDesc": "Kim konuşacak?",
+      "successDesc": [
+        "\"... Belki de öyledir. Belki de mesele sadece gerçekte ne istedikleriyle ilgiliydi.\"\n\n\"Buna daha dikkatli yaklaşmalı ve... belki de farklı bir araştırma açısı bulmalıyım.\"\n\n\"Belki de toprağı mahveden tüm o tuzdan arındırıp eski haline getirmenin bir yolunu aramalıyım.\"\n\n\"Ah, eğer denize açılıyorsanız, bunu yanınıza alır mısınız?\"\n\n\"Bunlar yıllarca birikmiş Deniz Dehşeti araştırma notları. Alın bunları; belki sizde benim veya kara sakinlerinin bulduğundan daha çok işe yarar.\"\n\nAraştırma notlarını teslim ettikten sonra Ægir, yükünden kurtulmuş bir ifadeyle uzaklaşıyor."
+      ],
+      "failureDesc": [
+        "\"Belki öyledir.\"\n\n\"Ama... siz ondan başınızı çevirdiniz diye denizin tehdidi ortadan kalkmayacak.\"\n\n\"Şu an burada olmasa bile onu görmezden gelmemelisiniz.\"\n\n\"Ægir araştırma notlarını sıkıca kavrayıp kararlı adımlarla uzaklaşıyor.\""
+      ]
+    },
+    {
+      "id": 97107501,
+      "title": "Iberia'nın Görkemli Geçmişi",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "Sinner {0}, yıpranmış bir çantanın içinden altın bir pusula çıkardı.\n\nPusulanın üzerindeki yazıt, onun büyük keşifler çağında yapılmış bir yadigâr olduğunu gösteriyor.\n\n\"Bu yadigâr nasıl hâlâ bu kadar sağlam...?\"\n\n\"Burası yalnızca derinliklere en uygun olanların kolektif bilinçdışından çekilip bir araya getirildiği bir köprü.\"\n\n\"Gerçekten var olabilir ama gerçeklik olmayabilir.\"\n\nIrene bir anlığına pusulaya bakakalıyor, aklı çelinmiş gibi...\n\n... ardından muhtemelen gerçek bir yadigâr olmadığı gerçeğini kabullenerek arkasını dönüyor."
+      ],
+      "failureDesc": [
+        "{0} bir süre etrafa bakındı ama bir sonuç çıkmadı.\n\n\"Hım... Burada başka bir şey bulabileceğimizi sanmıyorum.\"\n\n\"Öyleyse vakit kaybetmeden yola koyulalım.\"\n\nBöylece yolumuza devam etmeye karar verdik."
+      ]
+    },
+    {
+      "id": 97107602,
+      "title": "Deniz Feneri Bekçileri ve Derin Sessizlik Hikâyesi - #3",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "",
+      "successDesc": [
+        "\"Bu, şu dünyada bir zamanlar açık denizde ışığın var olduğunun son kanıtı.\"\n\n\"Bir deniz feneri bekçisi yanında her zaman üç anahtar taşımak zorundaydı—biri kapıları açmak, biri haber göndermek, biri de denizi aydınlatmak için.\"\n\n\"Artık bunların hiçbirini yapacaklarını sanmam.\"\n\n\"... Al bunu.\"\n\n\"Nereye gittiğinizi bilmiyorum ama bu anahtarlardan biri işinize yarayabilir.\"\n\nReddetmeye çalıştık ama yaşlı adam anahtarı avucuma bırakırken ısrarcıydı.\n\n\"Unutmayın.\"\n\n\"Bir zamanlar burada bir deniz feneri olduğunu unutmayın. Denizin her zaman karanlık olmadığını.\"\n\nYaşlı adama veda edip kayalıklardan aşağı inerken arkamızdan gelen dalga şapırtısını duydum.\n\nKayalıkta yaşlı adamdan eser yoktu."
+      ],
+      "failureDesc": [
+        "\"Bu, şu dünyada bir zamanlar açık denizde ışığın var olduğunun son kanıtı.\"\n\n\"Ha ha... ama bu yaşlı adamın sayıklamalarını dinlemek için kendinizi zorlamayın.\"\n\n\"Bakışlarınızdan zaten hiçbirinizin pek ilgilenmediğini anlayabiliyorum.\"\n\n\"Geç oluyor. Eve, ya da her nereye gidiyorsanız acele edin.\"\n\nYaşlı adama veda edip kayalıklardan aşağı inerken arkamızdan gelen dalga şapırtısını duydum.\n\nKayalıkta yaşlı adamdan eser yoktu."
+      ]
+    },
+    {
+      "id": 97107701,
+      "title": "Burada Derinlik Kilisesi, Iberia'lıları Deniz Dehşetine dönüştürmek için yardım kisvesi altında Deniz Dehşetlerinden yapılmış yiyecekler dağıtıyor",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "\"Yemeği beğenmenize çok sevindik.\"\n\n\"Ama... gerçekten yediniz mi, yoksa...?\"\n\n{0} sakince yanıtlıyor: Tadı kesinlikle kendine özgü olsa da beğendik.\n\nBunun üzerine şüphelerinden vazgeçmiş gibi görünüp arkalarını döndüler.\n\n\"Bunu duyduğuma sevindim.\"\n\n\"Lütfen ne zaman isterseniz tekrar gelin, biraz daha paylaşırız.\"\n\nKalmak için bir sebebimiz kalmadığından binadan ayrıldık.\n\nBiz uzaklaşırken kapüşonlu insanlar arkamızdan bakıyormuş gibi ensemde hafif bir ürperti hissettim ama...\n\n... adımlarımızı hızlandırıp gözden kaybolmayı başardık."
+      ],
+      "failureDesc": [
+        "\"Yemeği beğenmenize çok sevindik.\"\n\n\"Ama... gerçekten yediniz mi, yoksa...?\"\n\n{0} neredeyse anında yanıtlıyor: Tadı kesinlikle kendine özgü olsa da beğendik.\n\nBunun üzerine şüphelerinden vazgeçmiş gibi görünüp arkalarını döndüler...\n\n\"Yemeği pek beğenmediniz, değil mi?\"\n\n\"Yemek yerine saklamak...\"\n\nHerkes dönüp bize bakıyor, uğultu bir anda kesiliyor.\n\nBir anlığına donakaldık ama...\n\n... kapüşonlu insanlar peşimizden koşmaya başladığı an hızla toparlanıp oradan kaçtık."
+      ]
+    },
+    {
+      "id": 97107801,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "\"Aha... Sizi buradan çıkaran Engizitör olmalı.\"\n\n\"Oldukça yeni görünüyorsunuz, Engizitör. İyi çalışmalar dilerim.\"\n\n\"... Ah, ama gitmeden önce...\"\n\n\"Lütfen bu lambayı Engizisyon'a götürür müsünüz?\"\n\n\"Onlara sislerin ve imtihanların içinden yürüyen... ve nihayetinde ülkesini kendi kaderi kılan bir Engizitör olduğunu söyleyin.\"\n\nLamba parlak ve sıcak.\n\nIberia Engizitörlerinin yanık tutmak için okyanusla savaştığı şey bu olmalı.\n\nKüçük ama ağır lambayı alıp yolumuza devam ediyoruz."
+      ],
+      "failureDesc": [
+        "\"Onu daha önce görmemiştim.\"\n\n\"Bir Engizitör cübbesini nereden buldunuz bilmiyorum ama... burayı çabuk tahliye edin.\"\n\n\"Ancak bir sivilin görevi hayatta kalmak ve Iberia'nın dirilişine katkıda bulunmaktır.\"\n\n\"Bizzat denize karşı cephe hattını tutmak için ön saflarda kendinizi feda etmenize gerek yok... çünkü bu, Engizitörlerin görevidir.\"\n\nBunun ardından Engizitör bizi hızla oradan uzaklaştırdı."
+      ]
+    }
+  ]
+}

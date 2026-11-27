@@ -1,0 +1,269 @@
+{
+  "dataList": [
+    {
+      "id": 10506,
+      "name": "Kara Defter Seçimi",
+      "subDesc": "",
+      "desc": "\"Buradan ötesi biz Kurokumo Klanı'nın bölgesi.\"\n\n\"Yolumuzu kullanmak için haraç ödemen gerektiğini anlamak bu kadar mı zor? Ha?\"\n\nKurokumo Klanı kıyafetleri giymiş kişiler, silahsız sivillerin önünü kesmiş onları tehdit ediyor.\n\n\"... Sanırım bu bahane, bizim topraklarımıza da ayak basmaları için yeterli olmuş.\"\n\nAeng-du öfkesini gizlemiyor. Dişlerini sıkıyor.\n\nOnlar hakkında ne yapmalıyız?",
+      "options": [
+        {
+          "message": "Sivilleri kurtar.",
+          "messageDesc": "Sonraki seçimin sonucuna bağlı olarak Anahtar Kelimesiz bir E.G.O Gift kazan"
+        },
+        {
+          "message": "Görmezden gel.",
+          "result": [
+            "\"City'de sıradan bir gün, sıradan bir gasp daha.\"\n\nSinner'lardan biri iç çekerek mırıldanıyor.\n\n\"......\"\n\nAeng-du gözleriyle bir şeyler yapmamız için yalvarır gibi orada dikiliyor ama öne çıkmıyor.\n\nGereksiz savaşlardan kaçınmalıyız...\n\n... eğer önümüzdeki zorluklardan sağ çıkıp bu yolun sonunda bizi bekleyen Distortion'a uğramış Bamboo-hatted Kim ile yüzleşeceksek.\n\nKargaşayı görmezden gelip uzaklaşırken ağzımızda acı bir tat kaldı."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1050602,
+      "name": "Kara Defter Seçimi #2",
+      "subDesc": "",
+      "desc": "\"Teşekkürler, çok teşekkür ederiz...\"\n\nKurokumo Klanı'nın tehdidinden kurtulan sivillerin her biri eğilerek bize teşekkür ediyor.\n\n\"Ama... Buralı gibi giyinmemişsiniz.\"\n\n\"Merakımızı mazur görürseniz... kimsiniz acaba?\"",
+      "options": [
+        {
+          "message": "Sadece oradan geçmekte olduğunu söyle.",
+          "result": [
+            "\"Haa...?\"\n\nSiviller şaşırmış görünüyor.\n\n\"Arkanızda bu kadar kalabalıkla sadece... 'oradan geçmekte' misiniz?\"\n\nBelki de yanıt vermeden önce cevabımı biraz daha düşünmeliydim...\n\n\"Kurokumo Klanı ile bir ilginiz yoksa bize neden yardım edesiniz ki...?\"\n\nAçıkça afallamış bir halde birbirlerine baktılar.\n\n\"Y-yine de teşekkürler.\"\n\n\"Y-yolunuz açık olsun!\"\n\nBunun üzerine alelacele olay yerinden ayrıldılar."
+          ]
+        },
+        {
+          "message": "Blade Lineage'den olduğunu söyle.",
+          "messageDesc": "Pride Avantaj kontrolü. Geçersen Anahtar Kelimesiz bir E.G.O Gift kazanırsın."
+        }
+      ]
+    },
+    {
+      "id": 10507,
+      "name": "Paslı Kabza Seçimi",
+      "subDesc": "",
+      "desc": "\"Burası bir meyhane olmalı...\"\n\nBu bar ya da han oldukça kalabalık; müşteriler hararetli bir şekilde sohbet ediyor. Hepsinin keyfi oldukça yerinde görünüyor.\n\nKalabalığın içindeki bir üçlü ise oldukça gürültülü bir şekilde tartışıyor ve birbirine parmak sallıyor.\n\n\"Hayır, HAYIR! Bunun neden tartışma konusu olduğunu bile anlamıyorum! Kılıç kesmek için yapılmış bir silahtır ve bir kılıcı kullanmanın 'doğru' yolu onunla Slash atmaktır.\"\n\n\"Ne konuştuğunu bilmiyorsun! Tüm gücünle tek bir noktaya sapla, düşmanın kesinlikle yere serilecektir!\"\n\n\"... İkiniz de yanılıyorsunuz. O yarım yamalak kesik ve saplamalarınız onları kızdırmaktan başka bir işe yaramaz. Hemen ayağa kalkarlar!\"\n\n\"Kafalarına küt ucuyla—kabzayla ya da kınla vurup onları bir güzel yere serin! Ayağa kalkamayacak kadar sersemlesinler!\"\n\nÜçlü oldukça ciddi bir mesele hakkında konuşuyor gibiydi, bu yüzden tartışmalarını dinlemek için durmuştuk...\n\nAniden bize doğru döndüler ve seslendiler.\n\n\"Hey, oradakiler! Ekibiniz silah kullanmayı iyi biliyor gibi, yanılıyor muyum?\"\n\n\"Cevap verin bize. Kılıcı kullanmanın en iyi yolu nedir?\"\n\n\"Elbette en iyi yol kesmektir, öyle değil mi?\"\n\nBuna ne demeliyim?",
+      "options": [
+        {
+          "message": "Haklısın. Kılıç kullanırken en doğrusu Slash'tır.",
+          "messageDesc": "Lust & Pride Avantaj kontrolü. Geçersen bir Slash E.G.O Gift'i kazanırsın."
+        },
+        {
+          "message": "Doğru değil. Slash, Pierce ve Blunt'ın hepsinin ayrı bir kullanım alanı var.",
+          "result": [
+            "\"Hım.\"\n\nÜçü de bir anda bariz bir şekilde huzursuzlanıyor.\n\n\"Doğru cevap bu, değil mi?\"\n\n\"Kesinlikle kitabi bir cevap.\"\n\n\"Doğru cevabı bilmediğimizden değil ki...\"\n\nÜçü de kadehlerinden bıkkınlıkla birer yudum alıyor.\n\n\"Ne yani, burada savaşa hazırlanan generaller gibi silahlar üzerine kafa yorduğumuzu mu sanıyorsunuz?\"\n\n\"Midede içki varken üzerine tartışması keyifli bir konu sadece. Böyle ruhsuz bir cevapla tüm havayı mahvettin...\"\n\n\"Peh, boş verin. Hadi yolunuza gidin o zaman!\"\n\nBizden yüz çevirip içkilerine geri döndüler; ilgilerini tamamen kaybetmişlerdi."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10508,
+      "name": "Çatlak ve Kırık Bıçak Seçimi",
+      "subDesc": "",
+      "desc": "\"Bu tuhaf... bu sis...\"\n\nNe zaman oldu bilmiyorum ama etrafımıza kalın bir sis tabakası çökmüştü.\n\n\"Böyle bir gece yürüyüşü hakkında bir hikâye duymuştum. Bu hikâyede, gafil bir yolcu dikkatsizce puslu bir sise dalar ve kendini uhrevi bir varlığın karşısında bulur—\"\n\n\"AAAGH! Kesin şunu, kesin!\"\n\nTam Sinner'lar kendi aralarında yüksek sesle atışmaya başlamışken, yolumuzda puslu bir şeyin dikildiğini fark ettim.\n\n\"O şey... dans mı ediyor?\"\n\nBeyazlar giymiş gizemli bir şey, elinde büyük bir kılıçla önümüzde zarifçe dans ediyordu.\n\nBakışları benimle kesiştiğinde... ya da ben öyle sandığımda...\n\n... elimde kınında bir kılıç belirivermişti.\n\nBununla ne yapmamı istiyor?",
+      "options": [
+        {
+          "message": "Kılıcı çekmek üzereymişim gibi bir duruş al.",
+          "messageDesc": "Lust & Gloom Avantaj kontrolü. Geçersen bir Bleed E.G.O Gift'i kazanırsın."
+        },
+        {
+          "message": "Kılıcı kınından çek ve yanımda tut.",
+          "messageDesc": "Pride & Wrath Avantaj kontrolü. Geçersen bir Poise E.G.O Gift'i kazanırsın."
+        },
+        {
+          "message": "Kılıcı bırak, gidelim buradan.",
+          "result": [
+            "İlgilenmemiz gereken bir Abnormality değil ve şirket de onlarla çatışmamız gerektiğini hiç söylemedi.\n\nBilinmeyen varlıklara karşı savaşmaktan her zaman kaçınmalıyım.\n\nSinner'larla birlikte olay yerinden kaçmadan önce kılıcı yere fırlattım.\n\nDönüş yolu boyunca ağlamaklı bir kahkaha beni takip ediyor gibiydi."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10509,
+      "name": "Kızıl Püskül Seçimi",
+      "subDesc": "",
+      "desc": "Taş bir çit boyunca yürürken bir çift ses duyuyoruz. İki yolcu da kılıç taşıyor.\n\n\"Buradaki insanlara acıyorum...\"\n\n\"Eh, bir Wing'in kararı tüyleri için mutlaktır. Bu konuda yapabilecekleri pek bir şey yok.\"\n\nİçlerinden biri göze çarpıyor—kıyafetleri onu yerlilerden ayırıyor. Belki de buralardan değillerdir.\n\n\"Yine de Kurokumo Klanı'nın buraya kadar girmesine izin vermek mi? Bu kadarı da fazla.\"\n\n\"Wing kanatlarını çırpmaktan başka hiçbir şeyi umursamaz. Geri kalan her şey önemsizleşir.\"\n\nGörünüşe göre şu anki S Corp. hakkında konuşuyorlar.\n\n\"Bakıyorum da başka yabancılar da varmış. Ne kadar da uygun.\"\n\nİkili oldukları yerde durup bize doğru dönüyor.\n\n\"Kurokumo Klanı... hayır. Onların kıyafetlerini giymiyorsunuz. Backstreet'lerin kaosunda üç beş kuruş koparmaya çalışan köylülere de benzemiyorsunuz...\"\n\n\"Peki öyleyse. Siz yabancılar mevcut durum hakkında ne düşünüyorsunuz?\"\n\nBuna nasıl cevap vermeliyim?",
+      "options": [
+        {
+          "message": "Burası City. Büyük çaplı çatışmaların ortasında kalan küçük balıkların başına gelen şey bu.",
+          "messageDesc": "Gloom & Pride Avantaj kontrolü. Geçersen bir Slash E.G.O Gift'i kazanırsın."
+        },
+        {
+          "message": "Bu konuda bir fikrim yok. Yine de yazık.",
+          "result": [
+            "\"Yazık diyorsun demek...\"\n\nKılıç taşıyan adam kollarını kavuşturuyor, ardından iç çekiyor.\n\n\"Elbette, olaya bakmanın bir yolu da bu sanırım. Düşünce gerçekten de özgür kalmalı.\"\n\n\"Yine de, bu konuda bir fikrin yoksa, acıma hissinin de başlı başına bir günah olabileceğini unutma.\"\n\nİkili yürüyüp gidiyor. İkisinin de yüzünde karanlık bir ifade var."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10510,
+      "name": "Hasır Şapka ve Dopo Cübbesi Seçimi",
+      "subDesc": "",
+      "desc": "Parıldayan mavi harfler önünüzde süzülüyor.\n\nBu benzer kelimelerin diziliş biçimi, ne söylemeye çalıştığını anlamayı zorlaştırıyor.\n\nDoğru olana doğru, yanlış olana yanlış demek doğru değildir,\n\nama bu, yanlış olana doğru ve doğruya yanlış demenin yanlış olduğu anlamına da gelmez.\n\nYanlış olana doğru ve doğruya yanlış demek yanlış değildir,\n\nve doğru olana doğru, yanlış olana yanlış demek ise bu yanlışı doğru saymaktır.\n\n... Bu sözler hakkındaki izlenimimi mi istiyor?\n\nNeden bahsediyor bu?",
+      "options": [
+        {
+          "message": "Neyin 'doğru' neyin 'yanlış' olduğu... hangisinin hangisi olduğunu ayırt etmek gerçekten o kadar önemli mi? Asıl önemli olanın başka bir şey olduğunu söyle.",
+          "messageDesc": "Lust & Pride Avantaj kontrolü. Geçersen bir Poise E.G.O Gift'i kazanırsın."
+        },
+        {
+          "message": "Yine de, doğru olanın doğru olduğu söylenmelidir.",
+          "messageDesc": "Gloom & Pride Avantaj kontrolü. Geçersen bir Slash E.G.O Gift'i kazanırsın."
+        }
+      ]
+    },
+    {
+      "id": 971049,
+      "name": "Yıpranmış Kabza Seçimi",
+      "subDesc": "",
+      "desc": "\"Burası bir meyhane mi?\"\n\nMüşterilerin gruplar halinde gürültüyle içip sohbet ettiği, bir tür bara benzeyen bir yere giriyoruz.\n\nDinlenmek için bir masa buluyoruz ama yakınımızda oturan başka bir grup bize yaklaşıyor.\n\n\"Neler oluyor burada? Yüzlerinizi daha önce buralarda hiç görmemiştim...\"\n\n\"Bugün iyi bir gün çocuklar—bunu görmezden gelin. Gereksiz bela çıkarmayın.\"\n\n\"Emredersiniz hanımım! Elbette hanımım!\"\n\nİşte o zaman hepsinin yanında kılıç taşıdığını fark ediyoruz.\n\nÜzerlerine karmaşık bulut desenleri işlenmiş kılıçlar.\n\n\"Bugün türeyen şu yeni Syndicate'i duydunuz mu?\"\n\n\"Ah, şu... ağırlıklı olarak mızrak kullanan grup, değil mi...?\"\n\n\"Aptallar. Kılıçlar var olan en üstün silah türüdür, silahların zirvesidir. Ve onlar bunun yerine <i>mızrak</i> mı kullanıyor?\n\n\"Tamamen dürüst olalım beyler. Tamam, Thumb'ın bir alt koluyuz ama kılıçta ayrı bir karizma var, değil mi? Yumruklardan ya da silahlardan çok daha havalı.\"\n\n\"Kılıçların üstünlüğü konusunda bize en adil değerlendirmeyi yapacak bu nezih insanların burada olması ne iyi.\n\nBakışlarının aynı anda bize döndüğünü hissediyoruz.",
+      "options": [
+        {
+          "message": "Kılıçlar gerçekten o kadar da abartılacak bir şey mi ki?",
+          "result": [
+            "\"Bunları toprağın altı metre altına gömelim. Hadi.\"\n\n\"Tüh, sanki dünyadaki en iyi silahın gerçekten kılıç olduğunu düşünüyoruz da.\"\n\n\"Etrafına bir bak, kılıcı olmayan birini görüyor musun? Ortamı okumayı öğren.\"\n\n\"Görünüşe göre çocuklarımı kızdırdınız. Onlara uyuyormuş gibi yapsanız ne kaybederdiniz?\"\n\n\"Ben artık çıkayım. Az önce söylediğimi unutmayın—bela çıkarmayın ve onları rahat bırakın.\"\n\n\"Emredersiniz hanımım!\"\n\nLiderleri gibi görünen kişi odadan çıkar çıkmaz ortam bir anda çok daha gergin bir hal aldı...\n\nSessizce ve dikkatlice izin isteyip oradan ayrıldık."
+          ]
+        },
+        {
+          "message": "Kılıçlar gerçekten de tüm silahların kralıdır. Çok yaşa!",
+          "messageDesc": "Lust & Pride Avantaj kontrolü. Geçersen bir Slash E.G.O Gift'i kazanırsın."
+        }
+      ]
+    },
+    {
+      "id": 971050,
+      "name": "Hasır Şapka ve Dopo Cübbesi Seçimi",
+      "subDesc": "",
+      "desc": "Taş tuğla duvar boyunca yürürken sohbet eden bir çift ses duyuyoruz.\n\n\"Son zamanlarda biraz sorun yaşadığınızı duydum.\"\n\n\"O Blade Lineage pislikleri aniden bölgemizde belirmeseydi haraçlarla ilgili hiçbir sorunumuz olmazdı efendim...\"\n\nİkiliden birinin kıyafeti göze çarpıyor.\n\nSinner'lardan bazılarının bunu Thumb üniforması olarak tanıdığını duyabiliyorum.\n\n\"Önce, bölgenize izinsiz girmenin uygun cezasını kesin...\"\n\n\"Elbette efendim.\"\n\n\"Ama hak edenlere gereken saygıyı göstermeyi de unutmayın. Anlaşıldı mı?\"\n\n\"Bekle. Kim var orada? Blade Lineage mi...? Hım, pek öyle görünmüyor.\"\n\nVarlığımızı fark eden ikili bize doğru dönüyor.\n\n\"Hım. Hazır buradayken onların da fikrini sormaya ne dersin?\"\n\n\"Hey, siz. Kurokumo Klanı'nın şu anki durumu hakkında ne düşünüyorsunuz?\"\n\n\"Kelimelerinizi dikkatli seçseniz iyi olur.\"",
+      "options": [
+        {
+          "message": "Ne yazık ki, Blade Lineage ile savaş tek seçenek gibi görünüyor.",
+          "messageDesc": "Lust & Pride Avantaj kontrolü. Geçersen Anahtar Kelimesiz bir E.G.O Gift kazanırsın."
+        },
+        {
+          "message": "Yanlış zamanda yanlış yerdesin, dostum.",
+          "result": [
+            "\"City'de sıradan bir olay.\"\n\n\"Onları bırakalım gitsin efendim, ne dersiniz? Pek ilginç bir katkıları olacak gibi durmuyor.\"\n\n\"Duydun onu. Fikrimizi değiştirmeden toz olun.\""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 910701,
+      "name": "'Kemiklerini Almak İçin Etimi Feda Ederim' Zindan Yenilemesi Başlangıç Noktası",
+      "subDesc": "",
+      "desc": "Derinliklerin Zindanı'nın girişinde bir otomat buluyoruz.\n\nOtomatın üzerinde sıra sıra düğmeler görüyoruz.\n\nNe yapmalıyız?",
+      "options": [
+        {
+          "message": "Üst sıradaki düğmelerden birine bas.",
+          "messageDesc": "Bir Poise E.G.O Gift'i kazan",
+          "result": [
+            "Otomattan tok bir sesle düşen E.G.O Gift'i yerden alıyoruz."
+          ]
+        },
+        {
+          "message": "Orta sıradaki düğmelerden birine bas.",
+          "messageDesc": "Bir Slash E.G.O Gift'i kazan",
+          "result": [
+            "Otomattan tok bir sesle düşen E.G.O Gift'i yerden alıyoruz."
+          ]
+        },
+        {
+          "message": "Alt sıradaki düğmelerden birine bas.",
+          "messageDesc": "Anahtar Kelimesiz bir E.G.O Gift kazan",
+          "result": [
+            "Otomattan tok bir sesle düşen E.G.O Gift'i yerden alıyoruz."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 910702,
+      "name": "'Kemiklerini Almak İçin Etimi Feda Ederim' Zindan Yenilemesi Normal Birleştirme",
+      "subDesc": "",
+      "desc": "Tanıdık bir dinlenme durağına geliyoruz.\n\nCam kapı kilitli ve üzerinde bir not asılı.\n\n'Özel sebeplerden dolayı bugün kapalıyız. Verdiğimiz rahatsızlıktan dolayı özür dileriz.'\n\n'Ancak birleştirme cihazımız kullanıma açıktır. Birleştirme hizmetine ihtiyaç duyan müşterilerimizin girişin yanındaki cihazı kullanmaları rica olunur.'\n\nNe yapmalıyız?",
+      "options": [
+        {
+          "message": "Paslı Kabza ve Çatlak Bıçak'ı koymayı dene.",
+          "messageDesc": "",
+          "result": [
+            "Uzun süren bir tıkırtının ardından cihazdan bir E.G.O Gift düşüyor."
+          ]
+        },
+        {
+          "message": "Paslı Kabza ve Kırık Bıçak'ı koymayı dene.",
+          "messageDesc": "",
+          "result": [
+            "Uzun süren bir tıkırtının ardından cihazdan bir E.G.O Gift düşüyor."
+          ]
+        },
+        {
+          "message": "Cihaza koymak için uygun görünen hiçbir şey yok.",
+          "messageDesc": "",
+          "result": [
+            "Cihaza koyacak pek uygun bir şeyimiz yok.\n\nYola geri dönmekten başka çare kalmamıştı."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 911501,
+      "name": "'Kemiklerini Almak İçin Etimi Feda Ederim' Yenilemesi Zor Birleştirme",
+      "subDesc": "",
+      "desc": "Tanıdık bir dinlenme tesisine varıyoruz.\n\nCam kapı kilitli, üzerinde bir duyuru asılı.\n\n'Kişisel sebeplerden dolayı bugün kapalıyız. Verdiğimiz rahatsızlıktan ötürü özür dileriz.'\n\n'Ancak füzyon cihazımız kullanıma açıktır. Füzyon hizmetine ihtiyaç duyan müşterilerimizin girişin yanındaki cihazı kullanmaları rica olunur.'\n\nNe yapmalıyız?",
+      "options": [
+        {
+          "message": "Paslı Kabza ve Çatlak Bıçak koymayı dene.",
+          "messageDesc": "",
+          "result": [
+            "Uzun süren bir tıngırtının ardından cihazdan bir E.G.O Gift düşüyor."
+          ]
+        },
+        {
+          "message": "Paslı Kabza ve Kırık Bıçak koymayı dene.",
+          "messageDesc": "",
+          "result": [
+            "Uzun süren bir tıngırtının ardından cihazdan bir E.G.O Gift düşüyor."
+          ]
+        },
+        {
+          "message": "Aşınmış Kabza ve Çatlak Bıçak koymayı dene.",
+          "messageDesc": "",
+          "result": [
+            "Uzun süren bir tıngırtının ardından cihazdan bir E.G.O Gift düşüyor."
+          ]
+        },
+        {
+          "message": "Aşınmış Kabza ve Kırık Bıçak koymayı dene.",
+          "messageDesc": "",
+          "result": [
+            "Uzun süren bir tıngırtının ardından cihazdan bir E.G.O Gift düşüyor."
+          ]
+        },
+        {
+          "message": "Cihaza koymaya uygun görünen hiçbir şey yok.",
+          "messageDesc": "",
+          "result": [
+            "Cihaza koyacak pek uygun bir şeyimiz yok.\n\nYola geri dönmekten başka çare yoktu."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 911502,
+      "name": "Aşınmış Kabza Seçimi",
+      "subDesc": "",
+      "desc": "\"Burası bir meyhane mi?\"\n\nBir tür bara benzeyen bir yere giriyoruz; içerideki müşteriler gruplar halinde gürültüyle içki içip sohbet ediyor.\n\nDinlenmek için bir yer bulup oturuyoruz ancak yakında oturan başka bir grup yanımıza yaklaşıyor.\n\n\"Burada neler oluyor? Yüzlerinizi buralarda daha önce hiç görmemiştim...\"\n\n\"Bugün iyi günümüzdeyiz çocuklar—bunu görmezden gelin. Gereksiz yere bela çıkarmayın.\"\n\n\"Evet, hanımım! Elbette, hanımım!\"\n\nİşte o an hepsinin yanında kılıç taşıdığını fark ediyoruz.\n\nÜzerine ince bulut desenleri işlenmiş kılıçlar.\n\n\"Bugün türeyen şu yeni Sendikayı duydunuz mu?\"\n\n\"Ah, şu... esas olarak mızrak kullanan grup, değil mi...?\"\n\n\"Aptallar. Kılıçlar var olan en üstün silah türüdür, silahların zirvesidir. Onlarsa kalkıp <i>mızrak</i> mı kullanıyor?\n\n\"Burada tamamen dürüst olalım beyler. Elbette bir Thumb alt grubuyuz ama kılıçta insanı havaya sokan bir şeyler var, değil mi? Yumruklardan ya da silahlardan çok daha havalı.\"\n\n\"Kılıçların üstünlüğü hakkında bize en adil değerlendirmeyi yapacak bu seçkin insanların burada olması ne güzel.\n\nBakışlarının aynı anda bize döndüğünü hissediyoruz.",
+      "options": [
+        {
+          "message": "Kılıçlar gerçekten o kadar da abartılacak bir şey mi?",
+          "result": [
+            "\"Bunları yerin yedi kat dibine gömelim. Hadi.\"\n\n\"Tüh, sanki biz de kılıçların gerçekten dünyadaki en iyi silah olduğunu ciddiyetle savunuyoruz.\"\n\n\"Etrafına bir bak, kılıcı olmayan birini görüyor musun? Ortamı okumayı öğren.\"\n\n\"Görünüşe göre çocuklarımı kızdırmışsınız. Onlara uyuyormuş gibi davransanız ne kaybederdiniz?\"\n\n\"Sanırım ben artık kalkayım. Az önce söylediklerimi unutmayın—bela çıkarmayın ve onları rahat bırakın.\"\n\n\"Evet, hanımım!\"\n\nLiderleri gibi görünen kişi odadan çıkar çıkmaz ortalık bir anda çok daha fazla gerildi...\n\nSessizce ve dikkatlice müsaade isteyip oradan ayrıldık."
+          ]
+        },
+        {
+          "message": "Kılıçlar gerçekten de tüm silahların kralıdır. Çok yaşa!",
+          "messageDesc": "Lust ve Pride Avantaj kontrolü. Geçilirse bir Slash E.G.O Gift kazanılır."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "dataList": [
+    {
+      "id": "announcer_cheer_41_1",
+      "dlg": "Annem o kılıçla işe her gidişinde asıl korktuğum şey... bir daha hiç geri dönmeme ihtimaliydi.\nAcaba sizin için durum nasıl? Sağ salim dönecek misiniz, yoksa... siz de mi annem gibi yalancısınız?",
+      "imgStr": "PinkyChibi_announcer_3"
+    },
+    {
+      "id": "announcer_cheer_41_2",
+      "dlg": "Shū-per oldu tanıştığımız!\nAnnecim \"BB, S.G.\"yi sevmedi, ben de bunu uydurdum. Anladın mı? \"Ben Ryōshū, tanıştığımıza Ryo<i>shū-per</i> memnun oldum!\"",
+      "imgStr": "PinkyChibi_announcer_1"
+    },
+    {
+      "id": "announcer_specialcheer_41_1",
+      "dlg": "... Örümcekler Evi'ni sırf böyle bir yerde ölmek için terk etmediğini biliyorum.",
+      "imgStr": "PinkyChibi_announcer_3"
+    },
+    {
+      "id": "announcer_specialcheer_41_2",
+      "dlg": "Gerçekten elinizden gelenin hepsi bu mu?\nKesilip biçilmiş anılarınızda kalan o hisler sahiciyse, böyle bir yerde ölmenize izin veremezsiniz.",
+      "imgStr": "PinkyChibi_announcer_3"
+    },
+    {
+      "id": "announcer_enemy_break_41_1",
+      "dlg": "Böylesi gereksiz acıları doğuran şey yarım yamalak merhamettir.\nOnları öldürecektiniz madem, doğrudan kafalarını uçurmalıydınız.",
+      "imgStr": "PinkyChibi_announcer_3"
+    },
+    {
+      "id": "announcer_ally_break_41_1",
+      "dlg": "İşte böyle zamanlarda arkadaşlarına \"K.B.\" dersin.",
+      "imgStr": "PinkyChibi_announcer_1"
+    },
+    {
+      "id": "announcer_ally_break_41_2",
+      "dlg": "Korumak istediğin insanlar söz konusu olduğunda özürden daha boş bir ifade yoktur. Bu, onları çoktan yüzüstü bıraktığın anlamına gelir.",
+      "imgStr": "PinkyChibi_announcer_3"
+    },
+    {
+      "id": "announcer_killenemy_41_1",
+      "dlg": "Önünüze serilen Ashura yolu uzundur. Sonu ufkun çok ötesinde, görüş sisinin ardında gizlidir...",
+      "imgStr": "PinkyChibi_announcer_4"
+    },
+    {
+      "id": "announcer_ally_dead_41_1",
+      "dlg": "Zincir görünmez ve dokunulmaz olsa da aranızdaki bağ kopmadığı sürece... birlikte geçirdiğiniz zaman yitip gitmeyecektir.",
+      "imgStr": "PinkyChibi_announcer_4"
+    },
+    {
+      "id": "announcer_enemy_adv_41_1",
+      "dlg": "Hey, annemin o garip kısaltmaları tam buraya uyuyor galiba. SANGRIA, değil mi? Hepiniz yarıya bölündünüz. Tıpkı kısaltmalar gibi.",
+      "imgStr": "PinkyChibi_announcer_3"
+    },
+    {
+      "id": "announcer_ally_adv_41_1",
+      "dlg": "Böyle günler de olurdu. Annemin eve benden önce döndüğü günler.\nKapının ardında ayak seslerinin yankısını her duyduğumda... karnımda hep kelebekler uçuşurdu.",
+      "imgStr": "PinkyChibi_announcer_2"
+    },
+    {
+      "id": "announcer_ally_adv_41_2",
+      "dlg": "Bu yakında bitecek. ... Belki de bu yolculuğun sonunu bilmediği için annemin bulabileceği en iyi yol kısaltma sanatıydı. Her şeyi budamak istemiş olmalı... Örümcekler Evi'ndeki hayatını, benim katlanmak zorunda kalacağım bekleyişi... Hepsini kestirip atmak istemiş olmalı.",
+      "imgStr": "PinkyChibi_announcer_4"
+    },
+    {
+      "id": "announcer_ally_advex_41_1",
+      "dlg": "Bükülmüş ve dolaşmış olabilir ama henüz kopmuş değil. Takip edeceğiniz ip hâlâ ellerinizde.",
+      "imgStr": "PinkyChibi_announcer_4"
+    },
+    {
+      "id": "announcer_ally_advex_41_2",
+      "dlg": "Pes mi ediyorsun? Pes etme. İnsanlar der ki, çok kolay vazgeçtiğin şeyler... eninde sonunda pişmanlığa dönüşür.",
+      "imgStr": "PinkyChibi_announcer_2"
+    },
+    {
+      "id": "announcer_danger_41_1",
+      "dlg": "Yapmak istediğinin bu olduğuna emin misin? Yoksa yine bir şey mi unuttun?\n... Sonsuza dek burada kalmak istemiyorsan, işi bitirdiğinden emin ol. En ufak bir pişmanlığa bile yer bırakma.",
+      "imgStr": "PinkyChibi_announcer_3"
+    },
+    {
+      "id": "announcer_enemy_specialskill_41_1",
+      "dlg": "*nefesini tutar* Şunu gördün mü? Çoook tehlikeli görünüyor... Ah! İstersen sana saklanacak iyi bir yer bulabilirim?",
+      "imgStr": "PinkyChibi_announcer_1"
+    },
+    {
+      "id": "announcer_enemy_specialgimmick_41_1",
+      "dlg": "Çözülecek bir kördüğüm, başlangıcının ve sonunun belirlenmesini gerektirir.\nEğer böyle bir çaba sizi aşıyorsa, geriye hiçbir şey kalmayana dek düğümü kesip geçin.",
+      "imgStr": "PinkyChibi_announcer_4"
+    },
+    {
+      "id": "announcer_advatk_physical_41_1",
+      "dlg": "... Annem her türlü silahta iyiydi. Ama en iyisi kılıçtaydı.",
+      "imgStr": "PinkyChibi_announcer_2"
+    },
+    {
+      "id": "announcer_disadvatk_physical_41_1",
+      "dlg": "Anlıyorum. Bunu okulda öğretmiyorlar.",
+      "imgStr": "PinkyChibi_announcer_2"
+    },
+    {
+      "id": "announcer_disadvatk_physical_41_2",
+      "dlg": "Şu garip kısaltmalarını hiç düzeltmedi, değil mi? Daha da beter olmuş.",
+      "imgStr": "PinkyChibi_announcer_3"
+    },
+    {
+      "id": "announcer_advatk_attr_41_1",
+      "dlg": "... Duruşu hâlâ kusursuz.",
+      "imgStr": "PinkyChibi_announcer_4"
+    },
+    {
+      "id": "announcer_disadvatk_attr_41_1",
+      "dlg": "Aaa, hadi ama! Yanlış yapıyorsun!",
+      "imgStr": "PinkyChibi_announcer_1"
+    },
+    {
+      "id": "announcer_disadvatk_attr_41_2",
+      "dlg": "*iç çeker* Yanlış. Yanlış yapıyorsun.",
+      "imgStr": "PinkyChibi_announcer_4"
+    },
+    {
+      "id": "announcer_enemy_specialbuff_41_1",
+      "dlg": "Biri kızdığında işte böyle saklanman gerekir! Nefes bile alma!\nHoppp...",
+      "imgStr": "PinkyChibi_announcer_1"
+    },
+    {
+      "id": "announcer_enemy_specialdebuff_41_1",
+      "dlg": "Örümcek ağı onları tuzağa düşürdü.",
+      "imgStr": "PinkyChibi_announcer_4"
+    },
+    {
+      "id": "announcer_ally_specialbuff_41_1",
+      "dlg": "İstenmeyen hediyeler bile işe yarayabilir.\nTıpkı bana zorla takılan bu protez gözler gibi... tıpkı anneminkiler gibi kırmızı.",
+      "imgStr": "PinkyChibi_announcer_3"
+    },
+    {
+      "id": "announcer_ally_specialbuff_41_2",
+      "dlg": "Gerçekleşemeyen umutlar, iz bırakmadan yere savrulan umutlar... nihayetinde hep bana aittiler.\nÖyleyse bir düşmandan gelen yardım bile yine de yardım sayılmalıdır.",
+      "imgStr": "PinkyChibi_announcer_4"
+    },
+    {
+      "id": "announcer_ally_specialdebuff_41_1",
+      "dlg": "Oldukça inatçı bir şey peşine takılmış. Onu nasıl... kesip atacağını biliyorsundur, umarım?",
+      "imgStr": "PinkyChibi_announcer_4"
+    },
+    {
+      "id": "announcer_enemy_destroy_41_1",
+      "dlg": "Paramparça doğranmış. Tıpkı annemin anıları gibi.",
+      "imgStr": "PinkyChibi_announcer_3"
+    },
+    {
+      "id": "announcer_enemy_destroy_41_2",
+      "dlg": "Onun için, tıpkı sizin o parçayı kestiğiniz kadar kolayca oyulup atılan unutulabilir anılardan biri olduğumu sanmıştım.\n... Bıçağın önce en kıymetli anılarını kesip attığını bilseydim, belki... Belki de bu kadar kin duymazdım.",
+      "imgStr": "PinkyChibi_announcer_3"
+    },
+    {
+      "id": "announcer_round_takebigdmg_41_1",
+      "dlg": "Ha?! Ama siz çok kendinizden emin görünüyordunuz... O bir çeşit YOLO hücumu muydu?",
+      "imgStr": "PinkyChibi_announcer_1"
+    },
+    {
+      "id": "announcer_round_takebigdmg_41_2",
+      "dlg": "Öhöm. A.A. Bu seferlik görmezden geliyorum!",
+      "imgStr": "PinkyChibi_announcer_1"
+    },
+    {
+      "id": "announcer_round_givebigdmg_41_1",
+      "dlg": "Vay canınaaa... Tıpkı amcaların ve teyzelerin eskiden yaptığı gibi!",
+      "imgStr": "PinkyChibi_announcer_1"
+    },
+    {
+      "id": "announcer_round_givebigdmg_41_2",
+      "dlg": "Küçükken annecimin neden \"amcalarla\" konuşmama bile asla izin vermediğini hiç anlamazdım.\nO hocalar... Finger'lar arasında bile en iyinin en iyisi olmalıydı. Ona, sizin teknikleriniz kadar—hatta belki daha da—etkileyici beceriler öğretmişlerdi.",
+      "imgStr": "PinkyChibi_announcer_2"
+    },
+    {
+      "id": "announcer_multikillenemy_41_1",
+      "dlg": "Size bir çiçek verecek olsaydım... Belki de kızıl bir örümcek zambağı verirdim. Taç yaprakları cehennemden koparılıp getirilmiş gibi kıpkırmızı olanından.",
+      "imgStr": "PinkyChibi_announcer_3"
+    },
+    {
+      "id": "announcer_battle_win_41_1",
+      "dlg": "Annecimle yeni yerlere gitmeye devam edin, bir sürü ama bir sürü yeni anı biriktirin.\nKi bir gün... beni gelmiş geçmiş en en güzel yere götürsün.",
+      "imgStr": "PinkyChibi_announcer_1"
+    },
+    {
+      "id": "announcer_battle_defeat_41_1",
+      "dlg": "Sorun değil! Sakın pes etme ve tekrar dene!",
+      "imgStr": "PinkyChibi_announcer_1"
+    },
+    {
+      "id": "announcer_battle_defeat_41_2",
+      "dlg": "Bu küçük aksiliğin yolunuzu sonlandırdığını mı sanıyorsunuz?\nHayır. Akışınız, hepinizi birbirine bağlayan o ip... hayal bile edemeyeceğiniz kadar dirençli olacaktır.",
+      "imgStr": "PinkyChibi_announcer_4"
+    },
+    {
+      "id": "announcer_equip_41_1",
+      "dlg": "Tik-tak diye atan bir saat... vın-vın diye giden bir otobüs... ve bir sürü çok havalı arkadaş!\nHihi, ne güzel. Ben artık burada olmasam bile annecim yalnız kalmayacak.",
+      "imgStr": "PinkyChibi_announcer_1"
+    }
+  ]
+}

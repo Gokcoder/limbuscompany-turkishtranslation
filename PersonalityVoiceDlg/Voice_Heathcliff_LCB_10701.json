@@ -1,0 +1,109 @@
+{
+  "dataList": [
+    {
+      "id": "get_10701_1",
+      "desc": "Identity Edinme",
+      "dlg": "Adım Heathcliff. Milletin ağzını burnunu kırmak uzmanlık alanım. Tabii, sadece keyfim isterse."
+    },
+    {
+      "id": "lobby_morning_10701_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Şu saati suratımdan uzak tut… Sinirimi bozuyor."
+    },
+    {
+      "id": "lobby_noon_10701_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Ne? Öğle yemeğinde ne zıkkımlandığını falan mı sormamı bekliyorsun?"
+    },
+    {
+      "id": "lobby_night_10701_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Kes artık çeneni. Daha fazla talim ya da görev kitlemeyi düşünüyorsan iki kere düşünsen iyi edersin."
+    },
+    {
+      "id": "smalltalk_10701_1",
+      "desc": "Sohbet #1",
+      "dlg": "Yönetici olman bana nutuk çekebileceğin ya da beni dandik planlara sürükleyebileceğin anlamına gelmez. Kimsenin emrine girmem ben."
+    },
+    {
+      "id": "smalltalk_10701_2",
+      "desc": "Sohbet #2",
+      "dlg": "Omuzlarının üstündeki o saatin öbür tarafında ne olduğunu hiç merak etmiyor musun, ahbap? Hahah, sadece dalga geçiyordum. Niye öyle zangır zangır titriyorsun?"
+    },
+    {
+      "id": "smalltalk_10701_3",
+      "desc": "Sohbet #3",
+      "dlg": "Aramızda uzun laflara gerek yok. Ama karşılıklı birkaç yumruklaşmaya da hayır demem."
+    },
+    {
+      "id": "neglect_10701_1",
+      "desc": "Boşta",
+      "dlg": "Demek şamarı yemek istiyorsun, ha? Olduğun yerde kal."
+    },
+    {
+      "id": "formation_10701_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Canım da biraz idman çekiyordu. Ortalığı darmadağın etme vakti!"
+    },
+    {
+      "id": "battleentry_10701_1",
+      "desc": "Aşama Girişi",
+      "dlg": "Uzatma, dalıyorum içeri!"
+    },
+    {
+      "id": "battle_select_10701_1",
+      "desc": "Savaşta Görüntülenme",
+      "dlg": "Ne? Ne var?"
+    },
+    {
+      "id": "battle_endcommand_10701_1",
+      "desc": "Saldırıya Başlama",
+      "dlg": "Vardım bile!"
+    },
+    {
+      "id": "battle_enemy_break_10701_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Haha, nasıl beğendin mi?"
+    },
+    {
+      "id": "battle_break_10701_1",
+      "desc": "Staggerlanma",
+      "dlg": "Grh…!"
+    },
+    {
+      "id": "battle_kill_10701_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Çocuk oyuncağı."
+    },
+    {
+      "id": "battle_allydead_10701_1",
+      "desc": "Müttefik Ölümü",
+      "dlg": "Ne? Sen ne ara pestile döndün?"
+    },
+    {
+      "id": "choice_success_p_10701_1",
+      "desc": "Kontrol Başarılı",
+      "dlg": "O gururlu bakış da ne? İşi halleden bendim."
+    },
+    {
+      "id": "choice_fail_n_10701_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "…Bu cidden asabımı bozuyor. Sana başkasını bul demedim mi?"
+    },
+    {
+      "id": "battle_clear_10701_1",
+      "desc": "Zafer Narası",
+      "dlg": "Neyse, ufak tefek zaferlere kıs kıs gülecek değilim."
+    },
+    {
+      "id": "battle_clear_ex_10701_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Heh, gördün mü? Harbiden taş gibi iş çıkardım!"
+    },
+    {
+      "id": "battle_defeat_10701_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Lanet olsun, tepem fena attı! Bunu yanlarına bırakmayacaksın, değil mi ahbap?"
+    }
+  ]
+}

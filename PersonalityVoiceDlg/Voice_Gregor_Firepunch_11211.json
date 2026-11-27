@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_11211_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Hepsi... bizim Ofis'ten. Firefist Office'ten."
+    },
+    {
+      "id": "lobby_morning_11211_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Güneş doğduğunda burada hiçbir şey değişmiyor. Havası bayatlamış, duvarları rutubetli küçücük bir oda... tek bir güneş ışığı bile sızmayan daracık bir yer.\nBir zamanlar şu yarı bodrum tabutun içinde umut gibi aptalca bir şeyin hayalini kurmuş olmamız... şimdi hepsi kötü bir şaka gibi geliyor."
+    },
+    {
+      "id": "lobby_noon_11211_1",
+      "desc": "Öğlen Selamı",
+      "dlg": "Ah, oraya erken gitmeyi severim. P Corp.'un o şaka gibi brifingi öğlene doğru başlar, bilirsin.\nHer bir kelimesini ezberleyecek kadar çok dinledim bunu, ama... yine de hep dikkat kesilmeye çalışırım. Ölenler iyi istihbarat bırakır... hem Bloodfiend'leri öldürmek hem de onlardan sağ çıkmak için."
+    },
+    {
+      "id": "lobby_night_11211_1",
+      "desc": "Akşam Selamı",
+      "dlg": "O lanet lunapark açıldığında, o müzik çalmaya başladığında... onları neredeyse yeniden görebiliyorum. Tıpkı o gün giydikleri kıyafetlerin içinde.\nAma hepsi bir seraptan ibaret... Ve artık hayallerin tek tesellim olmasına izin vermeyi bırakmalıyım."
+    },
+    {
+      "id": "smalltalk_11211_1",
+      "desc": "Sohbet #1",
+      "dlg": "Bloodfiend Avcılarına katılmak istemiyorum. O canavarlardan—Bloodfiend'lerden—avcılar kadar nefret etmiyorum.\n... Sadece La Manchaland'ın yandığını görmek istiyorum. Firefist Office'in hayatta kalan son üyesi olarak yapabileceğim en az şey bu."
+    },
+    {
+      "id": "smalltalk_11211_2",
+      "desc": "Sohbet #2",
+      "dlg": "Bu kolu hangi Atölyeden aldığımı mı merak ediyorsun? Hah. Açılalı daha bir ay bile olmamış, çoktan kepenk indirmeye doğru giden bir Backstreet'ler Atölyesiydi sanırım.\nSahibi belli ki işte yeni, kayda değer bir bağlantısı olmayan ama biraz yetenekli bir adamdı. Bu da ucuza eli yüzü düzgün ekipman kapabildiğimiz anlamına geliyordu."
+    },
+    {
+      "id": "smalltalk_11211_3",
+      "desc": "Sohbet #3",
+      "dlg": "Yağmur... Abla hiç sevmezdi. Her şeyi nemli ve soğuk yaptığını söylerdi, yağmur yağarken ateşi bile doğru düzgün tutuşturamadığından yakınırdı...\nO zamanlar pek umursamazdım, ama şimdi... pek hoşlanmıyorum. Yağmur yağdığında lunapark açılmıyor da ondan."
+    },
+    {
+      "id": "smalltalk_11211_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Bu vasat sonuçlarla böbürlenip cebimi katkı ödülleriyle dolduracak değilim. Öyle yaparsam ölenler beni affetmez.\nBunun yerine... hepsini yakıp kül edeceğim. O iğrenç lunaparkı da, ona zorla giydirdikleri o kıyafetleri de... her şeyini."
+    },
+    {
+      "id": "smalltalk_11211_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "İşte böyle, tam da olduğunuz o kan emici hayvanlar gibi hırlayıp yanmış ve pıhtılaşmış kana doğru koşturuyorsunuz. Şimdi gerçek birer Bloodfiend gibi davranıyorsunuz, değil mi? Sizi titreten şey su olsa bile, korkudan tir tir titremeniz sanki insan taklidi yapıyormuşsunuz gibi gösteriyor."
+    },
+    {
+      "id": "neglect_11211_1",
+      "desc": "Boşta Bekleme",
+      "dlg": "... Bir sigaran var mı? Ateşim var. ... Sanırım sahip olduğum tek şey de bu."
+    },
+    {
+      "id": "gacksung_11211_1",
+      "desc": "Uptie İşlemi",
+      "dlg": "Burası soğuk mu soğuk bir City, ahbap… Bari intikamı dumanı üstünde, sıcacık servis etme inceliğini gösterelim."
+    },
+    {
+      "id": "formation_11211_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Bolca yakıt hazırladım."
+    },
+    {
+      "id": "battleentry_11211_1",
+      "desc": "Sahne Girişi",
+      "dlg": "... Hep bu müzikle açılış yapıyorlar."
+    },
+    {
+      "id": "battle_select_11211_1",
+      "desc": "Savaşta İncelenme",
+      "dlg": "Bu konuşma... park kapanana kadar bekleyebilir."
+    },
+    {
+      "id": "battle_endcommand_11211_1",
+      "desc": "Saldırıya Başlama",
+      "dlg": "Bakalım buna daha ne kadar dayanabileceksin."
+    },
+    {
+      "id": "battle_enemy_break_11211_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Son bir sözün olduğunu sanmıyorum?"
+    },
+    {
+      "id": "battle_break_11211_1",
+      "desc": "Stagger Durumunda",
+      "dlg": "Hah... merak etme. Yara dağlandı."
+    },
+    {
+      "id": "battle_kill_11211_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "... Hepsi yanıp kül oldu."
+    },
+    {
+      "id": "battle_dead_11211_1",
+      "desc": "Ölüm",
+      "dlg": "Hah... onlara katılmam için... biraz erken değil mi...?"
+    },
+    {
+      "id": "choice_success_p_11211_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Geçinmek için her türlü ıvır zıvır işi yaptım."
+    },
+    {
+      "id": "choice_fail_n_11211_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "... Bir dahaki sefere daha iyi yaparım."
+    },
+    {
+      "id": "battle_clear_11211_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Bu seferlik buraya kadarmış demek... Bir dahaki sefere o lanet geçit törenini diri diri yakmak için geri döneceğim."
+    },
+    {
+      "id": "battle_clear_ex_11211_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Ne demiştim abla? Her şeyi yakıp yıkmak için geri döneceğim demiştim."
+    },
+    {
+      "id": "battle_defeat_11211_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "... Bir dahaki sefere külden başka hiçbir şey bırakmayacağım. Yalayıp yutacağınız tek bir damla kan bile kalmayacak."
+    }
+  ]
+}

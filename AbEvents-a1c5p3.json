@@ -1,0 +1,179 @@
+{
+  "dataList": [
+    {
+      "id": 810001,
+      "title": "Deri Peygamberi",
+      "prevDesc": "Peygamber durmaksızın kayıt tutuyor.",
+      "eventDesc": "O yanan tüy kalemle kazınan kayıtların sonu gelmiyor.\n\nYine de peygamber yazmak zorunda.\n\nÇünkü geleceğin de sonu yok.",
+      "behaveDesc": "Kayıtları kim okuyacak?",
+      "successDesc": [
+        "[{0}] yanan alevleri söndürdü ve kayıtlara baktı.\n\n@#$!@%!!@%!@%!@%\n\nSinner tek bir kelimesini bile anlayamadı... ama çok geçmeden okumanın gereksiz olduğunu fark etti.\n\n[{0}] kayıtları, kendisine doğal olarak aktığı gibi kabullendi yalnızca.\n\nSinner, başının etrafında bir şeylerin sıkıştığını hissetti ama... silah tutan kolu güçlenmiş gibiydi.\n\n... Başlarından biri ona doğru dik dik bakıyordu."
+      ],
+      "failureDesc": [
+        "Alevlerinin tamamı söndürülemedi.\n\n[{0}] kayıtlara beceriksizce baktı.\n\n@#$!@%!!@%!@%!@%\n\nKirli, dehşet verici bir his Sinner'ın bedenine tırmandı.\n\nSinner kendini tutamayıp birkaç adım geri sendeledi.\n\nBunu yaparken [{0}] içgüdüsel olarak ellerini kaldırdı...\n\n... ve yazılarla dolu Kehanet kitabını yere düşürdü.\n\nKitap, içindekiler tüm Sinner'ların görebileceği şekilde yere düştü...\n\nOna bakan herkesi tarif edilemez bir dehşete boğdu."
+      ]
+    },
+    {
+      "id": 810101,
+      "title": "Gezinen İnci",
+      "prevDesc": "O köpüren pisliğin içinde parıldayan şey de ne?",
+      "eventDesc": "Yakından bakınca... bir tür mücevhere benziyor.\n\nUzun, çok uzun bir bekleyişin ardından doğmuş...\n\nO şeyin her hareketiyle dolup boşalan pisliğin gelgitinde doğmuş.\n\nMücevherini almak, varoluş sebebini elinden almakla eşdeğer olur. Onsuz parçalanabilir.",
+      "behaveDesc": "Anlamını kim elinden alacak?",
+      "successDesc": [
+        "[{0}] parıldayan ışığa doğru uzanıyor.\n\nYeşil balçık... asidik, yakıcı his... kıvranan larvalar... bunların hepsi Sinner'ın sinirlerini bozuyor.\n\nAma tüm bunlara rağmen [{0}] galip geliyor ve eliyle mücevheri alıyor.\n\n!!!\n\nAnlaşılmaz bir kükreme yankılanıyor.\n\nAğzının içinde hızla yeni bir şey yeniledi...\n\nAma eskisi gibi olmayacak."
+      ],
+      "failureDesc": [
+        "[{0}] parıldayan ışığa doğru uzanıyor.\n\nYeşil balçık... asidik, yakıcı his... kıvranan larvalar... bunların hepsi Sinner'ın sinirlerini bozuyor.\n\n... O ışığı aramak için tüm bunların içini karıştırmak kolay bir iş değil.\n\n[{0}] daha fazla dayanamadı.\n\nSabır ve metanet sonsuza dek sürmez. Sinner elini onun ağzından kurtarmak zorunda kaldı.\n\nBu deneyim hem [{0}] hem de o şey için yaralardan başka bir şey bırakmadı."
+      ]
+    },
+    {
+      "id": 810201,
+      "title": "Rüya Yutan Balçık Akıntısı",
+      "prevDesc": "Kabaran dalgaların arasında bir şey salınıyor.",
+      "eventDesc": "O enkaz parçası nereden sürüklenip geldi?\n\nNereden ve nasıl oldu da buraya düştü?\n\nBunca yılın ardından o enkaz bile nereden geldiğini artık hatırlamıyor olabilir.\n\n... Yeter ki o Abnormality'nin saldırısını durdurmak için kullanılabilsin.",
+      "behaveDesc": "Enkaza kim yaklaşacak?",
+      "successDesc": [
+        "[{0}] sonunda enkaza ulaşmayı başardı.\n\nBu, diğer Sinner'ların Abnormality'nin dikkatini çekmek için ellerinden geleni yapması sayesinde mümkün oldu.\n\n[{0}] enkaza tutundu, onu yoldan çekmeye çalıştı... ardından silahını üzerine indirdi.\n\nBu, enkazın üzerinde birkaç keskin kenar oluşmasına neden oldu.\n\nEğer bir şey bu enkaza doğru atılırsa... saplanıp kalacak, daha fazla ilerleyemeyecektir."
+      ],
+      "failureDesc": [
+        "[{0}] sonunda enkaza ulaşmayı başardı.\n\nBu, diğer Sinner'ların Abnormality'nin dikkatini çekmek için ellerinden geleni yapması sayesinde mümkün oldu.\n\n[{0}] enkaza tutundu, onu yoldan çekmeye çalıştı... ardından silahını üzerine indirdi.\n\nFakat çalkantılı suların ortasında silah savurmak hiç de kolay değil.\n\nDaha da kötüsü, enkaz göründüğünden daha sağlamdı.\n\nSinner'ın tek yapabildiği yüksek bir gürültü çıkarmak oldu.\n\n... Bu da Abnormality'nin dikkatini [{0}] üzerine çekti. Abnormality'nin [{0}] üzerine doğru atılması uzun sürmedi."
+      ]
+    },
+    {
+      "id": 1050101,
+      "title": "Geminin altını kontrol et",
+      "eventDesc": "\"Evet, elbette etmeliyiz.\"\n\nTeknenin altını kontrol etmeye karar verir vermez, güçlü bir sarsıntı teknenin kıç tarafını sarstı.\n\n\"Denizkızları! Düşmanlar geminin altından tırmanıyor...\"\n\n\"İçimizden biri gidip tutunamadan onları gemiden aşağı iterse kayıplarımızı en aza indirebiliriz.\"\n\nBuna karar verilir verilmez iki Sinner yerlerinden fırlayıp yanıma geldi.\n\n\"Ben giderim, Baş Yönetici!\"\n\n\"Hayır. Bu görev için ben daha uygunum.\"\n\nİki Sinner ağız dalaşına başlar.",
+      "prevDesc": "",
+      "behaveDesc": "... Aşağıda ne olacağını bilmiyoruz. Korkusuz birini seçelim.",
+      "successDesc": [
+        "[{0}], sulardan yukarı tırmanan bir Denizkızına vurdu.",
+        "Görev için [{0}]'i seçer seçmez Sinner koştu ve Denizkızının kafasını ezdi.\n\n\"Bu Denizkızlarının daha fazla vaktimizi çalmasına izin veremeyiz.\"\n\nDarbenin etkisiyle Denizkızından bir şey düştü.\n\n\"…….\"\n\nBu bir LCCB çalışan rozeti... tıpkı Pilot'ın taktığı gibi.\n\nBu korkunç. ...Ama ilerlemeye devam etmeliyiz."
+      ],
+      "failureDesc": [
+        "[{0}], gemimizin yanından yukarı tırmanan Denizkızını görünce donakaldı.\n\n\"…….\"\n\nO Denizkızındaki bir şey tereddüt etmesine yol açmış olmalı.\n\n\"Ne halt ediyorsun sen?!\"\n\n\"Gemimize tırmanıyorlar!\"\n\n…Önce denizkızlarını püskürtmeliyiz.\n\nNe olduğunu ona daha sonra sorarız."
+      ]
+    },
+    {
+      "id": 10502,
+      "title": "Sol mu Sağ mı",
+      "prevDesc": "",
+      "eventDesc": "Dar bir su yoluna girdik.\n\n\"... Baş Yönetici.\"\n\nGeminin altında yüzen Denizkızları görüyorum.\n\nDuvarlara tutunmuş Denizkızları da bize dik dik bakıyor.\n\n\"Burası, dümen tutması zor. Hem dümen tutup hem yönleri takip etmek, aynı anda zor.\"\n\nBirinin yönleri takip etmesi gerekecek.",
+      "behaveDesc": "Yönleri kim takip etmeli?",
+      "successDesc": [
+        "\"Sol!\"\n\n\"... Yol üçe mi ayrılıyor? Dur, bak! Saat 2 yönünde açıklık var!\"\n\n[{0}]'in hızlı ve net yönlendirmeleri sayesinde su yollarında hızla ilerliyorduk.\n\n\"... Bunların sonu gelmiyor, değil mi?\"\n\nAncak gemimize saldıran Denizkızı sürüsü, ilk girdiğimiz zamankinden hiç de daha az görünmüyor.",
+        "\"Sol!\"\n\n\"... Yol üçe mi ayrılıyor? Dur, bak! Saat 2 yönünde açıklık var!\"\n\n[{0}]'in hızlı ve net yönlendirmeleri sayesinde su yollarında hızla ilerliyorduk.\n\n\"... Birlikte böyle bir şey yapmayalı epey olmuş.\"\n\n\"Evet. Hatırlıyor musun? Starbuck dümende. Sen, ben, Starbuck'a bağırıyoruz...\"\n\n\"Evet...\"\n\n\"... Vay be, bunların sonu yok.\"\n\nAncak gemimize saldıran Denizkızı sürüsü, ilk girdiğimiz zamankinden hiç de daha az görünmüyor."
+      ],
+      "failureDesc": [
+        "\"Sa— yani, soldan git! S-sanırım sol açık...?\"\n\n\"Üç yol var... Şey... Burada ne yapacağım...?\"\n\n[{0}] yönleri söylemekte biraz zorlandı...\n\n\"Tüh, savaşa hazırlanın...!\"\n\n... ve sonuçları gecikmedi."
+      ]
+    },
+    {
+      "id": 1050201,
+      "title": "Sağ mı Sol mu",
+      "prevDesc": "",
+      "eventDesc": "\"Çıkış. Hâlâ uzak.\"",
+      "behaveDesc": "Birinin yönlerimizi takip etmeye devam etmesi gerekecek. Aynı yöntemi kullanmaya devam edelim mi?",
+      "successDesc": [
+        "\"Dosdoğru git!\n\n\"... Şimdi! Dümeni alabildiğine sağa kır!\"\n\n[{0}]'in hızlı ve net yönlendirmeleri sayesinde su yollarında hızla ilerliyorduk.\n\n\"... Bunların sonu gelmiyor, değil mi?\"\n\nAncak gemimize saldıran Denizkızı sürüsü, ilk girdiğimiz zamankinden hiç de daha az görünmüyor.",
+        "\"Böyle devam!\"\n\n\"... Şimdi! Dümeni alabildiğine sağa kır!\"\n\n[{0}]'in hızlı ve net yönlendirmeleri sayesinde su yollarında hızla ilerliyorduk.\n\n\"... Birlikte böyle bir şey yapmayalı epey olmuş.\"\n\n\"Evet. Hatırlıyor musun? Starbuck dümende. Sen, ben, Starbuck'a bağırıyoruz...\"\n\n\"Evet...\"\n\n\"... Vay be, bunların sonu yok.\"\n\nAncak gemimize saldıran Denizkızı sürüsü, su yollarına ilk girdiğimiz zamankinden hiç de daha az görünmüyor."
+      ],
+      "failureDesc": [
+        "\"… Tek seçeneğimiz ileri gitmek mi?\"\n\n\"B-bekle! Başka bir yol daha vardı! ... Ama kaçırmışız gibi görünüyor…\"\n\n[{0}] yönleri söylemekte zorlanıyor olmalı...\n\n\"Tüh, savaşa hazırlanın...!\"\n\n... ve sonuçları gecikmedi."
+      ]
+    },
+    {
+      "id": 1050202,
+      "title": "Sağ mı Sol mu",
+      "prevDesc": "",
+      "eventDesc": "\"Az kaldı. Yakında kaçıyoruz. Sonraki bölgeye.\"\n\nNeredeyse vardık.",
+      "behaveDesc": "Neredeyse çıktık ama henüz rehavete kapılmayalım.",
+      "successDesc": [
+        "\"Önümüz açılıyor—bekle! Bir şelale var! Rotayı bozma!\"\n\n\"Oh... Hey! İleride kayalar var! Solda kal, solda kal... Ve tam sancak!\"\n\n[{0}]'in hızlı ve net yönlendirmeleri sayesinde Denizkızlarını atlatıp su yolundan kurtulmayı başardık.",
+        "\"Önümüz açılıyor—bekle! İniş var! Rotayı bozma!\"\n\n\"Oh... Hey! İleride yine kayalar var! Dümen 10 derece iskele, sabit... Ve tam sancak!\"\n\n[{0}]'in hızlı ve net yönlendirmeleri sayesinde Denizkızlarını atlatıp su yolundan kurtulmayı başardık.\n\n\"... Birlikte böyle bir şey yapmayalı epey olmuş.\"\n\n\"Evet. Hatırlıyor musun? Starbuck dümende. Sen, ben, Starbuck'a bağırıyoruz...\"\n\n\"Evet...\"\n\nGemi, su yolunda öldürdüğümüz Denizkızlarının kanı ve yağıyla kaplanmıştı.\n\n\"Bunlar, işe yarar. Fıçıya koyun.\"\n\nBiz gemiden Denizkızı yağı toplarken tekne sonraki bölgeye doğru süzülerek ilerledi. O kadar çoktu ki güverte neredeyse yağla dolup taşacaktı."
+      ],
+      "failureDesc": [
+        "\"...? B-bekle! İniş mi var?! Ş-şey, ne yapacağız...?\"\n\n\"Hah, hah... B-burada pek iyi göremiyorum...\"\n\n[{0}] elinden geleni yapıyordu ama yorgunluk ağır basmış gibi görünüyor; yönlendirmeleri çok karışıktı.\n\n\"Ah... Çıkışa da bu kadar yaklaşmıştık...!\"\n\nO hâlde sonuna kadar savaşarak ilerlemek zorunda kalacağız..."
+      ]
+    },
+    {
+      "id": 10503,
+      "title": "Atardamarlara Doğru",
+      "prevDesc": "",
+      "eventDesc": "Abnormality'yi yendikten sonra bir süre pek bir olay yaşamadan yol aldık. Tam o sırada...\n\n\"Bir duvar...\"\n\n... önümüzde kalın, sağlam bir duvar belirdi.\n\n\"Atardamar. Bu duvarın ötesinde.\"\n\n\"Duvar açılır. Kapanır. Açık kalma süresi çok kısa. Orada Denizkızına yakalanmayın. Denizkızı yakalarsa ikiye bölünürsünüz.\"\n\nVe ağır bir gümbürtüyle duvar hemen açılmaya başladı.\n\n\"Denizkızlarını gemiden uzak tutun. Bizi yavaşlatırlarsa ikiye bölünürüz.\"\n\nDenizkızları gümbürtüyü hissetmiş olmalı. Gemimize doğru akın etmeye başlıyorlar.",
+      "behaveDesc": "Denizkızlarını gemimizden uzak tutmada kim öncülük edecek?",
+      "successDesc": [
+        "[{0}] öncülüğü üstlenip Denizkızlarını tekneden aşağı savuruyor.\n\n\"Bu kadarı yeterli.\"\n\n\"Güzel, geçmeyi başardık...\"\n\n\"Oh be. Ha, duvar seğiriyor. Sanki—\"\n\nTeknemizin kıç tarafı duvarı geçtikten bir saniye bile geçmeden kapı gürültüyle kapandı.\n\n... Atardamara doğru ilerlemeye devam edelim.",
+        "[{0}] öncülüğü üstlenip Denizkızlarını tekneden aşağı savuruyor.\n\n\"Bu kadarı yeterli.\"\n\n\"Güzel, geçmeyi başardık...\"\n\n\"Rehavete kapılmayın. Tetikte kalmalıyız.\"\n\n\"Oh be. Ha, duvar seğiriyor. Sanki—\"\n\nTeknemizin kıç tarafı duvarı geçtikten bir saniye bile geçmeden kapı gürültüyle kapandı.\n\n... Atardamara doğru ilerlemeye devam edelim."
+      ],
+      "failureDesc": [
+        "[{0}] öncülüğü üstlenip Denizkızlarını tekneden aşağı savuruyor.\n\nAma...\n\n\"S-sanırım beklediğimizden daha fazlalar...\"\n\n\"Hey! Yardım edin şuna!\"\n\n\"Aah, b-bekle...!\"\n\nSonunda Denizkızlarını üzerimizden atıp açıklıktan geçmeyi başardık ama...\n\n\"Hah...\"\n\nBu kargaşa herkesi yordu ve bazılarımızı yaralı bıraktı.\n\n... Atardamara doğru yolumuza devam etmekten başka çaremiz yok."
+      ]
+    },
+    {
+      "id": 1050401,
+      "title": "Atardamar",
+      "prevDesc": "",
+      "eventDesc": "\"Bu beklediğimden çok daha sert...\"\n\nAtardamar, ilk başta tahmin ettiğimizden çok daha sağlam görünüyordu.\n\nTek bir darbeyle kesip açmak kolay bir iş olmayacak... ama burada çok fazla oyalanırsak buluşma bölgesine zamanında varamayız.",
+      "behaveDesc": "Onu tek bir darbeyle kim kesip açabilir?",
+      "successDesc": [
+        "[{0}] nefesini yavaşlattı ve duruşunu sabitledi...\n\n\"Ooh!\"\n\n... ardından atardamara vurup onu tek seferde yarıp açtı.\n\n\"Kızıl sıvı korkutucu bir hızla fışkırıyor.\"\n\nAçıklıktan gelen kan akışı yavaşlamaya başlarken yol da açılmaya başlıyor.\n\n... Kalbe doğru ilerleyelim."
+      ],
+      "failureDesc": [
+        "[{0}] tüm gücüyle atardamara vurdu ama...\n\n\"Sadece ufak bir yarık, ha...\"\n\n... yarıp açmayı başaramadı.\n\n\"Bunun için vaktimiz yok...!\"\n\nTelaşlanan [{0}], kesip açmaya çalışarak silahını defalarca atardamara indirmeye başladı.\n\n... Neyse ki atardamarı zamanında kesip açabildik. Ama bu çaba [{0}]'i açıkça yormuştu.\n\n\"Kızıl sıvı korkutucu bir hızla fışkırıyor.\"\n\nAçıklıktan gelen kan akışı yavaşlamaya başlarken yol da açılmaya başlıyor.\n\n... Kalbe doğru ilerleyelim."
+      ]
+    },
+    {
+      "id": 1050501,
+      "title": "İkmal Sandığı 1",
+      "prevDesc": "",
+      "eventDesc": "Üzerinde Twinhook Korsanları'nın logosu bulunan bir sandığın önünde durduk.\n\n\"Bu sandık kilitli gibi görünüyor.\"\n\n\"Her yeri paslanmış... Kilidi açmaya çalışabileceğimizi bile sanmıyorum.\"\n\n\"O zaman kırıp açalım!\"\n\n... Ama kutunun kendisi oldukça dayanıksız görünüyor. İçindekileri de parçalama riskimiz var.",
+      "behaveDesc": "Sandığa tam gerektiği kadar güçle kim vurabilir?",
+      "successDesc": [
+        "[{0}] sandığı yakından inceledi, sonra bir adım geri çekildi. Ardından kontrollü bir darbeyle yalnızca sandığın kapağını parçaladı.\n\nKutunun içinde bulduğumuz şey, kan ve beyaz zarla kaplı paslı bir kancaydı. Muhtemelen Denizkızlarını öldürmek için kullanılmıştı.\n\nBunun ne işe yarayabileceğini bilmiyorum... ama işimize yarayabilir.\n\nDiğer kutuları da kontrol etmeli miyiz?"
+      ],
+      "failureDesc": [
+        "\"Ups...\"\n\nBu hiç de kontrollü bir darbe değildi. Denediğinden bile emin değildim.\n\nSandık paramparça oldu, o kadar ki içindekileri ezilmiş kalıntılarından ayırt edemedik.\n\nEh, başka ne sandıklarımız olduğuna bakmaktan başka çare yok..."
+      ]
+    },
+    {
+      "id": 1050502,
+      "title": "İkmal Sandığı 2",
+      "prevDesc": "",
+      "eventDesc": "Bu sandığın üzerinde LCCB logosu var.\n\nBu yeterince sağlam görünüyor... muhtemelen kırıp açamayız.\n\n\"Bu, karmaşık bir kilit mekanizmasıyla mühürlenmiş gibi görünüyor.\"\n\n\"Bunu öylece kırıp açabileceğimden şüpheliyim...\"\n\n\"Bir dakika, sanırım bir şey hatırlıyorum...\"\n\nBelki geçmişte bir LCCB Identity'si kullanmış bir Sinner bu konuda bir şeyler biliyordur.",
+      "behaveDesc": "Kilidi açmaya kim çalışacak?",
+      "successDesc": [
+        "\"Sanırım bunu böyle yapıyorlardı...\"\n\n[{0}] kilitle uğraşıp sandığı açıyor.\n\n\"Anlıyorum. Bu sandıkta bir ateşli silah şarjörü varmış.\"\n\nGerçekten de sandığın içinde bulduğumuz şey mermi dolu bir şarjördü.\n\nBunu kesinlikle iyi bir şekilde kullanabiliriz.\n\nEtrafta işe yarar başka kutu kalmadı... Sonraki bölgeye geçmeye karar verdik.",
+        "[{0}] kilitle uğraşıp sandığı açıyor.\n\n\"Anlıyorum. Bu sandıkta bir ateşli silah şarjörü varmış.\"\n\nGerçekten de sandığın içinde bulduğumuz şey mermi dolu bir şarjördü.\n\nBunu kesinlikle iyi bir şekilde kullanabiliriz.\n\nEtrafta işe yarar başka kutu kalmadı... Sonraki bölgeye geçmeye karar verdik."
+      ],
+      "failureDesc": [
+        "[{0}] kilitle uğraştı ama hiçbir ilerleme kaydedemedi.\n\n\"Hmm...\"\n\nBirkaç kurcalamadan sonra sandık ek bir kilit mekanizmasıyla kendini daha da sağlamlaştırmış gibi göründü.\n\n\"Eh, elden ne gelir.\"\n\nİçinde muhtemelen işe yarar bir şey vardı... ama kırıp açacak bir aracımız yok. Geride bırakmaktan başka çaremiz yok.\n\nEtrafta işe yarar başka kutu kalmadı... Sonraki bölgeye geçmeye karar verdik."
+      ]
+    },
+    {
+      "id": 810602,
+      "title": "Ahab 2",
+      "prevDesc": "",
+      "eventDesc": "Elbette, öyle diyebilirsin.\n\nAma... burada en çok kendi cevapları önemli, değil mi?\n\n\"......\"\n\nNefesi hızlı ve titrek. Derin bir muhasebe yapıyor.\n\nBu muhasebenin sonunda seni nasıl bir cevap bekliyor?",
+      "behaveDesc": "Kendi geçmişine göğüs gerebilecek mi?",
+      "successDesc": [
+        "\"... Ah!\"\n\nIshmael kararlılıkla kolunu savuruyor. Odaklanmaya çalışıyor.\n\n\"Hâlâ aynı saçmalıklar... Ağzını kulaklarına kadar yırtacağım!\"\n\n\"Güzel. Hadi durma.\"\n\n\"Ne bekliyorsun? Yapamayacak kadar zayıf olduğun için mi? ... Hahaha!\"\n\nKaptan'ın kışkırtmasıyla Ishmael'in gözleri nefretle parlamaya başlıyor. Kaptan'ın üzerine atılıyor.\n\nGörünüşe göre hâlâ bir cevap arıyor. Ve bazen öfke, insanı rotasından saptırabilir. Öyle değil mi?"
+      ],
+      "failureDesc": [
+        "\"…….\"\n\nYönetici'nin sorusuna verdiği cevap... bitmek bilmeyen bir sessizlik.\n\nHâlâ düşünüyor mu? Yoksa yanıldıklarını mı düşünüyor?\n\nGerçekten de... onun için henüz çok erken olabilir.\nYani karar vermesi için."
+      ]
+    },
+    {
+      "id": 810603,
+      "title": "Ahab 3",
+      "prevDesc": "",
+      "eventDesc": "\"<Ishmael.>\"\n\n\"<Henüz bitmedi.>\"\n\n\"<Karar vermek için henüz çok erken. Hâlâ zaman var.>\"\n\n\"<Ve zamanı geldiğinde... bu kararı senin yerine kimse vermeyecek.>\"\n\n\"<Ne ben. Ne de Ahab.>\"\n\n\"<Kendi cevaplarına ulaşabileceğini biliyorum. Kendi yolunu bul.>\"\n\n\"…….\"\n\nIshmael yanıt vermiyor. Bunun yerine silah kolundaki tutuşunu sıkılaştırıyor.",
+      "behaveDesc": "Gecikmiş bir cevap...\n... fena bir fikir değil.",
+      "successDesc": [
+        "\"... Akh!\"\n\nIshmael kolunu kararlılıkla savuruyor. Odaklanmaya çalışıyor.\n\n\"Hâlâ şu saçmalıklarınla... Ağzını kulaklarına kadar yırtacağım!\"\n\n\"Güzel. Durma, yap.\"\n\n\"Ne bekliyorsun? Yapamayacak kadar güçsüz olduğun için mi? ... Hahaha!\"\n\nKaptan'ın kışkırtmasıyla Ishmael'in gözleri nefretle yanmaya başlıyor. Kaptan'ın üzerine atılıyor.\n\nGörünüşe göre hâlâ bir cevap arıyor. Ve bazen öfke, insanı rotasından saptırabilir. Öyle değil mi?"
+      ],
+      "failureDesc": [
+        ""
+      ]
+    }
+  ]
+}

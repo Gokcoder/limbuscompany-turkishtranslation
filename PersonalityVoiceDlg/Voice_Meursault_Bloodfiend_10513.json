@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10513_1",
+      "desc": "Identity Edinme",
+      "dlg": "Yenilmiş bir krallıkta bir Prens'e yer yoktur... Dolayısıyla duruma uygun davranıp kendi başına hükümdarlık tacını takması gerekir."
+    },
+    {
+      "id": "lobby_morning_10513_1",
+      "desc": "Sabah Karşılaması",
+      "dlg": "Sabahlarınızı Kral'ın huzuruna çıkmaya adamanız, gerçekten de takdire şayan bir sadakat göstergesi. Yeni Ailemizi inşa etme çabamızda desteğinizin süreceğine güveneceğim."
+    },
+    {
+      "id": "lobby_noon_10513_1",
+      "desc": "Öğle Karşılaması",
+      "dlg": "Öğle vakti... P Corp. yönüne gidecek yolcular yakında binecek. Bindiklerinde ise bu kanlı baskı, Aileyi yeniden inşa etme sorumluluğu şüphesiz dayanılmaz bir hal alacaktır.\nYeni Üçüncü Soy olarak... bana yüklenen bu sorumluluk."
+    },
+    {
+      "id": "lobby_night_10513_1",
+      "desc": "Akşam Karşılaması",
+      "dlg": "Bu krallığa gece çökmez. Ancak... şu anın Geçit Töreni saati olduğunu içgüdüsel olarak biliyorum.\nDudaklarımın kenarları... seğiriyor... Gülümsemek... zorundayım."
+    },
+    {
+      "id": "smalltalk_10513_1",
+      "desc": "Sohbet #1",
+      "dlg": "Maman... Geçit Töreni'nin sonu olmadığını ifade etti...\nTek yapmam gereken... bu sürüp giden alay içindeki rolümü tamamlamak."
+    },
+    {
+      "id": "smalltalk_10513_2",
+      "desc": "Sohbet #2",
+      "dlg": "İlk ay açlığınıza gem vurun; günde en fazla bir Bloodbag yaratın ve bırakın insanlar kendi aralarında savaşsın.\nYalnızca diğerlerinin arasından sıyrılanların Ailemize katılmasına izin verilecektir."
+    },
+    {
+      "id": "smalltalk_10513_3",
+      "desc": "Sohbet #3",
+      "dlg": "Yeterli. Bizden çok fazla yaratırsak gizli krallığımızın keşfedilme riskini doğururuz; bu nedenle geri dönün ve uykuya dalın. Çağlar geçip bir sonraki alay hazırlanana dek uyuyun..."
+    },
+    {
+      "id": "smalltalk_10513_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Önümde diz çökün ve edebinizi takının. Başınızı eğmeyin; zira hizmetimdekilerin çehrelerini hatırlamak istiyorum."
+    },
+    {
+      "id": "smalltalk_10513_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Başlarınızı dik tutun, şevkle ileri yürüyün ve kalabalığı gülümsetin.\nBu alay, krallığın yeni tebaasını bekleyen neşeli varoluşun coşkusunu göstersin."
+    },
+    {
+      "id": "neglect_10513_1",
+      "desc": "Boşta",
+      "dlg": "Doğduğumda bana verilen rol ile alayın bir Bloodfiend'i olarak bana bahşedilen rol arasında anlamlı bir fark yok. Ben yalnızca benden beklenenden ibaretim."
+    },
+    {
+      "id": "gacksung_10513_1",
+      "desc": "Uptie",
+      "dlg": "Geçit Töreni başlıyor. Saray kapılarını açın ve askerlerin bu alayda öncü sırayı almasına izin verin.\nBu, sonsuz ve ebediyen kutsanmış Karnaval'dır... Öyleyse keyfini çıkarın."
+    },
+    {
+      "id": "formation_10513_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Kapıları açma vakti, öyle mi?"
+    },
+    {
+      "id": "battleentry_10513_1",
+      "desc": "Aşamaya Giriş",
+      "dlg": "Kral'ın yürüyüşüne tanıklık edin."
+    },
+    {
+      "id": "battle_select_10513_1",
+      "desc": "Savaşta İncelenme",
+      "dlg": "Ziyafetten memnun musunuz?"
+    },
+    {
+      "id": "battle_endcommand_10513_1",
+      "desc": "Saldırı Başlatma",
+      "dlg": "Geçit Töreni ve Finali."
+    },
+    {
+      "id": "battle_enemy_break_10513_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Bu kadar. Diz çök."
+    },
+    {
+      "id": "battle_break_10513_1",
+      "desc": "Stagger Durumu",
+      "dlg": "... Hah. Kan... daha fazla kan...!"
+    },
+    {
+      "id": "battle_kill_10513_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Sen... Aileye katılmak için fazla acizsin."
+    },
+    {
+      "id": "battle_dead_10513_1",
+      "desc": "Ölüm",
+      "dlg": "Böylece, nihayetinde... kraliyet Ailemiz de yıkıma doğru yürüyor..."
+    },
+    {
+      "id": "choice_success_p_10513_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Bununla birlikte, Geçit Töreni'nin önündeki bir engel daha kaldırılmış oldu."
+    },
+    {
+      "id": "choice_fail_n_10513_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Başarısızlıklara yeterince doydum, ancak... buna da katlanacağım."
+    },
+    {
+      "id": "battle_clear_10513_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Bir kostümlü prova için kabul edilebilir bir yürüyüştü.\nBeni dinleyin, ey Ailem ve kraliyet tebaam—yeni Geçit Töreni'ni hazırlayın; zira bundan sonra gelecek olan çok daha görkemli olacak."
+    },
+    {
+      "id": "battle_clear_ex_10513_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Bu dar krallığın ötesine yükselene dek, yıkımımızın o topraklarına geri dönene dek bu alayı durdurmayın.\nBakın, bize nasıl da hayranlıkla bakıyorlar..."
+    },
+    {
+      "id": "battle_defeat_10513_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "... Bu kadar kan yetmedi mi...?! Nngh... Gölgelere dönün... tek yapmamız gereken yeniden başlamak.\nNasıl olsa... hepsi aynı şey."
+    }
+  ]
+}

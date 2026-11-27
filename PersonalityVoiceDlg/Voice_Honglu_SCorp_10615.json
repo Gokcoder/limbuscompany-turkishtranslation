@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10615_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Hihi, sizi daha önce uyarmamış mıydım? İstediği kadar zıplasın, bir pire üzerine kapanan elden kaçamaz~"
+    },
+    {
+      "id": "lobby_morning_10615_1",
+      "desc": "Sabah Karşılaması",
+      "dlg": "Yakalanacak koca bir kaçak Nobi listem var daha... Mmh. Ah, daha fazla dayanamayacağım. Bütün gece onları avladıktan sonra çok uykum geldi.\\nAvımıza... *esneme* ... öğlen civarı devam etsek olmaz mı? "
+    },
+    {
+      "id": "lobby_noon_10615_1",
+      "desc": "Öğle Karşılaması",
+      "dlg": "Bilmem ki... Çıkmamıza daha biraz vaktimiz var. Hızlıca bir şeyler yemek için bir jumak'a uğramaya ne dersiniz? Dışarı çıktığımızda gün batımına kadar koşturmaktan canımız çıkacak, bunu tok karınla yapmak en iyisi~\\nAffedersiniz, hanımefendi~! Buraya iki kâse sıcak gukbap alabilir miyiz, lütfen~"
+    },
+    {
+      "id": "lobby_night_10615_1",
+      "desc": "Akşam Karşılaması",
+      "dlg": "Bakın, ay gökyüzünde ne kadar da parlak asılı duruyor; ışığı bu ara sokaklarda gölgelerin örteceği tek bir köşe bile bırakmıyor. İstiyorsanız saklanın~ gerekiyorsa koşun~ Ama yine de sizi bulup sürükleye sürükleye geri getireceğim."
+    },
+    {
+      "id": "smalltalk_10615_1",
+      "desc": "Sohbet #1",
+      "dlg": "\"Kemik ete, et kemiğe yapıştığında, kanlı gözyaşları sokakları basacaktır.\" Oldukça yerinde bir deyiş, değil mi?\\nSal ve Ppyeo Saray Çevreleri iş birliği yapınca, zavallı Pi'nin kanı durmadan oluk oluk akıyor~\\nBu da biz Ch'unokkun'lar için güzel bir av mevsimi demek oluyor. Siz kaçıyorsunuz, biz yakalıyoruz; siz yine kaçıyorsunuz, biz yine yakalıyoruz... Eh, kesemizi doldurduğunuz için size teşekkür etmeliyiz sanırım!"
+    },
+    {
+      "id": "smalltalk_10615_2",
+      "desc": "Sohbet #2",
+      "dlg": "Duydunuz mu? Sokaklarda dolaşan söylentilere göre \"Pi (Kan)\" fraksiyonundaki bazı bilim insanları birer birer T Corp.'a sıvışıyormuş.\\nFuhu, oradaki hayat da buradaki kadar çetin olacakken neden gitmeye bu kadar hevesliler ki acaba? \"Buradan başka her yer daha iyidir,\" demiş olmalılar kendi kendilerine... Bundan daha boş bir umut pek azdır, sizce de öyle değil mi?"
+    },
+    {
+      "id": "smalltalk_10615_3",
+      "desc": "Sohbet #3",
+      "dlg": "Bir Ch'unokkun olarak iş bulmak istiyorsanız, bu Tarama Avcı Bandı olmazsa olmazdır. Sadece gözlerinizin üzerine indirin, gece bile gündüz gibi net görebilirsiniz. Yol boyunca yön tarifi bile alabilirsiniz... üstelik uygun yetkiyle S Corp. sakinlerinin kimliklerine de şöyle bir göz atabiliyorsunuz~"
+    },
+    {
+      "id": "smalltalk_10615_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Anlıyorum—etiniz ve tendonlarınız testere bıçağıyla parçalandıktan sonra hareket etmek biraz zahmetli... ama onuncu kez söylüyorum, sizi öldürmeyeceğim.\\nİsteseydim kafanızı tek seferde uçurmak için bıçağın öbür tarafını kullanırdım~ Ama, hımm~ size o kadar kolay bir kurtuluş bahşedecek değilim. O yüzden uslu uslu acele etsek nasıl olur, hı?"
+    },
+    {
+      "id": "smalltalk_10615_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Hangi Saray Çevresi'ne mensuptunuz bilmiyorum ama sizi Damgalamaya gerek gördüklerine göre, önemli biri olmalısınız!\\nSonuçta suç işleyen her önüne gelene Damga basmazlar. Ya S Corp. için vazgeçilmezsinizdir, ya vatana ihanet etmişsinizdir ya da belki... Hım, belki de gücü bastırılıp kontrol altında tutulması gereken mükemmel bir Mugwan'sınızdır?"
+    },
+    {
+      "id": "neglect_10615_1",
+      "desc": "Boşta",
+      "dlg": "... Kaçmayı düşünmüyordunuz, değil mi?"
+    },
+    {
+      "id": "gacksung_10615_1",
+      "desc": "Uptie",
+      "dlg": "Pekâlâ, uslu bir Nobi olun da dışarı çıkın, böylece sizi hak ettiğiniz gibi bir mahkûm misali bağlayabileyim! Kızıl Bağlar'ımı bekletmeyelim, olur mu?"
+    },
+    {
+      "id": "formation_10615_1",
+      "desc": "Savaşa Yerleştirme",
+      "dlg": "Beni çağırdığınıza göre... Aha. Avlanacak bir kaçak Nobi var, değil mi?"
+    },
+    {
+      "id": "battleentry_10615_1",
+      "desc": "Aşamaya Giriş",
+      "dlg": "Efendileri için malları avlama vakti geldi~"
+    },
+    {
+      "id": "battle_select_10615_1",
+      "desc": "Savaşta İncelenme",
+      "dlg": "Ay. Dikkat edin, lütfen! Az kalsın sizi bir Nobi sanıp oracıkta bağlayacaktım~"
+    },
+    {
+      "id": "battle_endcommand_10615_1",
+      "desc": "Saldırı Başlatma",
+      "dlg": "Hepsini halatlarla toplayın!"
+    },
+    {
+      "id": "battle_enemy_break_10615_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Geri götürülmekten bu kadar korkuyorsanız..."
+    },
+    {
+      "id": "battle_break_10615_1",
+      "desc": "Stagger",
+      "dlg": "Khh..."
+    },
+    {
+      "id": "battle_kill_10615_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "... En azından kellenizi geri götüreyim!"
+    },
+    {
+      "id": "battle_dead_10615_1",
+      "desc": "Ölüm",
+      "dlg": "... Avcının... av olacağı kimin aklına gelirdi... Gah...!"
+    },
+    {
+      "id": "choice_success_p_10615_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Geçiminizi insanları kovalayarak sağlıyorsanız, her türlü faydalı küçük numarayı kapmanız kaçınılmaz oluyor~"
+    },
+    {
+      "id": "choice_fail_n_10615_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Eh... Sorun değil! Zaten bu bir Nobi avı değildi."
+    },
+    {
+      "id": "battle_clear_10615_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Birkaçı sıyrılıp kaçmayı başardı, evet... Ama kovalanıp yakalanacak Nobi'den bol ne var, değil mi? Şu an bile diğer District'lere kaçmak için duvarlara tırmanan ahmak sıradan halktan insanlar var.\\nBu tek kovalamaca yüzünden fazla sevinmeyelim de üzülmeyelim de. Bir dahaki sefere Bağlar'ı daha iyi atarız!"
+    },
+    {
+      "id": "battle_clear_ex_10615_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Arananlar fermanındaki son Nobi'yi de yakaladık... Birkaç Damgalı olanı da topladık, o da cabası... Haha, belki kendimize et ve şaraptan oluşan mütevazı bir ziyafet çekmeliyiz?"
+    },
+    {
+      "id": "battle_defeat_10615_1",
+      "desc": "Yenilgi Ağıtı",
+      "dlg": "Eyvahlar olsun... İşte yine fasulye taneleri gibi dağıldılar. Hımm... Başka bir Wing'in kontrolündeki bir District'te çok fazla zaman harcamayı göze alamayız. İşler sarpa sarmadan geri çekilelim mi?\\nBuraya kaçan Nobi'lere gelince... Eh, ipine değecek kölelerse diğer Ch'unokkun'lar onları avlamaya gelecektir."
+    }
+  ]
+}

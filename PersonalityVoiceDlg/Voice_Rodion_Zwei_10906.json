@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10906_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Mm~ Ne güzel hava. Ee, kimin korumama ihtiyacı vardı?"
+    },
+    {
+      "id": "lobby_morning_10906_1",
+      "desc": "Sabah Karşılaması",
+      "dlg": "Sabahın köründe uyanmak hiç kolay iş değil... Ama böyle güzel bir havada kalkınca insan bir ferahlıyor, değil mi?"
+    },
+    {
+      "id": "lobby_noon_10906_1",
+      "desc": "Öğle Karşılaması",
+      "dlg": "Öğle yemeğinde... donut ve kahveyle basit geçelim. Ne? Bıktın mı bunlardan? Kısmetine küs, gözetlemedeki bir Fixer'ın temel gıdası budur~!"
+    },
+    {
+      "id": "lobby_night_10906_1",
+      "desc": "Akşam Karşılaması",
+      "dlg": "Off, ya... Şu güneş gözlüklerini çıkaramaz mıyım? Bu koyu camlardan hiçbir şey göremiyorum~"
+    },
+    {
+      "id": "smalltalk_10906_1",
+      "desc": "Sohbet #1",
+      "dlg": "İşim~ Atanan kişileri korumak. Müşterimin hiçbir şeyden rahatsız olmamasını sağlamak~ İşte böyle doğal bir kalkan olabilirim."
+    },
+    {
+      "id": "smalltalk_10906_2",
+      "desc": "Sohbet #2",
+      "dlg": "...Fuhu, sence çok mu göze batıyorum? Peh~ Ben asıl diğerleri için endişeleniyorum."
+    },
+    {
+      "id": "smalltalk_10906_3",
+      "desc": "Sohbet #3",
+      "dlg": "Böyle bir gizlilik görevi... üf, çok sıkıcı... artık bir şeyler olsa ya?"
+    },
+    {
+      "id": "smalltalk_10906_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Ah~ Geldin mi? Beni Birlik paltosuyla görmeye alışkın değil misin? Eh, bende şekil çok~"
+    },
+    {
+      "id": "smalltalk_10906_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Çok yaklaşma. Üstüne kan bulaşır.\nVe bu da... pek hoş bir görüntü olmaz, değil mi?"
+    },
+    {
+      "id": "neglect_10906_1",
+      "desc": "Boşta",
+      "dlg": "Hnnnngh~ Oh. Bir dakikacık kestireyim~"
+    },
+    {
+      "id": "gacksung_10906_1",
+      "desc": "Uptie",
+      "dlg": "Takdir edilmek güzel şey~ Hm... Gerçi görevler için daha iyi bir ücret almayı tercih ederdim~"
+    },
+    {
+      "id": "formation_10906_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Güneş gözlükleri çıksın~"
+    },
+    {
+      "id": "battleentry_10906_1",
+      "desc": "Aşama Girişi",
+      "dlg": "Göreve başlanıyor."
+    },
+    {
+      "id": "battle_select_10906_1",
+      "desc": "Savaşta Görüntülenme",
+      "dlg": "Arkamda dur!"
+    },
+    {
+      "id": "battle_endcommand_10906_1",
+      "desc": "Saldırı Başlatma",
+      "dlg": "Hedef etkisiz hale getiriliyor!"
+    },
+    {
+      "id": "battle_enemy_break_10906_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Oh~ Tamamen bayıldılar mı?"
+    },
+    {
+      "id": "battle_break_10906_1",
+      "desc": "Stagger Olma",
+      "dlg": "Eyvah, eyvah..."
+    },
+    {
+      "id": "battle_kill_10906_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Tehdit, ortadan kaldırıldı~"
+    },
+    {
+      "id": "battle_dead_10906_1",
+      "desc": "Ölüm",
+      "dlg": "Ah... ama... performans kayıtlarım..."
+    },
+    {
+      "id": "choice_success_p_10906_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Heh, bu kolaymış~"
+    },
+    {
+      "id": "choice_fail_n_10906_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "B-Bu benim uzmanlık alanlarımdan biri değil, biliyorsun..."
+    },
+    {
+      "id": "battle_clear_10906_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Oh~ Sorunsuz geçen bir görev daha! Dönüşte birer bira içmeye ne dersin?"
+    },
+    {
+      "id": "battle_clear_ex_10906_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Kusursuz bir görev! Fuhu, lütfen yine Zwei'ı tutun!"
+    },
+    {
+      "id": "battle_defeat_10906_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Kahretsin... Şimdi bir de savunma yazmam gerekecek... Hık."
+    }
+  ]
+}

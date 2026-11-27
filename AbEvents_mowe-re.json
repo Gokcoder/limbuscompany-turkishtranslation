@@ -1,0 +1,43 @@
+{
+  "dataList": [
+    {
+      "id": 97108101,
+      "title": "Kan Torbası'na dönüşmüş bir W Corp. Temizlik Ajanı'nın üzerinde işe yarar bir ekipman var.",
+      "prevDesc": "",
+      "eventDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "{0}, kan ve et yığınının arasından ekipmanı söküp çıkarmayı başarır.\n\n\"Ah...\"\n\nAncak bu sırada bir şey eldivene zarar vermiş olmalı ki artık çalışmıyor."
+      ],
+      "failureDesc": [
+        "{0}, kan ve et yığınının arasından ekipmanı söküp çıkarmaya çalışırken elini derin bir şekilde keser.\n\n\"... 7B devresini bulabilirsek onu çalıştırabiliriz belki.\"\n\nSinner'lardan biri bir öneride bulunur. Ancak bunu yapmak, {0} adlı Sinner'ın yaralı elini daha da zorlayabilir.\n\nBu çabaya değer mi?"
+      ]
+    },
+    {
+      "id": 97108201,
+      "title": "Kan Torbası'na dönüşmüş bir W Corp. Temizlik Ajanı'nın üzerinde işe yarar bir ekipman var.",
+      "prevDesc": "",
+      "eventDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "{0}, arızalı devreyi bulup başarıyla onarır."
+      ],
+      "failureDesc": [
+        "\"Neredeyse bitti...\"\n\nTam bitmek üzereyken...\n\n\"...! Düşman saldırısı, Yönetici!\"\n\nFazla oyalandık ve Kan Torbaları üzerimize çullanıyor."
+      ]
+    },
+    {
+      "id": 97108402,
+      "title": "Bir W Corp. Temizlik Ajanı, bir grup Kan Torbası'yla savaşıyor.",
+      "prevDesc": "",
+      "eventDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "Kan Torbaları dizilişlerinde bir açık verdiği anda {0} yardıma gönderilir.\n\n... Neyse ki Temizlik işlemini hiçbir sorun yaşamadan atlattık.\n\n\"Araya girdiğiniz için teşekkürler! Bir saniye daha geç kalsaydınız ben de o cana—\"\n\nDehşete kapılan Ajan cümlesini yarıda keser ve bu karanlık düşünceden uzaklaşır.\n\n\"Geri çekiliyorum. Şunu alın; pek bir şey değil ama umarım işinize yarar.\""
+      ],
+      "failureDesc": [
+        "Kan Torbaları dizilişlerinde bir açık verdiği anda {0} yardıma gönderilir.\n\n\"Sanırım tek bir kişinin altından kalkabileceği bir şey değil bu...\"\n\nÜzerimize saldıran Kan Torbalarını temizledikten sonra bile Ajan ve {0} hâlâ çarpışmanın ortasındadır...\n\nNeyse ki {0} için verdiğimiz zamanında destek sayesinde Ajanı kurtarmayı başarırız.\n\n\"Geri çekiliyorum. Şunu alın; pek bir şey değil ama umarım işinize yarar.\""
+      ]
+    }
+  ]
+}

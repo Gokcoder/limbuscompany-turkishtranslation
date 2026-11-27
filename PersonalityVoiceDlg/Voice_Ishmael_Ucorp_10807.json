@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10807_1",
+      "desc": "Identity Edinme",
+      "dlg": "Hah, mesafeni koru. Hâlâ avlayacak bir sürü yengeç var. Üstelik... üzerine yengeç bağırsağı bulaşmasını hiç İSTEMEZSİN."
+    },
+    {
+      "id": "lobby_morning_10807_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Erken kalkan yol alır, bilirsin. Hem akşam yemeğini kapar. Hem de içmeye vakit kalır."
+    },
+    {
+      "id": "lobby_noon_10807_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Püf... Kavruluyor ortalık. Cidden. Daha kötüsü ne biliyor musun? Öğlen oldu mu burası leş gibi nemleniyor ve balık kokmaya başlıyor. Sinir bozucu."
+    },
+    {
+      "id": "lobby_night_10807_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Eh, güneş battı, artık bugünlük eve dönme vakti geldi. Tahmin et ne oluyor? Bugün sakladığım şarabın mantarını patlatıyorum! Hehe."
+    },
+    {
+      "id": "smalltalk_10807_1",
+      "desc": "Sohbet #1",
+      "dlg": "Hava biraz daha serin olsaydı keşke. Öf..."
+    },
+    {
+      "id": "smalltalk_10807_2",
+      "desc": "Sohbet #2",
+      "dlg": "Hey... O yengeç kırıcıyla dikkatli ol. Hurdalarla derme çatma modifiye edildi, dikkat etmezsen kemiklerini kırabilir."
+    },
+    {
+      "id": "smalltalk_10807_3",
+      "desc": "Sohbet #3",
+      "dlg": "Ah, ne mi yapıyorum? Şey, çöp yengeçlerini işlemeden önce üzerlerindeki hurdaları sökmemiz gerekiyor... Hurdalardan yeni şeyler yapıyor, atölyeyi döndürüyor ve kendimize akşam yemeği pişiriyoruz işte."
+    },
+    {
+      "id": "smalltalk_10807_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Şimdi düşününce... o büyük olan bir keresinde atölyemize kadar sürünüp gelmişti. İşi kurmamıza yardım eden herkesi öldürdü ve... öylece çekip gitti.\nYine de ona karşı bir kin beslemiyorum. O koca herif de ben de sadece hayatta kalmak için savaşıyoruz. ...Hem aynı yengeç miydi, onu bile bilmiyorum."
+    },
+    {
+      "id": "smalltalk_10807_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Hıh~ Ağzına içki sürmemeyi bırak da arada bize katıl, ha?"
+    },
+    {
+      "id": "gacksung_10807_1",
+      "desc": "Uptie",
+      "dlg": "Hop... Yengeç kırıcıda birkaç değişiklik yaptım. Şu koca herifi avlamak için bunu kullanmayı deneyebilirim."
+    },
+    {
+      "id": "neglect_10807_1",
+      "desc": "Boşta",
+      "dlg": "Of... burası çok sıcak..."
+    },
+    {
+      "id": "formation_10807_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Aletlerinizi kapın millet."
+    },
+    {
+      "id": "battleentry_10807_1",
+      "desc": "Aşama Girişi",
+      "dlg": "Dalmaya hazırım."
+    },
+    {
+      "id": "battle_select_10807_1",
+      "desc": "Savaşta Seçilme",
+      "dlg": "Ne var?"
+    },
+    {
+      "id": "battle_endcommand_10807_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Zıpkını saplayıp seni yarıp açacağım."
+    },
+    {
+      "id": "battle_enemy_break_10807_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Nasılmış? Canın yanmıştır eminim."
+    },
+    {
+      "id": "battle_break_10807_1",
+      "desc": "Stagger Durumu",
+      "dlg": "Ah..."
+    },
+    {
+      "id": "battle_kill_10807_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Ezdim geçtim."
+    },
+    {
+      "id": "battle_dead_10807_1",
+      "desc": "Ölüm",
+      "dlg": "Ah... Hah... Son... bu mu?"
+    },
+    {
+      "id": "choice_success_p_10807_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Güzel, başardım!"
+    },
+    {
+      "id": "choice_fail_n_10807_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Off, bundan pek emin değilim..."
+    },
+    {
+      "id": "battle_clear_10807_1",
+      "desc": "Zafer Sesi",
+      "dlg": "Hadi, eve gidip temizlenelim ve biraz dinlenelim."
+    },
+    {
+      "id": "battle_clear_ex_10807_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Hmm... Bu bayağı kârlı olacak. Bir değişiklik yapıp kara hayvanı ızgarasına ne dersiniz?"
+    },
+    {
+      "id": "battle_defeat_10807_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Of... Şimdi ceza ücretlerini ödemem gerekecek, değil mi?"
+    }
+  ]
+}

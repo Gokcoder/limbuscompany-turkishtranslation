@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10208_1",
+      "desc": "Identity Edinme",
+      "dlg": "Savaş öncesi bir gece her zaman bu kadar sessizdir. Ah, bu gece ay da dolunaya ermiş."
+    },
+    {
+      "id": "lobby_morning_10208_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Günaydın. Mütevazı bir öğün ve sıcak bir fincan çay için uygun bir vakit. Acele etmeye gerek yok."
+    },
+    {
+      "id": "lobby_noon_10208_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Öğle talimimi bir sonraki sefere ertelemeyi planlıyorum.\nGeride bir şey bırakmadığımdan emin olmak için teknik kitabımı gözden geçirmemin en doğrusu olacağına... inanıyorum."
+    },
+    {
+      "id": "lobby_night_10208_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Solgun ay bembeyaz parıldıyor. Gölgelerden eser yok, aydınlık. İşte en uygun vakit."
+    },
+    {
+      "id": "smalltalk_10208_1",
+      "desc": "Sohbet #1",
+      "dlg": "Bir zamanlar yıldızlı gökyüzünün altında kırmızı erik yapraklarını havaya savurup... yere düşmeden onları keserek isabet talimi yapardım. Saçılan kırmızı taç yapraklarının manzarası... oldukça güzeldi diyebilirim.\nO güzelliğe hâlâ ara sıra tanık oluyorum. Tek fark, taç yapraklarının katıdan çok sıvı olması."
+    },
+    {
+      "id": "smalltalk_10208_2",
+      "desc": "Sohbet #2",
+      "dlg": "Kılıç takıntısı, Soy'un bir parçası olanlar arasında ortak bir tutkudur.\nAncak kas hafızasıyla öğrenme aşamasını geçtiğime inanıyorum. Artık zihnimle talim yapıyorum."
+    },
+    {
+      "id": "smalltalk_10208_3",
+      "desc": "Sohbet #3",
+      "dlg": "Kılıcın dönerek çizdiği yayına tanık ol. Dövüş tekniklerinin sınırlarını aşan bir sanata benzemiyor mu?\nGökyüzü, kılıcımın kırılmayan bir yay çizdiği kâğıt olsun... Ah, bir an kendimden geçmişim gibi görünüyor."
+    },
+    {
+      "id": "smalltalk_10208_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Gecenin örtüsü altında kapılarımızın önüne kadar gelmek için onca zahmete girdikten sonra... bütün gücünüz bu kadar mı, Kurokumo Klanı? Ne kadar da çaresizce dağılıyorsunuz."
+    },
+    {
+      "id": "smalltalk_10208_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Bilinçlerinin son anına kadar, rüzgârda savrulan kırmızı taç yapraklarından başka bir şeye dönüşmediklerini anlamayacaklar. Aletlerimiz birbirine çok benzese de ben yine de onlardan bir adım öndeyim."
+    },
+    {
+      "id": "neglect_10208_1",
+      "desc": "Boşta",
+      "dlg": "Bütün gün hareketsiz kalabilirsin. Ben ayla söyleşeceğim."
+    },
+    {
+      "id": "gacksung_10208_1",
+      "desc": "Uptie",
+      "dlg": "Kılıçların dansına girişmek için güzel bir gece. Özellikle ay ışığına bulanmış bir kılıcın ucundan açan çiçekler pek zariftir. Gidip taç yapraklarının tadını çıkarmaya ne dersin?"
+    },
+    {
+      "id": "formation_10208_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Öyleyse yürüyoruz."
+    },
+    {
+      "id": "battleentry_10208_1",
+      "desc": "Sahne Girişi",
+      "dlg": "Çiçekler açsın."
+    },
+    {
+      "id": "battle_select_10208_1",
+      "desc": "Savaşta İncelendi",
+      "dlg": "Keyfin yerinde mi?"
+    },
+    {
+      "id": "battle_endcommand_10208_1",
+      "desc": "Saldırıya Başlama",
+      "dlg": "Alçaklar."
+    },
+    {
+      "id": "battle_enemy_break_10208_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Bırak açsın."
+    },
+    {
+      "id": "battle_break_10208_1",
+      "desc": "Stagger Oldu",
+      "dlg": "Mmm."
+    },
+    {
+      "id": "battle_kill_10208_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Tıpkı bir çiçek tarhı gibi."
+    },
+    {
+      "id": "battle_dead_10208_1",
+      "desc": "Ölüm",
+      "dlg": "Demek... kırmızı erik çiçeği... yine de benden açıyor..."
+    },
+    {
+      "id": "choice_success_p_10208_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Ters gidecek bir durum yok."
+    },
+    {
+      "id": "choice_fail_n_10208_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Ters gitmesi mukaddermiş."
+    },
+    {
+      "id": "battle_clear_10208_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Çirkin çiçekleri buradan söküp attım. Bakalım şimdi nerede konaklayacağız."
+    },
+    {
+      "id": "battle_clear_ex_10208_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Çiçekler solduğunda, burada yeni bir ağaç kök salacak. Evimizi koruyacak bir direğe dönüşecek. Bundan eminim."
+    },
+    {
+      "id": "battle_defeat_10208_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Bizler... varacak yeri olmayan gezginleriz. Kök salacak toprağı olmayan tohumlar... Evimiz ne zaman bulunacak?"
+    }
+  ]
+}

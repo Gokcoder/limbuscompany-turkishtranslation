@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10304_1",
+      "desc": "Identity Edinme",
+      "dlg": "Adaletin çekici kötülüğü arındırır. Yardımıma mı ihtiyacın var? Fuhuhu…"
+    },
+    {
+      "id": "lobby_morning_10304_1",
+      "desc": "Sabah Selamı",
+      "dlg": "…Ah, affedersiniz. Öğretiye odaklanmışken diğer seslere pek kulak asmam. Kahvaltı vakti geldi mi?"
+    },
+    {
+      "id": "lobby_noon_10304_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Gece çöktüğünde adaleti yerine getirmekle meşgul olacağım… Bu vakti kalan bölümleri okumak için değerlendirmeliyim…"
+    },
+    {
+      "id": "lobby_night_10304_1",
+      "desc": "Akşam Selamı",
+      "dlg": "…Hihik?! Ah, hah… O maske… Sıradan zamanlarda lütfen maskenizi çıkarır mısınız? Karanlıkta sizi arındırılacak bir kâfir sandım…"
+    },
+    {
+      "id": "smalltalk_10304_1",
+      "desc": "Sohbet #1",
+      "dlg": "6:18'de… “Yine de seninle bir ant içeceğim…” Hihi! Kavrayan Kişi'nin buyurduğu bir ant… Hihihik!"
+    },
+    {
+      "id": "smalltalk_10304_2",
+      "desc": "Sohbet #2",
+      "dlg": "Dünyada haddinden fazla kötülük hüküm sürüyor… Kavrayan Kişi hepsini tek başına arındırmak için fazlasıyla meşgul olduğundan, ona yardım ediyorum."
+    },
+    {
+      "id": "smalltalk_10304_3",
+      "desc": "Sohbet #3",
+      "dlg": "Ahh, demek bu parşömeni merak ettiniz. Metni bizzat kendim temize çektim… Kavrayan Kişi'nin sözleri yalnızca ciltlere hapsolmuşsa onlarla her daim bir arada olamam, değil mi…? Hihih."
+    },
+    {
+      "id": "smalltalk_10304_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Bu çekiç benim için bir yargıcın tokmağı gibidir. Onunla kötülüğün kalbini hedef alır… ve hükmü infaz ederim."
+    },
+    {
+      "id": "smalltalk_10304_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Kavrayan Kişi'ye bu yüce vazifesinde yardım ettiğinizi duymak içimi rahatlattı.\\nSizinle birlikte, adaleti kendi icra edişim de büyük mesafe kat edecektir."
+    },
+    {
+      "id": "neglect_10304_1",
+      "desc": "Boşta",
+      "dlg": "Kıymetli dinlenme vaktini boşa harcayamam."
+    },
+    {
+      "id": "gacksung_10304_1",
+      "desc": "Uptie Etme",
+      "dlg": "Kihi! Ahahahah! Dimdik…! Arındırma."
+    },
+    {
+      "id": "formation_10304_1",
+      "desc": "Konuşlandırma",
+      "dlg": "…Mm, ilerleyelim."
+    },
+    {
+      "id": "battleentry_10304_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Kötülük, mevcut suretini koruyamayacak."
+    },
+    {
+      "id": "battle_select_10304_1",
+      "desc": "Savaşta Seçilme",
+      "dlg": "Hahahahah! Ah, yanı başımdaymışsınız!"
+    },
+    {
+      "id": "battle_endcommand_10304_1",
+      "desc": "Saldırıya Başlama",
+      "dlg": "Seni delip geçeceğim!"
+    },
+    {
+      "id": "battle_enemy_break_10304_1",
+      "desc": "Düşman Stagger",
+      "dlg": "*Manyakça Kahkaha*"
+    },
+    {
+      "id": "battle_break_10304_1",
+      "desc": "Stagger Olma",
+      "dlg": "*Manyakça Kahkaha*"
+    },
+    {
+      "id": "battle_kill_10304_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Hak ettiği gibi infaz edildi."
+    },
+    {
+      "id": "battle_dead_10304_1",
+      "desc": "Ölüm",
+      "dlg": "Krh… Hâlâ—tamamlanmamış vazifeler var…"
+    },
+    {
+      "id": "choice_success_p_10304_1",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Zor bir vazife değildi."
+    },
+    {
+      "id": "choice_fail_n_10304_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "…Bu beni şaşırttı."
+    },
+    {
+      "id": "battle_clear_10304_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Hmm… Dinlenme vakti geldi mi?"
+    },
+    {
+      "id": "battle_clear_ex_10304_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Bu manzara… Ah, adaletin çekicinin çiğnediği topraklar ne kadar da güzelleşiyor!"
+    },
+    {
+      "id": "battle_defeat_10304_1",
+      "desc": "Yenilgi Ağıtı",
+      "dlg": "Ihihihi… Belki de… kötülüğü arındırmaya… gücüm yetmedi."
+    }
+  ]
+}

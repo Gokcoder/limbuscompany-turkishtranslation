@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10914_1",
+      "desc": "Identity Edinme",
+      "dlg": "Şey... Bir saniye bekle. Ağacın tepesini de süsleyeyim, tamam... oh, bitti! Çok güzel olmadı mı? ... Ha?! <i>Şimdi</i> mi yola çıkıyoruz?"
+    },
+    {
+      "id": "lobby_morning_10914_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Böyle günlerde erkenci bir ren geyiği olmak lazım~ Güya Noel toplarını astıktan <i>sonra</i> uyuyacaktık ama bunca sorti ve tatbikat derken... Bir saniye bile boş vaktimiz kalmadı.\nHey, Ishy, sen oradan başla da ışıkları as~"
+    },
+    {
+      "id": "lobby_noon_10914_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Boynuzlarını sıkı tut, çünkü öğle yemeğinde koca bir hindi gömeceğiz~ Vay be, K Corp.'un en son genetiğiyle oynanmış lüks hindisiymiş, tam bir maaş tutuyor~ İyi ki taş-kağıt-makasta kaybeden ben olmadım. Heheh."
+    },
+    {
+      "id": "lobby_night_10914_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Of... Yine mi ya... fırına attığım hindi soğuyacak... şimdi bir de bütün süsleri tek tek sökmem gerekecek..."
+    },
+    {
+      "id": "smalltalk_10914_1",
+      "desc": "Sohbet #1",
+      "dlg": "Boynuzlarım beni öldürüyor orası kesin ama o ağrı kesicilerden içmeyeceğim, çünkü bugün o şişeyi patlatma günü! İnan bana~ güzel bir kadeh şarap her zaman o aptal haplardan daha iyi gelir, tamam mı?"
+    },
+    {
+      "id": "smalltalk_10914_2",
+      "desc": "Sohbet #2",
+      "dlg": "Hep somurtkan göründüğümüz için diğer sürüler bizimle ekip olmak istemiyor~ Belki bu fırsatı değerlendirip diğerleriyle kaynaşır, samimi bir akşam yemeği de koparırız...!\n... Ha, yani mesele sürekli surat asmamız değil miymiş? Sadece zihin kırbacının onları çarpmasından mı korkuyorlarmış...?"
+    },
+    {
+      "id": "smalltalk_10914_3",
+      "desc": "Sohbet #3",
+      "dlg": "Hımf, keşke şu savaş zırhlarını çıkarıp biraz rahatlamamıza izin verselerdi... Bu şirketin kuralları hiç şakaya gelmiyor. Gerçi... turuncu ve kırmızı pelerinler bayram havasına fena uymuyor sanki~"
+    },
+    {
+      "id": "smalltalk_10914_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Hah~ Tam. Bir. Rezalet. Bu aptal ampul niye yanıp sönüyor şimdi? Sinirlerimi bozuyor! Ah, ıh! Bu kablolar nasıl bu kadar birbirine dolandı?! *iç çeker* Her neyse, gitmemiz lazım! Harekete geçin!"
+    },
+    {
+      "id": "smalltalk_10914_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Ha ha ha. Ne kadar da pratik, değil mi? Kanla şöyle bir duş alınca dışarı çıkıp kostüm aramama bile gerek kalmadı! Kafamdan da bunlar sarkıyorken ağaca bile ihtiyacımız yok! Hem şuna baksana! Miğferim kıpkırmızı parlıyor! Bildiğin Noel ren geyiği oldum! Ha ha ha..."
+    },
+    {
+      "id": "neglect_10914_1",
+      "desc": "Boşta",
+      "dlg": "Ağlamasan iyi olur, ağlamasan iyi olur~ Hah..."
+    },
+    {
+      "id": "gacksung_10914_1",
+      "desc": "Uptie",
+      "dlg": "... Evet, hepimize mutlu Noeller. Bu kutsal gecede çalışıp duran bütün garibanlara da bereket mi, her neyse ondan yağsın."
+    },
+    {
+      "id": "formation_10914_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Yoğunlaştırılmış elektromanyetik dalga odağı, şarj edildi ve hazır. Ih."
+    },
+    {
+      "id": "battleentry_10914_1",
+      "desc": "Aşamaya Giriş",
+      "dlg": "Demek akşam yemeğinde soğuk hindi yiyeceğiz... yani, yemek olarak."
+    },
+    {
+      "id": "battle_select_10914_1",
+      "desc": "Savaşta Görüntüleme",
+      "dlg": "... Ha ha. Şuna bir baksana. Herkes ışıl ışıl parlıyor."
+    },
+    {
+      "id": "battle_endcommand_10914_1",
+      "desc": "Saldırıya Başlama",
+      "dlg": "Neden bugün olmak zorundaydı ki...? Neden sadece 4. Sürü Ren Geyikleri, neden bu görevde <i>sadece</i> ben ve oda arkadaşlarım varız, ha...?"
+    },
+    {
+      "id": "battle_enemy_break_10914_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Hah, seni rengârenk ışıklarla çarpacağım. Noel özel gösterisi."
+    },
+    {
+      "id": "battle_break_10914_1",
+      "desc": "Stagger Durumu",
+      "dlg": "Ih, ıhh..."
+    },
+    {
+      "id": "battle_kill_10914_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Uslu çocuklar listesinde olsaydık sana acırdık... ah. Ne yazık ki biz yaramazlar listesindeyiz, ha?"
+    },
+    {
+      "id": "battle_dead_10914_1",
+      "desc": "Ölüm",
+      "dlg": "Bu... en kötüsü... berbat bir... Noel ağacı olacağım..."
+    },
+    {
+      "id": "choice_success_p_10914_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Bingo! İşte sana bir hediye!"
+    },
+    {
+      "id": "choice_fail_n_10914_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Bızt! ...Of. Evet, bugün bizim günümüz değil, ha?"
+    },
+    {
+      "id": "battle_clear_10914_1",
+      "desc": "Zafer Nidası",
+      "dlg": "3... 2... 1... Ve bununla birlikte Noel resmen dünde kaldı... Görev tamamlandı... ve ekibimizden geriye 2 kişi kaldı."
+    },
+    {
+      "id": "battle_clear_ex_10914_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Ooo...? Hey, işi vaktinden önce bitirdik! H-hepiniz pestil gibi yorulmadınız, değil mi? Hadi Noel ziyafeti için geri dönelim! Yemekleri birazcık ısıtırız, olur biter...! Hadi, kıpırdatın kıçınızı! Noel'in bitmesine hâlâ neredeyse 3 saatimiz var!"
+    },
+    {
+      "id": "battle_defeat_10914_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Ah... ıhh... boynuzlarım... başım... çok ağrıyor... Hepsi gitti... etraf çok... sessiz... Herkes ölmüş... kendi ekibimdeki... çocuklar bile... Bunu yapan ben miydim...?\nAh... ahh...! Aaaaargh!!!"
+    }
+  ]
+}

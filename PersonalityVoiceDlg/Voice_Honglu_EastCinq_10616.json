@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10616_1",
+      "desc": "Identity Edinme",
+      "dlg": "Hop, şöyle aradan sıyrılayım~ Ah, lütfen keyfinizi bozmayayım; kimsenin düellosuna vekil olmaya gelmedim. Buraya bir kâse biangbiang eriştesi alabilir miyim, lütfen!"
+    },
+    {
+      "id": "lobby_morning_10616_1",
+      "desc": "Sabah Selamlaması",
+      "dlg": "Buranın sabahları ne kadar hareketli olmasını çok seviyorum. Gürültü her şeye ayrı bir canlılık katıyor! Gerçi, hmm~ bu telaşın çoğu kırılan mobilyalardan ve sağa sola fırlatılan insanlardan geliyor gibi. Yine de... Uzaktan seyrettiğinizde, bütün o sesler birleşip kendine özgü, samimi bir ahenk oluşturuyor."
+    },
+    {
+      "id": "lobby_noon_10616_1",
+      "desc": "Öğlen Selamlaması",
+      "dlg": "Hmm~ Demek meslektaşımın yere göğe sığdıramadığı o meşhur yemek buymuş. \"Bir daha sorduğumda <i>hâlâ</i> denememiş olursan bunu bir düelloyla çözmemiz gerekecek!\" gibi hararetli bir tavsiyenin hakkını verebilecek mi, görmek için sabırsızlanıyorum."
+    },
+    {
+      "id": "lobby_night_10616_1",
+      "desc": "Akşam Selamlaması",
+      "dlg": "Virescent Pyrojade, sadece bir şeyleri eritmekten çok daha fazlasına yarıyor, biliyor musunuz? Gelin, şöyle yaklaşın. Gün batımından sonraki bu serin havada içinizi hemen ısıtacaktır."
+    },
+    {
+      "id": "smalltalk_10616_1",
+      "desc": "Sohbet #1",
+      "dlg": "Hmm... Sanırım öyle, değil mi? Ama biraz tavuk mu yumurtadan, yumurta mı tavuktan meselesi gibi. İnsanlar kavga etmek için şubemiz yakın diye mi buraları seçiyor, yoksa biz hazır iş fırsatını görüp şubeyi buraya mı kurduk? Hangisi olursa olsun, inanın bana, yakındaki kezhanlardan birinde kavga çıkmadan geçen neredeyse tek bir gün bile yok.\\nTabii şikâyetçi olduğumuzdan değil~ Bizim için daha fazla iş demek sadece."
+    },
+    {
+      "id": "smalltalk_10616_2",
+      "desc": "Sohbet #2",
+      "dlg": "Affedersiniz, benimle göz teması kurmaktan özellikle kaçındığınızı fark ettim de acaba diye—Ah, şimdi hatırladım! Geçen düellodaki rakibim sizdiniz! Yaralarınız nasıl oldu?\\nBenden kaçmanıza hiç gerek yok; o sadece işti, biliyorsunuz değil mi? Hiçbir kırgınlığım yok. Ah, içinizi ısıtacak sıcak bir xiaolongbao ister misiniz? Benden olsun! Sayenizde epey para kazandım. En azından bunu yapabilirim!"
+    },
+    {
+      "id": "smalltalk_10616_3",
+      "desc": "Sohbet #3",
+      "dlg": "Kavram olarak düellolarda kendine özgü bir zarafet var, sizce de öyle değil mi? Özünde birbirini incitmeye yönelik, kuralsız, sade bir dövüş sanatı müsabakası... Ama kibar bir selamla başlıyoruz, işimiz bitince el sıkışıyoruz ve arkada hiçbir kin kalmadan her şey eskisi gibi devam ediyor.\\n3. Seviye Düellolar mı dediniz? Şey, onlar zaten pek sık talep edilmiyor."
+    },
+    {
+      "id": "smalltalk_10616_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Lütfen hangi silahı tercih ediyorsanız onu seçin! En aşina olduğunuz silahla devam etmenizi öneririm. Ah, seçtiğiniz silahı burada göremiyorsanız hiç endişelenmeyin; sadece ne olduğunu bize söyleyin, Association'ımız onu anında getirtecektir.\\nYalnız şunu da bilin ki, temin edilmesi imkânsız olduğunu düşündüğünüz bir silahı istemek düellodan kaçmanın bir yolu değildir. Hangi tür silahı seçerseniz seçin, onu sizin için mutlaka bulup getiririz."
+    },
+    {
+      "id": "smalltalk_10616_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Fuhu, 2. Seviye bir Düelloyu kaybettiğiniz için bu kadar sinirlenmenize hiç gerek yok. Kuralların hiçbir yerinde ölümüne dövüşmek gerektiği yazmıyor, değil mi? O yüzden teslim olup ikimiz için de işi kolaylaştırmaya ne dersiniz, hem...\\n... <size=75%>Bu arada, intikam düellonuz için beni hemen şimdi vekil seçmenizin önünde hiçbir engel yok; nasıl plan ama? Sözleşme ücretinde %50 indirim bile yaparım, hehe.</size>"
+    },
+    {
+      "id": "neglect_10616_1",
+      "desc": "Boşta",
+      "dlg": "Vay canına, o şeyi bana fırlatmanın düello ilanı anlamına geldiğini <i>biliyorsunuz</i>, değil mi? Ahaha, şaka yapıyorum."
+    },
+    {
+      "id": "gacksung_10616_1",
+      "desc": "Uptie Yapılıyor",
+      "dlg": "Tamamdır. Şimdi bu düelloyu Cinq devralıyor. Hmm... Neden teslim olmuyorsunuz? Çabuk karar verseniz iyi olur, çünkü yakadan yukarı alev almanıza <i>ramak</i> kaldı."
+    },
+    {
+      "id": "formation_10616_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Elbette, ne demek. Bana güvenebilirsiniz~"
+    },
+    {
+      "id": "battleentry_10616_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Cinq Association Doğu 3. Kısım—Hong Lu."
+    },
+    {
+      "id": "battle_select_10616_1",
+      "desc": "Savaşta Seçilme",
+      "dlg": "Ah, kusura bakmayın. Kapasitemizin üzerinde iş almamız yasak~"
+    },
+    {
+      "id": "battle_endcommand_10616_1",
+      "desc": "Saldırı Başlatma",
+      "dlg": "Umarım bu karşılaşmada bana bir iki şey öğretirsiniz."
+    },
+    {
+      "id": "battle_enemy_break_10616_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Ne dersiniz? Bence artık teslim olsanız daha iyi..."
+    },
+    {
+      "id": "battle_break_10616_1",
+      "desc": "Stagger Durumu",
+      "dlg": "Aha~"
+    },
+    {
+      "id": "battle_kill_10616_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Ah... Oysa sizi uyarmak için o kadar zahmete girmiştim."
+    },
+    {
+      "id": "battle_dead_10616_1",
+      "desc": "Ölüm",
+      "dlg": "\"Gerçek bir usta gelişini nadiren belli eder,\" derler... Ne kadar da... doğruymuş..."
+    },
+    {
+      "id": "choice_success_p_10616_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "İşte bu kadar. Açıldı~"
+    },
+    {
+      "id": "choice_fail_n_10616_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Eyvah... Yanlışlıkla kaynaklayıp kapatmış olabilirim..."
+    },
+    {
+      "id": "battle_clear_10616_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Bir dahaki sefere beni vekil düellocunuz olarak tutmak isterseniz lütfen resmî görevlendirme sürecinden geçin. Dövüşten önce olası rakiplerimi araştırma şansım olmasını tercih ederim de...\\nBugün kendimi ne kadar tutmam gerektiğini bilemedim ve ben daha teslim olmaya ikna edemeden rakiplerin hepsi can verdi..."
+    },
+    {
+      "id": "battle_clear_ex_10616_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Tamamdır, tam istediğiniz gibi halledildi! Buyurun faturanız... Hı? Pek memnun görünmüyorsunuz... Bir sorun mu var?\\nBakalım... Aciliyet ücreti, aktif düelloya müdahale ücreti, mesai dışı görev ücreti... Evet, her ek ücret uygun şekilde ve makul bir üst sınırla faturalandırılmış. Fazladan tek kuruş yok!"
+    },
+    {
+      "id": "battle_defeat_10616_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Üzgünüm. Talebin başarısız olabileceğini hiç düşünmemiştim... Evet, elbette. Başarısızlık tazminatını eksiksiz karşılayacağım. Sadece... Bu kadar maharetli birinin böyle bir yerde ne işi olduğunu bir türlü anlayamıyorum... Ah, ben... söylediklerimi boş verin! "
+    }
+  ]
+}

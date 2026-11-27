@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10614_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Gelin birlikte keşfedelim—kalan ömrünüzün nabız atışlarını."
+    },
+    {
+      "id": "lobby_morning_10614_1",
+      "desc": "Sabah Selamlaması",
+      "dlg": "Sanatçı hayatı sürenlerin erken kalkma alışkanlığı edinmesi gerekir. Cömert sabah saatleri, sergi hazırlığı ve son dakika rötuşları için bolca zaman sunar."
+    },
+    {
+      "id": "lobby_noon_10614_1",
+      "desc": "Öğlen Selamlaması",
+      "dlg": "Üzgünüm Faust—bugün için planladığımız eleştiri oturumunu yarına ertelememiz gerekecek. Bir başka Maestro galeri yönetimi konusunda fikrimi sordu, bu yüzden bir süreliğine onun galerisini ziyaret edeceğim.\\nYokluğumda galerimi senin ellerine emanet ediyorum. Söylememe gerek bile yok ama lütfen o ayyaş Rodion'un galerime tek bir adım dahi atmasına izin verme."
+    },
+    {
+      "id": "lobby_night_10614_1",
+      "desc": "Akşam Selamlaması",
+      "dlg": "Gecenin kör karanlığında ve şafağın sökmesini bekleyen o ardıl saatlerde... ilhamın dinmeyen fısıltıları bana ilahi bir vahiy gibi ulaşır. Biz sanatçılar için bu, tabiri caizse \"altın saat\"tir.\\nAort, City'nin başka yerlerinde akan nehirler gibi nabız atarken, kılcal damarların kökleri ve uçları yıldızlarla bezeli bir gökkubbe gibi yayılır. Ah... Böylesine makroskobik bir bakışın böylesine minicik bir yapıdan doğabilmesi ne kadar da büyüleyici!\\nYine de o büyülü saatler geçip gittiğinde... eserimin en fazla vasat olduğu gerçeğiyle yüzleşirim."
+    },
+    {
+      "id": "smalltalk_10614_1",
+      "desc": "Sohbet #1",
+      "dlg": "Koridorlar'ın bana düşen köşesinin ziyaretçiler tarafından pek de şereflendirilmediğini söyleyebilirim. Yine de yeşim gözümden beni izleyen böylesine büyük bir seyirci kitlesi varken, sergilediğim eserlere özenle bakma konusunda tetikte kalmalıyım."
+    },
+    {
+      "id": "smalltalk_10614_2",
+      "desc": "Sohbet #2",
+      "dlg": "\"Toplardamar mavisinin her nabız atışı, kanotu kızılının çekildiği yere akar.\"\\nToplardamarlar ile atardamarlar arasındaki zıtlığı görselleştiren bir şiirimden dize.\\nBeden heykeltıraşlığı kadar keyif almasam da şiir yazmayı hoş bir uğraş olarak görüyorum. Beğendiğim bir sanat eserine rastladığımda sık sık kısa bir dize karalarım."
+    },
+    {
+      "id": "smalltalk_10614_3",
+      "desc": "Sohbet #3",
+      "dlg": "Bir keresinde, yetersiz bilgime rağmen \"beynimi kurcalamayı\" denemiştim. Beynimi oyup budayarak hacmini ayarlamaya yönelik başarısız bir girişimdi. Yalnızca ellerin dokunma duyusuna güvenmekle sınırlıyken insanın kendi beynini şekillendirmesinin ne denli güç olduğunu bilseydim... Eh, bedenimin bir kısmını bu başlıkla örtmek zorunda kalmazdım."
+    },
+    {
+      "id": "smalltalk_10614_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Bana yabancı olanı öğrenmekten hiç çekinmem. Fovistlerin vahşetini, Kübistlerin soğukkanlılığını, Puantilistlerin takıntısını, Süprematistlerin safkanlığını hiç tereddüt etmeden inceleyip katman katman işleyeceğim ve nihayetinde... Eh, kim bilir? Belki ilham bir kez daha kapımı çalar ve tarihte iz bırakacak yeni bir başyapıt doğurur."
+    },
+    {
+      "id": "smalltalk_10614_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Bu galeride, tekniklerimin ve ilhamlarımın katmanları üzerinde duruyoruz. Bu sergideki her parça, refleksif sinir yollarının yapıbozumunu ve ardından yeniden yapılandırılmasını içeren titiz bir sürecin ürünüdür—ki bunun temeli de kas liflerinin kasılması ve uzamasında yatar.\\nİşte bu yüzden şu tendon telinin en ufak bir çekilişi bile... böylesine harika bir disiplinlerarası \"iş birliği\" doğuruyor."
+    },
+    {
+      "id": "neglect_10614_1",
+      "desc": "Boşta",
+      "dlg": "Bu eserde... ne görüyorsunuz? İzlenimlerinizi duymayı merakla bekliyorum."
+    },
+    {
+      "id": "gacksung_10614_1",
+      "desc": "Uptie İşlemi",
+      "dlg": "İzin verin konuklarımız için küratörlük yapayım—kiçten avangarda kadar her sanat akımının derinliklerine inerek."
+    },
+    {
+      "id": "formation_10614_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Sergi hazırlıkları her köşeyi kapsayacak şekilde tamamlandı."
+    },
+    {
+      "id": "battleentry_10614_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Aceleye gerek yok. Andante, andante."
+    },
+    {
+      "id": "battle_select_10614_1",
+      "desc": "Savaşta İncelenme",
+      "dlg": "Şşşt. Lütfen bir sergiyi gezerken sessiz olun."
+    },
+    {
+      "id": "battle_endcommand_10614_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Lütfen, izlenimlerinizi paylaşın!"
+    },
+    {
+      "id": "battle_enemy_break_10614_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Dünyaya bırakacağınız son sözleriniz var mı...?"
+    },
+    {
+      "id": "battle_break_10614_1",
+      "desc": "Stagger Durumu",
+      "dlg": "Belki de yüceliği gören... gözüm yetersiz kalmıştır..."
+    },
+    {
+      "id": "battle_kill_10614_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Ah... Ne kadar da harika bir ölüm çığlığı."
+    },
+    {
+      "id": "battle_dead_10614_1",
+      "desc": "Ölüm",
+      "dlg": "Demek sensin... Benim cenazecim..."
+    },
+    {
+      "id": "choice_success_p_10614_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Ne kadar da güzel bir renk tonu var. Kendi kaidesini hak eden bir parça."
+    },
+    {
+      "id": "choice_fail_n_10614_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Reddedildi. Bu fiyaskoyu bir sergide sunmak tam anlamıyla utanç verici olurdu."
+    },
+    {
+      "id": "battle_clear_10614_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Bazı kusurların bu sergiye gölge düşürmüş olması gerçekten üzücü, ama... seyircilerden en az birinin bunu kabul edilebilir bulmuş olmasına sevindim.\\nBelki de daha taze bir yaklaşım benimsemem gerekiyordur—ki son zamanlardaki \"ham\" malzeme akışı da bunun için oldukça yerinde bir fırsat."
+    },
+    {
+      "id": "battle_clear_ex_10614_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Bir Maestro'nun yüzük parmağındaki üç sarmallı yüzüğün her bir halkası, o Maestro'nun unvanını kazanmasını sağlayan bir sanat eserini temsil eder. Son dönemdeki üretimlerimin geniş kitlelerde geçmişteki külliyatım kadar yankı uyandırmadığı doğru olsa da...\\n... benim gözümde yüzüklerimin yanında hiç de sönük kalmıyorlar. Fuhu."
+    },
+    {
+      "id": "battle_defeat_10614_1",
+      "desc": "Yenilgi Ağıtı",
+      "dlg": "... Yalnızca son bir ricam var. Galerim sizin gözlerinize... nasıl yansıdı?\\nEksik olanın ne olduğunu... biliyor musunuz...? Neden o çok uzun zaman önceki başyapıtı... yeniden yaratamadım...?"
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10202_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Sorunlarınız… derhal çözüme kavuşturulacaktır."
+    },
+    {
+      "id": "lobby_morning_10202_1",
+      "desc": "Sabah Selamlaması",
+      "dlg": "Faust, lokomotif yolculuklarından pek hoşlanmaz. Bir seyahatte, bir yerden başka bir yere hareket edenin her zaman beden olması gerekmez."
+    },
+    {
+      "id": "lobby_noon_10202_1",
+      "desc": "Öğle Selamlaması",
+      "dlg": "Şeylerin özünü görebilmek önemlidir. Örneğin, sizin saatiniz gerçekte bir saat değildir ve WARP trenleri de tam anlamıyla ışınlanmaz."
+    },
+    {
+      "id": "lobby_night_10202_1",
+      "desc": "Akşam Selamlaması",
+      "dlg": "Söylentileri gözden kaçırmayın, Dante. Her asılsız haber, bir kırıntı gerçekle başlar."
+    },
+    {
+      "id": "smalltalk_10202_1",
+      "desc": "Sohbet #1",
+      "dlg": "Doğrusunu söylemek gerekirse, Faust temizlik yapmaktan keyif almamıştı. Aksine, tam tersiydi."
+    },
+    {
+      "id": "smalltalk_10202_2",
+      "desc": "Sohbet #2",
+      "dlg": "Amaçlar gerçekten araçları meşru kılar mı? Katlandığınız o dayanılmaz acı, onları geri getirmeye gerçekten değer mi?"
+    },
+    {
+      "id": "smalltalk_10202_3",
+      "desc": "Sohbet #3",
+      "dlg": "Kendi durumunuzu benim kadar sorguluyor gibi görünmüyorsunuz. Yoksa bunu kabullenmeye mi karar verdiniz?"
+    },
+    {
+      "id": "smalltalk_10202_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Bir gün, City'nin tüm sırlarını toplayıp hepsini bir tuvale resmetmeyi planlıyorum. Takdir edilecek bir eser olacaktır."
+    },
+    {
+      "id": "smalltalk_10202_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Faust bir yerden başka bir yere seyahat etmeyi sever. Bu açıdan bundan daha iyi bir meslek yoktur."
+    },
+    {
+      "id": "neglect_10202_1",
+      "desc": "Beklemede",
+      "dlg": "…Görünüşe göre zaman zaman haber vermeden ortadan kayboluyorlar. Kayıt sonu."
+    },
+    {
+      "id": "gacksung_10202_1",
+      "desc": "Uptie İşlemi",
+      "dlg": "Burayı iyice kavramaya başlıyorum."
+    },
+    {
+      "id": "formation_10202_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Anlaşıldı, hareket edelim."
+    },
+    {
+      "id": "battleentry_10202_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Faust, savaşı başlatıyor."
+    },
+    {
+      "id": "battle_select_10202_1",
+      "desc": "Savaşta İncelendi",
+      "dlg": "Şu anda işler oldukça yoğun."
+    },
+    {
+      "id": "battle_endcommand_10202_1",
+      "desc": "Saldırı Başlatılıyor",
+      "dlg": "Çabuk hallolacaktır."
+    },
+    {
+      "id": "battle_enemy_break_10202_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Zayıflık not edildi."
+    },
+    {
+      "id": "battle_break_10202_1",
+      "desc": "Stagger Yedi",
+      "dlg": "Tch!"
+    },
+    {
+      "id": "battle_kill_10202_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "İş tamamlandı."
+    },
+    {
+      "id": "battle_allydead_10202_1",
+      "desc": "Müttefik Ölümü",
+      "dlg": "Trenlerden bu yüzden hoşlanmıyorum."
+    },
+    {
+      "id": "choice_success_p_10202_1",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Faust, görevi tamamladı."
+    },
+    {
+      "id": "choice_fail_n_10202_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Belki de fazla aceleci davrandık?"
+    },
+    {
+      "id": "battle_clear_10202_1",
+      "desc": "Zafer Narası",
+      "dlg": "Bir dahaki sefere daha hızlı halletmeye çalışalım."
+    },
+    {
+      "id": "battle_clear_ex_10202_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Faust, bir başka kusursuz başarıyı daha rapor ediyor."
+    },
+    {
+      "id": "battle_defeat_10202_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Bazı personeller oldukça gereksiz hareketlerde bulundu."
+    }
+  ]
+}

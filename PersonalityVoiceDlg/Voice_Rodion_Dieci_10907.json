@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10907_1",
+      "desc": "Identity Edinme",
+      "dlg": "Şşşt...! Hey, şunu ye. Şaşırmış gibi yapma. Sadece ağzına at ve çiğne—teşekkür etmene gerek yok, fuhu."
+    },
+    {
+      "id": "lobby_morning_10907_1",
+      "desc": "Sabah Selamlaması",
+      "dlg": "Öfff... Şu sabah araştırma oturumlarına en azından bir iki gün ara veremez miyiz? Ben daha yeni uyanıyorum..."
+    },
+    {
+      "id": "lobby_noon_10907_1",
+      "desc": "Öğle Selamlaması",
+      "dlg": "Bugün öğle yemeğini pas geçeceğim sanırım. Ne? \"Gözlerime inanamıyorum...\" mı? Şey, çünkü... Şey, Association kütüphanesinde biraz... fazla atıştırdım."
+    },
+    {
+      "id": "lobby_night_10907_1",
+      "desc": "Akşam Selamlaması",
+      "dlg": "Sen de mi gece geç saat etütlerine gidiyorsun? Pff... Herkes poposunu sandalyeye çivilemiş gibi. Dur, gerçekten öyle mi yaptılar yoksa—?!"
+    },
+    {
+      "id": "smalltalk_10907_1",
+      "desc": "Sohbet #1",
+      "dlg": "Paylaşmaktan çekinmem ama bunu baş kütüphanecinin gözünden uzak tutalım, tamam mı?\nBir daha atıştırırken yakalanırsam işin bir haftalık kütüphane yasağıyla biteceğini sanmıyorum."
+    },
+    {
+      "id": "smalltalk_10907_2",
+      "desc": "Sohbet #2",
+      "dlg": "Gizlice atıştırmanın sırrı mı...? Her şey gözlerde bitiyor. Yapabileceğin en donuk, en dalgın bakışı takın.\nSanki beynin aşırı bilgiden yanmış gibi... Oysa tek yaptığın ağzını hamur işiyle doldurmak."
+    },
+    {
+      "id": "smalltalk_10907_3",
+      "desc": "Sohbet #3",
+      "dlg": "Yeni bilgi kadar baştan çıkarıcı hiçbir şey yoktur derler... Ama şu taze pişmiş lezzetler de... en az onun kadar baştan çıkarıcı değil mi?"
+    },
+    {
+      "id": "smalltalk_10907_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Nasıl mı bu kadar güçlüyüm? Ah be, bu kadar temel bir şeyi nasıl bilmezsin?\nİyi dinle... 'Bilgi güçtür'."
+    },
+    {
+      "id": "smalltalk_10907_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Association'ımızın iki büyük bölümü var: Anahtarlar ve Yumruklar. Ben hangisinde miyim? Fuhu, anlamadın mı? O kalın kafalıların kafasına aydınlanmayı bu yumruklarla sokacağım."
+    },
+    {
+      "id": "neglect_10907_1",
+      "desc": "Boşta",
+      "dlg": "Ham... Efendim? Hayır hanımefendi. Ben sadece ders çalışıyordum."
+    },
+    {
+      "id": "gacksung_10907_1",
+      "desc": "Uptie Yapma",
+      "dlg": "Nasıldı o söz ya? Bilgiyi anahtarım bilerek... Kendimi o kapıyı açmaya adamaya devam edeceğim."
+    },
+    {
+      "id": "formation_10907_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Hı? Ben mi?"
+    },
+    {
+      "id": "battleentry_10907_1",
+      "desc": "Aşama Girişi",
+      "dlg": "Acı olmadan bilgi kazanılmaz... ya da her neyse işte, ıvır zıvır..."
+    },
+    {
+      "id": "battle_select_10907_1",
+      "desc": "Savaşta Seçilme",
+      "dlg": "Ooo? Atıştırma vakti mi geldi?!"
+    },
+    {
+      "id": "battle_endcommand_10907_1",
+      "desc": "Saldırı Başlatma",
+      "dlg": "Gerçekler gözlerinin önünde apaçık serilsin bakalım."
+    },
+    {
+      "id": "battle_enemy_break_10907_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Cahiller..."
+    },
+    {
+      "id": "battle_break_10907_1",
+      "desc": "Stagger Yeme",
+      "dlg": "Ah!"
+    },
+    {
+      "id": "battle_kill_10907_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Al bakalım şunu."
+    },
+    {
+      "id": "battle_dead_10907_1",
+      "desc": "Ölüm",
+      "dlg": "Keşke... üstlerimin hep dediği gibi... ders çalışsaydım... "
+    },
+    {
+      "id": "choice_success_p_10907_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Ooo! Bunu biliyorum!"
+    },
+    {
+      "id": "choice_fail_n_10907_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Ah... Ama bunu daha önce okuduğuma emindim ya?!"
+    },
+    {
+      "id": "battle_clear_10907_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Tek uçurum cehalet uçurumudur, ve... \nVe şey... tüh. Devamı nasıldı bunun ya?"
+    },
+    {
+      "id": "battle_clear_ex_10907_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Oh be, demek ki derslerimden geri kalmıyorum, değil mi? Harika."
+    },
+    {
+      "id": "battle_defeat_10907_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Öff, galiba biraz fazla kaçırdım... Üstümde bir ağırlık da var... Sanırım daha çok çalışmalıydım..."
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10306_1",
+      "desc": "Identity Edinme",
+      "dlg": "Bana Don Quixote derler! Middle'ın bir Küçük Kız Kardeşi ve Büyük Ağabey'in sadık bir neferiyim! Seninle tanışmaktan şeref duyarım!"
+    },
+    {
+      "id": "lobby_morning_10306_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Ne harika bir sabah! Büyük Ağabey'in bugün neler yapacağından haberdar mısın? Bu tafsilatı benimle de paylaş!"
+    },
+    {
+      "id": "lobby_noon_10306_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Büyük Ağabey beni bu öğlen birlikte dışarıda yemek yemeye davet etti! Sen de bize katılacak mısın? İnanır mısın, hesabı ödemeyi de pek cömertçe teklif etti!"
+    },
+    {
+      "id": "lobby_night_10306_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Akşam yemeğine bir ziyafet şenliğinin eşlik etmesi pek yerindedir! Bizim akşam yemeklerimiz daima bir şölen gibi, hararetli ve neşeli sohbetlerle doludur."
+    },
+    {
+      "id": "smalltalk_10306_1",
+      "desc": "Sohbet #1",
+      "dlg": "Hakiki alçaklık, Middle'ın bir üyesine, bir ailesine musallat olmaktır! Ve o alçakların tepesine iki—hayır, üç katı intikamımızı indirmek ise hakiki adalettir!"
+    },
+    {
+      "id": "smalltalk_10306_2",
+      "desc": "Sohbet #2",
+      "dlg": "Büyük Ağabey'imiz saçına şekil vermeye pek özen gösteren biridir. Söylentiye göre, refah içinde yüzen liman gemilerinden birindeki... oldukça seçkin bir berbere sıkça uğrarmış."
+    },
+    {
+      "id": "smalltalk_10306_3",
+      "desc": "Sohbet #3",
+      "dlg": "Gerçi benim gücüm Büyük Ağabey'inkiyle kıyas kabul etmez ama... yine de merak etmeden duramıyorum. Benden on kat mı daha güçlüdür? Yoksa yüz kat mı? Hım hım!"
+    },
+    {
+      "id": "smalltalk_10306_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Ha ha! Ne cüretle bizden birine bulaşırsın? Şimdi bedelini öde!"
+    },
+    {
+      "id": "smalltalk_10306_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Bak! İyice oku, zira bu İntikam Kitabı'dır. Adaleti tesis etmek için tamamlamamız gereken vazifeler burada yazılıdır.\nİşte, burada senin adın yazılı. Onu silmemi ister miydin? ... Öyleyse can vermen gerekir."
+    },
+    {
+      "id": "neglect_10306_1",
+      "desc": "Boşta Bekleme",
+      "dlg": "Kitabı düzenli tutmak mühimdir. Zira günün birinde yükselip bir Büyük Abla... hayır, bir Ulu Abla olacağım!"
+    },
+    {
+      "id": "gacksung_10306_1",
+      "desc": "Uptie Yapma",
+      "dlg": "Bizzat Büyük Ağabey tarafından İntikam Kitabı'nın bu vazifesini yerine getirmekle görevlendirildim! Haha, heyhat! Onun beklentilerine layık olmalıyım!"
+    },
+    {
+      "id": "formation_10306_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Demek intikamımızı hak eden bir sefil var?!"
+    },
+    {
+      "id": "battleentry_10306_1",
+      "desc": "Aşamaya Giriş",
+      "dlg": "Bana bırak!"
+    },
+    {
+      "id": "battle_select_10306_1",
+      "desc": "Savaşta Seçilme",
+      "dlg": "Ah! Büyük Ağabey beni mi çağırdı?"
+    },
+    {
+      "id": "battle_endcommand_10306_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Ha ha! Hücum!"
+    },
+    {
+      "id": "battle_enemy_break_10306_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Kendini hazırla! Kitap, ölümünün aklın başındayken gerçekleşmesini emreder."
+    },
+    {
+      "id": "battle_break_10306_1",
+      "desc": "Stagger Yeme",
+      "dlg": "Hayır...!"
+    },
+    {
+      "id": "battle_kill_10306_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "İntikam icra edilmiştir."
+    },
+    {
+      "id": "battle_dead_10306_1",
+      "desc": "Ölüm",
+      "dlg": "Burada son bulmak... Hayır. Middle... unutmayacak..."
+    },
+    {
+      "id": "choice_success_p_10306_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Hah! Karşıma gerçek bir meydan okuma çıkarın!"
+    },
+    {
+      "id": "choice_fail_n_10306_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "İnancım yetersiz kalmış olmalı..."
+    },
+    {
+      "id": "battle_clear_10306_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Böylece bu İntikam da sonuna dek yerine getirilmiş oldu! Bu akşam övünecek daha çok şeyimiz var!"
+    },
+    {
+      "id": "battle_clear_ex_10306_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Bakalım... Hakikaten de! Bu satırın tamamının üzeri çizilebilir. Büyük Ağabey pek memnun kalmış olmalı, zira bu vazifede mühim bir rol oynadım!"
+    },
+    {
+      "id": "battle_defeat_10306_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Sakın unutma... Middle hatırlar... Middle kaydeder... Ve İntikam, başına on katıyla yağacaktır."
+    }
+  ]
+}

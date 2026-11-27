@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "announcer_cheer_30_1",
+      "dlg": "- En etkili asker bile ahmak bir komutanın elinde işe yaramaz. Önce savaş meydanını gözlemleyelim.\n- Çoktan yaptım. Gerisi... kılıcın çözemeyeceği bir şey değil."
+    },
+    {
+      "id": "announcer_cheer_30_2",
+      "dlg": "- Efendim sizde çok şey görüyor. Elinizden gelenin en iyisini yapın.\n- Heh. Kusursuz olmak için kendinizi fazla zorlamayın; efendimiz önemsiz sebeplerle azarlamaz."
+    },
+    {
+      "id": "announcer_specialcheer_30_1",
+      "dlg": "- Durum... sahiden de pek elverişli değil.\n- Yolunuza çıkan her şeyi yok edin, sorun çözülür.\n- ... Ciddi misin?"
+    },
+    {
+      "id": "announcer_specialcheer_30_2",
+      "dlg": "- Hım. Önünüzdeki yolda kara bir gölge uzanıyor; ilerlemek için önce bir ışık huzmesi bulmak gerek.\n- Benzetmelerin bu kadar sinir bozucu olmak zorunda mı?\n- ... Hım, belki de anlamak için sana fazla ağır gelmiştir."
+    },
+    {
+      "id": "announcer_enemy_break_30_1",
+      "dlg": "Düşman saldırı altında sarhoş bir budala gibi yalpalıyor. Savaşta üstünlüğünüzü kurmak için bundan daha uygun bir zaman olamaz."
+    },
+    {
+      "id": "announcer_ally_break_30_1",
+      "dlg": "- Savunmanızda bir gedik açıldı. Onlara yardım edecek misin?\n- Bunu fırsata çevirmek akıllıca olurdu, ancak...\n- Efendimiz olsaydı onlara yardım ederdi.\n- ... Pekâlâ. Yaralılara yardım edin."
+    },
+    {
+      "id": "announcer_killenemy_30_1",
+      "dlg": "Büyük akışı tersine çeviremeseniz de... yine de iyi bir hamleydi."
+    },
+    {
+      "id": "announcer_ally_dead_30_1",
+      "dlg": "- ... Bu kesinlikle bir hataydı.\n- Onları stasis sargılarıyla sarın."
+    },
+    {
+      "id": "announcer_enemy_adv_30_1",
+      "dlg": "- Ben... alt mı edildim?\n- Tek başına Hongyuan bile binlerce dahiyle dolu; haliyle senin taktiklerini boşa çıkaracak yollar da sayısız.\n- Sözlerini seçerken biraz daha diplomatik olabilirsin.\n- Bunu söyleyen de sen misin?"
+    },
+    {
+      "id": "announcer_ally_adv_30_1",
+      "dlg": "- Üstünlük sizde olsa da aşırı özgüven, zaferi elinizden alıp yenilgiye çevirecektir.\n- ... Eee, ne olmuş?\n- Demek istediğim, tetikte kalmalılar ki— Gerçekten bunu sana tane tane anlatmam mı gerekiyor?"
+    },
+    {
+      "id": "announcer_ally_advex_30_1",
+      "dlg": "- Gözlerindeki ateş hâlâ yanıyor.\n- Bu yoldan gitmeye gerçekten kararlı mısınız? Öyleyse bu savaşı kazanacak olan göklerin iradesi değil, kendi iradeniz olacak."
+    },
+    {
+      "id": "announcer_danger_30_1",
+      "dlg": "- Üç bin metrelik bir uçurumun kenarında duruyorlar.\n- Yine de varacakları yere yalnızca birkaç adım kala duraksamış hâldeler. Pişmanlık duymamak için son düzlüğü de yürümeleri gerek."
+    },
+    {
+      "id": "announcer_enemy_specialskill_30_1",
+      "dlg": "- Duruşları elbette güçlü, yine de niyetlerini okumamız yeterli. Sığ bir strateji.\n- Gardını düşürme, Zigong."
+    },
+    {
+      "id": "announcer_enemy_specialgimmick_30_1",
+      "dlg": "- Oldukça gizemli bir strateji. Ama bunu bozacak bir çözüm mutlaka vardır.\n- Ne var ki o çözüm olmadan müttefiklerimiz, sert bir rüzgârın önündeki korumasız bir mum gibi tehlikeli bir durumda."
+    },
+    {
+      "id": "announcer_advatk_physical_30_1",
+      "dlg": "- ... Doğru."
+    },
+    {
+      "id": "announcer_disadvatk_physical_30_1",
+      "dlg": "- ... Belki de önce birliklerimizin yapısını incelemeliyiz.\n- Eğer bu mümkün görünmüyorsa, önce bir strateji belirlemelisiniz."
+    },
+    {
+      "id": "announcer_advatk_attr_30_1",
+      "dlg": "... Etkili bir darbe."
+    },
+    {
+      "id": "announcer_disadvatk_attr_30_1",
+      "dlg": "- Nafile bir darbe.\n- Zilu. Zaten kendilerinin de pekâlâ görebildiği bir şeyi neden gereksiz yere dillendiriyorsun?\n- ... Öf."
+    },
+    {
+      "id": "announcer_enemy_specialbuff_30_1",
+      "dlg": "- İşte şimdi stratejileri açığa çıktı."
+    },
+    {
+      "id": "announcer_enemy_specialdebuff_30_1",
+      "dlg": "- Eylemleri kendi içinde çelişiyor. Bu nadir bir fırsat; savaş sancaklarımızı dalgalandıracak zafer rüzgârlarını sağlamlaştırmak için bundan yararlanalım."
+    },
+    {
+      "id": "announcer_ally_specialbuff_30_1",
+      "dlg": "- Bir hata mı, yoksa kasıtlı bir etki mi?\n- Amacı çözülemiyorsa, önce ne işe yaradığını tartmalıyız."
+    },
+    {
+      "id": "announcer_ally_specialdebuff_30_1",
+      "dlg": "- Hileye başvurmuşlar.\n- Onları yakından gözlemleyin. Boşa çıkarması zor bir hamle olabilir."
+    },
+    {
+      "id": "announcer_enemy_destroy_30_1",
+      "dlg": "- Hım. Kanatlarını kırmışsınız."
+    },
+    {
+      "id": "announcer_enemy_destroy_30_2",
+      "dlg": "- Anlamlı bir güç farkı var.\n- Yokuş aşağı yuvarlanan bir kartopu gibi, müttefiklerimizin üstünlüğü katlanarak büyüyecektir."
+    },
+    {
+      "id": "announcer_round_takebigdmg_30_1",
+      "dlg": "- Ngh. Doğrudan düşmanlarımızın pususuna mı düştük?\n- Adamları geri çek. Ben—\n- ... Hayır, bizi bu çıkmazdan çıkaracak bir hamle yapabilirim."
+    },
+    {
+      "id": "announcer_round_takebigdmg_30_2",
+      "dlg": "- Bu kadar yılma. Bazı şeyler doğrudan yüzleşmeden öğrenilmez.\n- Peki bununla canları pahasına yüzleşmeleri şart mıydı?"
+    },
+    {
+      "id": "announcer_round_givebigdmg_30_1",
+      "dlg": "- Bu hamle hem toplarını hem de savaş arabalarını düşürüyor. Manevran beklentilerimi aştı."
+    },
+    {
+      "id": "announcer_round_givebigdmg_30_2",
+      "dlg": "- Uzuvlarını kestiniz. Şimdi doğrudan boğazına saldırın."
+    },
+    {
+      "id": "announcer_multikillenemy_30_1",
+      "dlg": "- Hıh, kılıç savurmasını bilen çoktur. Önemli olan kılıçlarının bir yol izleyip izlemediğidir.\n- Gösteriyi beğendiysen sadece öv gitsin, Zilu. Övgüyü hak eden bir başarıdan sözünü neden esirgersin, anlamak mümkün değil."
+    },
+    {
+      "id": "announcer_equip_30_1",
+      "dlg": "- Ben Zigong; efendimin stratejisti ve sağ koluyum. Emri üzerine birliğinizin komutasını devralıyorum.\n- ... Ben de Zilu."
+    }
+  ]
+}

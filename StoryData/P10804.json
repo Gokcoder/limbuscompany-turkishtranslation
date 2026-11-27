@@ -1,0 +1,88 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "teller": "Panikleyen Meslektaş",
+      "title": "LCCB",
+      "content": "Düşman yaklaşıyor! 100 metre!"
+    },
+    {
+      "id": 1,
+      "teller": "Endişeli Meslektaş",
+      "title": "LCCB",
+      "content": "Kahretsin… Cephanemiz de bitti…"
+    },
+    {
+      "id": 2,
+      "content": "Açık bir acil durumdu. Koyu renk giyinmiş çocuklar, nasıl başa çıkacaklarını bilmedikleri bilinmeyen bir tehdidin dehşetine kapılmışlardı."
+    },
+    {
+      "id": 3,
+      "teller": "Endişeli Meslektaş",
+      "title": "LCCB",
+      "content": "Lanet olsun… Şirket bütçesinden kısmak için daha az cephane getirmenin kötü bir karar olduğunu bilmeliydik!"
+    },
+    {
+      "id": 4,
+      "teller": "Panikleyen Meslektaş",
+      "title": "LCCB",
+      "content": "İK'dan daha iyi bir değerlendirme alacağımız da yoktu ki, ne diye… Eyvah."
+    },
+    {
+      "id": 5,
+      "content": "Çocuğun ağzı bir anda kapandı, zira silahının artık mermi ateşlemediğini aniden fark etmişti."
+    },
+    {
+      "id": 6,
+      "teller": "Panikleyen Meslektaş",
+      "title": "LCCB",
+      "content": "…25 metre."
+    },
+    {
+      "id": 7,
+      "teller": "Endişeli Meslektaş",
+      "title": "LCCB",
+      "content": "Demek sonumuz buymuş…"
+    },
+    {
+      "id": 8,
+      "content": "İşte tam o anda kurtarıcıları, gün batımı rengindeki saçlarını savurarak ortaya çıktı."
+    },
+    {
+      "id": 9,
+      "model": "이스마엘",
+      "title": "LCCB Müdür Yardımcısı",
+      "content": "Rahatlayın ikiniz de. Buradan itibaren komutayı ben devralıyorum."
+    },
+    {
+      "id": 10,
+      "teller": "Panikleyen Meslektaş",
+      "title": "LCCB",
+      "content": "…Ishmael Hanım!"
+    },
+    {
+      "id": 11,
+      "content": "Kalkanını kaldırmış olan çocuk, üzerine gelen düşmana sarsılmaz bir kararlılıkla baktı."
+    },
+    {
+      "id": 12,
+      "model": "이스마엘",
+      "title": "LCCB Müdür Yardımcısı",
+      "content": "Ben Ishmael. BA21 Operasyon Bölgesi'ndeki ekiple buluştum. Şu lanet sıçanları temizlemelerine yardım edeceğim. Tamam."
+    },
+    {
+      "id": 13,
+      "content": "Silahı, kurtuluşun bir işaretçisi gibi ışık parıltıları saçtı."
+    },
+    {
+      "id": 14,
+      "model": "이스마엘",
+      "title": "LCCB Müdür Yardımcısı",
+      "content": "Ha, bir de… Lütfen gelecekte LCC'nin cephanesinden tasarruf etmek gibi aptalca önerilerde bulunmaktan kaçının. Arkamızda kesesi sağlam sponsorlarımız var."
+    },
+    {
+      "id": 15,
+      "content": "…Zehir zemberek azarlama flamalarıyla birlikte."
+    }
+  ]
+}

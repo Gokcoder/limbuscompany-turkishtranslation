@@ -1,0 +1,100 @@
+{
+  "dataList": [
+    {
+      "id": "816601_success_1",
+      "content": "<color=#ebcaa2>[{0}]</color> %{2} [{1}]/% kazanır"
+    },
+    {
+      "id": "816601_success_2",
+      "content": "<color=#ebcaa2>[{0}]</color> sonraki tur %{2} [{1}]/% kazanır"
+    },
+    {
+      "id": "816601_failure_1",
+      "content": "<color=#ebcaa2>[{0}]</color> sonraki tur %{2} [{1}]/% kazanır"
+    },
+    {
+      "id": "816601_failure_2",
+      "content": "<color=#ebcaa2>[{0}]</color> {1} SP hasarı alır"
+    },
+    {
+      "id": "816602_success_1",
+      "content": "<color=#ebcaa2>[{0}]</color> %{2} [{1}]/% kazanır"
+    },
+    {
+      "id": "816602_success_2",
+      "content": "<color=#ebcaa2>[{0}]</color> {1} HP ve {2} SP iyileştirir"
+    },
+    {
+      "id": "816602_failure_1",
+      "content": "<color=#ebcaa2>[{0}]</color> Core ve Part'a {1} HP iyileştirir"
+    },
+    {
+      "id": "816602_failure_2",
+      "content": "<color=#ebcaa2>[{0}]</color> {1} SP hasarı alır"
+    },
+    {
+      "id": "817101_log_1_1",
+      "content": "<color=#ebcaa2>[{0}]</color> %{2} [{1}]/% kazanır"
+    },
+    {
+      "id": "817101_log_1_2",
+      "content": "<color=#ebcaa2>[{0}]</color> sonraki tur %{2} [{1}]/% kazanır"
+    },
+    {
+      "id": "817302_success_1",
+      "content": "<color=#ebcaa2>Tüm Sinner'lar</color> {0} SP iyileştirir"
+    },
+    {
+      "id": "817302_success_2",
+      "content": "<color=#ebcaa2>[{0}]</color> Karşılaşmanın geri kalanı boyunca %{2} {1}/% kazanır"
+    },
+    {
+      "id": "817302_success_3",
+      "content": "<color=#ebcaa2>Tüm Sinner'lar</color> Karşılaşmanın geri kalanı boyunca %{1} {0}/% kazanır"
+    },
+    {
+      "id": "817302_failure_1",
+      "content": "<color=#ebcaa2>[{0}]</color> Karşılaşmanın geri kalanı boyunca %{2} {1}/% kazanır"
+    },
+    {
+      "id": "817302_failure_2",
+      "content": "<color=#ebcaa2>Tüm Sinner'lar</color> Karşılaşmanın geri kalanı boyunca {1} {0} kazanır"
+    },
+    {
+      "id": "817304_success_1",
+      "content": "<color=#ebcaa2>[{0}]</color> {1} SP iyileştirir"
+    },
+    {
+      "id": "817304_success_2",
+      "content": "[{0}], {1} tur boyunca %{3} {2}/% kazanır"
+    },
+    {
+      "id": "817304_success_3",
+      "content": "Every Catherine'in her iki eli {0} tur boyunca %{2} {1}/% kazanır"
+    },
+    {
+      "id": "817304_success_4",
+      "content": "Every Catherine'in her iki eli {0} tur boyunca %{2} {1}/% kazanır"
+    },
+    {
+      "id": "817304_failure_2",
+      "content": "Every Catherine'in her iki eli {0} tur boyunca %{2} {1}/% kazanır"
+    },
+    {
+      "id": "817304_failure_1",
+      "content": "[{0}], {1} tur boyunca %{3} {2}/% kazanır"
+    },
+    {
+      "id": "817305_1",
+      "content": "[{0}] <color=#80c9ff>SP'sini tamamen iyileştirir</color>"
+    },
+    {
+      "id": "817305_2",
+      "content": "<color=#ebcaa2>Tüm Sinner'lar</color> <color=#80c9ff>{0} SP iyileştirir.</color>"
+    },
+    {
+      "id": "817305_3",
+      "content": "[{0}]: {1}, {2} olarak değişir"
+    }
+  ]
+}

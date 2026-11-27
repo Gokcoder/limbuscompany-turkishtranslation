@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_11104_1",
+      "desc": "Identity Edinme",
+      "dlg": "Hm, ben Outis. Seni buraya getiren nedir?"
+    },
+    {
+      "id": "lobby_morning_11104_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Günün bu saatinde işler henüz hazırlık aşamasında, yani şimdi yanıma gelsen bile senin için pek bir şey yapamam… Neyse, söyleyeceklerini dinleyebilirim sanırım."
+    },
+    {
+      "id": "lobby_noon_11104_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Öğle yemeği mi? Ah, şuraya bırakabilirsin. Şu belgeyle epey meşgulüm… Oh, dışarıda yemek yemeyi mi teklif ediyordun? Üzgünüm, buna vakit ayıramam."
+    },
+    {
+      "id": "lobby_night_11104_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Ofisten benden önce çıkabilirsin, ben idare ederim. Zor işleri üstlerin üstlenmesi gayet doğal."
+    },
+    {
+      "id": "smalltalk_11104_1",
+      "desc": "Sohbet #1",
+      "dlg": "Bana biraz siyah çay alabilir misin? İşte gereken para. Kendine de bir şeyler al."
+    },
+    {
+      "id": "smalltalk_11104_2",
+      "desc": "Sohbet #2",
+      "dlg": "Pek fazla vaktim olmasa da… Birini sonsuza dek bekletemem. Mesele nedir?"
+    },
+    {
+      "id": "smalltalk_11104_3",
+      "desc": "Sohbet #3",
+      "dlg": "Saha görevi de fena sayılmaz ama… Masa başında oturmanın rahatlığıyla kıyaslanamaz bile."
+    },
+    {
+      "id": "smalltalk_11104_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "6. Kısım en alt basamakta olabilir ama bünyesinde değerli insanlar barındırıyor. Son zamanlarda daha fazlasını fark etmeye başladım…\\nİçecek zevkleri de benimkiyle uyuşuyor."
+    },
+    {
+      "id": "smalltalk_11104_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "…bütün bunların yanı sıra, güvenebileceğimi bildiğim birinin düşüncelerini de duymak istiyordum.\\n…yukluyor musun? Hm, işler seni epey yormuş olmalı. Sana yarım gün izin veriyorum, gidip güzelce dinlen. Kendine geldikten sonra konuşuruz."
+    },
+    {
+      "id": "neglect_11104_1",
+      "desc": "Boşta",
+      "dlg": "Ben Güney Şubesi 6. Kısım Direktörü Outis. Şu an yerimde değilim, paylaşmanız gereken önemli bir konu varsa sinyal sesinden sonra mesaj bırakın."
+    },
+    {
+      "id": "gacksung_11104_1",
+      "desc": "Uptie Edilirken",
+      "dlg": "Bu benim için daha fazla saha görevi anlamına geliyor, değil mi… Pekâlâ, sorun değil. Ekstra tecrübeyi geri çevirmem."
+    },
+    {
+      "id": "formation_11104_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Bir saha komutanına mı ihtiyacınız var?"
+    },
+    {
+      "id": "battleentry_11104_1",
+      "desc": "Sahne Girişi",
+      "dlg": "…Gidelim."
+    },
+    {
+      "id": "battle_select_11104_1",
+      "desc": "Savaşta Seçildiğinde",
+      "dlg": "Dile getirmek istediğin bir görüşün mü var?"
+    },
+    {
+      "id": "battle_endcommand_11104_1",
+      "desc": "Saldırı Başlatılıyor",
+      "dlg": "Komutayı ben alıyorum."
+    },
+    {
+      "id": "battle_enemy_break_11104_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Her yanın açıklarla dolu."
+    },
+    {
+      "id": "battle_break_11104_1",
+      "desc": "Stagger Durumunda",
+      "dlg": "Kgh…"
+    },
+    {
+      "id": "battle_kill_11104_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Biri gitti."
+    },
+    {
+      "id": "battle_dead_11104_1",
+      "desc": "Ölüm",
+      "dlg": "Korktuğum gibi… Sahaya uygun değilim…"
+    },
+    {
+      "id": "choice_success_p_11104_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Tam da tahmin ettiğim gibi."
+    },
+    {
+      "id": "choice_fail_n_11104_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Bu… pek de tahmin ettiğim gibi olmadı."
+    },
+    {
+      "id": "battle_clear_11104_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Güzel bir yürüyüş oldu. Haydi ofise dönelim."
+    },
+    {
+      "id": "battle_clear_ex_11104_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Düşündüğümden biraz daha fazla taşkınlık yaptım… Bu yetenekleri bir masa başına hapsetmek yazık olurdu."
+    },
+    {
+      "id": "battle_defeat_11104_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Tch… Ne çabuk paslanmışım, değil mi?"
+    }
+  ]
+}

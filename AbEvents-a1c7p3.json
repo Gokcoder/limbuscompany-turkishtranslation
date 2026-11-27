@@ -1,0 +1,57 @@
+{
+  "dataList": [
+    {
+      "id": 837901,
+      "prevDesc": "Pelüş bir ayı üzgün bir ifadeyle bize bakıyor. Vücuduna birkaç keskin çivi saplanmış."
+    },
+    {
+      "id": 837902,
+      "title": "",
+      "eventDesc": "",
+      "behaveDesc": "Ne yapacaksın?",
+      "successDesc": [
+        "{0} pelüş ayıya sarıldı.\n\nÇivileri {0}'ın tenine batsa da...\n\n... neşeyle zıplayan pelüş ayı, Sinner'ın duygularını yatıştırmış gibi görünüyordu."
+      ],
+      "failureDesc": [
+        "{0} pelüş ayıya sarıldı.\n\nÖzellikle küt bir çivi {0}'ın tenine battı...\n\n... neşeyle zıplayan pelüş ayı, Sinner'ın duygularını yatıştırmış gibi görünüyordu."
+      ]
+    },
+    {
+      "id": 837601,
+      "title": "Gül Avcısı",
+      "prevDesc": "Gül Avcısı, Dikenli Kement'i başının üzerinde ustalıkla savuruyor.",
+      "eventDesc": "Kement doğrudan bize nişan alıyor...\n\nAvcının hareketleriyle ivme kazanan kement, tam üzerimize doğru uçuyor.",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "{0}, şimşek hızındaki refleksleriyle dikenli kementi yana savurdu.\n\nSavrulan kement aksi yöne doğru uçtu.\n\nGül Avcısı, olayların bu şekilde gelişmesine şaşırarak tereddüt etti."
+      ],
+      "failureDesc": [
+        "Dikenli kement {0}'a sertçe çarptı.\n\nSinner'ın acı içinde kıvranışını izlemek Gül Avcısı'nı canlandırmış gibi görünüyor."
+      ]
+    },
+    {
+      "id": 1070102,
+      "title": "",
+      "eventDesc": "Belki Günah Çıkarma Kabini'ne tekrar uğrayabiliriz; daha önce orada pek bir şey yapmamıştık.\n\nBazı Sinner'ların tavsiyesi üzerine Günah Çıkarma Kabini'ne gitmeye karar verdik.\n\n<i>Günahlarınızı itiraf etmek ve bir danışmaya katılmak isterseniz lütfen buraya gelin.</i>\n\nKabinin içinden bir ses yankılanıyor.\n\nBelki de günahlarımızı itiraf edersek önümüzdeki yol açılır.\n\nHangi Sinner kalbini dürüstçe açabilir?",
+      "behaveDesc": "",
+      "successDesc": [
+        "Günah Çıkarma Kabini'nin bölmesinin ardındaki varlık, {0}'ın itirafı karşısında üzüntüsünü dile getiriyor.\n\n<i>Günahınız derin bir iç hesaplaşma gerektiriyor.</i>\n\n<i>Günahınızı bu kırbaçla terbiye edin; yardımı olacaktır.</i>\n\nDikenli bir kırbaç kabin bölmesinin altından kayarak uzanıyor.\n\nKırbacı elimize aldığımızda etrafımızdaki mekân bükülüyor ve yeni bir yol açılıyor."
+      ],
+      "failureDesc": [
+        "{0} günah çıkarmak için öne çıktı ancak ifadesi giderek daha huzursuz bir hal alıyor.\n\nTamamen yabancı birine kendisi hakkında dürüst bir hikâye anlatmak zorunda kalmak hoş olmasa gerek.\n\nSinner'ın anlatısı sona erdiğinde bölmenin ardındaki silüet teselli ve öğüt sözleri paylaşıyor.\n\n<i>Belki de günahlarınızı bu kırbaçla terbiye etmek yardımcı olabilir.</i>\n\nDikenli bir kırbaç kabin bölmesinin altından usulca kayıyor.\n\nBelki de anahtar bu itiraftı; etrafımızdaki mekân bükülüyor ve önümüzde yeni bir yol açılıyor."
+      ]
+    },
+    {
+      "id": 1070401,
+      "title": "",
+      "eventDesc": "\"Ne yazık; onları bekleyen başka bir macera kalmamıştı.\"\n\n\"Şövalye ile Yaver'in eve dönme vakti gelmişti.\"\n\n\"Ailelerinin sabırla dayanıp dönüşlerini beklediği o eve.\"\n\n\"Bundan sonra neler yaşandığını öğrenmek isterseniz lütfen çalılıkların arasından kendinize yol açın.\"",
+      "behaveDesc": "Çalılıkların arasından kim yol açacak?",
+      "successDesc": [
+        "{0} çalılıkların arasına dalıp geçmemiz için bir yol açtı.\n\n{0} sayesinde diğer Sinner'lar çalılıkların arasından yalnızca birkaç sıyrıkla geçebildi."
+      ],
+      "failureDesc": [
+        "{0}, geri kalanımız için bir yol açmaya çalışarak çalılıkların arasına girdi.\n\nNe kadar uğraşsa da çalılıklar kan dökülmeden geçilemeyecek kadar sıktı.\n\nÇalılıkların arasından çıkabildiğimizde her bir Sinner'ın üzeri dikenlerle dolmuştu."
+      ]
+    }
+  ]
+}

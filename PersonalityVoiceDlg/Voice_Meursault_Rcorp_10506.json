@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10506_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Hazırım. Öncülüğü ben üstleneyim."
+    },
+    {
+      "id": "lobby_morning_10506_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Her sabah, kuluçkadan yeni çıkmışım gibi hissediyorum."
+    },
+    {
+      "id": "lobby_noon_10506_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Öğleden sonra oldu—manevra eğitimi vakti. Öğle yemeğine gelince, sade bir şey yedim."
+    },
+    {
+      "id": "lobby_night_10506_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Gece vakti, seçilme sürecime dair anıları geri getiriyor."
+    },
+    {
+      "id": "smalltalk_10506_1",
+      "desc": "Sohbet #1",
+      "dlg": "Bu zırh mı...? Üzgünüm, ancak bu zırhı yalnızca Rhino Ekibi kullanabilir.\nBiyoelektriğinizin zırh tarafından algılanmasını sağlayan özel bir işlem olmadan, zırhın ağırlığına dayanmayı bırakın, parmağınızı bile kıpırdatamazsınız."
+    },
+    {
+      "id": "smalltalk_10506_2",
+      "desc": "Sohbet #2",
+      "dlg": "Biz savaş alanının öncüleriyiz. Bizimle çalışanları korur ve düşman hatlarını bozarız."
+    },
+    {
+      "id": "smalltalk_10506_3",
+      "desc": "Sohbet #3",
+      "dlg": "Eğitim aşırı sık görünebilir... ancak hepsi gerekli. Her an öngörülemeyen bir konuşlandırma gerçekleşebilir.\n...Yine de pek çoğunun hevesli göründüğü söylenemez."
+    },
+    {
+      "id": "smalltalk_10506_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Açık konuşmak gerekirse, savaş deneyimi eksik olan pek kimse yok. R Corp.'a katılmak yakında fazlasıyla deneyime sahip olacağınız anlamına gelir, bu yüzden...\nAncak o anıları hatırlamak istemiyorum."
+    },
+    {
+      "id": "smalltalk_10506_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Kendimi parçalayıp patlatmak son derece nahoş bir deneyim. Yine de bunun gerekliliğini anlıyorum...\nUmarım bunu kendiniz asla deneyimlemezsiniz."
+    },
+    {
+      "id": "neglect_10506_1",
+      "desc": "Boşta",
+      "dlg": "Anaerobik egzersiz yapmak için uygun bir zaman gibi görünüyor."
+    },
+    {
+      "id": "gacksung_10506_1",
+      "desc": "Uptie İşlemi",
+      "dlg": "Anlaşıldı. Desteğiniz kadar iyi sonuçlar getireceğim."
+    },
+    {
+      "id": "formation_10506_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Konuşlandırma."
+    },
+    {
+      "id": "battleentry_10506_1",
+      "desc": "Giriş",
+      "dlg": "Zırh... basınçlandırması başlatılıyor."
+    },
+    {
+      "id": "battle_select_10506_1",
+      "desc": "Savaşta Görüntüleme",
+      "dlg": "Burası güvenli değil."
+    },
+    {
+      "id": "battle_endcommand_10506_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Haah!"
+    },
+    {
+      "id": "battle_enemy_break_10506_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Hatları kırıldı."
+    },
+    {
+      "id": "battle_break_10506_1",
+      "desc": "Stagger Durumu",
+      "dlg": "Hnnh..."
+    },
+    {
+      "id": "battle_kill_10506_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Biyolojik aktivitenin durduğu onaylandı."
+    },
+    {
+      "id": "battle_dead_10506_1",
+      "desc": "Ölüm",
+      "dlg": "Ah... seçilme sürecini tekrarlamak zorunda mıyım...?"
+    },
+    {
+      "id": "choice_success_p_10506_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Beni seçmek başarı getirir."
+    },
+    {
+      "id": "choice_fail_n_10506_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Bu sonucu... öngörmemiştim."
+    },
+    {
+      "id": "battle_clear_10506_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Yeterli bir sonuç. Bugünkü hataları ek eğitimle telafi edeceğim."
+    },
+    {
+      "id": "battle_clear_ex_10506_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Kusursuz bir sonuç. Kuluçkahane'nin sıkı seçilme süreci sayesinde mümkün kılınan bir netice."
+    },
+    {
+      "id": "battle_defeat_10506_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Savaş deneyimim... yetersizdi... O halde Kuluçkahane'ye geri gönderileceğim..."
+    }
+  ]
+}

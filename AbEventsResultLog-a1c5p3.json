@@ -1,0 +1,96 @@
+{
+  "dataList": [
+    {
+      "id": "810001_skinPredector_success_1_1",
+      "content": "{0} <color=#fe4b48>{1} SP kaybeder</color>"
+    },
+    {
+      "id": "810001_skinPredector_success_1_2",
+      "content": "{0}, karşılaşma boyunca %{2} {1}/% kazanır."
+    },
+    {
+      "id": "810001_skinPredector_success_1_3",
+      "content": "{0}, karşılaşma boyunca %{2} {1}/% ve %{4} {3}/% kazanır."
+    },
+    {
+      "id": "810001_skinPredector_success_1_4",
+      "content": "En yüksek HP'ye sahip {0} hedefinin <color=#ebcaa2>HP'sini 1'e düşürür</color>"
+    },
+    {
+      "id": "810001_skinPredector_failure_1_1",
+      "content": "{0}, karşılaşma boyunca %{2} {1}/% ve %{4} {3}/% kazanır."
+    },
+    {
+      "id": "810001_skinPredector_failure_1_2",
+      "content": "Tüm Identity'ler %{1} {0}/% ve %{3} {2}/% kazanır."
+    },
+    {
+      "id": "810201_nk_success_1_1",
+      "content": "1 {0} <color=#e30000>{1} HP kaybeder</color>"
+    },
+    {
+      "id": "810201_nk_success_1_2",
+      "content": "{0} %{2} {1}/% kazanır"
+    },
+    {
+      "id": "810201_nk_failure_1_1",
+      "content": "1 {0} <color=#e30000>{1} HP kaybeder</color>"
+    },
+    {
+      "id": "810201_nk_failure_1_2",
+      "content": "{0} <color=#e30000>{1} HP kaybeder</color>"
+    },
+    {
+      "id": "810101_walkingPearl_success_1_1",
+      "content": "{0} <color=#fe4b48>{1} SP kaybeder</color>"
+    },
+    {
+      "id": "810101_walkingPearl_success_1_2",
+      "content": "{0} <color=#e30000>{1} HP kaybeder</color>"
+    },
+    {
+      "id": "810101_walkingPearl_success_1_3",
+      "content": "{0} %{2} {1} kaybeder/%"
+    },
+    {
+      "id": "810101_walkingPearl_failure_1_1",
+      "content": "{0} <color=#fe4b48>{1} SP kaybeder</color>"
+    },
+    {
+      "id": "810101_walkingPearl_failure_1_2",
+      "content": "{0} <color=#e30000>{1} HP kaybeder</color>"
+    },
+    {
+      "id": "810602_success_1_1",
+      "content": "{0} %{2} [{1}]/% ve %{4} [{3}]/% kazanır"
+    },
+    {
+      "id": "810602_success_1_2",
+      "content": "{0} <color=#80c9ff>SP'sini tamamen iyileştirir</color>"
+    },
+    {
+      "id": "810602_success_1_3",
+      "content": "Tüm müttefikler %{1} [{0}]/% kazanır"
+    },
+    {
+      "id": "810602_success_1_4",
+      "content": "Tüm müttefikler <color=#80c9ff>{0} SP iyileştirir</color>"
+    },
+    {
+      "id": "810602_success_1_5",
+      "content": "{0} %{2} [{1}]/% kazanır"
+    },
+    {
+      "id": "810603_failure_1_1",
+      "content": "{0} %{2} [{1}]/% ve %{4} [{3}]/% kazanır"
+    },
+    {
+      "id": "810603_failure_1_2",
+      "content": "{0} <color=#80c9ff>SP'sini tamamen iyileştirir</color>"
+    },
+    {
+      "id": "810603_failure_1_3",
+      "content": "{0} %{2} [{1}]/% kazanır"
+    }
+  ]
+}

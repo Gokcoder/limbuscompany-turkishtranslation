@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10307_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Hiç böylesine göz kamaştırıcı bir Fener gördün mü? Yanımdan ayrılma ki karanlık bizi asla yutamasın!"
+    },
+    {
+      "id": "lobby_morning_10307_1",
+      "desc": "Sabah Selamlaması",
+      "dlg": "Bugün yepyeni bir gün! O hâlde daha fazla enerji toplamak için var gücümle çalışacağım. Bugün bu koridorda yaşanacak nice olayın düşüncesi seni de sevince boğmuyor mu?"
+    },
+    {
+      "id": "lobby_noon_10307_1",
+      "desc": "Öğle Selamlaması",
+      "dlg": "Öğle yemeği vakti geldi. Açlıktan ölüyor değilim gerçi... ne yazık ki şu minik diş dostlarım beklentiyle takırdamakta. Heh heh."
+    },
+    {
+      "id": "lobby_night_10307_1",
+      "desc": "Akşam Selamlaması",
+      "dlg": "Hakikaten, tam da Fener'in parlama vakti değil midir?"
+    },
+    {
+      "id": "smalltalk_10307_1",
+      "desc": "Sohbet #1",
+      "dlg": "Beri gel de şuna bir bak, Yönetici Efendi! Bir koridorun ortasında böylesine güzel bir çiçek görmek pek büyüleyici değil mi? Bak hele! Şöyle bir dürtünce kıpırdanıp seğiriyor..."
+    },
+    {
+      "id": "smalltalk_10307_2",
+      "desc": "Sohbet #2",
+      "dlg": "BREH!!! Bir Abnormality'nin serbest kaldığını bildiren sireni duymadın mı?! Çabuk olun, çabuk! Yol açın! Benim parlayacağım an geldi!"
+    },
+    {
+      "id": "smalltalk_10307_3",
+      "desc": "Sohbet #3",
+      "dlg": "Pek de sıcak tutuyor şu kürklü giysi! Ah, onu fazla okşamamaya dikkat et. Parmağını koparıp kemirebilir. Ya da parmaklarını...!"
+    },
+    {
+      "id": "smalltalk_10307_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Leydi Outis <color=#325339>(Kaptan Outis o!)</color> bana, öhöm, bir şeyden bahsetti... 'Yem' rolünü üstlenmekte pek mahir olabilirmişim! Tehlikenin ilk belirtisinde derhal arkama saklanmalısın!"
+    },
+    {
+      "id": "smalltalk_10307_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Şu Fener'e bir süre bak hele. İçinde sıcak bir yüreğin ve iyi talihin kıpırdandığını hissetmiyor musun?\nİyi talihin böylesine kıt göründüğü bir yerde bile..."
+    },
+    {
+      "id": "neglect_10307_1",
+      "desc": "Boşta",
+      "dlg": "Nereye gittin, Yönetici Efendi?! Fener'in seni pusuya düşürüp kemirmesine izin vermemelisin!"
+    },
+    {
+      "id": "gacksung_10307_1",
+      "desc": "Uptie İşlemi",
+      "dlg": "Sevincime hakim olamıyorum Yönetici Efendi!!! N'olur, pataklamam için daha fazla alçak getir karşıma!"
+    },
+    {
+      "id": "formation_10307_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Ben! Övünmek gibi olmasın ama, pekâlâ fevkalade bir yem olabilirim!"
+    },
+    {
+      "id": "battleentry_10307_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Ah, bir kez daha parlama vaktim geldi!"
+    },
+    {
+      "id": "battle_select_10307_1",
+      "desc": "Savaşta Seçildiğinde",
+      "dlg": "Bastırılacak başka bir şey var mıdır?!"
+    },
+    {
+      "id": "battle_endcommand_10307_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Seni paramparça çiğneyeceğim!"
+    },
+    {
+      "id": "battle_enemy_break_10307_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Bekle hele! Bir çırpıda bütün hâlde yutulacaksın!"
+    },
+    {
+      "id": "battle_break_10307_1",
+      "desc": "Stagger Durumu",
+      "dlg": "... Yalnızca bir anlık tereddüttü."
+    },
+    {
+      "id": "battle_kill_10307_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Ham hum."
+    },
+    {
+      "id": "battle_dead_10307_1",
+      "desc": "Ölüm",
+      "dlg": "Demek ben hep... böylesine parlak ışıldamışım..."
+    },
+    {
+      "id": "choice_success_p_10307_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Ah... Fener'i takip etmek, yanıtların yolunda yürümektir!"
+    },
+    {
+      "id": "choice_fail_n_10307_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Yanıt... hâlâ görünürde değil."
+    },
+    {
+      "id": "battle_clear_10307_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Bugün ne de göz alıcı parlamadım mı?!"
+    },
+    {
+      "id": "battle_clear_ex_10307_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Böylece onları iz bırakmadan mideye indirdim! Umarım Bayan Hod başarılarımı övmeyi gönlünden geçirir!"
+    },
+    {
+      "id": "battle_defeat_10307_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Hay aksi, tam da bu dişler tarafından mideye indirilen ben oldum..."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "dataList": [
+    {
+      "id": 1090201,
+      "title": "Bamboo-hatted Kim'in Geçmişi 1",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "{0} söze başlamak için ağzını açtı, duraksadı, ardından Bamboo-hatted Kim ile Aeng-du'nun bulunduğu tarafa döndü.\n\n\"Ben... Bu bölgenin coğrafyasına pek hakim değilim. Belki Usta daha iyi bilir...?\"\n\n\"... Gel bakalım.\"\nKim duyulabilir ölçüde keyifsiz bir iç çekti, sonra yol tarifi vermek için gencin yanına yürüdü.\n\n\"... Ve şu kraliyet kutlama çiçek tacını çıkar. Sınavı geçtiğini insanların bilmesini istemezsin.\"\n\"Hım? Ama neden...?\"\n\"İyi bir sebebi var. Sadece dediğimi yap, bir gün bana teşekkür edeceksin.\"\n\nGenç, şaşkınlıkla ona baktıktan sonra Kim'in yardımına layıkıyla teşekkür etmenin daha öncelikli olduğuna karar vermiş gibi göründü. Bize küçük bir seramik kaba benzeyen bir şey uzattı.\n\n\"Ah, bu fırça hat sanatı için bir su damlalığı olabilir mi?\"\n\"Her ne kadar mürekkep taşında mürekkep ezme sanatına pek aşina olmadığınızı gördüğüm için buna pratik bir ihtiyacınız olmasa da, bu damlalığın yaşam nehirlerinizde küçük bir akıntı oluşturması umuduyla bu hediyeyi sizlere sunuyorum.\"\n\"... Ha!\"\n\n... Kim'in o abartılı <i>küçümseyici homurtusu</i> olmasaydı oldukça dokunaklı bir an olabilirdi; ancak genç, bu ani kabalığa aldırış etmeden yoluna koyuldu.\n\nAeng-du daha sonra Kim'e bu ani tepkisinin sebebini sordu, fakat Kim ona yanıt vermedi; bunun yerine dudaklarını sımsıkı kapatarak sessizliği seçti."
+      ],
+      "failureDesc": [
+        "\"Ne? Yani bilmiyor musunuz?\"\n\nGenç, hayal kırıklığıyla dilini şaklatarak uzaklaştı.\n\n\"... Hım.\"\n\nGenç gözden kaybolur kaybolmaz, grubun arkasına sıvışmış olan Bamboo-hatted Kim aniden derin bir iç çekti.\n\n\"Söyleyecek bir sözünüz var mı, Usta?\"\n\"Şey, o... benim. O genç benim.\"\n\n... Bu ani itiraf Sinner'ları kısa bir süreliğine şaşkına çevirdi.\n\n\"O zamanlar, ne kadar gülünç göründüğünün farkında olmadan kendi kendini pohpohlayan kibirli bir aptaldım.\"\n\"Sınav, S Corp.'a ihanet etmiş belirli bir kişi hakkında bir deneme yazmaktı. Her zamanki gibi aptalca bir özgüvenle dolup taşarak, tarihimize bir daha böyle bir utanç lekesi sürülmesin diye o hain sefili yerden yere vuran uzun bir yazı kaleme aldım...\"\n\"... ve ancak eve vardığımda onun kim olduğunu fark ettim. Sınavda acımasızca yerdiğim o 'hain sefilin' kendi atamdan başkası olmadığını kim bilebilirdi ki?\"\n\n\"O-o zaman sınavı geçmenize rağmen bir memuriyet makamı aramamanızın sebebi...\"\n\n\"Nasıl cüret edebilirdim, Aeng-du? Sence neden tek bir refakatçi bile o aptal geçmiş halime rehberlik etmeye gönüllü olmadı?\"\n\"Çünkü S Corp.'ta benden başka herkes ne yaptığımı, kim olduğumu çoktan biliyordu—bir sınavı geçmek için kendi atasının adına ihanet eden bir alçak.\"\n\nKim, hafif komik bir fıkra anlatıyormuş gibi sakin bir sesle mırıldandı, ardından önümüzden yürümeye başladı...\n\n\"Ama fırçamı kırmam için beni utandırmalarına gerek yoktu, zira bunu çoktan kendi ellerimle yapmıştım.\"\n\n... bir yandan da titreyen elini hızla diğerinin altına gizleyerek."
+      ]
+    },
+    {
+      "id": 1090301,
+      "title": "Bamboo-hatted Kim'in Geçmişi 2",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "{0}, geçmişteki Kim'e şansı şimdi değerlendirmese bile önüne yeniden bir fırsat çıkacağını söyledi.\n\n\"Peki ya siz, sizce ne yapmalıyım?\"\n\"Sonuçta duymak istediğim kişi sizdiniz.\"\n\nFakat {0}'ın yanıtı genç adamı—yani geçmişteki Kim'i—tatmin etmemiş olmalı ki soruyu yeniden, rahatsızlığını gizlemek için hiçbir çaba göstermeyen bugünkü Kim'e yöneltti.\n\n\"Yani geçmişimden gelen kendi sorumu yanıtlarsam, bu benim 'ikinci fırsatım' mı sayılıyor?\"\n\"Hıh, bana tanınandan fazlası olurdu.\"\n\n... Kim'in yanıtları kuru bir alaycılıktan ibaretti.\n\nAncak genç adam bu cevapsızlığı tatmin edici bulmuş gibi hafifçe kıkırdadı, ardından sırtını bırakıp yeniden yere yığıldı.\n\n\"Eh, tavsiyenizi istedim ama sanırım seçim nihayetinde bana kalıyor.\"\n\"Alın, şunu tutun. Cevap versinler ya da vermesinler, insanların vaktinin karşılığını vermeyi bilirim.\"\n\nCeplerini biraz karıştırdı ve bize dev bir yaprağa sarılmış oldukça iri bir tteok uzattı.\n\n\"Zahmetiniz için lezzetli bir tteok bohçası. Yolda yemek üzere biraz alın.\""
+      ],
+      "failureDesc": [
+        "Tam {0} yanıtına başlamıştı ki...\n\n\"Sana tek bir şey bile sorduğumu hatırlamıyorum.\"\n\nGenç adamın—geçmişteki Bamboo-hatted Kim'in—sesi, belki de Kim'in sessizliğinden bunaldığı için artık buz gibi bir keskinlik taşıyordu.\n\n\"... Pekala. Söylememeyi yeğliyorsanız, yolunuza devam edin.\"\n\nGenç adam kovar gibi bir el hareketi yaptı, ardından yeniden yere yığıldı. Oyalanmak için bir sebep görmediğimizden tek kelime etmeden yolumuza devam ettik."
+      ]
+    },
+    {
+      "id": 1090402,
+      "title": "Bamboo-hatted Kim'in Geçmişi 3",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "\"... <i>O aptalı</i> ziyaret etmek mi?\"\n\nBunu duyan {0} ve Kim, Sağ Devlet Müşaviri'nin konağındaki olaya neyin yol açtığını açıklamak için öne çıktı.\n... Yani, Kim'in kendi eylemlerini anlatırken... bilhassa eleştirel bir ton takınarak.\n\n\"Demek olan biten <i>buymuş</i>...?!\"\n\"Şey— Şey, bir dakika. Bu adam olanları nereden biliyor—\"\n\"Boş lafa vakit yok. Derhal şu anda S Corp.'tan ayrılmalısın ve...\"\n\nKim'in hikayesi bittiğinde, mahkumun merakı nihayet sınırını aşıp sorular halinde taşmak üzereydi; ancak olanların aslını henüz öğrenmiş olan kadın buna hiç kulak asmayı reddetti ve tüm dikkatini mahkumun boğazına kilitlenmiş boyunduruğu çıkarmaya verdi.\n\n\"Burada kalamazsın; hala yapılacak çok iş var.\"\n\"Ah, suç ortaklarıma gelince—S Corp.'taki tehlikeli konumunuzu göz önünde bulundurursak, sizin de ortalıktan kaybolmanız en iyisi olacaktır.\"\n\"Kullandığım yan giriş hala açık ve korumasız olmalı. Gidin, çabuk!\"\n\nBize harita olmadan hapishaneden çıkış yolunu bulabileceğimiz kadar ayrıntılı ve canlı bir tarif verirken bile, ellerini ustalıkla çalıştırıp boyunduruğun kilidini açmaya devam etti.\n\n\".......\"\nBu sırada Bamboo-hatted Kim odanın bir köşesine doğru yürümüş, yerden kırık bir tahta parçası alıp cebine atmıştı."
+      ],
+      "failureDesc": [
+        "\"...? Sizi tanıdığımı sanmıyorum. Kimsiniz siz?\"\n\n{0} yaşananların ayrıntılarına girme fırsatı bile bulamadan mahkum aniden söze girdi.\n\nNe kadar sessiz kalmak istese de, yalnızca kendisinin bilmesi gereken hikayenin yabancıların ağzından dökülmesi dudaklarını harekete geçirmiş gibiydi.\n\n\"Onları tanımıyor musun?\"\n\"O halde onları... Kraliyet Sarayı'nın hapishanesine sızmış casuslardan başka bir şey olarak görmemeli miyim?\"\n\nKadın kendimizi açıklamamız için bir saniye bile tanımadan silahını çekip üzerimize atılınca tabanları yağladık."
+      ]
+    },
+    {
+      "id": 1090501,
+      "title": "Bamboo-hatted Kim'in Geçmişi 4",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "\"Demek o tarafa gitti ha... Yardımın için sağ ol!\"\n\nCh'unokkun grubu işaret ettiğim yöne doğru aceleyle uzaklaşır uzaklaşmaz, adam saman yığınının içinden sürünerek çıktı.\nCh'unokkun'ların gittiğini gören sivillerden bazıları adamın yanına yürüyüp teşekkürlerini sundu.\n\n\"Eline sağlık, helal olsun sana!\"\n\"O aşağılık Ch'unokkun'ların senin gibi asil bir hırsızı, halkın hırsızını götürmesine izin veremeyiz!\"\n\"Hepsi alçak onların, alçak! Biz açlıktan kırılırken karınları tıka basa tok... Deşsek içlerinden pirinç akar vallahi!\"\n\nAdam minnettarlıklarına kibar bir eğilişle karşılık verdi, ardından bize yaklaştı.\n\n\"Teşekkür ederim. Sizin gibi yabancılar tarafından korunmayı beklemiyordum ama bu hoş bir sürpriz oldu.\"\n\n\"Kim olduğumu mu soruyorsunuz? Eh, size verecek bir adım yok ama görünen o ki halk, benimle aynı görüşü paylaşanlara 'Blade Lineage' demeye başlamış.\"\n\"Ben sadece yozlaşmış memurların çaldığı pirinç çuvallarını çalıp... ait oldukları yere geri götürüyorum. Tıpkı Usta Bamboo-hatted Kim'in bir zamanlar yaptığı gibi.\"\n\n\"... Öhöm!\"\n\nKim mahcup, cılız bir öksürük çıkardı.\n\n\"Burada fazla oyalandım... yine peşime düşmüşlerdir. Artık gitme vaktim geldi.\"\n\nAcelesi olmasına rağmen bir an beklememizi rica edip çuvalını karıştırdı ve birkaç paket yiyecek çıkardı.\n\n\"Bunları alın. Pek bir şey değil ama sizin gibi yolda olanlar için oldukça doyurucu olacaktır. Ne de olsa minnet de intikam da ortak bir özelliğe sahiptir—ikisi de ödenmesi gereken borçlardır, değil mi?\"\n\nBunun üzerine gölgelerin arasına çekildi."
+      ],
+      "failureDesc": [
+        "\"... Doğru mu söylüyorsun?\"\n\n{0} rolünü inandırıcı kılmak için elinden gelenin en iyisini yaptı, ancak görünen o ki performansı pek de ikna edici olmamıştı...\n\n\"Durun hele. Bunların üzerinde tuhaf bir hal var...\"\n\"Duyduğuma göre o Blade Lineage piçleri S Corp.'un dışında dolanıp kıt kanaat geçiniyor, döküntü sözleşmeler için dileniyorlarmış.\"\n\"O zaman bu sefiller onlara yardım ediyor olabilir, ha?\"\n\"Eh, etmiyorlarsa bile... zahmetimize karşılık kenardan birkaç sikke çıkar.\"\n\nCh'unokkun'lar göğüslerine çaprazlama bağlı koyu kırmızı ipleri gevşetti, ardından yavaşça bize doğru yaklaşmaya başladı..."
+      ]
+    },
+    {
+      "id": 1090601,
+      "title": "Bamboo-hatted Kim'in Geçmişi 5",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "{0} silahını kaldırıp tehditkar bir tavırla adama doğrulttu.\n\nAdam korkuyla sinmiş gibi göründü. Ne yazık ki adamla tartışan yaşlı kadın da ondan aşağı kalır derecede korkmamıştı...\n\nBir an sonra adam çuvalları kaptığı gibi karanlık ara sokaklarda gözden kayboldu.\n\n\"... Cık.\"\n\nBamboo-hatted Kim'in kısık sesle dilini şaklattığını duyar gibi oldum.\n\nKadına çuvallarını geri alabileceğimizi söyledik, fakat o yalnızca ağır, yorgun bir iç çekti. Adamın kendi oğlu olduğunu, bu yüzden o kadar ileri gitmeye gerek olmadığını söyledi.\n\nDurumu tam olarak anlayabilmek için ona sorular sorduk. Oğlunun bir zamanlar hem fırçada hem kılıçta yetenekli, parlak bir genç olduğunu anlattı. Ancak bir gün, sanki aklına çılgın bir ruh yerleşmiş gibi, hizmet etmesi gereken asil bir davası olduğunu söyleyerek evden aceleyle ayrılmıştı.\n\nO zamandan beri ara sıra eve dönüyor, ailenin tahıl çuvalını ve evde kalan birkaç parça eşyayı alıp götürüyordu.\n\n\"... İşte Blade Lineage budur.\"\n\"İnsanlar bir Sendika kurmak için tek bir sancak altında toplandığında, serseriler de aralarına sızmanın bir yolunu bulur. Kendilerine Blade Lineage diyebilirler ama gerçekte haydutlardan ve yol kesen eşkıyalardan farkları yoktur.\"\n\"... Böyle tiplerden tiksinmem onları yakınımda tutmama engel oldu ama ben de pek erdemli bir ruh sayılmazdım. Onları durdurmak benim haddime değildi, buna bir sebebim de yoktu.\"\n\nYaşlı kadın bizden, eğer bir gün oğluyla yeniden karşılaşırsak başkasının boyunduruğu altında yaşayıp yaşamadığına bakmamızı ve onu eve dönmeye ikna etmemizi istedi.\n\nArdından ikram edecek pek bir şeyi olmasa da karınlarımızı doyurmadan bizden böyle bir iyilik istemeyeceğini söyleyerek bizi sıcak bir yemek yemeye içeri davet etti.\n\nBamboo-hatted Kim bu meseleyi kendisinin halletmesini beklemememiz gerektiğini homurdandı. Yine de gördükleri hala içine sinmemiş olmalı ki yemek boyunca asık bir suratla oturdu."
+      ],
+      "failureDesc": [
+        "{0} silahını kaldırıp tehditkar bir tavırla adama doğrulttu. Ama tam o sırada...\n\n\"İşe yaramaz köpek. Tek bir işin vardı—onu ambardan gizlice çıkarmak! Neyin bu kadar uzun sürdü?!\"\n\nHepsi bellerinde kılıç taşıyan birkaç adam daha, sanki pusuda bekleyip izliyorlarmış gibi karanlık ara sokaklardan fırladı.\n\n\"Ş-şey, ben...\"\n\"Bu ayak takımı da neyin nesi?! Emir almaya katlanamadın, değil mi? Arkanı kollasınlar diye adam mı getirdin?!\"\n\nYaşlı kadın da oğlu da oldukları yere çakılıp kaldı; yüzlerinden korku ve şaşkınlık okunuyordu. Onları gören Bamboo-hatted Kim lafa girdi.\n\n\"Ben sadece zararsız bir yolcuyum...\"\n\"Ama çarpık ve kötü niyetli davranışlarınız ayaklarımı durdurdu—şimdi de dilimi tutamayıp konuşmak zorundayım.\"\n\n\"Çarpık mı...? Sefil herif, asil davamızı küçümsemeye nasıl cüret edersin?!\"\n\"Bir adam evini terk edip kendine Blade Lineage diyorsa, durumu daha kötü olanlar için ambarını son pirinç tanesine kadar boşaltmalıdır!\"\n\"Usta'mız topladıklarımızı kabul edecek ve bunların muhtaçlar arasında adilce paylaştırılmasını sağlayacaktır!\"\n\n\"Öyle mi? Demek öyle?\"\n\"Bu sözde Blade Lineage Ustası'nın verdiği bir görev, öyle mi?\"\n\n\"Bize şüpheyle mi bakıyorsun?!\"\n\n\"Aeng-du, sanırım böyle bir şeyi ilk kez duyuyorum. Senin hatırladığın bir şey var mı?\"\n\"Hiçbir şey, Usta. Bu anlamsız köpek havlamaları hafızamda hiçbir şey canlandırmıyor—gerçi sokaklarda, yol kesip soygun yapmak için Blade Lineage adını kullanan alçaklar ve haydutlardan söz ediliyor.\"\n\n\"... Eline kılıç alan her adam çıkıp kendine Blade Lineage diyebilir, evet.\"\n\"Ama bu sefil iş için benim adımı bahane ettiklerini görmek sinirimi bozuyor... hem de birazcık.\"\n\"Ve yanımda yürüyen, aynı amacı paylaştığım yoldaşlarımın—tam da benim kendi ellerimle biçtiğim o insanların—bir zamanlar taşıdığı adı aldıklarını düşündüğümde... İşte bu... <i>bu</i> beni daha da öfkelendiriyor.\"\n\nBamboo-hatted Kim tek bir akıcı hareketle kılıcını çekti ve keskin ağzını onlara doğru çevirdi."
+      ]
+    }
+  ]
+}

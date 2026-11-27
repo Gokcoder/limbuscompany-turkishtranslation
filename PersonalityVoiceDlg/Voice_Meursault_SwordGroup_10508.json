@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10508_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Öyleyse taşımızı buraya koymuyor muyuz? Hımm, o halde gidişat bizi çekilmeye zorluyor."
+    },
+    {
+      "id": "lobby_morning_10508_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Sabah erken başlamalıdır. İşlenecek çok şey ve yapılacak çok iş var."
+    },
+    {
+      "id": "lobby_noon_10508_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Programınızda boşluk varsa benimle bir el baduk oynar mısınız? Düşüncelerimi sistemleştirmek için biraz zamana ihtiyacım var.\\nYeni evimizi nerede bulabileceğimizi düşünmeliyim."
+    },
+    {
+      "id": "lobby_night_10508_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Parlak ay ışığı altında her zaman tetikte kalın. Kişi yaralarını ve yara izlerini gözden uzak tutmalıdır."
+    },
+    {
+      "id": "smalltalk_10508_1",
+      "desc": "Sohbet #1",
+      "dlg": "Kılıç savururken tereddüt etmeyin, zira tereddüt kılıca olan aşinalığın yeterince gelişmediğinin işaretidir. Daha yüksek seviyelere ulaşmak için kendinizi eğitin."
+    },
+    {
+      "id": "smalltalk_10508_2",
+      "desc": "Sohbet #2",
+      "dlg": "Kişi, rakibiyle bir el baduk oynayarak onun stratejilerini öğrenebilir.\\nOyun ilerledikçe ve rakip daha fazla hamle yaptıkça onu okumak kolaylaşır."
+    },
+    {
+      "id": "smalltalk_10508_3",
+      "desc": "Sohbet #3",
+      "dlg": "Yakında başımıza bir kargaşanın geleceğini öngörüyorum. Koruyucu rolüyle görevlendirildim, bu nedenle vazifemi acı sona kadar yerine getireceğim.\\n...Yine de yoldaşlarımın, korumam gereken kişinin ve benim S Corp.'taki yerimizi kaybedebileceğimizi öngörüyorum."
+    },
+    {
+      "id": "smalltalk_10508_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Bir zamanlar biri bana serseri bir hayat yaşayacağımı söylediğinde bu fikre burun kıvırmıştım. ... Sanırım artık gerçekten bir gezgin hayatı yaşayacağım."
+    },
+    {
+      "id": "smalltalk_10508_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Eti parçala ve kemikleri biç. Başka bir deyişle, kılıç kemikleri temiz bir şekilde yarana dek kişi azami odaklanmayı korumalıdır. Ben göstereceğim, siz de öğreneceksiniz."
+    },
+    {
+      "id": "neglect_10508_1",
+      "desc": "Boşta",
+      "dlg": "... Hımm. Geri sayımı başlatacağım."
+    },
+    {
+      "id": "gacksung_10508_1",
+      "desc": "Uptie İşlemi",
+      "dlg": "Ne kadar suikastçı gönderirlerse göndersinler, benim karşımda bir baduk oyununda tek bir taşın yerleştirilmesinden farksızlar.\\nOyunum henüz tam anlamıyla açılmadı... yine de karşılık verecek misiniz?"
+    },
+    {
+      "id": "formation_10508_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Taşımı çiçek noktasına yerleştiriyorum."
+    },
+    {
+      "id": "battleentry_10508_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Benim hamlem."
+    },
+    {
+      "id": "battle_select_10508_1",
+      "desc": "Savaşta Seçildiğinde",
+      "dlg": "İstenmeyen hiçbir tavsiyeyi kabul etmeyeceğim."
+    },
+    {
+      "id": "battle_endcommand_10508_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Eğer kesecekseniz... o halde hayatınızı ortaya koyun."
+    },
+    {
+      "id": "battle_enemy_break_10508_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Eti teslim et."
+    },
+    {
+      "id": "battle_break_10508_1",
+      "desc": "Stagger Durumunda",
+      "dlg": "Kendi ellerimle hazırladığım bir yenilgi..."
+    },
+    {
+      "id": "battle_kill_10508_1",
+      "desc": "Düşman Öldürüldüğünde",
+      "dlg": "Kemikleri almak için."
+    },
+    {
+      "id": "battle_dead_10508_1",
+      "desc": "Ölüm",
+      "dlg": "Ah... yoldaşlarımın karşısında nasıl... başım dik duracağım...?"
+    },
+    {
+      "id": "choice_success_p_10508_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Akıllıca bir hamle."
+    },
+    {
+      "id": "choice_fail_n_10508_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Akılsızca bir hamle."
+    },
+    {
+      "id": "battle_clear_10508_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Bu maçın oyun sonu başa baş ama kesin sonuçluydu. Artık hayatta kalma yolumuzu özgürce arayabiliriz."
+    },
+    {
+      "id": "battle_clear_ex_10508_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Stratejim işe yaradı ve bu savaşın gidişatı lehimize döndü. Kendimize yeni bir ev bulana dek bu gidişat devam etsin."
+    },
+    {
+      "id": "battle_defeat_10508_1",
+      "desc": "Yenilgi Ağıtı",
+      "dlg": "Kaybettiren bir hamle yapmış olmalıyım. Bu yüzden etimi bir başka yara izine teslim ediyorum."
+    }
+  ]
+}

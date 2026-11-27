@@ -1,0 +1,43 @@
+{
+  "dataList": [
+    {
+      "id": 97106801,
+      "title": "You dalı Heishou'sunu cezalandır.",
+      "prevDesc": "",
+      "eventDesc": "",
+      "behaveDesc": "Kim tavsiyesini paylaşacak?",
+      "successDesc": [
+        "\"Demek sorumluluğunu taşıyamadıkları için Heishou'nun pençelerini elinden almalıyım, ha?\"\n\n{0}'ın tavsiyesi üzerine Xichun, Heishou'nun hançerini aldı.\n\n\"İsteğiniz emrimdir, efendim...\"\n\nYou dalı Heishou'su, kendisinden çok önemli bir parçayı teslim ediyormuş gibi görünerek hançeri uzattı.\n\n\"Yaptığın hatanın üzerinde uzun uzun düşündükten sonra geri vereceğim.\"\n\nXichun memnun görünüyor."
+      ],
+      "failureDesc": [
+        "\"... Ne? Bu çok aptalca.\"\n\n{0}'ın tavsiyesinden açıkça hoşnutsuz olan Xichun, Heishou'ya... göz hapsi cezası verir.\n\n\"İsteğiniz emrimdir. Aynı olay bir daha asla yaşanmayacak, söz veriyorum.\"\n\nYou dalı Heishou'su kendi kollarını memnuniyetle birbirine bağladı.\n\n... Xichun bu çözümü pek tatmin edici bulmuşa benzemiyor."
+      ]
+    },
+    {
+      "id": 97106901,
+      "title": "Şüpheli Kırmızı Kumaş",
+      "prevDesc": "",
+      "eventDesc": "",
+      "behaveDesc": "Kim konuşacak?",
+      "successDesc": [
+        "\"Gerçekten mi...? O kirli şeyi mi...? Yani, istiyorsan veririm tabii ama...\"\n\nXichun, {0}'ın isteği üzerine kumaş parçasını memnuniyetle ona verdi.\n\n\"Neyse, o ürpertici kırmızı kumaş dışında bir şeye ihtiyacınız olursa çekinmeyin.\"\n\n... Bazı Sinner'lar sanki ona bir istek listesiyle üşüşecekmiş gibi hemen kulak kabartınca duruma el koymak zorunda kaldım. ... Bunu da zar zor başarabildim.\n\nKırmızı kumaş çoktan {0}'ın bileğine bağlanmıştı."
+      ],
+      "failureDesc": [
+        "\"Gerçekten mi...? O kirli şeyi mi...? Yani, istiyorsan veririm tabii ama...\"\n\nXichun, {0}'ın isteği üzerine kumaş parçasını memnuniyetle ona verdi.\n\n\"Ha...?\"\n\nAma ne garip ki {0} onu kavradığı anda kumaş parçası eriyip hiçliğe karıştı.\n\nBu da neydi şimdi?"
+      ]
+    },
+    {
+      "id": 97107301,
+      "title": "Birisi Heishou Pack - Wu Dalı ekipmanını elden çıkarmış",
+      "prevDesc": "",
+      "eventDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "A-ama bu ekipmanın kimseye ait olmadığından emindim—of, boş ver.\"\n\n{0}'ın sözlerine tamamen kanan tüccar, Heishou ekipmanını bize bedavaya teslim etti.\n\n\"Bunlar... doğrulanmış bilgilere göre \"Wu\" dalının ekipmanına benziyor.\n\nGörünüşe göre kendimize biraz kayıp Heishou Pack - Wu Dalı ekipmanı bulduk."
+      ],
+      "failureDesc": [
+        "\"Sizi alçaklar! Böyle bir yalanla beni kandırabileceğinizi mi sandınız gerçekten?!\"\n\n\"B-bir saniye, dinle. Beni iyi dinle ahbap—\"\n\nTüccar, {0}'ın yalanlarının içyüzünü hemen anladı ve öfkeden deliye döndü.\n\nİşler çığırından çıkmadan önce hızla oradan sıvıştık."
+      ]
+    }
+  ]
+}

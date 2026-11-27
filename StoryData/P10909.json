@@ -1,0 +1,382 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "content": "T Corp.'da bir restoran."
+    },
+    {
+      "id": 1,
+      "model": "돈키호테",
+      "title": "T Corp.",
+      "content": "Aman— Şu muhteşem biftek parçasına da bakın! Suyu resmen damlıyor!"
+    },
+    {
+      "id": 2,
+      "content": "Çocuğun iş arkadaşı sulu biftekten kocaman bir lokmayı neşeyle çiğneyip tadını çıkarıyor."
+    },
+    {
+      "id": 3,
+      "teller": "2. Sınıf Tahsilat Görevlisi",
+      "title": "T Corp.",
+      "content": "Doğrusu öğle yemeği için gerçekten harika bir yer seçmişiz."
+    },
+    {
+      "id": 4,
+      "content": "Diğer iş arkadaşı da ağzını peçeteyle keyifle silerken bir o kadar neşeli görünüyor."
+    },
+    {
+      "id": 5,
+      "content": "Herkesin tepkisine bakılırsa buradaki yemekler tek kelimeyle enfesti."
+    },
+    {
+      "id": 6,
+      "content": "Ama... çocuk çatalının ucundaki biftek parçasına sanki yiyecek bile olmayan bir şeye bakıyormuş gibi dik dik bakıyordu."
+    },
+    {
+      "id": 7,
+      "model": "로쟈",
+      "title": "T Corp.",
+      "content": "Bu berbat..."
+    },
+    {
+      "id": 8,
+      "content": "Kendini bir ısırık almaya ikna edebilse bifteğin aslında çok lezzetli olduğunu muhtemelen o da biliyordur."
+    },
+    {
+      "id": 9,
+      "content": "Sadece bifteğin o hastalıklı sarımsı kahverengi rengi çocuğun damak tadını hiç açmıyordu."
+    },
+    {
+      "id": 10,
+      "content": "Sepya tek renkliliğindeki biftek midesini bulandırmaktan başka bir işe yaramıyordu..."
+    },
+    {
+      "id": 11,
+      "content": "... ki bu da yüzündeki tiksinmiş ifadeden açıkça belli oluyordu."
+    },
+    {
+      "id": 12,
+      "content": "Çocuk biftek parçasına bakıp isteksizce dürtükledikten sonra derin bir iç çekti ve çatalını bıraktı."
+    },
+    {
+      "id": 13,
+      "model": "돈키호테",
+      "title": "T Corp.",
+      "content": "Neyin var, Rodya? Bugün pek keyifsiz görünüyorsun."
+    },
+    {
+      "id": 14,
+      "model": "로쟈",
+      "title": "T Corp.",
+      "content": "Bir şey yok. Sadece... sanırım bugün iştahım yok."
+    },
+    {
+      "id": 15,
+      "model": "돈키호테",
+      "title": "T Corp.",
+      "content": "Hmm~ Bu pek müşkül bir durum! İşten kaynaklı stresini bir şekilde atman gerekmez mi? Bu lezzetli yemeği neşe vesilemiz kılmamızın sebebi de bu ya!"
+    },
+    {
+      "id": 16,
+      "model": "돈키호테",
+      "title": "T Corp.",
+      "content": "Haydi, haydi! Kaldırın şarap kadehlerinizi! Şerefe içiyoruz!"
+    },
+    {
+      "id": 17,
+      "model": "로쟈",
+      "title": "T Corp.",
+      "content": "... Yani, şimdi mi? Daha öğle vakti ama."
+    },
+    {
+      "id": 18,
+      "model": "돈키호테",
+      "title": "T Corp.",
+      "content": "Kanına karışacak bir tutam alkol iş verimliliğine pekâlâ katkı sağlayabilir!"
+    },
+    {
+      "id": 19,
+      "teller": "2. Sınıf Tahsilat Görevlisi",
+      "title": "T Corp.",
+      "content": "Haksız sayılmaz. Böyle dışarı çıkma fırsatını pek sık yakalayamıyoruz, değil mi?"
+    },
+    {
+      "id": 20,
+      "content": "İş arkadaşı haklıydı. Farklı Sınıflardan T Corp. çalışanları nadiren birlikte yemek yerdi."
+    },
+    {
+      "id": 21,
+      "content": "Bir günde hepsi farklı saat dilimlerinde yaşadığı için, çoğu T Corp. çalışanı benzer zaman ölçeklerinde yaşayanlarla yemek yemeyi tercih ederdi."
+    },
+    {
+      "id": 22,
+      "content": "Birbirlerini rahatsız etmeden birlikte yemek yiyebilmek için tek çareleri TT4 Protokolü kapsamındaki bir restorana gitmekti..."
+    },
+    {
+      "id": 23,
+      "content": "... ve o restoranlar da genellikle düşük rütbeli Personelin bütçesini aşardı."
+    },
+    {
+      "id": 24,
+      "content": "Bütçelerinin elverdiğince keyif yaparken biraz da para biriktirme umuduyla renksiz yemekler servis eden bir yer seçmişlerdi."
+    },
+    {
+      "id": 25,
+      "content": "Bu restoran o pahalı renk geri döndürme lambalarıyla donatılmadığı için fiyatları daha makul seviyedeydi."
+    },
+    {
+      "id": 26,
+      "model": "로쟈",
+      "title": "T Corp.",
+      "content": "Of, peki tamam. Şerefe, oldu mu? Şerefe. Kadeh kaldıralım bakalım."
+    },
+    {
+      "id": 27,
+      "content": "Çocuk bir an tereddüt etti, sonra kadehini kaldırdı. Ne de olsa bu neşeli ortamı bozan kişi olmak istemiyordu."
+    },
+    {
+      "id": 28,
+      "content": "Şarap kadehinin içindeki kahverengi sıvı hâlâ midesini bulandırıyordu."
+    },
+    {
+      "id": 29,
+      "content": "Yine de yüzündeki o tiksinti ifadesinin fazla belli olmaması için elinden geleni yaptı."
+    },
+    {
+      "id": 30,
+      "content": "Elbette bu kadar soğukkanlı kalabilmek büyük çaba gerektiriyordu..."
+    },
+    {
+      "id": 31,
+      "content": "... ve çocuk artık orada durmaya daha fazla dayanamadı. Yerinden kalktı."
+    },
+    {
+      "id": 32,
+      "content": "Yemeğine hâlâ dokunulmamıştı."
+    },
+    {
+      "id": 33,
+      "teller": "2. Sınıf Tahsilat Görevlisi",
+      "title": "T Corp.",
+      "content": "Şimdiden gidiyor musun?"
+    },
+    {
+      "id": 34,
+      "model": "로쟈",
+      "title": "T Corp.",
+      "content": "Yasa dışı icatlara baskın dönemindeyiz, biliyorsun~ İşe dönmezsem zaman kotamı tutturamam."
+    },
+    {
+      "id": 35,
+      "model": "돈키호테",
+      "title": "T Corp.",
+      "content": "Hm hm, denetim çalışmalarımızı iki katına çıkardığımızı ben de duymuştum. Kendini fazla yormamaya gayret et!"
+    },
+    {
+      "id": 36,
+      "model": "로쟈",
+      "title": "T Corp.",
+      "content": "Ha ha... kim bilir, belki yakında o terfiyi kaparım?"
+    },
+    {
+      "id": 37,
+      "model": "로쟈",
+      "title": "T Corp.",
+      "content": "Neyse, görüşürüz."
+    },
+    {
+      "id": 38,
+      "teller": "2. Sınıf Tahsilat Görevlisi",
+      "title": "T Corp.",
+      "content": "Şey, tamam. Görüşürüz."
+    },
+    {
+      "id": 39,
+      "content": "Çocuk restorandan ayrılıp T Corp. Backstreet'lerine doğru yola çıktı."
+    },
+    {
+      "id": 40,
+      "content": "Bugünkü işi, yerinde ihbar doğrulaması yapmak, bulgularını Teknoloji İdare Kurumuna bildirmek ve kayıt dışı tüm icatlara el koymaktı."
+    },
+    {
+      "id": 41,
+      "model": "로쟈",
+      "title": "T Corp.",
+      "content": "Pekâlâ, kayıt dışı tüm icatlarına el koyuyoruz. Cezana gelince..."
+    },
+    {
+      "id": 42,
+      "model": "로쟈",
+      "title": "T Corp.",
+      "content": "... Güncel kılavuzlara göre... hah, parça başına sekiz saat ediyor, toplamda kırk saat yani. Hadi sökül bakalım."
+    },
+    {
+      "id": 43,
+      "teller": "Backstreet Mucidi",
+      "title": "20. Bölge Sakini",
+      "content": "... Kırk saat mi?! Geçen sefer parça başına yedi saat değil miydi?"
+    },
+    {
+      "id": 44,
+      "model": "로쟈",
+      "title": "T Corp.",
+      "content": "Yukarıdakiler cezaları ve vergi oranlarını genel olarak artırdı, ben ne yapabilirim?\n... Ne o bakış, ha? Ne yani, bunu Tahsilat Bürosuna götürüp şu parçaların her birini tek tek inceletmek mi istiyorsun? İstediğin bu mu?"
+    },
+    {
+      "id": 45,
+      "teller": "Backstreet Mucidi",
+      "title": "20. Bölge Sakini",
+      "content": "Şey, hayır. Ama..."
+    },
+    {
+      "id": 46,
+      "content": "Aslında Zaman Vergisi oranlarında hiçbir değişiklik yapılmamıştı."
+    },
+    {
+      "id": 47,
+      "content": "Çocuk sadece kendi kişisel kullanımı için üstünden biraz pay tırtıklamak amacıyla şişirilmiş bir rakam söylüyordu."
+    },
+    {
+      "id": 48,
+      "content": "Zimmete para geçirme, T Corp.'daki düşük rütbeli ve az maaş alan Tahsilat Personeli arasında yaygın bir uygulamadır."
+    },
+    {
+      "id": 49,
+      "content": "İnsanlara borçlarından daha fazla ceza keserler ve artan zamanı kendilerine alırlar."
+    },
+    {
+      "id": 50,
+      "content": "T Corp. Vatandaşlarının çoğu bunu zaten bilir, ama bir Tahsilatçıyla takışmayı göze almak istemedikleri için ses çıkarmazlar; çünkü genelde astarı yüzünden pahalıya gelir."
+    },
+    {
+      "id": 51,
+      "model": "로쟈",
+      "title": "T Corp.",
+      "content": "Hem benimle muhatap olduğun için kendini şanslı saymalısın. Diğerleri parça başına on saat falan geçirip seni kazıklamaya çalışırdı."
+    },
+    {
+      "id": 52,
+      "teller": "Backstreet Mucidi",
+      "title": "20. Bölge Sakini",
+      "content": "……."
+    },
+    {
+      "id": 53,
+      "model": "로쟈",
+      "title": "T Corp.",
+      "content": "Hey, elini o saatten çek."
+    },
+    {
+      "id": 54,
+      "content": "Çocuk, mucidin belinden sarkan cep saatine uzanmasını hızla engelledi."
+    },
+    {
+      "id": 55,
+      "content": "Zaman zengini olanlar bile sahip oldukları bolca zamanı aynı gün içinde hemen kullanamazlar..."
+    },
+    {
+      "id": 56,
+      "content": "Ama... bir gün önceden yeterince zaman hazırlayıp depolamışlarsa, sadece saatlerine dokunarak kendilerini hızlandırabilirler."
+    },
+    {
+      "id": 57,
+      "content": "Ne var ki mucidin uzandığı şey saati değildi."
+    },
+    {
+      "id": 58,
+      "model": "로쟈",
+      "title": "T Corp.",
+      "content": "O bir alet mi?!"
+    },
+    {
+      "id": 59,
+      "teller": "Backstreet Mucidi",
+      "title": "20. Bölge Sakini",
+      "content": "Biliyor musun ne var? Defol git buradan. Zaten sizin gibi Tahsilatçılara ayıracak vaktim yok."
+    },
+    {
+      "id": 60,
+      "content": "Bu bir işaret olmuş olmalı; ellerinde her türlü inşaat ekipmanı tutan insanlar Backstreet'lerin ara sokaklarından yavaşça ortaya çıktı."
+    },
+    {
+      "id": 61,
+      "content": "Belli ki cezayı zaten ödemeyi planlamıyordu."
+    },
+    {
+      "id": 62,
+      "model": "로쟈",
+      "title": "T Corp.",
+      "content": "Vay canına! Bayağı da popüler biriymişsin, değil mi?"
+    },
+    {
+      "id": 63,
+      "teller": "Backstreet Mucidi",
+      "title": "20. Bölge Sakini",
+      "content": "Benden kırk saat alırsan, koca bir hafta boyunca dört saatlik günler yaşamak zorunda kalırım. Buna yaşamak denmez, kızım."
+    },
+    {
+      "id": 64,
+      "model": "로쟈",
+      "title": "T Corp.",
+      "content": "Dört saatlik politikanın var olduğuna bile şükretmelisin."
+    },
+    {
+      "id": 65,
+      "content": "Çocuk etrafını sarmaya başladıklarında bir an irkildi, ama çok geçmeden soğukkanlılığını topladı ve saatindeki çarkı yavaşça çevirmeye başladı."
+    },
+    {
+      "id": 66,
+      "content": "Çark takırdayarak döner—ve bedeni ardıl görüntülerle parıldamaya başlar."
+    },
+    {
+      "id": 67,
+      "content": "T Corp. Tahsilatçılarının standart teçhizat saati."
+    },
+    {
+      "id": 68,
+      "content": "Görev için kendisine tahsis edilen tüm zamanı tükettiğinde, kendi zamanını kullanmak zorunda kalacaktır."
+    },
+    {
+      "id": 69,
+      "content": "Ama çocuk yine de harcamaya karar verdi."
+    },
+    {
+      "id": 70,
+      "model": "로쟈",
+      "title": "T Corp.",
+      "content": "Değerli vaktimi sizin gibilere harcamak istemiyorum ama... görünüşe göre başka şansım yok."
+    },
+    {
+      "id": 71,
+      "content": "Hiçbir yanıt gelmez."
+    },
+    {
+      "id": 72,
+      "content": "Yani—daha doğrusu, verdikleri tepki onun için anlaşılamayacak kadar yavaştı."
+    },
+    {
+      "id": 73,
+      "content": "Saldırganlar etrafını sarıp silahlarını ve aletlerini ona doğru rastgele savuruyor ama hepsi nafile."
+    },
+    {
+      "id": 74,
+      "content": "Kısa bir anlığına bile olsa yoğunlaştırılmış zamanda hareket etmek, düşmanlarının savurduğu her ağır yumruktan, her gelişigüzel darbeden rahatça sıyrılması için fazlasıyla yeterliydi."
+    },
+    {
+      "id": 75,
+      "content": "Attığı her hızlı adımda, düşmanlarının yüzündeki korku daha da büyüyor."
+    },
+    {
+      "id": 76,
+      "model": "로쟈",
+      "title": "T Corp.",
+      "content": "Beni duyamadığınızı biliyorum ama söyleyeceğimi söylemem lazım."
+    },
+    {
+      "id": 77,
+      "model": "로쟈",
+      "title": "T Corp.",
+      "content": "Vaktimi boşa harcadığınız için ağır ödeyeceksiniz. Ah, işim bittiğinde göreceksiniz gününüzü."
+    }
+  ]
+}

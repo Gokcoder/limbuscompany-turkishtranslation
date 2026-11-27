@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_11202_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Söyle bakalım, Yönetici Dostum, havai fişek sever misin?"
+    },
+    {
+      "id": "lobby_morning_11202_1",
+      "desc": "Sabah Selamlaması",
+      "dlg": "Bugün güneş pek parlak. Işık fazlasıyla yetecektir."
+    },
+    {
+      "id": "lobby_noon_11202_1",
+      "desc": "Öğle Selamlaması",
+      "dlg": "Herkesin neden bu kadar telaşlı olduğu anlaşıldı, öğle yemeği vaktiymiş."
+    },
+    {
+      "id": "lobby_night_11202_1",
+      "desc": "Akşam Selamlaması",
+      "dlg": "Hay Allah, herkesi neden bu kadar geç saate kadar tutuyorlar ki? En azından bir sigara molasını hak etmiyor muyum?"
+    },
+    {
+      "id": "smalltalk_11202_1",
+      "desc": "Sohbet #1",
+      "dlg": "N'aber? Canın sıkıldıysa biraz benimle takılabilirsin."
+    },
+    {
+      "id": "smalltalk_11202_2",
+      "desc": "Sohbet #2",
+      "dlg": "Şuna bir bak, Yönetici Dostum. Bunun sayesinde yanımda çakmak taşımama gerek kalmıyor. Geçen gün Ryōshū'nun sigarasını yakayım dedim ama “sanatsal değil” falan deyip tersledi beni."
+    },
+    {
+      "id": "smalltalk_11202_3",
+      "desc": "Sohbet #3",
+      "dlg": "Meursault mı? Şey, o… biraz duvar gibi bir adam ama millet iyi bir ikili olduğumuzu söylüyor."
+    },
+    {
+      "id": "smalltalk_11202_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "“Bu protez kol rahatsız etmiyor mu?” Yok canım, hiç de değil. Hissetmemenin dövüşlerde ne kadar işime yaradığını bilemezsin. Acı çekmediği sürece kolum yenilmezdir. Benim için önemli olan tek şey bu."
+    },
+    {
+      "id": "smalltalk_11202_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Ön saflardan nefret ediyorum. Elimde olsa arkada takılıp arada bir alev fırlatmakla yetinirdim."
+    },
+    {
+      "id": "neglect_11202_1",
+      "desc": "Boşta Bekleme",
+      "dlg": "Nereye kayboldun, Yönetici Dostum? Neyse, ben bir sigara molası vereyim bari…"
+    },
+    {
+      "id": "gacksung_11202_1",
+      "desc": "Uptie",
+      "dlg": "Yapma ama, bunca şeye gerek yok. Beni daha çok çalışmaya zorluyorsun."
+    },
+    {
+      "id": "formation_11202_1",
+      "desc": "Savaşa Çıkış",
+      "dlg": "Olur, hadi bir şeyler yakalım."
+    },
+    {
+      "id": "battleentry_11202_1",
+      "desc": "Aşamaya Giriş",
+      "dlg": "Bedenim bana ayak uydurur mu bilmem… ama emir emirdir."
+    },
+    {
+      "id": "battle_select_11202_1",
+      "desc": "Savaşta Seçilme",
+      "dlg": "Ne oldu, Yönetici Dostum?"
+    },
+    {
+      "id": "battle_endcommand_11202_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Hadi hemen girişelim."
+    },
+    {
+      "id": "battle_break_11202_1",
+      "desc": "Stagger",
+      "dlg": "Ah!"
+    },
+    {
+      "id": "battle_enemy_break_11202_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Amma da kolay tutuşuyorsun, değil mi?"
+    },
+    {
+      "id": "battle_kill_11202_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Sıradaki."
+    },
+    {
+      "id": "battle_allydead_11202_1",
+      "desc": "Müttefik Ölümü",
+      "dlg": "Dikkat et demiştim sana…"
+    },
+    {
+      "id": "choice_success_p_11202_1",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Beklediğimden daha iyi bir seçimdi."
+    },
+    {
+      "id": "choice_fail_n_11202_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Ateşle dikkatli olmazsan ağır sonuçlar doğurabilir…"
+    },
+    {
+      "id": "battle_clear_11202_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Şey… En son attığım o yumruk bayağı havalıydı, değil mi?"
+    },
+    {
+      "id": "battle_clear_ex_11202_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Off, kendimi fena zorladım. Bu bana bir haftalık bahane çıkarır."
+    },
+    {
+      "id": "battle_defeat_11202_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Bugün ateşleme pek iyi çalışmıyor…"
+    }
+  ]
+}

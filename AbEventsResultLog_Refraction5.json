@@ -1,0 +1,52 @@
+{
+  "dataList": [
+    {
+      "id": "8630_BUFF",
+      "content": "<color=#ebcaa2>{0}</color> %{2} {1}/% <color=#ebcaa2>kazanır</color>"
+    },
+    {
+      "id": "8630_SHIELD",
+      "content": "<color=#ebcaa2>{0}, {1} Kalkan kazanır</color>"
+    },
+    {
+      "id": "863201_1_1",
+      "content": "<color=#ebcaa2>{0} fiziksel dirençleri zayıflar\n- Slash, Pierce, Blunt Direnci +0.3</color>"
+    },
+    {
+      "id": "863201_1_2",
+      "content": "<color=#ebcaa2>Bu tur boyunca {0}, Kritik Vuruşta +%100 hasar verir</color>"
+    },
+    {
+      "id": "863201_2_1",
+      "content": "Bu tur boyunca <color=#ebcaa2>tüm müttefikler</color> %{1} {0}/% kazanır"
+    },
+    {
+      "id": "863301_1_1",
+      "content": "3 tur boyunca <color=#ebcaa2>{0}</color>, %{2} {1} ve {4} {3}/% <color=#ebcaa2>kazanır</color>"
+    },
+    {
+      "id": "863301_2_1",
+      "content": "<color=#ebcaa2>Tüm Sinner'lar</color> <color=#fe4b48>%10 HP kaybeder.</color>"
+    },
+    {
+      "id": "863301_2_2",
+      "content": "3 tur boyunca <color=#ebcaa2>{0}</color>, %{2} {1} ve {4} {3}/% <color=#ebcaa2>kazanır</color>"
+    },
+    {
+      "id": "863301_3_1",
+      "content": "<color=#ebcaa2>Tüm Sinner'lar</color> <color=#fe4b48>%15 HP kaybeder.</color>"
+    },
+    {
+      "id": "863301_3_2",
+      "content": "3 tur boyunca <color=#ebcaa2>{0}</color>, %{2} {1} ve {4} {3}/% <color=#ebcaa2>kazanır</color>"
+    },
+    {
+      "id": "863301_4_1",
+      "content": "<color=#ebcaa2>Bu Çatışmada</color> <color=#fe4b48>mevcut Bloodfeast'i yarıya indirir</color>"
+    },
+    {
+      "id": "863301_4_2",
+      "content": "3 tur boyunca <color=#ebcaa2>{0}</color>, %{2} {1} ve {4} {3}/% <color=#ebcaa2>kazanır</color>"
+    }
+  ]
+}

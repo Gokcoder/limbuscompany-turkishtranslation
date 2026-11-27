@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_11113_1",
+      "desc": "Identity Edinme",
+      "dlg": "Savunmanızı sunmak için otuz bir T Corp. merkez saat kulesi saniyeniz var. Ek süre tahsis edilmeyecektir."
+    },
+    {
+      "id": "lobby_morning_11113_1",
+      "desc": "Sabah Karşılaması",
+      "dlg": "Günlerinizi sabah, öğle ve öğleden sonra diye bölmenin bir anlamı yok. Benim sabahım zaten siz tüm büyük borçluların günlerinin toplamından bile daha uzun olmak zorunda."
+    },
+    {
+      "id": "lobby_noon_11113_1",
+      "desc": "Öğle Karşılaması",
+      "dlg": "Üç saat yirmi dakikalık öğle yemeğinin tadını çıkarmamın sebeplerinden biri de bu yoğun hayat koşturmacasının ortasında kendime asgari düzeyde bir sosyalleşme süresi ayırmaktır. Gerçi kimileri için bu saat kahvaltı vaktiyken kimileri için akşam yemeği vakti olabilir."
+    },
+    {
+      "id": "lobby_night_11113_1",
+      "desc": "Akşam Karşılaması",
+      "dlg": "Endişelenmeyin. Gecelerim uzundur.\\nBir liyakat sisteminde gece vakti servet eşitsizliğinin yanlış tarafında kalmak kişisel bir başarısızlıktır. Tutumlu olmayı öğrenin."
+    },
+    {
+      "id": "smalltalk_11113_1",
+      "desc": "Sohbet #1",
+      "dlg": "Hey. Sana söylediğim gibi vadeli tasarruf hesabına düzenli para yatırmaya devam ediyor musun? Geç saatlere kadar uyumak gibi önemsiz heveslerle vaktini harcama, anlaşıldı mı? İhtiyaç duyduğunda zaman asla yetmez."
+    },
+    {
+      "id": "smalltalk_11113_2",
+      "desc": "Sohbet #2",
+      "dlg": "Organize zaman kaçakçılığı faaliyetleri daha uzmanlaşmış bir tahsilat metodolojisi gerektirir. Şiddetli Borçlu Tahsilat Birimi de bu yüzden var. Haksız kazançla elde ettiği zamanla karşımıza çıkmaya cüret eden herkesi rahatlıkla göğüsleyip yerle bir edebilecek Seçkin Tahsilat Personeli... işte biz oyuz."
+    },
+    {
+      "id": "smalltalk_11113_3",
+      "desc": "Sohbet #3",
+      "dlg": "Bu şapka bir statü sembolüdür... Çalışan Sınıfı hiyerarşisinde ne kadar yükselirsek, şapka da tıpkı statümüz gibi o kadar uzar.\\nElbette bunun çift anlamı vardır; uygun sınıfa sahip yüksek rütbeli çalışanların tahsilat görevlerini şapkalarını düşürmeden yürütecek ustalığa sahip olduğu anlamına da gelir."
+    },
+    {
+      "id": "smalltalk_11113_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "... Doğru. Bu ancak gelişime açık yönlerim olduğu anlamına gelebilir. Zorlanmaktan çok uzağım ama... şapkamı düşürmek mi? En azından bu görev zamanıma değecek."
+    },
+    {
+      "id": "smalltalk_11113_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Hah, zaman kasası mı? Bir resim çerçevesinin arkasının onu saklamak için göze batmayan bir yer olduğunu mu sandınız gerçekten? Uzay-Zaman Sayacını çıkarmama bile gerek kalmadı.\\nÜstelik böylesine kıymetli bir zaman için o kadar ucuz ve adi bir kasa kullanmak mı...? Sanırım Tabuları çiğnemelerine yol açan da yine o aynı <i>olağanüstü</i> zekâları."
+    },
+    {
+      "id": "neglect_11113_1",
+      "desc": "Boşta",
+      "dlg": "Aldırmayın. Yorumlarınız olmasa da çeşitli sorumluluklarım üzerinde çalışmaya devam ediyorum. Hm. Çetele şimdiden dört tahsilata ulaştı."
+    },
+    {
+      "id": "gacksung_11113_1",
+      "desc": "Uptie İşlemi",
+      "dlg": "Şapkamı düşürttün... etkileyici. T-3 Hacizci Modeli - Gürz, azami aktivasyonu başlat."
+    },
+    {
+      "id": "formation_11113_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Hemen yola çıkalım. Boş boş oyalanarak vakit kaybediyoruz."
+    },
+    {
+      "id": "battleentry_11113_1",
+      "desc": "Aşama Girişi",
+      "dlg": "Tahsilat vakti."
+    },
+    {
+      "id": "battle_select_11113_1",
+      "desc": "Savaşta İncelenme",
+      "dlg": "<i>HızlandırılmışZamandaykenİletişimKurmakZor.</i>"
+    },
+    {
+      "id": "battle_endcommand_11113_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Bu, resmî görevlerin meşru bir icrasıdır."
+    },
+    {
+      "id": "battle_enemy_break_11113_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Şimdiden sürünme hızına mı düştün?"
+    },
+    {
+      "id": "battle_break_11113_1",
+      "desc": "Stagger Durumu",
+      "dlg": "Hnngh... Zaman..."
+    },
+    {
+      "id": "battle_kill_11113_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Hmmm, tamamen durdun demek? Önemli değil. Zaman borcun tahsil edildi."
+    },
+    {
+      "id": "battle_dead_11113_1",
+      "desc": "Ölüm",
+      "dlg": "İmkânsız... Ama... o gün için... o kadar çok zaman biriktirmiştim ki... Hiç... fırsatım..."
+    },
+    {
+      "id": "choice_success_p_11113_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Akıllıca çalışmayı biliyorsun. Sayende biraz zaman kazandım."
+    },
+    {
+      "id": "choice_fail_n_11113_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Ne büyük zaman kaybı... Keşke geri sarılabilseydi."
+    },
+    {
+      "id": "battle_clear_11113_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Gerekli tüm zaman tahsil edildi. Ah, bir sonraki tahsilatıma gidiyorum. Doğru ya, daha önce söylemeyi unuttum; raporu sana bırakıyorum. Yok, boş ver. İşte rapor. Senin iyi bir rapor yazıp yazamayacağın konusunda endişelenerek harcayacağım zamanı, raporu kendim yazmak için kullanmanın daha doğru olacağını düşündüm."
+    },
+    {
+      "id": "battle_clear_ex_11113_1",
+      "desc": "Ek Koşullar Karşılandı",
+      "dlg": "Başarı tamamen zaman yönetimiyle ilgilidir; kazananlar zamanını akıllıca yönetir, kaybedenler ise zamanın peşinden sürüklenir. İşe gelirken aldığım sabah gazetesinde okumuştum. Hakkını kesinlikle verdim, öyle değil mi?"
+    },
+    {
+      "id": "battle_defeat_11113_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Sizin... yarınınız yok... 4. Sınıf Gelecek Kesme Birimi geldiğinde... yarınlarınızı söküp alacaklar...!"
+    }
+  ]
+}

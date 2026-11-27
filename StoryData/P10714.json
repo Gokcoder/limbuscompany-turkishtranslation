@@ -1,0 +1,515 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "content": "... Öfkeden kuduruyorum. Üstelik savaş alanında bile değilim."
+    },
+    {
+      "id": 1,
+      "content": "Niye karşılık vermiyorlar ki? İyi bir dövüş, şu biriken sinirimi biraz olsun atmama yarardı."
+    },
+    {
+      "id": 2,
+      "content": "Şu lanet tavşan dövüşmeye yanaşmıyor! Karnına koca bir delik açtım ama herif hâlâ tabanları yağlamakla meşgul."
+    },
+    {
+      "id": 3,
+      "model": "히스클리프",
+      "teller": "Heathcliff",
+      "title": "Heishou Sürüsü - You Kolu Üstadı",
+      "content": "Gecenin köründe sıvışan sinsi pislikler. Bize kafa tutacak yürek var mı sizde?"
+    },
+    {
+      "id": 4,
+      "teller": "???",
+      "title": "Heishou Sürüsü - Mao Kolu Üstadı",
+      "content": "……."
+    },
+    {
+      "id": 5,
+      "content": "Jialan Muhafızları'nın en iyilerinin en iyisiyle dövüşme sözü aldığımız için öteki görevi pas geçmek adına binbir türlü bahane uydurmuştuk..."
+    },
+    {
+      "id": 6,
+      "content": "... ve gel gör ki şu lanet tavşanlar burnumuzun dibinden işi kapmış. Gece vakti içeri sızmışlar, öyle mi? Rehine alıp teslim olmaya zorlamışlar, öyle mi?"
+    },
+    {
+      "id": 7,
+      "content": "Bir de bu başarılarıyla o kadar gurur duymuşlar ki yanıma gelip gözüme sokma gereği duydular... Yüzsüzlüğe bak!"
+    },
+    {
+      "id": 8,
+      "content": "*iç çeker* Saçmalık. Böyle olacağını bilseydim, şu Psychoment kullanıcısının mıdır nedir, onun avına katılırdım!"
+    },
+    {
+      "id": 9,
+      "model": "히스클리프",
+      "teller": "Heathcliff",
+      "title": "Heishou Sürüsü - You Kolu Üstadı",
+      "content": "Hey! O tuhaf Mao Üstadı hatun beni <i>bir kere</i> yendi diye beni kolay lokma falan mı sandın? Derdin bu mu?"
+    },
+    {
+      "id": 10,
+      "model": "히스클리프",
+      "teller": "Heathcliff",
+      "title": "Heishou Sürüsü - You Kolu Üstadı",
+      "content": "Bizim dövüşümüzü öylece çalamazsın! Çalamazsın işte!"
+    },
+    {
+      "id": 11,
+      "teller": "???",
+      "title": "Heishou Sürüsü - Mao Kolu Üstadı",
+      "content": "... You Bolus'u almak seni kuş beyinli bir ahmağa çevirmiş olmalı."
+    },
+    {
+      "id": 12,
+      "teller": "???",
+      "title": "Heishou Sürüsü - Mao Kolu Üstadı",
+      "content": "Efendimiz, Heishou canlarını anlamsız çekişmeler uğruna harcamamamızı emredeli daha 3 hafta bile olmadı."
+    },
+    {
+      "id": 13,
+      "model": "히스클리프",
+      "teller": "Heathcliff",
+      "title": "Heishou Sürüsü - You Kolu Üstadı",
+      "content": "He, git onu bizim Xianren'e anlat. Moruk, horozlar gibi davranmamız gerektiğini söyledi."
+    },
+    {
+      "id": 14,
+      "model": "히스클리프",
+      "teller": "Heathcliff",
+      "title": "Heishou Sürüsü - You Kolu Üstadı",
+      "content": "Efendimize bizim için iyi söz söyleyecekmiş, görevi biz almalıymışız."
+    },
+    {
+      "id": 15,
+      "teller": "???",
+      "title": "Heishou Sürüsü - Mao Kolu Üstadı",
+      "content": "... Zaten Mao koluyla ortak bir görev olması gerekmiyor muydu? Neyine bu kadar öfkelendiğini anlamakta güçlük çekiyorum."
+    },
+    {
+      "id": 16,
+      "model": "히스클리프",
+      "teller": "Heathcliff",
+      "title": "Heishou Sürüsü - You Kolu Üstadı",
+      "content": "Bütün eğlenceyi sizin kapıp bizi elimiz böğrümüzde bırakmanıza \"öfkelendim\"! Sizi piçler, bize yiyecek tek bir kırıntı bile bırakmadınız!"
+    },
+    {
+      "id": 17,
+      "teller": "???",
+      "title": "Heishou Sürüsü - Mao Kolu Üstadı",
+      "content": "... İnanılır gibi değil. Bu kol, senin gibi bir Üstadına kadar mızmızlarla dolu. Kimsenin siz horozlarla çalışmak istememesinin sebebi de bu."
+    },
+    {
+      "id": 18,
+      "teller": "???",
+      "title": "Heishou Sürüsü - Mao Kolu Üstadı",
+      "content": "Biraz kafa yorsana. Belki de, sadece belki, bu görevlere hiç çağrılmamanız sizin kolun suçudur."
+    },
+    {
+      "id": 19,
+      "content": "Belli ki karnına saplanan kılıç onu susturmaya yetmemişti."
+    },
+    {
+      "id": 20,
+      "content": "Belki o küstah kafasını gövdesinden koparmak sonunda işe yarar."
+    },
+    {
+      "id": 21,
+      "content": "Tüymek için fırsat kollayan herifin ayak hareketlerine gözlerimi kısarak bakarken, arkamdan birinin yaklaştığını seziyorum."
+    },
+    {
+      "id": 22,
+      "content": "Sessizce ilerliyorlar—kesin bir tavşan..."
+    },
+    {
+      "id": 23,
+      "model": "히스클리프",
+      "teller": "Heathcliff",
+      "title": "Heishou Sürüsü - You Kolu Üstadı",
+      "content": "Ne var? Bir tur kapışmak mı istiyorsun, o mu?"
+    },
+    {
+      "id": 24,
+      "content": "Etrafımı sarıyorlar. Hah... hep birden üstüme çullanıp beni indirmeye mi çalışıyorsunuz?"
+    },
+    {
+      "id": 25,
+      "content": "Valla, hoşuma gitti. Tek başıma şöyle güzel bir dövüşe girmeyeli çok uzun zaman olmuştu—"
+    },
+    {
+      "id": 26,
+      "teller": "Tavşan",
+      "title": "Heishou Sürüsü - Mao Kolu",
+      "content": "Ne düşündüğünü biliyorum ama göründüğü gibi değil."
+    },
+    {
+      "id": 27,
+      "teller": "Tavşan",
+      "title": "Heishou Sürüsü - Mao Kolu",
+      "content": "... Sadece efendimizden bir mesaj getirmek için buradayım."
+    },
+    {
+      "id": 28,
+      "model": "히스클리프",
+      "teller": "Heathcliff",
+      "title": "Heishou Sürüsü - You Kolu Üstadı",
+      "content": "Efendimizden mi? Tüh... pusuya düşürüleceğimi sanıp boşuna heyecanlandım."
+    },
+    {
+      "id": 29,
+      "content": "Sıçanlar kadar kalabalık değiller ama sürü denecek kadar tavşan var... eğlenceli bir dövüş olurdu."
+    },
+    {
+      "id": 30,
+      "model": "히스클리프",
+      "teller": "Heathcliff",
+      "title": "Heishou Sürüsü - You Kolu Üstadı",
+      "content": "O bambu çubuğu demeti de neyin nesi?"
+    },
+    {
+      "id": 31,
+      "teller": "Tavşan",
+      "title": "Heishou Sürüsü - Mao Kolu",
+      "content": "Efendimiz... horozların geri çekilip taşkınlıklarına son vermesini buyurdu. Kolunuza ek bir görev bahşedeceğini bildirdi."
+    },
+    {
+      "id": 32,
+      "content": "Özenle kurutulmuş, zarif bambu tomarını elinden kapıyorum."
+    },
+    {
+      "id": 33,
+      "content": "Bizi pısırık korumalar gibi kullanıp asla dövüştürmeyen o önceki Aile Reisi midir nedir, onun aksine şimdiki efendim..."
+    },
+    {
+      "id": 34,
+      "content": "Neyse, eğlenceden anlıyor diyelim. Bize sonunda şöyle güzel bir savaş alanı vereceğine inancım tam—"
+    },
+    {
+      "id": 35,
+      "content": "... Dur bi' dakika, bu ne?"
+    },
+    {
+      "id": 36,
+      "model": "히스클리프",
+      "teller": "Heathcliff",
+      "title": "Heishou Sürüsü - You Kolu Üstadı",
+      "content": "Jialan Muhafızları'nın kalıntılarını temizlemek mi...?"
+    },
+    {
+      "id": 37,
+      "model": "히스클리프",
+      "teller": "Heathcliff",
+      "title": "Heishou Sürüsü - You Kolu Üstadı",
+      "content": "... Hey, doğru adrese geldiğinden emin misin? Dövüşmeye değer ne kadar Jialan Muhafızı varsa ya teslim oldu ya da çoktan idam edildi!"
+    },
+    {
+      "id": 38,
+      "model": "히스클리프",
+      "teller": "Heathcliff",
+      "title": "Heishou Sürüsü - You Kolu Üstadı",
+      "content": "Efendimiz bize, dövüş horozlarına, döküntüleri temizleme ayak işini mi verdi? Cidden mi? Aynı efendiden bahsediyoruz, değil mi?"
+    },
+    {
+      "id": 39,
+      "teller": "Tavşan",
+      "title": "Heishou Sürüsü - Mao Kolu",
+      "content": "Bu görevi reddetmekte özgür olduğunuzu da ekledi. Reddetmeniz hâlinde görev... bize, Mao koluna devredilecek."
+    },
+    {
+      "id": 40,
+      "model": "히스클리프",
+      "teller": "Heathcliff",
+      "title": "Heishou Sürüsü - You Kolu Üstadı",
+      "content": "……."
+    },
+    {
+      "id": 41,
+      "content": "Normalde... Tasmayı elinde tutanın emrine karşı gelmek sahip olduğumuz bir lüks değildir."
+    },
+    {
+      "id": 42,
+      "content": "Bizi ölüme gönderse bile söyleneni yapmak zorundayız."
+    },
+    {
+      "id": 43,
+      "content": "Ama <i>bize</i> bir seçenek mi sunuyor...?"
+    },
+    {
+      "id": 44,
+      "content": "Öf... bu ne sikim anlama geliyor şimdi? Bunu reddedersek günlerce uyuklamaktan başka yapacak hiçbir iş vermeden bizi öylece boşta mı bırakacak?"
+    },
+    {
+      "id": 45,
+      "teller": "???",
+      "title": "Heishou Sürüsü - Mao Kolu Üstadı",
+      "content": "Mesajın tamamı bu. Hoşuna gitmediyse görevi reddet."
+    },
+    {
+      "id": 46,
+      "teller": "???",
+      "title": "Heishou Sürüsü - Mao Kolu Üstadı",
+      "content": "Dediğim gibi, görevi biz üstlenebiliriz—"
+    },
+    {
+      "id": 47,
+      "model": "히스클리프",
+      "teller": "Heathcliff",
+      "title": "Heishou Sürüsü - You Kolu Üstadı",
+      "content": "... Dostum, görevi istemediğimi hiç söylemedim, değil mi? Bas git şimdi. Bu dövüşü de elimizden alırsan, vücudunu bizzat ikiye bölerim. Dikey olarak."
+    },
+    {
+      "id": 48,
+      "content": "Her zaman birinci sınıf yem bekleyemeyiz herhalde."
+    },
+    {
+      "id": 49,
+      "content": "İyi bir şey çıkacağını sanmıyorum ama... en azından bir kereliğine kaslarımızı esnetmiş oluruz."
+    },
+    {
+      "id": 50,
+      "content": "Kümesteki o kuş beyinliler en azından bir görev kaptığımı duyunca sevineceklerdir. Eminim şimdiden birbirlerinin pestilini çıkarıyorlardır."
+    },
+    {
+      "id": 51,
+      "teller": "???",
+      "title": "Distortion",
+      "content": "!^#&*!%*!"
+    },
+    {
+      "id": 52,
+      "model": "히스클리프",
+      "teller": "Heathcliff",
+      "title": "Heishou Sürüsü - You Kolu Üstadı",
+      "content": "Hah... ha ha ha...!!"
+    },
+    {
+      "id": 53,
+      "model": "히스클리프",
+      "teller": "Heathcliff",
+      "title": "Heishou Sürüsü - You Kolu Üstadı",
+      "content": "Efendimin o ukala suratı beni sinir etmediğinde onda özel bir şey olduğunu anlamıştım..."
+    },
+    {
+      "id": 54,
+      "model": "히스클리프",
+      "teller": "Heathcliff",
+      "title": "Heishou Sürüsü - You Kolu Üstadı",
+      "content": "Nasıl oluyor da... bize durmadan böyle... şahane dövüşler buluyor?"
+    },
+    {
+      "id": 55,
+      "content": "Beklendiği gibi, Jialan Muhafızları'nın döküntüleri tam bir hayal kırıklığıydı—hepsini kâğıt gibi biçmekte hiç zorlanmadık."
+    },
+    {
+      "id": 56,
+      "content": "... Ta ki içlerinden biri tuhaf bir numara çekip savaşın seyrini bir anda aleyhimize çevirene kadar."
+    },
+    {
+      "id": 57,
+      "content": "Zırhlı heriflerden biriydi. Bizi gördüğü an sinir krizi geçiren bir deli gibi dizlerinin üstüne çöktü ve... çoğalmaya başladı."
+    },
+    {
+      "id": 58,
+      "content": "Bununla ilgili bir Tabu yok muydu? Çoğalma karşıtı... Klon yasağı falan bir şey... Her neyse, bunun bir Tabu'yu çiğnediğinden oldukça eminim."
+    },
+    {
+      "id": 59,
+      "content": "Hah. Demem o ki, tüm ara sokak... onun klonlarıyla dolup taşana dek çoğaldı."
+    },
+    {
+      "id": 60,
+      "model": "히스클리프",
+      "teller": "Heathcliff",
+      "title": "Heishou Sürüsü - You Kolu Üstadı",
+      "content": "Uzak görevlere yollanan o tüy kafalı çocuklar dönünce fena kıskanacaklar, valla!"
+    },
+    {
+      "id": 61,
+      "model": "히스클리프",
+      "teller": "Heathcliff",
+      "title": "Heishou Sürüsü - You Kolu Üstadı",
+      "content": "Tam da istediğim şey bu işte... Kaç tanesiniz lan siz? Yüz mü? Bin mi? Yoksa... on bin mi?"
+    },
+    {
+      "id": 62,
+      "teller": "???",
+      "title": "Distortion",
+      "content": "!^#&*?"
+    },
+    {
+      "id": 63,
+      "model": "히스클리프",
+      "teller": "Heathcliff",
+      "title": "Heishou Sürüsü - You Kolu Üstadı",
+      "content": "Evet... Eveeeet...! İşte bundan bahsediyorum! Daguanyuan'da tam da bunun için kaldım! Backstreet'ler Gecesi'ni kaçırmaya kesinlikle değdi!"
+    },
+    {
+      "id": 64,
+      "model": "히스클리프",
+      "teller": "Heathcliff",
+      "title": "Heishou Sürüsü - You Kolu Üstadı",
+      "content": "Gelin bakalım, pislikler! Kapatmam gereken <i>büyük</i> bir dövüş açığım var! Üstat olup da kendi savaşını civcivlere bırakmanın ne demek olduğunu nereden bileceksiniz?"
+    },
+    {
+      "id": 65,
+      "model": "히스클리프",
+      "teller": "Heathcliff",
+      "title": "Heishou Sürüsü - You Kolu Üstadı",
+      "content": "Kan Pençeleri...! Alevlen...!"
+    },
+    {
+      "id": 66,
+      "content": "Onları kesiyorum, yakıyorum ve deşiyorum..."
+    },
+    {
+      "id": 67,
+      "content": "Omuzlarım yerinden çıkana dek kanatlarımı savurup kan alevi kılıcını sallıyorum."
+    },
+    {
+      "id": 68,
+      "content": "……."
+    },
+    {
+      "id": 69,
+      "content": "Sanırım biraz susamaya başladım..."
+    },
+    {
+      "id": 70,
+      "content": "Ama hâlâ fazlasıyla enerjim var. Kan alevi kılıcını savurabildiğim sürece... benim gibi bir horoz böyle kanlı savaşlarda asla yorulmaz."
+    },
+    {
+      "id": 71,
+      "content": "……."
+    },
+    {
+      "id": 72,
+      "content": "Daha kaç tanesinin içinden geçmem gerekiyor?"
+    },
+    {
+      "id": 73,
+      "content": "Oo, bok gibi çok!"
+    },
+    {
+      "id": 74,
+      "content": "*şapırtı*"
+    },
+    {
+      "id": 75,
+      "content": "Bu dövüşün sonu yok."
+    },
+    {
+      "id": 76,
+      "content": "Şafak sökmüştü bile ama o devasa klon seli hâlâ ara sokağın her karışını kaplıyor, ötesindeki dünyayı göremeyeceğim kadar üzerime dalga dalga çarpıyor."
+    },
+    {
+      "id": 77,
+      "content": "*şapırtı*"
+    },
+    {
+      "id": 78,
+      "content": "Bayılıyorum buna."
+    },
+    {
+      "id": 79,
+      "content": "Hah... hahahaha...! Haha...?"
+    },
+    {
+      "id": 80,
+      "content": "Kan alevi kılıcımı saran ateş küçüldü. Yağı bitmiş olmalı."
+    },
+    {
+      "id": 81,
+      "content": "... Xianren moruğu, horozların kan alevi kılıcının başka birilerinin kullandığı tekniğin ödünç alınıp değiştirilmiş bir biçimi olduğunu falan söylemişti..."
+    },
+    {
+      "id": 82,
+      "content": "Yağ olmadan kendi kanlarını kullanarak kan alevi çıkarabiliyorlarmış falan...?"
+    },
+    {
+      "id": 83,
+      "content": "*şapırtı*"
+    },
+    {
+      "id": 84,
+      "model": "히스클리프",
+      "teller": "Heathcliff",
+      "title": "Heishou Sürüsü - You Kolu Üstadı",
+      "content": "Heh... ne komik. Demek bizim kullandığımız bu değiştirilmiş teknik, alt modeliymiş?"
+    },
+    {
+      "id": 85,
+      "model": "싱클레어",
+      "teller": "Sinclair",
+      "title": "Heishou Sürüsü - You Kolu",
+      "content": "... Üstat, ne saçmalıyorsun sen?"
+    },
+    {
+      "id": 86,
+      "model": "히스클리프",
+      "teller": "Heathcliff",
+      "title": "Heishou Sürüsü - You Kolu Üstadı",
+      "content": "Ha? Şey... boş ver. O herifin geri kalanı nereye gitti? Az önce burada bir sürü vardı."
+    },
+    {
+      "id": 87,
+      "model": "싱클레어",
+      "teller": "Sinclair",
+      "title": "Heishou Sürüsü -\nYou Kolu",
+      "content": "Şu çoğalan canavar mı? Hepsini öldürdün, Üstat."
+    },
+    {
+      "id": 88,
+      "model": "히스클리프",
+      "teller": "Heathcliff",
+      "title": "Heishou Sürüsü - You Kolu Üstadı",
+      "content": "Ne yaptım...?"
+    },
+    {
+      "id": 89,
+      "model": "싱클레어",
+      "teller": "Sinclair",
+      "title": "Heishou Sürüsü -\nYou Kolu",
+      "content": "Tamam, hatırlamıyorsun herhalde. Peki savaş sarhoşluğuyla bize saldırmaya başladığını hatırlıyor musun?"
+    },
+    {
+      "id": 90,
+      "content": "Etrafıma bakınıyorum ve yerde yarı ölü hâlde yatan birkaç horoz görüyorum."
+    },
+    {
+      "id": 91,
+      "model": "히스클리프",
+      "teller": "Heathcliff",
+      "title": "Heishou Sürüsü - You Kolu Üstadı",
+      "content": "Ş-şey, çocuklar, biz dövüşürken alanıma dalmamanız konusunda sizi uyarmıştım, değil mi?"
+    },
+    {
+      "id": 92,
+      "model": "싱클레어",
+      "teller": "Sinclair",
+      "title": "Heishou Sürüsü -\nYou Kolu",
+      "content": "Üstümüze koşup kavgayı başlatan sendin, Üstat..."
+    },
+    {
+      "id": 93,
+      "model": "히스클리프",
+      "teller": "Heathcliff",
+      "title": "Heishou Sürüsü - You Kolu Üstadı",
+      "content": "Kes sesini. Onları şifacıya götürüyoruz. İkisini ben alıyorum, geri kalanları sen al."
+    },
+    {
+      "id": 94,
+      "model": "싱클레어",
+      "teller": "Sinclair",
+      "title": "Heishou Sürüsü -\nYou Kolu",
+      "content": "Emredersiniz..."
+    },
+    {
+      "id": 95,
+      "model": "히스클리프",
+      "teller": "Heathcliff",
+      "title": "Heishou Sürüsü - You Kolu Üstadı",
+      "content": "Şu tıbbi Bolus'ları işe yarar hâle getirmek lazım, değil mi? Valla, görevden sonra ya ölüyoruz ya da tek çizik almadan dönüyoruz diye bunları neredeyse hiç kullanamıyoruz. Sizin tayfanın hiç ortası yok, benden söylemesi."
+    }
+  ]
+}

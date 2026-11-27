@@ -1,0 +1,89 @@
+{
+  "dataList": [
+    {
+      "id": 858501,
+      "name": "",
+      "subDesc": "",
+      "desc": "Sorgulayıcı, yoğun bakışını hissediyorsun.",
+      "options": [
+        {
+          "message": "Keskin bakış her şeyi yarar.",
+          "messageDesc": "",
+          "result": [
+            "Keskin bakış kendisini de yarar."
+          ]
+        },
+        {
+          "message": "Keskin bakış her şeyi deler.",
+          "messageDesc": "",
+          "result": [
+            "Delici bakış kendisini de deler."
+          ]
+        },
+        {
+          "message": "Keskin bakış her şeyi ezer.",
+          "messageDesc": "",
+          "result": [
+            "Ezici bakış kendisini de ezer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 858502,
+      "name": "",
+      "desc": "Yoğun bakış, farklı hisler taşıyan bir bakışa dönüşmüştü.",
+      "options": [
+        {
+          "message": "Her şeyi yakan bir bakışın hissi.",
+          "messageDesc": "",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Her şeyi yaralayan bir bakışın hissi.",
+          "messageDesc": "",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Her şeyi seyreden bir bakışın hissi.",
+          "messageDesc": "",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Her şeyi yutan bir bakışın hissi.",
+          "messageDesc": "",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Her şeyi kasvete boğan bir bakışın hissi.",
+          "messageDesc": "",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Her şeye karşı küçümsemeyle dolu bir bakışın hissi.",
+          "messageDesc": "",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Her şeye karşı kıskançlıkla dolu bir bakışın hissi.",
+          "messageDesc": "",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    }
+  ]
+}

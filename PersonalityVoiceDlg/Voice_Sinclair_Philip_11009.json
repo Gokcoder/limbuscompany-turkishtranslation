@@ -1,0 +1,129 @@
+{
+  "dataList": [
+    {
+      "id": "get_11009_1",
+      "desc": "Identity Edinme",
+      "dlg": "Bazen ellerim titriyor... Umarım bu beni korkak biri gibi göstermiyordur."
+    },
+    {
+      "id": "lobby_morning_11009_1",
+      "desc": "Sabah Selamlaması",
+      "dlg": "Ah! Erken dönmüşsünüz. Her zamanki gibi bugün gelen tüm sözleşme taleplerini masanıza bıraktım."
+    },
+    {
+      "id": "lobby_noon_11009_1",
+      "desc": "Öğle Selamlaması",
+      "dlg": "Yakında işe koyulsak iyi olur. Yoksa Ofisimiz gelecek ayın kirasını çıkaramayabilir."
+    },
+    {
+      "id": "lobby_night_11009_1",
+      "desc": "Akşam Selamlaması",
+      "dlg": "Bu gece hava oldukça soğuk. Sıcak bir fincan ssanghwa-cha'ya ne dersiniz?"
+    },
+    {
+      "id": "smalltalk_11009_1",
+      "desc": "Sohbet #1",
+      "dlg": "Arada sırada müzik dinler misiniz? Ben çello sesini çok severim.\nBir gün onu çalmayı öğrenme şansı bulmayı umuyorum. Kendi ellerimle müzik yaratmanın farklı bir his vereceğine eminim."
+    },
+    {
+      "id": "smalltalk_11009_2",
+      "desc": "Sohbet #2",
+      "dlg": "Stigma Workshop silahları, kurbanlarını kendilerine özgü 'stigma'larıyla damgalar. Dövüşten sağ kurtulsalar bile, hayatlarının geri kalanında o izle yaşamak zorunda kalırlar."
+    },
+    {
+      "id": "smalltalk_11009_3",
+      "desc": "Sohbet #3",
+      "dlg": "Ah, ssanghwa-cha'yı beğendiniz mi? Hı? Eğer bir gün Color olsaydım bana 'Sarı Ssanghwa' mı derlerdi...? Yani, sarı saçlarım sahiden yumurta sarısına benziyor olabilir ama... Yapmayın, benimle öyle dalga geçmeyin."
+    },
+    {
+      "id": "smalltalk_11009_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "City'deki insanların... başkaları adına bir şeyler yapmasına izin yok mu?"
+    },
+    {
+      "id": "smalltalk_11009_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "\"Onlar için\". \"Diğerleri için\". \"Başkasının iyiliği için\"... Biliyor musunuz, bunların hepsi sadece... gerçek benliğimi gizlemek için taktığım bencilce maskelerdi. Hiç olmadığınız biri gibi davrandığınız oldu mu?"
+    },
+    {
+      "id": "neglect_11009_1",
+      "desc": "Boşta",
+      "dlg": "Herkesin... düşüncelerini toparlamak için zamana ihtiyacı vardır."
+    },
+    {
+      "id": "gacksung_11009_1",
+      "desc": "Uptie Etme",
+      "dlg": "Kimse benim kederim için gözyaşı dökmeyecek."
+    },
+    {
+      "id": "formation_11009_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Bir... sözleşmemiz mi var? Pekâlâ, gidip hazırlanayım."
+    },
+    {
+      "id": "battleentry_11009_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Size ayak bağı olmamak için elimden geleni yapacağım."
+    },
+    {
+      "id": "battle_select_11009_1",
+      "desc": "Savaşta Seçilme",
+      "dlg": "Bana bir şeylere karşı durabilecek cesaret ver..."
+    },
+    {
+      "id": "battle_endcommand_11009_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Kararınıza uyacağım."
+    },
+    {
+      "id": "battle_endcommand_11009_2",
+      "desc": "Saldırı Başlangıcı 2",
+      "dlg": "Hâlâ eskisi kadar korkuyorum. Ama... her şeye rağmen durmak istemiyorum."
+    },
+    {
+      "id": "battle_enemy_break_11009_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Tereddüt etmemeliyim..."
+    },
+    {
+      "id": "battle_break_11009_1",
+      "desc": "Stagger Durumu",
+      "dlg": "Sanırım size sadece endişe veriyorum..."
+    },
+    {
+      "id": "battle_kill_11009_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "...Cesur olmalıyım!"
+    },
+    {
+      "id": "battle_dead_11009_1",
+      "desc": "Ölüm",
+      "dlg": "Sonuna kadar... yanınızda olacağımı sanmıştım..."
+    },
+    {
+      "id": "choice_success_p_11009_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Herkesin iyiliği içindi."
+    },
+    {
+      "id": "choice_fail_n_11009_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Hepinize... yük olmak istememiştim..."
+    },
+    {
+      "id": "battle_clear_11009_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Biraz kayıp verdik ama... günün sonunda önemli olan tek şey sonuç."
+    },
+    {
+      "id": "battle_clear_ex_11009_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Bu kesinlikle kusursuz bir zaferdi. Geçen seferki gibi bir ev partisi vermeye ne dersiniz?"
+    },
+    {
+      "id": "battle_defeat_11009_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Henüz değil... Gidip, gidip yardım istemem gerek...!"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "dataList": [
+    {
+      "id": "announcer_cheer_27_1",
+      "dlg": "Sen, şurada en öne geç. Sen, öncü ol. Ve... ah, sanırım size emir vermeme gerek yok. Eh, peki... dikkatli olun bakalım, çocuklar."
+    },
+    {
+      "id": "announcer_cheer_27_2",
+      "dlg": "Dövüşte birine tezahürat yapmak bir boka yaramaz. Kendi kanını dökmeye hazır girmezsen o dövüşten sağ çıkamazsın. Gözünü dört açmayı unutma yeter."
+    },
+    {
+      "id": "announcer_specialcheer_27_1",
+      "dlg": "Çocuklar pek iyi görünmüyor... Hah, ya hep ya hiç. Başka yolu yok."
+    },
+    {
+      "id": "announcer_specialcheer_27_2",
+      "dlg": "Ne rezalet ama... Hey, yerinde olsam başka bir gün tekrar dövüşebilsinler diye onları geri çekerdim."
+    },
+    {
+      "id": "announcer_enemy_break_27_1",
+      "dlg": "Savunmalarında bir sürü açık var. Çabucak indirip geçin."
+    },
+    {
+      "id": "announcer_ally_break_27_1",
+      "dlg": "Gardını düşürürsen olacağı bu. Çocuklara şunun arkasını kollamalarını söylesen iyi olur."
+    },
+    {
+      "id": "announcer_killenemy_27_1",
+      "dlg": "Tek tek indiriyorsunuz ha? Çok güzel. Eh, o zaman ben de... <i>esner</i>. Belki gidip biraz kestiririm."
+    },
+    {
+      "id": "announcer_ally_dead_27_1",
+      "dlg": "Hm... Her ölümün ardından karalar bağlayamayız. Yine de daha sonra adlarına kadeh kaldırmayı unutmayın."
+    },
+    {
+      "id": "announcer_enemy_adv_27_1",
+      "dlg": "Durum bayağı umutsuz görünüyor, ha... Ama ne yaparsın, bir Sendika'daysan ne zaman pes edeceğini kendin seçemezsin."
+    },
+    {
+      "id": "announcer_ally_advex_27_1",
+      "dlg": "Çatışmalar genelde böyle olur... Her zaman iki taraf da ağır kayıplar verir. Ama sonunda ayakta kalan hep biz olduk."
+    },
+    {
+      "id": "announcer_danger_27_1",
+      "dlg": "Tetikte olun. En azından yukarıdakilerden aldığımız emre göre bu son şansınız olabilir."
+    },
+    {
+      "id": "announcer_enemy_specialskill_27_1",
+      "dlg": "Bu da... bu da neyin nesi? Her gün görebileceğin bir şey olmadığı kesin...!"
+    },
+    {
+      "id": "announcer_enemy_specialgimmick_27_1",
+      "dlg": "Kafayı yorduğunu ta buradan duyabiliyorum... Bu sorunu düşünerek çözmeye çalışma, anladın mı? Bunun yerine hislerinle yolunu bul."
+    },
+    {
+      "id": "announcer_advatk_physical_27_1",
+      "dlg": "Yumuşak konnyaku keser gibi biçiyorsun onları. Tek gereken ufak bir kesik."
+    },
+    {
+      "id": "announcer_disadvatk_physical_27_1",
+      "dlg": "Ne halt… haah… ediyorsunuz siz...? Koca ağacı kılıçla kesmeye çalışmazsın, değil mi? İşe uygun alet kullanın be, kalın kafalılar."
+    },
+    {
+      "id": "announcer_advatk_attr_27_1",
+      "dlg": "Bu da nereden çıktı böyle? Güzel hareket. Hoşuma gitti..."
+    },
+    {
+      "id": "announcer_disadvatk_attr_27_1",
+      "dlg": "Bu gerçekten sinirimi bozmaya başladı... Bana eğitimlerini yarım yamalak yaptırdığını söyleme sakın?"
+    },
+    {
+      "id": "announcer_enemy_specialbuff_27_1",
+      "dlg": "Bayağı... hevesli görünüyorlar. Patronları kıçlarını tutuşturmuş olmalı."
+    },
+    {
+      "id": "announcer_enemy_specialdebuff_27_1",
+      "dlg": "Bok gibi görünüyorlar. Böyle bir avuç zavallıyı pataklamanın neresi eğlenceli?"
+    },
+    {
+      "id": "announcer_ally_specialbuff_27_1",
+      "dlg": "Ohh, evet. Şu belayı bir atlatalım, bu gece içki gecesi olacak! Ha, suratlarınıza bakın, hepiniz resmen ışıldıyorsunuz.\\n... Ama hesabı ben ödemem, baştan söyleyeyim."
+    },
+    {
+      "id": "announcer_ally_specialdebuff_27_1",
+      "dlg": "Hmm... Hepiniz sinirimi bozuyorsunuz...! Hadi, toparlayın kendinizi!"
+    },
+    {
+      "id": "announcer_enemy_destroy_27_1",
+      "dlg": "Hah! Güzel darbe. Şimdi bize neyle vuracaksın bakalım, şerefsiz?"
+    },
+    {
+      "id": "announcer_enemy_destroy_27_2",
+      "dlg": "Senin çocuklar ne yaptıklarını biliyor. Bu düşmanın körü körüne saldırarak yenilemeyeceğinin farkındalar; kolunu bacağını kesmek işleri çok daha kolaylaştırır."
+    },
+    {
+      "id": "announcer_round_takebigdmg_27_1",
+      "dlg": "Lanet olsun... Bunu nasıl öngörebilirdim ki? Geri çekilin!"
+    },
+    {
+      "id": "announcer_round_takebigdmg_27_2",
+      "dlg": "Görünüşe göre onların da sağlam vuran adamları var... Pekâlâ, şimdilik toparlanmaya odaklanın. Haah... Bunu etraflıca düşünmemiz gerekecek..."
+    },
+    {
+      "id": "announcer_round_givebigdmg_27_1",
+      "dlg": "Oh? Hey, fena değil. Vay... sende iş var. Sonra benimle bir şeyler içmeye gelmek ister misin?"
+    },
+    {
+      "id": "announcer_round_givebigdmg_27_2",
+      "dlg": "Ah, güzeldi... Evet, o işini biliyor. Fena değil, hiç fena değil."
+    },
+    {
+      "id": "announcer_multikillenemy_27_1",
+      "dlg": "Vay anasını... Bu... hıh, bu bana Doğu'ya giden Patrik'imizi hatırlattı."
+    },
+    {
+      "id": "announcer_equip_27_1",
+      "dlg": "Aaaah... Etrafımda boş boş yatan bir sürü adamım varken bu iş için gerçekten bana mı gelmen gerekiyordu? ... Tsk, iyi. Gidip onlara Backstreet'lerin kuralları hakkında bir iki şey öğreteyim bari."
+    }
+  ]
+}

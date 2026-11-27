@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_11013_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Bana verilen her emri dikkatle dinlerim. Üstlerimin gözlerinin içine doğrudan bakma riskini almamak için... yalnızca yere bakarım."
+    },
+    {
+      "id": "lobby_morning_11013_1",
+      "desc": "Sabah Selamlaması",
+      "dlg": "... Güneş doğdu. Koruma ücretlerini toplama vakti. Hemen işe koyulmazsam üstlerim harekete geçmek zorunda kalabilir ve bu da... şey, böyle bir şeye izin verirsem The Thumb üyesi olmayı hak etmem."
+    },
+    {
+      "id": "lobby_noon_11013_1",
+      "desc": "Öğle Selamlaması",
+      "dlg": "Benim için öğle yemeğine daha çok var. Akşam yemeğimi yemeden önce üstlerim olan Soldato Terzo ve Quarto'nun yemeklerini bitirmesi gerekiyor."
+    },
+    {
+      "id": "lobby_night_11013_1",
+      "desc": "Akşam Selamlaması",
+      "dlg": "Geceleri genelde diğer Sendikalar üzerinde çalışırım; hiyerarşilerini ölçmek için şirketlerin ve örgütlerin iç yapıları hakkında daha fazla şey öğrenmeye çalışırım.\nKusursuz görgü ve nezaket kurallarını korumak için... elimden gelenin en iyisini yapmalıyım."
+    },
+    {
+      "id": "smalltalk_11013_1",
+      "desc": "Sohbet #1",
+      "dlg": "Hm. Sanırım mühimmat temizleme işini alt rütbedeki Soldato Primo'lara bırakabilirim.\nBen bir Soldato Secondo'yum, biliyorsunuz değil mi...? Artık mühimmat temizleme görevinden ayrılıp saygıdeğer Capo'lar için mühimmat taşıma görevi gibi daha önemli bir işe geçmemin vakti geldi."
+    },
+    {
+      "id": "smalltalk_11013_2",
+      "desc": "Sohbet #2",
+      "dlg": "Konuşmadan önce düşünmeyi öğrenmek önemli. Cezalandırılan dilleri veya çeneleri tedavi ettirmek oldukça pahalıya patlayabiliyor.\nŞey... elbette onları protezlerle değiştirmek çok daha ucuza gelebilir. Yine de bundan pek hoşlanmıyorum..."
+    },
+    {
+      "id": "smalltalk_11013_3",
+      "desc": "Sohbet #3",
+      "dlg": "... The Thumb'daki herkes süngü kullanmayı bilmek zorundadır. Mühimmat kullanamadığımız durumlarda bir tüfeğin keskin bıçağı ve sert dipçiği gibisi yoktur.\nBu aynı zamanda The Thumb'ın doğu şubesinin itici mermilerin kullanımıyla birlikte uzmanlaştığı bir alan... bu yüzden bu konuda oldukça iyiyiz."
+    },
+    {
+      "id": "smalltalk_11013_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "The Thumb çok beyefendidir. Düzensiz Prescript'lere, sanat üzerine acımasız felsefelere ya da zincirlerden farksız bir kardeşlik anlayışına bağlı değiliz.\nYaptığımız şeyde zor bir yan yok, değil mi? Sadece başarıları takdir etmek ve onlara hak ettikleri saygıyı göstermek."
+    },
+    {
+      "id": "smalltalk_11013_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Primo, Secondo, Terzo, Quarto. Aynı rütbeler içinde bile belirgin şekilde kademelendirilmiş alt birimler bulunur. Karşımıza çıkan herkese karşı daha... beyefendi ve nazik olmamızı sağlayan da bu ayrıntılardır."
+    },
+    {
+      "id": "neglect_11013_1",
+      "desc": "Boşta",
+      "dlg": "... Düşüncesizce konuşmak, kötü terbiye göstermenin kolay bir yoludur. Kazara olsa bile."
+    },
+    {
+      "id": "gacksung_11013_1",
+      "desc": "Uptie",
+      "dlg": "Underboss'un emrini bile yerine getirmeden nefes almaya cüret mi ediyorsun? İşte bu oldukça saygısızca."
+    },
+    {
+      "id": "formation_11013_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Bir sonraki emrinizi bu noktada bekleyeceğim."
+    },
+    {
+      "id": "battleentry_11013_1",
+      "desc": "Sahne Girişi",
+      "dlg": "Emrettiğiniz gibi."
+    },
+    {
+      "id": "battle_select_11013_1",
+      "desc": "Savaşta Görüntülenme",
+      "dlg": "Göreve emredildiği şekilde devam ediyorum."
+    },
+    {
+      "id": "battle_endcommand_11013_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Emrinize uyacağım."
+    },
+    {
+      "id": "battle_enemy_break_11013_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Hepimizin bir nasibi var..."
+    },
+    {
+      "id": "battle_break_11013_1",
+      "desc": "Stagger Durumu",
+      "dlg": "Demek edep ve erkâna adanmış bu hayatta..."
+    },
+    {
+      "id": "battle_kill_11013_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "... karşılıklı ya da tek taraflı bir merhamete gerek yok."
+    },
+    {
+      "id": "battle_dead_11013_1",
+      "desc": "Ölüm",
+      "dlg": "Saygısızlık ettiğimi sanmıyorum..."
+    },
+    {
+      "id": "choice_success_p_11013_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Görev emredildiği şekilde tamamlandı."
+    },
+    {
+      "id": "choice_fail_n_11013_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "... Görevlerimi yerine getiremedim. Bu yalnızca hak ettiğim bir ceza."
+    },
+    {
+      "id": "battle_clear_11013_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Kusursuz değildi ama emirlerinizin her birini tamamladım! Umarım... beğenirsiniz."
+    },
+    {
+      "id": "battle_clear_ex_11013_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "En kusursuz zaferi elde ettiğimizi bildirmekten onur duyuyorum! Tüm övgü, yönetici de dahil olmak üzere üstlerime aittir."
+    },
+    {
+      "id": "battle_defeat_11013_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Başkasını suçlamayacağım ya da bahane üretmeyeceğim. ... Yetersizliklerimin bedelini ödemeliyim."
+    }
+  ]
+}

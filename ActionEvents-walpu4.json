@@ -1,0 +1,166 @@
+{
+  "dataList": [
+    {
+      "id": 836602,
+      "name": "",
+      "subDesc": "",
+      "desc": "Görünüşe göre Regenerator'ın temel işlevleri dışında, Güvenlik Ekibi'nin devre dışı kalmış sistemlerinden birini daha onarabiliriz.\n\nHangisini yeniden etkinleştirmeliyiz?",
+      "options": [
+        {
+          "message": "Regenerator Mk2",
+          "messageDesc": "Tüm müttefiklerin HP'sini iyileştirmek için seç.",
+          "result": [
+            "Regenerator Mk2 yeniden etkinleştirildi.\n\nSinner'ların bedenlerinin hızla yenilendiğini hissedebiliyorum.\n\nSadece yaralarımızı iyileştirmekle kalmadı; yorgunluklarını ve ufak tefek sıyrıklarını da giderdi."
+          ]
+        },
+        {
+          "message": "Zihinsel Bozulma Nötralize Edici Gaz",
+          "messageDesc": "Tüm müttefiklerin SP'sini iyileştirmek için seç.",
+          "result": [
+            "Zihinsel Bozulma Nötralize Edici Gaz etkinleştirildi.\n\nSinner'ların hepsi, sanki zihinleri berraklaşmış gibi gözle görülür şekilde rahatlamış görünüyor.\n\nArtık bir sonraki savaşımız için hepimiz hazırız."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971032,
+      "name": "Eğitim ve Makine Konsolu",
+      "desc": "Koridorda ilerlerken bir muhafaza ünitesine rastladık. Kapısından elektrik kıvılcımları saçılıyor.\n\nGörünüşe göre jeneratör kısa devre yapmış; kapı kapanmıyor. Ama içerideki Abnormality her neyse kaçmış gibi görünmüyor.\n\nİçeriye daha iyi bakmaya çalışsak da muhafaza ünitesinin zifiri karanlığı, içeride neler olup bittiğini seçmeyi zorlaştırıyor.\n\nYine de tavandan sarkan ağlar ve şüphe uyandıracak kadar kapkara zemin oldukça tuhaf görünüyordu.",
+      "options": [
+        {
+          "message": "Ağlara dikkatlice bak.",
+          "messageDesc": "Bir Bleed E.G.O Gift kazanmak için seç",
+          "result": [
+            "Ağların arasından bakınca... içlerinde gezinen küçük örümcekler görünüyor.\n\nVe bunların sıradan örümcek ağları olmadığı anlaşılıyor.\n\nZemini yutan karanlık aydınlanıyor; parıldayan kızıl gözler her yanı sarıyor.\n\nKüçük örümcekler jeneratörü fark edip ağlarını örmeye başlıyor.\n\nBazıları Sinner'lara yapışıp yavaşça bedenlerine tırmanıyor."
+          ]
+        },
+        {
+          "message": "Jeneratörü kontrol et.",
+          "messageDesc": "Bir Charge E.G.O Gift kazanmak için seç",
+          "result": [
+            "Neyse ki arızalı parçayı tespit etmemiz uzun sürmüyor.\n\nArızalı parçayı dikkatlice söktük...\n\n... ve jeneratörün cızırtısı bir anda kesildi, muhafaza ünitesinin kapısı da gürültüyle kapandı."
+          ]
+        },
+        {
+          "message": "Gözünü ağlardan ayırmadan jeneratörü kontrol et.",
+          "messageDesc": "Envy ve Lust Avantaj kontrolü. Başarılı olursan bir Bleed ve Charge E.G.O Gift kazanırsın.",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971033,
+      "name": "Güvenlik Ekibi",
+      "desc": "Bu odanın her köşesi zümrüt yeşili bir ışıkla dolmuş.\n\nBirisi masanın üzerine, yavaşça yere damlamaya başlayacak kadar çok Enkephalin dökmüş.\n\n'Yönetici Müdür, burada biraz Enkephalin bulduk.'\n\n'Mm. Bunları toplarsak girişimlerimizde işimize yarayacaktır.'\n\n'Ş.C.G.T.A.M?'\n\n'\"Şu cam gaz tüpünü al, anladın mı?\" ... diyor...'",
+      "options": [
+        {
+          "message": "Biraz Enkephalin topla.",
+          "messageDesc": "Bir Sinking E.G.O Gift kazanmak için seç",
+          "result": [
+            "'Etkilerini bilmediğimiz bir gazla uğraşmak berbat bir strateji! Gazı bırakıp sadece Enkephalin'i alalım diyorum.'\n\n'Hıh, ne saçmaladığının farkında bile değilsin.'\n\n'O uğursuz gaz tüpünden yayılan çarpık güzelliği görmüyor musun?'\n\n'Yok be kızım. Görmüyorum. Sadece sana öyle geliyor.'\n\n'Şey, yani. O Enkephalin de kirlenmiş falan olmasın?'\n\n'Enkephalin öyle kolayca kirlenen bir madde değildir.'\n\nSinner'lar çok geçmeden iki gruba ayrılıp birbirleriyle tartışmaya başlar.\n\nBirkaç dakika sonra kendimizi, elimizde bir kutu Enkephalin'le koridorda hızla ilerlerken bulduk."
+          ]
+        },
+        {
+          "message": "Gaz tüpünü al.",
+          "messageDesc": "Bir Sinking E.G.O Gift kazanmak için seç",
+          "result": [
+            "'Etkilerini bilmediğimiz bir gazla uğraşmak berbat bir strateji! Gazı bırakıp sadece Enkephalin'i alalım diyorum.'\n\n'Hıh, ne saçmaladığının farkında bile değilsin.'\n\n'O uğursuz gaz tüpünden yayılan çarpık güzelliği görmüyor musun?'\n\n'Sızıntının o puslu süzülüşü benim de pek hoşuma gitti doğrusu.'\n\n'Ooo, hakikaten! Lakin... o ele avuca sığmaz gazı nasıl taşıyacaksın ki!?'\n\n'Bakın, gazı taşınabilir bir tüpe aktarmak için şurada bir düğme var~'\n\nSinner'lar çok geçmeden iki gruba ayrılıp birbirleriyle tartışmaya başlar.\n\nBirkaç dakika sonra kendimizi, elimizde bir gaz tüpüyle koridorda hızla ilerlerken bulduk."
+          ]
+        },
+        {
+          "message": "İkisini de al",
+          "messageDesc": "Lust ve Sloth Avantaj kontrolü. Başarılı olursan 2 Sinking E.G.O Gift kazanırsın (başarısız olursan bir savaş Encounter'ı başlar)",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971034,
+      "name": "One Sin SP İyileştiren E.G.O Gift Dağıtımı",
+      "desc": "Camın ve aralık duran kapının arasından ince bir ışık süzülüyor.\n\nCamın ardında tuhaf bir kafatası var...\n\nDikenlerle bir haça bağlanmış, etrafı dairesel bir ışıkla çevrili, havada süzülen bir kafatası.\n\nKafatasının boş göz çukurları doğrudan bize bakıyor.\n\n'Bu Abnormality'nin adı 'One Sin and Hundreds of Good Deeds'.\n\n'Elbette bir zamanlar L Corp. bünyesinde bulunan aynı varlık değil.'\n\n'Göz çukurlarının derinliklerinde dipsiz bir uçurum yatıyor; bizi delip geçiyor.'",
+      "options": [
+        {
+          "message": "One Sin and Hundreds of Good Deeds'in önünde dua et.",
+          "messageDesc": "Sloth ve Gloom Avantaj kontrolü. Başarılı olursan Anahtar Kelimesiz bir E.G.O Gift kazanırsın.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "One Sin and Hundreds of Good Deeds ile konuş.",
+          "messageDesc": "Sloth ve Gloom Avantaj kontrolü. Başarılı olursan Anahtar Kelimesiz bir E.G.O Gift kazanırsın.",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971035,
+      "name": "HP, SP İyileştir ya da Cost Kazan",
+      "desc": "Başımızı yukarı kaldırdığımızda üzerimizde beyaz kelebekler görüyoruz.\n\nKanatları olsa da bu kelebekler koridorda başıboş dolaşıyor, hiçbir yere varmadan kanat çırpıyor.\n\nBir süre dinleniyor gibi göründükleri yere doğru ilerliyoruz ve şeffaf cam pencerenin ardında büyük bir tabut görüyoruz.\n\nTek bir kişi için fazla görkemli, birden fazla kişi içinse fazla küçüktü.\n\n'Yapayalnız bir tabut yatıyor.'\n\n'Öğh, bir tabut mu...? İçimde kötü bir his var. Dokunmasak daha iyi olur, değil mi?'\n\n'En güvenli seçenek o olurdu, evet... ama ya içinde işimize yarayabilecek bir şey varsa?'",
+      "options": [
+        {
+          "message": "Tabutla uğraşmayıp gidelim.",
+          "messageDesc": "",
+          "result": [
+            "Kapının ardındaki tabuta sessizce saygımızı sunduk ve oradan ayrıldık.\n\nYuvasız kelebekler, keskin ve soğuk bir rüzgârla bize doğru süzülerek dans ediyor.\n\nKederden mi kıvranıyorlar, yoksa ağıt mı yakıyor kanat çırpışları? Bilemeyiz.\n\nKelebekleri sessizce izlerken zihnimde bir anı beliriyor. Bir şeyin, yalnızca ve tamamen geldiği yere geri döndüğü hissi."
+          ]
+        },
+        {
+          "message": "Tabutun içinde ne olduğuna bakalım.",
+          "messageDesc": "Bir Sinking E.G.O Gift kazanmak için seç",
+          "result": [
+            "Tabutun içinde bir kelebeğin soğuk cesedi sessizce yatıyor.\n\nSonunda mutlaka bir şey olacağına inanarak minik kanatlarını umutsuzca çırpan beyaz kelebekler artık yok; kimse fark etmeden yitip gitmişler.\n\nÖlümün kıyısının ötesinde ne var diye sorar insan. Doğrusunu söylemek gerekirse, hiçbir şey yok; kocaman bir hiçlik."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971036,
+      "name": "20. Bölge Mucizesi Zor Olay 1",
+      "desc": "Fabrika kırmızı ve yeşil aydınlatmalarla parlak bir şekilde ışıklandırılmış.\n\nMakinelerin ve şangırdayan aletlerin kaotik gürültüsünün ortasında...\n\n... montaj hatlarının arasında telaşla koşturan minik cüceler var.\n\n'Hadi gidelim-om! Çabuk olun-om!!'\n\n'Koyun şunları taşıma bandına-om!!'\n\n'Paketlemeye başlayalım-om!!'",
+      "options": [
+        {
+          "message": "Yaklaş.",
+          "messageDesc": "Anahtar Kelimesiz bir E.G.O Gift kazanmak için Sloth ve Gluttony Avantaj kontrolü yap.",
+          "result": [
+            "Burada her türlü ilginç hediye üst üste yığılmış.\n\nBelki içlerini karıştırıp işimize yarayabilecek bir şeyler bulabiliriz."
+          ]
+        },
+        {
+          "message": "Yanından geçip git.",
+          "messageDesc": "",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971037,
+      "name": "20. Bölge Mucizesi Zor Olay 2",
+      "desc": "Odanın ortasında eski, gıcırdayan bir yatak kasvetle duruyor.\n\nEtrafı çok sayıda fener ve şamdanla çevrili.\n\nBazıları yanıp tükenmiş; külleri soğumuş, geriye yalnızca eski alevlerinin tanığı olan koyu is izleri kalmış...\n\nAma diğerleri hâlâ yanıyor, sıcak alevleri fitillerden aşağı usulca süzülüyor.\n\nYine de yarı yarıya kaymış çarşafların yanındaki, yatağın ayakucunda pusuya yatmış o ürpertici karanlık gölgeler hâlâ gizemini koruyor.\n\nTuhaf bir sarsıntı zemini titretiyor.\n\nVe çok geçmeden, zeminde sürüklenen bir şeyin sesiyle birlikte soğuk, nemli bir bakışın doğrudan bana dikildiğini hissediyorum...\n\nO yatağın altında ne yatıyor olabilir?",
+      "options": [
+        {
+          "message": "Yatağa yaklaş.",
+          "messageDesc": "Bir Tremor E.G.O Gift kazanmak için Sloth ve Gluttony Avantaj kontrolü yap.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Yatağa yaklaşma.",
+          "messageDesc": "",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    }
+  ]
+}

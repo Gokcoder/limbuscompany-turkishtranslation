@@ -1,0 +1,17 @@
+{
+  "dataList": [
+    {
+      "id": 130801,
+      "title": "Peri Feneri",
+      "prevDesc": "Camgöbeği rengindeki peri, dalın ucunda yeniden belirdi.\nArtık herkes onun bir yemden ibaret olduğunu biliyordu.",
+      "eventDesc": "O periye tekrar saldırmak, gerçek suretini ortaya çıkaracaktır.\n\nBu varlıkla ilk kez karşılaşmıyorsun. İlk seferki kadar zor olmayacak.\n\nSinner'lar da aynı fikirde görünüyor.\n\nPeri, yalnızca ara sıra titreşen kanatlarının bozduğu neredeyse mutlak bir hareketsizlik içinde öylece duruyordu. Sanki geleceğini biliyor gibiydi.",
+      "behaveDesc": "Yeme kim karşılık verecek?",
+      "successDesc": [
+        "[{0}], periye doğru atıldı.\n\nHavaya hafifçe sıçradıktan sonra Sinner, silahını periye doğru savurdu.\n\n”!!!”\n\nPeri çığlık atıyor gibi göründü ama ağzından tek bir ses bile çıkmadı.\n\nBelki de hiç çığlık atmıyordu. Belki de sadece dalların salınışıydı.\n\n”Gözler ortaya çıkıyor…”\n\n”Çık oradan! İşte yine başlıyoruz.”\n\nGölgelerin arasından parıldayan sayısız göz birer birer açılıyor.\n\nHer an üzerimize atılacakmış gibi salınıyorlar.\n\nPeki… Şimdi ne olacak?"
+      ],
+      "failureDesc": [
+        "[{0}], periye doğru atıldı.\n\nHavaya hafifçe sıçradıktan sonra Sinner, silahını periye doğru savurdu.\n\nAma…\n\n”O şey sıyrılabiliyor mu…?!”\n\nElbette o kadar kolay olmayacaktı. Bir yemin sabit kalacağını varsaymak rehavete kapılmaktır.\n\nPeri de hafifçe havaya süzülmüş ve kendisine saldırmaya cüret eden Sinner'a öfkeyle gözlerini dikmişti.\n\n”Ç-çık oradan! Yine hareket etmeye başlıyor!”\n\n[{0}] uzaklaşmaya çalıştı ama asıl gövdesi çoktan Sinner'ın bacaklarını sımsıkı sarmıştı.\n\nPeki… Şimdi ne olacak?"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "dataList": [
+    {
+      "id": "12880101_succeed_1",
+      "content": "<color=#ebcaa2>{0}</color>, % [{2} {1}]/% kazanır"
+    },
+    {
+      "id": "12880101_failure_1",
+      "content": "<color=#ebcaa2>{0}</color>, <color=#e30000>{1} HP kaybeder.</color>"
+    },
+    {
+      "id": "12880201_succeed_1",
+      "content": "<color=#ebcaa2>Tüm müttefiklerden</color> <color=#16849f>[{0}]</color> kaldırılır"
+    },
+    {
+      "id": "12880301_succeed_1",
+      "content": "<color=#185188>[{0}]</color> <color=#ebcaa2>Skill</color>'i Clash edilebilir hâle gelir"
+    },
+    {
+      "id": "128803_2_1",
+      "content": "<color=#ebcaa2>{0}</color>, % [{2} {1}]/% kazanır"
+    },
+    {
+      "id": "12880302_succeed_1",
+      "content": "<color=#e46324>[{0}]</color> <color=#ebcaa2>Passive</color>'i devre dışı kalır"
+    },
+    {
+      "id": "12880302_succeed_2",
+      "content": "<color=#ebcaa2>{0}</color>, %[{1}]/% kazanır"
+    },
+    {
+      "id": "12880302_failure_2",
+      "content": "<color=#ebcaa2>{0}</color> üzerine %[{2} {1}]/% uygulanır"
+    },
+    {
+      "id": "129701",
+      "content": "<color=#ebcaa2>Tüm Sinner'lar</color> bu Karşılaşma boyunca %[{0}]/% kazanır"
+    }
+  ]
+}

@@ -1,0 +1,478 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "model": "이스마엘",
+      "title": "The Middle Çırağı",
+      "content": "Bu gece geç saatlere kadar mı çalışıyorsun? Neden?"
+    },
+    {
+      "id": 1,
+      "model": "오티스",
+      "title": "The Middle Bakıcı Babası",
+      "content": "Almakta biraz zorlandıkları çetrefilli bir İntikam var da."
+    },
+    {
+      "id": 2,
+      "model": "오티스",
+      "title": "The Middle Bakıcı Babası",
+      "content": "Ben de bir Ulu Abla olarak onların yerine bu intikamı almaya karar verdim."
+    },
+    {
+      "id": 3,
+      "model": "오티스",
+      "title": "The Middle Bakıcı Babası",
+      "content": "Yardımıma ihtiyacın olan bir şey mi var? Bu haftalık ödevlerini çoktan bitirdiğini sanıyordum, Ufaklık."
+    },
+    {
+      "id": 4,
+      "model": "이스마엘",
+      "title": "The Middle Çırağı",
+      "content": "Yani, şey... Bütün gün evde oturmak biraz sıkıcı olabiliyor, bilirsin işte...?"
+    },
+    {
+      "id": 5,
+      "model": "오티스",
+      "title": "The Middle Bakıcı Babası",
+      "content": "Biraz video oyunu oyna, çizgi roman oku, sen farkına bile varmadan eve dönmüş olurum."
+    },
+    {
+      "id": 6,
+      "model": "오티스",
+      "title": "The Middle Bakıcı Babası",
+      "content": "Annenin de kendi ödevini yapması lazım."
+    },
+    {
+      "id": 7,
+      "content": "Örümcekler Evi'nin Bakıcı Babaları."
+    },
+    {
+      "id": 8,
+      "content": "Kendi Parmaklarının işlerinin ön saflarından geri çekilmek zorunda bırakıldıkları—artık Backstreet'lerdeki gündelik çatışmalarda hayati bir rol oynamadıkları doğruydu."
+    },
+    {
+      "id": 9,
+      "content": "Yine de pratik açıdan bakıldığında, zamanlarını boş boş geçirmelerine izin vermek Parmaklar için tam bir israf olurdu."
+    },
+    {
+      "id": 10,
+      "content": "Artık \"gözden düşmüş\" sayılmaları, yılların tecrübesiyle doğal olarak kazanılmış, savaşta kanıtlanmış yetkinliklerini bir anda geçersiz kılmazdı."
+    },
+    {
+      "id": 11,
+      "content": "Bu yüzden, Bakıcı Babalar bu deyim yerindeyse \"cehennemden\" kurtulamamış olsalar da, Parmaklar onlara Örümcekler Evi'ndeki görevlerinin kapsamı dışındaki çeşitli işleri vermeye devam etti."
+    },
+    {
+      "id": 12,
+      "content": "Örümcekler Evi sakinlerinin deyimiyle \"ödev\", \"görev\" veya \"Uğraş\" olarak da bilinen bu vazifeler, örgütün ortaya çıkışından beri değişmeyen bir gerçekti."
+    },
+    {
+      "id": 13,
+      "model": "이스마엘",
+      "title": "The Middle Çırağı",
+      "content": "Sadece şey— Sanki seni sürekli işe boğuyorlarmış gibi geliyor, Anne."
+    },
+    {
+      "id": 14,
+      "model": "오티스",
+      "title": "The Middle Bakıcı Babası",
+      "content": "Ha ha... Annenin iş yükü tam ortada bir yerde, Ufaklık."
+    },
+    {
+      "id": 15,
+      "content": "Elbette söz konusu ödevlerin iş yükü Parmak'tan Parmak'a değişiyordu."
+    },
+    {
+      "id": 16,
+      "content": "İçlerinden biri, Capo dei Capi'nin emriyle savaşın ön saflarında dövüşmeye gönderilmişti; bir diğeri ise Buyruklar yüzünden hep ortalarda yoktu..."
+    },
+    {
+      "id": 17,
+      "content": "Diğer Bakıcı Babalar araştırma ve galeri yönetimi konusunda görüş isteyen mesajlara yanıt yazarken, bazıları da nispeten uzun süreler boyunca hiç ödev almıyordu."
+    },
+    {
+      "id": 18,
+      "model": "오티스",
+      "title": "The Middle Bakıcı Babası",
+      "content": "Ama istersen eve dönerken bir şeyler alabilirim, Ufaklık."
+    },
+    {
+      "id": 19,
+      "model": "이스마엘",
+      "title": "The Middle Çırağı",
+      "content": "Cidden mi?"
+    },
+    {
+      "id": 20,
+      "model": "이스마엘",
+      "title": "The Middle Çırağı",
+      "content": "O zaman bana <i>Fixer Insights<i> dergisinin 35. ve 36. sayılarını alabilir misin?"
+    },
+    {
+      "id": 21,
+      "model": "오티스",
+      "title": "The Middle Bakıcı Babası",
+      "content": "Ha ha, elbette."
+    },
+    {
+      "id": 22,
+      "model": "오티스",
+      "title": "The Middle Bakıcı Babası",
+      "content": "Ufaklık, sıkılırsan dışarı çıkıp oynayabilirsin. Diğer Bakıcı Babalara haber veririm."
+    },
+    {
+      "id": 23,
+      "model": "이스마엘",
+      "title": "The Middle Çırağı",
+      "content": "Tamam."
+    },
+    {
+      "id": 24,
+      "content": "Çocuğun annesi çıkar çıkmaz koca boş Ev'e bir sessizlik çöker; yokluğu ardında derin bir boşluk bırakır."
+    },
+    {
+      "id": 25,
+      "content": "Bu sessizliğe bir türlü alışamayan çocuk televizyonu açtı, en sevdiği video oyunlarını oynadı ve gözü gibi baktığı çizgi romanların sayfalarını karıştırdı."
+    },
+    {
+      "id": 26,
+      "content": "Belki hepsini çoktan bitirdiği için, belki de sadece onlardan sıkıldığı için, ama..."
+    },
+    {
+      "id": 27,
+      "model": "이스마엘",
+      "title": "The Middle Çırağı",
+      "content": "Off, bu acayip sıkıcı..."
+    },
+    {
+      "id": 28,
+      "model": "이스마엘",
+      "title": "The Middle Çırağı",
+      "content": "Belki de gerçekten biraz temiz havaya ihtiyacım vardır..."
+    },
+    {
+      "id": 29,
+      "content": "... normalde çocuğun ilgisini çekecek tüm o oyunlar, çizgi romanlar ve Fixer videoları..."
+    },
+    {
+      "id": 30,
+      "content": "... bugün ona en ufak bir keyif bile vermeyi başaramadı."
+    },
+    {
+      "id": 31,
+      "model": "이스마엘",
+      "title": "The Middle Çırağı",
+      "content": "... Neyse, annem bugün dışarı çıkıp oynayabileceğimi <i>söylemişti</i> sonuçta."
+    },
+    {
+      "id": 32,
+      "content": "Çocuk hoşnutsuz bir suratla televizyonu kapattıktan sonra gözlerini Kitap'ının sayfalarında gezdirdi. Elleri silahını aradı ve parmakları kılıcın kabzasını kavradığı anda çevik bir hareketle ayağa fırladı."
+    },
+    {
+      "id": 33,
+      "content": "Sonra, odanın devasa büyüklüğü artık tek başına taşıyamayacağı bunaltıcı bir yüke dönüşmüş gibi hızla dışarı fırladı."
+    },
+    {
+      "id": 34,
+      "teller": "Küçük Kardeş",
+      "title": "The Middle",
+      "content": "Hım? Şu zincir..."
+    },
+    {
+      "id": 35,
+      "content": "Kitap'ta yazılı İntikamlar The Middle üyeleri arasında paylaşılırdı; bu yüzden çocuk bazen Parmak'ın sözde \"Ağabey\" ve \"Ablalarıyla\" karşılaşırdı."
+    },
+    {
+      "id": 36,
+      "content": "İyi ya da kötü, The Middle üyelerinin çoğu çocuğun kim olduğundan veya hangi örgüte mensup olduğundan tamamen habersizdi,"
+    },
+    {
+      "id": 37,
+      "content": "ancak kollarındaki Sadakat Zinciri onlara, onun da belki kendilerinden biri olduğunu söylüyordu."
+    },
+    {
+      "id": 38,
+      "teller": "Küçük Kardeş",
+      "title": "The Middle",
+      "content": "Seni daha önce buralarda görmemiştim... Yeni misin?"
+    },
+    {
+      "id": 39,
+      "teller": "Küçük Kardeş",
+      "title": "The Middle",
+      "content": "Bu, destek olmadan üstünü çizebileceğin türden bir İntikam değil... Yeni bir Kardeş'i neden buraya tek başına göndermişler ki?"
+    },
+    {
+      "id": 40,
+      "model": "이스마엘",
+      "title": "The Middle Çırağı",
+      "content": "Şey, ımm... Ben... şey..."
+    },
+    {
+      "id": 41,
+      "content": "Ne var ki The Middle'da bir Ağabey ya da Abla mertebesine ulaştığınızda, istemeden de olsa kulağınıza çalınan bazı şeyler olurdu."
+    },
+    {
+      "id": 42,
+      "content": "Bunlar sayfanın köşesine küçük harflerle yazılmış bir uyarı ya da her The Middle üyesinin uyması beklenen mutlak sadakatten dönen bir Ulu Abla hakkındaki söylentiler şeklinde karşınıza çıkabilirdi."
+    },
+    {
+      "id": 43,
+      "teller": "Ağabey",
+      "title": "The Middle",
+      "content": "Bir dakika. Sen... Ulu Abla Outis'in kızı mısın?"
+    },
+    {
+      "id": 44,
+      "model": "이스마엘",
+      "title": "The Middle Çırağı",
+      "content": "Aa! Annemi tanıyor musun?"
+    },
+    {
+      "id": 45,
+      "teller": "Ağabey",
+      "title": "The Middle",
+      "content": "... Evet, adını <i>duymuşluğum</i> var."
+    },
+    {
+      "id": 46,
+      "teller": "Ağabey",
+      "title": "The Middle",
+      "content": "Ama önce, kimin için burada olduğunu duyalım. Hangi İntikam'ı almaya geldin?"
+    },
+    {
+      "id": 47,
+      "model": "이스마엘",
+      "title": "The Middle Çırağı",
+      "content": "Sol Office. Sadece haraçlarını geciktirmekle kalmamışlar, tahsilata giden The Middle Kardeşi'ni de öldürmüşler, o yüzden..."
+    },
+    {
+      "id": 48,
+      "teller": "Ağabey",
+      "title": "The Middle",
+      "content": "Tsk. Desene aynı hedefin peşindeyiz."
+    },
+    {
+      "id": 49,
+      "teller": "Ağabey",
+      "title": "The Middle",
+      "content": "Hay aksi, Abla'ya hedeflerimizin çakışmamasına dikkat etmesini söylemiştim oysa."
+    },
+    {
+      "id": 50,
+      "model": "이스마엘",
+      "title": "The Middle Çırağı",
+      "content": "Şey... Acaba... Size katılabilir miyim?"
+    },
+    {
+      "id": 51,
+      "teller": "Ağabey",
+      "title": "The Middle",
+      "content": "Şöyle ki, The Middle'ın bir parçası olduğun doğru ama tam olarak aileden sayılmazsın, o yüzden..."
+    },
+    {
+      "id": 52,
+      "content": "Ağabey'in dediği gibiydi. Çocuk gerçekten de The Middle'ın bir parçasıydı ama Sendika'nın tam üyesi değildi."
+    },
+    {
+      "id": 53,
+      "content": "Sadakat Zincirleri'ni takıyordu ama Ağabey ve Ablaların paylaştığı İntikam Dövmeleri ona bahşedilmemişti—bu da The Middle <i>Tarzı</i> Güçlendirme Dövmeleri kullanmaktan başka çaresi olmadığı anlamına geliyordu."
+    },
+    {
+      "id": 54,
+      "content": "Üstelik hiç unvan da almamıştı. The Middle'da kimsenin Kardeşi değildi."
+    },
+    {
+      "id": 56,
+      "content": "Çocuğun bağlılığı üzerine ciddi bir değerlendirme yapılacak olsa, The Middle'dan ziyade Örümcekler Evi'ne ait olduğunu söylemek daha doğru olurdu."
+    },
+    {
+      "id": 57,
+      "teller": "Ağabey",
+      "title": "The Middle",
+      "content": "……."
+    },
+    {
+      "id": 58,
+      "content": "Yine de Ağabey'in, küçük Kardeşlerinin hayatta kalmasını sağlaması ve İntikam'ı yerine getirmesi gerekiyordu."
+    },
+    {
+      "id": 59,
+      "content": "Ve bu amaç doğrultusunda, onun gücündeki birinin kavgaya katılmasının bariz faydaları vardı."
+    },
+    {
+      "id": 60,
+      "content": "The Middle'ın Ağabey'i sadece bugünlük bir istisna yapmaya karar verdi."
+    },
+    {
+      "id": 61,
+      "teller": "Ağabey",
+      "title": "The Middle",
+      "content": "Bu İntikam'ı halledene kadar... bizimle gelmene izin vereceğiz."
+    },
+    {
+      "id": 62,
+      "teller": "Ağabey",
+      "title": "The Middle",
+      "content": "Ama tek bir şartla: küçük Kardeşlerimle örgütünün meselelerini konuşmak şöyle dursun, tek kelime bile etmeyeceksin."
+    },
+    {
+      "id": 63,
+      "model": "이스마엘",
+      "title": "The Middle Çırağı",
+      "content": "... Tamam."
+    },
+    {
+      "id": 64,
+      "teller": "Ağabey",
+      "title": "The Middle",
+      "content": "Fixer'lar da geldi... Tam vaktinde."
+    },
+    {
+      "id": 66,
+      "teller": "Ağabey",
+      "title": "The Middle",
+      "content": "Cezaları için Kitap'a bakmaya bile zahmet etmeyin, çocuklar. Bizden birini öldürdüler; bu da varlıklarının tamamen yeryüzünden silinmesinden başka hiçbir şeyi hak etmeyen bir suçtur. Dalın şunlara!"
+    },
+    {
+      "id": 67,
+      "teller": "Küçük Kardeş",
+      "title": "The Middle",
+      "content": "Emredersin, Ağabey!"
+    },
+    {
+      "id": 68,
+      "content": "Çocuğun da yanlarında olmasıyla, çatışmanın The Middle'ın kesin zaferiyle sonuçlanması uzun sürmedi."
+    },
+    {
+      "id": 69,
+      "content": "Çocuğun kılıcının her savruluşu arbedenin karmaşasını tertemiz yarıp geçerek savaşın seyrini hızla değiştirdi..."
+    },
+    {
+      "id": 70,
+      "content": "... ve çocuğun Fixer'ların tekniklerine olan derin hakimiyeti Office Temsilcisi'nin işini çabucak bitirdi; kılıçlarından birinin düşman liderinin şah damarını kesmesiyle çatışma sona erdi."
+    },
+    {
+      "id": 71,
+      "model": "이스마엘",
+      "title": "The Middle Çırağı",
+      "content": "Hah, resmen ezdik geçtik. Kabul edelim! Takımı resmen ben sırtladım—"
+    },
+    {
+      "id": 72,
+      "model": "이스마엘",
+      "title": "The Middle Çırağı",
+      "content": "Şey... millet...?"
+    },
+    {
+      "id": 73,
+      "teller": "Ağabey",
+      "title": "The Middle",
+      "content": "Pekâlâ, temiz iş çıkardık. Hadi geri dönelim."
+    },
+    {
+      "id": 74,
+      "content": "Ancak Kardeşler, aralarındaki konumu epey tuhaf olan çocuğa tek bir takdir sözü bile etmez."
+    },
+    {
+      "id": 75,
+      "content": "Ağabeylerinin önderliğindeki The Middle ekibi, çocuğa veda etme fırsatı bile tanımadan arkasını dönüp hızla uzaklaştı."
+    },
+    {
+      "id": 76,
+      "model": "이스마엘",
+      "title": "The Middle Çırağı",
+      "content": "Gittiler bile..."
+    },
+    {
+      "id": 77,
+      "model": "이스마엘",
+      "title": "The Middle Çırağı",
+      "content": "Tüh be... Onları öldürmeden önce imza isteseydim keşke."
+    },
+    {
+      "id": 78,
+      "model": "이스마엘",
+      "title": "The Middle Çırağı",
+      "content": "Annem birkaç saat daha dönmeyecek... Hım, yapacak başka ne var ki?"
+    },
+    {
+      "id": 79,
+      "model": "이스마엘",
+      "title": "The Middle Çırağı",
+      "content": "Yani, eve gitsem de takılacak kimse yok ki... ama burada dışarıda da yapacak hiçbir şey yok resmen."
+    },
+    {
+      "id": 80,
+      "model": "이스마엘",
+      "title": "The Middle Çırağı",
+      "content": "Aman, boş ver. Eve döneyim bari..."
+    },
+    {
+      "id": 81,
+      "content": "Eve vardıktan birkaç saat sonra..."
+    },
+    {
+      "id": 82,
+      "model": "오티스",
+      "title": "The Middle Bakıcı Babası",
+      "content": "Prenses, burada kanepede ne yapıyorsun?"
+    },
+    {
+      "id": 83,
+      "content": "Çocuk, Bakıcı Babasının o kendine has ayak seslerini duyunca kanepeden fırladı."
+    },
+    {
+      "id": 84,
+      "model": "이스마엘",
+      "title": "The Middle Çırağı",
+      "content": "Anne!"
+    },
+    {
+      "id": 85,
+      "model": "오티스",
+      "title": "The Middle Bakıcı Babası",
+      "content": "Umarım ben yokken uslu durmuşsundur, Ufaklık. Al bakalım—istediğin Fixer dergisi."
+    },
+    {
+      "id": 86,
+      "model": "이스마엘",
+      "title": "The Middle Çırağı",
+      "content": "Yaşasın—hı?"
+    },
+    {
+      "id": 87,
+      "model": "이스마엘",
+      "title": "The Middle Çırağı",
+      "content": "<i>Fixers Monthly</i>...?"
+    },
+    {
+      "id": 88,
+      "model": "오티스",
+      "title": "The Middle Bakıcı Babası",
+      "content": "Heh. Eve dönerken koca rafı senin için kaptım geldim. Aralarında birkaç çizgi roman da olmalı."
+    },
+    {
+      "id": 89,
+      "content": "Bu dergiler ve çizgi romanlar tam olarak çocuğun istediği türden değildi."
+    },
+    {
+      "id": 90,
+      "content": "Bazıları zevkine epey uzaktı bile, ama..."
+    },
+    {
+      "id": 91,
+      "model": "이스마엘",
+      "title": "The Middle Çırağı",
+      "content": "Sen dünyanın en iyi annesisin, anne!"
+    },
+    {
+      "id": 92,
+      "content": "... çocuk yine de mutlulukla gülümsedi,"
+    },
+    {
+      "id": 93,
+      "content": "çünkü Annesi onları sırf onun için almıştı.\\nEn azından o buna inanıyordu."
+    }
+  ]
+}

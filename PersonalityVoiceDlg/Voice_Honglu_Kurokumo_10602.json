@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10602_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Emirlerinize uymakta hiç sorun yok~ Ama itaat etmek biraz zor olabilir tabii~"
+    },
+    {
+      "id": "lobby_morning_10602_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Kalkamayacak kadar yorgun olduğunuzda, en iyisi içeride kalıp dinlenmektir~"
+    },
+    {
+      "id": "lobby_noon_10602_1",
+      "desc": "Öğlen Selamı",
+      "dlg": "Güzel günlerde… bazen güneş ışığının tadını çıkarırım. Beni saran o sıcaklığı seviyorum."
+    },
+    {
+      "id": "lobby_night_10602_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Alacakaranlık çöktüğünde ve ay ışığı bile bulutların ardına gizlendiğinde… Bakın, gölgelerle gerçekten bütünleşiyor, değil mi?"
+    },
+    {
+      "id": "smalltalk_10602_1",
+      "desc": "Sohbet #1",
+      "dlg": "Bir şeyleri kesip biçmek her zaman eğlencelidir. Ama bunu zorunluluktan yapmak… keyfi biraz kaçırıyor."
+    },
+    {
+      "id": "smalltalk_10602_2",
+      "desc": "Sohbet #2",
+      "dlg": "İnsanların sahip oldukları şeylere bu kadar takıntılı olması gerçekten bir muamma. Keşke biraz cömertlik ruhu besleyebilseler."
+    },
+    {
+      "id": "smalltalk_10602_3",
+      "desc": "Sohbet #3",
+      "dlg": "Rakibimi seçme özgürlüğüne sahip olmayı tercih ederim. Sürekli söyleneni yapmak… Sonunda anlamsız bir hayat olurdu."
+    },
+    {
+      "id": "smalltalk_10602_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "İçtenlikle saygı duyduğum tek kişi sizsiniz, Dante Efendi. Bu unvanı gerçekten hak ettiğinizi hissetmeseydim size efendim diye hitap etmezdim."
+    },
+    {
+      "id": "smalltalk_10602_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Dante Efendi, sizde sevdiğim şey… önünüzde eğilmemi talep etmemeniz. Patronunuzdan belinizi kibarca bükerek emir almak… Bu sadece filmlerde eğlenceli, değil mi?"
+    },
+    {
+      "id": "neglect_10602_1",
+      "desc": "Boşta Bekleme",
+      "dlg": "Nereye gittiniz, Dante Efendi? Bulutların arasına mı saklandınız?"
+    },
+    {
+      "id": "gacksung_10602_1",
+      "desc": "Uptie Yapma",
+      "dlg": "Teşekkür ederim. Yere sermemi istediğiniz başka bir şey var mı?"
+    },
+    {
+      "id": "formation_10602_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Emriniz buysa~"
+    },
+    {
+      "id": "battleentry_10602_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Onları istediğim gibi doğrayabilir miyim?"
+    },
+    {
+      "id": "battle_select_10602_1",
+      "desc": "Savaşta İncelenme",
+      "dlg": "Ah, buradasınız, Dante Efendi~"
+    },
+    {
+      "id": "battle_endcommand_10602_1",
+      "desc": "Saldırıya Başlama",
+      "dlg": "O kadar eğlenceli olmayacak ama yapacağım~"
+    },
+    {
+      "id": "battle_enemy_break_10602_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Sanırım bir dahaki sefere daha iyi iş çıkarabilirim?"
+    },
+    {
+      "id": "battle_break_10602_1",
+      "desc": "Stagger Olma",
+      "dlg": "Hmpf!"
+    },
+    {
+      "id": "battle_kill_10602_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Kesip biçmek ne büyük bir keyif~"
+    },
+    {
+      "id": "battle_allydead_10602_1",
+      "desc": "Müttefik Ölümü",
+      "dlg": "Bu durumdaki bakış açınıza pek imrenmedim doğrusu, Dante Efendi~"
+    },
+    {
+      "id": "choice_success_p_10602_1",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Size söylemiştim, emirlerinize uymakta hiç sorun yok~"
+    },
+    {
+      "id": "choice_fail_n_10602_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Mmm… Sorun değil~ Sonuçta emirlerinize uydum, değil mi?"
+    },
+    {
+      "id": "battle_clear_10602_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Kılıç ustalığım izlemesi pek şık değil miydi? Huhu…"
+    },
+    {
+      "id": "battle_clear_ex_10602_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Onları ait oldukları yere gönderdim—sadece karşıma çıkanı kesip biçerek~"
+    },
+    {
+      "id": "battle_defeat_10602_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Kılıç biraz körelmiş olmalı~"
+    }
+  ]
+}

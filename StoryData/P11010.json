@@ -1,0 +1,306 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "teller": "Şık Giyimli Vatandaş",
+      "title": "Müşteri",
+      "content": "Zwei'ın batı şubesinin, X Corp. kazı alanlarından insan kurtarma konusundaki tecrübesi sayesinde kurtarma operasyonlarında oldukça yetenekli olduğunu duydum."
+    },
+    {
+      "id": 1,
+      "content": "Ses aynı anda hem beklenti dolu hem de muhtaç."
+    },
+    {
+      "id": 2,
+      "content": "Müşteri kontratın ayrıntılarını anlatırken çocuk da onunla birlikte sokaklarda yürüyor."
+    },
+    {
+      "id": 3,
+      "teller": "Şık Giyimli Vatandaş",
+      "title": "Müşteri",
+      "content": "Buralara, kuzeye ilk kez geldiğini anlıyorum ama neticede bu da bir kurtarma operasyonu. Sana güveniyorum."
+    },
+    {
+      "id": 4,
+      "model": "싱클레어",
+      "title": "Zwei Batı 3. Kısım",
+      "content": "... Elimden geleni yapacağım. Yeteneklerimin elverdiği kadarıyla."
+    },
+    {
+      "id": 5,
+      "content": "Bazıları bu yanıtı sıradan bulabilir, ancak çocuğun yüzündeki ifade hâlâ kararsız."
+    },
+    {
+      "id": 6,
+      "content": "Gözleri, sokağın dört bir yanına asılmış çeşitli ilanları tedirginlikle tarıyor."
+    },
+    {
+      "id": 7,
+      "model": "싱클레어",
+      "title": "Zwei Batı 3. Kısım",
+      "content": "... Görünüşe göre buralarda epey fazla ilan var."
+    },
+    {
+      "id": 8,
+      "teller": "Şık Giyimli Vatandaş",
+      "title": "Müşteri",
+      "content": "Evet, son zamanlarda mantar gibi türemeye başlayan şu Syndicate'ler sağ olsun. Buraya tam da bu yüzden geldiğinizi duydum, Sör Şövalye?"
+    },
+    {
+      "id": 9,
+      "model": "싱클레어",
+      "title": "Zwei Batı 3. Kısım",
+      "content": "... Bir kontrat için, evet."
+    },
+    {
+      "id": 10,
+      "model": "싱클레어",
+      "title": "Zwei Batı 3. Kısım",
+      "content": "Ama Syndicate'leri ortadan kaldırma ödüllerinin arasında kayıp kişileri arayan ilanlar da görüyorum."
+    },
+    {
+      "id": 11,
+      "teller": "Şık Giyimli Vatandaş",
+      "title": "Müşteri",
+      "content": "O türedi Syndicate'lerin çoğu, fidye için insan kaçırarak kaostan kâr etmeye çalışan küçük çaplı oluşumlar."
+    },
+    {
+      "id": 12,
+      "teller": "Şık Giyimli Vatandaş",
+      "title": "Müşteri",
+      "content": "... Ve onlardan biri oğlumu kaçırmayı başardı."
+    },
+    {
+      "id": 13,
+      "teller": "Şık Giyimli Vatandaş",
+      "title": "Müşteri",
+      "content": "Lütfen oğlumu kurtarın. Başarırsanız sizi cömertçe ödüllendireceğime söz veriyorum."
+    },
+    {
+      "id": 14,
+      "content": "Çocuk tam başıyla onaylayacakken, Müşteri'yi dinleyen Fixer'lardan biri aniden söylenmeye başladı."
+    },
+    {
+      "id": 15,
+      "teller": "Güneyli Fixer",
+      "title": "???",
+      "content": "Ona güvenebileceğimizden emin misiniz başkan? Bunun tecrübesiz olduğu her halinden belli."
+    },
+    {
+      "id": 16,
+      "teller": "Güneyli Fixer",
+      "title": "???",
+      "content": "Ta güneyden buralara şu... çaylakla çalışmak için mi geldik?"
+    },
+    {
+      "id": 17,
+      "teller": "Güneyli Fixer",
+      "title": "???",
+      "content": "Hem şu üstündeki gülünç kıyafete bakın. Oğlunuzu kurtarmak için biz fazlasıyla yeteriz."
+    },
+    {
+      "id": 18,
+      "model": "싱클레어",
+      "title": "Zwei Batı 3. Kısım",
+      "content": "Ş-şey, batıda böyle giyiniyoruz sadece..."
+    },
+    {
+      "id": 19,
+      "content": "Bu yorumun kinden mi yoksa cehaletten mi kaynaklandığı belirsizdi."
+    },
+    {
+      "id": 20,
+      "content": "Çocuk, Fixer'ın düşmanca tavrına anlam veremedi ama kontrattan da vazgeçmedi."
+    },
+    {
+      "id": 21,
+      "model": "싱클레어",
+      "title": "Zwei Batı 3. Kısım",
+      "content": "Birliğime uğrayıp... kontrat için gereken belgeleri teslim edeceğim."
+    },
+    {
+      "id": 22,
+      "teller": "Güneyli Fixer",
+      "title": "???",
+      "content": "Hıh."
+    },
+    {
+      "id": 23,
+      "content": "Aksine, kararlılığını ortaya koydu ve anlaşmayı resmileştirmek üzere ayrıldı."
+    },
+    {
+      "id": 24,
+      "content": "Metalin metale çarpma sesleri ve havayı yırtan atış sesleri depoda yankılanıyor."
+    },
+    {
+      "id": 25,
+      "content": "Çocuk, kayıp insanları kaçıran Syndicate'i püskürtmek için diğer Fixer'larla birlikte bir savunma düzeni kurmuştu."
+    },
+    {
+      "id": 26,
+      "model": "싱클레어",
+      "title": "Zwei Batı 3. Kısım",
+      "content": "H-hedefimiz orada!"
+    },
+    {
+      "id": 27,
+      "content": "Çocuk kurtarılacak hedefi tespit etmeyi başarmıştı ancak durum pek lehine değildi."
+    },
+    {
+      "id": 28,
+      "content": "Syndicate, Fixer'lara karşı dişe diş savaşıyordu; hedefi kurtarmak için tek başına koşup gitmek diğer Fixer'ları tehlikeye atacaktı."
+    },
+    {
+      "id": 29,
+      "content": "Bu yüzden çocuk düzeni bozmaya bir türlü cesaret edemiyor."
+    },
+    {
+      "id": 30,
+      "content": "Çarpışma bir çıkmazda devam ederken..."
+    },
+    {
+      "id": 31,
+      "teller": "Güneyli Fixer",
+      "title": "???",
+      "content": "O-olamaz!"
+    },
+    {
+      "id": 32,
+      "content": "Ne büyük şanssızlık..."
+    },
+    {
+      "id": 33,
+      "content": "Fixer'ları hedef alan oklar, doğrudan çocuğun kurtarması gereken hedefe doğru uçuyordu."
+    },
+    {
+      "id": 34,
+      "content": "Çocuğun artık tereddüt etmek için hiçbir sebebi kalmamıştı."
+    },
+    {
+      "id": 35,
+      "teller": "Güneyli Fixer",
+      "title": "???",
+      "content": "B-bekle! Ön safları bırakamazsın—"
+    },
+    {
+      "id": 36,
+      "model": "싱클레어",
+      "title": "Zwei Batı 3. Kısım",
+      "content": "... Özür dilerim."
+    },
+    {
+      "id": 37,
+      "model": "싱클레어",
+      "title": "Zwei Batı 3. Kısım",
+      "content": "Ama bugün müşterime bu çocuğu koruyacağıma söz verdim."
+    },
+    {
+      "id": 38,
+      "model": "싱클레어",
+      "title": "Zwei Batı 3. Kısım",
+      "content": "Ve şu anki durumda... sizi de koruyabileceğimi sanmıyorum."
+    },
+    {
+      "id": 39,
+      "content": "Çocuk kararlılıkla dudaklarını ısırdı ve düzeni bozarak kurtaracağı hedef ile saldırı yağmurunun arasına atıldı."
+    },
+    {
+      "id": 40,
+      "content": "Diğer Fixer'lar çocuğun yerini doldurmaya çalıştı ancak..."
+    },
+    {
+      "id": 41,
+      "content": "... ön saflarda ateşin çoğunu göğüsleyen çocuktu; onun yokluğu düzende büyük bir gedik açtı."
+    },
+    {
+      "id": 42,
+      "teller": "Güneyli Fixer",
+      "title": "???",
+      "content": "L-lanet olsun! Hattı koruyun!"
+    },
+    {
+      "id": 43,
+      "teller": "Kuzeyli Fixer",
+      "title": "???",
+      "content": "Tek bir adam olmadan tüm ön cephe çöküyor mu yani...?!"
+    },
+    {
+      "id": 44,
+      "content": "Çocuk olmadan hattın tamamen dağılması uzun sürmedi."
+    },
+    {
+      "id": 45,
+      "teller": "Güneyli Fixer",
+      "title": "???",
+      "content": "Hııngh..."
+    },
+    {
+      "id": 46,
+      "content": "Syndicate, Fixer'ları birer birer katletti..."
+    },
+    {
+      "id": 47,
+      "teller": "Tehlikedeki Vatandaş",
+      "title": "P Corp.",
+      "content": "Y-yardım edin!"
+    },
+    {
+      "id": 48,
+      "content": "Kaçırılan diğer siviller yardım çığlıkları atsa da"
+    },
+    {
+      "id": 49,
+      "content": "çocuk yerinden bir milim bile kıpırdamadı."
+    },
+    {
+      "id": 50,
+      "teller": "Dehşete Kapılmış Çocuk",
+      "title": "Koruma Hedefi",
+      "content": "O-orada insanlar—"
+    },
+    {
+      "id": 51,
+      "model": "싱클레어",
+      "title": "Zwei Batı 3. Kısım",
+      "content": "Herkesi koruyamam."
+    },
+    {
+      "id": 52,
+      "model": "싱클레어",
+      "title": "Zwei Batı 3. Kısım",
+      "content": "Bunu yapacak ne gücüm ne de bilgeliğim var."
+    },
+    {
+      "id": 53,
+      "content": "Bazıları Zwei'ı yalnızca kendilerine para ödeyenleri koruyan açgözlü, bencil kalkanlar olarak adlandırırdı."
+    },
+    {
+      "id": 54,
+      "content": "Yine de çocuk bu onur kırıcı unvanı çoktan kabullenmişti."
+    },
+    {
+      "id": 55,
+      "model": "싱클레어",
+      "title": "Zwei Batı 3. Kısım",
+      "content": "Ama bir söz verdim... Bu yüzden seni sağ salim eve götüreceğim."
+    },
+    {
+      "id": 56,
+      "model": "싱클레어",
+      "title": "Zwei Batı 3. Kısım",
+      "content": "Ne olursa olsun."
+    },
+    {
+      "id": 57,
+      "content": "Çünkü bu onur kırıcı unvan... en azından bu kalkanların müşterilerini canları pahasına savunacağı anlamına geliyordu."
+    },
+    {
+      "id": 58,
+      "content": "Çocuk koruma hedefini yerden kaldırıp dehşet dolu umutsuz çığlıkları ardında bırakarak aceleyle depodan kaçtı."
+    },
+    {
+      "id": 59,
+      "content": "Çünkü koruyabildiklerini koruması gerekiyordu. Korumaya söz verdiklerini."
+    }
+  ]
+}

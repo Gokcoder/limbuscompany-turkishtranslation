@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_11010_1",
+      "desc": "Identity Edinimi",
+      "dlg": "İstediğiniz gibi sağ kalanı kurtaracağız, o yüzden... o parmağı bana doğrultmayı bırakabilir misiniz...?"
+    },
+    {
+      "id": "lobby_morning_11010_1",
+      "desc": "Sabah Selamı",
+      "dlg": "... Ş-şimdiden sabah mı olmuş?! Üniformamı giyip sabah toplanmasına yetişmek istiyorsam koşmam gerek—"
+    },
+    {
+      "id": "lobby_noon_11010_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Yapılacak bir sürü evrak işi var. Umarım güneş batmadan bu işlemleri halledebiliriz... Acele edelim."
+    },
+    {
+      "id": "lobby_night_11010_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Gece geç saatlerdeki kurtarma sözleşmelerini alırken ne kadar dikkatli olsak az. Çoğu zaman bizi de tehlikeye atıyor."
+    },
+    {
+      "id": "smalltalk_11010_1",
+      "desc": "Sohbet #1",
+      "dlg": "Zwei Şövalyeleri bu gösterişli zırhları sadece üniformamız olduğu için giymiyor... aynı zamanda savaş kızıştığında dikkati müşterilerimizden uzaklaştırmak için de giyiyor.\\nBen de bu pelerinin zahmetli olduğunu düşünüyordum... Sanırım her şeyin bir sebebi varmış."
+    },
+    {
+      "id": "smalltalk_11010_2",
+      "desc": "Sohbet #2",
+      "dlg": "Diğer Birlik Fixer'larıyla ortak operasyonlara çıktığımda fark ettiğim bir şey var... Çoğu insan birini korumayı ya da kurtarmayı umursamıyor.\\nBiliyorum, biz de sadece paramızı aldığımızda harekete geçiyoruz ama... müşterilerini koruma konusunda en iyi Birlik bizimki."
+    },
+    {
+      "id": "smalltalk_11010_3",
+      "desc": "Sohbet #3",
+      "dlg": "Bazen açıkça boyumuzu aşan sözleşmeler alıyoruz. Bu sözleşmeleri almaktan nefret ediyorum ama...\\nYeterince ödeme yapılırsa, biz Zwei Fixer'larının Birliğimizin emrettiğini yapmaktan başka çaresi kalmıyor."
+    },
+    {
+      "id": "smalltalk_11010_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Etrafımdaki insanların ölmesine bu kadar alışmış olduğum için kendimden nefret ediyorum. Biliyorum, başka çarem yok. Ama...\\n... Hayır. Bu kadar iradesiz olamam... Böyle hiçbir şeyi koruyamam. Tıpkı o günkü gibi..."
+    },
+    {
+      "id": "smalltalk_11010_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Herkes için güvenlik dilemenin yanlış bir şey olduğunu sanmıyorum.\\nSadece bu... imkânsız. Burası City. Sevdiğimiz insanları bile koruyamıyoruz."
+    },
+    {
+      "id": "neglect_11010_1",
+      "desc": "Boşta",
+      "dlg": "... Hı? A-ah! Lütfen kendi başınıza uzaklaşmayın!"
+    },
+    {
+      "id": "gacksung_11010_1",
+      "desc": "Uptie",
+      "dlg": "Merak etmeyin. Hedefim sizsiniz... bu yüzden ne olursa olsun sizi koruyacağım."
+    },
+    {
+      "id": "formation_11010_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Görev... onaylandı."
+    },
+    {
+      "id": "battleentry_11010_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Böylece kılıcınız ve kalkanınız olur, bu büyük kılıç..."
+    },
+    {
+      "id": "battle_select_11010_1",
+      "desc": "Savaşta İncelendi",
+      "dlg": "Her şeyi teslim ettiğimi sanıyordum...? Sorun nedir?"
+    },
+    {
+      "id": "battle_endcommand_11010_1",
+      "desc": "Saldırı Başlatılıyor",
+      "dlg": "Personel güvenceye alınıyor...!"
+    },
+    {
+      "id": "battle_enemy_break_11010_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Arkama geçin, hemen...!"
+    },
+    {
+      "id": "battle_break_11010_1",
+      "desc": "Stagger",
+      "dlg": "Nngh..."
+    },
+    {
+      "id": "battle_kill_11010_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Yüksek riskli şahıslar saf dışı bırakılıyor..."
+    },
+    {
+      "id": "battle_dead_11010_1",
+      "desc": "Ölüm",
+      "dlg": "Ben iyi olacağım... o yüzden koşun... buradan olabildiğince uzağa gidin..."
+    },
+    {
+      "id": "choice_success_p_11010_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Bir kişiyi daha koruyabilirim, evet... Ama sadece bu seferlik, tamam mı? Bunu bir daha yapamam."
+    },
+    {
+      "id": "choice_fail_n_11010_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "... Üzgünüm. Bu, sözleşmemin bir parçası değildi."
+    },
+    {
+      "id": "battle_clear_11010_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Biraz kayıp verdik ama... sanırım elden bir şey gelmezdi. Bir kalkanın koruyabileceği şeylerin de bir sınırı var."
+    },
+    {
+      "id": "battle_clear_ex_11010_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Gerçekten de herkesi kurtardık. Sanırım günlerce süren sıkı çalışmanın karşılığı... bazen alınıyormuş."
+    },
+    {
+      "id": "battle_defeat_11010_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Biz... sözleşmede başarısız olduk. Kimseyi koruyamadım... Hepsi... hepsi öldü..."
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "dataList": [
+    {
+      "id": "announcer_cheer_59_1",
+      "dlg": "Zamanın anlamsızca akıp gitmesine izin vermemek en iyisidir. Burası yakında gürültü ve acıyla dolacak, ancak kaçınılmaz olanı kabullenmeyi geciktirmemize gerek yok."
+    },
+    {
+      "id": "announcer_cheer_59_2",
+      "dlg": "Çalışanlarınızın ölümü yüzünden acı çektiğinizi görmek istemem. İçinizi ferah tutun ve işimize başlayalım. Döngü tekrarlandığı sürece asla kimseyi kaybetmeyeceğiz."
+    },
+    {
+      "id": "announcer_specialcheer_59_1",
+      "dlg": "Durum epey elverişsiz bir hal aldı. Sorun değil. Bir dahaki sefere farklı bir yaklaşım deneriz."
+    },
+    {
+      "id": "announcer_specialcheer_59_2",
+      "dlg": "Denemek istediğiniz her şeyi deneyin. Tüm olasılıkları sınadıktan sonra, yalnızca yeniden başlayın."
+    },
+    {
+      "id": "announcer_enemy_break_59_1",
+      "dlg": "Demek o şeyler bile durdurulabiliyor. Tamamen hareketsiz bırakılabiliyor."
+    },
+    {
+      "id": "announcer_ally_break_59_1",
+      "dlg": "Görünüşe göre çalışanın durumu istikrarsız."
+    },
+    {
+      "id": "announcer_killenemy_59_1",
+      "dlg": "Her zamanki gibi yeteneklisiniz. Bu başarının kaydını tutacağım."
+    },
+    {
+      "id": "announcer_ally_dead_59_1",
+      "dlg": "Ölenlerin yerini yeni çalışanlar alacaktır. Bu, süregelen bir döngüdeki sıradan bir çentikten ibaret; bunun için kendinize bu denli eziyet etmenize gerek yok."
+    },
+    {
+      "id": "announcer_enemy_adv_59_1",
+      "dlg": "Neden burada durmuyoruz? Değişmemiz için gerçekten bir sebep olmasa gerek."
+    },
+    {
+      "id": "announcer_ally_adv_59_1",
+      "dlg": "Demek başarı formülünü izliyorsunuz. Keşke aynı formülü sonsuza dek izleyebilseydik."
+    },
+    {
+      "id": "announcer_ally_advex_59_1",
+      "dlg": "... Her şeye rağmen yine de ilerleyecek misiniz?"
+    },
+    {
+      "id": "announcer_danger_59_1",
+      "dlg": "Zamanın akışı sonsuza dek uzatılsa bile, eninde sonunda son sayfaya ulaşmamız belki de kaçınılmazdır.\\nSon kaydı siz mi düşeceksiniz?"
+    },
+    {
+      "id": "announcer_enemy_specialskill_59_1",
+      "dlg": "Kayıtlara göre, bu eylemin ardından ölüm gelecektir. Lütfen dikkatli olun."
+    },
+    {
+      "id": "announcer_enemy_specialgimmick_59_1",
+      "dlg": "Bunu akılcı bir gözle çözümleyip bir sonuca varmaya fazlasıyla muktedir olmalısınız. Lütfen devam edin. Sonucu kaydedeceğim."
+    },
+    {
+      "id": "announcer_advatk_physical_59_1",
+      "dlg": "Bu eylem kayıtlarla örtüşüyor."
+    },
+    {
+      "id": "announcer_disadvatk_physical_59_1",
+      "dlg": "Kayıtlara aykırı mı hareket etmek niyetindesiniz?"
+    },
+    {
+      "id": "announcer_advatk_attr_59_1",
+      "dlg": "Sağduyulu, akılcı bir yargı."
+    },
+    {
+      "id": "announcer_disadvatk_attr_59_1",
+      "dlg": "... Aşırı sağduyu, tutan kişinin elini kesen bir bıçağa dönüşür."
+    },
+    {
+      "id": "announcer_enemy_specialbuff_59_1",
+      "dlg": "Saklama ünitesinin duvarları dışındaki özgürlüklerinin tadını mı çıkarıyorlar? Her zamankinden çok daha zaptedilemez bir hale gelmişler."
+    },
+    {
+      "id": "announcer_enemy_specialdebuff_59_1",
+      "dlg": "Caydırıcılık amaçlandığı gibi işliyor. Bunu kayıtlara ve performans değerlendirmesine işleyeceğim."
+    },
+    {
+      "id": "announcer_ally_specialbuff_59_1",
+      "dlg": "Sevinçten adeta kendilerinden geçmiş görünüyorlar. Belki de iş teklifi mektuplarımı alanlar da bir zamanlar aynı ifadeyi takınmıştı."
+    },
+    {
+      "id": "announcer_ally_specialdebuff_59_1",
+      "dlg": "O çalışan, yitirdiği akıl sağlığını amaçsızca arayarak etrafta dolanıyor."
+    },
+    {
+      "id": "announcer_enemy_destroy_59_1",
+      "dlg": "Açtığınız çatlaktan dışarı bir şeyler sızıyor."
+    },
+    {
+      "id": "announcer_enemy_destroy_59_2",
+      "dlg": "Değişimin yıkıcı akıntısı nihayet ona da yetişti. Değişim arayışınız göz önüne alındığında, belki de bu sizin daha çok hoşunuza gidecektir."
+    },
+    {
+      "id": "announcer_round_takebigdmg_59_1",
+      "dlg": "Doğrusu buradaki niyetinizi anlayamıyorum. Daha ne kadar fedakârlık yapmanız gerekiyor? Burada ulaşmaya çalıştığınız şey nedir?"
+    },
+    {
+      "id": "announcer_round_takebigdmg_59_2",
+      "dlg": "Durma vaktinin geldiğini göremiyor musunuz? Şu an en uygun zaman gibi görünüyor. Lütfen durun ve bu ebedî anda benimle kalın."
+    },
+    {
+      "id": "announcer_round_givebigdmg_59_1",
+      "dlg": "Bu yetkinlik gösterisi oldukça tanıdık. Benim için silinmez bir anıya dönüştü."
+    },
+    {
+      "id": "announcer_round_givebigdmg_59_2",
+      "dlg": "Belki de bu sonuç zaten kesindi; ne de olsa tam olarak bu görevi veren sizdiniz ve görevi de bizzat seçtiğiniz bir çalışan yerine getirdi. Ancak başarının garantilenmiş olması, iyi yapılmış bir işin takdirsiz kalması gerektiği anlamına gelmez. İyi iş çıkardınız."
+    },
+    {
+      "id": "announcer_multikillenemy_59_1",
+      "dlg": "Kayda değer. Onu tekrar seçmek istemeniz ihtimaline karşın bu çalışanın bilgilerini kayıtlarına not düşeceğim."
+    },
+    {
+      "id": "announcer_battle_win_59_1",
+      "dlg": "Seçimlerinizin ve fedakârlıklarınızın meyvelerinin tadını çıkarın. Kayıplara katlanarak geçen bunca zamanın ardından... elde ettiklerinizden memnun musunuz?"
+    },
+    {
+      "id": "announcer_battle_defeat_59_1",
+      "dlg": "Kaybedilmiş davalara tutunmanın bir gereği yok. Öyleyse, bir dahaki sefere tekrar deneyelim. Benimle birlikte.\\nHatırlıyor musunuz bilmem ama ben her zaman sizin tarafınızdaydım."
+    },
+    {
+      "id": "announcer_equip_59_1",
+      "dlg": "Sizi bekliyordum. Her şeyin dinginliğe gömüldüğü bu yerde beklerken bile yakında geleceğinizi biliyordum.\\nBana Hokma diyebilirsiniz. Burada gerçekleşen her şeyi kaydetmek ve denetlemekten sorumluyum."
+    }
+  ]
+}

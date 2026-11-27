@@ -1,0 +1,139 @@
+{
+  "dataList": [
+    {
+      "id": "battle_awaken_20501_1",
+      "desc": "E.G.O Etkinleştirme",
+      "dlg": "Kalabalık tutuşunu sıkılaştırıyor…"
+    },
+    {
+      "id": "battle_awaken_20502_1",
+      "desc": "E.G.O Etkinleştirme",
+      "dlg": "Prosedür gereği hedef ortadan kaldırılıyor."
+    },
+    {
+      "id": "battle_erosion_20502_1",
+      "desc": "E.G.O Aşınması",
+      "dlg": "Engeller bastırılacak."
+    },
+    {
+      "id": "battle_awaken_20503_1",
+      "desc": "E.G.O Etkinleştirme",
+      "dlg": "Senin için dua edeceğim, ki kesinlikle parçalanasın."
+    },
+    {
+      "id": "battle_erosion_20503_1",
+      "desc": "E.G.O Aşınması",
+      "dlg": "Herkesten önce, sen… beni bağışlamayacaksın."
+    },
+    {
+      "id": "battle_awaken_20504_1",
+      "desc": "E.G.O Etkinleştirme",
+      "dlg": "…Dur. Kaçamazsın."
+    },
+    {
+      "id": "battle_erosion_20504_1",
+      "desc": "E.G.O Aşınması",
+      "dlg": "Seni bizzat deşeceğim."
+    },
+    {
+      "id": "battle_awaken_20505_1",
+      "desc": "E.G.O Etkinleştirme",
+      "dlg": "Bu deli gömleği... şiddetimi dizginlemeye hiç yetmiyor."
+    },
+    {
+      "id": "battle_erosion_20505_1",
+      "desc": "E.G.O Aşınması",
+      "dlg": "Kafa... metale... dönüşüyor... beyin... düzleşti... Biter, Başlar. BİTER, BAŞLAR!"
+    },
+    {
+      "id": "battle_awaken_20506_1",
+      "desc": "E.G.O Etkinleştirme",
+      "dlg": "Elimde kalan tek şey bu elektrik... Yapamıyorum...!"
+    },
+    {
+      "id": "battle_erosion_20506_1",
+      "desc": "E.G.O Aşınması",
+      "dlg": ""
+    },
+    {
+      "id": "battle_awaken_20507_1",
+      "desc": "E.G.O Etkinleştirme",
+      "dlg": "Kandan aç, ey güzel çiçek.\nSeni memnuniyetle kendimin kılacağım!"
+    },
+    {
+      "id": "battle_erosion_20507_1",
+      "desc": "E.G.O Aşınması",
+      "dlg": "Daha fazla, daha fazla! Bu, şu kavurucu susuzluğu dindiremez...\nSetleri yıkın...! Köklerle içlerine işleyin!!!"
+    },
+    {
+      "id": "battle_awaken_20508_1",
+      "desc": "E.G.O Etkinleştirme",
+      "dlg": "Buhar sıkıştırma pistonu basınç kapağı çıkarıldı.\nGözlemlenen zamansal vektör hesaplaması tamamlandı...\nBirikmiş Geçmiş dönüştürülüyor; anlık değer korunuyor... Fırlat."
+    },
+    {
+      "id": "battle_erosion_20508_1",
+      "desc": "E.G.O Aşınması",
+      "dlg": "Sıkıştır. Sıkıştır. Buhar geri akışını yoksay... yoksayılamıyor.\nGeçmiş aşındı. Hafıza aşındı.\nKullanıcı zamansal geri akıştan etkilendi, nngh... \nKavrama... hatası..."
+    },
+    {
+      "id": "battle_awaken_20509_1",
+      "desc": "E.G.O Etkinleştirme",
+      "dlg": "Hasret dolu ay ışığında yıkanırken boğazını keser ve kalan son nefesi alırım!"
+    },
+    {
+      "id": "battle_awaken_20509_2",
+      "desc": "E.G.O Etkinleştirme",
+      "dlg": "Hasret dolu ay ışığında yıkanırken boğazını keserim!"
+    },
+    {
+      "id": "battle_awaken_20509_3",
+      "desc": "E.G.O Etkinleştirme",
+      "dlg": "Kalan son nefesi alırım!"
+    },
+    {
+      "id": "battle_erosion_20509_1",
+      "desc": "E.G.O Aşınması",
+      "dlg": ""
+    },
+    {
+      "id": "battle_erosion_20509_2",
+      "desc": "E.G.O Aşınması",
+      "dlg": "Ölüm!"
+    },
+    {
+      "id": "battle_awaken_20510_1",
+      "desc": "E.G.O Etkinleştirme",
+      "dlg": "Tek bir silah sesi. \nParıldayan nişangâhtaki karanlık gecenin yansımasına ateşlenen kurşun,\n...bir başkasının bakışıyla buluşacak."
+    },
+    {
+      "id": "battle_awaken_20510_2",
+      "desc": "E.G.O Etkinleştirme",
+      "dlg": "Tek bir silah sesi. \nParıldayan nişangâhtaki karanlık gecenin yansımasına ateşlenen kurşun,\n..."
+    },
+    {
+      "id": "battle_awaken_20510_3",
+      "desc": "E.G.O Etkinleştirme",
+      "dlg": "...bir başkasının bakışıyla buluşacak."
+    },
+    {
+      "id": "battle_erosion_20510_1",
+      "desc": "E.G.O Aşınması",
+      "dlg": "Nişan al, namluyu insan başına doğrult."
+    },
+    {
+      "id": "battle_erosion_20510_2",
+      "desc": "E.G.O Aşınması",
+      "dlg": "Kurşunu güneş lekesine nişanla..."
+    },
+    {
+      "id": "battle_erosion_20510_3",
+      "desc": "E.G.O Aşınması",
+      "dlg": ".... ve kör edici parıltının içinden temiz bir atış yap."
+    },
+    {
+      "id": "battle_awaken_20501_2",
+      "desc": "E.G.O Etkinleştirme",
+      "dlg": "Kalabalığın bakışları tutuşunu her daim sıkılaştırsa da...\nBen memnuniyetle—!"
+    }
+  ]
+}

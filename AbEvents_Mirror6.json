@@ -1,0 +1,108 @@
+{
+  "dataList": [
+    {
+      "id": 97105601,
+      "title": "La Manchaland Karnavalı",
+      "eventDesc": "Farkına bile varmadan kendimizi kolayca böyle bir karmaşanın ortasında bulabiliriz.\n\nAyrılmak bir seçenek ama... aceleci bir geri çekilme, henüz şırıngaya dokunma fırsatı bulamamış diğer Bloodfiend'lerin dikkatini çekme riskini doğurur.\n\nBüyük çaplı bir çatışmaya girmek genelde pek akıllıca değildir... Belki bir şekilde bizi bu durumdan çıkarabilecek bir Sinner vardır?",
+      "prevDesc": "",
+      "behaveDesc": "Bu kargaşayı kim yatıştırabilir?",
+      "successDesc": [
+        "{0} öne doğru yürüyüp büyük kalabalığın kenarındaki Bloodfiend'lerden birine yaklaşır ve omzuna dokunur.\n\n\"...!\"\n\nBloodfiend'ler hemen arkalarını dönüp ona doğru atılmaya başlar, ancak {0} yüksek sesle bir şeyler haykırdığında hepsi olduğu yerde donup kalır.\n\n\"Aaaah, aaaaaaaaahhh!!!\"\n\nBirkaç söz daha söylendi ama çığlık denizinin içinde boğuldukları için hiçbirini tam olarak duyamadık.\n\nÇok geçmeden dehşete kapılan Bloodfiend'ler olay yerinden hızla uzaklaştı. Geriye yalnızca kan damlası şeklinde, sertleşmiş bir şey kaldı. Belki de şırıngadaki sıvı katılaşmıştır."
+      ],
+      "failureDesc": [
+        "Onlara kanımızı veremeyiz... zaten bunun için bir sebebimiz de yok.\nHmm, belki de—\n\n\"Sen de kimsin be?! Çekil yolumdan!\"\n\nBiz orada öylece bakınıp düşünürken, {0}'ın tam dibine kadar sokulan Bloodfiend'ler onu yere iter.\n\n... İşler çığırından çıkmadan önce gerçekten buradan gitmeliyiz. Yani, zaten olduğundan daha da fazla çığırından çıkmadan."
+      ]
+    },
+    {
+      "id": 97105701,
+      "title": "Atlıkarınca",
+      "eventDesc": "Yakından bakıldığında atlıkarınca, bu tür şeylerin normalde döndüğünden çok daha hızlı dönüyor gibi görünüyor.\n\n\"... İçeride bir şey var gibidir.\"\n\nSinner'ın parmağının işaret ettiği yere bakıyorum ve içeriden garip bir ışığın yayıldığını görüyorum.",
+      "prevDesc": "",
+      "behaveDesc": "Cesaretini kim gösterecek?",
+      "successDesc": [
+        "{0} bir şekilde atlıkarıncadaki atlardan birine tutunmayı başarır. Bir yerlerden—belki de gizli bir hoparlörden—neşeli, heyecanlı bir ses gürler.\n\n\"Teb-rikler! Böylesine harika ve başarılı bir cesaret gösterisine en yaraşır ödülünüzü alın!\"\n\nBununla birlikte atlıkarınca yavaşlar ve tamamen durur.\n\n{0} atlıkarıncadan inip bize içeride ne olduğunu gösterir."
+      ],
+      "failureDesc": [
+        "\"İ-iyi misin?!\"\n\n... Atlıkarınca çok hızlı dönüyordu.\n\n{0}, çılgınca dönen atlıkarıncada bir fırsat kolladıktan sonra üzerine atlar... ancak plastik bir atın çarpmasıyla anında yere savrulur.\n\nİyi olup olmadığına bakmak için hızla {0}'ın yanına koşarım. Başımı kaldırıp baktığımda, atlıkarınca çoktan bir serap gibi kaybolmuştur."
+      ]
+    },
+    {
+      "id": 97105801,
+      "title": "Geçmiş Bir Günün Kırılmış Uyku Tulumu",
+      "eventDesc": "Abnormality'ye doğru yürüdük. Umutsuzca nefes alma çabaları, bilinmeyen bir gazın yüksek sesli nefes alıp verme gürültüsünün altında kalıyordu.\n\nSinner'lar gazı soluduklarında, bunun zihinlerini açtığı hakkında kendi aralarında mırıldanmaya başladılar.\n\n\"Güzel, biraz şurada oturup şu Abnormality'nin nimetlerinden faydalanalım da—\"\n\nİnsan şeklinde karanlık bir siluet Abnormality'nin içinden fırladı.\n\"Nefesimi kesmeyin,\" demek istiyor gibiydi.",
+      "prevDesc": "",
+      "behaveDesc": "Silueti kim durduracak?",
+      "successDesc": [
+        "{0} bize gerçek bir zarar veremeden önce silueti hızla savuşturur, ancak artık o faydalı gazı üretmiyordur.\n\nSiluet tekrar Abnormality'nin içine çekildi. Yeniden saldırıya uğramadan bir an önce oradan ayrılmaya karar verdik.\n\n... Ama sanki o Abnormality'nin nefesi hâlâ bizimleymiş gibi hissediyoruz."
+      ],
+      "failureDesc": [
+        "{0} hızla öne atıldı ancak neredeyse biçimsiz olan siluete vurmayı başaramadı. Bu sırada {0} birden fazla yara aldı.\n\nSiluet tekrar Abnormality'nin içine çekildi. Yeniden saldırıya uğramadan bir an önce oradan ayrılmaya karar verdik.\n\n... Ama sanki o Abnormality'nin nefesi hâlâ bizimleymiş gibi hissediyoruz."
+      ]
+    },
+    {
+      "id": 97105901,
+      "title": "Kırılmış Dört Yüz Gül",
+      "eventDesc": "Dikenleri yakından daha da çirkin ve keskin.",
+      "prevDesc": "",
+      "behaveDesc": "Dikenini kim kıracak?",
+      "successDesc": [
+        "{0} güle gizlice yaklaştı ve silahını tek bir keskin hamleyle savurarak...\n\n... sapındaki dikenlerden birini temiz bir şekilde kesti. Geride kalan delikten parlak kırmızı kan fışkırıyor.\n\nEndişelerimize rağmen, az önce dikenlerinden birini kesmiş olmamız onu pek rahatsız etmişe benzemiyor.\n\nRahatlamış bir şekilde uğursuz dikeni alıp olay yerinden ayrılıyoruz."
+      ],
+      "failureDesc": [
+        "{0} güle gizlice yaklaştı ve silahını tek bir keskin hamleyle savurdu...\n\n... ancak dikene vurmasına rağmen onu kesemedi. Hepimizin beklediğinden daha sağlamdı.\n\nHareketliliği fark eden gül, dikenli sapıyla Sinner'ı hemen bağladı.\n\nOndan sonra Sinner'ın başına neler geldiğini anlatmaya gerek olduğunu sanmıyorum."
+      ]
+    },
+    {
+      "id": 97106401,
+      "title": "Günlük Yaşam",
+      "prevDesc": "",
+      "eventDesc": "",
+      "behaveDesc": "Kim minder arayacak?",
+      "successDesc": [
+        "{0} ellerinde bir şey taşıyarak geri döndü.\n\nBu peluş bir minder.\n\n\"Onu kendimiz yakalamaya çalışmak yerine şu şeyin üzerine düşmesini sağlamaya çalışalım...\"\n\nDiğer Sinner'lar hızla hareket edip bölgedeki tüm tehlikeli nesneleri kaldırdılar.\n\nSonunda {0}, sivilin düşüşünü yumuşatmak için minderi tam olması gereken noktaya yerleştirdi.\n\n... Nihayetinde düşen sivil mindere nazikçe çarptı. Kulağa oldukça rahat geliyordu."
+      ],
+      "failureDesc": [
+        "{0} elinde bir şey taşıyarak geri döndü.\n\nBu peluş bir minder.\n\nAma...\n\n\"Hey, neyin var senin? Bu şey çok küçük!\"\n\nAncak birinin gövdesini örtecek kadar büyük.\n\n\"Ş-şey, düşüşünü yumuşatacak hiçbir şey olmamasından iyidir!\"\n\nHer halükârda dışarı çıkıp başka bir seçenek arayacak vaktimiz yoktu. Sinner'lar, düşüşü kendi bedenleriyle yumuşatmak için daire şeklinde durmaya karar verdiler.\n\n... Ve nihayetinde öyle de oldu.\n\nDarbenin şiddeti birkaç bedene dağıldı ve minik minder en azından kişinin sırtını korumayı başardı ama...\n\n... her şey bittiğinde Sinner'ların çoğu ya kırık kollarla ya da çatlamış omurgalarla sendeleyerek dolaşıyordu."
+      ]
+    },
+    {
+      "id": 97106501,
+      "title": "T Corp. Tahsildarı",
+      "prevDesc": "",
+      "eventDesc": "",
+      "behaveDesc": "Geçiş kartını kim gidip alacak?",
+      "successDesc": [
+        "\"Geçiş iznini buradan alabilirsiniz.\"\n\nResepsiyon görevlisinin talimatı üzerine {0}, geçiş belgesi formunu hiç sorgulamadan doldurdu.\n\n\"Lütfen buradaki ve şuradaki boşlukları da doldurun.\"\n\n{0} bu görevi yiğitçe yerine getirdi.\n\n\"Ve özel ziyaret amacınız için geçiş ücreti hemen burada yazıyor.\"\n\n\"Eee...\"\n\n{0} dehşet içinde bize bakar.\n\n\"Amaa, bu seferki Zaman Piyangosu talihlisi, sivillerin geçiş izinlerini ödemek için kazancını bağışladı. Ne cömert bir ruh ama.\"\n\n\"Şimdi, lütfen bu rozeti takın. Buradaki işiniz bittiğinde iade etmeyi unutmayın.\"\n\nTek bir Ahn bile ödemeden kendimize bir geçiş kartı edinebildik."
+      ],
+      "failureDesc": [
+        "Bir geçiş kartı almaya karar verdik ama kapı çoktan kapanmıştı.\n\n\"Zaman, Ahn'dan daha değerlidir. Bir dahaki sefere kapanış saatimizden önce gelin.\"\n\nResepsiyon masasında bizi yalnızca gelişigüzel karalanıp iliştirilmiş bir tabela karşıladı."
+      ]
+    },
+    {
+      "id": 97106601,
+      "title": "Yurodiviye",
+      "prevDesc": "",
+      "eventDesc": "",
+      "behaveDesc": "Buluşma tarifini kim okuyacak?",
+      "successDesc": [
+        "{0} posterdeki tarifi çözüp buluşma noktasına ulaşırken biz gizlenmeye devam ettik.\n\nBir süre sonra {0}, bir yabancıyla kısa bir sohbet etti ve ardından bir tür mekanik dişliye benzeyen bir şeyle yanımıza döndü."
+      ],
+      "failureDesc": [
+        "{0} posterdeki tarifi çözüp buluşma noktasına ulaşırken biz gizlenmeye devam ettik.\n\nAma...\n\n... kimse {0} ile buluşmaya gelmedi.\n\nTam o sırada arkamızdan atkılı bir grup insanın yaklaştığını hissettik.\n\n\"Adayların tek başına gelmesini istediğimizden oldukça eminim... Siz nesiniz böyle, T Corp.'un tazıları mı?\"\n\n... Görünüşe göre dövüş kaçınılmaz."
+      ]
+    },
+    {
+      "id": 97106701,
+      "title": "Yurodiviye",
+      "prevDesc": "",
+      "eventDesc": "",
+      "behaveDesc": "Onlara katılıyormuş gibi kim yapacak?",
+      "successDesc": [
+        "{0} öne doğru yürümeden önce bana başıyla işaret verir.\n\n\"Çok akıllıca bir karar! Beyninizi çıkarıp sizi saflarımıza katalım.\"\n\n\"Şimdi, zaman lüksümüz olmadığına göre şunu alın ve—\"\n\n{0} ellerindeki şeyi kapar ve büyük adımlarla bizim yanımıza doğru geri yürümeye başlar.\n\n\"... Ha?\"\n\n\"S-sözümüzü bitirmemize izin vermelisiniz! Siz...\"\n\n\"Aptal mısınız hepiniz?! Kandırıldık!\"\n\nArkamızdan gelen sesleri görmezden gelerek yolumuza devam ettik."
+      ],
+      "failureDesc": [
+        "{0} öne doğru yürümeden önce bana başıyla işaret verir.\n\nFarklı sesler yankılanmaya başlar.\n\n\"Dur bir dakika, onlara nasıl güveneceğiz?\"\n\n\"Hadi gidelim artık! Her önüne geleni öylece aramıza alacak değiliz...\"\n\n\"Üzgünüm; bu konuşmayı hiç yapmamışız gibi unutun. Görünüşe göre teklifimiz, kendi aramızda bile düzgün bir anlaşmaya varılmadan aceleyle yapılmış.\"\n\n{0} derdini anlatmaya devam eder ama...\n\n\"Eğer bizi unutmayacaksanız... zamanınızı almamız gerekebilir.\"\n\nBizi geride bırakmaya oldukça kararlı görünüyorlar; hiç tereddüt etmeden yanımızdan geçip giderler."
+      ]
+    }
+  ]
+}

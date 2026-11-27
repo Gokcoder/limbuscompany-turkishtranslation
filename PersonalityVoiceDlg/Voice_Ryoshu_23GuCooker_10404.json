@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10404_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Geldin mi? Atıştırmalık turta ister misin?"
+    },
+    {
+      "id": "lobby_morning_10404_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Ş.D. M.E.P. ile meşgulüm."
+    },
+    {
+      "id": "lobby_noon_10404_1",
+      "desc": "Öğle Selamı",
+      "dlg": "En yoğun saatler bunlar. Umarım malzememiz tükenmez…"
+    },
+    {
+      "id": "lobby_night_10404_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Kusura bakma, bugünlük turtalar tükendi. …Gerçi, el atarsan sana bir tane daha yapabilirim."
+    },
+    {
+      "id": "smalltalk_10404_1",
+      "desc": "Sohbet #1",
+      "dlg": "Dur. Daha… ileri girme. En önemli aşamanın ortasındayım."
+    },
+    {
+      "id": "smalltalk_10404_2",
+      "desc": "Sohbet #2",
+      "dlg": "Alışıldık tedarikçilerimin hepsinden malzeme akışı kesildiği için orijinal lezzeti birebir yakalayamasam da… denemekten geri durmam."
+    },
+    {
+      "id": "smalltalk_10404_3",
+      "desc": "Sohbet #3",
+      "dlg": "Gregor… Başşef koltuğuna göz dikip duruyor… Ha, ne komik."
+    },
+    {
+      "id": "smalltalk_10404_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Diğer o gülünç restoranlardan sıyrılmak için uğraşıyorum. İşte… gastronomi budur. Bir sanattır."
+    },
+    {
+      "id": "smalltalk_10404_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Lanet olsun, önümde dolanıp durmayı kes. Müdavimlerimden turta yapmak istemiyorum…\\n…Tsk, neden bu kadar taze görünmek zorundasın ki?"
+    },
+    {
+      "id": "neglect_10404_1",
+      "desc": "Boşta",
+      "dlg": "…Söyleyecek bir şeyin yoksa gidiyorum. ‘Sekiz Şef’ten biri olmak istiyorsam kaybedecek vaktim yok."
+    },
+    {
+      "id": "gacksung_10404_1",
+      "desc": "Uptie",
+      "dlg": "Sonunda Sekiz'e katılı— Mesele o değil mi? Tsk, o zaman pek ilgimi çekmiyor."
+    },
+    {
+      "id": "formation_10404_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Sana sıfırdan yemek nasıl yapılır göstereceğim."
+    },
+    {
+      "id": "battleentry_10404_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Güzel bir ziyafet bekliyorum."
+    },
+    {
+      "id": "battle_select_10404_1",
+      "desc": "Savaşta Seçildiğinde",
+      "dlg": "Gel-al siparişi mi verdin?"
+    },
+    {
+      "id": "battle_endcommand_10404_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Tadın nasıl olacak acaba?"
+    },
+    {
+      "id": "battle_enemy_break_10404_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Tüm kanını akıttığımdan emin olmalıyım."
+    },
+    {
+      "id": "battle_break_10404_1",
+      "desc": "Stagger Yedi",
+      "dlg": "Tch…"
+    },
+    {
+      "id": "battle_kill_10404_1",
+      "desc": "Düşman Öldürüldüğünde",
+      "dlg": "Hah, şimdi işe yarar görünüyorsun."
+    },
+    {
+      "id": "battle_dead_10404_1",
+      "desc": "Ölüm",
+      "dlg": "Hiç düşünmezdim… malzemeye dönüşeceğimi…"
+    },
+    {
+      "id": "choice_success_p_10404_1",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Hımm. Güzel tarifti."
+    },
+    {
+      "id": "choice_fail_n_10404_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Kahretsin, yanmış."
+    },
+    {
+      "id": "battle_clear_10404_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Bir sepet dolusu malzeme."
+    },
+    {
+      "id": "battle_clear_ex_10404_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Bunca malzemeyle… erkenden tükenme derdim kalmayacak."
+    },
+    {
+      "id": "battle_defeat_10404_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Tch… Sorun değil. Her zaman başka yerden malzeme bulabilirim."
+    }
+  ]
+}

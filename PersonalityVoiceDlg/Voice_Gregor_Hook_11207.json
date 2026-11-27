@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_11207_1",
+      "desc": "Identity Edinme",
+      "dlg": "Hooh... Evet, benim. Twinhook Korsanları'nın birinci zabiti. Ne oldu, imza mı istiyorsun?"
+    },
+    {
+      "id": "lobby_morning_11207_1",
+      "desc": "Sabah Selamlaması",
+      "dlg": "Hey~ Günaydın. Ah, muhabbeti sonraya bırakalım.\\nPekâlâ, millet! Rapor istiyorum! Şu bizim 'ek işler' ne durumda bakalım~?"
+    },
+    {
+      "id": "lobby_noon_11207_1",
+      "desc": "Öğle Selamlaması",
+      "dlg": "Öğle yemeği mi? Gemide hem de? Denizcinin hayatında öğle yemeği diye bir şey yoktur, dostum. Karnın kazınmaya başladığında yersin işte.\\nAma erzak deposundan bir şey aşırırsan... İşte o zaman direğe bağlanmayı hak edersin."
+    },
+    {
+      "id": "lobby_night_11207_1",
+      "desc": "Akşam Selamlaması",
+      "dlg": "Saat geç oluyor... Dışarıdan da içkinin çağrısını duyabiliyorum. Hook, seni alçak herif. Neredesin cehennemin dibinde? Biraz dışarı çıkmayı çok isterdim ama sorumluluklarım var."
+    },
+    {
+      "id": "smalltalk_11207_1",
+      "desc": "Sohbet #1",
+      "dlg": "Mermaid Parfümü pek kârlı bir iş değil. Bir kraken gibi kollarını dört bir yana uzatman lazım. İstihbarat, Whale yağı, hatta insanlar!"
+    },
+    {
+      "id": "smalltalk_11207_2",
+      "desc": "Sohbet #2",
+      "dlg": "Ne, çok fazla arı kovanına mı çomak sokuyoruz? Eh, korsan hayatı böyle işte. ... Hem, arkamızı kollayan birileri var."
+    },
+    {
+      "id": "smalltalk_11207_3",
+      "desc": "Sohbet #3",
+      "dlg": "Hey, bir dakika. Bir dakika. Rehine mi? Öyle demek biraz kaba kaçmıyor mu, ha? Sadece iş için... çok önemli misafirler ağırlıyoruz. Biz de biraz sert adam rolü kesiyoruz işte."
+    },
+    {
+      "id": "smalltalk_11207_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Hı-hı. Evet, evet. Bu bir tehdit. Bizimle gel, yoksa kafatasında nefes alacağın yeni bir delik açarım. Hayır, seni vurmayacağım. Mermiler pahalı, malum. Onun yerine... seni şuradaki kancamla tanıştırayım."
+    },
+    {
+      "id": "smalltalk_11207_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Hadi şimdi geç de şu yük konteynerinin içinde güzelce dinlen, tamam mı?\\nDur bakalım~ Cık cık! Niye titriyorsun? Seni o soğuk hava deposuna güzelce yerleştirdiğimizde bunun için bol bol vaktin olacak. Gücünü şimdiden harcama~"
+    },
+    {
+      "id": "neglect_11207_1",
+      "desc": "Bekleme",
+      "dlg": "Of~ Liman gemisinde böyle sıkıcı masa başı işler yapmak... Hook ile engin Lake'lerde yelken açıp hazineleri, gemileri yağmaladığımız günleri özletiyor..."
+    },
+    {
+      "id": "gacksung_11207_1",
+      "desc": "Uptie",
+      "dlg": "Birlikte çalışmak mı istiyorsun? Hmm~ Eh, olur. İş görürsün gibi. Pekâlâ, o zaman... bakalım bu işi yürütebilecek miyiz."
+    },
+    {
+      "id": "formation_11207_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Birinci zabit lazım mı?"
+    },
+    {
+      "id": "battleentry_11207_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "İyi, kendim hallederim."
+    },
+    {
+      "id": "battle_select_11207_1",
+      "desc": "Savaşta İncelenme",
+      "dlg": "Meşgulüm. Git adamlarımdan birinin başını ağrıt."
+    },
+    {
+      "id": "battle_endcommand_11207_1",
+      "desc": "Saldırı Başlatma",
+      "dlg": "Sana yeni bir nefes deliği açacağım."
+    },
+    {
+      "id": "battle_enemy_break_11207_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Yırtık yelken gibi çırpınıyorsun, ha?"
+    },
+    {
+      "id": "battle_break_11207_1",
+      "desc": "Stagger Durumu",
+      "dlg": "Ne..."
+    },
+    {
+      "id": "battle_kill_11207_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Heh, bu da bir şey miydi."
+    },
+    {
+      "id": "battle_dead_11207_1",
+      "desc": "Ölüm",
+      "dlg": "B-böyle ölemem... M-Middle..."
+    },
+    {
+      "id": "choice_success_p_11207_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Heh, hazine sandığı açmaktan bile kolaydı."
+    },
+    {
+      "id": "choice_fail_n_11207_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Ne demiştim? Böyle işlerde pek iyi değilimdir."
+    },
+    {
+      "id": "battle_clear_11207_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Bir gün daha, kârlı bir iş daha. Şunlardan birkaçını misafirimiz olarak alalım."
+    },
+    {
+      "id": "battle_clear_ex_11207_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Eh, yerleri sildik onlarla. Bu da bizim... 'iş' için pek bir şey bırakmadı. Hm, cüzdanlarına bir bakalım bakalım neler varmış."
+    },
+    {
+      "id": "battle_defeat_11207_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Haah... Yüzlerinizi de isimlerinizi de aldım... Büyük Abla buraya geldiğinde işiniz bitti. Hepinizin."
+    }
+  ]
+}

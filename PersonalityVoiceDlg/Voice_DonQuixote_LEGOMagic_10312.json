@@ -1,0 +1,154 @@
+{
+  "dataList": [
+    {
+      "id": "get_10312_1",
+      "desc": "Identity Edinme",
+      "dlg": "Bakınız! İşte burada sevgi ve barışın koruyucularının destanları kayıtlıdır! Heh heh, doğrusu onlar da tıpkı biz Büyülü Kızlar gibiler!\n<color=#ff6baa>Oooh...! Demek Fixer'ların yaptığı iş buymuş, ha?</color>"
+    },
+    {
+      "id": "lobby_morning_10312_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Ahhh~ Sabahın bu denli erken saatleri, Büyülü Kızlar için pek çetin geçmektedir. Neden adaletsizler gecenin kör karanlığına bu kadar düşkün olur ki? Hal böyle olunca, daima uykusuz kalıyoruz..."
+    },
+    {
+      "id": "lobby_noon_10312_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Eyvahlar olsun! Görünüşe göre öğle yemeği vaktim çoktan gelip çatmış! Senin kahramanlık öykülerine öylesine dalmışım ki zamanın nasıl geçtiğini fark edememişim!\n<color=#ff6baa>Hey, dur biraz! Sana bundan bile heyecanlı bir hikâyem var. Hani şu Arcana tarafından pusuya düşürüldüğüm zaman var ya...</color>\nHm?! Bu, şey... d-doğrusu, o halde öykünü dinlemek için öğle yemeğinden feragat edeceğim!!!"
+    },
+    {
+      "id": "lobby_night_10312_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Vakit hayli geç oldu, lakin vazifem sürmektedir... Zira sorumluluğum ve aziz dostum olan Leydi Magical Girl, tam da bu saatte adalet dağıtmaya tenezzül buyurdu! Elbette bir çalışan olarak ona yardım etmek boynumun borcudur. Esneee... Nngh, yine de pek bir yorgun düşmüşüm..."
+    },
+    {
+      "id": "smalltalk_10312_1",
+      "desc": "Sohbet #1",
+      "dlg": "Huzur ve sükûnet ne güzel hasletlerdir, öyle değil mi? Böylesine akıl almaz dehşetlerin kol gezdiği bir yerde... Hm? Ah, doğrusu haklısın. Şu an kısa bir boş vakit yakaladığımız doğrudur. Ah, yoksa canın mı sıkılmakta? O halde sana bir çarem var! İşte karşında, Fixers Monthly'nin yeni sayısı!"
+    },
+    {
+      "id": "smalltalk_10312_2",
+      "desc": "Sohbet #2",
+      "dlg": "Doğrusunu söylemek gerekirse, ben... öhöm. Sana karşı kendimi hayli borçlu hissediyorum. Kulağıma çalındığına göre, Merkezi Komuta Ekibi Kaptanlığına terfi ve tayinimi, seni idare etmedeki başarıma borçluymuşum... Benim gözetimime verildiğinden beri tek bir kez bile muhafaza ihlali yapmadın, değil mi? Hmm... ah, yoksa benim hatırım için mi kendini dizginledin?!"
+    },
+    {
+      "id": "smalltalk_10312_3",
+      "desc": "Sohbet #3",
+      "dlg": "Hayır! Bizler, 'iyi' ile 'kötü' arasında keskin bir sınırın çekildiği ikili bir dünyada yaşamıyoruz! Hepimiz, her ikisinin de kırılgan ve karmaşık dengesinde var olan birer bileşimiz. Bu yüzden sana yalvarıyorum—böylesi kederli düşüncelere kapılma, zira kötülüğün varlığı senin değerinin yegâne ölçütü değildir."
+    },
+    {
+      "id": "smalltalk_10312_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "İkinci Uyarı... hm! Aşikâr! İşte şimdi onlara adaletin darbesini indirme vaktidir! Heyhat! Senin en lütufkâr armağanın olan bu toka ve E.G.O Gear ile... bu kaosa bir son verelim!"
+    },
+    {
+      "id": "smalltalk_10312_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Canım pahasına olsa bile... bu tesisin çalışanlarını ve City halkını koruyacağım! İşte! Arcana... Beats!"
+    },
+    {
+      "id": "neglect_10312_1",
+      "desc": "Boşta",
+      "dlg": "Hmm... bugün hiç uyarı yok, acep neden... hop! Aklımdan bile geçirmeyeyim... Hayır, hayır! Hadiselerin yokluğundan ötürü canımın sıkıldığına dair en ufak bir düşünceye kapılmadım, katiyen!!"
+    },
+    {
+      "id": "gacksung_10312_1",
+      "desc": "Uptie",
+      "dlg": "Kulak verin, cümleniz! Paniğe kapılmayı bırakın, zira ben buradayım! Uygun gördüğün her vazifeyi bana tevdi et: Abnormality ihlali bastırma, muhafaza birimi idaresi, aklını yitirmiş çalışanı zapt etme, her biri olur! Rica ederim beni çağır, zira şüphesiz ki pek faydam dokunacaktır!"
+    },
+    {
+      "id": "formation_10312_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Rica ederim, onu benim himayeme bırak!"
+    },
+    {
+      "id": "battleentry_10312_1",
+      "desc": "Aşamaya Giriş",
+      "dlg": "Sevgi ve Adalet namına~ İşte karşınızda Büyülü Kız!"
+    },
+    {
+      "id": "battle_select_10312_1",
+      "desc": "Savaşta İncelenme 1",
+      "dlg": "Hıh! Yardımıma ihtiyaç duyulan bir husus mu var?"
+    },
+    {
+      "id": "battle_select_hysteric_10312_1",
+      "desc": "Savaşta İncelenme 2",
+      "dlg": "Çık aklımdan..."
+    },
+    {
+      "id": "battle_endcommand_10312_1",
+      "desc": "Saldırı Başlangıcı 1",
+      "dlg": "Bu düşmanın çetin bir sınav olacağı aşikâr... müsaade benimdir!"
+    },
+    {
+      "id": "battle_endcommand_hysteric_10312_1",
+      "desc": "Saldırı Başlangıcı 2",
+      "dlg": "Eğer bir işe yarayacaksam..."
+    },
+    {
+      "id": "battle_enemy_break_10312_1",
+      "desc": "Düşman Stagger Oldu 1",
+      "dlg": "Heh heh, işten bile değil!"
+    },
+    {
+      "id": "battle_enemy_break_hysteric_10312_1",
+      "desc": "Düşman Stagger Oldu 2",
+      "dlg": "Arcana pislikleri..."
+    },
+    {
+      "id": "battle_break_10312_1",
+      "desc": "Stagger Oldu 1",
+      "dlg": "Ngh, bu olamaz..."
+    },
+    {
+      "id": "battle_break_hysteric_10312_1",
+      "desc": "Stagger Oldu 2",
+      "dlg": "Bedel ödeme vakti geldi mi...?"
+    },
+    {
+      "id": "battle_kill_10312_1",
+      "desc": "Düşman Alt Etme 1",
+      "dlg": "Bakınız, şer işte böyle temizlendi!"
+    },
+    {
+      "id": "battle_kill_hysteric_10312_1",
+      "desc": "Düşman Alt Etme 2",
+      "dlg": "Ha ha... artık barış hüküm sürecek, ve...?"
+    },
+    {
+      "id": "battle_dead_10312_1",
+      "desc": "Ölüm #1",
+      "dlg": "Ben... hepinizi... sonuna kadar... koruyacağıma yemin etmiştim..."
+    },
+    {
+      "id": "battle_dead_hysteric_10312_1",
+      "desc": "Ölüm #2",
+      "dlg": "Onları koruyamadım... tıpkı onun da başaramadığı gibi..."
+    },
+    {
+      "id": "choice_success_p_10312_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Hm! Kolaylıkla halledildi! Rica ederim, bir dahaki sefere de yardımıma güven!"
+    },
+    {
+      "id": "choice_fail_n_10312_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "... Başarısız oldum. Artık bana ihtiyacın kalmadı mı?"
+    },
+    {
+      "id": "battle_clear_10312_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Heh heh, adalet yerini buldu! Şimdi... derhal acele edip onun yanına dönmeli ve bu bastırma harekâtının en paaaarlak anlarını ona ballandıra ballandıra anlatmalıyım!"
+    },
+    {
+      "id": "battle_clear_ex_10312_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Zaferin ihtişamını ve onun içindeki dünyanın güzelliğini bilir misin? Bilmez misin? Hiç mühim değil! Zira tam şu anda, şu dakikada temaşa ettiğimiz şey... ta kendisidir."
+    },
+    {
+      "id": "battle_defeat_10312_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Demek... her şeyin varacağı nokta buymuş. Ben de tıpkı onlar gibiyim. Bastırmada başarısız oldum, işe yaramazın tek— Nngh, çık aklımdan... Şu sesler, durdurun şunu...!"
+    }
+  ]
+}

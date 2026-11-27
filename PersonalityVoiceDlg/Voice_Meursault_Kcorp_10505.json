@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10505_1",
+      "desc": "Identity Edinme",
+      "dlg": "Hm… Yeni görevleri sol tarafa bırakabilirsiniz— Ah, beni çağırmıştınız."
+    },
+    {
+      "id": "lobby_morning_10505_1",
+      "desc": "Sabah Selamı",
+      "dlg": "…Sabah… mı oldu? C’est étrange. İşten çıkış yaptığımı hatırlamıyorum."
+    },
+    {
+      "id": "lobby_noon_10505_1",
+      "desc": "Öğlen Selamı",
+      "dlg": "Müsaade edin… bir anlığına kestireyim. Siz… öğle yemeğinizi önce yiyebilirsiniz…"
+    },
+    {
+      "id": "lobby_night_10505_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Akşamlarım çoğunlukla dış görevlerle dolu oluyor. Ah, bugün daha önce dinlendim, o yüzden sorun yok."
+    },
+    {
+      "id": "smalltalk_10505_1",
+      "desc": "Sohbet #1",
+      "dlg": "Söylediğiniz işi hallettim. Şu anda dört kişiden aldığım görevler var, bu yüzden başka bir talebiniz varsa… Bunları bitirene kadar beklemesi gerekecek."
+    },
+    {
+      "id": "smalltalk_10505_2",
+      "desc": "Sohbet #2",
+      "dlg": "En son işten çıkış yapalı… epey zaman oldu. Ancak, bana emanet edilen iş bitmeden ayrılamam."
+    },
+    {
+      "id": "smalltalk_10505_3",
+      "desc": "Sohbet #3",
+      "dlg": "Bu içeceği… merak ediyorsunuz, anlıyorum. Hayır, tercihim değil. Yalnızca yorgunluğu hızlıca gidermek için elimdeki tek yöntem."
+    },
+    {
+      "id": "smalltalk_10505_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "İşlerimin bir kısmını… benim yerime mi yapacaksınız?\nAnlamıyorum. Bu görevler benim sorumluluğumda. Yükümü paylaşmanıza gerek yok."
+    },
+    {
+      "id": "smalltalk_10505_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "İş yükü her zaman bu kadar ağır değildi. Diğerleri işlerini bana bıraktığında, yalnızca üstesinden gelebileceğimi kanıtladım."
+    },
+    {
+      "id": "neglect_10505_1",
+      "desc": "Boşta",
+      "dlg": "……\n(Hafifçe horluyor)"
+    },
+    {
+      "id": "gacksung_10505_1",
+      "desc": "Uptie",
+      "dlg": "Hm. Bana zam yapıyorsunuz. Entendu. O hâlde izninizle, ilgilenmem gereken işler var…"
+    },
+    {
+      "id": "formation_10505_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Bana ihtiyacınız olduğunu görüyorum."
+    },
+    {
+      "id": "battleentry_10505_1",
+      "desc": "Aşamaya Giriş",
+      "dlg": "Dış göreve başlanıyor."
+    },
+    {
+      "id": "battle_select_10505_1",
+      "desc": "Savaşta Seçildiğinde",
+      "dlg": "Sanırım bir talebiniz var."
+    },
+    {
+      "id": "battle_endcommand_10505_1",
+      "desc": "Saldırı Başlatma",
+      "dlg": "Entendu, yapıyorum."
+    },
+    {
+      "id": "battle_enemy_break_10505_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Görev istikrarlı bir şekilde tamamlanmaya yaklaşıyor."
+    },
+    {
+      "id": "battle_break_10505_1",
+      "desc": "Stagger Durumunda",
+      "dlg": "Hıh."
+    },
+    {
+      "id": "battle_kill_10505_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Biri halledildi."
+    },
+    {
+      "id": "battle_dead_10505_1",
+      "desc": "Ölüm",
+      "dlg": "Ah… Müsaade edin… bir an dinleneyim…"
+    },
+    {
+      "id": "choice_success_p_10505_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Görünüşe göre… işten zamanında çıkabileceğim."
+    },
+    {
+      "id": "choice_fail_n_10505_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Bu da… fazla mesaiye kalacağımı kesinleştirdi."
+    },
+    {
+      "id": "battle_clear_10505_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Görev tamamlandı. Ofise dönüyorum."
+    },
+    {
+      "id": "battle_clear_ex_10505_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Görev tamamlandı. …Bugün eve gidebileceğimi söylüyorsunuz. Entendu. Ouf…"
+    },
+    {
+      "id": "battle_defeat_10505_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "İşler… karmaşıklaştı."
+    }
+  ]
+}

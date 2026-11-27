@@ -1,0 +1,120 @@
+{
+  "dataList": [
+    {
+      "id": "announcer_cheer_22_1",
+      "dlg": "- Aşağı inip onlara yardım edelim mi, Leydi Dulcinea?\n- Hayır, o sopalarla bana vurmalarına izin verme zilletine katlanamam.\n- Ooh... hakikaten, pek makul bir duruş."
+    },
+    {
+      "id": "announcer_cheer_22_2",
+      "dlg": "- ... Burada bir Bloodfiend avlama atraksiyonu olması biraz tuhaf.\n- Bu yalnızca Baba'nın merhametinin ve hoşgörü kapasitesinin bir göstergesidir.\n- Adını 'Baba'nın Hoşgörü Kapasitesinin Merhametli Gösterisi' olarak değiştirelim mi?\n- ... Ne saçma."
+    },
+    {
+      "id": "announcer_specialcheer_22_1",
+      "dlg": "- Vay, vay! Süre hâlâ işliyor! Bana şimdiden yorulduğunuzu söylemeyin sakın!\n- Zihnen yorgun düştüyseniz, beni ziyaret etmekten çekinmeyin."
+    },
+    {
+      "id": "announcer_specialcheer_22_2",
+      "dlg": "- Şunlara bakın, ne kadar da zarafetten yoksun bir şekilde iki yana sallanıyorlar.\n- Sanırım bu da buradan keyif almanın başka bir yolu olabilir—\n- Onlara bahane bulmayın. Bütün bunların uzaktan yakından eğlenceli olabilecek tek bir yanını bile göremiyorum."
+    },
+    {
+      "id": "announcer_enemy_break_22_1",
+      "dlg": "- COŞKU ZAMANI! EKSTRA puan kazanmak için şu baygın Bloodfiend'lere vurun!\n- Ey Berber... kuralları böylesine umursamazca esnetmek oyunun ömrü için pek sağlıklı olmasa gerek.\n- Böyle daha eğlenceli, dert etmeyin siz!"
+    },
+    {
+      "id": "announcer_ally_break_22_1",
+      "dlg": "- Eyvah! Arkadaşınız orada tehlikede!\n- Adının hakkını veren bir Fixer, yoldaşını öyle kolayca yüzüstü bırakmaz. Baba bize bu dersi defalarca kez öğretmiştir."
+    },
+    {
+      "id": "announcer_killenemy_22_1",
+      "dlg": "- Hey, oradaki! Öldüysen sahneden in!\n- Yaralandıysanız lütfen revire gidin ya da bir hemobar alın.\n- Pekâlâ, o zaman! Sıradaki Bloodfiend dalgası, sahnenin solundan giriş yapın!"
+    },
+    {
+      "id": "announcer_ally_dead_22_1",
+      "dlg": "- ... Bir misafirimiz yere yığıldı. Lütfen kendisini revire taşıyın.\n- Ama yapmayın ama... Çocuklar! Size onlara karşı nazik olun demiştim!"
+    },
+    {
+      "id": "announcer_enemy_adv_22_1",
+      "dlg": "- Pekâlâ. Oyun burada bitti o zaman.\n- Aman, Leydi Dulcinea! Çocuklar dinliyor! Böyle şeyler söyleyemezsiniz, hanımefendi!"
+    },
+    {
+      "id": "announcer_ally_adv_22_1",
+      "dlg": "- Benim Geçit Törenim, bu bedenen yorucu atraksiyondan çok daha tercih edilesi değil mi?\n- Hem insanların hem de Bloodfiend'lerin oynaşıp bedenlerini hareket ettirmekten keyif aldığını fark ettim."
+    },
+    {
+      "id": "announcer_danger_22_1",
+      "dlg": "- Tik-tak! Süre daralıyor millet! Bastırmaya devam!\n- Yine de fazla acele etmemenizi tavsiye etmeliyim."
+    },
+    {
+      "id": "announcer_enemy_specialskill_22_1",
+      "dlg": "- Bloodfiend'ler dehşet verici bir saldırı başlatmaya hazırlanıyor.\n- Olamaz! Bu kocaman, korkunç saldırıyı kıymetli misafirlerimizden başka kim durdurabilir ki?"
+    },
+    {
+      "id": "announcer_enemy_specialgimmick_22_1",
+      "dlg": "- ... Bu soru biraz fazla zor değil mi?\n- Baba, bu atraksiyonu yetişkinler için de daha keyifli kılmak adına soruların zorluğunu artırdı.\n- Haaah..."
+    },
+    {
+      "id": "announcer_advatk_physical_22_1",
+      "dlg": "- Anlaşılan durumu kavramışsınız.\n- Harika! Şapkalı Bloodfiend'ler sünger kılıçlara karşı zayıftır!"
+    },
+    {
+      "id": "announcer_disadvatk_physical_22_1",
+      "dlg": "- Aman Tanrım! O savuruş tamamen boşa gitti!\n- Girişin oradan duruma daha uygun başka bir silah denemeye ne dersiniz?"
+    },
+    {
+      "id": "announcer_advatk_attr_22_1",
+      "dlg": "- Ha? O elindeki su şişesi mi?\n- H-hey, u-ufaklık! Oyun alanlarımıza su şişesi sokmak yasak— AAAHHH!!!"
+    },
+    {
+      "id": "announcer_disadvatk_attr_22_1",
+      "dlg": "- Yaklaşan Bloodfiend'leri sarımsakla defetme vakti geldi.\n- Saçmalık. Aramızda gerçekten sarımsaktan korkan var mı?"
+    },
+    {
+      "id": "announcer_enemy_specialbuff_22_1",
+      "dlg": "- Ah... hemobarları beğenmiş olmalılar. Öfkeli Bloodfiend rolünü pek iyi oynuyorlar.\n- Gerçekten öfkeliler.\n- Hm? Öyle mi...?\n- Eh, hemobarlar iğrenç çünkü."
+    },
+    {
+      "id": "announcer_enemy_specialdebuff_22_1",
+      "dlg": "- Aman— şunu gördünüz mü? S-sanırım üstlerine su döktüler! ... Herkes nereye gitti? L-Leydi Dulcinea, beni bırakmayııın!!!"
+    },
+    {
+      "id": "announcer_ally_specialbuff_22_1",
+      "dlg": "- Ta-da! Hepinize sürpriz bir hediye!\n- Aha... kendi tasarımınız olan bir kıyafet.\n- Benim bu şık tasarımlarımı giyip eğlence alanlarına ve atraksiyonlara katılın!"
+    },
+    {
+      "id": "announcer_ally_specialdebuff_22_1",
+      "dlg": "- Ah, pek yakında sevgili misafirlerimizin başına korkunç bir imtihan gelecek.\n- Hey, Peder... bu bir 'imtihan' değil. Ceza zamanı! Su tabancalarından elinizden geldiğince kaçının, yoksa tavandan düşen toplara yakalanırsınız!"
+    },
+    {
+      "id": "announcer_enemy_destroy_22_1",
+      "dlg": "- Koldaki etikete isabet ettirenlere bonus puan.\n- Lütfen, çıkışın yanından özel ödülünüzü almayı unutmayın."
+    },
+    {
+      "id": "announcer_enemy_destroy_22_2",
+      "dlg": "- Özel ödülümüz... Haunted: Bloody Mary'ye ücretsiz giriş.\n- Artık kan paketi ödemek zorunda kalmadan o üüürpertici Haunted: Bloody Mary'nin tadını çıkarabilirsiniz! İyi eğlenceler!"
+    },
+    {
+      "id": "announcer_round_takebigdmg_22_1",
+      "dlg": "- Yorgun hissediyorsanız gidip dinlenmekten çekinmeyin.\n- Çıkış yolunu o nazik Bloodfiend'lerden birine sorabilirsiniz~"
+    },
+    {
+      "id": "announcer_round_takebigdmg_22_2",
+      "dlg": "- Arka soldan çıkın! Ve arka soldan geri dönün!\n- B-bu giriş kısmının anonsu. Buradan sonrası \"ön sağdan çıkın\" olacaktı..."
+    },
+    {
+      "id": "announcer_round_givebigdmg_22_1",
+      "dlg": "- B-bu biraz fazla sert olmuş olabi—\n- Ne vuruş ama! Stresinizin ve gerginliğinizin uçup gittiğini duyabiliyor musunuz?!"
+    },
+    {
+      "id": "announcer_round_givebigdmg_22_2",
+      "dlg": "- Leydi Dulcinea, az önce revire gitmek zorunda kalan o Bloodfiend sizce iyi midir?\n- Ufak bir morluk var ama iyi. ... O elindeki metal sopa mı?\n- ... Elbette hayır, hanımefendi! Sünger sopa o!"
+    },
+    {
+      "id": "announcer_multikillenemy_22_1",
+      "dlg": "- Ne performans ama! Pışt, Peder. Nasıl oluyor da hepsi iki vuruşta yere seriliyor?\n- Bir başka göz kamaştırıcı Fixer daha! ... Sanırım sahnede bir kaza yaşanmış olabilir.\n- ... Eğer böyle alelade bir şekilde yere düşeceklerse, gidip şekerleme yapsalar daha iyi."
+    },
+    {
+      "id": "announcer_equip_22_1",
+      "dlg": "- Ufaklıkların bu anı dört gözle beklediğini biliyorum~!\n- ... \"Bugün Bu Bölgenin Fixer'ı Benim\" zamanı.\n- Atraksiyon başlamak üzere. Lütfen düzenli bir şekilde sırayla giriş yapın."
+    }
+  ]
+}

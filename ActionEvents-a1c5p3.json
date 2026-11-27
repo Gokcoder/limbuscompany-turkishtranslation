@@ -1,0 +1,79 @@
+{
+  "dataList": [
+    {
+      "id": 10501,
+      "name": "Tekneyi Kontrol Etmek",
+      "subDesc": "",
+      "desc": "Yelken açtıktan hemen sonra...\n\n\"Vay!\"\n\n... Geminin altında bir şeyin sarsıldığını duymaya başladık.\n\n\"O da ne...?\"\n\n\"Doğrusu, gemimizin altında tırmalayan bir düşman olabilir!\"\n\n\"... Evet, bu hiç hayra alamet değil. Gidip bakmalıyız.\"\n\nNe yapacağız?",
+      "options": [
+        {
+          "message": "Geminin altını kontrol et.",
+          "messageDesc": "Ishmael 10 SP kazanır. Bir sonraki seçime geçilir.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Bunu yaparsak ne olacağını bilmiyoruz. Olduğumuz yerde kalalım.",
+          "messageDesc": "Ishmael 10 SP kaybeder. %50 ihtimalle Savaş Karşılaşması gerçekleşir. Zafer durumunda bir E.G.O Gift kazanılır.",
+          "result": [
+            "\"Bunu görmezden mi geleceksin? Ne halt...\"\n\nSinirlenen Sinner bir şey söylemek üzereydi... ama kendini durdurdu. Belki de çabalamaya değmeyeceğini düşünmüştür.\n\n\"... Tırmalama sesleri giderek artıyor.\"\n\nGerçi bu sıradan bir gemi değil... bu yüzden belki de arada sırada böyle tırmalama sesleri çıkarıyordur.\n\n\"... Durdu.\"\n\n\"Bazen hiçbir şey yapmamak da bir çözüm olabilir gerçekten.\"\n\nBirkaç dakika sonra tırmalama sesleri kesildi.\n\n... Sanırım sesi çıkaran tekne değildi. Şanslıydık.",
+            "\"Bunu görmezden mi geleceksin? Ne halt...\"\n\nSinirlenen Sinner bir şey söylemek üzereydi... ama kendini durdurdu. Belki de çabalamaya değmeyeceğini düşünmüştür.\n\n\"... Tırmalama sesleri giderek artıyor.\"\n\nGerçi bu sıradan bir gemi değil... bu yüzden belki de arada sırada böyle tırmalama sesleri çıkarıyordur.\n\nEğer çıkarmıyorsa...\n\n\"Durun, bu bana bir şeyi hatırlattı. Korsan gemileri...\"\n\n\"Sanırım o dikenler bunun içindi.\"\n\nTırmalama sesleri giderek şiddetlenir, ta ki geminin yan tarafına doğru kayana kadar. Çok geçmeden, tırmalama seslerinin kaynağı kendini gösterir.\n\n... Denizkızları.\n\n\"Lanet olsun, kontrol etmeliydik.\"\n\nBuna söyleyecek bir sözüm yoktu.\n\nSavaşmak zorundaydık."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10504,
+      "name": "Atardamar",
+      "subDesc": "",
+      "desc": "Ahab'ın bahsettiği atardamar bu olmalı. Şu şeyi kesip açtığımızda... kalbin merkezine giden yolumuz açılacak.",
+      "options": [
+        {
+          "message": "Atardamarı kesip aç.",
+          "messageDesc": "Bir sonraki seçime geçilir",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10505,
+      "name": "Erzak Sandıkları",
+      "subDesc": "",
+      "desc": "\"Şu... tahta bir sandık mı?\"\n\nSinner'lar gelişigüzel atılmış bir sandık yığını buldu.\n\n\"Görünüşlerinden, bunların erzak sandığı olarak kullanılmak üzere hazırlandığı çıkarılabilir.\"\n\nBazı kutuların üzerinde Twinhook Korsanları'nın logosu çizili. Bazılarında ise Before Ekibi'nin logosu var.\n\nBalina bu sandıkları da yutmuş olmalı.\n\n\"Bunlardan bir kısmını erzakımız olarak temin etmek akıllıca olacaktır!\"\n\nDoğru. Kalbe ulaştığımızda ne olacağını bilmiyoruz.\n\nNe olur ne olmaz diye birkaçını almalı mıyız?",
+      "options": [
+        {
+          "message": "Erzak sandıklarını karıştır.",
+          "messageDesc": "Bir sonraki seçime geçilir.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Ayrıl.",
+          "messageDesc": "Hiçbir şey olmadı.",
+          "result": [
+            "Bunun gibi şüpheli eşyaları kurcalamaktan asla iyi bir şey çıkmaz.\n\nOdayı olduğu gibi bıraktık."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 810601,
+      "name": "Ahab",
+      "subDesc": "",
+      "desc": "\"Başarısız oldum.\"\n\n\"<...!>\"\n\nBu bir illüzyon mu? Yoksa... o da mı Ishmael?\n\nKaptan'ın arkasında, o solgun zarla kaplı bir Ishmael silueti belirir.\n\n\"Hiçbir şeyi çözemedim. Her şeyde başarısız oldum.\"\n\n\"Tek başarabildiğim hayatta kalmaktı. Acınası bir şekilde, bir sefil gibi. Sevgili dostumun tabutuna tutunarak.\"\n\nKaptan çılgınca kahkaha atar. \"Elbette, Ishmael! Kimseyi kurtaramadın! Ne mürettebatını! Ne dostunu! Hiç kimseyi!\"\n\n\"Ve yine pes edeceksin. Çünkü korkuyorsun! Daha başlamadan pes edeceksin!\"\n\nSinner'lar huzursuzlanmaya başlar.\n\n\"Şu lanet olasıca...!\"\n\n\"Onu dinleme, Ishmael! N-ne saçmaladığını bilmiyor o!\"\n\n\"<......>\"\n\nYönetici sessizliğini korur.\n\nSonra konuşur.",
+      "options": [
+        {
+          "message": "O, Ishmael değil.",
+          "messageDesc": "Bir sonraki seçime geçilir.",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    }
+  ]
+}

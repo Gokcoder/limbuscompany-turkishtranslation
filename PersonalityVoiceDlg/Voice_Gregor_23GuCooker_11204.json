@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_11204_1",
+      "desc": "Identity Edinme",
+      "dlg": "Bana getirecek güzel bir etin var mı…?"
+    },
+    {
+      "id": "lobby_morning_11204_1",
+      "desc": "Sabah Karşılaması",
+      "dlg": "Dükkân sabahları açık değil. …Malzemeleri çuvalladığım vakit o."
+    },
+    {
+      "id": "lobby_noon_11204_1",
+      "desc": "Öğle Karşılaması",
+      "dlg": "Ryōshū dükkânın arkasında. …Oraya kafanı uzatmak istemezsin. Kesme tahtasında kıyılan sen olabilirsin, anladın mı?"
+    },
+    {
+      "id": "lobby_night_11204_1",
+      "desc": "Akşam Karşılaması",
+      "dlg": "…Bu saatte ön tarafta oyalanma. Az kalsın seni potansiyel bir malzeme sanacaktım…"
+    },
+    {
+      "id": "smalltalk_11204_1",
+      "desc": "Sohbet #1",
+      "dlg": "Tazesini bulmak zor oluyor…"
+    },
+    {
+      "id": "smalltalk_11204_2",
+      "desc": "Sohbet #2",
+      "dlg": "Cidden mi, turtalarımızı denemedin mi…? Müşteriler tadına doyamıyor… Haha."
+    },
+    {
+      "id": "smalltalk_11204_3",
+      "desc": "Sohbet #3",
+      "dlg": "Yemek yaparken sigarayı ağzımdan çıkarmalıymışım…? Yemeğe öyle bir tat katan başka baharat yok ki, ne diyorsun sen…?"
+    },
+    {
+      "id": "smalltalk_11204_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "El turtaları… Gerçekten özledim onları. Her zamanki tedarikçilerimizin mahsulünden yapılmayınca aynı tadı vermiyor işte…"
+    },
+    {
+      "id": "smalltalk_11204_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Ne zaman taviz vereceğini de bilmek lazım… Kız şu “lezzet sanatı” konusunda fazla inatçı, suçu hep malzemelere atıyor."
+    },
+    {
+      "id": "neglect_11204_1",
+      "desc": "Boşta",
+      "dlg": "Mmgh… Mekanik kolum yine ağrıyor… Eski koluma ne mi oldu? Eh, sence ne olmuş olabilir? Buralarda taze ve sulu bir uzuv başka nereye gider ki?"
+    },
+    {
+      "id": "gacksung_11204_1",
+      "desc": "Uptie",
+      "dlg": "Ben mi…? Ha, buradaki gerçek şefin kim olduğunu biliyorsun demek, ha…?"
+    },
+    {
+      "id": "formation_11204_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Yeni bir tedarikçi aramaya mı çıkıyoruz?"
+    },
+    {
+      "id": "battleentry_11204_1",
+      "desc": "Aşama Girişi",
+      "dlg": "Umarım taze bir şeyler düşer."
+    },
+    {
+      "id": "battle_select_11204_1",
+      "desc": "Savaşta Görüntülenme",
+      "dlg": "Of, ödümü kopardın! Az kalsın sana savuruyordum."
+    },
+    {
+      "id": "battle_endcommand_11204_1",
+      "desc": "Saldırı Başlatma",
+      "dlg": "Doğrama vakti!"
+    },
+    {
+      "id": "battle_enemy_break_11204_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Buraya bir kesik~ Şuraya bir satır~"
+    },
+    {
+      "id": "battle_break_11204_1",
+      "desc": "Stagger Olma",
+      "dlg": "Uh…"
+    },
+    {
+      "id": "battle_kill_11204_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Oh! Kuşbaşı oldu hepsi~"
+    },
+    {
+      "id": "battle_dead_11204_1",
+      "desc": "Ölüm",
+      "dlg": "Ah… Tüh…"
+    },
+    {
+      "id": "choice_success_p_11204_1",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Şu, değil mi?"
+    },
+    {
+      "id": "choice_fail_n_11204_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Mmh… O kısım bozulmuş muydu?"
+    },
+    {
+      "id": "battle_clear_11204_1",
+      "desc": "Zafer Narası",
+      "dlg": "Hiç fena hasılat değil."
+    },
+    {
+      "id": "battle_clear_ex_11204_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Of… Biraz fazla mı kaçtı ne? Bunu geri sürüklemek bayağı sürecek…"
+    },
+    {
+      "id": "battle_defeat_11204_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Ugh… Zaten eti bozuktur onun."
+    }
+  ]
+}

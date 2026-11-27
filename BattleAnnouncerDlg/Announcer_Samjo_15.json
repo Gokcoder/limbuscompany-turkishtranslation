@@ -1,0 +1,120 @@
+{
+  "dataList": [
+    {
+      "id": "announcer_cheer_15_1",
+      "dlg": "Sizlerin de gayet iyi bildiği üzere duygusal destek sağlama konusunda pek yetenekli değilim. Hızlı bir çözüm, tatlı ama içi boş teselli sözlerine her zaman yeğdir, öyle değil mi?"
+    },
+    {
+      "id": "announcer_cheer_15_2",
+      "dlg": "Şef Dongrang'ın emri üzerine gelirken birkaç motivasyon turtası aldım ama sizin bunları tüketebilecek bir durumda olduğunuzu sanmıyorum. Lütfen benim yerime yiyormuşum gibi tadını çıkarın. (ham)"
+    },
+    {
+      "id": "announcer_specialcheer_15_1",
+      "dlg": "Soru. Çalışanlarınızın kritik bir durumda olduğunu görüyorum. Onlara yenilenme ampulü enjekte etmeyi planlıyor musunuz?"
+    },
+    {
+      "id": "announcer_specialcheer_15_2",
+      "dlg": "Kendi çalışanlarınıza daha yakından bakma vakti geldi. Hepsi biraz sersemlemiş görünüyor, öyle değil mi?"
+    },
+    {
+      "id": "announcer_enemy_break_15_1",
+      "dlg": "Dengesi bozulmuş bir düşman var. Alnına hafifçe vurarak onu kolayca yere serebilirsiniz."
+    },
+    {
+      "id": "announcer_ally_break_15_1",
+      "dlg": "Uyarı. Bazı çalışanlar oldukça perişan görünüyor. Ha, bu arada yenilenme ampulü koleksiyonumuzda size %30 indirim sağlamaya gayet gönüllüyüm."
+    },
+    {
+      "id": "announcer_killenemy_15_1",
+      "dlg": "Düşman etkisiz hale getirildi. Şef Dongrang bunu görmeliydi... Dövüşme konusunda hiç yeteneğim olmadığı için benimle hep dalga geçerdi."
+    },
+    {
+      "id": "announcer_ally_dead_15_1",
+      "dlg": "Aman Tanrım. Bir çalışan tamamen ölmüş. Şirket politikamız gereği, merhum için iki saatlik bir saygı duruşunda bulunacağız."
+    },
+    {
+      "id": "announcer_enemy_adv_15_1",
+      "dlg": "Düşman üstünlüğü ele geçirdi... ama endişelenmeye gerek yok. Bize Ayın Departmanı ödülünü nasıl kazandırdığımı size göstereceğim."
+    },
+    {
+      "id": "announcer_ally_adv_15_1",
+      "dlg": "Çalışanlar avantajlı konumda. Ha, Şef Dongrang az önce bu savaşı kusursuz bir şekilde kazanırsak hepimizi lüks bir ekip yemeğine çıkaracağını söyledi. Doğrudan S Corp.'tan ithal edilmiş birinci sınıf sığır eti olacakmış."
+    },
+    {
+      "id": "announcer_danger_15_1",
+      "dlg": "Evet, müttefiklerinizden biri (çiğneme sesleri) neredeyse ölmek üzere. (daha fazla çiğneme sesi). Mm... Acı biberli marullu köri aromalı turta kesinlikle en iyi lezzet profiline sahip."
+    },
+    {
+      "id": "announcer_enemy_specialskill_15_1",
+      "dlg": "Düşman bize falsolu bir top atmaya hazırlanıyor. Çalışanları bunu bir sayı vuruşuna çevirebilmeleri için hazırlamaya ne dersiniz?"
+    },
+    {
+      "id": "announcer_enemy_specialgimmick_15_1",
+      "dlg": "Düşmanlar tuhaf bir taktik deniyor. Şahsen bu tür ikiyüzlü yöntemlerden nefret ederim. Bir dövüş adil ve dürüst olmalı, siz de katılmıyor musunuz?"
+    },
+    {
+      "id": "announcer_advatk_physical_15_1",
+      "dlg": "Etkileyici bir vuruş. Büyük bir City beyzbol oyuncusu olsaydım, sanırım bir sayı vuruşu yapmak tam olarak böyle hissettirirdi."
+    },
+    {
+      "id": "announcer_disadvatk_physical_15_1",
+      "dlg": "O saldırı, düşmanın zayıf olduğu saldırı türüyle uyuşmadı. Bir benzetme yapmam gerekirse, stratejinizi dibi görünmeyen derin bir havuza balıklama atlamaya benzetirdim."
+    },
+    {
+      "id": "announcer_advatk_attr_15_1",
+      "dlg": "Oldukça etkili bir saldırı. Emirlerimin kusursuz bir şekilde yerine getirildiğini görüyorum."
+    },
+    {
+      "id": "announcer_disadvatk_attr_15_1",
+      "dlg": "İtiraz etmeme izin verin. Saldırınız tamamen etkisizdi. Görünüşe göre bir saniyeliğine bile gözümü ayırdığımda olan bu..."
+    },
+    {
+      "id": "announcer_enemy_specialbuff_15_1",
+      "dlg": "Düşmanı güçlendiren bir şey var. Ancak şunu unutmayın: her tehlikenin içinde bulunmayı bekleyen bir fırsat vardır. 43 farklı şirketin belge elemesinden geçerken kullandığım söz budur."
+    },
+    {
+      "id": "announcer_enemy_specialdebuff_15_1",
+      "dlg": "Düşman dezavantajlı durumda. Onları sırtından bıçaklamak için mükemmel bir zaman."
+    },
+    {
+      "id": "announcer_ally_specialbuff_15_1",
+      "dlg": "Artık hepiniz olumlu bir etkinin altındasınız. Yani, benim sayemde değil ama... yine de tadını çıkarın lütfen."
+    },
+    {
+      "id": "announcer_ally_specialdebuff_15_1",
+      "dlg": "Artık hepiniz olumsuz bir etkinin altındasınız. Gardınızı yüksek tutun, yoksa tamamen silinip gitmeye hazır olun."
+    },
+    {
+      "id": "announcer_enemy_destroy_15_1",
+      "dlg": "Bir parçayı yok ettiniz. Düşman şu an bagetsiz kızarmış tavuğa döndü diyebilirim. Bundan daha kötüsü olamaz herhalde, değil mi?"
+    },
+    {
+      "id": "announcer_enemy_destroy_15_2",
+      "dlg": "Düşmanlarınızdan birinin kırık bir parçası var. Saldırılarınızı oraya odaklayın."
+    },
+    {
+      "id": "announcer_round_takebigdmg_15_1",
+      "dlg": "Çalışanların birkaçı yaralandı. Bu savaştan sonra onlara biraz besin takviyesi dağıtmaya ne dersiniz?"
+    },
+    {
+      "id": "announcer_round_takebigdmg_15_2",
+      "dlg": "Bir çalışan... oldukça stres altında. İşte morallerini yükseltmek için hızlı bir yöntem: bu dövüş biter bitmez onları istedikleri zaman kullanabilecekleri ücretli izinle ödüllendireceğinizi söyleyin. Her seferinde işe yarar."
+    },
+    {
+      "id": "announcer_round_givebigdmg_15_1",
+      "dlg": "Düşman ağır yaralı. Mikrofonun başında işinin ehli birinin olmasının ekibinizin performansına katkı sağladığı açık. Ah, teşekkür etmenize gerek yok."
+    },
+    {
+      "id": "announcer_round_givebigdmg_15_2",
+      "dlg": "Güzel. Bu tempoyla devam edelim. Yılın Departmanı kupası neredeyse bizim; üstlerim beni izliyor olacak."
+    },
+    {
+      "id": "announcer_multikillenemy_15_1",
+      "dlg": "Çalışanlardan biri muazzam bir performans sergiledi. Ancak bu performansın %85'i benim yardımıma atfedilebilir. Bu bir övünme değil; gerçeklere dayalı istatistiksel bir sonuçtur."
+    },
+    {
+      "id": "announcer_equip_15_1",
+      "dlg": "Memnun oldum. Gıda Kaynakları Geliştirme Departmanı Araştırma Merkezi'nden Samjo. Bir K Corp. ayıklama görevine yardımcı olmak üzere görevlendirildim. Umarım görsel-işitsel desteğim size faydalı olur."
+    }
+  ]
+}

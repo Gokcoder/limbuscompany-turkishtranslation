@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10502_1",
+      "desc": "Identity Edinimi",
+      "dlg": "İhtiyacınız olan şey ateşse, onu sağlayacağım."
+    },
+    {
+      "id": "lobby_morning_10502_1",
+      "desc": "Sabah Selamlaması",
+      "dlg": "Uyanma vakti geldiği için gözlerim açıldı. Ne kadar erken kalktığıma şaşırmanıza gerek yok."
+    },
+    {
+      "id": "lobby_noon_10502_1",
+      "desc": "Öğle Selamlaması",
+      "dlg": "Boş zamanlarımda diğerlerinin eğitimine yardım ediyorum. Başlangıçta bunu yalnızca bir kişi için yapıyordum, ancak zamanla düzenli bir rutine dönüştü."
+    },
+    {
+      "id": "lobby_night_10502_1",
+      "desc": "Akşam Selamlaması",
+      "dlg": "Karanlıktan hoşlanmıyorsanız çevrenizi aydınlatabilirim. 6. Kısım'daki en parlak ateş benimkidir."
+    },
+    {
+      "id": "smalltalk_10502_1",
+      "desc": "Sohbet #1",
+      "dlg": "İşler yolunda gitmiyorsa… sorunu dikkatlice inceleyerek başlarsınız."
+    },
+    {
+      "id": "smalltalk_10502_2",
+      "desc": "Sohbet #2",
+      "dlg": "Diğerleri sıkça az konuşmamı boğucu olarak değerlendiriyor. Bu olumsuz bir etken olmadığı için, bunu düzeltmek adına aktif bir çaba sarf etmiyorum."
+    },
+    {
+      "id": "smalltalk_10502_3",
+      "desc": "Sohbet #3",
+      "dlg": "Vakti geldiği için buraya geldim ve sizinle tanıştım… Benzer şekilde, doğru zaman geldiğinde Golden Bough'u da bulacağız."
+    },
+    {
+      "id": "smalltalk_10502_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Şimdiye kadarki yöneticilik deneyiminize bakılırsa, sizin seviyenizdeki biri kolaylıkla bir alev oluşturabilmelidir. Eğer isterseniz…"
+    },
+    {
+      "id": "smalltalk_10502_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Hafıza kaybınızın dikkatinizi fazla dağıtmasına izin vermeyin. İyileşme anının kendiliğinden geleceğinden eminim."
+    },
+    {
+      "id": "neglect_10502_1",
+      "desc": "Boşta",
+      "dlg": "Acil olarak ihtiyaç duyuluyorsanız beni bırakabilirsiniz."
+    },
+    {
+      "id": "gacksung_10502_1",
+      "desc": "Uptie İşlemi",
+      "dlg": "Daha keskin bir alev olmak için çabalayacağım."
+    },
+    {
+      "id": "formation_10502_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Arzuladığınız şey bir ateşse."
+    },
+    {
+      "id": "battleentry_10502_1",
+      "desc": "Aşamaya Giriş",
+      "dlg": "Bu ateşime ihtiyacınız varsa."
+    },
+    {
+      "id": "battle_select_10502_1",
+      "desc": "Savaşta Seçilme",
+      "dlg": "İyi ilerlemiyor mu?"
+    },
+    {
+      "id": "battle_endcommand_10502_1",
+      "desc": "Saldırı Başlatma",
+      "dlg": "Ateşimi takip edin."
+    },
+    {
+      "id": "battle_enemy_break_10502_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "İyi gitmiş gibi görünüyor."
+    },
+    {
+      "id": "battle_break_10502_1",
+      "desc": "Stagger Durumu",
+      "dlg": "Nkh!"
+    },
+    {
+      "id": "battle_kill_10502_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Doğal bir sonuç."
+    },
+    {
+      "id": "battle_allydead_10502_1",
+      "desc": "Müttefik Ölümü",
+      "dlg": "Keşke ateş daha yoğun olsaydı…"
+    },
+    {
+      "id": "choice_success_p_10502_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Yolu gerektiği şekilde aydınlattım."
+    },
+    {
+      "id": "choice_fail_n_10502_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Ateşler ani rüzgârlara karşı hassastır."
+    },
+    {
+      "id": "battle_clear_10502_1",
+      "desc": "Zafer Sözü",
+      "dlg": "Nereye vuracağımı görebildim."
+    },
+    {
+      "id": "battle_clear_ex_10502_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Evet, az önce tutuşturmayı başardığım ateşten memnun kaldım."
+    },
+    {
+      "id": "battle_defeat_10502_1",
+      "desc": "Yenilgi Sözü",
+      "dlg": "Sorun değil. Problemi kavradım."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "dataList": [
+    {
+      "id": 971108,
+      "name": "Heishou Sonrası Seçim Gelişimi",
+      "desc": "Görevlerini tamamlayan Heishou'lar, Heishou-Xianren'den aldıkları Mao Bolus'larını dağıtıyor.\n\n\"Ya siz, kimsiniz? Buralarda sizi hiç görmemiştim...\"\n\n\"Belki de yeni katılan Hare'lerdir?\"\n\n\"... Kimliğinizi açıklayın.\"",
+      "options": [
+        {
+          "message": "Onlara Harestride'ı göster ve yeni olduğunu söyle.\n<size=75%><color=#a16a3b>\"Harestride\" E.G.O Gift'i ile açılan seçenek</color></size>",
+          "messageDesc": "Bir Rupture E.G.O Gift'i kazanmak için seç",
+          "result": [
+            "Heishou'lar Harestride'ı gördükten sonra Sinner'a bir Mao Bolus bırakıp yollarına devam etti."
+          ]
+        },
+        {
+          "message": "Başka bir yerdeki görevden dönen bir Hare olduğunu söyle.",
+          "messageDesc": "Bir Rupture E.G.O Gift'i kazanmak için Gluttony ve Pride Advantage kontrolü yap.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Sadece yoldan geçmekte olduğunu söyle.",
+          "messageDesc": "Özel bir etkisi yok",
+          "result": [
+            "Heishou'ların yanından umursamaz bir tavırla geçtik ve yara almadan uzaklaştık."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971109,
+      "name": "Tuhaf Derecede Tanıdık Müzik Seti",
+      "desc": "İlerideki yolu kapatan, hepsi de Büyük Göl'de gördüklerimizle aynı kıyafetleri giymiş bir grup Middle haydutu görüyoruz.\n\nDoğrudan aralarından geçmek bir çatışma riskini göze almak demek.\n\nEtrafımıza bakındığımızda, onlardan biraz uzakta tek başına duran bir müzik seti buluyoruz.\n\nBu haydutlar ne zaman ortaya çıksa arka planda çalan o gürültülü müziğin kaynağı bu mu?\n\nBelki de onu başka bir yere taşırsak müziğiyle haydutları yoldan uzaklaştırabiliriz.",
+      "options": [
+        {
+          "message": "Müzik Setini al.",
+          "messageDesc": "Gluttony Advantage kontrolü. Başarılı olursan bir Blunt E.G.O Gift'i kazanırsın.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Başka bir yoldan git.",
+          "messageDesc": "Özel bir etkisi yok",
+          "result": [
+            "Bu yoldan gidip bir çatışmayı göze almamız için hiçbir neden yok.\n\nSessizce yönümüzü değiştirdik ve başka bir patikadan ilerledik."
+          ]
+        }
+      ]
+    }
+  ]
+}

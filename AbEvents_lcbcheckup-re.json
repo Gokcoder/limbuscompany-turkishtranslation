@@ -1,0 +1,82 @@
+{
+  "dataList": [
+    {
+      "id": 97110001,
+      "title": "Ardor Blossom Moth Muhafaza İhlali",
+      "prevDesc": "",
+      "eventDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "{0}, araştırmacılara katıldı ve Ardor Blossom Moth'un hızla bastırılmasına yardım etti.\n\n\"Teşekkürler. Doğrusu, bu E.G.O teçhizatı hâlâ kalibrasyon aşamasında. Bastırma için kullanması biraz zahmetli...\"\n\n\"Müdahale etmeseydiniz çoğumuz ağır yaralanabilirdi. Yardımınız için gerçekten minnettarız.\"\n\nAraştırmacılar, hâlâ test edilmekte olan E.G.O teçhizatını \"küçük bir teşekkür nişanesi\" diyerek bize uzattı.\n\n\"Güvenin bana, işinize yarayacaktır. Ha, bir de teçhizatı deneyip sahada nasıl performans gösterdiğini bize bildirirseniz çok seviniriz.\""
+      ],
+      "failureDesc": [
+        "Göz açıp kapayıncaya kadar, {0} daha tepki bile veremeden Ardor Blossom Moth'un çırpınan kanatları araştırmacıları yuttu.\n\n... Ardından Abnormality, yavaşça yüzünü bize döndü."
+      ]
+    },
+    {
+      "id": 97110101,
+      "title": "Faelantern Muhafaza İhlali",
+      "prevDesc": "",
+      "eventDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "{0}, büyülenmiş insanları kendine getirmeyi ve kaçan Abnormality'nin izini güvenle sürüp onu bastırmayı fazlasıyla başarabilmeliydi.\n\n\"*iç çeker* Bu varlığın muhafazayı ilk ihlal edişi bile değil—elimizde ilgili tüm veriler var ama yine de geldiğimiz hale bakın.\"\n\n\"Müdahale etmeseydiniz çoğumuz ağır yaralanabilirdi. Yardımınız için gerçekten minnettarız.\"\n\nAraştırmacılar, hâlâ test edilmekte olan E.G.O teçhizatını \"küçük bir teşekkür nişanesi\" diyerek bize uzattı.\n\n\"Güvenin bana, işinize yarayacaktır. Ha, bir de teçhizatı deneyip sahada nasıl performans gösterdiğini bize bildirirseniz çok seviniriz.\""
+      ],
+      "failureDesc": [
+        "{0}, araştırmacıları bu etkiden kurtarmaya çalıştı ancak büyü fazla güçlüydü—kendilerine gelmediler.\n\nBelki de uygun E.G.O teçhizatı kuşanmadan koridorlarda dolaşmaları onları bu talihsiz sona sürüklemişti...\n\nSonunda elimizden gelen tek şey, kaçmayı akıl edemeyecek kadar büyülenmiş olan araştırmacıların Faelantern tarafından katledilişini izlemek oldu.\n\n... En azından Abnormality'yi köşeye sıkıştırmayı başardık. Onların anısına yapabileceğimiz en azından bunu bastırmak olur."
+      ]
+    },
+    {
+      "id": 97110302,
+      "title": "Seçim Sonrası Gelişme",
+      "prevDesc": "",
+      "eventDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "Hiç de kolay bir iş değildi ama {0} sonunda kapıyı kanırtarak açmayı başardı.\n\nBizi karşılayan manzara, kana bulanmış, umutsuz bir mücadelenin izleri ve parçalarıyla dolu bir odaydı.\n\n\"... Bu bir çalışan kimlik kartına benziyor.\"\n\nSinner'ın yerden aldığı küçük plastik karta daha yakından baktım.\n\nKan, kartın üzerinde öylesine kalın katmanlar halinde kurumuştu ki üzerindeki yüzü ve yazılı ismi seçemedim.\n\n... Şimdilik bunu yanımızda tutsak iyi olacak."
+      ],
+      "failureDesc": [
+        "\"Açılacağını sanmıştım...\"\n\n{0} epey bir süre uğraşsa da kapı yerinden bile oynamadı.\n\nBir noktada, içeride bizi neyin beklediğini bile bilmeden kapıyı zorlayarak gereğinden fazla vakit kaybettiğimizi fark ettim.\n\n... Sonunda {0}'ın çabası için sırtını hafifçe sıvazlayıp yolumuza devam etmeye karar verdim."
+      ]
+    },
+    {
+      "id": 1071101,
+      "title": "Ardor Blossom Moth Muhafaza İhlali",
+      "prevDesc": "",
+      "eventDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "{0}, araştırmacılara katıldı ve Ardor Blossom Moth'un hızla bastırılmasına yardım etti.\n\n\"Teşekkürler. Doğrusu, bu E.G.O teçhizatı hâlâ kalibrasyon aşamasında. Bastırma için kullanması biraz zahmetli...\"\n\n\"Müdahale etmeseydiniz çoğumuz ağır yaralanabilirdi. Yardımınız için gerçekten minnettarız.\"\n\nAraştırmacılar, hâlâ test edilmekte olan E.G.O teçhizatını \"küçük bir teşekkür nişanesi\" diyerek bize uzattı.\n\n\"Güvenin bana, işinize yarayacaktır. Ha, bir de teçhizatı deneyip sahada nasıl performans gösterdiğini bize bildirirseniz çok seviniriz.\""
+      ],
+      "failureDesc": [
+        "Göz açıp kapayıncaya kadar, {0} daha tepki bile veremeden Ardor Blossom Moth'un çırpınan kanatları araştırmacıları yuttu.\n\n... Ardından Abnormality, yavaşça yüzünü bize döndü."
+      ]
+    },
+    {
+      "id": 1071201,
+      "title": "Faelantern Muhafaza İhlali",
+      "prevDesc": "",
+      "eventDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "{0}, büyülenmiş insanları kendine getirmeyi ve kaçan Abnormality'nin izini güvenle sürüp onu bastırmayı fazlasıyla başarabilmeliydi.\n\n\"*iç çeker* Bu varlığın muhafazayı ilk ihlal edişi bile değil—elimizde ilgili tüm veriler var ama yine de geldiğimiz hale bakın.\"\n\n\"Müdahale etmeseydiniz çoğumuz ağır yaralanabilirdi. Yardımınız için gerçekten minnettarız.\"\n\nAraştırmacılar, hâlâ test edilmekte olan E.G.O teçhizatını \"küçük bir teşekkür nişanesi\" diyerek bize uzattı.\n\n\"Güvenin bana, işinize yarayacaktır. Ha, bir de teçhizatı deneyip sahada nasıl performans gösterdiğini bize bildirirseniz çok seviniriz.\""
+      ],
+      "failureDesc": [
+        "{0}, araştırmacıları bu etkiden kurtarmaya çalıştı ancak büyü fazla güçlüydü—kendilerine gelmediler.\n\nBelki de uygun E.G.O teçhizatı kuşanmadan koridorlarda dolaşmaları onları bu talihsiz sona sürüklemişti...\n\nSonunda elimizden gelen tek şey, kaçmayı akıl edemeyecek kadar büyülenmiş olan araştırmacıların Faelantern tarafından katledilişini izlemek oldu.\n\n... En azından Abnormality'yi köşeye sıkıştırmayı başardık. Onların anısına yapabileceğimiz en azından bunu bastırmak olur."
+      ]
+    },
+    {
+      "id": 1071402,
+      "title": "Seçim Sonrası Gelişme",
+      "prevDesc": "",
+      "eventDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "Hiç de kolay bir iş değildi ama {0} sonunda kapıyı kanırtarak açmayı başardı.\n\nBizi karşılayan manzara, kana bulanmış, umutsuz bir mücadelenin izleri ve parçalarıyla dolu bir odaydı.\n\n\"... Bu bir çalışan kimlik kartına benziyor.\"\n\nSinner'ın yerden aldığı küçük plastik karta daha yakından baktım.\n\nKan, kartın üzerinde öylesine kalın katmanlar halinde kurumuştu ki üzerindeki yüzü ve yazılı ismi seçemedim.\n\n... Şimdilik bunu yanımızda tutsak iyi olacak."
+      ],
+      "failureDesc": [
+        "\"Açılacağını sanmıştım...\"\n\n{0} epey bir süre uğraşsa da kapı yerinden bile oynamadı.\n\nBir noktada, içeride bizi neyin beklediğini bile bilmeden kapıyı zorlayarak gereğinden fazla vakit kaybettiğimizi fark ettim.\n\n... Sonunda {0}'ın çabası için sırtını hafifçe sıvazlayıp yolumuza devam etmeye karar verdim."
+      ]
+    }
+  ]
+}

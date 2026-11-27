@@ -1,0 +1,103 @@
+{
+  "dataList": [
+    {
+      "id": 10814,
+      "name": "Günlük Yaşam",
+      "desc": "\"Ah, şurada...!\"\n\nDönüp baktığımda birinin korkulukların kenarında tehlikeli bir şekilde sendelediğini... ve ardından düştüğünü görüyorum.\n\nDüşüyor... Ne çok yüksek ne de çok alçak bir yerden süzülen bir tüy gibi, suyun içinde ağır ağır batan biri gibi.\n\n\"KENDİNİ KOLLA!!!\"\n\nSinner'lardan biri bizi tehlikeye karşı uyarmak için var gücüyle bağırıyor.\n\nHepimiz o kişinin düştüğü yere doğru koştuk, ama oraya vardığımızda hâlâ düşmekte olduğunu gördük; hatta soluklanacak vaktimiz bile vardı.\n\nDüşüşündeki o ağırlık ve yavaşlık, onu yakalamanın havada süzülen bir kağıt parçasını tutmak kadar kolay ve hafif olup olmayacağını merak etmeme neden oldu.\n\n\"... Bu durumda kütle faktörü pek göz ardı edilemez. Ne kadar ağır bir hızla düşüyor olursa olsun, eğer onu aniden durdurursak...\"\n\n\"Omurgasının yavaşça un ufak oluşunun her milisaniyesini ve ardından gelen o kesinlikle kaçınılmaz ıstırabın dakikalara yayılışını izlemek zorunda kalırız.\"\n\n\"Iyy...\"\n\nYere çarpmasına hâlâ biraz vaktimiz var. Düşüşünü yumuşatacak bir şey bulmalıyız...",
+      "options": [
+        {
+          "message": "Düşüşünü yumuşatacak bir şey bul.",
+          "messageDesc": "Bir Tremor E.G.O Gift kazanmak için Lust ve Sloth Avantaj kontrolü yap.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Düşen sivili yakalamak için kollarımızı uzat.",
+          "messageDesc": "",
+          "result": [
+            "\"O kadar ileri gitmeye gerek yok. Hadi millet. Size bu işin nasıl yapıldığını göstereyim.\"\n\nSinner'lar düşen kişinin altında küçük bir çember oluşturdu ve düşüşünü başarıyla yumuşattı.\n\n\"Ç-çok teşekkür ederim...\"\n\nBize teşekkür etti ve taşıdığı şeyin küçük bir kısmını bize uzattı.\n\n... Çok yavaşça. Ama Sinner'lar artık buna alışmıştı, bu yüzden onu uğurlamadan önce hepimiz sabırla bekledik.",
+            "\"O kadar ileri gitmeye gerek yok. Hadi millet. Size bu işin nasıl yapıldığını göstereyim.\"\n\nSinner'lar düşen kişinin altında küçük bir çember oluşturdu ve düşüşünü başarıyla yumuşattı.\n\n\"Ç-çok teşekkür ederim...\"\n\nBize teşekkür etti ve taşıdığı şeyin küçük bir kısmını bize uzattı.\n\nAma Sinner'lardan birinin ayak bileğini burktuğunu gördüğümden oldukça eminim..."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10815,
+      "name": "",
+      "desc": "\"Durun! Bu bölge dışarıdan gelenlere yasaktır!\"\n\nUzun bir silindir şapka takan, muhtemelen T Corp. çalışanı olan bir adam bizi durduruyor.\n\n\"Buradan yalnızca T Corp. ile sözleşmeli olanlar veya özel izin belgesine sahip kişiler geçebilir.\"\n\nNe yapacağımızı bilemeden şaşkın şaşkın orada dikildiğimizi fark edince yan tarafı işaret edip devam ediyor.\n\n\"Hmm, görünüşe göre buradan geçme hakkınız var. Belki de geçiş belgenizi kaybetmişsinizdir.\"\n\n\"Şu yan taraftan belgenin yeniden düzenlenmesini talep edebilirsiniz. Gidip şansınızı orada deneyin.\"",
+      "options": [
+        {
+          "message": "Geçiş belgesi al.",
+          "messageDesc": "Lust ve Sloth Avantaj kontrolü. Geçersen bir Anahtar Kelimesiz E.G.O Gift kazanırsın.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Sözleşme al.",
+          "messageDesc": "Bir çatışma başlat. Kazanırsan bir Anahtar Kelimesiz E.G.O Gift kazanırsın.",
+          "result": [
+            "\"Şey, T Corp. olarak buralarda biraz sorun yaşıyoruz. Dışarıdan gelecek her türlü yardımı memnuniyetle karşılarız.\"\n\n\"Bunlardan biri de Yurodiviye—bir manifesto mu ne yayımlamışlar, burada olay çıkarmayı düşünüyorlarmış. Onları ortadan kaldırın, biz de ayrı bir geçiş izni çıkarma süreciyle uğraşmadan size bir rozet verelim.\" Tam da sözleşmiş gibi, kendimizi dikkat çekici atkılar takmış bir grup insanla çevrili bulduk."
+          ]
+        },
+        {
+          "message": "Uyarı Bildirimini göster.",
+          "messageDesc": "Bir çatışma başlat. Kazanırsan bir Anahtar Kelimesiz E.G.O Gift kazanırsın.",
+          "result": [
+            "\"... Peki? Ama... neden?\"\n\n\"O uyarı kağıdını göstermenin size ne gibi bir faydası olabilir ki?\"\n\n\"Yani, isimlerinizi sistemde aratacaktım, bu da hepinizin uyarıldığını gösterecekti; yani benim—bir dakika, yoksa vaktimden tasarruf etmemi mi sağlamaya çalışıyordunuz?\"\n\n\"Doğrusu bu jestinizi takdir ettim ahbaplar. Daha fazla zaman kaybetmeyelim ve şu işi bitirelim.\"\n\nArdından, sanki işaret verilmiş gibi, resepsiyon masasının önüne bir kepenk iner ve bir siren çalmaya başlar.\n\n... Çok geçmeden etrafımız T Corp. çalışanlarıyla sarılmıştı."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10816,
+      "name": "",
+      "desc": "Bir köşeyi dönüyor ve oldukça özensiz çizilmiş bir posterle karşılaşıyoruz.\n\nPosterin üzerinde, yol tarifi içeren küçük bir notun yanında kısa bir tanıtım yazıyor.\n\n'Zamanın azalıyor ama öfkenle yanıp tutuşuyor musun? O halde gel ve Yurodiviye'ye katıl.\n\nAdaletsizliğin seni çiğneyip geçmesine razı mısın?\n\nYoksa onu yok etmek için mi yaşamak istersin?\n\nArzula bunu, tüm kalbinle arzula!\n\nBu posteri al, senin tren biletin olsun.\n\n■■■ sokağında, yüzünü ■■ yoluna dön ve günde 120 km hızla yürü. Tek başına.'",
+      "options": [
+        {
+          "message": "Posteri al ve nottaki tarifi takip et.",
+          "messageDesc": "Bir Tremor E.G.O Gift kazanmak için Lust, Sloth ve Gluttony Avantaj kontrolü yap.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Posteri görmezden gel.",
+          "messageDesc": "",
+          "result": [
+            "İnsan merak etmeden duramıyor: Yurodiviye ne için üye topluyor olabilir? Ama bu ipucunun peşinden gitmek zaman kaybı gibi görünüyor.\n\nGözlerimi posterden ayırıp Sinner'larla birlikte adımlarımı hızlandırıyorum."
+          ]
+        },
+        {
+          "message": "Damlama Kadehi'ni çıkarıp göster.",
+          "messageDesc": "Bir Tremor E.G.O Gift kazanmak için seç",
+          "result": [
+            "Uzaktan biri yaklaşıyor.\n\n\"Dur bir dakika, o kadeh...\"\n\n\"Elbette, hikayeleri duymuştum. Rengimizi taşımadığı halde servetin yeniden dağıtımı için var gücüyle çalışan biri...\"\n\n\"Böyle devam et yoldaş... şu makine işine yarayacaktır, al bunu.\"\n\nBelli ki bir yanlış anlaşılma olmuştu. Omzuma hafifçe vurduktan sonra ellerime bir şey bırakıp gitti."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10817,
+      "name": "",
+      "desc": "Uzaktan çaresiz bir ses yankılanıyor.\n\n\"Bize katılın. Adaletsizlikleri hep birlikte yıkalım.\"\n\nBaşka bir ses konuşuyor.\n\n\"Onların zavallı, sefil ölümlerinden zaman kurtarıyoruz. Bu kutsal bir görev.\"\n\nBir başka ses heyecanla söze giriyor.\n\n\"Katıl bize dostum. Hayalet hırsızlardan biri ol. Şu herifleri bilirsin, değil mi? Centilmen hırsızlar, adalete hizmet eden hırsızlar... Hm, yoksa biz daha çok adalet gaspçıları mıyız?\"\n\n... Belki bunu onları kandırmak için bir fırsat olarak kullanabiliriz.",
+      "options": [
+        {
+          "message": "Onlara katılıyormuş gibi yap.",
+          "messageDesc": "Lust ve Sloth Avantaj kontrolü yap. Geçersen tüm müttefiklerin HP'sini iyileştirirsin.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Reddet.",
+          "messageDesc": "",
+          "result": [
+            "\"Reddediyor musunuz...? Bizi reddettiniz mi...?\"\n\n\"Hayır, böylesi daha iyi. Varlığımızın gizliliğinin açığa çıkma vakti henüz gelmedi.\"\n\n\"Onlara en başından beri hiç güvenmemiştim zaten!\"\n\n\"Azıcık daha dikkatli olamaz mıydın? Her şeyi duydular bile! Amacımızı bile!\"\n\nSesler bir an kendi aralarında tartışır gibi olduktan sonra o silüet nihayet bize yaklaşır.\n\n\"Bu konuşmayı hiç yapmamışız gibi unutun. Görünüşe göre teklifimiz, kendi aramızda bile tam bir fikir birliğine varılmadan aceleyle yapılmış.\""
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_11102_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Akışı takip ederek buraya kadar geldim ve önüne çıkan her şeyi kesip biçeceğim."
+    },
+    {
+      "id": "lobby_morning_11102_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Normalde sabahları erken kalkarım. Ufukta güneşi izlemek bana günün başladığı hissini veriyor."
+    },
+    {
+      "id": "lobby_noon_11102_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Rodion… Beni bir restorana götürmek için ısrar edip durdu. Bu kavram bana yabancı olsa da görünen o ki bazı insanlar yemek yemekten keyif alıyor."
+    },
+    {
+      "id": "lobby_night_11102_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Zihninizi berraklaştırmak istediğinizde ay ışığını seyretmek yardımcı olabilir."
+    },
+    {
+      "id": "smalltalk_11102_1",
+      "desc": "Sohbet #1",
+      "dlg": "Yolunuza çıkan her ne olursa olsun onu kesip biçmekten kendinizi alıkoymamalısınız; bu kendi kalbinizi yaralayacak olsa bile."
+    },
+    {
+      "id": "smalltalk_11102_2",
+      "desc": "Sohbet #2",
+      "dlg": "Uzun sohbetlerden hoşlanmam. Hiçbir söz, çarpışan kılıçlarınki kadar ağırlık taşımaz."
+    },
+    {
+      "id": "smalltalk_11102_3",
+      "desc": "Sohbet #3",
+      "dlg": "Kılıç taşımak doğal olarak zihninizi sakinleştirir ve hareketlerinizi çevikleştirir."
+    },
+    {
+      "id": "smalltalk_11102_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Bir lider olmak, engin bir denizde yelken açmaya benzer. Varış noktası net bir şekilde görünmeyen, ucu bucağı belirsiz bir çiledir… yine de geri çekilebilecek hiçbir yer yoktur."
+    },
+    {
+      "id": "smalltalk_11102_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Hedefiniz uğruna ne kadar ileri gitmeye hazırsınız, İdari Yönetici? Bununla birlikte… kendinizden ne kadarını feda etmeye dayanabilirsiniz?"
+    },
+    {
+      "id": "neglect_11102_1",
+      "desc": "Bekleme",
+      "dlg": "Bugünlerde gelişmiş teknoloji kan lekelerini silmeyi önemsiz bir işe dönüştürüyor; sanki ölümü bu kadar kolay unutmamız gerekiyormuş gibi."
+    },
+    {
+      "id": "gacksung_11102_1",
+      "desc": "Uptie İşlemi",
+      "dlg": "Eğer arzunuz buysa… size hizmet edeceğim."
+    },
+    {
+      "id": "formation_11102_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Onları bertaraf edeceğim."
+    },
+    {
+      "id": "battleentry_11102_1",
+      "desc": "Sahne Girişi",
+      "dlg": "Kılıçların çarpışma vakti geldi."
+    },
+    {
+      "id": "battle_select_11102_1",
+      "desc": "Savaşta İncelendi",
+      "dlg": "Kısa ve öz tutabilirseniz minnettar olurum."
+    },
+    {
+      "id": "battle_endcommand_11102_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Geri durmayacağım."
+    },
+    {
+      "id": "battle_enemy_break_11102_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Onları kolaylıkla biçebilmeliyim."
+    },
+    {
+      "id": "battle_break_11102_1",
+      "desc": "Stagger Durumu",
+      "dlg": "Mmğ!"
+    },
+    {
+      "id": "battle_kill_11102_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Soğukkanlılıkla elde edilmiş bir sonuç."
+    },
+    {
+      "id": "battle_allydead_11102_1",
+      "desc": "Müttefik Ölümü",
+      "dlg": "Bunu telafi etmek zor olsa gerek, İdari Yönetici."
+    },
+    {
+      "id": "choice_success_p_11102_1",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Görüyorum ki kılıç kullanmayı biliyorsunuz."
+    },
+    {
+      "id": "choice_fail_n_11102_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Talimi ihmal ettiğim için bu benim hatamdı."
+    },
+    {
+      "id": "battle_clear_11102_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Yalnızca gördüğüm yolu takip ettim."
+    },
+    {
+      "id": "battle_clear_ex_11102_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Akışla birlikte dans ederek hepsini biçtim."
+    },
+    {
+      "id": "battle_defeat_11102_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Hiçbir pişmanlığım yok."
+    }
+  ]
+}

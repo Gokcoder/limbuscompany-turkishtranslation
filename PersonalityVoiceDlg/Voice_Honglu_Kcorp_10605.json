@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10605_1",
+      "desc": "Identity Edinme",
+      "dlg": "Hmm... Demek görüş alanımdaki herkesi imha etmem gerekiyor, değil mi?"
+    },
+    {
+      "id": "lobby_morning_10605_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Dışarıda gündüz mü gece mi anlamak zor. İmha gereken zamanlar dışında... hep burada kalıyorum."
+    },
+    {
+      "id": "lobby_noon_10605_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Anlıyorum... Demek şu an gündüz? Bu bana eski günleri hatırlattı. Günün bu saatlerinde bunu tembelce içerdim."
+    },
+    {
+      "id": "lobby_night_10605_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Ah, gece olduğunun farkındaydım. Gece vardiyasında çalışan personel az önce uğramıştı."
+    },
+    {
+      "id": "smalltalk_10605_1",
+      "desc": "Sohbet #1",
+      "dlg": "Bize ihtiyaç duyulan durumlar dışında... Biz 3. Sınıf İmha personeli, vücutlarımızın uygulanacak HP ampulünün türüne ve yoğunluğuna uygun olduğundan emin olmalıyız."
+    },
+    {
+      "id": "smalltalk_10605_2",
+      "desc": "Sohbet #2",
+      "dlg": "Yenilenme ampulleri ne kadar da kullanışlı bir icat... İşte böyle, bizi sağlıklı tutmak ve her türlü yarayı iyileştirmek için kullanılabiliyorlar~ Ayrıca yoğunluğu değiştirilerek düşmanlarımızda çürümeye yol açabiliyor."
+    },
+    {
+      "id": "smalltalk_10605_3",
+      "desc": "Sohbet #3",
+      "dlg": "Ah... Makinelere karşı savaşmayı hiç sevmiyorum. Silahımdaki bıçak sadece organik dokulara tepki veriyor, bu yüzden çelik üzerinde pek iyi çalışmıyor~"
+    },
+    {
+      "id": "smalltalk_10605_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Bu işe nasıl girdiğimi mi merak ediyorsunuz? Haah~ Yıllar önceymiş gibi geliyor...\\nSanırım büyükannem beni buraya gönderip bundan sonra burada çalışmamı söylemişti. Eh, başka ne sebep olabilirdi ki?"
+    },
+    {
+      "id": "smalltalk_10605_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Size bir sır vereyim... Aslında buradaki üst düzey yöneticilerden biri ailemle tanışıyor!\\nHuhu, buna torpil mi diyorlardı acaba?"
+    },
+    {
+      "id": "neglect_10605_1",
+      "desc": "Boşta",
+      "dlg": "Benimle daha fazla konuşmayacak mısınız? Ne yazık~"
+    },
+    {
+      "id": "gacksung_10605_1",
+      "desc": "Uptie Yapma",
+      "dlg": "Bu bir... konuşlandırma emri mi? Gelecekte beni daha sık mı çağıracaksınız? Harika~ Çok fena sıkılmıştım."
+    },
+    {
+      "id": "formation_10605_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Her zaman hazırım."
+    },
+    {
+      "id": "battleentry_10605_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Giriyorum."
+    },
+    {
+      "id": "battle_select_10605_1",
+      "desc": "Savaşta Seçildiğinde",
+      "dlg": "Şu an meşgulüm~ Ama söyleyeceklerinizi dinlemek için vakit ayıracağım."
+    },
+    {
+      "id": "battle_endcommand_10605_1",
+      "desc": "Saldırı Başlatma",
+      "dlg": "İmha ediyorum."
+    },
+    {
+      "id": "battle_enemy_break_10605_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Bundan sonra toparlanması zor olacak."
+    },
+    {
+      "id": "battle_break_10605_1",
+      "desc": "Stagger Durumu",
+      "dlg": "Vah vah."
+    },
+    {
+      "id": "battle_kill_10605_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Eriyip bir birikintiye mi dönüştünüz?"
+    },
+    {
+      "id": "battle_dead_10605_1",
+      "desc": "Ölüm",
+      "dlg": "Aman... Ampulden... aşırı doz mu... aldım...?"
+    },
+    {
+      "id": "choice_success_p_10605_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Huhu, hiç zaman almadı."
+    },
+    {
+      "id": "choice_fail_n_10605_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Mm... İmha personelinin normalde yaptığı şey bu değil sanki, öyle değil mi?"
+    },
+    {
+      "id": "battle_clear_10605_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Haah~ Uzun zamandan sonra ilk kez temiz hava almak güzeldi."
+    },
+    {
+      "id": "battle_clear_ex_10605_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Huhu, kendim söylemiş olmayayım ama harikaydı. Dönmeden önce biraz boş vaktim olabilir mi?"
+    },
+    {
+      "id": "battle_defeat_10605_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Vah vah... Sanırım takviye çağırmamız gerekirdi."
+    }
+  ]
+}

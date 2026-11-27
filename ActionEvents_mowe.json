@@ -1,0 +1,204 @@
+{
+  "dataList": [
+    {
+      "id": 971027,
+      "name": "",
+      "desc": "Bir WARP treni peronundaki bilet gişesi.\n\nÖnünde biletlerini almaya çalışan uzun bir insan kuyruğu var.\n\nBiz sırada beklerken bir yolcu yanımıza yaklaştı. Bir Wing çalışanı gibi giyinmiş...\n\n\"Afedersiniz, size bir şey sorabilir miyim?\"\n\n\"Pek tabii! Sorunuz!\"\n\n\"Nasılsa varmak sadece on saniye sürecekse... birinci sınıf ile ekonomi sınıfı koltuklar arasındaki gerçek fark nedir?\"\n\n\"Bu iş gezisinden epey para kazandım ama... birinci sınıf bilet muhtemelen para israfıdır, değil mi?\"\n\nYolcu cevabımızı beklerken tüm Sinner'lar dönüp bana bakıyor.",
+      "options": [
+        {
+          "message": "Birinci sınıf bilet almalısın.",
+          "messageDesc": "Sonraki seçimin sonucuna bağlı olarak Anahtar Kelimesiz bir E.G.O Gift kazan",
+          "result": [
+            "Eh, madem laflamaya başladık... ufak bir tavsiyeden zarar gelmez sanırım.\n\nDetayları açıklayamasak da, karşılayabildiği sürece birinci sınıf bilet almasını tavsiye ettik.\n\n\"Ne? Birinci sınıf bilet mi?\"\n\nYolcunun gözleri şaşkınlıkla fal taşı gibi açıldı."
+          ]
+        },
+        {
+          "message": "Ekonomi sınıfı o kadar da kötü değil.",
+          "messageDesc": "",
+          "result": [
+            "Bu kişiyle daha önce hiç karşılaşmadık. Bir Wing'in Singularity'si gibi hassas bir konuda ona tavsiye vermemiz için hiçbir sebep yok.\n\nKibarca vedalaşarak sohbeti sonlandırdık.\n\nSinner'ların yüzünde belli belirsiz bir suçluluk ifadesi beliriyor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 97102701,
+      "name": "",
+      "desc": "Birinci sınıf bilet mi...? Bu neredeyse... iki aylık maaşım demek. O kadar paraya değeceğinden emin misiniz?",
+      "options": [
+        {
+          "message": "KESİNLİKLE birinci sınıf bilet almalısın.",
+          "messageDesc": "Envy ve Sloth Avantaj kontrolü. Geçilirse Anahtar Kelimesiz bir E.G.O Gift kazanılır."
+        },
+        {
+          "message": "Eh, pek sayılmaz.",
+          "messageDesc": "",
+          "result": [
+            "\"Evet, sonuçta sadece on saniye, değil mi? Muhtemelen para israfıdır.\"\n\nKibarca vedalaşarak sohbeti sonlandırdık.\n\nSinner'ların yüzünde belli belirsiz bir suçluluk ifadesi beliriyor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971028,
+      "name": "",
+      "desc": "Peronda beklerken çeşitli protez parçalarla donanmış bir Fixer'a rastladık.\n\nHavalı bir kostüm ve dört mekanik kol.\n\nBu, birkaç Sinner'ın ilgisini çekmeye fazlasıyla yetti. Hepsi ona dikkatle bakıyor.\n\nBelki de Fixer bakışlarını hissetmiştir.\n\nArkasını dönüp bize doğru bakıyor.\n\n\"Bir süredir beni izlediğinizi fark ettim. Hayırdır, bir şey mi var?\"",
+      "options": [
+        {
+          "message": "\"Kuzeyden mi geliyorsunuz?\"",
+          "messageDesc": "Sonraki seçimin sonucuna bağlı olarak Anahtar Kelimesiz bir E.G.O Gift kazan",
+          "result": [
+            "\"Evet, kuzeydenim. Kıyafetten mi anladınız? Sanırım kuzey kıyafetleri ne kadar kalın giyindiğimizden dolayı göze çarpıyor.\"\n\n\"Oh be, güneydeki manzaranın tadını gerçekten çıkarıyorum. En azından ufku görebiliyorum, anlarsınız ya? Kuzeyde o kadar çok yüksek bina var ki doğru düzgün bir ufuk çizgisi göremiyoruz bile. Şehir merkezlerinde daha da beter. Sanki binalardan oluşan bir ormanda yürüyormuşum gibi.\"\n\n\"Hm, silahlarınız da epey sade, ha? Onları boyamanız, sallanan süsler takmanız, dikkat çekici hale getirmeniz lazım, ne demek istediğimi anlıyor musunuz? Ne kadar etkileyici olduğunuzu ilk bakışta gösteremezseniz sizi küçümserler.\"\n\n\"Ha, bir de başka bir şey var. Size memleketimde sattıkları üç renkli konserve dondurmadan bahsedeyim. Dostum, tam bir lezzet şöleni. Eğer bir gün—\"\n\n\"…….\"\n\nKulaklarım olduğundan değil ama \"birinin başını şişirmek\" deyiminin ne anlama geldiğini anlamaya başlıyorum.\n\nKuzey bölgeleri hakkında istediğimizden çok daha fazla şey öğrendik.\n\nSanırım P Corp.'un çeşitli konserve ürünleri hakkındaki nutkunun bir yerinde koptuk."
+          ]
+        },
+        {
+          "message": "\"Dört kola sahip olmanın faydaları neler?\"",
+          "messageDesc": "Sonraki seçimin sonucuna bağlı olarak Anahtar Kelimesiz bir E.G.O Gift kazan",
+          "result": [
+            "\"İlk olarak, çok sağlam. Bunu pahalı atölyelerden birine özel yaptırdım, bilesiniz. Ayrıca Fixer işi yaparken kollarınızı ve ellerinizi ne sıklıkla yaraladığınızı bir düşünün.\"\n\n\"Söylüyorum size, protez bakımı etinizi yeniletmekten çok daha ucuz.\"\n\n\"Ha, bir şey daha var. Aynı anda hem yazı yazıp hem telefonla konuşurken telefonu yanağınızla garip bir şekilde tutmak zorunda kalmıyorsunuz. İki elinizle bir kutu dondurma açarken diğer ikisiyle belgeleri inceleyebiliyorsunuz...\"\n\n\"Dostum, eskiden batı bölgelerinde çalışırken o kadar, o kadar çok işim oluyordu ki bu dördünün üstüne birkaç kol daha taktırmayı bile düşünmüştüm!\"\n\n\"…….\"\n\nKulaklarım olduğundan değil ama \"birinin başını şişirmek\" deyiminin ne anlama geldiğini anlamaya başlıyorum.\n\nArtık dört kola sahip olmanın ne kadar güzel olduğunu kesin olarak biliyoruz.\n\nVe bir konserve açarken ne kadar çok iş halledilebileceğini muhtemelen asla unutmayacağız."
+          ]
+        },
+        {
+          "message": "\"Bir şey yok. İyi yolculuklar.\"",
+          "messageDesc": "",
+          "result": [
+            "\"Hm? T-tabii. Size de iyi yolculuklar.\"\n\nHızlıca vedalaşıp başka bir sıraya geçtik..."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 97102801,
+      "name": "",
+      "desc": "Biraz daha soru sormalı mıyız?",
+      "options": [
+        {
+          "message": "\"Dört kola sahip olmanın faydaları neler?\"",
+          "messageDesc": "Anahtar Kelimesiz bir E.G.O Gift kazanmak için seç",
+          "result": [
+            "\"İlk olarak, çok sağlam. Bunu pahalı atölyelerden birine özel yaptırdım, bilesiniz. Ayrıca Fixer işi yaparken kollarınızı ve ellerinizi ne sıklıkla yaraladığınızı bir düşünün.\"\n\n\"Söylüyorum size, protez bakımı etinizi yeniletmekten çok daha ucuz.\"\n\n\"Ha, bir şey daha var. Aynı anda hem yazı yazıp hem telefonla konuşurken telefonu yanağınızla garip bir şekilde tutmak zorunda kalmıyorsunuz. İki elinizle bir kutu dondurma açarken diğer ikisiyle belgeleri inceleyebiliyorsunuz...\"\n\n\"Dostum, eskiden batı bölgelerinde çalışırken o kadar, o kadar çok işim oluyordu ki bu dördünün üstüne birkaç kol daha taktırmayı bile düşünmüştüm!\"\n\n\"…….\"\n\nKulaklarım olduğundan değil ama \"birinin başını şişirmek\" deyiminin ne anlama geldiğini anlamaya başlıyorum.\n\nArtık dört kola sahip olmanın ne kadar güzel olduğunu kesin olarak biliyoruz.\n\nVe bir konserve açarken ne kadar çok iş halledilebileceğini muhtemelen asla unutmayacağız.\n\n\"Vay canına, görünüşe göre trenim gelmiş. Gitmem gerek.\"\n\n\"Eh, meraklı dostlarım, bu dünyada tesadüfi karşılaşmalar olmadığını söylerler. Şunu alın, ne dersiniz?\""
+          ]
+        },
+        {
+          "message": "\"Bir şey yok. İyi yolculuklar.\"",
+          "messageDesc": "",
+          "result": [
+            "\"Hm? T-tabii. Size de iyi yolculuklar.\"\n\nHızlıca vedalaşıp başka bir sıraya geçtik..."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 97102802,
+      "name": "",
+      "desc": "Biraz daha soru sormalı mıyız?",
+      "options": [
+        {
+          "message": "\"Kuzeyden mi geliyorsunuz?\"",
+          "messageDesc": "Anahtar Kelimesiz bir E.G.O Gift kazanmak için seç",
+          "result": [
+            "\"Evet, kuzeydenim. Kıyafetten mi anladınız? Sanırım kuzey kıyafetleri ne kadar kalın giyindiğimizden dolayı göze çarpıyor.\"\n\n\"Oh be, güneydeki manzaranın tadını gerçekten çıkarıyorum. En azından ufku görebiliyorum, anlarsınız ya? Kuzeyde o kadar çok yüksek bina var ki doğru düzgün bir ufuk çizgisi göremiyoruz bile. Şehir merkezlerinde daha da beter. Sanki binalardan oluşan bir ormanda yürüyormuşum gibi.\"\n\n\"Hm, silahlarınız da epey sade, ha? Onları boyamanız, sallanan süsler takmanız, dikkat çekici hale getirmeniz lazım, ne demek istediğimi anlıyor musunuz? Ne kadar etkileyici olduğunuzu ilk bakışta gösteremezseniz sizi küçümserler.\"\n\n\"Ha, bir de başka bir şey var. Size memleketimde sattıkları üç renkli konserve dondurmadan bahsedeyim. Dostum, tam bir lezzet şöleni. Eğer bir gün—\"\n\n\"…….\"\n\nKulaklarım olduğundan değil ama \"birinin başını şişirmek\" deyiminin ne anlama geldiğini anlamaya başlıyorum.\n\nKuzey bölgeleri hakkında istediğimizden çok daha fazla şey öğrendik.\n\nSanırım P Corp.'un çeşitli konserve ürünleri hakkındaki nutkunun bir yerinde koptuk.\n\n\"Vay canına, görünüşe göre trenim gelmiş. Gitmem gerek.\"\n\n\"Eh, meraklı dostlarım, bu dünyada tesadüfi karşılaşmalar olmadığını söylerler. Şunu alın, ne dersiniz?\""
+          ]
+        },
+        {
+          "message": "\"Bir şey yok. İyi yolculuklar.\"",
+          "messageDesc": "",
+          "result": [
+            "\"Hm? T-tabii. Size de iyi yolculuklar.\"\n\nHızlıca vedalaşıp başka bir sıraya geçtik..."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971029,
+      "name": "",
+      "desc": "Ara kapının ötesinde, Bloodbag'e dönüşmüş birkaç W Corp. Temizlik Ajanı görüyorum.\n\nSanki bölgeyi devriye geziyorlarmış gibi vagonun içinde durmaksızın dolaşıyorlar.\n\nYerde vahşi bir çarpışmanın izleri var. Kan ve iç organlarla kaplı çeşitli ajan teçhizatları...\n\nBizi henüz fark etmediler.\n\nYanlarından gizlice geçebiliriz sanırım...\n\n... ama belki de yere saçılmış teçhizatların arasında işimize yarayacak bir şeyler vardır.",
+      "options": [
+        {
+          "message": "Gizlice geç.",
+          "messageDesc": "",
+          "result": [
+            "Bloodbag'lerin yanından başarıyla gizlice geçtik.\n\nO teçhizatları almak güzel olurdu ama şu anda gereksiz risk almaya lüzum yok."
+          ]
+        },
+        {
+          "message": "Yerde işe yarar bir şeyler ara.",
+          "messageDesc": "Envy ve Gluttony Avantaj kontrolü. Geçilirse bir Charge E.G.O Gift'i kazanılır.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Önleyici bir saldırı dene.",
+          "messageDesc": "Bir çatışma başlat. Kazanırsan bir Charge E.G.O Gift'i kazan.",
+          "result": [
+            "Ajanların yanından gizlice geçmek kolay olmayacak.\n\nYerde işe yarar bir teçhizat aramak için de öylece oyalanamayız. Bloodbag'ler tetikte.\n\nBizi fark etmeden önce önleyici bir saldırı denemek daha iyi bir fikir olabilir.\n\nPusu kurmak için sessizce onlara yaklaşmaya karar verdik."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 97102902,
+      "name": "",
+      "desc": "Öncü Sinner sola, sağa ve ardından bana bakıyor.\n\nTemizlik Ajanları yerdeki iki farklı eşyanın üzerine basıyor.\n\nBunlardan birini bile aldığımız anda bu vagondaki tüm Bloodbag'ler bizi fark edecek.\n\nAçgözlülük edip ikisini birden almaya çalışmak bizi çok yavaşlatacaktır.\n\nİkisinden hangisinin işimize daha çok yarayacağını seçelim.",
+      "options": [
+        {
+          "message": "Güçlü görünen bir silah",
+          "messageDesc": "Bir Charge E.G.O Gift'i kazanmak için seç",
+          "result": [
+            "Silahı alır almaz koşarak bir sonraki vagona geçtik."
+          ]
+        },
+        {
+          "message": "Kullanışlı görünen bir teçhizat",
+          "messageDesc": "Bir Charge E.G.O Gift'i kazanmak için seç",
+          "result": [
+            "Teçhizatı alır almaz koşarak bir sonraki vagona geçtik."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971030,
+      "name": "",
+      "desc": "Kalp atışları. Gerilen kas dokuları. Sürtünen deriler.\n\nİçine çıktığımız devasa tren vagonunu dolduran sesler bunlardı.\n\nKan ve etten oluşan heybetli bir makinenin arasından WARP treninin mavi hatları aralıklı olarak parıldıyor.\n\nBir şeyleri depolamak için yapılmış bir tür veri merkezi bu. Fakat makineyi oluşturan parçalar insanın organik maddesinden yapılmış.\n\nBir ses, sonraki vagona geçebilmemiz için biyometrik kimlik doğrulaması gerektiğini söylüyor.\n\nKıvrılan, birbirine dolanmış o et yığınının bulunduğu odanın ortasına yürümemiz gerekecek.",
+      "options": [
+        {
+          "message": "Kimlik doğrulamaya devam et.",
+          "messageDesc": "Gloom ve Pride Avantaj kontrolü. Geçilirse bir Charge E.G.O Gift'i kazanılır.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Kimlik doğrulama işlemini reddet.",
+          "messageDesc": "Bir Charge E.G.O Gift'i kazanmak için seç",
+          "result": [
+            "Bir yolcunun bedeninden örülmüş biyo-kablolar Sinner'lara doğru uzanıyor.\n\nKıvranan yığın ve o iğrenç his Sinner'lara fazla geliyor; derhal kabloları kesmek için harekete geçiyorlar.\n\nSayısız kan damarı, kemik parçası ve iç organ kaynayan su gibi çalkalanıyor.\n\nKalın bir kablo daha Sinner'lara doğru uzanıyor...\n\n... ama bir sonraki vagona geçmeyi başardık.\n\nDışarı çıkmayı başaran Sinner'lardan birinin kalbinin üzerinde bir şey var."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971031,
+      "name": "",
+      "desc": "Protez bir beden, iki tren vagonu arasındaki geçidi kapatıyor.\n\nBir Bloodbag olma ihtimaline karşı ona dikkatlice yaklaşıyoruz.\n\n... Gerçekten de bir Bloodbag, sadece uykuda ve hareketsiz kalmış.\n\nMekanik eklemlerin arasından yapılan daha yakın bir inceleme, bir zamanlar orada olan etin tamamen kurumuş olduğunu ortaya koyuyor.\n\nŞişmiş damarlar çelik zırhı delip geçmiş ve protez bedenin her yerinde kırmızı kristal oluşumlara dönüşmüş.\n\nİfadesi görülemese de, bu süreçte elle tutulur bir acı yaşandığını hayal etmek zor değil. Fixer'ın son anları, onu akıl almaz bir acıdan başka hiçbir şeyden doğamayacak çarpık bir biçimde bırakmış.",
+      "options": [
+        {
+          "message": "Yardım etmek için yapılabilecek bir şey var mı bak.",
+          "messageDesc": "Pride, Envy ve Gloom Avantaj kontrolü. Geçilirse bir Charge E.G.O Gift'i kazanılır.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Bunun bir Bloodfiend ile ilgisi olup olmadığını araştır.",
+          "messageDesc": "Bir Bleed E.G.O Gift'i kazanmak için seç",
+          "result": [
+            "Bu Fixer'ın bir Bloodfiend tarafından saldırıya uğradığına şüphe yok.\n\nSinner'lar, kristalleşmiş kanın ve protez kabuğun arasından görünen kurumuş iç organlar karşısında tedirgin oluyor.\n\nSinner'larla kısa bir istişarenin ardından, kristalleşmiş kandan bir örnek almaya karar verdim.\n\nİşe yarayabilir."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10908_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Alışveriş kesinlikle dünyadaki en harika aktivite~ Pekâlâ! Sırada ne yemek istersin?"
+    },
+    {
+      "id": "lobby_morning_10908_1",
+      "desc": "Sabah Selamı",
+      "dlg": "İzin gününde her zaman erkenden çık! Nasıl olsa aynı saat kadar uyuyacaksın, bari gün ışığından en iyi şekilde yararlanalım, hı?"
+    },
+    {
+      "id": "lobby_noon_10908_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Öğle yemeğinde ne yesem? Kurutulmuş tofu sote mi? Mapo tofu mu? Hadi sıcak ve acılı bir şeyler yiyelim!"
+    },
+    {
+      "id": "lobby_night_10908_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Oh be... ne yoğun bir gündü. Tüm gün yürümekten ayaklarım alev alev yanıyor.\\nHaah... keşke önümüzdeki iki gün de izinli olsaydık..."
+    },
+    {
+      "id": "smalltalk_10908_1",
+      "desc": "Sohbet #1",
+      "dlg": "Müdürlük makamı o kadar da abartılacak bir şey değil! Biz burada, Liu'da kocaman, mutlu bir aile gibiyiz. Hep birlikte yenen güzel, doyurucu bir yemek sadece morale değil, verimliliğe de iyi gelir! Bir taşla iki kuş, ha?"
+    },
+    {
+      "id": "smalltalk_10908_2",
+      "desc": "Sohbet #2",
+      "dlg": "Hey! 'Aşırı harcama yapıyorum' derken ne demek istiyorsun? Parası olan, herkesin iyiliği için harcamalı, değil mi?\\nAh, sen... aşırı yediğimi mi kastettin...? Ş-şey, yemek gerektiğinde yemek gerek, öyle değil mi...?"
+    },
+    {
+      "id": "smalltalk_10908_3",
+      "desc": "Sohbet #3",
+      "dlg": "Bu Dernekteki *herkes* için, tamam mı? Tüm bunları tek başıma yiyecek değilim ya~ Öyle değil mi, Ishmael? \\n... Sıradaki sözlerini dikkatli seç, Ishy~ Kim bilir? Senden gelecek bir 'evet', sana daha fazla yemek demek olabilir~"
+    },
+    {
+      "id": "smalltalk_10908_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Pekâlâ! Elebaşını bana bırakın. Diğer herkes her zamanki işini yapsın ve şu ayak takımlarını benden uzak tutsun, tamam mı?!"
+    },
+    {
+      "id": "smalltalk_10908_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Birden fazla düşman dalgasını tek seferde bastıracak bir güç... her şey 'ateş gücünden' geçiyor. Üzerimize ne kadar çok düşman atılırsa atılsın, hepsini bir ateş çukuruna attığımız sürece fark etmez. Oradan sürünüp çıkma şansları yok~\\nTabii onlar da Liu'dan değilse. Heh."
+    },
+    {
+      "id": "neglect_10908_1",
+      "desc": "Bekleme",
+      "dlg": "Çilek... yeşil üzüm... mandalina... Sırada hangi meyveyi yesem~"
+    },
+    {
+      "id": "gacksung_10908_1",
+      "desc": "Uptie",
+      "dlg": "Tek bir noktaya odaklan. Tek bir noktaya indirilen kararlı bir darbe, en az bir mızrak veya kılıç kadar can yakabilir. Onları çıplak elle delsen bile."
+    },
+    {
+      "id": "formation_10908_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Eee, bekleyin! Hâlâ yemek yiyorum!"
+    },
+    {
+      "id": "battleentry_10908_1",
+      "desc": "Sahne Girişi",
+      "dlg": "Oh, şimdiden ortalık kızışıyor mu?"
+    },
+    {
+      "id": "battle_select_10908_1",
+      "desc": "Savaşta Seçilme",
+      "dlg": "Of, sıcağa dikkat et! Seni uzaktan da gayet iyi duyabiliyorum, biliyorsun~"
+    },
+    {
+      "id": "battle_endcommand_10908_1",
+      "desc": "Saldırı Başlatma",
+      "dlg": "Tek bir darbeyle!"
+    },
+    {
+      "id": "battle_enemy_break_10908_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Direnme de kabullen artık. Öyle daha az acır."
+    },
+    {
+      "id": "battle_break_10908_1",
+      "desc": "Stagger Olma",
+      "dlg": "Agh..."
+    },
+    {
+      "id": "battle_kill_10908_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Rahatla. Artık canın yanmayacak."
+    },
+    {
+      "id": "battle_dead_10908_1",
+      "desc": "Ölüm",
+      "dlg": "Öhö... Kendimin de... küllere gömüleceğini düşünmezdim..."
+    },
+    {
+      "id": "choice_success_p_10908_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Böyle işler~ tamamen odaklanma meselesi!"
+    },
+    {
+      "id": "choice_fail_n_10908_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Ah... Sanırım kaba kuvvet doğru yol değilmiş?"
+    },
+    {
+      "id": "battle_clear_10908_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Güzel, bu işi temiz hallettik. Karnım da iyice zil çalıyor... dönüş yolunda atıştıracak bir şeyler kapmalıyız!"
+    },
+    {
+      "id": "battle_clear_ex_10908_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Patakla ve delip geç! İşte benim bilip sevdiğim 4. Kısım bu. Puf, çok sıcak... serinlemek için soğuk bir şeyler almaya gitmeliyiz. Bingsu isteyen?!"
+    },
+    {
+      "id": "battle_defeat_10908_1",
+      "desc": "Yenilgi Yakınması",
+      "dlg": "Eh, bazen kazanırsın, bazen kaybedersin. Güzelce karnımızı doyuralım, sıkı çalışalım ve tekrar deneyelim! Eminim bir dahaki sefere onları haklarız."
+    }
+  ]
+}

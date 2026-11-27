@@ -1,0 +1,758 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "Night Awls Capitano",
+      "content": "Patron... Thumb zirvesinde mi? ... Hah."
+    },
+    {
+      "id": 1,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "Night Awls Capitano",
+      "content": "Anladım... Uyarı için sağ ol."
+    },
+    {
+      "id": 2,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "Night Awls Capitano",
+      "content": "Tasfiye edilsek bile adını mezara kadar taşıyacağım."
+    },
+    {
+      "id": 3,
+      "content": "Bakışlarını pencerenin dışındaki gökdelenlere diken çocuk, purosunu yaktı."
+    },
+    {
+      "id": 4,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "Night Awls Capitano",
+      "content": "*püf* Zirveye Thumb Sottocapo'su da katılacağı için dilini tutmasını söylemiştim ona."
+    },
+    {
+      "id": 5,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "Night Awls Capitano",
+      "content": "Yine de sonunda yaptı yapacağını... hem de bundan daha görkemli bir fiyasko olamazdı."
+    },
+    {
+      "id": 6,
+      "content": "Çökmüş bir Wing'e üşüşen Sendikaların hepsinin benzer çıkarları vardır:"
+    },
+    {
+      "id": 7,
+      "content": "Backstreet'lerin sayısız ara sokağından en az birine çökmek ve günün birinde yeni bir Wing olarak yükselecek olan yeni bir L Corp.'a satana kadar onu sıkı sıkıya elinde tutmak."
+    },
+    {
+      "id": 8,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "Night Awls Capitano",
+      "content": "Famiglia Laterano ve Kurokumo Klanı çekildiğine göre Thumb buralara göz dikmiş olmalı."
+    },
+    {
+      "id": 9,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "Night Awls Capitano",
+      "content": "Yine de Sette Famiglie dışarı itilmiyor... bu da sadece önde gelen üye Sendikaların hâlâ paylarını alabileceği anlamına geliyor."
+    },
+    {
+      "id": 10,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "Night Awls Capitano",
+      "content": "Bizim gibi alt kollar belini kırıyor... *nefes verir* sırf Thumb gelip üstüne konsun diye."
+    },
+    {
+      "id": 11,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "Night Awls Capitano",
+      "content": "Bizim tez canlı Patron'a gelince... Sanırım <i>neden</i> eli boş çekilmemiz gerektiğini sormadan edemedi."
+    },
+    {
+      "id": 12,
+      "content": "Çocuğun üyesi olduğu Night Awls, Çökmüş L Corp.'un yokluğunda pastadan pay kapmaya çalışan Sendikalardan biriydi—elbette hepsi Thumb'ın izniyle."
+    },
+    {
+      "id": 13,
+      "content": "Ancak, Thumb'ın \"Padrino\"su olan Capo dei Capi'nin keyfi öyle istedi diye bütün işten ellerini çekmek zorunda kaldılar."
+    },
+    {
+      "id": 14,
+      "content": "Belki de bunu fazla haksız buldu,"
+    },
+    {
+      "id": 15,
+      "content": "ama Night Awls'un lideri öfkesini dizginleyemedi ve sormaya asla cüret etmemesi gereken o tek soruyu sordu."
+    },
+    {
+      "id": 16,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "Night Awls Capitano",
+      "content": "*püf* Padrino'nun niyetini sorgulayarak neyi değiştirmeyi umuyordu ki?"
+    },
+    {
+      "id": 17,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "Night Awls Capitano",
+      "content": "Biraz dikkatsizce konuşma... ve bir anda Tasfiye için hedef tahtasına konduk."
+    },
+    {
+      "id": 18,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "Night Awls Capitano",
+      "content": "Eskiden Tasfiye İnfazcıları bizken hissettiğim o huzursuzluğun... şimdi gerçekten başımıza geldiğine inanmak zor."
+    },
+    {
+      "id": 19,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "Night Awls Capitano",
+      "content": "Dışarıda kimse var mı?"
+    },
+    {
+      "id": 20,
+      "teller": "Sadık Ast",
+      "title": "Night Awls",
+      "content": "Evet, Capitano?"
+    },
+    {
+      "id": 21,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "Night Awls Capitano",
+      "content": "Kalan ekibi ofisime gönder."
+    },
+    {
+      "id": 22,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "Night Awls Capitano",
+      "content": "Ve... söyleyeceklerimi onlara da ilettiğinden emin ol. Tek bir kelimeyi bile atlama."
+    },
+    {
+      "id": 23,
+      "content": "Çocuk, karargâhta kalan ekibi bir araya topladı..."
+    },
+    {
+      "id": 24,
+      "content": "Ama dışarıdakileri değil. Thumb'ın, Night Awls'un önceden uyarıldığını öğrenmesine izin veremezdi."
+    },
+    {
+      "id": 25,
+      "content": "Çoktan ölüme mahkûm olmuş olanlar için ölmenin anlamı yok, diye geçirdi içinden."
+    },
+    {
+      "id": 26,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "Night Awls Capitano",
+      "content": "Herkes burada mı?"
+    },
+    {
+      "id": 27,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "Night Awls Capitano",
+      "content": "Thumb Zirvesi'nde... olanları hepiniz duymuşsunuzdur."
+    },
+    {
+      "id": 28,
+      "teller": "Sadık Ast",
+      "title": "Night Awls",
+      "content": "Patron'un fevri davranma huyunu hepimiz bilirdik... Ama hiçbirimiz işin bu noktaya varacağını tahmin bile edemezdik."
+    },
+    {
+      "id": 29,
+      "teller": "Çaresiz Ast",
+      "title": "Night Awls",
+      "content": "... Aklım almıyor. Capo dei Capi'nin niyetini sorgulama cüretini göstermiş..."
+    },
+    {
+      "id": 30,
+      "teller": "Çaresiz Ast",
+      "title": "Night Awls",
+      "content": "Şimdi Tasfiye edilme sırası bizde mi?"
+    },
+    {
+      "id": 31,
+      "teller": "Sadık Ast",
+      "title": "Night Awls",
+      "content": "Diğer Sendikaları Tasfiye etmek için yaptığımız onca şeyden sonra... Nasıl olur da oklar bize döner?"
+    },
+    {
+      "id": 32,
+      "content": "Rütbesiz adamların ölü Patronlarını suçlamaya başlaması hiç de şaşırtıcı değildi."
+    },
+    {
+      "id": 33,
+      "teller": "Sadık Ast",
+      "title": "Night Awls",
+      "content": "... Neden <i>sen</i> Patronumuz olamadın ki, Capitano?"
+    },
+    {
+      "id": 34,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "Night Awls Capitano",
+      "content": "Keşkelerle vakit kaybetmenin faydası yok."
+    },
+    {
+      "id": 35,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "Night Awls Capitano",
+      "content": "Bu kadar büyümemizi sağlayan şeyin onun o gençlik ateşi olduğunu inkâr edemeyiz."
+    },
+    {
+      "id": 36,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "Night Awls Capitano",
+      "content": "Ben... sahada olmayı, biraz aksiyona girmeyi severdim. Patron fena hâlde sabırsızdı belki... ama işleri nasıl yürüteceğini de iyi bilirdi."
+    },
+    {
+      "id": 37,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "Night Awls Capitano",
+      "content": "*püf* Şimdilik hayatta kalmanın yollarını düşünmemiz lazım. Kendi paçamızı kurtardıktan sonra Patron'un mezarına tükürürsünüz."
+    },
+    {
+      "id": 38,
+      "teller": "Sadık Ast",
+      "title": "Night Awls",
+      "content": "... Ortalık daha da kızışmadan L Corp.'un Nest'ini boydan boya geçip Backstreet'lerin diğer tarafına kaçsak nasıl olur?"
+    },
+    {
+      "id": 39,
+      "content": "Neyse ki 12. Bölge'de yağmur yağıyordu."
+    },
+    {
+      "id": 40,
+      "content": "Çöküşünün ardından kalın bir sis örtüsüne bürünen L Corp.'un Nest'i... göze çarpmadan hareket etmek için mükemmel bir yerdi."
+    },
+    {
+      "id": 41,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "Night Awls Capitano",
+      "content": "... Oradan nereye gideceğimize dair bir fikriniz var mı?"
+    },
+    {
+      "id": 42,
+      "teller": "Sadık Ast",
+      "title": "Night Awls",
+      "content": "Peki ya... V Corp.?"
+    },
+    {
+      "id": 43,
+      "teller": "Sadık Ast",
+      "title": "Night Awls",
+      "content": "Duyduğuma göre bir tür canavar Nest'lerini kasıp kavurup mezbahaya çevirmiş... Her yer tam bir karmaşa içindeymiş."
+    },
+    {
+      "id": 44,
+      "teller": "Sadık Ast",
+      "title": "Night Awls",
+      "content": "Ama şimdiye kadar... oraya ulaşabilirsek saklanabileceğimiz <i>bir yerler</i> mutlaka vardır."
+    },
+    {
+      "id": 45,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "Night Awls Capitano",
+      "content": "Fena fikir değil..."
+    },
+    {
+      "id": 46,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "Night Awls Capitano",
+      "content": "Ama asıl soru, oraya nasıl ulaşacağız?"
+    },
+    {
+      "id": 47,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "Night Awls Capitano",
+      "content": "L Corp.'un Nest'i ve Backstreet'leri... her türden haşerenin üşüştüğü bir cehennem çukuruna döneli çok oldu."
+    },
+    {
+      "id": 48,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "Night Awls Capitano",
+      "content": "Bizim gibi Thumb alt kolları, R Corp. ve hatta Liu Birliği bile leşin üstündeki akbabalar gibi orayı karıştırıyor."
+    },
+    {
+      "id": 49,
+      "teller": "Sadık Ast",
+      "title": "Night Awls",
+      "content": "Tek bir yanlış hamle... ve kaçmayı bile başaramadan ölürüz."
+    },
+    {
+      "id": 50,
+      "teller": "Sadık Ast",
+      "title": "Night Awls",
+      "content": "Bence gün batımına kadar gizlenelim. Kaçmak için Backstreet'lerdeki Gece'yi örtü olarak kullanabiliriz."
+    },
+    {
+      "id": 51,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "Night Awls Capitano",
+      "content": "Wing'ler Çökebilir... ama Nest'lerin hâlâ Süpürücülerin erişemeyeceği yerler olduğunu unutma."
+    },
+    {
+      "id": 52,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "Night Awls Capitano",
+      "content": "L Corp.'un Nest'inden çıkmak bir şey; ayakta duracak hâlimiz kalmamışken Süpürücü dalgalarından kaçmak bambaşka bir şey."
+    },
+    {
+      "id": 53,
+      "teller": "Sadık Ast",
+      "title": "Night Awls",
+      "content": "......."
+    },
+    {
+      "id": 54,
+      "teller": "Sadık Ast",
+      "title": "Night Awls",
+      "content": "Yani gerçekten hiçbir çıkış yolu yok..."
+    },
+    {
+      "id": 55,
+      "content": "Herkes çaresizliğe düşerken odaya boğucu bir sessizlik çöktü..."
+    },
+    {
+      "id": 56,
+      "content": "Ama çocuk, hâlâ bir çıkış yolları olduğunu hatırladı."
+    },
+    {
+      "id": 57,
+      "content": "İçgüdüleri bunun yağmurdan kaçarken doluya tutulmak olabileceğini haykırıp duruyordu,"
+    },
+    {
+      "id": 58,
+      "content": "ancak gerçek şu ki Night Awls'un başka hiçbir seçeneği yoktu."
+    },
+    {
+      "id": 59,
+      "content": "Çocuğun kararı çoktan eldeki tek çıkışa doğru kaymaya başlamıştı."
+    },
+    {
+      "id": 60,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "Night Awls Capitano",
+      "content": "... Kütüphane'ye gidiyoruz."
+    },
+    {
+      "id": 61,
+      "teller": "Sadık Ast",
+      "title": "Night Awls",
+      "content": "Bir Davetiye bulmayı başardınız mı?"
+    },
+    {
+      "id": 62,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "Night Awls Capitano",
+      "content": "Hayır. Patron'un başına gelenleri duyduğumda çoktan masamın üstündeydi..."
+    },
+    {
+      "id": 63,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "Night Awls Capitano",
+      "content": "... sanki oraya çağrılıyormuşuz gibi."
+    },
+    {
+      "id": 64,
+      "teller": "Sadık Ast",
+      "title": "Night Awls",
+      "content": "......."
+    },
+    {
+      "id": 65,
+      "content": "Çocuğun sahip olduğu bilgi, Tek Gerçek Kitap'ın toplanması için hiç de gerekli olmasa da..."
+    },
+    {
+      "id": 66,
+      "content": "Yine de Kütüphane'de, çocuğun hayatta kalma çaresizliğini barındıracak bir kitaplık olmasını umdum."
+    },
+    {
+      "id": 67,
+      "content": "Çünkü o Davetiye'yi ona verdirmemin sebebi buydu."
+    },
+    {
+      "id": 68,
+      "teller": "Sadık Ast",
+      "title": "Night Awls",
+      "content": "... Eğer Capitano'muzun emri buysa... Uyarız."
+    },
+    {
+      "id": 69,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "Night Awls Capitano",
+      "content": "*nefes alır* Resmiyetleri bırakın. Hepimiz aynı gemideyiz—bu noktada aramızda Thumb'ın kurallarına dikkat edecek vaktimiz yok."
+    },
+    {
+      "id": 70,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "Night Awls Capitano",
+      "content": "Bir öneriniz varsa çekinmeden söyleyin. Hayatta kalma şansımızı artırmak istiyorsak elimizdeki tüm fikirlere ihtiyacımız var."
+    },
+    {
+      "id": 71,
+      "teller": "Sadık Ast",
+      "title": "Night Awls",
+      "content": "Kütüphane'ye gitmek... fazlasıyla riskli."
+    },
+    {
+      "id": 72,
+      "teller": "Sadık Ast",
+      "title": "Night Awls",
+      "content": "Söylentilere göre 1. Seviye Fixer Büroları bile Kütüphane'yle ilgili her türlü sözleşmeden çekiliyormuş. O paragözlerin sırf uzak durmak için ceza bedellerini ödediğini düşünsenize."
+    },
+    {
+      "id": 73,
+      "teller": "Çaresiz Ast",
+      "title": "Night Awls",
+      "content": "Sadece Fixer Büroları da değil. Finger'lar bile oraya mezarlık diyor—kısa süre önce orada kaybolan Index Müritleri olmuş..."
+    },
+    {
+      "id": 74,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "Night Awls Capitano",
+      "content": "... Index, demek."
+    },
+    {
+      "id": 75,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "Night Awls Capitano",
+      "content": "Elbette, Index. Şimdi düşününce, onlar da Kütüphane'ye gitmişti."
+    },
+    {
+      "id": 76,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "Night Awls Capitano",
+      "content": "Ve eğer o söylentide en ufak bir doğruluk payı varsa... Kütüphane'de Index hakkında değerli istihbarat toplayabiliriz."
+    },
+    {
+      "id": 77,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "Night Awls Capitano",
+      "content": "Index'in Kitabı. Bu, Thumb'ın Patronumuzun küstahlığını görmezden gelmesi için yeterli bir pazarlık kozu olur."
+    },
+    {
+      "id": 78,
+      "teller": "Sadık Ast",
+      "title": "Night Awls",
+      "content": "Bundan emin misiniz?"
+    },
+    {
+      "id": 79,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "Night Awls Capitano",
+      "content": "Son adamımıza kadar Tasfiye edilmemize fazla vaktimiz kalmadı. Geri çekilmeyi düşünenleriniz varsa, tam sırası."
+    },
+    {
+      "id": 80,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "Night Awls Capitano",
+      "content": "Ben... Ben adımı Davetiye'ye yazacağım."
+    },
+    {
+      "id": 81,
+      "teller": "Çaresiz Ast",
+      "title": "Night Awls",
+      "content": "... Sizinle çalışmak bir onurdu, Capitano."
+    },
+    {
+      "id": 82,
+      "teller": "Saygılı Ast",
+      "title": "Night Awls",
+      "content": "Umarım bir gün tekrar görüşürüz, Capitano. Ne olursa olsun hayatta kalmanızı dilerim."
+    },
+    {
+      "id": 83,
+      "content": "Ekibin bir kısmı çocuğun önünde derin bir saygıyla eğilip ofisten ayrıldı."
+    },
+    {
+      "id": 84,
+      "teller": "Sadık Ast",
+      "title": "Night Awls",
+      "content": "... Kararınıza güveniyorum."
+    },
+    {
+      "id": 85,
+      "teller": "Agresif Ast",
+      "title": "Night Awls",
+      "content": "Söylentiler her zaman abartılır. Kütüphane, ha? Orayı yerle bir edebileceğimize epey güveniyorum."
+    },
+    {
+      "id": 86,
+      "content": "Öte yandan çoğunluk, kalıp çocuğun Davetiye'yi imzalamasını bekledi."
+    },
+    {
+      "id": 87,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "Night Awls Capitano",
+      "content": "... Yola çıkalım."
+    },
+    {
+      "id": 88,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "Night Awls Capitano",
+      "content": "Söylentilerin abartıldığını sanmıştım..."
+    },
+    {
+      "id": 89,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "Night Awls Capitano",
+      "content": "Oraya neden <i>Kütüphane</i> dediklerinin bir sebebi varmış demek. Bu kadar devasa olacağını hiç hayal etmemiştim."
+    },
+    {
+      "id": 90,
+      "teller": "???",
+      "title": "Kütüphane Müdürü",
+      "content": "Hoş geldiniz, sevgili misafirler."
+    },
+    {
+      "id": 91,
+      "teller": "???",
+      "title": "Kütüphane Müdürü",
+      "content": "Dilerim bu yerde kitabınızı bulursunuz."
+    },
+    {
+      "id": 92,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "Night Awls Capitano",
+      "content": "*püf* Belli bir yaştan sonra insanı hiçbir şeyin şaşırtmadığını sanırdım."
+    },
+    {
+      "id": 93,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "Night Awls Capitano",
+      "content": "Shi Birliği'nin Güney Şubesi üniforması giyen bir Fixer'ın Kurokumo kılıç tekniği sergileyeceği kimin aklına gelirdi..."
+    },
+    {
+      "id": 94,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "Night Awls Capitano",
+      "content": "... ve bu seferki de R Corp.'un dövüş stili mi? Şaşırdım doğrusu."
+    },
+    {
+      "id": 95,
+      "content": "Sakin ve hesaplı ayak hareketleriyle çocuk, bir Kütüphaneci Yardımcısının parıldayan turuncu kılıç darbesinden sıyrıldı."
+    },
+    {
+      "id": 96,
+      "content": "Hemen ardından ani bir saplama saldırısı geldi, ancak çocuk yana çekilip rakibinin açılmış kollarının arasına daldı."
+    },
+    {
+      "id": 97,
+      "teller": "Kütüphaneci Yardımcısı",
+      "title": "Tarih Katı",
+      "content": "Hırrk...!"
+    },
+    {
+      "id": 98,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "Night Awls Capitano",
+      "content": "Vuracak tek bir açık bile yok..."
+    },
+    {
+      "id": 99,
+      "content": "Ancak çocuğun yeri sürtüp kıvılcımlar saçan sivri tahta bacağı, rakibin boynunu delip geçemeden engellendi."
+    },
+    {
+      "id": 100,
+      "teller": "Sadık Ast",
+      "title": "Night Awls",
+      "content": "İyi misiniz, Capitano?!"
+    },
+    {
+      "id": 101,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "Night Awls Capitano",
+      "content": "Hiç de değil."
+    },
+    {
+      "id": 102,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "Night Awls Capitano",
+      "content": "Liu Birliği'nin alevlerini kullanan o Index Müridini indirdiğimizde en azından biraz şansımız olduğunu sanmıştım..."
+    },
+    {
+      "id": 103,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "Night Awls Capitano",
+      "content": "*nefes verir* Kaç kişi ayakta kaldı?"
+    },
+    {
+      "id": 104,
+      "teller": "Sadık Ast",
+      "title": "Night Awls",
+      "content": "... Adamlarımızın yarısı öldü."
+    },
+    {
+      "id": 105,
+      "teller": "Sadık Ast",
+      "title": "Night Awls",
+      "content": "Bu Kütüphaneciler... söylentiler bu canavarların yanında solda sıfır kalır."
+    },
+    {
+      "id": 106,
+      "teller": "Sadık Ast",
+      "title": "Night Awls",
+      "content": "Pes edip zararın neresinden dönsek kâr demesek mi?"
+    },
+    {
+      "id": 107,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "Night Awls Capitano",
+      "content": "......."
+    },
+    {
+      "id": 108,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "Night Awls Capitano",
+      "content": "Bu herifler... canavar falan değil."
+    },
+    {
+      "id": 109,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "Night Awls Capitano",
+      "content": "Tıpkı bizim gibi insanlar. Öldürülmekten korkan insanlar."
+    },
+    {
+      "id": 110,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "Night Awls Capitano",
+      "content": "Faydalanabileceğimiz bir iki açıkları mutlaka vardır."
+    },
+    {
+      "id": 111,
+      "content": "Bir anlığına yükselen duygu dalgası çocuğun soğukkanlılık maskesini çatlattı ve ardından Kütüphaneciyi şişleyip öldürdü."
+    },
+    {
+      "id": 112,
+      "content": "Belki de onlara ilham veren şey, sarsılmaz liderlerinin dövüşünü görmekti,"
+    },
+    {
+      "id": 113,
+      "content": "çünkü ekibin geri kalanı yeniden savaşa atıldı; hançerlerinin kabzasını sıkıca kavrayışları, tazelenen morallerinin kanıtıydı."
+    },
+    {
+      "id": 114,
+      "teller": "Agresif Ast",
+      "title": "Night Awls",
+      "content": "Bu ucubeler... Nasıl bu kadar güç elde ettiler...?"
+    },
+    {
+      "id": 115,
+      "teller": "Umutsuz Ast",
+      "title": "Night Awls",
+      "content": "Neden bedelini biz ödemek zorunda kaldık...? Gyaaağh!"
+    },
+    {
+      "id": 116,
+      "content": "Ancak tahmin edilebileceği üzere, toparlayabildikleri o umut oldukça korkunç bir sonla bitti."
+    },
+    {
+      "id": 117,
+      "content": "Perdeler her kapandığında..."
+    },
+    {
+      "id": 118,
+      "content": "... bazıları dev bir oyuncak ayı tarafından ezilip dümdüz ediliyor, çıldırmış periler tarafından kemirilip parçalanıyor ve dev odun yığınlarında diri diri yakılıyordu."
+    },
+    {
+      "id": 119,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "Night Awls Capitano",
+      "content": "......."
+    },
+    {
+      "id": 120,
+      "content": "Sonunda ayakta kalan son kişi çocuktu."
+    },
+    {
+      "id": 121,
+      "teller": "Baş Kütüphaneci",
+      "title": "Tarih Katı",
+      "content": "Evet, işler yolunda gidiyor! Yine de sevinmek için henüz erken."
+    },
+    {
+      "id": 122,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "Night Awls Capitano",
+      "content": "Henüz erken, ha... Evet. Pes etmek için de henüz erken."
+    },
+    {
+      "id": 123,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "Night Awls Capitano",
+      "content": "Bunca yolu... lanet bir köpek gibi geberip gitmek için... *püf* gelmedim."
+    },
+    {
+      "id": 124,
+      "content": "Çocuk tüm imkânsızlıklara rağmen ne kadar sıkı dövüşürse dövüşsün sonuç değişmeyecekti,"
+    },
+    {
+      "id": 125,
+      "content": "ama bu, çocuğun çabalarının anlamsız olduğu anlamına da gelmemeli."
+    },
+    {
+      "id": 126,
+      "content": "Çünkü kararlılığından beslenen o duygu... Kütüphane için bolca gıda olmuş olmalı."
+    },
+    {
+      "id": 127,
+      "content": "Şimdi... bırakalım çocuk ilerlemeye devam etsin. Son yaklaştıkça bile azmi hiç sarsılmasın."
+    },
+    {
+      "id": 128,
+      "content": "Gelin, onu pencereden birlikte izleyelim."
+    }
+  ]
+}

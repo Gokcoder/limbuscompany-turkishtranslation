@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10514_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Çalışma Başlatma Dizileri onaylanıyor... tamamlandı. Denek T-04-50 üzerinde 38. İçgörü Çalışması başlatılıyor."
+    },
+    {
+      "id": "lobby_morning_10514_1",
+      "desc": "Sabah Selamlaması",
+      "dlg": "Evet. Belirlenen mesai saatinden 15 dakika önce geldim. Yönetici mesai başlar başlamaz Denek T-04-50 üzerinde Yönetim Çalışması yapmamı her zaman emrettiği için, şu anda tüm İdari personele bu koridorda iş yürütmekten uzak durmaları talimatını veriyorum. Bu önlem, önümüzdeki günlerde verimliliğimizi artıracaktır."
+    },
+    {
+      "id": "lobby_noon_10514_1",
+      "desc": "Öğle Selamlaması",
+      "dlg": "Refah Takımı İdari personelinin öğle yemeği saatinden faydalanmak yaratıcı bir deha örneğiydi.\\nSonuçta harcayabileceğiniz yalnızca belirli sayıda İnfaz Mermisi var."
+    },
+    {
+      "id": "lobby_night_10514_1",
+      "desc": "Akşam Selamlaması",
+      "dlg": "Bugünün en büyük tehdidi olarak tahmin edilen İmtihan, can kaybı olmadan yönetildi. Yeni yerleştirilen Abnormality'ler de... kayda değer bir risk olmaksızın yönetilebilir.\\nAnlaşıldı. Takımın geri kalanına, bir Qliphoth Erimesi yaşanmadığı takdirde bu geceki fazla mesainin süresiz olarak devam edeceğini bildireceğim."
+    },
+    {
+      "id": "smalltalk_10514_1",
+      "desc": "Sohbet #1",
+      "dlg": "Bu Abnormality, bütün bir arı kolonisinin birleşimi olarak tezahür etmiş gibi görünüyor. Sınıflandırma Kodu tanımlaması bir tür travmadan ortaya çıktığına işaret ediyor, ancak... hm. Benzediği nesnelerin oldukça yaygın olarak gözlemlenebilir olması nedeniyle insan merak ediyor."
+    },
+    {
+      "id": "smalltalk_10514_2",
+      "desc": "Sohbet #2",
+      "dlg": "Bu E.G.O silahının özgün biçiminin bir tüfek olduğu tahmin ediliyor. Ancak Refah Takımı'na atanan Abnormality'lerin ve diğer Takımlardan gelen iş birliği taleplerinin sıklığının disiplinler arası analizi sonucunda... bu teçhizatı tek başına kullanmanın yetersiz kalacağı tespit edilebilir.\\nE.G.O silahındaki belirli dönüşümlerin %162'lik bir verimlilik artışıyla nasıl sonuçlanabileceğini detaylandıran bir rapor sundum; lütfen müsait olduğunuzda inceleyin, Yönetici."
+    },
+    {
+      "id": "smalltalk_10514_3",
+      "desc": "Sohbet #3",
+      "dlg": "... Görünüşe göre kendiniz hareket etmekle ilgilenmiyorsunuz; bunun yerine bu muhafaza biriminde sabit kalıp hizmetinizde çalışacak olanları çoğaltmayı tercih ediyorsunuz. \\nHm... Aradığınız şey bu gibi göründüğü için daha verimlilik odaklı içgörüler sundum... ... Beklendiği üzere, memnuniyetinize göre. Bu şapkayı iyi değerlendireceğim."
+    },
+    {
+      "id": "smalltalk_10514_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Kehribarın Alacakaranlığı bastırılması tamamlandı. Mm... Gözlemler kaydediliyor. Tahmin edildiği gibi, varlıkların sindirim sistemi alışılagelmiş anatomi kurallarına uymuyor.\\nİlk elden gözlemime göre, bağırsakları tersine dönmüş ve sıvılaşma sürecindeydi; iç duvarlarında bir zayıf nokta tespit ettim ve bu nokta saçma atışıyla kolayca yırtılarak kaçışıma olanak tanıdı.\\nTadı... Portakal."
+    },
+    {
+      "id": "smalltalk_10514_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Tüm Refah Takımı personeline uyarı. Derhal departman koridorlarından çıkın ve Merkezi Komuta'da toplanın. Qliphoth Sayacı yönetimi başarısız oldu, bu da sporların kontrolsüz biçimde yayılmasına yol açtı—\\nDurun. Düzeltme: Tüm Ajanlar, muharebe teçhizatınızı kuşanın ve geri dönün. ... İşçi Arı varlıkları yumurtadan çıktı."
+    },
+    {
+      "id": "neglect_10514_1",
+      "desc": "Boşta",
+      "dlg": "Bay Chesed bizi fazla mesaiden caydırıyor ve yalnızca belirlenen saatler kadar kalıp vaktinde eve gitmemizi söylüyor, ancak... Sizin iradeniz öncelikli olduğu için, Yönetici, bu gece fazla mesai yapacağız.\\nBelki de belirli bir fırsat tespit etmişsinizdir... Bugün Bay Chesed'in tavsiyesini bile göz ardı ettiğinize göre durum gerçekten de bu olabilir."
+    },
+    {
+      "id": "gacksung_10514_1",
+      "desc": "Uptie İşlemi",
+      "dlg": "\"Besin Zinciri\" İmtihanı tespit edildi. Bastırma işlemi ve talep edilen saha deneyi başlatılıyor. Kaptan bir İmtihan tarafından yutulsa dahi Ajanlar saldırı manevrası yapmamalıdır. Hepsi bu kadar."
+    },
+    {
+      "id": "formation_10514_1",
+      "desc": "Konuşlanma",
+      "dlg": "Konuşlanmaya her zaman hazırım."
+    },
+    {
+      "id": "battleentry_10514_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Bastırma bölgesine intikal ediliyor."
+    },
+    {
+      "id": "battle_select_10514_1",
+      "desc": "Savaşta İncelendiğinde",
+      "dlg": "Silahım yalnızca bedensel zarar verme amacıyla tasarlanmıştır. Sanity toparlanmasına ihtiyacınız varsa, lütfen başka bir Ajan arayın."
+    },
+    {
+      "id": "battle_endcommand_10514_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Tek gereken, tam on ikiden vurma iradesidir."
+    },
+    {
+      "id": "battle_enemy_break_10514_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Bastırma hedefi yorgunluk belirtileri gösteriyor."
+    },
+    {
+      "id": "battle_break_10514_1",
+      "desc": "Stagger",
+      "dlg": "Agh... Bir atışlık HP-N Mermisi talep ediliyor."
+    },
+    {
+      "id": "battle_kill_10514_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Hedef etkisiz hale getirildi. Bir sonraki bastırma hedefine geçiliyor..."
+    },
+    {
+      "id": "battle_dead_10514_1",
+      "desc": "Ölüm",
+      "dlg": "... Bir İnfaz Mermisiyle... ya da Yönetim sırasında öleceğimi düşünürdüm... ama...\\nSonunu getirmek için ne kadar nadir bir deneyim..."
+    },
+    {
+      "id": "choice_success_p_10514_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "İçgörü Çalışması konusunda uzmanlaştım."
+    },
+    {
+      "id": "choice_fail_n_10514_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Bu Çalışma için uygun bir aday değilim."
+    },
+    {
+      "id": "battle_clear_10514_1",
+      "desc": "Zafer Nidası",
+      "dlg": "... Trompet alarmı devre dışı bırakıldı. Refah Takımı... iki can kaybı verdi, Yönetici. Bu insan kaynağı kaybının üretkenliğimize zarar verebileceği doğru olsa da, geçici alım yoluyla yapılacak istihdam açıkları sorunsuz şekilde dolduracaktır.\\nRefah Takımı'nın gözetimindeki Abnormality'lerin kayda değer bir risk oluşturmaması sevindirici—\\nAjan Ryōshū'yu ilgilendiren bir sorun var gibi görünüyor. Müsaadenizle."
+    },
+    {
+      "id": "battle_clear_ex_10514_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Göz ardı edilebilir birkaç kayıp dışında, neredeyse kusursuz bir bastırma çabasıydı. Şimdi emrettiğiniz fazla mesaiye devam edeceğiz—\\n<color=#cf0000>Hey, A.U. muhafazadan kaçtı. Heh. Harekete geçme sırası sende, Takım Kaptanı...</color>\\n... Yönetici. Bir dahaki sefere, Ajan Ryōshū'ya bedensel zarar verebilen silahların tahsis edilmesini onaylamayı değerlendirin."
+    },
+    {
+      "id": "battle_defeat_10514_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Deneğin spor yayılımını kontrol altına alma girişimimiz başarısız oldu, Yönetici. Şu anda 17... Hayır, 21 İşçi Arı varlığı tespit edildi. Kalan personelle Denek T-04-50-2'nin bastırılabilirliği %0,3.\\nHizmetinizde bulunmak bir onurdu, Yönetici."
+    }
+  ]
+}

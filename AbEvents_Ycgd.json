@@ -1,0 +1,147 @@
+{
+  "dataList": [
+    {
+      "id": 1050601,
+      "title": "Kara Defter Seçimi - Sivilleri Kurtar.",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "\"Kahretsin...\"\n\n\"Neler oluyor burada?! Hepsini püskürttüğümüzü sanıyordum!\"\n\nÇetin bir çarpışmanın ardından {0} ve Aeng-du, Kurokumo Klanı fedailerini alt etmeyi veya kaçırmayı başardı.\n\n\"... Minnettarım. Onlara biraz olsun yardım edebildiğimize sevindim.\""
+      ],
+      "failureDesc": [
+        "\"Kahretsin...\"\n\n\"Neler oluyor burada?! Hepsini püskürttüğümüzü sanıyordum!\"\n\nÇetin bir çarpışmanın ardından {0} ve Aeng-du, Kurokumo Klanı fedailerini alt etmeyi veya kaçırmayı başardı. Ancak...\n\n\"... Ah.\"\n\nGörünüşe göre Aeng-du henüz tam olarak iyileşememişti. Çatışmada biraz hasar almıştı.\n\n{0} da yaralı Aeng-du'yu korurken birkaç darbe almış gibi görünüyor.\n\n\"Özür dilerim...\"\n\nAeng-du dişlerini sıkarak mırıldandı. Sesinde hafif bir utanç tınısı vardı."
+      ]
+    },
+    {
+      "id": 1050603,
+      "title": "Kara Defter Seçimi - Blade Lineage'den olduğunuzu söyle.",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim öne çıkıp konuşacak?",
+      "successDesc": [
+        "\"Bl-bl-Blade—\"\n\nSiviller derhal önümüzde diz çöküp defalarca eğildi. Yalvarırken sesleri titriyordu.\n\n\"Özür dileriz, çok özür dileriz!\"\n\n\"Lütfen, merhamet edin... Bizi öldürmeyin...!\"\n\n{0}, telaşla onlara zarar vermek için ne bir sebebimiz ne de bir niyetimiz olduğunu anlatmaya çalışsa da dinlemeyi reddettiler.\n\n\"B-bari bunu alın...\"\n\nEllerini büyük bir hürmetle havaya kaldırdılar. Ellerinde bir kitaba benzeyen bir şey vardı.\n\nYakından baktığımızda, bize uzattıkları şeyin siyah kapaklı, içi dolu bir hesap defteri olduğunu fark ettik.\n\n\"Lütfen bizi bağışlayın! Şu an yanımızda olan tek şey bu...\"\n\nOnları ayağa kaldırmak için ne kadar uğraşsak da korku çoktan ayaklarını yere mıhlamıştı. Başlarını kaldırmaya bile cesaret edemiyorlardı.\n\n... Onları oldukları gibi bırakmaktan başka çaremiz kalmadı."
+      ],
+      "failureDesc": [
+        "\"... Pek de tatsız bir şaka doğrusu, millet~\"\n\nBelki de {0}, Blade Lineage'den olduğunu iddia ederken kulağa tuhaf gelmişti. Sivilin kaşı bir anlığına seğirdi, ardından kahkahayı patlattı.\n\n\"Onların buralarda, bu sokaklarda ne işi olsun?\"\n\n\"Doğru, doğru. Hem bize niye yardım etsinler ki? Onlar—\"\n\n\"Hey, hey! Şşşt, ağzını topla!\"\n\n\"Ah!\"\n\nHiçbirimizin ne hakkında olduğunu anlayamadığı bu konuşmanın ardından, hâlâ tam karşılarında dikildiğimizi yeni fark etmiş gibi birden irkildiler.\n\n\"Ş-şey, o zaman... Yine de yardımınız için teşekkürler!\"\n\n\"Ama şakasına bile olsa böyle şeyler söylemeyin! Ne olacağı hiç belli olmaz...\"\n\nBunun üzerine siviller alelacele olay yerinden uzaklaştı.\n\nBu da keyfimizi kaçırmaktan başka bir işe yaramadı, değil mi..."
+      ]
+    },
+    {
+      "id": 1050701,
+      "title": "Paslı Kabza - Kılıç kuşanmak, onunla Slash atmaktır",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim fikrini paylaşacak?",
+      "successDesc": [
+        "\"Aynen öyle!\"\n\nEn gürültücü olanı içki dolu kadehini havaya kaldırıp kahkaha atar.\n\n\"Diğer yöntemlerin daha aşağı olduğunu iddia etmiyorum! Sadece keskin kenarlı bir silahın, yani bir kılıcın bir şeyleri kesmek için yapıldığını söylüyorum!\"\n\nDiğer ikisi gönülsüzce başlarını sallayarak onaylar.\n\n\"Ş-şey, sadece kılıçtan ve kesici kısmından bahsediyorsan, tabii...\"\n\n\"Sanırım kafa uçurmak, kafatasını yarmaktan pek de farklı değil.\"\n\n\"Ha! Günümü gün ettin, dostum. Al, bu senin olsun!\"\n\nSlash'in üstünlüğünü savunan adam sırtına pat pat vurur ve avuçlarına bir şey bırakır."
+      ],
+      "failureDesc": [
+        "\"Aynen öyle!\"\n\nEn gürültücü olanı içki dolu kadehini havaya kaldırıp kahkaha atar.\n\n\"Lakin...\"\n\nBirdenbire gülmeyi keser. Ardından yüzünde korkutucu bir ifadeyle {0}'a ters ters bakar.\n\n\"Bizzat savaş sanatlarının bir uygulayıcısı olarak nasıl kendini kandırır da bana gerçek inancını söylemekten kaçınırsın? Hiç mi utanman yok?\"\n\n\"Kes şunu be adam! Yine yoldan geçen masumları mı korkutmaya çalışıyorsun?\"\n\nAdamın iki içki arkadaşı, yüzlerinde neşeli bir ifadeyle {0}'ı masalarına sürükler.\n\n\"Eminim güçlü, tek bir Pierce darbesinin cazibesini inkâr etmek imkânsızdı! Anlıyorum, gerçekten anlıyorum!\"\n\n\"Blunt bir cismin kafatasına çarpıp onu çatlatma hissi... insan buna doyamıyor, değil mi?\"\n\nİkili, {0}'a tezahürat edip kadehini içkiyle doldurdu."
+      ]
+    },
+    {
+      "id": 1050801,
+      "title": "Çatlak Kılıç Seçimi - Kılıcı Çek",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kılıcı kim kuşanmalı?",
+      "successDesc": [
+        "{0} kılıcı kuşandı.\n\n\"...!\"\n\nNefesini düzenlemek için kısa bir an duraksadıktan sonra {0}, kılıcı kınından çekip önümüzdeki şeyi göz açıp kapayıncaya kadar biçti.\n\nO şey, bu durumu nedense komik bulmuş gibi kıkırdayarak kayboldu...\n\nVe geride bir kılıcın parçalarını bıraktı."
+      ],
+      "failureDesc": [
+        "{0} kılıcı kuşandı.\n\n\"...!\"\n\nNefesini düzenlemek için kısa bir an duraksadıktan sonra {0}, kılıcı kın—\n\n—Neyse. Kılıcı kınından çekemedi ve bunun yerine yere düşürdü.\n\n... Sanırım kılıcı ters tutuyordu, bu sırada kendi avucunu da kesti.\n\nBiz {0}'ın elindeki kanamayı durdurmaya çalışırken o şey çoktan ortadan kaybolmuştu."
+      ]
+    },
+    {
+      "id": 1050802,
+      "title": "Kırık Kılıç Seçimi - Kılıcı yana sarkıt",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kılıcı kim kuşanmalı?",
+      "successDesc": [
+        "{0} kılıcı kuşandı.\n\n\"......\"\n\n{0} kılıcı zahmetsizce kınından çekti, kını bir kenara fırlattı ve ucunu yere doğru doğrultarak usulca yanına indirdi.\n\nO şey, bu durumu nedense komik bulmuş gibi kıkırdayarak kayboldu...\n\nVe geride kırık bir kılıç bıraktı."
+      ],
+      "failureDesc": [
+        "{0} kılıcı kuşandı.\n\n\"......\"\n\n{0} dikkatle ve zahmetsizce kılıcı kınından çek—\n\n—Neyse. Kılıcı kınından çekemedi ve bunun yerine yere düşürdü.\n\n... Sanırım kılıcı ters tutuyordu, bu sırada kendi avucunu da kesti.\n\nBiz {0}'ın elindeki kanamayı durdurmaya çalışırken o şey çoktan ortadan kaybolmuştu."
+      ]
+    },
+    {
+      "id": 1050901,
+      "title": "Kızıl Püskül Seçimi - Ufak balıklar",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Onlarla kim konuşacak?",
+      "successDesc": [
+        "\"Hah!\"\n\nKılıç taşıyan adam kıs kıs güler.\n\n\"Aptalca soruma bilgece bir yanıt verdin. Böylesi düşünceler City'de gerçekten de pek az anlam taşır.\"\n\nBiraz daha güler, bu kez keyifle, ardından silahından bir püskül koparıp uzatır.\n\n\"Cevabın hoşuma gitti. Eğer bir gün kendini Blade Lineage ile bir çatışmanın içinde bulursan, onlara bu püskülü göster.\"\n\n\"Sana biraz yardımı dokunacaktır, bunu garanti edebilirim.\"\n\nBunun üzerine ellerini sallayıp aksi yönde gözden kayboldular."
+      ],
+      "failureDesc": [
+        "\"Gerçekten de doğru sözler.\"\n\nİkisi de başını sallar.\n\n\"Ama böyle bir bilgeliği yürekten dile getirecek kadar bilge ya da yetkin olduğunu pek sanmıyorum.\"\n\nİkili tuhaf bir şekilde gülümsedikten sonra arkalarını dönüp gider.\n\nYapayalnız kalan {0}, yüzünde hüzünlü bir ifadeyle yere baktı."
+      ]
+    },
+    {
+      "id": 1051001,
+      "title": "Yıpranmış Bambu Şapka Seçimi - Önemli olan bu değil",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim konuşacak?",
+      "successDesc": [
+        "Mavi harfler yavaşça solup kaybolur ve yerlerinde yeni bir sözcük belirir.\n\n'Neşe.'\n\nSözcük bir anlığına orada durduktan sonra şekil değiştirip yere düşer.\n\nEski ve yıpranmış bir bambu şapkaya dönüşmüştür."
+      ],
+      "failureDesc": [
+        "Mavi harfler yavaşça solup kaybolur ve yerlerinde yeni bir sözcük belirir.\n\n'Gazap.'\n\nSözcük bir anlığına orada durduktan sonra yanıp kül olarak kaybolur.\n\n... Belki de cevabımızı beğenmemiştir?"
+      ]
+    },
+    {
+      "id": 1051002,
+      "title": "Eski Dopo Pelerini - Doğru olan doğrudur",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim konuşacak?",
+      "successDesc": [
+        "Mavi harfler yavaşça solup kaybolur ve yerlerinde yeni bir sözcük belirir.\n\n'Haz.'\n\nSözcük bir anlığına orada durduktan sonra şekil değiştirip yere düşer.\n\nEski ve yıpranmış bir dopo cübbesine dönüşmüştür."
+      ],
+      "failureDesc": [
+        "Mavi harfler yavaşça solup kaybolur ve yerlerinde yeni bir sözcük belirir.\n\n'Keder.'\n\nSözcük bir anlığına orada durduktan sonra yanıp kül olarak kaybolur.\n\n... Belki de cevabımızı beğenmemiştir?"
+      ]
+    },
+    {
+      "id": 97104901,
+      "title": "İşini biliyorsun",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim konuşacak?",
+      "successDesc": [
+        "\"İşte bu çok doğru!\"\n\n\"Ha ha! Evet, diğer silahlar berbat demiyoruz elbette. Sadece kılıçlarda gerçekten havalı bir şey var, öyle değil mi?\"\n\n\"Kılıçlara bakmak bile gerçekten etkileyici. Öyle değil mi çocuklar?\"\n\n{0}'ın kararı üzerine bar, müşterilerin tezahüratları ve naralarıyla dolar.\n\nBu kesici alet türü hakkındaki tutkulu düşüncelerimizi paylaştıktan sonra tam onlarla vedalaşmak üzereyken...\n\n... liderleri gibi görünen kadın masanın üzerine bir şey bırakır.\n\n\"Onlara ayak uydurduğunuz için teşekkürler. Zahmetiniz için bunları yanınıza almaya ne dersiniz?\""
+      ],
+      "failureDesc": [
+        "\"Silahların kralı, ha? Güzelmiş ama... sanırım övgüyü biraz fazla abarttın.\"\n\n\"Evet... sanki pek içten değilmişsin gibi.\"\n\n\"Harbiden, bir de göklere çıkarman şart mıydı?\"\n\nBelki de {0} övgü konusunda biraz aşırıya kaçmıştı.\n\nBazıları bize tuhaf bir ifadeyle bakıyor.\n\n\"Pekâlâ... tamam. Ne demek istediğini anladım. Kılıçlar gerçekten de en iyisi, hm?\"\n\nPatronları {0}'a bir içki doldurur.\n\nBeklenmedik derecede lezzetli olmalı ki {0} kadehi hızla dikti."
+      ]
+    },
+    {
+      "id": 97105001,
+      "title": "Sanırım öyle",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim konuşacak?",
+      "successDesc": [
+        "\"Oh...\"\n\n\"Sanırım bu doğru. Tek seçenek savaşa gitmek, öyle mi? Bakıyorum da dramatik bir yanın var.\"\n\n\"Komik birisin. Öldürecek biraz vaktin var mı?\"\n\nİkili, {0}'ı bir bara sürükleyip birkaç kadeh içtikten sonra ancak serbest bıraktı.\n\n{0}, elinde bir içki kadehiyle geri döndü."
+      ],
+      "failureDesc": [
+        "\"Oh...\"\n\n\"Bunlar hoş güzel de, o ses tonu da neyin nesi, ha?\"\n\n\"Bizi aptal mı sanıyorsun? Aptal mı sanıyorsun lan, serseri? Buraya gel.\"\n\nİkili, {0}'ı pataklamaya başladı.\n\n{0}'ı bu beklenmedik şiddet patlamasının elinden hızla kurtarıp oradan sıvıştık."
+      ]
+    },
+    {
+      "id": 91150201,
+      "title": "İşini biliyorsun",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim konuşacak?",
+      "successDesc": [
+        "\"İşte bu çok doğru!\"\n\n\"Ha ha! Evet, diğer silahlar berbat demiyoruz elbette. Sadece kılıçlarda gerçekten havalı bir şey var, öyle değil mi?\"\n\n\"Kılıçlara bakmak bile gerçekten etkileyici. Öyle değil mi çocuklar?\"\n\n{0}'ın kararı üzerine bar, müşterilerin tezahüratları ve naralarıyla dolar.\n\nBu kesici alet türü hakkındaki tutkulu düşüncelerimizi paylaştıktan sonra tam onlarla vedalaşmak üzereyken...\n\n... liderleri gibi görünen kadın masanın üzerine bir şey bırakır.\n\n\"Onlara ayak uydurduğunuz için teşekkürler. Zahmetiniz için bunları yanınıza almaya ne dersiniz?\""
+      ],
+      "failureDesc": [
+        "\"Silahların kralı, ha? Güzelmiş ama... sanırım övgüyü biraz fazla abarttın.\"\n\n\"Evet... sanki pek içten değilmişsin gibi.\"\n\n\"Harbiden, bir de göklere çıkarman şart mıydı?\"\n\nBelki de {0} övgü konusunda biraz aşırıya kaçmıştı.\n\nBazıları bize tuhaf bir ifadeyle bakıyor.\n\n\"Pekâlâ... tamam. Ne demek istediğini anladım. Kılıçlar gerçekten de en iyisi, hm?\"\n\nPatronları {0}'a bir içki doldurur.\n\nBeklenmedik derecede lezzetli olmalı ki {0} kadehi hızla dikti."
+      ]
+    }
+  ]
+}

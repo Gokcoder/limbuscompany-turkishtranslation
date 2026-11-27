@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_11103_1",
+      "desc": "Identity Edinme",
+      "dlg": "Şu andan itibaren bana surat asan herkes onursuzca terhis edilecektir."
+    },
+    {
+      "id": "lobby_morning_11103_1",
+      "desc": "Sabah Selamlaması",
+      "dlg": "Benim nöbetimde uyuyakalmak kabul edilemez. Savaş zamanında böyle bir gecikme, ölüme davetiye çıkarmaktır."
+    },
+    {
+      "id": "lobby_noon_11103_1",
+      "desc": "Öğle Selamlaması",
+      "dlg": "Şu tembellere bak, yemek yiyecek yer aramak için etrafta dolanmaya hazırlanıyorlar… Otobüse kumanya depolamamızı öneririm."
+    },
+    {
+      "id": "lobby_night_11103_1",
+      "desc": "Akşam Selamlaması",
+      "dlg": "Uzun zamandır adamakıllı uyuma lüksüne sahip olmadım. Bir anlık dinlenmenin ardından beni bekleyen yıkımı bizzat gördüm."
+    },
+    {
+      "id": "smalltalk_11103_1",
+      "desc": "Sohbet #1",
+      "dlg": "Savaş biter bitmez ortadan kaybolan savaş kahramanımızla burada karşılaşacağımı hiç beklemezdim…"
+    },
+    {
+      "id": "smalltalk_11103_2",
+      "desc": "Sohbet #2",
+      "dlg": "Böcek sürüsü geri çekilmek nedir bilmez. En ufak bir tereddüt göstermeden atılırlar ve çeneleri ölüleri bile kemirir."
+    },
+    {
+      "id": "smalltalk_11103_3",
+      "desc": "Sohbet #3",
+      "dlg": "Eski astlarım… Tek bir el işaretimle ileri atılır, arkalarında boş kabuklardan başka bir şey kalmayana dek ilerlerlerdi. Buradakilerle aralarında dağlar kadar fark var."
+    },
+    {
+      "id": "smalltalk_11103_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Mavi gökyüzüne, bu havayı özgürce soluyabiliyor olmama… ve şafağı bölen haykırışların yokluğuna hâlâ alışamadım."
+    },
+    {
+      "id": "smalltalk_11103_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Muharebe deneyimi sıfır olan birinden emir almak benim için akıl almaz bir şeydi. Ancak… burada her kuralın istisnaları olduğunu öğreniyorum."
+    },
+    {
+      "id": "neglect_11103_1",
+      "desc": "Bekleme",
+      "dlg": "Belki manga çapında bir yoklama almak akıllarını başlarına getirir…"
+    },
+    {
+      "id": "gacksung_11103_1",
+      "desc": "Uptie Etme",
+      "dlg": "Selamlar. Hizmet etmek için elimden gelenin en iyisini yapacağım."
+    },
+    {
+      "id": "formation_11103_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Harekâta hazır!"
+    },
+    {
+      "id": "battleentry_11103_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Emirlerinize güveniyorum."
+    },
+    {
+      "id": "battle_select_11103_1",
+      "desc": "Savaşta İncelenme",
+      "dlg": "Tavsiyeme mi ihtiyacınız var?"
+    },
+    {
+      "id": "battle_endcommand_11103_1",
+      "desc": "Saldırı Başlatma",
+      "dlg": "Hücuma geçiyorum."
+    },
+    {
+      "id": "battle_enemy_break_11103_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Bir açık yakaladım."
+    },
+    {
+      "id": "battle_break_11103_1",
+      "desc": "Stagger Olma",
+      "dlg": "Tsk!"
+    },
+    {
+      "id": "battle_kill_11103_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Sırada neresi var?"
+    },
+    {
+      "id": "battle_allydead_11103_1",
+      "desc": "Müttefik Ölümü",
+      "dlg": "Bu gece eksiksiz bir yoklama alınacak."
+    },
+    {
+      "id": "choice_success_p_11103_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Mükemmel bir emir."
+    },
+    {
+      "id": "choice_fail_n_11103_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Her emrin kusursuz olmasını bekleyemem."
+    },
+    {
+      "id": "battle_clear_11103_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Haşerelerden bile betersiniz."
+    },
+    {
+      "id": "battle_clear_ex_11103_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Liderliğinizin benimkiyle boy ölçüştüğünü kabul etmeliyim."
+    },
+    {
+      "id": "battle_defeat_11103_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Keşke tüm komutayı ben devralsaydım…"
+    }
+  ]
+}

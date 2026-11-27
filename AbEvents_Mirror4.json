@@ -1,0 +1,211 @@
+{
+  "dataList": [
+    {
+      "id": 97100301,
+      "title": "Kümes Tutkusunun Tangosu",
+      "eventDesc": "Dikiş malzemeleri tutan tavuk, tavuksu gözlerle yalvarıyor.\nBirinin bunu yapması gerek. O bakışlar görmezden gelinemez.",
+      "behaveDesc": "Bu iş için kimin eli yatkın?",
+      "successDesc": [
+        "{0} tereddütle öne çıktı.\n“Hımm…”\nİğne ile ipliği alan Sinner, tavuğun arkasına oturdu.\nBeceriksiz ama dikkatli ellerle dikişi standart bir yöntemle dikmeye başladı.\n“Kiyef.”\nNeyse ki iğnenin acısını hissetmiyor gibiydi.\nDikiş bittiğinde teşekkür etmek istercesine {0}’in kucağına zıpladı.\n“Kiyeeh!”\n{0} hoş bir şaşkınlık yaşadı."
+      ],
+      "failureDesc": [
+        "{0} kendinden emin bir şekilde öne çıktı.\n“Bakalım…”\nİğne ile ipliği alan Sinner, tavuğun arkasına oturdu.\nAncak başlangıçtaki özgüvene rağmen attığı dikişler giderek yamulmaya başladı.\n“Kiyerh!”\n{0} işini bitiremeden tavuk Sinner'ı itip uzaklaştırdı.\n“…Baştan kendin dikseydin ya?”\nMalzemeleri geri kapıp kendini dikti, ardından gözden kayboldu.\n{0} şaşkınlık içinde kalakaldı."
+      ]
+    },
+    {
+      "id": 97101201,
+      "title": "Kara Defter Seçimi - Sivilleri Kurtar.",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "\"Lanet olsun...\"\n\n\"Neler oluyor burada?! Hepsini püskürttüğümüzü sanıyordum!\"\n\nÇetin bir savaşın ardından {0} ve Aeng-du, Kurokumo Klanı adamlarını alt etmeyi ya da püskürtmeyi başardı.\n\n\"... Size minnettarım. Onlara biraz olsun yardım edebildiğimize sevindim.\""
+      ],
+      "failureDesc": [
+        "\"Lanet olsun...\"\n\n\"Neler oluyor burada?! Hepsini püskürttüğümüzü sanıyordum!\"\n\nÇetin bir savaşın ardından {0} ve Aeng-du, Kurokumo Klanı adamlarını alt etmeyi ya da püskürtmeyi başardı. Ama...\n\n\"... Ah.\"\n\nGörünüşe göre Aeng-du henüz tam olarak iyileşememişti. Çatışmada biraz hasar aldı.\n\n{0} da yaralı Aeng-du'yu korurken birkaç darbe almış gibi görünüyor.\n\n\"Özür dilerim...\"\n\nAeng-du dişlerini sıkarak mırıldandı. Sesinde hafif bir utanç tınısı vardı."
+      ]
+    },
+    {
+      "id": 97101203,
+      "title": "Kara Defter Seçimi - Blade Lineage'den olduğunuzu söyle.",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim öne çıkıp konuşacak?",
+      "successDesc": [
+        "\"Bl-bl-Blade—\"\n\nSiviller derhal önümüzde diz çöküp yerlere kadar eğildi. Sesleri titreyerek yalvarmaya başladılar.\n\n\"Özür dileriz, çok özür dileriz!\"\n\n\"Lütfen merhamet edin... Bizi öldürmeyin...!\"\n\nTelaşlanan {0}, onlara zarar vermek gibi bir niyetimiz ya da sebebimiz olmadığını anlatmaya çalışsa da dinlemeyi reddettiler.\n\n\"E-en azından şunu alın...\"\n\nBüyük bir hürmetle ellerini havaya kaldırdılar. Ellerinde bir kitaba benzeyen bir şey vardı.\n\nYakından baktığımızda, bize uzattıkları şeyin içi dolu, siyah kapaklı bir defter olduğunu fark ettik.\n\n\"Lütfen bağışlayın bizi! Şu an yanımızda olan tek şey bu...\"\n\nOnları ayağa kaldırmaya ne kadar çalışsak da korku onları çoktan yere mıhlamıştı. Başlarını kaldırmaya bile cesaret edemiyorlardı.\n\n... Onları oldukları gibi bırakmaktan başka çaremiz kalmadı."
+      ],
+      "failureDesc": [
+        "\"... Bu ne pis bir şaka böyle, ahbap~\"\n\nBelki de {0}, Blade Lineage'den olduğunu söylerken kulağa pek inandırıcı gelmemişti. Sivilin kaşı bir anlığına seğirdi, ardından kahkahaya boğuldu.\n\n\"Onların buralarda, bu sokaklarda ne işi olsun ki?\"\n\n\"Haklısın, haklısın. Hem zaten bize niye yardım etsinler ki? Onlar— şey yaparken biz görmezden gelmiştik...\"\n\n\"Hey, dur bakalım! Şşt, ağzını topla!\"\n\n\"Ah!\"\n\nHiçbirimizin tam olarak anlam veremediği bu konuşmanın ardından, hâlâ tam karşılarında durduğumuzu yeni fark etmiş gibi birden irkildiler.\n\n\"Ş-şey o zaman... Yine de yardımınız için teşekkürler!\"\n\n\"Ama şaka yollu bile olsa böyle şeyler söylemeyin! Başınıza ne geleceği hiç belli olmaz...\"\n\nBunun üzerine siviller alelacele olay yerinden uzaklaştı.\n\nBu da keyfimizi kaçırmaktan başka bir işe yaramadı, değil mi..."
+      ]
+    },
+    {
+      "id": 97101301,
+      "title": "Paslı Kabza - Kılıç kullanmak, onunla Slash atmaktır",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim fikrini paylaşacak?",
+      "successDesc": [
+        "\"Çok yaşa!\"\n\nİçlerinden en gürültücüsü içki dolu kadehini kaldırarak kahkaha attı.\n\n\"Diğer yöntemlerin daha aşağı olduğunu iddia etmiyorum! Sadece keskin bir ağzı olan bir kılıcın, bir şeyleri kesmek için yapıldığını söylüyorum!\"\n\nDiğer ikisi isteksizce başlarını sallayarak onayladı.\n\n\"Ş-şey, sadece kılıçtan ve kılıcın keskin tarafından bahsediyorsan, elbette...\"\n\n\"Sanırım kafa uçurmak, kafatasını kırmaktan o kadar da farklı değil.\"\n\n\"Ha! Günümü şenlendirdin dostum. Al, bu senin!\"\n\nSlash'in üstünlüğünü savunan adam sırtını sıvazlayıp avucunun içine bir şey bıraktı."
+      ],
+      "failureDesc": [
+        "\"Çok yaşa!\"\n\nİçlerinden en gürültücüsü içki dolu kadehini kaldırarak kahkaha attı.\n\n\"Gelgelelim...\"\n\nBir anda gülmeyi kesti. Ardından yüzünde korkutucu bir ifadeyle {0}'e dik dik baktı.\n\n\"Dövüş sanatlarıyla uğraşan biri olarak nasıl olur da kendini kandırıp gerçek düşüncelerini bana söylemekten kaçınırsın? Hiç utanman yok mu?\"\n\n\"Bırak artık şu işi be adam! Yine yoldan geçen masumları mı korkutmaya çalışıyorsun?\"\n\nAdamın iki içki arkadaşı, yüzlerinde keyifli bir ifadeyle {0}'i masalarına sürükledi.\n\n\"Eminim güçlü, tek bir Pierce darbesinin cazibesine karşı koyamamışsındır! Anlıyorum, gerçekten anlıyorum!\"\n\n\"Blunt bir cismin çarpıp bir kafatasını çatlatma hissi... buna doyum olmaz, değil mi?\"\n\nİkili {0}'e tezahürat yapıp kadehini içkiyle doldurdu."
+      ]
+    },
+    {
+      "id": 97101401,
+      "title": "Çatlak Kılıç Seçimi - Kılıcı Çek",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kılıcı kim kuşanmalı?",
+      "successDesc": [
+        "{0} kılıcı kuşandı.\n\n\"...!\"\n\nNefesini düzene sokmak için bir an duraklayan {0}, kılıcı kınından çekti ve göz açıp kapayıncaya kadar önümüzdeki şeyi ikiye biçti.\n\nO şey, bu durumu nedense komik bulmuş gibi kıkırdayarak gözden kayboldu...\n\nVe geride bir kılıcın parçalarını bıraktı."
+      ],
+      "failureDesc": [
+        "{0} kılıcı kuşandı.\n\n\"...!\"\n\nNefesini düzene sokmak için bir an duraklayan {0}, kılıcı kınından çe—\n\n—Boş ver. Kılıcı çekmeyi başaramadı ve bunun yerine yere düşürdü.\n\n... Sanırım kılıcı ters tutuyordu, bu sırada kendi avucunu kesti.\n\nBiz {0}'in elindeki kanamayı durdurmaya çalışırken o şey çoktan ortadan kaybolmuştu."
+      ]
+    },
+    {
+      "id": 97101402,
+      "title": "Kırık Kılıç Seçimi - Kılıcı yanına sarkıt",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kılıcı kim kuşanmalı?",
+      "successDesc": [
+        "{0} kılıcı kuşandı.\n\n\"......\"\n\n{0} kılıcı zahmetsizce kınından çekti, kını bir kenara fırlattı ve ucunu yere doğrultarak kılıcı yavaşça yanına indirdi.\n\nO şey, bu durumu nedense komik bulmuş gibi kıkırdayarak gözden kayboldu...\n\nVe geride kırık bir kılıç bıraktı."
+      ],
+      "failureDesc": [
+        "{0} kılıcı kuşandı.\n\n\"......\"\n\n{0} kılıcı dikkatle ve zahmetsizce kınından çek—\n\n—Boş ver. Kılıcı çekmeyi başaramadı ve bunun yerine yere düşürdü.\n\n... Sanırım kılıcı ters tutuyordu, bu sırada kendi avucunu kesti.\n\nBiz {0}'in elindeki kanamayı durdurmaya çalışırken o şey çoktan ortadan kaybolmuştu."
+      ]
+    },
+    {
+      "id": 97101601,
+      "title": "Kırmızı Püskül Seçimi - Küçük balıklar",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Onlarla kim konuşacak?",
+      "successDesc": [
+        "\"Hah!\"\n\nKılıç taşıyan adam kıs kıs güldü.\n\n\"Aptalca soruma bilgece bir yanıt verdin. Böylesi düşüncelerin City'de gerçekten de pek bir önemi yoktur.\"\n\nBu kez daha coşkulu bir şekilde biraz daha güldü, ardından silahından bir püskül koparıp uzattı.\n\n\"Cevabın hoşuma gitti. Eğer bir gün Blade Lineage ile ters düşerseniz, onlara bu püskülü gösterin.\"\n\n\"Size biraz olsun faydası dokunacaktır, buna garanti veririm.\"\n\nBunun ardından el sallayıp diğer yöne doğru gözden kayboldular."
+      ],
+      "failureDesc": [
+        "\"Gerçekten de doğru sözler.\"\n\nİkisi de başını salladı.\n\n\"Ama bu tür bilgece sözleri yüreğinden gelerek söyleyebilecek kadar bilge ya da yetkin olduğunu sanmıyorum.\"\n\nİkili garip bir şekilde gülümsedikten sonra arkalarını dönüp gitti.\n\nTek başına kalan {0}, yüzünde hüzünlü bir ifadeyle yere baktı."
+      ]
+    },
+    {
+      "id": 97101701,
+      "title": "Yıpranmış Bambu Şapka Seçimi - Önemli olan bu değil",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim konuşacak?",
+      "successDesc": [
+        "Mavi harfler yavaşça solup kayboldu ve yerlerinde yeni bir kelime belirdi.\n\n'Neşe.'\n\nKelime bir süre orada durduktan sonra şekil değiştirip yere düştü.\n\nEski ve yıpranmış bir bambu şapkaya dönüşmüştü."
+      ],
+      "failureDesc": [
+        "Mavi harfler yavaşça solup kayboldu ve yerlerinde yeni bir kelime belirdi.\n\n'Wrath.'\n\nKelime bir süre orada durduktan sonra alev alıp küle döndü.\n\n... Belki de cevabımızı beğenmedi?"
+      ]
+    },
+    {
+      "id": 97101702,
+      "title": "Eski Dopo Pelerini - Doğru olan doğrudur",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim konuşacak?",
+      "successDesc": [
+        "Mavi harfler yavaşça solup kayboldu ve yerlerinde yeni bir kelime belirdi.\n\n'Keyif.'\n\nKelime bir süre orada durduktan sonra şekil değiştirip yere düştü.\n\nEski, yıpranmış bir dopo cübbesine dönüşmüştü."
+      ],
+      "failureDesc": [
+        "Mavi harfler yavaşça solup kayboldu ve yerlerinde yeni bir kelime belirdi.\n\n'Keder.'\n\nKelime bir süre orada durduktan sonra alev alıp küle döndü.\n\n... Belki de cevabımızı beğenmedi?"
+      ]
+    },
+    {
+      "id": 97102101,
+      "title": "Fabrikanın etrafına genel olarak bir göz gezdir.",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim yardım edecek?",
+      "successDesc": [
+        "Etrafına bakınıp bir süre düşündükten sonra {0}, fabrikadaki makinenin yüksek hızda çalıştığını fark etti.\n\n{0}, iki saatlik uykunun diğer çalışanlara gereksiz bir yük bindirebileceğini...\n\nve hatta fabrikanın üretim hatlarını olumsuz etkilemiş olabileceğini söyledi.\n\n\"Sorunları görmekte keskin bir gözün var.\"\n\n\"Hepiniz duydunuz mu? Bahane üretmeyi bırakın ve işinizin başına dönün.\"\n\nFabrika sahibi, merdivenlerden ağır ağır inen çalışana ters ters baktıktan sonra bize bir şey uzattı.\n\n\"Bunu iyi performansı için bir çalışanıma ödül olarak verecektim ama artık vereceğimi sanmıyorum. Al, senin olsun.\""
+      ],
+      "failureDesc": [
+        "{0}, çalışanın kendisi de dahil olmak üzere kimsenin onun tam iki saat boyunca uyuduğunu fark etmemiş olmasına şaşırdığını dile getirdi.\n\n\"Tısk tısk. Bu, fabrikamızın imajını olumsuz etkiliyor.\"\n\n\"Kovuldun. Defol.\"\n\nBir şeylerin ters gittiği belliydi ama artık çok geçti.\n\nÇalışan gözleri dolarak çok yavaş bir şekilde dizlerinin üzerine çöktü; ancak fabrika sahibi gözünü bile kırpmadan arkasını dönüp odadan çıktı.\n\nÇalışanın ağır ağır yankılanan, yürek parçalayan feryatlarıyla baş başa kaldık."
+      ]
+    },
+    {
+      "id": 97102102,
+      "title": "Fabrika sahibine ve çalışana daha yakından bak.",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim yardım edecek?",
+      "successDesc": [
+        "{0}, ikisinin arasında bir süre gidip geldikten sonra, günlerinin uzunluklarının tamamen farklı olduğunu fark etti.\n\nSeksen saatlik günler yaşayan fabrika sahibinin gözünde, çalışan iki saat boyunca aralıksız uyumuş gibi görünmüş olabilirdi.\n\nAncak yalnızca altı saatlik günler yaşayan çalışan için bu, olsa olsa dokuz dakikalık bir şekerlemeydi. {0} bu bilgiyi aktardı.\n\n\"Hım. Günde kaç saat çalışıyorsun?\"\n\n\"B...e...ş... S...a...a...t...\"\n\n\"Hım, evet. Kulağa doğru geliyor. Bu seferlik görmezden geleceğim ama aynı hatayı iki kez yapmamaya dikkat et.\"\n\nBunun üzerine fabrika sahibi çalışanın yanından geçip gitti.\n\nÇalışan, minnettarlığını göstermek için önümüzde çok yavaş bir şekilde eğildi ve avucumuza bir şey bıraktı."
+      ],
+      "failureDesc": [
+        "{0}, çalışanın fabrika sahibinden daha kısa günler yaşadığını söyledi.\n\n\"Bundan bana neymiş?\"\n\n\"Dokuz dakika olmuş, iki saat olmuş, fark etmez. Sonuçta iş gününün ortasında uyumayı seçtin. Kovuldun.\"\n\nBir şeyler yanlıştı—ama artık çok geçti.\n\nÇalışan gözleri dolarak çok yavaş bir şekilde dizlerinin üzerine çöktü; ancak fabrika sahibi gözünü bile kırpmadan arkasını dönüp odadan çıktı.\n\nÇalışanın ağır ağır yankılanan, yürek parçalayan feryatlarıyla baş başa kaldık."
+      ]
+    },
+    {
+      "id": 97102201,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim konuşacak?",
+      "successDesc": [
+        "{0}, hesaplamalarında bir yanlışlık olduğunu iddia etti.\n\nDiğer Sinner'lar da araya girerek bu tutarın doğrulatılması gerektiğini söyledi. İçlerinden biri, ne tesadüf ki yakınlarda bir Tahsilat Bürosu olduğunu belirtti.\n\nKargaşanın etrafında fısıldaşan kalabalık giderek büyüdü ve Zaman Tahsildarı sonunda pes etti.\n\n\"Görünüşe göre yanında saat taşımıyorsun.\"\n\n\"Senin yerinde olsam beladan uzak dururdum.\"\n\nEngellenmekten açıkça rahatsız olan Zaman Tahsildarı bir şeyler homurdanarak uzaklaştı; ama gitmeden önce Sinner'ın kıyafetine bir şey yapıştırmayı ihmal etmedi."
+      ],
+      "failureDesc": [
+        "{0}, hesaplamalarında bir yanlışlık olduğunu iddia etti.\n\nDiğer Sinner'lar da araya girerek bu tutarın doğrulatılması gerektiğini söyledi. İçlerinden biri, ne tesadüf ki yakınlarda bir Tahsilat Bürosu olduğunu belirtti.\n\nKargaşanın etrafında fısıldaşan kalabalık giderek büyüdü.\n\n\"Görünüşe göre yanında saat taşımıyorsun.\"\n\n\"Üstelik iyi vatandaşlarımızın huzurunu da bozuyorsun. Vergini tahsil etmek zorunda kalacağım.\""
+      ]
+    },
+    {
+      "id": 97102301,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "Gence zar zor yetişen {0}, ona bu kadar acelesinin ne olduğunu sordu.\n\nGenç, {0}'in sorusunu bitirmesini bile bekleyemeyecek kadar sabırsız bir şekilde sürekli saatine bakıyor, bir o yana bir bu yana koşturup duruyordu.\n\n\"Daha fazla zaman kazanmak için hızlı çalışmalıyım!\"\n\n\"Şu oradaki fabrika sahibi var ya? Eminim hayatında benden on saat daha fazlası vardır!\"\n\n{0} eğilip gence sordu: \"Peki tüm o zamanı ne için kullanacaksın?\"\n\n\"Daha fazla zamanım olursa, o zamanı daha uzun saatler çalışmak için kullanabilirim! Ah, geç kaldım! Koşmam lazım, görüşürüz!\"\n\nGenç telaşla binanın içine koştu.\n\nBunca zamanla gerçekte ne yapmak istediğini asla öğrenemedik.\n\nGörünüşe göre acelesinden bir şey düşürmüş...\n\nAma geri vermek için artık çok uzaklaşmıştı."
+      ],
+      "failureDesc": [
+        "Gence yetişemedin.\n\nNeyse artık."
+      ]
+    },
+    {
+      "id": 97102302,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "Yaşlı adama sordun: \"Bu kadar az zamanın kaldığı açıkça ortadayken nasıl böyle gülümseyebiliyorsun?\"\n\nYaşlı adam nazikçe gülümseyip bir kağıda bir şeyler yazdı.\n\n'Hayat, ne kadar zamanımız olduğuyla ilgili değildir.'\n\n'Asıl önemli olan, bize verilen zamanı nasıl kullandığımızdır.'\n\n'Böylesine aceleci bir dünyada, şu anda bana böylesi bir huzur bahşedilmişken gülümsemekten başka ne yapabilirim ki?'\n\nYaşlı adam yavaşça arkasını dönüp yürümeye başladı.\n\nGörünüşe göre geride bir şey bırakmış.\n\nEşyayı geri vermek için başını kaldırdın... ama o çoktan gitmişti."
+      ],
+      "failureDesc": [
+        "Yaşlı adama sordun: \"Bu kadar az zamanın kaldığı açıkça ortadayken nasıl böyle gülümseyebiliyorsun?\"\n\nYaşlı adam nazikçe gülümseyip bir kağıda bir şeyler yazdı.\n\nBu saçmalığa ayıracak vaktimiz yok.\n\nYaşlı adamı geride bırakıp aceleyle yoluna devam ettin."
+      ]
+    },
+    {
+      "id": 97102401,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim iletecek?",
+      "successDesc": [
+        "Birleşin!\n\nYurodivy, zenginlerden çalınmış birkaç şişe içki çıkarıp sloganı haykırarak kadeh yığınının üzerine döktü."
+      ],
+      "failureDesc": [
+        "Bu çok tuhaf bir slogan oldu. Herkes bir anda senin yönüne şüpheli bakışlar fırlattı.\n\nGitmen gereken yerler olduğuna dair birkaç kötü bahane uydurup sığınaktan hızla sıvıştın."
+      ]
+    },
+    {
+      "id": 97102501,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim konuşacak?",
+      "successDesc": [
+        "Elinden gelen her şeyi yaptın ama hiçbiri anlamlı bir sonuç vermedi.\n\nKımıldayamıyorlar ve sen de onlara fiziksel olarak dokunamıyorsun.\n\nAncak kurbanın ayağının altında şüpheli görünen bir makbuz buldun.\n\nBu bir ipucu olabilir."
+      ],
+      "failureDesc": [
+        "Elinden gelen her şeyi yaptın ama hiçbiri anlamlı bir sonuç vermedi.\n\nKımıldayamıyorlar ve sen de onlara fiziksel olarak dokunamıyorsun."
+      ]
+    }
+  ]
+}

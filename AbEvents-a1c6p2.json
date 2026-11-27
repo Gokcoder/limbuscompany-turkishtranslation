@@ -1,0 +1,17 @@
+{
+  "dataList": [
+    {
+      "id": 816401,
+      "title": "Erlking Heathcliff",
+      "prevDesc": "",
+      "eventDesc": "Başka bir dünyadan gelen Heathcliff, Heathcliff'e öfkeyle dik dik bakıyor.\n\nKan çanağına dönmüş gözlerindeki her bir damar, yakıcı bir nefretle zonkluyor.\n\n\"Bu çocukça maceran... burada son buluyor.\"\n\n\"Kendini acının uçurumundan aşağı bırak. Bırak keder, bedenin soğuk toprağa çarpana dek sana azap çektirsin.\"\n\n\"Katili olarak Cathy'ye ödeyebileceğin en küçük kefaret budur.\"\n\n\"Piç kurusu, hâlâ mı...?!\"\n\nHeathcliff kendini tutamayarak ileri atılıyor.",
+      "behaveDesc": "Heathcliff'in saldırısı...",
+      "successDesc": [
+        "\"Gaah...!\"\n\nHeathcliff öfkeyle haykırarak ileri atılıyor ve diğer dünyadan gelen Heathcliff'in alnına sert bir darbe indiriyor.\n\n\"Evet... Haklı olabilirsin. Dediğin gibi lanet olası bir sefilin teki olabilirim...\"\n\n\"Ama... yine de önce seni öldüreceğim...!\"\n\nDiğer Heathcliff kısık bir kahkaha atıyor.\n\n\"Güzel! Çok güzel, Heathcliff! Bu hoşuma gitti.\"\n\n\"Bana kin besle, benden nefret et! Bir kan birikintisinden başka bir şey kalmayana dek beni tekrar tekrar yere ser! Kendi sonuna giden yolda katledeceğin nice Heathcliff'lerden yalnızca biri olacağım!\"\n\n\"Hep birlikte! Bu uçurumun dibine çakılacağız!\"\n\nSanki bir delilik aurasına kapılmış gibi yavaşça doğruluyor. Ağzından tükürdüğü her sözcükle birlikte ağzından kan köpürüyor.\n\nBu iş henüz bitmedi... Sinner'lar da bunun farkındaydı. Savaşın devam etmesine hazır hâlde yerlerini aldılar."
+      ],
+      "failureDesc": [
+        "Heathcliff öfkeye kapılmış hâlde haykırarak ileri atılıyor... ama belki de bu öfke sağlıklı düşünmesine engel oldu.\n\n\"Haah...\"\n\nBaşka bir dünyadan gelen Heathcliff onun hamlelerini açık bir kitap gibi okumayı başardı; ölümcül bir karşı saldırı Heathcliff'e ağır bir darbe indirdi.\n\n\"Kaderini kabullen, Heathcliff. Ölümün kucaklayışını kabul et.\"\n\nBaşka bir dünyadan gelen Heathcliff, şoktan sendeleyip diz çökmüş olan bizim Heathcliff'e mırıldanıyor.\n\n\"Evet... Haklı olabilirsin. Dediğin gibi lanet olası bir sefilin teki olabilirim...\"\n\n\"Ama... yine de önce seni öldüreceğim...!\"\n\n... Heathcliff henüz pes etmedi.\n\nDiğer Sinner'lar da savaş için hazır hâlde bekliyor. Bu iş henüz bitmekten çok uzak.\n\n\"... Pekâlâ. Bu iyi, Heathcliff. Öyle değil mi?\"\n\n\"Bana kin besle, benden nefret et. Sakın vazgeçme. Çünkü bu, her bir Heathcliff'i öldürme yolculuğunun başlangıcı olacak... kendi sonunla bitecek bir yolculuğun!\"\n\n\"Hep birlikte... bu uçurumun dibine çakılacağız!\"\n\nIstırapla bir kez daha kükrüyor. Savaş şiddetle devam ediyor."
+      ]
+    }
+  ]
+}

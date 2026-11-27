@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10911_1",
+      "desc": "Identity Edinimi",
+      "dlg": "La Manchaland'ın görkemli Karnavalı'na hoş geldin. ... Bu... sonsuz Geçit Töreni'ne sen de katılacak mısın?"
+    },
+    {
+      "id": "lobby_morning_10911_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Mm... sabahın bu kadar erken saatinde beni ziyaret etmen biraz kabalık değil mi? Güneş ışığının cilde ne kadar zararlı olduğunu biliyorsun.\n... O planı biraz daha sonra konuşalım. Sabahın bu saatinde Baba'yı düşünmek bile... stres verici."
+    },
+    {
+      "id": "lobby_noon_10911_1",
+      "desc": "Öğlen Selamı",
+      "dlg": "Evet, Geçit Töreni hazırlıklarına başlama vaktimiz geldi artık. ... Hayır, öğle yemeğini atlayacağım. Öğle yemeğinde bir hemobar daha yersem... ... Artık gerçekten dayanamıyorum. Sırf hayatta kalmak için hemobarlarla geçinmek zorunda olmamız... katlanılmaz derecede berbat."
+    },
+    {
+      "id": "lobby_night_10911_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Sahnenin tam ortasında yer almanın, bu gecenin hararetinde tüm ilgiyi üzerime çekmenin ihtişamı haklı olarak benim... ne kadar boş olsa da. Çünkü ben de Geçit Töreni'ndeki sıradan bir oyuncak bebekten başka bir şey değilim.\nAma... o büyük günahı bir kez işlediğimde... bu bitmek bilmeyen döngü sona erecek."
+    },
+    {
+      "id": "smalltalk_10911_1",
+      "desc": "Sohbet #1",
+      "dlg": "... Ah, kusura bakma. Artık Geçit Töreni'nin bir parçası olmama düşüncesi bile... tek başına hayal edilemeyecek kadar saçma geliyor. \nBelki de Baba miğferle sağ salim dönerse her şey sona erer."
+    },
+    {
+      "id": "smalltalk_10911_2",
+      "desc": "Sohbet #2",
+      "dlg": "Bir Bloodfiend olmadan önce mi...? Şey, o zamanlar hayatımın nasıl olduğunu pek hatırlamıyorum. Belki de güzelliğimin sonsuza dek süreceğini bilmek beni mutlu etmiştir.\nEbediyetin tatlılıktan başka bir şey de olabileceğini o zamanlar bilmiyor olmalıyım."
+    },
+    {
+      "id": "smalltalk_10911_3",
+      "desc": "Sohbet #3",
+      "dlg": "Korkum, en büyük korkum... o kan susuzluğunun korkunç çirkinliğine yenilip zarafetimi kaybetmek.\nTüm Kindred'ları beslemek için hemobarların gerekli olduğuna katılıyorum, tabii. Ama bu sorunun özü şu ki, keşke Baba— ... Haah, başka bir şeyden konuşabilir miyiz?"
+    },
+    {
+      "id": "smalltalk_10911_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Yağan kanı içine çek. Gece göğündeki bulutları aydınlatan parlak havai fişeklerden ya da rengârenk konfeti patlamalarından çok daha büyüleyici bir güzelliği var.\n... Babamızı üzdük ama... şimdi hepimiz mutluyuz, öyle değil mi?"
+    },
+    {
+      "id": "smalltalk_10911_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Rahip bana her zaman acıya katlanmanın bir erdem olduğunu öğütler ama... benim erdemim güzellikte yatar. Bu yüzden Kindred'larım... ve onların Çocukları için her zaman güzellikten başka bir şey dilemem.\nÖyleyse... şimdi duracağım."
+    },
+    {
+      "id": "neglect_10911_1",
+      "desc": "Boşta Bekleme",
+      "dlg": "Bu bitmek bilmeyen, bu ebedî...♬ ♬Kutsal Karnaval'da...♬"
+    },
+    {
+      "id": "gacksung_10911_1",
+      "desc": "Uptie İşlemi",
+      "dlg": "Bu gece Geçit Töreni... farklı olacak. Gerçek Karnaval şimdi başlıyor."
+    },
+    {
+      "id": "formation_10911_1",
+      "desc": "Savaşa Yerleştirme",
+      "dlg": "... Nasıl istersen."
+    },
+    {
+      "id": "battleentry_10911_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Kan dökme vakti."
+    },
+    {
+      "id": "battle_select_10911_1",
+      "desc": "Savaşta Seçilme",
+      "dlg": "Geçit Töreni'nin ortasında benimle konuşmak pek de nazikçe değil, hm?"
+    },
+    {
+      "id": "battle_endcommand_10911_1",
+      "desc": "Saldırı Başlatma",
+      "dlg": "Zarafetle."
+    },
+    {
+      "id": "battle_enemy_break_10911_1",
+      "desc": "Düşman Stagger",
+      "dlg": "... İğrenç."
+    },
+    {
+      "id": "battle_break_10911_1",
+      "desc": "Stagger Durumu",
+      "dlg": "Ah... ha ha."
+    },
+    {
+      "id": "battle_kill_10911_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Kan pınarın... Ne kadar da güzel."
+    },
+    {
+      "id": "battle_dead_10911_1",
+      "desc": "Ölüm",
+      "dlg": "Artık... nihayet durabilir miyiz...?"
+    },
+    {
+      "id": "choice_success_p_10911_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Bu ayak işlerini git Berber'e ya da Rahip'e sor."
+    },
+    {
+      "id": "choice_fail_n_10911_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "... Bekle. Şunu tekrar deneyeyim."
+    },
+    {
+      "id": "battle_clear_10911_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Bir gün daha süzülüp gitti. Yarın da öyle olacak. Hiç iniş çıkış yok, sadece dönüp duran dümdüz bir çember."
+    },
+    {
+      "id": "battle_clear_ex_10911_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Kan pınarı göğe doğru, yükselen havai fişeklerden bile daha yükseğe fışkırdı. Ahh, hayır. Böyle zarafetten yoksun kahkahalar atmamalıyım. Güzel kalmalıyım... ve bir İkinci Kindred olarak onurumu korumalıyım."
+    },
+    {
+      "id": "battle_defeat_10911_1",
+      "desc": "Yenilgi Ağıtı",
+      "dlg": "... Belki de bu, görünüşün ardına gizlenmiş bir lütuftur. Geçit Töreni'ne bir son verecek birinin çıkıp çıkmayacağını sık sık merak ederdim. Sanırım... biraz dinleneceğim."
+    }
+  ]
+}

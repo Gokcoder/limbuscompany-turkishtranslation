@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10313_1",
+      "desc": "Identity Edinme",
+      "dlg": "Şaka ediyor olmalısın, değil mi... nasıl sıcaktan söz edersin...? Andım olsun ki, *inler* şu an soğuktan donup kalabilirim... Hapşu!"
+    },
+    {
+      "id": "lobby_morning_10313_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Bunu bilir misin acaba...? Gece karanlığı ne denli soğuk olsa da... *titrer* asıl ilk ışıkların söktüğü şu an, ayazın en çetin olduğu vakittir... Şimdiye dek ısınmış olur diye ummuştum ama ne yazık! *inler*"
+    },
+    {
+      "id": "lobby_noon_10313_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Neden etraftaki her dükkan yalnızca soğuk yiyecekler satar ki? ... Aah! Şu koku, yoksa...?! Bu mevsimde ve bu havada bile bir balina ekmeği satıcısı tezgah açmış! S-s-sikke, sikke... Hey, dostum... Acaba verecek birkaç sikken var mıdır?"
+    },
+    {
+      "id": "lobby_night_10313_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Iııh... gece havası iliklere işliyor... Böyle zamanlarda sıcacık bir battaniyenin altına kıvrılıp uykuya dalmaktan güzeli yoktur... Ahh... dışarı mı çıkmam gerek...? P-pekala... Hazırlanacağım...\nLakin bu battaniye öyle kusursuz ısındı ki... Ne olur, yalnızca 5 dakika daha... azıcık daha oyalansak olmaz mı?"
+    },
+    {
+      "id": "smalltalk_10313_1",
+      "desc": "Sohbet #1",
+      "dlg": "Beni dinle. Eski günlerde ben de uzak diyarları baştan başa katetmiştim. Görülmedik manzaralara tanık oldum... ve en korkunç canavarlarla yüzleştim...\nIııh! Wei Bolus başımda şu boynuzları bitirdiğinden beri zihnim sık sık puslanıyor—böyle işlere kalkışacak cesareti vaktiyle nasıl bulmuşum?"
+    },
+    {
+      "id": "smalltalk_10313_2",
+      "desc": "Sohbet #2",
+      "dlg": "Bizim kıymetimiz, önümüzdeki yolu tıkayan her şeyi paramparça etmekte yatar, *iç çeker* ama heyhat, aramızdan kim böylesi korkunç bir zahmete aklı başında katlanabilir? Efendimiz bize ihtiyaç duyduğunda dizginleri sıkıca çeker. İşte o an, hakikaten, içimizi kemiren bir huzursuzluk sarar; sanki görünmez bir yük bizi ileri sürer... ve artık hiçbir şey gözümüze pek korkunç görünmez."
+    },
+    {
+      "id": "smalltalk_10313_3",
+      "desc": "Sohbet #3",
+      "dlg": "... İik?! Ö-özür dilerim... Zihnim ne vakit dağılsa, yakınımda ne duruyorsa ona toslama dürtüsüne kapılıyorum... Rica ederim, senden bir iyilik isteyeceğim. Bana saman dolu bir çuval getirebilir misin?\nB-bu huyum var ya... Bir kez başladım mı, durmam neredeyse imkansızdır... Kaval kemiğini kırmamak adına sana toslamamayı yeğlerim. L-lütfen, çabuk ol!"
+    },
+    {
+      "id": "smalltalk_10313_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Sırtımdan aşağı... bir ürperti tırmanıyor... Acele edin...! Saflarını yarıp ileri atılmalıyız! Haydi! İleri, Koçbaşı Boynuzları(衝破角)!"
+    },
+    {
+      "id": "smalltalk_10313_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Haah... Savaşın hararetinde gözlerim sık sık kararıyor. Uyarımı dinle de önümde öyle çırpınıp durma; yoksa ola ki sana toslama dürtüme karşı koyamam!"
+    },
+    {
+      "id": "neglect_10313_1",
+      "desc": "Boşta",
+      "dlg": "Hey, sen... Nerelere gittin böyle...? Iııh... Yalnız kalmak, yoldaşsız olmak içimi daraltıyor... Rocinante...? Ne olur, şimdi en harikulade bir öykü anlat da yüreğim teselli bulsun..."
+    },
+    {
+      "id": "gacksung_10313_1",
+      "desc": "Uptie Yapılırken",
+      "dlg": "Geri dönmeyin derim!\nİşte öyle, ileri atılın! Koyun sürüsü önünüzde duran her şeyi kırıp parçalayacaktır!"
+    },
+    {
+      "id": "formation_10313_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Hmm, Wei'nin cenke katılma vakti geldi... *inler* pek soğuk..."
+    },
+    {
+      "id": "battleentry_10313_1",
+      "desc": "Aşamaya Giriş",
+      "dlg": "Huu... Haydi ileri atılalım!"
+    },
+    {
+      "id": "battle_select_10313_1",
+      "desc": "Savaşta İncelenirken",
+      "dlg": "Hücum!!"
+    },
+    {
+      "id": "battle_endcommand_10313_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Savaş daha başlamadan devirin şunları!"
+    },
+    {
+      "id": "battle_enemy_break_10313_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Kafatasının içi zangır zangır çınlamıyor mu?"
+    },
+    {
+      "id": "battle_break_10313_1",
+      "desc": "Stagger Yedi",
+      "dlg": "Hırrk...!"
+    },
+    {
+      "id": "battle_kill_10313_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Yere serildiler!"
+    },
+    {
+      "id": "battle_dead_10313_1",
+      "desc": "Ölüm",
+      "dlg": "Gah?! Aah... Bu... benim sonum mu?"
+    },
+    {
+      "id": "choice_success_p_10313_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Oh... B-bu... bir başarı mıydı yoksa?"
+    },
+    {
+      "id": "choice_fail_n_10313_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "İiik?! B-b-beni bağışlayın...!"
+    },
+    {
+      "id": "battle_clear_10313_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "*nefes nefese* *nefes nefese* Burada durmak güvenli mi? P-peşimde daha başkaları var mı...? Ohh, omuzlarım fena halde sızlıyor... Bakalım... İşte! Görünüşe göre şu sefilleri silip süpürmüşüm!"
+    },
+    {
+      "id": "battle_clear_ex_10313_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Dinleyin, benim yoldaş sürüm! Adımlarınızı sakın yavaşlatmayın, yoksa düşmanlarımızın çeneleri üzerimize kapanır! Kudretli boynuzlarınıza güvenin ve ileri atılın!"
+    },
+    {
+      "id": "battle_defeat_10313_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Söylesene... Görüşüm henüz yerine gelmedi. Şurada yığılı duran bedenler düşmanlarımızın ölüleri mi, yoksa...?\nAh, anlıyorum. Bu... gerçekten de pek acı ve korkunç bir manzara..."
+    }
+  ]
+}

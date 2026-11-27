@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10717_1",
+      "desc": "Identity Edinme",
+      "dlg": "Ohh, öyle mi dersin dostum...? Makine dikişinde ruh yokmuş, ha...?\\nPekâlâ, göstereceğim sana lanet olası el yapımını! EL YAPIMI! ÖZEL DİKİM! EL DİKİŞİ!!"
+    },
+    {
+      "id": "lobby_morning_10717_1",
+      "desc": "Sabah Karşılaması",
+      "dlg": "Yeni sezon... Aklıma ne eserse, elime ne geçerse dikiyorum. Tıpkı o Ses'in dediği gibi... en başından beri bütün o saçmalıklara sessizce katlanmak zorunda değilmişim meğer..."
+    },
+    {
+      "id": "lobby_noon_10717_1",
+      "desc": "Öğlen Karşılaması",
+      "dlg": "... Hey, şu zırlamayı duyuyor musun? Kulağa bayağı çaresiz geliyor, değil mi? Hem de... biraz tatlı gibi...!\\n*kıkırdar* Kurt gibi açım... Şuna dişlerimi geçirip... bir güzel çiğneyeceğim!"
+    },
+    {
+      "id": "lobby_night_10717_1",
+      "desc": "Akşam Karşılaması",
+      "dlg": "Dokuma tezgâhları... heh. İlmek çarkları. Dikiş makineleri... heh, heheh... 43200G... Yok, yok, salla gitsin! Hepsini kenara it! İstedikleri \"el yapımı\" değil mi? \"EL YAPIMI\"... Khh... Madem <i>asıl</i> istedikleri şu lanet makineler, neden durmadan \"el yapımı\" diye tutturup duruyorlar... HA?!"
+    },
+    {
+      "id": "smalltalk_10717_1",
+      "desc": "Sohbet #1",
+      "dlg": "Bak... bir halt bilmiyorsan çeneni kapalı tutarsın, değil mi? Ama illa çokbilmiş bir lavuk çıkar, değil mi? Tırnak ucu kadar şey bilir, bütün eli çözmüş sanır kendini.\\n... Hem, ah, şu herifler çene çalmayı bırakamıyor mu... Yok! Sorun çene çalmaları bile değil! Neden ağızlarından boktan başka bir şey çıkmıyor... bir de her lanet kelimeleri büyük bir hakikatmiş gibi davranıyorlar...?!"
+    },
+    {
+      "id": "smalltalk_10717_2",
+      "desc": "Sohbet #2",
+      "dlg": "Onlarca sezon önce böyle yaparlardı... Dur bir dakika. Eskiden o tayfa kıyafetleri yıkamada çekti diye ortalığı ayağa kaldırırdı. İlla ön çekimli olacak derlerdi. Şimdi de işlem görmemiş olanın peşine mi düşmüşler? Bir karar veremiyorlar mı bunlar?"
+    },
+    {
+      "id": "smalltalk_10717_3",
+      "desc": "Sohbet #3",
+      "dlg": "Selvedge... ile ham denim... aynı şey değildir..."
+    },
+    {
+      "id": "smalltalk_10717_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Aynen lanet olasıca istediğin gibi elle diktim ya!! Ne?! Dikişler fazla düzgünmüş, kesin makine yapmış mı?! Buraya gel ulan s$#%! Sana 18 birinci sınıf dikiş göstereyim! Onu bok, sekizi zıkkım, dosdoğru derine! BU İĞNEYLE!!!"
+    },
+    {
+      "id": "smalltalk_10717_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "\"Hakiki deri dediğin teacore'unu göstermeli, değil mi?!\" \"Krom tabaklanmış ve tam anilin olacak elbette?!\" \"Full-grain değilse elimi bile sürmem?!\" Ah, şimdi Le Rouge'a geçtim diye, lanet deri hakkında da z**lanıp m**lanmak serbest oldu, öyle mi...?!"
+    },
+    {
+      "id": "neglect_10717_1",
+      "desc": "Bekleme",
+      "dlg": "İnç başına dikiş... inç başına dikiş... inç başına dikiş, inç başına dikiş, inç başına dikiş, inç başına dikiş, inç başına dikiş, inç başına dikiş, inç başına dikiş!"
+    },
+    {
+      "id": "gacksung_10717_1",
+      "desc": "Uptie Etme",
+      "dlg": "El teyeli fazla mı belli oluyor dedin?! Senin kıçına el teyeli atarım ben!!!"
+    },
+    {
+      "id": "formation_10717_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Şimdi ne var?! Şikâyeti olan başka bir mızmız herif mi?! Ver şunu buraya!"
+    },
+    {
+      "id": "battleentry_10717_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Siyah giymiş zorlu müşteriler... ÖLDÜRÜRÜM!"
+    },
+    {
+      "id": "battle_select_10717_1",
+      "desc": "Savaşta Seçilme",
+      "dlg": "Şu gürültü başımı şişirdi... Şimdi ne zırvalamaya başlayacaksın bakalım?!"
+    },
+    {
+      "id": "battle_endcommand_10717_1",
+      "desc": "Saldırı Başlatma",
+      "dlg": "Coşkulu bir haykırış...!"
+    },
+    {
+      "id": "battle_enemy_break_10717_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Ne saçmaladığın hakkında en ufak bir fikrin bile yok..."
+    },
+    {
+      "id": "battle_break_10717_1",
+      "desc": "Staggerlanma",
+      "dlg": "Ahh... Gerçekten ciddi misin...?"
+    },
+    {
+      "id": "battle_kill_10717_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "İşime laf edip durma!"
+    },
+    {
+      "id": "battle_dead_10717_1",
+      "desc": "Ölüm",
+      "dlg": "Ters... tarafı mı dönmüş...?! Artık sadece... beni sinir etmeye çalışıyorsunuz, değil mi..."
+    },
+    {
+      "id": "choice_success_p_10717_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Tek bir şikâyet bile yok mu? Külahıma anlat! Zil de tak istersen!"
+    },
+    {
+      "id": "choice_fail_n_10717_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "H-heheheh! Hadi oradan be! Kıçından uydurup durmayı kes!!!"
+    },
+    {
+      "id": "battle_clear_10717_1",
+      "desc": "Zafer Narası",
+      "dlg": "Daha... daha fazla...! Bu... yanına bile yaklaşmaz...!! O pislikler... hepsi, alayı...!"
+    },
+    {
+      "id": "battle_clear_ex_10717_1",
+      "desc": "Ek Koşullar Tamamlandı",
+      "dlg": "Düzgün müymüş? İğne gibi kusursuz! Çenelerinizi sımsıkı diktim işte! Heh, heheheh...! Hâlâ makine işi olduğunu mu sanıyorsunuz, sizi küstah herifler?!"
+    },
+    {
+      "id": "battle_defeat_10717_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Bir ısırık... Sadece dişlerimi geçirebilseydim... lanet olası tek bir ısırık...!!! Tekrar... tekrar...!"
+    }
+  ]
+}

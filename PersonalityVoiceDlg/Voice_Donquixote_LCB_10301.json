@@ -1,0 +1,109 @@
+{
+  "dataList": [
+    {
+      "id": "get_10301_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Vaktim geldi mi yoksa? Ben Don Quixote!"
+    },
+    {
+      "id": "lobby_morning_10301_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Haaah… Pek çalışkan bir emekçi olmalısınız, Yönetici Hazretleri. Bu saatte uyanmayı nasıl başarıyorsunuz…?"
+    },
+    {
+      "id": "lobby_noon_10301_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Bugün öğle yemeği için ne gibi planlarınız var? Şahsen ben, Señorita Rodya'nın seçeceği şu “şık lokanta”yı dört gözle bekliyorum."
+    },
+    {
+      "id": "lobby_night_10301_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Yıldızlar bu gece pek parlak ışıldıyor. Onları siz de görüyor musunuz, Yönetici Hazretleri?"
+    },
+    {
+      "id": "smalltalk_10301_1",
+      "desc": "Sohbet #1",
+      "dlg": "Yönetici Hazretleri, şunlara bir göz atar mısınız? Bunlar benim hazine sandığım, hehe… Bazıları uğruna yiğitçe çarpışıp elde ettiğim sınırlı üretim parçalar!"
+    },
+    {
+      "id": "smalltalk_10301_2",
+      "desc": "Sohbet #2",
+      "dlg": "Vay canına, adaleti tesis etmek için ileri atılan şu Fixer'lara bir bakın! Göz kamaştırıcı değiller mi?"
+    },
+    {
+      "id": "smalltalk_10301_3",
+      "desc": "Sohbet #3",
+      "dlg": "Söyleyin lütfen, en sevdiğiniz Fixer kimdir, Yönetici Hazretleri? Kıyafetinizi süslemek için onun adına yapılmış bir rozet ister miydiniz?"
+    },
+    {
+      "id": "neglect_10301_1",
+      "desc": "Boşta",
+      "dlg": "Yönetici Hazretleri!!!!! Hangi diyarlara kayboldunuz!!!!!!!!!!!"
+    },
+    {
+      "id": "formation_10301_1",
+      "desc": "Konuşlandırma",
+      "dlg": "İleri, Rocinante!"
+    },
+    {
+      "id": "battleentry_10301_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Parlama vaktim geldi!"
+    },
+    {
+      "id": "battle_select_10301_1",
+      "desc": "Savaşta Seçildi",
+      "dlg": "Gözleriniz üzerimdeydi!"
+    },
+    {
+      "id": "battle_endcommand_10301_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Silah başına!"
+    },
+    {
+      "id": "battle_enemy_break_10301_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Tam da öngördüğüm gibi!"
+    },
+    {
+      "id": "battle_break_10301_1",
+      "desc": "Stagger Yedi",
+      "dlg": "Ah!"
+    },
+    {
+      "id": "battle_kill_10301_1",
+      "desc": "Düşman Alt Edildi",
+      "dlg": "Zafer!"
+    },
+    {
+      "id": "battle_allydead_10301_1",
+      "desc": "Müttefik Ölümü",
+      "dlg": "Yönetici Hazretleri, üstünlüğü yeniden ele geçirmek için size güveniyorum!"
+    },
+    {
+      "id": "choice_success_p_10301_1",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Şan şöhretle böbürlenecek değilim! Ne de olsa tarihin bu yiğitliği unutmayacağını biliyorum!"
+    },
+    {
+      "id": "choice_fail_n_10301_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Gerçek bir kahraman zorlukların üstesinden gelebilmelidir. Bir dahaki sefere yeniden ileri atılacağız!"
+    },
+    {
+      "id": "battle_clear_10301_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Elbette! Adalet her daim galip gelir!"
+    },
+    {
+      "id": "battle_clear_ex_10301_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "İçimde büyük bir Fixer'ın uyuduğunu biliyordum!!!! Mvahahahaha!!!!"
+    },
+    {
+      "id": "battle_defeat_10301_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Öhü… Bunun… bedelini… ödeyecekler…"
+    }
+  ]
+}

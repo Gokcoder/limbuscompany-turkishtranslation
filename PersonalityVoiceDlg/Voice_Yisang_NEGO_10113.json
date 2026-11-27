@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10113_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Yoldaşlık kanına bulanmış şu paçavraları parmakla gösterip alay ederlerdi. Ahmaklar; bu yeryüzündeki en yüce trajediyi yalnızca ben kavrayabilirim."
+    },
+    {
+      "id": "lobby_morning_10113_1",
+      "desc": "Sabah Selamlaması",
+      "dlg": "Doğan güneşin ışınları tenimi yakıp iğneliyor. Ben, ışığı yalnızca yumuşatılmış bir yansımadan ibaret olan ayı yeğlerim. Yoldaşlarımı vurarak ateş yağdıran benim için pek de yerinde bir tercih, öyle değil mi?"
+    },
+    {
+      "id": "lobby_noon_10113_1",
+      "desc": "Öğle Selamlaması",
+      "dlg": "Öğle yemeklerine katılmam. Yokluğu beni pek etkilemez; hem itiraf etmeliyim ki kana bulanmış bu koku iştahı hayli kaçırıyor."
+    },
+    {
+      "id": "lobby_night_10113_1",
+      "desc": "Akşam Selamlaması",
+      "dlg": "... Ah, beni gördün. Burada hiçbir şey görmemiş gibi yapıp geç git. Direktör, E.G.O üzerine yapılan çalışmalara katılmamı yasakladı; ben de gece karanlığının gölgesinden faydalanıp araştırma belgelerini karıştırayım demiştim."
+    },
+    {
+      "id": "smalltalk_10113_1",
+      "desc": "Sohbet #1",
+      "dlg": "Ah... eski yaralarım hakkında daha fazla şey bilmek mi istersin? Ne var ki anılarım artık neredeyse tamamen dağılıp gitti, zira epeydir onları yâd etmeye tenezzül etmedim. Biri hariç tüm dostlarım yüz çevirip—\nBu sebeple, değerimi barındırmaya layık teknolojiyi anladıkları için N Corp. ile çalışarak bu yeni Dokuzlar Birliği'ni kurdum.\n... Bu değerlendirmede tuhaf bir yan mı var?"
+    },
+    {
+      "id": "smalltalk_10113_2",
+      "desc": "Sohbet #2",
+      "dlg": "Bu E.G.O bana yalnızca Direktör tarafından bahşedildi, seçim pek de bana ait değildi. Aklın, düşmanlarımıza ateş açmak için kendi yoldaşlarımı vurmamı gerektiren bir işi gönüllü olarak kabul edeceğime gerçekten hükmediyor mu?\n... Ediyor mu? O hâlde bu... yalnızca bir Aşınma olsa gerek."
+    },
+    {
+      "id": "smalltalk_10113_3",
+      "desc": "Sohbet #3",
+      "dlg": "Ölmekte olanlar için ağıt yakmaya lüzum yok. Bir kez şu... keşfettiğimizde, nihayetinde her şey...\nDostumla birlikte bunun için durmaksızın çabalıyoruz; bu yüzden deşip geçtiğim yoldaşlarım bile yakında..."
+    },
+    {
+      "id": "smalltalk_10113_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Kandan obsidyen parçaları cam yankılarıyla tuzla buz oluyor; delip geçen kurşun binlerce saçmaya dağılıp hepsinin içine işliyor. İşte böyle anlam kazandı yoldaşlarımın fedakârlığı... hayır, onların gerçekten yoldaşım olup olmadığını bile güçlükle hatırlıyorum!"
+    },
+    {
+      "id": "smalltalk_10113_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Bana durmaksızın fısıldıyor; tüfeğin sesi yahut şu yırtık pelerin... düşmanlarıma değil, hâlâ sevgiyi hatırlayanlara nişan almamı söylüyor. Yok et onu, ateş et, ateş ede—\n... Hatırlat bana, nerede kalmıştım?"
+    },
+    {
+      "id": "neglect_10113_1",
+      "desc": "Bekleme",
+      "dlg": "Madalyonu gözümün önünde tutabilirim belki, ama içine asla bakmayacağım. Bir dostum vaktiyle bana şöyle demişti—<i>çok geç, artık çok geç</i>..."
+    },
+    {
+      "id": "gacksung_10113_1",
+      "desc": "Uptie Etme",
+      "dlg": "Bir göreve mi çıkacağız? Bize kaç kişi eşlik edecek?\nHım. Soruyorum, zira başlamadan evvel kurşunlarımı saymam gerekir."
+    },
+    {
+      "id": "formation_10113_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Zihnim meşgul."
+    },
+    {
+      "id": "battleentry_10113_1",
+      "desc": "Sahne Girişi",
+      "dlg": "Ürpertiyle titreyecekler."
+    },
+    {
+      "id": "battle_select_10113_1",
+      "desc": "Savaşta İncelenme",
+      "dlg": "Heh heh... hım. Bu kahkahayı duyduğunu unut. Buradaki işin nedir?"
+    },
+    {
+      "id": "battle_endcommand_10113_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Delip dağıtmaya."
+    },
+    {
+      "id": "battle_enemy_break_10113_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Delik deşik bir şeye dönüş—"
+    },
+    {
+      "id": "battle_break_10113_1",
+      "desc": "Stagger Olma",
+      "dlg": "... Ah."
+    },
+    {
+      "id": "battle_kill_10113_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Böylece dipsiz bir uykuya dalıyorsun."
+    },
+    {
+      "id": "battle_dead_10113_1",
+      "desc": "Ölüm",
+      "dlg": "Ölmeyi dileyen yürek... nihayet bir bıçak buldu."
+    },
+    {
+      "id": "choice_success_p_10113_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Bak, her şey tam da planladığım gibi cereyan etti."
+    },
+    {
+      "id": "choice_fail_n_10113_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "... Kendimi savunmak gerekirse, bu benim uzmanlık alanım değil."
+    },
+    {
+      "id": "battle_clear_10113_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Hım, arzulanan amaca ulaşıldı; bu kadarı kâfi. Takımımızın nüfusu azaldığına göre dönüş yolculuğumuz hayli rahat geçecektir. Sen de katılmaz mısın?"
+    },
+    {
+      "id": "battle_clear_ex_10113_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Bu tuz tadı—ah, göçüp giden yoldaşımın kanı sıçramış olmalı oraya. Hıh... demek tadı böyleymiş."
+    },
+    {
+      "id": "battle_defeat_10113_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Tısk... tez elden ortalıktan kaybolmalıyız. Tahliyemize yardım edecek olanlar geldi; haydi, benimle gelin!"
+    }
+  ]
+}

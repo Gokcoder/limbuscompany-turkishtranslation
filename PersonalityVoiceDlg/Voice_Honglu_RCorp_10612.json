@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10612_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Haah... Önce Ren Geyiği ekibini mi gönderiyorlar? Alo, lütfen Tavşanlar'a ve Gergedanlar'a acele etmelerini söyleyin, yoksa otlayacak ot kalmayacak."
+    },
+    {
+      "id": "lobby_morning_10612_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Uyumanın hiçbir faydası olmuyor. Kaç tane hap yutarsam yutayım bu zonklayan baş ağrısı geçmiyor... Ölene kadar kafamın içini kemirmeye devam edecek."
+    },
+    {
+      "id": "lobby_noon_10612_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Fırsatımız varken güzel bir yemek yemek iyi fikir~ Bu imha operasyonları bir başladı mı yemek yemeye hiç vaktimiz kalmayacak.\nHem öldükten sonra bile... Kuluçkahane'nin içinde uyanacağım. Oradaki tek gıda da insanlar."
+    },
+    {
+      "id": "lobby_night_10612_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Gece çökünce imha sona ermiyor. Bu asanın ışığının sönmesi için... bölgedeki tüm insanların öldürülmesi gerekecek."
+    },
+    {
+      "id": "smalltalk_10612_1",
+      "desc": "Sohbet #1",
+      "dlg": "Görünüşe göre Kuluçkahane'den geçirilmek bana pek de büyük bir güç artışı sağlamıyor. Klonlarımın çoğu ölümlerini kabullenmeye o kadar... hazır ki.\nBeni diğer benlerden ayıran şey ne acaba? Anlamsız bir soru ama yine de cevabını bilmek isterdim."
+    },
+    {
+      "id": "smalltalk_10612_2",
+      "desc": "Sohbet #2",
+      "dlg": "1. Sürü hariç Sürüler arasında pek bir güç farkı yok~ Sadece yerine getirmemiz gereken farklı roller var. Bir imha bölgesini ablukaya alıp alandaki her şeyi öldürme konusunda muhtemelen hem 2. hem de 3. Sürü'den daha iyiyizdir. Muhtemelen."
+    },
+    {
+      "id": "smalltalk_10612_3",
+      "desc": "Sohbet #3",
+      "dlg": "Bizimle Wing çalışanları ve Association Fixer'ları arasındaki fark... muhtemelen kendi işlerimize karşı takındığımız tutumdur. Onlar aidiyet duygusu ya da daha basitçe kişisel çıkarlar gibi bir şeye bağlılar, ama biz iş için yeterli ücret aldığımız sürece her şeyi yaparız. Evet, kelimenin tam anlamıyla <i>her şeyi</i> yaparız."
+    },
+    {
+      "id": "smalltalk_10612_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Dünyanın akışını kabullendiğim sürece hayatta zor bir şey olacağını düşünmezdim.\nAma burada kabullenmek bile boynuzların başımdan kök salıp büyümesine, sinirlerimi çekip koparmasına neden oluyor. Ve bu her şeyi öylesine... dayanılmaz kılıyor ki..."
+    },
+    {
+      "id": "smalltalk_10612_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Görevdeyken Ren Geyikleri'nin dibinden ayrılmamanın pek iyi bir fikir olmadığını defalarca söyledim.\nBu kadar basit bir şeyi anlamak bu kadar mı zor...? Haah. Nesin sen, kafası kesilmiş tavuk mu? Önümden çekil artık."
+    },
+    {
+      "id": "neglect_10612_1",
+      "desc": "Bekleme",
+      "dlg": "Ha ha. Artık dinlenebilir miyim? ... Teşekkür ederim."
+    },
+    {
+      "id": "gacksung_10612_1",
+      "desc": "Uptie",
+      "dlg": "Endişelenme... endişelenme... Buna dayanabilmek için zihnimi boşaltmalıyım— Ah! Defol git!"
+    },
+    {
+      "id": "formation_10612_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Hong Lu #120. Konuşlanmaya hazır."
+    },
+    {
+      "id": "battleentry_10612_1",
+      "desc": "Aşama Girişi",
+      "dlg": "Ren Geyiği konuşuyor. İmha bölgesine giriliyor."
+    },
+    {
+      "id": "battle_select_10612_1",
+      "desc": "Savaşta İncelendiğinde",
+      "dlg": "Lütfen biraz sessiz ol— Nngh! Beni çağırmak için ne diye şimdiye kadar bekledin be?!"
+    },
+    {
+      "id": "battle_endcommand_10612_1",
+      "desc": "Saldırı Başlatma",
+      "dlg": "Boynuzlara Odaklanılıyor... Beyin Dalgası Şarjı."
+    },
+    {
+      "id": "battle_enemy_break_10612_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Lütfen... kes sesini..."
+    },
+    {
+      "id": "battle_break_10612_1",
+      "desc": "Stagger Oldu",
+      "dlg": "<i>Hehheh... Hehaha... Hiiiihiiii...</i>"
+    },
+    {
+      "id": "battle_kill_10612_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "... Çok daha iyi."
+    },
+    {
+      "id": "battle_dead_10612_1",
+      "desc": "Ölüm",
+      "dlg": "Haha... Sonra görüşürüz. Sürü... çok geçmeden bir izdiham halinde geri dönecektir."
+    },
+    {
+      "id": "choice_success_p_10612_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Senin için yeterince iyi mi? Öyleyse... sözleşmeyi çabucak halledelim."
+    },
+    {
+      "id": "choice_fail_n_10612_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Gah... Bir kereliğine olsun düzgün bir emir iletemiyor musun?"
+    },
+    {
+      "id": "battle_clear_10612_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Sürüden bazıları kayboldu ama... hey, en azından itlaf edilmeyeceğiz~ Yeni Ren Geyikleri'ni karşılamak için geri dönelim mi, Komutan?"
+    },
+    {
+      "id": "battle_clear_ex_10612_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Ha ha... ha ha... ha... Oh be. Ucuz atlattık. Görev başarılı olsa bile delirdim diye beni itlaf edeceklerinden endişelenmiştim."
+    },
+    {
+      "id": "battle_defeat_10612_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Hı? Baş ağrısı yok mu...? Ve... Kuluçkahane'ye mi döndüm...? Görünüşe göre 'Ben' görevi başaramamışım, ha?"
+    }
+  ]
+}

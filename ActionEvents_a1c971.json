@@ -1,0 +1,91 @@
+{
+  "dataList": [
+    {
+      "id": 108201,
+      "name": "",
+      "subDesc": "",
+      "desc": "\"Zihnini kurcalayan nedir, yönetici? Bastırma çabaların gayet sorunsuz ilerliyor gibi görünüyor.\"\n\n\"Mm. Sansürlenen birkaç kısım dışında her şey tam olarak gördüğün gibi, yönetici. Bakışlarından hiçbir şey gizlemedim.\"\n\n\"Diğerlerini orada gömülü bırakıp tek başıma kaçarak herhangi bir yanlış yaptığıma inanmıyorum.\"\n\n\"Ah, elbette. Ahlaki açıdan kınanabilir bir durum olabilir. Ama kim böyle bir bakış açısıyla bakar ki buna, yönetici?\"\n\n\"Özellikle de City'de böyle bir bakış açısının tamamen yersiz ve değersiz olduğunun pekâlâ farkındayken.\"\n\nBakışlarını üzerimde hissedebiliyorum.\n\nDediği gibi, bastırma işlemi iyi gidiyor. Ama bunda bir yanlışlık var; her şey böyle bitmemeli.\n\nOna ne söylemeliyim?\n\nHohenheim bizden ne saklamaya çalışıyor?",
+      "options": [
+        {
+          "message": "Ya yaptığının yanlış olduğunu <i>gerçekten</i> hissediyorsan?",
+          "messageDesc": "Bu Karşılaşma boyunca 「Adaptation」 Poise Passive'ini zayıflatır",
+          "result": [
+            "Faust sözlerimi Hohenheim'a iletti.\n\n\"Bu sonuca nasıl vardığını anlayabiliyorum.\"\n\n\"Ama yanılıyorsun.\"\n\n\"Bu konu üzerine zaten uzun uzadıya kafa yordum ve kesinlikle hiçbir yanlış yapmadığım sonucuna çoktan vardım.\"\n\n\"Şunu peşinen söyleyeyim; olasılık ve istatistik çalışmalarından nefret eden nadir bir araştırmacı türündenim.\"\n\n\"Ben, Hohenheim, kimin hayatta kalacağını belirlemek için kura çekmek gibi akıldışı önerilerde bulunacak biri değilim. Hayatta kalmak için barbarca güç müsabakalarına katılacak biri de değilim.\"\n\n\"Doğrusu, başka bir çare yoktu.\"\n\n\"Tek seçeneğim, hayatta kalma dürtüsü karşısında nihayetinde beyhude kalan bir argüman öne sürmekti; aramızdaki en işe yarar kişi olduğum gerekçesiyle hayatta kalmam gerektiğini savundum.\"\n\n\"Ne var ki... hepsi benim yerime oldukça nesnel bir karar verdi. Sırf hayatta kalmaya yönelik ilkel arzularını aştılar ve gelecek için ileri görüşlü bir karar aldılar.\"\n\n\"Yani, hayır. Yaptığımın yanlış olduğuna inanmam için hiçbir sebep yok.\"\n\n\"... Yanlış olmamalı.\"\n\n'Yanlış bir şey yapmadım. Bu bir günah değildi.'\n\nHohenheim kendini savunurken bile, bir tür sorumluluk duygusu onu aşağı çekiyor gibiydi.\n\nÖzellikle de o son sözlerinde... Her zamanki özgüveninden eser yok denecek kadar azdı."
+          ]
+        },
+        {
+          "message": "Bir şeyden kaçıyorsun.",
+          "messageDesc": "Bu Karşılaşma boyunca 「Defense Mechanism」 Shield Passive'ini zayıflatır",
+          "result": [
+            "Faust sözlerimi Hohenheim'a iletti.\n\n\"Kaçmak mı? İlginç bir bakış açısı.\"\n\n\"Ama karşılık vermeme izin ver. Seçimim kaçmak değildi. Yaşananları inkâr edip onlardan kaçınmak fazlasıyla patolojik bir tercih olurdu, öyle değil mi?\"\n\n\"Bir sorunu çözmenin tek yolunun onunla doğrudan yüzleşmek olduğunun pekâlâ farkındayım.\"\n\n\"Bu da beni sıradan insandan ayıran bir başka özelliğim.\"\n\n\"Bir mesele baş gösterdiğinde ya da çok nadir durumlarda kendimi duygusal bir çalkantının içinde bulduğumda... ilk olarak mantıklı bir açıklama kurmaya çalışırım.\"\n\n\"Algılanan şeyi yeniden inşa eder ve duygularımı düzenlerim. Öfke ve hiddet sergilemek düpedüz kaynak israfıdır.\"\n\n\"... Ama bir şeyi itiraf etmeliyim. Artık bir nebze olsun soğukkanlı bir iç gözlem yaptığıma göre...\"\n\n\"... Fathoms'ımın bu kadar büyük bir kısmını sansürlememin pek de olgun bir davranış olmadığını kabul edeceğim.\"\n\n\"Elbette bu, sansürlenmiş anıları şimdi kaldıracağım anlamına gelmiyor. Egom birkaç sözle sarsılacak kadar zayıf değil.\"\n\nHohenheim'ın anlattıklarının çoğunu pek anlamadım ama...\n\n... Söylediği her şeyin, kendi duygularından uzaklaşma çabasından ibaret olduğu düşüncesini kafamdan atamıyorum."
+          ]
+        },
+        {
+          "message": "Bana anlattığın o hikâyenin bir de diğer yüzü var.",
+          "messageDesc": "Bu Karşılaşma boyunca 「Confirmation Bias」 SP Passive'ini zayıflatır",
+          "result": [
+            "Faust sözlerimi Hohenheim'a iletti.\n\n\"Hikâyemin bir diğer yüzü, öyle mi? Doğru, doğru. Bu gayet mümkün.\"\n\n\"Haklısın. Fathoms ve kalp gibi aldatıcı kavramlara saplanıp kalma sürecinde sık sık gözden kaçan şey de tam olarak o 'diğer yüz'dür.\"\n\n\"Sonuç odaklı bir açıdan bakacak olursak, insanın hafızasının sunduğu bakış açısı doğası gereği dardır.\"\n\n\"Birçoklarının yalnızca deneysel, mutlak gerçeğin yattığına inandığı kalbin en derin yeri olan Fathoms'da bile hâlâ yalan söyleyebiliyoruz. Büyüleyici, değil mi?\"\n\n\"Buna 'üstbilişsel hata' diyorlar. Bazıları ise 'bilinçdışı önyargı' olarak da adlandırıyor.\"\n\n\"... Anlıyorum. Sana gösterdiğim hikâyenin yalnızca bir uydurma olduğunu öne sürüyorsun.\"\n\n\"... Doğrusu, çalışanlarımın bakış açısından hiçbir şey paylaşmadım. Ama zaten bunları doğrulamamızın hiçbir yolu yok. Bunun nedeni açık değil mi?\"\n\n\"Hepsi yerin altında gömülü. Son sözlerinden bile mahrum bırakıldılar.\"\n\n... Vergilius ve Don Quixote'nin bana anlatmaya çalıştığı şeyi nihayet, en azından bir dereceye kadar anlayabiliyordum.\n\nDistortion'a uğramış formunda insana ait bir 'yüz' denebilecek hiçbir şey kalmamış olsa da...\n\n... Hohenheim'ın ifadesinde bir anlığına yalnızlık gördüğümü sandım."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 108202,
+      "name": "",
+      "subDesc": "",
+      "desc": "\"Görünüşe göre bana söylemek istediğin başka bir şey daha var.\"\n\n\"Pekâlâ, buyur sor. Sorularının herhangi birini yanıtlamaya hazırım.\"\n\nHohenheim'ın bakışlarının üzerimde gezindiğini hissedebiliyorum.\n\nBu sefer ne söylemeliyim?\n\nHohenheim bizden ne saklamaya çalışıyor?",
+      "options": [
+        {
+          "message": "Ya yaptığının yanlış olduğunu <i>gerçekten</i> hissediyorsan?",
+          "messageDesc": "Bu Karşılaşma boyunca 「Adaptation」 Poise Passive'ini zayıflatır",
+          "result": [
+            "Faust sözlerimi Hohenheim'a iletti.\n\n\"Bu sonuca nasıl vardığını anlayabiliyorum.\"\n\n\"Ama yanılıyorsun.\"\n\n\"Bu konu üzerine zaten uzun uzadıya kafa yordum ve kesinlikle hiçbir yanlış yapmadığım sonucuna çoktan vardım.\"\n\n\"Şunu peşinen söyleyeyim; olasılık ve istatistik çalışmalarından nefret eden nadir bir araştırmacı türündenim.\"\n\n\"Ben, Hohenheim, kimin hayatta kalacağını belirlemek için kura çekmek gibi akıldışı önerilerde bulunacak biri değilim. Hayatta kalmak için barbarca güç müsabakalarına katılacak biri de değilim.\"\n\n\"Doğrusu, başka bir çare yoktu.\"\n\n\"Tek seçeneğim, hayatta kalma dürtüsü karşısında nihayetinde beyhude kalan bir argüman öne sürmekti; aramızdaki en işe yarar kişi olduğum gerekçesiyle hayatta kalmam gerektiğini savundum.\"\n\n\"Ne var ki... hepsi benim yerime oldukça nesnel bir karar verdi. Sırf hayatta kalmaya yönelik ilkel arzularını aştılar ve gelecek için ileri görüşlü bir karar aldılar.\"\n\n\"Yani, hayır. Yaptığımın yanlış olduğuna inanmam için hiçbir sebep yok.\"\n\n\"... Yanlış olmamalı.\"\n\n'Yanlış bir şey yapmadım. Bu bir günah değildi.'\n\nHohenheim kendini savunurken bile, bir tür sorumluluk duygusu onu aşağı çekiyor gibiydi.\n\nÖzellikle de o son sözlerinde... Her zamanki özgüveninden eser yok denecek kadar azdı."
+          ]
+        },
+        {
+          "message": "Bir şeyden kaçıyorsun.",
+          "messageDesc": "Bu Karşılaşma boyunca 「Defense Mechanism」 Shield Passive'ini zayıflatır",
+          "result": [
+            "Faust sözlerimi Hohenheim'a iletti.\n\n\"Kaçmak mı? İlginç bir bakış açısı.\"\n\n\"Ama karşılık vermeme izin ver. Seçimim kaçmak değildi. Yaşananları inkâr edip onlardan kaçınmak fazlasıyla patolojik bir tercih olurdu, öyle değil mi?\"\n\n\"Bir sorunu çözmenin tek yolunun onunla doğrudan yüzleşmek olduğunun pekâlâ farkındayım.\"\n\n\"Bu da beni sıradan insandan ayıran bir başka özelliğim.\"\n\n\"Bir mesele baş gösterdiğinde ya da çok nadir durumlarda kendimi duygusal bir çalkantının içinde bulduğumda... ilk olarak mantıklı bir açıklama kurmaya çalışırım.\"\n\n\"Algılanan şeyi yeniden inşa eder ve duygularımı düzenlerim. Öfke ve hiddet sergilemek düpedüz kaynak israfıdır.\"\n\n\"... Ama bir şeyi itiraf etmeliyim. Artık bir nebze olsun soğukkanlı bir iç gözlem yaptığıma göre...\"\n\n\"... Fathoms'ımın bu kadar büyük bir kısmını sansürlememin pek de olgun bir davranış olmadığını kabul edeceğim.\"\n\n\"Elbette bu, sansürlenmiş anıları şimdi kaldıracağım anlamına gelmiyor. Egom birkaç sözle sarsılacak kadar zayıf değil.\"\n\nHohenheim'ın anlattıklarının çoğunu pek anlamadım ama...\n\n... Söylediği her şeyin, kendi duygularından uzaklaşma çabasından ibaret olduğu düşüncesini kafamdan atamıyorum."
+          ]
+        },
+        {
+          "message": "Bana anlattığın o hikâyenin bir de diğer yüzü var.",
+          "messageDesc": "Bu Karşılaşma boyunca 「Confirmation Bias」 SP Passive'ini zayıflatır",
+          "result": [
+            "Faust sözlerimi Hohenheim'a iletti.\n\n\"Hikâyemin bir diğer yüzü, öyle mi? Doğru, doğru. Bu gayet mümkün.\"\n\n\"Haklısın. Fathoms ve kalp gibi aldatıcı kavramlara saplanıp kalma sürecinde sık sık gözden kaçan şey de tam olarak o 'diğer yüz'dür.\"\n\n\"Sonuç odaklı bir açıdan bakacak olursak, insanın hafızasının sunduğu bakış açısı doğası gereği dardır.\"\n\n\"Birçoklarının yalnızca deneysel, mutlak gerçeğin yattığına inandığı kalbin en derin yeri olan Fathoms'da bile hâlâ yalan söyleyebiliyoruz. Büyüleyici, değil mi?\"\n\n\"Buna 'üstbilişsel hata' diyorlar. Bazıları ise 'bilinçdışı önyargı' olarak da adlandırıyor.\"\n\n\"... Anlıyorum. Sana gösterdiğim hikâyenin yalnızca bir uydurma olduğunu öne sürüyorsun.\"\n\n\"... Doğrusu, çalışanlarımın bakış açısından hiçbir şey paylaşmadım. Ama zaten bunları doğrulamamızın hiçbir yolu yok. Bunun nedeni açık değil mi?\"\n\n\"Hepsi yerin altında gömülü. Son sözlerinden bile mahrum bırakıldılar.\"\n\n... Vergilius ve Don Quixote'nin bana anlatmaya çalıştığı şeyi nihayet, en azından bir dereceye kadar anlayabiliyordum.\n\nDistortion'a uğramış formunda insana ait bir 'yüz' denebilecek hiçbir şey kalmamış olsa da...\n\n... Hohenheim'ın ifadesinde bir anlığına yalnızlık gördüğümü sandım."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 108203,
+      "name": "",
+      "subDesc": "",
+      "desc": "\"Sana epeyce yanıt verdiğimi hissediyorum... Ama tiktaklarının içinde gerçekten de çok fazla merak var.\"\n\n\"Belki de yöneticiliğin yanı sıra araştırmacılığa da biraz yatkınlığın vardır.\"\n\n\"Yine de... her soru yanıtlanamaz. Bu, sana vereceğim son yanıt olacak.\"\n\nBakışlarını üzerimde hissedebiliyorum.\n\nOna son soruyu soralım.",
+      "options": [
+        {
+          "message": "Ya yaptığının yanlış olduğunu <i>gerçekten</i> hissediyorsan?",
+          "messageDesc": "Bu Karşılaşma boyunca 「Adaptation」 Poise Passive'ini zayıflatır",
+          "result": [
+            "Faust sözlerimi Hohenheim'a iletti.\n\n\"Bu sonuca nasıl vardığını anlayabiliyorum.\"\n\n\"Ama yanılıyorsun.\"\n\n\"Bu konu üzerine zaten uzun uzadıya kafa yordum ve kesinlikle hiçbir yanlış yapmadığım sonucuna çoktan vardım.\"\n\n\"Şunu peşinen söyleyeyim; olasılık ve istatistik çalışmalarından nefret eden nadir bir araştırmacı türündenim.\"\n\n\"Ben, Hohenheim, kimin hayatta kalacağını belirlemek için kura çekmek gibi akıldışı önerilerde bulunacak biri değilim. Hayatta kalmak için barbarca güç müsabakalarına katılacak biri de değilim.\"\n\n\"Doğrusu, başka bir çare yoktu.\"\n\n\"Tek seçeneğim, hayatta kalma dürtüsü karşısında nihayetinde beyhude kalan bir argüman öne sürmekti; aramızdaki en işe yarar kişi olduğum gerekçesiyle hayatta kalmam gerektiğini savundum.\"\n\n\"Ne var ki... hepsi benim yerime oldukça nesnel bir karar verdi. Sırf hayatta kalmaya yönelik ilkel arzularını aştılar ve gelecek için ileri görüşlü bir karar aldılar.\"\n\n\"Yani, hayır. Yaptığımın yanlış olduğuna inanmam için hiçbir sebep yok.\"\n\n\"... Yanlış olmamalı.\"\n\n'Yanlış bir şey yapmadım. Bu bir günah değildi.'\n\nHohenheim kendini savunurken bile, bir tür sorumluluk duygusu onu aşağı çekiyor gibiydi.\n\nÖzellikle de o son sözlerinde... Her zamanki özgüveninden eser yok denecek kadar azdı."
+          ]
+        },
+        {
+          "message": "Bir şeyden kaçıyorsun.",
+          "messageDesc": "Bu Karşılaşma boyunca 「Defense Mechanism」 Shield Passive'ini zayıflatır",
+          "result": [
+            "Faust sözlerimi Hohenheim'a iletti.\n\n\"Kaçmak mı? İlginç bir bakış açısı.\"\n\n\"Ama karşılık vermeme izin ver. Seçimim kaçmak değildi. Yaşananları inkâr edip onlardan kaçınmak fazlasıyla patolojik bir tercih olurdu, öyle değil mi?\"\n\n\"Bir sorunu çözmenin tek yolunun onunla doğrudan yüzleşmek olduğunun pekâlâ farkındayım.\"\n\n\"Bu da beni sıradan insandan ayıran bir başka özelliğim.\"\n\n\"Bir mesele baş gösterdiğinde ya da çok nadir durumlarda kendimi duygusal bir çalkantının içinde bulduğumda... ilk olarak mantıklı bir açıklama kurmaya çalışırım.\"\n\n\"Algılanan şeyi yeniden inşa eder ve duygularımı düzenlerim. Öfke ve hiddet sergilemek düpedüz kaynak israfıdır.\"\n\n\"... Ama bir şeyi itiraf etmeliyim. Artık bir nebze olsun soğukkanlı bir iç gözlem yaptığıma göre...\"\n\n\"... Fathoms'ımın bu kadar büyük bir kısmını sansürlememin pek de olgun bir davranış olmadığını kabul edeceğim.\"\n\n\"Elbette bu, sansürlenmiş anıları şimdi kaldıracağım anlamına gelmiyor. Egom birkaç sözle sarsılacak kadar zayıf değil.\"\n\nHohenheim'ın anlattıklarının çoğunu pek anlamadım ama...\n\n... Söylediği her şeyin, kendi duygularından uzaklaşma çabasından ibaret olduğu düşüncesini kafamdan atamıyorum."
+          ]
+        },
+        {
+          "message": "Bana anlattığın o hikâyenin bir de diğer yüzü var.",
+          "messageDesc": "Bu Karşılaşma boyunca 「Confirmation Bias」 SP Passive'ini zayıflatır",
+          "result": [
+            "Faust sözlerimi Hohenheim'a iletti.\n\n\"Hikâyemin bir diğer yüzü, öyle mi? Doğru, doğru. Bu gayet mümkün.\"\n\n\"Haklısın. Fathoms ve kalp gibi aldatıcı kavramlara saplanıp kalma sürecinde sık sık gözden kaçan şey de tam olarak o 'diğer yüz'dür.\"\n\n\"Sonuç odaklı bir açıdan bakacak olursak, insanın hafızasının sunduğu bakış açısı doğası gereği dardır.\"\n\n\"Birçoklarının yalnızca deneysel, mutlak gerçeğin yattığına inandığı kalbin en derin yeri olan Fathoms'da bile hâlâ yalan söyleyebiliyoruz. Büyüleyici, değil mi?\"\n\n\"Buna 'üstbilişsel hata' diyorlar. Bazıları ise 'bilinçdışı önyargı' olarak da adlandırıyor.\"\n\n\"... Anlıyorum. Sana gösterdiğim hikâyenin yalnızca bir uydurma olduğunu öne sürüyorsun.\"\n\n\"... Doğrusu, çalışanlarımın bakış açısından hiçbir şey paylaşmadım. Ama zaten bunları doğrulamamızın hiçbir yolu yok. Bunun nedeni açık değil mi?\"\n\n\"Hepsi yerin altında gömülü. Son sözlerinden bile mahrum bırakıldılar.\"\n\n... Vergilius ve Don Quixote'nin bana anlatmaya çalıştığı şeyi nihayet, en azından bir dereceye kadar anlayabiliyordum.\n\nDistortion'a uğramış formunda insana ait bir 'yüz' denebilecek hiçbir şey kalmamış olsa da...\n\n... Hohenheim'ın ifadesinde bir anlığına yalnızlık gördüğümü sandım."
+          ]
+        }
+      ]
+    }
+  ]
+}

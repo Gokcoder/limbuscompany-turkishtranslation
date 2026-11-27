@@ -1,0 +1,62 @@
+{
+  "dataList": [
+    {
+      "id": 862901,
+      "name": "",
+      "subDesc": "",
+      "desc": "Çevresini kızıl bir ışığın sardığı boş bir ziyafet salonu.\n\nTahtına bağlı yalnız kral, acele etmeyen bir hareketle kolunu kaldırıyor.\n\nAyakların, belirsiz bir ezginin soğuk sisiyle ıslanıyor.\n\nYalnız kral, davetkâr bir ahenkle yakınındaki bir platformu nazikçe işaret ediyor.\n\nÜzerinde, her biri farklı bir duygu yelpazesini tasvir eden maskeler var.\n\nBir neşe maskesi. Bir keder maskesi. Bir öfke maskesi.\n\nKralın huzuruna çıkarken hangi yüz takınılacak?",
+      "options": [
+        {
+          "message": "Neşe maskesini tak.",
+          "messageDesc": "Bu Karşılaşma boyunca artmış Maksimum Hız, tüm müttefikler için SP iyileştirmesi ve Grand Welcome kazanmak için seçin.",
+          "result": [
+            "Neşe maskesini yüzüne yerleştiriyorsun.\n\nİçin özgüvenle doluyor ve hiçbir şey imkânsız görünmüyor.\n\nSinner'lar, adımları belirsizlikten azade bir hâlde ziyafet salonuna doğru yürüyor.\n\nAsla bir sığınak olamayacak o tahta doğru.\n\nBu savaş, sonsuza dek ve yapayalnız hüküm sürecek yalnız krala geçici bir neşe anı getirsin.\n\nBöylece Sinner'lar, yüzlerinde sınırsız bir neşe ifadesiyle bu görkemli ziyafetin prelüdünü başlatıyor."
+          ]
+        },
+        {
+          "message": "Keder maskesini tak.",
+          "messageDesc": "Bu Karşılaşma boyunca Clash Gücü, tüm müttefikler için SP iyileştirmesi ve Grand Welcome kazanmak için seçin.",
+          "result": [
+            "Keder maskesini yüzüne yerleştiriyorsun.\n\nHer yeri kaplayan o baskı yavaşça buharlaşıyor.\n\nSinner'lar, sessizliğe bürünmüş hâlde usulca ziyafet salonuna giriyor.\n\nAsla bir sığınak olamayacak o tahta doğru.\n\nBu savaş, sonsuza dek ve yapayalnız hüküm sürecek yalnız krala geçici bir teselli anı getirsin.\n\nBöylece Sinner'lar, yüzlerinde ağırbaşlı bir keder ifadesiyle bu görkemli ziyafetin prelüdünü başlatıyor."
+          ]
+        },
+        {
+          "message": "Öfke maskesini tak.",
+          "messageDesc": "Bu Karşılaşma boyunca daha fazla hasar vermek, tüm müttefikler için SP iyileştirmesi ve Grand Welcome kazanmak için seçin.",
+          "result": [
+            "Öfke maskesini yüzüne yerleştiriyorsun.\n\nBedenin hafifliyor ama yumrukların muazzam bir güçle sıkılıyor.\n\nSinner'lar tutkuyla tahta doğru koşuyor.\n\nAsla bir sığınak olamayacak o tahta doğru.\n\nBu savaş, sonsuza dek ve yapayalnız hüküm sürecek yalnız kral için cenk coşkusunun alevlerini tutuştursun.\n\nBöylece Sinner'lar, yüzlerinde savaş ifadesiyle bu görkemli ziyafetin prelüdünü başlatıyor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 862902,
+      "name": "",
+      "subDesc": "",
+      "desc": "Ziyafet yavaş yavaş doruğa ulaşırken tutku daha da hararetleniyor.\n\nBağlı Kral, savaşın duraklaması için işaret veriyor.\n\nBu bize kırık maskelerimizi bırakıp kendimize yenilerini takmamız için yeterli zamanı tanıyor.\n\nKralın huzuruna çıkarken hangi yeni yüzü takınacağız?",
+      "options": [
+        {
+          "message": "Neşe maskesini tak.",
+          "messageDesc": "Tüm müttefiklerin SP'sini iyileştirmek için seçin.",
+          "result": [
+            "Neşe maskesini yüzüne takıyorsun.\n\nDüşüncelerin ferahlatıcı bir berraklığa kavuşuyor."
+          ]
+        },
+        {
+          "message": "Keder maskesini tak.",
+          "messageDesc": "E.G.O kaynakları kazanmak için seçin.",
+          "result": [
+            "Keder maskesini yüzüne takıyorsun.\n\nSinner'ların kalpleri, onun gücünü ve kararlılığını bir sünger gibi emiyor."
+          ]
+        },
+        {
+          "message": "Öfke maskesini tak.",
+          "messageDesc": "Bu Karşılaşma boyunca Hasar Artışı kazanmak için seçin.",
+          "result": [
+            "Öfke maskesini yüzüne takıyorsun.\n\nTutku, Sinner'ların ellerini silahlarını hırsla kavramaya zorluyor."
+          ]
+        }
+      ]
+    }
+  ]
+}

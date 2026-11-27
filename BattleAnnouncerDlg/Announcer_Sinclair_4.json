@@ -1,0 +1,120 @@
+{
+  "dataList": [
+    {
+      "id": "announcer_cheer_4_1",
+      "dlg": "Umarım bir şekilde faydalı olabilirim…"
+    },
+    {
+      "id": "announcer_cheer_4_2",
+      "dlg": "Mümkünse… yara almamanız en iyisi olur diye düşünüyorum."
+    },
+    {
+      "id": "announcer_specialcheer_4_1",
+      "dlg": "Şey, ımm… Sizce geri çekilip yeniden toplanmalı mıyız, Yönetici?"
+    },
+    {
+      "id": "announcer_specialcheer_4_2",
+      "dlg": "Olamaz… Herkes ne ara bu kadar ağır yaralandı? Ne yapabiliriz ki…"
+    },
+    {
+      "id": "announcer_enemy_break_4_1",
+      "dlg": "Görünüşe bakılırsa biraz yorulmuş gibiler…!"
+    },
+    {
+      "id": "announcer_ally_break_4_1",
+      "dlg": "Ah… Saldırmak için pek iyi bir zaman olmayabilir.\\nDikkatlerini çekmemeye çalışmalıyız… sanırım."
+    },
+    {
+      "id": "announcer_killenemy_4_1",
+      "dlg": "Oh… Sonu görünmeye başladı."
+    },
+    {
+      "id": "announcer_ally_dead_4_1",
+      "dlg": "Olamaz…! Y—Yönetici…"
+    },
+    {
+      "id": "announcer_enemy_adv_4_1",
+      "dlg": "Bu durumdan kurtulmanın bir yolu var mıdır…?"
+    },
+    {
+      "id": "announcer_ally_adv_4_1",
+      "dlg": "Sanırım gerçekten kazanabiliriz!"
+    },
+    {
+      "id": "announcer_danger_4_1",
+      "dlg": "…Bu son şansımız olmalı. İçimde… sıradaki fırsatı kaçırmamamız gerektiğine dair bir his var."
+    },
+    {
+      "id": "announcer_enemy_specialskill_4_1",
+      "dlg": "Hava ağırlaştı… Yakında üzerimize gelebilirler."
+    },
+    {
+      "id": "announcer_enemy_specialgimmick_4_1",
+      "dlg": "B—Böyle bir şeyi daha önce hiç görmemiştim!"
+    },
+    {
+      "id": "announcer_advatk_physical_4_1",
+      "dlg": "Bu saldırı işe yaramış gibi görünüyor."
+    },
+    {
+      "id": "announcer_disadvatk_physical_4_1",
+      "dlg": "Ah, şey… Bu onları sadece daha da sinirlendirmiş olabilir…"
+    },
+    {
+      "id": "announcer_advatk_attr_4_1",
+      "dlg": "Harika, Yönetici…! Bu çözümleri nasıl bulduğunuz gerçekten hayranlık verici!"
+    },
+    {
+      "id": "announcer_disadvatk_attr_4_1",
+      "dlg": "Şey… Yönetici…? Bunun… doğru olduğundan emin misiniz?"
+    },
+    {
+      "id": "announcer_enemy_specialbuff_4_1",
+      "dlg": "Etraflarında tuhaf bir aura var!"
+    },
+    {
+      "id": "announcer_enemy_specialdebuff_4_1",
+      "dlg": "Biraz… huzursuz görünüyorlar… Şimdi saldırırsak karşılık veremeyebilirler."
+    },
+    {
+      "id": "announcer_ally_specialbuff_4_1",
+      "dlg": "Ah… Müttefiklerimizin hepsi çok hevesli görünüyor. Bundan faydalanmaya ne dersiniz, Yönetici?"
+    },
+    {
+      "id": "announcer_ally_specialdebuff_4_1",
+      "dlg": "Igh… Herkesin keyfi kaçmış görünüyor. Şu an konuşmak istemeyebilirler…"
+    },
+    {
+      "id": "announcer_enemy_destroy_4_1",
+      "dlg": "O kısım indirildi!"
+    },
+    {
+      "id": "announcer_enemy_destroy_4_2",
+      "dlg": "Temiz bir kesikti… Artık onunla bir numara yapmaya kalkışamaz."
+    },
+    {
+      "id": "announcer_round_takebigdmg_4_1",
+      "dlg": "Hıgh?! B—Bunu ben bile hissettim…"
+    },
+    {
+      "id": "announcer_round_takebigdmg_4_2",
+      "dlg": "Das war knapp…"
+    },
+    {
+      "id": "announcer_round_givebigdmg_4_1",
+      "dlg": "Bu… harikaydı!"
+    },
+    {
+      "id": "announcer_round_givebigdmg_4_2",
+      "dlg": "Was ein mächtiger Angriff… Nasıl bu kadar güçlü olabiliyorsunuz?"
+    },
+    {
+      "id": "announcer_multikillenemy_4_1",
+      "dlg": "Tüm o düşmanları tek seferde alt ettiler…!"
+    },
+    {
+      "id": "announcer_equip_4_1",
+      "dlg": "Ah… Sesli anlatımı yapan ben, Sinclair. Umarım rahatsızlık vermiyorumdur…"
+    }
+  ]
+}

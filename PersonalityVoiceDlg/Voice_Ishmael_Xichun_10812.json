@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10812_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Hiçbir çiçek güze dayanamazmış... öyle derler. Hongyuan kesinlikle zerre değişmemiş. Yolları hariç, sanırım."
+    },
+    {
+      "id": "lobby_morning_10812_1",
+      "desc": "Sabah Selamlaması",
+      "dlg": "Çılgın bir geceydi... Bu sabah seni güneşin altında, sağ salim gördüğüme neredeyse şaşırdım. Şanslı olmalısın.\nAma yine de gardını düşürmesen iyi olur. Gün ışığı suikastçılar için pek de caydırıcı sayılmaz."
+    },
+    {
+      "id": "lobby_noon_10812_1",
+      "desc": "Öğlen Selamlaması",
+      "dlg": "Ambarlar dolup taştığında edep de öğrenilir. Yemeğe boşuna para harcamayalım, tamam mı? Klanımın morali ve sağlığı bundan daha önemli."
+    },
+    {
+      "id": "lobby_night_10812_1",
+      "desc": "Akşam Selamlaması",
+      "dlg": "Haah... zifiri karanlık, ha? Bundan sonra doğru düzgün uykuya veda etsek iyi olur. Kim bilir bu gece kaç tane davetsiz 'misafir' ağırlayacağız."
+    },
+    {
+      "id": "smalltalk_10812_1",
+      "desc": "Sohbet #1",
+      "dlg": "Ben Jia ailesinden Ishmael, Hongyuan Aile Reisi makamının adayı. İpucumu buldum ve Hongyuan'a geri döndüm. Şey... ne... ne demek tuhaf...?\n... Yok canım, bunda tuhaf bir şey yok. Elbette ben bir Jia'yım, Jia ailesinin içinde doğup büyüdüm."
+    },
+    {
+      "id": "smalltalk_10812_2",
+      "desc": "Sohbet #2",
+      "dlg": "Sıradan sunulara dönüp bakmazlar bile ama... Lethe nehrinin suları, saygıdeğer Jia Mu'nun bile dikkatini çekecektir.\nDerinlerdeki bir nehirden bir şey getirebilen tek aday olduğuma neredeyse eminim."
+    },
+    {
+      "id": "smalltalk_10812_3",
+      "desc": "Sohbet #3",
+      "dlg": "Aile Reisi olmak istememin ardındaki motivasyonum mu? Şey, bu... Ben... hm. Dürüst olmam gerekirse üzerine pek kafa yormadım. Herkes ve aile büyükleri bunu istiyor diye mi? Jia ailesinin bir çocuğu olduğum için mi?\nNeyse, umarım Değerlendirme bittiğinde bulmuş olurum. Aileninkinden ayrı, kendi motivasyonumu."
+    },
+    {
+      "id": "smalltalk_10812_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Backstreet'lerden gelen şu tuhaf şarkıları duyup duruyorum... Sanırım onun dönmesi yakındır.\nUmarım onunla hiç karşılaşmak zorunda kalmam ama... Er ya da geç kozlarımızı paylaşmamız kaçınılmaz."
+    },
+    {
+      "id": "smalltalk_10812_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Heishou Sürüleri, Aile Reisi Değerlendirmesi'nde gerçekten çok ama çok güçlü kozlar olurdu ama... Pek destekçim yok, bu da hayatımda onların tasmasını yalnızca iki kez tutabildiğim anlamına geliyor.\nİlkinde, ■■ ■■■■'ı özgür bırakmak için tasmalarımdan vazgeçtim. Diğerinde ise... başka bir aileden ahmak bir herif yüzünden elimden kaçırdım."
+    },
+    {
+      "id": "gacksung_10812_1",
+      "desc": "Uptie",
+      "dlg": "Ziyafetime teşrif etme nezaketini bile göstermedin ama şimdi buradasın... Nuanxiangwu'mda. Kellemi uçurmak için fırsat kolluyorsun, ha?"
+    },
+    {
+      "id": "neglect_10812_1",
+      "desc": "Bekleme",
+      "dlg": "... Söyleyecek bir şeyin varsa söyle. Öylece dikilip boş boş bakma."
+    },
+    {
+      "id": "formation_10812_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Hm. İyi göz. Buralarda nadir bulunan bir yeteneğim, biliyorsun değil mi?"
+    },
+    {
+      "id": "battleentry_10812_1",
+      "desc": "Aşamaya Giriş",
+      "dlg": "Hooh... Sadece tam da hazırlandığım gibi yapmam gerekiyor..."
+    },
+    {
+      "id": "battle_select_10812_1",
+      "desc": "Savaşta Seçilme",
+      "dlg": "Lütfen, gereksiz telaşa ihtiyacım yok. Sessizliği tercih ederim."
+    },
+    {
+      "id": "battle_endcommand_10812_1",
+      "desc": "Saldırı Başlatma",
+      "dlg": "Hepsini indirelim. Burada zaman kaybetmeye gerek yok."
+    },
+    {
+      "id": "battle_enemy_break_10812_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Hıh. Açık verdin!"
+    },
+    {
+      "id": "battle_break_10812_1",
+      "desc": "Stagger",
+      "dlg": "Ah! Ne oluyor be—"
+    },
+    {
+      "id": "battle_kill_10812_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "İyi denemeydi."
+    },
+    {
+      "id": "battle_dead_10812_1",
+      "desc": "Ölüm",
+      "dlg": "Ne kadar da... kısa ömürlü bir baharmış bu..."
+    },
+    {
+      "id": "choice_success_p_10812_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Cebimden bir şey çıkarmaktan bile kolay."
+    },
+    {
+      "id": "choice_fail_n_10812_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "... Bekle, bir daha deneyeyim. Hadi ama, bir daha deneyeyim dedim!"
+    },
+    {
+      "id": "battle_clear_10812_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Böylesine ufak bir zaferle havaya girecek biri olsaydım Aile Reisi Değerlendirmesi'ne hiç katılmazdım.\nEh... bana biraz daha yardım etmeye ne dersin? Bir sonraki Reis olursam ödülünü ikiye, üçe, hatta beşe katlarım."
+    },
+    {
+      "id": "battle_clear_ex_10812_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Heh, bu kadar kolay olacağını düşünmemiştim. Sanırım bugün klanıma vereceğim ikramiyelerde biraz daha cömert davranabilirim... Hey, para bunun için var zaten. İyi haberleri kutlamak için."
+    },
+    {
+      "id": "battle_defeat_10812_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "... Klanım... yok mu oldu...? Şansları... bile yoktu... Haah, bir... ngh, bir şey yok. Hepsi benim suçum. Ben... daha iyi hazırlanmalıydım."
+    }
+  ]
+}

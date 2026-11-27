@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10107_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Bana Yi Sang diyebilirsiniz. Pequod'un ikinci kaptanıyım."
+    },
+    {
+      "id": "lobby_morning_10107_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Umarım dalgalar gece boyunca uykunuzu kaçırmamıştır. Göl bugün pek dingin... Belki de bu kez manzarasının tadını çıkarabileceğimiz kısa bir an bahşedilir bize."
+    },
+    {
+      "id": "lobby_noon_10107_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Hm... Kurutulmuş yüzgeçlerden ibaret bu kumanyadan usanmaya başladım doğrusu. Siz nasılsınız?"
+    },
+    {
+      "id": "lobby_night_10107_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Gece göğünün altında fazla uzun süre yelken açmayın. Böyle bir tutumun yolculuğa tehlike davet ettiği malumdur. Lütfen biraz istirahat ediniz."
+    },
+    {
+      "id": "smalltalk_10107_1",
+      "desc": "Sohbet #1",
+      "dlg": "Bakın, bir Balina'nın saldırmanız gereken kısmı burasıdır. Tek ve güçlü bir darbe indirmek güçse, tek bir noktaya art arda darbeler indirin. O vakit etkili bir sonuç alabilirsiniz."
+    },
+    {
+      "id": "smalltalk_10107_2",
+      "desc": "Sohbet #2",
+      "dlg": "Tayfalar! Aylaklık etmeyi bırakın ve görev yerlerinize dönün! ... Ah, bağışlayın. Sizin için biraz yüksek sesli olmuş olabilir. Özür dilerim."
+    },
+    {
+      "id": "smalltalk_10107_3",
+      "desc": "Sohbet #3",
+      "dlg": "Denizci hayatı... Fena sayılmaz. Yine de bu uğraş tamamlandığında, kendime ait bir kafe açmayı arzuluyorum.\nAcelesi olmayan, telaştan uzak, dingin bir hayatın hayalini kurmaya başladım."
+    },
+    {
+      "id": "smalltalk_10107_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Halatı sakın bırakmayın! Halatı bırakmak, hayata tutunuşunuzu bırakmaktır! Tedbirli olun... lakin cesur da olun!"
+    },
+    {
+      "id": "smalltalk_10107_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Kaptan Ishmael sizi ölüme göndermedi! Biz... Hepimiz onu öldürüp ait olduğumuz yere dönmeliyiz!"
+    },
+    {
+      "id": "neglect_10107_1",
+      "desc": "Boşta",
+      "dlg": "Hm... Suları yararak ilerleyen geminin sesinden başka her yer sessiz. Bu da pek hoş doğrusu."
+    },
+    {
+      "id": "gacksung_10107_1",
+      "desc": "Uptie İşlemi",
+      "dlg": "Öyleyse vazife başına geçmem icap ediyor...! Pekâlâ. Zıpkını elime alacağım!"
+    },
+    {
+      "id": "formation_10107_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Anlaşılan dümeni bırakıp çarpışmaya katılmam gerekiyor."
+    },
+    {
+      "id": "battleentry_10107_1",
+      "desc": "Aşama Girişi",
+      "dlg": "Zıpkını sakın bırakmayın."
+    },
+    {
+      "id": "battle_select_10107_1",
+      "desc": "Savaşta Seçildi",
+      "dlg": "Kaptan tehlikede mi?"
+    },
+    {
+      "id": "battle_endcommand_10107_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Lütfen, göstermeme izin verin."
+    },
+    {
+      "id": "battle_enemy_break_10107_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Hm! Epey bitkin düşmüş görünüyorlar."
+    },
+    {
+      "id": "battle_break_10107_1",
+      "desc": "Stagger Yedi",
+      "dlg": "Haah..."
+    },
+    {
+      "id": "battle_kill_10107_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Tüh. Bundan çıkarılacak pek yağ da yokmuş."
+    },
+    {
+      "id": "battle_dead_10107_1",
+      "desc": "Ölüm",
+      "dlg": "Ha ha ha... Demek... yolculuğum... böyle sona eriyor..."
+    },
+    {
+      "id": "choice_success_p_10107_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Bu önemsiz bir uğraştı. Üçüncü kaptan bile bu vazifeyi yerine getirmekte pek zorlanmazdı."
+    },
+    {
+      "id": "choice_fail_n_10107_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Öhöm... Geminin dışına pek nadir adım atmışımdır... Anlayış gösterin."
+    },
+    {
+      "id": "battle_clear_10107_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Bu yolculuğun sonu ufukta beliriyor. Biraz daha sabredelim!"
+    },
+    {
+      "id": "battle_clear_ex_10107_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Başardık! Artık pek az korsan ya da Balina bu gemiye saldırmaya cüret edebilir. Hm hm, bu epey tatmin edici bir netice oldu."
+    },
+    {
+      "id": "battle_defeat_10107_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "... Gemimiz devam edemeyecek kadar ağır hasar aldı... Demir atıp onarım yapalım. ... Ardından Göl'e bir kez daha yelken açarız."
+    }
+  ]
+}

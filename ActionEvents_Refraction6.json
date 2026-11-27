@@ -1,0 +1,178 @@
+{
+  "dataList": [
+    {
+      "id": 955601,
+      "name": "",
+      "subDesc": "",
+      "desc": "Sarı renkte parlayan bir şey aceleyle önümüze çıkıp yolumuzu kesiyor.\n\n\"Bir dakikalığına durabilir misiniz lütfen?\"\n\n\"Görüyorsunuz ya... ileride arkadaşlarıyla oynayan oldukça huysuz bir çocuk var.\"\n\n\"Çocuğu istediği kadar eğlendirmek zor iş, bu yüzden yardım eli uzatmak için burada bekliyordum.\"\n\n\"Söyleyin bakalım, hangi yardımı istersiniz?\"<size=0%>",
+      "options": [
+        {
+          "message": "Dalgalanan özsuyu iç.",
+          "messageDesc": "Bu Bölüm boyunca tüm dost ve düşman birimlere hayatta kalmayı artıran bir etki uygulamak için seç",
+          "result": [
+            "Sinner'lar dalgalanan özsuyu içtikten sonra gözle görülür şekilde daha iyi hissetmeye başladılar.<size=0%>"
+          ]
+        },
+        {
+          "message": "Gün batımı rengindeki kelebeği al.",
+          "messageDesc": "Bu Bölüm boyunca tüm dost ve düşman birimlere hasarı artıran bir etki uygulamak için seç",
+          "result": [
+            "Kelebeklerle birlikte yola devam etmeye karar verdik.<size=0%>"
+          ]
+        },
+        {
+          "message": "Yardımı reddet.",
+          "messageDesc": "Özel bir etkisi yok",
+          "result": [
+            "Hiçbir yardım almadan savaşa girmeye karar verdik.<size=0%>"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 955101,
+      "name": "",
+      "subDesc": "",
+      "desc": "Sarı renkte parlayan bir şey bizi bekliyor.\n\n\"Merhaba. Epey zaman oldu.\"\n\n\"İleride tek başına bekleyen, hikayenin sonuna ulaşamayan bir çocuk var.\"\n\n\"Çocuğa sona ermenin ne demek olduğunu gösterecek herkese yardım eli uzatmak için burada bekliyordum.\"\n\n\"Söyleyin bakalım, hangi yardımı istersiniz?\"<size=0%>",
+      "options": [
+        {
+          "message": "Donmuş özsuyu iç.",
+          "messageDesc": "Bu Bölüm boyunca tüm dost ve düşman birimlere hayatta kalmayı artıran bir etki uygulamak için seç",
+          "result": [
+            "Sinner'lar donmuş özsuyu eritip içtiler. Gözle görülür şekilde daha iyi hissetmeye başladılar.<size=0%>"
+          ]
+        },
+        {
+          "message": "Parıldayan kanat pulunu al.",
+          "messageDesc": "Bu Bölüm boyunca tüm dost ve düşman birimlere hasarı artıran bir etki uygulamak için seç",
+          "result": [
+            "Parıldayan kanat pulunu yanımıza alıp ilerlemeye devam ettik.<size=0%>"
+          ]
+        },
+        {
+          "message": "Yardımı reddet.",
+          "messageDesc": "Özel bir etkisi yok",
+          "result": [
+            "Hiçbir yardım almadan savaşa girmeye karar verdik.<size=0%>"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 956701,
+      "name": "",
+      "subDesc": "",
+      "desc": "Son durak.\n\nGün batımının kızıllığına bürünmüş bir yolcu bize yaklaşıyor.\n\n\"Görünüşe göre fazla söze gerek yok.\"\n\n\"Rahatınıza bakın ve bir süre dinlenin. Tabii aceleniz varsa hemen de ayrılabilirsiniz.\"<size=0%>",
+      "options": [
+        {
+          "message": "Özsuyu iç ve güzelce, uzun uzun dinlen.",
+          "messageDesc": "Bu Bölüm boyunca tüm dost birimlere hayatta kalmayı artıran bir etki uygulamak için seç",
+          "result": [
+            "Sinner'lar özsu ile susuzluklarını giderip güzelce dinlendiler. Gözle görülür şekilde daha iyi hissetmeye başladılar.<size=0%>"
+          ]
+        },
+        {
+          "message": "Bir süre dinlen ve kelebeklerle birlikte yola çık.",
+          "messageDesc": "Bu Bölüm boyunca tüm dost birimlere hasarı artıran bir etki uygulamak için seç",
+          "result": [
+            "Savaş içgüdülerimiz hâlâ keskinken kelebekleri takip ederek oradan ayrıldık.<size=0%>"
+          ]
+        },
+        {
+          "message": "Acele et ve ayrıl.",
+          "messageDesc": "Özel bir etkisi yok",
+          "result": [
+            "Hiç dinlenmeden savaşa girmeye karar verdik.<size=0%>"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 956401,
+      "name": "Dolanmış Hayatların Yanılsama Kelebeği::Geçmiş Seçim Olayı",
+      "subDesc": "",
+      "desc": "Abnormality'nin etrafına sarılı kırmızı iplik tellerini sökmeyi başardık.\n\nNasıl devam etmeliyiz?<size=0%>",
+      "options": [
+        {
+          "message": "İsi kes.",
+          "messageDesc": "5. Bölümdeki Dolanmış Hayatların Kelebeği::İmago Karşılaşmasında \"Geçmiş\" Passive'inin ilk etkisini devre dışı bırak:\n\"Bir Sinner tarafından vurulduğunda Dolanmış Hayatların Kelebeği, söz konusu Sinner'a Yanık ve Yanık Sayısı uygular\"",
+          "result": [
+            "Yanılsama dağılıp geçmişin içinde kayboluyor.<size=0%>"
+          ]
+        },
+        {
+          "message": "Koru kes.",
+          "messageDesc": "5. Bölümdeki Dolanmış Hayatların Kelebeği::İmago Karşılaşmasında \"Geçmiş\" Passive'inin ikinci etkisini devre dışı bırak:\n\"Dolanmış Hayatların Kelebeği'nin 'Geçmişte'ye özel 'Kalpāgni' Skill'i Son Güç kazanır ve son Coin'i Vuruşta SP hasarı verir\"",
+          "result": [
+            "Yanılsama dağılıp geçmişin içinde kayboluyor.<size=0%>"
+          ]
+        },
+        {
+          "message": "Kalıntıları kes.",
+          "messageDesc": "5. Bölümdeki Dolanmış Hayatların Kelebeği::İmago Karşılaşmasında \"Geçmiş\" Passive'inin üçüncü etkisini devre dışı bırak:\n\"Dolanmış Hayatların Kelebeği, yeterli Yanık'a sahip Sinner'lara HP İyileşme Azalması ve Wrath Kırılganlığı uygular\"",
+          "result": [
+            "Yanılsama dağılıp geçmişin içinde kayboluyor.<size=0%>"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 956501,
+      "name": "Dolanmış Hayatların Yanılsama Kelebeği::Şimdi Seçim Olayı",
+      "subDesc": "",
+      "desc": "Abnormality'nin etrafına sarılı kırmızı iplik tellerini sökmeyi başardık.\n\nNasıl devam etmeliyiz?<size=0%>",
+      "options": [
+        {
+          "message": "İpliği kes.",
+          "messageDesc": "5. Bölümdeki Dolanmış Hayatların Kelebeği::İmago Karşılaşmasında \"Şimdi\" Passive'inin ilk etkisini devre dışı bırak:\n\"Dolanmış Hayatların Kelebeği Kritik Vuruş yaptığında Denge Sayısı kaybetmez; Tur Başında yüksek miktarda Denge Gücü ve Sayısı kazanır\"",
+          "result": [
+            "Yanılsama dağılıp şimdiki zamanda solup gidiyor.<size=0%>"
+          ]
+        },
+        {
+          "message": "Anı kes.",
+          "messageDesc": "5. Bölümdeki Dolanmış Hayatların Kelebeği::İmago Karşılaşmasında \"Şimdi\" Passive'inin ikinci etkisini devre dışı bırak:\n\"Dolanmış Hayatların Kelebeği'nin 'Şimdide'ye özel 'Kötüleri Çarp' Skill'i Son Güç kazanır ve son Coin'i Vuruşta Stagger Eşiğini yükseltir\"",
+          "result": [
+            "Yanılsama dağılıp şimdiki zamanda solup gidiyor.<size=0%>"
+          ]
+        },
+        {
+          "message": "Kanadı kes.",
+          "messageDesc": "5. Bölümdeki Dolanmış Hayatların Kelebeği::İmago Karşılaşmasında \"Şimdi\" Passive'inin üçüncü etkisini devre dışı bırak:\n\"Dolanmış Hayatların Kelebeği, Kritik Vuruşta kendi Denge Gücü ve Sayısına bağlı olarak daha fazla hasar verir\"",
+          "result": [
+            "Yanılsama dağılıp şimdiki zamanda solup gidiyor.<size=0%>"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 956601,
+      "name": "Dolanmış Hayatların Yanılsama Kelebeği::Gelecek Seçim Olayı",
+      "subDesc": "",
+      "desc": "Abnormality'nin etrafına sarılı kırmızı iplik tellerini sökmeyi başardık.\n\nNasıl devam etmeliyiz?<size=0%>",
+      "options": [
+        {
+          "message": "Alameti kes.",
+          "messageDesc": "5. Bölümdeki Dolanmış Hayatların Kelebeği::İmago Karşılaşmasında \"Gelecek\" Passive'inin ilk etkisini devre dışı bırak:\n\"Tur Başı: Sinner'lar Kanama Sayısı kazanır\"",
+          "result": [
+            "Yanılsama dağılıp geleceğin içinde ufalanıyor.<size=0%>"
+          ]
+        },
+        {
+          "message": "Olasılığı kes.",
+          "messageDesc": "5. Bölümdeki Dolanmış Hayatların Kelebeği::İmago Karşılaşmasında \"Gelecek\" Passive'inin ikinci etkisini devre dışı bırak:\n\"Dolanmış Hayatların Kelebeği'nin 'Gelecekte'ye özel 'Kan Çiçeği' Skill'i Son Güç kazanır; Vuruşta son Coin'i kendi HP'sini iyileştirir\"",
+          "result": [
+            "Yanılsama dağılıp geleceğin içinde ufalanıyor.<size=0%>"
+          ]
+        },
+        {
+          "message": "Çıkış yolunu kes.",
+          "messageDesc": "5. Bölümdeki Dolanmış Hayatların Kelebeği::İmago Karşılaşmasında \"Gelecek\" Passive'inin üçüncü etkisini devre dışı bırak:\n\"Dolanmış Hayatların Kelebeği, kendisinde veya Sinner'larda Kanama her tetiklendiğinde HP iyileştirir\"",
+          "result": [
+            "Yanılsama dağılıp geleceğin içinde ufalanıyor.<size=0%>"
+          ]
+        }
+      ]
+    }
+  ]
+}

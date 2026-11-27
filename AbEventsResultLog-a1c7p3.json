@@ -1,0 +1,32 @@
+{
+  "dataList": [
+    {
+      "id": "837901",
+      "content": "<color=#ebcaa2>Tüm Sinner'lar</color> <color=#fe4b48>{0} SP hasarı alır</color>"
+    },
+    {
+      "id": "837902_1",
+      "content": "<color=#ebcaa2>[{0}]</color> <color=#e30000>{1} HP hasarı alır</color> ve <color=#80c9ff>{2} SP iyileşir</color>"
+    },
+    {
+      "id": "837902_2",
+      "content": "<color=#ebcaa2>[{0}]</color> her tur %{2} [{1}]/% kazanır"
+    },
+    {
+      "id": "837601_success_1_1",
+      "content": "Gül Avcısı <color=#e30000>3 Saldırı Seviyesi Düşüşü ve 3 Savunma Seviyesi Düşüşü</color> kazanır"
+    },
+    {
+      "id": "837601_success_1_2",
+      "content": "Gül Avcısı <color=#e30000>3 Saldırı Seviyesi Düşüşü ve 3 Savunma Seviyesi Düşüşü</color> kazanır"
+    },
+    {
+      "id": "837601_failure_1_1",
+      "content": "{0}, <color=#e30000>maksimum HP'sinin %15'i kadar hasar</color> alır"
+    },
+    {
+      "id": "837601_failure_1_2",
+      "content": "Gül Avcısı <color=#f8c200>3 Saldırı Seviyesi Artışı ve 3 Savunma Seviyesi Artışı</color> kazanır"
+    }
+  ]
+}

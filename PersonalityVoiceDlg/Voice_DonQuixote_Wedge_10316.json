@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10316_1",
+      "desc": "Identity Edinimi",
+      "dlg": "<size=80%>Düşmanın boğazını en son delen benim mızrağımdı! Elbette bu leş benim hakkımdır, öyle değil mi? Bu da sana iki tane bırakır, genç Sinclair. Hak yerini bulmalı.\n<color=#8b9c15>Bu nasıl bir mantık ya? İkimiz <i>de</i> aynı anda sapladık—yani iki buçuğa iki buçuk. Cidden, bunu yüzün hiç kızarmadan nasıl söyleyebiliyorsun?</color></size>"
+    },
+    {
+      "id": "lobby_morning_10316_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Genç Sinclair!! Dolabın başına geliver...! Ne olur, şu mısır gevreğini indiriver...! Onu böylesine ulu bir yüksekliğe koymayı kim münasip gördü?!\n<color=#8b9c15>... Ben koydum. Eskiden uzanabiliyorken. Artık uzanamıyorum.</color>\nŞ-şey, o da...\n<color=#8b9c15>Biliyor musun, sigortanın küçük yazılarını zahmet edip okusaydın şu an bu halde tıkılıp kalmazdım...</color>"
+    },
+    {
+      "id": "lobby_noon_10316_1",
+      "desc": "Öğle Selamı",
+      "dlg": "<color=#8b9c15>\"Tangsu<i>yuk</i>\".</color> \"Yukgae<i>jang</i>\"! <color=#8b9c15>\"Jambon-beur<i>re</i>\".</color> Re... \"Patates gra<i>ten</i>li Reblochon\"! <color=#8b9c15>Öf... Tang... \"Tangba<i>o</i>\"...?</color> O... \"Omuri<i>ce</i>\"! Buna ne buyurursun? <color=#8b9c15>Heh. \"Smørre<i>brød</i>\".</color> Ehhhh?! \"Ble\" mi? \"Bro\" mu? O da ne biçim bir yiyecektir öyle?! <color=#8b9c15>Üstü açık sandviç. Pekâlâ, öyleyse. Anlaşılan bugün öğle yemeğini sen ısmarlıyorsun.</color> *homurtu* Pekâlâ. Paket olarak biraz omurice getireyim bari."
+    },
+    {
+      "id": "lobby_night_10316_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Nnngh...! *huff* *huff* Her akşam... yine aynı kâbus—o sefiller genç Sinclair'i tekrar tekrar parçalara ayırıyor...\n<color=#8b9c15>...? Bana mı seslendin?</color>\nAh, y-yok! Hiçbir şey, hiçbir şey yok!"
+    },
+    {
+      "id": "smalltalk_10316_1",
+      "desc": "Sohbet #1",
+      "dlg": "<color=#8b9c15>... Don Quixote, lütfen bana yaklaşan sigorta yenilemesini unutmadığını söyle.</color>\nHı?! Y-yok, elbette unutmadım...!\n<color=#8b9c15>... Ek teminatları da gözden geçir. Yemin ederim, klon bedenin büyüme iğnelerini kapsama aldırmayı yine unutursan var ya... *iç çekiş*</color>\nBenim hatamdı, doğrusu... Suçumu yeterince sık itiraf etmedim mi sence de...?"
+    },
+    {
+      "id": "smalltalk_10316_2",
+      "desc": "Sohbet #2",
+      "dlg": "<color=#8b9c15>Öf... Biliyor musun, iyice <i>çekilmez</i> olmaya başladın. Kimse senin haksız olduğunu falan söylemedi.</color>\nDoğrusu, ona biraz müsaade etmeliyiz, genç Sinclair... Henüz toparlanabilmiş değil...\n<color=#8b9c15>Hayır, yeter artık. Tek dediğimiz, senin gibi düşünen Fixer'lar Ofisimize uymadığı için sadece bu işte beraber çalışacağımızdı, bu kadar basit. Sen de durup dururken çekilmez bir herife bağladın! Lütfen... neyse, boş ver. Bak yine—surat asmayı kes artık, olur mu?</color>"
+    },
+    {
+      "id": "smalltalk_10316_3",
+      "desc": "Sohbet #3",
+      "dlg": "Gördüğün üzere kama, yarmaktan ve ezmekten en uzak silahtır. Şu mızrağımın iğne gibi keskin ucuna nazar eyle: görüyor musun?! Eşsiz bir verimliliğe sahip bir silahtır bu! Tek bir hamle ve incecik bir odaklanma, icra etmek için pek az kuvvet gerektirir. Bir \"Wedge\"e yaraşır iş de budur!\nNetice itibarıyla! Bağrında bir vazifeyle Ofisimizin kapısını çalanlar kaba kuvvet beklemez, hayır; bekledikleri şey sürat ve keskinliktir... ki bunlar da kurnazca ve isabetli bir durum değerlendirmesinin sağlam temeli üzerine kuruludur! Heh heh, <i>işte</i> bizim Ofisimiz budur!"
+    },
+    {
+      "id": "smalltalk_10316_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "<color=#8b9c15>Pek de kibar davranmayı göze alabileceğimiz bir durum sayılmaz. Seni hemen şişe geçireceğim.</color>\nBir Fixer olarak, canlar tehlikedeyken görgü kurallarına riayet etmeyi pek göze alamam! Elbette bunu anlayabilirsin!"
+    },
+    {
+      "id": "smalltalk_10316_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "<color=#8b9c15>Ofisimizin kendini \"özverili\" diye pazarlayan şerefsizlere tahammülü özellikle düşüktür. Hele ki içlerindeki en bencil olanı bunun farkında bile değilse, iki katı.</color>"
+    },
+    {
+      "id": "neglect_10316_1",
+      "desc": "Boşta",
+      "dlg": "<color=#8b9c15>... O serseri daha ne kadar Ofisimize sülük gibi yapışacak?</color>\nRica ederim, sabır göster! Leydi Outis'in verdiği teminatı hatırlıyorsun, değil mi? Bu kontrat tamamlanır tamamlanmaz aramızdan ayrılacaktır."
+    },
+    {
+      "id": "gacksung_10316_1",
+      "desc": "Uptie",
+      "dlg": "<color=#8b9c15>Hey, öyle ters ters bakma bize. Emin olmak için şöyle bir dürttük sadece.</color>\nHeh heh, senin \"nazik\" biri olman gerektiğini duymuştum—senden azami cömertlikten başka bir şey beklemem!"
+    },
+    {
+      "id": "formation_10316_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Rica ederim, genç Sinclair! Benim mevzimden uzak dur!"
+    },
+    {
+      "id": "battleentry_10316_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "İlerideki yolu ben açacağım!"
+    },
+    {
+      "id": "battle_select_10316_1",
+      "desc": "Savaşta Seçildi",
+      "dlg": "Tüm dikkatimi önümüzdeki bu savaş meydanına vermem gerek! Acil bir durumsa genç Sinclair'e ilet!"
+    },
+    {
+      "id": "battle_endcommand_10316_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Şişle!"
+    },
+    {
+      "id": "battle_enemy_break_10316_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Açık bir kitap gibisin!"
+    },
+    {
+      "id": "battle_break_10316_1",
+      "desc": "Stagger Oldu",
+      "dlg": "Guh... Bu beni yıpratıyor."
+    },
+    {
+      "id": "battle_kill_10316_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Hoh! Okuması pek kolaydı!"
+    },
+    {
+      "id": "battle_dead_10316_1",
+      "desc": "Ölüm",
+      "dlg": "Ne... vahim bir hata..."
+    },
+    {
+      "id": "choice_success_p_10316_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Heyhat! Başarının payını vereceğin birini unutmuş olmayasın sakın? İddia ederim ki ilk yarısı yalnızca benim—!!"
+    },
+    {
+      "id": "choice_fail_n_10316_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Seni uyarmamış mıydım, yaklaşımın yanlış—"
+    },
+    {
+      "id": "battle_clear_10316_1",
+      "desc": "Zafer Narası",
+      "dlg": "Oh... Bir vazifeyi daha ardımızda bıraktık! Ne dersin, genç Sinclair, şöyle bir soluklanalım mı?\n<color=#8b9c15>Hâlâ başımızı ağrıtacak birkaç iş var ama... Eh, bu saatten sonra ne fark eder, değil mi?</color>"
+    },
+    {
+      "id": "battle_clear_ex_10316_1",
+      "desc": "Ek Koşullar Tamamlandı",
+      "dlg": "<color=#8b9c15>Bizi biraz uğraştırdılar ama—</color>\n—doğrusu, bir kez kabul edildikten sonra hiçbir kontrat bizi aşamaz!\n<color=#8b9c15>Evet, bu kontrat da—</color>\n—tam da Wedge usulüyle halledildi!\n<color=#8b9c15>ARRRGH!!!!! Lanet olsun, bir saniyeliğine sözümü kesmeyi bırakabilir misin artık?!</color>"
+    },
+    {
+      "id": "battle_defeat_10316_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "<color=#8b9c15>Lanet serseri... İşler sarpa sardığı an topuklayacağını biliyordum...</color>\nYazık... beklenen bir neticeydi, öyle değil mi...?\n<color=#8b9c15>Tsk, konuşma...! Sigortanın karşılayacağından fazla kan kaybedeceksin...</color>"
+    }
+  ]
+}

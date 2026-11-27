@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10610_1",
+      "desc": "Identity Edinme",
+      "dlg": "Bloodfiend'ler sadece iğrenç değil, aynı zamanda çok da inatçılar. O yüzden~ onlarla başa çıkmak için her şeyimizin hazır olduğundan emin olmalıyız, değil mi?"
+    },
+    {
+      "id": "lobby_morning_10610_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Hm? Şafak sökmüş bile mi? Görünüşe göre av sona eriyor."
+    },
+    {
+      "id": "lobby_noon_10610_1",
+      "desc": "Öğlen Selamı",
+      "dlg": "Haaah... Sanırım biraz uyumayı deneyeceğim.\nTüm Bloodfiend'ler deliklerine çekilip saklandı. Bu saatte pusu konusunda pek endişelenmeme gerek yok."
+    },
+    {
+      "id": "lobby_night_10610_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Geceleri kendine dikkat et. İnsanlar bakmıyorken... Bloodfiend'ler tam o zaman kanımızı aramak için inlerinden sürünüp çıkar."
+    },
+    {
+      "id": "smalltalk_10610_1",
+      "desc": "Sohbet #1",
+      "dlg": "Tüm Bloodfiend Avcıları birbirini iyi tanımaz.\nAma bir işteyken birbirimizi hemen tanıyabildiğimizi biliyor muydun? Sadece Bloodfiend Avcılarında bulunan o... kurşun gibi ağır bir öfke ve nefretin eşsiz tadı vardır."
+    },
+    {
+      "id": "smalltalk_10610_2",
+      "desc": "Sohbet #2",
+      "dlg": "Geçen sefer yakaladığımız Bloodfiend'i evime göndermeye karar verdim.\nMemleketteki büyükler buna bayılacak! Türünün uzun ömrü düşünüldüğünde, o Bloodfiend'e soracak çok şeyleri olacağından eminim."
+    },
+    {
+      "id": "smalltalk_10610_3",
+      "desc": "Sohbet #3",
+      "dlg": "Bloodfiend'ler vahşi hayvanlar gibidir. Bazen sana dostça yaklaşırlar, bazen nazik bir şey bile yaparlar. Ama...\n... öyle davrandıklarında karınlarının tok olduğunu varsay. Aç bir Bloodfiend insanlara karşı asla o kadar nazik olmaz."
+    },
+    {
+      "id": "smalltalk_10610_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Bloodfiend'ler insanları kendi ailelerinden koparıp alır ve kendilerinden birine dönüştürmek için beyinlerini çarpıtır.\nDönüştürüldükten sonra gerçek ailen artık senin ailen olmaktan çıkar mı? Hem gerçek aile nedir ki zaten, merak ediyorum?"
+    },
+    {
+      "id": "smalltalk_10610_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Bazı insanlar Bloodfiend'leri insan sayıyor. Yoksa Head neden peşlerine düşmesin, değil mi?\nEh, bu onların ölçütü. Bizim gözümüzde Bloodfiend'ler insan değil. Onlar sadece kökünü kurutmamız gereken haşereler."
+    },
+    {
+      "id": "neglect_10610_1",
+      "desc": "Boşta",
+      "dlg": "Bir bardak su ister misin?"
+    },
+    {
+      "id": "gacksung_10610_1",
+      "desc": "Uptie",
+      "dlg": "Ha ha... Avın tarafından avlanmak nasıl bir his?"
+    },
+    {
+      "id": "formation_10610_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Bloodfiend'ler... yine mi olay çıkarıyor?"
+    },
+    {
+      "id": "battleentry_10610_1",
+      "desc": "Aşamaya Giriş",
+      "dlg": "Eğer gerekenlere sahip değilsen gelmeye zahmet etme. Sadece ayağıma dolanırsın~"
+    },
+    {
+      "id": "battle_select_10610_1",
+      "desc": "Savaşta İncelenme",
+      "dlg": "Silahımdaki şu kanı silsem iyi olur."
+    },
+    {
+      "id": "battle_endcommand_10610_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Avlanalım."
+    },
+    {
+      "id": "battle_enemy_break_10610_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Acıyor mu?"
+    },
+    {
+      "id": "battle_break_10610_1",
+      "desc": "Stagger Oldu",
+      "dlg": "Ah..."
+    },
+    {
+      "id": "battle_kill_10610_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Hahaha!"
+    },
+    {
+      "id": "battle_dead_10610_1",
+      "desc": "Ölüm",
+      "dlg": "Yanımda... birinizi daha götüreceğim..."
+    },
+    {
+      "id": "choice_success_p_10610_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Bu av için işimize yarayacak!"
+    },
+    {
+      "id": "choice_fail_n_10610_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Ups... benim hatam."
+    },
+    {
+      "id": "battle_clear_10610_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Birkaçı elimizden kaçtı ama sonunda kazandık. Şimdiye kadar korkudan siniyor olmalılar."
+    },
+    {
+      "id": "battle_clear_ex_10610_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Sanırım bu bölge Bloodfiend'lerden temizlendi. O halde... bir sonraki avlanma sahamıza gidelim mi?"
+    },
+    {
+      "id": "battle_defeat_10610_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Ha ha... kaybettik, öyle mi? O kadar büyük laf ettikten sonra... biraz utanç verici oldu. Ama bir dahaki sefere..."
+    }
+  ]
+}

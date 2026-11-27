@@ -1,0 +1,164 @@
+{
+  "dataList": [
+    {
+      "id": 857701,
+      "title": "Kor Çiçek Güvesi",
+      "prevDesc": "Kızıl alevlerin yalayan dilleri arasında karanlık bir gölge geziniyor.",
+      "eventDesc": "Alevler içindeki güvenin merkezinde karanlık bir gölge geziniyor.\n\nBiçimi belirsiz ve ele avuca sığmazdı, yine de... bir şekilde o gölgenin güvenin tam özü olduğunu anlayabiliyorsun.\n\nEğer o gölge alevlerden ayrılabilirse, belki de ısısı bir anlığına dinebilir.",
+      "behaveDesc": "Gölgeye kim uzanacak?",
+      "successDesc": [
+        "[{0}], yakıcı ateşe göğüs gererek alevlere doğru uzanıyor.\n\nParmak uçları kabarıp su toplamaya başlıyor, ancak belki de [{0}] içindeki tutkuyla alevlerin kendisinden bile daha sıcak yanıyordu.\n\nGüve bir şey yapamadan [{0}], o karanlık şeyi alevlerin arasından söküp aldı ve ateşten uzağa fırlattı.\n\nHem güvenin hem de Sinner'ların üzerindeki ateş ve közler anında söndü.\n\nSanki alevler hiç yanmamış gibi."
+      ],
+      "failureDesc": [
+        "[{0}], yakıcı ateşe göğüs gererek alevlere doğru uzanıyor.\n\nAncak sıcaktan kabarıp su toplayan derisinin acısı dayanılamayacak kadar fazlaydı. [{0}], gölgeye ulaşamadan elini alevlerden geri çekti.\n\nBu fırsatı parmaklarının arasından kaçırmanın bedeli yıkıcı oldu.\n\nGüve kanatlarını görülmemiş bir canlılıkla daha hızlı çırpmaya başladı; bunun üzerine alevler de giderek daha yükseğe yükseldi.\n\nÇok geçmeden Sinner'ların üzerine ateşten bir dünyanın çöktüğünü söylemeye gerek bile yok."
+      ]
+    },
+    {
+      "id": 857801,
+      "title": "Sırılsıklam Gossypium",
+      "prevDesc": "Kana susamış sarmaşıklar Sinner'ları delip geçiyor. Ne yapacaksın?",
+      "eventDesc": "Savaş uzadıkça Gossypium'un giderek daha fazla sarmaşığı Sinner'ları delip geçmeye başlıyor.\n\nSarmaşıklar onların kanını emmeye devam ediyor ve Gossypium'un beyaz pamuk kısmındaki kırmızı leke büyüyor.\n\nBu sarmaşıklar Sinner'lardan nasıl sökülebilir?",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "Bu sarmaşıklar koparılamaz ya da kesilemez.\n\nAcı verici olsa da tek olası çözüm, bir başkasının sarmaşıkları Sinner'lardan çekip çıkarmasıdır.\n\nGossypium diğer Sinner'larla dövüşmekle meşgulken [{0}] ileri atılıp sarmaşıkları ustalıkla çekip çıkarıyor.\n\nElbette bu, etlerinin ve kaslarının yırtılıp kanamasına yol açtı...\n\n...ama en azından o kan Gossypium'a gitmeyecek."
+      ],
+      "failureDesc": [
+        "Bu sarmaşıklar koparılamaz ya da kesilemez.\n\nAcı verici olsa da tek olası çözüm, bir başkasının sarmaşıkları Sinner'lardan çekip çıkarmasıdır.\n\nGossypium diğer Sinner'larla dövüşmekle meşgulken [{0}] sarmaşıkları çekip çıkarmak için ileri atılıyor.\n\n...sanki Gossypium ne yapacağını tam olarak biliyordu. Sarmaşıklar [{0}]'ın koluna dolandı ve derhal derisinin altına gömüldü.\n\nHiçbir şey yapmamak daha iyi olabilirdi."
+      ]
+    },
+    {
+      "id": 858501,
+      "prevDesc": "Delici bir bakış bizi süzüyor. Sanki bakışlar içimizi tamamen görüyormuş gibi."
+    },
+    {
+      "id": 85850101,
+      "title": "Küçümseme Sarmalı",
+      "prevDesc": "",
+      "eventDesc": "Her şeyi yaran bakış, Küçümseme Sarmalı'nı bile yarabilir.",
+      "behaveDesc": "Bu bakışı Küçümseme Sarmalı'na kim iletecek?",
+      "successDesc": [
+        "[{0}], bir zamanlar tüm bedeniyle hissettiği o bakışı Küçümseme Sarmalı'na iletti."
+      ],
+      "failureDesc": [
+        "[{0}], bir zamanlar hissettiği o bakışı Küçümseme Sarmalı'na iletmeye çalıştı, ancak o bunu da küçümsedi."
+      ]
+    },
+    {
+      "id": 85850102,
+      "title": "Küçümseme Sarmalı",
+      "prevDesc": "",
+      "eventDesc": "Her şeyi delen bakış, Küçümseme Sarmalı'nı bile delebilir.",
+      "behaveDesc": "Bu bakışı Küçümseme Sarmalı'na kim iletecek?",
+      "successDesc": [
+        "[{0}], bir zamanlar tüm bedeniyle hissettiği o bakışı Küçümseme Sarmalı'na iletti."
+      ],
+      "failureDesc": [
+        "[{0}], bir zamanlar hissettiği o bakışı Küçümseme Sarmalı'na iletmeye çalıştı, ancak o bunu da küçümsedi."
+      ]
+    },
+    {
+      "id": 85850103,
+      "title": "Küçümseme Sarmalı",
+      "prevDesc": "",
+      "eventDesc": "Her şeyi ezen bakış, Küçümseme Sarmalı'nı bile ezebilir.",
+      "behaveDesc": "Bu bakışı Küçümseme Sarmalı'na kim iletecek?",
+      "successDesc": [
+        "[{0}], bir zamanlar tüm bedeniyle hissettiği o bakışı Küçümseme Sarmalı'na iletti."
+      ],
+      "failureDesc": [
+        "[{0}], bir zamanlar hissettiği o bakışı Küçümseme Sarmalı'na iletmeye çalıştı, ancak o bunu da küçümsedi."
+      ]
+    },
+    {
+      "id": 85850201,
+      "title": "Küçümseme Sarmalı",
+      "prevDesc": "",
+      "eventDesc": "Her şeyi yakan bakış, Küçümseme Sarmalı'nı bile yakabilir.",
+      "behaveDesc": "Bu bakışı Küçümseme Sarmalı'na kim iletecek?",
+      "successDesc": [
+        "[{0}], bir zamanlar tüm bedeniyle hissettiği o bakışı Küçümseme Sarmalı'na iletti."
+      ],
+      "failureDesc": [
+        "[{0}], bir zamanlar hissettiği o bakışı Küçümseme Sarmalı'na iletmeye çalıştı, ancak o bunu da küçümsedi."
+      ]
+    },
+    {
+      "id": 85850202,
+      "title": "Küçümseme Sarmalı",
+      "prevDesc": "",
+      "eventDesc": "Her şeyi yaralayan bakış, Küçümseme Sarmalı'nı bile yaralayabilir.",
+      "behaveDesc": "Bu bakışı Küçümseme Sarmalı'na kim iletecek?",
+      "successDesc": [
+        "[{0}], bir zamanlar tüm bedeniyle hissettiği o bakışı Küçümseme Sarmalı'na iletti."
+      ],
+      "failureDesc": [
+        "[{0}], bir zamanlar hissettiği o bakışı Küçümseme Sarmalı'na iletmeye çalıştı, ancak o bunu da küçümsedi."
+      ]
+    },
+    {
+      "id": 85850203,
+      "title": "Küçümseme Sarmalı",
+      "prevDesc": "",
+      "eventDesc": "Her şeyi gören bakış, Küçümseme Sarmalı'na bile gördürebilir.",
+      "behaveDesc": "Bu bakışı Küçümseme Sarmalı'na kim iletecek?",
+      "successDesc": [
+        "[{0}], bir zamanlar tüm bedeniyle hissettiği o bakışı Küçümseme Sarmalı'na iletti."
+      ],
+      "failureDesc": [
+        "[{0}], bir zamanlar hissettiği o bakışı Küçümseme Sarmalı'na iletmeye çalıştı, ancak o bunu da küçümsedi."
+      ]
+    },
+    {
+      "id": 85850204,
+      "title": "Küçümseme Sarmalı",
+      "prevDesc": "",
+      "eventDesc": "Her şeyi yutan bakış, Küçümseme Sarmalı'nı bile yutabilir.",
+      "behaveDesc": "Bu bakışı Küçümseme Sarmalı'na kim iletecek?",
+      "successDesc": [
+        "[{0}], bir zamanlar tüm bedeniyle hissettiği o bakışı Küçümseme Sarmalı'na iletti."
+      ],
+      "failureDesc": [
+        "[{0}], bir zamanlar hissettiği o bakışı Küçümseme Sarmalı'na iletmeye çalıştı, ancak o bunu da küçümsedi."
+      ]
+    },
+    {
+      "id": 85850205,
+      "title": "Küçümseme Sarmalı",
+      "prevDesc": "",
+      "eventDesc": "Her şeyi kasvete boğan bakış, Küçümseme Sarmalı'nı bile kasvete boğabilir.",
+      "behaveDesc": "Bu bakışı Küçümseme Sarmalı'na kim iletecek?",
+      "successDesc": [
+        "[{0}], bir zamanlar tüm bedeniyle hissettiği o bakışı Küçümseme Sarmalı'na iletti."
+      ],
+      "failureDesc": [
+        "[{0}], bir zamanlar hissettiği o bakışı Küçümseme Sarmalı'na iletmeye çalıştı, ancak o bunu da küçümsedi."
+      ]
+    },
+    {
+      "id": 85850206,
+      "title": "Küçümseme Sarmalı",
+      "prevDesc": "",
+      "eventDesc": "Her şeye karşı küçümsemeyle dolu bakış, Küçümseme Sarmalı'nı bile küçümseyebilir.",
+      "behaveDesc": "Bu bakışı Küçümseme Sarmalı'na kim iletecek?",
+      "successDesc": [
+        "[{0}], bir zamanlar tüm bedeniyle hissettiği o bakışı Küçümseme Sarmalı'na iletti."
+      ],
+      "failureDesc": [
+        "[{0}], bir zamanlar hissettiği o bakışı Küçümseme Sarmalı'na iletmeye çalıştı, ancak o bunu da küçümsedi."
+      ]
+    },
+    {
+      "id": 85850207,
+      "title": "Küçümseme Sarmalı",
+      "prevDesc": "",
+      "eventDesc": "Her şeye karşı kıskançlıkla dolu bakış, Küçümseme Sarmalı'nı bile kıskanabilir.",
+      "behaveDesc": "Bu bakışı Küçümseme Sarmalı'na kim iletecek?",
+      "successDesc": [
+        "[{0}], bir zamanlar tüm bedeniyle hissettiği o bakışı Küçümseme Sarmalı'na iletti."
+      ],
+      "failureDesc": [
+        "[{0}], bir zamanlar hissettiği o bakışı Küçümseme Sarmalı'na iletmeye çalıştı, ancak o bunu da küçümsedi."
+      ]
+    }
+  ]
+}

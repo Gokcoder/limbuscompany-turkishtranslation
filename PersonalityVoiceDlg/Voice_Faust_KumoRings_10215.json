@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10215_1",
+      "desc": "Identity Edinme",
+      "dlg": "Uyandın mı, Fascia? Faust bekliyordu—Faust'un Fascia'ya tanıştırmak istediği yeni bir dostu var.\nNasıl? Yeni dostumuzun ne kadar da görkemli bir bedeni var, değil mi?"
+    },
+    {
+      "id": "lobby_morning_10215_1",
+      "desc": "Sabah Selamlaması",
+      "dlg": "Fascia tam bir uykucu. Lütfen erken saatlerde Faust'u ziyaret etmekten kaçının."
+    },
+    {
+      "id": "lobby_noon_10215_1",
+      "desc": "Öğle Selamlaması",
+      "dlg": "Eleştiri oturumu iptal edildi—artık biraz boş vaktimiz var. Bu boş zamanı daha yaratıcı bir biçimde nasıl değerlendirmeyi önerirsin, Fascia?\nHmm... Evet. *kıkırdar* Faust da aynı fikirde."
+    },
+    {
+      "id": "lobby_night_10215_1",
+      "desc": "Akşam Selamlaması",
+      "dlg": "Güneş ışığı solup ışık yoğunluğu azaldığında, önceki yorumlardan bağımsız yeni fikirler kendini ifade etmeye başlar. Parlak kırmızı organların toprak kahverengisine solduğu ve chiaroscuro'dan kurtulan üç boyutluluklarının aracısız bir tarafsızlık hâline döndüğü bir zamandır bu...\nAh, elbette...! Ödev hiçbir zaman eseri düzeltmekle ilgili değildi, ışığın kendisiyle ilgiliydi!"
+    },
+    {
+      "id": "smalltalk_10215_1",
+      "desc": "Sohbet #1",
+      "dlg": "Memnuniyetle. Birbirimizi tanımaya biraz vakit ayırmak ister misiniz? Arkadaş olmak pek de zor olmasa gerek—Faust gibi dahi olmayanlar için bile. Sevdiğimiz şeyleri, hobilerimizi, hayallerimizi paylaşmak kadar basit... evet, bu kadarı yeterli olacaktır.\nAh, ancak tercihen Fixer hikâyeleri ve Prescript'ler dışında bir şeyler olsun. Son zamanlarda bu tür anlatılardan fazlaca birikme oldu."
+    },
+    {
+      "id": "smalltalk_10215_2",
+      "desc": "Sohbet #2",
+      "dlg": "Çok zahmet olmayacaksa, Faust'a beyninizden bir parça armağan edebilir misiniz? Arkadaşlar birbirine hediye verir, değil mi? Görüyorsunuz ya, Faust, Fascia'ya yabancı bir beynin taze tadını tattırmak istiyor. Faust'un kendi beyninden zaten birkaç dilim yedi ve daha fazlasını oyup almak Faust'u kaybetme riskini doğurur... Lütfen, cömertliğiniz çok makbule geçecektir."
+    },
+    {
+      "id": "smalltalk_10215_3",
+      "desc": "Sohbet #3",
+      "dlg": "Estetik tümüyle görünür olanla ilgilenir; ancak bu apaçık aşinalık, çoğu zaman görülenin özündeki anlamı gözden kaçıran bir ihmali beraberinde getirir.\nFaust bu zırh takımını tam da bu yüzden dövdü. Yalnızca utangaç Fascia'nın ardına gizlenebileceği bir örtü sağlamak için değil, aynı zamanda ikili bir estetik sahnelemek için: zırhlı bedenin ağır ataletine karşı, kabuk sıyrılıp atıldığında bastırılmış etin güzel özgürleşmesi.\nGörünmeyenin görünür hâle geldiği o boşluktan doğan heyecan... sizde de yankı buluyor mu?"
+    },
+    {
+      "id": "smalltalk_10215_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Öyleyse, arkadaşlığımızı bir adım daha derinleştirelim mi? Bedenimi oluşturan düzeneği eleştirirken, anatomileştirme sanatını birlikte inceleyelim. Açık sözlü ve tarafsız bir değerlendirme çok makbule geçer—Faust daha fazla inceltilebilecek noktaları belirlemeye heveslidir."
+    },
+    {
+      "id": "smalltalk_10215_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Kalp atışlarının ritmi yükselsin, Fascia. Kanın hızlandıkça açlığın da artacaktır.\nBugün bir ziyafet gerektiren bir gün. Lütfen ye—kendini tutmana hiç gerek yok. Tüketilen her et parçasıyla daha da irileş. Böylesi bir aşırılık, seni daha güzel bir kompozisyona yüceltecektir."
+    },
+    {
+      "id": "neglect_10215_1",
+      "desc": "Boşta",
+      "dlg": "... Fascia'nın dinlenmeye ihtiyacı var. Belki Faust'un da."
+    },
+    {
+      "id": "gacksung_10215_1",
+      "desc": "Uptie",
+      "dlg": "Kulaklarını ver ve dinle. Fascia'nın kalp atışını dinle... bu nabız gibi atan yaşam sesini!"
+    },
+    {
+      "id": "formation_10215_1",
+      "desc": "Konuşlanma",
+      "dlg": "Bu titreyiş... Sen de heyecanlı mısın, Fascia?"
+    },
+    {
+      "id": "battleentry_10215_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Bir eleştiri salonu! Heyecan verici bir beklenti."
+    },
+    {
+      "id": "battle_select_10215_1",
+      "desc": "Savaşta Seçilme",
+      "dlg": "Lütfen uzaktan gözlemleyin—yalnızca seyirliktir."
+    },
+    {
+      "id": "battle_endcommand_10215_1",
+      "desc": "Saldırı Başlatma",
+      "dlg": "Bir ilham kıvılcımı."
+    },
+    {
+      "id": "battle_enemy_break_10215_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Bu kan damarları yeterince kalın. Hiç fena değil."
+    },
+    {
+      "id": "battle_break_10215_1",
+      "desc": "Stagger Olma",
+      "dlg": "Korkuyor musun, Fascia?"
+    },
+    {
+      "id": "battle_kill_10215_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Ancak şimdi arkadaş olabildik."
+    },
+    {
+      "id": "battle_dead_10215_1",
+      "desc": "Ölüm",
+      "dlg": "Fa... scia..."
+    },
+    {
+      "id": "choice_success_p_10215_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Che bello. Enfes."
+    },
+    {
+      "id": "choice_fail_n_10215_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Non è bello. Güzellikten yoksun."
+    },
+    {
+      "id": "battle_clear_10215_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Bu sanat eseri en iyi ihtimalle ucu ucuna geçer not alır; ne var ki bu seferki eleştiri salonu, ne bir gelişim ne de daha fazla inceltme için bir içgörü sağladı. Fascia tamamlanmaya can atıyor...\nBelki de geri dönüp mumyalanmış bedenler arasında alıştırma parçaları üzerinde çalışmak daha verimli olacaktır."
+    },
+    {
+      "id": "battle_clear_ex_10215_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Nihayet Faust, Maestro'nun bile onaylamaktan başka çaresinin kalmayacağı o başyapıtı tamamladı.\n*kıkırdar* Ah, Fascia da Faust'a katılıyor."
+    },
+    {
+      "id": "battle_defeat_10215_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Faust yalnızca sizinle arkadaş olmak istemişti... Faust'un sanatı için perdelerin kapandığı yer burası mı?\nAh... Üzgünüm, Fascia... Faust fazla acele etti..."
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_11007_1",
+      "desc": "Identity Edinme",
+      "dlg": "Mmm... Teknenizi tamir ettirmeye mi geldiniz? Onunla iyi ilgileneceğiz."
+    },
+    {
+      "id": "lobby_morning_11007_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Dükkan henüz açılmadı... Ah, beklerken oturup dinlenmeniz için size bir sandalye getireyim."
+    },
+    {
+      "id": "lobby_noon_11007_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Öff... Bir kereliğine de olsa başka bir şey yemek istiyorum... Şu çöp yengeçlerden her türlü yemeği yaptık—buharda, yahni, kızartma, çorba, aklınıza ne gelirse... ama hiçbiri lezzetli olmuyor!"
+    },
+    {
+      "id": "lobby_night_11007_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Ah! Kaynak çubuğunun parıltısı gözlerinizi mi aldı? Kusura bakmayın... Dükkan kapandıktan sonra bile yapılacak işler oluyor."
+    },
+    {
+      "id": "smalltalk_11007_1",
+      "desc": "Sohbet #1",
+      "dlg": "İlk uyanıp kendimi burada bulduğumda, hiçbir şeye anlam verememiştim... Etrafta dolanırken neredeyse açlıktan ölüyordum."
+    },
+    {
+      "id": "smalltalk_11007_2",
+      "desc": "Sohbet #2",
+      "dlg": "Makine kullanmaya pek alışkın değilim... ama eskiden yaşadığım yere geri dönmek istiyorsam çok çalışıp pratik yapmalıyım. Hem kim bilir, bu deneyim gelecekte bayağı işime yarayabilir."
+    },
+    {
+      "id": "smalltalk_11007_3",
+      "desc": "Sohbet #3",
+      "dlg": "Artık alıştım ama U Corp'un Singularity'si bana hep çok büyüleyici gelmiştir... Parçaları bu şeyle birleştirmek onları sanki en başından beri öyle yapılmış gibi birbirine kaynatıyor."
+    },
+    {
+      "id": "smalltalk_11007_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Bu silah da burada öğrendiğim mekanik bilgi ve kaynak becerileriyle yapıldı. Pek gösterişli durmuyor ama... Fena değil, değil mi?"
+    },
+    {
+      "id": "smalltalk_11007_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Buradaki diğer tekne dükkanlarındaki insanların yardımları sayesinde bu kadar ilerleyebildik.\n...Ama artık yoklar."
+    },
+    {
+      "id": "neglect_11007_1",
+      "desc": "Boşta Bekleme",
+      "dlg": "Hmm... Bu arada bakım üzerine daha fazla kitap okusam iyi olur."
+    },
+    {
+      "id": "gacksung_11007_1",
+      "desc": "Uptie",
+      "dlg": "Geliştirme çıkışı kesinlikle artırdı... ama bununla yaptığım tek şey daha fazla yengeç yakalamaksa biraz gereksiz hissettiriyor."
+    },
+    {
+      "id": "formation_11007_1",
+      "desc": "Konuşlanma",
+      "dlg": "Çarklar dönmeye başladı."
+    },
+    {
+      "id": "battleentry_11007_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Häää? Güç çıkışında ne sorun var...?"
+    },
+    {
+      "id": "battle_select_11007_1",
+      "desc": "Savaşta Seçilme",
+      "dlg": "Tamir edilecek bir şey mi var?"
+    },
+    {
+      "id": "battle_endcommand_11007_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Çıkışı dengeliyorum... İşte oldu!"
+    },
+    {
+      "id": "battle_enemy_break_11007_1",
+      "desc": "Düşman Stagger",
+      "dlg": "İyi gidiyoruz...!"
+    },
+    {
+      "id": "battle_break_11007_1",
+      "desc": "Stagger Olma",
+      "dlg": "Ngh…"
+    },
+    {
+      "id": "battle_kill_11007_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Oh, şunu hallettik."
+    },
+    {
+      "id": "battle_dead_11007_1",
+      "desc": "Ölüm",
+      "dlg": "Hayır... Onlar... beni... bekliyor."
+    },
+    {
+      "id": "choice_success_p_11007_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Doğru cevap buydu!"
+    },
+    {
+      "id": "choice_fail_n_11007_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Bu... pek de doğru değilmiş."
+    },
+    {
+      "id": "battle_clear_11007_1",
+      "desc": "Zafer Sözü",
+      "dlg": "Geri dönüp kalan işleri halletmeliyim."
+    },
+    {
+      "id": "battle_clear_ex_11007_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Tertemizdi, değil mi? Kendi adıma bununla bayağı gurur duyuyorum. Hı, silahım gidiyor... Ne, nesi var bunun?"
+    },
+    {
+      "id": "battle_defeat_11007_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Hayııır... Böyle olacağını düşünmemiştim... Neyi gözden kaçırdım..."
+    }
+  ]
+}

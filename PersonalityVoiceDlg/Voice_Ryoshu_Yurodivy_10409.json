@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10409_1",
+      "desc": "Identity Edinme",
+      "dlg": "Bir paket sigara için 5 kazı vidası mı? Senin kendi vidaların gevşemiş gibi duruyor."
+    },
+    {
+      "id": "lobby_morning_10409_1",
+      "desc": "Sabah Selamı",
+      "dlg": "... Sabahın bu saatinde ne bu telaş? Neyse, çalışkanlığını takdir ediyorum."
+    },
+    {
+      "id": "lobby_noon_10409_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Zamanı tükenmeye yüz tutan ahmaklar bu saatlerde Backstreet'lerde kol gezmeye başlar. Zamanları kaçınılmaz olarak bittiğinde sürünmeye başlamalarını izlemekten keyif alıyorum; oldukça eğlenceli bir manzara."
+    },
+    {
+      "id": "lobby_night_10409_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Geç oluyor... Dedektif birazdan sanatımın malzemelerini bana getirecek. Ah, bu düşüncenin beni heyecanlandırdığını itiraf etmeliyim."
+    },
+    {
+      "id": "smalltalk_10409_1",
+      "desc": "Sohbet #1",
+      "dlg": "Sırada D.O.N. ve T.E. mi var?\nHah, seninle konuşmuyordum... Saat."
+    },
+    {
+      "id": "smalltalk_10409_2",
+      "desc": "Sohbet #2",
+      "dlg": "Para dediğin sadece göz boyama. Bunun yerine doğrudan değeri olan eşyaları takas etmek çok daha adil, değil mi?\nYa da daha iyisi, biraz emek verip kendininkini kendin yap."
+    },
+    {
+      "id": "smalltalk_10409_3",
+      "desc": "Sohbet #3",
+      "dlg": "Bozuk makineleri tamir ederken belirli bir... darbeli yöntem uygulamayı tercih ederim."
+    },
+    {
+      "id": "smalltalk_10409_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Yakılmış bir sigaranın ucu, yavaş yavaş yanıp tükeniyor... Zamanın küheylanı üzerindeki yaklaşan ölüm süvarisinin bir metaforu.\nTıpkı zamanını yakıp kül ettiğimiz şu zengin domuz gibi. Heh, oldukça avangart, değil mi?"
+    },
+    {
+      "id": "smalltalk_10409_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Yurodiviye İdeolojisi mi...? Kimin umurunda. Sadece hareketlerinin estetiğini çekici buldum.\nSigaralarımın parasını nakit yerine eşyayla ödemek de benim için sorun değil."
+    },
+    {
+      "id": "neglect_10409_1",
+      "desc": "Bekleme",
+      "dlg": "Yurodiviye... Daha çok 'yarı-bölünmüş' gibi. Pöh."
+    },
+    {
+      "id": "gacksung_10409_1",
+      "desc": "Uptie Yapma",
+      "dlg": "Hıh, pekâlâ—istediğin kadar kaydet. Yeter ki tüm kan sıçramalarını da çektiğinden emin ol."
+    },
+    {
+      "id": "formation_10409_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Bu eğlenceli görünüyor. Bunu alacağım."
+    },
+    {
+      "id": "battleentry_10409_1",
+      "desc": "Aşama Girişi",
+      "dlg": "Bu bir H.I.T. Listesi. Yani ikiye biçilecek ahmakların listesi."
+    },
+    {
+      "id": "battle_select_10409_1",
+      "desc": "Savaşta İncelenme",
+      "dlg": "Bize iyi bir dövüş çıkarsalar iyi olur."
+    },
+    {
+      "id": "battle_endcommand_10409_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "İndirelim şunları."
+    },
+    {
+      "id": "battle_enemy_break_10409_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Cebi dolu domuzları silkeleyin..."
+    },
+    {
+      "id": "battle_break_10409_1",
+      "desc": "Stagger Yeme",
+      "dlg": "Tsk."
+    },
+    {
+      "id": "battle_kill_10409_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "... ve çalınan zamanı herkesle paylaşın."
+    },
+    {
+      "id": "battle_dead_10409_1",
+      "desc": "Ölüm",
+      "dlg": "Ben bile 'yeniden dağıtıldım'... Haah. Fena değil, fena değil..."
+    },
+    {
+      "id": "choice_success_p_10409_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "İzliyor muydun? O zaman öde bakalım. İzleme başına bir paket Monkey Sigarası."
+    },
+    {
+      "id": "choice_fail_n_10409_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "... Bu yavan numara bana göre değil."
+    },
+    {
+      "id": "battle_clear_10409_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Hmm, fena bir icat değil... Yine de biraz daha yağ fena olmazdı."
+    },
+    {
+      "id": "battle_clear_ex_10409_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Mükemmel. Şimdi biraz düşününce, tepemizdekilerin o çarpık beyinlerini ezmek için böylesine derme çatma bir icat kullanmanın estetiğini görebiliyorum."
+    },
+    {
+      "id": "battle_defeat_10409_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Demek bu D.O.N.T.E. planlandığı gibi gitmedi, ha? Ne sıradanlığın yıkımı var, ne de dehşete düşen biri...\nNeyse, fark etmez. Nefes aldığım sürece her zaman daha fazla zaman yaratabilirim."
+    }
+  ]
+}

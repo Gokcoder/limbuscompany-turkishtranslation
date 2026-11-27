@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10916_1",
+      "desc": "Identity Edinme",
+      "dlg": "... Zaten kimsenin katlanamayacağı kadar bekledim. Tam da kıçımı bu lanet soğuktan kurtarıyorum derken ne oluyor? O melez velet yüzünden Ticket'ım bomboş bir kağıt parçasına dönüyor! Ha... Haha... Sikeyim böyle işi."
+    },
+    {
+      "id": "lobby_morning_10916_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Nngh... Lanet başım çatlıyor... Birkaç şişe votka içtim diye ciğerlerimi kusacak gibiyim. *öksürür* Hey, Heathcliff! Çabuk bana çivi çiviyi söksün diye bir şeyler getir!"
+    },
+    {
+      "id": "lobby_noon_10916_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Heathcliff! Verdiğim talimi yarım yamalak mı yapıyorsun se— Vay anasını. Harbiden doğru yapıyormuşsun. İşte böyle~ Aynen devam et. Sorgulayıp düşünmenin anlamı yok. Sadece sana öğrettiğimin <i>tıpatıp</i> aynısını yap.\\nBenim biraz Merkez'e uğramam lazım. Döndüğümde masa gıcır gıcır parlıyor olsun, duydun mu beni? O arada kendine yiyecek bir şeyler kap."
+    },
+    {
+      "id": "lobby_night_10916_1",
+      "desc": "Akşam Selamı",
+      "dlg": "... Sikeyim, şimdiden dibini mi gördük? *nefes verir* Heathcliff, kıçını kaldırıp raftan bana bir tane da— Ne oluyor lan? Bu küçük it nereye sıvıştı? Hey, Heathcliff!! <color=#8c63c2>Beni mi çağırdınız, Usta?</color> Ne sandın, dangalak?! Adını haykıran bir hayalet falan mı duydun?! <color=#8c63c2>En içten özürlerimi sunarım.</color> Tsk. Kendini topla lan! Bir dahaki çağırışımda anında karşımda bitersin, yoksa... Anlaşıldı mı? <color=#8c63c2>Emredersiniz, hanımefendi.</color>"
+    },
+    {
+      "id": "smalltalk_10916_1",
+      "desc": "Sohbet #1",
+      "dlg": "Lanet olsun... Ticket'ı eğitmek için onca şey çektikten sonra, şimdi de onun küçük veletiyle en baştan mı başlayacağım?! Saçmalık bu! \\n*üfler* Merkez'deki o Consigliere sürtüğü hâlâ tek kelime etmedi... Taş kafalı kaçık Yi Sang da bir sorun olmadığını söylüyor... Tsk. İyi. Başlasam iyi olacak o zaman."
+    },
+    {
+      "id": "smalltalk_10916_2",
+      "desc": "Sohbet #2",
+      "dlg": "Yoshihide kaçarken az şey kesip atmadı, değil mi? Ödediği bedel, o Relic'ten—Tiansha Star'ın Kılıcı'ndan vazgeçemeyeceği kadar büyük.\\n... Tsk. Neyse, onun için en azından bir Textbook hazırda tutmak fena fikir değil. Ne bileyim, yokluğunda Allah'ın belası ne idüğü belirsiz bir kılıç stili kapmış olabilir—ya da başında doğru duruşu döve döve öğretecek kimse olmayınca eğitimi iyice bok etmiştir."
+    },
+    {
+      "id": "smalltalk_10916_3",
+      "desc": "Sohbet #3",
+      "dlg": "Bu rezalet bittiğinde, Merkez'deki o Consigliere sürtüğünden çektiğim zahmetin karşılığını söke söke alacağım. Burada yediğim her bir haltın son kuruşuna kadar değmesi lazım.\\nÖnce rütbemi geri alacağım, sonra o piçlere yarı sakat kalmış Ticket'ımı tamir ettirecek parayı kusturacağım... Hem Textbook da kendi sefil kıçını gayet iyi kolluyor artık—ona da bir Capo unvanı yapıştırırız olur biter... Evet, fena tablo değil."
+    },
+    {
+      "id": "smalltalk_10916_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Yoshihide, tek yapmam gereken senin tamamlandığını görmek, o zaman her şeyi geri alabilirim... Lağıma atılan rütbemi... Bu pis lağım çukurunda çürüyerek heba olan yıllarımı... Ve yarı ölü bir ceset gibi sürüklenen, paramparça olmuş Ticket'ımı! Hepsini düzelteceğim! Sonunda hepsine değecek!"
+    },
+    {
+      "id": "smalltalk_10916_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Birkaç Nursefather'ı indirdin diye kendini bir bok mu sandın? ... Kusura bakma ama ben onlardan değilim. O işi bitmiş aptallardan biri değilim ben!\\nHa... Haha! Ben <i>Rodion</i>'um. Famiglia Bognatelli'nin Savaş Kahramanı Rodion! Lord of Flies'ın o çirkin kellesini uçurup da şerefine kadeh kaldıracak kadar hayatta kalan orospu çocuğuyum ben! Ya sen? Sen sadece boktan bir veletsin—o kürdan gibi boynunu kesmek çok daha kolay olacak!"
+    },
+    {
+      "id": "neglect_10916_1",
+      "desc": "Boşta",
+      "dlg": "... Tsk. Harika. İçki içmeye çağıracak tek bir lanet olası aptal bile kalmamış... Bir sürü zayıf ezik. O iğrenç böcekler tarafından çiğnenip çöp gibi geberip gittiler."
+    },
+    {
+      "id": "gacksung_10916_1",
+      "desc": "Uptie Yapma",
+      "dlg": "Haha... Buraya kadar gelmek için kimi unuttuğundan... neyi çöpe attığından haberin var mı senin?\\nO küçücük ellerinin ilk kez kılıç tuttuğu günden, seni buraya getirdiği güne kadar ben... O Ticket'ımı her Allah'ın günü nasıl bilediğimi biliyor musun sen...? Nankör küçük sürtük, benim Ticket'ımı nasıl unutursun!"
+    },
+    {
+      "id": "formation_10916_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Orospu çocuğu... Beni kolay lokma mı sandınız lan? Hadi, gelin bakalım. Buradan sağ çıkma şansınız olsun istiyorsanız yanınızda bir Color Fixer getirmeliydiniz, sizi sefil piç kuruları..."
+    },
+    {
+      "id": "battleentry_10916_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Gözlerinizi dört açın da izleyin."
+    },
+    {
+      "id": "battle_select_10916_1",
+      "desc": "Savaşta Görüntüleme",
+      "dlg": "Geri çekil—ayağıma dolanıyorsun. Tsk. Şu Savaş'ın tadına bakmamış acemilere hiç gelemiyorum..."
+    },
+    {
+      "id": "battle_endcommand_10916_1",
+      "desc": "Saldırı Başlatma",
+      "dlg": "Kendine güvenin tam mı? O zaman bunu savuştur bakalım, göt herif."
+    },
+    {
+      "id": "battle_enemy_break_10916_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Biliyorsun değil mi, bir dokunuşluk canın kaldı."
+    },
+    {
+      "id": "battle_break_10916_1",
+      "desc": "Stagger Olma",
+      "dlg": "Siktir, şaka yapıyor olmalısın..."
+    },
+    {
+      "id": "battle_kill_10916_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Hah! Sıradaki!"
+    },
+    {
+      "id": "battle_dead_10916_1",
+      "desc": "Ölüm",
+      "dlg": "... Ben... Nasıl... kaybederim...? Bu ne... sik..."
+    },
+    {
+      "id": "choice_success_p_10916_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "*alaycı bir nefes verir* <i>Bunun</i> için mi bana ihtiyacın vardı? Bir dahakine ayak işlerini Textbook'a yaptır."
+    },
+    {
+      "id": "choice_fail_n_10916_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Ne bileyim ben amına koyayım... Böyle boktan şeyleri bilmekle uğraşmak zorunda mıyım...?"
+    },
+    {
+      "id": "battle_clear_10916_1",
+      "desc": "Zafer Narası",
+      "dlg": "... Demek Finger'ların peşinden koştuğu \"Kılıç\" <i>buymuş</i>? Bunca zaman şu lanet çöplük için mi kıçımızı yırttık? Hah, ne iğrenç bir şaka... Üstelik komik bile değil.\\nHey, Heathcliff—kalk ayağa, mızmızlanma! Ben Merkez'i arıyorum. Sen de gidip hangi zavallı orospu çocuklarının tahtalı köyü boyladığına bak."
+    },
+    {
+      "id": "battle_clear_ex_10916_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "... Ne, şaşırdın mı? Demiştim sana, değil mi? Düellolarda kaybetmem. Hiç kaybetmedim, asla da kaybetmeyeceğim."
+    },
+    {
+      "id": "battle_defeat_10916_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Seni... seni küçük...! Heathcliff... Sen... Bunca şeyden sonra bana ihanet etmeye nasıl cüret edersin...? Gah..."
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "dataList": [
+    {
+      "id": "announcer_cheer_24_1",
+      "dlg": "Şey... Burada tam olarak ne söyleyeceğimi bilmiyorum. \"Hallederiz\", \"Aynen böyle devam\" falan zaten benden duymayı beklediğin türden teşvikler değil."
+    },
+    {
+      "id": "announcer_cheer_24_2",
+      "dlg": "Bu konumda olmayı hiç istemedim. Bir kez bile."
+    },
+    {
+      "id": "announcer_specialcheer_24_1",
+      "dlg": "Böyle bir yerde 'güvenlik' kavramının ne kadar anlamsız olduğunu artık anlamışsındır."
+    },
+    {
+      "id": "announcer_specialcheer_24_2",
+      "dlg": "Onlar için ya tahliye ya ölüm var. Savaşarak ölseler bile kimse hatırlamayacak zaten... Savaşmaya devam etmek istediğinden emin misin?"
+    },
+    {
+      "id": "announcer_enemy_break_24_1",
+      "dlg": "Düşmanı bastırmak için bir fırsat doğdu gibi. Gerçi sonra nasılsa yine kaçacaklar."
+    },
+    {
+      "id": "announcer_ally_break_24_1",
+      "dlg": "Böylece hayata tutunan pamuk ipliği gibi bir bağ daha kopuyor."
+    },
+    {
+      "id": "announcer_killenemy_24_1",
+      "dlg": "Burada kimse güvende değil. O varlık da istisna değil."
+    },
+    {
+      "id": "announcer_ally_dead_24_1",
+      "dlg": "Bunun için kendinizi suçlu hissetmeyin. Onları zaten hiçbir zaman kurtaramazdınız."
+    },
+    {
+      "id": "announcer_enemy_adv_24_1",
+      "dlg": "Pes et. Umutsuz bir savaşı uzatmanın ne anlamı var?"
+    },
+    {
+      "id": "announcer_ally_advex_24_1",
+      "dlg": "Kayıp sayısını azaltmak için... Belki de en başından oraya bu kadar çok kişiyi göndermeyebilirdin."
+    },
+    {
+      "id": "announcer_danger_24_1",
+      "dlg": "Son çok, ama çok yakın. Umarım harika bir son olur, yönetici. Burası her zaman çok berbat."
+    },
+    {
+      "id": "announcer_enemy_specialskill_24_1",
+      "dlg": "Tehlikeli bir saldırı geliyor... her neyse. Bırak olsun. En iyi yaptığın şey bu değil mi?"
+    },
+    {
+      "id": "announcer_enemy_specialgimmick_24_1",
+      "dlg": "Düşman bir varlık bir şeyler yapıyor sanırım... Bilmem. O düşmanın her şeyi silip süpürmesi güzel olurdu bence; gözlerimi tekrar açtığımda geriye hiçbir şey kalmamış olurdu."
+    },
+    {
+      "id": "announcer_advatk_physical_24_1",
+      "dlg": "... Evet, güzel vuruş. Bir anlamı olduğundan değil ya."
+    },
+    {
+      "id": "announcer_disadvatk_physical_24_1",
+      "dlg": "Bu resmen... düpedüz berbattı, değil mi... Söyleyecek bir şeyin varsa seni dinlerim herhalde."
+    },
+    {
+      "id": "announcer_advatk_attr_24_1",
+      "dlg": "Böyle devam ederseniz bugünkü bastırmayı erken bitirebiliriz belki."
+    },
+    {
+      "id": "announcer_disadvatk_attr_24_1",
+      "dlg": "Neden kalkıp da— Neyse, boş ver. Ne yapmak istiyorsan onu yap."
+    },
+    {
+      "id": "announcer_enemy_specialbuff_24_1",
+      "dlg": "Şuradaki düşman varlıkta bir şeyler dönüyor. Uğraştırıcı ama bu konuda bir şeyler yapmak isteyebilirsin."
+    },
+    {
+      "id": "announcer_enemy_specialdebuff_24_1",
+      "dlg": "Düşman varlık şurada bayağı kötü durumda. Çok da büyük bir olay değil ama işler biraz olsun düzelir herhalde."
+    },
+    {
+      "id": "announcer_ally_specialbuff_24_1",
+      "dlg": "İlk defa bir avantaj yakaladık. Yani bunu başından beri yapabiliyordun da sırf... yapmadın mı? Ne yani, işinde iyi olmak senin görevin değil diye mi?"
+    },
+    {
+      "id": "announcer_ally_specialdebuff_24_1",
+      "dlg": "Çalışanlarda bir tuhaflık var. Bugün hepsi biraz... garip görünüyor. Benim için onlara bir göz atar mısın?"
+    },
+    {
+      "id": "announcer_enemy_destroy_24_1",
+      "dlg": "Of, yer niye böyle sallanıyor? Varlığın parçalarına doğru düzgün bakamıyorum bile..."
+    },
+    {
+      "id": "announcer_enemy_destroy_24_2",
+      "dlg": "Ha. Bir şeyleri paramparça etmişsin diye duydum, yönetici. Aferin."
+    },
+    {
+      "id": "announcer_round_takebigdmg_24_1",
+      "dlg": "Tanıdık bir manzara... Yine de bu ezici çaresizlik hissine bir gün olsun alışacağım anlamına gelmiyor."
+    },
+    {
+      "id": "announcer_round_takebigdmg_24_2",
+      "dlg": "Sanırım burası hiçbir zaman gerçekten güvenli olamayacak. Hayatta kalan çalışanlara göz kulak ol. Nasıl olsa daha sonra her şey yine başımıza yıkılacak."
+    },
+    {
+      "id": "announcer_round_givebigdmg_24_1",
+      "dlg": "Iıh... kusura bakma, başım döndü de ne olduğunu kaçırdım. Neyse, tahminimce yine harika bir şey yapmışsındır."
+    },
+    {
+      "id": "announcer_round_givebigdmg_24_2",
+      "dlg": "Dürüst olayım, şu az önceki öyle pek de \"harika\" bir şey değildi. Aa, yoksa övgülere boğulmayı mı bekliyordun? Bunun için Bayan Angela'yı ya da Malkuth'u çağırıp beni rahat bıraksana?"
+    },
+    {
+      "id": "announcer_multikillenemy_24_1",
+      "dlg": "Oo bak, çalışanlardan biri umut vadediyor. Onlara bir bira otomatı falan kursana, ne dersin?"
+    },
+    {
+      "id": "announcer_equip_24_1",
+      "dlg": "Şey, adımı zaten biliyorsun, değil mi? ... Ben Netzach. Hiç de güvenli olmayan Güvenlik ekibinin Sephirah'sıyım."
+    }
+  ]
+}

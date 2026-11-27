@@ -1,0 +1,119 @@
+{
+  "dataList": [
+    {
+      "id": "get_11001_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Ben Sinclair… Emil Sinclair. Ah, numaram da, şey… on bir."
+    },
+    {
+      "id": "lobby_morning_11001_1",
+      "desc": "Sabah Selamlaması",
+      "dlg": "Günaydın! İyi… Ah, uyuyabiliyorsunuz, değil mi Yönetici…?"
+    },
+    {
+      "id": "lobby_noon_11001_1",
+      "desc": "Öğlen Selamlaması",
+      "dlg": "Günün en çok bu saatinde kendimi rahat hissediyorum. İyi öğlenler, Yönetici."
+    },
+    {
+      "id": "lobby_night_11001_1",
+      "desc": "Akşam Selamlaması",
+      "dlg": "Gününüz nasıl geçti? Bana gelince… Görevlerime pek odaklanamadım sanırım."
+    },
+    {
+      "id": "smalltalk_11001_1",
+      "desc": "Sohbet #1",
+      "dlg": "Böyle bir şey yapacağımı hiç hayal edemezdim herhâlde… Ah, işimi sevmediğimden falan değil, sadece… öylesine aklıma geldi."
+    },
+    {
+      "id": "smalltalk_11001_2",
+      "desc": "Sohbet #2",
+      "dlg": "Gerçekten harikasınız, Yönetici… Ben hâlâ alışmaya çalışırken siz hafıza kaybınıza rağmen bize bir profesyonel gibi liderlik ediyorsunuz."
+    },
+    {
+      "id": "smalltalk_11001_3",
+      "desc": "Sohbet #3",
+      "dlg": "Bakın, Rodya bana biraz atıştırmalık verdi. Bir kısmını sonraya saklayacağım. Hehe."
+    },
+    {
+      "id": "smalltalk_11001_4",
+      "desc": "Sohbet #4",
+      "dlg": "Şey, Dante… Başınızın yerinde o şey varken… gerçekten hiçbir şey hissetmiyor musunuz? Dünya… size hâlâ normal görünüyor mu?"
+    },
+    {
+      "id": "smalltalk_11001_5",
+      "desc": "Sohbet #5",
+      "dlg": "Yani geçmişinizi hatırlamıyorsanız, pişmanlıklarınız da yoktur herhâlde, değil mi Dante? Bunu söylemem kabalık olabilir ama… buna imreniyorum. Tamamen şu ana odaklanabiliyorsunuz."
+    },
+    {
+      "id": "neglect_11001_1",
+      "desc": "Boşta Bekleme",
+      "dlg": "Şey, Yönetici…? Neredesiniz? Meşgul müsünüz?"
+    },
+    {
+      "id": "formation_11001_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Şey… Beni mi seçtiniz? Hımm… Elimden geleni yapacağım…"
+    },
+    {
+      "id": "battleentry_11001_1",
+      "desc": "Aşamaya Giriş",
+      "dlg": "Sanırım en iyisi bu, değil mi…?"
+    },
+    {
+      "id": "battle_select_11001_1",
+      "desc": "Savaşta İncelenme",
+      "dlg": "Yanlış bir şey mi yaptım…?"
+    },
+    {
+      "id": "battle_endcommand_11001_1",
+      "desc": "Saldırıya Başlama",
+      "dlg": "Deneyeceğim…!"
+    },
+    {
+      "id": "battle_enemy_break_11001_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Başardım, değil mi…?"
+    },
+    {
+      "id": "battle_break_11001_1",
+      "desc": "Stagger Durumu",
+      "dlg": "Ngh…!"
+    },
+    {
+      "id": "battle_kill_11001_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Başardım!"
+    },
+    {
+      "id": "battle_allydead_11001_1",
+      "desc": "Müttefik Ölümü",
+      "dlg": "Benim de başıma bu mu gelecek…?"
+    },
+    {
+      "id": "choice_success_p_11001_1",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Çok şükür başardım…"
+    },
+    {
+      "id": "choice_fail_n_11001_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Hepsi benim hatam…"
+    },
+    {
+      "id": "battle_clear_11001_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Şey… Başardık mı? Çok rahatladım."
+    },
+    {
+      "id": "battle_clear_ex_11001_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Bunun benim sayemde olduğunu pek sanmıyorum. Yine de iltifatınız için teşekkür ederim. Bir anlığına annemi hatırladım."
+    },
+    {
+      "id": "battle_defeat_11001_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Özür dilerim. Daha iyisini yapmalıydım… Hâlâ gelişmem gereken çok şey var."
+    }
+  ]
+}

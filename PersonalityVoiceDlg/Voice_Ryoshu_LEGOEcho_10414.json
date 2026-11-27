@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10414_1",
+      "desc": "Identity Edinimi",
+      "dlg": "... Peri masalının böylesine sönük bir sona solup gideceği kimin aklına gelirdi. Hah. Hiç dinleme zahmetine girmemeliydim."
+    },
+    {
+      "id": "lobby_morning_10414_1",
+      "desc": "Sabah Karşılaması",
+      "dlg": "... Fazla sessiz. O ahmak yönetici uyanana kadar C.C.'de bekliyor olacağım.\n*fırt* B.T.C. burada kendini evinde hissediyor gibi ama her yanı maviye boyanmış, mezar gibi sessiz bölmeler hiç zevkime göre değil."
+    },
+    {
+      "id": "lobby_noon_10414_1",
+      "desc": "Öğlen Karşılaması",
+      "dlg": "Kahvenin kokusu ormanın kokusunu bastırmayı başarmış; bu seferki biraz olsun içilebilir kalitede olmalı. Yine de bir yudum bile almaya niyetim yok. Bir fincan B.C. ile vakit öldürmektense bir dal yakmak daha iyidir."
+    },
+    {
+      "id": "lobby_night_10414_1",
+      "desc": "Akşam Karşılaması",
+      "dlg": "... O sünepe sıkıcı herifin yöneticiyle ne dolaplar çevirdiğinden emin değilim... ama bu aralar paydos saatimiz öne çekiliyor. Angarya saatlerinin azalması hoşuma gidiyor ama A.A.T.'mden kırpılması... pek değil."
+    },
+    {
+      "id": "smalltalk_10414_1",
+      "desc": "Sohbet #1",
+      "dlg": "Bu zevksiz P.G.'yi sızlanmadan giymeye tek bir sebepten katlanıyorum; çünkü A.U. bana buna katlanmaya değer bir sanat gösterdi. Solmayan çiçeklerin kontrolsüzce açıp kanın o metalik tadı yerine ferahlatıcı bir koku saçması... *fırt* Zevkimden çok uzak ama yine de ilham verici."
+    },
+    {
+      "id": "smalltalk_10414_2",
+      "desc": "Sohbet #2",
+      "dlg": "Biliyor muydun? Diğer canavarlarla çalışmaktan ne zaman dönsem, O.L.'nin muhafaza birimi zifiri karanlığa bürünüyor. O sırada uğrarsan... vaktine değecek hikâyeler dinlersin; bu dünyaya ait olmayan tüyler ürpertici masallardan, kökeni belirsiz korkunç anlatılara kadar."
+    },
+    {
+      "id": "smalltalk_10414_3",
+      "desc": "Sohbet #3",
+      "dlg": "Kahvenin aksine, bazı şeyler ne kadar ihmal edersen et soğumaz.\nKin, öfke, hasret... Böyle duygularla yaralanmış kalplerde asla çiçek açmaz."
+    },
+    {
+      "id": "smalltalk_10414_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Böceklerin sıvılarının elma tadında olduğu söylentisini hiç duydun mu? E.P.'den beyni sulanmış aptallar saçmalıyor işte... Yine de o gerizekâlı Takım Kaptanı, çalışanlara bunun elma değil portakal aroması olduğunu söyleyerek etrafta kasılıyor. *fırt* Bunların hepsi kafayı mı yedi?"
+    },
+    {
+      "id": "smalltalk_10414_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Ne yapmamı istiyorsun? İyi ya da Kötü, Çalışma Sonuçları fark etmiyor gibi; o şey her hâlükârda muhafazadan kaçıyor. A.U.'nun kaçmasının hesabını ben verecek değilim, Yönetici.\nO canavarı kat kat kovalamakla Takım Kaptanı uğraşsın. Ben arkama yaslanıp koridorları süsleyecek o çiçekli katliamı seyredeceğim."
+    },
+    {
+      "id": "neglect_10414_1",
+      "desc": "Bekleme",
+      "dlg": "*üfler* Eee? Kafan açıldı mı?"
+    },
+    {
+      "id": "gacksung_10414_1",
+      "desc": "Uptie",
+      "dlg": "Tek bir ok delip geçmiyorsa, bu altıpatların tüm silindirini boşaltmak işi görür.\n*fırt* Gördünüz mü? E.G.O silahı böyle kullanılır, amatörler."
+    },
+    {
+      "id": "formation_10414_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Paslı bir silah ve körelmiş bir ok ucu. Heh. Teçhizat kusursuz durumda."
+    },
+    {
+      "id": "battleentry_10414_1",
+      "desc": "Bölüme Giriş",
+      "dlg": "İçine doldurulamayacak bir boşluk ateşleyeceğim."
+    },
+    {
+      "id": "battle_select_10414_1",
+      "desc": "Savaşta İncelenme",
+      "dlg": "Üzerimde HP İyileştirme Mermisi kullanacaksan önceden haber ver. Geçen seferki gibi uyarmadan tetiği çekersen, o süslü mermini kınımla yine savuştururum."
+    },
+    {
+      "id": "battle_endcommand_10414_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Derine gömülme vakti, F.A., S."
+    },
+    {
+      "id": "battle_enemy_break_10414_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Bırak çiçekler seni uyutsun..."
+    },
+    {
+      "id": "battle_break_10414_1",
+      "desc": "Stagger Oldu",
+      "dlg": "Tsk. Bu tatlı koku ağzıma kadar geliyor..."
+    },
+    {
+      "id": "battle_kill_10414_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "... Toza gömül."
+    },
+    {
+      "id": "battle_dead_10414_1",
+      "desc": "Ölüm",
+      "dlg": "... Uykum geldi. Bahar uykumun... vakti mi geldi...?"
+    },
+    {
+      "id": "choice_success_p_10414_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Çalışma Sonucu İyi mi? Yönetici, A.U. yakında muhafazadan kaçacak."
+    },
+    {
+      "id": "choice_fail_n_10414_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Çalışma Sonucu, Kötü. *fırt* ... Yine kaçacak."
+    },
+    {
+      "id": "battle_clear_10414_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Tek bir Ajan kaybı bile yok; sadece ölü yatan bir yığın ahmak Memur. Hah. Bu aptallara kendi silah ve mermilerini vermenin israf olduğunu düşündürüyor, değil mi? C.E.'lerin bu belalardan kurtulmak için asıl ihtiyacı olan şey HP İyileştirme Mermisi değil, kendi beyinlerini dağıtacak tek bir kurşun."
+    },
+    {
+      "id": "battle_clear_ex_10414_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Bir kereliğine düzgün bir sanat eseri seyrederim sanmıştım ama E.Q.'yu çoktan doldurmuşum.\n... Önlenecek bir kaza yok, temizlenecek bir enkaz yok. Tsk. Geri dönelim."
+    },
+    {
+      "id": "battle_defeat_10414_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Heh. Demek o Alacakaranlık Sınavı'nı nihayet kendi gözlerimle göreceğim gün bugündü.\n... Bu nahoş his... Yine başlıyor. Zaman bir kez daha geri sarılıyor..."
+    }
+  ]
+}

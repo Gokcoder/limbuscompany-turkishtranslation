@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10109_1",
+      "desc": "Identity Edinimi",
+      "dlg": "İçimdeki ilhamı yeniden alevlendirecek misin? Eğer öyle değilse... pek de alaka duyduğumu söyleyemem."
+    },
+    {
+      "id": "lobby_morning_10109_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Perdeleri aralamayasın; ansızın sızacak bir şafak ışığının, tüm dikkatimi akıttığım şu noktanın yoğunluğunu bozmasından endişe ederim."
+    },
+    {
+      "id": "lobby_noon_10109_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Ah, keşke beş saniyede tüketilebilecek bir öğün olsaydı. Yaratmaya adayabileceğim bunca vakti... tam da günün ortasını ikiye bölen o anda böylesine anlamsız lakin elzem bir şeye heba etmek... Ne yazık."
+    },
+    {
+      "id": "lobby_night_10109_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Uyku beni ancak kapımı ölümle yoldaş olup çaldığında teslim alacaktır. Şunu idrak et ki hayatın son bulması, yaratma kudretinin de bütünüyle yok olması demektir. Bu sebeple uyanık olunan her an, eksiksiz biçimde sanatın icrasına vakfedilmelidir."
+    },
+    {
+      "id": "smalltalk_10109_1",
+      "desc": "Sohbet #1",
+      "dlg": "Tek bir halkalı yüzüğe sahip bir çıraktan ibaret olsam da dikkatimi bekleyen pek çok iş mevcut.\nMaestro'nun tamamlanacak vazifeleri, ahalinin o sönük 'sanat eserlerinin' değerlendirilmesi..."
+    },
+    {
+      "id": "smalltalk_10109_2",
+      "desc": "Sohbet #2",
+      "dlg": "Hoşnutsuzluğum var mı, diye mi sorarsın...? Hım, fırçayı kullanmadaki hürriyetimin Docent'lerin meydana getirdiği eserlerin sanatsal değerini tenkit etmeye uzanmamasını esefle karşılarım doğrusu. Kalbimde böyle bir hissiyat zerresi dahi yokken onların parçalarını övmeye mecbur kaldığım çok olur.\nLakin bu, pek ama pek cüzi bir hoşnutsuzluktur, bilesin."
+    },
+    {
+      "id": "smalltalk_10109_3",
+      "desc": "Sohbet #3",
+      "dlg": "Geçmiş pek az ihtimama layıktır. Sanat ve onu kuşatan kavrayış, daima dönüştürücü bir tekamül halinde kalmalıdır; cıva misali ele avuca sığmaz ve değişken, tabiri caizse.\nAh, hım... Geçmiş eserleri yeniden yorumlayarak tekrar vücuda getirmek hakikaten ilginç olabilir."
+    },
+    {
+      "id": "smalltalk_10109_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "F. Hım... bir F daha. ... Ah! Senin için B+, dostum; eserin, vasatlık bataklığında gonca güzelliğini açan münzevi bir nilüfere benziyor."
+    },
+    {
+      "id": "smalltalk_10109_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Tasavvurdan icraya dek tüm sanatsal sürecini ziyadesiyle tatminkar buluyorum. Lütfen beni bir başka eserinle daha hayrete düşür. Şayet rötuş gerektiren bir husus olursa, eserini tamamlamak için elimden geleni yapacağım."
+    },
+    {
+      "id": "neglect_10109_1",
+      "desc": "Boşta",
+      "dlg": "Hım. Bir sonraki projen üzerine tefekküre dalmışken seni rahatsız etmeyeceğim. Bu saatlerin ehemmiyetini pek iyi bilirim."
+    },
+    {
+      "id": "gacksung_10109_1",
+      "desc": "Uptie",
+      "dlg": "Aha, onları değerlendirirken beni seyretmek mi istedin? Yaklaş; müsaade et de seyre değer olanlara seni ben götüreyim."
+    },
+    {
+      "id": "formation_10109_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Malzemeler hazırdır, sanırım?"
+    },
+    {
+      "id": "battleentry_10109_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Aman, bu hayli heyecan verici."
+    },
+    {
+      "id": "battle_select_10109_1",
+      "desc": "Savaşta İncelenme",
+      "dlg": "Eserim hakkında söyleyecek bir sözün var mı?"
+    },
+    {
+      "id": "battle_endcommand_10109_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Pek de keskin bir tenkit!"
+    },
+    {
+      "id": "battle_enemy_break_10109_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Hım, bu parçanın dengesi şaşmış."
+    },
+    {
+      "id": "battle_break_10109_1",
+      "desc": "Stagger Oldu",
+      "dlg": "Ghh..."
+    },
+    {
+      "id": "battle_kill_10109_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Nihayet... tamamlandı."
+    },
+    {
+      "id": "battle_dead_10109_1",
+      "desc": "Ölüm",
+      "dlg": "Sanatın icrası esnasında göçüp gitmek... Hakikaten, bundan... daha ideal bir ölüm... yoktur..."
+    },
+    {
+      "id": "choice_success_p_10109_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Bu geçer bir not."
+    },
+    {
+      "id": "choice_fail_n_10109_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Hım... bu kalır bir not olabilir."
+    },
+    {
+      "id": "battle_clear_10109_1",
+      "desc": "Zafer Sözü",
+      "dlg": "İdare... eder. Lakin bu fırçayı kullanmak için daha fazla fırsatım olmasını ne çok isterdim..."
+    },
+    {
+      "id": "battle_clear_ex_10109_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Doğrusu pek mahir bir şaheser vücuda getirdik... Ah, Maestro'nun bu parçaya dair tenkidini beklerken heyecana kapılmaktan kendimi alamıyorum."
+    },
+    {
+      "id": "battle_defeat_10109_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Ne feci... Malzemeler parçalanmış halde yatıyor, ilhamdan da zerre kalmadı. Çoktandır böylesi bir utanç duymamıştım."
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "announcer_cheer_38_1",
+      "dlg": "Tüm Temizlik Ekibi Personeline: Vagonlardan birinde isyan çıkmıştır. Derhâl müdahale ekibi sevk edilmesi talep edilmektedir."
+    },
+    {
+      "id": "announcer_cheer_38_2",
+      "dlg": "Şiddet olayları tırmanmıştır. Kalan Temizlik Ekibi personeli, durumu kontrol altına almak için lütfen çabalarınızı artırınız."
+    },
+    {
+      "id": "announcer_specialcheer_38_1",
+      "dlg": "Temizlik Ajanlarında düşük yaşam belirtisi seviyeleri tespit edildi. Üst düzey Temizlik Ajanları, müteakip işe alım sürecinin kapsamını hesaplamak amacıyla hayatını kaybeden personelin sayısını tutmalıdır."
+    },
+    {
+      "id": "announcer_specialcheer_38_2",
+      "dlg": "WARP Treni İzleme Servisi tanısı: Temizlik Ajanı kritik durumda.\\nW Corp. bu tür vakalar için özel bir talimat sunmamaktadır. Lütfen tedavi sürecini kendi takdirinize göre yürütünüz."
+    },
+    {
+      "id": "announcer_enemy_break_38_1",
+      "dlg": "Ajan görev başarı olasılığı oranı %4,188 artmıştır. Tebrikler."
+    },
+    {
+      "id": "announcer_ally_break_38_1",
+      "dlg": "Bazı Temizlik Ajanlarının yaşam belirtilerinde koma durumu tespit edildi. Olağan Temizlik takvimini korumak için lütfen gerekli önlemleri alınız veya ilgili personeli trenin dışına tahliye ediniz."
+    },
+    {
+      "id": "announcer_killenemy_38_1",
+      "dlg": "Dikkat. Durumu kontrol altına alma olasılığı yükselmektedir. Temizlik Ajanlarının müdahale protokollerini hızlandırmaları ve durumu daha süratli bir şekilde istikrara kavuşturmaları rica olunur."
+    },
+    {
+      "id": "announcer_ally_dead_38_1",
+      "dlg": "Bazı Temizlik Ajanlarının yaşam belirtileri kaybedildi. Her WARP Treninin 2 numaralı vagonlarındaki servis dolaplarında ceset torbaları içeren özel bölmelerin bulunduğunu lütfen unutmayınız. Yüksek geri kazanım doğruluk oranlarını korumak için lütfen bu hizmetten bolca yararlanınız."
+    },
+    {
+      "id": "announcer_enemy_adv_38_1",
+      "dlg": "Acil durum. Durumu kontrol altına alma olasılığı %6'ya düşmüştür. Olasılıktaki düşüşün sürdüğü tespit edildi. Buradaki performansınıza ilişkin veriler İnsan Kaynakları Departmanına aktarılacaktır. Bazı Temizlik Ajanlarının hayatta kalmasının garanti edilmediğini lütfen unutmayınız."
+    },
+    {
+      "id": "announcer_ally_adv_38_1",
+      "dlg": "Şiddeti bastırma olasılığı %50'nin üzerindedir. Yolcu popülasyonunun küçük bir alt kesiminde sorunlar tespit edilmiştir; ancak WARP Treni hesaplama sistemi bu veri noktalarının önemsiz düzeyde olduğuna karar vermiştir. Hizmetiniz için teşekkür ederiz."
+    },
+    {
+      "id": "announcer_ally_advex_38_1",
+      "dlg": "Yetersiz Temizlik Ajanı performansı tespit edildi. Ancak durumu kontrol altına alma olasılığı hâlâ yüksek bir başarı şansına işaret etmektedir. Bu tahmin hesaplama sistemindeki bir hatadan kaynaklanmadığı sürece, bu durum Temizlenecektir. Tebrikler."
+    },
+    {
+      "id": "announcer_danger_38_1",
+      "dlg": "Belirlenen Temizlik zaman diliminin bitmesine çok az süre kaldığını lütfen unutmayınız. Ajanların, trenden inmeden önce Temizlik çalışmasını tamamlamak adına ihtiyatlı ve kararlı adımlar atmaları tavsiye edilir."
+    },
+    {
+      "id": "announcer_enemy_specialskill_38_1",
+      "dlg": "Saldırganlık göstergesi, yüksek riskli bir saldırının yaklaşmakta olduğunu öngörmektedir."
+    },
+    {
+      "id": "announcer_enemy_specialgimmick_38_1",
+      "dlg": "Düzensizlik göstergesi, düşman davranışında nadir görülen bir sapma öngörmektedir."
+    },
+    {
+      "id": "announcer_advatk_physical_38_1",
+      "dlg": "Örnek teşkil eden Temizlik stratejisi onaylandı. Söz konusu Ajanın performans değerlendirmesi İnsan Kaynakları Departmanına aktarılıyor."
+    },
+    {
+      "id": "announcer_disadvatk_physical_38_1",
+      "dlg": "Saldırganlık göstergesi, bir Ajanın Temizlik yöntemlerinde düşük verimlilik potansiyeli tespit etti. Alternatif bir yaklaşım tavsiye edilir."
+    },
+    {
+      "id": "announcer_advatk_attr_38_1",
+      "dlg": "WARP Treni hesaplama sistemi, seçtiğiniz Temizlik yönteminin tatmin edici olduğuna karar vermiştir. Takdire şayan bir çalışma."
+    },
+    {
+      "id": "announcer_disadvatk_attr_38_1",
+      "dlg": "Uyarı. Bu özel durum için seçilen Temizlik yönteminde somut bir negatif verimlilik potansiyeli tespit edildi."
+    },
+    {
+      "id": "announcer_enemy_specialbuff_38_1",
+      "dlg": "Düzensizlik göstergesi, Y Tipi Temizlik varlığı tespit etti. Yüksek riskli bireydeki artan aktivite seviyelerinin yerinde teyit edilmesi tavsiye edilir."
+    },
+    {
+      "id": "announcer_enemy_specialdebuff_38_1",
+      "dlg": "Düzensizlik göstergesi, B Tipi Temizlik varlığı tespit etti. Yüksek riskli bireyin savunma pozisyonunda olduğu belirlendi."
+    },
+    {
+      "id": "announcer_ally_specialbuff_38_1",
+      "dlg": "Düzensizlik göstergesi, G Tipi Temizlik varlığı tespit etti. Ajanın yaşam belirtileri yükselmektedir."
+    },
+    {
+      "id": "announcer_ally_specialdebuff_38_1",
+      "dlg": "Düzensizlik göstergesi, R Tipi Temizlik varlığı tespit etti. Ajanların durumlarını kontrol etmeleri ve çevredeki rahatsız edici koku veya sesleri tespit etmeleri teşvik edilir."
+    },
+    {
+      "id": "announcer_enemy_destroy_38_1",
+      "dlg": "Risk unsurlarının ortadan kaldırıldığı tespit edildi. Hizmetiniz için teşekkür ederiz."
+    },
+    {
+      "id": "announcer_enemy_destroy_38_2",
+      "dlg": "Saldırganlık göstergesi artık belirli saldırı kalıplarına dair öngörüler tespit etmemektedir. O kısmı ortadan kaldırma kararının son derece etkili olduğu kanıtlanmıştır."
+    },
+    {
+      "id": "announcer_round_takebigdmg_38_1",
+      "dlg": "Yaşam koruma donanımının etkinleştirildiği tespit edildi. Ağır yaralı bir Ajanın varlığında hızlı hareket ediniz ve cihaz panelini açınız, ardından—"
+    },
+    {
+      "id": "announcer_round_takebigdmg_38_2",
+      "dlg": "Bir Ajanda kritik yaşam belirtisi seviyeleri tespit edildi. Ajan hâlâ hareket edebiliyorsa, koridordan çekilmeli ve diğer Ajanların Temizlik çalışmalarını engellemekten kaçınmalıdır."
+    },
+    {
+      "id": "announcer_round_givebigdmg_38_1",
+      "dlg": "Son derece etkili bir Temizlik kararı. WARP Treni hesaplama sistemi, bu manevranın Temizlik çalışmasına yaklaşık %14 oranında katkıda bulunduğunu belirlemiştir."
+    },
+    {
+      "id": "announcer_round_givebigdmg_38_2",
+      "dlg": "Bu manevrayı gerçekleştiren Ajanın dikkatine: W Corp. Yetenek Yönetimi Departmanı adresinize az önce bir otomatik terfi tavsiyesi postalamıştır. Ayrıntıları görüntülemek için lütfen belgeyi dikkatle inceleyiniz."
+    },
+    {
+      "id": "announcer_multikillenemy_38_1",
+      "dlg": "Birden fazla yüksek riskli birey etkisiz hâle getirildi. Önemli elektronik cihazların veya koltukların zarar görmediğini lütfen teyit ediniz."
+    },
+    {
+      "id": "announcer_equip_38_1",
+      "dlg": "Sayın yolcular, hoş geldiniz. Bir sonraki varış noktanıza yapacağınız yolculuğun gözetimini biz üstleneceğiz. W Corp. WARP Treni'ni tercih ettiğiniz için teşekkür ederiz. İyi yolculuklar dileriz."
+    }
+  ]
+}

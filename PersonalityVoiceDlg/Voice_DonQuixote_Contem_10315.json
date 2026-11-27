@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10315_1",
+      "desc": "Identity Edinme",
+      "dlg": "Ve Rab şöyle buyurur: \"Le Noir'a hoşnutluk, Marka Yöneticisi'ne ise çile ve çekiç düşer.\"\nBu kutsal vazife elimdeyken senden cevap bekliyorum: Kurallara bağlı bir kul musun, yoksa... kargaşa çıkaran bir fitneci mi?"
+    },
+    {
+      "id": "lobby_morning_10315_1",
+      "desc": "Sabah Selamı",
+      "dlg": "İşte, yeni bir sezon daha geldi çattı. Bir kez daha adalet ve yiğitlikle ileri atılacağız. Rabbim, sarsılmaz bir kararlılıkla çetin sınavların içinden dörtnala geçmem için bana güç ver.\nLe Noir, Grand Magasin'deki yüz milyonlarca müşterinin tapıp hayranlık duyacağı moda kaidesinin üzerine oturtulsun."
+    },
+    {
+      "id": "lobby_noon_10315_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Gün ışığı şiddetlendikçe o menfur Néant'lar gözlerime batıyor... Nihai amaçları Rouge'ların çabasıyla bir olsa da... uyuşturucu bir tembellikle ışık altında güneşlenmekten başka bir şey yapmayan aylaklara dikkatimi harcamaktan hiç hoşlanmam."
+    },
+    {
+      "id": "lobby_night_10315_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Böylece sezonun sonu gelir. Meşakkatler çetindi ve yürüyüşümüzde sana bahşedilen zırhın nice levhası yıpranıp tükendi.\nTadilatçı şu sıralar pek meşgul olmalı... Ama n'olur yüreğini ferah tut, sevgili Rocinante; bugünün mesaisi bittiğinde dördüncü kata uğrayacağız."
+    },
+    {
+      "id": "smalltalk_10315_1",
+      "desc": "Sohbet #1",
+      "dlg": "Lüks Salon'u Rouge'lara kaptırmamızın ardından itibarımız düşüşe geçti...\nBöyle sezonlarda, lüksleştirme ve yapay kıtlık stratejisi her daim üstün gelmiştir.\n... Markamızın değerini ve kıymetini korumak adına işbu genel geri çağırmayı ilan ediyorum. İlk olarak Le Kaki'ye satılan ürünleri geri çağırarak başlayalım."
+    },
+    {
+      "id": "smalltalk_10315_2",
+      "desc": "Sohbet #2",
+      "dlg": "İkinci kattaki kalemizi kaybetmiş olsak da lütfen ümidini yitirme! Le Noir'ın şanı yalnızca Lüks Salon'dan ibaret değildir.\nBen Marka Yöneticisiyim; soysuz kalmış Noir'ları dahi kucaklamak ve itibarlarını Le Noir adına yaraşır bir seviyeye çıkarmalarına yardım etmek benim vazifemdir. Sen de elinden gelen yardımı esirgeme."
+    },
+    {
+      "id": "smalltalk_10315_3",
+      "desc": "Sohbet #3",
+      "dlg": "Sıcak tesellini minnetle kabul ediyorum... lakin yüreğim çoktan bir Ses'e sadakat yemini etti ve bağlılığımdan asla dönmeyeceğim.\n... Her ne kadar Obsidyen Tanrı... benim bu adanmışlığımdan bihaber olsa da."
+    },
+    {
+      "id": "smalltalk_10315_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Yüce Ses'in şu \"sahte tanrının\" oyununa garip bir kayıtsızlık göstermesi benim kuruntum değil...\nDüzenin bozulması da mı yazılmış kaderin uysal ipliklerinden ibaret...? Yoksa O, benim değerimi sınamayı mı uygun görüyor? *iç çeker* Zihnimdeki bu düğümleri tarayıp açmalıyım."
+    },
+    {
+      "id": "smalltalk_10315_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Bu meseleyi sessizliğin örtüsü altında, Kat Yöneticileri'nin meraklı bakışlarından bile uzakta hallettiğimi sanıyordum... Öyleyse o sefil Rouge'lar, Tadilatçı'nın ellerine ulaşması gereken Altın Çile'yi nasıl ele geçirdi?\nBiz Noir'lardan hiçbiri bu sırrı açık etmediyse, o zaman... Aklın almayacağı bir düşünce olsa da... yoksa o sahte tanrı kehanetten bir parça mı çaldı?"
+    },
+    {
+      "id": "neglect_10315_1",
+      "desc": "Boşta",
+      "dlg": "... Mağazaya sessizlik çöktü. Ey Ses... nereye gittiniz? Biz Noir'lar gelişinizi bekliyoruz."
+    },
+    {
+      "id": "gacksung_10315_1",
+      "desc": "Uptie Etme",
+      "dlg": "Kehanet yerini bulacak; Rouge'ların düşü kötülüğün lekeleriyle yok olup gidecek. Şu çivilerimi açgözlülük ve oburluk dolu düşünün üzerine doğrultuyor... ve bu çekici tüm gücümle indiriyorum."
+    },
+    {
+      "id": "formation_10315_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Bir kez kavranan çekiç indirilmelidir; doğanın kanunu budur."
+    },
+    {
+      "id": "battleentry_10315_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Gelişimi bekleyip yolumu açacaksın. Böyle yaparsan adaletinden şüphe edilmeyecektir."
+    },
+    {
+      "id": "battle_select_10315_1",
+      "desc": "Savaşta İncelenme",
+      "dlg": "Şşt. Sessizce tanıklık et, zira Obsidyen Tanrı birazdan bize Ses'inin lütfunu bahşedecek."
+    },
+    {
+      "id": "battle_endcommand_10315_1",
+      "desc": "Saldırıya Geçiş",
+      "dlg": "Öncü ben olacağım ki ardımda emniyette olasın."
+    },
+    {
+      "id": "battle_enemy_break_10315_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Sessizce tanıklık et."
+    },
+    {
+      "id": "battle_break_10315_1",
+      "desc": "Stagger Olma",
+      "dlg": "... Hürmetsiz."
+    },
+    {
+      "id": "battle_kill_10315_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Tanrı'nın intikamı tez ve kesindir."
+    },
+    {
+      "id": "battle_dead_10315_1",
+      "desc": "Ölüm",
+      "dlg": "Ben de... ebediyen... muhafaza edileceğim..."
+    },
+    {
+      "id": "choice_success_p_10315_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Ne tereddüde ne de başarısızlığa yer var, zira Obsidyen Tanrı bizi gözetiyor."
+    },
+    {
+      "id": "choice_fail_n_10315_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Talihsizlik karşısında ümitsizliğe kapılmayın; bu yalnızca yaklaşan ilahi takdirin bir işaretidir."
+    },
+    {
+      "id": "battle_clear_10315_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Gerçi pek çoğu yere serildi, doğrusu... Lakin kaygılanmana hacet yok, zira çektiğimiz acının her bir anı bizzat Grand Magasin Sisyphe'in hafızasına kazınıp hatırlanır.\nDüşen Noir'lar da bizimle birlikte... ebediyeti dokuyacak olan birer kumaş ve sütundur."
+    },
+    {
+      "id": "battle_clear_ex_10315_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "... Tam da kaderin öngördüğü gibi çekilmiş, düzenli bir netice. Hakikaten, Obsidyen Tanrı'nın hikmeti engindir."
+    },
+    {
+      "id": "battle_defeat_10315_1",
+      "desc": "Yenilgi Ağıtı",
+      "dlg": "Ben... şaşmaz düzenin yolundan yürüdüm... ve asla rotamdan sapmadım...\nBu sadakatin bedeli... canım olacağında dahi..."
+    }
+  ]
+}

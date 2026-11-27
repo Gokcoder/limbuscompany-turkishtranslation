@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_11214_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Yaygın kanının aksine, \"bir dahaki sefere, başka bir zaman\" dediklerimiz nadiren gelir.\nO yüzden bu sefer bu konuda bir şeyler yapacağım. Neticede vadesi geçmiş pişmanlıklar geriye sadece o... iğrenç duyguyu bırakır."
+    },
+    {
+      "id": "lobby_morning_11214_1",
+      "desc": "Sabah Karşılaması",
+      "dlg": "Bugün Araştırma Tesisi'nin sabah devriyesini ben devralacağım.\nTüm davetsiz misafirlerin yerleşkeyi terk ettiğini kendi gözlerimle doğrulamam... ve hiçbirinin hâlâ buralarda bir yerde pusuya yatmadığından emin olmam gerek."
+    },
+    {
+      "id": "lobby_noon_11214_1",
+      "desc": "Öğle Karşılaması",
+      "dlg": "Karbonhidratı fazla kaçırmanın yemek sonrası uyuşukluğa yol açtığı konusunda seni hep uyarmadım mı? Zahmet olmazsa ekibim için de üç fincan kahve getirir mi—\n... Hah. Yok, boş ver. Dediklerimi unut, kendi kahvemi kendim alırım."
+    },
+    {
+      "id": "lobby_night_11214_1",
+      "desc": "Akşam Karşılaması",
+      "dlg": "Anladım. Demek görev planını kabul etme karşılığında istifa dilekçemi reddetmeyi seçtiler.\nBu kadar bariz bir cevap için beni akşama kadar beklettiler mi yani? Ne kadar da tahmin edilebilir."
+    },
+    {
+      "id": "smalltalk_11214_1",
+      "desc": "Sohbet #1",
+      "dlg": "Tesis tamamen onarılmış olsa da araştırma faaliyetlerine hemen devam edilemez. İşleri yoluna koymak, yeni açılan kadroları doldurmak için zamana ihtiyacımız var...\n... Bu operasyonu tamamladığımızda yapacak çok işim olacak; tesisi temelden yeniden tasarlayacağım. ... Spiderweb, ha? Doğru ya, öğrendiklerimi kullansam iyi olacak."
+    },
+    {
+      "id": "smalltalk_11214_2",
+      "desc": "Sohbet #2",
+      "dlg": "Başka bir departmandan çıkan saçma sapan bir söylenti duydum; güya ben aslında Merkez düştüğünde bir şekilde kaçmayı başarmış yüksek Seviyeli bir Ajanmışım. Sanırım dün civarı etrafta dolaşmaya başlamış.\nBirçoğunun bu Merkez ekipmanını nereden bulduğumu merak etmesini anlıyorum ama aranızdan herhangi biri bu varsayımın mantıklı olduğunu düşünüyor mu gerçekten? *püf* ... Lütfen, bu verimsiz söylentileri ne zaman duysanız hemen yalanlayın."
+    },
+    {
+      "id": "smalltalk_11214_3",
+      "desc": "Sohbet #3",
+      "dlg": "Araştırmaya adadığım hayatımda elde ettiğim her akademik başarıyla elbette gurur duyuyorum ama bir kez olsun onların göz kamaştırıcı olduğunu düşünmedim.\n... Belki de bu E.G.O Ekipmanı'nın sözde \"göz kamaştırıcı gururu\"nun ne olduğunu merak etmeme sebep olan şey budur."
+    },
+    {
+      "id": "smalltalk_11214_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Üstlerin çevirdiği dolaplardan gerçekten bihaber olduğumu mu sanıyorsun? Sadece ağzımı kapalı tutuyorum çünkü... Çünkü bunu dile getirmenin kime ne faydası olacak?\nAma umarım onlar entrika çevirirken <i>birilerinin</i> her zaman izlediğini, her şeyi mercek altına aldığını unutmazlar."
+    },
+    {
+      "id": "smalltalk_11214_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Sözde \"Ring Nursefather\"ı öldürmenin hiçbir şeyi değiştirmeyeceğini biliyorum.\nBu yüzden buraya katılmam; vicdanımı rahatlatmak için ölülerin intikamını almayı elverişli bir bahane olarak kullanan kör bir tatmin arayışından, iğrenç bir korkaklık eyleminden başka bir şey değil."
+    },
+    {
+      "id": "neglect_11214_1",
+      "desc": "Boşta",
+      "dlg": "Abnormality'nin fısıltılarıyla gözü kamaşmasın diye insanın düşüncelerini böyle sesli dile getirmeyi bırakmaması gerekir. Sıra dışı düşüncelerin tuhaflığı yüksek sesle söylendiğinde daha belirgin hale gelir ve bu da déjà vu'nün yalnızca zihnin bir yanılsaması olduğunu fark etmeni sağlar."
+    },
+    {
+      "id": "gacksung_11214_1",
+      "desc": "Uptie",
+      "dlg": "Mesafe ne olursa olsun her şeyi mutlak bir netlikle görebiliyorum; daha önce göremediğim şeyleri, gölgelere bürünmüş şeyleri.\n... Bu kadar test yeter. Hem bu E.G.O'yu hem de Gift'i aynı anda kullanabilecek kadar yatkınlığım olduğu ortada."
+    },
+    {
+      "id": "formation_11214_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Görev birazdan başlayacak. Herkes— ... Gözümün önünden ayrılmayın."
+    },
+    {
+      "id": "battleentry_11214_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Sensin demek... Bu ormanın canavarı sensin."
+    },
+    {
+      "id": "battle_select_11214_1",
+      "desc": "Savaşta Seçildiğinde",
+      "dlg": "Ne yazık ki benim ormanımda yalnızca ölüler yaşıyor. Artık yapabileceğim tek şey... canavarı öldürmek."
+    },
+    {
+      "id": "battle_endcommand_11214_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "E.G.O Uyumu artırılıyor..."
+    },
+    {
+      "id": "battle_enemy_break_11214_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Yerinde otur."
+    },
+    {
+      "id": "battle_break_11214_1",
+      "desc": "Stagger Durumu",
+      "dlg": "Ah..."
+    },
+    {
+      "id": "battle_kill_11214_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Seni kurtarmaya geldim."
+    },
+    {
+      "id": "battle_dead_11214_1",
+      "desc": "Ölüm",
+      "dlg": "Demek... sonu böyleymiş, ha..."
+    },
+    {
+      "id": "choice_success_p_11214_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Eğer bu başarı şansımızı artırmaya yardımcı olacaksa, neden olmasın."
+    },
+    {
+      "id": "choice_fail_n_11214_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Bunun için beni teselli etmene gerek yok. Biz araştırmacılar böyle bir başarısızlığı zararsız bir ufak hatadan fazlası olarak görmeyiz."
+    },
+    {
+      "id": "battle_clear_11214_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Asıl yıkıcı olan ne biliyor musun? Otopsi raporunun üzerine \"Görev Tamamlandı\" diye karalayacak olanın kendi ellerim olması. *iç çeker* Silinecek daha çok isim var. Aslında, o araştırma önerisini tamamen çöpe atsam iyi olacak."
+    },
+    {
+      "id": "battle_clear_ex_11214_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Aslında sana \"gerçeklikte her zaman görünenden fazlası vardır\" ya da \"asıl önemli şeyler gözle görülmez\" gibi hayat dersleri vermeye çalışmıyordum.\nSadece bu görünmez silahı kafana geçirmeyi denemek istemiştim."
+    },
+    {
+      "id": "battle_defeat_11214_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Hah... Anladım. Bu ormanda... hiçbir zaman bir canavar olmamış..."
+    }
+  ]
+}

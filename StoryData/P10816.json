@@ -1,0 +1,418 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "content": "<color=#cf0000>Arzula. Ve arzun ölçüsünde...</color>"
+    },
+    {
+      "id": 1,
+      "model": "이스마엘",
+      "title": "Boutique du Rouge",
+      "content": "Hoş geldiniz, değerli müşterimiz."
+    },
+    {
+      "id": 2,
+      "content": "Grand Magasin Sisyphe. Sisyphe Cezası'na çarptırıldıktan sonra kendimi içinde bulduğum yer."
+    },
+    {
+      "id": 3,
+      "content": "Ve tam iki lanet haftadır..."
+    },
+    {
+      "id": 4,
+      "content": "... kıyafet alıp sattım, elime geçirebildiğim birkaç göz küresini toplamak için pisliklerin içini eşeledim... ve ancak iki kat yukarı, birinci kattan üçüncü kata çıkabildim."
+    },
+    {
+      "id": 5,
+      "model": "이스마엘",
+      "title": "Boutique du Rouge",
+      "content": "Boutique du Rouge'a ilk gelişiniz mi acaba?"
+    },
+    {
+      "id": 6,
+      "teller": "Dubois",
+      "title": "???",
+      "content": "Evet, ama bir şey soracaktım—"
+    },
+    {
+      "id": 7,
+      "content": "Tüm bu çile boyunca aklımda tek bir amaç vardı: Dışarıdaki arkadaşlarımla iletişime geçmek."
+    },
+    {
+      "id": 8,
+      "content": "Bu yüzden bu \"hapishanede\" görüş günü olup olmadığını ya da en azından mahkûmların telefon açmasına izin verilip verilmediğini görmek umuduyla üst katlara çıktım..."
+    },
+    {
+      "id": 9,
+      "content": "... ama etrafa ne kadar bakınırsam bakınayım, bu katta gördüğüm tek şey <i>daha fazla</i> giyim mağazası."
+    },
+    {
+      "id": 10,
+      "model": "이스마엘",
+      "title": "Boutique du Rouge",
+      "content": "Hımm..."
+    },
+    {
+      "id": 11,
+      "model": "이스마엘",
+      "title": "Boutique du Rouge",
+      "content": "Bir Kaki olamayacak kadar şaşkın görünüyorsunuz... ama bir Mannequin olamayacak kadar da düzgün konuşuyorsunuz..."
+    },
+    {
+      "id": 12,
+      "model": "이스마엘",
+      "title": "Boutique du Rouge",
+      "content": "Ha. Üçüncü katta bir yabancı görmeyeli epey olmuştu."
+    },
+    {
+      "id": 13,
+      "teller": "Dubois",
+      "title": "Yabancı",
+      "content": "O-o kadar belli oluyor mu?"
+    },
+    {
+      "id": 14,
+      "model": "이스마엘",
+      "title": "Boutique du Rouge",
+      "content": "İçeri girdiğinizden beri mağazanın dört bir yanına bakınıyorsunuz ama kıyafetlere dönüp ikinci kez baktığınız bile yok. Bu kadar darmadağın bir tarza sahip olmanıza rağmen şaşırtıcı derecede kayıtsız görünüyorsunuz diye düşünmüştüm."
+    },
+    {
+      "id": 15,
+      "teller": "Dubois",
+      "title": "Yabancı",
+      "content": "Haha..."
+    },
+    {
+      "id": 16,
+      "teller": "Dubois",
+      "title": "Yabancı",
+      "content": "H-her neyse, telefonunuzu ödünç alabilir miyim diye soracaktım? Dışarıdaki arkadaşlarıma ulaşmam gerekiyor ama birinci kattaki hiç kimse nereden arama yapabileceğimi bilmiyor gibi."
+    },
+    {
+      "id": 17,
+      "model": "이스마엘",
+      "title": "Boutique du Rouge",
+      "content": "\"Telefon\" mu...?"
+    },
+    {
+      "id": 18,
+      "model": "이스마엘",
+      "title": "Boutique du Rouge",
+      "content": "Daha önce öyle bir tarz duyduğumu söyleyemem."
+    },
+    {
+      "id": 19,
+      "model": "이스마엘",
+      "title": "Boutique du Rouge",
+      "content": "Bakın, belli ki Günlük Giyim Salonu'ndan alınma, adı sanı belirsiz, ucuzluk sepeti paçavralarından başka bir şey giymemişsiniz."
+    },
+    {
+      "id": 20,
+      "content": "<color=#cf0000>Sömür... sınır tanımadan...</color>"
+    },
+    {
+      "id": 21,
+      "content": "Bu insanların hiçbirine derdimi anlatamıyorum. Hangi konuyu açarsam açayım, hepsi kıyafet ve moda hakkında dedikoduya ya da sohbete dönüyor."
+    },
+    {
+      "id": 22,
+      "content": "Yine de tüm çabalarımın boşa gittiği söylenemez—bu büyük mağazanın daha üst katlarında bir yerlerde \"Müşteri Hizmetleri Merkezi\" diye bir yer olduğuna dair bir söylenti duymayı başardım."
+    },
+    {
+      "id": 23,
+      "content": "Şansımı orada denemek en iyi seçeneğim gibi görünüyor ama oraya ulaşabilmek için bile kaç tane göz küresi kazıyıp harcamam gerekecek? Sırf bunu düşünmek bile içimi karartıyor."
+    },
+    {
+      "id": 24,
+      "model": "이스마엘",
+      "title": "Boutique du Rouge",
+      "content": "Hem zaten üçüncü kata kadar çıkmışsınız. Kendinize bir iyilik yapıp tarzınızı baştan aşağı yenilemeye ne dersiniz?"
+    },
+    {
+      "id": 25,
+      "model": "이스마엘",
+      "title": "Boutique du Rouge",
+      "content": "Hazır buradayken baştan aşağı Rouge markalı bir takıma geçmeyi düşünebilirsiniz..."
+    },
+    {
+      "id": 26,
+      "model": "이스마엘",
+      "title": "Boutique du Rouge",
+      "content": "Şu deri paltoya ne dersiniz, hı?"
+    },
+    {
+      "id": 27,
+      "teller": "Dubois",
+      "title": "Müşteri",
+      "content": "Sanırım üzerimde biraz büyük duracak..."
+    },
+    {
+      "id": 28,
+      "model": "이스마엘",
+      "title": "Boutique du Rouge",
+      "content": "Sizin gibi ince yapılı müşterilerin tam olarak ihtiyacı olan şey bol kesimdir, garanti ederim. Buyurun, giymenize yardım edeyim..."
+    },
+    {
+      "id": 29,
+      "model": "이스마엘",
+      "title": "Boutique du Rouge",
+      "content": "Hah, nasıl oldu? Kesinlikle göz alıcı, öyle değil mi?"
+    },
+    {
+      "id": 30,
+      "teller": "Dubois",
+      "title": "Müşteri",
+      "content": "B-bayağı havalı sanırım, ama..."
+    },
+    {
+      "id": 31,
+      "content": "<color=#cf0000>Tüket... her şeyi...</color>"
+    },
+    {
+      "id": 32,
+      "content": "Aynada kendime şöyle bir bakmaya çalışıyorum ama gözüme çarpan tek şey fiyat etiketindeki sayı oluyor. 360... Kabaca bir hesapla bile bu tek palto, buraya geldiğimden beri biriktirdiğim tüm göz kürelerinin yarısını yutup bitirir."
+    },
+    {
+      "id": 33,
+      "content": "Gerçi burada acıkmıyorum ya da susamıyorum, başımın üstünde bir çatı olsun diye sürekli para akıtmak zorunda da değilim..."
+    },
+    {
+      "id": 34,
+      "content": "... ama birikimimin bu kadar büyük bir kısmını burada harcamaya hiç niyetim yoktu."
+    },
+    {
+      "id": 35,
+      "teller": "Dubois",
+      "title": "Müşteri",
+      "content": "... Benim için biraz fazla pahalı. İndirim yapıyor musunuz?"
+    },
+    {
+      "id": 36,
+      "model": "이스마엘",
+      "title": "Boutique du Rouge",
+      "content": "... Ciddi misiniz siz?"
+    },
+    {
+      "id": 37,
+      "content": "Tasarımcının zaten kibirle kibarlık arasındaki ince çizgide yürüyen müşteri memnuniyeti gülümsemesi, bir anda asık bir surata dönüştü."
+    },
+    {
+      "id": 38,
+      "content": "Alt katta, Günlük Giyim Salonu mağazalarından birinde buna oldukça benzeyen bir palto görmüştüm ve onun fiyatı sadece 120 göz küresiydi..."
+    },
+    {
+      "id": 39,
+      "content": "Beni bir yabancı—görünüşe göre Grand Magasin'e yeni gelenlere takılan lakap bu—olarak mimlediği için şişirilmiş fiyatlarla kazıklamaya çalışıyor olması gayet mümkün."
+    },
+    {
+      "id": 40,
+      "model": "이스마엘",
+      "title": "Boutique du Rouge",
+      "content": "*iç çeker* Pekâlâ, kabul ediyorum, işçiliği biraz daha ince olabilirdi."
+    },
+    {
+      "id": 41,
+      "model": "이스마엘",
+      "title": "Boutique du Rouge",
+      "content": "Ama şuna bir bakın. Kumaşın içine çapraz dikişle işlenen Altın Post'un düz bir yüzeyde nasıl eşsiz bir üç boyutluluk hissi yarattığını görüyor musunuz? Rengine de bakın—onu elde etmek için harcanan emeği küçümseyemezsiniz."
+    },
+    {
+      "id": 42,
+      "model": "이스마엘",
+      "title": "Boutique du Rouge",
+      "content": "Açıkçası butiğimiz trendleri zerre kadar umursasaydı, sizden bu fiyatın üç katını istesek yeridir. Şu an Balıksırtı sezonu, malum."
+    },
+    {
+      "id": 43,
+      "model": "이스마엘",
+      "title": "Boutique du Rouge",
+      "content": "Eh, istemiyorsanız istemiyorsunuzdur. Sizin kaybınız—ama yakında benim moda serimden alışveriş yapmak için can atan bir sürü müşterimiz gelecek. Sonra sürünerek geri dönüp de sizi ikna etmeye çalışmadığımı söylemeyin sakın."
+    },
+    {
+      "id": 44,
+      "teller": "Dubois",
+      "title": "Müşteri",
+      "content": "Aslında... sormak istediğim bir şey daha vardı. Bunca zamandır duyduğum şu anons tam olarak ne?"
+    },
+    {
+      "id": 45,
+      "teller": "Dubois",
+      "title": "Müşteri",
+      "content": "Bana sorarsanız biraz ürpertici... Öyle kesilip uzaması falan..."
+    },
+    {
+      "id": 46,
+      "model": "이스마엘",
+      "title": "Boutique du Rouge",
+      "content": "Ah, o mu? O... eskiden taptığım Ses."
+    },
+    {
+      "id": 47,
+      "teller": "Dubois",
+      "title": "Müşteri",
+      "content": "\"Eskiden\" mi...?"
+    },
+    {
+      "id": 48,
+      "model": "이스마엘",
+      "title": "Boutique du Rouge",
+      "content": "Ah, evet. Artık başka bir Ses'e hizmet ediyorum."
+    },
+    {
+      "id": 49,
+      "model": "이스마엘",
+      "title": "Boutique du Rouge",
+      "content": "Bana çakılan çivilerden beni kurtaran... ve kör edilmiş gözümü onaran kişinin Ses'ine."
+    },
+    {
+      "id": 50,
+      "model": "이스마엘",
+      "title": "Boutique du Rouge",
+      "content": "İnancımı değiştirip... bu yeni inanca sadakatle hizmet etmeye başladığımdan beri... bu anonsa kulak asmayı bıraktım."
+    },
+    {
+      "id": 51,
+      "content": "Tasarımcı konuşurken yüzünde bir anlığına hüzünlü bir ifade belirip kayboldu sandım. Ama aynı zamanda, içini coşkuyla dolduran harika bir şeyin hatırasına kapılmış gibiydi."
+    },
+    {
+      "id": 52,
+      "content": "Birinci katta da ara sıra anons sisteminin—buradaki tabirle \"Ses\"in—konuştuğunu duyuyordum, ama o hiçbir zaman bunun gibi kesilip durmuyor ya da bu kadar yapay bir şekilde uzamıyordu..."
+    },
+    {
+      "id": 53,
+      "content": "Acaba yayında bir sorun mu var...?"
+    },
+    {
+      "id": 54,
+      "content": "Mağazadan tam ağır ağır uzaklaşmaya başlamıştım ki tasarımcı, aklına bir şey gelmiş gibi beni aniden durdurdu."
+    },
+    {
+      "id": 55,
+      "model": "이스마엘",
+      "title": "Boutique du Rouge",
+      "content": "Gitmeden önce, değerli müşterimiz... Maison du Noir'a uğradınız mı hiç? Hemen karşıdaki mağaza."
+    },
+    {
+      "id": 56,
+      "teller": "Dubois",
+      "title": "Müşteri",
+      "content": "Maison du... ne?"
+    },
+    {
+      "id": 57,
+      "model": "이스마엘",
+      "title": "Boutique du Rouge",
+      "content": "Maison du Noir. Şu... Noir \"tasarımcılarının\" kendi markalarını sattığı mağazalardan biri."
+    },
+    {
+      "id": 58,
+      "teller": "Dubois",
+      "title": "Müşteri",
+      "content": "Ah, hayır. Oraya gittiğimi sanmıyorum..."
+    },
+    {
+      "id": 59,
+      "model": "이스마엘",
+      "title": "Boutique du Rouge",
+      "content": "Hım."
+    },
+    {
+      "id": 60,
+      "model": "이스마엘",
+      "title": "Boutique du Rouge",
+      "content": "Söyleyin bakalım, 200 göz küresi bütçeniz için daha... makul bir fiyat gibi geliyor mu?"
+    },
+    {
+      "id": 61,
+      "teller": "Dubois",
+      "title": "Müşteri",
+      "content": "Şey... Evet, aslında! 200 kulağa çok daha ulaşılabilir geliyor!"
+    },
+    {
+      "id": 62,
+      "model": "이스마엘",
+      "title": "Boutique du Rouge",
+      "content": "Bunu duyduğuma sevindim. Ne şanslıyız—ben de tam ufak bir iş için birini tutmayı düşünüyordum."
+    },
+    {
+      "id": 63,
+      "model": "이스마엘",
+      "title": "Boutique du Rouge",
+      "content": "O paltoyu sizin için ayıracağım, o yüzden indirim karşılığında bana yardım etmeye ne dersiniz?"
+    },
+    {
+      "id": 64,
+      "content": "Kemikten yapılmış bir çivinin, bir Noir satış görevlisini delip geçmesini izliyorum."
+    },
+    {
+      "id": 65,
+      "content": "Butik tasarımcısının bedeninden bir eller yığını fışkırıyor; gıcırdayıp sürünerek Noir mağazasının çalışanlarını ağırlığının altına alıp yere mıhlıyor ve ardından paramparça et parçalarını koparıp alıyor."
+    },
+    {
+      "id": 66,
+      "content": "Ben muhafızları—buradaki deyişle \"Two-piece\"leri—girişten uzağa çekerken o da mağazanın içine dalmayı başardı."
+    },
+    {
+      "id": 67,
+      "model": "이스마엘",
+      "title": "Boutique du Rouge",
+      "content": "Ah, bu karanlık ve kasvetli odayı güzelim Rouge rengiyle baştan boyamak için şimdiden çok heyecanlıyım..."
+    },
+    {
+      "id": 68,
+      "model": "이스마엘",
+      "title": "Boutique du Rouge",
+      "content": "... Hıh, eliniz bayağı çabukmuş, değerli müşterimiz."
+    },
+    {
+      "id": 69,
+      "model": "이스마엘",
+      "title": "Boutique du Rouge",
+      "content": "O kargaşanın içinde epey bir göz küresi toplamayı başarmışsınız."
+    },
+    {
+      "id": 70,
+      "teller": "Dubois",
+      "title": "Müşteri",
+      "content": "Fırsatı değerlendirmek lazım, değil mi...?"
+    },
+    {
+      "id": 71,
+      "content": "Belki de Backstreet'lerde el attığım tüm o organ hasatçılığı işe yaramıştır. Tüm o kaosun ortasında Noir'ların düşürdüğü yüklü miktardaki göz küresini kapmakta hiç zorlanmadım."
+    },
+    {
+      "id": 72,
+      "content": "Muhtemelen burada o paltoyu indirimsiz bile alabilecek kadar göz küresi buldum..."
+    },
+    {
+      "id": 73,
+      "teller": "Dubois",
+      "title": "Müşteri",
+      "content": "Ş-şey, umarım bu bana o indirimi yapmanıza engel olmaz!"
+    },
+    {
+      "id": 74,
+      "model": "이스마엘",
+      "title": "Boutique du Rouge",
+      "content": "Sözümde duracağım. İş iştir, bilirsiniz."
+    },
+    {
+      "id": 75,
+      "model": "이스마엘",
+      "title": "Boutique du Rouge",
+      "content": "Ayrıca çok da iyi iş çıkardınız... Sayenizde bu mağazayı yerle bir etmekte hiç zorlanmadım. Şu burnu havada Noir'lar Altın Post'un değerinden zerre kadar anlamıyor."
+    },
+    {
+      "id": 76,
+      "model": "이스마엘",
+      "title": "Boutique du Rouge",
+      "content": "Butiğime dönelim mi? Yeni Ses'imiz bu haberi duyduğuna çok sevinecek."
+    },
+    {
+      "id": 77,
+      "model": "이스마엘",
+      "title": "Boutique du Rouge",
+      "content": "Ve size gelince, değerli müşterimiz... Söz veriyorum, yeni paltonuzu giydiğinizde... bu alışverişten son derece memnun kalacaksınız."
+    }
+  ]
+}

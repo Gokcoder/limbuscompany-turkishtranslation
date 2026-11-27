@@ -1,0 +1,119 @@
+{
+  "dataList": [
+    {
+      "id": "get_10801_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Bana Ishmael deyin, lütfen."
+    },
+    {
+      "id": "lobby_morning_10801_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Evet, bir gün daha başladı. Yelken açalım."
+    },
+    {
+      "id": "lobby_noon_10801_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Günün yarısına geldik. Zamanınızı verimli kullanıyor musunuz?"
+    },
+    {
+      "id": "lobby_night_10801_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Günü toparlama vakti. Kalan işlerimizi bitirip biraz dinlenelim."
+    },
+    {
+      "id": "smalltalk_10801_1",
+      "desc": "Sohbet #1",
+      "dlg": "Sizin bizim tarafımızda olmanızın bir şans olduğunu düşünüyorum. Aklı başında düşünebilen iki kişi, tek kişiden iyidir."
+    },
+    {
+      "id": "smalltalk_10801_2",
+      "desc": "Sohbet #2",
+      "dlg": "Mantıklı ve verimli bir muhakemeye dayandıkları sürece, çoğu emri pek zorlanmadan yerine getirebilirim."
+    },
+    {
+      "id": "smalltalk_10801_3",
+      "desc": "Sohbet #3",
+      "dlg": "Sanırım bu derme çatma Sinner'lar topluluğunu yerli yerinde kullanmak sizin işiniz."
+    },
+    {
+      "id": "smalltalk_10801_4",
+      "desc": "Sohbet #4",
+      "dlg": "Açık olmak gerekirse, size söylediğim sözler görevimizin başarısını garantilemek adına size yardımcı olmayı amaçlıyor. Bunları size karşı bir kırgınlığım olduğu için söylemiyorum."
+    },
+    {
+      "id": "smalltalk_10801_5",
+      "desc": "Sohbet #5",
+      "dlg": "Önceki işimde küçücük bir hata hepimizin güvenliğini tehlikeye atabilirdi. Hassas eğilimlerim o deneyimden geliyor. Ah… Hayır, anlayış göstermenizi istemeye çalışmıyorum."
+    },
+    {
+      "id": "neglect_10801_1",
+      "desc": "Boşta",
+      "dlg": "Yönetici? Of… Ben gidiyorum o zaman."
+    },
+    {
+      "id": "formation_10801_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Elbette, sorun değil."
+    },
+    {
+      "id": "battleentry_10801_1",
+      "desc": "Bölüme Giriş",
+      "dlg": "Verimli oldukları sürece emirlerinize uyacağım."
+    },
+    {
+      "id": "battle_select_10801_1",
+      "desc": "Savaşta Seçildi",
+      "dlg": "Şu an meşgulüm, o yüzden lütfen kısa tutun."
+    },
+    {
+      "id": "battle_endcommand_10801_1",
+      "desc": "Saldırı Başlatılıyor",
+      "dlg": "İyi bir plana benziyor. Hadi gidelim."
+    },
+    {
+      "id": "battle_enemy_break_10801_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Düşman karaya oturdu."
+    },
+    {
+      "id": "battle_break_10801_1",
+      "desc": "Stagger Oldu",
+      "dlg": "Nghk…!"
+    },
+    {
+      "id": "battle_kill_10801_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Dibi boyladılar."
+    },
+    {
+      "id": "battle_allydead_10801_1",
+      "desc": "Müttefik Ölümü",
+      "dlg": "Görünüşe göre yapacak işiniz var, Yönetici."
+    },
+    {
+      "id": "choice_success_p_10801_1",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Her şeye rağmen… bir şekilde hallettim."
+    },
+    {
+      "id": "choice_fail_n_10801_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Bununla başkasının ilgilenmesini sağlamalıydınız. Bunun için beni suçlamayın."
+    },
+    {
+      "id": "battle_clear_10801_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Bu tür şeyleri pek büyütmem."
+    },
+    {
+      "id": "battle_clear_ex_10801_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Hmm… Dürüst olmak gerekirse, oldukça iyi iş çıkardık, değil mi?"
+    },
+    {
+      "id": "battle_defeat_10801_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "…Sözlerimi görmezden gelip doğrudan kargaşanın ortasına dalan kimdi?"
+    }
+  ]
+}

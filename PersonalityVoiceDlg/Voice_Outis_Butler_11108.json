@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_11108_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Çizmelerinizdeki çamuru temizlediğinizden emin oldunuz mu? Açık iznim olmadan bu malikânedeki mobilyalar da dahil tek bir şeye bile dokunmamanızı rica ediyorum."
+    },
+    {
+      "id": "lobby_morning_11108_1",
+      "desc": "Sabah Selamlaması",
+      "dlg": "Malikâneye nefes aldırma vakti geldi. Perdeleri açın. Bırakın uğuldayan fırtına ve solgun güneş ışığı malikânenin ciğerlerine dolsun!"
+    },
+    {
+      "id": "lobby_noon_11108_1",
+      "desc": "Öğle Selamlaması",
+      "dlg": "İliklerinize kadar üşüdüğünüzü hissederseniz şu ocağın başında ısının. Bu malikânede bir nebze olsun sıcaklık hissedebileceğiniz tek yer burasıdır."
+    },
+    {
+      "id": "lobby_night_11108_1",
+      "desc": "Akşam Selamlaması",
+      "dlg": "Fırtına uluyor... Pencereleri açacağım. Ki... Hanımefendimin sesi kulaklarıma daha net ulaşsın."
+    },
+    {
+      "id": "smalltalk_11108_1",
+      "desc": "Sohbet #1",
+      "dlg": "Aradığınız bir şey olursa bana sormaktan çekinmeyin. Bu malikâneyi avucumun içi gibi bilirim; mobilyalardan en ufak mutfak gerecine kadar bu evdeki her eşyanın yerini bilirim."
+    },
+    {
+      "id": "smalltalk_11108_2",
+      "desc": "Sohbet #2",
+      "dlg": "İki buçuk kaşık şurup, sıcaklığı ne yakıcı ne soğuk, tam kıvamında ılık. İncelemenizi bekleyen belgeler masaya yerleştirildi.\n... Kudurmuş kurdun avı yakındır ve hazırlığımız bundan daha eksiksiz olamazdı."
+    },
+    {
+      "id": "smalltalk_11108_3",
+      "desc": "Sohbet #3",
+      "dlg": "Atalarımın hepsi bu malikânenin altında ebedi uykusunda yatıyor. Bu sözleşmenin sonu akıl almaz derecede uzak bir gelecekte olsa da... şartlarının bir gün yerine geleceğini biliyorum."
+    },
+    {
+      "id": "smalltalk_11108_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Bazen bu dinmek bilmeyen, yeraltından gelen susuzluğu hissederim... Ama dayanıyorum, zira bu ıstırabın mükâfatlandırılacağı günü bekliyorum. O sulardan tek bir yudum kurumuş boğazıma değdiğinde... ah, ne büyük bir vecd olacak..."
+    },
+    {
+      "id": "smalltalk_11108_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Bu malikânenin üzerine kurulu olduğu toprakla sözleşmemiz var. Sözleşme yerine getirilene kadar ne uğuldayan bir fırtına, ne yıldırım, ne de o lanetli kurt yolumuza çıkabilir."
+    },
+    {
+      "id": "neglect_11108_1",
+      "desc": "Bekleme",
+      "dlg": "Bu malikâneye adım attığınız an varlığınızı fark etti. Nerede olursanız olun Hanımefendi'den saklanamazsınız."
+    },
+    {
+      "id": "gacksung_11108_1",
+      "desc": "Uptie",
+      "dlg": "Ah, malikânenin Hanımefendisi'nden bir lütuf. Sunduğunu büyük bir minnetle kabul ediyorum."
+    },
+    {
+      "id": "formation_11108_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Davetsiz misafirleri karşılama vakti."
+    },
+    {
+      "id": "battleentry_11108_1",
+      "desc": "Sahne Girişi",
+      "dlg": "Bir sonraki öğle yemeğinden önce dönmüş olurum."
+    },
+    {
+      "id": "battle_select_11108_1",
+      "desc": "Savaşta İncelenme",
+      "dlg": "Hoşunuza gitmeyen bir şey mi var?"
+    },
+    {
+      "id": "battle_endcommand_11108_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Eğer birisi bu topraklara, Hanımefendi'ye el uzatmaya cüret ederse..."
+    },
+    {
+      "id": "battle_enemy_break_11108_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Hemen burayı terk et yoksa bedelini ödersin, davetsiz misafir."
+    },
+    {
+      "id": "battle_break_11108_1",
+      "desc": "Stagger Durumu",
+      "dlg": "Ah, duyuyorum. Yeraltı sularının çağlayışını... beni çağırıyor..."
+    },
+    {
+      "id": "battle_kill_11108_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Davetsiz olan her şey mülkten uzaklaştırılmalıdır."
+    },
+    {
+      "id": "battle_dead_11108_1",
+      "desc": "Ölüm",
+      "dlg": "Hayır, olamaz... o sulardan içmeden olmaz..."
+    },
+    {
+      "id": "choice_success_p_11108_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Emrettiğiniz üzere yerine getirdim."
+    },
+    {
+      "id": "choice_fail_n_11108_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Bu benim hatamdı. En derin özürlerimi sunarım... Hanımefendi."
+    },
+    {
+      "id": "battle_clear_11108_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Şimdi Wuthering Heights'a dönelim. Elimizde halledilecek pek çok iş var."
+    },
+    {
+      "id": "battle_clear_ex_11108_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Ah, bana tanıklık ettiniz, Hanımefendim. Övgüleriniz için teşekkür ederim; davetsiz misafirlerin her birinin icabına bakıldı."
+    },
+    {
+      "id": "battle_defeat_11108_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "En derin özürlerimi sunarım, Hanımefendi. Yeterince... hazırlıklı değildik."
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_11209_1",
+      "desc": "Identity Edinme",
+      "dlg": "Sen de o şerefsizin avına katılmak için mi buradasın? Yoksa sadece... bu ıssızlığı seyretmeye mi geldin?"
+    },
+    {
+      "id": "lobby_morning_11209_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Şu pencereyi kapatır mısın? En ufak bir esintide öksürük nöbetlerine tutulan bir bedende doğmak gibi bir talihsizliğim var."
+    },
+    {
+      "id": "lobby_noon_11209_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Burada olduğun sürece yakında güneş görmeyi bekleme. Kapalı gökyüzünün ardında sonsuza dek saklanıyor. Tıpkı huzur kavramının bize uzak olduğu kadar."
+    },
+    {
+      "id": "lobby_night_11209_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Uğuldayan fırtına, zaten sığ olan uykumdan uyandırıyor beni. Belki de kâbuslarım, pencereme tekrar vurmak için unutulmuşluktan geri dönmüştür."
+    },
+    {
+      "id": "smalltalk_11209_1",
+      "desc": "Sohbet #1",
+      "dlg": "Ah, sensin. Zaman zaman... pek de hoş olmayan bir misafir uğrar yanıma. Başka çarem olmadığı için onunla bir ittifak kurmuş olsam da... beni her an sırtımdan bıçaklamaya hazır olduğunu biliyorum."
+    },
+    {
+      "id": "smalltalk_11209_2",
+      "desc": "Sohbet #2",
+      "dlg": "Daha keskin bir kılıç, daha keskin bir zihin mi getirirmiş? Tamamen saçmalık. Benim kılıcım her şeyden keskindir... çünkü ona iyi para ödedim. Ama... her gece... her uyandığımda, tüm bunların korkunç bir kâbustan ibaret olup olmadığını merak ederek... sonsuz bir şüphe dünyasına hapsoluyorum."
+    },
+    {
+      "id": "smalltalk_11209_3",
+      "desc": "Sohbet #3",
+      "dlg": "O malikâneyi kendi gözlerinle gördün mü? Yalnızca uğuldayan rüzgârların ve şimşeklerin uğradığı o ıssız yeri. Umutsuzluktan başka hiçbir şey uyandırmıyor... ki ironik bir şekilde beni ayakta tutan da bu."
+    },
+    {
+      "id": "smalltalk_11209_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Bazen isimsiz bir mezar taşı gördüğümde... kalbim patlayacakmış gibi çarpmaya başlıyor. Peki... bunun nedenini biliyor musun?"
+    },
+    {
+      "id": "smalltalk_11209_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "O şerefsiz bilerek sadece tek kolumu kesti. Kaçmadım; gitmeme izin verdi. Çocukken oynayamadığımız saklambaç oyununu şimdi oynamamız gerektiğini söylüyor. Sonunda kimin kimi avlayacağını göreceğiz."
+    },
+    {
+      "id": "neglect_11209_1",
+      "desc": "Boşta",
+      "dlg": "Endişelenme. Unutulmaya alışığım."
+    },
+    {
+      "id": "gacksung_11209_1",
+      "desc": "Uptie Yaparken",
+      "dlg": "Evet... kılıcımın ağzını bileme vaktim geldi."
+    },
+    {
+      "id": "formation_11209_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Avımızı bulduk mu?"
+    },
+    {
+      "id": "battleentry_11209_1",
+      "desc": "Aşama Girişi",
+      "dlg": "Şimdi ağıt yakma zamanı."
+    },
+    {
+      "id": "battle_select_11209_1",
+      "desc": "Savaşta Seçildiğinde",
+      "dlg": "Bana söyleyecek bir şeyin mi var?"
+    },
+    {
+      "id": "battle_endcommand_11209_1",
+      "desc": "Saldırı Başlatma",
+      "dlg": "Bu kılıcı sana adıyorum."
+    },
+    {
+      "id": "battle_enemy_break_11209_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Umarım bu savaşta onur bulmayı beklemiyordun."
+    },
+    {
+      "id": "battle_break_11209_1",
+      "desc": "Stagger Durumu",
+      "dlg": "Eğer burada düşersem... benimle... çok acımasızca alay eder."
+    },
+    {
+      "id": "battle_kill_11209_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Hayati noktalarından yalnızca birine vurdum..."
+    },
+    {
+      "id": "battle_dead_11209_1",
+      "desc": "Ölüm",
+      "dlg": "Ah, sis dağılıyor... Rüyalarımda görmeyi çok arzuladığım o kişinin yüzünü nihayet görebiliyorum..."
+    },
+    {
+      "id": "choice_success_p_11209_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Yolumun üzerinde biçip geçtiklerimle kıyaslandığında, bu... kolaydı."
+    },
+    {
+      "id": "choice_fail_n_11209_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Gözümden kaçtı."
+    },
+    {
+      "id": "battle_clear_11209_1",
+      "desc": "Zafer Narası",
+      "dlg": "Nihai savaş hâlâ önümüzde duruyor. Kutlama yapacak vaktimiz pek yok."
+    },
+    {
+      "id": "battle_clear_ex_11209_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Bırakın bu kılıç, onun kara kalbine giden yolu bulsun."
+    },
+    {
+      "id": "battle_defeat_11209_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Sadece doğru zaman değildi."
+    }
+  ]
+}

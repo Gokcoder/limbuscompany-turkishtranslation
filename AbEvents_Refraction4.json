@@ -1,0 +1,43 @@
+{
+  "dataList": [
+    {
+      "id": 860801,
+      "title": "Rüya Gören Elektrikli Koyun",
+      "prevDesc": "",
+      "eventDesc": "Yere saçılmış her kablonun ucunda bir fiş var.\n\nBelki de koyun bunun ne anlama geldiğini biliyordur.\n\nKederli bir feryat koparıyor.\n\nSinner'lar koyuna yaklaştıkça çığlıkları daha da büyüyor, daha da çaresizleşiyor.\n\nKoyun çılgınca debelenmeye başlıyor.\n\nDirenci giderek artacak.",
+      "behaveDesc": "Koyunu kim zapt etmeye çalışacak?",
+      "successDesc": [
+        "[{0}] bir kabloyu kaldırıp koyuna bağlıyor.\n\nKısa bir anlığına görüşünü şiddetli kıvılcım sağanakları kaplıyor.\n\nKoyun bir süre korkunç bir şekilde haykırdıktan sonra gözlerini yumup sessizliğe gömülüyor.\n\n[{0}] sessiz koyuna bakıyor. Sanki bir rüyadaymış gibi sessiz.\n\n[{0}], bedeni yıldırımla dağlanmış halde savaşa geri dönüyor."
+      ],
+      "failureDesc": [
+        "Tam [{0}] kabloyu koyuna bağlamak üzereyken,\n\nKoyun uzun bacaklarıyla ona sert bir tekme savuruyor.\n\nYerde birkaç adım yuvarlanan Sinner, yarı yarıya takılmış kabloya bir an boş boş bakakalıyor...\n\nDerken mor, çığlık atan bir yıldırım doğrudan üzerine iniyor."
+      ]
+    },
+    {
+      "id": 860501,
+      "title": "Belli Bir Günün Portresi",
+      "prevDesc": "",
+      "eventDesc": "'Ben bu malikanenin bir uşağıyım.'\n\n'Ne var ki yüzlerinizi tanımıyorum.'\n\n'Tetikte olmaktan kendimi alamıyorum; belki de bu malikaneyi yeniden kedere boğmak istiyorsunuzdur.'\n\n'Aksini iddia ediyorsanız, o halde sormama izin verin. Bu portrelerden hangisi efendime ait?'",
+      "behaveDesc": "Kim cevap verecek?",
+      "successDesc": [
+        "[{0}] kendinden emin bir şekilde öne çıkıp parmağıyla portrelerden birini işaret ediyor.\n\nCanavar bir an hareketsiz durduktan sonra onaylarcasına yanıt veriyor.\n\n'Efendimi tanıyorsunuz.'\n\n'Hâlâ bir davetsiz misafir olsanız da sizde bir keder elçisi görmüyorum.'\n\nHâlâ elinde bir portre tutan canavar, biraz daha az düşmanca görünüyor."
+      ],
+      "failureDesc": [
+        "[{0}] kendinden emin bir şekilde öne çıkıp parmağıyla portrelerden birini işaret ediyor.\n\nCanavar bir an hareketsiz duruyor, ardından aniden haykırıyor.\n\n'Efendimin çehresini bile tanımıyorsunuz...'\n\n'Hakikaten de öyle. Buraya bir kez daha keder getirmeye çalışan bir davetsiz misafirden başka bir şey değilsiniz.'\n\n'Bilmediğiniz bir şeyi biliyormuş gibi yapmaya nasıl cüret edersiniz. Bu hadsizlik öyle kolay bağışlanmayacak.'\n\n[{0}], odadaki her bir portrenin yakıcı bakışlarının aniden üzerine odaklandığını hissediyor.\n\nHer biri... kin besliyor."
+      ]
+    },
+    {
+      "id": 862903,
+      "title": "Bağlar İçindeki Kral",
+      "prevDesc": "",
+      "eventDesc": "Maskeyi bir kez daha takmak, kalbinde yavaş yavaş kaynayan yakıcı duyguları uyandırıyor.\n\nKızışan savaşın sisleri arasından keder yükseliyor; yoğun ağırlığı duygularının derinliklerine, en derinine işliyor.",
+      "behaveDesc": "Bu kedere direnilebilir mi?",
+      "successDesc": [
+        "Kederli baskı yavaşça diniyor.\n\nZiyafet henüz bitmekten çok uzak.\n\nSinner'lar birer birer ayağa kalkıp kasveti üzerlerinden atıyor; kalplerindeki boşluk kararlılıkla doluyor."
+      ],
+      "failureDesc": [
+        "Keder tufanı Sinner'ları yerden kesip çok daha derin bir uçuruma sürüklüyor.\n\nYine de ziyafet hâlâ devam ediyor.\n\nSinner'lar kederlerini bastırıp öne adım atıyor."
+      ]
+    }
+  ]
+}

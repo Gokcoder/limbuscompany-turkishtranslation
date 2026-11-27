@@ -1,0 +1,132 @@
+{
+  "dataList": [
+    {
+      "id": "announcer_cheer_52_1",
+      "dlg": "- *püf* Bir kadeh kap, Lucio.\n- ... Ben de mi içeyim, Ustam?\n- Şu utanç verici ezikleri izlerken bir de üstüne acınası bir bok çuvalı gibi tek başıma mı içmemi bekliyorsun?!\n- En derin özürlerimi sunarım, Ustam. Elbette hayır. Hemen dönerim."
+    },
+    {
+      "id": "announcer_cheer_52_2",
+      "dlg": "- Bu savaşı izlemek kesinlikle ufuk açıcıydı.\n- Ufuk açıcı mı...? Lan sen kör müsün? Bu acemi bozuntularından öğreneceğin <i>tek bir bok</i> bile yok, Lucio. En azından sana dediğim gibi talimatlarıma bağlı kalsaydın olmazdı.\n- ... Özür dilerim, Ustam."
+    },
+    {
+      "id": "announcer_specialcheer_52_1",
+      "dlg": "*hıh* Ne beceriksiz sürüsü ama. Birliğiniz benim komutam altında olsaydı, şu rezil performans yüzünden hepinizi kurşuna dizdirirdim! Anlaşıldı mı?!"
+    },
+    {
+      "id": "announcer_specialcheer_52_2",
+      "dlg": "- Yaraları oldukça ağır görünüyor, Ustam.\n- Söyle de sızlanmayı kessinler. Altı üstü bir sıyrık; kendi hallerine bırak, turp gibi olurlar."
+    },
+    {
+      "id": "announcer_enemy_break_52_1",
+      "dlg": "*of* Cidden mi? Öldürücü darbeyi bile kendin indiremiyor musun? Yokluğumda Soldato'ların kalitesi iyice yerlerde sürünmeye başlamış, ha?"
+    },
+    {
+      "id": "announcer_ally_break_52_1",
+      "dlg": "... Duruşun bozuldu."
+    },
+    {
+      "id": "announcer_killenemy_52_1",
+      "dlg": "Kolunu dümdüz geçir. Dümdüz dedim, kahretsin! Ha, işte böyle. Gördün mü? Zor bir şey yok; sadece sana öğrettiğimin <i>birebir aynısını</i> yapman yeterli."
+    },
+    {
+      "id": "announcer_ally_dead_52_1",
+      "dlg": "Acınası zavallı."
+    },
+    {
+      "id": "announcer_enemy_adv_52_1",
+      "dlg": "- Savaş'ın tadına bakmamış bir sürü acemi daha... İyi dinleyin. Bu, Savaş sırasında gördüğüm saçmalıkların yanında <i>hiçbir şey</i>, anladınız mı? Kendinize gelin; büyük bir iş başarıp nam salmak için şansınız bu!\n- Kabul etmek gerekir ki dezavantajlı durumdasınız, ancak onları teker teker halletmeye odaklanmaya çalışın."
+    },
+    {
+      "id": "announcer_ally_adv_52_1",
+      "dlg": "- *püf* Bu bok gibi sıkıcı. *hık* Gerisini sen hallet, Lucio. İşleri bitince beni uyandırırsın.\n- ... Emredersiniz, Ustam."
+    },
+    {
+      "id": "announcer_ally_advex_52_1",
+      "dlg": "- Savaşın gidişatını tersine çevirmeyi başardılar, Ustam.\n- Haha... Sizin gibi beceriksizlerin tamamen işe yaramaz olmadığını biliyordum... Hizaya girmeniz için her seferinde kıçınızı tekmelemem mi gerekiyor?"
+    },
+    {
+      "id": "announcer_danger_52_1",
+      "dlg": "- Tsk, şimdiden bitmiş mi?\n- İzin verin kadehinizi tazeleyeyim, Ustam.\n- Boş ver. Zaten hepsi boku yedi."
+    },
+    {
+      "id": "announcer_enemy_specialskill_52_1",
+      "dlg": "- Gördün mü? Böyle bir bela çıkaracaksan, bunu yüzünden belli etmesen iyi olur. Düşmanlarının durumu çakmasını istemezsin.\n- Bu dersi kulağıma küpe edeceğim, Ustam."
+    },
+    {
+      "id": "announcer_enemy_specialgimmick_52_1",
+      "dlg": "Haha, bakalım bu sefer ne tür bir boktan numara göreceğiz."
+    },
+    {
+      "id": "announcer_advatk_physical_52_1",
+      "dlg": "Takdire şayan bir isabet."
+    },
+    {
+      "id": "announcer_disadvatk_physical_52_1",
+      "dlg": "Bunlar harbiden yavaş mı ne?"
+    },
+    {
+      "id": "announcer_advatk_attr_52_1",
+      "dlg": "Ha! Zekice."
+    },
+    {
+      "id": "announcer_disadvatk_attr_52_1",
+      "dlg": "- Beyinsiz herifler.\n- Avın zayıf noktalarını yeniden tespit etmeye çalışın."
+    },
+    {
+      "id": "announcer_enemy_specialbuff_52_1",
+      "dlg": "Demek haşere sonunda kabuğundan çıkıyor, öyle mi?"
+    },
+    {
+      "id": "announcer_enemy_specialdebuff_52_1",
+      "dlg": "Şu böceklerin üstlerine sıvadığı pisliğe bak."
+    },
+    {
+      "id": "announcer_ally_specialbuff_52_1",
+      "dlg": "Şimdiki çocuklar iyice yumuşamış... Kendilerine zerre saygıları kalmamış. Şunlara baksana, kendi emekleriyle kazanmak için hiçbir hevesleri olmadan bütün gün böyle bedavadan yardım bekliyorlar."
+    },
+    {
+      "id": "announcer_ally_specialdebuff_52_1",
+      "dlg": "- *hık* Cehennemin dibinde neye bulanmış bunlar böyle? İğrenç herifler.\n- Bu durum hareketlerini kısıtlayacaktır."
+    },
+    {
+      "id": "announcer_enemy_destroy_52_1",
+      "dlg": "Parça parçalandı."
+    },
+    {
+      "id": "announcer_enemy_destroy_52_2",
+      "dlg": "Aynen öyle. Avı parçalarken önce kollarından ve bacaklarından başla, yoksa haddini unutup sürünerek kaçmaya çalışır."
+    },
+    {
+      "id": "announcer_round_takebigdmg_52_1",
+      "dlg": "Bok edersen, iki metre toprağın altına gömülürsün."
+    },
+    {
+      "id": "announcer_round_takebigdmg_52_2",
+      "dlg": "- Konumum bu acemi şovunu oturup izlememi bekleyecek kadar düştü mü yani? Hahaha... Sikerim böyle işi.\n- Bu utanç verici performansın sergilenmesi bile ustamın onuruna bir hakarettir."
+    },
+    {
+      "id": "announcer_round_givebigdmg_52_1",
+      "dlg": "- ...!\n- Ne diye nefesin kesildi? Hangi yöne ateş etsen şu kadarcık işi becerebilen rastgele bir melez ite denk gelirsin zaten."
+    },
+    {
+      "id": "announcer_round_givebigdmg_52_2",
+      "dlg": "- *püf* Yoshihide bu boku 14 yaşında bir kolu arkadan bağlıyken bile yapabiliyordu. <i>On dört</i> yaşında, duyuyor musun? Tsk. Malum bir Textbook bozuntusu için aynısını söyleyemem tabii. Aptal.\n- En derin özürlerimi sunarım, Ustam. Onu en ince ayrıntısına kadar taklit etmek için elimden gelenin en iyisini—\n- Kapa çeneni. Bunun hakkında çene çalmak için en az 10 yıl erken davranıyorsun."
+    },
+    {
+      "id": "announcer_multikillenemy_52_1",
+      "dlg": "... Evet, tıpkı eskiden hareket ettiğim gibi... Her bir ruhun günü kurtarması için Famiglia Bognatelli'den Valencina'ya yalvarmadan edemediği zamanlardaki gibi... *püf*"
+    },
+    {
+      "id": "announcer_battle_win_52_1",
+      "dlg": "- ... İyi savaştınız.\n- Av sona erdi. Ben önden gidiyorum; işiniz bitince kendi başınıza siktirip gidersiniz."
+    },
+    {
+      "id": "announcer_battle_defeat_52_1",
+      "dlg": "- Yenilgide bile bu deneyim, gelişim için bir besin kaynağı olacaktır.\n- *püf* Besinmiş, kıçımın kenarı. Daha çok kokuşmuş bir bok çuvalı gübreye benziyor."
+    },
+    {
+      "id": "announcer_equip_52_1",
+      "dlg": "- Ustam, Consigliere'nin talep ettiği görevi üstlenme vakti geldi.\n- Milyon yıl sonra ortaya çıkıp başımıza bu değersiz angaryayı mı yıkıyor? Çekilmez herif. Tsk, Lucio! Her zamankinden.\n- ... Buzlu Old Parr. Hemen getiriyorum, Ustam."
+    }
+  ]
+}

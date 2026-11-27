@@ -1,0 +1,43 @@
+{
+  "dataList": [
+    {
+      "id": 97112101,
+      "title": "Örnek Fixer",
+      "prevDesc": "",
+      "eventDesc": "\"Hey, hey. Şuradaki kısma bak.\"\n\"3. Madde: Yakanı kaldırmak rakibinin üzerinde göz korkutucu bir etki bırakacaktır.\"\n\nÜzerine bol gelen paltolu Fixer, dergideki röportajdan bir satırı parmak ucuyla takip ederek açıkladı.\n\n\"Ben de buradaki tavsiyeye uydum... işte tam böyle.\"\n\n\"Nasıl olmuş? Gözünüz korktu mu?\"\n\n... Nereden başlasak ki? Daha da önemlisi, ona bunu kim söyleyecek?",
+      "behaveDesc": "Ona kim söyleyecek?",
+      "successDesc": [
+        "\"Şey, ama burada şöyle yazıyor...\"\n\n{0}, röportajdaki başka bir cümleyi işaret etti.\n\n\"Tüm mükemmel Fixer'ların uyması gereken iki kural:\"\n\n\"Birincisi, taklitçi olma.\"\n\n\"İkincisi, ne olursa olsun ilk kurala uy.\"\n\n\".......\"\n\n\"... Bak, mesele tamamen özgün olmakta, anlıyor musun?\"\n\n\"Sanırım haklısın... Ben onun <i>gibi</i> olmak istiyorum, gerçekten aynı kişi olmak değil...\"\n\nÜzerine bol gelen paltolu Fixer, bir anlığına bu iki kuralı ciddiyetle düşündü, ardından o büyük paltosunun kollarını sıvadı.\n\n\"Teşekkürler. Görünüşe göre başından beri gerçekten önemli olanı ihmal ediyormuşum.\"\n\nİki Fixer, omuzlarından büyük bir yük kalkmışçasına gülümseyerek uzaklaştı.\n\n\"Dur, dergiyi unutt—\"\n\nSayfalarca altı çizili ve fosforlu kalemle işaretlenmiş cümlelerle dolu dergi iyice yıpranmıştı; ancak görünüşe göre genç Fixer'ın artık ona hiç ihtiyacı kalmamıştı."
+      ],
+      "failureDesc": [
+        "{0} fotoğrafa uzun uzun baktı, sonra söze başladı.\n\n\"İlk olarak, yakanı biraz daha kaldır...\"\n\n\"Böyle mi?\"\n\n\"Iıh, pek havasını göremedim. Belki şu kolları sıvamayı denersin.\"\n\n\"Buradaki sorunun bu olduğundan emin misin? Bak, silahı sağ elinde tutuyor.\"\n\n\"Ama ben solağım.\"\n\n\"Hm! O hâlde cüretle derim ki bu, iki elini de maharetle kullanma sanatında becerini geliştirmek için fevkalade bir fırsattır!\"\n\nGenç Fixer ve Sinner'lar ne yapacaklarını düşünmek için hep birlikte kafa yordu, ancak meseleyi hangi açıdan ele alırsak alalım tartışma dönüp dolaşıp başa sarıyor gibiydi.\n\n\"Yani... Yardım etmeye çalışmanızı takdir ediyorum, gerçekten ediyorum ama... bu pek işe yaramıyor arkadaşlar. Kendi başıma çözmeye çalışacağım. Çabanız için teşekkürler.\"\n\n\"İnatçı herifin teki, değil mi? ... Ah, kusura bakmayın. Vaktinizi boşuna harcadım.\"\n\n... Üzerine bol gelen paltolu Fixer, yol boyunca yüzünü o dergiye gömerek uzaklaştı."
+      ]
+    },
+    {
+      "id": 97112201,
+      "title": "Dawn Office",
+      "prevDesc": "",
+      "eventDesc": "Bu adamın ofisine hiçbir açıklama yapmadan daldıktan sonra oturup çay fincanlarından yudumlamak içimize sinmezdi.\nÜstelik bir düzine kadar kişiydik ve demlik bu kadar çok misafire yetecek kadar çay alacak büyüklükte değildi.\nKendi ssanghwa-cha'mızı demlemeyi çekinerek teklif ettik.\n\n\"Kendiniz mi demlemek istiyorsunuz...?\"\n\nGözlüklü Fixer bir bize bir demliğe baktı, ardından...\n\n\"Kendim yapmaktan çekinmem ama... olur. Bir deneyin bakalım.\"\n\n... kenara çekilip eliyle bize demliği işaret etti.",
+      "behaveDesc": "Bir fincan ssanghwa-cha demlemeyi kim deneyecek?",
+      "successDesc": [
+        "Malzemeleri genç Fixer'ın bize anlattığı sırayla ekledik.\nSu fokur fokur kaynamaya başlayınca altını kıstık ve malzemelerin ağır ağır demlenmesini bekledik.\nAnlık çay eğitmenimiz araya girecekmiş gibi birkaç kez ağzını açsa da sonunda sessizce izlemekle yetindi.\n\nSsanghwa-cha hazır olunca onu bir fincana döktük ve üzerine dikkatlice parlak sarı bir yumurta sarısı yerleştirdik.\n\n\"Ooo... Doğrusu tam olması gerektiği gibi görünüyor.\"\n\nBu kısa iltifatın ardından yaşlı adam ssanghwa-cha'mızdan bir yudum aldı... ve dudaklarında müşfik bir gülümsemeyle başını salladı.\n\n\"Bunun hayatınızda demlediğiniz ilk çay olduğuna emin misiniz? Haha.\"\n\nBelki de ışığın bir oyunuydu ama gözlüklü Fixer'ın yüzünde hafif bir hoşnutsuzluk ifadesi gördüğümü sandım.\n\n\"... Yanınıza kalan malzemelerimizden biraz almaz mısınız? Karışım oranının yazılı olduğu bir not da vereyim, evde de yapmayı deneyin.\"\n\nBize özenle paketlenmiş bir çanta uzattı; içinde ustalıkla hazırlanmış malzemeler ile karışım oranından ısı kontrolüne, fincana dökülmesine kadar demleme sürecinin her adımını anlatan ayrıntılı talimatlar vardı."
+      ],
+      "failureDesc": [
+        "Gözümüzü yalnızca birkaç saniyeliğine ayırmıştık ama demlikten genzi yakan bir yanık kokusunun yükselmesi için o birkaç saniye yetmişti bile.\n\n\"Ah, altını kısmanız gerek!\"\n\nAteşi kısmak için telaşla atılmamıza rağmen ofis çoktan rahatsız edici bir yanık kokusuyla dolmuştu.\n\n\"Öğh, şu ssanghwa kokusundan bıktım artık— Ne oluyor be? Bir şey mi yandı?\"\n\nSırtında büyük bir sandık taşıyan bir Fixer ofise girdi ve kokuyu çıkarmak için pencereleri açtı.\n\n\"Ha ha ha. Daha fazla zorlamayıp da sizi misafirimiz olarak ağırlamamıza izin verseniz nasıl olur?\"\n\nYaşlı adam, ofisinde çıkardığımız karmaşaya hiç aldırmıyormuş gibi oturmamızı işaret etti.\n... Gerçekten aldırmıyor muydu, orasını asla bilemeyeceğiz tabii...\n\nKısa bir süre sonra önümüze taze birer fincan çay konuldu. Çayı yaşlı adamın kendisi demlemişti."
+      ]
+    },
+    {
+      "id": 97112301,
+      "title": "Umutsuzluk Şövalyesi",
+      "prevDesc": "",
+      "eventDesc": "Şövalye elini uzatıyor. Dokunuşunun serinliğinin altında, katlanılamayacak kadar büyük bir keder dalgası yükseliyor.",
+      "behaveDesc": "Şövalyenin lütfunu hangi Sinner almalı?",
+      "successDesc": [
+        "Bir keder dalgası yavaşça {0} üzerine çöküyor.\nŞövalyenin elinin değdiği yerde derin bir ürperti kalıyor.\nBunun onda gurur mu yoksa umutsuzluk mu bırakacağını ise zaman gösterecek."
+      ],
+      "failureDesc": [
+        "\"Keşke... geriye hiçbir şey kalmasaydı...\"\nKeskin bir soğuk {0}'ın teninde usulca yayılıyor.\nÇok geçmeden karanlık bir kedere dönüşüp kalbini sarıyor."
+      ]
+    }
+  ]
+}

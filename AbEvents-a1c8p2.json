@@ -1,0 +1,88 @@
+{
+  "dataList": [
+    {
+      "id": 1080101,
+      "title": "막힌_길_장치_조작",
+      "eventDesc": "",
+      "behaveDesc": "Kadranla kim etkileşime geçecek?",
+      "successDesc": [
+        "{0} kadranla biraz uğraştıktan sonra, taşın taşa sürtünmesini andıran gürültülü bir sesle cihaz çalışmaya başlıyor.\n\n'Yetki onaylandı. Giriş yetki kartı yazdırılıyor...'\n\nMakineden bir giriş kartı dışarı kaydı.\nBu bizim için yeni bir yol açacaktır... muhtemelen."
+      ],
+      "failureDesc": [
+        "{0} kadranla uzunca bir süre uğraşıyor ama hiçbir şey olmuyor.\n\nGeri dönmeye karar veriyoruz; görünüşe göre bizim için burası bir çıkmaz sokak."
+      ]
+    },
+    {
+      "id": 1080601,
+      "title": "낭떠러지_도전",
+      "eventDesc": "İkinci olabilmek için bulabildiğimiz her bir sikkeye ihtiyacımız var.\nTehlikeli görünüyor ama... bu riski göze almak zorundayız.",
+      "behaveDesc": "Aşağı inip sağ salim geri dönmesi konusunda kime güvenebiliriz?",
+      "successDesc": [
+        "{0} diğer klanların yanından koşarak geçiyor ve hızla aşağı inmeye başlıyor.\n\n'Pekâlâ, görünüşe göre herkes öne atılıyor!'\n'Bakalım yarışmacılardan hangisi sikkeleri kapmayı başaracak!'\n\nKaranlığın içinden gürültülü sesler yankılanıyor.\nArdından büyük bir şey çöküyor; yalnızca yarışmacıların çığlıklarını duyabiliyoruz.\n\nAşağıda... bir şeyler ters mi gitti?\nTam endişelenmeye başlamışken {0} çukurdan tek başına sürünerek çıkıyor.\nDiğer adaylar başaramamış.\nÇukurdan toplanan sikkeleri alıp yolumuza devam ediyoruz."
+      ],
+      "failureDesc": [
+        "{0} diğer klanların yanından koşarak geçiyor ve hızla aşağı inmeye başlıyor.\n\n'Pekâlâ, görünüşe göre herkes öne atılıyor!'\n'Bakalım yarışmacılardan hangisi sikkeleri kapmayı başaracak!'\n\nKaranlığın içinden gürültülü sesler yankılanıyor.\nArdından büyük bir şey çöküyor; yalnızca yarışmacıların çığlıklarını duyabiliyoruz.\n\nAşağıda... bir şeyler ters mi gitti?\nTam endişelenmeye başlamışken bir aday çukurdan tek başına sürünerek çıkıyor.\n{0} geri dönmedi...\nKalıntılarını bulup saati geri çevirmemiz gerekiyor...\n... Bu yüzden cesedini aramak için aceleyle çukurdan aşağı iniyoruz."
+      ]
+    },
+    {
+      "id": 1080701,
+      "title": "죄인_벌주기_1차",
+      "eventDesc": "Ne pahasına olursa olsun toplayabildiğimiz kadar çok sikke toplamalıyız.\nMahkûm için üzülüyorum ama...\n... Yine de Sinner'lardan onu cezalandırmalarını istiyorum.",
+      "behaveDesc": "Mahkûmu kim cezalandıracak?",
+      "successDesc": [
+        "{0} silahını tüm gücüyle savuruyor.\nBazı Sinner'lar, mahkûmun acı dolu hıçkırıklarını duymamak için elleriyle kulaklarını kapatıyor.\n\n'Harika iş!'\n'İşte ben buna layıkıyla verilmiş bir ceza derim. Alın size fazladan bir sikke!'\n\nSikkeyi yerden alıyoruz ama...\n{0} bundan pek memnun görünmüyor.\n\n'Suç işlemiş bir günahkâr olabilir lakin bu... adalet değildir.'\n'... Evet. Bu hiç de iyi hissettirmiyor.'"
+      ],
+      "failureDesc": [
+        "{0} silahını savuruyor ama vuruşuna pek güç katamıyor.\nMahkûmu cezalandırmaya devam etmek istemeyen {0}, silahını indiriyor. Ödül olarak küçük bir deste sikke alıyoruz.\n\nÖdülü kabul ettik ama...\n{0} bundan pek memnun görünmüyor.\n\n'Suç işlemiş bir günahkâr olabilir lakin bu... adalet değildir.'\n'... Evet. Bu hiç de iyi hissettirmiyor.'"
+      ]
+    },
+    {
+      "id": 1080702,
+      "title": "죄인_벌주기_2차",
+      "eventDesc": "'Oho, ama burada durmuyoruz!'\n'Bu mahkûm çok ama çok ağır bir suç işledi! Daha fazla cezayı hak ediyor, daha fazlasını!'\n'Hazır mısınız?!'",
+      "behaveDesc": "Mahkûmu kim cezalandıracak?",
+      "successDesc": [
+        "{0} silahını tüm gücüyle savuruyor.\nBazı Sinner'lar, mahkûmun acı dolu hıçkırıklarını duymamak için elleriyle kulaklarını kapatıyor.\n\n'Harika iş!'\n'İşte ben buna layıkıyla verilmiş bir ceza derim. Alın size fazladan bir sikke!'\n\nSikkeyi yerden alıyoruz ama...\n{0} bundan pek memnun görünmüyor.\n\n'Durun... durun artık, yalvarırım. Bu odada bir an bile daha fazla kalmak istemem.'\n'Yukarıdan bizi izleyen o şerefsizler... Eğer bir gün karşıma çıkarlarsa onları öldüresiye döveceğim.'\n\nMahkûm yere yığılıyor. Artık kıpırdamıyor.\n... Yolumuza devam edelim."
+      ],
+      "failureDesc": [
+        "{0} silahını savuruyor ama vuruşuna pek güç katamıyor.\nMahkûmu cezalandırmaya devam etmek istemeyen {0}, silahını indiriyor. Ödül olarak küçük bir deste sikke alıyoruz.\n\nSikkeyi yerden alıyoruz ama...\n{0} bundan pek memnun görünmüyor.\n\n'Durun... durun artık, yalvarırım. Bu odada bir an bile daha fazla kalmak istemem.'\n'Yukarıdan bizi izleyen o şerefsizler... Eğer bir gün karşıma çıkarlarsa onları öldüresiye döveceğim.'\n\nMahkûm yere yığılıyor. Artık kıpırdamıyor.\n... Yolumuza devam edelim."
+      ]
+    },
+    {
+      "id": 1080801,
+      "title": "항아리_보기",
+      "eventDesc": "İçinde ne olduğunu incelemek için küpe dikkatlice yaklaşıyoruz...\nAğzından güçlü, uğursuz bir enerji sızıyor.\nYaklaştıkça, küpün derinliklerinden sürüne sürüne yükselen o tekinsiz uğultu daha da şiddetleniyor.",
+      "behaveDesc": "Küpün içine kim bakacak?",
+      "successDesc": [
+        "{0} küpün içine bakıyor.\n\n‘…!’\n‘…….’\n‘…?’\n\n{0} anlaşılmaz şeyler gevelemeye başlıyor.\nSanırım küpün içinde bir insan yok, bu iyi bir şey ama...\n... her neyse, ona çok uzun süre bakmanın tehlikeli olduğu açık.\n\nBiraz çabayla {0} ile küpün arasına girip onu oradan uzaklaştırmayı başarıyoruz.\nElinde eski, yıpranmış bir parşömen tutuyor.\nGelecek savaşlarda işimize yarayabilir, bu yüzden onu yanımıza almaya karar veriyorum."
+      ],
+      "failureDesc": [
+        "{0} küpün içine bakıyor.\n\n‘!?#*$!’\n‘…*!&@^?!’\n‘@%#&…’\n\n{0} anlaşılmaz şeyler gevelemeye başlıyor.\nSanırım küpün içinde bir insan yok, bu iyi bir şey ama...\n... her neyse, ona çok uzun süre bakmanın tehlikeli olduğu açık.\n\nBiraz çabayla, {0} tam küpün içine sürünmek üzereyken onu zar zor durdurabiliyoruz.\nElinde eski, yıpranmış bir parşömen tutuyor.\nGelecek savaşlarda işimize yarayabilir, bu yüzden onu yanımıza almaya karar veriyorum."
+      ]
+    },
+    {
+      "id": 1081001,
+      "title": "공포_견디기",
+      "eventDesc": "",
+      "behaveDesc": "Korkuya karşı en dayanıklı olan kim?",
+      "successDesc": [
+        "{0} ve diğer bazı adayların klan üyeleri küplerin içine giriyor.\nCihaz çalışıyor ve içinden her türlü ürkütücü, kıpır kıpır böcek küpün içine dökülmeye başlıyor.\n{0}, yaşanan dehşete rağmen içeride kalmayı başarıyor...\n... ancak diğer herkes çığlıklar atarak küplerden dışarı fırlıyor.\n\n'Görünüşe göre sevgili seyircilerimiz bundan gerçekten çok hoşlandı.'\n'Eh... Ne yazık, ama sikkeler yalnızca küpün içinde kalmayı başaran cesurlar içindir!'\n\nHoparlörün yakınından sikkeler dökülüyor.\n{0} da pek olumlu denemeyecek bir ifadeyle küpten sürünerek çıkıyor."
+      ],
+      "failureDesc": [
+        "{0} ve diğer bazı adayların klan üyeleri küplerin içine giriyor.\nCihaz çalışıyor ve içinden her türlü ürkütücü, kıpır kıpır böcek küpün içine dökülmeye başlıyor.\nÜzerinde gezinen böceklerin hissine dayanamayan {0}, küpten dışarı fırlıyor.\n\n'Görünüşe göre sevgili seyircilerimiz bundan gerçekten çok hoşlandı.'\n'Eh... Ne yazık, ama sikkeler yalnızca küpün içinde kalmayı başaran cesurlar içindir!'\n\nHoparlörün yakınından sikkeler dökülüyor ancak onları başka bir aday topluyor."
+      ]
+    },
+    {
+      "id": 1081301,
+      "title": "막바지_보너스_내기",
+      "eventDesc": "'Ah, demek iki aday arasında karşılıklı bir anlaşma var! Öyleyse <i>bahis</i> başlasın!'\n\n'Pekâlâ! Önünüze beşer sikke koyun ve...'\n\n'... klanınızdan bir üyeyi öne çıkarıp kendi 'adaylarının' Aile Reisi koltuğunu neden daha çok hak ettiğine dair bir sunum yapmasını sağlayın!'\n\n'Kendi savınızı güçlendirirken rakibinizin argümanını çürütün, böylece... sevgili seyircilerimiz kazananı seçecek.'\n\n'Hadi bakalım! En belagatli ve ikna edici temsilcilerinizi gönderin!'",
+      "behaveDesc": "Aramızdaki en iyi tartışmacı kim?",
+      "successDesc": [
+        "{0} rakibin argümanını kolaylıkla yerle bir ediyor.\n\nRakip adayın temsilcisi, yenilgisinden dolayı açıkça yıkılmış bir halde dizlerinin üzerine çöküyor.\n\n'Kazananı tebrik ederiz!'\n\n{0} yerdeki tüm sikkeleri topluyor."
+      ],
+      "failureDesc": [
+        "Rakip temsilci, {0} tarafından sunulan argümanı kolaylıkla yerle bir ediyor...\n\n{0} orada şaşkınlık içinde dikilirken, rakip temsilci yere koyduğumuz sikkeleri almak için zafer kazanmış bir edayla yanımıza yaklaşıyor.\n\n... Ne yapmalıyız?"
+      ]
+    }
+  ]
+}

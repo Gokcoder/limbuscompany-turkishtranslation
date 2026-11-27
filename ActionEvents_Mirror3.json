@@ -1,0 +1,412 @@
+{
+  "dataList": [
+    {
+      "id": 901054,
+      "name": "",
+      "subDesc": "",
+      "desc": "Vırr-tık. Vırr-tık.\n\nYapışkan, yağlı saat mekanizmasının sesleri yankılanıyor.\n\nBu, birbirine geçen dişli çarkların çıkardığı ses. Bu, birbirine kavuşan akarsuların sesi.\n\nÖnünde yorgun, boynu bükük bir ördek duruyor.\n\nSaat mekanizması var gücüyle dönüyor, ama tavşan bitkin görünüyor.\n\n... Hayır, belki de bu bir ördektir.\n\nTavşan soruyor.\n\n'Senin gözünde ben neyim?'",
+      "options": [
+        {
+          "message": "Bir ördek.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Bir tavşan.",
+          "messageDesc": "Sloth ve Envy Avantaj kontrolü. Geçerek bir Sinking E.G.O Gift kazanın.",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901058,
+      "name": "",
+      "subDesc": "",
+      "desc": "'Sen ne düşünüyorsun?'\n\nHavada asılı duran parça soruyor.\n\n'Yörünge boyunca dönüp duran şu şeyler.'\n\n'Görünmez bir güçle bağlılar, değil mi?'\n\nParçanın etrafı iki farklı türde yörüngeyle çevrili. Bazıları çılgınca dönerken, bazıları usulca dönüyor.\n\n'Ama onları buraya istediğim için bağlamıyorum.'\n\n'Bana takılıp kalmışlar, anlıyor musun?'\n\n'Sen ne düşünüyorsun?'",
+      "options": [
+        {
+          "message": "Bağlı olanlara acıyorum.",
+          "messageDesc": "Gluttony ve Wrath Avantaj kontrolü. Geçerek mevcut konuşlandırılmış Identity'lerin seviyesini artırın",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Bağlayana acıyorum.",
+          "messageDesc": "Gluttony ve Envy Avantaj kontrolü. Geçerek Anahtar Kelimesiz bir E.G.O Gift kazanın.",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901061,
+      "name": "",
+      "subDesc": "",
+      "desc": "Burası devasa bir hurdalık gibi.\n\nHer türden atık, yakılmak üzere yolunu buraya buluyor.\n\nFark şu ki bu hurdalıkta kemikten başka hiçbir şey toplanmıyor.\n\nİnsan kemikleri, hayvan kemikleri ve ne insan ne de hayvan olan bir şeyin kemikleri\n\nHer türden kemik yolunu buraya buluyor.\n\nYığının içinden cılız bir ses duyuluyor, ancak anlaşılamayacak kadar zayıf.",
+      "options": [
+        {
+          "message": "Sesin nereden geldiğini bulmak için ara.",
+          "messageDesc": "Gloom ve Gluttony Avantaj kontrolü. Geçerek bir Sinking E.G.O Gift kazanın.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Sesi görmezden gel. Yola devam et.",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901066,
+      "name": "",
+      "subDesc": "",
+      "desc": "Şşşş-tık.\n\nŞşşş-tık.\n\nUğursuz, zorlanan sesler çıkaran bir iskelet var.\n\nOmurgasında birinin gölgesi duruyor.\n\nİnsan ister istemez düşünüyor; acaba o gölge nefes alıyor mu?",
+      "options": [
+        {
+          "message": "Bir solunum cihazı alıp ağzına yerleştir.",
+          "messageDesc": "Pride ve Gloom Avantaj kontrolü. Geçerek bir Poise E.G.O Gift kazanın.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "İzle.",
+          "result": [
+            "Kafatası içindeki gölge, geride kalmış bir histen başka bir şey değildi.\n\nKin. Kefaret. Hepsi beyhude. Bu yüzden sessizlik içinde solup gidiyor.\n\nGeriye kalan tek şey boş bir kafatası."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901068,
+      "name": "",
+      "subDesc": "",
+      "desc": "Gösterişli bir şekilde süslenmiş bir sandalyeye bağlanmış bir varlık var.\n\nVarlık bu tarafa sert bir bakış fırlatıyor gibi görünüyor.\n\nBir şey söylemeye çalışıyor... ama ağzı bağlı.\n\nTahttaki Kral kıvranıp çırpınarak yaklaşmaya çalışıyor... ancak onu bağlayan şeyler kendisini geri çekiyor.\n\nGüzel ama bir o kadar da acımasız kızıl kumaş şeritleri. Merhametsizce çekiyorlar. Onlar...",
+      "options": [
+        {
+          "message": "... Sargı bezleri.",
+          "messageDesc": "Pride ve Wrath Avantaj kontrolü. Geçerek Anahtar Kelimesiz bir E.G.O Gift kazanın.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "... Zincirler.",
+          "messageDesc": "Pride ve Envy Avantaj kontrolü. Geçerek mevcut konuşlandırılmış Identity'lerin seviyesini artırın.",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901069,
+      "name": "",
+      "subDesc": "",
+      "desc": "Birbirine sürtünen ağır kayaların sesi.\n\nAvuç içine benzeyen kısımlar kara kayalardan yapılmış.\n\nAvuç içlerine bağlı parmakların ucunda daha küçük avuç içleri ve daha küçük parmaklar var.\n\nElinin elini sana doğru uzatıyor.",
+      "options": [
+        {
+          "message": "El sıkış.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Eli it.",
+          "messageDesc": "Pride ve Envy Avantaj kontrolü. Geçerek bir Charge E.G.O Gift kazanın.",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901073,
+      "name": "",
+      "subDesc": "",
+      "desc": "Ses konuşuyor.\n\n'Evet. Derin deniz karanlık bir yerdir.'\n\n'Ama o karanlık yolun sonunda bir ışık var.'\n\n'Çünkü orada karanlıkta parlayan şeyler var.'\n\n'Oraya gidelim.'\n\n'Ve o karanlık yerdeki her şeyden daha parlak ışıldayalım.'\n\n'Hepimiz terk edildik, evet. Ama hepimizin hayalleri de vardı. Hatırlıyor musun?'\n\n'Öyleyse hayallerimizi gerçekleştirelim. Gel, birlikte derinliklere batalım.'\n\nVarlığın sırtına saplanmış sönük floresan lambalar titreşiyor.",
+      "options": [
+        {
+          "message": "Birlikte batacağınızı söyle.",
+          "messageDesc": "Sloth ve Gloom Avantaj kontrolü. Geçerek bir Rupture E.G.O Gift kazanın.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Varlığın titreşen floresan lambalarını düzelt.",
+          "messageDesc": "Sloth ve Envy Avantaj kontrolü. Geçerek bir Poise E.G.O Gift kazanın.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Floresan lambaları söküp çıkar.",
+          "messageDesc": "Bir Rupture E.G.O Gift ve bir Poise E.G.O Gift kazanmak için savaşı kazanın",
+          "result": [
+            "'Hayır. Henüz oraya varmadık.'\n'Hâlâ parıldamaya devam edebilirler.'\n'Son titreşimine kadar ışıldamalı, hep ışıldamalı.'\n'Geri ver onu.'"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901074,
+      "name": "",
+      "subDesc": "",
+      "desc": "Burası büyük, ahşap bir malikânenin koridoru. Döşeme tahtaları çok eski.\n\nUzaktan yaklaşan gıcırtı sesleri duyuluyor. Bir şey bu yöne doğru yürüyor.\n\n'Efendim çok talihsiz bir hayat sürdü.'\n\n'Ben bu evin kâhyasıyım.'\n\n'Burada çok acıklı şeyler yaşandı. Pek çok acıklı şey.'\n\n'Artık kimse onu hatırlamadığı için efendimin portresini hâlâ yanımda taşıyorum.'\n\n'Nasıl? İyi görebiliyor musunuz?'",
+      "options": [
+        {
+          "message": "İyi göremediğini söyle.",
+          "messageDesc": "Envy ve Pride Avantaj kontrolü. Geçerek bir Sinking E.G.O Gift kazanın.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "İyi görebildiğini söyle.",
+          "messageDesc": "Envy ve Sloth Avantaj kontrolü. Geçerek mevcut konuşlandırılmış Identity'lerin seviyesini artırın.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Anlaşılamayacak kadar tozlu olduğunu söyle.",
+          "messageDesc": "Gloom ve Sloth Avantaj kontrolü. Geçerek bir Poise E.G.O Gift kazanın.",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901084,
+      "name": "",
+      "subDesc": "",
+      "desc": "Devasa, kanatlı, mermer bir heykel var.\n\nAncak kolları ve başı taştan yapılmamış.\n\nBunun yerine oralarda yarı saydam, katı bir ışık parıldıyor.\n\nSerabı andıran o parıltılı baş bir trompet üflüyor. Kollarından biri ise bir kılıç tutuyor.\n\nBu heykel neyin anısına dikilmiş olabilir?",
+      "options": [
+        {
+          "message": "Heykelin önünde dua et.",
+          "messageDesc": "Gluttony ve Lust Avantaj kontrolü. Geçerek bir Slash E.G.O Gift kazanın.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Ayrıl.",
+          "messageDesc": "Gluttony ve Wrath Avantaj kontrolü. Geçerek Anahtar Kelimesiz bir E.G.O Gift kazanın.",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901085,
+      "name": "",
+      "subDesc": "",
+      "desc": "Biri öfkeyle ve ağır ağır nefes alıyor.\n\nİri, heybetli bir siluet titreyip sarsılıyor. Nefes alışı güçleşmiş.\n\nBunun öfkeden mi yoksa kederden mi olduğu belirsiz.\n\n'Sen! Kim var orada?!'\n\nSiluet seninle konuşuyor.\n\n'Şuna bak. Burada ne yazıyor lanet olası?!'\n\nÖnüne bir kâğıt parçası uzatan siluet kör görünüyor. \n\nKâğıtta... bir şeyle ilgili sırrın saklanması gerektiği yazıyor.\n\nBu, belirli bir hastaya ait bir kayıt.\n\n'Söyle bana. Kâğıtta ne yazıyor?'",
+      "options": [
+        {
+          "message": "Gerçeği söyle.",
+          "messageDesc": "Gloom ve Lust Avantaj kontrolü. Geçerek Anahtar Kelimesiz bir E.G.O Gift kazanın.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Siluete önemli bir şey olmadığını söyle.",
+          "messageDesc": "Gloom ve Sloth Avantaj kontrolü. Geçerek bir Blunt E.G.O Gift kazanın.",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901091,
+      "name": "",
+      "subDesc": "",
+      "desc": "Çan çalıyor.\n\nBirkaç kez gıcırdıyor...\n\nVe yeniden çalıyor.\n\nÇan, zamanı bildirmek için çalıyor. Sanki devrilecekmiş gibi en geriye kadar sallanıyor... sonra yeniden dengesini buluyor.\n\nHer dengesini buluşunda, kırık bir çanın sesi yankılanıyor.\n\nÇan bir kez daha tehlikeli bir şekilde geriye doğru sallanıyor.",
+      "options": [
+        {
+          "message": "Çanın dengesini bulmasına yardım et.",
+          "messageDesc": "Envy ve Gluttony Avantaj kontrolü. Geçerek mevcut konuşlandırılmış Identity'lerin seviyesini artırın.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Daha da ileri it.",
+          "messageDesc": "Envy ve Sloth Avantaj kontrolü. Geçerek bir Tremor E.G.O Gift kazanın.",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901095,
+      "name": "",
+      "subDesc": "",
+      "desc": "Karlı bir dağın tepesinde tek başına duran bir yön tabelası var.\n\nYakından bakıldığında bunun aslında bir yön tabelası olmadığı anlaşılıyor.\n\nYine de bir yön tabelası işlevi görüyor.\n\nKatılaşmış cesetler donmuş kollarıyla çeşitli yönleri işaret ediyor.\n\nBu parmakların gösterdiği yolların sonunda ne bekliyor?",
+      "options": [
+        {
+          "message": "Kuzeye, parçalanıp açılmış kolun gösterdiği yöne.",
+          "result": [
+            "Yolun sonunda yerle bir olmuş, küle dönmüş bir köy var.\n\nBinaların çoğu, bu köy bir zamanlar büyük bir patlamanın merkez üssüymüş gibi harabeye dönmüş.\n\nKar fırtınası beraberinde yanık kokusu taşıyor.\n\nKül ve karın altına gömülmüş bu yanık harabenin ortasında bir kulübe göze çarpıyor."
+          ]
+        },
+        {
+          "message": "Doğuya, uyarıcı elin gösterdiği yöne.",
+          "messageDesc": "Sonraki seçimin sonucuna bağlı olarak bir Sinking E.G.O Gift kazanın",
+          "result": [
+            "Karanlık bir mağara var.\n\nMağaradan dehşet verici çığlıklar yükseliyor. Korkunç feryatlardan oluşan bir kakofoni."
+          ]
+        },
+        {
+          "message": "Batıya, kırık elin gösterdiği yöne.",
+          "result": [
+            "Kar fırtınasının ardında bir çiçek tarhı beliriyor. Ortama pek uymuyor gibi görünüyor.\n\nBelki burası soluklanmak için bir yer olabilir."
+          ]
+        },
+        {
+          "message": "Geri dön.",
+          "result": [
+            "Ellerden oluşan yön tabelasını görmezden gelip yanından yürüyüp geçmeye karar verdik."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 90109505,
+      "name": "",
+      "subDesc": "",
+      "desc": "Burada ne oldu?",
+      "options": [
+        {
+          "message": "İncele.",
+          "result": [
+            "Kulübenin içinde kaynayan bir tencere buluyorsun.\n\nBu kulübeyi bulamayan pek çok kişi soğukta donarak ölmüş olmalı."
+          ]
+        },
+        {
+          "message": "Yanından geçip git.",
+          "result": [
+            "Kulübe çığ altında tamamen gömülmüş.\n\nBu köydeki tanınabilir tek yapı olan kulübe tamamen gözden kaybolmuş."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 90109506,
+      "name": "",
+      "subDesc": "",
+      "desc": "Burada ne oldu?",
+      "options": [
+        {
+          "message": "İncele.",
+          "messageDesc": "Bir Sinking E.G.O Gift kazanmak için seç",
+          "result": [
+            "Orada yön bulamadan durmadan dönen bir pusula var.\n\nPusulayı eline alır almaz çığlıklar kesiliyor."
+          ]
+        },
+        {
+          "message": "Yanından geçip git.",
+          "result": [
+            "Kaybolanların çığlıkları yankılanmaya devam ediyor.\n\nYolu bildikleri düşünülebilir... ancak bu uçsuz bucaksız kar ovasında yön tayin etmek imkânsız."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 90109507,
+      "name": "",
+      "subDesc": "",
+      "desc": "Biraz dinlenmeli miyiz?",
+      "options": [
+        {
+          "message": "Biraz dinlen.",
+          "result": [
+            "Kısa bir mola verdikten sonra ayazın biraz hafiflediğini fark ediyorsun.\n\nÖnümüzdeki yol belirsiz... ama yine de ilerlemeye devam edelim."
+          ]
+        },
+        {
+          "message": "Yanından geçip git.",
+          "result": [
+            "Önümüzdeki yol bitmek bilmeyen bir tipi.\n\nAz önce gördüğün gibi bir soluklanma yeri bulmak kolay olmayacak."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901099,
+      "name": "",
+      "subDesc": "",
+      "desc": "Hoş geldiniz. Burası huzur şehri, Metropolaris.\n\nBurada, Metropolaris'te kimse incinemez.\n\nVarlık buraya şehir dedi... ama burada hiçbir şey yok.\n\nBuradaki tanınabilir tek şey, senin yönüne bakmadan bile seni karşılayan o varlık.",
+      "options": [
+        {
+          "message": "Başka vatandaş olup olmadığını sor.",
+          "result": [
+            "'Var. Bir yerlerde.'\n\n'Ama onlarla tanışamazsın.'\n\n'Bu şehrin vatandaşları birbirini asla göremez ve birbirine dokunamaz. Devrimci politikamız budur.'\n\n'Eğer kimse bir başkasına dokunamazsa...'\n\nVarlık, sözlerinde hafif bir gurur tınısıyla ekliyor.\n\n'... o zaman kimse bir başkasını incitemez.'"
+          ]
+        },
+        {
+          "message": "El sıkışmayı teklif et.",
+          "messageDesc": "Sonraki seçimin sonucuna bağlı olarak bir Charge E.G.O Gift kazan",
+          "result": [
+            "'Ne yapıyorsun?'\n\n'Ellerini uzatmak... dokunmak bir tabudur.'\n\n'Ellerimiz birbirine değerse ben incinirim. Sen de incinirsin.'\n\n'Ve bir gün... herkes incinir.'"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 90109903,
+      "name": "",
+      "subDesc": "",
+      "desc": "Ne yapacaksın?",
+      "options": [
+        {
+          "message": "Şehrin yanından geçip git.",
+          "result": [
+            "'Nasıl istersen.'\n\n'Zaman tüm yaraları iyileştirmez. Sadece onları yara izine dönüştürür.'\n\n'Bir gün bizi hatırlayacak ve özleyeceksin. Kimsenin kimseyi incitemediği ve kimseden incinemediği dünyamızı özleyeceksin.'"
+          ]
+        },
+        {
+          "message": "Kimsenin olmadığı ve tanışacak kimsenin bulunmadığı bu şehirde dolaş.",
+          "result": [
+            "Şehir sonsuz derecede genişti ve biz yürürken kimse nefes almaya bile cesaret edemiyor.\n\nVe vatandaşları sonsuza dek huzur içinde."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 90109904,
+      "name": "",
+      "subDesc": "",
+      "desc": "Ne yapacaksın?",
+      "options": [
+        {
+          "message": "Yine de elini sıkmaya çalış.",
+          "messageDesc": "Bir Charge E.G.O Gift kazanmak için seç",
+          "result": [
+            "'HAYIR HAYIR HAYIR HAYIR HAYIR HAYIR!'\n\n'HİÇBİR ŞEY BENİ İNCİTEMEZ. BANA BAKMA. ELİNİ UZATMA. BENİ İNCİTME.'\n\nVarlık çığlıklar atarak kayboluyor. Geride bir şey bırakıyor."
+          ]
+        },
+        {
+          "message": "Geri çekil ve elini indir.",
+          "result": [
+            "Bizimkini sıkacak bir eli bile yoktu.\n\nŞaşkın, boşluğa uzanmış elini indiriyorsun."
+          ]
+        }
+      ]
+    }
+  ]
+}

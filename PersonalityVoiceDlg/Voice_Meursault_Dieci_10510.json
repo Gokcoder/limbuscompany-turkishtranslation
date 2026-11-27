@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10510_1",
+      "desc": "Identity Edinme",
+      "dlg": "Mm, güzel. Bu geceki geç saat etüt oturumunda kimse eksik değil.\nYalnızca yaktıklarınızı yeniden doldurmayı değil, depolarınıza yeni bilgiler eklemeyi de unutmayın."
+    },
+    {
+      "id": "lobby_morning_10510_1",
+      "desc": "Sabah Selamlaması",
+      "dlg": "Sabah oldu. Yatakta oyalanmayın; gözlerinizi açın, bedeninizi hareket ettirin ve uyanın.\nHem bedenen hem de zihnen uyandıktan sonra dışarı çıkın ve gün ışığını alın. Çalışmalarınıza söz konusu rutinin ardından başlamanız en iyisidir."
+    },
+    {
+      "id": "lobby_noon_10510_1",
+      "desc": "Öğle Selamlaması",
+      "dlg": "Şimdiden öğle yemeği vakti mi? Unutmayın: aşırı yemek yemek, uykuyu çok erken bir saatte davet etme olasılığını artırır.\nBelirli bir düzeydeki açlık odaklanmayı artırır. Günün ilerleyen saatleri için planlanmış herhangi bir uğraşınız varsa bunu aklınızda bulundurun."
+    },
+    {
+      "id": "lobby_night_10510_1",
+      "desc": "Akşam Selamlaması",
+      "dlg": "Çocukların yakında uyuması gerekiyor. Belirli bir sessizliği korumamız tavsiye edilir; zira 'uyku', beynin uyanık olunan saatlerde toplanan bilgileri işlediği ve gözden geçirdiği eğitim düzeninin önemli bir parçasıdır."
+    },
+    {
+      "id": "smalltalk_10510_1",
+      "desc": "Sohbet #1",
+      "dlg": "Bakışlarınızı yaklaştırın. Biz Anahtarlar gibi değiliz; biz bilgimizi yumruklarımızla temas kurarak elde edenleriz."
+    },
+    {
+      "id": "smalltalk_10510_2",
+      "desc": "Sohbet #2",
+      "dlg": "Dieci Derneği'nin Bilgi Sınavları, Hana Derneği tarafından düzenlenen sınavlardan ayrı, ek ve sürekli birer teşvik unsurudur.\nBilginizi artırın. Kendinizi motive etmek ve daha ileriye itmek için sınavları kullanın. Ancak o zaman bir gün Azizlerin huzuruna çıkmanıza izin verilecektir."
+    },
+    {
+      "id": "smalltalk_10510_3",
+      "desc": "Sohbet #3",
+      "dlg": "Kayıtlar, hayatımız pahasına korumamız gereken Kutsal Emanet'in Harabelerin dipsiz derinliklerinde keşfedildiğini belirtmektedir.\nKuzeydeki, Doğudaki veya Batıdaki ana merkezimizde bulunan Kutsal Emanetlerin de Harabelerden gelmiş olması muhtemeldir."
+    },
+    {
+      "id": "smalltalk_10510_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Anlıyorum. Bilginin yakılmasının doğrudan güçlü bir fiziksel kuvvete dönüşmesi olgusu hakkında bilgi istiyorsunuz.\nMm, bunun kesin mekanizmalarından haberdar olmadığımın pekâlâ farkındayım. Belki geçmişteki benliğim sorunuza yanıt olabilecek bir bilgiye sahipti, ancak bu ifadenin doğruluğundan da haberdar değilim."
+    },
+    {
+      "id": "smalltalk_10510_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Bilgi toplamak, hayatta kalmak için besin aramaya eşdeğerdir. İlim karşısında tembellik etmeyin; zira arayıp bulmak, evlat edinilenlerin doğası ve kuralıdır.\nÇalışmayı reddeden çocuklara da aynen bunu söyledim."
+    },
+    {
+      "id": "neglect_10510_1",
+      "desc": "Boşta",
+      "dlg": "Buraya neden geldiğinizi unuttunuz mu? Öyleyse yeniden öğrenin."
+    },
+    {
+      "id": "gacksung_10510_1",
+      "desc": "Uptie Yapma",
+      "dlg": "Böylece bu parlak kumaştan katman katman bilginin ağırlığı yayılıyor; şimdi, tüm bu ağırlıkla kuşatılmış yumruklarım sizi yere serecek."
+    },
+    {
+      "id": "formation_10510_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Yumruğum, bilgiye ulaştığım vasıta olsun."
+    },
+    {
+      "id": "battleentry_10510_1",
+      "desc": "Aşamaya Giriş",
+      "dlg": "Ben yalnızca Dieci doktrininin emrettiğini yapıyorum."
+    },
+    {
+      "id": "battle_select_10510_1",
+      "desc": "Savaşta İncelenme",
+      "dlg": "Sorular bu görev tamamlanana kadar beklemelidir."
+    },
+    {
+      "id": "battle_endcommand_10510_1",
+      "desc": "Saldırıya Başlama",
+      "dlg": "Bu da bilgiye dönüşsün."
+    },
+    {
+      "id": "battle_enemy_break_10510_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Bilmek ebedi değildir."
+    },
+    {
+      "id": "battle_break_10510_1",
+      "desc": "Stagger Durumu",
+      "dlg": "Mm..."
+    },
+    {
+      "id": "battle_kill_10510_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "... Bu nedenle, cehaletten yüz çevirmeyin."
+    },
+    {
+      "id": "battle_dead_10510_1",
+      "desc": "Ölüm",
+      "dlg": "Kaçınılmazlık anı beni de... alıyor..."
+    },
+    {
+      "id": "choice_success_p_10510_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Bu doğru bir seçimdi. Ancak bunun, sonraki seçimlerimin doğruluğu üzerinde herhangi bir etkisi yoktur."
+    },
+    {
+      "id": "choice_fail_n_10510_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Belki de bilgi çoktan kaybolmuştu. Bu sonuç kaçınılmazdı."
+    },
+    {
+      "id": "battle_clear_10510_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Bu savaşta hangi bilgileri kaybettiğimi gözden geçirmeliyim. Kutlama bekleyebilir."
+    },
+    {
+      "id": "battle_clear_ex_10510_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Ben yalnızca bu savaştan öğrendiğim ve unuttuğum her şeyi gözden geçiriyorum. Hazır olduğumda, Dieci Derneği'nin görevlerini tamamlamaya devam edeceğim."
+    },
+    {
+      "id": "battle_defeat_10510_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Bu yenilginin sonucunda yeni bilgiler edineceğiz. Bir sonraki zaferimizi şekillendirmek için bu bilgiyi bileyin."
+    }
+  ]
+}

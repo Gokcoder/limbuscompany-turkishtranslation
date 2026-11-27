@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_11213_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Yağmur dinince bu ara sokaktan temelli toz olmak lazım.\n*puf* Henüz temizlenmeye niyetim yok."
+    },
+    {
+      "id": "lobby_morning_11213_1",
+      "desc": "Sabah Selamlaması",
+      "dlg": "... Bir Tasfiye'nin şafağı geçtiği epey olmuştu. Görünüşe göre şu aralar, başlarının üstünde Finger Bow-Bell asılıyken bile dilini tutmayı bilmeyen bir sürü geveze türemiş."
+    },
+    {
+      "id": "lobby_noon_11213_1",
+      "desc": "Öğle Selamlaması",
+      "dlg": "... Anladım. Sağ ol—bu sırrı mezara kadar götüreceğim.\nDemek bir Tasfiye, ha? Eh, bu işte edindiğim tanıdıkların... tamamen işe yaramaz çıkmaması az da olsa içimi rahatlattı. Madem erkenden uyarıldık... umalım da bazılarımız buradan sağ çıkabilsin."
+    },
+    {
+      "id": "lobby_night_11213_1",
+      "desc": "Akşam Selamlaması",
+      "dlg": "Tasfiyelerin başında olduğumuz onca gecenin ardından... şimdi avlanan tarafın biz olması ne ironik.\nGece çöktü—şu Davetiye'yi kullanma vakti. Nereye gitsek karanlıkta yürümeye mahkûmsak... bari Star of the City yolumuzu aydınlatsın."
+    },
+    {
+      "id": "smalltalk_11213_1",
+      "desc": "Sohbet #1",
+      "dlg": "Bunun geleceğini görmemiş değilim. Patronun... bir haksızlığa göz yumamayacak ya da fazla merakın kediyi öldüreceğini hatırlayamayacak kadar genç ve fevri olduğunu biliyordum.\nHer şeyin bu noktaya gelmesine tepemin atmamasının sebebi de bu olsa gerek, ama o \"kaza\"... Padrino'nun niyetini sorgulayan o lanet olası aptalca soru yüzünden olmak zorunda mıydı... *ah* düşündükçe aklım almıyor."
+    },
+    {
+      "id": "smalltalk_11213_2",
+      "desc": "Sohbet #2",
+      "dlg": "Eğri durmak, ağzı doluyken konuşmak, iç çekmek, üstünün lafını bölmek... Hepsine defalarca söyledim—yapmayın diye. Ama alışkanlıktan vazgeçemediğini söyleyen mankafalar her zaman çıkar.\nThumb'ın altında, kendi mezarını kazmanın pervasız ve özensiz \"alışkanlıklardan\" daha hızlı bir yolu yoktur."
+    },
+    {
+      "id": "smalltalk_11213_3",
+      "desc": "Sohbet #3",
+      "dlg": "Burada, Güney'deki onca Tasfiye İnfazcısından sadece biri. Biz Night Awl'ların kapabileceği en iyi iş de aşağı yukarı bu olurdu zaten—pek tanınan bir Famiglia'dan değiliz, daha güçlü fraksiyonların bir parçası da hiç olmadık...\nArtık önemi yok. L Corp.'un Backstreet'lerinde kendimize bir bölge açmak için sokak köpekleri gibi tırmaladık da... ne uğruna?"
+    },
+    {
+      "id": "smalltalk_11213_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Thumb tarafından Tasfiye edilmek üzere işaretlendiysen, acılı bir ölümden kurtulmak için en iyisi Night Awl'ları bulmandır.\nEn azından... kesin öleceğin yere vururuz, merhametli ve çabuk. City'de bulabileceğin en iyi ölüm de aşağı yukarı budur."
+    },
+    {
+      "id": "smalltalk_11213_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Eline şöyle düzgün bir Workshop yapımı kumaş geçiren çömezler... ne kadar dayandığını görmek için bir kavgada illa darbe yemek zorundadırlar.\nBana sorarsan canlarına değer vermiyorlar. İster çelikten yapılmış olsun ister Workshop tezgâhından yeni çıkmış olsun... piyasadaki en iyisi değilse, kıyafetlerin elbet bir dikiş yeri vardır."
+    },
+    {
+      "id": "neglect_11213_1",
+      "desc": "Boşta",
+      "dlg": "*puf* Bu sessizlik... fena değilmiş.\nSağır, kör ve dilsiz olan yüz yıl huzur içinde yaşar."
+    },
+    {
+      "id": "gacksung_11213_1",
+      "desc": "Uptie",
+      "dlg": "Index, W Corp., Shi Association... Duyduğum gibi her türlü tekniği kullanıyorlar.\nYine de karşındaki kim olursa olsun, vurulacak bir açık her zaman vardır. Hâlâ umut var... Belki de buradan sağ çıkmayı başarırız."
+    },
+    {
+      "id": "formation_11213_1",
+      "desc": "Konuşlandırma",
+      "dlg": "En önemlisi hayatta kalmak... Bunun için her şeyi yaparım."
+    },
+    {
+      "id": "battleentry_11213_1",
+      "desc": "Aşama Girişi",
+      "dlg": "Sonuna kadar... savaşmaya devam etmekten başka çare yok."
+    },
+    {
+      "id": "battle_select_11213_1",
+      "desc": "Savaşta Görüntüleme",
+      "dlg": "Nalları dikmek istemiyorsan gözünü dört aç ve savaşa odaklan."
+    },
+    {
+      "id": "battle_endcommand_11213_1",
+      "desc": "Saldırı Başlatma",
+      "dlg": "Şunu çabucak halledelim."
+    },
+    {
+      "id": "battle_enemy_break_11213_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Zayıf noktan burası mı?"
+    },
+    {
+      "id": "battle_break_11213_1",
+      "desc": "Stagger Durumu",
+      "dlg": "Gah..."
+    },
+    {
+      "id": "battle_kill_11213_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Her yanın açıklarla doluydu."
+    },
+    {
+      "id": "battle_dead_11213_1",
+      "desc": "Ölüm",
+      "dlg": "Demek ki kaçmak... kaderimizi değiştirmeye yetmedi..."
+    },
+    {
+      "id": "choice_success_p_11213_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Başka bir şey kaldı mı? Çabucak halledelim."
+    },
+    {
+      "id": "choice_fail_n_11213_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "... Keşke çok çalışmak sonucu garantileseydi."
+    },
+    {
+      "id": "battle_clear_11213_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Kaç kişi kaldık? Hepiniz hâlâ ayakta durabiliyor musunuz?\nBuradan çıkar çıkmaz yeni adam toplamaya başlamalıyız. Bu kadar az kişiyle Thumb'a geri dönmek... Capo dei Capi'nin gözünde bizi değersiz göstermekten başka bir işe yaramaz."
+    },
+    {
+      "id": "battle_clear_ex_11213_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Acele etsek iyi olur, yoksa bunca zaman hayatta kalmamız boşa gidecek.\nIndex Kitabı, ha... Fena değilmiş—bu işi layıkıyla halletmeyi başardık. Bununla en azından Tasfiye edilmeyiz."
+    },
+    {
+      "id": "battle_defeat_11213_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Kütüphane, Backstreet'ler... Kaçış yolları düşünmek boşunaymış.\n*titrek nefes* Tasfiye'den kaçmaya çalışmak... sonunda ölümden... kurtarmadı."
+    }
+  ]
+}

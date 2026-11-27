@@ -1,0 +1,86 @@
+{
+  "dataList": [
+    {
+      "id": 816601,
+      "title": "Kalbi Kırık Heathcliff",
+      "prevDesc": "",
+      "eventDesc": "Kalbi Kırık Heathcliff titriyor ve sendeliyor.\nAğzından sızan o sıvı da ne? Kan mı... yoksa keder gözyaşları mı?\n... Bu, Heathcliff'e bir şeyler aktarabilmek için şansımız olabilir.",
+      "behaveDesc": "Kiminle gitmeliyim?",
+      "successDesc": [
+        "Yanımda [{0}] ile Heathcliff'e yaklaştım.\n\n\"<Heathcliff.>\"\n\nOnunla dikkatlice konuşmaya çalışıyorum ama bir şeyden korkuyormuş gibi geri çekiliyor.\n\n... Belki de sesim ona ulaşamıyordur.\n\n{0}'dan sözlerimi Heathcliff'e iletmesini istiyorum.\n\n\"<Yaşadığın her şeyle empati kuramam. Böyle bir tecrübem yok...>\"\n\n\"<... Ama bu yaptıklarının acını hafifletmeye hiçbir faydası olmayacağını biliyorum.>\"\n\nBelki de sözlerim onun üzerinde bir etki bırakmıştır.\n\nKalbi Kırık Heathcliff kıvranıyor ve sanki içinde bir şey acıyormuş gibi hafifçe hırlıyor.\n\nBunun ona bir yardımı dokundu mu, yoksa tek yaptığımız yarasına tuz basmak mı oldu bilmiyorum ama...\n\n... tekrar ayağa kalkıyor. Bunun henüz bitmekten çok uzak olduğuna eminim."
+      ],
+      "failureDesc": [
+        "Yanımda [{0}] ile Heathcliff'e yaklaştım.\n\n\"<Heathcliff.>\"\n\nOnunla dikkatlice konuşmaya çalışıyorum ama bir şeyden korkuyormuş gibi geri çekiliyor.\n\n... Belki de sesim ona ulaşamıyordur.\n\n{0}'dan sözlerimi Heathcliff'e iletmesini istiyorum.\n\n\"<Yaşadığın her şeyle empati kuramam. Böyle bir tecrübem yok...>\"\n\n\"<... Ama bu yaptıklarının acını hafifletmeye hiçbir faydası olmayacağını biliyorum.>\"\n\n\"...!!!!\"\n\nAniden kederli bir uluma koyuveriyor.\n\nBelki sözlerim ona ulaşamadı, belki de sadece yarasına tuz bastım.\n\nBu acı dolu çığlık hepimizin yüreğine işliyor. Benim de, Sinner'ların da..."
+      ]
+    },
+    {
+      "id": 816602,
+      "title": "Kalbi Kırık Heathcliff",
+      "prevDesc": "",
+      "eventDesc": "Kalbi Kırık Heathcliff bir kez daha yere yığılıyor.\n\nHızla nefes alıp veriyor ve başını çılgınca iki yana sallıyor. Dayanılması güç bir manzara.\n\nSıvı yerde birikmeye devam etti, ta ki küçük bir su birikintisine dönüşene dek.",
+      "behaveDesc": "Artık Heathcliff'in kederini ben taşımalıyım. Bana kim eşlik edecek?",
+      "successDesc": [
+        "Yanımda [{0}] ile bir kez daha Heathcliff'e yaklaştım.\n\n\"<O nefretin seni tüketmesine izin verme, Heathcliff.>\"\n\nAh, hayır. Olması gereken bu değil...\n\nGerçekten kalbine dokunabilecek bir şey söylemeliyim.\n\n\"<Her şey değişti. Sen, etrafındaki insanlar... artık geçmişteki gibi değil, eskisi gibi değil.>\"\n\n\"<Hâlâ değişebilirsin ve bunu yapacak güce sahipsin. Üstelik bu yolda sana yardım edebilecek insanlar da var.>\"\n\n\"<İhtiyacın olduğu kadar saati geri çevireceğim.>\"\n\n\"<Ta ki sonunda yürümen gereken yolu görebilene kadar...>\"\n\n... Bizi duyabiliyor mu acaba.\n\nO kısık hırıltının olumlu bir işaret olmasını ummaktan başka çarem yok..."
+      ],
+      "failureDesc": [
+        "Yanımda [{0}] ile Heathcliff'e yaklaştım.\n\n\"<O nefretin seni tüketmesine izin verme, Heathcliff.>\"\n\nHayır, Sinclair eriyip gitmek üzereyken de buna benzer bir şey söylemiştim.\n\nGerçekten Heathcliff'in kalbine dokunabilecek bir şey söylemeliyim...\n\n\"...!\"\n\nBelki de fazla tereddüt ettim.\n\nYa da yanımda silahını çekmiş hazır bekleyen Sinner'dan tehdit hissetmiş olabilir.\n\nKalbi Kırık Heathcliff aniden sıçradı ve gergin, saldırgan bir duruş aldı.\n\nBelki de onu konuşarak yatıştırmak artık bir seçenek değildir..."
+      ]
+    },
+    {
+      "id": 817101,
+      "title": "Nelly",
+      "prevDesc": "",
+      "eventDesc": "Karşımızda bir kadın duruyor. Bedeni ve zihni tükenmiş, ağırlaşmış ve zamanın unutulmuşluğuna gömülüyor.",
+      "behaveDesc": "Nelly ile kim konuşacak?",
+      "successDesc": [
+        "{0}, Nelly'ye yaklaştı.\n\nNelly'nin gözlerinde tuhaf bir arzu vardı.\n\nBelki hasetti, belki de bir beklenti...\n\n\"O...\"\n\n\"Bana en güzel, en alımlı aynayı verdi. Kusursuz bir manikür kadar göz alıcıydı.\"\n\nNelly tarifsiz bir duyguya kapılarak ürperdi. Soğuk, kopuk bir sesle mırıldanıyor.\n\n\"Orada gördüm. Önüme serilmiş olan... o hayatı.\"\n\n{0} ani metalik sesten uzağa, geriye doğru sıçradı ama çok geçti.\n\nNelly'nin bavulundan fırlayan zincirler {0}'ın koluna dolandı.\n\n{0}'ın hareketleri kısıtlanmış olsa da... belki de bunu Nelly'ye karşı kullanmanın bir yolu vardır.",
+        "{0}, Nelly'ye yaklaştı.\n\nNelly'nin gözlerinde tuhaf bir arzu vardı.\n\nBelki hasetti, belki de bir beklenti...\n\n\"O...\"\n\n\"Bana en güzel, en alımlı aynayı verdi. Kusursuz bir manikür kadar göz alıcıydı.\"\n\nNelly tarifsiz bir duyguya kapılarak ürperdi. Soğuk, kopuk bir sesle mırıldanıyor.\n\n\"Orada gördüm. Önüme serilmiş olan... o hayatı.\"\n\n{0} ani metalik sesten uzağa, geriye doğru sıçradı ama çok geçti.\n\nNelly'nin bavulundan fırlayan zincirler {0}'ın koluna dolandı.\n\n\"Sana... ve Hanım'a bağlı kalmayı reddediyorum. Bitti artık.\"\n\n{0}'ın hareketleri kısıtlanmış olsa da... belki de bunu Nelly'ye karşı kullanmanın bir yolu vardır."
+      ],
+      "failureDesc": [
+        "{0}, Nelly'ye yaklaştı.\n\nNelly'nin gözlerinde tuhaf bir arzu vardı.\n\nBelki hasetti, belki de bir beklenti...\n\n\"O...\"\n\n\"Bana en güzel, en alımlı aynayı verdi. Kusursuz bir manikür kadar göz alıcıydı.\"\n\nNelly tarifsiz bir duyguya kapılarak ürperdi. Soğuk, kopuk bir sesle mırıldanıyor.\n\n\"Orada gördüm. Önüme serilmiş olan... o hayatı.\"\n\nBelki de sesindeki keder {0}'ın dikkatini dağıtmıştı.\n\nNelly'nin bavulundan fırlayan zincirler {0}'ın tüm vücudunu sardı.\n\n{0} anında korkuluklara zincirlendi; hayati noktaları tamamen açığa çıkmıştı.\n\n... Bu savaşı sürdürmekten başka çaremiz yok.",
+        "{0}, Nelly'ye yaklaştı.\n\nNelly'nin gözlerinde tuhaf bir arzu vardı.\n\nBelki hasetti, belki de bir beklenti...\n\n\"O...\"\n\n\"Bana en güzel, en alımlı aynayı verdi. Kusursuz bir manikür kadar göz alıcıydı.\"\n\nNelly tarifsiz bir duyguya kapılarak ürperdi. Soğuk, kopuk bir sesle mırıldanıyor.\n\n\"Orada gördüm. Önüme serilmiş olan... o hayatı.\"\n\nBelki de sesindeki keder {0}'ın dikkatini dağıtmıştı.\n\nNelly'nin bavulundan fırlayan zincirler {0}'ın tüm vücudunu sardı.\n\n\"Sana... ve Hanım'a bağlı kalmayı reddediyorum. Bitti artık.\"\n\n{0} anında korkuluklara zincirlendi; hayati noktaları tamamen açığa çıkmıştı.\n\n... Bu savaşı sürdürmekten başka çaremiz yok."
+      ]
+    },
+    {
+      "id": 817302,
+      "title": "",
+      "prevDesc": "",
+      "eventDesc": "\"Neler... oluyor...?\"\n\nCılız, çaresiz bir ses yankılanıyor. Ses öylesine şiddetle titriyor ki.\n\n\"Dilediğim şey kesinlikle bu değildi, hayır...\"\n\nSese dikkatlice bir soru yöneltiyorum.\n\n\"<Yani tüm bunlar...>\"\n\n\"Ben hiçbir zaman Catherine için, yalnızca Catherine için var olan bir Heathcliff istemedim...\"\n\n... Sesimizi duyabildiğini sanmıyorum.\n\n\"Tek istediğim... her Heathcliff'in mutlu olmasıydı...\"\n\n\"Tek istediğim... kendimin her varlığını öldürmekti...\"\n\n\"Lütfen, biri... yardım etsin bana.\"\n\n\"Beni duyan kimse var mı?!\"",
+      "behaveDesc": "Bağır. Onu duyabildiğimizi haykır.",
+      "successDesc": [
+        "\"Bu...\"\n\nGolden Bough'un sıcak ışığı bir yerlerden yayılmaya başlıyor.\n\n\"Heathcliff?! Sen misin?\"\n\n\"E-evet, Cathy! Geri döndüm! Ben...\"\n\nKeder. Neşe. Öfke. Takıntı... Heathcliff'in içinde kopan duygu fırtınasını hissedebiliyorum.\n\n\"Ah... Ama her yer sessiz... Onun sesini duyamıyorum...\"\n\nCatherine'in sesinden de aynı duygular hissediliyor.\n\n\"Lanet olsun...\"\n\nSıcaklık zayıfladıkça yerini yavaş yavaş soğuk alıyor.\n\nArtık Catherine'in sesini duyamıyorum.\n\n\"Tch. Bunun bu kadar kolay olmayacağını biliyordum.\"\n\nAncak Heathcliff hayal kırıklığının kendisini durdurmasına izin vermiyor. Aksine, kararlılıkla ileri atılıyor.\n\n... Diğer Sinner'lar da savaşa hazır bir şekilde onu takip ediyor."
+      ],
+      "failureDesc": [
+        "\"<Bizi duyabildiğini sanmıyorum...>\"\n\nHeathcliff ile birlikte var gücümüzle bağırdık ama tek bir kelimemiz bile ona ulaşmadı.\n\nCatherine'in sessiz hıçkırıkları dışında ortalıkta tam bir sessizlik hâkim.\n\n\"... Sorun değil. Bunun bu kadar kolay olacağını düşünmemiştim zaten.\"\n\n\"Ama o... o onun sesi. Bundan eminim.\"\n\n\"Beni duyana kadar bağırıp duracağım. Bir daha asla kaçmayacağımı haykıracağım.\"\n\nHeathcliff kararlılıkla dişlerini sıkıyor. Diğer Sinner'lar da onun azminden güç alarak yanında saf tutuyor.\n\nEvet. Hâlâ başarabiliriz."
+      ]
+    },
+    {
+      "id": 817304,
+      "title": "",
+      "prevDesc": "",
+      "eventDesc": "\"Cathy, ben...!\"\n\nHeathcliff tam konuşmaya başlamışken tiz bir çığlık kafamızın içini yırtıyor.\n\n\"Catherine!!! Şimdi önüme çıkma!!!\"\n\n\"Söz vermiştik, değil mi? Heathcliff mutluluğu bulabilsin diye hepimizi öldürmeye söz vermiştik!!!\"\n\nO keskin seste, sanki başka bir sesmiş gibi tuhaf bir sıcaklık gizli.\n\n\"Hayır, ben...\"\n\nBelki de iki Catherine kontrol için birbiriyle çekişiyordur.\n\nDevasa ellerinden biri seğiriyor ve sendeliyor.\n\n... Belki de o eli etkisiz hale getirmek için şansımız budur.",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "[{0}] neyin peşinde olduğumu hemen anladı ve ele doğru atıldı.\n\n\"B-bu olamaz...!\"\n\nGüzel. Onu hazırlıksız yakaladık... ve eli etkisiz hale getirdik.\n\nİçgüdüsel olarak biliyordum...\n\n... çok, ama çok yaklaştığımızı.",
+        "\"Ne demek istediğini çok iyi biliyorum...!\"\n\nHeathcliff, o devasa ele doğru koşarken şimdiye kadar gördüğüm en ciddi ifadeyi takınıyor.\n\n\"Ah, Heathcliff...!\"\n\n\"Cathy'mi geri ver... Ona söylemem gereken o kadar çok şey var ki...!\"\n\nHeathcliff'in ani saldırısı eli tamamen hazırlıksız yakaladı ve başarıyla etkisiz hale getirdi.\n\nİçgüdüsel olarak biliyordum...\n\n... çok, ama çok yaklaştığımızı."
+      ],
+      "failureDesc": [
+        "[{0}] neyin peşinde olduğumu hemen anladı ve ele doğru atıldı.\n\n\"DEFOL!!!\"\n\nBelki de o kaosun içinde alakasız gördüğü biri daha da fazla göze batmıştı.\n\n{0}, savrulan elin altından eğilerek son anda kurtulmayı başardı.",
+        "\"Ne yapmaya çalıştığını çok iyi biliyorum...!\"\n\nHeathcliff, o devasa ele doğru koşarken şimdiye kadar gördüğüm en ciddi ifadeyi takınıyor.\n\n\"Heathcliff?! Nasıl olur da...!\"\n\nBunca kaosun ortasında bile Heathcliff'i hemen tanıdı.\n\n\"Siktir!\"\n\nHeathcliff, savrulan elin altından eğilerek son anda kurtulmayı başardı.\n\n\"<Heathcliff...>\"\n\n\"Öyle asık suratlı durma, Saat Kafa. Cesur ol.\"\n\n\"Bir daha vazgeçmeyeceğim. Asla vazgeçmeyeceğim.\""
+      ]
+    },
+    {
+      "id": 817305,
+      "title": "",
+      "prevDesc": "",
+      "eventDesc": "Kahretsin, bu...\n\n... Cathy'nin tabutu.\n\nİçerisi çok soğuk... ve karanlık.\n\n... Bunca zaman burada kapana kısılmış olarak kaldın...\n\nSırf... benim mutluluğum için...\n\nKaranlıktan bu kadar, böylesine nefret eden sen...",
+      "behaveDesc": "Tabuttan dışarı fırla.",
+      "successDesc": [
+        "Keşke... keşke sözlerini sonuna kadar dinlemek için bekleseydim.\n\nKeşke... kaçmasaydım. Keşke önce yanına gidip seninle konuşsaydım.\n\nNe kadar da akılsız bir enkazım ben.\n\nAMA...!\n\n“…!”\n\n\"Demek tabuttan kurtuldun, Heathcliff?\"\n\n\"Anlamsız. Her şey anlamsız...! Orada kalıp hayatının en büyük pişmanlığı içinde boğulmalıydın!\"\n\n“Kapa çeneni.”\n\nArtık kaçmayacağım. Burada, her şeyin sonunda değil.\n\nÇok geç olduğunu biliyorum. Ama... bu şans bile sonsuza dek uçup gitmeden önce onu değerlendireceğim.\n\nBu şans beni kendi mutluluğuma götürmeyecek olsa bile.\n\nBu yolun sonu senin mutluluğunla bitmeyecek olsa bile.\n\nÇünkü kesin olarak biliyorum ki, sözlerimiz söylenmeden kaldığı sürece...\n\n... kimse asla mutlu olamayacak.\n\n“…Anlıyorum.”\n\n\"Haklısın. Korkumdan dolayı seninle tek kelime bile etmeden mutluluğunu dilemek... Ben... bunu asla yapmamalıydım. Hatalıydım.\"\n\nSanırım...\n\nCathy'nin sesini duydum."
+      ],
+      "failureDesc": [
+        ""
+      ]
+    }
+  ]
+}

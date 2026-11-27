@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10905_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Merhaba, privyet~ Karşınızda Rosespanner Atölyesi temsilcisi, ben Rodya~"
+    },
+    {
+      "id": "lobby_morning_10905_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Esnedim… Rahatına bak tatlım~ İstersen biraz kahve al. Sabahın köründe kendini yormaya hiç gerek yok~"
+    },
+    {
+      "id": "lobby_noon_10905_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Geldin mi? Şuna bak! Başardım~ Yine büyük vurdum~ Öğle arasında kâğıt oynayarak, bu mekânı bir hafta çekip çevirmekten daha fazla kazanıyorum~\\n…Ühü."
+    },
+    {
+      "id": "lobby_night_10905_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Ben önden kaçıyorum~ Ne, mesaiye mi kalıyorsun? Vay canına… Epey işin var anlaşılan. Merak etme, karşılığını dolgun alacaksın, söz!"
+    },
+    {
+      "id": "smalltalk_10905_1",
+      "desc": "Sohbet #1",
+      "dlg": "Kullandığımız bütün silahları kendimiz yapıyoruz~ Ay, bu aptal şeyin nesi var yine…\\nHaha, h—hepsini kendimiz tamir de ediyoruz."
+    },
+    {
+      "id": "smalltalk_10905_2",
+      "desc": "Sohbet #2",
+      "dlg": "Ooo~ O da ne, o da ne? Bana göre bir iş mi var?"
+    },
+    {
+      "id": "smalltalk_10905_3",
+      "desc": "Sohbet #3",
+      "dlg": "Hiç iş yapmıyor muyum? Şey, görüyorsun ya~ Ben daha çok saha insanıyım. Fuhu. Sorun olmaz, diğerleri masa başı işleri hallediyordur, eminim~"
+    },
+    {
+      "id": "smalltalk_10905_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Nee~?! Slot makineleri mi? Off, seni şapşal. Ondan gerçekten para kazanabileceğini mi sanıyorsun?\\nBecerini konuşturman lazım!"
+    },
+    {
+      "id": "smalltalk_10905_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Tamam, şuraya otur bakalım… Fareyi tut! Aynen öyle. Şuna tıkladığında da~ Şu elemanla oyuna giriyorsun!\\nNe… Kare mi?!"
+    },
+    {
+      "id": "neglect_10905_1",
+      "desc": "Bekleme",
+      "dlg": "Hoppa~ Sanırım birazcık uzanacağım~"
+    },
+    {
+      "id": "gacksung_10905_1",
+      "desc": "Uptie İşlemi",
+      "dlg": "Hım~? Zaten temsilciyim, bundan daha yüksek bir mevkiye nasıl çıkabilirim ki~ Sen bize daha çok iş getir yeter!"
+    },
+    {
+      "id": "formation_10905_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Pekâlâ, bir el atalım!"
+    },
+    {
+      "id": "battleentry_10905_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Ekmek paramızı çıkaralım~!"
+    },
+    {
+      "id": "battle_select_10905_1",
+      "desc": "Savaşta Seçildiğinde",
+      "dlg": "Mm? Şu an biraz meşgulüm, çabuk ol!"
+    },
+    {
+      "id": "battle_endcommand_10905_1",
+      "desc": "Saldırı Başlatılıyor",
+      "dlg": "Hadi gidelim!"
+    },
+    {
+      "id": "battle_enemy_break_10905_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Hıhı, tam yerinden kıstırdık!"
+    },
+    {
+      "id": "battle_break_10905_1",
+      "desc": "Stagger Durumu",
+      "dlg": "Guh…"
+    },
+    {
+      "id": "battle_kill_10905_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Hah, biri tamam!"
+    },
+    {
+      "id": "battle_dead_10905_1",
+      "desc": "Ölüm",
+      "dlg": "Böyle olacağını bilseydim… geçen gün… paraları daha çok ezerdim."
+    },
+    {
+      "id": "choice_success_p_10905_1",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Hıh, çantada keklik!"
+    },
+    {
+      "id": "choice_fail_n_10905_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Peh… Aletlerimin hiçbiri uymadı."
+    },
+    {
+      "id": "battle_clear_10905_1",
+      "desc": "Zafer Narası",
+      "dlg": "Aldık! Bu bizi idare eder~ Hem canım dostlarıma dolgun bir maaş ödemek istiyorsam bundan daha fazla servet çıkarmalıyım~ Huhu."
+    },
+    {
+      "id": "battle_clear_ex_10905_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Hihey, bu büyük bir başarı, değil mi? İkramiye alacak mıyım?"
+    },
+    {
+      "id": "battle_defeat_10905_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Ha… Bu sözleşmeyi suya düşürebilir…"
+    }
+  ]
+}

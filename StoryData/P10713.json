@@ -1,0 +1,494 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "teller": "Anons",
+      "title": "W Corp.",
+      "content": "Onaylanıyor: Railway durumu Engelsiz."
+    },
+    {
+      "id": 1,
+      "teller": "Anons",
+      "title": "W Corp.",
+      "content": "Peronda trenin varışının anons edilmesine 5 dakika kaldı."
+    },
+    {
+      "id": 2,
+      "teller": "Anons",
+      "title": "W Corp.",
+      "content": "Sahadaki ajanlar, lütfen Temizliği en kısa sürede tamamlayın."
+    },
+    {
+      "id": 3,
+      "teller": "Anons",
+      "title": "W Corp.",
+      "content": "Dikkatinize. Varışa 5 dakika kaldı..."
+    },
+    {
+      "id": 4,
+      "model": "히스클리프",
+      "title": "W Corp. Temizlik Ajanı",
+      "content": "Of…"
+    },
+    {
+      "id": 5,
+      "content": "Bir WARP Treninin son vagonunda, birkaç Temizlik Ajanı, Atölye yapımı teçhizatlarla tepeden tırnağa kuşanmış kimliği belirsiz bir Fixer'ın karşısında duruyordu."
+    },
+    {
+      "id": 6,
+      "content": "Enerjiyle parlayan gök mavisi bir bıçak çocuğun dirseğinden fırlayıp Fixer'ın kalbini deldi."
+    },
+    {
+      "id": 7,
+      "content": "Çocuk, aşırı yüklenmiş zırh eldivenini devre dışı bırakırken solgun bir rahatlama nefesi verdi."
+    },
+    {
+      "id": 8,
+      "model": "히스클리프",
+      "title": "W Corp. Temizlik Ajanı",
+      "content": "Kullandığı teçhizat buymuş demek? Atölye yapımı gibi duruyor... Bunlar bir servete mal olmuyor mu?"
+    },
+    {
+      "id": 9,
+      "content": "Çocuk, yüksek kaliteli malzemeden yapılmış bir eldivenin durduğu zemine sinirli bir bakış attı."
+    },
+    {
+      "id": 10,
+      "content": "Gerçi \"eldiven\" yerine bilekten kesilmiş bir \"el\" demek daha doğru olurdu..."
+    },
+    {
+      "id": 11,
+      "content": "Yine de fark etmezdi—çocuk ilk bakışta bile standart donanım olmadığı belli olan o ekipman parçasıyla daha çok ilgileniyordu."
+    },
+    {
+      "id": 12,
+      "model": "홍루",
+      "title": "W Corp. Temizlik Ajanı",
+      "content": "Seri numarasından Kōri Atölyesi'nin en üst düzey ürünlerinden biri olduğunu söyleyebilirim."
+    },
+    {
+      "id": 13,
+      "model": "히스클리프",
+      "title": "W Corp. Temizlik Ajanı",
+      "content": "Kōri Atölyesi mi? Ne olduğunu bilmem ama havalı bir şey olduğunu söylüyorsun, değil mi? Niye bu kadar lanet olası güçlü olduğu şimdi anlaşıldı. Derecesi neydi bunun?"
+    },
+    {
+      "id": 14,
+      "model": "홍루",
+      "title": "W Corp. Temizlik Ajanı",
+      "content": "Bakalım... cüzdanındaki kimlik kartında... 4. Derece yazıyor."
+    },
+    {
+      "id": 15,
+      "model": "히스클리프",
+      "title": "W Corp. Temizlik Ajanı",
+      "content": "Vay canına! Şu lanet el 4. Derece miymiş?"
+    },
+    {
+      "id": 16,
+      "content": "Kâğıt üzerinde 10 saniye ama gerçekte binlerce yıl, trendeki her yolcuyu azgın birer manyağa dönüştürmeye yetecek bir süreydi."
+    },
+    {
+      "id": 17,
+      "content": "Ancak delilik... farklı şekillerde ortaya çıkar."
+    },
+    {
+      "id": 18,
+      "content": "Bazı yolcular ölümü arzulayarak kendi derilerini yüzer, duvarları kendi etleri ve kanlarıyla boyar..."
+    },
+    {
+      "id": 19,
+      "content": "... bazıları ise akıllarını tamamen yitirdikten sonra bile bir an olsun soluklanmadan direnmeye devam eder."
+    },
+    {
+      "id": 20,
+      "model": "히스클리프",
+      "title": "W Corp. Temizlik Ajanı",
+      "content": "Kahretsin, bu 4. Derece bunca zaman ne halt yemiş de..."
+    },
+    {
+      "id": 21,
+      "model": "히스클리프",
+      "title": "W Corp. Temizlik Ajanı",
+      "content": "... üstümde CCA varken bile bana bu kadar kök söktürebildi? İlk defa bu kadar zorlandım."
+    },
+    {
+      "id": 22,
+      "model": "홍루",
+      "title": "W Corp. Temizlik Ajanı",
+      "content": "Geçen sefer bir tren İptal Edildiğinde de aynısını söylememiş miydin?"
+    },
+    {
+      "id": 23,
+      "model": "히스클리프",
+      "title": "W Corp. Temizlik Ajanı",
+      "content": "Hey! O zaman dışarı fırlayıp 5. Sınıf heriflere el atmam gerekmişti! İkisi aynı şey mi sence?!"
+    },
+    {
+      "id": 24,
+      "model": "홍루",
+      "title": "W Corp. Temizlik Ajanı",
+      "content": "Haha. Sanırım bugün senin için pek de çocuk oyuncağı değildi. Ne de olsa temizliği tek başına yapmak zorunda kaldın."
+    },
+    {
+      "id": 25,
+      "model": "홍루",
+      "title": "W Corp. Temizlik Ajanı",
+      "content": "... Hı?"
+    },
+    {
+      "id": 26,
+      "model": "히스클리프",
+      "title": "W Corp. Temizlik Ajanı",
+      "content": "...? Ne oldu? Sıra dışı bir şey mi var?"
+    },
+    {
+      "id": 27,
+      "model": "홍루",
+      "title": "W Corp. Temizlik Ajanı",
+      "content": "Vay be, bir sürü ceza puanı biriktirmiş! Muhtemelen asıl Fixer Derecesinden düşürülmesine yetecek kadar..."
+    },
+    {
+      "id": 28,
+      "model": "히스클리프",
+      "title": "W Corp. Temizlik Ajanı",
+      "content": "... Sıra dışı bir şey yok o zaman. Sadece başka bir lanet kaçak yolcu."
+    },
+    {
+      "id": 29,
+      "model": "히스클리프",
+      "title": "W Corp. Temizlik Ajanı",
+      "content": "Ceza puanları, tamam. Sözleşme belgeleri, tamam... Daha birkaç gün önce 2. Derece Fixer'mış. Vay anasını, bu kadar baş belası çıkmasına şaşmamalı!"
+    },
+    {
+      "id": 30,
+      "content": "W Corp.'un parlak dönemlerinde \"kaçak yolcu\" terimi, WARP trenine biletsiz binen ya da ekonomi sınıfı biletle birinci sınıf koltuklara oturan beleşçiler için kullanılırdı."
+    },
+    {
+      "id": 31,
+      "content": "Ancak günümüzde bu kelimenin anlamı biraz değişti."
+    },
+    {
+      "id": 32,
+      "content": "İnsanlar eskiden WARP Treniyle yılda en fazla üç dört kez seyahat ederdi—birinci sınıf koltukları tercih eden varlıklı vatandaşların kolayca karşılayabileceği bir lükstü bu."
+    },
+    {
+      "id": 33,
+      "content": "Fakat yolcular kaybolmaya başlayıp bir kazayı diğeri izleyince talep dibe vurdu..."
+    },
+    {
+      "id": 34,
+      "content": "... öyle ki W Corp.'un tüm tanıtım ve teşviklerine rağmen insanlar birinci sınıf koltuklardan vebadan kaçar gibi kaçmaya başladı."
+    },
+    {
+      "id": 35,
+      "model": "히스클리프",
+      "title": "W Corp. Temizlik Ajanı",
+      "content": "Bu zenginlerin hepsi çok cimri... gidip birinci sınıf bileti alsalar ölürler sanki?"
+    },
+    {
+      "id": 36,
+      "model": "홍루",
+      "title": "W Corp. Temizlik Ajanı",
+      "content": "Ekonomi ile Birinci Sınıf arasındaki fiyat farkının pek bir önemi olduğunu sanmıyorum ama kötü söylentiler hiç yardımcı olmuyor."
+    },
+    {
+      "id": 37,
+      "model": "히스클리프",
+      "title": "W Corp. Temizlik Ajanı",
+      "content": "<i>Neyin</i> önemi yokmuş...? Neyse, boş ver."
+    },
+    {
+      "id": 38,
+      "model": "히스클리프",
+      "title": "W Corp. Temizlik Ajanı",
+      "content": "Şimdi düşününce... Şu birinci sınıf koltuklar—tek bir kötü sözle bütün iş batıyor. Çok da şaşırtıcı değil, değil mi?"
+    },
+    {
+      "id": 39,
+      "model": "홍루",
+      "title": "W Corp. Temizlik Ajanı",
+      "content": "Zamanla insanların tekrar tercih etmeye başlayacağını düşünmüyor musun?"
+    },
+    {
+      "id": 40,
+      "model": "히스클리프",
+      "title": "W Corp. Temizlik Ajanı",
+      "content": "Ah, evet. Gurur duyduğumuz sloganımız. Her yere sadece 10 saniyede."
+    },
+    {
+      "id": 41,
+      "model": "히스클리프",
+      "title": "W Corp. Temizlik Ajanı",
+      "content": "İnsanlar eskiden göz açıp kapayıncaya kadar biten bir yolculuk için dünyanın parasını öderdi..."
+    },
+    {
+      "id": 42,
+      "model": "히스클리프",
+      "title": "W Corp. Temizlik Ajanı",
+      "content": "Sırf bir bira eşliğinde bununla hava atabilmek için."
+    },
+    {
+      "id": 43,
+      "model": "히스클리프",
+      "title": "W Corp. Temizlik Ajanı",
+      "content": "Ama artık Birinci Sınıf riskli bir yatırım gibi—sağ salim ineceğinin garantisi bile yokken kim böyle bir yolculuğa para döker ki?"
+    },
+    {
+      "id": 44,
+      "model": "홍루",
+      "title": "W Corp. Temizlik Ajanı",
+      "content": "Savaş uzmanları da tıpkı Color Fixer'lar gibi özel bir kompartımana yerleştirilse daha rahat olurdu... Üstler bunu hiç düşünmüş müdür acaba?"
+    },
+    {
+      "id": 45,
+      "model": "히스클리프",
+      "title": "W Corp. Temizlik Ajanı",
+      "content": "Akıllarının ucundan geçseydi çoktan yaparlardı herhâlde."
+    },
+    {
+      "id": 46,
+      "content": "... Birinci sınıf koltukların fiyatı, yolcuların duygularının ve zamanının yerini tutarak yalnızca asgari düzeyde kâr sağlayacak şekilde hesaplanır."
+    },
+    {
+      "id": 47,
+      "content": "Lobotomy Corporation'ın çöküşünün ardından W Corp. zararlarını telafi etmek için çırpınmaktadır."
+    },
+    {
+      "id": 48,
+      "content": "Trenlerinin işleyişini sürdürmek ve T Corp.'a olan zaman ödemelerini yapabilmek için toplayabilecekleri en uç duyguların peşindedirler."
+    },
+    {
+      "id": 49,
+      "content": "Bu yüzden birinci sınıf koltukların fiyatını düşürmek veya yolcuları başka bir özel kompartımana yerleştirmek yerine Temizlik Ajanlarının hayatlarını riske atmayı yeğlerler."
+    },
+    {
+      "id": 50,
+      "model": "히스클리프",
+      "title": "W Corp. Temizlik Ajanı",
+      "content": "Geçen gün ortaya çıkan o Index Proxy'lerini gördün mü? Hepsi lanet Prescript'lerini yerine getirmek için Ekonomi sınıfında oturmaya kafayı takmıştı."
+    },
+    {
+      "id": 51,
+      "model": "히스클리프",
+      "title": "W Corp. Temizlik Ajanı",
+      "content": "Ondan önceki gün de bir Thumb Capo'su, üstü yukarıda oturuyor diye Birinci Sınıfın hemen arkasındaki bir koltuğu gözüne kestirmişti."
+    },
+    {
+      "id": 52,
+      "model": "홍루",
+      "title": "W Corp. Temizlik Ajanı",
+      "content": "Ah, şu çeneleri paramparça olmuş cesetleri mi diyorsun?"
+    },
+    {
+      "id": 53,
+      "model": "홍루",
+      "title": "W Corp. Temizlik Ajanı",
+      "content": "Haha. Bak o hiç sıkıcı değildi. Doğrusu hoşuma bile gitti."
+    },
+    {
+      "id": 54,
+      "model": "히스클리프",
+      "title": "W Corp. Temizlik Ajanı",
+      "content": "Sen ne anlarsın ki? Daha sadece 2. Seviye olduğun için desteğe bile çağrılmadın."
+    },
+    {
+      "id": 55,
+      "model": "히스클리프",
+      "title": "W Corp. Temizlik Ajanı",
+      "content": "... Neyse, boş ver. Ben kaçtım—onları birleştirmede sana bol şans."
+    },
+    {
+      "id": 56,
+      "model": "히스클리프",
+      "title": "W Corp. Temizlik Ajanı",
+      "content": "Bu zırhı giyerken parçaları toplamaya pek yardım edemiyorum."
+    },
+    {
+      "id": 57,
+      "model": "홍루",
+      "title": "W Corp. Temizlik Ajanı",
+      "content": "Bugün erken mi paydos ediyorsun?"
+    },
+    {
+      "id": 58,
+      "model": "히스클리프",
+      "title": "W Corp. Temizlik Ajanı",
+      "content": "Evet. Vaktinde paydos etmeyeli bayağı olmuştu."
+    },
+    {
+      "id": 59,
+      "model": "히스클리프",
+      "title": "W Corp. Temizlik Ajanı",
+      "content": "Sonra görüşürüz."
+    },
+    {
+      "id": 60,
+      "teller": "Anons",
+      "title": "W Corp.",
+      "content": "Onaylanıyor: Temizlik Ajanı, Yoğunluk Temizleme Zırhını iade etmeyi kabul etti."
+    },
+    {
+      "id": 61,
+      "teller": "Anons",
+      "title": "W Corp.",
+      "content": "Zırh çıkarma işlemi sürüyor."
+    },
+    {
+      "id": 62,
+      "model": "히스클리프",
+      "title": "W Corp. Temizlik Ajanı",
+      "content": "Hey, nazik ol biraz!"
+    },
+    {
+      "id": 63,
+      "model": "히스클리프",
+      "title": "W Corp. Temizlik Ajanı",
+      "content": "... Omuzlarımı protezle değiştirmem lazım. Bu havalı zırh niye bu kadar lanet olası ağır, anlamıyorum."
+    },
+    {
+      "id": 64,
+      "content": "Daha çok CCA olarak bilinen Yoğunluk Temizleme Zırhları, yalnızca en yüksek iş performansını gösteren 4. Seviye veya üzeri Temizlik Ajanlarına tahsis edilen, astronomik derecede pahalı ekipmanlardır."
+    },
+    {
+      "id": 65,
+      "content": "Bir zamanlar CCA'lar, Wing'ler arasındaki güç mücadeleleri ve Backstreet'lerdeki Sendikaların avlanması gibi dış çatışmalarda daha büyük bir rol oynardı..."
+    },
+    {
+      "id": 66,
+      "content": "Fakat son zamanlarda daha çok WARP Trenlerinin yolcularını zapt etmek için kullanılıyorlar."
+    },
+    {
+      "id": 67,
+      "model": "히스클리프",
+      "title": "W Corp. Temizlik Ajanı",
+      "content": "*esner* Bugün dönüş yolunda bara uğrayıp..."
+    },
+    {
+      "id": 68,
+      "teller": "Anons",
+      "title": "W Corp.",
+      "content": "PW-24 numaralı Trenin 3. Vagonunda Yoğunluk tespit edildi."
+    },
+    {
+      "id": 69,
+      "model": "히스클리프",
+      "title": "W Corp. Temizlik Ajanı",
+      "content": "... bir bira yuvarlayacağım..."
+    },
+    {
+      "id": 70,
+      "content": "\"Yoğunluk\" veya \"Yoğun\", W Corp.'un Temizlik Ajanlarına verdiği beş tehlike uyarısı seviyesinden biridir."
+    },
+    {
+      "id": 71,
+      "content": "WARP Treni herhangi bir sorun olmadan çalışıyorsa \"Engelsiz\" olarak değerlendirilir. Normal Temizliğin yanı sıra yolcu bastırma işlemi de gerekirse durum \"Gecikmeli\" olarak değişir."
+    },
+    {
+      "id": 72,
+      "content": "Ve bir de... nadir düşman türlerinin ortaya çıktığı veya yolcu direncinin şiddetlendiği anlamına gelen \"Yoğun\" durumu vardır; bu durum birden fazla 3. ve 4. Seviye Ajanın—veya CCA kuşanmış bir 4. Seviye Ajanın—sevk edilmesini gerektirir."
+    },
+    {
+      "id": 73,
+      "content": "5. Seviye Ajanlar Yoğunlukları anında temizleyebilir ama..."
+    },
+    {
+      "id": 74,
+      "teller": "Anons",
+      "title": "W Corp.",
+      "content": "Onaylanıyor: Peronda 5. Seviye Temizlik Ajanı bulunmamaktadır."
+    },
+    {
+      "id": 75,
+      "content": "Onlar genellikle 1. Derece Fixer seviyesinde bir tehdit olan \"İptal Edildi\" trenleriyle ve çok daha tehlikeli bir şeyi temsil eden \"Raydan Çıktı\" vakalarıyla meşgul olurlar."
+    },
+    {
+      "id": 76,
+      "model": "히스클리프",
+      "title": "W Corp. Temizlik Ajanı",
+      "content": "......."
+    },
+    {
+      "id": 77,
+      "teller": "Anons",
+      "title": "W Corp.",
+      "content": "Sahadaki 4. Seviye Ajan için Yoğunluk Temizleme Zırhı konuşlandırması onaylandı."
+    },
+    {
+      "id": 78,
+      "model": "히스클리프",
+      "title": "W Corp. Temizlik Ajanı",
+      "content": "... Bir saniye—ben mi?"
+    },
+    {
+      "id": 79,
+      "content": "Anonsu duyan çocuk, peronda müsait olan Temizlik Ajanları listesine inanmaz gözlerle hızlıca bir baktı..."
+    },
+    {
+      "id": 80,
+      "content": "... ve göreve çıkabilecek tek kişinin kendisi olduğunu fark etti."
+    },
+    {
+      "id": 81,
+      "content": "Vaktinde eve gitmeye dair o tatlı mı tatlı hayali, çalan uyarı alarmının gürültüsüyle sönüp gitti."
+    },
+    {
+      "id": 82,
+      "teller": "Anons",
+      "title": "W Corp.",
+      "content": "Tüm Ajanların dikkatine. Railway Yoğunluğu tespit edildi. Railway Yoğunluğu tespit edildi."
+    },
+    {
+      "id": 83,
+      "teller": "Anons",
+      "title": "W Corp.",
+      "content": "Tüm Ajanların dikkatine."
+    },
+    {
+      "id": 84,
+      "teller": "Anons",
+      "title": "W Corp.",
+      "content": "En yakın 4. Seviye Ajan, lütfen derhâl bir sonraki trene binin ve Temizlik operasyonlarına başlayın."
+    },
+    {
+      "id": 85,
+      "teller": "Anons",
+      "title": "W Corp.",
+      "content": "Bir sonraki varışa 125 saniye."
+    },
+    {
+      "id": 86,
+      "model": "히스클리프",
+      "title": "W Corp. Temizlik Ajanı",
+      "content": "......."
+    },
+    {
+      "id": 87,
+      "model": "홍루",
+      "title": "W Corp. Temizlik Ajanı",
+      "content": "Hı? Henüz çıkış yapmadın mı? Biliyor musun, akşam yemeği için HamHamPangPang'daki yeni menüyü denemeyi düşünüyor—"
+    },
+    {
+      "id": 88,
+      "model": "히스클리프",
+      "title": "W Corp. Temizlik Ajanı",
+      "content": "... Git."
+    },
+    {
+      "id": 89,
+      "model": "홍루",
+      "title": "W Corp. Temizlik Ajanı",
+      "content": "Efendim?"
+    },
+    {
+      "id": 90,
+      "model": "히스클리프",
+      "title": "W Corp. Temizlik Ajanı",
+      "content": "Benimle dalga geçmeyi kes de git işte."
+    },
+    {
+      "id": 91,
+      "content": "Çocuğun talihsizliğine bakın ki bugün de ona yine fazla mesai görünüyor."
+    }
+  ]
+}

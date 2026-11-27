@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10412_1",
+      "desc": "Identity Edinme",
+      "dlg": "Ayakta ölmeye ne dersin? O iğrenç bakışlarının tazeliği... saniye saniye çürüyor."
+    },
+    {
+      "id": "lobby_morning_10412_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Sabah vakti tam kararında toz... kusursuz. Hm... şu sözde \"araştırmacılar\" telaşlarıyla daha fazlasını kaldırmasalar bari... Umarım."
+    },
+    {
+      "id": "lobby_noon_10412_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Bazen güneşi düşünürüm. Parıltısının altındaki her şeye küçümsemeyle bakan güneş ışığını.\nRahatsız... edici."
+    },
+    {
+      "id": "lobby_night_10412_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Bu Wing'in \"Çekiçler\"i günün bu saatinde pek bir meşgul oluyor. Yine o anlamsız akşam yüceltmelerinden birine gidiyorlar herhâlde? Hem de \"Engizitörler\"in çıkardığı rezaletin hemen ardından..."
+    },
+    {
+      "id": "smalltalk_10412_1",
+      "desc": "Sohbet #1",
+      "dlg": "U.D. Çiviler ve Çekiçler arasındaki o aptalca rekabete beni bulaştırmayın. Ben sadece kılıcımla neyi keseceğime bakarım; geriniz defolup gidebilir."
+    },
+    {
+      "id": "smalltalk_10412_2",
+      "desc": "Sohbet #2",
+      "dlg": "Ah... Yi Sang. Bu ıvır zıvırların arasındaki tek eğlence kaynağım. Birinin içinde bu kadar, ama bu kadar çok ızdırap barındırıp... sonra dönüp yoldaşının sırtına kurşun sıkmasında trajik bir güzellik var.\nFırsatım olursa ona yardım ederim herhâlde. Beni vurması için izni var."
+    },
+    {
+      "id": "smalltalk_10412_3",
+      "desc": "Sohbet #3",
+      "dlg": "Süperpozisyonlu Identity'ler...? İlginç bir kavram. Şirketin bodrumunda sürünen o un hamuru çuvalları da başarısız denemelerdi o hâlde.\nSoyut sanat yaratmaya yönelik fena olmayan bir çaba sanmıştım ama... belki de daha yükseği hedefliyorlardır. Belki bu, bu şirkette biraz daha kalmamı sağlar."
+    },
+    {
+      "id": "smalltalk_10412_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Kavrayan... Hah. Demek o ismin ardındaki mantık... çivileri çakmak için çekici kavrayana üstünlüğün kendiliğinden geldiği yönünde? Fena kelime oyunu değil.\nGerçi benim yüce bakış açımdan... Çekiç de Çivi de hepsi çürüyen tarikatçılar."
+    },
+    {
+      "id": "smalltalk_10412_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "O sefillerden kararmışların nasıl fışkırdığını izle. Bu sıradan bir bağırsak ya da kan değil... ortak fırçamızdan çıkan sanat, \"Hor Görme\"."
+    },
+    {
+      "id": "neglect_10412_1",
+      "desc": "Bekleme",
+      "dlg": "Eğer sadece ılık bir bakış atacaksan, baştan hiç göz teması kurmamanı yeğlerim.\nAma bir kez baktıysan... gözünü kaçırma."
+    },
+    {
+      "id": "gacksung_10412_1",
+      "desc": "Uptie",
+      "dlg": "Seni sefil şey. Benim dokunuşum olmadan o iğrenç biçimin ne değişebilir ne de gizlenebilir. O hâlde... dağıl."
+    },
+    {
+      "id": "formation_10412_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Gözler. Üzerimde."
+    },
+    {
+      "id": "battleentry_10412_1",
+      "desc": "Aşama Girişi",
+      "dlg": "Şimdi kör olayım deme."
+    },
+    {
+      "id": "battle_select_10412_1",
+      "desc": "Savaşta İnceleme",
+      "dlg": "Kiminle konuştuğunun farkında mısın?"
+    },
+    {
+      "id": "battle_endcommand_10412_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "'Sarmal'dan kaçış yok."
+    },
+    {
+      "id": "battle_enemy_break_10412_1",
+      "desc": "Düşman Stagger",
+      "dlg": "O bakış... ne kadar da küçümseyici."
+    },
+    {
+      "id": "battle_break_10412_1",
+      "desc": "Stagger",
+      "dlg": "Ngh."
+    },
+    {
+      "id": "battle_kill_10412_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Kaçabileceğini mi sandın?"
+    },
+    {
+      "id": "battle_dead_10412_1",
+      "desc": "Ölüm",
+      "dlg": "Hah... bir zamanlar beni kucaklayan o bakış bile... beni hor görüyor... Ne kadar da çarpıcı."
+    },
+    {
+      "id": "choice_success_p_10412_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Ne kadar da beceriksiz... tsk."
+    },
+    {
+      "id": "choice_fail_n_10412_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Üzerime çekilen o küçümseyici bakış... Bundan nefret etmiyorum."
+    },
+    {
+      "id": "battle_clear_10412_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Artık o sinir bozucu müdürün bana çalışmadığım konusunda söylenmek için bir bahanesi kalmadı. N Corp. yöneticilerinin neyin peşinde olduğu umurumda bile değil—sadece onunla birlikte kesip biçmeme izin verin yeter."
+    },
+    {
+      "id": "battle_clear_ex_10412_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Hayran kal. Ya da dehşete kapıl. Sıradan ile olağanüstü arasındaki fark budur. ... Hah. Sırf sıradan bir Wing'in parçası olmaktan tatmin duymamalıyım.\n... Ama o deneylerin neye dönüşeceğini görmek için biraz daha katlanacağım."
+    },
+    {
+      "id": "battle_defeat_10412_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Acınası... İğrenç bir korkak gibi arkamı dönüp kaçacağımı hiç düşünmezdim. Arkamdan gelen o sinir bozucu bakışı... neredeyse hissedebiliyorum. Tsk, kahretsin..."
+    }
+  ]
+}

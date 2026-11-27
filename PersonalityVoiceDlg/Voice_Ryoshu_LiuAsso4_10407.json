@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10407_1",
+      "desc": "Identity Edinme",
+      "dlg": "Hıh. Eğitim odasında icra edilen sanata tanık olmak mı istedin?"
+    },
+    {
+      "id": "lobby_morning_10407_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Dışarısı gürültüden geçilmiyor... Yine kahvaltı hazırlarken yaygara koparıyor olmalılar.\nHıh, hiçbir lezzetli yemek iyi bir eğitim seansından daha iyi olamaz."
+    },
+    {
+      "id": "lobby_noon_10407_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Öğlen olmuş bile...? U.B.D. İş için değilse beni çağırma. Bir görev olmadıkça bu odadan çıkmaya niyetim yok."
+    },
+    {
+      "id": "lobby_night_10407_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Uyumak ve uyanmak için özel bir koşul yoktur. İnsanlar yorulunca uyur, yorgunlukları geçince uyanır. Nerede uyuduğunun bir önemi yok.\nHem şu eğitim mankenine yaslanıp uyumak sandığından daha rahat. Heh."
+    },
+    {
+      "id": "smalltalk_10407_1",
+      "desc": "Sohbet #1",
+      "dlg": "Sıcaklık. Kardeşlik. Bunlar Liu'nun 'temel değerleri'ymiş... Hah. Tabii, elbette.\nAma benim bildiğim Liu'nun tek temel değeri kavurup yakmasıdır. Hepsi bu."
+    },
+    {
+      "id": "smalltalk_10407_2",
+      "desc": "Sohbet #2",
+      "dlg": "Alev güçlüdür, etkileyicidir... ama aynı zamanda kırılganlık ve zayıflık da taşır.\nAteşi canlı tutmanın tek yolu onu durmaksızın odunla beslemektir. İşte o 'odun' da bitmek bilmeyen eğitimdir."
+    },
+    {
+      "id": "smalltalk_10407_3",
+      "desc": "Sohbet #3",
+      "dlg": "Yanık izleri güçlendirme dövmeleri gibidir; çizerken cehennem gibi acır ve derinin bazı yerlerini farklı renklere boyar.\n... Ve derin bunlarla ne kadar çok kaplanırsa... o kadar güçlenirsin."
+    },
+    {
+      "id": "smalltalk_10407_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Hah! Bir eğitim mankeninden bile daha kırılgan olduklarına inanamıyorum. Onlara karşı alevlerimi yakmak neredeyse israf gibi geliyor.\n... Hm, gerçi ateş onları diri diri yakarken çarpılan şekillerini izlemek oldukça eğlenceli olabiliyor."
+    },
+    {
+      "id": "smalltalk_10407_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "A.V... sonra D.V. Eti dağlayan bu delici vuruş, baş döndürücü hızdaki bu ardışık vuruş serisinin kusursuz bitiricisi.\nMükemmel ızgara edilmiş bir biftek tabağının yanındaki bir kadeh şarap gibi düşün."
+    },
+    {
+      "id": "neglect_10407_1",
+      "desc": "Boşta",
+      "dlg": "Hm. Ne oldu, ateş mi lazım?"
+    },
+    {
+      "id": "gacksung_10407_1",
+      "desc": "Uptie",
+      "dlg": "Bölüm Direktörü... İşe yaramaz bir geveze olduğunu sanmıştım ama bana şu oldukça kullanışlı tekniği öğretti. Heh, bunu bitirici olarak kullanabilirim."
+    },
+    {
+      "id": "formation_10407_1",
+      "desc": "Konuşlandırma",
+      "dlg": "İş mi var? Öyleyse oradayım."
+    },
+    {
+      "id": "battleentry_10407_1",
+      "desc": "Sahne Girişi",
+      "dlg": "Hareketli mankenler... bu ilginç olabilir."
+    },
+    {
+      "id": "battle_select_10407_1",
+      "desc": "Savaşta Seçilme",
+      "dlg": "Kaybol. Odaklanmaya çalışıyorum."
+    },
+    {
+      "id": "battle_endcommand_10407_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Birinci Form!"
+    },
+    {
+      "id": "battle_enemy_break_10407_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Kalk ayağa. Tahta bir manken bile senden daha dik duruyor."
+    },
+    {
+      "id": "battle_break_10407_1",
+      "desc": "Stagger",
+      "dlg": "Tsk...!"
+    },
+    {
+      "id": "battle_kill_10407_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Tsk, şimdiden kırıldı. Ne kadar da işe yaramaz."
+    },
+    {
+      "id": "battle_dead_10407_1",
+      "desc": "Ölüm",
+      "dlg": "Haah... Bu... hareketli mankenler... yetersiz bir eğitim malzemesiymiş."
+    },
+    {
+      "id": "choice_success_p_10407_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Ne zaman kaybı ama."
+    },
+    {
+      "id": "choice_fail_n_10407_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Zamanımı boşa harcarsan olacağı budur."
+    },
+    {
+      "id": "battle_clear_10407_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Bitti. Eh, hareketli hedeflerle kapışmanın bazen eğlenceli olabildiğini gördüm. Sadece bu sonucu ta başından beri öngörmüş olmam hayal kırıklığı."
+    },
+    {
+      "id": "battle_clear_ex_10407_1",
+      "desc": "Ek Koşullar Tamamlandı",
+      "dlg": "Eğitim mankenlerinin eline su bile dökemediler... Bu zafer o kadar eziciydi ki neredeyse sıkıcıydı. Eğitime geri dönüyorum."
+    },
+    {
+      "id": "battle_defeat_10407_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Kay... bettik mi...? İ.Y. İmkanı yok şu etten mankenlere yenilmiş olamayız. Eğitim rutinim yanlış olamaz...!"
+    }
+  ]
+}

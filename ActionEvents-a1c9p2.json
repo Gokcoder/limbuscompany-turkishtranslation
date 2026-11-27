@@ -1,0 +1,26 @@
+{
+  "dataList": [
+    {
+      "id": 877401,
+      "name": "아파하는 테디 선택지 선택 이벤트",
+      "subDesc": "사용 안하는 텍스트",
+      "desc": "Peluş bir ayı hüzünlü bir ifadeyle bize bakıyor. Vücuduna birkaç keskin çivi saplanmış.",
+      "options": [
+        {
+          "message": "Oyuncak ayıya sarıl.",
+          "messageDesc": "Abnormality'nin Clash Power'ını düşürmek için seç. Lust kontrolünü geçersen seçilen Identity bir miktar HP kaybeder, ancak büyük ölçüde SP iyileştirir",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Başını çevir.",
+          "messageDesc": "Tüm Identity'ler SP kaybeder",
+          "result": [
+            "Belki de çiviler fazla tehditkâr görünmüştü.\\n\\nKimse peluş ayıya yaklaşmak istemedi.\\n\\nOmuzlarını düşürdü; incindiği belliydi.\\n\\nÇoğu Sinner'ın bu karardan dolayı kendini kötü hissettiği açıktı."
+          ]
+        }
+      ]
+    }
+  ]
+}

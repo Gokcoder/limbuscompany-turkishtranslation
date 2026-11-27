@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10111_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Ah, burada biraz soluklanın aziz dostum. ... Ve madem buraya teşrif ettiniz, şu deney verilerini düzenlememe yardım eder misiniz?\\nAh! Buradan sıvışmaya yeltenmeyin zira bu iş tamamlanmadan kaçış yoktur."
+    },
+    {
+      "id": "lobby_morning_10111_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Enkephalin departmanında çalışmaktan yana pek bir şikâyetim yok... lâkin sabah güneşinin tadını çıkarabileceğimiz ufak bir teras inşa edilmesine dair küçük bir arzum baki."
+    },
+    {
+      "id": "lobby_noon_10111_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Bugün oldukça sade bir öğle yemeğiyle yetindim; zira muhafaza odasına yeni bir Abnormality'nin geldiği haberiyle deneylere ziyadesiyle dalmış durumdayım.\\nDoğrusunu söylemek gerekirse, evvelden hissettiğim her türlü açlık, taze deney deneklerinin uyandırdığı heyecanla çoktan bastırıldı..."
+    },
+    {
+      "id": "lobby_night_10111_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Gerçekten de eski L Corp. Merkez Binası ve Şubelerinin sık sık geç saatlere dek mesai yaptığı söylenir... ancak Enkephalin departmanı, resmî mesai bitiş saatlerine kayıtsız şartsız riayet etmekle övünür.\\nAh... yine de ben dâhil araştırmacılar, böylesi geç bir saatte hâlâ buradayız. Lâkin bizi buraya bağlayan şey kurallar değil, deneylere duyduğumuz kendi tutkularımızdır."
+    },
+    {
+      "id": "smalltalk_10111_1",
+      "desc": "Sohbet #1",
+      "dlg": "Eski L Corp. bünyesinde çalışma tecrübem olmadı, lâkin duyduğum kadarıyla burada, LCE'de görev yapan bazı araştırmacılar vaktiyle orada çalışmış.\\nOradaki çalışma günlerine dair anlattıkları tuhaf hikâyeler pek... Hım, insanda türlü türlü garip hisler uyandırdığı muhakkak."
+    },
+    {
+      "id": "smalltalk_10111_2",
+      "desc": "Sohbet #2",
+      "dlg": "Ah, bu teçhizat hakkında daha fazla bilgi mi arzu ediyordunuz? Kendisi en son E.G.O çıkarma çalışmalarımızın mahsulüdür. Bu Abnormality eski L Corp. kayıtlarında dahi bir kez bile gözlemlenmemiş olduğundan çıkarma sürecinde birtakım güçlükler yaşandı, lâkin... açıkça görüldüğü üzere, oldukça ümit verici bir netice elde ettik."
+    },
+    {
+      "id": "smalltalk_10111_3",
+      "desc": "Sohbet #3",
+      "dlg": "Çıkarılmış bir teçhizat kuşanıldığında baş gösteren duygusal dengesizliği gidermeye yönelik araştırmalar hâlen sürmektedir.\\nYine de... meslektaşlarımı muzip şakalarla tuzağa düşürmekten pek bir keyif almaya başladığım düşünülürse, belki de bu araştırmanın diğerlerinin önüne geçmesine lüzum yoktur."
+    },
+    {
+      "id": "smalltalk_10111_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "... Abnormality muhafaza ihlalleri burada oldukça olağan bir hadisedir. Burada Abnormality'ler salt enerji üretiminden ziyade çeşitli görevler için kullanıldığından, bu durum belki de eski L Corp.'takinden daha sık yaşanmaktadır.\\nAncak Distortion denekleri, kendileriyle diyalog kurulduğunda sakinleşme emareleri gösterebilmektedir. Belki de bu, ihtimal ne kadar cılız olursa olsun, onların hakikaten insan suretlerine döndürülebileceğinin bir işaretidir."
+    },
+    {
+      "id": "smalltalk_10111_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Bu teçhizatın kuyruğa benzer düzeneğinin yanındaki hayaletimsi suret... Hakikaten de ister bir Abnormality ister bir Distortion olsun, hedefi 'cezbedip tuzağa çekme' kabiliyeti sergiliyor gibi görünmekte.\\nÇekirdek şüphesiz başka bir yerde yatıyor... lâkin o büyüleyici biçimi, kişiyi asıl çekirdeğin bu suret olduğu yanılgısına sürükleyebilir."
+    },
+    {
+      "id": "neglect_10111_1",
+      "desc": "Boşta Bekleme",
+      "dlg": "Ah, bu tesadüfi karşılaşma ne büyük bir talih. Buyurun, oturun. ... Ah, endişe etmeyin, bu sefer sizi bekleyen bir tuzak yok."
+    },
+    {
+      "id": "gacksung_10111_1",
+      "desc": "Uptie",
+      "dlg": "Ah, yerimi henüz fark etmemişsiniz gibi davranmayı sürdürmenizi rica edebilir miyim? Kaçan Abnormality birazdan bana alaka duyup yaklaşacaktır... ve ben de şu çekicin tek bir darbesiyle onu yere sereceğim."
+    },
+    {
+      "id": "formation_10111_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Bu bir araştırma bilgilendirme toplantısı mı, yoksa... bir muhafaza ihlali mi vuku buldu?"
+    },
+    {
+      "id": "battleentry_10111_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Meziyetlerini sınamak için bir fırsat."
+    },
+    {
+      "id": "battle_select_10111_1",
+      "desc": "Savaşta Seçilme",
+      "dlg": "… Burada dışlama kategorisine başvurulmasına lüzum kalmazsa ziyadesiyle memnun olurum…"
+    },
+    {
+      "id": "battle_endcommand_10111_1",
+      "desc": "Saldırı Başlatma",
+      "dlg": "Denek bastırıldı."
+    },
+    {
+      "id": "battle_enemy_break_10111_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Hım. Böylelikle bu zaafiyeti kayda geçiriyorum."
+    },
+    {
+      "id": "battle_break_10111_1",
+      "desc": "Stagger Durumu",
+      "dlg": "Ih..."
+    },
+    {
+      "id": "battle_kill_10111_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Bastırma tamamlandı."
+    },
+    {
+      "id": "battle_dead_10111_1",
+      "desc": "Ölüm",
+      "dlg": "Haah... oysa... bu dünyada... öğrenilecek ne çok bilinmez... vardı..."
+    },
+    {
+      "id": "choice_success_p_10111_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Gözlerimin önünde berrak, net bir çözüm belirdi."
+    },
+    {
+      "id": "choice_fail_n_10111_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Acaba bu meseleyi uzun vadeli bir araştırma hedefi olarak bir kenara mı bıraksak...?"
+    },
+    {
+      "id": "battle_clear_10111_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Böylece bastırma işlemi tamamlanmıştır. Lâkin bu çaba bizi epey geciktirdi... Raporun teslim tarihine dek pek vaktimiz kalmadı.\\n... Ah, ha ha. Belki de meslektaşlarıma bir yem daha atmam icap eder."
+    },
+    {
+      "id": "battle_clear_ex_10111_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Kayıtlara bunun yankı uyandıran bir muvaffakiyet olduğu geçsin. Teçhizatla fevkalade bir uyum ve... Hım, bu rapor başka bir yerde tamamlanmalı; zira burada hadiselerin tüm seyrini kaleme alacak pek yer yok."
+    },
+    {
+      "id": "battle_defeat_10111_1",
+      "desc": "Yenilgi Ağıtı",
+      "dlg": "Endişe etmeyin. Araştırmacılar için başarısızlık bir gölge gibidir; onsuz var olunamaz. Binaenaleyh, yegâne bir başarıya giden yolu döşeyen yapı taşları olarak kullanıldıkları müddetçe her türlü başarısızlık kabul edilebilirdir."
+    }
+  ]
+}

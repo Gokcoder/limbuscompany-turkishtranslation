@@ -1,0 +1,95 @@
+{
+  "dataList": [
+    {
+      "id": 1051101,
+      "title": "Fabrikanın etrafına genel, hızlı bir göz at.",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim yardım edecek?",
+      "successDesc": [
+        "Etrafına bakınıp bir an düşündükten sonra {0}, fabrikanın makinesinin yüksek hızda çalıştığını fark etti.\n\n{0}, iki saatlik uykunun diğer çalışanlara gereksiz bir yük bindirebileceğini...\n\nhatta fabrikanın üretim hatları üzerinde olumsuz etkiler yaratmış olabileceğini söyledi.\n\n\"Sorunları görmekte keskin bir gözün var.\"\n\n\"Hepiniz duydunuz mu? Bahane üretmeyi bırakın ve işinizin başına dönün.\"\n\nFabrika sahibi, merdivenlerden ağır ağır inen çalışana ters ters baktıktan sonra bize bir şey uzattı.\n\n\"Bunu iyi performans ödülü olarak çalışanlarımdan birine verecektim ama artık vereceğimi sanmıyorum. Alın, bu sizin olsun.\""
+      ],
+      "failureDesc": [
+        "{0}, çalışanın kendisi de dahil olmak üzere kimsenin iki koca saat boyunca uyuduğunu fark etmemiş gibi görünmesine şaşırdığını dile getirdi.\n\n\"Tsk tsk. Bu fabrikamızın imajını olumsuz etkiliyor.\"\n\n\"Kovuldun. Defol.\"\n\nBir şeyler ters gidiyordu ama artık çok geçti.\n\nÇalışan gözleri dolarak çok yavaş bir şekilde dizlerinin üzerine çöktü; ancak fabrika sahibi gözünü bile kırpmadan arkasını dönüp odadan çıktı.\n\nÇalışanın ağır, yürek parçalayan feryatlarıyla baş başa kaldık."
+      ]
+    },
+    {
+      "id": 1051102,
+      "title": "Fabrika sahibine ve çalışana daha yakından bak.",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim yardım edecek?",
+      "successDesc": [
+        "{0}, ikisinin arasında bir süre gidip geldikten sonra günlerinin uzunluğunun tamamen farklı olduğunu fark etti.\n\nSeksen saatlik günler yaşayan fabrika sahibinin gözünde, çalışan aralıksız iki saat uyumuş gibi görünmüş olabilirdi.\n\nAma yalnızca altı saatlik günler yaşayan çalışan için bu, olsa olsa dokuz dakikalık bir şekerleme olmalıydı. {0} bu bilgiyi aktardı.\n\n\"Hm. Günde kaç saat çalışıyorsun?\"\n\n\"B...e...ş... S...a...a...t...\"\n\n\"Hm, evet. Kulağa makul geliyor. Bu seferlik görmezden geleceğim ama aynı hatayı iki kez yapmamaya dikkat et.\"\n\nBunun üzerine fabrika sahibi çalışanın yanından geçip gitti.\n\nÇalışan, ellerimize bir şey bırakmadan önce minnetle bize doğru çok yavaş bir şekilde eğildi."
+      ],
+      "failureDesc": [
+        "{0}, çalışanın fabrika sahibinden daha kısa günler yaşadığını dile getirdi.\n\n\"Bundan bana neymiş?\"\n\n\"Dokuz dakika ya da iki saat, fark etmez. Sonuçta iş gününün ortasında uyumayı seçtin. Kovuldun.\"\n\nBir şeyler yanlıştı—ama artık çok geçti.\n\nÇalışan gözleri dolarak çok yavaş bir şekilde dizlerinin üzerine çöktü; ancak fabrika sahibi gözünü bile kırpmadan arkasını dönüp odadan çıktı.\n\nÇalışanın ağır, yürek parçalayan feryatlarıyla baş başa kaldık."
+      ]
+    },
+    {
+      "id": 1051201,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim konuşacak?",
+      "successDesc": [
+        "{0}, hesaplamalarında bir yanlışlık olduğunu iddia etti.\n\nDiğer Sinner'lar da araya girerek bu miktarı doğrulatmaları gerektiğini söyledi. İçlerinden biri, ne tesadüf ki yakınlarda bir Tahsilat Bürosu olduğunu belirtti.\n\nKargaşanın etrafında fısıldaşan kalabalık büyümeye başladı ve Zaman Tahsildarı sonunda pes etti.\n\n\"Görünüşe göre yanında saat taşımıyorsun.\"\n\n\"Yerinde olsam beladan uzak dururdum.\"\n\nEngellenmekten açıkça rahatsız olan Zaman Tahsildarı bir şeyler homurdanarak ayrıldı; ancak gitmeden önce Sinner'ın kıyafetine bir şey bantladı."
+      ],
+      "failureDesc": [
+        "{0}, hesaplamalarında bir yanlışlık olduğunu iddia etti.\n\nDiğer Sinner'lar da araya girerek bu miktarı doğrulatmaları gerektiğini söyledi. İçlerinden biri, ne tesadüf ki yakınlarda bir Tahsilat Bürosu olduğunu belirtti.\n\nKargaşanın etrafında fısıldaşan kalabalık büyümeye başladı.\n\n\"Görünüşe göre yanında saat taşımıyorsun.\"\n\n\"Üstelik iyi vatandaşlarımızın huzurunu da bozuyorsun. Vergilerini tahsil etmek zorunda kalacağım.\""
+      ]
+    },
+    {
+      "id": 1051301,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "Gence zar zor yetiştikten sonra {0}, onu bu kadar acele ettiren şeyin ne olduğunu sordu.\n\nGenç, {0} sorusunu bitirene kadar beklemeye bile sabrı yokmuş gibi sürekli saatine bakıyordu. Bir yerden bir yere koşturup duruyordu.\n\n\"Daha fazla zaman kazanabilmek için hızlı çalışmalıyım!\"\n\n\"Şuradaki fabrika sahibini görüyor musun? Eminim hayatında benden on saat daha fazlası vardır!\"\n\n{0} eğilip gence sordu: \"Tüm o zamanı ne için kullanacaksın?\"\n\n\"Daha fazla zamanla, daha uzun saatler çalışabilirim! Ah, geç kaldım! Koşmam lazım, hoşça kal!\"\n\nGenç telaşla binanın içine koştu.\n\nTüm o zamanla gerçekte ne yapmak istediğini asla öğrenemedik.\n\nGörünüşe göre acelesinden bir şey düşürmüş...\n\nAma geri vermek için artık çok uzaklaşmış."
+      ],
+      "failureDesc": [
+        "Gence yetişemedin.\n\nNeyse."
+      ]
+    },
+    {
+      "id": 1051302,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "Yaşlı adama sordun: \"Bu kadar az zamanın olduğu açıkken nasıl böyle gülümseyebiliyorsun?\"\n\nYaşlı adam bir kağıda bir şeyler yazmadan önce nazikçe gülümsedi.\n\n'Hayat, ne kadar zamanımız olduğu meselesi değildir.'\n\n'Asıl önemli olan, bize verilen zamanı nasıl kullandığımızdır.'\n\n'Böylesine aceleci bir dünyada, şu anda bana dinginlik bahşedilmişken yüzümde gülümsemeden başka nasıl bir ifade olabilir ki?'\n\nYaşlı adam yavaşça arkasını döndü ve yürüyüp gitti.\n\nGörünüşe göre arkasında bir şey bırakmış.\n\nEşyayı geri vermek için başını kaldırdın... ama çoktan gitmişti."
+      ],
+      "failureDesc": [
+        "Yaşlı adama sordun: \"Bu kadar az zamanın olduğu açıkken nasıl böyle gülümseyebiliyorsun?\"\n\nYaşlı adam bir kağıda bir şeyler yazmadan önce nazikçe gülümsedi.\n\nBu saçmalığa ayıracak vaktimiz yok.\n\nYaşlı adamı geride bırakıp yoluna aceleyle devam ettin."
+      ]
+    },
+    {
+      "id": 1051401,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Bunu kim söyleyecek?",
+      "successDesc": [
+        "BİRLEŞİN!\n\nYurodivy, zenginlerden çalınmış birkaç şişe içki çıkarır ve bir yandan sloganı haykırırken içkiyi kadeh yığınının üzerine döker.\n\nAlkol en üstteki kadehten taşarak dökülür ve alttaki diğer kadehleri doldurur."
+      ],
+      "failureDesc": [
+        "Bu çok garip bir slogandı. Herkes bir anda şüpheli bakışlarla sana döndü.\n\nGitmen gereken yerler olduğuna dair uyduruk bahaneler sıralayıp sığınaktan hızla sıvıştın."
+      ]
+    },
+    {
+      "id": 1051501,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim konuşacak?",
+      "successDesc": [
+        "Elinden gelen her şeyi yaptın ama hiçbiri anlamlı bir sonuç vermedi.\n\nHareket edemiyorlar ve sen de onlara fiziksel olarak dokunamıyorsun.\n\nAncak kurbanın ayağının altında şüpheli görünen bir fiş buldun.\n\nBu bir ipucu olabilir."
+      ],
+      "failureDesc": [
+        "Elinden gelen her şeyi yaptın ama hiçbiri anlamlı bir sonuç vermedi.\n\nHareket edemiyorlar ve sen de onlara fiziksel olarak dokunamıyorsun."
+      ]
+    }
+  ]
+}

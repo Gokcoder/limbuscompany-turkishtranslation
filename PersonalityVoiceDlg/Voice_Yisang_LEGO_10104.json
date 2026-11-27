@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10104_1",
+      "desc": "Identity Edinme",
+      "dlg": "Hoş geldin. Şimdi kalbin ne söylüyor... benim kalbimden gördüklerine dair?"
+    },
+    {
+      "id": "lobby_morning_10104_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Kapıyı aralık bırak. Güneş ışığı... bir kez olsun ılık."
+    },
+    {
+      "id": "lobby_noon_10104_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Acaba yemek yedin mi? Bakalım... Patatese ne dersin? Öğle yemeği için pek münasiptir.\n...Endişe etme, zira filizlenmemişlerdir."
+    },
+    {
+      "id": "lobby_night_10104_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Geceye pek alışkın değilim... Burnumun ucundan ötesini görmeme mani olan o karanlık yüzünden.\nYitip giden yeni yoldaşlarımı düşündükçe... bu ıssızlık, yakında bir başkası tarafından yutulacağım korkusunu getiriyor."
+    },
+    {
+      "id": "smalltalk_10104_1",
+      "desc": "Sohbet #1",
+      "dlg": "K Corp.'taki o adam hakkındaki düşüncelerimi işitmek dilersin. O artık ne bir yoldaş ne de anılmaya değer biri; sefil fikirleriyle teknolojiyi küçük düşüren bir solucandan ibaret... yok, dilimi kirletmeye lüzum yok."
+    },
+    {
+      "id": "smalltalk_10104_2",
+      "desc": "Sohbet #2",
+      "dlg": "...Fevkalade bir şey gördüğünde, o hayranlığı başkalarıyla paylaşmak istediğinin farkına vardığın olur mu hiç?\nOnu ilk gördüğün o ânı, bir başkasının da tatmasını arzuladığın..."
+    },
+    {
+      "id": "smalltalk_10104_3",
+      "desc": "Sohbet #3",
+      "dlg": "Horoz dövüşüne şahit olmuştum. Küçük olanın başı daima gagalanırdı.\nBugüne dek bizim halimiz de bundan farksızdı... lakin bu böyle sürüp gidecek mi? Yakında gün yüzüne çıkacaktır."
+    },
+    {
+      "id": "smalltalk_10104_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Keskin bir koku yayıyor, öyle değil mi? Duyularına öylesine şiddetle çarpıyor ki neredeyse yere yığılacak gibi oluyorsun... Ne denli derin ve güzel bir rayiha, değil mi?"
+    },
+    {
+      "id": "smalltalk_10104_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Söylesene, ne sebeple yüzüme bu denli dikkatle bakıyorsun? Anlıyorum... Bir anlığına büyülendin mi yoksa?"
+    },
+    {
+      "id": "neglect_10104_1",
+      "desc": "Boşta",
+      "dlg": "Pekâlâ, öyleyse. Madem ısrar ediyorsun, kendi işine dön.\nNihayetinde, bizim için gayelerimizden daha mühim bir şey yoktur."
+    },
+    {
+      "id": "gacksung_10104_1",
+      "desc": "Uptie İşlemi",
+      "dlg": "Şimdi... Seyret. Bu çiçekler tüm ihtişamıyla açmış durumda.\nTüm bu çiçekler kızıla boyandığında... işte o vakit 'ben' de açacağım."
+    },
+    {
+      "id": "formation_10104_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Üstüme varma. Gerektiği vakit yola koyulurum."
+    },
+    {
+      "id": "battleentry_10104_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "...Masum zamanların hatırına."
+    },
+    {
+      "id": "battle_select_10104_1",
+      "desc": "Savaşta İncelenme",
+      "dlg": "Beni mi çağırdın?"
+    },
+    {
+      "id": "battle_endcommand_10104_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Haydi, açtıralım şunu."
+    },
+    {
+      "id": "battle_enemy_break_10104_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Demek onlar da açtı."
+    },
+    {
+      "id": "battle_break_10104_1",
+      "desc": "Stagger Durumu",
+      "dlg": "Ah... Eyvah."
+    },
+    {
+      "id": "battle_kill_10104_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Artık kimseye eziyet edemeyecekler."
+    },
+    {
+      "id": "battle_dead_10104_1",
+      "desc": "Ölüm",
+      "dlg": "Vakti... geldiğinde... benim de solmam gerekecek..."
+    },
+    {
+      "id": "choice_success_p_10104_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Bana böylesi bir ânı gösterdiğin için teşekkür ederim."
+    },
+    {
+      "id": "choice_fail_n_10104_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "...Bu ânın üzerini toprakla örtelim, olur mu?"
+    },
+    {
+      "id": "battle_clear_10104_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Tomurcuk filizlendi. Çaba meyvesini verdi."
+    },
+    {
+      "id": "battle_clear_ex_10104_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Demek açtı... Bu ânı bir yerlere nakşetmek isterdim."
+    },
+    {
+      "id": "battle_defeat_10104_1",
+      "desc": "Yenilgi Ağıdı",
+      "dlg": "Şimdiye dek yalnızca talihimiz yaver gitmişti... Sadece sürdüğümüz toprak bereketliydi..."
+    }
+  ]
+}

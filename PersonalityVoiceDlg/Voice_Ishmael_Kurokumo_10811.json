@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10811_1",
+      "desc": "Identity Edinimi",
+      "dlg": "İş meselelerini sonraya bırakmanı rica edeceğim. Kılıcımı huzur içinde temizlemek istiyorum."
+    },
+    {
+      "id": "lobby_morning_10811_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Günaydın. Gerçi biraz yoğunum... Bugün katılmamız gereken bir Sendika toplantısı ve Thumb'a yapılacak ödemeler var.\nHaah, diğer sorumluluklarımın üstüne bir de programlamayla uğraşmaktan başım ağrımaya başladı. Son dakikada bu pozisyona itilmenin sonucu bu olsa gerek."
+    },
+    {
+      "id": "lobby_noon_10811_1",
+      "desc": "Öğlen Selamı",
+      "dlg": "Ah... evet, eski Kaptan arada sırada astlarıyla öğle yemeği yemekten keyif alırdı. Ben almıyorum, çünkü bu felsefeye pek katılmıyorum.\nOnlarla uğraşmak zorunda kalmak bile başlı başına yorucu."
+    },
+    {
+      "id": "lobby_night_10811_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Yapacak daha iyi bir işin yoksa buralarda dikilmeyi bırak da kıçını—oh. Özür dilerim, seni astlarımdan biri sandım.\nSarhoş olup ortalığı dağıttıklarında onlarla uğraşmak tam bir baş ağrısı oluyor. Özellikle de zaten işlere gömülmüşken..."
+    },
+    {
+      "id": "smalltalk_10811_1",
+      "desc": "Sohbet #1",
+      "dlg": "Kokuuntō... Bunu bu kadar erken alacağımı düşünmemiştim. Eski Kaptanımızdan en son duyduğumuz şey, bir Kütüphane'ye mi ne sürüklendiğiydi ve... o zamandan beri ortalıkta yok. Yani...\nEh, sanırım Patrik de Kaptan koltuğunun çok uzun süre boş kalmaması gerektiğini fark etti. Koltuğu çabucak doldurmak için bu kadar acele etmesi mantıklı."
+    },
+    {
+      "id": "smalltalk_10811_2",
+      "desc": "Sohbet #2",
+      "dlg": "Patriğimiz, o... şey, artık yaşlandı ve bileklerinden birini protezle değiştirmek zorunda kaldı ama eskiden bayağı biriymiş, biliyor musun? Doğu'nun On Kılıcı'ndan biri.\nAslında oldukça neşeli bir ihtiyar ama ciddileştiğinde... sırf ona bakarken bile sırtımdan aşağı bir ürperti indiğini hissedebiliyorum."
+    },
+    {
+      "id": "smalltalk_10811_3",
+      "desc": "Sohbet #3",
+      "dlg": "Haaah… bu tam bir sefalet. Önemli bir şey olmadıkça kılıcımı bile sık sık çekemiyorum ve sürekli astlarıma dadılık etmek zorundayım.\nKendini bir halt sanan heriflerin dillerini kestiğim o güzel eski günleri özledim…"
+    },
+    {
+      "id": "smalltalk_10811_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Lütfen beni bu karmaşaya sadece şu ufaklıklarla uğraşmam için bulaştırmadığını söyle. Bu sıradan bir sokak kavgası değil, anlıyor musun? Bu bir Sendika Hesaplaşması. O yüzden...\n... patronunun suratını görmeden bu işin peşini bırakamayacağımı anlamalısın."
+    },
+    {
+      "id": "smalltalk_10811_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Backstreet'lerin kurallarına aşina olsan iyi olur. Ve kurallar, tatlı dille beladan sıyrılmaya çalışanlara pek hoşgörü göstermez. ...Şimdi düşününce epey sinir bozucuymuş. Kolunu da alacağım.\n... Oh, ha. Sanırım eski Kaptan'ın alışkanlıkları bana da bulaşmaya başladı."
+    },
+    {
+      "id": "gacksung_10811_1",
+      "desc": "Uptie",
+      "dlg": "Benim adım Ishmael, Kurokumo Klanı'nın otuz dördüncü Kaptanı... Ve Hesaplaşma meydan okumanı kabul ediyorum."
+    },
+    {
+      "id": "neglect_10811_1",
+      "desc": "Boşta",
+      "dlg": "Tereddüt etmeyi bırak da doğrudan söyle. Sinirlerime dokunmaya başlıyorsun."
+    },
+    {
+      "id": "formation_10811_1",
+      "desc": "Konuşlandırma",
+      "dlg": "<i>Benim</i> hamle yapmamı mı istiyorsun?"
+    },
+    {
+      "id": "battleentry_10811_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Güzel."
+    },
+    {
+      "id": "battle_select_10811_1",
+      "desc": "Savaşta Görüntülendi",
+      "dlg": "Söyleyecek bir şeyin kaldı mı?"
+    },
+    {
+      "id": "battle_endcommand_10811_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Başlıyorum."
+    },
+    {
+      "id": "battle_enemy_break_10811_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Aaa, fark etmedin mi? Kesildin bile."
+    },
+    {
+      "id": "battle_break_10811_1",
+      "desc": "Stagger",
+      "dlg": "Ngh..."
+    },
+    {
+      "id": "battle_kill_10811_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Bana nasıl bu kadar iyi ayak uydurabiliyorsun...?"
+    },
+    {
+      "id": "battle_dead_10811_1",
+      "desc": "Ölüm",
+      "dlg": "... Kuh. Demek otuz dördüncü Kaptan'ın... düşeceği yer burasıymış..."
+    },
+    {
+      "id": "choice_success_p_10811_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Hah. Bu ayak işlerini yapacak adam sıkıntısı mı çekiyorsun?"
+    },
+    {
+      "id": "choice_fail_n_10811_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "... Bu temizlik işleri zaten astların işi."
+    },
+    {
+      "id": "battle_clear_10811_1",
+      "desc": "Zafer Narası",
+      "dlg": "Gidelim, Heathcliff. Şu pisliği temizle, olur mu? Kafalarını da kes—üç tanesi yeter. Sonuçta geri döndüğümüzde rapor verecek bir şeye ihtiyacımız olacak."
+    },
+    {
+      "id": "battle_clear_ex_10811_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Hayal kırıklığıydı... Lideriniz öldüğüne göre, Sendikamız sizinkini bünyesine katacak gibi görünüyor. ... Yine de ailemizin bir parçası olmayacaksınız, o yüzden haddinizi bilin."
+    },
+    {
+      "id": "battle_defeat_10811_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "... Dürüst olun. Hanginiz bu saçma kavgayı başlattı, aptallar?\nHepinizden başınızı belaya sokmamanızı <i>açıkça</i> istediğimi hatırlıyorum..."
+    }
+  ]
+}

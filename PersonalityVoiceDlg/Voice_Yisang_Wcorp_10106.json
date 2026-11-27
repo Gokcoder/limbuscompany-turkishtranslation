@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10106_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Sabah işe gidip gelirken rahatsız edilmemeyi yeğlerim... Mesele nedir?"
+    },
+    {
+      "id": "lobby_morning_10106_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Günün bu saatinde işe giderken kendime bir koltuk bulabilmiş olmam hiç de küçümsenecek bir talih değil. Belki... bugün... kısa bir... şekerlemeye müsaade edilir..."
+    },
+    {
+      "id": "lobby_noon_10106_1",
+      "desc": "Öğleden Sonra Selamı",
+      "dlg": "Bu günün yarısı tükendi bile... Lakin bir günün iki yarısı daha geçtikten sonra aynı bu noktaya dönüp tıpatıp aynı, değişmeyen işi yapacağım. Kendimi bu döngüsel boyunduruktan kurtarmanın bir yolunu göremiyorum."
+    },
+    {
+      "id": "lobby_night_10106_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Ay sonunun aysız, zifiri bir gecesi çöktüğünde, önümde hiçbir şey seçilmez olup her şey karanlığa gömülür. Böylesi saatlere muhabbet beslerim.\\nDüşünceler unutuşa karışır... bilincim uykunun kollarına teslim olurken."
+    },
+    {
+      "id": "smalltalk_10106_1",
+      "desc": "Sohbet #1",
+      "dlg": "Belirli bir şey düşündüğüm yok. Hiçbir şey düşünmemeye çalıştığımı söylemek belki daha doğru olur.\\nOla ki bu haldeyken dalıp gitsem... kendime bir nebze olsun huzurlu bir gece bahşedebilirim."
+    },
+    {
+      "id": "smalltalk_10106_2",
+      "desc": "Sohbet #2",
+      "dlg": "Böylesine... tuhaf tabiatlı başka bir treni temizlemeye gitmek için trene binmekte ironik bir mizah var, sizce de öyle değil mi?"
+    },
+    {
+      "id": "smalltalk_10106_3",
+      "desc": "Sohbet #3",
+      "dlg": "Son zamanlarda yeni mesai arkadaşlarımıza eğitim verme vazifesi bana tevdi edildi. Oldukça keyifli. Trenleri temizlemekten çok daha fazla hem de.\\nBelki de eğitime bir istidadım vardır. Yahut en azından bir alakam."
+    },
+    {
+      "id": "smalltalk_10106_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Bu tabiatta bir iş yaparken belirli bir şey düşündüğüm yok. Şöyle söylemek belki daha doğru—\\nAh, demek bu sözler daha önce de sarf edilmiş. Lütfen anlayış gösterin. Yalnızca kırılıp dökülmeden evvel kendimi toplamaya çalışıyorum."
+    },
+    {
+      "id": "smalltalk_10106_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Yeni çalışanları eğitmekle görevlendirilen diğer mesai arkadaşım, bu işi yapmaktan imtina ediyor gibi görünüyor.\\nAslında benim... diğer işimdeki payımı onun devralmasını yeğlerdim. Lakin şirketin böylesi bir görev değişimine izin vereceğine dair inancım pek kıt."
+    },
+    {
+      "id": "neglect_10106_1",
+      "desc": "Bekleme",
+      "dlg": "Hah... Bu döngü ne zaman kırılacak?"
+    },
+    {
+      "id": "gacksung_10106_1",
+      "desc": "Uptie Yapılıyor",
+      "dlg": "Hayli maharetli olduğumu mu ima ediyorsunuz? ... Pekala. ...Öğretme kabiliyetimi de dikkate alırsanız müteşekkir olurum."
+    },
+    {
+      "id": "formation_10106_1",
+      "desc": "Konuşlandırma",
+      "dlg": "İşe gidiş."
+    },
+    {
+      "id": "battleentry_10106_1",
+      "desc": "Bölüme Giriş",
+      "dlg": "Temizliğe başlanıyor."
+    },
+    {
+      "id": "battle_select_10106_1",
+      "desc": "Savaşta Seçilme",
+      "dlg": "Başka bir şey var mı?"
+    },
+    {
+      "id": "battle_endcommand_10106_1",
+      "desc": "Saldırıya Geçiş",
+      "dlg": "......."
+    },
+    {
+      "id": "battle_enemy_break_10106_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Şimdi..."
+    },
+    {
+      "id": "battle_break_10106_1",
+      "desc": "Stagger Oldu",
+      "dlg": "Ah..."
+    },
+    {
+      "id": "battle_kill_10106_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "İstirahat edebilirsin."
+    },
+    {
+      "id": "battle_dead_10106_1",
+      "desc": "Ölüm",
+      "dlg": "Nihayet kurtuldum mu... bu boyunduruktan?"
+    },
+    {
+      "id": "choice_success_p_10106_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Gereği yapıldı."
+    },
+    {
+      "id": "choice_fail_n_10106_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "... Gereği yapılamadı."
+    },
+    {
+      "id": "battle_clear_10106_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Bu temizlik tamamlandı. Bir sonraki vazifemize dek şekerleme yapmama müsaade edin."
+    },
+    {
+      "id": "battle_clear_ex_10106_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Görünüşe bakılırsa mesai arkadaşlarımın payına düşen sorumlulukları da halletmişim. Bu icraatın bir mükafatı olacak mı? Başka bir iş koluna nakledilmeye bile razı olurum."
+    },
+    {
+      "id": "battle_defeat_10106_1",
+      "desc": "Yenilgi Ağıtı",
+      "dlg": "... Lütfen kulak verin. Artık bu iş koluna münasip olduğuma inanmıyorum. Rica etsem istidadıma dair değerlendirmenizi gözden geçirin..."
+    }
+  ]
+}

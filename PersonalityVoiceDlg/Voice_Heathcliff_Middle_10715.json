@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10715_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Hup! *iç çeker* Bugün her bir lanet eklemim fena tutulmuş...\nNe? Belin mi tutuldu, ayaklık? Ne komik ama, değil mi? E, madem başımıza gelecekleri biliyordun, niye bizi ispiyonladın o zaman, ha?"
+    },
+    {
+      "id": "lobby_morning_10715_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Bu sabah ensemde iş var beyler, o yüzden beni beklemeyin de yola çıkmadan önce kendinize doğru düzgün bir kahvaltı ayarlayın, tamam mı? Alın, kartım sizin—yeni küçük kardeşlerimize sıcak bir karşılama yapın; şu sarışın hatunla o koca kas yığınına.\nHey, Sinclair, dizginleri sana bırakıyorum. Doğu'da epey bir dolaşmışlığın var, değil mi? Onlara göz kulak olman konusunda sana güveniyorum."
+    },
+    {
+      "id": "lobby_noon_10715_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Pek erkenci sayılmazsın, ha? Öğlen vakti dükkan açan esnaf mı olurmuş? Sabahtan beri senin şu tembel kıçını bekliyorum...\nHah... Burada ne işim olduğunu mu merak ediyorsun? Bu ayki haraç parasını geciktirmişsin, dostum. Hadi ama, birkaç kuruş için adını Kitap'a yazdırma, tamam mı?"
+    },
+    {
+      "id": "lobby_night_10715_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Hm... kızarmış ördekçi mi? Kulağa hoş geliyor. Koca bir kamyon dolusu sipariş ettiğinizden emin olun, buradaki işim biter bitmez oradayım. Nasıl bir kıvam sevdiğimi biliyorsunuz, değil mi? Şu ağızda eriyen, lokum gibi olanlardan.\nHmm... Pekala. Buralardaki hangi kuaförde benim şu saç modelimin inceliklerini birebir tutturacak kadar sağlam el var?"
+    },
+    {
+      "id": "smalltalk_10715_1",
+      "desc": "Sohbet #1",
+      "dlg": "Anladınız mı, beyler? \"Moelleux\" olacak, \"Modèles\" değil—gerçi ikisi yan yana. Sakın gidip Modèles'e dalarak sanat akademisinde saç kesimi isteyip rezillik çıkarmayın, tamam mı? Hesabı ben ödeyeceğim, o yüzden sadece Moelleux'ye girin, saçınızı yaptırmak istediğinizi söyleyin ve benim için sadakat kuponunu damgalatın. Güney'e döndüğümüzde hepiniz oranın müdavimi olsanız iyi edersiniz, ha?"
+    },
+    {
+      "id": "smalltalk_10715_2",
+      "desc": "Sohbet #2",
+      "dlg": "Ha, doğru ya, Ulu Abi'ne tekrar teşekkürlerimi ilet. Patrona söyle, sevdiği o sac ızgaracıda özel bir yemek ziyafeti beklesin; Güney'e tekrar uğrarsa mekanı komple kapatacağım.\nAile arasında ufak bir yardımın lafı olmaz derler ama o yardım ucuza gelmiyor, değil mi? Elbette karşılığını misliyle ödeyeceğim."
+    },
+    {
+      "id": "smalltalk_10715_3",
+      "desc": "Sohbet #3",
+      "dlg": "Farkı görüyor musun? \"İpeksi\" ve \"gür\" saçlar aynı şeyi anlatıyormuş gibi gelebilir ama alakası yok. Şunu kafana sok: O \"gür saçların\" peşindeysen bir avuç jöle sıvazlamakla iş bitmez.\n\"Diken diken\" ile \"çalı gibi\" olayına hiç girmiyorum bile. \"Çalı gibi\" için biraz merhamet gösterebilirim—belki bir kolunu koparır ödeşiriz—ama aptalın biri saçımı diken dikene çevirirse, ben... *iç çeker* Hatta büyük Abilere gidip Kitap'ı esneterek \"idam\" maddesini ekleyip ekleyemeyeceğimi bile sordum."
+    },
+    {
+      "id": "smalltalk_10715_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "... Ah, buldum seni. Yakayı sıyırdığını mı sandın, kupon hırsızı? Sırf seninle ilgilenmek için beni ta City'nin doğusuna kadar sürükleyecek cesareti nereden buldun... Bu düpedüz saygısızlık, değil mi? Parmaklarımı saçlarımdan her geçirdiğimde, tel tel, gün geçtikçe o diken diken dünyaya kaydığını hissediyorum... Kitap'taki adının yanına bir düzine satır daha eklesem senin için sorun olmaz herhalde, ha?!"
+    },
+    {
+      "id": "smalltalk_10715_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Başlık 8, Bölüm 20... Sıra A... Satır 6. Hırsız ve tüm yandaşları—derhal geçerli olmak üzere eksiksiz ve mutlak imha. Üstüne bir de cezadan topuklamak <i>ve</i> o huysuz moruk balıkçıyı işe bulaştırmak... Bana bir kola mal oldu, biliyor musun.\nHey, bana bir şey söyle. Diyelim ki geri dönebiliyorsun; isimlerinizin altında yazan her bir İntikam'ın üstünü çizmek için seni kaç kez öldürmem gerekecek dersin?"
+    },
+    {
+      "id": "neglect_10715_1",
+      "desc": "Boşta",
+      "dlg": "... Hey, ayaklık, titremeyi keser misin? Burada saçımı adamakıllı düzeltmek gibi kutsal ve mübarek bir ritüel gerçekleştiriyorum. Tek bir tel yerinden oynasın, kafanı yumurta gibi kırarım, anladın mı?"
+    },
+    {
+      "id": "gacksung_10715_1",
+      "desc": "Uptie",
+      "dlg": "Anılar önemlidir, o yüzden elinde tutamayacağın o son nefesini vermeden önce şunu aklına kazı. Adım Heathcliff, Middle'ın bir Büyük Abisi... hepinizin o lanet soyunu kurutacak olan adamın adı!"
+    },
+    {
+      "id": "formation_10715_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Ha? ... Bulduk mu onları?"
+    },
+    {
+      "id": "battleentry_10715_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Pekala. İntikam'ı hemen şimdi infaz ediyoruz."
+    },
+    {
+      "id": "battle_select_10715_1",
+      "desc": "Savaşta Seçilme",
+      "dlg": "Hmm... Ne dersin? Şimdi daha ipeksi görünüyor, değil mi?"
+    },
+    {
+      "id": "battle_endcommand_10715_1",
+      "desc": "Saldırıya Başlama",
+      "dlg": "Hazırlanın, Büyük Abi geliyor!"
+    },
+    {
+      "id": "battle_enemy_break_10715_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Nakavt mı olduk? Güzel—Kitap'tan bir satır daha çizildi."
+    },
+    {
+      "id": "battle_break_10715_1",
+      "desc": "Stagger Oldu",
+      "dlg": "Tch... *tükürür*"
+    },
+    {
+      "id": "battle_kill_10715_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Hey, kalk ayağa! Daha ölecek 11 canın var!"
+    },
+    {
+      "id": "battle_dead_10715_1",
+      "desc": "Ölüm",
+      "dlg": "Gah... ben düşsem bile... Ulu Abi'nin İntikam'ı sizi bulacak...!"
+    },
+    {
+      "id": "choice_success_p_10715_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Oh? Şuna da bak. Fena değil. Al bakalım, Kitap'ın için bir \"aferin\" kedicik çıkartması kazandın."
+    },
+    {
+      "id": "choice_fail_n_10715_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "... Benimle dalga mı geçiyorsun? Gerçekten işe yarayan lanet bir şey getirmeliydin!"
+    },
+    {
+      "id": "battle_clear_10715_1",
+      "desc": "Zafer Narası",
+      "dlg": "Bu ödeşmeye yanından bile yaklaşmaz... Oh? Şuna bak—hala çizilecek koca bir liste var. Harika. Sıvışın o zaman, sizi pislikler. Kaçıp yaralarınızı yalayın, çünkü geri döndüğümde tüm çetenize yetecek kadar acı getireceğim."
+    },
+    {
+      "id": "battle_clear_ex_10715_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Sonunda...! Sonunda ait olduğunuz yerde, ellerimdesiniz, benim güzelim özel saç kuponlarım! O modeli tek başıma tutturmaya çalışıp durduktan ve çuvalladıktan sonra... sizi görmek ne güzel be! Artık ipeksi saçların dünyasında uzanıp şöyle güzel bir uyku çekebilirim herhalde.\nToplanın, beyler! Paydos ediyoruz! Bu gece içkiler Büyük Abi'nizden—doldurun kadehleri!"
+    },
+    {
+      "id": "battle_defeat_10715_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "... Müziği kesin. *öfkeyle solur* Hah... Nefes al, sakin... Tamam, bu sefer bizi alt ettiler. Ama iş burada bitmedi—hala o heriflerle görülecek sayfalar dolusu İntikam'ımız var. En azından tatmin olana kadar o şerefsizlerin peşine tekrar tekrar düşebileceğiz. Bir dahaki sefere adamakıllı bir oyun oynayalım, ha?"
+    }
+  ]
+}

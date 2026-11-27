@@ -1,0 +1,132 @@
+{
+  "dataList": [
+    {
+      "id": "announcer_cheer_45_1",
+      "dlg": "- Şimdiye kadar başınızdan geçen her şeye dair raporları aldık. Gözlem kayıtlarını da okudum.\n- Buradaki herkes nasıl insanlar olduğunuzu görmek için sabırsızlanıyordu. Ne de olsa günümüzde teoriden ziyade eylemi önceleyen kişilere pek sık rastlanmıyor."
+    },
+    {
+      "id": "announcer_cheer_45_2",
+      "dlg": "- Çok mu fazla savaş testi var? Şey, bunun sebebi—\n- Raporlar şu \"Mirror Dungeon'lara\" yoğun bir ilgi olduğunu gösteriyordu, ben de testleri benzer deneyimler üzerine kurguladım.\n- Bu, sürekli mesaiye kalıyoruz diye bundan hoşlandığımızı söylemek gibi bir şey, Şef..."
+    },
+    {
+      "id": "announcer_specialcheer_45_1",
+      "dlg": "- Toplam hasar oranı %70 sınırını aştı.\n- LCE standartlarına göre bu, testin iptal edilmesini gerektirir. Nasıl devam edelim, Şef?"
+    },
+    {
+      "id": "announcer_specialcheer_45_2",
+      "dlg": "- Hmm... Bir sorun çıkmayacaktır—yöneticileri yanlarında. Testi sürdürün.\n- Duydunuz işte. Yine de savaş başa çıkamayacağınız kadar ağır gelirse \"iptal\" düğmesi hemen şurada, duvarda."
+    },
+    {
+      "id": "announcer_enemy_break_45_1",
+      "dlg": "- Yöneticinin alışılmış komuta örüntüleri göz önüne alındığında, artık hareketsiz kalan hedefe daha agresif bir şekilde odaklanmaları muhtemel.\n- Hayır—şu bölüme bak. Veriler, biraz boşluk bulduklarında odaklarını başka bir hedefe kaydırma eğiliminde olduklarını söylüyor...\n- Haha... Lütfen bize aldırmayın ve teste odaklanın, LCB."
+    },
+    {
+      "id": "announcer_ally_break_45_1",
+      "dlg": "- Aklınızda bir strateji yoksa, saf dışı kalan Sinner'ları korumaya öncelik vermeniz en iyisi olabilir.\n- Ya stratejileri <i>buysa</i>?\n- Eh, olan oldu artık. Belki bu sayede test sonrasında yöneticinin türlü acı ifadelerini belgeleme fırsatı yakalarız."
+    },
+    {
+      "id": "announcer_killenemy_45_1",
+      "dlg": "- Varlık Bastırma tamamlandı. El kitabında yer alan alışılmış yöntemden biraz farklı ama fena bir sonuç değil, öyle değil mi?\n- Bu yöntemi not edelim ve daha sonra kendimiz de tekrarlayalım."
+    },
+    {
+      "id": "announcer_ally_dead_45_1",
+      "dlg": "- Bir Sinner öldürüldü.\n- Yeteneklerinizden şüphem yok ama yine de duyarsızlaşmamaya çalışın. Gerçi... işin içindeki acı uyaranının şiddeti düşünüldüğünde, duyarsızlaşmanın pek kolay olacağını sanmam."
+    },
+    {
+      "id": "announcer_enemy_adv_45_1",
+      "dlg": "- Şey... Baştan mı başlasak?\n- Hayır, şimdilik devam edelim. Bazı veriler yalnızca elverişsiz koşullar altında gözlemlenip elde edilebilir."
+    },
+    {
+      "id": "announcer_ally_adv_45_1",
+      "dlg": "- Ölçümler gayet sağlam görünüyor. Test, öngörümüze uygun şekilde sorunsuz ve temiz bir biçimde tamamlanacaktır.\n- Eh, şimdiye kadar atlattıkları olaylar göz önünde bulundurulursa, bu kadar temel düzeydeki bir muharebe sınavında zorlanmaları gerçekten de epey anormal olurdu."
+    },
+    {
+      "id": "announcer_ally_advex_45_1",
+      "dlg": "- Bu... oldukça ilgi çekici. Değişkenler kesinlikle aleyhlerine ama buna rağmen bir çözüme yaklaşıyor gibi görünüyorlar.\n- Ee, ne düşünüyorsun? Artık yöneticinin ekibi yönetirken nasıl bir ilkeyi benimsediğini anlayabiliyorsundur, değil mi?"
+    },
+    {
+      "id": "announcer_danger_45_1",
+      "dlg": "- Şef. Programdaki bir sonraki maddeye geçmeliyiz, yoksa zamanımızın yetmemesi riskiyle karşı karşıya kalacağız.\n- Hmm. Şimdiden mi? Saat hesabımdan daha hızlı ilerlemiş gibi görünüyor. Yönetici, görünen o ki bize ayrılan süre giderek daralıyor. Lütfen ivedilikle ilerleyin."
+    },
+    {
+      "id": "announcer_enemy_specialskill_45_1",
+      "dlg": "- Böylesi bir tehdide verilecek ılımlı bir karşılık, sonuçsuz bir çabadan ibaret olacaktır.\n- E.G.O kullanmaktan çekinmek zorunda hissetmeyin. Laboratuvar duvarları buna dayanabilir."
+    },
+    {
+      "id": "announcer_enemy_specialgimmick_45_1",
+      "dlg": "- Şöyle şeyler yapan Abno'lardan ve Distortion'lardan nefret ediyorum.\n- Yine de, yeterli veri toplandığında idare edilmesi çok daha kolay hâle gelenler tam da bu türdekilerdir. Şahsen bunlarla başa çıkmayı, yalnızca ezici kaba kuvvete yanıt veren varlıklara kıyasla daha kolay buluyorum."
+    },
+    {
+      "id": "announcer_advatk_physical_45_1",
+      "dlg": "- Görünen o ki o varlık daha fazla dayanamayacak.\n- Doğal olarak. Ne de olsa yönetici bu durum için en etkili saldırı yöntemini seçti."
+    },
+    {
+      "id": "announcer_disadvatk_physical_45_1",
+      "dlg": "- O yeteneğin ne kadar da yaratıcı bir kullanımı. Son derece büyüleyici.\n- Şef, bunun bir hata olduğundan neredeyse eminim...\n- Farkındayım. Hayranlık duymak her zaman takdir etmek anlamına gelmez."
+    },
+    {
+      "id": "announcer_advatk_attr_45_1",
+      "dlg": "- Keşke yeni işe alınanlar da işlerinde bunlar kadar iyi olsaydı.\n- Boşuna umutlanma. Hem Abnormality'lerin hem de Distortion'ların ezberlenecek o kadar çok yönetim kuralı ve direnci var ki."
+    },
+    {
+      "id": "announcer_disadvatk_attr_45_1",
+      "dlg": "- O kadar da büyük bir hata değil. Görmezden gelelim mi?\n- Neden olmasın. Açıkçası sıradan zihinlerden aşırı bir kesinlik bekleyemeyiz.\n- Hı-hı... Tabii."
+    },
+    {
+      "id": "announcer_enemy_specialbuff_45_1",
+      "dlg": "- Varlığın durumu biraz değişmiş olmalı. Değiştiğini fark ettiğiniz anda bize söyleyin— yani kâğıda yazın.\n- Yöneticinin tik-tak seslerini de kaydetmeyi unutmayın. Dalga boylarını analiz edip meydana geldikleri durumlarla eşleştireceğiz."
+    },
+    {
+      "id": "announcer_enemy_specialdebuff_45_1",
+      "dlg": "- Düşmanı zayıflatmak kabul edilebilir bir taktik. Yeterli bir iş.\n- Şefimizden \"yeterli\" sözünü duymak mı? Bu çok büyük bir iltifat."
+    },
+    {
+      "id": "announcer_ally_specialbuff_45_1",
+      "dlg": "- Dış etkiler nedeniyle güçlendiniz ama bu sizi korkutmasın.\n- Bu fırsattan yararlanmanın olası yollarını düşünmeye çalışın."
+    },
+    {
+      "id": "announcer_ally_specialdebuff_45_1",
+      "dlg": "- Sinner'ların genel yetenek parametreleri dibe vurdu.\n- Bu etkinin fazla uzun süre devam etmesine izin vermek pek iyi bir fikir değil."
+    },
+    {
+      "id": "announcer_enemy_destroy_45_1",
+      "dlg": "- O şeyin kıçını fena tekmelediniz.\n- Varlığın yapısal bütünlüğü önemli ölçüde düştü."
+    },
+    {
+      "id": "announcer_enemy_destroy_45_2",
+      "dlg": "- O parçayı potansiyel bir risk kaynağı olarak mı belirlediniz? Onu ortadan kaldırma kararınızın arkasındaki düşünceyi duymak isterim."
+    },
+    {
+      "id": "announcer_round_takebigdmg_45_1",
+      "dlg": "- Hah, bu savaşın böyle gelişmesini beklemiyordum. Öngörülenden çok daha fazla kayıp veriyorlar.\n- Komutada bir aksaklık olmuş olmalı."
+    },
+    {
+      "id": "announcer_round_takebigdmg_45_2",
+      "dlg": "- Bu nasıl oldu? Gelişigüzel Identity seçimi mi? Savaş ortasında çıkan beklenmedik değişkenler mi?\n- Bu tür başarısızlıklarda sıklıkla olduğu gibi, büyük ihtimalle birçoğunun birleşimi. Yöneticinin bir sonraki denemesinde daha dikkatli olacağına inanıyorum."
+    },
+    {
+      "id": "announcer_round_givebigdmg_45_1",
+      "dlg": "- Kestirilen hasar çıktısı tüm öngörülerin ötesinde.\n- Hm. Bu veri için elimizde bir karşılaştırma endeksi olup olmadığından bile emin değilim. Benzer test kayıtlarının hepsini derhâl bana iletin."
+    },
+    {
+      "id": "announcer_round_givebigdmg_45_2",
+      "dlg": "- Kestirilen sayılar, Alyssa'nın Uyum oranını %93'e çıkardığı zamanki değerleri bile aşıyor.\n- LCA ve LCD'den elde edilen aykırı değerlerin aksine, bu veriler gerçekten epey işe yarar görünüyor. Güzel veri."
+    },
+    {
+      "id": "announcer_multikillenemy_45_1",
+      "dlg": "- Güzel hareketler. Acaba Identity'den mi ödünç alınmışlar?\n- Diğer olasılıklar arasında Sinner'ın kendi maharetinin geri dönmesi ya da yöneticinin komutlarının yetenekleri üzerinde olumlu bir etki yaratması yer alıyor.\n- Şimdilik bunu bir kenara not edelim ve analiz sırasında inceleyelim."
+    },
+    {
+      "id": "announcer_battle_win_45_1",
+      "dlg": "- Ee, bu kaçıncı galibiyet oldu?\n- 17 zafer. Anlıyorum—dümenin başında yönetici varken başarı şansı kayda değer ölçüde artıyor."
+    },
+    {
+      "id": "announcer_battle_defeat_45_1",
+      "dlg": "- Acaba onlar için başa çıkamayacakları kadar zor mu geldi? Belki zorluğu biraz düşürebiliriz...\n- Hm. Hayır, gerek yok. Eminim bu çarpışma onlara değerli dersler vermiştir. Kısa bir 5 dakika ara verelim, sonra bir kez daha denesinler."
+    },
+    {
+      "id": "announcer_equip_45_1",
+      "dlg": "- LCB Departmanı yakında varacak. Tüm hazırlıklar tamamdır, öyle değil mi?\n- Evet, Şef. 27 farklı muharebe testi de dâhil olmak üzere 100'ün üzerinde kontrol süreci hazır ve bekliyor.\n- Haha... İşi son ana bırakmasaydık iş yükümüz yarı yarıya azalırdı..."
+    }
+  ]
+}

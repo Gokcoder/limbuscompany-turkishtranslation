@@ -1,0 +1,480 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "model": "그레고르",
+      "title": "Firefist Ofisi",
+      "content": "Hepsi Firefist Ofisi'nden! Kıyafetlerini tanıyorum, bizim Ofis'tenler!"
+    },
+    {
+      "id": 1,
+      "teller": "Abla",
+      "title": "???",
+      "content": "……."
+    },
+    {
+      "id": 2,
+      "model": "그레고르",
+      "title": "Firefist Ofisi",
+      "content": "Vay canına, bunca kargaşanın içinde bile sağ salim çıkacağını biliyordum abla. Neden hiç aramadın?"
+    },
+    {
+      "id": 3,
+      "teller": "Abla",
+      "title": "???",
+      "content": "La... Manchaland... hadi..."
+    },
+    {
+      "id": 4,
+      "teller": "Katılımcı Fixer",
+      "title": "???",
+      "content": "Hey, kendine gel! Hangi dünyada bu sizin Ofis'in kıyafetiymiş?!"
+    },
+    {
+      "id": 5,
+      "model": "그레고르",
+      "title": "Firefist Ofisi",
+      "content": "Ne... ne saçmalıyorsun? Bak, kıyafeti... bizimki. Bizim Firefist Ofisi'nden o."
+    },
+    {
+      "id": 6,
+      "teller": "Abla",
+      "title": "???",
+      "content": "... burada herkes özgürce düş kurar... Umarız..."
+    },
+    {
+      "id": 7,
+      "teller": "Katılımcı Fixer",
+      "title": "???",
+      "content": "Ne oldu sana be adam?! Uzaklaş şu Bloodbag'den! Kendini öldürteceksin!"
+    },
+    {
+      "id": 8,
+      "model": "그레고르",
+      "title": "Firefist Ofisi",
+      "content": "Bırak! İ-işte orada! Ablam! Tam orada!"
+    },
+    {
+      "id": 9,
+      "teller": "Abla",
+      "title": "Bloodbag",
+      "content": "... uzak dur buradan!!!"
+    },
+    {
+      "id": 10,
+      "model": "그레고르",
+      "title": "Firefist Ofisi",
+      "content": "…!"
+    },
+    {
+      "id": 11,
+      "teller": "P Corp. Personeli",
+      "title": "P Corp.",
+      "content": "İyi misin? Bir an dalıp gittin."
+    },
+    {
+      "id": 12,
+      "model": "그레고르",
+      "title": "Firefist Ofisi",
+      "content": "... İyiyim. Bir an başım döndü sadece. Neyse..."
+    },
+    {
+      "id": 13,
+      "model": "그레고르",
+      "title": "Firefist Ofisi",
+      "content": "Demek... bugün de açmıyorlar, ha?"
+    },
+    {
+      "id": 14,
+      "content": "Açılmasını o kadar uzun zamandır bekliyorum ki ama hâlâ kapalı."
+    },
+    {
+      "id": 15,
+      "teller": "P Corp. Personeli",
+      "title": "P Corp.",
+      "content": "Yok. Yağmur hiç durmadığı için kendilerini tamamen içeri kilitlediler."
+    },
+    {
+      "id": 16,
+      "content": "Evet... sebebi basitti. Dinmeyen yağmur."
+    },
+    {
+      "id": 17,
+      "content": "Ama öyle olsa bile benim dönecek hiçbir yerim yok."
+    },
+    {
+      "id": 18,
+      "content": "Firefist Ofisi var gerçi ama orada da beni bekleyen tek şey insanı bırak mobilyanın bile zar zor sığdığı küçücük bir oda... ve yığınla gecikmiş kira ihtarnamesi."
+    },
+    {
+      "id": 19,
+      "model": "그레고르",
+      "title": "Firefist Ofisi",
+      "content": "İçeri... girmek istiyorum."
+    },
+    {
+      "id": 20,
+      "teller": "P Corp. Personeli",
+      "title": "P Corp.",
+      "content": "Tamam, sadece komuta çadırından uzak dur."
+    },
+    {
+      "id": 21,
+      "teller": "P Corp. Personeli",
+      "title": "P Corp.",
+      "content": "... Arkadaşlarının eşyalarını almaya mı giriyorsun?"
+    },
+    {
+      "id": 22,
+      "model": "그레고르",
+      "title": "Firefist Ofisi",
+      "content": "Hayır ama... aslında, evet. Öyle yapsam iyi olur."
+    },
+    {
+      "id": 23,
+      "content": "Boş arazi uçsuz bucaksızdı ama girişin nerede olduğunu görmek zor değildi."
+    },
+    {
+      "id": 24,
+      "content": "Patlamış bir yakıt tankından sızan yağ, kanın aksine yağmurda öyle kolayca akıp gitmez."
+    },
+    {
+      "id": 25,
+      "content": "Parıldayan yağlı gökkuşağını takip edip kırık bir yakıt tankı ile terk edilmiş bir gaz maskesi buldum."
+    },
+    {
+      "id": 26,
+      "content": "İki hafta önce..."
+    },
+    {
+      "id": 27,
+      "content": "Abla, Ofis'teki herkesi topladı ve önlerindeki pencereyi sonuna kadar açtı."
+    },
+    {
+      "id": 28,
+      "teller": "Abla",
+      "title": "Firefist Ofisi",
+      "content": "Pekâlâ çocuklar. Kulak verin. Pencereden dışarı bakın."
+    },
+    {
+      "id": 29,
+      "content": "Pencereden, P Corp.'un soluk ve puslu ışıklarıyla parıldayan gökdelenlerini gördük."
+    },
+    {
+      "id": 30,
+      "teller": "Abla",
+      "title": "Firefist Ofisi",
+      "content": "Bu kontratı halledersek katkı payını kaparız ve hem gerçek anlamda hem de mecazen sınıf atlayıp şuradakiler gibi yüksek katlı bir ofise taşınırız."
+    },
+    {
+      "id": 31,
+      "teller": "Abla",
+      "title": "Firefist Ofisi",
+      "content": "Paramızı alır almaz ilk iş taşınacağız. Ekipmanlarımızı da yakıt tasarrufu daha iyi olanlarla değiştireceğiz."
+    },
+    {
+      "id": 32,
+      "model": "그레고르",
+      "title": "Firefist Ofisi",
+      "content": "Abla, kusura bakma ama bunların hepsi kulağa boş bir hayalin peşinden koşmak gibi geliyor. Bizim gibi üçüncü sınıf bir Ofis o katkı payının ucuna bile dokunamaz. Başkalarına canlı kalkan olmazsak şanslıyız, farkındasın değil mi?"
+    },
+    {
+      "id": 33,
+      "teller": "Abla",
+      "title": "Firefist Ofisi",
+      "content": "Lanet olsun, öyle bir kontrat değil bu! Tek bir Bloodfiend ya da her ne deniyorsa onlardan öldürmemiz bile gerekmeyecek."
+    },
+    {
+      "id": 34,
+      "teller": "Firefist Ofisi Fixer'ı",
+      "title": "Firefist Ofisi",
+      "content": "D-doğru. Bize tek yapmamız gerekenin hayatta kalmak ve on beş dakikalık bir ifade verecek kadar istihbarat toplamak olduğunu söylediler..."
+    },
+    {
+      "id": 35,
+      "model": "그레고르",
+      "title": "Firefist Ofisi",
+      "content": "Hmm... Bilemiyorum millet. Bu işte gerçekten bir tuhaflık var..."
+    },
+    {
+      "id": 36,
+      "teller": "Abla",
+      "title": "Firefist Ofisi",
+      "content": "Dinleyin. Bu açık kontratı bizzat bir Wing yayımlamış. Bir sürü havalı Birlik Fixer'ı da orada olacak, yani iş sağlam. Tek yapmamız gereken ölmemek, haksız mıyım?!"
+    },
+    {
+      "id": 37,
+      "teller": "Abla",
+      "title": "Firefist Ofisi",
+      "content": "Ha! Bir şey daha. İstasyondan şu kayıp ilanı broşürlerinden biraz alsak ya? İçlerinden tek birini bile kurtarsak ne kadar kazanacağımızı düşünsenize, ha?"
+    },
+    {
+      "id": 38,
+      "content": "Bu işin her yanı şüpheliydi."
+    },
+    {
+      "id": 39,
+      "content": "La Manchaland bir Urban Nightmare. Bizim gibi üçüncü sınıf bir Ofis'in katılmasına neden onay versinler ki?"
+    },
+    {
+      "id": 40,
+      "content": "P Corp. bölgesindeki bazı prestijli Ofis'lerin de temizleme harekâtına katıldığını görmüştüm, o zaman neden hâlâ daha fazla adama ihtiyaç duyuyorlar?"
+    },
+    {
+      "id": 41,
+      "content": "Ama gözlerinin umutla parladığını görünce bu şüpheleri dile getirmeye dilim varmadı."
+    },
+    {
+      "id": 42,
+      "teller": "Abla",
+      "title": "Firefist Ofisi",
+      "content": "Sonsuza dek bu delikte kalacak değiliz. Sınıf atlamalıyız, şu düşük ücretli kontratlardan kurtulmalıyız, değil mi?"
+    },
+    {
+      "id": 43,
+      "content": "Ben de bu delikten çıkmak istiyordum."
+    },
+    {
+      "id": 44,
+      "content": "Aramızda yangın gibi yayılan bu umudun üzerine soğuk su dökmek istemedim."
+    },
+    {
+      "id": 45,
+      "content": "Herkes bu yarı bodrum Ofis'te böcek gibi yaşadığı hayattan, soğuk ve rutubetli duvarlardan, tek bir güneş ışığı bile görmeyen odalardan kurtulmak istiyordu."
+    },
+    {
+      "id": 46,
+      "content": "Böylece, dibini kazıyıp çıkardığımız o en ufak iyimserlik kırıntısıyla..."
+    },
+    {
+      "id": 47,
+      "content": "... şu anki sefil hayatımızdan aciz bir kaçış yolu olarak kontratı kabul ettik."
+    },
+    {
+      "id": 48,
+      "teller": "P Corp. Personeli",
+      "title": "P Corp.",
+      "content": "Sana söylemiştim, yağmurlu günlerde açmıyorlar..."
+    },
+    {
+      "id": 49,
+      "teller": "P Corp. Personeli",
+      "title": "P Corp.",
+      "content": "Arkadaşlarının eşyalarını daha önce almıştın zaten, o yüzden..."
+    },
+    {
+      "id": 50,
+      "content": "Gün be gün, kendimi yine bu boş araziye dönerken buluyordum."
+    },
+    {
+      "id": 51,
+      "content": "Ayaklarımı buraya getirenin alışkanlık mı, suçluluk mu, yoksa takıntı mı olduğunu bilmeme imkân yoktu."
+    },
+    {
+      "id": 52,
+      "model": "그레고르",
+      "title": "Firefist Ofisi",
+      "content": "... Biliyorum. Geri dönmem lazım. Sadece nereye döneceğimi bilmiyorum."
+    },
+    {
+      "id": 53,
+      "content": "Şiddetli yağmurun, City'nin gürültüsünü bile yutan o sağanağın arasından şarkının yankılarını hâlâ duyabiliyordum."
+    },
+    {
+      "id": 54,
+      "content": "La Manchaland her şeyi yuttu; hayalimizi, geleceğe dair umudumuzu... Buradan başka dönecek yerim kalmamıştı."
+    },
+    {
+      "id": 55,
+      "teller": "Bloodfiend",
+      "title": "La Manchaland",
+      "content": "Neden... neden bu kadar ileri gitmek zorundasın...?"
+    },
+    {
+      "id": 56,
+      "teller": "Bloodfiend",
+      "title": "La Manchaland",
+      "content": "Geçen sefer bildiğim her şeyi anlattım! O zaman neden tekrar buraya geldin?!"
+    },
+    {
+      "id": 57,
+      "model": "그레고르",
+      "title": "Firefist Ofisi",
+      "content": "Haah..."
+    },
+    {
+      "id": 58,
+      "model": "그레고르",
+      "title": "Firefist Ofisi",
+      "content": "Başka nereye gidecektim ki?"
+    },
+    {
+      "id": 59,
+      "model": "그레고르",
+      "title": "Firefist Ofisi",
+      "content": "Toprağın yarısına gömülmüş o soğuk, rutubetli odaya mı? Beni karşılayacak kimsenin kalmadığı o yere mi?"
+    },
+    {
+      "id": 60,
+      "content": "Ne kadar değersiz olsa da kendi birikimimin son kuruşuna kadar hepsini harcadım."
+    },
+    {
+      "id": 61,
+      "content": "İlk olarak alabildiğim kadar yakıt aldım; bir aydan fazla yetecek kadar."
+    },
+    {
+      "id": 62,
+      "content": "Sonra da kalan parayla La Manchaland hakkında bulabildiğim ve gücümün yettiği her bilgi kırıntısını satın aldım."
+    },
+    {
+      "id": 63,
+      "model": "그레고르",
+      "title": "Firefist Ofisi",
+      "content": "Dur bakalım... altıncı seferdi galiba. İşte o zaman bir Bloodfiend Avcısı bana kanın sizin türünüz için ne kadar önemli olduğunu... hatta hepinizin neredeyse bunun için yaşadığını anlatmıştı."
+    },
+    {
+      "id": 64,
+      "model": "그레고르",
+      "title": "Firefist Ofisi",
+      "content": "Ve dostum, sizin türünüzün bir şeyi bu kadar derinden önemsediğini bilmek ne büyük bir rahatlamaydı anlatamam. Hele de tam gözlerinizin önünde yakabileceğim bir şey olunca."
+    },
+    {
+      "id": 65,
+      "teller": "Bloodfiend",
+      "title": "La Manchaland",
+      "content": "H-hayır...! Dur! Bırak... biraz kan bırak, ne olur! Tek bir damla bile olsa!"
+    },
+    {
+      "id": 66,
+      "content": "Alev her şeyi yakıp kül ediyor. Yapıları, bedenleri ve ona zorla giydirdikleri o lanet kıyafeti."
+    },
+    {
+      "id": 67,
+      "content": "Ve o çok arzuladıkları kanı da."
+    },
+    {
+      "id": 68,
+      "content": "Eriyor, pıhtılaşıyor ve sonunda geriye hiçbir şey kalmıyor. Onlara bu gösteriyi her sunduğumda, Bloodfiend'lerin hepsi tahmin edilebilir bir tepki veriyor."
+    },
+    {
+      "id": 69,
+      "content": "Önce inkâr ediyorlar. Sonra öfkeleniyorlar, ama en sonunda hıçkıra hıçkıra yalvaran bir enkaza dönüyorlar."
+    },
+    {
+      "id": 70,
+      "content": "Boş bir kahkaha attım. Bana, onun bir Bloodbag'e dönüştüğünü gördüğüm günkü halimi hatırlatıyorlardı."
+    },
+    {
+      "id": 71,
+      "teller": "Bloodfiend",
+      "title": "La Manchaland",
+      "content": "Lütfen, her şeyi yaparım! D-daha fazlasını da bulabilirim... Ah! 2. Bölge! Sana 2. Bölge'den nasıl geçeceğini anlatabilirim...!"
+    },
+    {
+      "id": 72,
+      "model": "그레고르",
+      "title": "Firefist Ofisi",
+      "content": "Bu... aslında epey ilgi çekici. Neden en başta bununla başlamadın?"
+    },
+    {
+      "id": 73,
+      "content": "Ateşleme düğmesini kapatıp Bloodfiend anlatmaya başlarken kulak kesiliyorum."
+    },
+    {
+      "id": 74,
+      "content": "Bana 2. Bölge'de nelerle karşılaşacağımı, Bloodfiend'lerin nerede saklandığını ve Gözetmen'lerinin nasıl biri olduğunu anlattı."
+    },
+    {
+      "id": 75,
+      "content": "Geçen sefer parkın kapanış saatine ucu ucuna yetiştiğim için gereken istihbaratı alır almaz çıkmıştım."
+    },
+    {
+      "id": 76,
+      "content": "Belki de bu yüzden, o bilgi selini paylaştıktan sonra Bloodfiend'in gözlerinde hafif bir umut ve beklenti parıltısı belirdi."
+    },
+    {
+      "id": 77,
+      "content": "Bundan daha ileri gitmeyeceğime dair bir umut."
+    },
+    {
+      "id": 78,
+      "model": "그레고르",
+      "title": "Firefist Ofisi",
+      "content": "... Eminim bu istihbarat iyi para eder. Brifingde bu detaylardan hiç bahsettiklerini sanmıyorum."
+    },
+    {
+      "id": 79,
+      "teller": "Bloodfiend",
+      "title": "La Manchaland",
+      "content": "O zaman lütfen— Aaaaargh!!!"
+    },
+    {
+      "id": 80,
+      "content": "Sendeleyerek ayağa kalkmaya çalışırken Bloodfiend'in üzerine bir alev püskürttüm."
+    },
+    {
+      "id": 81,
+      "content": "Çığlıklar atarak yerde kıvranıyor, dehşet ve şaşkınlık içinde bana bakıyor."
+    },
+    {
+      "id": 82,
+      "model": "그레고르",
+      "title": "Firefist Ofisi",
+      "content": "Bak, intikam hakkında öğrendiğim bir şey var."
+    },
+    {
+      "id": 83,
+      "model": "그레고르",
+      "title": "Firefist Ofisi",
+      "content": "Bunu daha iyi hissetmek için yapmıyorum."
+    },
+    {
+      "id": 84,
+      "model": "그레고르",
+      "title": "Firefist Ofisi",
+      "content": "Sadece cehennem azabı çekmeni istiyorum."
+    },
+    {
+      "id": 85,
+      "content": "Alevler ancak o can çekişen çığlıklarını rüzgâra savurduktan sonra dindi."
+    },
+    {
+      "id": 86,
+      "content": "Kapanış saati yaklaşmış olmalı. Diğer Fixer'lar birer birer arkalarını dönüp La Manchaland'den ayrılıyor."
+    },
+    {
+      "id": 87,
+      "content": "Sessizce onların peşinden dışarı çıkıyorum."
+    },
+    {
+      "id": 88,
+      "content": "Çok şey yaktım ama bu lunaparkta hâlâ yakacak bir sürü çıra var."
+    },
+    {
+      "id": 89,
+      "content": "Hepsini küle çevirmek için tek bir ziyaret yetmeyecek. Daha fazlası için gelmeye devam edeceğim."
+    },
+    {
+      "id": 90,
+      "content": "Bugün olmazsa yarın. Yarın olmazsa ertesi gün."
+    },
+    {
+      "id": 91,
+      "model": "그레고르",
+      "title": "Firefist Ofisi",
+      "content": "Bir dahaki sefere yanıma daha fazla yakıt alırım."
+    },
+    {
+      "id": 92,
+      "model": "그레고르",
+      "title": "Firefist Ofisi",
+      "content": "O lanet olası giyinme odası... o sahte 'günah çıkarma kabini', o gülünç geçit töreni..."
+    },
+    {
+      "id": 93,
+      "model": "그레고르",
+      "title": "Firefist Ofisi",
+      "content": "Hepsini yakıp kül edeceğim. ... Mecburum."
+    }
+  ]
+}

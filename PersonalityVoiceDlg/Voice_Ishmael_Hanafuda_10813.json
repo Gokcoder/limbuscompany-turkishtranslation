@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10813_1",
+      "desc": "Identity Edinme",
+      "dlg": "Ne derler bilirsin—hayatta bazen durup çiçekleri koklamak gerekir. Hah, bizim muhatap olduğumuz tiplerin sonu genelde çiçeklere gübre olmak oluyor, yazık."
+    },
+    {
+      "id": "lobby_morning_10813_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Bu sektörde çalışan biri için sorması tuhaf bir soru, biliyorum ama... Acaba parayı nereden buluyorlar? Şu orada, bütün gün bütün gece kumarhanelerde kıçını devirip oturan kumarbazlardan bahsediyorum.\n... Eh, bizim gibiler icaplarına bakmadan önce hayatlarını değiştirecek o tek büyük vurgunun peşinde günlerini çürütmelerinin sebebi de bu olsa gerek."
+    },
+    {
+      "id": "lobby_noon_10813_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Şu çiçek kartlarıyla oynanan her türlü oyun—Hwatu, Hanafuda—bizim uzmanlık alanımız. Poker ya da mahjong gibi başka şeylerle oynanan oyunlara gözlemci arıyorsan başka uzmanlara bak.\nGerçi o oyunlar için de kontratını <i>alabiliriz</i> ama... büyük oynanan masalarda bir uzmanın bulunması sağduyu gereğidir. Bu kartlarla sadece ddakji oynuyor olsan bile."
+    },
+    {
+      "id": "lobby_night_10813_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Hey, gecenin bu saatinde burada ne diye aylaklık ediyorsun? Başına bela alma da daha güvenli bir yere git—burası şu an barut fıçısı gibi.\nÖzellikle de şu ikisinden uzak dur, anlaşıldı mı? Evet, şu ölü gözlü heriften ve az önce eli kesilmiş olan şundan."
+    },
+    {
+      "id": "smalltalk_10813_1",
+      "desc": "Sohbet #1",
+      "dlg": "Gerçek olamayacak kadar iyi bir şans serisi yakaladığını hissediyorsan... Durup o oyundaki \"enayi\"nin sen olup olmadığına bir baksan iyi edersin."
+    },
+    {
+      "id": "smalltalk_10813_2",
+      "desc": "Sohbet #2",
+      "dlg": "Bilirsin işte o tipleri. Kaybettiklerini kabullenemedikleri için rakiplerini hile yapmakla suçlayanlar... Hani şu hazımsız kaybedenler. Ofisimizin işi genelde onların taşkınlık çıkarmamasını sağlamak oluyor.\nEvet, bir bakıma Öufi'nin kontratları denetlemesi gibi... Sanırım bu yüzden onların çatısı altında çalışıyoruz."
+    },
+    {
+      "id": "smalltalk_10813_3",
+      "desc": "Sohbet #3",
+      "dlg": "Bir gün en üst katta oynanan bir Blue Diamond oyununu denetlemek isterdim. Bilirsin, sadece en büyük kumarbazların katılabildiği şu Diamond oyunlarından. Elbette iyi bir kazanç güzeldir ama... bazen her şey para değildir.\nSadece bu işte, yalnızca en iyilerin en iyilerinin çağrıldığı bir oyuna gözlemcilik yapmaktan daha büyük bir kariyer takdiri yok."
+    },
+    {
+      "id": "smalltalk_10813_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Bu oyunun hiç vakit kaybetmeden rezalete dönüşeceğini hissetmiştim. Pekâlâ, sen! Kıpırdama orada. Bu masadan kalkmaya, bir karta dokunmaya, hatta hapşırmaya bile yeltenen olursa... ellerini doğrarım."
+    },
+    {
+      "id": "smalltalk_10813_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "\"Gece Düşük, Gündüz Yüksek.\" Gece oyunlarında en küçük kartı çeken başlar; gündüz oyunlarında en yüksek kartı çeken. Başından beri şafak sökerken oturuyoruz burada millet. Neden hâlâ bunu tartışıyoruz? Kaybettin, o yüzden çeneni kapa da sökül paraları.\nHa, bu arada... bizim gözetimimizdeki bu oyunun kurallarına göre, iç organlarını dökmeyi de seçebilirsin. Yardım gerekirse haber ver."
+    },
+    {
+      "id": "gacksung_10813_1",
+      "desc": "Uptie",
+      "dlg": "Olmaz. Kartlar açıldı bir kere... ok yaydan çıktıktan sonra çekilmek yok. Ne kadar boka batmış olursan ol."
+    },
+    {
+      "id": "neglect_10813_1",
+      "desc": "Boşta",
+      "dlg": "... *ıslık* Gokō mu? El çabukluğu olmadığına inanmak güç."
+    },
+    {
+      "id": "formation_10813_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Çıkalım. Bu kontratta bir Hwatu Kartı oyununa gözlemci olarak mı katılıyoruz?"
+    },
+    {
+      "id": "battleentry_10813_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Pekâlâ, bahisler masaya."
+    },
+    {
+      "id": "battle_select_10813_1",
+      "desc": "Savaşta İncelendi",
+      "dlg": "Gözlemci olarak görevimi zaten yerine getiriyorum. Benimle laflamak kural ihlalidir."
+    },
+    {
+      "id": "battle_endcommand_10813_1",
+      "desc": "Saldırı Başlatılıyor",
+      "dlg": "Bak sen, elimiz eşleşti!"
+    },
+    {
+      "id": "battle_enemy_break_10813_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Hadi bakalım! Koi-koi!"
+    },
+    {
+      "id": "battle_break_10813_1",
+      "desc": "Stagger Oldu",
+      "dlg": "Ne berbat bir el..."
+    },
+    {
+      "id": "battle_kill_10813_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Hıh. Rest çektin, değil mi?"
+    },
+    {
+      "id": "battle_dead_10813_1",
+      "desc": "Ölüm",
+      "dlg": "Böyle köşeye sıkışacağımı hiç düşünmezdim..."
+    },
+    {
+      "id": "choice_success_p_10813_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Hmm. Jangttaeng."
+    },
+    {
+      "id": "choice_fail_n_10813_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "... Mangtong mu? Kahretsin, gelebilecek en kötü el..."
+    },
+    {
+      "id": "battle_clear_10813_1",
+      "desc": "Zafer Nidaları",
+      "dlg": "Kendini kaybetmeden sadece oyunun tadını çıkarsan olmaz mıydı? Cidden, bu rezaletten sadece kendini sorumlu tutabilirsin... *iç çeker* Bu banknotlar tarafımızca gözetlenen oyun kuralları uyarınca işleme alınacak. Kontrattaki sahipsiz nakit için gözlemci payını yükseltmeliydim... Keşke bilseydim."
+    },
+    {
+      "id": "battle_clear_ex_10813_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Bizi neden tüm kumarhane için tuttuklarını şimdi anlıyorum... Bu delik alttan kart çeken hilebazlarla kaynıyor. Oh... tek bir kontrat bile almasak gelecek ay rahatız. Harika be."
+    },
+    {
+      "id": "battle_defeat_10813_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Sanırım bu eli... pas geçeceğim. Yerine getiremeyecek kadar ölüysem kontratı tamamlayamam, değil mi? Hah, ofisten takviye çağırmam gerekecek."
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10604_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Birlikte bir şeyler içmeye ne dersiniz? İçinizi hemen ısıtır~"
+    },
+    {
+      "id": "lobby_morning_10604_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Görüyorum ki erkencisiniz~ Biraz tembellik etmekten zarar gelmez, biliyorsunuz değil mi?"
+    },
+    {
+      "id": "lobby_noon_10604_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Yağlı bir yemeğin ardından bir fincan çay olmazsa olmazdır~ E, siz de biraz alır mısınız?"
+    },
+    {
+      "id": "lobby_night_10604_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Gece için istirahate mi çekileceksiniz? Aman Tanrım… Bu kıyafet pek de rahat bir geceliğe benzemiyor… Size kendi ipek giysilerimden birini ödünç vermem gerekecek~"
+    },
+    {
+      "id": "smalltalk_10604_1",
+      "desc": "Sohbet #1",
+      "dlg": "İşimde yaptığım şeyler genelde her zamanki antrenmanlarımla aynı… Yine de işin içine mesai girince yorgun hissetmeden edemiyorum."
+    },
+    {
+      "id": "smalltalk_10604_2",
+      "desc": "Sohbet #2",
+      "dlg": "Fiziksel işlere pek meraklı değilimdir. Sadece ara sıra canım ister… Çay demlemek çok daha eğlenceli.\nEvdeyken istesem de istemesem de hareket etmemi gerektiren bir sürü durum olurdu… Haha!"
+    },
+    {
+      "id": "smalltalk_10604_3",
+      "desc": "Sohbet #3",
+      "dlg": "Nasıl ateş çıkarılır mı...? İşin sırrı, nasıl olduğunu sorgulamamakta.\nBöyle şeyleri merak etmenin hiçbir faydası yoktu, benden söylemesi~"
+    },
+    {
+      "id": "smalltalk_10604_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Çay yapraklarıma ilgi mi duyuyorsunuz? Elbette, size öğretebilirim~\nAh… Sahip olduğum çay takımlarının ve demlemelerin epey pahalı olabileceğini belirtmeliyim… Şey, iyi misiniz?"
+    },
+    {
+      "id": "smalltalk_10604_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Dövüş sanatlarımızı çalışmakla ilgileniyorsanız yardımcı olabilirim~\nAslında 6. Kısım'daki birkaç iş arkadaşıma da ders vermiştim~ Eminim iyi bir öğretmen olurum!"
+    },
+    {
+      "id": "neglect_10604_1",
+      "desc": "Bekleme",
+      "dlg": "Hmm… Güneş ışınları ne kadar da hoş bir koku yayıyor~"
+    },
+    {
+      "id": "gacksung_10604_1",
+      "desc": "Uptie Yapılıyor",
+      "dlg": "Anlıyorum~ Bunu ne zaman açacağınızı merak etmeye başlamıştım~"
+    },
+    {
+      "id": "formation_10604_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Sıcaklıkla—bazen de hararetle."
+    },
+    {
+      "id": "battleentry_10604_1",
+      "desc": "Aşama Girişi",
+      "dlg": "Parlama vakti geldi, değil mi?"
+    },
+    {
+      "id": "battle_select_10604_1",
+      "desc": "Savaşta İncelenme",
+      "dlg": "Söylemek istediğiniz bir şey mi var?"
+    },
+    {
+      "id": "battle_endcommand_10604_1",
+      "desc": "Saldırı Başlatılıyor",
+      "dlg": "Zarafetle!"
+    },
+    {
+      "id": "battle_enemy_break_10604_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Dengeleri bozuldu!"
+    },
+    {
+      "id": "battle_break_10604_1",
+      "desc": "Stagger Durumu",
+      "dlg": "Ah, hay aksi…"
+    },
+    {
+      "id": "battle_kill_10604_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Ne parlak yanıyor!"
+    },
+    {
+      "id": "battle_dead_10604_1",
+      "desc": "Ölüm",
+      "dlg": "Şey, ben… gerçekten… sıcak bir fincan… çay içebilirdim."
+    },
+    {
+      "id": "choice_success_p_10604_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Hoş bir kokuyu takip ettim."
+    },
+    {
+      "id": "choice_fail_n_10604_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Tadının nahoş olmasına şaşmamalı…"
+    },
+    {
+      "id": "battle_clear_10604_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Hm~ Güzel bir egzersiz oldu."
+    },
+    {
+      "id": "battle_clear_ex_10604_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Aman Tanrım~ Sanırım beklediğimden biraz daha fazla heyecanlandım. Ahahah…"
+    },
+    {
+      "id": "battle_defeat_10604_1",
+      "desc": "Yenilgi Yakınması",
+      "dlg": "Hadi ama, çay içmek için başka bir yere geçelim. Böyle şeyler bazen olur gider, değil mi?"
+    }
+  ]
+}

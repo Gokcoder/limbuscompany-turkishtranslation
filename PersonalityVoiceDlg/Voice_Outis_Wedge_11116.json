@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_11116_1",
+      "desc": "Identity Edinimi",
+      "dlg": "O eski dost bana epey baş belası bir ufaklık bıraktı..."
+    },
+    {
+      "id": "lobby_morning_11116_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Tıpkı onun dediği gibi... Gerçekten de harika bir fincan ssanghwa-cha demlemekte ustasın.\\n... Keşke başka bir konuda da işe yaradığını gösterebilsen."
+    },
+    {
+      "id": "lobby_noon_11116_1",
+      "desc": "Öğle Selamı",
+      "dlg": "İnsanlar birbirine el uzatınca hayat daha sorunsuz akar, öyle değil mi? Büyük bir jest olmasına gerek yok. Öğle yemeğine çıktığında, işe gömülmüş meslektaşına da bir şeyler getir. İş birliği, birine bu kadarlık bir incelik göstermeyi öğrenmekle başlar."
+    },
+    {
+      "id": "lobby_night_11116_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Şimdiden akşam mı oldu...? Son zamanlarda karanlıkta sözleşmeleri tamamlamakla o kadar çok vakit geçiriyorum ki, sadece saatin geçmesi bile sinirlerimi germeye yetiyor."
+    },
+    {
+      "id": "smalltalk_11116_1",
+      "desc": "Sohbet #1",
+      "dlg": "Don Quixote. Sinclair. O acemiye aval aval bakarak harcayacak vaktiniz varsa, eminim ekipmanınıza da biraz zaman ayırabilirsiniz. Prosedürü biliyorsunuz—gücün gelip gelmediğini kontrol edin, kollarınızı savururken hiçbir şeyin takılmadığından emin olun... İkiniz de artık savaş alanında en ufak bir dikkatsizliğin cana mal olabileceğini biliyorsunuz."
+    },
+    {
+      "id": "smalltalk_11116_2",
+      "desc": "Sohbet #2",
+      "dlg": "Hemen şimdi Kütüphane'yi basıp meslektaşlarının kitaplarını geri mi almak istiyorsun? Hiç sanmıyorum. Muhakeme yeteneğinin, dövüşteki potansiyeline henüz yetişememiş olması ne yazık.\\nÇocuklar hazırlıklarını bitirirken birkaç derin nefes al. Ve yola çıkmadan önce şunu aklından çıkarma: Sabırsızlığının savaş alanında ayağımıza dolanmaya başladığını gördüğüm an... deşip öldüreceğim ilk kişi sen olacaksın."
+    },
+    {
+      "id": "smalltalk_11116_3",
+      "desc": "Sohbet #3",
+      "dlg": "Birlikler, Wing'ler, Parmaklar... Bunca nüfuzlarına rağmen Distortion'lardan ne anlam çıkaracakları konusunda hiçbir fikirleri yokmuş. Bu olgunun Kütüphane ile sözde bağlantısının ardında bile tahminden başka bir şey yok...\\nHmm... Distortion Detective—fırsatım varken o şüpheli şahsı sorgulamalıydım."
+    },
+    {
+      "id": "smalltalk_11116_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "... Kendini kandırma—gerçekten özverili insanlar diye bir şey yoktur. Kendini feda etmek bile nihayetinde bencilce bir bahanedir.\\nOfis'inin iyiliği için hareket ettiğine tamamen ikna olmuş görünüyorsun... O aptalca inanç, yoldaşlarını yavaş yavaş kemirip onları yıkıma sürükleyecek."
+    },
+    {
+      "id": "smalltalk_11116_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Sirk'i ilk kez kendi gözlerimle görüyordum. İnleri gizemli ve tüylerimi diken diken edecek kadar ürkütücü derecede kasvetliydi.\\nArdından gelen gösteri, daha iyi bir tabir bulamadığımdan söylüyorum, adeta cehennemde bir şenlik gibiydi—hareketleri belirli bir düzene uymuyordu ve her öngörü boşa çıkıyordu. Her adımda olası sonuçların hesabını baştan yapmak zorunda kaldım."
+    },
+    {
+      "id": "neglect_11116_1",
+      "desc": "Boşta",
+      "dlg": "... Hoş bir sakinlik dönemi mi diyorsun? Hah. İşsiz kalmış bir Fixer Ofisi sevinilecek bir şey değildir."
+    },
+    {
+      "id": "gacksung_11116_1",
+      "desc": "Uptie",
+      "dlg": "Bilgi paylaşma konusunda pek cömertsin, değil mi? City'nin bir avcısıyla karşı karşıyayken akıllıca olmayan bir alışkanlık.\\nArtık hesaplanacak başka bir olasılık kalmadı—sadece seni delip geçecek hızlı, kesin bir hamle."
+    },
+    {
+      "id": "formation_11116_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Hey, çocuklar. Hazırlıklar tamamlandı, umarım?\\n<color=#8b9c15>Elbette.</color>\\n<color=#ffef23>Emredersiniz, her şey yerli yerindedir!</color>"
+    },
+    {
+      "id": "battleentry_11116_1",
+      "desc": "Sahne Girişi",
+      "dlg": "Canımız tehlikedeyken nezaketle uğraşacak lüksümüz yok."
+    },
+    {
+      "id": "battle_select_11116_1",
+      "desc": "Savaşta Seçilme",
+      "dlg": "Konuştuğumuz gibi, el işaretleriyle iletişim kuracağız. Mesafenizi koruyun ve dikkatinizi düşmanlardan ayırmayın."
+    },
+    {
+      "id": "battle_endcommand_11116_1",
+      "desc": "Saldırı Başlatma",
+      "dlg": "Çarpışmaya geçin!"
+    },
+    {
+      "id": "battle_enemy_break_11116_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Hâlâ toysun."
+    },
+    {
+      "id": "battle_break_11116_1",
+      "desc": "Stagger",
+      "dlg": "Tsk. Eskiden daha keskindim."
+    },
+    {
+      "id": "battle_kill_11116_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Bu, kararsız hamlelerinin bedeli."
+    },
+    {
+      "id": "battle_dead_11116_1",
+      "desc": "Ölüm",
+      "dlg": "... Belki de yıllar... beni de yakalamıştır..."
+    },
+    {
+      "id": "choice_success_p_11116_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Tam kalbinden vuruldu."
+    },
+    {
+      "id": "choice_fail_n_11116_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Enine boyuna düşünmek hiç aklına gelmedi mi?"
+    },
+    {
+      "id": "battle_clear_11116_1",
+      "desc": "Zafer Narası",
+      "dlg": "Çoktan sıvışmışlar... Saat 8 Sirki hesaba kattığımdan daha baş belası çıktı.\\nVakaya son noktayı koyamadık ama işin ne olduğunu epey iyi tarttık. Yarım kalan hesabı başka bir gün görürüz."
+    },
+    {
+      "id": "battle_clear_ex_11116_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Görünüşe göre keskinliğimi hâlâ kaybetmemişim—hiçbiri dişe dokunur bir rakip çıkamadı. Heh... Şu ana kadar o eski dostumu bile geçmiş olabilirim.\\nÇocuklar, kitapları güvenceye almayı bitirdiyseniz toparlanın. Geri dönüyoruz. Ofis'e döndüğümüzde istediğiniz kadar itişip kakışabilirsiniz."
+    },
+    {
+      "id": "battle_defeat_11116_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "... Kaçış tertibatı işe yaradı... Hah, bu kadar yumuşadığıma inanamıyorum... Sanırım yaşlılık sonunda ikimizi de yakaladı... hem o eski dostumu... hem de beni."
+    }
+  ]
+}

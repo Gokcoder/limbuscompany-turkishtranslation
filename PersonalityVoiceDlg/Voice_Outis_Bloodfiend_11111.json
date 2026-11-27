@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_11111_1",
+      "desc": "Identity Edinme",
+      "dlg": "Hoş geldin. Gerçekten 'süslenmenin' ne demek olduğunu göstereceğim sana... Dört gözle bekleyebilirsin."
+    },
+    {
+      "id": "lobby_morning_11111_1",
+      "desc": "Sabah Karşılaması",
+      "dlg": "Geçit Töreni gece çökene kadar başlamıyor diye tembellik etmeyin. Sen oradaki, dikişlerin sökülüyor. Kıpırdamadan dur da hemen düzelteyim—ve bugün kahvaltıyı pas geçiyorsun."
+    },
+    {
+      "id": "lobby_noon_11111_1",
+      "desc": "Öğle Karşılaması",
+      "dlg": "Hemobar'lar... O karton parçasını çiğnemektense açlıktan ölürüm daha iyi. Ah! Atış poligonunu test etmeme yardım etmeye ne dersin? Henüz skorumu geçebilen çıkmadı."
+    },
+    {
+      "id": "lobby_night_11111_1",
+      "desc": "Akşam Karşılaması",
+      "dlg": "Mm... pekâlâ. Kesinlikle göz alıcı. Gece sokaklarında yürüyen kendi eserim kostümleri ve maskeleri seyretmek, yorgunluğumu atmak için birebir.\\n... Bir dakika, şu ahmak kıyafetini yine ters giymiş..."
+    },
+    {
+      "id": "smalltalk_11111_1",
+      "desc": "Sohbet #1",
+      "dlg": "Boşuna Berber değilim. Her ne kadar yalnızca Üçüncü Soy'dan olsam da kesme sanatındaki maharetimin Familia'mızda üstüne yoktur...\\n... Bu Baba'ya karşı bir meydan okuma değil, o yüzden sözlerimi yanlış yorumlamamanızı tercih ederim."
+    },
+    {
+      "id": "smalltalk_11111_2",
+      "desc": "Sohbet #2",
+      "dlg": "Bunları deriye dikmek için sağlam, dayanıklı bir ipe ihtiyacım var... hm, hayır. Sanırım deri kayışlar bu iş için daha uygun olur.\\nHah... Herhangi bir deriyi de kullanamam herhalde. Gidip kendim bulayım."
+    },
+    {
+      "id": "smalltalk_11111_3",
+      "desc": "Sohbet #3",
+      "dlg": "Durun... dün cazibe merkezinin bakımından hanginiz sorumluydu?! Hedefi vurduğumu gördünüz, değil mi? Devrildiğini gördünüz mü? Hayır! Baba her hareketinizi izlemek için burada değil diye kaytardığınızı söylemeyin bana!"
+    },
+    {
+      "id": "smalltalk_11111_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Kırt, kırt. Şeytan tırnağı gibi sarkan her kumaş ipliği kesilip atılmalı. Karnaval'a pek uymayan, artan kumaş parçalarımdan bile değersiz misafirler için de aynısı geçerli."
+    },
+    {
+      "id": "smalltalk_11111_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Ha! Hahahaha! Bu cüret beni güldürüyor! Benim alanıma bu kadar yakışıksız kıyafetlerle salınarak girmeye nasıl cüret edersiniz?!\\nÖldüreceğim— Hayır. Yerinizde oturun da sizi kesip biçeyim ve duruma uygun giyinmenin ne demek olduğunu öğreteyim!"
+    },
+    {
+      "id": "neglect_11111_1",
+      "desc": "Boşta",
+      "dlg": "Burası benim evim. Eve dönüş yolculuğumdaydım, ta ki— hayır. Ailemin olduğu yer burası. Babamın ve Çocuklarımın olduğu yer."
+    },
+    {
+      "id": "gacksung_11111_1",
+      "desc": "Uptie Etme",
+      "dlg": "Geçit Töreni hazırlıkları nasıl gidiyor? Kostümler? Sahne dekoru? Hah... sizi tembel herifler. Hazırlıkların son kontrolünü ben devralıyorum!"
+    },
+    {
+      "id": "formation_11111_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Beni mi çağırdın?"
+    },
+    {
+      "id": "battleentry_11111_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Karnaval vakti."
+    },
+    {
+      "id": "battle_select_11111_1",
+      "desc": "Savaşta Seçildiğinde",
+      "dlg": "Hm? Maskenin kayışı mı düştü?"
+    },
+    {
+      "id": "battle_endcommand_11111_1",
+      "desc": "Saldırıya Başlarken",
+      "dlg": "Şu döküntüleri kırpıp atacağım!"
+    },
+    {
+      "id": "battle_enemy_break_11111_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Hıh. Dikişler mi patladı?"
+    },
+    {
+      "id": "battle_break_11111_1",
+      "desc": "Stagger Olma",
+      "dlg": "Tsk..."
+    },
+    {
+      "id": "battle_kill_11111_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Yama yapmaya bile değmezsin. Olduğun yerde dağıl."
+    },
+    {
+      "id": "battle_dead_11111_1",
+      "desc": "Ölüm",
+      "dlg": "E-en azından maskemi takılı bırakın...! ... Sonra... öldürün beni..."
+    },
+    {
+      "id": "choice_success_p_11111_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Heh. Birinci geleceğimi biliyordum."
+    },
+    {
+      "id": "choice_fail_n_11111_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "... Bu oyuncak neden çalışmıyor?"
+    },
+    {
+      "id": "battle_clear_11111_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Geçit Töreninin kendisi sorunsuz geçti... ama aranızdan bazılarının üniforma kurallarıma uymayan kıyafetler giydiğini gördüm. Kendi diktiğim kıyafetlerin böylesine pasaklı bir şekilde giyilmesine müsamaha göstermeyeceğimi söylememiş miydim?"
+    },
+    {
+      "id": "battle_clear_ex_11111_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Karnaval'a yakışır bir Geçit Töreniydi... Heh. Geçit Töreninin Hanımı bilhassa göz kamaştırıcı bir elbise giyiyor... Kimin tasarımı olduğunu söylememe gerek yok, değil mi?"
+    },
+    {
+      "id": "battle_defeat_11111_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Şu! Rezaleti! Görüyor! Musunuz! Bu halde eve dönmeye neredeyse utanıyorum... Ah... Ama... hangi eve döneceğim ki? Hâlâ orada mıdır acaba?"
+    }
+  ]
+}

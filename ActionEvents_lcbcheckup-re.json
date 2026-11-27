@@ -1,0 +1,186 @@
+{
+  "dataList": [
+    {
+      "id": 971100,
+      "name": "Ardor Blossom Moth Muhafaza İhlali",
+      "desc": "Belki de muhafaza ünitesinin güvenlik yönetimi gevşemiştir.\nArdor Blossom Moth, ardında parlak kızıl korlar ve alevlerden oluşan bir küme sürükleyerek koridor boyunca ağır ağır süzülüyor.\n\nÇok geçmeden tesisin anons sistemi muhafaza ihlali uyarılarıyla çınlıyor. Araştırmacılar müdahale etmek için telaşla koridordan aşağı koşuyor.\n\nAraya girip araştırmacıların Abnormality'yi bastırmasına yardım mı etmeliyiz, yoksa işi onlara bırakıp yolumuza mı devam etmeliyiz?",
+      "options": [
+        {
+          "message": "Araya gir ve bastırmaya yardım et.",
+          "messageDesc": "Wrath Avantaj kontrolü. Başarılı olunursa bir Burn E.G.O Gift kazanılır.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Bastırma işini araştırmacılara bırak.",
+          "messageDesc": "Özel bir etkisi yok",
+          "result": [
+            "E.G.O ekipmanlarıyla tepeden tırnağa kuşanmış durumdalar. Abnormality'yi bastırmak onlar için pek de büyük bir tehdit oluşturmayacaktır.\n\nAdımlarımızı sıklaştırıp yolumuza devam edelim."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971101,
+      "name": "Faelantern Muhafaza İhlali",
+      "desc": "Koridorun ilerisinde bir yerlerde floresan, parıldayan camgöbeği renginde bir ışık dans edip dalgalanıyor.\n\nIşığa doğru yürüme yönünde açıklanamaz bir dürtü içimizi sarıyor.\n\nYine de araştırmacıların karşı konulmaz bir cazibeye kapılmışçasına oraya doğru koştuğunu görünce bunun bir Abnormality'nin işi olduğu anlaşılıyor.\n\nAraştırmacıları zorla geri çekip Abnormality'yi bastırmaya yardım mı etmeliyiz, yoksa ileride bizi bekleyen her ne tuzaksa ondan uzak durup yolumuza mı devam etmeliyiz?",
+      "options": [
+        {
+          "message": "Araya gir ve bastırmaya yardım et.",
+          "messageDesc": "Gluttony Avantaj kontrolü. Başarılı olunursa bir Rupture E.G.O Gift kazanılır.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Tuzaktan uzak dur.",
+          "messageDesc": "Özel bir etkisi yok",
+          "result": [
+            "Avını ışıkla kendine çeken bir Abnormality... bu yalnızca Faelantern olabilir.\n\nNerede pusuya yattığını net olarak bilmeden onunla yüzleşmeye kalkışırsak kendimiz de tehlikeli bir kumar oynamış oluruz.\n\nEn iyisi burayı pas geçip dövüş gücümüzü korumak.\n\n... Acele edip ilerlemeye devam edelim."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971102,
+      "name": "Shock Centipede",
+      "desc": "Muhafaza ünitesinin camının ardında Shock Centipede'i görebiliyoruz.\n\n\"Ah, şu anda Shock Centipede'in bastırılmadan hemen önce kısa bir süreliğine nasıl fiilen 'ölümsüz' hâle geldiğini inceliyoruz.\"\n\n\"Biliyorsunuz, ekibimizin araştırma makalesi yüksek verimli şarj ekipmanlarına olanak tanıyan potansiyel enerji kaynaklarını keşfetmeye odaklanıyor.\"\n\n\"Eminim hepiniz bu Abnormality'den çıkarılan E.G.O Gift'in adını biliyorsunuzdur?\"\n\n... Neydi o ya?",
+      "options": [
+        {
+          "message": "Uncapped Defibrilator",
+          "messageDesc": "Bir Charge E.G.O Gift kazanmak için doğru cevabı seç",
+          "result": [
+            "\"Doğru! Geçici aşırı yüklenmeleri güvenli bir şekilde depolamasının yanı sıra çıktı gücünde de neredeyse hiç kayıp yaşanmıyor! Gerçekten de son derece olağanüstü bir fenomen...\"\n\nAraştırmacı neşeyle gevezelik ettikten sonra arkasındaki dolaptan bir şey çıkardı.\n\n\"Yakın zamanda Extraction kalibrasyonu için yeni bir mekanizma uygulamaya koyduk—oldukça sıra dışı bir E.G.O Gift ortaya çıkardı.\"\n\n\"Belki onu denemek istersiniz? Ah, performansıyla ilgili geri bildirimlerinizi de memnuniyetle duymak isteriz...\""
+          ]
+        },
+        {
+          "message": "Nonstandard-duty Battery",
+          "messageDesc": "Bir Charge E.G.O Gift kazanmak için doğru cevabı seç",
+          "result": [
+            "\".......\"\n\n\"Hatırlarsınız sanmıştım. Yani, onu oldukça sık kullanıyordunuz...\"\n\n\"Sanırım daha fazla gözlem seansına ihtiyacınız var.\"\n\nAraştırmacı, hayal kırıklığıyla dolu uzun bir iç çekişin ardından yanımızdan uzaklaştı."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971103,
+      "name": "Seçim Sonrası Gelişme",
+      "desc": "\"Bakalım ne yazıyor... 'Giriş Yasak'...?\"\n\nÜzerine dağınık, telaşlı harflerle yazı yazılmış duvarı henüz geçmiştik ki görüş alanımıza başka bir kapı girdi.\n\nKapı, sanki devasa bir şey defalarca acımasız bir güçle ona çarpmış gibi eziklerle doluydu.\n\n\"Bu noktada... sence zorla açabilir miyiz?\"\n\n\"Hayır, içinden hâlâ akım geçmekte. Onu usulüne uygun biçimde açmak ve kaba müdahalenin doğuracağı sonuçlara davetiye çıkarmaktan kaçınmak daha ihtiyatlı olacaktır.\"\n\nHırpalanmış kapının yanında bir kart okuyucu panel takılı.\n\nNe yapmalıyız?",
+      "options": [
+        {
+          "message": "Kapıyı Operation Authorization Card ile aç.\n<size=75%><color=#a16a3b>\"Operation Authorization Card\" E.G.O Gift'i ile açılan seçenek</color></size>",
+          "messageDesc": "Anahtar Kelimesiz bir E.G.O Gift kazanmak için seç",
+          "result": [
+            "Eğilip bükülmüş kapıyı zorla açarken çıkan metalik gıcırtı kulaklarımızı tırmaladı, ama sonunda çabamız karşılığını verdi.\n\nBizi karşılayan manzara, kanla kaplı ve umutsuz bir mücadelenin parçalarıyla izleriyle dolu bir odaydı.\n\n\"... Bu bir çalışan kimlik kartına benziyor.\"\n\nSinner'ın yerden aldığı küçük plastik karta yakından baktım.\n\nKartın üzerindeki kan öylesine kalın katmanlar hâlinde kurumuştu ki yüzü ve üzerinde yazılı ismi seçemiyordum.\n\n... Şimdilik bunu yanımızda tutsak iyi olacak."
+          ]
+        },
+        {
+          "message": "Kapıyı zorla aç.",
+          "messageDesc": "Wrath & Envy Avantaj kontrolü. Başarılı olunursa Anahtar Kelimesiz bir E.G.O Gift kazanılır.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Uzaklaş.",
+          "messageDesc": "Özel bir etkisi yok",
+          "result": [
+            "Açıkça \"Giriş Yasak\" uyarısı bulunan bu yere birinin—ya da <i>bir şeyin</i>—zorla girdiğine dair izler var.\n\nAralık bir insanın sürünerek geçemeyeceği kadar dar, ancak küçük bir köpek ya da bir kuş oradan kolaylıkla içeri sızabilirdi.\n\nVe eğer o aralıktan içeri giren şey bir Abnormality ise...\n\nO hâlde içeride bizi bekleyen şey, muhtemelen görmek ya da zihnimizde canlandırmak isteyeceğimiz bir manzara değildir.\n\nŞimdilik yolumuza devam etmek en güvenli seçenek olmalı."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10711,
+      "name": "Ardor Blossom Moth Muhafaza İhlali",
+      "desc": "Belki de muhafaza ünitesinin güvenlik yönetimi gevşemiştir.\nArdor Blossom Moth, ardında parlak kızıl korlar ve alevlerden oluşan bir küme sürükleyerek koridor boyunca ağır ağır süzülüyor.\n\nÇok geçmeden tesisin anons sistemi muhafaza ihlali uyarılarıyla çınlıyor. Araştırmacılar müdahale etmek için telaşla koridordan aşağı koşuyor.\n\nAraya girip araştırmacıların Abnormality'yi bastırmasına yardım mı etmeliyiz, yoksa işi onlara bırakıp yolumuza mı devam etmeliyiz?",
+      "options": [
+        {
+          "message": "Araya gir ve bastırmaya yardım et.",
+          "messageDesc": "Wrath Avantaj kontrolü. Başarılı olunursa bir Burn E.G.O Gift kazanılır.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Bastırma işini araştırmacılara bırak.",
+          "messageDesc": "Özel bir etkisi yok",
+          "result": [
+            "E.G.O ekipmanlarıyla tepeden tırnağa kuşanmış durumdalar. Abnormality'yi bastırmak onlar için pek de büyük bir tehdit oluşturmayacaktır.\n\nAdımlarımızı sıklaştırıp yolumuza devam edelim."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10712,
+      "name": "Faelantern Muhafaza İhlali",
+      "desc": "Koridorun ilerisinde bir yerlerde floresan, parıldayan camgöbeği renginde bir ışık dans edip dalgalanıyor.\n\nIşığa doğru yürüme yönünde açıklanamaz bir dürtü içimizi sarıyor.\n\nYine de araştırmacıların karşı konulmaz bir cazibeye kapılmışçasına oraya doğru koştuğunu görünce bunun bir Abnormality'nin işi olduğu anlaşılıyor.\n\nAraştırmacıları zorla geri çekip Abnormality'yi bastırmaya yardım mı etmeliyiz, yoksa ileride bizi bekleyen her ne tuzaksa ondan uzak durup yolumuza mı devam etmeliyiz?",
+      "options": [
+        {
+          "message": "Araya gir ve bastırmaya yardım et.",
+          "messageDesc": "Gluttony Avantaj kontrolü. Başarılı olunursa bir Rupture E.G.O Gift kazanılır.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Tuzaktan uzak dur.",
+          "messageDesc": "Özel bir etkisi yok",
+          "result": [
+            "Avını ışıkla kendine çeken bir Abnormality... bu yalnızca Faelantern olabilir.\n\nNerede pusuya yattığını net olarak bilmeden onunla yüzleşmeye kalkışırsak kendimiz de tehlikeli bir kumar oynamış oluruz.\n\nEn iyisi burayı pas geçip dövüş gücümüzü korumak.\n\n... Acele edip ilerlemeye devam edelim."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10713,
+      "name": "Shock Centipede",
+      "desc": "Muhafaza ünitesinin camının ardında Shock Centipede'i görebiliyoruz.\n\n\"Ah, şu anda Shock Centipede'in bastırılmadan hemen önce kısa bir süreliğine nasıl fiilen 'ölümsüz' hâle geldiğini inceliyoruz.\"\n\n\"Biliyorsunuz, ekibimizin araştırma makalesi yüksek verimli şarj ekipmanlarına olanak tanıyan potansiyel enerji kaynaklarını keşfetmeye odaklanıyor.\"\n\n\"Eminim hepiniz bu Abnormality'den çıkarılan E.G.O Gift'in adını biliyorsunuzdur?\"\n\n... Neydi o ya?",
+      "options": [
+        {
+          "message": "Uncapped Defibrilator",
+          "messageDesc": "Bir Charge E.G.O Gift kazanmak için doğru cevabı seç",
+          "result": [
+            "\"Doğru! Geçici aşırı yüklenmeleri güvenli bir şekilde depolamasının yanı sıra çıktı gücünde de neredeyse hiç kayıp yaşanmıyor! Gerçekten de son derece olağanüstü bir fenomen...\"\n\nAraştırmacı neşeyle gevezelik ettikten sonra arkasındaki dolaptan bir şey çıkardı.\n\n\"Yakın zamanda Extraction kalibrasyonu için yeni bir mekanizma uygulamaya koyduk—oldukça sıra dışı bir E.G.O Gift ortaya çıkardı.\"\n\n\"Belki onu denemek istersiniz? Ah, performansıyla ilgili geri bildirimlerinizi de memnuniyetle duymak isteriz...\""
+          ]
+        },
+        {
+          "message": "Nonstandard-duty Battery",
+          "messageDesc": "Bir Charge E.G.O Gift kazanmak için doğru cevabı seç",
+          "result": [
+            "\".......\"\n\n\"Hatırlarsınız sanmıştım. Yani, onu oldukça sık kullanıyordunuz...\"\n\n\"Sanırım daha fazla gözlem seansına ihtiyacınız var.\"\n\nAraştırmacı, hayal kırıklığıyla dolu uzun bir iç çekişin ardından yanımızdan uzaklaştı."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10714,
+      "name": "Seçim Sonrası Gelişme",
+      "desc": "\"Bakalım ne yazıyor... 'Giriş Yasak'...?\"\n\nÜzerine dağınık, telaşlı harflerle yazı yazılmış duvarı henüz geçmiştik ki görüş alanımıza başka bir kapı girdi.\n\nKapı, sanki devasa bir şey defalarca acımasız bir güçle ona çarpmış gibi eziklerle doluydu.\n\n\"Bu noktada... sence zorla açabilir miyiz?\"\n\n\"Hayır, içinden hâlâ akım geçmekte. Onu usulüne uygun biçimde açmak ve kaba müdahalenin doğuracağı sonuçlara davetiye çıkarmaktan kaçınmak daha ihtiyatlı olacaktır.\"\n\nHırpalanmış kapının yanında bir kart okuyucu panel takılı.\n\nNe yapmalıyız?",
+      "options": [
+        {
+          "message": "Kapıyı Operation Authorization Card ile aç.\n<size=75%><color=#a16a3b>\"Operation Authorization Card\" E.G.O Gift'i ile açılan seçenek</color></size>",
+          "messageDesc": "Anahtar Kelimesiz bir E.G.O Gift kazanmak için seç",
+          "result": [
+            "Eğilip bükülmüş kapıyı zorla açarken çıkan metalik gıcırtı kulaklarımızı tırmaladı, ama sonunda çabamız karşılığını verdi.\n\nBizi karşılayan manzara, kanla kaplı ve umutsuz bir mücadelenin parçalarıyla izleriyle dolu bir odaydı.\n\n\"... Bu bir çalışan kimlik kartına benziyor.\"\n\nSinner'ın yerden aldığı küçük plastik karta yakından baktım.\n\nKartın üzerindeki kan öylesine kalın katmanlar hâlinde kurumuştu ki yüzü ve üzerinde yazılı ismi seçemiyordum.\n\n... Şimdilik bunu yanımızda tutsak iyi olacak."
+          ]
+        },
+        {
+          "message": "Kapıyı zorla aç.",
+          "messageDesc": "Wrath & Envy Avantaj kontrolü. Başarılı olunursa Anahtar Kelimesiz bir E.G.O Gift kazanılır.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Uzaklaş.",
+          "messageDesc": "Özel bir etkisi yok",
+          "result": [
+            "Açıkça \"Giriş Yasak\" uyarısı bulunan bu yere birinin—ya da <i>bir şeyin</i>—zorla girdiğine dair izler var.\n\nAralık bir insanın sürünerek geçemeyeceği kadar dar, ancak küçük bir köpek ya da bir kuş oradan kolaylıkla içeri sızabilirdi.\n\nVe eğer o aralıktan içeri giren şey bir Abnormality ise...\n\nO hâlde içeride bizi bekleyen şey, muhtemelen görmek ya da zihnimizde canlandırmak isteyeceğimiz bir manzara değildir.\n\nŞimdilik yolumuza devam etmek en güvenli seçenek olmalı."
+          ]
+        }
+      ]
+    }
+  ]
+}

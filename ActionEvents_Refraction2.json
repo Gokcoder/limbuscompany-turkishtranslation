@@ -1,0 +1,24 @@
+{
+  "dataList": [
+    {
+      "id": 855601,
+      "name": "Güllerin İşareti",
+      "subDesc": "UNUSED TEXT",
+      "desc": "\"Ne diliyorsunuz?\"\n\nİşaret, Sinner'lara soruyor.\n\n\"Bir gül ancak bir şeyi açıkça dilediğinizde açabilir.\"\n\n\"Günahlarınız ne kadar ağırsa, taçyaprakların rengi de o kadar koyu olur.\n\n\"Gördünüz mü? Dileyin, onu dileyin. Bunun bir günah olduğunu bilerek. Ancak o zaman böylesine renkli güller açtırabilirsiniz.\"\n\n\"Gülleri açtırmalısınız. Bu bahçeden kaçmak istiyorsunuz, değil mi?\"\n\n\"Bırakın biz... bırakın size yardım edeyim.\"\n\n\"Tek dileğimiz, bahçemizin çiçeklerle dolup açması.\"\n\n\"Şimdi, ne yapacaksınız?\"",
+      "options": [
+        {
+          "message": "Reddet.",
+          "result": [
+            "\"Aptalca.\"\n\n\"Herkesin dilekleri vardır. Onları inkâr etmek, kendini inkâr etmektir.\"\n\n\"Tohumlarınızın ne kadar… canlı olduğunu görebiliyorum. Açmalarına izin vermemek hiç adil değil.\"\n\n\"Pekâlâ… Ne yazık.\"\n\n\"Eğer hiçbir dileğiniz yoksa, o hâlde sonsuza dek burada kalın.\"\n\n\"Kabullenmeden ilerlemenin mümkün olmadığını anlayana dek.\"\n\n\"Bizimle olun. Benimle.\""
+          ]
+        },
+        {
+          "message": "Kabul et.",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10416_1",
+      "desc": "Identity Edinme",
+      "dlg": "Ayakkabı Salonu'nda yere basan bacak sayısı ilahi takdirin bir simgesidir.\\nÖyleyse ben, bir Tek Bacak, gelip geçici her à la mode hevesin peşinden koşan aşağılık müşterilere hizmet etmek için neden alçalayım?"
+    },
+    {
+      "id": "lobby_morning_10416_1",
+      "desc": "Sabah Selamı",
+      "dlg": "... Dükkânın yeniden pislik içinde kalması tek bir sezona baktı. Tüh... belki de bacak sayısı fazla olan hiçbir şeyi içeri almamalıydım."
+    },
+    {
+      "id": "lobby_noon_10416_1",
+      "desc": "Öğlen Selamı",
+      "dlg": "Güneş ışığı altında Altın Reçine ile parlatılmış iş botları... Görünüşe göre istemeden müşterilere satılamayacak kadar kıymetli bir sanat eseri yaratmışım. Bu bot çifti... benim gibi yüce bir Noir'ın ayağına yakışır."
+    },
+    {
+      "id": "lobby_night_10416_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Hepsi satıldı. Bu sezonun müşterileri güzelliğe tamamen kör değilmiş. Hey, F.L.L., kapatıyoruz.\\nGitmeden önce her ayakkabıyı en ufak bir güneş solmasına karşı kontrol et <i>ve</i> yerdeki tüm o iğrenç ayak izlerini temizle. Sizin gibi dört bacaklı sefillerin tek işe yaradığı şey bu."
+    },
+    {
+      "id": "smalltalk_10416_1",
+      "desc": "Sohbet #1",
+      "dlg": "Sakın beni o sefil İki Bacaklılarla bir tutmaya cüret etme. Kendimi ayakkabı üretmeye, satmaya ve yere basmaya adadım—bu da beni tam olarak iki bacak ile bir bacak arasındaki sınıra yerleştiriyor.\\nYani... 1,1. Tek Bacağa sonsuz derecede yakın ve herhangi bir İki Bacaklıdan katbekat yüce."
+    },
+    {
+      "id": "smalltalk_10416_2",
+      "desc": "Sohbet #2",
+      "dlg": "Marka Müdürü'nün dediğine göre... Rouge'lar sahte bir tanrıya tapmaya başlamış. Görünüşe bakılırsa o yücelikten yoksun yaratıklar Lüks Salon'a da yerleşmişler... Bu oldukça décadent bir defile olacak. Güzel. Sonunda zirveye siyahın mı yoksa kırmızının mı yakıştığını karara bağlayabiliriz."
+    },
+    {
+      "id": "smalltalk_10416_3",
+      "desc": "Sohbet #3",
+      "dlg": "İki ağaç mevsimi önce bu katta, Le Kaki'lerin çöktüğü bir dükkânda saklı efsanevi bir kılıç hakkında söylentiler dolaşmaya başladı. Hıh... benim kılıcımın yanında pek de yüce bir yanı olduğundan şüpheliyim."
+    },
+    {
+      "id": "smalltalk_10416_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Le Noir'ın estetiği ölçülülüğe dayanır. Rouge'lar kendilerini sergilemeye çalışmaktan bizim moda felsefemizi anlamaya bile yaklaşamıyor.\\nO avamlar tek bir görünüme her zaman gereğinden fazla vurgu ekliyor—bu odak noktası eksikliği onları sadece S.A.P'lamak istememe neden oluyor."
+    },
+    {
+      "id": "smalltalk_10416_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Ayakkabılar yere basmak için yapılan sanat eserleridir. Tabanın yere değen kısmı ne kadar azsa, eser o kadar ulvi olur ve moda değeri o kadar yükselir.\\nBu sağduyuyu reddedip hiç düşünmeden yeri gümbür gümbür ezen Rouge tasarımcıları... E.W.'ye itilmekten başka bir şey hak etmiyor."
+    },
+    {
+      "id": "neglect_10416_1",
+      "desc": "Boşta",
+      "dlg": "... Bu müşteri iki bacak üzerinde yürüyor. Hah! Hâlâ soyluluktan çok uzak, ama Dört Bacaklıların o iğrenç debelenişiyle kıyaslayınca... sanırım neredeyse katlanılabilir."
+    },
+    {
+      "id": "gacksung_10416_1",
+      "desc": "Uptie Yapma",
+      "dlg": "Hiç tüm vücudunu tek bir bacak üzerinde tutmayı denedin mi? Bu yürüyüşün ardındaki asaleti kavrayamıyorsan, tökezleyip düşmeye mahkûmsun."
+    },
+    {
+      "id": "formation_10416_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Rouge'ların U.S.'ine son verme vakti."
+    },
+    {
+      "id": "battleentry_10416_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Doğal düzene yaraşır şekilde. Yücelere yaraşır şekilde."
+    },
+    {
+      "id": "battle_select_10416_1",
+      "desc": "Savaşta İncelenme",
+      "dlg": "Hım... Çok fazla. S.M.L. üzerinde duran müşterilerle işim olmaz."
+    },
+    {
+      "id": "battle_endcommand_10416_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Bir istisna yapıp seni kabul edeceğim."
+    },
+    {
+      "id": "battle_enemy_break_10416_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Tabansız ahmaklar."
+    },
+    {
+      "id": "battle_break_10416_1",
+      "desc": "Stagger Olma",
+      "dlg": "Khh...!"
+    },
+    {
+      "id": "battle_kill_10416_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "<i>Tam oturan</i> bir son."
+    },
+    {
+      "id": "battle_dead_10416_1",
+      "desc": "Ölüm",
+      "dlg": "Ne kadar... kusurlu..."
+    },
+    {
+      "id": "choice_success_p_10416_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "T.A.P.'i unutma. Ne giyeceğini seçerken ilk dikkate alman gereken şey \"nerede ve ne zaman\"dır."
+    },
+    {
+      "id": "choice_fail_n_10416_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "B.E. şeylerin etrafında çok uzun süre vakit geçirmek gözümü köreltmiş..."
+    },
+    {
+      "id": "battle_clear_10416_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Ne kadar da sert ve açgözlü bir deri... Görünüşe göre bu Rouge'ların yine de bir işe yarar yanı varmış. Yüzülmüş derileri iç tabanlık için birebir."
+    },
+    {
+      "id": "battle_clear_ex_10416_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Sonunda, Ayakkabı Salonu'nda kalan son damlasına kadar tüm Altın Reçine artık benim. Heh... Bu, atölyeyi her zaman istediğim gibi döşemeye yetecektir."
+    },
+    {
+      "id": "battle_defeat_10416_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Ne... büyük bir rezalet... Yüce Ayakkabı Salonu'nun... Rouge'ların o iğrenç ayakları altında... çiğnendiğini görmek..."
+    }
+  ]
+}

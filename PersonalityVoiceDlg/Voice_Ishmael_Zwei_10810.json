@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10810_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Çeneni kapa ve sıraya geç. Sabah içtimasında bir de azar işitmek zorunda kalmazsak çok daha iyi olur."
+    },
+    {
+      "id": "lobby_morning_10810_1",
+      "desc": "Sabah Selamlaması",
+      "dlg": "... Sabah koşuları neden isteğe bağlı değil ki?\nKoşmakla bir derdim yok ama... grup halinde koşmaktan hoşlanmıyorum. Özellikle de sokaklarda..."
+    },
+    {
+      "id": "lobby_noon_10810_1",
+      "desc": "Öğle Selamlaması",
+      "dlg": "Belki öğle arasında bu büyük kılıçları masa ya da sandalye olarak kullanabiliriz. Nasıl fikir?"
+    },
+    {
+      "id": "lobby_night_10810_1",
+      "desc": "Akşam Selamlaması",
+      "dlg": "Elbette gece vakti bile belirlenen bölgelerimizde devriyelere devam ediyoruz... ama yine de dikkatli olmalısın.\nAy ışığının altında kalkanın gölgesi bile silikleşir."
+    },
+    {
+      "id": "smalltalk_10810_1",
+      "desc": "Sohbet #1",
+      "dlg": "Vay canına... Cidden bu büyük kılıcın ve tam zırhın ağır, hantal ve kullanışsız olduğunu mu sanıyorsun? Bu yanılgının çok uzun zaman önce çürütüldüğünü biliyorsun, değil mi?\nBunlar göründüğünden daha hafif. Atölye yapımı oldukları için bu zaten bariz olmalı."
+    },
+    {
+      "id": "smalltalk_10810_2",
+      "desc": "Sohbet #2",
+      "dlg": "Şövalyelik mi, cidden mi...? Git onu şu baş belası gezgin şövalyelerden birine anlat.\nBiz sadece Zwei Birliği için çalışan kalkanlarız, sizin peri masallarınızdaki asil şövalyeler değil."
+    },
+    {
+      "id": "smalltalk_10810_3",
+      "desc": "Sohbet #3",
+      "dlg": "Bu, Balina Avcılığı denen o delilikten daha tatmin edici, bir Wing için çalışmaktan da daha heyecan verici ama... sonsuza kadar burada kalacağımı sanmıyorum.\nO alçaktan intikam almak için yaşarken... geçimimi insanları koruyarak sağlamanın ironisine katlanamıyorum."
+    },
+    {
+      "id": "smalltalk_10810_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Göze batmayan koruma işi, sanki orada bile değilmiş gibi davranmak... işte Güney şubesi bunu böyle yapar. Bizim işimiz ise bu devasa kılıçlarla müşterilerimizin yanında heybetle dikilmek ve saldırganların gözünü daha saldırmaya cüret bile edemeden korkutmak."
+    },
+    {
+      "id": "smalltalk_10810_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "M Corp.'un Ay Çehresi Tarikatı gibi bir Wing'e bağlı olmadıkları sürece Batı'daki şu 'Şövalye Tarikatları'na pek bel bağlama. Aksi halde bildiğimiz Fixer Ofislerinden bir farkları yok, o yüzden boşuna umutlanma.\nDüzgün bir koruma işi istiyorsan her zaman Zwei gibi uzmanları tut ve o amatörlerden uzak dur."
+    },
+    {
+      "id": "gacksung_10810_1",
+      "desc": "Uptie",
+      "dlg": "Merak etme. Seninle düşmanlarının arasında ben durduğum sürece tek bir ok bile geçemez."
+    },
+    {
+      "id": "neglect_10810_1",
+      "desc": "Boşta",
+      "dlg": "Hey, sıvışıp nereye gidiyorsun öyle? Sabah içtimasını ekmeyi düşünmüyorsun, değil mi?"
+    },
+    {
+      "id": "formation_10810_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Bölge koruma alanında ihlal tespit edildi."
+    },
+    {
+      "id": "battleentry_10810_1",
+      "desc": "Aşamaya Giriş",
+      "dlg": "Hedef konuma ilerleniyor."
+    },
+    {
+      "id": "battle_select_10810_1",
+      "desc": "Savaşta Seçilme",
+      "dlg": "Savaşın ortasındayız. Kısa kes."
+    },
+    {
+      "id": "battle_endcommand_10810_1",
+      "desc": "Saldırı Başlatma",
+      "dlg": "Potansiyel tehlike arz eden şahıs tespit edildi. Etkisiz hale getirmek için harekete geçiyorum."
+    },
+    {
+      "id": "battle_enemy_break_10810_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Zwei ile sözleşme yapmalıydın..."
+    },
+    {
+      "id": "battle_break_10810_1",
+      "desc": "Stagger",
+      "dlg": "N— ne...?"
+    },
+    {
+      "id": "battle_kill_10810_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "... yoksa kafan büyük kılıcımın altında ezilmezdi."
+    },
+    {
+      "id": "battle_dead_10810_1",
+      "desc": "Ölüm",
+      "dlg": "Lanet olsun, bizi alt ettiler... Takviye çağırmamız gerek..."
+    },
+    {
+      "id": "choice_success_p_10810_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Öhöm, öhöm. Performansımızın, görevimizin de ötesine geçtiğimiz için bir ikramiyeyi hak ettiğini söyleyebilirim."
+    },
+    {
+      "id": "choice_fail_n_10810_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Zaten benim müşterim değildi."
+    },
+    {
+      "id": "battle_clear_10810_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Biraz yan hasar oluştu... Sanırım performans değerlendirmesinden kesilecek. Hey, en azından müşterimizi korumayı başardık."
+    },
+    {
+      "id": "battle_clear_ex_10810_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Kayıp yok, minimum yan hasar... mükemmeldi. Hey, bu hikâye yayılırsa kim bilir? Belki City'deki bazı önemli şahsiyetler bizi şu mülk koruma işleri için tutar."
+    },
+    {
+      "id": "battle_defeat_10810_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Bölge koruması başarısız... Hah... görünen o ki Zwei'ın onuruna leke süreceğim."
+    }
+  ]
+}

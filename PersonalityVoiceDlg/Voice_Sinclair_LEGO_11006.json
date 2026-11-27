@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_11006_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Ah... Başardınız, beni... buldunuz."
+    },
+    {
+      "id": "lobby_morning_11006_1",
+      "desc": "Sabah Selamı",
+      "dlg": "İstediğiniz bir şey var mı? Yanıma gelip... bunu benimle denemek ister misiniz?"
+    },
+    {
+      "id": "lobby_noon_11006_1",
+      "desc": "Öğle Selamı",
+      "dlg": "İçeri sızan şu eğik güneş ışığına bakılırsa... Vakit öğle olmalı. Saat o civarlarda."
+    },
+    {
+      "id": "lobby_night_11006_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Daha fazla mum yakmalıyım. Çok karanlık olursa... geceleri önünüzü iyi göremezsiniz."
+    },
+    {
+      "id": "smalltalk_11006_1",
+      "desc": "Sohbet #1",
+      "dlg": "Çok uzun bir zaman oldu... Burada kaldığımız süre boyunca kaç saat geçti acaba?"
+    },
+    {
+      "id": "smalltalk_11006_2",
+      "desc": "Sohbet #2",
+      "dlg": "Tılsımlar... çok seyrek olmamalı. Ama... vücudumda da çok fazla bulunmamalılar."
+    },
+    {
+      "id": "smalltalk_11006_3",
+      "desc": "Sohbet #3",
+      "dlg": "Bu tılsımlar... hareketi kısıtlayabiliyor. Ne kadar çok yapıştırılırsa... lanet de o kadar birikiyor."
+    },
+    {
+      "id": "smalltalk_11006_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Ah... Bunları benimle birlikte kullanacaksınız demek... teşekkür ederim.\n...Ah! Ş-Şaka olsun diye bile onları bana yapıştırmamalısınız!"
+    },
+    {
+      "id": "smalltalk_11006_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Vücudumdakileri... kendi başıma çıkaramıyorum.\nBu... öyle bir lanet işte."
+    },
+    {
+      "id": "neglect_11006_1",
+      "desc": "Bekleme",
+      "dlg": "Vaktiniz varsa ateşi izleyerek dinlenmenizi öneririm. Zihninizi sakinleştirir."
+    },
+    {
+      "id": "gacksung_11006_1",
+      "desc": "Uptie Yapma",
+      "dlg": "Kurtuluş uğruna... bir lanet bile olsa buna katlanacağım."
+    },
+    {
+      "id": "formation_11006_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Demek lanetlenmesini istediğiniz bir şey var."
+    },
+    {
+      "id": "battleentry_11006_1",
+      "desc": "Aşamaya Giriş",
+      "dlg": "Peşinizden geleceğim."
+    },
+    {
+      "id": "battle_select_11006_1",
+      "desc": "Savaşta Seçilme",
+      "dlg": "Odağını... koru."
+    },
+    {
+      "id": "battle_endcommand_11006_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Orada dur ve öylece kal."
+    },
+    {
+      "id": "battle_enemy_break_11006_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Hareketleri ağırlaştı."
+    },
+    {
+      "id": "battle_break_11006_1",
+      "desc": "Stagger Yeme",
+      "dlg": "Hkh..."
+    },
+    {
+      "id": "battle_kill_11006_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Lanetin içine gömülüyorlar."
+    },
+    {
+      "id": "battle_dead_11006_1",
+      "desc": "Ölüm",
+      "dlg": "Ah... Demek sonunda... duruyor..."
+    },
+    {
+      "id": "choice_success_p_11006_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "İstediğimiz gibi sonuçlandı."
+    },
+    {
+      "id": "choice_fail_n_11006_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Bu da bir lanet işte..."
+    },
+    {
+      "id": "battle_clear_11006_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Başardık. Oh... Umarım bu bizi kurtuluşa biraz daha yaklaştırır."
+    },
+    {
+      "id": "battle_clear_ex_11006_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Hepsi durduruldu... Artık teknolojiyi özgürleştirebiliriz."
+    },
+    {
+      "id": "battle_defeat_11006_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Demek ki... lanetli olan, başkalarını bile lanetleyemiyormuş..."
+    }
+  ]
+}

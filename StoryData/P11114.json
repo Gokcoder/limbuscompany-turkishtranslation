@@ -1,0 +1,544 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "model": "오티스",
+      "title": "LCA Öncü Tim 3",
+      "content": "... Anlamıyorum."
+    },
+    {
+      "id": 1,
+      "content": "Bu cephanelikte saklananlar, ekibimle birlikte daha birkaç gün öncesine kadar kullandığımız ekipmanların ta kendisi."
+    },
+    {
+      "id": 2,
+      "content": "Bastırmak için silahlı güç kullanmamız gereken Abnormality'ler ve Distortion'lar olduğuna dair bir rapor aldığımızı hatırlıyorum."
+    },
+    {
+      "id": 3,
+      "content": "Bunu duyunca buraya gelip görev için birkaç mühimmat kutusunu Abnormality karşıtı özel mermilerle doldurmuştum. Dün olmuş gibi net hatırlıyorum."
+    },
+    {
+      "id": 4,
+      "content": "Öyleyse nasıl oluyor da hepsi şimdi bu kadar... arızalı?"
+    },
+    {
+      "id": 5,
+      "model": "오티스",
+      "title": "LCA Öncü Tim 3",
+      "content": "Sonar Müdahale Modülü... Aktüatör kablosu kopmuş. Darbe Dağıtıcı Zayıflatma Ünitesi... Yerinde bile değil."
+    },
+    {
+      "id": 6,
+      "model": "오티스",
+      "title": "LCA Öncü Tim 3",
+      "content": "Varsayılan Biliş Filtresi ayarları da tamamen bozulmuş..."
+    },
+    {
+      "id": 7,
+      "content": "Bunların hepsi, sık kullanılmasalar da bir operasyon sırasında en az bir kez kullanmak zorunda kaldığım kadar hayati işlevlerdi."
+    },
+    {
+      "id": 8,
+      "content": "Bu işte bir bit yeniği vardı; basit bir tesadüf deyip geçiştirilemeyecek kadar kusursuz ve kasıtlıydı."
+    },
+    {
+      "id": 9,
+      "content": "Sanki... her bir ekipmanın teknik ve taktiksel detaylarına eksiksiz hâkim biri onları sabote etmiş gibiydi."
+    },
+    {
+      "id": 10,
+      "model": "오티스",
+      "title": "LCA Öncü Tim 3",
+      "content": "Bu da neyin nesi?"
+    },
+    {
+      "id": 11,
+      "teller": "Udjat Ajanı",
+      "title": "LCA Öncü Tim 3",
+      "content": "Komutanım?"
+    },
+    {
+      "id": 12,
+      "model": "오티스",
+      "title": "LCA Öncü Tim 3",
+      "content": "……."
+    },
+    {
+      "id": 13,
+      "model": "오티스",
+      "title": "LCA Öncü Tim 3",
+      "content": "Kapıyı çala— Hm. Gerçi kapıyı çalman için bir sebep de yoktu sanırım."
+    },
+    {
+      "id": 14,
+      "teller": "Udjat Ajanı",
+      "title": "LCA Öncü Tim 3",
+      "content": "Hayır, Komutanım. Burası bir cephanelik olduğu için kapıyı çalmadım."
+    },
+    {
+      "id": 15,
+      "model": "오티스",
+      "title": "LCA Öncü Tim 3",
+      "content": "... Pekâlâ, ne için geldin?"
+    },
+    {
+      "id": 16,
+      "teller": "Udjat Ajanı",
+      "title": "LCA Öncü Tim 3",
+      "content": "Size bir belge var, Komutanım."
+    },
+    {
+      "id": 17,
+      "teller": "Udjat Ajanı",
+      "title": "LCA Öncü Tim 3",
+      "content": "Resmî bir yazı... <i>En Yeni Sürüm Boyutsal Konteyner Dağıtım Lojistik Bildirimi</i>, Komutanım."
+    },
+    {
+      "id": 18,
+      "content": "En Yeni Sürüm Boyutsal Konteyner mi...? Bir süre önce broşürlerde gördüğüm cüzdan modelinden bahsediyor olmalılar."
+    },
+    {
+      "id": 19,
+      "model": "오티스",
+      "title": "LCA Öncü Tim 3",
+      "content": "Daha bir ay önce yenilenmişken bu ekipmanı tekrar değiştirmenin gerçekten gerekli olup olmadığını merak ediyorum... Ama neden olmasın, sanırım."
+    },
+    {
+      "id": 20,
+      "content": "Bu şirket... iğrenç derecede zengin."
+    },
+    {
+      "id": 21,
+      "content": "Bunu nasıl başarıyorlar bilmiyorum ama şirketlerle ve Workshop'larla sürekli ortaklıklar kuruyor, hatta henüz duyurulmamış ürünlerini deneme amaçlı şirket içinde dağıtma hakkını bile kapıyorlar..."
+    },
+    {
+      "id": 22,
+      "content": "Patent ücretleri için servet ödemiş olmaları gereken Singularity teknolojisiyle donatılmış ekipmanları bize hevesle dağıttıklarını görünce, bütçe yapmayı hiç akıllarına getirip getirmediklerini merak ediyorum."
+    },
+    {
+      "id": 23,
+      "content": "Bu cephanelikteki ekipmanlar bile tamamen yüksek kaliteli—hayır, <i>sadece</i> yüksek kaliteli değil, <i>müsrifçe</i> birinci sınıf."
+    },
+    {
+      "id": 24,
+      "model": "오티스",
+      "title": "LCA Öncü Tim 3",
+      "content": "Pekâlâ. Masama bırak, ayrıca..."
+    },
+    {
+      "id": 25,
+      "model": "오티스",
+      "title": "LCA Öncü Tim 3",
+      "content": "... Bekle. Son ekipman denetimini kimin yaptığını biliyor musun?"
+    },
+    {
+      "id": 26,
+      "teller": "Udjat Ajanı",
+      "title": "LCA Öncü Tim 3",
+      "content": "Bu cephaneliğin mi? Doğrudan LCA üst yönetimi tarafından gönderilen teknisyenler, Komutanım. İşlevselliklerini test etmek için birkaç gün önce gelmişlerdi."
+    },
+    {
+      "id": 27,
+      "model": "오티스",
+      "title": "LCA Öncü Tim 3",
+      "content": "Karargâhtan mı?"
+    },
+    {
+      "id": 28,
+      "teller": "Udjat Ajanı",
+      "title": "LCA Öncü Tim 3",
+      "content": "Evet, Komutanım. Ah, acaba bizim de kendi denetimimizi yapmamızı ister misiniz—"
+    },
+    {
+      "id": 29,
+      "model": "오티스",
+      "title": "LCA Öncü Tim 3",
+      "content": "... Hayır, zahmet etmeyin. Zaten daha birkaç gün önce denetim yapmışlar; sizin tekrar uğraşmanıza gerek yok."
+    },
+    {
+      "id": 30,
+      "model": "오티스",
+      "title": "LCA Öncü Tim 3",
+      "content": "Her neyse... Araştırma tesisindeki durum nedir?"
+    },
+    {
+      "id": 31,
+      "teller": "Udjat Ajanı",
+      "title": "LCA Öncü Tim 3",
+      "content": "Before Ekibi'nden gelen iletiye göre, tesis içinde tam olarak neler döndüğünü netleştirmekte zorlanıyorlar gibi görünüyor."
+    },
+    {
+      "id": 32,
+      "teller": "Udjat Ajanı",
+      "title": "LCA Öncü Tim 3",
+      "content": "Yine de söylentilere göre özel harekât biriminin Keşif timi yakında sahaya sürülebilirmiş."
+    },
+    {
+      "id": 33,
+      "model": "오티스",
+      "title": "LCA Öncü Tim 3",
+      "content": "Özel harekât birimi mi? Portallar tekrar çalışmaya mı başladı?"
+    },
+    {
+      "id": 34,
+      "teller": "Udjat Ajanı",
+      "title": "LCA Öncü Tim 3",
+      "content": "Hayır, Komutanım."
+    },
+    {
+      "id": 35,
+      "content": "Tuhaf. Saldırı altında olan yer LCE Araştırma Tesisi olmasına rağmen Karargâhın tepkisi fazlasıyla ılımlı."
+    },
+    {
+      "id": 36,
+      "content": "Daha da tuhafı, Karargâh için Backdoor Portal stabilizasyon teknolojisinin geliştirilmesi ve bakımından sorumlu olan Wayfarer Corp., bu oldukça ciddi güvenlik ihlaline karşı kayda değer hiçbir tepki vermedi."
+    },
+    {
+      "id": 37,
+      "content": "Belki de üst yönetimle bunu çoktan konuşup halletmişlerdir, ama..."
+    },
+    {
+      "id": 38,
+      "content": "... Her hâlükârda, benim gibi sıradan bir Tim Liderinin kafa yoracağı bir konu değil bu."
+    },
+    {
+      "id": 39,
+      "teller": "Udjat Ajanı",
+      "title": "LCA Öncü Tim 3",
+      "content": "Her ihtimale karşı intikal için hazır kıta beklemeye geçmemizi ister misiniz?"
+    },
+    {
+      "id": 40,
+      "model": "오티스",
+      "title": "LCA Öncü Tim 3",
+      "content": "Ha. Bir dahaki sefere gerçekten istiyormuş gibi söyle."
+    },
+    {
+      "id": 41,
+      "model": "오티스",
+      "title": "LCA Öncü Tim 3",
+      "content": "Şimdilik rahatınıza bakın."
+    },
+    {
+      "id": 42,
+      "teller": "Udjat Ajanı",
+      "title": "LCA Öncü Tim 3",
+      "content": "Emredersiniz, Komutanım."
+    },
+    {
+      "id": 43,
+      "model": "오티스",
+      "title": "LCA Öncü Tim 3",
+      "content": "... Buradaki diğer ekipmanları da kontrol etmeliyim."
+    },
+    {
+      "id": 44,
+      "model": "오티스",
+      "title": "LCA Öncü Tim 3",
+      "content": "……."
+    },
+    {
+      "id": 45,
+      "model": "오티스",
+      "title": "LCA Öncü Tim 3",
+      "content": "Hmm..."
+    },
+    {
+      "id": 46,
+      "model": "오티스",
+      "title": "LCA Öncü Tim 3",
+      "content": "……."
+    },
+    {
+      "id": 47,
+      "model": "오티스",
+      "title": "LCA Öncü Tim 3",
+      "content": "... Hepsi bu kadar."
+    },
+    {
+      "id": 48,
+      "model": "오티스",
+      "title": "LCA Öncü Tim 3",
+      "content": "Demek Karargâh çalışanları bu ekipmanları böylesine harabe bir hâlde bıraktı, ha..."
+    },
+    {
+      "id": 49,
+      "model": "오티스",
+      "title": "LCA Öncü Tim 3",
+      "content": "Ama sonrasında bunları basit bir ihmal deyip geçemeyeceğimiz kadar düzenli bir şekilde yerlerine bırakmışlar."
+    },
+    {
+      "id": 50,
+      "model": "오티스",
+      "title": "LCA Öncü Tim 3",
+      "content": "Bu karanlık şirket şimdi neyin peşinde olabilir ki...?"
+    },
+    {
+      "id": 51,
+      "content": "Duman Savaşı sona erdikten sonra..."
+    },
+    {
+      "id": 52,
+      "content": "... Bir süre başıboş dolaştım, yerleşecek bir yer bulamadım. Ta ki bir gün..."
+    },
+    {
+      "id": 53,
+      "content": "... Ortak bir tanıdık vasıtasıyla, vasat şöhretine ve performansına rağmen seviyesini gizemli bir şekilde korumayı başaran oldukça tuhaf bir 1. Seviye Fixer Ofisi tarafından keşfedilene kadar."
+    },
+    {
+      "id": 54,
+      "content": "Daha sonra \"Limbus Company\" adlı bir şirketin parçası olacağımız ön bilgisiyle bana sunulan sözleşme şartları, neredeyse inanılmaz derecede kazançlıydı."
+    },
+    {
+      "id": 55,
+      "content": "Adını daha yeni duyduğum bir şirkette üstleneceğim rol basit bir tim liderliği olmasına rağmen, dudak uçuklatan bir maaş teklif edilmişti..."
+    },
+    {
+      "id": 56,
+      "content": "... ve emrime verilenler de \"seçkin\" operatörler olarak adlandırılabilecek kişilerden başkası değildi."
+    },
+    {
+      "id": 57,
+      "content": "Bu inanılmaz ayrıcalıklara rağmen, üstlerden gelen görevleri yerine getirirken sırtımdan aşağı ani bir ürperti inmesine engel olamadığım anlar oluyordu."
+    },
+    {
+      "id": 58,
+      "model": "오티스",
+      "title": "LCA Öncü Tim 3",
+      "content": "Bir sonraki görevimiz... Görünüşe göre \"Örümcekler Evi\" olarak bilinen, Parmak'a bağlı bir alt kuruluşu ortadan kaldırmak için gönderileceğiz."
+    },
+    {
+      "id": 59,
+      "content": "Evet, şu an da o anlardan biri."
+    },
+    {
+      "id": 60,
+      "content": "Kendimden çok daha büyük bir akıntıya kapılıyor olabileceğime dair o ani ürperti yine geldi."
+    },
+    {
+      "id": 61,
+      "model": "오티스",
+      "title": "LCA Öncü Tim 3",
+      "content": "Sorumlu olduğumuz bölgede... ah. Görünüşe göre bir zamanlar tek başına City'nin Yıldızı olan bir... Index Vekili ile ilgilenmekle yükümlü olacağız."
+    },
+    {
+      "id": 62,
+      "model": "오티스",
+      "title": "LCA Öncü Tim 3",
+      "content": "……."
+    },
+    {
+      "id": 63,
+      "model": "오티스",
+      "title": "LCA Öncü Tim 3",
+      "content": "... Yeni bir stratejiye ihtiyacımız olacak."
+    },
+    {
+      "id": 64,
+      "teller": "Udjat Ajanı",
+      "title": "LCA Öncü Tim 3",
+      "content": "……."
+    },
+    {
+      "id": 65,
+      "model": "오티스",
+      "title": "LCA Öncü Tim 3",
+      "content": "Udjat Talata, solumuzdaki boşluğu kapat."
+    },
+    {
+      "id": 66,
+      "model": "오티스",
+      "title": "LCA Öncü Tim 3",
+      "content": "Sağı ben alıyorum."
+    },
+    {
+      "id": 67,
+      "model": "오티스",
+      "title": "LCA Öncü Tim 3",
+      "content": "……."
+    },
+    {
+      "id": 68,
+      "model": "오티스",
+      "title": "LCA Öncü Tim 3",
+      "content": "Tch. Hedefi kaybettik."
+    },
+    {
+      "id": 69,
+      "teller": "Udjat Ajanı",
+      "title": "LCA Öncü Tim 3",
+      "content": "Komutanım, sizce Proselyte'lar burayı nasıl buldu?"
+    },
+    {
+      "id": 70,
+      "model": "오티스",
+      "title": "LCA Öncü Tim 3",
+      "content": "Buyruklar aracılığıyla. Başka ne olabilir ki?"
+    },
+    {
+      "id": 71,
+      "content": "Çatışmaya dalan Index üyeleri arasında uzun pelerin giyenler, bizimle çatışmaya girmeden sözde \"Index Nursefather\"ın peşine düştü."
+    },
+    {
+      "id": 72,
+      "content": "O Nursefather'ın oldukça kötü, neredeyse ölümcül bir yarası vardı..."
+    },
+    {
+      "id": 73,
+      "content": "... ancak Nursefather'ın peşinden giden Index üyelerinin gerekli tıbbi yardımı sağlayacağını varsayarsak, hayatta kalması hâlâ bir olasılıktı."
+    },
+    {
+      "id": 74,
+      "model": "오티스",
+      "title": "LCA Öncü Tim 3",
+      "content": "Ağır kayıplar verdik ama... bu oldukça kabul edilebilir bir sonuç."
+    },
+    {
+      "id": 75,
+      "teller": "Udjat Ajanı",
+      "title": "LCA Öncü Tim 3",
+      "content": "Göreve getirdiğiniz nadir kullanılan sayısız işlev ve ek Workshop ekipmanları bu operasyonda gerçekten hayat kurtardı, Komutanım."
+    },
+    {
+      "id": 76,
+      "model": "오티스",
+      "title": "LCA Öncü Tim 3",
+      "content": "... Öngörülmesi zor bir düşmana karşı mümkün olduğunca geniş bir seçenek yelpazesi hazırlamanın en uygun karşı önlem olacağını düşündüm, hepsi bu."
+    },
+    {
+      "id": 77,
+      "model": "오티스",
+      "title": "LCA Öncü Tim 3",
+      "content": "Kayıplarımıza gelince, ekipmanlarını toplayın..."
+    },
+    {
+      "id": 78,
+      "model": "오티스",
+      "title": "LCA Öncü Tim 3",
+      "content": "... ve yüzlerini ya yakın ya da ezin."
+    },
+    {
+      "id": 79,
+      "model": "오티스",
+      "title": "LCA Öncü Tim 3",
+      "content": "Pekâlâ... rapor verme vakti."
+    },
+    {
+      "id": 80,
+      "model": "오티스",
+      "title": "LCA Öncü Tim 3",
+      "content": "Cevap verin. Burası LCA Öncü Timi, Udjat."
+    },
+    {
+      "id": 81,
+      "model": "오티스",
+      "title": "LCA Öncü Tim 3",
+      "content": "Mevzi güvence altına alındı, tamam."
+    },
+    {
+      "id": 82,
+      "teller": "???",
+      "title": "LCA",
+      "content": "……."
+    },
+    {
+      "id": 83,
+      "content": "Telsizden gelen o hafif nefes verişten her şeyi seziyorum."
+    },
+    {
+      "id": 84,
+      "content": "Şaşkınlık, ardından hayranlık. Ve tüm bunların altında... gizli bir hoşnutsuzluk."
+    },
+    {
+      "id": 85,
+      "content": "Dinleyen kişi bu beklenmedik başarıdan etkilenmiş..."
+    },
+    {
+      "id": 86,
+      "content": "... ama söz konusu başarının, görevin ardındaki <i>asıl</i> niyeti baltalamasından rahatsız olmuş."
+    },
+    {
+      "id": 87,
+      "teller": "???",
+      "title": "LCA",
+      "content": "Öyle mi?"
+    },
+    {
+      "id": 88,
+      "content": "... Bu, şüphelerimin doğrulanmasıyla neredeyse aynı şeydi."
+    },
+    {
+      "id": 89,
+      "content": "Artık cephanelikteki ekipmanlarımızı kimin sabote ettiğini biliyorum."
+    },
+    {
+      "id": 90,
+      "model": "오티스",
+      "title": "LCA Öncü Tim 3",
+      "content": "Sahada bulunan tüm iç belgeler ve cesetler After Ekibi tarafından toplanacaktır."
+    },
+    {
+      "id": 91,
+      "model": "오티스",
+      "title": "LCA Öncü Tim 3",
+      "content": "Relic'lerin LCA Ar-Ge ekibine teslimine gelince—"
+    },
+    {
+      "id": 92,
+      "teller": "???",
+      "title": "LCA",
+      "content": "Relic'lerle ilgilenme görevini başka bir tarafa vereceğiz."
+    },
+    {
+      "id": 93,
+      "model": "오티스",
+      "title": "LCA Öncü Tim 3",
+      "content": "... Anlaşıldı."
+    },
+    {
+      "id": 94,
+      "teller": "???",
+      "title": "LCA",
+      "content": "……."
+    },
+    {
+      "id": 95,
+      "teller": "???",
+      "title": "LCA",
+      "content": "Başka sorunuz var mı?"
+    },
+    {
+      "id": 96,
+      "model": "오티스",
+      "title": "LCA Öncü Tim 3",
+      "content": "... Olumsuz."
+    },
+    {
+      "id": 97,
+      "teller": "???",
+      "title": "LCA",
+      "content": "Dinleyin, Tim Lideri."
+    },
+    {
+      "id": 98,
+      "teller": "???",
+      "title": "LCA",
+      "content": "Lütfen iyi çalışmalarınıza devam edin. Tıpkı şu an yaptığınız gibi."
+    },
+    {
+      "id": 99,
+      "content": "Döndüğümde üzerine gidilecek pek çok soru vardı ama..."
+    },
+    {
+      "id": 100,
+      "content": "... şu anda telsize mırıldanarak verebileceğim tek bir cevap vardı."
+    },
+    {
+      "id": 101,
+      "model": "오티스",
+      "title": "LCA Öncü Tim 3",
+      "content": "... Anlaşıldı."
+    }
+  ]
+}

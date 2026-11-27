@@ -1,0 +1,132 @@
+{
+  "dataList": [
+    {
+      "id": "announcer_cheer_10_1",
+      "dlg": "Neşeli bir güne daha merhaba, değil mi? ... Şey, sesi kontrol etmem için bir saniye verin. Yanıtınızı duyamıyorum."
+    },
+    {
+      "id": "announcer_cheer_10_2",
+      "dlg": "Herkes sadece sesime odaklansın! Yardım etmek için buradayım!"
+    },
+    {
+      "id": "announcer_specialcheer_10_1",
+      "dlg": "Bu hiç iyi değil... Çok fazla yaralı görüyorum. Ama sorun yok! Kontrol Ekibi böyle bir durumun üstesinden fazlasıyla gelebilir, değil mi?"
+    },
+    {
+      "id": "announcer_specialcheer_10_2",
+      "dlg": "Eminim herkes zorlanıyordur. Ama buradaki her çalışanın elinden gelenin en iyisini yapmaya, hatta bu uğurda canını vermeye bile hazır olduğuna yürekten inanıyorum!"
+    },
+    {
+      "id": "announcer_enemy_break_10_1",
+      "dlg": "Bastırma hedefi Stagger durumuna geçti. Bir daha parmağını bile kıpırdatamamasını sağlamak için fırsatımız bu!"
+    },
+    {
+      "id": "announcer_enemy_break_10_2",
+      "dlg": "Varlık zorlanıyor. Bu fırsatı değerlendirip onu tamamen bastıralım!"
+    },
+    {
+      "id": "announcer_ally_break_10_1",
+      "dlg": "Sorun değil, hatalar her zaman olur. Ben de diğerlerinden daha yavaş olduğumu bildiğim için eskiden her şeyi not defterime yazardım. Yeter ki iradenizi kaybetmeyin."
+    },
+    {
+      "id": "announcer_ally_break_10_2",
+      "dlg": "Artık dayanamadığını söyleyen çalışanlar görürseniz... Bana haber verin, tamam mı?"
+    },
+    {
+      "id": "announcer_killenemy_10_1",
+      "dlg": "Vay be, başardık! Bakın, varlık hareket etmeyi bıraktı. Hadi diğerlerini de kalıcı olarak etkisiz hale getirelim."
+    },
+    {
+      "id": "announcer_ally_dead_10_1",
+      "dlg": "Çalışanlardan biri hareket etmeyi bıraktı. Hı? Herkesteki bu bakış da neyin nesi? Şimdiden iradesiz çalışanlar mı yetiştiriyoruz? Sırf bunun yüzünden mi?"
+    },
+    {
+      "id": "announcer_enemy_adv_10_1",
+      "dlg": "Üstünlük düşmanlarda. Belki birkaç günlük ortak bir departman eğitimi düzenlemeliyiz? Eğitimden geçtikten sonra herkes şey... çok değişiyor!"
+    },
+    {
+      "id": "announcer_ally_adv_10_1",
+      "dlg": "Üstünlük bizde. Ama henüz rehavete kapılmayalım. Kontrol Ekibi baştan sona kusursuz olmalı, sizce de öyle değil mi?"
+    },
+    {
+      "id": "announcer_danger_10_1",
+      "dlg": "Sorun değil. Buradaki not defterimde her durum için ne yapılacağına dair talimatlar var. Görünüşe göre birkaç gerekli fedakârlık yapmamız gerekecek!"
+    },
+    {
+      "id": "announcer_enemy_specialskill_10_1",
+      "dlg": "Güçlü bir saldırı geliyor. Sizi uyardığıma göre, zamanında yolundan çekilmeyi başaramayan tek bir çalışan bile görmeyeyim!"
+    },
+    {
+      "id": "announcer_enemy_specialgimmick_10_1",
+      "dlg": "Görünüşe göre özel bir saldırıya hazırlanıyorlar. Buna hazır olabiliriz, değil mi?"
+    },
+    {
+      "id": "announcer_advatk_physical_10_1",
+      "dlg": "O saldırı etkiliydi. Bunu tekrar denemelisiniz!"
+    },
+    {
+      "id": "announcer_disadvatk_physical_10_1",
+      "dlg": "Bu pek etkili olmadı. Aranızda el kitaplarını önceden okumayanlar mı var yoksa?"
+    },
+    {
+      "id": "announcer_advatk_attr_10_1",
+      "dlg": "Etkili bir saldırıydı. Ama kesinlikle yeterli değil. Bir sonraki vuruşumuzu daha da iyi yapalım!"
+    },
+    {
+      "id": "announcer_disadvatk_attr_10_1",
+      "dlg": "Gördünüz mü herkes? Bu hiç uygun bir saldırı değildi. Dikkatsizlikten miydi... yoksa çaba eksikliğinden mi?"
+    },
+    {
+      "id": "announcer_enemy_specialbuff_10_1",
+      "dlg": "Görünüşe göre varlıkların hafif bir avantajı var. Ama endişelenmeye gerek yok. Yine de elimizden gelenin en iyisini yapacağız, değil mi?"
+    },
+    {
+      "id": "announcer_enemy_specialdebuff_10_1",
+      "dlg": "Hafif bir dezavantajları var. Bunu savaşı lehimize çevirmek için kullanabiliriz."
+    },
+    {
+      "id": "announcer_ally_specialbuff_10_1",
+      "dlg": "Avantaj kazandık. Harika!"
+    },
+    {
+      "id": "announcer_ally_specialdebuff_10_1",
+      "dlg": "Görünüşe göre bir çalışan bir şeyden muzdarip. Bu kadar önemsiz bir şeyin takım arkadaşlarınızın iradesini zayıflatmasına izin vermeyin, tamam mı? Hepimiz birbirimize göz kulak olalım!"
+    },
+    {
+      "id": "announcer_enemy_destroy_10_1",
+      "dlg": "Bir parçası kırıldı. Bu hızla gidersek bütün parçalarını tek tek kıracağız."
+    },
+    {
+      "id": "announcer_enemy_destroy_10_2",
+      "dlg": "Gördünüz mü? Bir parçası kırıldı. Parçalarını kırıp koparmaya devam edelim, böylece onu kısa sürede bastırabiliriz."
+    },
+    {
+      "id": "announcer_enemy_destroy_10_3",
+      "dlg": "Varlığın bir parçasını kırdınız. Sonunun yavaş ve acı verici olmasını sağlayalım, ne dersiniz?"
+    },
+    {
+      "id": "announcer_round_takebigdmg_10_1",
+      "dlg": "Vay canına, bu çok acı verici olmalı. Aynı acıyı ve nefreti düşmanlarımıza misliyle geri ödeyelim."
+    },
+    {
+      "id": "announcer_round_takebigdmg_10_2",
+      "dlg": "Acı çeken çok fazla çalışanımız var. Ama merak etmeyin. Kontrol Ekibi'ni ben yönettiğim sürece başarısız olmayacağız. ... Başarısızlık kabul edilemez."
+    },
+    {
+      "id": "announcer_round_givebigdmg_10_1",
+      "dlg": "Varlıklar kritik hasar almış durumda. Acılarını hissedebiliyor musunuz? Güzel, böyle devam edelim."
+    },
+    {
+      "id": "announcer_round_givebigdmg_10_2",
+      "dlg": "Hedefe yıkıcı bir darbe indirdik. Düşmanlar artık son darbeyi vurabileceğimiz kadar zayıfladı!"
+    },
+    {
+      "id": "announcer_multikillenemy_10_1",
+      "dlg": "Vay be, ne etkileyici bir saldırıydı! Yönetici bize olumlu bir değerlendirme verecektir."
+    },
+    {
+      "id": "announcer_equip_10_1",
+      "dlg": "Tanıştığımıza memnun oldum! Benim adım Malkuth! Lobotomy Corp. Genel Merkezi'ndeki Kontrol Ekibi'nden sorumluyum! Sadece dediklerimi harfiyen yapın, eminim başaracaksınız!"
+    }
+  ]
+}

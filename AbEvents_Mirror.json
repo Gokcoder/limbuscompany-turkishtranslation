@@ -1,0 +1,760 @@
+{
+  "dataList": [
+    {
+      "id": 90100201,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Öne kim çıkmalı?",
+      "successDesc": [
+        "Dönen sarmal yavaşlar,\nbağışlayıcılık gösterir.\n\nHiçbir önemi olmayan bir varlığa duyulan saygıyı\nhafif bir öz tiksinti takip eder.\n\nBu sırada sarmal gözden kaybolur."
+      ],
+      "failureDesc": [
+        "Başını çevirsen de seni içine çekmeye devam ediyor.\nSanki bir mıknatısla çekiliyormuş gibi,\ntüm gözler ona çevriliyor.\n\nSarmal bağışlamadı.\nOnunla yüzleşmeme cesaretini gösteremeyip tereddüt etmene duyulan tiksinti her yanını sarıyor.\n\nÜzerine gelen sarmalın yavaşça içine işlediğini hissediyorsun."
+      ]
+    },
+    {
+      "id": 90100301,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Öne kim çıkmalı?",
+      "successDesc": [
+        "Yoğun sisin içine dikkatle yürüdük.\nÜrkütücü ulumalar etrafımızı sarıyor.\n\nArtık hangi yönün ileri olduğunu ayırt etmek imkansızdı.\nTek yapabildiğimiz yürümeye devam etmekti.\n\nBir noktada sis dağıldı\nve sonsuz küllü bir akışa sahip bir süs eşyası bizi bekliyordu.\n\nİşte o zaman içinden geçtiğimiz şeyin sis olmadığını fark ettik."
+      ],
+      "failureDesc": [
+        "Yoğun sisin içine dikkatle yürüdük.\nÜrkütücü ulumalar etrafımızı sarıyor.\n\nArtık hangi yönün ileri olduğunu ayırt etmek imkansızdı.\nTek yapabildiğimiz yürümeye devam etmekti.\nBir süre sonra ilerlemek bile dehşet verici gelmeye başladı.\n\nSis giderek yoğunlaşıyor.\nArtık buradan kaçamayacakmışsın gibi hissediyorsun."
+      ]
+    },
+    {
+      "id": 90100302,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Öne kim çıkmalı?",
+      "successDesc": [
+        "Gözü andıran o şeylerin içine baktın.\nDelici bakışların, sonsuz umutsuzluğun ve feryat eden göz çukurlarının\nşarkısıyla buluştu.\n\nO zaman karşındakinin sis olmadığını fark ettin.\nGözleri ve ağzı sandığın her şeyin\ngölgelerin oynadığı birer oyun olduğu ortaya çıktı.\n\nUlumasının yalnızca uğuldayan rüzgardan ibaret olduğunu anladığında,\nhepsi birden yok oldu."
+      ],
+      "failureDesc": [
+        "Gözü andıran o şeylerin içine baktın.\nSonsuz bir umutsuzluk şarkısı söyleyerek bakışlarına karşılık verdi.\n\nTam o silüetin büyüdüğünü hissettiğin anda,\nsis bizi yuttu."
+      ]
+    },
+    {
+      "id": 90100501,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Bunu kim yapmalı?",
+      "successDesc": [
+        "Çözülen her halatla birlikte feryat daha da yükseliyor.\n\nKapana kısılmış varlığa karşı bir acıma hissediyorsun.\n\nHalatları çözerken, onun feryatlarına eşlik ederek\nağlamaya başlıyorsun.\n\nÇözülen bir düğüm kedere eşlik eder.\nÇözülen bir düğüm ağıta eşlik eder.\n\nSonuncusu da serbest kaldığında,\niçeride kimsenin olmadığını keşfediyorsun.\n\nŞaşkınlık içinde içini inceliyor\nve tek bir kızıl mücevherli böcek buluyorsun."
+      ],
+      "failureDesc": [
+        "Çözülen her halatla birlikte feryat daha da yükseliyor.\n\nTabutun içinde birden fazla kişi var.\nBirkaç kişi birbirine sarılmış, hepsi ağlıyor.\n\nTabut patlayarak açılıyor ve onları dışarı salıyor."
+      ]
+    },
+    {
+      "id": 90100502,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Hadi geri dönelim. Yolu kim göstermeli?",
+      "successDesc": [
+        "Kızıl kollar havada sallanıyor,\nsanki geride bırakılmamak için yalvarıyorlar.\n\nAma bir kez daha bakınca,\noldukları gibi bırakıldıkları için minnettarlarmış gibi de görünüyor.\n\nFeryatlar dinmemiş olsa da,\nağlayışlar biraz olsun yumuşamış gibi."
+      ],
+      "failureDesc": [
+        "İçini ürperten o hissi görmezden gelip yoluna devam ediyorsun.\n\nAncak bir süre yürüdükten sonra bile\no his peşini bırakmıyor.\n\nBir noktada durup arkanı döndüğünde\nbir el görüyorsun.\n\nDoğal olmayan derecede sıska, kızıl bir kola bağlıydı.\n\nSesi soluğu kesilen kurbanını kavradı.\nTabutun feryatlarına tanıdık bir nota daha eklendi."
+      ]
+    },
+    {
+      "id": 90100503,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Bunu kim yapmalı?",
+      "successDesc": [
+        "{0} yerden bir bıçak alır ve elinin üzerine sürter.\n\nEt yarılır ve yaradan koyu renkli kan tabutun üzerine fışkırır.\n\nKızıl sıvı bağlı halat boyunca süzülür...\n\nTakırdayan tabut sonunda yavaşça durur ve feryatlar diner."
+      ],
+      "failureDesc": [
+        "{0} yerden bir bıçak alır ve elinin üzerine sürter.\n\nEt yarılır ve yaradan koyu renkli kan tabutun üzerine fışkırır.\n\nKızıl sıvı bağlı halat boyunca süzülür...\n\nTabut sarsılmaya başlar. Bir şey duvarlarını tırmalar.\n\nSanki bir şey toprağın üzerinde yürüyormuş gibi sesler gelir; düğüm rüzgarda dans eder.\n\nTabuttan kurumuş bir kol çıkar ve {0}'e yapışır.\n\nYine de çözülen düğüm ve o kurumuş kol, birer serap gibi kısa sürede hiçliğe karışıp kaybolur."
+      ]
+    },
+    {
+      "id": 90100601,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Cevabımızı kim verecek?",
+      "successDesc": [
+        "“Bunu anladın mı?”\n\nKağıt inanamayarak çırpındı.\n\n“Pekala, başına gelecekleri bile bile bu kadar ısrar ediyorsan…”\n\nBir adım geri çekilip üzerine kahve döktü.\nTam o sırada bir kağıt asker\naniden üzerine atıldı.\n\n“Kağıdın haysiyetini küçümsememelisin.”\n\nBu tuhaf sese karşılık veremeden\nasker sana saldırdı."
+      ],
+      "failureDesc": [
+        "“Doğru okuduğundan emin misin?”\n\n“Böyle bir bedenle burada yazılı sözleşmeyi yerine getiremezsin!”\n\nKağıt yere kahve püskürterek\nhakaretler savurdu.\n\nHerhangi bir bahane sunamadan\nkapı dışarı edildik."
+      ]
+    },
+    {
+      "id": 90100602,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Cevabımızı kim verecek?",
+      "successDesc": [
+        "“Sağ olasın. İşimi kolaylaştırdın.”\n\nYakındaki kağıt askerler\nbirbirleriyle dövüşmeye başlar.\n\nBir süre sonra yenilen askerlerin bedenleri parçalanır\nve patlayarak kağıt turnalara dönüşür.\n\nTurnalardan biri sana doğru sürünür.\n\n“O parçaya iyi bak.”\n\nMemnun kalan kağıt parçası kendini kahveye buladı."
+      ],
+      "failureDesc": [
+        "“Birini geri çevirme şeklin bu mu?”\n\nSinirlenen kağıt buruştu.\n\n“Düzgün bir sohbetin temel kuralları vardır.\nBu kurallara saygı göstermeyen biriyle\nkonuşmak istemiyorum.”\n\nHerhangi bir bahane sunamadan\nkapı dışarı edildik."
+      ]
+    },
+    {
+      "id": 90100801,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Bunu kim yapmalı?",
+      "successDesc": [
+        "Oyuncak ayıdaki çivileri çıkardın.\n\nDeliklerden kanlı irin akıyor.\n\nPelüşün bu yoğun akıntısı bittiğinde,\niçinde yalnızca karanlık bir oyuk kalmıştı.\n\nBomboş bir hiçlik."
+      ],
+      "failureDesc": [
+        "Göğsüne saplanan çiviler derine gömülmüştü.\n\nDefalarca çekip asılsan da hiçbiri yerinden oynamadı.\nHepsi pamuk dolgunun içine sıkıca yerleşmiş.\n\nPelüş, sanki hiçbir şey olmuyormuş gibi\naşağıya bakıyor.\n\nBelki de acı hissedemiyordur."
+      ]
+    },
+    {
+      "id": 90101001,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Bunu kim yapmalı?",
+      "successDesc": [
+        "Elindeki yüzüğü aldın.\nİlahisini sürdürerek tamamen hareketsiz kalıyor.\n\nEtrafında ne olursa olsun\nbu heykel kıpırdamayacak.\n\nSonsuza dek hareketsiz kalsa\nve mantrasının tonu hiç değişmese de…\n\nTek bir şeyi biliyordun.\n\nİlahileri bir lanetle yoğrulmuş."
+      ],
+      "failureDesc": [
+        "Elindeki yüzüğü almaya çalıştın.\nBileği aniden kendi etrafında döndü.\n\nYüzüğe tekrar uzanıyorsun,\nama o bilek hareket etmeye devam ederek seni reddediyor.\n\nBelki de layık olmadığını anlatmaya çalışıyordur."
+      ]
+    },
+    {
+      "id": 90101101,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Bunu kim yapmalı?",
+      "successDesc": [
+        "Hırıltısı diniyor.\n\nOnu bir kez daha okşuyorsun,\nmemnuniyetle gözlerini kapatıyor.\n\nBir kez daha okşuyorsun,\nrahatlayarak yere uzanıyor.\n\nBir kez daha okşuyorsun\nve küçülerek bir heykele dönüşüyor."
+      ],
+      "failureDesc": [
+        "Sevmek için elini uzattığında\ndaha yüksek sesle hırlıyor.\n\nParmağın diken gibi dikilmiş tüylerine dokunduğunda,\nşiddetle ciyaklayarak sıçradı.\n\nSana öfkeli bir bakış atarken ona yaklaşmaya çalışıyorsun,\nama arkasına bile bakmadan koşup gidiyor.\n\nBaşka ne yapmalıydın ki?"
+      ]
+    },
+    {
+      "id": 90101301,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Bunu kim yapmalı?",
+      "successDesc": [
+        "Birini söktüğünde,\nodadaki bir mum aniden yanmaya başladı.\n\nBir diğerini daha söktüğünde,\nateş daha da parlak yanıyor.\n\nAhşap kukla çok hafifçe\ntitremeye başlıyor.\n\nDevam etmek doğru mu?\n\nDilediği şey bu mu?"
+      ],
+      "failureDesc": [
+        "Hiçbir şey olmadı.\nKukla yalnızca orada dikilip hafif sesler çıkarıyordu.\n\nElindeki tılsımlar yapışkan bir kana dönüşüp\nparmaklarının arasından kayıp gitti."
+      ]
+    },
+    {
+      "id": 90101701,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Bunu kim okumalı?",
+      "successDesc": [
+        "Bilinmeyen harflerle yazılmış bir tablet.\n\nTam olarak kavrayamasan da\nbirkaç kelime göze çarpıyor.\n\nYargı…\nİntikam…\nCeza…\n\nAnlamaya çalışırsan ölümcül sonuçlar doğurabilecek\nbazı kelime öbekleri de görüyorsun.\n\nBaşını kaldırıp tekrar baktığında, katip başıyla kısa bir selam verip\ngökyüzüne doğru süzülüyor."
+      ],
+      "failureDesc": [
+        "Bilinmeyen harflerle yazılmış bir tablet.\n\nOnu anlayabileceğini hissediyorsun.\nSadece biraz daha çaba gerekiyor.\n\nBiraz daha… Sadece biraz daha…\n\nKendine geldiğinde, o varlık ortadan kaybolmuştu.\nEllerinde tabletle yapayalnız kalmıştın."
+      ]
+    },
+    {
+      "id": 90101801,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Bunu kim yapmalı?",
+      "successDesc": [
+        "İçinden bir gül koparıyorsun.\n\nYakından incelediğinde\nbağırsağı andıran bir dokusu olduğunu fark ediyorsun.\n\nÇiçek şeklindeki bir organ ne işe yarar ki?"
+      ],
+      "failureDesc": [
+        "İçinden bir gül koparıyorsun.\n\nDikkatsizce koparman\no eşsiz dokulu çiçeği ezdi.\n\nTabelada hiçbir değişiklik yok.",
+        "Gözlerinin önünde gür bir gül cümbüşü açıyor,\nama nedense koparılabilecek tek bir gül bile göremiyorsun.\n\nElini çiçek karmaşasının içinden geçiriyorsun\nama eline hiçbir temas gelmiyor.\n\nSözcüksüz bir reddediş böyle mi konuşur?\nKısa bir iç çalkantının ardından yoluna devam etmeye karar veriyorsun."
+      ]
+    },
+    {
+      "id": 90101901,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Bunu kim yapmalı?",
+      "successDesc": [
+        "Sümüksü maddenin bir kısmını cam bir kavanoza dolduruyorsun.\n\nBu sadece bir pislik yığını değil.\n\nİçinde sayısız yavru yüzüyor.\n\nBu küçücük yaratıklar birbirini yiyerek besleniyor;\nacaba istiridyenin yavruları olabilirler mi?"
+      ],
+      "failureDesc": [
+        "Elinde cam bir kavanozla yaklaşıyorsun.\n\nAncak tereddüt ağır basıyor ve sonunda arkanı dönüyorsun.\n\nElini uzatıp o pisliği içine alma düşüncesine\ndayanamadın.\n\nAslında, onun elinde tutmaman gereken bir şey olduğu hissine kapılıyorsun."
+      ]
+    },
+    {
+      "id": 90102001,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim gönderilmeli?",
+      "successDesc": [
+        "Dev çiçeğe doğru ilerledikçe,\ndaha küçük olanlar yol açıyor.\n\nSen geçerken taç yapraklarını kapatıyorlar,\nsanki saygıyla eğiliyorlar.\n\nSona ulaştığında,\ndev çiçek bir armağan sunmak için aşağı doğru eğildi."
+      ],
+      "failureDesc": [
+        "Dev çiçeğe doğru ilerliyorsun.\n\nYeni açmış küçük çiçekler hızla kıpırdanıp yer değiştiriyor.\n\nHer yönden sana bakıyor gibiler.\nKaybolabilecekmiş gibi hissediyorsun.\n\nBaşını kaldırıp baktığında,\ndev çiçek hala sana el sallıyor.",
+        "Ne denersen dene çiçeğe yaklaşamadın.\n\nTek yapabildiğin onu uzaktan seyretmekti.\n\nAni bir nostalji dalgası seni el sallamaya itiyor.\n\nBir anda tüm çiçekler kızıla boyandı\nve aynı anda sana doğru döndü.\n\nBir süre gözlerimizin içine baktıktan sonra,\nkızıl taç yaprakları üzerimize fırladı.\n\nSanki yarım yamalak bir hareket yaptığımız için verilen bir ceza gibiydi."
+      ]
+    },
+    {
+      "id": 90102101,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Ne yapacaksın?",
+      "successDesc": [
+        "Nereye gideceği gösterilir gösterilmez\no yöne doğru koşmaya başlıyor.\n\nKoşmaya başladığı sırada bir şey düşürdüğünü fark ediyorsun.\n\nÜzerinde bir Wing'in logosu bulunan mavi bir çakmak.\n\nO Wing'in çalışanlarına bunun gibi malzemeler sağladığına dair\nhikayeler duymuştun.\n\nGörünüşe göre bir yolcu değil, nakliye şirketinin bir çalışanıymış."
+      ],
+      "failureDesc": [
+        "Sen derin düşüncelere dalmışken,\nyavaşça sana doğru sendeleyerek yaklaştı.\n\nPanikle rastgele bir yönü işaret ettiğinde,\ntalimatı takip etmek için yönünü değiştiriyor.\n\nKısa bir süre sonra,\nezilen metal plakaların ve yırtılan başka bir şeyin sesini duydun."
+      ]
+    },
+    {
+      "id": 90102102,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Öne kim çıkmalı?",
+      "successDesc": [
+        "{0} birkaç adım atar ve yolcu da onu takip eder.\n\nÇıkışa benzeyen yere yaklaştıkça, yolcu minnettarlığını göstermek istercesine eğilir.\n\nBir şeyin düştüğünü duyduk; geride bir devriye el fenerine benzeyen bir şey bırakmış.\n\nGörünüşe göre kaybolmuş değilmiş. Bölgede devriye gezen bir nakliye şirketi çalışanı olabilir.\n\nBelki de ona biz rehberlik etmedik—belki de sadece doğru çıkışı bulduğumuzdan emin olmak için bizi takip ediyordu."
+      ],
+      "failureDesc": [
+        "{0} birkaç adım atar ve yolcu da onu takip eder.\n\nBir süre sonra {0}, yanlışlıkla bizi başladığımız yere geri götürür.\n\nYolcu biraz şaşkın bir halde orada dikilip kollarını garip bir şekilde salladıktan sonra öne doğru yürür ve bizi takip etmeye çağırır.\n\nBizi çıkışa götürdü."
+      ]
+    },
+    {
+      "id": 90102201,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Ne yapacaksın?",
+      "successDesc": [
+        "Hızla yolundan çekildin.\n\nTakıntılı bir şekilde üzerine gelen ellerin saldırısı arasında özellikle küçük bir el var.\n\nUzanıp o eli çekiyorsun. Heykel hareket etmeyi kesiyor.\n\nEllerinde beklenmedik, simetrik bir figürin var."
+      ],
+      "failureDesc": [
+        "Hızla yolundan çekildin.\n\nAncak takıntılı ellerinden kaçınmak\nhiç kolay değildi.\n\nBirkaçı bizi yakalayıp tırmalamayı başardı.\n\nKaçmayı başarsak da çok acı çektik."
+      ]
+    },
+    {
+      "id": 90103101,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Ne yapacaksın?",
+      "successDesc": [
+        "Yakındaki bir nesneyi kaldırıp\nsoldan sağa taşıyor.\n\nGövdesindeki sayaç 1 arttı.\n\nTam bu kadar mı diye düşünmeye başlamışken,\nmakine vakum tüplerinden birini yenisiyle değiştirdi.\n\nEskisini sana sundu\nve sen de doğal olarak kabul ettin."
+      ],
+      "failureDesc": [
+        "Yakındaki bir nesneyi kaldırıp\nsağdan sola taşıyor.\n\nNesneyi taşırken\naniden durdu.\n\nGövdesindeki vakum tüpleri bir anda titremeye başladı.\n\nRastgele harfler ve sayılar yanıp söndükten sonra\nher şey kapandı.\n\nGücü kesilince nesne ellerinden kayıp düştü.\n…Birkaçımız çarpma alanının tam içindeydik."
+      ]
+    },
+    {
+      "id": 90103301,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Ne yapacaksın?",
+      "successDesc": [
+        "“Deşarj yoğunluğunu artırmak için\nçıyana uyarı ve acı uygulayın.”\n\nDüğmelerin üzerindeki mesajda böyle yazıyor.\n\nDamla şeklindeki düğmeye bastığında, tank suyla doldu.\n\nÇıyan sanki bir tür dans ediyormuş gibi gövdesini kıvırıyor.\n\nPek de sevinçtenmiş gibi görünmüyordu."
+      ],
+      "failureDesc": [
+        "“Deşarj yoğunluğunu artırmak için\nçıyana uyarı ve acı uygulayın.”\n\nDüğmelerin üzerindeki mesajda böyle yazıyor.\n\nDamla şeklindeki düğmeye bastığında, tank suyla doldu.\n\nÇıyan sanki bir tür dans ediyormuş gibi gövdesini kıvırıyor.\n\nÇıyanın kuyruğunun tankın yüzeyini çizmesini izledin.\nCam hemen ardından çatladı ve paramparça oldu.\n\nElektrik yüklü su üzerimize boşaldı."
+      ]
+    },
+    {
+      "id": 90101501,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Öne kim çıkacak?",
+      "successDesc": [
+        "\"Aha, güzel! Al bakalım, bir yudum iç.\"\n\nSanki sert, yakıcı bir sıvı vücudun içinde azgınlaşıp dolaşıyor gibi.\n\n\"Mmm, içiş tarzını beğendim!\"\n\nYavaşça yükselen bir hafiflik hissini, bir şekilde daha iyi durumda olduğun hissi takip ediyor.\n\n\"Büyünün etkisini hissediyor musun? Biz buna şifalı içki deriz! Hadi o zaman, bir kadeh daha yuvarla!\"\n\nBirkaç kadeh daha içtikten sonra, oradan neşeli adımlarla ayrıldık."
+      ],
+      "failureDesc": [
+        "\"Aha, güzel! Al bakalım, bir yudum iç.\"\n\nSanki sert, yakıcı bir sıvı vücudun içinde azgınlaşıp dolaşıyor gibi.\n\n\"Hey... İyi misin?\"\n\nAni bir mide bulantısının ardından görüşün yavaşça sağa doğru kaymaya başlıyor.\n\n\"Yazık oldu... Çok da güzel bir içkiydi... ama sanırım bünyen kaldırmadı. İçmeyi bırakmalısın.\"\n\nGiderek daha hızlı dönmeye başlayan gözlerimizi ve başımızı tutmaya çalışarak aceleyle oradan ayrıldık.\n\nÇıkış yolunda duvarlara çarpıp toslamış olabiliriz, ama o bile hafızamızdan silinip bulanıklaştı."
+      ]
+    },
+    {
+      "id": 90101503,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Öne kim çıkacak?",
+      "successDesc": [
+        "\"Oho! O zaman al bakalım, bir yudum iç.\"\n\n{0} sert içkiyi dikip içmeye başladı.\n{0}'in içmeyi gerçekten sevip sevmediği, yoksa sadece varlığın gönlünü mü yapmaya çalıştığı belirsiz.\n\n\"Vay canına, görünüşe göre bizim içki sonunda dengini buldu!\"\n\"Tüm şişeyi dikmekten daha iyi ne vardır bilir misin?\"\n\nYoğun buhar sisinin ötesinden bir şey bize doğru devasa bir içki fıçısı fırlatır.\nFıçıyı zar zor yakalarız. Bize doğru neşeli bir ses gürler.\n\n\"Fıçıyı dikmek!\""
+      ],
+      "failureDesc": [
+        "\"Oho! O zaman al, iç bakalım.\"\n\n{0} sert içkiyi kafasına dikmeye başladı.\n{0}, gerçekten içmeyi sevdiğinden mi yoksa sadece varlığın suyuna gitmeye çalıştığından mı böyle yapıyor, belli değil.\n\n\"Vay canına, içki sonunda dişine göre birini bulmuş gibi görünüyor!\"\n\"Tüm şişeyi dikmekten daha iyi ne vardır bilir misin?\"\n\nBuharın ötesinden bir şey bize doğru devasa bir içki fıçısı fırlattı.\nBu saldırgan atışın aniliği bizi tamamen hazırlıksız yakaladı; yumuşak bir iniş yeri olmayınca fıçı yere çarpıp paramparça oldu.\n\n\"Bir fıçı bira— Ah, ne oluyor be! O fıçının ne kadar değerli olduğunu biliyor musun sen?!\"\n\"Peh! Bari fıçının kıymıklarını yanına al. Kendine has, oldukça sert ve birinci sınıf bir aroması vardır.\""
+      ]
+    },
+    {
+      "id": 90103001,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kafatasını kim kaldıracak?",
+      "successDesc": [
+        "Gülen kafatası kaldırıldı.\n\nHer nedense neşelenmiş gibi, dişlerini takırdatmaya ve ellerin üzerinde yalpalamaya devam ediyor.\n\nBirdenbire bedeninin hafiflediğini hissediyorsun.\n\nEtrafına bakındığında, herkesin aynı şeyi yaşadığını fark ediyorsun.\n\nTekrar ellere baktığında, kafatası sen farkına bile varmadan ortadan kaybolmuştu."
+      ],
+      "failureDesc": [
+        "Gülen kafatası kaldırıldı.\n\nGarip bir şekilde, kafatası tutulduğu anda ifadesi birdenbire bomboş bir hal aldı.\n\nSorunun ne olabileceğini merak eden Sinner, başını kafatasına yaklaştırdı ve...\n\n\"?!\"\n\nKafatası çenesini ardına kadar açtı ve kaybolmadan önce {0}'ı ısırdı."
+      ]
+    },
+    {
+      "id": 90103002,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kafatasını kim kaldıracak?",
+      "successDesc": [
+        "Öfkeli görünen kafatası kaldırıldı.\n\nHer nedense sinirlenmiş gibi, havadaki bir şeyi ısırmaya çalışırcasına dişlerini takırdattı.\n\nBirdenbire eller hafifledi.\n\n\"Bu da ne...\"\n\nKafatası bir anda buhar olup uçtu ve ellerin üzerinde parlayan bir nesne kaldı."
+      ],
+      "failureDesc": [
+        "Öfkeli görünen kafatası kaldırıldı.\n\nGarip bir şekilde, kafatası tutulduğu anda ifadesi birdenbire bomboş bir hal aldı.\n\nSorunun ne olabileceğini merak eden Sinner, başını kafatasına yaklaştırdı ve...\n\n\"?!\"\n\nKafatası çenesini ardına kadar açtı ve kaybolmadan önce {0}'ı ısırdı."
+      ]
+    },
+    {
+      "id": 90103003,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kafatasını kim kaldıracak?",
+      "successDesc": [
+        "Tuhaf ifadeli kafatası kaldırıldı.\n\nÇıldırmış gibi, hiçbir mantığı olmadan yuvarlanıp dişlerini takırdattı.\n\nTam onunla ne yapacağından emin olamamaya başlamışken eller hafifledi, bu yüzden aşağı baktın...\n\nVe onun minik bir süs eşyasına dönüştüğünü gördün."
+      ],
+      "failureDesc": [
+        "Tuhaf ifadeli kafatası kaldırıldı.\n\nGarip bir şekilde, kafatası tutulduğu anda ifadesi birdenbire bomboş bir hal aldı.\n\nSorunun ne olabileceğini merak eden Sinner, başını kafatasına yaklaştırdı ve...\n\n\"?!\"\n\nKafatası çenesini ardına kadar açtı ve kaybolmadan önce {0}'ı ısırdı."
+      ]
+    },
+    {
+      "id": 90103701,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Onu kim teselli edecek?",
+      "successDesc": [
+        "\"Bir damlacığı nasıl teselli ederim ki...\"\n\nEmir ne kadar tuhaf gelse de Sinner, onun moralini düzeltmek için elinden geleni yapıyor.\n\nDamlacık, Sinner'ın çabaları sayesinde neşelenmiş gibi görünüyor.\n\n\"Sayende özgür olabildim.\"\n\nDamlacık buna benzer bir şey söylemiş gibi hissediliyor.\n\nÇok geçmeden damlacık gözden kayboldu ve yerinde büyük bir cam kaba benzeyen bir nesne kaldı."
+      ],
+      "failureDesc": [
+        "\"Bir damlacığı nasıl teselli ederim ki...\"\n\nEmir ne kadar tuhaf gelse de Sinner, onun moralini düzeltmek için elinden geleni yapıyor.\n\nNe yazık ki... bu, damlacığın kasvetli ruh halinden kurtulmasına pek yardımcı olmuş gibi görünmüyor.\n\n\"Yine de teşekkürler, bu da zahmetinin karşılığı.\"\n\nDamlacık buna benzer bir şey söylemiş gibi hissediliyor.\n\nDamlacık kendi yarısını bize uzattı ve göz açıp kapayıncaya kadar ortadan kayboldu.\n\nSinner'lar kendilerini yenilenmiş hissettiklerini söylediğine göre, o yarısı bir hediye olmalıydı."
+      ]
+    },
+    {
+      "id": 90103702,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Onu kim geri koyacak?",
+      "successDesc": [
+        "Onu ait olduğu yere geri koymak en doğrusu.\n\nDamlacık kaldırılıp devasa cam kabın içine itildi.\n\nVe izledik.\n\nDamlacık tüpten aşağı kayarken yüzünün dehşet, hor görme, öfke ve nefretle doluşunu izledik.\n\n\"Bunu yapmamalıydın.\"\n\n\"Sizin gözünüzde bir bütün gibi görünmüş olabiliriz. Ama benim için burası cehennem.\"\n\nBize böyle şeyler söylemiş gibi hissedildi.\n\nCam kapla birlikte, kalbimizin içinde bir şeylerin çatladığını duyabildik."
+      ],
+      "failureDesc": [
+        "Onu ait olduğu yere geri koymak en doğrusu.\n\nDamlacık kaldırılıp devasa cam kabın içine itildi.\n\nVe izledik.\n\nDamlacık tüpten aşağı kayarken yüzünün dehşet, hor görme, öfke ve nefretle doluşunu izledik.\n\n\"...Ahh!\"\n\nDikkatimiz o yüzle dağılmışken, damlacık sekip gözden kayboldu.\n\n...Belki de yapmamamız gereken bir şeydi."
+      ]
+    },
+    {
+      "id": 90104001,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Cevabı kim verecek?",
+      "successDesc": [
+        "O kişiye ellerindekilerin sadece mavi bilyeler olduğunu söyledik.\n\n\"Öyle mi. Demek onları böyle görüyorsun.\"\n\nSanki bunu söyleyeceğini biliyormuş gibi sakinliğini korudu.\n\n\"Eğer onlara o gözle bakmak istiyorsan, buyur bak derim.\"\n\nBilyeleri nazikçe sallayarak ortadan kayboldu.\n\nÖnemli bir gerçeği öğrenmişiz gibi hissediliyor."
+      ],
+      "failureDesc": [
+        "O kişiye ellerindekilerin sadece mavi bilyeler olduğunu söyledik.\n\n\"Kendinden oldukça emin konuşuyorsun. Her şeyden önce yıldız nedir, biliyor musun?\"\n\n\"Karanlıkta süzülen ışık benekleri. İşte biz buna yıldız deriz.\"\n\nEllerindeki bilyeleri nazikçe sallıyorlar.\n\n\"Yıldızlar senin zihninde olanlardır. Yani bu mavi bilyeler birer yıldızdır.\"\n\nBu vakur konuşma tarzı tam kalbimize kazınmak üzereyken, 'mavi yıldıza gideceğini' söyleyerek ortadan kayboldu.\n\nÖnemli bir gerçeği öğrenmişiz gibi hissediliyor."
+      ]
+    },
+    {
+      "id": 90104002,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "",
+      "successDesc": [
+        "İçlerindeki sayısız ışık tonuna bakılırsa, bunlar kesinlikle yıldız olmalı.\n\n\"Bir gün mavi yıldıza geri dönmek istiyorum.\"\n\nAcaba geldikleri yer orası mı? Ben de oraya gidebilecek miyim?\n\n\"Sen de mi öyle düşünüyorsun? O yere geri dönmek istediğini.\"\n\nBaşını sallıyorsun. Orasının neresi olabileceği hakkında hiçbir fikrin yok ve kesinlikle oradan değilsin, ama yine de oraya geri dönme dürtüsü hissediyorsun.\n\n\"O zaman bunu sana vereyim.\"\n\nTuttuğu mavi yıldızlardan birini uzattı ve ortadan kayboldu."
+      ],
+      "failureDesc": [
+        "İçlerindeki sayısız ışık tonuna bakılırsa, bunlar kesinlikle yıldız olmalı.\n\n\"Doğru, ama...\"\n\nSes tonu birdenbire melankolik bir hal alıyor.\n\n\"Biliyorum. Artık oraya geri dönemeyeceğimi.\"\n\n\"Sadece kollarımı sallayıp kendim bir yıldız olmak için mavi bir parıltı yaydığımı.\"\n\nIslığa benzer bir sesle bir anda buhar olup uçtu.\n\nBundan sonra kafamız bir şekilde daha hafiflemiş gibi hissettik."
+      ]
+    },
+    {
+      "id": 90104101,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Onu kim çıkaracak?",
+      "successDesc": [
+        "Dualarına odaklanmıştı.\n\nÇürümüş kokuyu görmezden gelmek için elinden geleni yaparak, bedeninden bir dua kitabı almayı başarıyorsun.\n\nO kadar derinden dalmış ki yanına yaklaşıp kitapçığı aldığımızı hiç fark etmiyor.\n\nBelki de inancı, dua kitaplarının bir anlam taşıyamayacağı kadar derindi.\n\nHer ne tür inanç ve öğretilere uyuyorsa, bunlar zaten zihnine ve kalbine sıkıca kök salmış olmalıydı."
+      ],
+      "failureDesc": [
+        "Dualarına odaklanmıştı.\n\nÇürümüş kokuyu görmezden gelmek için elinden geleni yaparak, bedeninden bir dua kitabı almayı başarıyorsun.\n\n\"Gieeegh?!\"\n\nGirişimimiz fark edildi mi? Kitapçık alınır alınmaz rahatsız edici bir ses yükseliyor.\n\nOlası saldırılara karşı kendimizi hazırladık ama bizi pek umursamıyor gibiydi.\n\nAlt çenesiyle yeri kazıyarak bir şeyler yazmaya başladı.\n\n...Görünüşe göre yazdığı şey dua kitabının içeriğiydi."
+      ]
+    },
+    {
+      "id": 90104201,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Onu kim çıkaracak?",
+      "successDesc": [
+        "O hareketsiz dururken, dikkatlice yanına yaklaştık.\n\nEğer bir parçasını çıkarırsak, ona bağlı olanlar anlık da olsa huzur bulabilir.\n\n\"...!\"\n\nTelin bir parçasını çıkarmak şaşırtıcı derecede kolay oldu.\n\nAncak et yığınlarında hiçbir değişiklik görünmüyor.\n\nSanki bize, bunun o gün çektikleri acılardan onları kurtarmaya yakından uzaktan yetmeyeceğini söylüyor gibiler."
+      ],
+      "failureDesc": [
+        "O hareketsiz dururken, dikkatlice yanına yaklaştık.\n\nEğer bir parçasını çıkarırsak, ona bağlı olanlar anlık da olsa huzur bulabilir.\n\n\"...!\"\n\nTelin yapısına yeterince aşina değildik. El bir anda bükülüp telin içine çekildi.\n\n\"Ç-Çıkarın şunu, çabuk!\"\n\nBirkaç kişinin yardımıyla kol dışarı çekildi ama ağır şekilde parçalanmıştı."
+      ]
+    },
+    {
+      "id": 90104202,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kanı kim akıtacak?",
+      "successDesc": [
+        "Acımadan mı yoksa bir tür duygudaşlıktan mıydı?\n\nYoksa acıyı paylaşmanın yüklerini azaltabileceği düşüncesi miydi?\n\nElin ucundan damlayan kan damlaları azar azar etin içine sızıyor.\n\nYaratık sonunda tepki veriyor ve sana tepeden bakar gibi yaklaşıyor.\n\nBelki de beni o yoğun siste can verenlerle bir tutmuştur.\n\nAcınası bir bakışla ağzını açtığında, içinde parlayan bir nesne vardı.\n\nBelki de sunduğu küçük bir teselli nişanesidir. Nesneyi aldın."
+      ],
+      "failureDesc": [
+        "Acımadan mı yoksa bir tür duygudaşlıktan mıydı?\n\nYoksa acıyı paylaşmanın yüklerini azaltabileceği düşüncesi miydi?\n\nElin ucundan damlayan kan damlaları azar azar etin içine sızıyor.\n\n\"...Ögh!\"\n\nTele bağlı tüm cesetler ve bedenler aynı anda çığlık atıyor.\n\nYaratık hep bir ağızdan öfkeyle kudurmaya başlıyor.\n\nNe o savaşın bir parçasıydım ne de ona tanıklık edecek kadar oradaydım; onlarla hiçbir şekilde bağ kuramam ya da onları anlayamam.\n\nBu sadece aceleci bir kibir nöbetiydi.\n\nÖfkeden kudurmuş yaratığı geride bırakıp oradan kaçmaktan başka çare yoktu."
+      ]
+    },
+    {
+      "id": 90104301,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "O-halka oldukça kolay kopuyor. Zamanla zayıflamış olabilir.\n\n\"Kıhh, körgh...\"\n\nKutudan Enkephalin boşalırken, kutunun üzerindeki cam pencereden bu maddeyle şişmiş ve sırılsıklam olmuş kişiyle yüz yüze geliyoruz.\n\nArtık insan olmadığını bilsek de merhamet duygusu elimizi uzatmamıza neden oluyor.\n\n\"Çek şunu.\"\n\nKonuştu.\n\n\"Sahip olduğum tek seçenek buydu. Hayatta kalmak için...\"\n\n\"Kurtarılma umudumuz olmadan buraya gömüldük. Terk edildik.\"\n\n\"Ben... Biz, zamana dayanabilmek için kafamızı Enkephalin'in içine soktuk.\"\n\nBu açıklamanın ardından öfke geliyor.\n\n\"Bunca zaman sonra neden bizi kurtarmaya çalışıyorsunuz? Şu an kafamı o yeşil suya daldırmaktan başka hiçbir şey istemiyorum!\"\n\nYüzü öfkeyle dolu halde, kafasındaki boş kutuyla birlikte koşarak uzaklaştı.\n\nGeride bıraktığı tek şey küçük bir çalışan kartı ve yapılmaması gerekeni yapmanın verdiği suçluluk duygusuydu."
+      ],
+      "failureDesc": [
+        "Halka göründüğünden daha mı sağlamdı, yoksa beceri eksikliğinden miydi?\n\nBıçak kaygan O-halkadan sürekli sekip durdu...\n\n\"Brgrrgh...\"\n\nVe suya batmış şey seni itip koşarak uzaklaştı.\n\nÖyle kalmayı mı tercih etmişti?\n\nGeride bıraktığı tek şey küçük bir çalışan kartıydı."
+      ]
+    },
+    {
+      "id": 90104701,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim konuşacak?",
+      "successDesc": [
+        "\"Ah...\"\n\nTitreyen elmanın dehşetine rağmen bacağını yana çekip aşağıyı işaret ettin.\n\n\"Hah, yakaladım seni.\"\n\n\"Hayır! Bunu istemiyorum!\"\n\n\"Hikayeler doğal akışını izlemelidir. İzleyeceğimiz akış budur, o yüzden kabullen.\"\n\nMinik elmayı yerden alıp atın sırtına koydu.\n\n\"Artık buna gerek kalmayacak. Pek de hoş bir hediye sayılmaz ama bana haber verdiğin için ödül olarak bunu sana vereceğim.\""
+      ],
+      "failureDesc": [
+        "Tam gerçeği söyleyeceğini düşündüğün anda bacağında bir titreme hissettin.\n\n\"...Onu saklıyordun.\"\n\nİnkar etmeye çalışıyorsun ama o çoktan öfkelenmişti.\n\n\"Defol!\"\n\nDikenli bir tuzakla sana acımasızca saldırıyor...\n\nVe bu saldırıdan sıyrılmayı başardığında, tuzağın çürük elmayı yakaladığını görüyorsun.\n\n\"Doğal akış budur. Kabullen.\"\n\nElmayı yakaladıktan sonra diğer yöne doğru koşarak uzaklaştı."
+      ]
+    },
+    {
+      "id": 90104703,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim konuşacak?",
+      "successDesc": [
+        "Rastgele, yanlış bir yönü işaret ettiğimde, varlık yaklaşıp üzerime doğru eğildi.\nBaşının yerinde gözsüz bir gülden başka bir şey yoktu ama... delici bakışlarını hâlâ hissedebiliyordum.\n\n\"Dileğin böyle bir masal mı? Öyleyse umarım kendi sözlerinin sorumluluğunu alacak güce sahipsindir.\"\n\"Yolculuğun sırasında elmaya rastlarsan, onu bu kementle bağlamanı buyuruyorum.\"\n\nVarlık, sarmaşıklardan oluşan devasa atının sırtında dörtnala uzaklaşmadan önce bize bir kement fırlattı.\nAncak dörtnala giden toynak sesleri artık duyulmaz olduğunda, elma titreyerek bacağımın arkasından yavaşça çıktı.\n\n\"L-lütfen şu kementten kurtulabilir misin? Lütfen... Korkuyorum.\"\n\nElma yalvardı ama bazı Sinner'lar buna karşı çıktı.\nKement işimize yarayabilirdi.\nElmanın isteğini reddettim, kementi koluma doladım ve yoluma devam ettim."
+      ],
+      "failureDesc": [
+        "Rastgele, yanlış bir yönü işaret ettiğimde, varlık yaklaşıp üzerime doğru eğildi.\nBaşının yerinde gözsüz bir gülden başka bir şey yoktu ama... delici bakışlarını hâlâ hissedebiliyordum.\n\n\"Dileğin böyle bir masal mı? Öyleyse umarım kendi sözlerinin sorumluluğunu alacak güce sahipsindir.\"\n\"Yolculuğun sırasında elmaya rastlarsan, onu bu kementle bağlamanı buyuruyorum.\"\n\nSon cümle elmayı korkutmuş olmalı—irkiliyor.\nVarlık pantolonumun paçasının hafifçe sallandığını fark etti ve kementi savurarak öfkeli bir kükremeyle patladı.\n\n\"YIKIL KARŞIMDAN!\"\n\nElma varlıktan hızla uzaklaşmaya çalışıyor ama çok geçmeden dikenli kemente yakalanıyor.\nVarlık, elmayı sarmaşık atın bacağına bağladıktan sonra dörtnala ormana dalıyor.\nElmanın çaresiz yardım çığlıkları bizden yavaşça uzaklaşarak siliniyor."
+      ]
+    },
+    {
+      "id": 90104901,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Emri kim söyleyecek?",
+      "successDesc": [
+        "Ona ölümü emrediyorum.\n\n\"...Emrin anlaşıldı. Sesinde güçlü bir amaç duygusu tespit edildi.\"\n\n\"Emir yerine getirilecektir.\"\n\nBu kısa yanıtın ardından ortadan kayboldu.\n\nÇok geçmeden uzaktan yüksek bir gürültü yankılandı.\n\n...Ardından beden hafifledi ve canlandı."
+      ],
+      "failureDesc": [
+        "Ona ölümü emrediyorum.\n\n\"...Emrin anlaşıldı. Ancak—\"\n\n\"Sesinde hiçbir amaç duygusu tespit edemiyorum. Emrin neden verilmesi gerektiğini bilmeden konuşuyorsun.\"\n\n\"Anlamsız emirler verdiğin için cezalandırılacaksın.\"\n\nTek bir kelime bile edilemeden, kuyruğundaki el öne doğru atılıyor."
+      ]
+    },
+    {
+      "id": 90104902,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Emri kim söyleyecek?",
+      "successDesc": [
+        "Ona yaşamı emrediyorum.\n\n\"...Emrin anlaşıldı. Sesinde güçlü bir amaç duygusu tespit edildi.\"\n\n\"Emir yerine getirilecektir.\"\n\nBu kısa yanıtın ardından ortadan kayboldu.\n\nÇok geçmeden hızlı ayak sesleri duyulmaya başlandı.\n\nAyak sesleri başımızın üzerinden geçerken, yukarıdan parlayan bir şey düştü.\n\n...Bu onların teşekkürü olabilir mi?"
+      ],
+      "failureDesc": [
+        "Ona yaşamı emrediyorum.\n\n\"...Emrin anlaşıldı. Ancak—\"\n\n\"Sesinde hiçbir amaç duygusu tespit edemiyorum. Emrin neden verilmesi gerektiğini bilmeden konuşuyorsun.\"\n\n\"Anlamsız emirler verdiğin için cezalandırılacaksın.\"\n\nToplanmış olan parlayan şeyleri alıp götürdü."
+      ]
+    },
+    {
+      "id": 90104903,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Emri kim söyleyecek?",
+      "successDesc": [
+        "Ona hiçbir emir vermedim.\n\n\"Kimse hiçbir emir vermeden gidemez.\"\n\nKuyruğunun tehditkâr bir şekilde sallanışını izlerken, aceleyle ellerimizi sallayıp bir bahane uydurduk.\n\n\"...Emrin anlaşıldı. Ne demek istediğini şimdi anlıyorum.\"\n\nSöylediğimiz bir şey bir tepki mi uyandırmıştı?\n\n\"Emir yerine getirilecektir.\"\n\nGitmeden önce gizemli bir nesne bıraktı."
+      ],
+      "failureDesc": [
+        "Ona hiçbir emir vermedim.\n\n\"Kimse hiçbir emir vermeden gidemez.\"\n\nKuyruğunun tehditkâr bir şekilde sallanışını izlerken, aceleyle ellerimizi sallayıp bir bahane uydurduk.\n\n\"Ayrıca kendine bile emretmeyi ihmal etme suçunu işledin.\"\n\n\"Bu yükümlülüğü ihmal etme suçu hak ettiği şekilde cezalandırılacaktır.\"\n\nDoğaçlama bahane işe yaramadı ve kuyruk geniş bir kavis çizerek bize doğru savruldu."
+      ]
+    },
+    {
+      "id": 90105101,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Taşı kim koyacak?",
+      "successDesc": [
+        "Onu içtenlikle mi koydun?\n\nÖyleyse dileğin gerçek olabilir."
+      ],
+      "failureDesc": [
+        "Dileğini sayısız başka dileğin en tepesine koymak için...\n\nElin daha hafif ve daha dikkatli olması gerekirdi.\n\nBir taş yere düşüyor, ardından diğerleri de onu izliyor.\n\nKuleyi yıkmanın bedeli hafif olmayacak."
+      ]
+    },
+    {
+      "id": 90105102,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Taş yığınını kim yıkacak?",
+      "successDesc": [
+        "Çökmüş taş yığınının altında gömülü bir şey görüyorsun.\n\nNeden gizlice gömülmesi gerektiğini asla bilemeyebiliriz."
+      ],
+      "failureDesc": [
+        "Taşlar böylesine kısa bir sürede çökerken,\n\nOnlardan kaçmaya çalışsan da nafile, ağırlıklarının altında ezildin.\n\nArtık taş yığınının içinde sıkışıp kalan sendin."
+      ]
+    },
+    {
+      "id": 90105601,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Ne yapacaksın?",
+      "successDesc": [
+        "Teklifi geri çevirerek yağmurun altında ilerlemeye devam ettik.\n\nKoşarken elinde bir şey olduğunu fark ettin.\n\nBelki de o şemsiyenin altına girmemenin getirdiği beklenmedik bir talihtir."
+      ],
+      "failureDesc": [
+        "'Ah canım... Şımarıyorlar...'\n\nUzun boylu peri, şemsiyeyi sabit tutarak neşeli hareketlerle üzerimize doğru koşuyor.\n\nGizlediği kan lekeli bir kolu ortaya çıkarıyor. Aceleyle koşuyordu ve uzun kolu, boğazımızdan yakalamaya çalışırcasına bize doğru uzanmış durumda."
+      ]
+    },
+    {
+      "id": 90106301,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim konuşacak?",
+      "successDesc": [
+        "'Pekâlâ, o zaman festivali sürdürelim.'\n\nGizli festival, kurşunların yağdığı savaş alanında tüm hızıyla devam etti.\n\nBir süre izledikten sonra, yere düşmüş tıbbi malzemeleri alarak oradan gizlice sıvıştın.\n\nSen gidene kadar kurşun sesleri hiç dinmedi."
+      ],
+      "failureDesc": [
+        "'Pekâlâ, madem sessiz kalacaksın...'\n\n'O zaman hatırlıyorsun ve hatırlamaya devam edeceksin demektir.'\n\n'Sana bir iyilik yapayım.'\n\n'Sevdiğin insanlar seni, başını kaybetmiş bir başka kurban olarak hatırlayacak.'\n\nBurası hâlâ bir savaş alanı;\n\nNişancı, mermilerini ustalıkla namluya sürüyor."
+      ]
+    },
+    {
+      "id": 90107601,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "Damar yolu hattı bedeninden çıkarıldı.\n\nKırmızı hat çekilip çıkarıldığında, bedeni sanki bir tür lanetten kurtulmuş gibi yeniden güç kazandı.\n\nBelki de hat ona besin sağlamak yerine besinini emiyordu."
+      ],
+      "failureDesc": [
+        "Damar yolu hatları çekilip çıkarılamayacak kadar karmaşık bir şekilde birbirine dolanmıştı.\n\nDüğümleri açmaya çalışırken elinde bir sızı hissediyorsun.\n\nAşağı baktığında bir iğnenin elinin üstüne battığını görüyorsun.\n\nHemen çekip çıkardın ama nedense başın dönmeye başladı."
+      ]
+    },
+    {
+      "id": 90107701,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "",
+      "successDesc": [
+        "'Hastanemizin en yeni hastası olacak.'\n\n'Burası küçük bir bahçe ve sığınak.'\n\n'Diğer hastalarla iyi anlaşacaktır.'\n\n'Acımayacak; anestezimiz bol.'\n\nBuraya gelirken irili ufaklı pek çok yara aldık.\n\nİster bedende ister zihinde olsun, yaraların zamanında tedavi edilmesi gerekir.\n\nEğer yara izine dönüşmesine izin verilirse, bir daha kesinlikle geçmeyecektir."
+      ],
+      "failureDesc": [
+        "En usta doktor bile her ameliyatı başarıyla sonuçlandıramaz.\n\nDolayısıyla birden fazla doktor varken bile başarısızlığın yaşanması doğaldır.\n\nBu konuda ne yapabiliriz ki?\n\nHer zamanki gibi acıya katlanıp topallayarak geri dönmek zorundayız."
+      ]
+    },
+    {
+      "id": 90107801,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "Sırttaki şişe kızıl renkle doluyor.\n\nKanın ağırlığıyla doyan baş yerden kalkıyor ve yeniden tavanı işaret ediyor."
+      ],
+      "failureDesc": [
+        "Ne yazık ki beklenenden daha fazla kan döküldü.\n\nSanki çekicin kendisine dönüşmüşsün gibi yere yığılıyorsun.\n\nKanın ağırlığıyla doyan baş yerden kalkıyor ve yeniden tavanı işaret ediyor."
+      ]
+    },
+    {
+      "id": 90107901,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Onu kim çıkaracak?",
+      "successDesc": [
+        "Onu hafifçe çıkarmaya çalışmak, sanki toz silkelermiş gibi,\n\nBaşını içine soktuktan sonra bile dağılmayı reddeden açgözlülüğe bir hakarettir.\n\nEl dışarı uzanırken izlemekten başka çare yoktu."
+      ],
+      "failureDesc": [
+        "Onu çekip çıkardığımızı sanmıştık ama ilerleyemedik.\n\nSon ana kadar eteklere yapıştığını görünce, o korkunç inatçılığa bağlı kalarak tüm gücün tükeniyor."
+      ]
+    },
+    {
+      "id": 90107902,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Ona kim sarılacak?",
+      "successDesc": [
+        "Sarılmak, bir başkasını kucaklamaktır.\n\nBir şeyleri kavramak için uzanan parmaklar, ilk kez bir başkasının uzuvlarıyla kenetleniyor.\n\nSessizce birbirine geçen uzuvların arasında, dolaşmaya başlayan kanın sıcaklığı vardı.\n\nBöylece o katı açgözlülük gevşiyor."
+      ],
+      "failureDesc": [
+        "Görünüşe göre tokalaşmak için elini uzatmadan önce avucundaki teri silmek gibi temel bir görgü kuralı ihmal edilmiş.\n\nElin kaydı ve boşta kalan avuç, kavrayacak başka bir sol el ararcasına kıvranıyor.\n\nYine de artık pervasızca bir şeyleri kapmaya çalışmıyor; bu girişimle tatmin olmuş gibi görünüyor."
+      ]
+    },
+    {
+      "id": 90200301,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim öne çıkmalı?",
+      "successDesc": [
+        "Yoğun sisin içine dikkatle yürüdük.\nÜrpertici ulumalar etrafımızı sarıyor.\n\nArtık hangi yönün ileri olduğunu ayırt etmek mümkün değildi.\nTek yapabildiğimiz yürümeye devam etmekti.\n\nBir noktada sis dağıldı\nve sonsuz bir kül akışından oluşan bir tılsım bizi bekliyordu.\n\nİşte o zaman içinden yürüdüğümüz şeyin sis olmadığını fark ettik."
+      ],
+      "failureDesc": [
+        "Yoğun sisin içine dikkatle yürüdük.\nÜrpertici ulumalar etrafımızı sarıyor.\n\nArtık hangi yönün ileri olduğunu ayırt etmek mümkün değildi.\nTek yapabildiğimiz yürümeye devam etmekti.\nBir süre sonra ilerlemek bile korkutucu gelmeye başladı.\n\nSis giderek yoğunlaşıyor.\nArtık buradan kaçamayacakmışsın gibi hissediyorsun."
+      ]
+    },
+    {
+      "id": 90200302,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim öne çıkmalı?",
+      "successDesc": [
+        "Gözü andıran o şeylerin içine diktin gözlerini.\nDelici bakışların, sonsuz umutsuzluğun ve feryat eden\ngöz çukurlarının şarkısıyla buluştu.\n\nİşte o zaman karşındakinin sis olmadığını fark ettin.\nOnun gözleri ve ağzı sandığın her şey,\ngölgelerin oynadığı birer oyunmuş meğer.\n\nUlumasının yalnızca ıslık çalan rüzgâr olduğunu anladığında,\nhepsi birden yok oldu."
+      ],
+      "failureDesc": [
+        "Gözü andıran o şeylerin içine diktin gözlerini.\nSonsuz bir umutsuzluk şakıyarak bakışına karşılık verdi.\n\nTam da o silüetin büyümüş gibi göründüğünü hissettiğin anda,\nsis bizi yuttu."
+      ]
+    },
+    {
+      "id": 90200501,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Bunu kim yapmalı?",
+      "successDesc": [
+        "Çözülen her iple birlikte feryat daha da yükseliyor.\n\nİçeride kapana kısılmış varlığa acıyorsun.\n\nİpleri çözerken, onun feryadına eşlik ederek\nağlamaya başlıyorsun.\n\nÇözülen bir düğüme keder eşlik ediyor.\nÇözülen bir düğüme ağıt eşlik ediyor.\n\nSon düğüm de serbest kaldığında,\niçeride kimsenin olmadığını görüyorsun.\n\nŞaşkınlıkla içeriyi inceliyorsun\nve tek bir kızıl mücevherli böcek buluyorsun."
+      ],
+      "failureDesc": [
+        "Çözülen her iple birlikte feryat daha da yükseliyor.\n\nTabutun içinde birden fazla kişi var.\nBirkaç kişi birbirine sımsıkı tutunmuş, hepsi ağlıyor.\n\nTabut patlayarak açılıyor ve onları dışarı salıyor."
+      ]
+    },
+    {
+      "id": 90200502,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Geri dönelim en iyisi. Yolu kim göstersin?",
+      "successDesc": [
+        "Kızıl kollar havada sallanıyor,\ngeride bırakılmamak için yalvarırcasına.\n\nAma bir kez daha bakınca,\noldukları gibi bırakıldıkları için minnettarlarmış gibi de görünüyor.\n\nFeryat dinmemiş olsa da,\nağlayış bir nebze olsun yumuşamış gibi."
+      ],
+      "failureDesc": [
+        "Ürpertici hissi görmezden gelip yoluna devam ediyorsun.\n\nAncak o his, bir süre yürüdükten sonra bile\npeşini bırakmıyor.\n\nBir noktada durup arkanı döndüğünde\nbir el ile karşılaşıyorsun.\n\nDoğal olmayan derecede cılız, kızıl bir kola bağlıydı.\n\nDili tutulmuş kurbanını yakaladı.\nTabutun feryadına tanıdık bir tını daha eklendi."
+      ]
+    },
+    {
+      "id": 90200601,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Cevabımızı kim verecek?",
+      "successDesc": [
+        "“Bunu çaktın demek?”\n\nKâğıt, inanamayarak hışırdadı.\n\n“Eh, başına gelecekleri bile bile gerçekten ısrar ediyorsan…”\n\nBir adım geri çekilip üzerine kahve döktü.\nTam o sırada bir kâğıt asker\naniden üzerine atıldı.\n\n“Kâğıdın haysiyetini hafife almamalısın.”\n\nBu tuhaf sese karşılık veremeden\nasker sana saldırdı."
+      ],
+      "failureDesc": [
+        "“Doğru okuduğundan emin misin?”\n\n“Böyle bir bedenle burada yazılı sözleşmeyi yerine getiremezsin!”\n\nKâğıt yere kahve püskürterek\nhakaretler savurdu.\n\nBir bahane bile uyduramadan\nkapı dışarı edildik."
+      ]
+    },
+    {
+      "id": 90200602,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Cevabımızı kim verecek?",
+      "successDesc": [
+        "“Sağ olasın. İşimi kolaylaştırdın.”\n\nYakındaki kâğıt askerler\nbirbirleriyle dövüşmeye başlıyor.\n\nBir süre sonra yenilen askerlerin bedenleri parçalanıyor\nve kâğıt turnalara dönüşerek patlıyor.\n\nTurnalardan biri sana doğru sürünüyor.\n\n“O parçaya iyi bak.”\n\nMemnun kalan kâğıt yaprağı kendini kahveye buladı."
+      ],
+      "failureDesc": [
+        "“Birini geri çevirme şeklin bu mu?”\n\nSinirlenen kâğıt buruştu.\n\n“Düzgün bir sohbetin temel kuralları vardır.\nBu kurallara saygı duymayan biriyle\nkonuşmak istemiyorum.”\n\nBir bahane bile uyduramadan\nkapı dışarı edildik."
+      ]
+    },
+    {
+      "id": 90106201,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Onu kim teselli edecek?",
+      "successDesc": [
+        "{0}, bir dahaki sefere geçeceğini söyleyerek Abnormality'yi teselli etmeye çalışıyor.\nBen de hemen asıl önemli olanın geçme iradesi olduğunu ekliyorum...\n... ve tekrar başarısız olsa bile her zaman farklı bir yol olacağını.\n\n'Bir yabancıya ne kadar da nazik sözler söylüyorsun.'\n'Haklısın. Tekrar deneyeceğim ve bu sefer başaracağım.'\n'Ama başaramasam bile... yaşamaya devam edersem eminim başka bir fırsatla karşılaşırım. Farklı bir yolla.'\n'Teşekkür ederim.'\n\nKanat çırpan kelebekler etrafımızda dans ediyor, ardından bir kelebek dizisi oluşturup {0}'ın gölgesini takip ediyor."
+      ],
+      "failureDesc": [
+        "{0}, Abnormality'yi sorguya çekerek belki de mülakata yeterince hazırlanmadığını ima ediyor.\nBen de hemen asıl önemli olanın geçme iradesi olduğunu eklemeye çalıştım...\n... ama Abnormality, {0}'ın acımasızca mantıklı tavsiyesiyle ezilmiş halde bakışlarını çoktan yere indirmiş.\n\n'Şu an tavsiye aramıyorum.'\n'Hayır, doğrusu tavsiyenin ne şimdi ne de sonra bana bir teselli vereceğini sanmıyorum.'\n\nSokak lambası sönüyor ve alanı gölge kaplıyor.\nArtık Abnormality'nin varlığını hissedemiyorum."
+      ]
+    },
+    {
+      "id": 90110001,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "{0}, kil bebeklerin yanından geçip varlığın önünde duruyor.\n\nSinner bloğu alıp bir açıklığa yerleştirmeye çalışıyor ama varlığın biçimi artık çok farklı. Blok için yer yok.\nTık. Tak.\nCılız ses giderek netleşiyor.\nBirbirine geçip dönen blokların sesi bu.\n{0}, tehditkâr biçimde şiddetlenen sese doğru başını kaldırıyor.\nDisk artık gece göğünün derin, yoğun renginde ve ışıkla parıldıyor.\n\n{0}, korkuyla yutkunarak bu uğursuz dönüşümden hızla geri çekiliyor."
+      ],
+      "failureDesc": [
+        "{0}, kil bebeklerin yanından geçip varlığın önünde duruyor.\n\nSinner bloğu alıp bir açıklığa yerleştirmeye çalışıyor ama varlığın biçimi artık çok farklı. Blok için yer yok.\nTık. Tak.\nCılız ses giderek netleşiyor.\nBirbirine geçip dönen blokların sesi bu.\n{0}, tehditkâr biçimde şiddetlenen sese doğru başını kaldırıyor.\nDisk artık gece göğünün derin, yoğun renginde ve ışıkla parıldıyor.\n\n{0}, korkuyla yutkunarak bu uğursuz dönüşümden hızla geri çekilmeye çalışıyor...\nama kil bebekler donuk, hipnotik hareketlerle hep birlikte {0}'a tutunup Sinner'ı oraya hapsediyor.\n{0}, ancak onları üzerinden silkeledikten sonra güvenli bir yere çekilebildi."
+      ]
+    },
+    {
+      "id": 90110101,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim bir telgraf direğini söküp çıkarsın?",
+      "successDesc": [
+        "{0}, en küçük telgraf direğini söküp çıkardı.\n\nAlçak, uyarıcı bir hırıltı yükseliyor ama hepsi bu kadar.\n\nBelki de bu kadarcık bir müdahale katlanılabilirdi.\n\nRahatlayarak, hâlâ yıldırımların düştüğü o yeri terk ediyoruz."
+      ],
+      "failureDesc": [
+        "{0}, en küçük telgraf direğini söküp çıkardı.\n\nAlçak, uyarıcı bir hırıltı yükseliyor; bir kıvılcım hızla telgraf direğine tırmanıyor.\n\n{0}, direği hızla bıraktı ama artık çok geçti.\n\n{0}, yıldırımla kavrulmuş halde eli boş geri dönüyor."
+      ]
+    },
+    {
+      "id": 90110301,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kazanı ateşin üzerinden kim alacak?",
+      "successDesc": [
+        "{0}, kazanı tutup ateşin üzerinden çekti.\n\nEli hafifçe yandı ama ciddi bir şey değildi.\n\n'Teşekkürler. Kazanı alabilirsin, çekinme.'\n\nOcak alevi bize teşekkür etti."
+      ],
+      "failureDesc": [
+        "{0}, kazanı tutup ateşin üzerinden çekti...\n\n... ama çıkıntı yapan bir kaya parçasına takılıp tökezledi ve sıcak yahniyi diğer Sinner'ların üzerine döktü.\n\n'A-ah hayır, iyi misiniz? Çok sıcak olmalıydı.'\n'Yine de teşekkürler. Kazanı alabilirsin, çekinme...'\n\nOcak alevi, biraz mahcup bir edayla da olsa bize teşekkür etti."
+      ]
+    }
+  ]
+}

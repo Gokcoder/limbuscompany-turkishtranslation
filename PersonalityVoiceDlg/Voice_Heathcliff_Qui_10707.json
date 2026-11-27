@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10707_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Bu halat. Sıkı tutun. ... Yoksa batarsın."
+    },
+    {
+      "id": "lobby_morning_10707_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Gün doğumu. İşe başlama vakti. Çok çalış."
+    },
+    {
+      "id": "lobby_noon_10707_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Kurutulmuş Deniz Kızı yüzgeci. İyi yiyecek. Ne, senin için yeterince iyi değil mi?"
+    },
+    {
+      "id": "lobby_night_10707_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Geceler iyi. Gece gelmeden önce gün batımı gelir. Gölge bedenimi örter. Dövmelerimi örter."
+    },
+    {
+      "id": "smalltalk_10707_1",
+      "desc": "Sohbet #1",
+      "dlg": "Bu... utanç. Derime kendim kazıdım. Silmek istiyorum. Ama silemiyorum."
+    },
+    {
+      "id": "smalltalk_10707_2",
+      "desc": "Sohbet #2",
+      "dlg": "Middle dilimi dağladı. Konuşmamı. Ben de kestim onları. Beynimi ve dilimi kestim. Kendim yaptım."
+    },
+    {
+      "id": "smalltalk_10707_3",
+      "desc": "Sohbet #3",
+      "dlg": "Bu düğüm, adı Çaresizin Düğümü. Middle'da kullanılır. Çözmesi zor."
+    },
+    {
+      "id": "smalltalk_10707_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Zıpkıncılar Balina'yı öldürür. Balina'yı öldür... ve bitecek. Bu sefer."
+    },
+    {
+      "id": "smalltalk_10707_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Kaptan'ın emirlerini hiç çiğnemedim. Hiç. Ama artık yeter. Benim yolum. Onun yolu değil. Artık farklı. Şimdi... kendi yolumu bilmek istiyorum."
+    },
+    {
+      "id": "neglect_10707_1",
+      "desc": "Bekleme",
+      "dlg": "(Zıpkın bileme ve ona halat bağlama sesleri)"
+    },
+    {
+      "id": "gacksung_10707_1",
+      "desc": "Uptie",
+      "dlg": "Vakit geldi. Balina'yı öldürme vakti. Balina kalbini yok etme vakti. Kaçma vakti."
+    },
+    {
+      "id": "formation_10707_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Halat. Düğüm sıkı."
+    },
+    {
+      "id": "battleentry_10707_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Gidelim. Öldürelim."
+    },
+    {
+      "id": "battle_select_10707_1",
+      "desc": "Savaşta İncelenme",
+      "dlg": "Düğümü tekrar bağlamamı ister misin? Çaresizin Düğümü'nü?"
+    },
+    {
+      "id": "battle_endcommand_10707_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Derine sapla."
+    },
+    {
+      "id": "battle_enemy_break_10707_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Şu. Yavaşladı. Kolay hedef."
+    },
+    {
+      "id": "battle_break_10707_1",
+      "desc": "Stagger Durumu",
+      "dlg": "Aagh..."
+    },
+    {
+      "id": "battle_kill_10707_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Seferin sonu. Yaklaşıyor."
+    },
+    {
+      "id": "battle_dead_10707_1",
+      "desc": "Ölüm",
+      "dlg": "Gün batımını özledim... o parıldayan... gökyüzünü..."
+    },
+    {
+      "id": "choice_success_p_10707_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Oldu. İş bitti."
+    },
+    {
+      "id": "choice_fail_n_10707_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Yapamıyorum. Başkası daha iyi yapabilir."
+    },
+    {
+      "id": "battle_clear_10707_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Herkesi öldürdük. Dönelim. Gemiye."
+    },
+    {
+      "id": "battle_clear_ex_10707_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Artık atan kalp yok. Tüm Balina kalpleri durduğunda bile... ben nereye döneceğim?"
+    },
+    {
+      "id": "battle_defeat_10707_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Tabut yapmalı. Beni uzağa göndermeli. Beni tabuta koyun. Ki en azından bedenim... Cathy'ye giden yolu bulsun. Bir gün..."
+    }
+  ]
+}

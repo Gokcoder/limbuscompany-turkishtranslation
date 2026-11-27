@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_11014_1",
+      "desc": "Identity Edinme",
+      "dlg": "Efendimiz sonunda horozların ötmesine izin verdi. Hongyuan'ı saran haşereleri yok etme vakti... geldi."
+    },
+    {
+      "id": "lobby_morning_11014_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Öylece tünekte oturup uyuklamak çok sıkıcı... Umarım yeni efendimiz yakında biz horozları çağırır."
+    },
+    {
+      "id": "lobby_noon_11014_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Öğle yemeği mi...? Önce şu içimdeki enerjiyi biraz atmam gerek. Bugün bir göreve gönderilmeyeceksem gidip başka bir horozu pataklamak—yani, onunla talim yapmak zorunda kalacağım."
+    },
+    {
+      "id": "lobby_night_11014_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Geceyi saymayı horozlara bırak(使鷄司夜). Güneş battı ama yaptığın işin bütün dünyaya duyulmasını umursamıyorsan, bunu yılanlara ya da tavşanlara bırakmak yerine neden biz horozlara bırakmıyorsun?"
+    },
+    {
+      "id": "smalltalk_11014_1",
+      "desc": "Sohbet #1",
+      "dlg": "Bize You Bolus'ları zerk edildiği andan itibaren horozlar, bitmek bilmeyen bir savaş açlığıyla lanetlenir. Kanın yağdığı, kıvılcımların yükseldiği bir savaş meydanı bulmak, kanatlarımızı orada açıp çırpmak! ... İşte bu, hayattaki tek neşemiz oldu."
+    },
+    {
+      "id": "smalltalk_11014_2",
+      "desc": "Sohbet #2",
+      "dlg": "Heishou'nun on iki kolunun her biri insanlarda farklı sebeplerle korku uyandırır ama Hongyuan'ın siyasetine bulaşmamış sıradan halkın çoğu en çok biz horozlardan korkar.\\nÇünkü bizim kolumuzun ana caddede sıkı saflar hâlinde yürüdüğünü görmek, genellikle bir yerlerde topyekûn bir savaşın patlak vermek üzere olduğu anlamına gelir."
+    },
+    {
+      "id": "smalltalk_11014_3",
+      "desc": "Sohbet #3",
+      "dlg": "Görev başladığında her ufak şeye, yanımızdan geçen en kısa gölgeye bile atılıp gagalarız. O yüzden... mesafeni koru, tamam mı? Bizden biri değilsen, parçaladığım kişinin dost mu düşman mı olduğunu ayırt edecek aklım kalmaz."
+    },
+    {
+      "id": "smalltalk_11014_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Oradan oraya zıplayıp durmamın beni soytarı gibi gösterdiğini mi düşünüyorsun? Umurumda değil. Onlardan daha fazlasını doğrayabildiğim sürece, katliamın tadını biraz daha çıkarabildiğim sürece umurumda değil...\\nKeserim, keserim, keserim ve keserim... Hepsi bundan ibaret."
+    },
+    {
+      "id": "smalltalk_11014_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Xueyan(Kan Alevi) Kılıcı, işin tuhafı, uzun bir bıçağa sahip değildir. Bunun yerine içinde özel bir H Corp. yağı akar; bu silahın kana çarpmasıyla oluşan sürtünmeden alev alan türden bir yağ."
+    },
+    {
+      "id": "neglect_11014_1",
+      "desc": "Boşta",
+      "dlg": "... Uykumuzda bile tetikteyiz, o yüzden için rahat olsun."
+    },
+    {
+      "id": "gacksung_11014_1",
+      "desc": "Uptie",
+      "dlg": "Bu şekilde ölmende adaletsiz hiçbir şey yok. Bugün seni burada öldüren şey kötü şans ya da efendimizin gözünden düşmen değil.\\nKendi zayıflığın."
+    },
+    {
+      "id": "formation_11014_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Efendimiz bize yem verdi..."
+    },
+    {
+      "id": "battleentry_11014_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Tünekten savaş meydanına."
+    },
+    {
+      "id": "battle_select_11014_1",
+      "desc": "Savaşta İncelendiğinde",
+      "dlg": "... Savaş meydanında tavuk gibi etrafa aval aval bakmayı kes. Özellikle hırçın bir horoz seni gagalayarak öldürebilir."
+    },
+    {
+      "id": "battle_endcommand_11014_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Kanatlarımı açıp pençelerimle deşeyim."
+    },
+    {
+      "id": "battle_enemy_break_11014_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Köşeye sıkıştın. Kaçacak yerin yok."
+    },
+    {
+      "id": "battle_break_11014_1",
+      "desc": "Stagger Durumu",
+      "dlg": "... <i>*tükürür*</i>"
+    },
+    {
+      "id": "battle_kill_11014_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "... Öldü. Sıradaki nerede..."
+    },
+    {
+      "id": "battle_dead_11014_1",
+      "desc": "Ölüm",
+      "dlg": "Bu savaş meydanının üzerinde... güneşin doğuşunu görmek istemiştim..."
+    },
+    {
+      "id": "choice_success_p_11014_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "... Daha ısınmama bile fırsat kalmadan bitti."
+    },
+    {
+      "id": "choice_fail_n_11014_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Savaşın hararetinden fazla sarhoş olmuş olmalıyım..."
+    },
+    {
+      "id": "battle_clear_11014_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Bu yetmez. Efendimin hedeflerine ulaşması için bu yetmez. Daha vahşi, daha ateşli olmalı ve tüylerimi kabartmalıyım."
+    },
+    {
+      "id": "battle_clear_ex_11014_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Bir aile küle döndü(家門一消). Biz horozlara yem verin yeter... kum çemberini tüm haşerelerden tertemiz edeceğimizden emin olabilirsiniz.\\nHorozların ne kadar işe yaradığını gördüğünüze göre, efendim, bir sonraki savaş meydanımıza gitmemizi emredin de kanatlarımızı orada açalım."
+    },
+    {
+      "id": "battle_defeat_11014_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Pençelerim kırılabilir... kanatlarım yanabilir... ve etim parçalanabilir ama... daha... fazla savaşmam gerek...! Daha fazla...! Nngh..."
+    }
+  ]
+}

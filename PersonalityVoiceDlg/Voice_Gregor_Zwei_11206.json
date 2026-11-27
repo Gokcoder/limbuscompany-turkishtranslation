@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_11206_1",
+      "desc": "Identity Edinme",
+      "dlg": "Ah! Hey, müşteri dostum, ahbap... Bir ateşin var mıydı acaba?"
+    },
+    {
+      "id": "lobby_morning_11206_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Of, bayağı erkencisin. Çok uzaklaşma, tamam mı? Korumanın peşinden gelmesini biraz kolaylaştır."
+    },
+    {
+      "id": "lobby_noon_11206_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Pardon, müşteri dostum? En azından yiyecek bir şeyler alabilir miyiz? Aç karnına dövüşemiyorum..."
+    },
+    {
+      "id": "lobby_night_11206_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Gece olunca ortalık kararıyor, o yüzden bastığımız yere dikkat edelim... Bir şey olursa hemen yanıma sokul. Anlaştık mı?"
+    },
+    {
+      "id": "smalltalk_11206_1",
+      "desc": "Sohbet #1",
+      "dlg": "Pek tetikte görünmüyor muyum? Hadi ama, en iyi korumaların en az göze batanlar olduğunu bilmen gerek."
+    },
+    {
+      "id": "smalltalk_11206_2",
+      "desc": "Sohbet #2",
+      "dlg": "Ha, eldiven mi? Heh, bütün kartlarımı şimdiden açmak istemem, sence de öyle değil mi?"
+    },
+    {
+      "id": "smalltalk_11206_3",
+      "desc": "Sohbet #3",
+      "dlg": "Devam etmeden önce şurada bir sigara molası verelim. Vay be, sigara içen bir müşterim olduğu için ne şanslıyım değil mi? Bana da bir dal tüttürmek için fırsat çıkıyor."
+    },
+    {
+      "id": "smalltalk_11206_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Heh~ Öyle, öyle. Yakınımda kal!"
+    },
+    {
+      "id": "smalltalk_11206_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Ne demiştim? Seni koruması için acemi birini göndereceklerini mi sandın?\\nBoşuna 4. Kısım'da değilim, değil mi?"
+    },
+    {
+      "id": "neglect_11206_1",
+      "desc": "Boşta",
+      "dlg": "Hmm hmm, sigara molası vakti... Ah, doğru ya. Çakmak gazım bitmişti..."
+    },
+    {
+      "id": "gacksung_11206_1",
+      "desc": "Uptie Etme",
+      "dlg": "Parlama sırası bende, ha? Bırak da kalkanın olayım!"
+    },
+    {
+      "id": "formation_11206_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Hı hı. Geliyorum."
+    },
+    {
+      "id": "battleentry_11206_1",
+      "desc": "Aşamaya Giriş",
+      "dlg": "Püf... Biraz yavaşla, olur mu?"
+    },
+    {
+      "id": "battle_select_11206_1",
+      "desc": "Savaşta Seçilme",
+      "dlg": "Evet, ne oldu?"
+    },
+    {
+      "id": "battle_endcommand_11206_1",
+      "desc": "Saldırıya Başlama",
+      "dlg": "Arkama geç!"
+    },
+    {
+      "id": "battle_enemy_break_11206_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Uf, o kadar acıttı mı?"
+    },
+    {
+      "id": "battle_break_11206_1",
+      "desc": "Stagger Olma",
+      "dlg": "Ugh..."
+    },
+    {
+      "id": "battle_kill_11206_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Tehdit etkisiz hale getirildi!"
+    },
+    {
+      "id": "battle_dead_11206_1",
+      "desc": "Ölüm",
+      "dlg": "Haah... Kusura bakma... Müşteri dostum..."
+    },
+    {
+      "id": "choice_success_p_11206_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Nasıl, beğendin mi?"
+    },
+    {
+      "id": "choice_fail_n_11206_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Tüh... Eh, işler her zaman yolunda gitmiyor sanırım."
+    },
+    {
+      "id": "battle_clear_11206_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Sözleşme tamamlandı. Gördün mü? Endişelenecek bir şey yokmuş."
+    },
+    {
+      "id": "battle_clear_ex_11206_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "En iyi savunma her zaman saldırıdır... Ha, kalkanla saldırmayı hiç duymuş muydun?"
+    },
+    {
+      "id": "battle_defeat_11206_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Tsk... Görev başarısız, lanet olsun... Görünüşe göre bir süreliğine sigarayı bırakmak zorunda kalacağım."
+    }
+  ]
+}

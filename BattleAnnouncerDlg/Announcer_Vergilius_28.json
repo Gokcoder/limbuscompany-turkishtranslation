@@ -1,0 +1,185 @@
+{
+  "dataList": [
+    {
+      "id": "announcer_cheer_28_1",
+      "dlg": "Bu, komuta yeteneklerini kendi gözlerimle görmem için bir fırsat gibi görünüyor, Dante. İstediğin gibi devam et."
+    },
+    {
+      "id": "announcer_cheer_28_2",
+      "dlg": "Üstlerin seni yönetici olarak seçmesinin bir sebebi olmalı... Başarılarına tanık olmayı sabırsızlıkla bekliyorum, Yönetici Dante."
+    },
+    {
+      "id": "announcer_specialcheer_28_1",
+      "dlg": "Durum... pek lehlerine görünmüyor. Saati çevirmeden bunu kazanabilecekler mi, endişeliyim."
+    },
+    {
+      "id": "announcer_specialcheer_28_2",
+      "dlg": "Hm, paçavraya dönmüşler... Yalnızca kalan Sinner'larla bunun üstesinden gelebileceğinden emin misin?"
+    },
+    {
+      "id": "announcer_enemy_break_28_1",
+      "dlg": "Oh. Zar zor hayattalar... artık işlerini bitirmekte zorlanmamalısın. Devam et, Yönetici Dante. Bırak Sinner'lar en iyi bildikleri şeyi yapsın."
+    },
+    {
+      "id": "announcer_ally_break_28_1",
+      "dlg": "Onların tehlikeye atıldığını görmekten zevk almıyorum… Odaklan, yönetici. Sinner'ları yüzüstü bırakma."
+    },
+    {
+      "id": "announcer_killenemy_28_1",
+      "dlg": "Fena değil, Dante. Sorunlarını bir yığın kızıl ete dönüştürdün."
+    },
+    {
+      "id": "announcer_ally_dead_28_1",
+      "dlg": "Sinner'ların ölmesine izin vermek sadece senin acı çekmene sebep olur... Sakın bana o saatini çevirmeye fazla alıştığını söyleme."
+    },
+    {
+      "id": "announcer_enemy_adv_28_1",
+      "dlg": "Bu böyle olmaz... Bildiğin gibi, yardım sağlamak için orada olmayacağım. Sonuçta dinlediğin şey sadece bir ses kaydı. Şimdi geri çekil ve daha iyi bir strateji oluştur... ya da oluşturma. Seçim senin."
+    },
+    {
+      "id": "announcer_ally_advex_28_1",
+      "dlg": "Hm... hâlâ bir şans var. Durum umutsuz görünebilir ama bundan bir çıkış yolu mevcut, Yönetici Dante. Tek yapman gereken doğru yolu bulmak."
+    },
+    {
+      "id": "announcer_danger_28_1",
+      "dlg": "Zaman kısıtlı bir kaynaktır, Dante. Bitir şunu. Şu iki gerçeği unutma—hiçbir şey sonsuz değildir, hiçbir şey bedava değildir... hah."
+    },
+    {
+      "id": "announcer_enemy_specialskill_28_1",
+      "dlg": "Gözlerini kaçırmamalısın. Doğrudan canavarın dişli ağzına bak ve onunla cepheden yüzleş."
+    },
+    {
+      "id": "announcer_enemy_specialgimmick_28_1",
+      "dlg": "Ezici bir güç gösterisi, sergiledikleri bu soytarılığı bastırmaya yetecektir. Gerçi bunun senin için bir seçenek olduğunu sanmıyorum."
+    },
+    {
+      "id": "announcer_advatk_physical_28_1",
+      "dlg": "Demek tüm o savaş deneyimi boşa gitmemiş, anlıyorum. İyi bir karardı, Dante."
+    },
+    {
+      "id": "announcer_disadvatk_physical_28_1",
+      "dlg": "Ne... <i>yaratıcı</i> bir karar. Bu tuhaf deneyleri sonraya saklamanı tercih ederdim."
+    },
+    {
+      "id": "announcer_advatk_attr_28_1",
+      "dlg": "Senin yerinde olsam ben de aynısını yapardım. Aferin."
+    },
+    {
+      "id": "announcer_disadvatk_attr_28_1",
+      "dlg": "Belki de yöneticinin gerçek bir savaş deneyiminden yoksun olması, bu etkisiz komutasının sebebidir. Hm... yöneticiye de birkaç savaş eğitimi seansı atanmasını önerebilirim."
+    },
+    {
+      "id": "announcer_enemy_specialbuff_28_1",
+      "dlg": "Şu keyifleri yerinde aptallara bak. Gerçi muhtemelen bunun geçerli bir sebebi vardır. Şimdi o sebebi tespit et ve ortadan kaldır."
+    },
+    {
+      "id": "announcer_enemy_specialdebuff_28_1",
+      "dlg": "Paranoya, korku ve endişe... işte bu onların zayıf anı. Anlıyor musun? Şimdi saldırıyı sıklaştır."
+    },
+    {
+      "id": "announcer_ally_specialbuff_28_1",
+      "dlg": "Sinner'lara atıştırmalık almamın bir sebebi var, Dante. Bunun gibi olumlu etkileri olmasını umuyordum."
+    },
+    {
+      "id": "announcer_ally_specialdebuff_28_1",
+      "dlg": "Neden suratın asık? Hoşuna gitmeyen bir şey mi gördün? Hm..."
+    },
+    {
+      "id": "announcer_enemy_destroy_28_1",
+      "dlg": "Görünen o ki Sinner'lar başlarına dert açacak bir parçayı ezmiş, yönetici. Umarım yüksek öncelikli bir hedeftir."
+    },
+    {
+      "id": "announcer_enemy_destroy_28_2",
+      "dlg": "Hm, ilginç. Demek bu düşmanın o parçasını kırdığında böyle oluyormuş. Bana oldukça iyi bir gösteri izletiyorsun, Dante."
+    },
+    {
+      "id": "announcer_round_takebigdmg_28_1",
+      "dlg": "... Pekâlâ. Saldırıları beklenmedik bir yerden gelmiş gibi göründüğünden bu gaf için seni suçlamayacağım. Sinner'ların o saldırının tüm şiddetini göğüslemesine bilerek izin vermiş olamazsın, hm?"
+    },
+    {
+      "id": "announcer_round_takebigdmg_28_2",
+      "dlg": "Saati çevirmek için yeterli zaman yok, yönetici. Hızlı düşün. İşe yararlılığını yitirenleri geri çekmeyi değerlendir."
+    },
+    {
+      "id": "announcer_round_givebigdmg_28_1",
+      "dlg": "Çok iyi. İşte izlemeye değer bir şey. Ne yaptığını bilenlerin başında durmayı kesinlikle tercih ederim."
+    },
+    {
+      "id": "announcer_round_givebigdmg_28_2",
+      "dlg": "Güçlü bir saldırı, hedef aldığı düşmanı yok etmekten fazlasını yapar. Hayatta kalan düşmanları hareketsiz bırakır, bir sonraki hedefin kendileri olabileceği korkusuyla onları felce uğratır..."
+    },
+    {
+      "id": "announcer_multikillenemy_28_1",
+      "dlg": "O Sinner'ın başarılarını aklımda tutacağım, Dante. Üstler, görüşmeler sırasında hak edilen yerde övgüde bulunulması yönünde emir verdi."
+    },
+    {
+      "id": "announcer_wait_28_1",
+      "dlg": "... Hm. Bu şey bozuk mu? Sakın bana savaşın ortasında dalıp gittiğini söyleme, Dantehhh...",
+      "isHide": true
+    },
+    {
+      "id": "announcer_equip_28_1",
+      "dlg": "Bana gerçekten bu kadar saçma bir şey yaptırmak zorundalar mı...? Angarya üstüne angarya... haah."
+    },
+    {
+      "id": "announcer_special_sinner_28_1",
+      "dlg": "Etkileyici, 1 Numaralı Sinner. Identity ve E.G.O kullanımına şaşırtıcı derecede yüksek bir yatkınlığın var gibi görünüyor.",
+      "isHide": true
+    },
+    {
+      "id": "announcer_special_sinner_28_2",
+      "dlg": "Bayan Faust... O düşman parçasının er ya da geç sorun çıkaracağını biliyordunuz, değil mi?",
+      "isHide": true
+    },
+    {
+      "id": "announcer_special_sinner_28_3",
+      "dlg": "... 3 Numaralı Sinner bu sefer ne yaptı? Haah...",
+      "isHide": true
+    },
+    {
+      "id": "announcer_special_sinner_28_4",
+      "dlg": "Hm, bir Sinner olarak bile savaş sezgin her zamanki gibi kusursuz. Peki şu anlaşılmaz konuşma tarzın için yapabileceğin bir şey var mı, 4 Numaralı Sinner?",
+      "isHide": true
+    },
+    {
+      "id": "announcer_special_sinner_28_5",
+      "dlg": "Mükemmel, 5 Numaralı Sinner. Hızlı hamlelerinin nice felaketi önlediğini duydum.",
+      "isHide": true
+    },
+    {
+      "id": "announcer_special_sinner_28_6",
+      "dlg": "... O son derece etkisiz saldırını masum bir gülümsemeyle geçiştirebileceğini sanma, 6 Numaralı Sinner.",
+      "isHide": true
+    },
+    {
+      "id": "announcer_special_sinner_28_7",
+      "dlg": "7 Numaralı Sinner. Sonunda o kafanı nasıl kullanacağını öğrendiğini sanmıştım... Son görüşmemizden bu yana epey zaman geçti, değil mi?",
+      "isHide": true
+    },
+    {
+      "id": "announcer_special_sinner_28_8",
+      "dlg": "Duyduğuma göre artık sınıf başkanı olmuşsun, 8 Numaralı Sinner? O hâlde dümenin başına geçme vaktin gelmiş.",
+      "isHide": true
+    },
+    {
+      "id": "announcer_special_sinner_28_9",
+      "dlg": "Seni memnun etmenin bu kadar kolay olmasını takdir ediyorum, 9 Numaralı Sinner. Bu savaşta iyi bir performans gösterirsen elbette tatlı bekleyebilirsin.",
+      "isHide": true
+    },
+    {
+      "id": "announcer_special_sinner_28_10",
+      "dlg": "Üstün yine kan olmuş, 11 Numara. ... Hm, sanırım son zamanlarda gerçekten biraz olgunlaşmışsın. Şimdiye dizlerinin üstünde ağlıyor olursun sanıyordum.",
+      "isHide": true
+    },
+    {
+      "id": "announcer_special_sinner_28_11",
+      "dlg": "Bu da ne böyle, teğmen hanım? Nasıl oldu da kendini böyle parçalara ayırttın? Sevgili İdari Yöneticin için en büyük yük olacaksın.",
+      "isHide": true
+    },
+    {
+      "id": "announcer_special_sinner_28_12",
+      "dlg": "Bu yenilgiyi kabullenen tavrının sırası değil, 13 Numaralı Sinner. Ayağa kalk ve devam et. Her zamanki hâlin nerede, hm?",
+      "isHide": true
+    }
+  ]
+}

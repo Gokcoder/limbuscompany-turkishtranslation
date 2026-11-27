@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_11212_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Bu bayağı bayağı insan kolu işte. İki kolumu da gerçek yılanlarla değiştirecekler sanmıştım."
+    },
+    {
+      "id": "lobby_morning_11212_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Bu beyde hiç sabahladıktan sonra Heishou'sunu dinlendirme nezaketi yok mu...? Sabah çağrılarına pek bayılmıyorum.\nEh, bu işlerde yeni olduğu için daha öğreneceği çok şey var herhalde~ Yakında bize karşı o kadar cimrileşir ki gerektiği yerde çağırmayı bile unutur."
+    },
+    {
+      "id": "lobby_noon_11212_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Tütünü şıp diye bırakmanın stresinden kilo veriyorum sanmıştım ama... meğer Si Bolus'un beklenen etkisiymiş.\nAlışmak lazım sanırım~ Bu bir deri bir kemik halim pek göze hoş gelmiyor ama görevlerimizde cidden bayağı işe yarıyor."
+    },
+    {
+      "id": "lobby_night_11212_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Daguanyuan bu saatlerde iyice sessizleşir. Beyler o kadar şatafatlı, lüks konaklarda yaşıyor ama... geceleri gözlerini bile kırpamıyorlar. Heishou olmak yaşanacak hayat değil gerçi ama şu beylerin işi de hiç kolay değil."
+    },
+    {
+      "id": "smalltalk_11212_1",
+      "desc": "Sohbet #1",
+      "dlg": "Eh... Heishou'nun her kolu farklı işlerde uzmanlaşır, biz yılanlar da biraz esnek olmanın ekmeğini yiyoruz. Kelimenin hem gerçek hem mecazi anlamıyla.\nDaha çok gizli ajan gibiyiz; horoz dövüşündeki horozlar gibi bodoslama dalamayız, değil mi?"
+    },
+    {
+      "id": "smalltalk_11212_2",
+      "desc": "Sohbet #2",
+      "dlg": "Şu uzayan kollar yüzünden dövüşmesi bayağı ters bir rakip oluyorumdur herhalde.\nBu kollar her mesafeden, her yönden gelip onları gafil avlayabiliyor."
+    },
+    {
+      "id": "smalltalk_11212_3",
+      "desc": "Sohbet #3",
+      "dlg": "Biz Heishou'lar, Hongyuan ahalisinin o karmaşık kin ve minnet ağından bir adım uzakta dururuz; bu da görevlerimizi yerine getirirken tereddüt etmek için pek sebebimiz olmadığı anlamına geliyor.\nKin dediğin yakınındakine duyulur. Ortaya çıktığı gibi kaybolup giden bir aletten intikam almaya kalkmak tuhaf olurdu, değil mi?"
+    },
+    {
+      "id": "smalltalk_11212_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Hongyuan'daki her lanet olası aileye hizmet ettim. Katledilmeden önce Kong'lara, çöküş dönemindeki Shi'lere ve o bitmek bilmeyen gücüyle Jia'lara.\nBu da bana şu çukurda ne kadar uzun süredir hayatta kaldığımı fark ettiriyor. Ölümün hemen köşede beklediğini hissedebiliyorum ama... sadece derimi değiştirip hiçbir şey olmamış gibi geri dönüyorum..."
+    },
+    {
+      "id": "smalltalk_11212_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Ben hayatta kalan biriyim. Çok ama çok uzun zamandır öyleyim... ama hepsi boşuna. Hayat o kadar tatsızlaştı ki yaşamaya da ölüme de hiçbir bağım kalmadı. Ama biliyorum ki gerçek ölüm... içimdeki son duygular da aşınıp gittiğinde gelecek."
+    },
+    {
+      "id": "neglect_11212_1",
+      "desc": "Boşta",
+      "dlg": "... Bey emir mi yolladı? Hay aksi... Şöyle dalıp gitmeyi bırakmam lazım. Hadi acele edelim."
+    },
+    {
+      "id": "gacksung_11212_1",
+      "desc": "Uptie",
+      "dlg": "Hey, etrafta çıkış yolu aramanın anlamı yok. Çöreklendim bir kere, atılmaya hazırım. Bundan kurtuluşun yok."
+    },
+    {
+      "id": "formation_11212_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Bir yerlerden sürünen bir yılanın sesini duymuyor musun?"
+    },
+    {
+      "id": "battleentry_11212_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Burası... sızmak için bayağı iyi bir rota."
+    },
+    {
+      "id": "battle_select_11212_1",
+      "desc": "Savaşta İncelendi",
+      "dlg": "Çöreklenmiş bir yılanın etrafında dikkatli olmanı söylemiştim."
+    },
+    {
+      "id": "battle_endcommand_11212_1",
+      "desc": "Saldırı Başlıyor",
+      "dlg": "Hadi, iyi bir tahmin yürüt bakalım. Kolum hangi yönden vuracak?"
+    },
+    {
+      "id": "battle_enemy_break_11212_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Bunu beklemiyordun, değil mi?"
+    },
+    {
+      "id": "battle_break_11212_1",
+      "desc": "Stagger Yedi",
+      "dlg": "Hıh..."
+    },
+    {
+      "id": "battle_kill_11212_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Temiz ısırık, ha?"
+    },
+    {
+      "id": "battle_dead_11212_1",
+      "desc": "Ölüm",
+      "dlg": "Haah... Demek ölüm beni de alabiliyormuş."
+    },
+    {
+      "id": "choice_success_p_11212_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Halledebileceğimi söylemiştim, beyim."
+    },
+    {
+      "id": "choice_fail_n_11212_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Amma yılan kuyruğu gibi sönük bir son oldu be? Tam bir hayal kırıklığı."
+    },
+    {
+      "id": "battle_clear_11212_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Birkaçının kaçmasına göz yumdum ama onları Deathrite zehriyle çoktan işaretledim. Pek uzağa gidemezler. Geri dönelim, bey memnun kalacaktır."
+    },
+    {
+      "id": "battle_clear_ex_11212_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Bununla birlikte... yakında bu beye de veda edeceğim gibi görünüyor. Yine de verdiğinin karşılığını sonuna kadar aldı."
+    },
+    {
+      "id": "battle_defeat_11212_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Bir süre göze batmadan takılmam gerekecek. Bu kadar kolay bir görevde çuvallamak... bu beyin yanında biraz daha kalacağız desenize?"
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10713_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Yeni yetmelerin hepsi nalları dikmiş... Evet, izleme tabletine gözüm iliştiği an içime doğmuştu zaten. Çekilin şu Tıkalı vagondan, millet—L4 Temizlik Ajanı geliyor."
+    },
+    {
+      "id": "lobby_morning_10713_1",
+      "desc": "Sabah Selamı",
+      "dlg": "23. Bölge baştan aşağı maviye boyanmış olabilir, eyvallah, ama yine de eskiden yaşadığım yerden daha renkli. O zamanlar gördüğüm tek renkler, giymeme bile izin verilmeyen pahalı kıyafetler... bir de bahçedeki çiçeklerdi."
+    },
+    {
+      "id": "lobby_noon_10713_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Bazen sırf Lezzet Sokakları'nı koklamak için ta 23. Bölge'ye kadar gelen sapkın herifler oluyor, ama merkez binaya yakın diye oralarda takılmaya kalkma sakın. Ben de Backstreet'lerden gelmeyim ama orayı düşünmek bile... Tüh, midemi bulandırıyor resmen. Aklını başına topla, o tarafa dönüp bakma bile."
+    },
+    {
+      "id": "lobby_night_10713_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Temizlenecek şey daha azsa ne olmuş? Hâlâ halledilecek bir yığın iş var. Gördün mü? Daha işim bile bitmeden eve giden son treni kaçırdım."
+    },
+    {
+      "id": "smalltalk_10713_1",
+      "desc": "Sohbet #1",
+      "dlg": "Sadece Ekonomi Sınıfı İndirim Kuponu dağıtacaklarına Birinci Sınıf'ın fiyatını kırsalar ya. Buralarda Birinci Sınıf'ın o paraya değdiğini düşünen tek bir Allah'ın kulu yok. O yüzden asıl yeri Birinci Sınıf olan o züppelerin hepsi, sırf Ekonomi'ye sıkışabilmek için kılıktan kılığa giriyor."
+    },
+    {
+      "id": "smalltalk_10713_2",
+      "desc": "Sohbet #2",
+      "dlg": "Nest'te kendime bir yer buldum da sonunda biraz para kırdım sandım... Ne için peki? Her iş bittiğinde üstüm başım bu... pislikle doluyor... aşağılayıcı bir şey. Yine de sadece kafanı kullandığın o rahat işlerden birine girseydim, asla bu kadar yükselemezdim, değil mi?"
+    },
+    {
+      "id": "smalltalk_10713_3",
+      "desc": "Sohbet #3",
+      "dlg": "Aahh! Şunu biraz daha nazik çıkaramaz mısın? Aah—kahretsin! Acıyor dedim ya! Oh... Bitti mi? Bu zırh her çıktığında canımı okuyor resmen."
+    },
+    {
+      "id": "smalltalk_10713_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Lazerleri niye dirsekten ateşlemek zorunda olduğumu mu merak ediyorsun? Başta bir çeşit güç çıkışı artırıcı olduğunu duymuştum... Çift yönlü akım mı, minyatürleştirme mi ne, öyle teknik zırvalar işte. Yani öyle dümdüz önden sıkamıyorsun. Biraz zahmetli ama iş görüyor. Hem şey... itiraf etmek lazım—bayağı havalı da duruyor, öyle değil mi?"
+    },
+    {
+      "id": "smalltalk_10713_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "El kitabında hepsi yazıyor. Milletin kendi canına kıyması gibi sıradan şeyler \"Engelsiz\" diye kaydedilir. Seviye 3 altındaki ajanların başa çıkamadığı her şey \"Gecikmeli\" olarak işaretlenir. \"Tıkalı\" ise W Corp. standart donanımının yetmediği veya nadir düşman türlerinin ortaya çıktığı anlamına gelir. Tehdit 1. Seviye Fixer düzeyindeyse \"İptal\" olarak sınıflandırılır. Bir sonraki sayfayı ezberlemeye uğraşma—\"Raydan Çıkmış\", biz Temizlik Ajanlarının bile düzeltemeyeceği türden lanet bir bela demektir."
+    },
+    {
+      "id": "neglect_10713_1",
+      "desc": "Boşta",
+      "dlg": "Hava açıktı... İş geç bitti... Sakın WARP Treni'ne binmeyin—eve dönünce bir mektup yazsam iyi ol... Hey! Ne zamandır orada dikiliyorsun sen?"
+    },
+    {
+      "id": "gacksung_10713_1",
+      "desc": "Uptie",
+      "dlg": "Diğer vagona çekilin... Bu herif kaçak yolcu."
+    },
+    {
+      "id": "formation_10713_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Tıkanıklık Temizleme Zırhı. Konuşlandırmaya kalan tahmini süre: 1 dakika..."
+    },
+    {
+      "id": "battleentry_10713_1",
+      "desc": "Aşama Girişi",
+      "dlg": "Tren durumu değerlendiriliyor."
+    },
+    {
+      "id": "battle_select_10713_1",
+      "desc": "Savaşta İncelenirken",
+      "dlg": "Temizliği çaylaklara bırakın. Ben Tıkalı vagona gidiyorum."
+    },
+    {
+      "id": "battle_endcommand_10713_1",
+      "desc": "Saldırı Başlatılıyor",
+      "dlg": "Zırh aktivasyonu onaylanıyor."
+    },
+    {
+      "id": "battle_enemy_break_10713_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Şimdi uslu uslu otur orada..."
+    },
+    {
+      "id": "battle_break_10713_1",
+      "desc": "Stagger Oldu",
+      "dlg": "Gah..."
+    },
+    {
+      "id": "battle_kill_10713_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "... Trenin seferi bitti, o kadar!"
+    },
+    {
+      "id": "battle_dead_10713_1",
+      "desc": "Ölüm",
+      "dlg": "... Demek son durak burasıymış."
+    },
+    {
+      "id": "choice_success_p_10713_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "İşte bu kadar. İlk katıldığımda bu saçmalıklardan gına gelmişti zaten."
+    },
+    {
+      "id": "choice_fail_n_10713_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Hey, tıpkı el kitabında yazdığı gibi yaptım, tamam mı?"
+    },
+    {
+      "id": "battle_clear_10713_1",
+      "desc": "Zafer Narası",
+      "dlg": "Oh... Kısa devre yapmış, ha. Fazla aşırı yükleme yapınca böyle oluyor demek ki... Bu zımbırtı kıpırdamıyor. Hey, temizliği bitirdiyseniz beni buradan sürükleyip çıkarın."
+    },
+    {
+      "id": "battle_clear_ex_10713_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "... Temizlik bitti. Parçaların bazıları bayağı uzağa sıçramış, ortalığı toplamak dert olacak... ama idare edin artık. Kolay lokma herifler için çağırmıyorlar beni buraya."
+    },
+    {
+      "id": "battle_defeat_10713_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Kahretsin, bu Temizlik Ajanlarının halledebileceği türden bir mesele değil... Nngh! R Corp. ya da Fixer Birliği—kime ulaşabiliyorsanız ulaşın! Bu gidişle buradaki herkes..."
+    }
+  ]
+}

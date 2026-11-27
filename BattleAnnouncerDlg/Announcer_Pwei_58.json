@@ -1,0 +1,132 @@
+{
+  "dataList": [
+    {
+      "id": "announcer_cheer_58_1",
+      "dlg": "... Ah, şimdi mikrofona mı konuşmam gerekiyor? ... Ama neden? ... Onlara tezahürat mı yapayım? Tamam. Vuhu, başarabilirsiniz...!"
+    },
+    {
+      "id": "announcer_cheer_58_2",
+      "dlg": "Her zaman çok... açım... Ama sizi izlerken bunların hepsi geçiyor. Neden acaba?"
+    },
+    {
+      "id": "announcer_specialcheer_58_1",
+      "dlg": "Yabancılar, kıyafetleriniz gitgide daha da kızarıyor... Tıpkı Rouge'ların kıyafetleri gibi. ... Benim takipçilerim mi oluyorsunuz?"
+    },
+    {
+      "id": "announcer_specialcheer_58_2",
+      "dlg": "İç mi... çekiyorsunuz? Ama iç çekmek şey olduğunuzda yapılmaz mıydı— Ahh... Hepiniz yorulmuşsunuz..."
+    },
+    {
+      "id": "announcer_enemy_break_58_1",
+      "dlg": "Hepsi sendeliyor... Canları... acıyor mu?"
+    },
+    {
+      "id": "announcer_ally_break_58_1",
+      "dlg": "Neden kıpırdamıyorsunuz? Hım... Bacaklarınız mı ağrıyor?\n... Tamam. Beklemeyi sevmem ama... sizi bekleyeceğim."
+    },
+    {
+      "id": "announcer_killenemy_58_1",
+      "dlg": "Öldüklerinde artık hareket edemiyorlar mı...? Ama neden...? Hayır, hayır. Tekrar ayağa kalkacaklar... Böyle bitmesini istemiyorum."
+    },
+    {
+      "id": "announcer_ally_dead_58_1",
+      "dlg": "Ah, hareket etmeyi bıraktılar. Hım... Ama artık acı da çekmiyorlar. Eminim yakında Fount'ta yeniden buluşacağız."
+    },
+    {
+      "id": "announcer_enemy_adv_58_1",
+      "dlg": "... Teker teker düşüp hareketsiz kalıyorlar. Herkesin başına bu geldiğinde... yapayalnız mı kalacağım?"
+    },
+    {
+      "id": "announcer_ally_adv_58_1",
+      "dlg": "Her yerleri kanıyor... siz de onları rahatça küçük parçalara ayırıyorsunuz...\n... Oh, \"yenileme\" dedikleri şey bu mu?"
+    },
+    {
+      "id": "announcer_ally_advex_58_1",
+      "dlg": "Vay canına. Bunu hiç beklemiyordum... Vay... Siz yabancılar gerçekten güçlüsünüz."
+    },
+    {
+      "id": "announcer_danger_58_1",
+      "dlg": "Görünüşe göre... Yakında her şey bitecek. Ve bittiğinde... yalnız kalmaktan korkuyorum...\nHer şey bittikten sonra da herkesin benimle kalmasını istiyorum."
+    },
+    {
+      "id": "announcer_enemy_specialskill_58_1",
+      "dlg": "... Yüksek dalgalar gibi sıçrayıp kabarıyor... Yakında bir şey patlayıp çıkacak. ... Belki de yoldan çekilseniz iyi olur?"
+    },
+    {
+      "id": "announcer_enemy_specialgimmick_58_1",
+      "dlg": "Ah, bunu biliyorum. Bu bir \"oyun\", değil mi? Bir sürü kişinin kurallar koyup birlikte oynadığı şey. Beni de alın, beni de alın."
+    },
+    {
+      "id": "announcer_advatk_physical_58_1",
+      "dlg": "Eti temizce kesiyormuş gibi hoş bir ses çıkardı..."
+    },
+    {
+      "id": "announcer_disadvatk_physical_58_1",
+      "dlg": "... Beni görebiliyor musunuz bilmem ama ellerimi havaya kaldırdım. Bir soru daha sormak istiyorum... Bunu neden yaptınız?"
+    },
+    {
+      "id": "announcer_advatk_attr_58_1",
+      "dlg": "Bana eskiden şarkı söyleyen kişi... iyi deriden yapılmış kıyafetlerin içinde hareket edince hoş bir ses çıkardığını söylerdi... Sanırım haklıymış."
+    },
+    {
+      "id": "announcer_disadvatk_attr_58_1",
+      "dlg": "Deriye çok fazla bastırıyormuş gibi rahatsız edici bir ses çıkardı... Hoşuma gitmedi."
+    },
+    {
+      "id": "announcer_enemy_specialbuff_58_1",
+      "dlg": "Az önce bir sürü şey yemişler gibi enerji dolu görünüyorlar. Garip, ağızlarına bir şey attıklarını görmedim...\n... Yemek dışında tüketmenin başka bir yolu mu var?"
+    },
+    {
+      "id": "announcer_enemy_specialdebuff_58_1",
+      "dlg": "Aç görünüyorlar... Halsiz, cılız, titrek titrek... Şimdi benim de karnım acıktı."
+    },
+    {
+      "id": "announcer_ally_specialbuff_58_1",
+      "dlg": "... Atıştırmalığınız vardıysa neden benimle paylaşmadınız?"
+    },
+    {
+      "id": "announcer_ally_specialdebuff_58_1",
+      "dlg": "Hepinizin keyfi kaçmış... Aç mısınız? Hım, paylaşacak hiçbir şeyim yok...\n... Şimdi benim de karnım acıktı."
+    },
+    {
+      "id": "announcer_enemy_destroy_58_1",
+      "dlg": "Ah, bir şey düştü. Acaba... \"pişti\" mi? Tıpkı Wriggley gibi?"
+    },
+    {
+      "id": "announcer_enemy_destroy_58_2",
+      "dlg": "O... yiyecek değil mi? Neden kimse onu yemiyor? Kimse istemiyorsa... O zaman ben yerim."
+    },
+    {
+      "id": "announcer_round_takebigdmg_58_1",
+      "dlg": "Bu... acı verici görünüyor. Acı hiç iyi değil."
+    },
+    {
+      "id": "announcer_round_takebigdmg_58_2",
+      "dlg": "Canınızın yanmasını istemiyorum. Siz yabancılar Ses'imi takip etmiyorsunuz ama... beni <i>dinliyorsunuz</i>. O yüzden lütfen kendinize zarar vermeyin."
+    },
+    {
+      "id": "announcer_round_givebigdmg_58_1",
+      "dlg": "Aynen böyle ilerlemeye devam edin. Benim de tırmanmaya devam etmem gerek."
+    },
+    {
+      "id": "announcer_round_givebigdmg_58_2",
+      "dlg": "Hepsi... batan güneş gibi düştü, değil mi? Ama... böyle olması gerekiyordu. Eğer onlar düşmeseydi... yerlerinde siz olacaktınız."
+    },
+    {
+      "id": "announcer_multikillenemy_58_1",
+      "dlg": "Her şey yere serildi... tıpkı bir tabağı silip süpürüp diğerine geçmek gibi. ... Demek sizin iş yapma tarzınız da bu."
+    },
+    {
+      "id": "announcer_battle_win_58_1",
+      "dlg": "Bitti. Tırmanmaya devam edelim. ... Yukarıda da benimle kalacaksınız, değil mi?"
+    },
+    {
+      "id": "announcer_battle_defeat_58_1",
+      "dlg": "... Endişelenmeyin. Tekrar ayağa kalkacaksınız."
+    },
+    {
+      "id": "announcer_equip_58_1",
+      "dlg": "*tık* *tık* Bu da ne? ... Peeeki. Ses olmam gerekiyor, değil mi? Benim adım... Pwie. Sanırım adım Pwie. Sesimi duyabiliyor musunuz?"
+    }
+  ]
+}

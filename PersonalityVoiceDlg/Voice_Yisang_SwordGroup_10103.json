@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10103_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Bir kalbi zarafet ve sıradışılıkla kesip geçmenin yollarını bilirim."
+    },
+    {
+      "id": "lobby_morning_10103_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Kılıç oyunları şöleninin vakti yine geldi."
+    },
+    {
+      "id": "lobby_noon_10103_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Kahkahası ve tebessümü bol olanlardan sakın. O aldatıcı ifadenin altında keskin bir bıçak gizlenir."
+    },
+    {
+      "id": "lobby_night_10103_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Ay ışığından pek hazzetmem. Tek yaptığı, karanlıkta kalması gerekenlerin üzerine parıltı düşürmektir."
+    },
+    {
+      "id": "smalltalk_10103_1",
+      "desc": "Sohbet #1",
+      "dlg": "Bu yara izleri mi? Artık iyileştiler. Bundan ziyade… onları bana bırakanlara ne olduğunu sorman gerekmez mi?"
+    },
+    {
+      "id": "smalltalk_10103_2",
+      "desc": "Sohbet #2",
+      "dlg": "En keskin kılıç bile kullanılmadan yatarsa bir anlam taşımaz."
+    },
+    {
+      "id": "smalltalk_10103_3",
+      "desc": "Sohbet #3",
+      "dlg": "Geçmişimi mi merak ediyorsun? Öyle şeyler… çoktan kesilip atıldı."
+    },
+    {
+      "id": "smalltalk_10103_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Sana bir sır vereyim; gözlerim de kulaklarım da kapalıyken bir düşmanı alt edebilirim. …Latife ediyordum. Dante, hakikaten pek safsın."
+    },
+    {
+      "id": "smalltalk_10103_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Şimdiye dek saat dediğin benim için beyhude bir nesneden ibaretti. Lakin seninkinin pek tuhaf bir cazibesi var, Dante."
+    },
+    {
+      "id": "neglect_10103_1",
+      "desc": "Boşta",
+      "dlg": "Sohbet diner dinmez sırtını dönmen pek soğuk bir tavır."
+    },
+    {
+      "id": "gacksung_10103_1",
+      "desc": "Uptie Etme",
+      "dlg": "Kılıcım kırılana dek yanında kalacağım."
+    },
+    {
+      "id": "formation_10103_1",
+      "desc": "Konuşlanma",
+      "dlg": "Bir kan tufanı koparmanın vakti geldi."
+    },
+    {
+      "id": "battleentry_10103_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Bu kılıca mı ihtiyacın var?"
+    },
+    {
+      "id": "battle_select_10103_1",
+      "desc": "Savaşta İncelenme",
+      "dlg": "Kılıç hâlâ keskin."
+    },
+    {
+      "id": "battle_endcommand_10103_1",
+      "desc": "Saldırı Başlatma",
+      "dlg": "Günahı üzerine kazıyacağım."
+    },
+    {
+      "id": "battle_enemy_break_10103_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Kan dökülüyor."
+    },
+    {
+      "id": "battle_break_10103_1",
+      "desc": "Stagger Durumu",
+      "dlg": "Hım…"
+    },
+    {
+      "id": "battle_kill_10103_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Yara izlerinin bir neticesi."
+    },
+    {
+      "id": "battle_allydead_10103_1",
+      "desc": "Müttefik Ölümü",
+      "dlg": "Bu, geride bir yara izi bırakmayacaktır."
+    },
+    {
+      "id": "choice_success_p_10103_1",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Yara izleri tecrübenin nişanesidir."
+    },
+    {
+      "id": "choice_fail_n_10103_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Görünüşe bakılırsa bir mezar kazmışım."
+    },
+    {
+      "id": "battle_clear_10103_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Boyun eğmeyi bildiklerini görmek içimi rahatlattı."
+    },
+    {
+      "id": "battle_clear_ex_10103_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Onları paramparça ettim. Zihnim artık her zamankinden daha berrak."
+    },
+    {
+      "id": "battle_defeat_10103_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Kılıcım üzerine düşeni kesti. Bu neticeyi kabullenmeme hiçbir şey mani olamaz."
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10912_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Bana söylenen her şeyi yaptım... Gözü kara bir sadakatle bağlandım... peki... neden ben değildim? "
+    },
+    {
+      "id": "lobby_morning_10912_1",
+      "desc": "Sabah Selamlaması",
+      "dlg": "Güneş doğdu, lorduma rapor vermem lazım. Fuhu, bunun için bana bayılacak."
+    },
+    {
+      "id": "lobby_noon_10912_1",
+      "desc": "Öğle Selamlaması",
+      "dlg": "Si Bolus'u aldıktan sonra tat alma duyumun çoğunu kaybettim... ama hey, yine de kıvamının tadını çıkarabiliyorum."
+    },
+    {
+      "id": "lobby_night_10912_1",
+      "desc": "Akşam Selamlaması",
+      "dlg": "Geceleri severim. Bir sürü görev alıyorum, üstelik tam da şov yaparcasına haklayabileceğim bir suikastçının içeri sızma ihtimali hep var... Büyük başların gözü üzerimdeyken onları alt edersem... Heh, adımı duyurmanın bundan daha iyi bir yolu yok, değil mi~?"
+    },
+    {
+      "id": "smalltalk_10912_1",
+      "desc": "Sohbet #1",
+      "dlg": "Bir şey biliyor musun? Bu lordların elinde fazladan Heishou hakkı varsa, tek bir canavarın bedelini ödeyerek ya da hakkından feragat ederek... Sürü'den bir üyeyi serbest bırakabiliyorlar. Yani artık böyle yüzü belirsiz bir hayvan silüeti olarak kalmak zorunda olmayabilirim."
+    },
+    {
+      "id": "smalltalk_10912_2",
+      "desc": "Sohbet #2",
+      "dlg": "Bir Heishou'nun sadakati unvanı taşıyana değil, lordluk makamınadır. Bunu sayamayacağım kadar çok duydum. Ama... tasmasını tutan kişiye biraz sadakat göstermeden bu eski deriden kurtulup gerçekten parlamayı nasıl umabilirim ki? Sonuçta kabuk değiştirmeme yardım etmeleri lazım."
+    },
+    {
+      "id": "smalltalk_10912_3",
+      "desc": "Sohbet #3",
+      "dlg": "İğrenç ve çirkin, değil mi? Zamanla daha da kötüleşiyor. Ben de diğer yılanlar gibi, Heishou Sürüsü'nün diğer canavarları gibi olacağım... her şeye karşı hissizleşeceğim."
+    },
+    {
+      "id": "smalltalk_10912_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "İ-iyiyim. Dün gece biraz düşündüm de... Heishou olarak tasmalı kalmak daha iyi galiba. Yani, serbest kalsam bile ne gibi bir geleceğim var ki? Alakasız, rastgele bir komplonun içine çekilip öldürülmek mi?\nHem son lordumuz da öyle ahım şahım biri değildi, değil mi? Ben... ona fazla iyiyim."
+    },
+    {
+      "id": "smalltalk_10912_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Aile Reisi adayları, sanki hayatta en kötü el kendilerine gelmiş gibi davranan bir sürü drama kraliçesinden ibaret. Yani şu zengin çocukların her şeyi var; ipek kıyafetler, güzel yemekler... daha ne isteyebilirler ki?\nBackstreet'lerdeki insanlara da aynı berbat el dağıtılmış. Hayatın pamuk ipliğine bağlı olduğu burada yaşamanın tüm dertleri... tek fark, lüks yerine lime lime paçavralar ve aç karınlarla baş başa kalmaları."
+    },
+    {
+      "id": "neglect_10912_1",
+      "desc": "Bekleme",
+      "dlg": "Etti seksen görev... Birkaç tane daha, artık bir hayvan gibi yaşamak zorunda kalmayacağım."
+    },
+    {
+      "id": "gacksung_10912_1",
+      "desc": "Uptie",
+      "dlg": "Gördün mü şunu? Hiç sanmam... Kıvrık bir yılan ses hızından bile hızlı savrulur, bilesin."
+    },
+    {
+      "id": "formation_10912_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Dur! Bu görevi ben alacağım. Senin için de uygun mu?"
+    },
+    {
+      "id": "battleentry_10912_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Bu iş için benden daha iyi bir yılan bulamazsın~"
+    },
+    {
+      "id": "battle_select_10912_1",
+      "desc": "Savaşta Seçilme",
+      "dlg": "Beni mi çağırdın, lordum? İhtiyacın olan her şey için çekinmeden çağırabilirsin."
+    },
+    {
+      "id": "battle_endcommand_10912_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Dişlerimizi şuna geçirelim."
+    },
+    {
+      "id": "battle_enemy_break_10912_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Aaa, hazırlıksız mı yakaladım?"
+    },
+    {
+      "id": "battle_break_10912_1",
+      "desc": "Stagger",
+      "dlg": "Ngh..."
+    },
+    {
+      "id": "battle_kill_10912_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Çok özensiz."
+    },
+    {
+      "id": "battle_dead_10912_1",
+      "desc": "Ölüm",
+      "dlg": "Ne... anlamı vardı ki...? Bunca zamanı... lord için... boşa harcadım..."
+    },
+    {
+      "id": "choice_success_p_10912_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Gördün mü? Bu işte diğer yılanlardan daha iyiyim."
+    },
+    {
+      "id": "choice_fail_n_10912_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Bu... bu sadece ufak bir aksilikti, tamam mı? Bir dahaki sefere doğru yapacağım."
+    },
+    {
+      "id": "battle_clear_10912_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Harika, doksan başarılı görev oldu, tüm ek isteklerini de yerine getirdim... Belki lordum sonunda beni bir numaralı kızı olarak görür?"
+    },
+    {
+      "id": "battle_clear_ex_10912_1",
+      "desc": "Ek Koşullar Tamamlandı",
+      "dlg": "Verdiğin sözü hatırlıyorsun değil mi, lordum? Hani~ yüz görev tamamlarsam bana...\nLordum? Sakın tüm haklarını çoktan kullandığını söyleme...? Ş-şaka mı yapıyorsun...? Söz verdiğin şey bu değildi!"
+    },
+    {
+      "id": "battle_defeat_10912_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "... Görünüşe göre bu lordun da pek vakti kalmamış. Neyse, ondan zaten pek bir şey beklemiyordum. Tek yapmam gereken bir sonraki lordumuzun gözüne girmek. Ve... ve bir gün, ben..."
+    }
+  ]
+}

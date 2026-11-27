@@ -1,0 +1,120 @@
+{
+  "dataList": [
+    {
+      "id": "announcer_cheer_13_1",
+      "dlg": "Pekâlâ, o hâlde. Dizilişe geçelim! Tüm gereçlerinizin iyice parlatıldığından emin olun, kıyafetlerinizde kırışıklık var mı kontrol edin... Hazır mısınız? O zaman ev temizliği başlasın!"
+    },
+    {
+      "id": "announcer_cheer_13_2",
+      "dlg": "Efendimiz buraya gelmeden bu işi bitirelim. Yapılacak o kadar çok şey var ki! Şömineyi yakmalı, yemek hazırlamalı ve evin sıcak bir karşılama sunduğundan emin olmalıyız, değil mi?"
+    },
+    {
+      "id": "announcer_specialcheer_13_1",
+      "dlg": "Unutmayın! Kâhyalar asla zayıflık veya yorgunluk belirtisi göstermemelidir! Başınız dik, sırtınız düz olsun ve kendinizden emin yürüyün!"
+    },
+    {
+      "id": "announcer_specialcheer_13_2",
+      "dlg": "Bugün herkes biraz bitkin düşmüş, değil mi? Unutmayın, daha sonra hazırlamamız gereken bir öğleden sonra yemeği var. Gücünüzü idareli kullanmaya dikkat edin, tamam mı?"
+    },
+    {
+      "id": "announcer_enemy_break_13_1",
+      "dlg": "Tam da uyku getiren birkaç tokat atma vakti, öyle değil mi! Onlara şimdiye kadar görecekleri en güzel ve en son uykuyu verelim. Geçen seferkinden daha iyi iş çıkarmalıyız."
+    },
+    {
+      "id": "announcer_ally_break_13_1",
+      "dlg": "Hayır, henüz uyuyamazsınız. Efendimiz uyuyana kadar uyanık kalmamız en doğrusu olacaktır, değil mi?"
+    },
+    {
+      "id": "announcer_killenemy_13_1",
+      "dlg": "Güzel. Onları tatlı bir ebedî uykuya mı yatırdınız? Aferin. Hepsi kuzu gibi uyuyor."
+    },
+    {
+      "id": "announcer_ally_dead_13_1",
+      "dlg": "Kâhyalardan birinin sözleşmesi feshedildi. Çok çalıştın. Efendimiz fedakârlığını bilmeyecek... ama ben seni hatırlayacağım."
+    },
+    {
+      "id": "announcer_enemy_adv_13_1",
+      "dlg": "Düşmanlar biraz fazla özgüven kazanmış... zayıflığınızı görmelerine izin vermeyin; doğrudan gözlerinin içine bakın. Zarafetle ama kararlılıkla."
+    },
+    {
+      "id": "announcer_ally_adv_13_1",
+      "dlg": "Kazanan taraftayız. Şey, yine de bu, dövüşün ortasında bisküvi atıştırmanıza izin verdiğim anlamına gelmiyor!"
+    },
+    {
+      "id": "announcer_danger_13_1",
+      "dlg": "Kâhyalardan birinin dengesi epey şaşmış görünüyor. Biriniz gidip onu kendine getirmek için güzel bir omuz masajı yapsa ya?"
+    },
+    {
+      "id": "announcer_enemy_specialskill_13_1",
+      "dlg": "Herkes boyutsal evrak çantalarını açmaya hazırlansın. Düşmanlarımız bir şeylere hazırlanıyor."
+    },
+    {
+      "id": "announcer_enemy_specialgimmick_13_1",
+      "dlg": "Düşmanlar orada tuhaf bir şeyler deniyor... Ama biz bunların hepsini atlattık, değil mi? Hazırlıklı olacağız."
+    },
+    {
+      "id": "announcer_advatk_physical_13_1",
+      "dlg": "Güzel, hepsinin tozunu layıkıyla aldık. Sıradaki adımda onları bir güzel parlatalım."
+    },
+    {
+      "id": "announcer_disadvatk_physical_13_1",
+      "dlg": "Tanrım, yanlış odayı temizlemiş olmalıyız. Dikkatinizi verin de şunu tekrar deneyelim."
+    },
+    {
+      "id": "announcer_advatk_attr_13_1",
+      "dlg": "Çok güzel! Artık düşmanlarımızın ne tür yemeklerden gerçekten nefret ettiğini biliyoruz."
+    },
+    {
+      "id": "announcer_disadvatk_attr_13_1",
+      "dlg": "Pek etkili olmuş gibi görünmüyor, değil mi? Dediklerimi unutmayın: Kâhyalar düşmanlarını her zaman yakından gözlemlemeye özen göstermelidir."
+    },
+    {
+      "id": "announcer_enemy_specialbuff_13_1",
+      "dlg": "Hm? Tuhaf bir şekilde yeniden canlanmış görünüyorlar. Biz bakmazken kendilerine birer fincan çay mı demlediler yoksa?"
+    },
+    {
+      "id": "announcer_enemy_specialdebuff_13_1",
+      "dlg": "Hm. Hepsi garip bir tozla kaplanmış... Öyleyse hepsini çöpe atalım, hı?"
+    },
+    {
+      "id": "announcer_ally_specialbuff_13_1",
+      "dlg": "Aman Tanrım! Bu etkiden pekâlâ yararlanabiliriz, sizce de öyle değil mi?"
+    },
+    {
+      "id": "announcer_ally_specialdebuff_13_1",
+      "dlg": "Wuthering Heights'ın fırtınasını atlattık, değil mi? Bunun da kesinlikle üstesinden gelebiliriz."
+    },
+    {
+      "id": "announcer_enemy_destroy_13_1",
+      "dlg": "Çok güzel! Parçayı tertemiz kestiniz. Geri kalanlarını da süpürüp atalım, ne dersiniz?"
+    },
+    {
+      "id": "announcer_enemy_destroy_13_2",
+      "dlg": "Düşmanın bir parçası kırıldı. Geri kalanlarını da temizleyelim, olur mu? İyi hissettirecek, söz veriyorum."
+    },
+    {
+      "id": "announcer_round_takebigdmg_13_1",
+      "dlg": "Orada ağır yaralı bir Kâhya var. Biraz daha dayan, seni sonraki akşam yemeği hazırlığından muaf tutacağım!"
+    },
+    {
+      "id": "announcer_round_takebigdmg_13_2",
+      "dlg": "Ne kadar da zayıfsınız! Bir de kendinize Kâhya mı diyorsunuz? Anlaşılan savaştan sonra size birkaç uygulamalı ders daha vermem gerekecek."
+    },
+    {
+      "id": "announcer_round_givebigdmg_13_1",
+      "dlg": "Hepsi akşam yemeğine hazır aç misafirler gibi sendeleyip duruyor. Onlara bir tabak ikram etsek ya?"
+    },
+    {
+      "id": "announcer_round_givebigdmg_13_2",
+      "dlg": "Bazı düşmanlar epey hırpalanmış. Haydi bakalım, herkes! Kolları sıvayın ve dinlenmeleri için çarşafları hazırlayın!"
+    },
+    {
+      "id": "announcer_multikillenemy_13_1",
+      "dlg": "Ne kadar da kusursuz bir Kâhyasın. Aynı anda birden fazla işi etkili biçimde yürütüp yaklaşan çay saatine hazırlanmak mı? Mükemmeliyet."
+    },
+    {
+      "id": "announcer_equip_13_1",
+      "dlg": "Hepinizin bildiği gibi ben Nelly, Wuthering Heights'ın Baş Kâhyası. Herkes kollarını bacaklarını güzelce bir esnetsin... yola koyulalım mı?"
+    }
+  ]
+}

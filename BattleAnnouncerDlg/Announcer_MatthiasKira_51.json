@@ -1,0 +1,132 @@
+{
+  "dataList": [
+    {
+      "id": "announcer_cheer_51_1",
+      "dlg": "- Bakalım hele... Patlamış mısır, tamam. Naçolar... tamam.\n- Baba! Her zamanki gibi kola mı? Buzsuz?\n- Aynen öyle, ufaklık! Eh, her şey tamam gibi görünüyor... O zaman gösteri başlasın!"
+    },
+    {
+      "id": "announcer_cheer_51_2",
+      "dlg": "- Ooo~ Yükleniyor... Yükleniyor... ve clash!\n- Hmm~ Baban tartıp biçmekle vakit kaybetmezdi. Dümdüz dalıp <i>BAM!</i> Kafatasını çilek reçeline çevirirdim.\n- Ha? <i>Kafasını</i> mı, baba? Yanlış strateji! Geçen sefer bana büyük kılıç alıp \"Gövde\"sini delmemi söylemiştin—olayı bu!"
+    },
+    {
+      "id": "announcer_specialcheer_51_1",
+      "dlg": "- Geldi işte! Kriz arkı! \"Nihayet, o korkulan felaket çöktü! Acaba galip gelebilecekler mi?!\"\n- Hemen havaya girme, ufaklık. Bu diziler bazen doruk noktasına bile ulaşmadan kriz arkından doğrudan kötü sona atlayıveriyor."
+    },
+    {
+      "id": "announcer_specialcheer_51_2",
+      "dlg": "Hmm... Garip, benim oynadığım oyunlarda hep şifacı karakterler olurdu... Bunlarda hiç yok mu? İşler sarpa sardığında her şeyden önce spamlayabildiğin kadar iyileştirme basman gerekir."
+    },
+    {
+      "id": "announcer_enemy_break_51_1",
+      "dlg": "- Oo! Stagger fırsatı! Tamam, tam güç yüklenip ulti spamlayın, hadi!\n- Yavaş ol bakalım, ufaklık. O dediğin dövüş oyunu stratejisi.\n- Ha? Bir saniye. Bu strateji oyunu gibi falan mı oynanıyor?\n- Aynen öyle. Bu fırsatı kullanıp hepsinin canını dibe çekeceksin."
+    },
+    {
+      "id": "announcer_ally_break_51_1",
+      "dlg": "Abi... sıfır beyin hücresi. Çizgi romanlarda hep böyle lanet olası bir troll çıkar—garanti oynaması gerekirken önde boş yapıp klip kasmaya çalışır, sonra da bir güzel paket olur."
+    },
+    {
+      "id": "announcer_killenemy_51_1",
+      "dlg": "- Buvahahaha! İndirdik işte! Ne diyorsun, ufaklık? Baban pro oyuncu seviyesinde mi oynuyor, ne?\n- Hmm? Şey, ama hesabı oynayan sen değilsin ki, baba..."
+    },
+    {
+      "id": "announcer_ally_dead_51_1",
+      "dlg": "Cidden mi? Şimdiden geberip gittiniz mi...? Hey, biri gidip kumandayı tutana baksın, hiçbir fikri yok ne yaptığından!"
+    },
+    {
+      "id": "announcer_enemy_adv_51_1",
+      "dlg": "Ooo... Gerilim tavan yapmak üzere! Kahramanın ortaya çıkıp kendini feda ettiği o efsanevi hamleyi yapma vakti, çünkü bu harbiden zirve olurdu!"
+    },
+    {
+      "id": "announcer_ally_adv_51_1",
+      "dlg": "- Ne oldu? Sıkıldın mı yoksa, ufaklık?\n- Yani... Her dövüş tek taraflı ezme olunca bayıyor.\n- Aşırı güçlü ana karakterleri sevmiyor musun...? Tamamdır! Bu gece güç fantezisi klasiklerinden maraton yapıyoruz!\n- Şey... Ama ben... peki."
+    },
+    {
+      "id": "announcer_ally_advex_51_1",
+      "dlg": "- Babanın o aşırı güçlü kılıcıyla bir dokunsa hepsi kül olurdu...\n- Ödleri kopsa da hâlâ direniyorlar... Takdire şayan bir azim.\n- Bunlar gibi karakterler için bir klişe <i>vardır</i>—Biraz nefes alsınlar, hemen \"bu son şansımız!!\" deyip bossu silip süpürürler."
+    },
+    {
+      "id": "announcer_danger_51_1",
+      "dlg": "- *kıtır* *kütür* Oooo...!!\n- *lıkır* *lıkır* Ohhh...\n- Hey, baba, sence—\n- Şşt, ufaklık. Önemli sahne geliyor."
+    },
+    {
+      "id": "announcer_enemy_specialskill_51_1",
+      "dlg": "Geliyor işte...! Tüm ekibi silip süpürecek ulti aşaması!"
+    },
+    {
+      "id": "announcer_enemy_specialgimmick_51_1",
+      "dlg": "- Ne halt ediyorlar arkada—beni tuzağa mı çekmeye çalışıyorlar, ha? *püf* Ben <i>büyük</i> Matthias'ım! O dandik tuzağa düşeceğimi mi sandınız gerçekten?\n- Dediğim gibi, baba... Hesabı oynayan sen bile değilsin..."
+    },
+    {
+      "id": "announcer_advatk_physical_51_1",
+      "dlg": "Fena! Bu hareket bir \"aferin!\" çıkartmasını hak etti."
+    },
+    {
+      "id": "announcer_disadvatk_physical_51_1",
+      "dlg": "- B-bu neydi—ne alaka...? Bu da neyin nesiydi şimdi—aman, neyse...\n- Yeni bir hibrit tür falan mı...? Aksiyon komedi...?"
+    },
+    {
+      "id": "announcer_advatk_attr_51_1",
+      "dlg": "- Hm, yani... İyi işti sanırım.\n- Sesin çok isteksiz geliyor. Bu yenisinden de mi sıkıldın yine, baba?\n- Baban böyle zoraki strateji dövüşlerini pek sevmez, bilirsin~ *of* Kaba kuvvete karşı kaba kuvvet! İşte gerçek dövüş budur!"
+    },
+    {
+      "id": "announcer_disadvatk_attr_51_1",
+      "dlg": "- Eh? Doğru stratejinin bu olduğuna emin misin...?\n- Doğru, yanlış, kimin umurunda? Yeterince kaba kuvvetin varsa her şey hasar testinden ibarettir!\n- ......."
+    },
+    {
+      "id": "announcer_enemy_specialbuff_51_1",
+      "dlg": "- Baba! Sence bunlar da mı Aile'den?\n- Ha...? Hiç... sanmıyorum? Neden sordun ki, ufaklık?\n- Çünkü bir anda fena hâlde güçlenmiş gibi göründüler... Sanki bizim gibi dövmelerini etkinleştirmişler falan. Garip..."
+    },
+    {
+      "id": "announcer_enemy_specialdebuff_51_1",
+      "dlg": "- Üstüne göklere kadar debuff yığılmış bir canavar gibi sallanıp duruyorlar... Hey, ufaklık. Birlikte raid'e girdiğimizde babanın sana hep ne yapmanı söylediğini hatırlıyor musun?\n- Hehe... Buff süresi bitmeden tüm hasar kombosunu patlat!!"
+    },
+    {
+      "id": "announcer_ally_specialbuff_51_1",
+      "dlg": "- Bunlar acayip şüpheli. Değil mi, baba?\n- Belki de... neydi o herifin silahını mı kuruyorlardır? Hm. Böyle ince ince uğraştıran numaraları pek sevdiğim söylenemez."
+    },
+    {
+      "id": "announcer_ally_specialdebuff_51_1",
+      "dlg": "- Tek yapman gereken—\n- Dişini sıkmak! Her şey iradede bitiyor!\n- İşte bu be, benim kızım! Aynen öyle—Dişini sıkıp dayanacaksın!"
+    },
+    {
+      "id": "announcer_enemy_destroy_51_1",
+      "dlg": "Hah. Bir katmanı daha mı açtılar? Bunlar katmanları soydukça zayıflıyor sanırım."
+    },
+    {
+      "id": "announcer_enemy_destroy_51_2",
+      "dlg": "- O kısmı çoktan patlatmaları gerekirdi. Off, filler'lardan nefret ediyorum...\n- Unutma, ufaklık! Her hikâyenin dramatik doruk noktasını vezir de eden rezil de eden o sıkıcı \"filler bölümlerdir\"! Altyapı ve karşılık, anladın mı demek istediğimi?\n- Baba... Filler bölümler biraz eski moda kalmadı mı...?"
+    },
+    {
+      "id": "announcer_round_takebigdmg_51_1",
+      "dlg": "- Vay anasını... Ne fena hamle be!\n- Şey, baba...? Darbeyi yiyen bizimkiler.\n- Ne demek \"bizimkiler,\" ufaklık? Orada \"bizimki\" diyebileceğimiz tek bir kişi bile yok! Sadece aşırı havalı, hepsi bu... Vay be..."
+    },
+    {
+      "id": "announcer_round_takebigdmg_51_2",
+      "dlg": "Evet, bazen fena dayak yersin ama bu sadece geçicidir. Ne olmuş yani... kahramanlar dövüşün başında bir güzel hırpalanır ki sonraki an odaklanıp geri dönüş arkına girsinler! Bu tam bir klasiktir!"
+    },
+    {
+      "id": "announcer_round_givebigdmg_51_1",
+      "dlg": "Haha! Tam on ikiden! Nasıl ama, ufaklık?!"
+    },
+    {
+      "id": "announcer_round_givebigdmg_51_2",
+      "dlg": "- Gördün mü, ufaklık? İşte <i>buna</i> slasher derim—gerçek bir gerilim! Kan dökülsün! Parça pinçik olsun! Aksiyon aksın!\n- Yani tamam da hikâyede sadece doğramaktan fazlası olması gerekmez mi? Belki havalı bir Fixer geçmişi falan... İiiik!!\n- ... Yine \"medya dersleri\" almamıza gerek yok, değil mi?"
+    },
+    {
+      "id": "announcer_multikillenemy_51_1",
+      "dlg": "Bu tıpkı \"Iron Host: The Animated Series\"in 2. sezon 4. bölümünde olanlara benziyor...! Tam da sadece teke tek düello yapabildiğini <i>sandığın</i> ana karakterden umudu kesecekken, sonunda gerçek gücünü uyandırır ve..."
+    },
+    {
+      "id": "announcer_battle_win_51_1",
+      "dlg": "- Oh be... Ne güzel izledik. Sanki koca sinema salonunu kapatmışız gibiydi, değil mi?\n- Yanımda sürekli uluduğun için resmen kaçırdığım yerler oldu, baba... Eh, gerçi seninle her izleme partisi böyle geçiyor zaten."
+    },
+    {
+      "id": "announcer_battle_defeat_51_1",
+      "dlg": "- Seçtikleri son <i>bu</i> mu yani? Aşırı dandik olmuş...!\n- Dinle, ufaklık... Kötü sonların öyle bir tadı vardır ki başka hiçbir—\n- Alo, baba? Yapmasan mı acaba? Buna asla izin veremeyiz! Hey! Bölümün sonu bu değildi, değil mi? <i>Değil mi?!</i>"
+    },
+    {
+      "id": "announcer_equip_51_1",
+      "dlg": "- Hey, ufaklık! Gel buraya, şuna bir bak!\n- Ha? Ne o?\n- Baban eve—hop!—birlikte çalışacağımız heyecan verici küçük bir ev ödevi projesi getirdi!\n- O bir mikrofon mu...? İmkânı yok... Pop idolü olarak çıkış mı yapıyorum?!\n- ... Ne? Hayır, öyle bir şey değil..."
+    }
+  ]
+}

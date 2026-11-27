@@ -1,0 +1,154 @@
+{
+  "dataList": [
+    {
+      "id": "get_11016_1",
+      "desc": "Identity Edinme",
+      "dlg": "Anılar. Deneyimler. \"Ben\"in kanıtı ne olabilir acaba?\nKimsenin bana veremediği cevabı bulmak için yine tırmandım."
+    },
+    {
+      "id": "lobby_morning_11016_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Bir mevsim yeniden başlar ve çok geçmeden sona erer. Sonra bir mevsim bittiğinde, bir başkası başlar.\nMevsimler geçtikçe içindeki olaylar aynı kalır; ama aslında daha büyük bir döngüye hapsolmuşlardır: Sesler'in—ya da daha doğrusu \"Devler\"in döngüsüne."
+    },
+    {
+      "id": "lobby_noon_11016_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Güneş ışığının, o yabancı Ses'in... sorumun cevabını taşıdığını sanmıştım. Ama... güneş ışığı bana hiçbir cevap vermedi, yalnızca cesaret verdi...\nBelki de henüz... gerçekten arzuladığım bir şey yoktur..."
+    },
+    {
+      "id": "lobby_night_11016_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Sezon dışı... indirim mi...? Ama bunları neden burada yığılı tutuyorlar? Anlamıyorum.\nSatılmıyorlarsa yiyip bitirin gitsin. En yakındaki tabaktan başlayın, sonra hiç kalmayana kadar bir sonrakine geçin."
+    },
+    {
+      "id": "smalltalk_11016_1",
+      "desc": "Sohbet #1",
+      "dlg": "Her şeyin tam da bildiğim gibi gerçekleşmesini izlemek... çok korkutucu bir his. Peki Obsidiyen Tanrı neden her şeyin nasıl sonlanacağına karar vermeye çalışıp duruyor? Yalnızca yerinde dönüp duran... içi boş bir döngünün ne değeri olabilir ki...?"
+    },
+    {
+      "id": "smalltalk_11016_2",
+      "desc": "Sohbet #2",
+      "dlg": "... Macera uzadıkça başkalarıyla paylaşamadığım kelimeler ve ifadeler buluyorum. Paylaştığımda bile beni pek anlıyor gibi görünmüyorlar.\nBelki de bu yüzden giderek daha sık kendi kendime konuşmaya başladım. En azından bir şeyler çiğnerken açlık biraz diniyor."
+    },
+    {
+      "id": "smalltalk_11016_3",
+      "desc": "Sohbet #3",
+      "dlg": "Neden her şey ölümle bitmek zorunda? Neden en baştan tekrar başlayamıyoruz? Ben... anlamıyorum. Hoşuma gitmiyor.\nNeden öldükten sonra yeniden başlayamıyoruz? Öyle olsaydı bir seçim yapmadan önce asla tereddüt etmemiz gerekmezdi... Öyle olsaydı deneyimlemeye devam edebilirdik..."
+    },
+    {
+      "id": "smalltalk_11016_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Bilinmeyen dünyayı giderek daha fazla keşfettikçe soğuk, zihnimin görünmeyen bir köşesine çekildi; kalbimdeki boşluk dolarken açlığı fark etmez oldum.\nAma artık öğrenilebilecek her şeyi öğrendiğime göre... yalnızca soğuğu... ve yalnızlığı hissediyorum."
+    },
+    {
+      "id": "smalltalk_11016_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Bu doymak bilmez boşluk... bu dinmeyen susuzluk... İkisi de bana ait değil ama yine de öyle olduklarını düşünmeden edemiyorum.\nVarlığımı oluşturan her bir iplik... açlık hissine çakılmış bir başkasının dileği. Öyleyse bu içgüdüsel, dayanılmaz oburluk... benim doğam, taşımam gereken kaderim olmalı."
+    },
+    {
+      "id": "neglect_11016_1",
+      "desc": "Bekleme",
+      "dlg": "Yalnızca en ipeksi iplikleri çöz... Büyü, serpil ve güçlen..."
+    },
+    {
+      "id": "gacksung_11016_1",
+      "desc": "Uptie Etme",
+      "dlg": "Nihayet Açık Büfe hazırlandı. Biz—ben—bu büyük mağazayı temelinden zirvesine kadar yiyip yutacağız ki aranızdan hiç kimse bir daha boş bir tabağı sıyırmak zorunda kalmasın."
+    },
+    {
+      "id": "formation_11016_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Arzuladığım şeye ulaşacaksam duramam."
+    },
+    {
+      "id": "battleentry_11016_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Erdemleri kuşanıp yükseliyorum."
+    },
+    {
+      "id": "battle_select_11016_1",
+      "desc": "Savaşta İncelenme 1",
+      "dlg": "... Beni neden çağırdınız?"
+    },
+    {
+      "id": "battle_select_11016_2",
+      "desc": "Savaşta İncelenme 2",
+      "dlg": "... Soracağınız sorular varsa elinizi kaldırıp bekleyin. Teker teker cevaplayacağım."
+    },
+    {
+      "id": "battle_endcommand_11016_1",
+      "desc": "Saldırıya Başlama 1",
+      "dlg": "Artık kendimi durduramıyorum."
+    },
+    {
+      "id": "battle_endcommand_11016_2",
+      "desc": "Saldırıya Başlama 2",
+      "dlg": "Akın et."
+    },
+    {
+      "id": "battle_enemy_break_11016_1",
+      "desc": "Düşman Stagger Oldu 1",
+      "dlg": "Çekil..."
+    },
+    {
+      "id": "battle_enemy_break_11016_2",
+      "desc": "Düşman Stagger Oldu 2",
+      "dlg": "Boğazım susuzluktan yandığında içerim."
+    },
+    {
+      "id": "battle_break_11016_1",
+      "desc": "Stagger Oldu 1",
+      "dlg": "Acıyor..."
+    },
+    {
+      "id": "battle_break_11016_2",
+      "desc": "Stagger Oldu 2",
+      "dlg": "Acıyor..."
+    },
+    {
+      "id": "battle_kill_11016_1",
+      "desc": "Öldürmede 1",
+      "dlg": "... En dibe düşüyorsun."
+    },
+    {
+      "id": "battle_kill_11016_2",
+      "desc": "Öldürmede 2",
+      "dlg": "Acıktığımda yerim, ne eksik ne fazla."
+    },
+    {
+      "id": "battle_dead_11016_1",
+      "desc": "Ölüm #1",
+      "dlg": "Bir dahaki sefere... daha yükseğe... tırmanacağım..."
+    },
+    {
+      "id": "battle_dead_11016_2",
+      "desc": "Ölüm #2",
+      "dlg": "... Artık... acı çekmek istemiyordum..."
+    },
+    {
+      "id": "choice_success_p_11016_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Cevabı önceden biliyordum, hepsi bu. İlahi bir kehanet falan... değildi."
+    },
+    {
+      "id": "choice_fail_n_11016_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Kaderimizden kaçmanın bundan daha iyi bir yolu yok."
+    },
+    {
+      "id": "battle_clear_11016_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Ben dipsiz bir açlığın ipliklerinden dokunmuş bir varlığım... Bu cılız \"ziyafet\" beni doyuramaz.\nDaha fazlasını getirin. Obsidiyen Tanrı'nın lezzetlerini arayıp tarayın ve önüme sunun—gözümün gördüğü her şeyi yiyip yutmak istiyorum."
+    },
+    {
+      "id": "battle_clear_ex_11016_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Sözlerimi unutma, Obsidiyen Tanrı. Bu maceranın sonunda... senin öngördüğün kaderimden <i>mutlaka</i> kurtulacağım."
+    },
+    {
+      "id": "battle_defeat_11016_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "... Bir kez daha yalnızca bir deneyime indirgendim. Hâlâ oburca yiyip yutan bir deneyimden başka bir şey değilim..."
+    }
+  ]
+}

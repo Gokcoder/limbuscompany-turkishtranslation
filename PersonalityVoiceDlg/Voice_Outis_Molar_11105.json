@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_11105_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Ah... Ne var? Yavaş ol, feci bir akşamdan kalmalığım var."
+    },
+    {
+      "id": "lobby_morning_11105_1",
+      "desc": "Sabah Selamlaması",
+      "dlg": "Ögh... Lanet akşamdan kalmalık... Ah, bir sözleşme mi? Kusura bakma ama lütfen diğerleriyle konuş— Öğk."
+    },
+    {
+      "id": "lobby_noon_11105_1",
+      "desc": "Öğle Selamlaması",
+      "dlg": "Oh be, sonunda biraz daha iyi hissetmeye başladım. Sanırım bu öğle yemeğinde şarabı pas geçeceğim."
+    },
+    {
+      "id": "lobby_night_11105_1",
+      "desc": "Akşam Selamlaması",
+      "dlg": "Ah, bu akşam biriyle akşam yemeğinde buluşacağım, o yüzden müsaadenle...\n... Yine içmeye mi gidiyorum? Eh, bu konuda pek bir seçeneğim olduğu söylenemez! Bilmeni isterim ki çok önemli bir müşteriyle toplantı için."
+    },
+    {
+      "id": "smalltalk_11105_1",
+      "desc": "Sohbet #1",
+      "dlg": "Bazen ihtiyacın olan şey cesur bir karardır."
+    },
+    {
+      "id": "smalltalk_11105_2",
+      "desc": "Sohbet #2",
+      "dlg": "Dostlarını yakınında tut. Ne zaman, nerede işe yarayacakları hiç belli olmaz.\n... Çok mu çıkarcıyım? Bu kadar anlayışsız olma. Sadece paradan bahsetmiyorum... en azından yalnızca ondan."
+    },
+    {
+      "id": "smalltalk_11105_3",
+      "desc": "Sohbet #3",
+      "dlg": "Haah... Şimdiden gerildim. Bu sözleşme için WARP trenine binmemiz gerekecek ama o şeylere ne zaman binsem kusacak gibi oluyorum.\nÖgh, sarhoş olduğumdan değil!"
+    },
+    {
+      "id": "smalltalk_11105_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Dövüş söz konusu olduğunda epey kurnaz olabilirim. Şimdi izle. Doğrudan saldırmak yerine önce bir savuşturmayla açık yarat!... Sonra da işlerini bitir."
+    },
+    {
+      "id": "smalltalk_11105_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Backstreet'lerde yaşarken bu tür arbedeler her köşe başındaydı. Bu yüzden çok zorlayıcı bir şey değilse diğer ikisine bırakmayı tercih ederim...\nAma işler her zaman istediğim gibi gitmiyor, değil mi?"
+    },
+    {
+      "id": "neglect_11105_1",
+      "desc": "Boşta",
+      "dlg": "Su... Biraz suya ihtiyacım var..."
+    },
+    {
+      "id": "gacksung_11105_1",
+      "desc": "Uptie Yapma",
+      "dlg": "Buna gerçekten dahil olmam gerekiyor mu...? Ama madem kibarca rica ediyorsun, olur."
+    },
+    {
+      "id": "formation_11105_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Ah... Yola mı çıkıyoruz?"
+    },
+    {
+      "id": "battleentry_11105_1",
+      "desc": "Aşama Girişi",
+      "dlg": "B-bekle biraz, bir saniye yavaşla..."
+    },
+    {
+      "id": "battle_select_11105_1",
+      "desc": "Savaşta Seçildiğinde",
+      "dlg": "Ne, bir sorun mu var?"
+    },
+    {
+      "id": "battle_endcommand_11105_1",
+      "desc": "Saldırı Başlatma",
+      "dlg": "Hadi eğlenceyi başlatalım."
+    },
+    {
+      "id": "battle_enemy_break_11105_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Ah~ Çok mu sert vurdum yoksa?"
+    },
+    {
+      "id": "battle_break_11105_1",
+      "desc": "Stagger Durumu",
+      "dlg": "Tsk."
+    },
+    {
+      "id": "battle_kill_11105_1",
+      "desc": "Düşman Öldürüldüğünde",
+      "dlg": "Oh! Hıh, en azından şundan kaçmayı deneyebilirdin."
+    },
+    {
+      "id": "battle_dead_11105_1",
+      "desc": "Ölüm",
+      "dlg": "Sanırım... sağlam bir destek olmadan... fazla derine daldım... Bu yaptığım... aptalcaydı."
+    },
+    {
+      "id": "choice_success_p_11105_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Ha? Hepsi bu mu...?"
+    },
+    {
+      "id": "choice_fail_n_11105_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Kahretsin... Önce ayılmam gerekirdi."
+    },
+    {
+      "id": "battle_clear_11105_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "O kadar uğraşmadım bile. Yine de fena değil, ha?"
+    },
+    {
+      "id": "battle_clear_ex_11105_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "İçki arkadaşlarımla paylaşacak bir hikâye daha. Huhu, harika."
+    },
+    {
+      "id": "battle_defeat_11105_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Olamaz...! Haah, benim hatam mıydı...?"
+    }
+  ]
+}

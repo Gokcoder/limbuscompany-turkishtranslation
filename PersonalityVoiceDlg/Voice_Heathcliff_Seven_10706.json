@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10706_1",
+      "desc": "Identity Edinme",
+      "dlg": "Tüm kanıtlar bu davanın... Ah, lanet olsun, az kalsın çözüyordum! Bir saniye bekle."
+    },
+    {
+      "id": "lobby_morning_10706_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Bu sabah beni rahatsız etme. Şu davayı kafamda oturtmaya çalışıyorum, dikkatimi dağıtacak bir şey istemiyorum."
+    },
+    {
+      "id": "lobby_noon_10706_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Çay mı...? Eh, öğle vakti, bir fincana hayır demezdim ama... Hah, şu an oraya gitmek biraz ters olur. Bu davanın sonucunu çoktan teslim etmem gerekiyordu, kantindeki kızın tezgâhın arkasından bana dik dik bakmasını hiç çekemem."
+    },
+    {
+      "id": "lobby_night_10706_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Burada keyfimden durmuyorum. Sadece... bu dava kapanmadan gözüme uyku girmiyor. Yoksa bütün gece kafamın içinde dönüp durur."
+    },
+    {
+      "id": "smalltalk_10706_1",
+      "desc": "Sohbet #1",
+      "dlg": "Bana profil uzmanı ya da öyle süslü bir unvan takma. Abartılacak bir şey yaptığım yok... Sadece sağda solda bulduğum ıvır zıvırlardan çıkarım yapıyorum."
+    },
+    {
+      "id": "smalltalk_10706_2",
+      "desc": "Sohbet #2",
+      "dlg": "Hah... Kesin konuşamam ama şu kayıtlarına bir bak. Bence bu lavuk şimdiden hedef tahtasına konmuş.\\nŞey, ben az önce—yok, yok. Müvekkilimizden 'bu lavuk' diye bahsetmedim. Kapa çeneni, demedim öyle bir şey."
+    },
+    {
+      "id": "smalltalk_10706_3",
+      "desc": "Sohbet #3",
+      "dlg": "Tüh. Bir dava hakkında sonuca varmaktan daha zor ne var biliyor musun? Takip raporunu yazmak.\\nKeşke ben anlatırken aklımdakileri düzgün bir rapora dökecek birileri olsaydı."
+    },
+    {
+      "id": "smalltalk_10706_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Bence bu boka—yani sözleşme sonrası yönetime epey yatkınız. Tahminlerimin tutup tutmadığını da doğrulamış oluyorum...\\nHem birkaç kafa da patlatabiliyorum. Soruşturma boyunca davaya bayağı kaptırdım kendimi, anlarsın ya."
+    },
+    {
+      "id": "smalltalk_10706_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Tabii bu aptalların icabına bakmak çok daha kolay iş. Kafamı yormama bile gerek kalmıyor. Gerçi... dava analizlerinden hoşlanmıyor da değilim. Onun da ayrı bir havası var."
+    },
+    {
+      "id": "neglect_10706_1",
+      "desc": "Boşta",
+      "dlg": "Demek... işin aslı— Hah, şuna da bak."
+    },
+    {
+      "id": "gacksung_10706_1",
+      "desc": "Uptie",
+      "dlg": "Ha. Hı—hı. Dur bir saniye. Parçaları birleştirmeye başladım. ...Ah, demek öyle olmuş... Tamam. Sonra konuşuruz. Hı—hı, eyvallah."
+    },
+    {
+      "id": "formation_10706_1",
+      "desc": "Konuşlanma",
+      "dlg": "Sözleşme sonrası yönetim işi mi?"
+    },
+    {
+      "id": "battleentry_10706_1",
+      "desc": "Aşama Girişi",
+      "dlg": "Hadi şu davayı çözelim, ha?"
+    },
+    {
+      "id": "battle_select_10706_1",
+      "desc": "Savaşta İnceleme",
+      "dlg": "Ha? Ne. O değil mi? Yok artık."
+    },
+    {
+      "id": "battle_endcommand_10706_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Sen misin?!"
+    },
+    {
+      "id": "battle_enemy_break_10706_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Sendeledin mi yoksa?"
+    },
+    {
+      "id": "battle_break_10706_1",
+      "desc": "Stagger",
+      "dlg": "Gah..."
+    },
+    {
+      "id": "battle_kill_10706_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Tamamdır, bunun da işi bitti."
+    },
+    {
+      "id": "battle_dead_10706_1",
+      "desc": "Ölüm",
+      "dlg": "Ah... Bu... tuhaf. Örüntüden... sapıyor."
+    },
+    {
+      "id": "choice_success_p_10706_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Hıh, biliyordum."
+    },
+    {
+      "id": "choice_fail_n_10706_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Değil mi? Olamaz. Ama içgüdüm..."
+    },
+    {
+      "id": "battle_clear_10706_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Sonunda tam on ikiden vurdum, değil mi? Öyle ahmak biri değilim ben, bilmiş ol!"
+    },
+    {
+      "id": "battle_clear_ex_10706_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Sezgilerim beni ancak buraya kadar getiriyor. Yine yanılmadım... değil mi?"
+    },
+    {
+      "id": "battle_defeat_10706_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Lanet olsun, sözleşme sonrası yönetimde işlerin bu kadar sarpa saracağını beklemiyordum... Hiç de düşündüğüm gibi gitmedi."
+    }
+  ]
+}

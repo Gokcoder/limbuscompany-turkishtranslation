@@ -1,0 +1,109 @@
+{
+  "dataList": [
+    {
+      "id": "get_11101_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Adım Outis. Bunu aklınızda iyi tutmanızı umuyorum, Baş Yönetici."
+    },
+    {
+      "id": "lobby_morning_11101_1",
+      "desc": "Sabah Selamlaması",
+      "dlg": "Güzel bir sabah, Baş Yönetici! Kahvaltınızı yaptınız mı? Endişe verici derecede güçsüz görünüyorsunuz; dengeli beslenmenin önemli olduğunu hatırlatmama izin verin!"
+    },
+    {
+      "id": "lobby_noon_11101_1",
+      "desc": "Öğle Selamlaması",
+      "dlg": "Sizin gibi seçkin bir lider, tek başına yemek yemenin acınası utancına maruz bırakılmamalı! Masanızda size eşlik edeceğim!"
+    },
+    {
+      "id": "lobby_night_11101_1",
+      "desc": "Akşam Selamlaması",
+      "dlg": "Yarının görevlerini zinde bir şekilde üstlenebilmek için erken uyumanızı tavsiye ederim."
+    },
+    {
+      "id": "smalltalk_11101_1",
+      "desc": "Sohbet #1",
+      "dlg": "Meşgul olsam da, beni çağırdığınız takdirde devam eden tüm işlerimi durdurmaya tamamen hazırım."
+    },
+    {
+      "id": "smalltalk_11101_2",
+      "desc": "Sohbet #2",
+      "dlg": "Zafer için ne kadarını feda etmeye hazırsınız, Baş Yönetici? Kazanabileceğiniz anlamına geliyorsa kendinizden ne kadarını gözden çıkarmaya gönüllüsünüz…?"
+    },
+    {
+      "id": "smalltalk_11101_3",
+      "desc": "Sohbet #3",
+      "dlg": "Henüz gerçek bir savaş alanına adım bile atmamış acemilerle görev yürütmek zorunda kalmanın saçmalığı… Ah, kesinlikle sizden bahsetmiyorum, Baş Yönetici."
+    },
+    {
+      "id": "neglect_11101_1",
+      "desc": "Boşta",
+      "dlg": "Baş Yönetici? Tek başınıza dışarı çıkmanız tehlikeli, özellikle de sizin gibi dövüşme yeteneğinden yoksun biri için!"
+    },
+    {
+      "id": "formation_11101_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Derhal harekâta çıkacağım."
+    },
+    {
+      "id": "battleentry_11101_1",
+      "desc": "Aşamaya Giriş",
+      "dlg": "Outis, savaşa katılıyor."
+    },
+    {
+      "id": "battle_select_11101_1",
+      "desc": "Savaşta Görüntülendi",
+      "dlg": "Benimle bir işiniz mi vardı, Baş Yönetici?"
+    },
+    {
+      "id": "battle_endcommand_11101_1",
+      "desc": "Saldırı Başlatılıyor",
+      "dlg": "Emrettiğiniz gibi."
+    },
+    {
+      "id": "battle_enemy_break_11101_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Plan sorunsuz ilerliyor."
+    },
+    {
+      "id": "battle_break_11101_1",
+      "desc": "Stagger Olma",
+      "dlg": "Hıgh!"
+    },
+    {
+      "id": "battle_kill_11101_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Sağlam bir strateji."
+    },
+    {
+      "id": "battle_allydead_11101_1",
+      "desc": "Müttefik Ölümü",
+      "dlg": "Acemiler."
+    },
+    {
+      "id": "choice_success_p_11101_1",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Bu zafer yalnızca sizin mükemmel planlamanıza atfedilebilir."
+    },
+    {
+      "id": "choice_fail_n_11101_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Hata benim…"
+    },
+    {
+      "id": "battle_clear_11101_1",
+      "desc": "Zafer Narası",
+      "dlg": "Her zamanki gibi muhteşem, Baş Yönetici!"
+    },
+    {
+      "id": "battle_clear_ex_11101_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Bu %99 sizin parlak liderliğiniz ve %1 benim yetkinliğim sayesindeydi!"
+    },
+    {
+      "id": "battle_defeat_11101_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Her halükârda, ikimizin de suçu değil, Baş Yönetici."
+    }
+  ]
+}

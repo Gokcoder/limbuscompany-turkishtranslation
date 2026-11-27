@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10703_1",
+      "desc": "Identity Edinme",
+      "dlg": "Zıp zıp… Çıktık bir tura… Tavşan dalar içeri. Her şeyi paramparça etmeye!"
+    },
+    {
+      "id": "lobby_morning_10703_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Ne? Daha önce erkenden kalkıp yüzünü yıkayan bir tavşan görmedin mi hiç?"
+    },
+    {
+      "id": "lobby_noon_10703_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Bana göre sağlam bir görev var mı? Şöyle kanı kaynatan, gözleri döndüren cinsten… O heyecanlı olanlardan bir tane."
+    },
+    {
+      "id": "lobby_night_10703_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Öyle durduğuma bakma, ben gececi bir yaratığım; yani karanlık beni daha da coşturur."
+    },
+    {
+      "id": "smalltalk_10703_1",
+      "desc": "Sohbet #1",
+      "dlg": "Hey baksana! Saçma sapan çene çalmaya vaktin varsa onun yerine beni bir göreve yolla."
+    },
+    {
+      "id": "smalltalk_10703_2",
+      "desc": "Sohbet #2",
+      "dlg": "Ben bir tavşanım. Otlanacak çimen nerede varsa oraya giderim."
+    },
+    {
+      "id": "smalltalk_10703_3",
+      "desc": "Sohbet #3",
+      "dlg": "Tavşanlar güçsüz diye kim demiş? Açlıktan gözü dönmüş bir tavşan sürüsüyle kapışmaya kalktığında ne olduğunu gördün mü hiç?"
+    },
+    {
+      "id": "smalltalk_10703_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Dövüşürken sana da bir tane patlatırsam pek alınma, ahbap. Tavşanın doğasında var bu."
+    },
+    {
+      "id": "smalltalk_10703_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Şu senin saat bayağı işe yarar görünüyor, o yüzden neden Rabbit Team'e katılıp benimle zıplamıyorsun?"
+    },
+    {
+      "id": "neglect_10703_1",
+      "desc": "Boşta",
+      "dlg": "Biliyor muydun? Tavşanın kulakları da iyi duyar."
+    },
+    {
+      "id": "gacksung_10703_1",
+      "desc": "Uptie",
+      "dlg": "Hah, işte görmek istediğim şey bu!"
+    },
+    {
+      "id": "formation_10703_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Tamamdır, biraz otlanma vakti."
+    },
+    {
+      "id": "battleentry_10703_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Gözlerim taptaze bir otlak kestirdi!"
+    },
+    {
+      "id": "battle_select_10703_1",
+      "desc": "Savaşta Seçilme",
+      "dlg": "Bomba gibi bir planın var mı?"
+    },
+    {
+      "id": "battle_endcommand_10703_1",
+      "desc": "Saldırı Başlatma",
+      "dlg": "Zıpla bakalım!"
+    },
+    {
+      "id": "battle_enemy_break_10703_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Hadi, benim için biraz vahşileş!"
+    },
+    {
+      "id": "battle_break_10703_1",
+      "desc": "Stagger Olma",
+      "dlg": "Hah…!"
+    },
+    {
+      "id": "battle_kill_10703_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Oh be, bunu çiğnemek iyi geldi."
+    },
+    {
+      "id": "battle_allydead_10703_1",
+      "desc": "Müttefik Ölümü",
+      "dlg": "Şimdiden nalları mı diktin? Yalnızlık mı çekiyordun nedir."
+    },
+    {
+      "id": "choice_success_p_10703_1",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Salata yemek kadar kolay."
+    },
+    {
+      "id": "choice_fail_n_10703_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Ben sadece emirlere uyuyordum. Şikayetini tepedeki kodamanlara iletebilirsin."
+    },
+    {
+      "id": "battle_clear_10703_1",
+      "desc": "Zafer Narası",
+      "dlg": "Nasıl ama? Olağanüstü güçlü ve inanılmaz hızlı, ha?"
+    },
+    {
+      "id": "battle_clear_ex_10703_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Kaslarım heyecandan titriyor. Kapışacak başka kimse var mı? Daha yeni başlıyorum!"
+    },
+    {
+      "id": "battle_defeat_10703_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Dinlenmeye vakit yok. Hemen geri dalıyoruz!"
+    }
+  ]
+}

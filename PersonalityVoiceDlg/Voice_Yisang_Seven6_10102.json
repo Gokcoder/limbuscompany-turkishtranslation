@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10102_1",
+      "desc": "Identity Edinme",
+      "dlg": "Benden hiçbir sırrı gizlemene lüzum yok."
+    },
+    {
+      "id": "lobby_morning_10102_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Dünün üzerinde tefekkür et. Bugünü kederden çekip çıkarmada faydası dokunacaktır."
+    },
+    {
+      "id": "lobby_noon_10102_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Güneşten saçılan ışık huzmeleri sonsuz bir tayf barındırır. Tıpkı bunun gibi, bu dünya da sayısız sırrı gizler."
+    },
+    {
+      "id": "lobby_night_10102_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Karanlıkta gizli saklı sözler fısıldanır. Kulağın daima kirişte olmalı."
+    },
+    {
+      "id": "smalltalk_10102_1",
+      "desc": "Sohbet #1",
+      "dlg": "Bir gün fırsatını bulursam başını tetkik etmek isterim."
+    },
+    {
+      "id": "smalltalk_10102_2",
+      "desc": "Sohbet #2",
+      "dlg": "Zayıf noktası olmayan insan yoktur. Bu yüzdendir ki bir hamlenin sergilediği hiçbir şatafat ve gözdağı beni tehdit edemez."
+    },
+    {
+      "id": "smalltalk_10102_3",
+      "desc": "Sohbet #3",
+      "dlg": "Azıcık dikkat, beraberinde pek çok malumat getirir. Misal, şu an Heathcliff ile konuşmak için münasip bir vakit olmadığını anlayabilirsin."
+    },
+    {
+      "id": "smalltalk_10102_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Geçmişini öğrenmeye hasret duyarsan bir ricada bulunman kâfi. …Bilmemeyi yeğlersin demek, anlıyorum… Dante, ne tuhaf ve merak uyandırıcı bir numunesin."
+    },
+    {
+      "id": "smalltalk_10102_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Şimdiye dek burada bulacak ilginçlikler hiç tükenmedi. Keşfetme sevinci açlığımı doyuruyor; sen de öyle."
+    },
+    {
+      "id": "neglect_10102_1",
+      "desc": "Boşta",
+      "dlg": "Hmm… Sükût da bir bakıma çok şey anlatabilir."
+    },
+    {
+      "id": "gacksung_10102_1",
+      "desc": "Uptie Etme",
+      "dlg": "Beklediğim gibiydi."
+    },
+    {
+      "id": "formation_10102_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Bilgimi zenginleştirme vaktidir."
+    },
+    {
+      "id": "battleentry_10102_1",
+      "desc": "Bölüm Girişi",
+      "dlg": "Bu kez neyi tetkik edeceğim?"
+    },
+    {
+      "id": "battle_select_10102_1",
+      "desc": "Savaşta İncelenme",
+      "dlg": "Şu tarafı incelemeye ne dersin?"
+    },
+    {
+      "id": "battle_endcommand_10102_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Tetkiklerimi tamamladım."
+    },
+    {
+      "id": "battle_enemy_break_10102_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Şu hedef savunmasız kaldı."
+    },
+    {
+      "id": "battle_break_10102_1",
+      "desc": "Stagger Durumu",
+      "dlg": "Ah…"
+    },
+    {
+      "id": "battle_kill_10102_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Sükûta gömüldü."
+    },
+    {
+      "id": "battle_allydead_10102_1",
+      "desc": "Müttefik Ölümü",
+      "dlg": "Pek de iç açıcı bir vaziyet değil."
+    },
+    {
+      "id": "choice_success_p_10102_1",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Öngörüldüğü gibidir."
+    },
+    {
+      "id": "choice_fail_n_10102_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Bu beklenmedikti…"
+    },
+    {
+      "id": "battle_clear_10102_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Düşmanın hareket tarzını başarıyla tahlil ettim."
+    },
+    {
+      "id": "battle_clear_ex_10102_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Zayıf noktalarından tesirli bir biçimde istifade edildi."
+    },
+    {
+      "id": "battle_defeat_10102_1",
+      "desc": "Yenilgi Ağıtı",
+      "dlg": "Başka usulleri araştırmamız icap eder…"
+    }
+  ]
+}

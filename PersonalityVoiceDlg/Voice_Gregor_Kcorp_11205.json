@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_11205_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Evet, selam, tanıştığımıza memnun oldum... Fazladan bir vidan var mı?"
+    },
+    {
+      "id": "lobby_morning_11205_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Bakalım~ Bu sabah iki iş, öğleden sonra üç... Hımm, sanırım bir kahve molası verebilirim."
+    },
+    {
+      "id": "lobby_noon_11205_1",
+      "desc": "Öğlen Selamı",
+      "dlg": "Patronumu buralarda gördün mü? Az önce acı biberli marullu köri turtası üzerine girdiği iddiayı kaybetti ve hâlâ dönmedi."
+    },
+    {
+      "id": "lobby_night_11205_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Nest'in gece manzarası her zaman büyüleyici. O ışıkların hiçbirinin bana ait olmaması ne yazık."
+    },
+    {
+      "id": "smalltalk_11205_1",
+      "desc": "Sohbet #1",
+      "dlg": "Hey, şu saatinin tıkırtısı beni geriyor, bari sigaramı huzur içinde içmeme izin ver..."
+    },
+    {
+      "id": "smalltalk_11205_2",
+      "desc": "Sohbet #2",
+      "dlg": "Tek istediğim ödemelerin zamanında yapılması. Nakit sıkıntısı çekiyorsan, işe yarar birkaç hurdaya da hayır demem."
+    },
+    {
+      "id": "smalltalk_11205_3",
+      "desc": "Sohbet #3",
+      "dlg": "Bir dakika, neyi var bunun... Ha? Aa... İyiyim. Şu alet bazen tekliyor işte... Hım? Niye o kadar uzakta duruyorsun?"
+    },
+    {
+      "id": "smalltalk_11205_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Eh, evet, bu kolu gerektiğinde değiştiriyorum. Eskiden ateş yakmak için bir tane vardı ama dikkatsizlik edip sakalımı yaktım onunla."
+    },
+    {
+      "id": "smalltalk_11205_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Desene, seninle bayağı iyi anlaşıyoruz, sence de öyle değil mi? Bu iş bittikten sonra bana verecek başka bir işin olursa patronuma söyle, hemen gelirim."
+    },
+    {
+      "id": "neglect_11205_1",
+      "desc": "Boşta",
+      "dlg": "Beni yalnız bırakma ahbap. Kolayca yalnızlık çekebiliyorum."
+    },
+    {
+      "id": "gacksung_11205_1",
+      "desc": "Uptie",
+      "dlg": "Ah, şey... Burada uzun süre kalmayı planlamıyordum... Sorumluluğunu alacak mısın?"
+    },
+    {
+      "id": "formation_11205_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Neresi olduğu umurumda değil. Sen önden git yeter."
+    },
+    {
+      "id": "battleentry_11205_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Pekâlâ. Kolumun pillerini değiştirmiş miydim?"
+    },
+    {
+      "id": "battle_select_11205_1",
+      "desc": "Savaşta İncelenme",
+      "dlg": "Ne oldu, bakıma ihtiyacı olan bir şey mi var?"
+    },
+    {
+      "id": "battle_endcommand_11205_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Devri yükseltme vakti geldi mi?"
+    },
+    {
+      "id": "battle_enemy_break_11205_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Yapılır."
+    },
+    {
+      "id": "battle_break_11205_1",
+      "desc": "Stagger Durumu",
+      "dlg": "Ah... Yavaş ol ahbap."
+    },
+    {
+      "id": "battle_kill_11205_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Dün testere bıçağını bilemem işe yaramış."
+    },
+    {
+      "id": "battle_dead_11205_1",
+      "desc": "Ölüm",
+      "dlg": "Keşke... koluma... kendini imha yükseltmesi taksaydım..."
+    },
+    {
+      "id": "choice_success_p_11205_1",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Eh, böyle şeyler yüzünden böbürlenecek biri değilimdir. Hımm... Hımm~"
+    },
+    {
+      "id": "choice_fail_n_11205_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Hay aksi, kolum bugün niye bu kadar sertleşti... Öhöm... Khım, hımm..."
+    },
+    {
+      "id": "battle_clear_11205_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Üzerime düşeni yapsam iyi olur."
+    },
+    {
+      "id": "battle_clear_ex_11205_1",
+      "desc": "Ek Koşullar Tamamlandı",
+      "dlg": "Ne dedin? Bana ikramiye mi vereceksin? Reddedecek değilim ya."
+    },
+    {
+      "id": "battle_defeat_11205_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Ah, kahretsin... Kolum yağla bir türlü düzgün çalışmıyor... Biraz gıcırdıyordu zaten."
+    }
+  ]
+}

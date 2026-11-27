@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10705_1",
+      "desc": "Identity Edinme",
+      "dlg": "...Çekil git. Beni dürtükleyip durma."
+    },
+    {
+      "id": "lobby_morning_10705_1",
+      "desc": "Sabah Selamlaması",
+      "dlg": "Güneş içeri girmezse saatin kaç olduğunu anlayamıyorum... Hey, sabah mı oldu şimdi?"
+    },
+    {
+      "id": "lobby_noon_10705_1",
+      "desc": "Öğle Selamlaması",
+      "dlg": "Bu kıyafetlerle uyuyakalıp uyandığımda... kendimi burası gibi çöplerle dolu ara sokaklarda buluyorum. Tam bana göre bir yer."
+    },
+    {
+      "id": "lobby_night_10705_1",
+      "desc": "Akşam Selamlaması",
+      "dlg": "Erken uyusan iyi olur. Çok geçe kalırsa... bazen uyuyamayacak kadar soğuyor."
+    },
+    {
+      "id": "smalltalk_10705_1",
+      "desc": "Sohbet #1",
+      "dlg": "Gözümün önünde öyle dikilip durma, başıma bela oluyorsun... Seni bu eski şemsiyeyle bir güzel benzetirim."
+    },
+    {
+      "id": "smalltalk_10705_2",
+      "desc": "Sohbet #2",
+      "dlg": "...İsim mi? Vermedim. Her an yanımdan gidebilir.\\n...Bana öyle bakma."
+    },
+    {
+      "id": "smalltalk_10705_3",
+      "desc": "Sohbet #3",
+      "dlg": "Backstreet'lerde karanlık köşe çok... En çok burada rahat edebiliyorum.\\nNe geçen var ne de dönüp bakan."
+    },
+    {
+      "id": "smalltalk_10705_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Öyle ukalalık taslama. Dünyadaki bütün teknolojileri kendi ellerimle yok edeceğim.\\n...Yoluma çıkarsan, seni oracıkta deşerim."
+    },
+    {
+      "id": "smalltalk_10705_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Şemsiyeler kullanışlıdır...\\nSenden bir şey beklediğim yok. Hadi… dene bakalım. Çöpe atılmış bir şemsiyenin kırık dökük tellerinin içine saplanmasının ne kadar acıttığını göstereceğim sana."
+    },
+    {
+      "id": "neglect_10705_1",
+      "desc": "Boşta",
+      "dlg": "Hıh. Benimle oynamayı bitirdin mi?"
+    },
+    {
+      "id": "gacksung_10705_1",
+      "desc": "Uptie",
+      "dlg": "İstediğin kadar iyiymiş gibi davran dur... Tüm teknoloji özgür kalana dek sana karşı tetikte ve şüpheci olacağım."
+    },
+    {
+      "id": "formation_10705_1",
+      "desc": "Konuşlandırma",
+      "dlg": "...Özgür bir dünya için."
+    },
+    {
+      "id": "battleentry_10705_1",
+      "desc": "Aşama Girişi",
+      "dlg": "Hepsini ezip geçeceğim."
+    },
+    {
+      "id": "battle_select_10705_1",
+      "desc": "Savaşta Görüntülenme",
+      "dlg": "...Ne var?"
+    },
+    {
+      "id": "battle_endcommand_10705_1",
+      "desc": "Saldırı Başlatma",
+      "dlg": "Seni pestile çevireceğim."
+    },
+    {
+      "id": "battle_enemy_break_10705_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Haha, şunların ayağının kayışına bak."
+    },
+    {
+      "id": "battle_break_10705_1",
+      "desc": "Stagger",
+      "dlg": "Kahretsin!"
+    },
+    {
+      "id": "battle_kill_10705_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Tamamen dağılmışsın ha."
+    },
+    {
+      "id": "battle_dead_10705_1",
+      "desc": "Ölüm",
+      "dlg": "Henüz değil... Hâlâ yapacak işlerim var..."
+    },
+    {
+      "id": "choice_success_p_10705_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Eee, basitti, değil mi?"
+    },
+    {
+      "id": "choice_fail_n_10705_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Bunu bilerek yapmadım. Biliyorsun, değil mi?"
+    },
+    {
+      "id": "battle_clear_10705_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Terk edilenler için..."
+    },
+    {
+      "id": "battle_clear_ex_10705_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Haah~ Biraz daha fazla çabaladım."
+    },
+    {
+      "id": "battle_defeat_10705_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Cık... Yine beceremedim. Beni de mi çöpe atacaksın?"
+    }
+  ]
+}

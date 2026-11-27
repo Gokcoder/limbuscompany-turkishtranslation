@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10411_1",
+      "desc": "Identity Edinme",
+      "dlg": "Şu L.C.'yi bitirecek kadar... vaktim var hâlâ."
+    },
+    {
+      "id": "lobby_morning_10411_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Şu harıl harıl koşturan aptallara bak... uyku vakti. ... Bilmiyor muydun? Yabani tavşanlar gececidir."
+    },
+    {
+      "id": "lobby_noon_10411_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Bugün sigara içmek için son şans. Sonra vaktim olmayacak.\\nGölgelere iyice bulanmış o canavarları çağırmak istemiyorsak, gece havasını temiz tutmak en iyisi."
+    },
+    {
+      "id": "lobby_night_10411_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Ay büyüyor. Yeni bir kan banyosuna atlama vakti... heh, ne heyecan verici. Acaba bugün ne harika kan izlerine hayran kalacağım."
+    },
+    {
+      "id": "smalltalk_10411_1",
+      "desc": "Sohbet #1",
+      "dlg": "Ancak kalın kafalı aptallar bizi R Corp.'un Rabbit'leriyle kıyaslar.\\nAynı köklerden gelsek de farklı otlaklarda otladık."
+    },
+    {
+      "id": "smalltalk_10411_2",
+      "desc": "Sohbet #2",
+      "dlg": "... Ne Mao ne de Heishou kim olduğumu temsil edebilir; bana Ryōshū diye hitap edeceksin, lordum."
+    },
+    {
+      "id": "smalltalk_10411_3",
+      "desc": "Sohbet #3",
+      "dlg": "Tavşanlar sanattan hiç anlamayan mankafalar, ama gereksiz ayrıntılara nefes tüketmemeleri hoşuma gidiyor. Hem emirlere uyduğum sürece kimse başımın etini yemiyor."
+    },
+    {
+      "id": "smalltalk_10411_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Bu silahtaki oymalar süs olsun diye konmamış. Birinci sınıf Q Corp. mühürleri bunlar.\\nAma asla kılıcımın eline su dökemez. ... Hiçbir şey dökemez."
+    },
+    {
+      "id": "smalltalk_10411_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Dün aynı sofrayı paylaşan bir canavar, bugün siyasi bir düşman tarafından tasmaya ve ağızlığa vuruluyor; bugün sadakat yemini ettiğim lord, yarın parçalanacak bir ava dönüşüyor. Ama bizim için sıradan bir gün işte."
+    },
+    {
+      "id": "neglect_10411_1",
+      "desc": "Boşta",
+      "dlg": "Eski bir deyiş vardır; siyah kürklü canavarlara güvenme diye. Bunu aklında tut, lordum."
+    },
+    {
+      "id": "gacksung_10411_1",
+      "desc": "Uptie",
+      "dlg": "Bir zamanlar güvendiğin bir canavarın dişleri boynuna derinlemesine gömülürken nasıl hissediyorsun? Yavaşça ve ayrıntısıyla anlat. Acelem yok."
+    },
+    {
+      "id": "formation_10411_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Geç kaldın. Ama isteğin benim için emirdir."
+    },
+    {
+      "id": "battleentry_10411_1",
+      "desc": "Aşama Girişi",
+      "dlg": "Atlama vakti."
+    },
+    {
+      "id": "battle_select_10411_1",
+      "desc": "Savaşta Seçildiğinde",
+      "dlg": "İcabına bakmam gereken başka av var mı?"
+    },
+    {
+      "id": "battle_endcommand_10411_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Heishou Pack'in Mao şubesi, atlamaya hazır."
+    },
+    {
+      "id": "battle_enemy_break_10411_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Hah. Hemen ölme."
+    },
+    {
+      "id": "battle_break_10411_1",
+      "desc": "Stagger Oldu",
+      "dlg": "Tch, bekle..."
+    },
+    {
+      "id": "battle_kill_10411_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Hıh, değersiz. Geber."
+    },
+    {
+      "id": "battle_dead_10411_1",
+      "desc": "Ölüm",
+      "dlg": "Ah... kahretsin. Bu... eğlenceliydi..."
+    },
+    {
+      "id": "choice_success_p_10411_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Sadece vakit öldürüyorum."
+    },
+    {
+      "id": "choice_fail_n_10411_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Heishou Pack'in vaktini <i>bununla</i> mı harcıyorsun?"
+    },
+    {
+      "id": "battle_clear_10411_1",
+      "desc": "Zafer Narası",
+      "dlg": "Ne hayal kırıklığı yaratan bir av. Güzel sayılamayacak kadar çok kan döküldü—çok uzun sürdü... tsk."
+    },
+    {
+      "id": "battle_clear_ex_10411_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Güzel... Şuranın ne kadar da canlandığına bak. Umarım sıradaki av da iyi bir gösteri sunar."
+    },
+    {
+      "id": "battle_defeat_10411_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Avcı av olur... İyi bir paradokstan nefret etmem, ama bu... tatsız."
+    }
+  ]
+}

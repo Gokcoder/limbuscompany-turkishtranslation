@@ -1,0 +1,165 @@
+{
+  "dataList": [
+    {
+      "id": 10901,
+      "name": "Hikaye Zindanı Başlangıç Seçim Olayı",
+      "desc": "Neredeyse boğucu denebilecek kadar bayat bir havayla dolu, karanlık ve rutubetli bir mağaraya çıktık.\n\nİleride, karanlığın içinden ince bir ışık huzmesi süzülüyor, adeta yolumuza rehberlik ediyordu. Işığı takip etmek bizi dört yollu bir yol ayrımına getirdi.\n\nYollardan birinde kesintisiz, güçlü bir rüzgar uğulduyordu. Bir diğeri metalik bir keskinlikle—kan kokusuyla doluydu. Üçüncü yol tamamen sessizdi ve sonuncusu da kılıcın kılıca çarpışmasının sert sesiyle yankılanıyordu.\n\nHangi yolu seçmeliyiz?",
+      "options": [
+        {
+          "message": "Rüzgarın uğuldadığı yol.",
+          "messageDesc": "Bir Poise E.G.O Gift'i kazanmak için seç",
+          "result": [
+            "\"V-vay canına, buradaki rüzgar... bayağı... sertmiş...!\"\n\nDerinlere ilerledikçe rüzgar daha da şiddetlendi; geçidin sonuna yaklaştığımızda Sinner'lar gözlerini neredeyse hiç açık tutamıyor, kollarıyla yüzlerini kapatmak zorunda kalıyorlardı.\n\nDerken, birdenbire... bir sükunet çöktü; rüzgar, az önce yüzümüze hiç çarpmamış gibi diniverdi.\n\nRüzgarın kaldırdığı toz dağıldı ve üst üste yığılmış taşlardan oluşan bir kaidenin üzerine gelişigüzel atılmış kızıl bir halatı ortaya çıkardı."
+          ]
+        },
+        {
+          "message": "Kan kokan yol.",
+          "messageDesc": "Bir Bleed E.G.O Gift'i kazanmak için seç",
+          "result": [
+            "\"Kan kokusu... havanın kendisine sinmiş...\"\n\"Hey, kız! Topla kendini, tamam mı? İhtiyacın varsa şu kan torbalarından bir tane daha almak için çok bekleme.\"\n\"... Bu kadarı azmimi sarsmaya yetmez.\"\n\nAncak geçitte ilerledikçe kan kokusu daha da boğucu bir hal aldı ve yoğunluğundan sendelemeye başladık... Ta ki birdenbire hava taze ve keskin bir berraklığa kavuşana dek.\n\nKendimize gelirken, önümüzde üst üste yığılmış taşlardan bir kaide fark ettim.\n\nÜzerinde ise özenle bakılmış gibi duran düzgün bir evrak çantası yatıyordu."
+          ]
+        },
+        {
+          "message": "Sessiz yol.",
+          "messageDesc": "Anahtar Kelimesiz bir E.G.O Gift kazanmak için seç",
+          "result": [
+            "Geçit sessizdi, ancak bu durum sessizliğe sinen tekinsiz dehşeti daha da artırıyordu.\n\nGergin bir halde olan Sinner'lar, kendi ayak seslerinin derin yankıları dışında mutlak bir sessizlik eşliğinde geçitte ilerlediler... ta ki üst üste yığılmış taşlardan yapılmış gibi görünen bir kaideye ulaşana dek.\n\nKaidenin üzerinde, artık aşina olduğumuz bir şey duruyordu—solumak için yapılmış bir teneke kutu."
+          ]
+        },
+        {
+          "message": "Kılıç çarpışmalarının yankılandığı yol.",
+          "messageDesc": "Bir Slash E.G.O Gift'i kazanmak için seç",
+          "result": [
+            "\"Yukarıda kaç kişi savaşıyor böyle...?\"\n\"Dikkatle ilerlemeliyiz, Yönetici Müdür. Devam eden bir çarpışma olabilir.\"\n\nMetalin metale çarpışmasının tiz gürültüsü karşısında tüm Sinner'lar tedirgin görünüyordu; bunun bir savaş sesi olduğu su götürmezdi.\n\nSavaş sesleri giderek yükselirken endişeli bir sessizlik içinde hazır bekledik... ta ki sesler aniden, tamamen kesilene dek.\n\nÖnümüzde üst üste yığılmış taşlardan bir kaide belirdi, gerçi hiçbirimiz onun ne zamandır orada olduğunu bilmiyorduk.\n\nÜzerinde ise kabzanın ucuna asılan türden kırmızı bir süs duruyordu."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10902,
+      "name": "Bamboo-hatted Kim'in Geçmişi 1",
+      "desc": "\"Şey, affedersiniz...\"\n\nS Corp. sokaklarında ağır ağır etrafa bakınırken, bir genç bir süre kıpırdanıp tereddüt ettikten sonra yanımıza gelip yardım istedi.\n\nGenç, kendi statüsünü yükseltmek amacıyla S Corp.'taki bir tür kamu istihdam politikası olan Kraliyet Sınavı'na girdiğini ve yüksek bir derece elde etmeyi başardığını anlattı.\n\nSorunları da tam burada başlamıştı; bildiği kadarıyla kendisi gibi sınavı üstün başarıyla geçenlerin eve dönüş yol masrafları karşılanır ve yanlarına bir rehber verilirdi. Ancak bir yanlış anlaşılma veya benzeri bir şey olmuş olmalıydı, çünkü sınav alanından çıktığında ona eşlik edecek kimse yoktu.\n\nBu beklenmedik durum karşısında şaşkına dönen genç, refakatçisini aramak için sınav alanından uzaklaşmış, yönünü kaybetmiş ve kendini bu ara sokaklarda bulmuştu.\n\nYol tarifinde kendisine yardımcı olup olamayacağımızı soruyor... Ne yapmalıyız?",
+      "options": [
+        {
+          "message": "\"Üzgünüm, biz de buraya daha önce hiç gelmedik.\"",
+          "messageDesc": "Özel bir etkisi yok",
+          "result": [
+            "\"Ah, siz de mi bu sokaklara yabancısınız?\"\n\nGenç, hayal kırıklığıyla dilini şaklatarak uzaklaştı.\n\n\"... Hımm.\"\n\nGenç gözden kaybolur kaybolmaz, grubun arkasına sıvışmış olan Bamboo-hatted Kim aniden derin bir iç çekti.\n\n\"Söyleyecek bir şeyiniz var mı, Usta?\"\n\"Şey, o... benim. O genç benim.\"\n\n... Bu ani itiraf Sinner'ları kısa bir süreliğine şaşkına çevirdi.\n\n\"O zamanlar ne kadar gülünç göründüğünü bilmeden kendi kibriyle böbürlenen, kendini beğenmiş bir aptaldım.\"\n\"Sınav, S Corp.'a ihanet etmiş belirli bir kişi hakkında bir makale yazmaktı. Her zamanki gibi aptalca bir özgüvenle dolu olan ben, tarihimize bir daha böyle bir leke sürülmesin diye o hain sefili yerin dibine sokan uzun bir yazı yazdım...\"\n\"... ve ancak eve vardığımda onun kim olduğunu anladım. Sınavda acımasızca yerden yere vurduğum o 'hain sefilin' kendi atamdan başkası olmadığını kim bilebilirdi ki?\"\n\n\"O-o halde sınavı geçmenize rağmen bir memuriyet makamına talip olmamanızın sebebi...\"\n\n\"Nasıl cüret edebilirdim ki, Aeng-du? Sence o aptal geçmiş halime rehberlik etmek için neden hiçbir refakatçi gönüllü olmadı?\"\n\"Çünkü S Corp.'taki benden başka herkes ne yaptığımı, kim olduğumu zaten biliyordu—bir sınavı geçmek için kendi atasının adına ihanet eden bir alçak.\"\n\nKim, sanki hafifçe komik bir şaka paylaşıyormuş gibi sakin bir sesle mırıldandı, ardından önümüze geçip yürüdü...\n\n\"Ama kalemimi kırmam için beni utandırmalarına gerek yoktu, zira bunu çoktan kendim yapmıştım.\"\n\n... ve bu sırada titreyen elini hızla diğerinin altına sakladı."
+          ]
+        },
+        {
+          "message": "\"Grubuma yardım edip edemeyeceklerini sorayım.\"",
+          "messageDesc": "Anahtar Kelimesiz bir E.G.O Gift kazanmak için Gluttony ve Pride Avantaj kontrolü yap.",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10903,
+      "name": "Bamboo-hatted Kim'in Geçmişi 2",
+      "desc": "S Corp. sokaklarında yolumuzu bulmaya çalışırken, kılıcına sarılmış, bakışları boşlukta gökyüzüne dalmış genç bir adama rastladık.\n\n\"... Ah.\"\n\nBaktığımızı fark etmiş olmalı—başını bize çevirdi, şöyle bir süzdü, ardından oturduğu yere geri yaslandı.\n\n\"Geçip gidin, ahali. Size zarar vermek gibi bir niyetim yok.\"\n\nSesi tanıdıktı... ama tam olarak çıkaramıyordum.\n\n\"Akıp giden bulutlarda bir vahiy arama, zira orada hiçbir cevap yok.\"\n\nKim, kılıcına sarılan adamın yanından geçmek üzereyken birdenbire ağzından kaçırıverdi.\nAh, o zaman o adam mutlaka...\n\n\"... Beni tanıyor musun?\"\n\"İstenmeyen bir öğüt vermek için seni tanımam mı gerekir? İçimdeki işgüzar, dezavantajlı bir baduk oyununun yanından geçerken kendini tutamıyor işte.\"\n\nAdam kısa bir şaşkınlıkla gözlerini araladı, ardından düşünceli bir sesle söze başladı.\n\n\"Benden daha yüksek <i>dan</i> sahibi bir oyuncu olduğun belli; o halde izninle senden bir tavsiye istememe müsaade et.\"\n\"Geçmişteki hamlelerimden utanıyorum, zira onursuz ve alay edilmeye layıklardı; bu yüzden kiralık bir kılıç olsam daha mı işe yarar hale gelirim diye düşünmeye başlamıştım...\"\n\"Sonra, bozulmaz bir dürüstlüğe sahip, adil bir zat beni buldu ve kılıcı olarak kendisine hizmet etmemi istedi. Yine de benim kirimin onun ellerini de lekelemesinden endişe ediyorum.\"\n\"Ne dersin? Bu fırsatı değerlendirip bu hamleyi yapmalı mıyım? Yoksa...\"",
+      "options": [
+        {
+          "message": "Bamboo-hatted Kim'in cevap vermesine izin ver.",
+          "messageDesc": "Bir Slash E.G.O Gift'i kazanmak için seç",
+          "result": [
+            "\"Geçmişteki hamlelerinden utanıyor olabilirsin, ama ne olmuş yani?\"\n\n\"Oyun sana bir hamleyi geri alma merhameti göstermediğine göre, taşları koymaya devam etmekten başka ne şansın var?\"\n\n\"Ya bu hamleye devam etmek tüm bölgelerimi kaybetmeme yol açarsa?\"\n\n\"O zaman oyunu terk et.\"\n\"Sonuna kadar elinden geleni yapmışsındır ve eğer sonu gerçekten acıysa, elden ne gelir? En azından oyun bitene kadar oynayabilirsin.\"\n\"Zaten akışa uyarak oynuyorsun, değil mi?\"\n\n\".......\"\n\"Henüz yeni tanışmış olsak da, bakışların kemiklerimin derinliklerine işliyor gibi, yabancı.\"\n\"'İşgüzarlığın' için bir teşekkür nişanesi olarak bunu kabul et.\"\n\nKafasında bir ampul yanmış gibiydi; adamın, yani geçmişteki Bamboo-hatted Kim'in gözlerinde bir ışık parladı ve yerinden fırlayıp hızla uzaklaştı, ama öncesinde elimize bir şey tutuşturdu.\n\n\"... Bu kaybedilen oyunun gidişatını değiştirmek için elinden bir şey geleceğinden değil ya.\"\nSanırım Kim'in fısıldadığını duydum."
+          ]
+        },
+        {
+          "message": "Onun yerine bir Sinner'ın cevap vermesine izin ver.",
+          "messageDesc": "Seçilen Identity'yi iyileştirmek için Sloth ve Pride Avantaj kontrolü yap.",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10904,
+      "name": "Bamboo-hatted Kim'in Geçmişi 3",
+      "desc": "Işıksız zindanın karanlığına doğru bakan bir siluet görüyorum.\n\n\"Hah...\"\n\nBamboo-hatted Kim bir iç çekiyor, ama nefesini bile tam veremeden...\n\n\"Kim var orada?!\"\n\nKeskin bir haykırış durgun havayı yarıyor. Buradaki biri bizi fark etmiş olmalı.\n\nNe yapmalıyız?",
+      "options": [
+        {
+          "message": "Mahkuma göz kulak olan zindan gardiyanları olduğumuzu iddia et.",
+          "messageDesc": "Özel bir etkisi yok",
+          "result": [
+            "\"Yalan söylerken bari biraz çaba gösterin, ha?!\"\n\nAçıkçası, şu halimizle zindan gardiyanı gibi davranmak kolayca çürütülebilecek bir yalandı...\n\nÖfkeden kıpkırmızı kesilmiş kadın kılıcını çekip peşimize düşünce tabanları yağladık."
+          ]
+        },
+        {
+          "message": "Silahlarımızı çek ve savaşa hazır dur.",
+          "messageDesc": "Sonraki seçimin sonucuna bağlı olarak bir Slash E.G.O Gift'i kazan",
+          "result": [
+            "\"... Siz zindan gardiyanı değilsiniz.\"\n\nBize seslenen kadın, silahlarımız çekili durmamıza rağmen bir anlığına orada dikilip kayıtsızca bizi tartmaya çalıştı. Ardından, saldırgan denemeyecek bir yürüyüşle bize doğru geldi.\n\nAncak bizimle konuşmak yerine zindanın içinde oturan siluete seslendi.\n\n\"Açıklamak ister misin? Bunlar kim? Ve... ne oldu?\"\n\nHücrenin içindeki silueti konuşturmak için çeşitli sorular sorarak sürdürdüğü bu tek taraflı konuşma bir süre devam etti, ama nafileydi.\n\n\"... Hah. Çoktan ölmüş bir cesetle konuşsam daha iyi.\"\n\nBize dönmeden önce bıkkın bir iç çekti."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1090401,
+      "name": "Bamboo-hatted Kim'in Geçmişi 3",
+      "desc": "\"Siz de onu ziyarete gelmediniz mi? Yoksa onunla aynı amacı paylaşanlardan mısınız?\"",
+      "options": [
+        {
+          "message": "Öyle olmadığınızı söyle.",
+          "messageDesc": "Özel bir etkisi yok",
+          "result": [
+            "\"... Değil misiniz?\"\n\"O halde sizi... Kraliyet Sarayı'nın zindanına sızmış casuslardan başka bir şey olarak görmemem mi gerekir?\"\n\nKadın kendimizi açıklamamıza bir saniye bile fırsat vermeden silahını çekip üzerimize atılınca tabanları yağladık."
+          ]
+        },
+        {
+          "message": "Öyle olduğunuzu söyle ve durumu açıkla.",
+          "messageDesc": "Bir Slash E.G.O Gift'i kazanmak için Lust ve Pride Avantaj kontrolü yap.",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10905,
+      "name": "Bamboo-hatted Kim'in Geçmişi 4",
+      "desc": "Belinde kılıç, omzunda çuval taşıyan biri yakınımızdaki bir saman yığınının içine atladı.\n\nBirkaç dakika sonra, ellerinde meşalelerle küçük bir Ch'unokkun mangası adamın geldiği yönden koşturarak içeri daldı.\n\n\"Krallığın mallarına göz diken bir suçlunun bu yöne kaçtığını gördük. O sefili gördüyseniz konuşun!\"\n\nCh'unokkun'lar sivillerin yanına gidip suçlunun nerede olduğunu sorgulamaya başladılar. Herkes adamın saman yığınına atladığını görmüş olmasına rağmen, hepsi başlarını iki yana sallıyor ve suçluyu ele vermeyi reddediyordu.\n\nOnu bir sebepten ötürü mü saklıyorlar?\n\nÇok geçmeden kalabalığın arasından sıyrılan Ch'unokkun'lar bize de yaklaştı.\n\nNe yapmalıyız?",
+      "options": [
+        {
+          "message": "Bilmediğini söyle, ardından yavaşça saman yığınına doğru dön.",
+          "messageDesc": "Tüm Identity'ler SP kaybeder",
+          "result": [
+            "\"Hımmmmm...\"\n\nCh'unokkun'lar saman yığınının etrafını sarmaya başlarken, içeride saklanan adam aniden dışarı fırlayıp ters yöne doğru koşmaya başladı.\n\n\"İ-işte o!\"\n\nCh'unokkun'lar şaşkın bir sessizlik içinde kısa bir an donakaldı, ardından adamın kaçtığı yöne doğru koşturmaya başladı.\n\n... Sivillerin bize attığı ters bakışlardan bundan hiç hoşlanmadıkları açıkça anlaşılıyordu."
+          ]
+        },
+        {
+          "message": "Onlara yanlış yönü göster.",
+          "messageDesc": "Tüm Identity'lerin HP ve SP'sini iyileştirmek için Pride ve Envy Avantaj kontrolü yap.",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10906,
+      "name": "Blade Lineage",
+      "desc": "Belinden kılıç sarkan bir adam, yaşlı bir kadınla boğuşuyor, kadının taşıdığı torbaları almaya çalışıyordu.\n\nTartışmalarından yaşlı kadının adamın annesi olduğu çok geçmeden anlaşıldı.\n\nYaşlı kadın oğlunu azarlamaya çalışıyor gibi görünse de, adam ona kaba kuvvet uygulayarak karşılık veriyor ve torbalarını bırakmayı reddediyordu.\n\n\"Hiçbir şey yapmayıp izlersek, o adam yaşlı kadını kesinlikle yaralayacak...!\"\n\nMüdahale etmeli miyiz?",
+      "options": [
+        {
+          "message": "Kılıçlı adamı tehdit et ve gitmesini sağla.",
+          "messageDesc": "Tüm Identity'lerin HP'sini iyileştirmek için Wrath ve Pride Avantaj kontrolü yap.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Kılıçlı adama saldır ve annesinin üzerinden çek.",
+          "messageDesc": "Tüm Identity'ler SP kaybeder",
+          "result": [
+            "Annesiyle boğuşmaya dalmış olan adam geldiğimizi görmedi—sırtına bir darbe aldı.\n\n\"Ah, s-siktir...!\"\n\nAdam hemen arkasını dönüp karanlık ara sokaklarda gözden kayboldu.\n\nEn azından içini rahatlatabileceğimizi umarak eşyalarıyla birlikte yaşlı kadının yanına yaklaştık...\n\n\"Demek <i>oğlumu silahla kestiniz?!</i> Neyiniz var sizin be?!\"\n\n... ama kadın öfkeyle sırtlarımıza vurmaya başlayınca bir adım geri çekilmek zorunda kaldık.\n\nOna, adamın kaba kuvvet uygulamasını durdurmanın en iyi yolunun hafif bir et yarası açarak gözünü korkutmak olduğunu açıklamaya çalıştık, ancak yaşlı kadının bizi dinlemeye hiç niyeti yok gibiydi.\n\nYaşlı kadının beddualarına kulak asmamaya çalışarak asıl yolculuğumuza geri döndük..."
+          ]
+        }
+      ]
+    }
+  ]
+}

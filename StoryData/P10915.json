@@ -1,0 +1,600 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "teller": "Seçici Öğrenci",
+      "title": "Ring Fovist Öğrencisi",
+      "content": "Bunun Docent'in eseri olduğundan emin misin? Dur bir dakika—neden hiç kürkü yok? Pençeleri nerede?"
+    },
+    {
+      "id": 1,
+      "teller": "Titiz Öğrenci",
+      "title": "Ring Fovist Öğrencisi",
+      "content": "Docent'in eserinin motifi olarak kurt kullanmayı es geçmesine imkân yok. Belki de yeterince dikkatli incelememişsindir."
+    },
+    {
+      "id": 2,
+      "teller": "Seçici Öğrenci",
+      "title": "Ring Fovist Öğrencisi",
+      "content": "İnceledim. Tam şurada—görüyor musun? Bu tarafta bir imza var. Kesinlikle Bayan Rodion'a ait."
+    },
+    {
+      "id": 3,
+      "content": "Fovizm Ekolü'ne katılan herkes kalbinin bir köşesinde bir ya da iki canavar saklar."
+    },
+    {
+      "id": 4,
+      "content": "Kimisi bir kediye sokulur. Kimisi bir köpeği tasmalar. Hatta bir keçiyi bile—gerçek benliğinin tam merkezine sıkıca bağlar."
+    },
+    {
+      "id": 5,
+      "content": "Eh... Bu onu gerçekten zapt edebilecekleri anlamına gelmez. Ama hey, herkesin ilham aldığı en az bir tane vardır."
+    },
+    {
+      "id": 6,
+      "content": "Ve benim durumumda... O bir kurt."
+    },
+    {
+      "id": 7,
+      "teller": "Titiz Öğrenci",
+      "title": "Ring Fovist Öğrencisi",
+      "content": "Ama bir balina... Bu epey beklenmedik. Sence tarzını değiştirmeye mi karar verdi?"
+    },
+    {
+      "id": 8,
+      "teller": "Seçici Öğrenci",
+      "title": "Ring Fovist Öğrencisi",
+      "content": "Olamaz böyle bir şey... Bu tarz yeniden icatların altından sağ çıkabilen kaç sanatçı tanıyorsun ki?"
+    },
+    {
+      "id": 9,
+      "content": "Elbette, sadık kalacağın canavarı değiştirmek Fovizm Ekolü'nde pek popüler bir tartışma konusu..."
+    },
+    {
+      "id": 10,
+      "content": "Ama bence bu, güzellikten anlamayan aptalların gevelemeyi sevdiği saçmalıklardan ibaret."
+    },
+    {
+      "id": 11,
+      "content": "Azıcık gözü olan herkes bunu çoktan fark ederdi—ben hâlâ kurtla devam ediyorum. Evet, hâlâ orada, kalbimin ve eserimin içinde kıvrılmış yatıyor. Hiçbir yere gittiği yok."
+    },
+    {
+      "id": 12,
+      "teller": "Meslektaş Docent",
+      "title": "Ring Fovist Docent'i",
+      "content": "Duyuyor musun onları?"
+    },
+    {
+      "id": 13,
+      "model": "로쟈",
+      "title": "Ring Fovist Docent'i",
+      "content": "Alo? Ziyaret saatlerinde sesinizi alçaltın demedim mi ben size? Buralarda yerin kulağı vardır. Şu sağda solda laf taşıyan küçük kuşun kulağına gitmesin, ne demek istediğimi anlıyorsunuzdur."
+    },
+    {
+      "id": 14,
+      "teller": "Meslektaş Docent",
+      "title": "Ring Fovist Docent'i",
+      "content": "Eh, Öğrencilerin <i>haklı</i> olduğu bir nokta var."
+    },
+    {
+      "id": 15,
+      "teller": "Meslektaş Docent",
+      "title": "Ring Fovist Docent'i",
+      "content": "Trendlerin peşinden koşmak, bir hevesle kimlik değiştirmek... açıkçası çirkin bir görüntü."
+    },
+    {
+      "id": 16,
+      "model": "로쟈",
+      "title": "Ring Fovist Docent'i",
+      "content": "Biliyorum, biliyorum. İlhamına pek sadık kalmıyormuşsun gibi görünüyor. Millet yüzeysel bir tırmıkla yetinip işi bitiriyor. Hiç bana göre değil~"
+    },
+    {
+      "id": 17,
+      "model": "로쟈",
+      "title": "Ring Fovist Docent'i",
+      "content": "Evet, bunu başarıp hakkını verebilen pek kimse yok, değil mi? Maestro dışında tabii."
+    },
+    {
+      "id": 18,
+      "teller": "Meslektaş Docent",
+      "title": "Ring Fovist Docent'i",
+      "content": "Eh, Maestro... her canavara karşı olağanüstü bir anlayışa ve sevgiye sahip istisnai bir isim."
+    },
+    {
+      "id": 19,
+      "teller": "Meslektaş Docent",
+      "title": "Ring Fovist Docent'i",
+      "content": "Her gezisinden yeni bir saplantıyla dönüyor, ama yine de bu, eserlerinin derinliğini daha da artırıyor gibi görünüyor."
+    },
+    {
+      "id": 20,
+      "model": "로쟈",
+      "title": "Ring Fovist Docent'i",
+      "content": "Doğru. Görünüşe göre bu sefer de Outskirts'e yaptığı küçük bir geziden dönmüş."
+    },
+    {
+      "id": 21,
+      "teller": "Meslektaş Docent",
+      "title": "Ring Fovist Docent'i",
+      "content": "Her hâlükârda, Öğrencilerin endişelerini gidermek yerinde olacaktır. Aksi takdirde yanlış bir izlenimle ayrılabilirler."
+    },
+    {
+      "id": 22,
+      "teller": "Meslektaş Docent",
+      "title": "Ring Fovist Docent'i",
+      "content": "Onlara o eserin yorumlaması konusunda rehberlik edecek misin?"
+    },
+    {
+      "id": 23,
+      "model": "로쟈",
+      "title": "Ring Fovist Docent'i",
+      "content": "Hmm... Açıkçası hâlâ kararsızım. Çizgileri benim çizmeme gerek kalmadan birilerinin noktaları kendi başına birleştirmesini umuyordum, bilirsin ya?"
+    },
+    {
+      "id": 24,
+      "content": "Hep önemli olanın yalnızca gözlerinin görebildiği şeyler olduğunu söylerler—ama her şey bu kadar göze sokulmak zorundaysa, bunun ne eğlencesi kalır ki?"
+    },
+    {
+      "id": 25,
+      "content": "Sanırım tek bir yorumlama katmanı bile Öğrencilerin sanatsal algısı için fazlasıyla ince kalıyor."
+    },
+    {
+      "id": 26,
+      "content": "Balina derisine geçirilmiş dişler, onu gergin tutmak için gerilmiş kirişler, hepsi avdaki bir sürü gibi hep birlikte çekiyor..."
+    },
+    {
+      "id": 27,
+      "content": "Kurtlardan alınan o vahşi malzeme, asıl gizli eseri oluşturuyor."
+    },
+    {
+      "id": 28,
+      "teller": "Meslektaş Docent",
+      "title": "Ring Fovist Docent'i",
+      "content": "Dikişlere biraz daha yakından baksalar, yaratıcısının niyeti karşısında akılları başlarından giderdi..."
+    },
+    {
+      "id": 29,
+      "teller": "Meslektaş Docent",
+      "title": "Ring Fovist Docent'i",
+      "content": "Açıkça anlatmanın eğitim materyalini israf etmek gibi hissettirdiğini biliyorum ama belki onlara biraz yol gösterebilirsin? Biraz ilham vermek için düzgün bir ders?"
+    },
+    {
+      "id": 30,
+      "teller": "Meslektaş Docent",
+      "title": "Ring Fovist Docent'i",
+      "content": "Öğrencilerin son zamanlardaki notları... diyelim ki daha iyi günler görmüştü. Muhtemelen eserlerin daha yeni örneklerine maruz kalmamışlardır."
+    },
+    {
+      "id": 31,
+      "model": "로쟈",
+      "title": "Ring Fovist Docent'i",
+      "content": "Pek umut vadeden bir grup değil, ha."
+    },
+    {
+      "id": 32,
+      "teller": "Meslektaş Docent",
+      "title": "Ring Fovist Docent'i",
+      "content": "Şey, şuradaki var, bir de belki şu diğeri..."
+    },
+    {
+      "id": 33,
+      "model": "로쟈",
+      "title": "Ring Fovist Docent'i",
+      "content": "Şu mu? Iyy, yok. Onun eserine bakmak, daha tırmalamayı öğrenmeden pençeleri sökülmüş bir şeye bakmak gibi."
+    },
+    {
+      "id": 34,
+      "model": "로쟈",
+      "title": "Ring Fovist Docent'i",
+      "content": "Yaratıcılık yok, şaşırtmaca yok... sadece düz çizgiler ve tekdüzelik."
+    },
+    {
+      "id": 35,
+      "teller": "Meslektaş Docent",
+      "title": "Ring Fovist Docent'i",
+      "content": "Yine de teoriye hâkimiyeti kusursuz. Ah, ama senin gözünde neden öne çıkmadığını anlıyorum, Rodya. Öğrencilik günlerinden beri eserlerine vahşeti hapsetmekte hep olağanüstüydün."
+    },
+    {
+      "id": 36,
+      "teller": "Meslektaş Docent",
+      "title": "Ring Fovist Docent'i",
+      "content": "Eski eserin—\"Açlık, Susuzluk\"—hâlâ sergileniyor, biliyorsun. Kendi kaidesine layık görülen az sayıdaki Öğrenci eserinden biri."
+    },
+    {
+      "id": 37,
+      "model": "로쟈",
+      "title": "Ring Fovist Docent'i",
+      "content": "Ay! Şaka yapıyor olmalısın. O şey hâlâ orada mı?"
+    },
+    {
+      "id": 38,
+      "content": "\"Açlık, Susuzluk.\""
+    },
+    {
+      "id": 39,
+      "content": "Kurt gibi açken, kemiklerime kadar donduğum günlerde elime ne geçerse—çürümüş et ve deri parçalarını—gelişigüzel bir araya getirip yaptığım derme çatma bir döküntü. \"Sanat\" peşinde koşmak değildi derdim... sadece Ring'in gözüne girecek bir şeye ihtiyacım vardı. Dikkat çekersem aç karnına uyumak zorunda kalmam diye düşünmüştüm."
+    },
+    {
+      "id": 40,
+      "content": "O zamanlar temel kurallardan zerre kadar anlamazdım. Yine de insanlar gözlerini ondan alamamıştı."
+    },
+    {
+      "id": 41,
+      "content": "Neydi o eleştiri? Görünüşe göre \"bir canavarın açlığını ve bundan doğan gaddarlığı tüm çıplaklığıyla gözler önüne seriyormuş.\" Hı-hı."
+    },
+    {
+      "id": 42,
+      "teller": "Meslektaş Docent",
+      "title": "Ring Fovist Docent'i",
+      "content": "Hm, daha çok gururun okşanır sanmıştım."
+    },
+    {
+      "id": 43,
+      "model": "로쟈",
+      "title": "Ring Fovist Docent'i",
+      "content": "Ahaha... Aslında pek bayıldığım söylenemez."
+    },
+    {
+      "id": 44,
+      "model": "로쟈",
+      "title": "Ring Fovist Docent'i",
+      "content": "Bana ait, evet, ama çok... pespaye."
+    },
+    {
+      "id": 45,
+      "model": "로쟈",
+      "title": "Ring Fovist Docent'i",
+      "content": "İnsanların neden böyle tepki verdiğini anlamadığımdan değil. Yani, uğraşsam da aynısını bir daha yapamam. Milyon yıl geçse yapamam."
+    },
+    {
+      "id": 46,
+      "teller": "Meslektaş Docent",
+      "title": "Ring Fovist Docent'i",
+      "content": "Anlaşılır bir durum. O zaman konuyu burada kapatalım, ne dersin?"
+    },
+    {
+      "id": 47,
+      "content": "Artık cebimde biraz param var, gözüme kestirdiğim her malzemeye iki kere düşünmeden para saçabiliyorum. Sağlam eserler ortaya koyabiliyor, hatta avlara bile çıkabiliyorum..."
+    },
+    {
+      "id": 48,
+      "content": "Ama o eseri yarattığım zamanlarda böyle bir hayat ihtimal dahilinde bile değildi."
+    },
+    {
+      "id": 49,
+      "content": "Evet, şimdi anlıyorum... o eserimden bahsederken \"vahşet\" derken neyi kastettiklerini."
+    },
+    {
+      "id": 50,
+      "content": "... Yine de sırf o tür bir \"vahşeti\" yakalamak için o günlere <i>asla</i> geri dönmek istemem."
+    },
+    {
+      "id": 51,
+      "model": "로쟈",
+      "title": "Ring Fovist Docent'i",
+      "content": "Pekâlâ. Sanırım bir ders oturumu ayarlayacağım. Yarın."
+    },
+    {
+      "id": 52,
+      "teller": "Meslektaş Docent",
+      "title": "Ring Fovist Docent'i",
+      "content": "Bugün meşgul müsün?"
+    },
+    {
+      "id": 53,
+      "model": "로쟈",
+      "title": "Ring Fovist Docent'i",
+      "content": "Hı-hım. Örümcekler Evi'nde birkaç işim var."
+    },
+    {
+      "id": 54,
+      "teller": "Meslektaş Docent",
+      "title": "Ring Fovist Docent'i",
+      "content": "Demek çöküşüne dair söylentiler doğruymuş."
+    },
+    {
+      "id": 55,
+      "teller": "Meslektaş Docent",
+      "title": "Ring Fovist Docent'i",
+      "content": "Ama orada toplamaya değer bir şey var mı ki? En son giden kişi her şeyin aşağı yukarı aynı kaldığını söylemişti. Ortalığı dolduran Korporist eserlerden ibaretmiş."
+    },
+    {
+      "id": 56,
+      "model": "로쟈",
+      "title": "Ring Fovist Docent'i",
+      "content": "Maestro beni toplanması gereken bir şeyler için gönderiyorsa orada bekleyen <i>bir şey</i> olmalı, değil mi?"
+    },
+    {
+      "id": 57,
+      "model": "로쟈",
+      "title": "Ring Fovist Docent'i",
+      "content": "Kim bilir... Belki de sonunda bir araya gelmiştir—Örümcekler Evi'nin çağlardır ördüğü o kadim dilek."
+    },
+    {
+      "id": 59,
+      "content": "Evet, büyük konuştum ama tahmin ettiğim gibi. Görmeyi beklemediğim hiçbir şey yok."
+    },
+    {
+      "id": 60,
+      "content": "Eskiden işe yaradı diye aynı başarının ekmeğini sonsuza dek yiyemezsin. Bayatlamaya başladığında ondan vazgeçmeye hazır olmalısın. Bu günlerde insanlar çabuk sıkılıyor—eserin \"çığır açıcı\" etiketiyle damgalanmıyorsa, izleyiciler yanından geçip gider."
+    },
+    {
+      "id": 61,
+      "content": "Yani şu hâle baksana... Galeri ziyaretçiden o kadar yoksun kalmış olmalı ki birkaç başıboş tip içeri girip tam ortalık yerde kendilerine rahat bir yuva kurmuş."
+    },
+    {
+      "id": 62,
+      "model": "로쟈",
+      "title": "Ring Fovist Docent'i",
+      "content": "Seni baştan aşağı görebiliyoruuuum! O sütunun arkasında saklambaç oynamanın anlamı yok. Hadi, işler garipleşmeden çık dışarı."
+    },
+    {
+      "id": 64,
+      "teller": "???",
+      "title": "Wayfarer 5. Kapı Kırma Ekibi",
+      "content": "......."
+    },
+    {
+      "id": 65,
+      "model": "로쟈",
+      "title": "Ring Fovist Docent'i",
+      "content": "Kulağıma gelip duruyordu—Koridorlarda rehbersiz, neyin ne olduğunu bilmeden başıboş dolaşan davetsiz misafirlerin sayısı gittikçe artıyormuş."
+    },
+    {
+      "id": 66,
+      "model": "로쟈",
+      "title": "Ring Fovist Docent'i",
+      "content": "Ee, aramızdaki durum ne? Daha önce tanışmış mıydık, yoksa bu ilk karşılaşmamız mı?"
+    },
+    {
+      "id": 67,
+      "model": "로쟈",
+      "title": "Ring Fovist Docent'i",
+      "content": "Taktığınız o zevksiz maskelerle anlamak pek zor."
+    },
+    {
+      "id": 68,
+      "model": "로쟈",
+      "title": "Ring Fovist Docent'i",
+      "content": "Kıyafetleriniz en son gördüklerimden biraz farklı. Ama şu logo... Evet, aynı tayfa."
+    },
+    {
+      "id": 69,
+      "content": "Buraya saymaya bile başlayamayacağın kadar çok eser tıkıştırılmış ama yine de tüm mekân bomboş hissettiriyor."
+    },
+    {
+      "id": 70,
+      "content": "Söylentilere göre o Korporist Maestro on yıllardır gerçek bir kıvılcım yakalayamamış. Keskinliğini kaybetmiş ve sönüp giden bir mum gibi solmuş."
+    },
+    {
+      "id": 71,
+      "content": "Ve burada yürürken bu gerçekten belli oluyor. Baktığım her yer aynı şeylerle dolu. Aynı desenler, aynı fikirler, daha önce bir yerde gördüğüme yemin edebileceğim şeyler. Korporizm Ekolü'nün çoktan miadını doldurduğunu söylemelerine şaşmamalı."
+    },
+    {
+      "id": 72,
+      "model": "로쟈",
+      "title": "Ring Fovist Docent'i",
+      "content": "Normalde Koridor'a izinsiz girenler soru sual sorulmadan görüldükleri yerde paramparça edilir."
+    },
+    {
+      "id": 73,
+      "model": "로쟈",
+      "title": "Ring Fovist Docent'i",
+      "content": "Ama hey... Belki de Örümcekler Evi galerisinin göreceği son izleyici sizsinizdir. Size ufak bir tur bile attırmamak yazık olur, değil mi?"
+    },
+    {
+      "id": 74,
+      "content": "Böyle bir çöplük bile yok olmadan önce son bir alkışı hak ediyor."
+    },
+    {
+      "id": 75,
+      "content": "Üzerine konuşulacak bolca detay ve niyet var burada. Küratörlük yapmak da pek zor değil zaten."
+    },
+    {
+      "id": 76,
+      "teller": "???",
+      "title": "Wayfarer 5. Kapı Kırma Ekibi Lideri",
+      "content": "Burası 5. Kapı Kırma Ekibi. Ring ile temas kurduk."
+    },
+    {
+      "id": 77,
+      "teller": "???",
+      "title": "Wayfarer 5. Kapı Kırma Ekibi Lideri",
+      "content": "Uygun kaçış rotalarının teyidini talep ediyoruz."
+    },
+    {
+      "id": 78,
+      "model": "로쟈",
+      "title": "Ring Fovist Docent'i",
+      "content": "Mm~ şuna bakın. Atardamarların ve toplardamarların nasıl birbirine dikildiğini görüyor musunuz? Her \"iplik\" tek tek dokunmuş—kan damarlarından oluşan bir düet."
+    },
+    {
+      "id": 79,
+      "model": "로쟈",
+      "title": "Ring Fovist Docent'i",
+      "content": "Sanatçı kanı neredeyse tamamen boşaltmak için epey zahmete girmiş. Yani renk yerine her şey damarlardaki esneklik ve gerginlik üzerine kurulu. İşte bu, hassas doğaçlamaya güvenmiyorsanız denemeyeceğiniz türden bir sanat. Yalan söylemeyeceğim... Benim tamamen çuvalladığım tekniklerden biridir bu."
+    },
+    {
+      "id": 80,
+      "model": "로쟈",
+      "title": "Ring Fovist Docent'i",
+      "content": "Bunu bir Öğrenci getirseydi, \"Tatlım, sende ciddi bir yetenek var!\" der, bizzat akıl hocalığı yapardım..."
+    },
+    {
+      "id": 81,
+      "model": "로쟈",
+      "title": "Ring Fovist Docent'i",
+      "content": "Ama bir Maestro'dan...? Biraz sönük kalıyor, sizce de öyle değil mi?"
+    },
+    {
+      "id": 82,
+      "teller": "???",
+      "title": "Wayfarer 5. Kapı Kırma Ekibi Lideri",
+      "content": "Düşman, Koridor içindeki insan temelli eserler hakkında yorum yapmaya başladı."
+    },
+    {
+      "id": 83,
+      "teller": "???",
+      "title": "Wayfarer 5. Kapı Kırma Ekibi",
+      "content": "Muhtemelen... Ring'in bir Docent'i o zaman. Nasıl ilerlemeliyiz?"
+    },
+    {
+      "id": 84,
+      "model": "로쟈",
+      "title": "Ring Fovist Docent'i",
+      "content": "Ah, şuradaki de son nefesi koruyor. Şu kısmı görüyor musunuz? Şuraya basın... O çığlığı duyuyor musunuz?"
+    },
+    {
+      "id": 85,
+      "model": "로쟈",
+      "title": "Ring Fovist Docent'i",
+      "content": "Çığlığın sesine vurgu yapan bu düzeneğin tamamı... Şey, nasıl desem? Biraz demode hissettiriyor."
+    },
+    {
+      "id": 86,
+      "model": "로쟈",
+      "title": "Ring Fovist Docent'i",
+      "content": "Bu tür çalışmalar için bugünün modası daha rafine bir tarz. Çığlığı bir melodiye yumuşatan küçük bir dokunuş ya da çığlıklar yerine size hayatta kalmaya dair o son umut kırıntısını hissettiren bir şey eklemek. Gösterilen tüm o özene rağmen, bu çoook eski moda~"
+    },
+    {
+      "id": 87,
+      "model": "로쟈",
+      "title": "Ring Fovist Docent'i",
+      "content": "Yine de... hayatları boyunca sanat nedir bilmemiş insanlar için bunun biraz ağır geleceğini düşünürdünüz..."
+    },
+    {
+      "id": 88,
+      "model": "로쟈",
+      "title": "Ring Fovist Docent'i",
+      "content": "Ama hey, hepiniz şaşırtıcı derecede iyi dayanıyorsunuz. Açıkçası biraz şüpheli."
+    },
+    {
+      "id": 89,
+      "model": "로쟈",
+      "title": "Ring Fovist Docent'i",
+      "content": "Muhtemelen bu Koridorlarda cirit atıp durdunuz, Ring'in birkaç sergisini gördünüz... Ya da Koridorlar arasında var olan Afflatus'la karşılaştınız. İkisi birden de olabilir."
+    },
+    {
+      "id": 90,
+      "teller": "???",
+      "title": "Wayfarer 5. Kapı Kırma Ekibi Lideri",
+      "content": "Düşmanın hem yorumlarını hem de fiziksel özelliklerini kaydetmeye devam edin."
+    },
+    {
+      "id": 91,
+      "teller": "???",
+      "title": "Wayfarer 5. Kapı Kırma Ekibi Lideri",
+      "content": "Hedefin kimliğine dair mantıklı çıkarım, onun Ring'in Docent'i olduğuna işaret ediyor..."
+    },
+    {
+      "id": 92,
+      "teller": "???",
+      "title": "Wayfarer 5. Kapı Kırma Ekibi Lideri",
+      "content": "Ancak hedef, bilinmeyen bir fenomenin tezahürü ya da insan formunu taklit eden bir Lost da olabilir."
+    },
+    {
+      "id": 93,
+      "teller": "???",
+      "title": "Wayfarer 5. Kapı Kırma Ekibi",
+      "content": "Bu durumda..."
+    },
+    {
+      "id": 94,
+      "model": "로쟈",
+      "title": "Ring Fovist Docent'i",
+      "content": "Pekâlâ, sıradaki esere geçiyoruz... Pardon, siz beni dinliyor musunuz bari?"
+    },
+    {
+      "id": 95,
+      "model": "로쟈",
+      "title": "Ring Fovist Docent'i",
+      "content": "Yani, not tuttuğunuz için aferin ama... Sanat, notlardan ezberleyeceğiniz bir şey değildir. Onu gerçekten <i>hissetmeniz</i> gerekir. Tüm bedeninizle içinize çekmelisiniz."
+    },
+    {
+      "id": 96,
+      "teller": "???",
+      "title": "Wayfarer 5. Kapı Kırma Ekibi Lideri",
+      "content": "... Hedef yorum yapmayı kesti."
+    },
+    {
+      "id": 97,
+      "teller": "???",
+      "title": "Wayfarer 5. Kapı Kırma Ekibi",
+      "content": "Cihaz kuruldu. Geri çekilelim mi, efendim?"
+    },
+    {
+      "id": 98,
+      "teller": "???",
+      "title": "Wayfarer 5. Kapı Kırma Ekibi Lideri",
+      "content": "Öyle yapalım. Şimdilik geri çekilin."
+    },
+    {
+      "id": 99,
+      "content": "... Görüyor musun? İşte bu yüzden izleyiciler söz konusu olduğunda kalite önemlidir."
+    },
+    {
+      "id": 100,
+      "content": "Burada anlatım yapıyorum, vakit ayırıp onlara bütün bunları gezdiriyorum, onlar ise dinliyormuş gibi bile yapmıyorlar. Sadece garip cihazlara basıp duruyorlar."
+    },
+    {
+      "id": 101,
+      "content": "Şimdi de izlenimlerine dair düzgün bir yorum bile bırakmadan kaçıp gidiyorlar!"
+    },
+    {
+      "id": 102,
+      "model": "로쟈",
+      "title": "Ring Fovist Docent'i",
+      "content": "Haha... Eh. Elden bir şey gelmez sanırım. Siz bilirsiniz."
+    },
+    {
+      "id": 103,
+      "content": "... Ve böylece, örülmüş kan damarları ve tendonlardan oluşan o parlak kırmızı ipi kavrayıp tek seferde sıkıca çekiyorum."
+    },
+    {
+      "id": 104,
+      "content": "Pençeler yerine oturuyor, keskin ve küçük bir ritimle şakırdıyor."
+    },
+    {
+      "id": 105,
+      "content": "Ve o gergin ipler boyunca, canavarların kemikleri düzenli ve şık bir şekilde sıralanıyor. Her şey yerli yerine oturduğunda ortaya eşsiz bir yapısal güzellik çıkıyor."
+    },
+    {
+      "id": 106,
+      "teller": "???",
+      "title": "Wayfarer 5. Kapı Kırma Ekibi Lideri",
+      "content": "...! Tüm birimler, dağılın ve belirlenen rotalar üzerinden yer değiştirin! Çatışmadan kaçının ve bitişik Koridorlara geçin!"
+    },
+    {
+      "id": 107,
+      "teller": "???",
+      "title": "Wayfarer 5. Kapı Kırma Ekibi",
+      "content": "Aaaah!"
+    },
+    {
+      "id": 108,
+      "teller": "???",
+      "title": "Wayfarer 5. Kapı Kırma Ekibi Lideri",
+      "content": "H-hayır, çok hız—Hrk!"
+    },
+    {
+      "id": 109,
+      "content": "Ezilip parçalanan, yırtılıp lime lime edilen... Davetsiz misafirler kar beyazı duvarlara püskürtülüp sıçrıyor, arkalarında kaba kırmızı çizgi izleri bırakıyorlar."
+    },
+    {
+      "id": 110,
+      "content": "Bu, hak etmeyenler için fazlasıyla yoğun ve ezici bir sanat biçimi..."
+    },
+    {
+      "id": 111,
+      "model": "로쟈",
+      "title": "Ring Fovist Docent'i",
+      "content": "Ama bu manzarayı bir kez içinize çektikten sonra, kaçışı yok."
+    },
+    {
+      "id": 112,
+      "model": "로쟈",
+      "title": "Ring Fovist Docent'i",
+      "content": "Bırakın da ömür boyu duyularınızda bir yara izi bıraksın."
+    }
+  ]
+}

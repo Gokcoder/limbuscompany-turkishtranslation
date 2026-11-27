@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10415_1",
+      "desc": "Identity Edinme",
+      "dlg": "Sizi cehenneme sürükleyeceğim. Bakıcı Babaları yakıp biçmek için gereken buysa... O hâlde evet; unutmayı yeğlediğiniz, bir daha asla gün yüzüne çıkmasını istemediğiniz her çirkin sırrı içine atacağınız dipsiz bir kuyu olmaya seve seve razıyım.\nÖyleyse gelin. Oranın derinliklerinde... her yoldan gelen tüm benliklerim, hepinizi doğramak için kılıçlarını çekmiş bekliyor."
+    },
+    {
+      "id": "lobby_morning_10415_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Burada doğup sizin ellerinizde mi büyüdüm, yoksa kendi kendine doğup yine kendi kendini besleyen bir dolanıklığın ürünü müyüm yalnızca?\nBenim için ikisi arasında hiçbir fark yok. Benim dünyamda şafakla akşam kızıllığı aynı kalp atışında yankılanır... Güneş ışığının ve zamanın dalgaları bile bana dokunmadan süzülüp gider."
+    },
+    {
+      "id": "lobby_noon_10415_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Hem böylesine uçsuz bucaksız hem de bu kadar dar olan bu ev, bir hayatı sürdürmek için gereken her şeyi sunuyor. Her öğün karnımı doyuracak besleyici yemekler, kestirmenin tadını çıkaracak kadar yumuşak yastıklar ve yataklar, hatta vakit geçirmeye uygun eğlenceler bile.\nAma hepsi bu kadar. Bundan ibaret. Ardında kalbimi bırakmaya değecek... tek bir şey bile yok."
+    },
+    {
+      "id": "lobby_night_10415_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Bu iğrenç, mide bulandırıcı anlarda, bir daha asla hatırlamak istemediğim manzaraların önüne tekrar tekrar sürükleniyorum. Gözlerimi yumup uyku için yalvardığımda bu işkenceden esirgenmiş olsaydım nasıl olurdu acaba?\nKeşke öyle olsaydı... o zaman belki de gecenin çöküşünün kaçınılmaz vaadinden böylesine nefret etmezdim."
+    },
+    {
+      "id": "smalltalk_10415_1",
+      "desc": "Sohbet #1",
+      "dlg": "Bir keresinde gitmeyi düşündüm. Sonsuz Koridorlarda amaçsızca dolaşmaya mahkûm olsam bile kendimi Örümcekler Evi'nden koparıp atmak istedim. Ama nihayetinde dünyadaki tüm özgürlük bile bana arzuladığım mutluluğu ve kurtuluşu veremez.\nBakıcı Babalar hâlâ sapasağlam hayattayken Ev'den kaçmış olmamın hiçbir anlamı yok."
+    },
+    {
+      "id": "smalltalk_10415_2",
+      "desc": "Sohbet #2",
+      "dlg": "Tüm dehşetiyle birbirine dolanan anların arasında sıkışıp kalmış hâlde o kapıyı sayamayacağım kadar çok yumrukladım... ta ki korkunç bir gerçek kafama dank edene kadar: Zaman Kasası'nı açabilen tek kişi ben olsam da, Örümcekler Evi'ndeki herhangi bir Bakıcı Baba'nın onu kilitli tutmasını engelleyen hiçbir şey yoktu.\nZamanın akışını sezen içgüdüm ve bakış açım bile bana bir nefes aldırmadı. Sonunda... iplikleri çözme umudundan yoksun bir şekilde çaresizce dolanıp kaldım."
+    },
+    {
+      "id": "smalltalk_10415_3",
+      "desc": "Sohbet #3",
+      "dlg": "Ben... hâlâ bekliyorum, şu an bile. Kimsenin kaçamadığı bu yerde—daima askıda kalmış, gökyüzüne dokunmaktan ebediyen menedilmiş bu yerde... Bakıcı Babaları kesip kavurarak tamamen koparıp atacağım günü bekliyorum. O anı nasıl da özlemle bekliyorum."
+    },
+    {
+      "id": "smalltalk_10415_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Ağlamayı her zaman hak eden tek kişi bendim. Bakıcı Babaların benden ne istediğini ilk öğrendiğim andan itibaren ağlamak istemediğim tek bir gün bile geçmedi.\nİşte bu yüzden... hiçbirinizin tek bir damla gözyaşı dökmesine izin yok! Ne kederden, ne sevinçten, ne de başka bir sebepten! Ağlamaya... hakkınız yok."
+    },
+    {
+      "id": "smalltalk_10415_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Geriye yalnızca duygu kalır da anının kendisi artık var olmazsa... Bu nefreti nihayet bir kenara bırakabilir miyim? Hayır, bu imkânsız. Dünyama dolanan her bir iplik öldürme niyetiyle titrerken asla.\nBu yüzden burada hiçbir şeyin kalmasına izin verilmemeli. Ne anı, ne zaman, ne de onları taşıyacak bir kalp. Beni ben yapan sizlerin ve benim kavuşacağımız son <i>işte bu</i> olacak."
+    },
+    {
+      "id": "neglect_10415_1",
+      "desc": "Bekleme",
+      "dlg": "La... lala... lala... lala..."
+    },
+    {
+      "id": "gacksung_10415_1",
+      "desc": "Uptie Etme",
+      "dlg": "Her dünyadaki her birinizi biçeceğim... Gerçeklikten son izinize kadar kazıyacağım sizi...\nVe sonra, koparılan her şeyi tek başıma ben taşıyacağım... Bu yalnızca Arayashiki hâline bir dönüşten ibaret."
+    },
+    {
+      "id": "formation_10415_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Buradan kurtulamam. Örümceğin ipliğini koparmadan asla..."
+    },
+    {
+      "id": "battleentry_10415_1",
+      "desc": "Aşamaya Giriş",
+      "dlg": "Her birini biçeceğim. Bakıcı Babaları, Örümcekler Evi'ni, olmuş olan ve olacak her şeyi."
+    },
+    {
+      "id": "battle_select_10415_1",
+      "desc": "Savaşta Görüntülenme",
+      "dlg": "... Bu tik tak da sonunda kopup parçalanacak."
+    },
+    {
+      "id": "battle_endcommand_10415_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Resmedildiği gibi."
+    },
+    {
+      "id": "battle_enemy_break_10415_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Kestikçe..."
+    },
+    {
+      "id": "battle_break_10415_1",
+      "desc": "Stagger Olma",
+      "dlg": "Şimdi değil... Henüz geri dönmek istemiyorum..."
+    },
+    {
+      "id": "battle_kill_10415_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "... Kin de körelir mi?"
+    },
+    {
+      "id": "battle_dead_10415_1",
+      "desc": "Ölüm",
+      "dlg": "Ölümde bile... Hâlâ kopmuyor..."
+    },
+    {
+      "id": "choice_success_p_10415_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Bugüne kadar yaptığım ödevlerin yanında bu pek de zor sayılmaz."
+    },
+    {
+      "id": "choice_fail_n_10415_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "*püf* \"SMH\" miydi neydi."
+    },
+    {
+      "id": "battle_clear_10415_1",
+      "desc": "Zafer Haykırışı",
+      "dlg": "Siz Bakıcı Babaların da benim duyduğum kin kadar umutsuzluğa kapılması adil değil mi? Her şeyi unutalım. Her şeyi silelim. Ben kendimi unutup sileceğim, siz de unutulacaksınız—geriye tek bir iziniz bile kalmayana dek dünyadan sökülüp atılacaksınız."
+    },
+    {
+      "id": "battle_clear_ex_10415_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "……."
+    },
+    {
+      "id": "battle_defeat_10415_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Henüz... bitmedi... Yakında... çok yakında, en derin arzularınızda dilediğiniz gibi o dipsiz kuyu olacağım—her şeyin ve herkesin unutulmuşluk perdesinin ardında öğütülebileceği o uçurum. Ve olduğumda, içime atılacak ilk kişiler siz olacaksınız, Örümcekler Evi'ndeki hepiniz...\nEvet, siz, kendi evlerinin dışlanmışları... Kendi aileleriniz bile sizi unutmaktan başka bir şey istemiyor... Haha... Hahaha..."
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "dataList": [
+    {
+      "id": 97109002,
+      "title": "Cezalandırıcı Kuş",
+      "prevDesc": "",
+      "eventDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "{0} tünek üzerinde çalışırken küçücük kuş muhafaza ünitesinin içinde sekip uçuşuyor.\nVarlık {0}'dan hoşlanmış olabilir mi?\nKüçük kuş, tünekten sarkan kolyeyi alıp Sinner'ın boynuna geçiriyor."
+      ],
+      "failureDesc": [
+        "{0} tünek üzerinde çalışırken küçücük kuş muhafaza ünitesinin içinde sekip uçuşuyor.\nÇalışmayı başarıyla tamamlayan {0} muhafaza ünitesinden çıkıyor, ancak küçük kuşun Qliphoth Sayacı aniden düşmeye başlıyor.\n\n\"... Çalışma Sonucu İyi olduğunda bile bunun olması normal mi?\"\n\"Şu an mesele bu değil! Kuş muhafazadan kaçtı!\"\n\"Çok sevimli ama... Ah! Neden beni gagalıyor?!\"\n\nKaçan küçük kuş, durmaksızın Sinner'ları gagalamaya başlıyor.\nOndan uzaklaşmak için koridordan hızla kaçtık."
+      ]
+    },
+    {
+      "id": 97109102,
+      "title": "1.76 MHz",
+      "prevDesc": "",
+      "eventDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "{0}, \"İyi\" Çalışma Sonucuyla muhafaza ünitesinden çıktı.\nSinner'ın göğsüne, muhafaza ünitesinin içinden duyulan gürültüye benzer bir parazitle cızırdayan bir radyo iliştirilmişti."
+      ],
+      "failureDesc": [
+        "Çalışma başarıyla tamamlanmış olmasına rağmen {0} muhafaza ünitesinden çıktığında 1.76 MHz'nin Qliphoth Sayacı aniden düşmeye başladı.\n\n\"S-sayaç neden düşüyor?\"\n\"Durun. Koridordan garip bir ses geliyor...\"\n\nBozuk bir parazit kütlesi koridoru doldurmaya başlayarak görüşümüzü kapladı.\nArdından daha kaotik elektrik çarpmaları ve yüksek patlamalar geldi; Sinner'lar açık bir huzursuzlukla etrafa gergin bakışlar atmaya başladı.\nİşler daha da kötüleşmeden Sinner'ları alıp aceleyle koridordan çıktım."
+      ]
+    },
+    {
+      "id": 97109601,
+      "title": "Kraliçe Arı Gift Seçenekleri",
+      "prevDesc": "",
+      "eventDesc": "",
+      "behaveDesc": "Kim içeri girecek?",
+      "successDesc": [
+        "{0}, Kraliçe Arı'yı besledikten sonra muhafaza ünitesinden geri çıktı.\n{0}'ın avucunda tatlı kokulu bir şey duruyordu.\nBunun et parçasına karşılık verilen bir lütuf nişanesi mi, yoksa gelecekteki bir avın üzerine bırakılan bir işaret mi olduğunu bilmemizin yolu yoktu...\nAma işimize yarayabilir diye yanımızda tutmaya karar verdik."
+      ],
+      "failureDesc": [
+        "{0}, Kraliçe Arı'yı besledikten sonra muhafaza ünitesinden geri çıktı.\nSinner, zonklayan bir baş ağrısıyla yüzünü buruşturarak başını tuttu.\n\n\"Hmm... Nefesini düzgünce tuttun, değil mi? Her halükarda bir numune almamız gerekecek.\"\n\nAraştırmacı sporları topladı ve derhal odadan dışarı fırladı."
+      ]
+    },
+    {
+      "id": 97109701,
+      "title": "Şarkı Söyleyen Makine Gift Seçenekleri",
+      "prevDesc": "",
+      "eventDesc": "",
+      "behaveDesc": "Kim deneyecek?",
+      "successDesc": [
+        "{0} elini şüpheli makinenin içine soktu.\nSinner'ın yüzünden bir acı ifadesi geçti, ancak bir an sonra dayanılabilir olduğunu göstermek için hafifçe işaret etti.\nBuna karşılık makine, insanın içine işleyen güzel bir melodi yaydı.\n\n\"Me-melodiyi unutmadan... akordu bitirmem gerek.\"\n\nYardım isteyen yabancı, enstrümanı makinenin perdesine ve ezgisine uyacak şekilde akort etmeye başladı.\n{0} elini geri çekti ve yakında duran gitarı aldı."
+      ],
+      "failureDesc": [
+        "{0} elini şüpheli makinenin içine soktu.\nSinner'ın yüzünden bir acı ifadesi geçti, ancak bir an sonra dayanılabilir olduğunu göstermek için hafifçe işaret etti.\nBuna karşılık makine, insanın içine işleyen güzel bir melodi yaydı.\n\n\"Ah... B-bu çok kısa sürdü. Daha fazla... Biraz daha duymama izin ver!\"\n\nYardım isteyen yabancı, Sinner'ın kolunu makinenin daha da derinine itti.\nAcı içinde kıvranan {0}'a gitarı uzatıp kendi enstrümanını akort etmeye başladı."
+      ]
+    },
+    {
+      "id": 97109702,
+      "title": "Şarkı Söyleyen Makine Gift Seçenekleri",
+      "prevDesc": "",
+      "eventDesc": "",
+      "behaveDesc": "Kim deneyecek?",
+      "successDesc": [
+        "{0} elini şüpheli makinenin içine soktu.\nSinner'ın yüzünden bir acı ifadesi geçti, ancak bir an sonra dayanılabilir olduğunu göstermek için hafifçe işaret etti.\nBuna karşılık makine, insanın içine işleyen güzel bir melodi yaydı.\n\n\"U-unutmadan önce... akordu bitirmem gerek.\"\n\nYardım isteyen yabancı, enstrümanı makinenin perdesine ve ezgisine uyacak şekilde akort etmeye başladı.\n{0} elini geri çekti ve yakında duran bas gitarı aldı."
+      ],
+      "failureDesc": [
+        "{0} elini şüpheli makinenin içine soktu.\nSinner'ın yüzünden bir acı ifadesi geçti, ancak bir an sonra dayanılabilir olduğunu göstermek için hafifçe işaret etti.\nBuna karşılık makine, insanın içine işleyen güzel bir melodi yaydı.\n\n\"Ah... B-bu çok kısa sürdü. Daha fazla... Biraz daha duymama izin ver!\"\n\nYardım isteyen yabancı, Sinner'ın kolunu makinenin daha da derinine itti.\nAcı içinde kıvranan {0}'a bas gitarı uzatıp kendi enstrümanını akort etmeye başladı."
+      ]
+    },
+    {
+      "id": 97109801,
+      "title": "Şarkı Söyleyen Makine Gift Seçeneği 2 - Uyum Gitarı",
+      "prevDesc": "",
+      "eventDesc": "",
+      "behaveDesc": "Kim deneyecek?",
+      "successDesc": [
+        "{0} kolunu makinenin içine soktu. Buna karşılık makine güzel bir şarkı çaldı.\n\nDüşünceli bir sessizlik içinde uzun süre dinledikten sonra yabancı, memnuniyetle başını salladı ve kalan enstrümanı {0}'a uzattı."
+      ],
+      "failureDesc": [
+        "{0} kolunu makinenin içine soktu. Buna karşılık makine güzel bir şarkı çaldı.\n\n\"... H-hayır, hayır. Enstrüman yoksa, o zaman çok daha kusursuz bir ritim duymam gerekecek.\"\n\"Evet... Hiçbir şey bir insanın çıkarabileceği kadar büyüleyici bir müzik yapamaz.\"\n\nAdam enstrümanı bize fırlattı ve hiçbir uyarıda bulunmadan {0}'ı makinenin içine itti.\nDaha biz tepki veremeden düzenek, {0}'ı çiğneyip yutmaya başladı...\n{0}'ın etinin ıslak yırtılış ve kemiğinin mide bulandırıcı çatırtı sesleri, muhafaza ünitesinin içinde grotesk bir uyumla yankılandı.\nRitmin büyüsüne kapılan yabancı, gözlerini diğer Sinner'lara dikti.\nAceleyle muhafaza ünitesinden kaçtık."
+      ]
+    },
+    {
+      "id": 97109901,
+      "title": "Şarkı Söyleyen Makine Gift Seçeneği 2 - Kendi Kendine Çalan Bas",
+      "prevDesc": "",
+      "eventDesc": "",
+      "behaveDesc": "Kim deneyecek?",
+      "successDesc": [
+        "{0} kolunu makinenin içine soktu. Buna karşılık makine güzel bir şarkı çaldı.\n\nDüşünceli bir sessizlik içinde uzun süre dinledikten sonra yabancı, memnuniyetle başını salladı ve kalan enstrümanı {0}'a uzattı."
+      ],
+      "failureDesc": [
+        "{0} kolunu makinenin içine soktu. Buna karşılık makine güzel bir şarkı çaldı.\n\n\"... H-hayır, hayır. Enstrüman yoksa, o zaman çok daha kusursuz bir ritim duymam gerekecek.\"\n\"Evet... Hiçbir şey bir insanın çıkarabileceği kadar büyüleyici bir müzik yapamaz.\"\n\nAdam enstrümanı bize fırlattı ve hiçbir uyarıda bulunmadan {0}'ı makinenin içine itti.\nDaha biz tepki veremeden düzenek, {0}'ı çiğneyip yutmaya başladı...\n{0}'ın etinin ıslak yırtılış ve kemiğinin mide bulandırıcı çatırtı sesleri, muhafaza ünitesinin içinde grotesk bir uyumla yankılandı.\nRitmin büyüsüne kapılan yabancı, gözlerini diğer Sinner'lara dikti.\nAceleyle muhafaza ünitesinden kaçtık."
+      ]
+    }
+  ]
+}

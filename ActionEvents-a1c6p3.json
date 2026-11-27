@@ -1,0 +1,34 @@
+{
+  "dataList": [
+    {
+      "id": 817301,
+      "name": "",
+      "subDesc": "",
+      "desc": "\"Beni duyabiliyor musun? Sesimi duyabiliyor musun?!\"\n\nAniden, kafamın içinde doğrudan yankılanan yabancı bir ses olduğunu fark ediyorum.\n\n\"<Bu... bu ses doğrudan Golden Bough üzerinden mi geliyor...?>\"\n\n\"... Bunu sen de duyuyor musun, Saat Kafa?\"\n\nArkamı dönüp Heathcliff'e bakıyorum. Uzayan çarpışmadan hem bedenen hem de ruhen bitkin düşmüş görünüyor.\n\nBir zamanlar göğsünü delen Golden Bough, saatimi çevirmemin ardından çoktan çıkarılmıştı...\n\n... ama nedense etkisi hâlâ sürüyor gibiydi.\n\n\"Catherine...?\"\n\nHeathcliff fısıldıyor.",
+      "options": [
+        {
+          "message": "Daha dikkatli dinle.",
+          "messageDesc": "",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 817303,
+      "name": "",
+      "subDesc": "",
+      "desc": "Kafam bir kez daha o sesle doluyor.\n\n\"O Catherine'i buraya hiç çağırmamalıydım...\"\n\n\"Sanmıştım ki... Tüm Catherine'ler var olmaktan çıkarsa Heathcliff bir daha asla acı çekmek zorunda kalmaz sanmıştım...\"\n\n\"... Ama Heathcliff'in de tıpkı benim gibi düşüneceğini bilmeliydim...!\"\n\nYürek parçalayan kederini hissedebiliyorum.\n\n\"... Ah... Hiç kaçmamalıydım. Kaçıp gitmek yerine onunla konuşmalıydım.\"\n\nHeathcliff haklıydı. Söylenmeyen her söz, paylaşılmayan her tartışma kalplerini birbirinden daha da uzağa savurmuştu... ta ki sözleri asla kesişmeyecek şekilde paralel akmaya başlayana dek.\n\n\"Keşke geri dönebilseydim...\"\n\n\"O kadının bize kurduğu bu tuzaktan gerçekten hiçbir çıkış yolu yok mu...?\"",
+      "options": [
+        {
+          "message": "Heathcliff bağırıyor.",
+          "messageDesc": "",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "dataList": [
+    {
+      "id": 97105101,
+      "title": "",
+      "prevDesc": "",
+      "eventDesc": "",
+      "behaveDesc": "Peşlerine kim düşecek?",
+      "successDesc": [
+        "{0}, tüm hızıyla davetsiz misafirin peşine düşer.\n\nDavetsiz misafir keskin bir dönüşte kısa bir anlığına duraksar—\n\n{0} bu fırsatı kaçırmayıp silahını savurur, ancak yalnızca kıyafetinden bir parça kumaş kesmeyi başarır.\n\nYine de bu sırada bir şey düşürmüş olmalı.\n\nYerde sarı bir kumaş parçası duruyordu."
+      ],
+      "failureDesc": [
+        "{0}, tüm hızıyla davetsiz misafirin peşine düşer.\n\nDavetsiz misafir keskin bir dönüşte kısa bir anlığına duraksar—\n\n{0} bu fırsatı kaçırmayıp silahını savurur, ancak davetsiz misafirin akıl almaz hızı yüzünden kıyafetine bile dokunamaz.\n\nOlay yerinin yanındaki binadan bir sakin dışarı çıkar, davetsiz misafirin bastığı zemini görür ve çığlık atar.\n\n\"Ne oluyor be? Evimin önündeki yolu mahvetmişsiniz!\"\n\n\"Tazminat istiyorum! Ya da en azından bununla ilgilenmesi için bir sigorta Office'i çağırın!\"\n\nBina sakini daha da büyük bir yaygara koparmadan önce yeri temizlemek için takibi bırakmaya karar verdik."
+      ]
+    },
+    {
+      "id": 97105201,
+      "title": "",
+      "prevDesc": "",
+      "eventDesc": "",
+      "behaveDesc": "Ne yapmalıyız?",
+      "successDesc": [
+        "{0}, fotoğraftaki kişiyi hiç tanıyor gibi görünmüyor.\n\nAncak {0}, doğaçlama bir hikâye uydurarak Middle'ın adamlarını kandırmayı başardı.\n\n\"Bence aradığımız kişi kesin bu, birader.\"\n\n\"Tamamdır, doğuya gidiyoruz!\"\n\n\"Çok yardımcı oldun. Al şunu.\"\n\n\"Ailemizden değilsin ama bu zincirler Middle'a yardım ettiğinin kanıtıdır.\"\n\nBize bir deste ağır zincir uzattılar."
+      ],
+      "failureDesc": [
+        "{0}, fotoğraftaki kişiyi hiç tanıyor gibi görünmüyor.\n\n{0} doğaçlama bir hikâye uydurmaya çalışır ama Middle'ın adamları ikna olmuş görünmüyor.\n\n\"Bence o adam bu değil, birader.\"\n\n\"Katılıyorum, ufaklık. Neyse, hadi yoluna git şimdi.\"\n\n\"Ama gitmeden önce şunu al.\"\n\n{0}, geçici bir dövme çıkartması aldı.\n\nGerçeği değil ama Middle'ın dövmelerine oldukça benziyor."
+      ]
+    },
+    {
+      "id": 97105301,
+      "title": "",
+      "prevDesc": "",
+      "eventDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "{0} hazırda beklerken biri yaklaşır.\n\n\"Bu, Q Corp.'tan bir tılsım. Onu güvende tut ve düşmanlar bu kadar derine sızmayı başarırsa onlara karşı kullan.\"\n\nTılsımın üzerine anlayamadığımız çeşitli semboller kazınmıştı.\n\nYine de kesinlikle bir güç barındırıyordu—işimize yarayacaktır."
+      ],
+      "failureDesc": [
+        "{0} hazırda beklerken biri yaklaşır.\n\n\"Sen... Bugün pek bir işe yaramış gibi görünmüyorsun, tavşan.\"\n\n\"Ama madem buradasın, yolumuza çıkabilecek bir şey var mı diye odayı temizle.\"\n\nBirkaç kırık parça topladık ve olay yerinden ayrıldık."
+      ]
+    },
+    {
+      "id": 97105302,
+      "title": "",
+      "prevDesc": "",
+      "eventDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "{0}, Operasyon ekibini takip etmeye karar verdi. Bambu şapkalı biri {0}'ın yanına yürür ve görevi iletir.\n\n\"Bu tılsımları belirlenen noktalara yerleştir.\"\n\n\"Ayrıca etrafa saçılmış engelleri tek bir yerde topla.\"\n\n{0} görevi yerine getirdi, ancak elinde fazladan birkaç tılsım ve kırık parça kaldı.\n\n\"Onlara gelince... sende kalsınlar. Ne olur ne olmaz.\"\n\nGeride ne kaldıysa almaya karar verdik."
+      ],
+      "failureDesc": [
+        "\"... Sen de kimsin? Seni daha önce buralarda hiç görmemiştim.\"\n\nİçlerinden biri {0}'a merakla baktı.\n\n\"Görünüşe göre birileri tavşan kılığına girip saflarımıza sızmış.\"\n\n\"Davetsiz misafirler ortadan kaldırılmalıdır.\"\n\nAniden etrafımız bizi boğan karanlık ve sarı bir varlıkla sarılır."
+      ]
+    },
+    {
+      "id": 97105401,
+      "title": "",
+      "prevDesc": "",
+      "eventDesc": "",
+      "behaveDesc": "Bizi bir sığınağa kim götürecek?",
+      "successDesc": [
+        "{0} olası bir sığınak tespit eder ve diğer Sinner'ları yanına çağırır.\n\nHepimiz sığınağa koşup kapıyı arkamızdan kapattık—ancak arkamızı döndüğümüzde yerin zaten dolu olduğunu fark ettik. Yine de hepimizi alabilecek kadar büyük görünüyordu.\n\nBar ile restoran arasında tuhaf bir karışımdı—bar demek için biraz garip, restoran demek içinse yeterince gösterişli değildi. Ama insanlar yine de burada yemeklerinin tadını çıkarıyordu.\n\n\"R-rahatsızlığımız için affınıza sığınıyorum!\"\n\nSinner'lardan biri böyle bağırır ve bu, içerideki konuklar için yeterince kabul edilebilir görünür. İlk şaşkınlıklarını çabucak atlatıp onaylarcasına başlarını sallarlar.\n\nKapının dışında bir şeylerin hareket ettiğini duyabiliyorduk ama... en azından bu sığınak güvenli görünüyor."
+      ],
+      "failureDesc": [
+        "{0} olası bir sığınak tespit eder ve diğer Sinner'ları yanına çağırır.\n\nGüm, güm.\n\nKapı biraz oynadı ama ağır ve sert bir şey açılmasını engelliyor gibiydi.\n\nİçeride kim varsa muhtemelen Backstreet'lerdeki Gece başlar başlamaz kapıyı kilitlemişti.\n\nArkamızı döneriz ama çıkışımız da Sweeper'ların dalgası tarafından kapatılmıştır.\n\nOnlarla savaşmaktan başka çaremiz yok."
+      ]
+    }
+  ]
+}

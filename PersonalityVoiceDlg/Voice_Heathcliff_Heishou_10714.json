@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10714_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Eveet...! Sonunda! Dinleyin beni, dövüş horozları! Çıkarın pençelerinizi! Bu gece kum çemberinde tek bir yem kalmayana kadar sabaha dek dövüşeceğiz...!"
+    },
+    {
+      "id": "lobby_morning_10714_1",
+      "desc": "Sabah Selamlaması",
+      "dlg": "Buyurun, öldürün bizi, boynumuzu tek tek kırın... Ama inanın bana, ne kadar debelenirseniz debelenin, işimiz bittiğinde geberip gideceksiniz. Söz veriyorum, bu her sabah şafağın sökmesi kadar kesin."
+    },
+    {
+      "id": "lobby_noon_10714_1",
+      "desc": "Öğle Selamlaması",
+      "dlg": "Pekâlâ. Sıradaki kapışma... seninle şu oradaki arasında. Sadece idmanın galibi öğle yemeği yer; her zamanki kural.\n... Ha, geçen seferki gibi, en son ayakta kalan da benimle bir raunt atacak. Hadi ama, benim de biraz keyif almam lazım, değil mi? Merak etme, bana yenilsen bile yemini alacaksın."
+    },
+    {
+      "id": "lobby_night_10714_1",
+      "desc": "Akşam Selamlaması",
+      "dlg": "... Mmh. Hey, iyi misin? Hava böyle kararınca insanın canı ister istemez biraz kestirmek çekiyor. Beynime biraz kan pompalanması, kanatlarımı çılgınca çırpmam lazım...\nBenim gibi bir Usta'yı bütün gün kıçının üstünde oturtup bekletmek olacak iş değil... Şu saçmalık harbi tepemi attırıyor, dostum..."
+    },
+    {
+      "id": "smalltalk_10714_1",
+      "desc": "Sohbet #1",
+      "dlg": "Arada sırada bazı şeyleri yâd ederim. Beni Heishou olmaya ne itti? Hem de neden bunca şeyin içinden You dalı...? Bilirsin işte, öyle sorular.\nBeni liyakat peşinde koşmaya, adamakıllı biri olmaya iten bir şey olmalı... Gerçi, işin aslına bakarsan, tavukların başında ağalık taslamak da bir nevi başarı sayılır herhalde."
+    },
+    {
+      "id": "smalltalk_10714_2",
+      "desc": "Sohbet #2",
+      "dlg": "Karmaşık tipler değiliz. Bizi kafeslerimizden salın, içinde tamamen zıvanadan çıkacağımız güzel bir kum çemberi kurun... birimiz yere serilene kadar dövüşürüz. Usta olmanın da öyle ahım şahım bir olayı yok—sadece aralarındaki en iyi dövüş horozu bendim, hepsi bu. Ve hayatta kaldım."
+    },
+    {
+      "id": "smalltalk_10714_3",
+      "desc": "Sohbet #3",
+      "dlg": "You Bolus'unun insanları savaş delisi manyaklara çeviren bir yan etkisi var. Bazılarımızı diğerlerinden daha fena etkiliyor, açık bir emir bile olmadan gözlerini döndürüyor. Ama o lanet moruklar Bolus'u geliştirmeye tenezzül bile etmiyor.\nNe demek istediğimi anlıyor musun? Onların gözünde biz harcanacak malız; işleri bitince bizi kıyma makinesine atıp yerimize yenilerini koymaktan gayet memnunlar. \"Tamir ettikten hemen sonra tekrar bozulacaksa, bırakın bozuk kalsın\" kafasındalar, anlarsın ya?"
+    },
+    {
+      "id": "smalltalk_10714_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Ah... ben de bugün bütün gün sakin kalmayı başaracağım sanmıştım. Lanet olası tavşanlar—kum çemberine dalmanızı hepinizden tavşan şiş yapmam için bir davet olarak kabul ediyorum!"
+    },
+    {
+      "id": "smalltalk_10714_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "2 gitti... 6 gitti...! Ha... bu kadar mı? Hay ben böyle işin, ben de bugün kanatlarımı adamakıllı çırpıp biraz haşerat gagalayacağım sanmıştım.\nNngh... hey, siz. Gözümün önünden çekilin de kavgaya başka yerde devam edin. Tepemi attırırsanız sizi de gagalarım."
+    },
+    {
+      "id": "neglect_10714_1",
+      "desc": "Boşta",
+      "dlg": "*esner* ... Hey, yapacak bir şey yokken kafanızı güzelce boş tutun. Bizi kavgaya tutuşturan şey o düşünme işi... değil mi?"
+    },
+    {
+      "id": "gacksung_10714_1",
+      "desc": "Uptie Yapılırken",
+      "dlg": "Sabahları sessizliğimizin kıymetini bilmeyi öğrenin, tamam mı? Horozlar sadece tasmasını tutan efendisi emrettiğinde öter."
+    },
+    {
+      "id": "formation_10714_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Ne var...? Ha, efendimizden bir çağrı mı?"
+    },
+    {
+      "id": "battleentry_10714_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Hah... Doyalım bakalım!"
+    },
+    {
+      "id": "battle_select_10714_1",
+      "desc": "Savaşta İncelenirken",
+      "dlg": "Defol git yoksa geberirsin."
+    },
+    {
+      "id": "battle_endcommand_10714_1",
+      "desc": "Saldırı Başlatılırken",
+      "dlg": "Pençeleri çıkarın!"
+    },
+    {
+      "id": "battle_enemy_break_10714_1",
+      "desc": "Düşman Stagger Olduğunda",
+      "dlg": "Ne, şimdiden yere mi serildin? Biraz yavan oldu, değil mi?"
+    },
+    {
+      "id": "battle_break_10714_1",
+      "desc": "Stagger Olduğunda",
+      "dlg": "Keheh, işte bu! Hoşuma gitti!"
+    },
+    {
+      "id": "battle_kill_10714_1",
+      "desc": "Düşman Öldürüldüğünde",
+      "dlg": "Gagalaya gagalaya geberttim! Sıradaki! SIRADAKİ!"
+    },
+    {
+      "id": "battle_dead_10714_1",
+      "desc": "Ölüm",
+      "dlg": "Hah... Kontrolü tamamen kaybettim, değil mi...? Neyse... Eninde sonunda bir leşe dönüşecektim... zaten."
+    },
+    {
+      "id": "choice_success_p_10714_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Dinle... Dövüşme dürtülerime kapılmak yerine bunu senin için yaptım. Bunu aklında tut, tamam mı?"
+    },
+    {
+      "id": "choice_fail_n_10714_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Çek şu saçmalığı gözümün önünden! Savaş alanında vakit kaybedecek değilim..."
+    },
+    {
+      "id": "battle_clear_10714_1",
+      "desc": "Zafer Narası",
+      "dlg": "Bu kadar mı?! Geri kalanı nerede? Nerede?! Durmayacağım ta ki— *derin nefes alır* ... Tamam... Bastır şunu. Bunu bastırmam lazım... yoksa başka bir gün daha dövüşemem."
+    },
+    {
+      "id": "battle_clear_ex_10714_1",
+      "desc": "Ek Koşullar Sağlandığında",
+      "dlg": "Ah, tsk... ne diye benim etrafımda dolanıp duruyorsun? Öldürecek kimsesi kalmamış bir You Heishou'nun etrafında boş boş gezersen böyle geberir gidersin işte.\nHah, o da ne? Siz de mi henüz hevesinizi almadınız...? Pekâlâ! Gelin bakalım!"
+    },
+    {
+      "id": "battle_defeat_10714_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Efendim! Şimdi mi geri çekilme emri? T-tam da şu işe yaramaz civcivlerin geri kalanı gebermişken kavgaya dalmak üzereydim! Ciddi misiniz siz?!\nUgh... lanet olsun. Emre karşı gelebileceğim de yok ki..."
+    }
+  ]
+}

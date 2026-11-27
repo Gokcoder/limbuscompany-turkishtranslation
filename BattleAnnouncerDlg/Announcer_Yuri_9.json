@@ -1,0 +1,120 @@
+{
+  "dataList": [
+    {
+      "id": "announcer_cheer_9_1",
+      "dlg": "Kayıt cihazı açık mı? Buradan mı konuşuyorum...? Ah, iyi şanslar!"
+    },
+    {
+      "id": "announcer_cheer_9_2",
+      "dlg": "Ne kadar yardımcı olabilirim bilmiyorum... ama elimden geleni yapacağım."
+    },
+    {
+      "id": "announcer_specialcheer_9_1",
+      "dlg": "İyi misiniz...? O saldırı çok acı verici görünüyordu..."
+    },
+    {
+      "id": "announcer_specialcheer_9_2",
+      "dlg": "Olamaz... Hepiniz bayağı yaralanmış görünüyorsunuz..."
+    },
+    {
+      "id": "announcer_enemy_break_9_1",
+      "dlg": "Şuradaki varlığı, önce onu aradan çıkaralım."
+    },
+    {
+      "id": "announcer_ally_break_9_1",
+      "dlg": "Dikkatli olun... Zihni ya da bedeni hasar görmüş insanlar, arkadaşınız olsalar bile ne yapacakları belli olmaz..."
+    },
+    {
+      "id": "announcer_killenemy_9_1",
+      "dlg": "Başarıyorsunuz. Vazgeçmeyin...!"
+    },
+    {
+      "id": "announcer_ally_dead_9_1",
+      "dlg": "D-Dante, onları geri getirebiliyorsun... değil mi?"
+    },
+    {
+      "id": "announcer_enemy_adv_9_1",
+      "dlg": "Ortalık fena karıştı... Sanki... sirenleri yeniden duyar gibiyim..."
+    },
+    {
+      "id": "announcer_ally_advex_9_1",
+      "dlg": "Durum pek iç açıcı değil... Ama başarabileceğinizi biliyorum!"
+    },
+    {
+      "id": "announcer_danger_9_1",
+      "dlg": "Şimdi odaklanmanız gerek. Sonuna kadar yüzleşin."
+    },
+    {
+      "id": "announcer_enemy_specialskill_9_1",
+      "dlg": "Güçlü bir saldırı geliyor...! Bunu halledersiniz, değil mi?"
+    },
+    {
+      "id": "announcer_enemy_specialgimmick_9_1",
+      "dlg": "Ağzımda acı bir tat var... Yaklaşan bir tehlikeden hemen önce hep böyle olur...?!"
+    },
+    {
+      "id": "announcer_advatk_physical_9_1",
+      "dlg": "Keskin bir bıçak. Sanırım zayıflıkları bu, ha?"
+    },
+    {
+      "id": "announcer_disadvatk_physical_9_1",
+      "dlg": "Ah... Pek işe yaramadı. Bunu yönetim kayıtlarına not etmem gerekecek..."
+    },
+    {
+      "id": "announcer_advatk_attr_9_1",
+      "dlg": "İyi yönetim çalışması. İçim rahatladı."
+    },
+    {
+      "id": "announcer_disadvatk_attr_9_1",
+      "dlg": "Belki de o varlığa karşı farklı bir yöntem daha iyi işe yarardı..."
+    },
+    {
+      "id": "announcer_enemy_specialbuff_9_1",
+      "dlg": "Düşman varlık giderek güçleniyor. Dikkatli yaklaşmaya çalışalım."
+    },
+    {
+      "id": "announcer_enemy_specialdebuff_9_1",
+      "dlg": "Ha?! Zayıflamış gibi görünüyorlar...! Şansımız bu mu?"
+    },
+    {
+      "id": "announcer_ally_specialbuff_9_1",
+      "dlg": "Hey, moraliniz bayağı yüksek."
+    },
+    {
+      "id": "announcer_ally_specialdebuff_9_1",
+      "dlg": "Dante... Sinner'lara kısa bir mola verdirmeye ne dersin...?"
+    },
+    {
+      "id": "announcer_enemy_destroy_9_1",
+      "dlg": "Bir parçasını kopardınız! Umarım işler şimdi biraz kolaylaşır."
+    },
+    {
+      "id": "announcer_enemy_destroy_9_2",
+      "dlg": "Parçaları eksik varlıkların nasıl yönetileceğini kaydetmeliyim..."
+    },
+    {
+      "id": "announcer_round_takebigdmg_9_1",
+      "dlg": "Olamaz...! Herkes iyi mi?"
+    },
+    {
+      "id": "announcer_round_takebigdmg_9_2",
+      "dlg": "Gerçekten çok güçlü bir saldırıydı... Umarım herkes iyidir..."
+    },
+    {
+      "id": "announcer_round_givebigdmg_9_1",
+      "dlg": "Vay canına! Bunu nasıl yaptınız? Beni tamamen hazırlıksız yakaladı...!"
+    },
+    {
+      "id": "announcer_round_givebigdmg_9_2",
+      "dlg": "Sanırım az önceki saldırınız işleri biraz kolaylaştırdı... Harika!"
+    },
+    {
+      "id": "announcer_multikillenemy_9_1",
+      "dlg": "Tek seferde bu kadar çok... Tıpkı Der Freischütz gibi..."
+    },
+    {
+      "id": "announcer_equip_9_1",
+      "dlg": "Ben... Yuri. Benden böyle bir şey yapmamı isteyeceklerini düşünmemiştim..."
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "dataList": [
+    {
+      "id": "announcer_cheer_49_1",
+      "dlg": "- Savaşlarınız her daim hayırlı haberler getirir. Büyük bir beklentiyle izleyeceğim.\n- Bakalım... Bana gücünüzden bir nebze göstermeye ne dersiniz?"
+    },
+    {
+      "id": "announcer_cheer_49_2",
+      "dlg": "- Derler ki, \"aynı teknedeki yolcular birbirine yardım eder.\" Yani Aeng-du edecektir. Ben değil.\n- Siz de edeceksiniz, Ustam. Bayan Moses tembelliğinize göz yummuş olabilir, ancak böyle devam ederseniz bu tutumunuzu diğer iki kıdemlimize bildirmekten başka çarem kalmayacak."
+    },
+    {
+      "id": "announcer_specialcheer_49_1",
+      "dlg": "Kılıçlar kırılmış, oklar tükenmiş... Sizce de sıradaki hamlenizi düşünmenin vakti gelmedi mi?"
+    },
+    {
+      "id": "announcer_specialcheer_49_2",
+      "dlg": "- Burada tavsiye vermek oldukça zor. Biz köşeye sıkıştığımızda bile kılıçlarımızı bir an olsun durdurmadık—bir Salsu'nun duruşu bunu gerektirir.\n- Yine de sizler elbette Salsu değilsiniz; geri çekilmek onurunuza leke sürmez. Elbette sizin de uymanız gereken kendi ilkeleriniz vardır."
+    },
+    {
+      "id": "announcer_enemy_break_49_1",
+      "dlg": "Güz rüzgârının önündeki yapraklar misali. Ne kadar yiğitçe direnseler de yapraklar mevsimin dönüşüne sonsuza dek karşı koyamaz. Düşüşleri, yalnızca doğanın olağan akışıdır."
+    },
+    {
+      "id": "announcer_ally_break_49_1",
+      "dlg": "... Kanı heyecanla kaynatan savaşlardan hoşlandığınızı biliyorum... Hmm, yine de tahtayı kazanmak istiyorsanız bir taşı bu kadar kolay feda etmemelisiniz."
+    },
+    {
+      "id": "announcer_killenemy_49_1",
+      "dlg": "- Yaşamları son buldu. Böylece kendinize bir anlık soluklanma fırsatı yarattınız.\n- Evet, bu kesinlikle acemi ellere göre bir tur değildi~ Bakalım bu hamle tahtada yalnızca büyük ustaları mı bıraktı."
+    },
+    {
+      "id": "announcer_ally_dead_49_1",
+      "dlg": "- ......\n- Yitip gidenlere bakıp durmak yoldaşlarımızı geri getirmeyecektir.\n- ... Aeng-du, sözlerin içimde ne derin yaralar açıyor.\n- Evet, bunun farkındayım. Yine de... bu acıyı çekip katlanmak zorundasınız—ve bırakın bu sözler sizi daha da incitsin, Ustam."
+    },
+    {
+      "id": "announcer_enemy_adv_49_1",
+      "dlg": "- Taşlarınızın kurtuluş yolu mühürlenmiş. Bu turu terk edip başka bir gün yeniden dönmek en doğrusu olabilir.\n- Çıkış yolu <i>var</i> aslında... Ama başkalarının oyununda hamle söylemek pek yakışık almaz.\n- Yardım etmeye niyetiniz yoksa lütfen yorum yapmaktan kaçının, Ustam."
+    },
+    {
+      "id": "announcer_ally_adv_49_1",
+      "dlg": "- Aeng-du, neden birden sessizleştin acaba?\n- Eklenecek kayda değer bir tavsiye yok, Ustam. Zaten avantajlı konumdalar. Sıkıntıdan bunaldıysanız karşılıklı şiir için kafiye dizebiliriz.\n- ... Boş ver gitsin. Ben de sessiz kalayım bari."
+    },
+    {
+      "id": "announcer_ally_advex_49_1",
+      "dlg": "- Eğilen tahta artık az da olsa dengeye yaklaşıyor. Saldırıyı sıklaştırmak için en uygun an bu.\n- Hmm. Yine de şimdi yanlış yere konacak tek bir taş, gerisini ölü bir dizilime sürükleyebilir. Arkamıza yaslanıp nasıl ilerleyeceklerini izleyelim, ne dersin?"
+    },
+    {
+      "id": "announcer_danger_49_1",
+      "dlg": "- Taşlarınız pamuk ipliğine bağlı. Böyle zamanlarda hamlenizi ihtiyatla düşünme—\n- Aeng-du, aşırı ihtiyat zehre dönüşür. Şu an uzun uzadıya tartma değil, hızlı karar verme zamanı."
+    },
+    {
+      "id": "announcer_enemy_specialskill_49_1",
+      "dlg": "Düşmanın taşları noktalarınızı zorla ele geçirmek üzere yerleştirilmiş! Bu, geri çekilmek yerine yerinizi koruyup onları göğüsleme anıdır."
+    },
+    {
+      "id": "announcer_enemy_specialgimmick_49_1",
+      "dlg": "- Oho!\n- Ustam?!\n- Tarihe geçecek bir oyun turu! Tahtada böylesine parlak bir hamle göstereceklerini hiç beklemezdim."
+    },
+    {
+      "id": "announcer_advatk_physical_49_1",
+      "dlg": "Dosdoğru, sadık bir darbe. Gerçekten de o saldırıda tek bir gereksiz adım bile yoktu."
+    },
+    {
+      "id": "announcer_disadvatk_physical_49_1",
+      "dlg": "Hah! Ne kadar da felaket, ters ve facia bir kılıç oyunu! Neyse, sanırım bazen alışılmış biçimden kopmak gereken zamanlar oluyor."
+    },
+    {
+      "id": "announcer_advatk_attr_49_1",
+      "dlg": "İşte bu! Sağlam ve yerinde bir açılış—taşlar gerçekten de ustaca yerleştirilmiş!"
+    },
+    {
+      "id": "announcer_disadvatk_attr_49_1",
+      "dlg": "Bir dakika. \"Yeni Çalışanlar İçin El Kitabı\"na bir göz atabilir miyim? Böylesi bir durumu hiç öngörmemiştim..."
+    },
+    {
+      "id": "announcer_enemy_specialbuff_49_1",
+      "dlg": "Burada tedbirli olmakta fayda var. Bir düşmanın tavrındaki ani değişim nadiren sebepsizdir—Bayan Moses da sık sık böyle derdi."
+    },
+    {
+      "id": "announcer_enemy_specialdebuff_49_1",
+      "dlg": "- Düşmanlar... Görünüşe göre morallerinde bir gedik açtınız.\n- Tahtanın başında içmeye mi başladılar yoksa? Taşları iyice darmadağın olmuş."
+    },
+    {
+      "id": "announcer_ally_specialbuff_49_1",
+      "dlg": "Pişmanlıkla bulanmış bir zihnin kusurları işte böyledir."
+    },
+    {
+      "id": "announcer_ally_specialdebuff_49_1",
+      "dlg": "Ekibinizin üzerindeki baskı elle tutulur düzeyde... Ben kaçış yolları arayacağım—o zamana dek lütfen kendinize dikkat edin."
+    },
+    {
+      "id": "announcer_enemy_destroy_49_1",
+      "dlg": "Uzvunu paramparça ettiniz. Bayan Ezra'nınki kadar coşkulu bir saldırıydı."
+    },
+    {
+      "id": "announcer_enemy_destroy_49_2",
+      "dlg": "- Bir avantaj, ancak kalıcı olmaktan uzak—tetikte kalmayı sürdürün. Ustam, paylaşacağınız bir bilgelik var mı?\n- Paylaşacak bilgelik mi? Hm. İşte sana bir sanat: Siperleri darmadağın, akılları varsa kaçsınlar hemen; yürekleri hop etsin, <i>vın</i> diye <i>kelleleri</i> gitsin yerinden.\n- ... Yine başladı."
+    },
+    {
+      "id": "announcer_round_takebigdmg_49_1",
+      "dlg": "- Hayır, dikkat edin—!\n- Sakinleşin, Ustam. Onların öbür dünyadan geri dönmenin bir yolu var, hem... Onlar bizim yitirdiğimiz yoldaşlarımız değil.\n- ......."
+    },
+    {
+      "id": "announcer_round_takebigdmg_49_2",
+      "dlg": "- ... İşte bu yüzden çalışmaktan nefret ediyorum, Aeng-du. \"İşimiz\" doğası gereği risk taşıyor ve çalışmak da kendimizi bizzat o tehlikeye atmak demek.\n- Kaplan korkusuyla dağdan uzak duran toplayıcı aç kalmaya mahkûmdur. Ustam... Bunu siz de biliyorsunuz."
+    },
+    {
+      "id": "announcer_round_givebigdmg_49_1",
+      "dlg": "- Bir zamanlar Ustam da devrilmesi gerekeni kesip atacak aynı kararlılığa sahipti.\n- O geçmişin bugünle hiçbir ilgisi yok. Hem geçmişim övünülecek bir şey değil—Memleketin Zirve Kılıcı bile değildim."
+    },
+    {
+      "id": "announcer_round_givebigdmg_49_2",
+      "dlg": "- Hmm~ Belki sizinki gibi yeni bir kılıçla ben bile—\n- Avans için yalvarmam <i>ve</i> kredi çekmem gerekse bile piyasadaki en iyi kılıcı size alırım. Başka bir arzunuz var mı, Ustam?\n- ... Şaka mı yapıyorsun ciddi misin hiç anlayamıyorum, Aeng-du. Kılıcım gayet iyi..."
+    },
+    {
+      "id": "announcer_multikillenemy_49_1",
+      "dlg": "- Aha. *ham* Taşları yerleştirme biçimleri cüretkâr. İzlemesi gerçekten heyecan verici.\n- Ustam... O atıştırmalıkları nereden buldunuz?\n- Hı? *ham* Bunları mı?\n- Kırıntılar bu pahalı ekipmanlar için risk oluşturuyor."
+    },
+    {
+      "id": "announcer_battle_win_49_1",
+      "dlg": "- Zaferin geleceğini biliyor—Ustam? Henüz paydos edemezsiniz. Nereye gidiyorsunuz?\n- Bu tahtada taş saymaya gerek yok. Odama çekilip dünyada olup bitenleri gözlemleyeceğim.\n- ... Yine televizyon izlemeye gidiyorsunuz, değil mi?"
+    },
+    {
+      "id": "announcer_battle_defeat_49_1",
+      "dlg": "- ... Aslında kendi öğüdümü kendim tutmalıyım ama işte bir tane. Tıpkı bir Baduk oyununda olduğu gibi, tek bir kötü hamle yüzünden umutsuzluğa kapılmayın; bunun yerine tahtayı inceleyip oradan ileriye giden en iyi yolu bulun. Öyle değil mi, Aeng-du?\n- ... Evet, Ustam."
+    },
+    {
+      "id": "announcer_equip_49_1",
+      "dlg": "- Aeng-du... Bütün bunlar da ne?\n- Açıkça görüldüğü üzere iş. Yemek yiyerek, tembellik ederek ve televizyonla oyalanarak geçirdiğiniz günler yeter. Size \"iş\" kavramını hatırlatmanın vakti geldi—\n- Kendimi yalnızca S Corp. çevresindeki siyasi iklim hakkında eğitmeye kaptırdığımı açıklamamış mıydım— *iç çeker* Neyse, boş ver. Pekâlâ, neymiş bu \"iş\" dediğin?\n- Öncelikle sizi yere değil, bir sandalyeye oturtalım. Oradan mikrofona nasıl ulaşmayı düşünüyorsunuz?"
+    }
+  ]
+}

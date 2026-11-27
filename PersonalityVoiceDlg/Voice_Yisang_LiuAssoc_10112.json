@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10112_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Burası ne büyük bir telaş ve hengâme barındırıyor... Ah, yoldaşlarım beni odamda kendi hâlime bırakmakta neden bu denli güçlük çekerler ki?"
+    },
+    {
+      "id": "lobby_morning_10112_1",
+      "desc": "Sabah Karşılaması",
+      "dlg": "Böylesine erken bir vakitte sokaklarda yürüyüp bu kadar çok yayaya rastlamak... ne denli meşgul hayatlar sürüyor olmalılar.\\nHm... altında gezindiğim mavi gökyüzü bir suretten ibaret olsa da, arşivde geçen uzun saatlerin ardından onu temaşa etmek pek... alışılmadık bir eylem."
+    },
+    {
+      "id": "lobby_noon_10112_1",
+      "desc": "Öğlen Karşılaması",
+      "dlg": "Öğlenleri... sade bir öğün yer ve Birlik'teki yoldaşlarımın hâl ve hatırını sorarım. Ne var ki sohbetlerinin akışı çoğu zaman bir kelam edecek boşluğu bulamayacağım kadar hızlı alevleniyor, bu... mm. Kendimi buna daha da alıştırmak niyetindeyim."
+    },
+    {
+      "id": "lobby_night_10112_1",
+      "desc": "Akşam Karşılaması",
+      "dlg": "Geceleyin, talim meydanından edinilen malumat sınanmalıdır. Yalnızca metinleri okumak, Liu tekniklerini öğrenmek için pek yetersiz bir usuldür."
+    },
+    {
+      "id": "smalltalk_10112_1",
+      "desc": "Sohbet #1",
+      "dlg": "Üçüncü Kısım'a yükseldiğimden beri, Birlik arşivindeki kitapları üç kez mütalaa ettim. Şayet diğer Kısımların ciltleri de bana bahşedilseydi, mütalaamın ardından onları sanki yerlerinden bir kez bile alınmamışçasına tertemiz iade ederdim... Öhöm. Endişelenmeyiniz."
+    },
+    {
+      "id": "smalltalk_10112_2",
+      "desc": "Sohbet #2",
+      "dlg": "Kılıç elimde pek yabancı hissettiriyor, zira şimdiye dek muharebe vasıtası olarak başlıca yumruk(拳) ve tekme(脚) kullandım. 4. Kısım'da öğrenilen el-bıçağı(手刀) teknikleri, kişinin kendini kılıca alıştırmasında mühim adımlar olmuş olabilir diye düşünüyor insan."
+    },
+    {
+      "id": "smalltalk_10112_3",
+      "desc": "Sohbet #3",
+      "dlg": "Hm... görünen o ki görevlendirmem beni doğuya sürükleyecek; belki de bu, onların talim usullerini ve dövüş tekniklerini öğrenmek için münasip bir fırsat olur.\\nAh, lütfen, bundan Birlik'teki yoldaşlarıma söz etmeyiniz. Kasıtlı olsun ya da olmasın, gönüllerini kırmayı yeğlemem."
+    },
+    {
+      "id": "smalltalk_10112_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Kılıçla havayı tutuşturarak bir düşman güruhunu geri püskürtmek... Kılıcın tek bir düşmanla düello etmenin ötesindeki maharetlerinden pek şüphe duyardım; besbelli ki o vakitler düşüncelerim henüz olgunlaşmamışmış."
+    },
+    {
+      "id": "smalltalk_10112_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Kendimi bir savaş meydanında bulursam, öncü safta yer almam en iyisi olur. Orada öğrendiğim teknikleri tatbik etmek için bolca fırsatım olacaktır; közleri tutuştururken ardımdan gelenlere büyük bir faydam dokunabilir."
+    },
+    {
+      "id": "neglect_10112_1",
+      "desc": "Boşta",
+      "dlg": "Hm... demek Liu Güney 3. Kısım'ın temel formları bunlarmış. Acaba diğer şubelerin silahları ve formları neler sunuyor?"
+    },
+    {
+      "id": "gacksung_10112_1",
+      "desc": "Uptie",
+      "dlg": "Gürültünün telaşla katlanması nahoş bir durum; mevcudiyetime sükûnet ve sessizlik getireceğim."
+    },
+    {
+      "id": "formation_10112_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Kılıcımı sınamak için bir fırsat."
+    },
+    {
+      "id": "battleentry_10112_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Alevin bizzat kendisini dövmek için."
+    },
+    {
+      "id": "battle_select_10112_1",
+      "desc": "Savaşta Seçilme",
+      "dlg": "Ah, közlere karşı dikkatli olunuz."
+    },
+    {
+      "id": "battle_endcommand_10112_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Alev darbeli kılıç."
+    },
+    {
+      "id": "battle_enemy_break_10112_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Kül ediş..."
+    },
+    {
+      "id": "battle_break_10112_1",
+      "desc": "Stagger",
+      "dlg": "Mm..."
+    },
+    {
+      "id": "battle_kill_10112_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "... bir çiçek misali."
+    },
+    {
+      "id": "battle_dead_10112_1",
+      "desc": "Ölüm",
+      "dlg": "Ne yazık ki... bu dünyadan... ilim boşluğu... böylesine enginken... göçüp gitmek zorundayım..."
+    },
+    {
+      "id": "choice_success_p_10112_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Böylece bu muammanın çözüm kıvılcımı yeniden harlandı."
+    },
+    {
+      "id": "choice_fail_n_10112_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Mm. Bu vazifenin pek hayati bir ehemmiyeti olmamalı..."
+    },
+    {
+      "id": "battle_clear_10112_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Üstesinden gelinebilir bir vazife, mümkün olan en makul surette halledildi. Yine de yeni alevler tutuşturmaya pek imkân tanımamış olması teessüf verici."
+    },
+    {
+      "id": "battle_clear_ex_10112_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Taarruzun en ön safında yer alma kararından pişman değilim; hiç olmadığı kadar harlı yandım. Bu kılıç formu da elimde daha tanıdık hissettiriyor artık."
+    },
+    {
+      "id": "battle_defeat_10112_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Ah... tatbikten ziyade metne aşırı bel bağlamak mı? Talimlerimi genişletmeliyim. Bu tür başarısızlıklar sürerse, 2. Kısım'a terfi etmeyi geçtim, farklı bölgelere yapılacak görevlendirmelere dahi seçilemem..."
+    }
+  ]
+}

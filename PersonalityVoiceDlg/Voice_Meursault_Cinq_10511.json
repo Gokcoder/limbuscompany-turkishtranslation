@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10511_1",
+      "desc": "Identity Edinme",
+      "dlg": "Bugünkü röportaj burada sona ermektedir. Diğer tüm sorularınızı lütfen Cinq Association Batı Halkla İlişkiler Departmanı'na yöneltiniz."
+    },
+    {
+      "id": "lobby_morning_10511_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Günaydın. Günün bu saati normalde Derneğin sabah antrenman seanslarına ayrılmıştır. Bir röportaj önemli ölçüde zaman ve kesintisiz dikkat gerektirebileceğinden, egzersiz tamamlanana kadar bunu ertelememizi talep ediyorum."
+    },
+    {
+      "id": "lobby_noon_10511_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Öğle yemeği için onlara katılmayacak mısınız? Müfredatımız hakkındaki görüşmemizin üç saat on dördüncü dakikasında diğer herkes öğle yemeği için röportajdan ayrıldı da..."
+    },
+    {
+      "id": "lobby_night_10511_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Gece saatlerinde yayın yapmıyorum. Mevcut izleyici kitlemin azımsanmayacak bir kısmı böyle bir yayın planı talep etmiş olsa da, kişinin özel hayatını yayınlamasından ne gibi faydalar elde edilebileceğini henüz belirlemek güçtür."
+    },
+    {
+      "id": "smalltalk_10511_1",
+      "desc": "Sohbet #1",
+      "dlg": "Düellolarımın canlı yayınlarından bahsediyor olmalısınız. Bunların amacı kendimi tanıtmaktan ziyade, anonim bir değerlendirici grubunun tekniklerimi ve formumu analiz etmesine olanak tanımaktır.\nAnonim kitlelerin soğuk ve kayıtsız bakışları, kişinin kendisine dair nesnel bir bakış açısı kazanması açısından faydalıdır."
+    },
+    {
+      "id": "smalltalk_10511_2",
+      "desc": "Sohbet #2",
+      "dlg": "Hangi şubesi olursa olsun her Cinq, özünde aynıdır. Düşmanını bir düello yoluyla yenilgiye uğrat ve ya diz çöktür ya da infaz et. Bu kadar basittir."
+    },
+    {
+      "id": "smalltalk_10511_3",
+      "desc": "Sohbet #3",
+      "dlg": "Sözleşmelerin önemli bir kısmının canlı yayınlar aracılığıyla elde edilen tanınırlık sayesinde verildiği ve bunun belirli bir kolaylık sağladığı inkâr edilemez bir gerçektir.\nGüney şubesinin yeni potansiyel müşteriler bulmak için sık sık Backstreet'lerde devriye gezdiği de söylenmektedir. ... Mm. Böyle bir yöntem oldukça verimsiz görünmektedir."
+    },
+    {
+      "id": "smalltalk_10511_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Hareketlerimin çıplak gözle kolayca takip edilememesi şaşırtıcı değildir. Sonuçta eğitimin tam amacı da buydu.\nFormu yakından analiz etmek için yayını durdurmak isteyenlere önceki yayınları tekrar izlemeleri tavsiye edilir."
+    },
+    {
+      "id": "smalltalk_10511_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Öufi Association bu faaliyeti noter onayından geçirmiştir ve rakibin mutabakatı mevcuttur. Bu düello ölümüne mi olacak, yoksa yalnızca daha iyi kılıç ustasını mı belirleyecek?\nYanıt verildiği anda başlayacaktır. Bunu düşünmek için dilediğiniz kadar zaman ayırabilirsiniz."
+    },
+    {
+      "id": "neglect_10511_1",
+      "desc": "Boşta",
+      "dlg": "... Ah, röportaja devam etmek için uygun bir zaman olabilir. Cinq düello el kitabının yüz onuncu sayfasından devam edelim mi?"
+    },
+    {
+      "id": "gacksung_10511_1",
+      "desc": "Uptie Etme",
+      "dlg": "Bir dakika lütfen. Şimdi bir düello gösterisi izleyeceksiniz; röportaja ardından devam edilebilir."
+    },
+    {
+      "id": "formation_10511_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Bir sözleşme, öyleyse."
+    },
+    {
+      "id": "battleentry_10511_1",
+      "desc": "Aşama Girişi",
+      "dlg": "Her zamanki gibi bu da yayınlanacaktır."
+    },
+    {
+      "id": "battle_select_10511_1",
+      "desc": "Savaşta İncelenme",
+      "dlg": "Şu an odaklanmış durumdayım."
+    },
+    {
+      "id": "battle_endcommand_10511_1",
+      "desc": "Saldırı Başlatma",
+      "dlg": "Attaque."
+    },
+    {
+      "id": "battle_enemy_break_10511_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Tekrar. Bu düello henüz bitmedi."
+    },
+    {
+      "id": "battle_break_10511_1",
+      "desc": "Stagger Durumu",
+      "dlg": "Hm. Rompre."
+    },
+    {
+      "id": "battle_kill_10511_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "İyi bir karşılaşmaydı."
+    },
+    {
+      "id": "battle_dead_10511_1",
+      "desc": "Ölüm",
+      "dlg": "Demek bu... yeterli değilmiş... Belki bu yenilgi... bir videoda... incelenebilir..."
+    },
+    {
+      "id": "choice_success_p_10511_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Böyle bir durum bu şekilde ele alınır, izleyiciler."
+    },
+    {
+      "id": "choice_fail_n_10511_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "İzleyicilerim arasında cevabı bilen biri var mı...?"
+    },
+    {
+      "id": "battle_clear_10511_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Bugünkü program açısından olağan dışı bir durum yaşanmadı. Anlık bir krizin ardından gelen kesin bir zafer. Anonim kitlelerin üzerinde duracağı pek fazla malzeme olmaması talihsizliktir."
+    },
+    {
+      "id": "battle_clear_ex_10511_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Ezici bir zafer. Kılıç konusundaki becerilerimin bir önceki denememden bu yana oldukça geliştiğine inanıyorum. Bu durum kesinlikle izlenme sayısında artışla sonuçlanacaktır."
+    },
+    {
+      "id": "battle_defeat_10511_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Böyle bir yenilgi beklenen bir sonuç değildi. Ancak bu yenilginin nedeni incelenip analiz edilebileceğinden, bu çarpışmanın neticede olumlu bir sonuç verdiği söylenebilir."
+    }
+  ]
+}

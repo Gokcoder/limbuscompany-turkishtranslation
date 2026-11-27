@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10406_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Ryōshū. I.A.L. Hı? Bu standart telsiz protokolü değil mi?\nKısaltma kullanmayı bırakayım mı? Ne, neden? ... Çaylak olduğum için mi...? Haah..."
+    },
+    {
+      "id": "lobby_morning_10406_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Sabah derslerin yok mu? Şanslısın o zaman. Tekrarlayan günlük angaryaların acısını paylaşmayı çok isterdim."
+    },
+    {
+      "id": "lobby_noon_10406_1",
+      "desc": "Öğlen Selamı",
+      "dlg": "Görev için bize ne erzak verdilerse onunla idare ediyorum. ... Bir sigaranın tadını çok daha fazla tercih ederim."
+    },
+    {
+      "id": "lobby_night_10406_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Her gece şu yeni acemi içtimalarını yapmazlarsa bir şey olacağını mı sanıyorlar...? Haah..."
+    },
+    {
+      "id": "smalltalk_10406_1",
+      "desc": "Sohbet #1",
+      "dlg": "'Biz Öncü Ekip, kimseden önce yolu temizlemek gibi en yüce görevle vazifelendirildik. Atılan her kanlı adım, verilen her et...' Kahretsin. Bunu o kadar çok tekrarladım ki durup dururken söylemeye başladım."
+    },
+    {
+      "id": "smalltalk_10406_2",
+      "desc": "Sohbet #2",
+      "dlg": "Bir sonraki görevimiz U Corp.'un bir liman gemisinde geçiyor. Hıh, bana kayda değer bir iş vereceklerinden şüpheliyim."
+    },
+    {
+      "id": "smalltalk_10406_3",
+      "desc": "Sohbet #3",
+      "dlg": "B.A.H. 3. Kısım'ın en çetin yer olduğunu duyup katılmıştım... Ama bu can sıkıntısı hiç beklemediğim türden bir çetinlik..."
+    },
+    {
+      "id": "smalltalk_10406_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Bu pompalı tüfek içlerindeki en kullanışlısı. Ekip Lideri bunu bana bıraktığına göre... Kendi minnettarlığımı gösterme vaktim geldi."
+    },
+    {
+      "id": "smalltalk_10406_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Bir parça sağduyusu olan herkes, derslerden hepimizin bir kıyma makinesine atıldığını anlamıştır. Bu sayede nihayet kendimi salabileceğim bir yer buldum. S.P. zamanı."
+    },
+    {
+      "id": "neglect_10406_1",
+      "desc": "Boşta",
+      "dlg": "Haah... Canım... bir sigara çekiyor..."
+    },
+    {
+      "id": "gacksung_10406_1",
+      "desc": "Uptie",
+      "dlg": "Anlaşıldı. Ben Ryōshū. Birliğin tamamen imha edildiğini bildiriyorum... Hah. Telsiz de ölmüş. Nihayet... kendimi salabilirim."
+    },
+    {
+      "id": "formation_10406_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Nihayet gerçek bir iş mi alıyorum?"
+    },
+    {
+      "id": "battleentry_10406_1",
+      "desc": "Aşama Girişi",
+      "dlg": "Namlu ağzında tek fişek. Ateşe hazır."
+    },
+    {
+      "id": "battle_select_10406_1",
+      "desc": "Savaşta İncelenme",
+      "dlg": "Ah, sinyal mi alıyorum? Anlaşıldı."
+    },
+    {
+      "id": "battle_endcommand_10406_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Seni bir güzel benzetip paramparça edeceğim."
+    },
+    {
+      "id": "battle_enemy_break_10406_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Stagger'landın... Sırada bağırsaklarını un ufak etmek var."
+    },
+    {
+      "id": "battle_break_10406_1",
+      "desc": "Stagger Durumu",
+      "dlg": "Tsk..."
+    },
+    {
+      "id": "battle_kill_10406_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "H.E. Yani... Hedef Etkisizleştirildi."
+    },
+    {
+      "id": "battle_dead_10406_1",
+      "desc": "Ölüm",
+      "dlg": "Ah... Tsk, onların peşinden bu kadar çabuk gideceğimi... düşünmemiştim..."
+    },
+    {
+      "id": "choice_success_p_10406_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Pompalı tüfek harika bir sorun çözücüdür. Heh."
+    },
+    {
+      "id": "choice_fail_n_10406_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Benim suçum değil. Bana çöp gibi ekipman verdiler."
+    },
+    {
+      "id": "battle_clear_10406_1",
+      "desc": "Zafer Narası",
+      "dlg": "Görev Tamamlandı. Buluşma noktasına dönülüyor. LCCB / P.O. / 3. Birlik. Dönen birim sayısı... Sadece bir."
+    },
+    {
+      "id": "battle_clear_ex_10406_1",
+      "desc": "Ek Koşullar Tamamlandı",
+      "dlg": "Değişken koordinatlarla üsse dönülüyor. Görünüşe göre görev hedefimiz buymuş. Hıh, bundan sonra bana adam akıllı davransanız iyi olur."
+    },
+    {
+      "id": "battle_defeat_10406_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Görev Başarısız. Tamamen imha, peki ne uğruna? Hiçbir şey. Tsk, eminim pek yüce LCCA gerisini halleder."
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_11114_1",
+      "desc": "Identity Edinimi",
+      "dlg": "EM önleyici... arızalı. Acil durum kalkan alaşımı... arızalı. Tüfek basınç regülatörü... hah. Arızalı."
+    },
+    {
+      "id": "lobby_morning_11114_1",
+      "desc": "Sabah Selamlaması",
+      "dlg": "Sabah ilk iş raporu aldım. Keşif ekibi doğrudan Örümceklerin ağına düşmüş ve ardından imha edilmiş, duyduğuma göre.\nEn kısa sürede hazırlıklara başlamalıyız. Düşünelim... O kurnaz Örümcekleri bir şekilde inlerinden dışarı çekmemiz gerekiyor."
+    },
+    {
+      "id": "lobby_noon_11114_1",
+      "desc": "Öğle Selamlaması",
+      "dlg": "Eğitim tamamlandı. Baş İcra Direktörünün bize durağanlık koruma kutusunda paketlenmiş özel gurme yemekler gönderdiğine dair bir rapor aldım. Buna rağmen dışarıda yemek yemekte ısrar edenler şimdi elini kaldırsın.\n... Pekâlâ. Bugünkü yemek atlayan sayısını 0 olarak raporlayacağım."
+    },
+    {
+      "id": "lobby_night_11114_1",
+      "desc": "Akşam Selamlaması",
+      "dlg": "Gece beklemedeyken miğferlerinizi çıkarmakta serbestsiniz, ancak bunun dışında tam teçhizatlı ve silahlı kalın. Şirketimizin genişleme döneminde ne tür vicdansız güçlerin istikrarımızı bozmaya çalışacağını asla bilemezsiniz."
+    },
+    {
+      "id": "smalltalk_11114_1",
+      "desc": "Sohbet #1",
+      "dlg": "Furusiyya, City'de karşılaşılabilecek çeşitli muharebe durumlarını ve her biri için uygun karşı önlemleri içeren muharebe eğitim kılavuzları serisini ifade eder.\nHer bir harfini hem kaslarınıza hem de zihninize kazıyın; gelecekteki operasyonlarımızda büyük faydasını göreceksiniz. Ben, takım lideriniz... heh, tüm serideki her bir bilgiyi ezberlemek için 3 günden fazla vakit harcamadım."
+    },
+    {
+      "id": "smalltalk_11114_2",
+      "desc": "Sohbet #2",
+      "dlg": "Koskoca ordulara komuta etmekten ve savaşın büyük akışını okumaktan payıma düşenin fazlasını yaptım.\nBu yüzden... artık bunları geride bırakmak istedim. Zaten şu an böyle küçük bir mangaya liderlik etmekte daha rahatım. Eskisi kadar yüksek bir karşılık alamayacağım, ama... bu aynı zamanda sorumlu olacağım şeylerin de azalması demek."
+    },
+    {
+      "id": "smalltalk_11114_3",
+      "desc": "Sohbet #3",
+      "dlg": "Bir görev için bir şeye ihtiyacınız olursa masrafları dert etmeyin; sadece eşyaların bir listesini çıkarıp rapor—öhöm.\nHayır, rapor etmenize gerek yok. Sadece bir liste hazırlayıp ofisime bırakın. *iç çeker* O zamanlardan kalma konuşma tarzını bir türlü üzerimden atamıyorum."
+    },
+    {
+      "id": "smalltalk_11114_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Limbus Company üyeleri kendi başlarına çözemeyecekleri bir sorunla karşılaştığında ve bu \"sorunun\" doğası güç kullanılarak çözülebilecek bir şeyse —ister Sweeper'lar, ister Finger'lar, isterse Wing'lerin Taboo Hunter'ları olsun— meseleyi <i>halletmek</i> için biz çağrılırız."
+    },
+    {
+      "id": "smalltalk_11114_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Smoke War'un ardından kendime bir yer edinemediğim, oradan oraya savrulduğum yıllarda Udjat Office bana bir iş teklifiyle geldi.\nTekliflerini reddetmek için hiçbir sebebim yoktu; özellikle de yanında yüklü bir maaş ve... nihayet eve dönüş yolculuğuma çıktığımda yardım vaadi varken."
+    },
+    {
+      "id": "neglect_11114_1",
+      "desc": "Bekleme",
+      "dlg": "... Görünüşe göre bugün alışılmadık derecede sakin bir gün geçiriyoruz. Belki de—\n... Tsk, ağzımı hiç açmamalıydım. "
+    },
+    {
+      "id": "gacksung_11114_1",
+      "desc": "Uptie",
+      "dlg": "Udjat Khamsa, Sitta, benimle birlikte solumuza manevra yapın. Udjat Talata, Ashara, binanın etrafından dolanıp arka girişine geçin.\nKalan birimler, bu mevziyi koruyun. Hedef üzerinde serbest ateşle baskıyı sürdürün."
+    },
+    {
+      "id": "formation_11114_1",
+      "desc": "Konuşlandırma",
+      "dlg": "*parazit* Burası LCA Öncü Ekibi, Udjat. Telsiz kontrolü, tamam."
+    },
+    {
+      "id": "battleentry_11114_1",
+      "desc": "Aşama Girişi",
+      "dlg": "Taarruza hazırız, tamam."
+    },
+    {
+      "id": "battle_select_11114_1",
+      "desc": "Savaşta İncelenme",
+      "dlg": "Gerek yok. Çoktan bir açık tespit ettim. Udjat'ın Gözü... müttefik savunma mevzilerindeki kusurları asla kaçırmaz."
+    },
+    {
+      "id": "battle_endcommand_11114_1",
+      "desc": "Saldırı Başlatma",
+      "dlg": "Hedefi kuşatın."
+    },
+    {
+      "id": "battle_enemy_break_11114_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Tahmin edildiği gibi..."
+    },
+    {
+      "id": "battle_break_11114_1",
+      "desc": "Stagger Durumu",
+      "dlg": "Lanet olsun, bu düzen..."
+    },
+    {
+      "id": "battle_kill_11114_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Düşman birimi etkisiz hale getirildi...\nÖldürme doğrulandı."
+    },
+    {
+      "id": "battle_dead_11114_1",
+      "desc": "Ölüm",
+      "dlg": "Bu... *iç çeker* Dikkate almayın. Tüm birimler, çatışmaya... devam edin..."
+    },
+    {
+      "id": "choice_success_p_11114_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Mevzi ele geçirildi. Bir sonrakine geçiyoruz."
+    },
+    {
+      "id": "choice_fail_n_11114_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Mevzi ele geçirilemedi... Ama hedefimiz hâlâ aynı."
+    },
+    {
+      "id": "battle_clear_11114_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Keşif ekibi biraz kayıp verdi... ancak plan pürüzsüz işledi. Bölge temiz.\nTahliyeyi başlatıyoruz. Gerisini Tasfiye Departmanına bırakacağız."
+    },
+    {
+      "id": "battle_clear_ex_11114_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Bir zamanlar bir Finger'ın korkutucu bir subayı ve City'nin Yıldızı... Şimdiyse utanç verici bir eski topraktan başka bir şey değil.\n... Burası LCA Öncü Ekibi, Udjat. Görev tamamlandı. Araştırma departmanına teslim edilmek üzere hedefin kalıntılarını alacağız."
+    },
+    {
+      "id": "battle_defeat_11114_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Ama her bir ekipmanı arızaya karşı kontrol etmiştim... Bunlar nasıl—lanet olsun! Arızalı ekipmanla bu hedeflerin üstesinden gelemeyiz! Tüm Udjat istasyonlarına acil uyarı! Aşılamaz engel! Tahliye, derhal tahliye olun!"
+    }
+  ]
+}

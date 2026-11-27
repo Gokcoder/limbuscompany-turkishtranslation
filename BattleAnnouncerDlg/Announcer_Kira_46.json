@@ -1,0 +1,132 @@
+{
+  "dataList": [
+    {
+      "id": "announcer_cheer_46_1",
+      "dlg": "Yani, neden olmasın? Savaşta ortalığı dağıtışlarını bana şov olarak izletmek istiyorsanız tabii, izlememek için bir sebep yok, değil mi? Zaten hücre hapsinde heyecanlanacak pek bir şey de yok."
+    },
+    {
+      "id": "announcer_cheer_46_2",
+      "dlg": "Bu aralar... hayatımda olan tek şey cidden bu, o yüzden sanırım iple çeker oldum. Neredeyse art arda Fixer videoları izlemek gibi, anlarsın ya? Yine de yalan yok, bu iş bayağı sarıyor."
+    },
+    {
+      "id": "announcer_specialcheer_46_1",
+      "dlg": "Yani şey, elinizde hazır başka bir şey <i>var</i>, değil mi? Çıkarıp göstereceğiniz, normalde hiç var olmayan 101. bir E.G.O ekipmanı ya da tek kullanımlık giga sınır aşımı ultisi falan? Tamam, bari elinizde eski usul bir prototip E.G.O veya Kritik HP dönüşümü olduğunu söyleyin."
+    },
+    {
+      "id": "announcer_specialcheer_46_2",
+      "dlg": "Geri dönüş zamanı çoktan geçti beyler... Demiri buz gibi soğuduktan sonra dövüyorsunuz, farkında mısınız? Bu bildiğin, son boss gelip tek atmadan 8 panel önce sevgi ve arkadaşlık gücüyle gaza gelen figüran tayfası gibi duruyor!"
+    },
+    {
+      "id": "announcer_enemy_break_46_1",
+      "dlg": "Kanka, hemen önünde işte! Hayır, o değil—hemen yanındaki resmen 1 HP'de! Bitirici vuruş falan atsana!"
+    },
+    {
+      "id": "announcer_ally_break_46_1",
+      "dlg": "Hah... Önde şov yapmaya başladığında ağzının payını alacağını biliyordum. Biraz sakin olman lazım."
+    },
+    {
+      "id": "announcer_killenemy_46_1",
+      "dlg": "Ooooh~ Güzel."
+    },
+    {
+      "id": "announcer_ally_dead_46_1",
+      "dlg": "... Hey, daha ölmediler. Sadece bayılıp uyuyakaldılar. Biri şunları kenara çekecek mi artık? Kameramı kapatıyorlar millet!"
+    },
+    {
+      "id": "announcer_enemy_adv_46_1",
+      "dlg": "Siz hiç çizgi roman okumadınız mı ya? Tam olarak pes <i>etmemeniz</i> gereken an bu—şimdi aşırı duygusal bir uyanış yaşama vakti! \"Burası efsaneymiş...\" diye ağlayacak bütün o milleti bir hayal etsenize!"
+    },
+    {
+      "id": "announcer_ally_adv_46_1",
+      "dlg": "Dengesiz dövüşler ben bizzat içindeyken bayağı eğlenceliydi ama... Burada oturup izlerken biraz sönük kalıyor.\\nHavalı birkaç laf edin ya da aura kasın—kendinizi ana karakter ekibi gibi hayal edin, anladınız mı demek istediğimi?"
+    },
+    {
+      "id": "announcer_ally_advex_46_1",
+      "dlg": "Bilirsin, bazen dalga dalga gelen Fixer'larla kapışırken sayıca az olsan bile asla kaybetmeyecekmişsin gibi bir hisse kapılırsın ya—şu anki hava da biraz öyle. Söylemeden geçmeyeyim, bu teneke kutunun gösterdiği sayılardan çok daha yapılabilir duruyor."
+    },
+    {
+      "id": "announcer_danger_46_1",
+      "dlg": "Lütfen bana her şeyi saçma sapan bir sonla batırmak üzere olmadığınızı söyleyin. En baba çizgi romanlar bile öyle bitince yerden yere vuruluyor... Bakın, burada dayağı yerseniz o sinir bozucu gözlüklü herif sizi %100 gömecek."
+    },
+    {
+      "id": "announcer_enemy_specialskill_46_1",
+      "dlg": "Bir dakika... o dönme olayı ne öyle? Hay aksi! Kitapçıkta bahsedilen o fena parti silen mekanik kesin bu!"
+    },
+    {
+      "id": "announcer_enemy_specialgimmick_46_1",
+      "dlg": "Hey, bana mı öyle geliyor yoksa şu tip biraz şüpheli mi duruyor? Saçma sapan bir saldırı düzeni patlatmak için enerji biriktiriyor gibi."
+    },
+    {
+      "id": "announcer_advatk_physical_46_1",
+      "dlg": "Tamam, az önceki bayağı iyiydi~"
+    },
+    {
+      "id": "announcer_disadvatk_physical_46_1",
+      "dlg": "Kanka... Blunt değil, <i>Slash</i>! Alo? Az önce Slash dedim, sen gittin Pierce kullandın! Aranızda dahiler var sanıyordum? O kadar da zor değil yani?!"
+    },
+    {
+      "id": "announcer_advatk_attr_46_1",
+      "dlg": "Şöyle soldan gir ve— Aynen öyle! İşte şimdi oynamaya başladın!"
+    },
+    {
+      "id": "announcer_disadvatk_attr_46_1",
+      "dlg": "Dostum. Yok artık. Dostum. Bak. Sen ne <i>halt</i> <i>ediyorsun?</i>"
+    },
+    {
+      "id": "announcer_enemy_specialbuff_46_1",
+      "dlg": "Bütün güçlendirmeleri sadece \"kendine\" veriyor, ha? Ne bencilce bir oynayış be... Hey, sizde de öyle bir şey yok mu?\\nHa, yok mu? Eh, yapacak bir şey yok o zaman."
+    },
+    {
+      "id": "announcer_enemy_specialdebuff_46_1",
+      "dlg": "Evet, eskiden bu zayıflatmaların ucuz ve korkakça hareketler olduğunu düşünürdüm. Ama şey... şu LCD ekibi vardı ya? Evet, içinde Color Fixer olan ekip. Ellerinde ne varsa üzerimize yığarken bile, ucuz olsun ya da olmasın, yine de bayağı... havalı görünüyorlardı."
+    },
+    {
+      "id": "announcer_ally_specialbuff_46_1",
+      "dlg": "Kanka, seninle resmen oyun oynuyorlar. Seni bayağı çöp sanıyorlar."
+    },
+    {
+      "id": "announcer_ally_specialdebuff_46_1",
+      "dlg": "Benden sana bir profesyonel ipucu—direkt tankla gitsin, anlıyor musun? ... Ama tanklamanın temellerine geçmeden önce şu kambur duruşunuzu düzeltmemiz gerekecek sanırım."
+    },
+    {
+      "id": "announcer_enemy_destroy_46_1",
+      "dlg": "Eveeeet! İşte bu, en başından yapmanız gereken tam olarak buydu! Sizin gibi çaylakların eline yüzüne bulaştırmasını izlerken burada kafayı yiyordum."
+    },
+    {
+      "id": "announcer_enemy_destroy_46_2",
+      "dlg": "Babamla eskiden oynadığımız bir oyun vardı, onda düşmanların uzuvlarını kırma olayı vardı... genelde benim işimdi.\\nBabam oyun mekaniklerine saygı duymak gibi sıkıcı işler yerine havalı hareketler spamlamaya daha çok bayılırdı."
+    },
+    {
+      "id": "announcer_round_takebigdmg_46_1",
+      "dlg": "Hassiktir, o kritik miydi?! Kanka... bu bildiğin oyun bitti demek, kanka. Fırsatın varken sürükleyip çıkar şunu oradan da devam oyununda sürpriz dönüş yapması için açık kapı kalsın. Bilirsin, ekran dışında ölenler gerçekten ölmez."
+    },
+    {
+      "id": "announcer_round_takebigdmg_46_2",
+      "dlg": "Hey... Bu bildiğin tek piksellik mucize işi... Cık... Hey, hâlâ o son dakika güç patlamasını ve geri dönüşü bekliyorum, beni hayal kırıklığına uğratmayın! Öf, şimdiden havlu atamazsınız, günün geri kalanı için başka hiçbir planım yok... Daha çok çabalayın, yoksa televizyonumu geri verin!"
+    },
+    {
+      "id": "announcer_round_givebigdmg_46_1",
+      "dlg": "Eveeeet! Vay be... Acayip havalıydı! ... Ya hadi ama millet! Bana patlamış mısır almadınız mı? Böyle bir şov için hem de?"
+    },
+    {
+      "id": "announcer_round_givebigdmg_46_2",
+      "dlg": "Oh, bu <i>aşırı</i> bozuk ya! Abi, savaşta ortalığı tamamen domine etmenin ayrı bir tadı var, değil mi? Tabii arada bir bayıyor ama kabul et, o eski klişe şeylerde insanın hoşuna giden acayip bir taraf var!"
+    },
+    {
+      "id": "announcer_multikillenemy_46_1",
+      "dlg": "Bunlar <i>araştırmacı</i> mı? Hadi oradan, külahıma anlat! Eski bir Fixer çaylağı falan olmadıklarına emin misin? Üzücü be kanka... Yani diyorum ki... Dışarıda bundan çok daha fazlasını yapabilirlerdi..."
+    },
+    {
+      "id": "announcer_battle_win_46_1",
+      "dlg": "Bu tam bir şaheserdi... Tamam, benden istediğiniz her şeyi yaptım, tamam mı? Bu çizgi romanları ve Fixer dergilerini almama karşı çıkanlar el kaldırsın. Kimse yok mu? Benim oldular!"
+    },
+    {
+      "id": "announcer_battle_defeat_46_1",
+      "dlg": "... Yani diyorum ki, benim \"akıl vermelerimi\" dinleseydiniz her şey tıkırında giderdi. Başta dinlemeyecektiniz madem beni niye buraya oturttunuz ki...? ... Ha? Araştırmacıların Fixer'lar gibi hareket etmesini bekleme mi? Şey, yani... Tamam, bu... evet, haklısın galiba."
+    },
+    {
+      "id": "announcer_equip_46_1",
+      "dlg": "... Yani bunu yaparsam çizgi romanlarımı geri verecek misin? Gözlüklerini sağlam tutmak istiyorsan sözünü tutsan iyi edersin!\\nİyi, götür beni oraya. Sanırım birkaç çatışma testi izlemek, hücremde boş boş oturmaktan daha ilginç olur."
+    }
+  ]
+}

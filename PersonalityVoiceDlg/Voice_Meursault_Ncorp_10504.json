@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10504_1",
+      "desc": "Identity Edinme",
+      "dlg": "Kavrayan Kişi'nin çekici burada."
+    },
+    {
+      "id": "lobby_morning_10504_1",
+      "desc": "Sabah Selamlaması",
+      "dlg": "Bedeni terbiye etmenin vakti geldi. Zihninizi arındırmaya yardımcı olması için toplantıya sizin de katılmanızı öneririm."
+    },
+    {
+      "id": "lobby_noon_10504_1",
+      "desc": "Öğle Selamlaması",
+      "dlg": "Bu saatte sizinle karşılaşmayı beklemiyordum. İşinizle ilgili herhangi bir sıkıntınız varsa lütfen bana bildirmekten çekinmeyin."
+    },
+    {
+      "id": "lobby_night_10504_1",
+      "desc": "Akşam Selamlaması",
+      "dlg": "Gücünüzü koruyabilmeniz için erken yatmanızı öneririm. Bana gelince… kavranmamı gerektiren bir mesele var."
+    },
+    {
+      "id": "smalltalk_10504_1",
+      "desc": "Sohbet #1",
+      "dlg": "Kavrayan Kişi'ye yardım etmek bir insanın en yüce onurudur. Bu göreve atandığım anı hâlâ unutmadım."
+    },
+    {
+      "id": "smalltalk_10504_2",
+      "desc": "Sohbet #2",
+      "dlg": "Demek bu çiviyi merak ediyorsunuz. Bu, N Corp'un konservelenmiş deneyimlerini üretmek için kullanılır. Kullanım amacına gelince… Nerede kullanıldığını kendiniz görseniz iyi olur."
+    },
+    {
+      "id": "smalltalk_10504_3",
+      "desc": "Sohbet #3",
+      "dlg": "Bu maske bana Kavrayan Kişi tarafından bahşedildi. Eskiden taktığım maske, yaşam sıvısı taşıyan tüpleri artık gizleyemiyordu."
+    },
+    {
+      "id": "smalltalk_10504_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "…Görünüşe göre son zamanlarda Kavrayan Kişi'nin dikkatini çeken biri var. Bir Çivi olarak hizmet etme potansiyeliyle ilgili bir şeymiş. Kimi atayacağınızı nasıl belirlediğinizi bilmek isterim. Lütfen bilgeliğinizi paylaşın."
+    },
+    {
+      "id": "smalltalk_10504_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Ben yalnızca tek bir Çivi'ye hizmet eden bir Çekiç'im. Kavrayan Kişi, o müride —bir Çivi vasıflarına sahip o tohuma— eğitim vermem konusunda ısrar etse de… Hayır. Kavrayan Kişi emrediyorsa, bana uymak düşer."
+    },
+    {
+      "id": "neglect_10504_1",
+      "desc": "Boşta",
+      "dlg": "Çekiç her zaman yerinde, kavranmaya hazır bekler."
+    },
+    {
+      "id": "gacksung_10504_1",
+      "desc": "Uptie",
+      "dlg": "Böyle bir takdiri hak etmek için fazlasıyla yetersiz olduğuma inansam da, ısrar ediyorsanız kabul edeceğim."
+    },
+    {
+      "id": "formation_10504_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Buradayım."
+    },
+    {
+      "id": "battleentry_10504_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Toprağın altında huzur bulamayacaklar."
+    },
+    {
+      "id": "battle_select_10504_1",
+      "desc": "Savaşta İncelenme",
+      "dlg": "Sözlerinize kulak veriyorum."
+    },
+    {
+      "id": "battle_endcommand_10504_1",
+      "desc": "Saldırı Başlatma",
+      "dlg": "Tövbe edeceksiniz."
+    },
+    {
+      "id": "battle_enemy_break_10504_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Değersiz bir direniş."
+    },
+    {
+      "id": "battle_break_10504_1",
+      "desc": "Stagger Oldu",
+      "dlg": "Ne kadar da zayıf bir inanç."
+    },
+    {
+      "id": "battle_kill_10504_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Sapkın arındırıldı."
+    },
+    {
+      "id": "battle_dead_10504_1",
+      "desc": "Ölüm",
+      "dlg": "Çekiç… sonuna kadar peşinizde olacak…"
+    },
+    {
+      "id": "choice_success_p_10504_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Çünkü Kavrayan Kişi başarmamı emretmişti."
+    },
+    {
+      "id": "choice_fail_n_10504_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Benim yetersizliğimin hatasıydı."
+    },
+    {
+      "id": "battle_clear_10504_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Kavrayan Kişi memnunsa, bu benim için yeterlidir."
+    },
+    {
+      "id": "battle_clear_ex_10504_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Bu üstün zaferi Kavrayan Kişi'ye adıyorum."
+    },
+    {
+      "id": "battle_defeat_10504_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Hepsi… benim zayıflığımın hatası…"
+    }
+  ]
+}

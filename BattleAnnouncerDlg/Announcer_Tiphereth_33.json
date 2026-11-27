@@ -1,0 +1,132 @@
+{
+  "dataList": [
+    {
+      "id": "announcer_cheer_33_1",
+      "dlg": "- Burası Merkez Komuta.\n- Bastırma operasyonu şimdi başlıyor. Bunu her zaman yaptığımızı biliyorum ama tetikte kalmayı unutmayın.\n- Hepinizin elinden gelenin en iyisini yapacağını biliyorum."
+    },
+    {
+      "id": "announcer_cheer_33_2",
+      "dlg": "- Hepinizin iyi iş çıkaracağını biliyorum. Her zaman öyle yaparsınız.\n- Başarısız da olabilirsiniz tabii. Her zamanki gibi."
+    },
+    {
+      "id": "announcer_specialcheer_33_1",
+      "dlg": "- Çıldırdın mı? Çalışanlarına bir bak, onlara ne tür emirler veriyorsun böyle?\n- Çalışanlarını tekrar tekrar sürekli tehlikeye maruz bırakmanın kötü bir fikir olduğunu düşünüyorum."
+    },
+    {
+      "id": "announcer_specialcheer_33_2",
+      "dlg": "- Of... elden ne gelir? Artık onlara geri çekilme emri verecek değilsin ya.\n- Bastırmayı tamamlamadan önce hasarı en aza indirmenin bir yolunu bulmaya çalışalım."
+    },
+    {
+      "id": "announcer_enemy_break_33_1",
+      "dlg": "Güzel. Bu, şu varlığı bastırmayı kolaylaştıracak. Bu fırsatı çöpe atmak gibi aptalca bir şey yapmazsın, değil mi?"
+    },
+    {
+      "id": "announcer_ally_break_33_1",
+      "dlg": "Bir çalışanın durumu pek iyi görünmüyor. Hemen şimdi dikkatini verirsen onu kurtarmak için hâlâ vaktin var."
+    },
+    {
+      "id": "announcer_killenemy_33_1",
+      "dlg": "- Bir engel daha aşıldı. Tam da tahmin ettiğim gibi iyi gidiyorsun.\n- Duydun, değil mi? Günlük övgü dozunu aldın. Ayrıca savaş henüz bitmedi."
+    },
+    {
+      "id": "announcer_ally_dead_33_1",
+      "dlg": "- Üst Sephirot'tan bile beter olacağını beklemezdim... Biraz daha dikkat etseydin onları kurtarabilirdin.\n- Böyle olayları görmek beni çok üzüyor."
+    },
+    {
+      "id": "announcer_enemy_adv_33_1",
+      "dlg": "- ... Tahmin etmiştim. Ben kafamı çevirir çevirmez kaytarmaya başladın, değil mi?\n- Yakında Üçüncü Uyarı çalacak. Durumu tersine çevirmek biraz... zor olabilir.\n- Sana güvenmekle aptallık ettim...\n- Tiphereth'i dinleme. Yer altına kaç. Hı-hı, kaçmalısın."
+    },
+    {
+      "id": "announcer_ally_adv_33_1",
+      "dlg": "- Bastırma iyi gidiyor. Büyük bir kayıp vermeden her şeyi tekrar kontrol altına alabilmelisin.\n- Artık bunun için endişelenmemize gerek kalmadığına sevindim. İyi iş."
+    },
+    {
+      "id": "announcer_ally_advex_33_1",
+      "dlg": "- ... Nasıl? Yine tam bir fiyasko olacağını sanıyordum...\n- Başaracaklarını söylemiştim. İnancımızın karşılığını başarıyla veriyorlar işte.\n- Hayır, ben—\n- Denemeye devam ettiler ve asla pes etmediler. Bu da onun sonucu, değil mi?"
+    },
+    {
+      "id": "announcer_danger_33_1",
+      "dlg": "- Bu neredeyse aynı anda üç ayrı muhafaza ünitesinin Qliphoth Sayacı'nda tek bir çubuk kalmış gibi...\n- Çok endişelenme, Tiphereth. Bizi buraya kadar getirmeyi başardılar, eminim sonunda da doğru kararı vereceklerdir."
+    },
+    {
+      "id": "announcer_enemy_specialskill_33_1",
+      "dlg": "- Ben Tiphereth. Son derece güçlü bir şey size çarpmak üzere.\n- Bastırma hedefi hakkında önceden bilgi edindiğin sürece hasarı en aza indirebilmelisin."
+    },
+    {
+      "id": "announcer_enemy_specialgimmick_33_1",
+      "dlg": "Ah... bu gerçekten biraz karmaşık görünüyor. Dürüst olacağım, bu benim için de biraz zor. Üstesinden gelemezsen anlayışla karşılarım."
+    },
+    {
+      "id": "announcer_advatk_physical_33_1",
+      "dlg": "- Güzel. Elimizdeki bastırma hedefine uygun bir saldırıydı. İyi iş.\n- Tiphereth? Asgari olanı yaptıkları için onları övmene gerek yok."
+    },
+    {
+      "id": "announcer_disadvatk_physical_33_1",
+      "dlg": "- Bu... pek uygun bir yaklaşım gibi görünmüyor.\n- Hayır, Tiphereth. Bir düşün. Belki de buna dirençli bir kısma bilerek saldırıyorlardır. Yani, başka hangi ahmak böyle bir şey yapar ki?"
+    },
+    {
+      "id": "announcer_advatk_attr_33_1",
+      "dlg": "- Gördün mü? Çok kolay. Gözlem Kaydı'na bak, neye zayıf olduklarını gör ve onunla saldır.\n- Görünüşe göre Gözlem Kaydı'nı okumuşsun. İyi iş."
+    },
+    {
+      "id": "announcer_disadvatk_attr_33_1",
+      "dlg": "- Gözlerini açık tutuyor musun bari? \"Üst Katman Sendromu\"na falan mı yakalandın?\n- Sorun değil. Artık o tür için farklı bir saldırı gerektiğini biliyorsun.\n- ... Hah. Aynı hatayı bir daha yapmasan iyi olur."
+    },
+    {
+      "id": "announcer_enemy_specialbuff_33_1",
+      "dlg": "- Ne...? Bir Abnormality serbest mi kaldı ne oldu? Bastırma hedefi güçlendi.\n- Bu bilgiye erişimimiz yok. Diğer Sephirot'a bir sorayım."
+    },
+    {
+      "id": "announcer_enemy_specialdebuff_33_1",
+      "dlg": "- Hım...? Mermi mi ateşlediler?\n- Disiplin Ekibi yakın zamanda Qliphoth Müdahale Alanı teknolojisini incelemişti.\n- İşe yaradığı şey bu muymuş...? Her neyse, işini gördü ya."
+    },
+    {
+      "id": "announcer_ally_specialbuff_33_1",
+      "dlg": "- Herkes normalden çok daha motive görünüyor. Burada nadir görülen bir hava bu, ilham verici.\n- Belki de boş yere heyecanlanmışlardır. Gerçi kötü bir şey değil."
+    },
+    {
+      "id": "announcer_ally_specialdebuff_33_1",
+      "dlg": "- Çalışanlar pek mutlu görünmüyor. Bir şey mi oldu, Tiphereth?\n- ... Ben nereden bileyim? \"Pek mutlu görünmeyen çalışanlar\" burada sıradan bir iş günü demek zaten.\n- Hım... bu doğru."
+    },
+    {
+      "id": "announcer_enemy_destroy_33_1",
+      "dlg": "- Onu iki parçaya ayırdılar. Artık eskisi kadar rahat hareket edememeli.\n- Biz de iki parçayız ama hareket etmekte hiç sorun yaşamıyoruz. Değil mi?\n- Doğru. Bizimki istisna diyelim geçelim."
+    },
+    {
+      "id": "announcer_enemy_destroy_33_2",
+      "dlg": "- Yok ettiğin bastırma hedefi hâlâ toparlanamadı.\n- Bunu neden kötü bir şeymiş gibi söylüyorsun, Tiphereth?\n- Öyle söylemiyorum. Sadece neler olduğunu aktarıyorum."
+    },
+    {
+      "id": "announcer_round_takebigdmg_33_1",
+      "dlg": "- Uyanın! Çalışanlardan biri neredeyse ölecek!\n- Durum kontrolden çıkmadan şunu toparlayalım."
+    },
+    {
+      "id": "announcer_round_takebigdmg_33_2",
+      "dlg": "- Tamam, anlaşıldı. ... Tiphereth, Yenileyici kullanımı onaylandı.\n- Tamamdır, anladım. Pekâlâ, o çalışanı Yenileyici'nin bulunduğu lobiye götürün. Çabuk!"
+    },
+    {
+      "id": "announcer_round_givebigdmg_33_1",
+      "dlg": "Etkileyici bir Bastırma etkinliği. Sanırım bu bir rekor kırmış olabilir."
+    },
+    {
+      "id": "announcer_round_givebigdmg_33_2",
+      "dlg": "- Bu sayılar da ne...?\n- Çalışanlardan birinin bastırma hedefine tek vuruşta verdiği hasar miktarı.\n- Bir dakika, cidden mi? O çalışanı neden Kaptan yapmamışlar ki?"
+    },
+    {
+      "id": "announcer_multikillenemy_33_1",
+      "dlg": "- Birden fazla bastırma hedefi etkisiz hâle getirildi.\n- Vay... Söylemeliyim ki çok iyi iş çıkarıldı.\n- Görünüşe göre işler yolunda gidiyor. Ne büyük rahatlama.\n- Gerçi koskoca Merkez Komuta Ekibi'ni yönetmek isteyen biri için bu asgari beklenti."
+    },
+    {
+      "id": "announcer_battle_win_33_1",
+      "dlg": "- Bastırma tamamlandı. Burada işler nihayet normale döndü.\n- Herkesin eline sağlık. Senin de, Tiphereth.\n- Oh... Umarım bir gün bizim için de her şey sona erer.\n- O zaman memleketimizin şarkısını söyleyerek dinlenme vaktinin gelmesini bekleriz."
+    },
+    {
+      "id": "announcer_battle_defeat_33_1",
+      "dlg": "- Onlara ben komuta etmeliydim… Merkez Departmanı... artık yok...\n- Üzülme. Bir dahaki sefere güzel bir şeyler olacak."
+    },
+    {
+      "id": "announcer_equip_33_1",
+      "dlg": "- Selam. Ben Tiphereth!\n- Tanıştığımıza memnun oldum. Ben de Tiphereth.\n- Kaytarmayı aklından bile geçirme ve bastırmaya odaklan.\n- Tabii ki iyi iş çıkaracaksın."
+    }
+  ]
+}

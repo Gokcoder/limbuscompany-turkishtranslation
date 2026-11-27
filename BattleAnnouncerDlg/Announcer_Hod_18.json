@@ -1,0 +1,135 @@
+{
+  "dataList": [
+    {
+      "id": "announcer_cheer_18_1",
+      "dlg": "Bu zorluğu atlattığınızda hepiniz gelişebileceksiniz. Yol boyunca birkaç kayıp verebiliriz ama... Sephirah'ınız olarak hayatta kalmanıza yardım etmeye kararlıyım."
+    },
+    {
+      "id": "announcer_cheer_18_2",
+      "dlg": "Benimle konuşmak istediğiniz bir şey var mı? Bir danışmanlık seansında sıkıntılarınızı dinlemeye her zaman gönüllü olduğumu biliyorsunuz."
+    },
+    {
+      "id": "announcer_specialcheer_18_1",
+      "dlg": "G-gördün mü, Tiffany? Beni dinlemediğinde işlerin ne kadar sarpa sarabildiğini görüyor musun...? Ah... Bir şey... yok. Özür dilerim, garip bir ses duyup duruyorum da..."
+    },
+    {
+      "id": "announcer_specialcheer_18_2",
+      "dlg": "Hayır... Çalışanların çoğu düştü... Ama... ama o kadar çok çabaladım. ... Sonunda gerçekten o kadar da yardımcı olamadım mı...?"
+    },
+    {
+      "id": "announcer_enemy_break_18_1",
+      "dlg": "Bastırma hedefi sarsıldı. Yüklenmeye devam edelim, herkes!"
+    },
+    {
+      "id": "announcer_ally_break_18_1",
+      "dlg": "Bir çalışan epey sarsılmış görünüyor. Umarım biri yakında ona yardım eder..."
+    },
+    {
+      "id": "announcer_killenemy_18_1",
+      "dlg": "Çalışanlar bir varlığı bastırdı. Bu gelecekteki pek çok zararı önleyecektir, eminim!"
+    },
+    {
+      "id": "announcer_ally_dead_18_1",
+      "dlg": "Yüzlerini gördüm, yönetici. Ölmekte olan çalışanın yüzündeki o çaresiz ifadeyi gördüm. Sizce eğitimim yetersiz miydi...?"
+    },
+    {
+      "id": "announcer_enemy_adv_18_1",
+      "dlg": "Lütfen bütün bunların benim suçum olduğunu söylemeyin, yönetici... Bana bunu yapamazsınız. Sonuçta ben iyi bir Sephirah'ım, değil mi?"
+    },
+    {
+      "id": "announcer_ally_adv_18_1",
+      "dlg": "Bakın, yönetici! Herkes zorluğun üstesinden geldi ve bunun sonucunda yetkin çalışanlar haline geldi! Sizce bu sefer... yardımcı olabildim mi?"
+    },
+    {
+      "id": "announcer_danger_18_1",
+      "dlg": "Durumun daha da kötüleştiğini biliyorum ama... Elimden gelenin en iyisini yaptım... Ne kadar çabaladığımı— Ne kadar iyi kalpli olduğumu neden anlayamıyorsunuz? Size yardım etmeseydim şimdiye kadar hepiniz böcek gibi öldürülmüştünüz!"
+    },
+    {
+      "id": "announcer_enemy_specialskill_18_1",
+      "dlg": "Yönetici, lütfen düşman varlığın özelliklerini tespit edin! Etmezseniz daha fazla çalışan zarar görecek!"
+    },
+    {
+      "id": "announcer_enemy_specialgimmick_18_1",
+      "dlg": "Lütfen odaklanın, herkes. Bugün bastıracağımız varlığın diğerlerinden biraz daha farklı ele alınması gerekiyor."
+    },
+    {
+      "id": "announcer_advatk_physical_18_1",
+      "dlg": "Aynı saldırıyı o varlığa karşı da denemeye ne dersiniz? Belki bunun videosunu çekebiliriz ve diğer çalışanlara yardımcı olacak güzel, olumlu bir örnek olur!"
+    },
+    {
+      "id": "announcer_disadvatk_physical_18_1",
+      "dlg": "En iyi karşı hamle değildi ama hiç yoktan iyidir. Bir dahaki sefere odaklanalım, tamam mı?"
+    },
+    {
+      "id": "announcer_advatk_attr_18_1",
+      "dlg": "Mükemmel, tıpkı danışmanlık seansımızda size söylediğim gibi yaptınız! Biliyordum... Danışmanlık kampanyam harika bir fikirdi."
+    },
+    {
+      "id": "announcer_disadvatk_attr_18_1",
+      "dlg": "Ben o çalışanla zaten bir danışmanlık seansı yapmamış mıydım? Varlığa neden öyle saldırdı ki...?"
+    },
+    {
+      "id": "announcer_enemy_specialbuff_18_1",
+      "dlg": "Bu, Bilgi Ekibi'nden aldığımız verilerle uyuşmuyor ama... panik yapmayın, yönetici! Soğukkanlılığımızı koruduğumuz sürece her şey yoluna girecek."
+    },
+    {
+      "id": "announcer_enemy_specialdebuff_18_1",
+      "dlg": "Bastırma hedefi epey kötü durumda! Oh, Gebura'dan Rabbit Ekibi'ni çağırmasını istemek zorunda kalacağız diye endişelenmiştim."
+    },
+    {
+      "id": "announcer_ally_specialbuff_18_1",
+      "dlg": "Görünüşe göre... çalışanlar avantajlı durumda. Belki bunu varlığı bastırmak için kullanabiliriz..."
+    },
+    {
+      "id": "announcer_ally_specialdebuff_18_1",
+      "dlg": "O çalışanda bir tuhaflık var... Size demiştim, benim danışmanlık seanslarım olmadan düzgün çalışamıyorlar."
+    },
+    {
+      "id": "announcer_enemy_destroy_18_1",
+      "dlg": "Çalışanlarımız o varlığın bir parçasını kırdı! Size önceden verilen eğitimin işe yarayacağını söylemiştim, değil mi?"
+    },
+    {
+      "id": "announcer_enemy_destroy_18_2",
+      "dlg": "Varlığın parçası kırıldı. Daha az çalışanımızın zarar görmesi için bu fırsatı kullanıp varlığı hemen bastıralım, yönetici!"
+    },
+    {
+      "id": "announcer_round_takebigdmg_18_1",
+      "dlg": "Sen! Kendine gel! Ölürsen beni suçlayacaksın, değil mi?! Beni... beni kötü bir Sephirah yapmaya mı çalışıyorsun?"
+    },
+    {
+      "id": "announcer_round_takebigdmg_18_2",
+      "dlg": "Dinleyin beni! Sephirot'lar arasında güvenliğinizi umursayan tek kişi benim... O halde neden size öğrettiğim gibi yapmıyorsunuz...?"
+    },
+    {
+      "id": "announcer_round_givebigdmg_18_1",
+      "dlg": "Bastırma hedefine epey büyük bir darbe indirdiniz! Bir Eğitim Ekibi çalışanından bekleyeceğim kusursuz bir saldırı."
+    },
+    {
+      "id": "announcer_round_givebigdmg_18_2",
+      "dlg": "Birazcık daha yüklenelim! Bu varlığı bastırmaya çok yaklaştık!"
+    },
+    {
+      "id": "announcer_multikillenemy_18_1",
+      "dlg": "Vay canına, bu saldırıyı diğer Ekiplere de göstermeliyiz! Eminim bu hamleden öğrenecekleri çok şey vardır."
+    },
+    {
+      "id": "announcer_add_18_1",
+      "dlg": "Yönetici, Qliphoth Meltdown göstergesi yükseliyor. Bu gidişle Ordeal her an burada olabilir!",
+      "isHide": true
+    },
+    {
+      "id": "announcer_add_18_2",
+      "dlg": "Yönetici, Qliphoth Meltdown göstergesinde yalnızca bir çubuk kaldı! Noon of Violet için hazırlanın!",
+      "isHide": true
+    },
+    {
+      "id": "announcer_add_18_3",
+      "dlg": "Fiziksel Müdahale Kalkanı çalışanları korudu. Yenileyici'yi onarmayı başardığımız için çok rahatladım.",
+      "isHide": true
+    },
+    {
+      "id": "announcer_equip_18_1",
+      "dlg": "Merhaba, herkes! Lütfen kameraya parlak bir gülümseme verin~ Eğitim Ekibi'nin Sephirah'ı olarak bugün düşman varlık bastırma konusunda bir eğitim videosu çekmek için size katılıyorum!"
+    }
+  ]
+}

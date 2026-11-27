@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10115_1",
+      "desc": "Identity Kazanımı",
+      "dlg": "İnsana yapacağı seçimlerin değil de, çoktan yapılmış seçimlerin bahşedildiği bir hayat... <color=#50acff><size=60%><i>*bip*</i></size></color> Hah. Keşke benim biricik kızım da böyle bir hayatı renklendiren o neşeyi tadabilseydi."
+    },
+    {
+      "id": "lobby_morning_10115_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Şafağın soğuk nefesi yükselirken, tabiatım beni bir cilde uzanıp kâğıt patikalarında gezinmeye sevk eder. Biricik kızım eve döndüğünde o satırları ona okuyabileyim diye sayfaların arasına ayraçlar yerleştiririm. Cildin sırtına iliştirilmiş o tek şerit ayraca gelince—onu, hikâyenin sonuna çektiğimiz bir set olarak bırakırım."
+    },
+    {
+      "id": "lobby_noon_10115_1",
+      "desc": "Öğleden Sonra Selamı",
+      "dlg": "Aynalar bir kitabın sayfalarına benzeseydi, bir zamanlar direndiğim o mevsimi bulmak için tek bir yaprağı çevirmem kâfi gelirdi. Lakin yanıp kavrulmuş çehrem, acıdan bir gün olsun azat etmiyor beni—ah, en nazik güneşin altında bile nasıl da sızlıyor.\\nYok... böylesi daha evladır belki de; zira o sayfaya vuran akse bakıp kızımla ikimizin solgun ayak izlerini yeniden sürebilirim."
+    },
+    {
+      "id": "lobby_night_10115_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Gecenin bu denli derin bir vaktinde seni buraya getiren sebep nedir, Don...? <color=#50acff><size=60%><i>*bip*</i></size></color> Hım... Ah. Anlıyorum. Bakıcı Babanın yanında, gece göğünün altında gezintiye çıkmak istemişsin."
+    },
+    {
+      "id": "smalltalk_10115_1",
+      "desc": "Sohbet #1",
+      "dlg": "Burası... Örümcekler için örülmüş bir ağdır. Dolayısıyla, kaçınılmazlığın geometrisi gereği... <color=#50acff><size=60%><i>*bip*</i></size></color> avların onu beslemek üzere görünmez ağlarına akın etmesi pek tabiidir. Bu inde Örümceklerin ne avlanmak için dışarı çıkmasına ne de aç günlere katlanmasına lüzum vardır.\\nBöylesine elverişli bir hayatı ardımda bırakmaya ihtiyacım olup olmadığını sorgulamak için... ne gibi bir sebebim olabilir ki?"
+    },
+    {
+      "id": "smalltalk_10115_2",
+      "desc": "Sohbet #2",
+      "dlg": "O çocuk var ya... Hım. Fevkalade müstesna bir maharete sahipti. Kabiliyeti, zamanın akıntılarını sezme yetisi herkesinkinden ayrı bir yerde dururdu.\\n\"Ödevinden\" döndüğünde, Zaman Mahzeni'nden sarmala geçirilmiş bir Saru'yu çıkardığımızı görmüştü—ve bakışlarında pek tuhaf bir parıltı yakalamıştım. Ve hakikaten, o parıltı bir zekâ kıvılcımıydı; Bakıcı Babaların dikkatinin dar aralıklarından süzülüp Zaman Mahzeni'ne girip çıkabileceğinin idrakiydi. Böylesi bir ferasetin, onun parlak zekâsının inkâr edilemez bir nişanesi olduğunu sen de teslim edersin.\\nNe yazık ki kendi zararına... bir çocuğun parlak zekâsı nihayetinde yine yalnızca bir \"çocuğun\" zekâsıdır."
+    },
+    {
+      "id": "smalltalk_10115_3",
+      "desc": "Sohbet #3",
+      "dlg": "Benim bu hayatım... devinen bir sarmala benzetilebilir. Daima nihayetine doğru ilerleyen, lakin hızı durmaksızın yavaşlayan—ve böylece bitiş noktasına asla kavuşamamaya mahkûm bir sarmala. Biricik kızım için de durum aynıdır. Bir öğütme makinesi, bir yakma fırını... yahut bir çukurun içindeki örümcek ağı—işte bunların inşası uğruna hem kızımı hem de kendi hayatımı bu sarmalın üzerine yerleştirdim. Uzaktan bakıldığında, bizim bu alayımız ve birbirimize dolanmışlığımız, üzerinde durduğumuz sarmalın kendisinden biçimce farksızdır... bu eğretilemenin hakikatine dair gerçek bir kanıttır. <color=#50acff><size=60%><i>*bip*</i></size></color> İşte. Sen de duydun, eminim—bu \"neşenin\" sonu nasıl da reddettiğini."
+    },
+    {
+      "id": "smalltalk_10115_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Bu seferki, görünüşe göre... <color=#50acff><size=60%><i>*bip*</i></size></color> bir buçuk elli kılıç. Hım, ve hemen ardından... <color=#50acff><size=60%><i>*bip*</i></size></color> bir tırpan. Bugün de her zamanki gibi Buyruk... silah seçiminde pek asil bir zevk sergiliyor."
+    },
+    {
+      "id": "smalltalk_10115_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Gündüzüyle de gecesiyle de bu City... tıpkı yağmurun siluetini beyaza yıkadığı solgun bir bulanıklık gibi görünür yalnızca. Bu yüzden bir şemsiyeye ihtiyaç duymam; güzel havanın güneşi açtığında bir güneşlik de işime yaramaz.\\nBana düşen, yalnızca Buyruğun bahşettiğini kuşanıp savurmaktır... Gözlerimin gördüğü dünya ilelebet beyaza gark olsa dahi bundan kederlenmem."
+    },
+    {
+      "id": "neglect_10115_1",
+      "desc": "Bekleme",
+      "dlg": "... Uzaklara doğru kanat çırpan kelebek şöyle yanıtladı: \"Bırak da nihayetinde yeis hükmünü sürsün ve tepedeki o güzelim gökyüzü artık hiçbir his uyandırmayıncaya dek kalbini ona kapat. Ağdan hakikaten azat olmanın... tek yolu budur.\""
+    },
+    {
+      "id": "gacksung_10115_1",
+      "desc": "Uptie",
+      "dlg": "<color=#50acff><size=60%><i>*bip*</i></size></color> \"Kalbi deş ve baş aşağı as.\"\\n<color=#50acff><size=60%><i>*bip*</i></size></color> \"Kılıçla didikle ve kemir.\"\\n<color=#50acff><size=60%><i>*bip*</i></size></color> ... Kin gütmene mahal yok. Ölümün... bizzat Buyruğun arzusunca takdir edilmiş olmalı."
+    },
+    {
+      "id": "formation_10115_1",
+      "desc": "Konuşlanma",
+      "dlg": "<color=#50acff><size=60%><i>*bip*</i></size></color> Hedefi teyit ettim. Haydi başlayalım."
+    },
+    {
+      "id": "battleentry_10115_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "<color=#50acff><size=60%><i>*bip*</i></size></color> ... Böylece karar kılındı, bugünün okunacak masal kitabına."
+    },
+    {
+      "id": "battle_select_10115_1",
+      "desc": "Savaşta Seçilme",
+      "dlg": "Görünüşe göre... hâlâ \"donmuş\" vaziyetteyim."
+    },
+    {
+      "id": "battle_endcommand_10115_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Merak ediyorum, ne kadar ileri gitmeye azmettin?"
+    },
+    {
+      "id": "battle_enemy_break_10115_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Gözlerindeki o keder parıltısı... pek hoş bir manzara teşkil ediyor."
+    },
+    {
+      "id": "battle_break_10115_1",
+      "desc": "Stagger Durumu",
+      "dlg": "Haha."
+    },
+    {
+      "id": "battle_kill_10115_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Zira kısa bir sızı... kalbime uğrayıverdi."
+    },
+    {
+      "id": "battle_dead_10115_1",
+      "desc": "Ölüm",
+      "dlg": "... Ne kadar da... yalnız."
+    },
+    {
+      "id": "choice_success_p_10115_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "<color=#50acff><size=60%><i>*bip*</i></size></color> Kayda değer pek bir şey yoktu."
+    },
+    {
+      "id": "choice_fail_n_10115_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "<color=#50acff><size=60%><i>*bip*</i></size></color> Yalnızca vuku buldu. Hepsi bu kadar."
+    },
+    {
+      "id": "battle_clear_10115_1",
+      "desc": "Zafer Nidası",
+      "dlg": "İcrası kusursuzluğun eteğine sürünmekten aciz kalmış olsa da... bu Buyruk yerine getirildiği müddetçe kâfidir. Hâlâ beklemekte olduğum... ve sonuna dek refakat etmem gereken yegâne bir Buyruk daha var."
+    },
+    {
+      "id": "battle_clear_ex_10115_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Kusursuz bir biçimde tamamlanmış gibi görünüyor. Ne var ki... <color=#50acff><size=60%><i>*bip*</i></size></color> beklediğim şey hâlâ muallakta, herhangi bir varış vaadinin ötesinde salınıp duruyor. Öyleyse bu atalet, benden hâlâ bir \"hiç\" olarak kalmamı mı buyuruyor?"
+    },
+    {
+      "id": "battle_defeat_10115_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Buzumun çözülmesi için dokunulmayı arzuladığım anlar oluyor; ne yazık ki biricik kızım bunun hatırasını yitirmiş gibi görünüyor. <color=#50acff><size=60%><i>*bip*</i></size></color> Hah... ne kadar da tüketici. Yine de devam ediyorum; zira aygıt henüz susmuş değil ve bu sarmal devinimi doğurmaktan azat olup soluklanmak, erişimimin çok ötesinde bir lüks."
+    }
+  ]
+}

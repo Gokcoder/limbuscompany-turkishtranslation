@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10613_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Demek Hongyuan'ın zirvesinden Daguanyuan böyle görünüyor, ha? Fuhu, öyleyse sanırım...\n... Artık bu rolü sürdürmeme gerek kalmadı."
+    },
+    {
+      "id": "lobby_morning_10613_1",
+      "desc": "Sabah Selamlaması",
+      "dlg": "Çok uzun sürdü. Her sabah büyükannemi selamlamaya gider, o kurumuş ihtiyarlara sahte, kaygısız bir gülümsemeyle saygılarımı sunar ve... hah. Onları eğlendirirdim.\nAma artık bitti."
+    },
+    {
+      "id": "lobby_noon_10613_1",
+      "desc": "Öğle Selamlaması",
+      "dlg": "Bana şimdiye dek mutluluk ve neşe getiren her şeyi... o günün korkunç anılarının yanına, unutulmuşluğun perdesinin ardına gömdüm.\nOrada yalnızca boş bir mezar — çürüyen, iltihaplı sol göz çukurum gibi bomboş bir uçurum — bulacakken neden şimdi eşeleyip çıkarayım ki?"
+    },
+    {
+      "id": "lobby_night_10613_1",
+      "desc": "Akşam Selamlaması",
+      "dlg": "Geceleri gözüme bu dinmeyen sızı musallat olduğunda beni rahatsız etmemeni emretmemiş miydim?\nÇekil git. Hongyuan, bu kusurun yüzünden seni idam etmem için zaten fazlasıyla ölüm gördü. Devirdiğim cesetler demir gökyüzüne ulaşacak bir dağ oluşturabilir."
+    },
+    {
+      "id": "smalltalk_10613_1",
+      "desc": "Sohbet #1",
+      "dlg": "İhtiyar diye taptıkları o ahmaklara boyun eğen Daguanyuan'ın Hierarch koltuğu artık yok. Bir zamanlar Hongyuan'ı kendi keyiflerince yöneten dört büyük hanenin sancaklarını söküp toprağa çalacağım.\nBundan böyle... Hongyuan'ın tek ve mutlak efendisi ben olacağım."
+    },
+    {
+      "id": "smalltalk_10613_2",
+      "desc": "Sohbet #2",
+      "dlg": "Bu sargıları bu kadar mı merak ediyorsun...? Heh, pekâlâ. Hep böyle kızıl değillerdi, biliyor musun? Eskiden sıradan sargılardı bunlar.\nAma... bir zamanlar gözümün durduğu bu çukur şu siyah, kokuşmuş kanı akıtmayı hiç bırakmıyor; ne kadar uğraşsam da... bir türlü durduramadım. Bu yüzden hep... bu kızıllığa bulanmış haldeler."
+    },
+    {
+      "id": "smalltalk_10613_3",
+      "desc": "Sohbet #3",
+      "dlg": "Ah... senin ellerime düşmenle birlikte Heishou'nun on iki kolu da artık benim. Neden direndin ki, hm? Bana o kıymetli Heishou'lara mal oldun...\nYarın Heishou-Xianren'i bizzat ziyaret edeceğim. Siz Adept'lerle doğru düzgün bir 'diyalog' kurabildiğim söylenemez."
+    },
+    {
+      "id": "smalltalk_10613_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Kong Ailesi'nin yıkıma uğradığı gün, o lanet yeşim taşını gözümden söküp çıkardım ve bir zamanlar yeşim rengindeki bu bezi kızıla boyadım.\nJia ailesinin kıymetli yeşiminin bir zamanlar yattığı çukur, tıpkı... kızıl çiy damlaları (紅露 - Hóng Lù) gibi kanlı gözyaşları döktü. İşte bu yüzden adım Hong Lu."
+    },
+    {
+      "id": "smalltalk_10613_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Dört büyük hane artık yok — sizler de artık kalabalıkların içinde kaybolup gidecek önemsiz birer hiçten ibaretsiniz; zira Hongyuan'ın Efendisi tek başına hüküm sürer.\nÖyleyse şimdi seçin: ailelerinizin sancaklarına sarılıp yıkılın ya da Hongyuan'ın iradesi altında serpilip gelişin."
+    },
+    {
+      "id": "neglect_10613_1",
+      "desc": "Boşta",
+      "dlg": "... Gölgelerin seni görüşümden gizleyeceğini mi sandın? Hmmh... Bundan sıkılmaya başladım."
+    },
+    {
+      "id": "gacksung_10613_1",
+      "desc": "Uptie Yapılıyor",
+      "dlg": "Her Kolun Adept'leri beni dinlesin: Efendiniz şu anki durumu... son derece can sıkıcı buluyor.\nOnlara dersini verin. Efendilerine karşı başkaldırı kılıcını çekmeye cüret edenleri nasıl bir sonun beklediğini öğretin."
+    },
+    {
+      "id": "formation_10613_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Hongyuan'ın Efendisi savaşa yürüyor."
+    },
+    {
+      "id": "battleentry_10613_1",
+      "desc": "Sahne Girişi",
+      "dlg": "Emrime kulak verin, on iki canavar (十二獸) — toplanın."
+    },
+    {
+      "id": "battle_select_10613_1",
+      "desc": "Savaşta Görüntülenme",
+      "dlg": "Kanla hükmederim."
+    },
+    {
+      "id": "battle_endcommand_10613_1",
+      "desc": "Saldırıya Başlarken",
+      "dlg": "Canavarları salın."
+    },
+    {
+      "id": "battle_enemy_break_10613_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Kendini şu çamurlu akıntıya kaptırıp sarsılmak da neyin nesi..."
+    },
+    {
+      "id": "battle_break_10613_1",
+      "desc": "Stagger Oldu",
+      "dlg": "... Ne küstahlık."
+    },
+    {
+      "id": "battle_kill_10613_1",
+      "desc": "Düşman Öldürüldüğünde",
+      "dlg": "İçindeki yeşillik bir daha asla uyanmasın."
+    },
+    {
+      "id": "battle_dead_10613_1",
+      "desc": "Ölüm",
+      "dlg": "Beni buraya getiren yola dönüp baktığımda, bu da… yürümem gereken bir başka yolmuş demek…"
+    },
+    {
+      "id": "choice_success_p_10613_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Anlamadan önce bilmezden gelmeyeceğim."
+    },
+    {
+      "id": "choice_fail_n_10613_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Anlamış gibi davranmak pek akıllıca bir karar değildi sanırım."
+    },
+    {
+      "id": "battle_clear_10613_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Geri çekilin artık, benim Heishou'larım. Daguanyuan'dan taşan bu haşere sürüsü bir daha asla hüküm süremeyecek.\nSizden nefret ediyorum, hayattaki tek gayesi canına tutunmak olan iğrenç haşereler; ölün de Hongyuan'ın büyümesi için gübre olun."
+    },
+    {
+      "id": "battle_clear_ex_10613_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Bir çizgi daha çekildi: darbe yeni bir yol açar, mürekkebi ise kan... ama zamanla Hongyuan, ben Hong Lu'nun bu toprakların kaderini nasıl yeniden şekillendirdiğimi öğrenecek."
+    },
+    {
+      "id": "battle_defeat_10613_1",
+      "desc": "Yenilgi Ağıtı",
+      "dlg": "İlk deneme ne zaman kusursuz bir şey ortaya çıkarmış ki?\nAsla, Daguanyuan'dan ayrıldığımdan beri bir kez bile. Tek yapmam gereken, her şey bitene dek kanamak ve mücadele etmek.\n... Ne de olsa bunu sonuna kadar götürecek kadar zehrim var."
+    }
+  ]
+}

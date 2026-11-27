@@ -1,0 +1,420 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "model": "오티스",
+      "title": "La Manchaland Berberi",
+      "content": "Yine kendini kırbaçlamaya mı başladın? Gerçekten de pek sabırsızsın."
+    },
+    {
+      "id": 1,
+      "model": "그레고르",
+      "title": "La Manchaland Rahibi",
+      "content": "Hah. Önce kapıyı çalmanı istememiş miydim?"
+    },
+    {
+      "id": 2,
+      "model": "오티스",
+      "title": "La Manchaland Berberi",
+      "content": "Hıh, pl— hakkında biraz düşündün mü?"
+    },
+    {
+      "id": 3,
+      "model": "그레고르",
+      "title": "La Manchaland Rahibi",
+      "content": "Bu konuyu bir daha önümde açmamanı istediğimi de hatırlıyorum."
+    },
+    {
+      "id": 4,
+      "model": "오티스",
+      "title": "La Manchaland Berberi",
+      "content": "... Hâlâ plana katılmaya gönülsüz müsün?"
+    },
+    {
+      "id": 5,
+      "model": "그레고르",
+      "title": "La Manchaland Rahibi",
+      "content": "Senin şu 'planın' hakkında... seninle görüşmeyi... reddediyorum..."
+    },
+    {
+      "id": 6,
+      "model": "오티스",
+      "title": "La Manchaland Berberi",
+      "content": "Baba'nın artık bizi umursamadığı senin için de açık değil mi?!"
+    },
+    {
+      "id": 7,
+      "model": "그레고르",
+      "title": "La Manchaland Rahibi",
+      "content": "Senin planın... bu... bu evlatlığa sığmaz bir saygısızlık. Sen... bunu yapmamalısın..."
+    },
+    {
+      "id": 8,
+      "content": "Bunun düşüncesiyle bile duyduğu içgüdüsel tiksinti ve korkudan çocuğun gözleri kontrolsüzce titremeye başlar."
+    },
+    {
+      "id": 9,
+      "content": "Kandan doğan o kırılmaz bağ."
+    },
+    {
+      "id": 10,
+      "content": "Çoğu Bloodfiend o bağı kırmak bir yana, ona karşı bile gelemez."
+    },
+    {
+      "id": 11,
+      "content": "Ama çocuğun kalbinde çok daha şiddetli bir arzu büyüyordu..."
+    },
+    {
+      "id": 12,
+      "content": "... ve bunu fark eden makaslı çocuk, bundan faydalanmak için bir an bile tereddüt etmedi."
+    },
+    {
+      "id": 13,
+      "model": "오티스",
+      "title": "La Manchaland Berberi",
+      "content": "Hayır. Yapmalıyız."
+    },
+    {
+      "id": 14,
+      "model": "오티스",
+      "title": "La Manchaland Berberi",
+      "content": "Sence Ailemizin daha kaç yılı kaldı?! Beş yıl mı? On mu?"
+    },
+    {
+      "id": 15,
+      "model": "오티스",
+      "title": "La Manchaland Berberi",
+      "content": "Daha bile az! Böyle bir yıl daha geçerse hepimiz aklımızı yitireceğiz. Bunu herkesten iyi sen biliyorsun! Gün be gün burada oturup onların çaresizliğini dinleyen sensin!"
+    },
+    {
+      "id": 16,
+      "model": "그레고르",
+      "title": "La Manchaland Rahibi",
+      "content": "Daha iyi oyuncaklar, eğlence alanları için fikirler üretebiliriz. Buraya daha fazla insan çekecek, onların kendi istekleriyle daha çok kan paketi ödemesini sağlayacak bir şeyler..."
+    },
+    {
+      "id": 17,
+      "model": "오티스",
+      "title": "La Manchaland Berberi",
+      "content": "Konumuz bu değil!"
+    },
+    {
+      "id": 18,
+      "content": "Çocuğun inadına sinirlenip sesini yükseltti. Makasını mermer zemine çarptı ve günah çıkarma kabini metalin rahatsız edici sesiyle yankılandı."
+    },
+    {
+      "id": 19,
+      "model": "오티스",
+      "title": "La Manchaland Berberi",
+      "content": "Haah... La Manchaland'da misafir sıkıntısı <i>hiç</i> çekildi mi sanıyorsun? Her zaman yüzlerce, yüzlerce kan paketi ödeyen misafirlerle dolup taşıyor, ama yetmiyor! Ailedeki herkese yetmiyor işte!"
+    },
+    {
+      "id": 20,
+      "model": "오티스",
+      "title": "La Manchaland Berberi",
+      "content": "Bu durgun, cansız kan... hepimizi doyurmaya asla yetmeyecek! Asla! Ne kadar içersek içelim!"
+    },
+    {
+      "id": 21,
+      "model": "그레고르",
+      "title": "La Manchaland Rahibi",
+      "content": "Ama Baba'nın hemobarları yaratmasına yardım eden sen değil miydin? Tam da bu sorunu çözmek için?"
+    },
+    {
+      "id": 22,
+      "model": "그레고르",
+      "title": "La Manchaland Rahibi",
+      "content": "Hayvan kanıyla insan kanının birleştirilip sıkıştırılmasıyla yaratılan hemobarlar."
+    },
+    {
+      "id": 23,
+      "model": "오티스",
+      "title": "La Manchaland Berberi",
+      "content": "Zorunlu bir kötülüktü, hepsi bu... Ailemizi beslemeye yetecek kadarını sağlamak için... tek çaremiz hemobarlardı."
+    },
+    {
+      "id": 24,
+      "model": "그레고르",
+      "title": "La Manchaland Rahibi",
+      "content": "Evet. Tatsızdı... ama tazeliğini çabucak yitiren kan paketlerinin aksine hemobarlar tüm Aileyi besleyebilen harika bir icattı."
+    },
+    {
+      "id": 25,
+      "model": "오티스",
+      "title": "La Manchaland Berberi",
+      "content": "Elbette. Açlığı ve susuzluğu dindirdi... bir anlığına."
+    },
+    {
+      "id": 26,
+      "model": "오티스",
+      "title": "La Manchaland Berberi",
+      "content": "Peki kendimizi onunla doldurduğumuz bunca zaman boyunca içimizden tek biri bile zerre kadar mutluluk hissetti mi?"
+    },
+    {
+      "id": 27,
+      "model": "오티스",
+      "title": "La Manchaland Berberi",
+      "content": "Bu, yavaş yavaş ölmekten başka bir şey değil. Zaten Ailenin misafirlerimizin kanına duyduğu açlık üzerindeki kontrolünü kaybetmesine yalnızca birkaç ay kaldığına inanıyorum."
+    },
+    {
+      "id": 28,
+      "model": "그레고르",
+      "title": "La Manchaland Rahibi",
+      "content": "... Onlara kendi kanımı verebilseydim, verirdim..."
+    },
+    {
+      "id": 29,
+      "model": "오티스",
+      "title": "La Manchaland Berberi",
+      "content": "Anlamsız bir kuruntu."
+    },
+    {
+      "id": 30,
+      "content": "Makas tutan çocuk, çocuğun sırtından akan kan sızıntısına kayıtsızca baktı."
+    },
+    {
+      "id": 31,
+      "content": "İnsan kanı olsaydı kendini tutamazdı, ama..."
+    },
+    {
+      "id": 32,
+      "model": "오티스",
+      "title": "La Manchaland Berberi",
+      "content": "... Soydaşlarımızın kanı hayvan kanından bile değersiz. Arzularımızı doyurmaya hiç yaramayan... anlamsız, hastalıklı bir kan sadece."
+    },
+    {
+      "id": 33,
+      "model": "그레고르",
+      "title": "La Manchaland Rahibi",
+      "content": "……."
+    },
+    {
+      "id": 34,
+      "model": "오티스",
+      "title": "La Manchaland Berberi",
+      "content": "Aklını başına topla, Rahip. Bu her zaman... imkânsız bir rüyaydı."
+    },
+    {
+      "id": 35,
+      "model": "오티스",
+      "title": "La Manchaland Berberi",
+      "content": "Biz Bloodfiend'lerin mutlu olmasının tek yolu, kanı doğrudan insan etinden içmektir."
+    },
+    {
+      "id": 36,
+      "content": "Bu çocukların Babası o gerçeğin farkındadır."
+    },
+    {
+      "id": 37,
+      "content": "Ancak bir arada yaşama rüyasının peşinden giden Baba, doğrudan insan kanına göz dikmelerine izin veremezdi."
+    },
+    {
+      "id": 38,
+      "content": "Aileye mutluluklarını yasaklamasının tartışmasız tek bir nedeni vardı."
+    },
+    {
+      "id": 39,
+      "content": "Kanı doğrudan bir Bloodfiend tarafından emilen herkes... ne kadar sürerse sürsün, eninde sonunda bir Bloodbag'e dönüşmeye mahkûmdur."
+    },
+    {
+      "id": 40,
+      "content": "Ve bu, bir arada yaşamanın sonu demek olurdu; işte bu yüzden Baba'nın gözünde bu affedilmez bir günaha dönüştü."
+    },
+    {
+      "id": 41,
+      "model": "그레고르",
+      "title": "La Manchaland Rahibi",
+      "content": "Baba'nın öfkesinden hiç mi korkmuyorsun, Outis?"
+    },
+    {
+      "id": 42,
+      "model": "오티스",
+      "title": "La Manchaland Berberi",
+      "content": "Korkuyorum. Hem de ölesiye— bu yüzden bir strateji kuruyoruz ya. Hem onun ölümünü istiyor değiliz. Yalnızca Babamız aklını başına toplayana dek..."
+    },
+    {
+      "id": 43,
+      "model": "그레고르",
+      "title": "La Manchaland Rahibi",
+      "content": "... Miğferi başına geçirmesini nasıl sağlayacaksın ki?"
+    },
+    {
+      "id": 44,
+      "content": "Belki de Baba'nın ölümünü istemediklerini açıklayan sözleri... bu çocuğa bir aklanma gibi gelmişti."
+    },
+    {
+      "id": 45,
+      "content": "Ve ilk kez çocuğun ilgisi uyanmıştı."
+    },
+    {
+      "id": 46,
+      "model": "오티스",
+      "title": "La Manchaland Berberi",
+      "content": "Şimdi, konuşmaya hazır mıyız?"
+    },
+    {
+      "id": 47,
+      "model": "오티스",
+      "title": "La Manchaland Berberi",
+      "content": "Babamızın yola çıkmadan önce Rocinante'yi nasıl yarattığını hatırlıyor musun?"
+    },
+    {
+      "id": 48,
+      "model": "그레고르",
+      "title": "La Manchaland Rahibi",
+      "content": "... Hatırlıyorum."
+    },
+    {
+      "id": 49,
+      "model": "오티스",
+      "title": "La Manchaland Berberi",
+      "content": "Rocinante'yi yaratmak için kendi kanından hatırı sayılır miktarda harcadı... ve yollarda geçen onca uzun zamandan sonra hâlâ derin bir yorgunluk içinde olmalı. İşte bu da miğferi başına geçirmemiz için fırsatımız olacak."
+    },
+    {
+      "id": 50,
+      "model": "오티스",
+      "title": "La Manchaland Berberi",
+      "content": "Planımızın ikinci adımına gelince... katılmayı kabul ettiğin an onu da seninle paylaşacağım."
+    },
+    {
+      "id": 51,
+      "content": "Gösterişli giyinmiş çocuk gittikten sonra bile bu çocuk, ezici suçluluk duygusundan titremekten kendini alamaz."
+    },
+    {
+      "id": 52,
+      "content": "Tekrar tekrar kendini kırbaçlamaya devam etti..."
+    },
+    {
+      "id": 53,
+      "model": "그레고르",
+      "title": "La Manchaland Rahibi",
+      "content": "Aile için... hayır, kanımızdan olan Babamız için..."
+    },
+    {
+      "id": 54,
+      "content": "... ama kendini ne kadar kırbaçlarsa kırbaçlasın, bu günahkâr düşünce zihninden çıkmayı reddediyordu."
+    },
+    {
+      "id": 55,
+      "content": "Kırbacın her darbesi, teninde açılan her yara izi, ona yalnızca bu düşüncenin sunduğu olasılıkları hatırlatıyordu."
+    },
+    {
+      "id": 56,
+      "content": "Çocuk kırbacı bıraktı ve akla hayale sığmayacak bir cümle kurdu."
+    },
+    {
+      "id": 57,
+      "model": "그레고르",
+      "title": "La Manchaland Rahibi",
+      "content": "Bizi o büyük intikamıyla yerle bir edecek olsa bile... eğer bu çektiğimiz acıyı görmesini sağlayacaksa..."
+    },
+    {
+      "id": 58,
+      "content": "Aileyle yapılan sayısız görüşmenin ardından yavaş yavaş sarsılmaya başlamış olan çocuğun kalbi..."
+    },
+    {
+      "id": 59,
+      "content": "... bunun nihayetinde Baba için olduğu gerekçesi karşısında tamamen yıkıldı."
+    },
+    {
+      "id": 60,
+      "content": "İsyan günü gelip çatmıştı, çocuk da artık bu planın bir parçasıydı. Baba, macerayla geçen uzun günlerin ardından eve dönmek üzereydi."
+    },
+    {
+      "id": 61,
+      "content": "Sayısız Avcı, artık kana bulanmış olan çocuğun etrafını sarmıştı."
+    },
+    {
+      "id": 62,
+      "content": "Geçmişte bu durumla sayısız kez karşılaşmıştı. Ama... La Manchaland'da geçirdiği yıllardan sonra tüm bunlar ona çok yeni geliyordu."
+    },
+    {
+      "id": 63,
+      "content": "Belki de Avcılarla bile gerçekten bir arada yaşayabilirlerdi. Eğer bugün gibi bir gün hiç yaşanmasaydı."
+    },
+    {
+      "id": 64,
+      "model": "그레고르",
+      "title": "La Manchaland Rahibi",
+      "content": "Bloodfiend Savaşı bittiğinden beri La Manchaland'a bir kez bile uğramadınız. Görüyorum ki türümüze duyduğunuz nefreti bastırmayı başarmışsınız."
+    },
+    {
+      "id": 65,
+      "model": "그레고르",
+      "title": "La Manchaland Rahibi",
+      "content": "Merak ediyorum, nedeni neydi? Yalnızca meraktan mı? Yoksa başka bir şey mi vardı?"
+    },
+    {
+      "id": 66,
+      "model": "그레고르",
+      "title": "La Manchaland Rahibi",
+      "content": "... Sanırım cevabın artık bir önemi yok."
+    },
+    {
+      "id": 67,
+      "teller": "Bloodfiend Avcısı",
+      "title": "Fanghunt Ofisi",
+      "content": "Bu kan kokusuna, bu çığlıklara doğru koşarken bile içimde bir şüphe vardı."
+    },
+    {
+      "id": 68,
+      "teller": "Bloodfiend Avcısı",
+      "title": "Fanghunt Ofisi",
+      "content": "Acaba La Manchaland, başarınızı kıskanan başka bir Ailenin kuşatması altına mı girdi diye merak etmiştim."
+    },
+    {
+      "id": 69,
+      "model": "그레고르",
+      "title": "La Manchaland Rahibi",
+      "content": "Aptalca bir düşünce. ... Baba'nın duysa sevinçten havalara uçacağı bir düşünce."
+    },
+    {
+      "id": 70,
+      "teller": "Bloodfiend Avcısı",
+      "title": "Fanghunt Ofisi",
+      "content": "Kabul ediyorum. Umut etmekle aptallık ettik."
+    },
+    {
+      "id": 71,
+      "teller": "Bloodfiend Avcısı",
+      "title": "Fanghunt Ofisi",
+      "content": "Bloodfiend Avcılarının safları yalnızca tarlalardaki yabani otlar gibi büyüyüp çoğalacak. Ve bugün tarihe geçtiğinde, hepsi bizim aptallığımızdan ders çıkaracak."
+    },
+    {
+      "id": 72,
+      "teller": "Bloodfiend Avcısı",
+      "title": "Fanghunt Ofisi",
+      "content": "Siz Bloodfiend'lerin... doğanız gereği kötü olduğunuzu. Olduğunuz şeyi asla değiştiremeyeceğinizi."
+    },
+    {
+      "id": 73,
+      "model": "그레고르",
+      "title": "La Manchaland Rahibi",
+      "content": "……."
+    },
+    {
+      "id": 74,
+      "content": "Bunun üzerine ne çocuk ne de Avcılar tek kelime etti."
+    },
+    {
+      "id": 75,
+      "content": "İki taraf da daha fazla konuşmanın anlamsız olduğunu biliyordu."
+    },
+    {
+      "id": 76,
+      "content": "Çocuk, Avcıların son nefesini verişini izlerken zihninde tek bir düşünce vardır."
+    },
+    {
+      "id": 77,
+      "content": "Bu ne günahıyla ilgilidir. Ne de yaklaşan cezayla."
+    },
+    {
+      "id": 78,
+      "content": "Bu neşedir."
+    },
+    {
+      "id": 79,
+      "content": "Avcıların kanı bedenini sırılsıklam ederken çocuğun tek düşüncesi, tek duygusu buydu."
+    }
+  ]
+}

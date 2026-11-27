@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10507_1",
+      "desc": "Identity Edinme",
+      "dlg": "Ben Meursault. Büyük Birader'e girişimlerinde yardım ederim.\nHepsi bu."
+    },
+    {
+      "id": "lobby_morning_10507_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Günaydın. Birlikte oturma odasına geçelim. Küçük Biraderlerim, kıdemli Biraderlerim ve Kız Kardeşlerim sizinle sohbet etmek istiyor."
+    },
+    {
+      "id": "lobby_noon_10507_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Dışarıda planlanmış özel bir etkinliğiniz yoksa, geride kalan diğer aile üyeleriyle yemeğe katılın. Orta'nın her zaman birlikte yemek yemesi ve sohbet etmesi önemlidir."
+    },
+    {
+      "id": "lobby_night_10507_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Ben... kıdemli bir Birader tarafından çağrıldım ve iş yerimizi ziyaret etmeliyim. Kıdemli Biraderlerimle olan bir içki gecesini 'ekemem'. Kural budur."
+    },
+    {
+      "id": "smalltalk_10507_1",
+      "desc": "Sohbet #1",
+      "dlg": "Biz küçük Biraderler kendi aramızdaki kıdem sırasıyla ilgilenmeyiz. Bu, pek az öneme sahip bir ayrıntıdır. Tek yapmak istediğimiz birbirimizi ve kıdemli Biraderlerimizi desteklemektir, fazlası değil."
+    },
+    {
+      "id": "smalltalk_10507_2",
+      "desc": "Sohbet #2",
+      "dlg": "Bir aile içinde küçük hatalar meydana gelebilir. Bu tür küçük hataları halının altına süpürmek benim küçük sevincimdir. Bana gerçek sadakatin bu olduğu öğretildi."
+    },
+    {
+      "id": "smalltalk_10507_3",
+      "desc": "Sohbet #3",
+      "dlg": "Bu zincirler dayanışmayı ve bağı temsil eder. Aynı zincirle bağlı olan bizler, sorumlulukları el ele vererek birlikte taşırız. Kaderlerimizle yüzleşecek ve yükü birlikte paylaşacağız.\nBu zincirleri çıkarmaya ihtiyacımız yok. Bu zincirleri çıkaracak bir aracımız da yok. Ve bu zincirleri çıkarmaya niyetlenenlere de ihtiyacımız yok."
+    },
+    {
+      "id": "smalltalk_10507_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "İntikam Kitabı'nda pek çok şey yazılıdır. Bir Birader'in ölümünün intikamını alma talimatlarından, sokakta ayağımıza basılmasının intikamını alma talimatlarına kadar. Bu sefer 3. Başlık, 1. Bölüm'e başvuracağım..."
+    },
+    {
+      "id": "smalltalk_10507_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Orta borçlarını her zaman öder. Hata bizden birinden kaynaklanmadığı sürece 'küçük hatalar' yoktur."
+    },
+    {
+      "id": "neglect_10507_1",
+      "desc": "Boşta",
+      "dlg": "Tek başıma kalmaya... alışık değilim."
+    },
+    {
+      "id": "gacksung_10507_1",
+      "desc": "Uptie",
+      "dlg": "Size bir şey mi oldu? Lütfen buraya gelin ve ne yaşandığını tüm ayrıntılarıyla bana anlatın. Bu suçun intikamının alınabilmesi için onu İntikam Kitabı'na ekleyeceğim."
+    },
+    {
+      "id": "formation_10507_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Kıdemli Biraderlerim ve Kız Kardeşlerim için."
+    },
+    {
+      "id": "battleentry_10507_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Isınma egzersizi yapacağım."
+    },
+    {
+      "id": "battle_select_10507_1",
+      "desc": "Savaşta İncelenme",
+      "dlg": "Kitabı okuyorum."
+    },
+    {
+      "id": "battle_endcommand_10507_1",
+      "desc": "Saldırıya Başlama",
+      "dlg": "İntikam seni bulmaya geliyor."
+    },
+    {
+      "id": "battle_enemy_break_10507_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Ailemizin bir üyesini küçümsediğinde misillemeye hazırlıklı olmalıydın."
+    },
+    {
+      "id": "battle_break_10507_1",
+      "desc": "Stagger Durumu",
+      "dlg": "Kgh."
+    },
+    {
+      "id": "battle_kill_10507_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "İntikam infaz edildi."
+    },
+    {
+      "id": "battle_dead_10507_1",
+      "desc": "Ölüm",
+      "dlg": "Bizim... sonuncumuz... olmayacağım... Orta... Unutmaz..."
+    },
+    {
+      "id": "choice_success_p_10507_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Hm. Başardım."
+    },
+    {
+      "id": "choice_fail_n_10507_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "... Bu iş için daha uygun olan bir aile üyesi görevi devralacaktır."
+    },
+    {
+      "id": "battle_clear_10507_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Bu mesele halledildi. Bunu İntikam Kitabı'ndan çizebiliriz."
+    },
+    {
+      "id": "battle_clear_ex_10507_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "İntikam Kitabı'nda yazılı olan koşullar yerine getirildi. Birisi ailemizin bir üyesine el kaldırdığında olan budur. Bunu unutmayın."
+    },
+    {
+      "id": "battle_defeat_10507_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Sorun değil. Suçları artık İntikam Kitabı'nda yazılı... Orta unutmaz. Aile şimdi intikamını almaya gelecektir."
+    }
+  ]
+}

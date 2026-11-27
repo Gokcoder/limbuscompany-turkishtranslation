@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10311_1",
+      "desc": "Identity Edinme",
+      "dlg": "Aha, demek ziyafetinin biraz yavan olmasının sebebi buymuş! Bir arbede biçiminde böylesi baharatlı çeşniler hazırlamak da ne... Doğrusu, hiç beklemiyordum!"
+    },
+    {
+      "id": "lobby_morning_10311_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Böylesine heyecanlı bir sabahı uyuyarak geçirmek pek acıklı bir iş olurdu! Vay canına, o sandalyeyi ta oradan fırlatmak da—tıpkı bir sabah pembe dizisinin bölümü kadar dramatik!!"
+    },
+    {
+      "id": "lobby_noon_10311_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Doğu şubesi öğle vaktini öylece oturup tembellik ederek geçirmez. Batı şubesinin epey uzun bir çay saati keyfi yaptığını duymuştum gerçi...\nHım, ne yazık. Tam da o sırada sokaklarda dolaşan potansiyel müşterileri kaybetmenin bir yolu işte."
+    },
+    {
+      "id": "lobby_night_10311_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Ah~ Doğrusu, Cinq Birliği'nin doğu şubesi gece yarısı görevlerinden hiç hazzetmez! Rica ederim, gece işleri için çağırabileceğin daha layık Birlikler yok mudur?\nDüellolar dediğin, doğrusu, öğle güneşinin altında sayısız seyircinin huzurunda yapılmalıdır!"
+    },
+    {
+      "id": "smalltalk_10311_1",
+      "desc": "Sohbet #1",
+      "dlg": "O sefiller gibi baş belaları kanımı kaynatıyor... lakin bizler geçimini zanaatından sağlayan Fixer'larız. Dolayısıyla karşılığı olmadan harekete geçmememiz gerektiğini sen de söylemez misin?\nE-eski aptallıklarımı n-nereden biliyorsun sen...! Öhöm, o yalnızca bu Birliğe yeni katıldığım zamanki tecrübesizliğimin bir tezahürüydü...!"
+    },
+    {
+      "id": "smalltalk_10311_2",
+      "desc": "Sohbet #2",
+      "dlg": "Öhöm... Aha! Burada biraz daha oturursam beni hemen tanıyacaklar ve yerlerine düello etmemi isteyeceklerdir.\nBir taşla iki kuş vurmak gibi olur! Hem bir sözleşmeyi tamamlamış olurum hem de şu yaygaracı haytaların sesini keserim!"
+    },
+    {
+      "id": "smalltalk_10311_3",
+      "desc": "Sohbet #3",
+      "dlg": "Ooh... şu bir kase biangbiang eriştesi... ah, ne muazzam bir lezzet bu böyle! Çıtırtı— öhk?!\nHey! Yan yemeklerinden kırıntılar sıçrattın tabağıma! Şu kavgacı çekişmeni kasemden uzak tut, pöh!"
+    },
+    {
+      "id": "smalltalk_10311_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Kesici aletin bana pek bir tehdit oluşturmuyor, amigo. Yeşil alev yeşimim, bana zarar veremeden onu eritip hiçe çevirecektir!"
+    },
+    {
+      "id": "smalltalk_10311_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Müşterilerini süzmeden bir meyhanede olay çıkarmak hataydı, amigo. Epey geniş bir mekan burası—gölgelerin arasında bir yerlerde gizli bir ejderhanın pusuda beklediğini tahmin etmeliydin, hım?"
+    },
+    {
+      "id": "neglect_10311_1",
+      "desc": "Boşta",
+      "dlg": "Ooh! Doğrusu, eriştelerin o belirgin ama zarif çıtırlığı tam bir kusursuzluk yaratıyor!"
+    },
+    {
+      "id": "gacksung_10311_1",
+      "desc": "Uptie",
+      "dlg": "Of, kusura bakmayasın. Oradaki beyefendi bir 'acil düello vekilliği' sözleşmesi talep etti. Hemen dönerim!"
+    },
+    {
+      "id": "formation_10311_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Aha, bir sözleşme!"
+    },
+    {
+      "id": "battleentry_10311_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Beni Cinq Birliği Doğu 3. Kısım Fixer'ı Don Quixote olarak bilebilirsin!"
+    },
+    {
+      "id": "battle_select_10311_1",
+      "desc": "Savaşta İncelenme",
+      "dlg": "Acil bir durum, hım? Bilesin ki bu sana biraz daha pahalıya patlayacaktır!"
+    },
+    {
+      "id": "battle_endcommand_10311_1",
+      "desc": "Saldırı Başlatma",
+      "dlg": "Yeşil alev yeşimi yanıyor."
+    },
+    {
+      "id": "battle_enemy_break_10311_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Bu düello!"
+    },
+    {
+      "id": "battle_break_10311_1",
+      "desc": "Stagger Durumu",
+      "dlg": "Höp?!"
+    },
+    {
+      "id": "battle_kill_10311_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Zaferimle son buluyor!"
+    },
+    {
+      "id": "battle_dead_10311_1",
+      "desc": "Ölüm",
+      "dlg": "Ahaaa... pek... öğreti...ciydi..."
+    },
+    {
+      "id": "choice_success_p_10311_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Mm, muamma çözüldü, değil mi?"
+    },
+    {
+      "id": "choice_fail_n_10311_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Hohh... Öhk, onu eritmemeli miydim yoksa?!"
+    },
+    {
+      "id": "battle_clear_10311_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Doğrusu, bu sözleşme biraz karmaşıktı ama... Önümde hiçbir vazife yarım kalmaz, zira karşıma çıkan her şey darmadağın olur!"
+    },
+    {
+      "id": "battle_clear_ex_10311_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Biraz daha pahalı olsa da acil hizmetlerimden yararlanmak pek akıllıca bir karar değil miydi? Heh heh... ha? Ah, hayır. Cüzdanını kapat; senden gerçekten iki katı ücret alacağımı sanmadın herhalde, hım? Öyle yapmak~ adalet yolundan sapmak olurdu!"
+    },
+    {
+      "id": "battle_defeat_10311_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Bu sözleşmenin karmaşıklığına rağmen yenileceğimi bir kez olsun aklımdan geçirmemiştim... V-vahlar olsun... sokaklarda gezmek için eğitimden sıvıştığımı öğrenecekler...! Ah, ne yapmalıyım ben...?!"
+    }
+  ]
+}

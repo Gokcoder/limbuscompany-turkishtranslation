@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_11008_1",
+      "desc": "Identity Edinme",
+      "dlg": "A—ah, özür dilerim! Ç-çok mu sert davrandım...?!"
+    },
+    {
+      "id": "lobby_morning_11008_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Ah, merhaba~ Sabahın güzel geçiyor mu? Bugün oldukça neşeli görünüyorsun!"
+    },
+    {
+      "id": "lobby_noon_11008_1",
+      "desc": "Öğlen Selamı",
+      "dlg": "Bugün öğle yemeğini birlikte yemeye ne dersin— Ah, şey... Bir saniye.\nHaa, özür dilerim. İş arkadaşlarım beni çağırıyor, onları geri çevirmemeliyim."
+    },
+    {
+      "id": "lobby_night_11008_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Gece havasını solumayı seviyorum. Yalnızca kılıcıma odaklanmama yardımcı oluyor... Görebildiğim tek şey kılıcımın ucu ve düşmanımın boğazı."
+    },
+    {
+      "id": "smalltalk_11008_1",
+      "desc": "Sohbet #1",
+      "dlg": "Bazen... kılıcı ben değil de kılıç beni kullanıyor mu diye merak ediyorum. Dostça bir antrenman dövüşünde bile bazen kendimi kaybedip fazla saldırganlaşabiliyorum."
+    },
+    {
+      "id": "smalltalk_11008_2",
+      "desc": "Sohbet #2",
+      "dlg": "Biraz dağınığım ve çok hata yapıyorum... ama burayı seviyorum! İş arkadaşlarım bana karşı çok iyiler.\nMmm... Yine de bazen bana endişeli gözlerle bakıyorlar. Sanırım yine bir pot kırıp hata yapacağımdan korkuyorlar?"
+    },
+    {
+      "id": "smalltalk_11008_3",
+      "desc": "Sohbet #3",
+      "dlg": "Yani şey... Sadece kolumu kullanıp... Vaaay?! Doğru mu yaptım...? Onları öylece devirebiliyor muyum?!"
+    },
+    {
+      "id": "smalltalk_11008_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Kılıcın ucunun düşmanın hayati noktalarına çoktan değdiğini hayal et. Sadece bunu çok yoğun hayal ederek parmaklarını birbirine değdirebildiğin o egzersizi hiç duymuş muydun? İşte tıpkı onun gibi.\nGördün mü?"
+    },
+    {
+      "id": "smalltalk_11008_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Düelloya hazırlandığımda etrafım silinip gider. Benliğimin bir parçası da öyle. Karanlık, kapkaranlık bir yerde, önümdeki düşmandan başka hiçbir şey kalmaz."
+    },
+    {
+      "id": "neglect_11008_1",
+      "desc": "Boşta",
+      "dlg": "Ah! Sonunda işten kurtuldum! Artık konuşabiliriz... Ah, neredesin?"
+    },
+    {
+      "id": "gacksung_11008_1",
+      "desc": "Uptie",
+      "dlg": "Sana kusursuz bir odaklanma göstereceğim. Gerçi sen asla benim gördüğüm gibi göremeyeceksin."
+    },
+    {
+      "id": "formation_11008_1",
+      "desc": "Konuşlandırma",
+      "dlg": "İş mi var?"
+    },
+    {
+      "id": "battleentry_11008_1",
+      "desc": "Sahne Girişi",
+      "dlg": "Odaklan... kılıcımın ucuna..."
+    },
+    {
+      "id": "battle_select_11008_1",
+      "desc": "Savaşta Seçilme",
+      "dlg": "......."
+    },
+    {
+      "id": "battle_endcommand_11008_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "İşte orada."
+    },
+    {
+      "id": "battle_enemy_break_11008_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Daha fazla."
+    },
+    {
+      "id": "battle_break_11008_1",
+      "desc": "Stagger Durumu",
+      "dlg": "Hah?!"
+    },
+    {
+      "id": "battle_kill_11008_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Tüm hayati noktalarına isabet ettirdim."
+    },
+    {
+      "id": "battle_dead_11008_1",
+      "desc": "Ölüm",
+      "dlg": "Ha? Hayır... Düellonun... iyi gittiğini... sanıyordum..."
+    },
+    {
+      "id": "choice_success_p_11008_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Hıh... Ha? İşe yaradı mı?"
+    },
+    {
+      "id": "choice_fail_n_11008_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Bu işe yaramadı mı? Peki ya burası? Hayır, burası?!"
+    },
+    {
+      "id": "battle_clear_11008_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Eh, bir şekilde... halloldu! Oh be, sanırım bu sefer hiç hata yapmadım."
+    },
+    {
+      "id": "battle_clear_ex_11008_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Daha fazla... Ah selam, arkadaşlar! Şey... neden geri çekiliyorsunuz?"
+    },
+    {
+      "id": "battle_defeat_11008_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Böyle bitemez. Daha—daha iyisini yapabileceğimi biliyorum!"
+    }
+  ]
+}

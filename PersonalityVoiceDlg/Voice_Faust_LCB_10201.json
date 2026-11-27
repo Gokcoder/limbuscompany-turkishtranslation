@@ -1,0 +1,109 @@
+{
+  "dataList": [
+    {
+      "id": "get_10201_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Faust. Hayatınızda bir kez bile yolunuzun kesişmesini şans saymanız gereken bir deha."
+    },
+    {
+      "id": "lobby_morning_10201_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Her zaman üç saatlik uykunun ardından kalkardım. Bunun doğal bir olgu olduğunu düşünüyordum, ancak sonradan her birey için durumun böyle olmadığını öğrendim."
+    },
+    {
+      "id": "lobby_noon_10201_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Faust, kısa süreli güneş ışığına maruz kalmayı faydalı bir etkinlik olarak değerlendirir."
+    },
+    {
+      "id": "lobby_night_10201_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Hobilerle pek uğraşmasam da bir zamanlar yıldızları izlemekten keyif alırdım."
+    },
+    {
+      "id": "smalltalk_10201_1",
+      "desc": "Sohbet #1",
+      "dlg": "…Ne söyleyeceğinizi düşünmeden önce başkalarını yanınıza çağırmayı seven bir insansanız, iletişim kurmak için belgeleri kullanmanızı öneririm."
+    },
+    {
+      "id": "smalltalk_10201_2",
+      "desc": "Sohbet #2",
+      "dlg": "Konuşma düzeyimi farklı Sinner'lara göre ayarlamayı düşünüyorum. Kendimi iki veya daha fazla kez tekrarlamak oldukça verimsiz olabiliyor."
+    },
+    {
+      "id": "smalltalk_10201_3",
+      "desc": "Sohbet #3",
+      "dlg": "Dante, her şeyi bilmenin her sorunuzu yanıtlamaya istekli olmak anlamına gelmediğini anlamanızı istiyorum."
+    },
+    {
+      "id": "neglect_10201_1",
+      "desc": "Bekleme",
+      "dlg": "Kısa süreli sapmalar izin verilen sınırlar dahilindedir."
+    },
+    {
+      "id": "formation_10201_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Ben de katılacağım."
+    },
+    {
+      "id": "battleentry_10201_1",
+      "desc": "Aşama Girişi",
+      "dlg": "Size eşlik etmeye hazırım."
+    },
+    {
+      "id": "battle_select_10201_1",
+      "desc": "Savaşta Seçildiğinde",
+      "dlg": "Nedir, Yönetici?"
+    },
+    {
+      "id": "battle_endcommand_10201_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Eyleme geçiliyor."
+    },
+    {
+      "id": "battle_enemy_break_10201_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Bir fırsat doğdu."
+    },
+    {
+      "id": "battle_break_10201_1",
+      "desc": "Stagger Durumu",
+      "dlg": "Ih!"
+    },
+    {
+      "id": "battle_kill_10201_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Bariz bir sonuç."
+    },
+    {
+      "id": "battle_allydead_10201_1",
+      "desc": "Müttefik Ölümü",
+      "dlg": "Bu pek de verimli olmadı."
+    },
+    {
+      "id": "choice_success_p_10201_1",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Bu başarıya fazla bel bağlamamaya çalışın."
+    },
+    {
+      "id": "choice_fail_n_10201_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Bu başarısızlığa fazla takılmamaya çalışın."
+    },
+    {
+      "id": "battle_clear_10201_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Bunun için heyecanlanacak bir sebep var mı?"
+    },
+    {
+      "id": "battle_clear_ex_10201_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Bir zamanlar beklenenden daha yetkin hale geldiniz."
+    },
+    {
+      "id": "battle_defeat_10201_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Sizden zaten pek bir şey beklenmiyordu."
+    }
+  ]
+}

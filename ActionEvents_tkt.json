@@ -1,0 +1,168 @@
+{
+  "dataList": [
+    {
+      "id": 10511,
+      "name": "Fabrika İşçisi",
+      "subDesc": "",
+      "desc": "Sıradan, son derece yoğun bir saat fabrikası daha.\n\n\"!@#$!#$#!$@#$!$#@$.\"\n\nParlak kösele ayakkabılar ve tertemiz bir takım elbise giymiş, fabrikanın sahibi olduğu belli olan bir adam, kirli ve yağ lekeli iş kıyafetleri içindeki çalışanlarına bağırıyor.\n\nGözüne bir şey takılmış olacak ki çalışanlardan birine dik dik bakıp öfkeyle haykırıyor.\n\nZaten işiyle meşgul olan çalışan telaşlanıp bir şeyler söylemeye çalışıyor. Ama ağzını açması bile asırlar sürüyor.\n\nPatron iletişim kurabilmek için bıkkınlıkla bir ses kayıt cihazı çıkarıyor ama bunun da bir faydası olmuyor.\n\n\"Güvenlik kamerasına az önce baktım. Tam iki saattir kestiriyormuşsun! Açıkla şunu.\"\n\n\"F… … … a… … …\"\n\n\"… … b… … … r…\"\n\n\"Daha hızlı konuşamıyor musun be adam?!\"\n\nBelki buralarda bu durumu çözecek bir şey vardır?",
+      "options": [
+        {
+          "message": "Fabrikanın etrafına genel olarak şöyle bir göz gezdir.",
+          "messageDesc": "Gluttony ve Pride Avantaj kontrolü. Geçilirse bir Tremor E.G.O Gift kazanılır."
+        },
+        {
+          "message": "Fabrika sahibine ve çalışana daha yakından bak.",
+          "messageDesc": "Gloom ve Sloth Avantaj kontrolü. Geçilirse bir Tremor E.G.O Gift kazanılır."
+        }
+      ]
+    },
+    {
+      "id": 10512,
+      "name": "T Corp. Vergi Tahsilatı",
+      "subDesc": "",
+      "desc": "Kendini rastgele bir T Corp. sokağında buluyorsun. Bir Tahsilat Görevlisi, bir vatandaştan vergi topluyor.\n\n\"Ödemenizi zamanla mı yapacaksınız, yoksa nakit olarak mı?\"\n\n\"Dediğim gibi, Zaman Vergilerimizi zaten eksiksiz ödedik! Hem üç yüz milyon Ahn da ne demek? Bu saçmalık...!\"\n\n\"Kayıtlar, bağış vergisi nedeniyle ek Zaman Vergisi yükümlülüğünüzün biriktiğini gösteriyor.\"\n\n\"Olamaz. Backstreet'lerdeki o çocuklara zamanımı verdiğim için mi bu?\"\n\n\"Onlara sadece üç yüz saat verdim, nasıl olur da bu bir anda üç yüz milyon Ahn vergiye dönüşür?! Hiçbir mantığı yok!\"\n\n\"T Corp.'daki vergi hesaplamaları her zaman son derece kesindir.\"\n\nZaman Tahsildarı, vatandaşı etkisiz hale getirmek için kararlı adımlarla üzerine yürüyor.",
+      "options": [
+        {
+          "message": "Onlarla konuş.",
+          "messageDesc": "Gloom ve Sloth Avantaj kontrolü. Geçilirse Anahtar Kelimesiz bir E.G.O Gift kazanılır."
+        },
+        {
+          "message": "Uzaklaş.",
+          "result": [
+            "Görünüşe göre Tahsilat Ofisi'nde kendini bir şekilde savunması gerekecek.\n\nAraya girsen de değiştirebileceğin bir şey yok.\n\n... Birden T Corp.'u böyle bir yere dönüştüren şeyin tam da bu düşünce tarzı olduğunu fark ediyorsun. Hızla arkanı dönüp müdahale etmeye çalışıyorsun...\n\n... Ama Zaman Tahsildarı çoktan vatandaşın zamanını çekip almış, onu neredeyse durma noktasına kadar yavaşlatmıştı bile."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10513,
+      "name": "T Corp. Sokakları",
+      "subDesc": "",
+      "desc": "Her kesimden, bir günde harcayabileceği farklı saatlere sahip insanlar, değişik hızlarda konuşup hareket ediyor.\n\nBu tuhaf eşitsizlikten doğan sesler, sokağı uyumsuzlukla dolduruyor.\n\nO karmaşanın içinde iki kişi dikkatini çekiyor.\n\nZengin görünümlü bir genç, zaman bolluğu içinde olmasına rağmen hızlı adımlarla sokaklara doğru yürüyor...\n\n... ve yoksul görünümlü yaşlı bir adam, zaman yoksunluğu çektiği belli olmasına karşın yüzünde telaşsız bir ifadeyle yavaşça bir ara sokağa giriyor.\n\nKimi takip etmeli?",
+      "options": [
+        {
+          "message": "Genci takip et.",
+          "messageDesc": "Pride ve Gluttony Avantaj kontrolü. Geçilirse bir Tremor E.G.O Gift kazanılır."
+        },
+        {
+          "message": "Yaşlı adamı takip et.",
+          "messageDesc": "Sloth ve Lust Avantaj kontrolü. Geçilirse bir Tremor E.G.O Gift kazanılır."
+        },
+        {
+          "message": "Kimseyi takip etme.",
+          "result": [
+            "Kendi işine bakan, kendi zamanını uygun gördüğü şekilde harcayan iki insan işte.\n\nNeden peşlerine düşelim ki? Biz de kendi zamanımızı uygun gördüğümüz gibi harcayalım.\n\nZihninde zaman eşitsizliğine dair düşüncelerle sokak boyunca yürümeye devam ediyorsun."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10514,
+      "name": "Yurodiviye Sığınağı",
+      "subDesc": "",
+      "desc": "Yurodiviye'nin gizli bir sığınağı. Bir Yurodivy, Aziz'in kendilerine verdiği metinleri hararetle okuyor.\n\n\"Yalnızca sanayiciler, burjuvazi ve Wing'ler için var olan bir makinenin dişlilerinden başka bir şeye dönüşmedik.\"\n\n\"Vatandaşlar arasında sermayenin yarattığı dar çıkar ilişkilerinden ve acımasız bağlardan başka ne kaldı ki?\"\n\n\"Bu yüzden madeni para dediğimiz o soğuk, hissiz metali bir kenara atacağız; bunun yerine ihtiyaçlarımıza göre birbirimizle sıcaklığımızı paylaşacağız!\"\n\n\"Varlıklılar için Nest'lerin yasaları ayrıcalıklarını koruyan kalkanlardır; oysa yoksullar için bizi prangaya vuran zincirlerdir!\"\n\n\"O halde Nest'in yasalarına karşı geleceğiz! Onlara yoksulların gazabını göstereceğiz!\"\n\n\"Yurodiviye'nin kaybedecek hiçbir şeyi yok, zincirlerinden başka; kazanacakları ise açlığın olmadığı bir dünya!\"\n\nYurodivy aniden bizim yönümüzü işaret ediyor.\n\nGörünüşe göre bir şeyler söylememiz gerekecek.",
+      "options": [
+        {
+          "message": "C-City'nin Yurodiviye'leri, Birleşin!",
+          "messageDesc": "Wrath, Envy ve Gluttony Avantaj kontrolü. Geçilirse bir Tremor E.G.O Gift kazanılır."
+        },
+        {
+          "message": "Fikir hoşuma gitti ama bunun işe yaramasına imkan yok.",
+          "result": [
+            "Sinner sözünü bitirir bitirmez oda bir anda buz gibi bir sessizliğe bürünüyor.\n\nLiderleri gibi görünen Yurodivy kapıyı işaret ederek dışarı çıkmanızı istiyor.\n\nBir olay çıkmadan oradan ayrılıyorsunuz."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10515,
+      "name": "Zaman Öldürme Olay Yeri",
+      "subDesc": "",
+      "desc": "Time Ripper'ın kurbanlarından birini görüyorsun.\n\nUzay-zamansal yer değiştirme süperpozisyonu olgusu yüzünden ona dokunamıyorsun bile.\n\nBurada yardım etmek için yapabileceğin bir şey var mı?",
+      "options": [
+        {
+          "message": "Yardım etmeyi dene.",
+          "messageDesc": "Sloth, Gluttony ve Pride Avantaj kontrolü. Geçilirse Anahtar Kelimesiz bir E.G.O Gift kazanılır."
+        },
+        {
+          "message": "Görmezden gel ve yoluna devam et.",
+          "result": [
+            "Time Ripper'ın peşine düşmek zorundasın.\n\nKaybedecek zaman yok."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 910901,
+      "name": "Timekilling Time Zindan Yenilemesi Başlangıç Noktası",
+      "subDesc": "",
+      "desc": "Derinlikler Zindanı'na giriyoruz. T Corp. sokaklarından birini andırıyor.\n\nAceleyle geçip giden kalabalıkların ötesinde, yakınlarda parıldayan bir otomat fark ediyoruz.\n\nSokaklar tamamen renkten yoksunken...\n\n... otomatın ışığı kalbimizle çok daha canlı bir şekilde yankılanıyor gibi.\n\nEtrafa bakındığımızda, diğer yayalar sıradışı hiçbir şey fark etmemiş görünüyor.\n\nOtomatın üzerinde sıralı düğmeler görüyoruz.\n\nNe yapmalıyız?",
+      "options": [
+        {
+          "message": "Üst sıradaki düğmelerden birine bas.",
+          "messageDesc": "Bir Tremor E.G.O Gift kazan",
+          "result": [
+            "Otomattan tok bir sesle düşen E.G.O Gift'i yerden alıyoruz.\n\nTimekilling Time'ın ardındaki gerçeği açığa çıkarmaya <i>işte bu kadar</i> yakınız.\n\nBu davanın nasıl sonuçlanacağını tam olarak bilmiyoruz...\n\n... ama yolumuzu aydınlatan bu parıltının rehberliğinde ilerlemeye karar veriyoruz."
+          ]
+        },
+        {
+          "message": "Orta sıradaki düğmelerden birine bas.",
+          "messageDesc": "Bir Tremor E.G.O Gift kazan",
+          "result": [
+            "Otomattan tok bir sesle düşen E.G.O Gift'i yerden alıyoruz.\n\nTimekilling Time'ın ardındaki gerçeği açığa çıkarmaya <i>işte bu kadar</i> yakınız.\n\nBu davanın nasıl sonuçlanacağını tam olarak bilmiyoruz...\n\n... ama yolumuzu aydınlatan bu parıltının rehberliğinde ilerlemeye karar veriyoruz."
+          ]
+        },
+        {
+          "message": "Alt sıradaki düğmelerden birine bas.",
+          "messageDesc": "Anahtar Kelimesiz bir E.G.O Gift kazan",
+          "result": [
+            "Otomattan tok bir sesle düşen E.G.O Gift'i yerden alıyoruz.\n\nTimekilling Time'ın ardındaki gerçeği açığa çıkarmaya <i>işte bu kadar</i> yakınız.\n\nBu davanın nasıl sonuçlanacağını tam olarak bilmiyoruz...\n\n... ama yolumuzu aydınlatan bu parıltının rehberliğinde ilerlemeye karar veriyoruz."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 910902,
+      "name": "Timekilling Time Zindan Yenilemesi Füzyonu",
+      "subDesc": "",
+      "desc": "Tanıdık bir dinlenme noktasına geliyoruz.\n\nCam kapı kilitli ve üzerine bir duyuru asılmış.\n\n'Kişisel nedenlerden ötürü bugün kapalıyız. Verdiğimiz rahatsızlıktan dolayı özür dileriz.'\n\n'Ancak füzyon cihazımız kullanıma açıktır. Füzyon hizmetine ihtiyaç duyan müşterilerimizin girişin yanındaki cihazı kullanmaları rica olunur.'\n\nNe yapmalıyız?",
+      "options": [
+        {
+          "message": "Gümüş Saat Kasası ile Oymalı Akrep ve Yelkovan'ı koymayı dene.",
+          "messageDesc": "",
+          "result": [
+            "Uzun süren bir tıngırtının ardından cihazdan bir E.G.O Gift düşüyor."
+          ]
+        },
+        {
+          "message": "Gümüş Saat Kasası ile Paslı Akrep ve Yelkovan'ı koymayı dene.",
+          "messageDesc": "",
+          "result": [
+            "Uzun süren bir tıngırtının ardından cihazdan bir E.G.O Gift düşüyor."
+          ]
+        },
+        {
+          "message": "Solgun Saat Kasası ile Oymalı Akrep ve Yelkovan'ı koymayı dene.",
+          "messageDesc": "",
+          "result": [
+            "Uzun süren bir tıngırtının ardından cihazdan bir E.G.O Gift düşüyor."
+          ]
+        },
+        {
+          "message": "Solgun Saat Kasası ile Paslı Akrep ve Yelkovan'ı koymayı dene.",
+          "messageDesc": "",
+          "result": [
+            "Uzun süren bir tıngırtının ardından cihazdan bir E.G.O Gift düşüyor."
+          ]
+        },
+        {
+          "message": "Cihaza koyulabilecek uygun bir şey yok gibi görünüyor.",
+          "messageDesc": "",
+          "result": [
+            "Cihaza koyacak pek uygun bir şeyimiz yok.\n\nYola geri dönmekten başka çaremiz kalmadı."
+          ]
+        }
+      ]
+    }
+  ]
+}

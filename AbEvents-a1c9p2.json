@@ -1,0 +1,72 @@
+{
+  "dataList": [
+    {
+      "id": 132001,
+      "title": "Hararet Çiçeği Güvesi",
+      "prevDesc": "Kızıl alevlerin yalayan dilleri arasında karanlık bir gölge oyalanıyor.",
+      "eventDesc": "Alevler içindeki güvenin merkezinde karanlık bir gölge oyalanıyor.\n\nBiçimi belirsiz ve değişkendi, yine de... bir şekilde o gölgenin güvenin ta özü olduğunu anlayabiliyorsun.\n\nEğer o gölge alevlerden ayrılabilirse, belki ısısı bir anlığına da olsa dinebilir.",
+      "behaveDesc": "Gölgeye kim uzanacak?",
+      "successDesc": [
+        "[{0}], yakıcı ateşe katlanarak alevlere doğru uzanıyor.\n\nParmak uçları su toplayıp kabarmaya başlıyor, ancak belki de [{0}] için tutku, alevlerin kendisinden bile daha yakıcıydı.\n\nGüve henüz bir şey yapamadan, [{0}] o karanlık şeyi alevlerin içinden çekip aldı ve ateşten uzağa fırlattı.\n\nHem güvenin hem de Sinner'ların üzerindeki ateş ve korlar derhal söndü.\n\nSanki alevler hiç yanmamış gibi."
+      ],
+      "failureDesc": [
+        "[{0}], yakıcı ateşe katlanarak alevlere doğru uzanıyor.\n\nAncak sıcağın etkisiyle derisinin su toplayıp kabarmasının verdiği acı, dayanabileceğinden çok daha fazlaydı. [{0}], gölgeye ulaşamadan elini alevlerden geri çekti.\n\nBu fırsatı parmaklarının arasından kaçırmanın bedeli yıkıcı oldu.\n\nGüve kanatlarını beklenmedik bir güçle çok daha hızlı çırpmaya başlıyor; bunun karşılığında alevler de giderek daha yükseğe yükseliyor.\n\nÇok geçmeden Sinner'ların üzerine ateşten bir dünyanın çöktüğünü söylemeye gerek bile yok."
+      ]
+    },
+    {
+      "id": 876301,
+      "title": "Gül Avcısı",
+      "prevDesc": "Gül Avcısı, Dikenli Kement'i başının üzerinde ustalıkla savuruyor.",
+      "eventDesc": "Kement doğrudan bize nişan alıyor...\n\nAvcının hareketleriyle ivme kazanan kement, dosdoğru üzerimize uçuyor.",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "Şimşek hızındaki reflekslerle {0}, dikenli kementi yana doğru savuşturuyor.\n\nSavrulan kement, aksi yöne doğru uçup gidiyor.\n\nOlayların bu şekilde gelişmesine şaşıran Gül Avcısı bir an duraksıyor."
+      ],
+      "failureDesc": [
+        "Dikenli kement {0} üzerine sertçe indi.\n\nSinner'ın acı içinde kıvranışını izlemek Gül Avcısı'na yeniden güç vermiş gibi görünüyor."
+      ]
+    },
+    {
+      "id": 876501,
+      "title": "Peri Feneri",
+      "prevDesc": "Turkuaz renkli peri, dalın ucunda yeniden belirdi.",
+      "eventDesc": "O periye tekrar saldırmak gerçek suretini ortaya çıkaracaktır.\n\nBu varlıkla ilk karşılaşman değil. İlk seferki kadar zor olmayacak.\n\nSinner'lar da hemfikir görünüyor.\n\nPeri, yalnızca ara sıra titreşen kanatlarının bozduğu neredeyse mutlak bir hareketsizlik içinde orada öylece oturuyordu. Sanki gelişini biliyormuş gibi.",
+      "behaveDesc": "Yeme kim karşılık verecek?",
+      "successDesc": [
+        "[{0}] periye doğru atıldı.\n\nHavaya hafifçe sıçradıktan sonra, Sinner silahını periye doğru savurdu.\n\n”!!!”\n\nPeri çığlık atıyor gibiydi ama ağzından tek bir ses bile çıkmadı.\n\nBelki de hiç çığlık atmıyordu. Belki de sadece dalların hışırtısıydı.\n\n”Gözler ortaya çıkıyor…”\n\n”Çekil oradan! Yine başlıyoruz.”\n\nGölgelerin arasından parıldayan sayısız göz tek tek açılıyor.\n\nHer an üzerimize atlayacakmış gibi salınıyorlar.\n\nPeki… Şimdi ne olacak?"
+      ],
+      "failureDesc": [
+        "[{0}] periye doğru atıldı.\n\nHavaya hafifçe sıçradıktan sonra, Sinner silahını periye doğru savurdu.\n\nFakat…\n\n”O şey kaçabiliyor mu…?!”\n\nElbette bu kadar kolay olmayacaktı. Bir yemin yerinde sabit kalacağını varsaymak gaflet olur.\n\nPeri de hafifçe havaya süzülmüş, kendisine saldırmaya cüret eden Sinner'a öfkeyle bakıyordu.\n\n”Ç-çekil oradan! Yine hareket etmeye başlıyor!”\n\n[{0}] uzaklaşmaya çalıştı ama varlığın ana gövdesi Sinner'ın bacaklarını çoktan sımsıkı sarmıştı.\n\nPeki… Şimdi ne olacak?"
+      ]
+    },
+    {
+      "id": 876701,
+      "title": "Başıboş Yolcu",
+      "prevDesc": "Yine başka bir boyutta mı saklanıyor?",
+      "eventDesc": "Bu dövüşten bir şey anladıysak, yakında boyut yarıklarından birinden çıkacaktır.\n\nBir sonraki çıkış noktasını sezebilirsek, boyut yarığından tamamen çıkmadan önce ona ölümcül bir darbe indirebiliriz.",
+      "behaveDesc": "Bir sonraki çıkış noktasını kim sezebilir?",
+      "successDesc": [
+        "Çok geçmeden varlık, [{0}] tarafından seçilen boyut yarığından sürünerek çıkmaya başladı.\n\n\"!\"\n\nOrtaya çıkmadan önce Sinner'ın varlığını sezmiş olsa da,\n\n[{0}] silahını ona doğru savurmadan önce tepki verecek vakti kalmadı.\n\nVarlık güvenli alanına geri kaçarken boyut yarığını aceleyle kapattı. Bu durum boyut yarığının dengesini bozmuş gibi görünüyor.\n\nFırsat."
+      ],
+      "failureDesc": [
+        "Çok geçmeden varlık boyut yarığından sürünerek çıkmaya başladı.\n\n… Ne yazık ki [{0}] tarafından seçilen yarığın tam karşısındakinden.\n\n[{0}] hızla arkasına dönüp silahını savurdu… ancak varlık daha hızlıydı.\n\nÇok geçmeden güçlü bir saldırının Sinner'ı vurduğunu söylemeye gerek bile yok."
+      ]
+    },
+    {
+      "id": 877401,
+      "prevDesc": "Peluş bir ayı üzgün bir ifadeyle bize bakıyor. Gövdesine birkaç keskin çivi saplanmış."
+    },
+    {
+      "id": 877402,
+      "title": "",
+      "eventDesc": "",
+      "behaveDesc": "Ne yapacaksın?",
+      "successDesc": [
+        "{0} peluş ayıya sarıldı.\n\nÇivileri {0} karakterinin tenine batsa da...\n\n... neşeyle zıplayan peluş ayı, Sinner'ın duygularını yatıştırmış gibi görünüyordu."
+      ],
+      "failureDesc": [
+        "{0} peluş ayıya sarıldı.\n\nÖzellikle kör bir çivi {0} karakterinin tenine batıyor...\n\n... neşeyle zıplayan peluş ayı, Sinner'ın duygularını yatıştırmış gibi görünüyordu."
+      ]
+    }
+  ]
+}

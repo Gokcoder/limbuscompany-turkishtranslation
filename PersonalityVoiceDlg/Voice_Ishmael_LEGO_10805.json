@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10805_1",
+      "desc": "Identity Edinme",
+      "dlg": "Haah... Lütfen o kahkahanızı tutun. Bunu sevdiğim için giymişim gibi mi duruyor?"
+    },
+    {
+      "id": "lobby_morning_10805_1",
+      "desc": "Sabah Selamlaması",
+      "dlg": "Sabah oldu ve şimdiden leş gibi hissediyorum... Ah, kusura bakmayın, duydunuz mu? Ama... gerçekten de öyle."
+    },
+    {
+      "id": "lobby_noon_10805_1",
+      "desc": "Öğleden Sonra Selamlaması",
+      "dlg": "Biliyor musunuz, bu yapışkan şeyin tadı berbat.\\nNereden mi biliyorum...? Öğle yemeğinde çıkarmaya üşendim ve... burada keselim."
+    },
+    {
+      "id": "lobby_night_10805_1",
+      "desc": "Akşam Selamlaması",
+      "dlg": "Artıları mı diyorsunuz... Şuna bakın. Kanatlar parlıyor. Gece ışıkları açmaya gerek kalmıyor. Sanırım tek artısı bu."
+    },
+    {
+      "id": "smalltalk_10805_1",
+      "desc": "Sohbet #1",
+      "dlg": "Tuhaf bir şekilde... keyfimi dibe çekse de aslında göründüğü kadar ağır değil."
+    },
+    {
+      "id": "smalltalk_10805_2",
+      "desc": "Sohbet #2",
+      "dlg": "Ahah! ...B-Bırakın beni, lütfen... Haah, şunu giydiğimden beri sarhoşlar gibi gülüp duruyorum. Berbat bir şey."
+    },
+    {
+      "id": "smalltalk_10805_3",
+      "desc": "Sohbet #3",
+      "dlg": "...Kaç kere sormanız gerekiyor? Uçamıyorum. Yani şu kanatların ne kadar küçük olduğuna bakın, hem... Haah, boş verin."
+    },
+    {
+      "id": "smalltalk_10805_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Mmm... Bir kadeh peri şarabı... Bana bunları söyletip duran ne? Yönetici! Cevabı biliyorsunuz, değil mi?!"
+    },
+    {
+      "id": "smalltalk_10805_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Hâlâ neden bu şeyi kullanmak zorunda olduğumu bilmiyorum... ama kullandıkça daha tanıdık gelmeye başlıyor.\\nHayır! Bu jöle benzeri şeyden BAHSETMİYORUM, özellikle silahtan bahsediyorum!"
+    },
+    {
+      "id": "gacksung_10805_1",
+      "desc": "Uptie Yapma",
+      "dlg": "Ah, ne mutluluk... Bu saçmalık yüzünden takdir görüyorum... Bu konuda ne hissetmem gerektiğinden emin değilim."
+    },
+    {
+      "id": "neglect_10805_1",
+      "desc": "Boşta",
+      "dlg": "Haah... Oturmak bile istemiyorum, denesem bu şey sandalyelere yapışıyor..."
+    },
+    {
+      "id": "formation_10805_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Gidip biraz teknoloji özgürleştirelim. Buna pek alışkın değilim, o yüzden... biraz yavaş olabilirim."
+    },
+    {
+      "id": "battleentry_10805_1",
+      "desc": "Aşama Girişi",
+      "dlg": "Iyy... Yapış yapış."
+    },
+    {
+      "id": "battle_select_10805_1",
+      "desc": "Savaşta Seçilme",
+      "dlg": "Havasında değilim, lütfen kısa kesin."
+    },
+    {
+      "id": "battle_endcommand_10805_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Başlıyorum!"
+    },
+    {
+      "id": "battle_enemy_break_10805_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Şerefe! ...Yani, temiz bir vuruş, değil mi?"
+    },
+    {
+      "id": "battle_break_10805_1",
+      "desc": "Stagger Durumu",
+      "dlg": "Öğh..."
+    },
+    {
+      "id": "battle_kill_10805_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "İçki çarptı, nakavt oldu."
+    },
+    {
+      "id": "battle_dead_10805_1",
+      "desc": "Müttefik Ölümü",
+      "dlg": "Peh... En sonuna kadar... yapışkan kalmak zorundaydın değil mi..."
+    },
+    {
+      "id": "choice_success_p_10805_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Yapışkan bir azimle gözlem yapmak işe yaradı."
+    },
+    {
+      "id": "choice_fail_n_10805_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Of, ayak bağı olan bu şeyin suçu."
+    },
+    {
+      "id": "battle_clear_10805_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Oh. Bir şekilde halloldu. ...Bu daha fazla teknolojiyi özgürleştirmeye yardımcı olur, değil mi?"
+    },
+    {
+      "id": "battle_clear_ex_10805_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Ahah! Bu iş de bittiğine göre, hadi biraz peri... Ah, yine saçmalamaya başladım... Geri dönelim."
+    },
+    {
+      "id": "battle_defeat_10805_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Lanet olsun... Özgürleştirmeyi başaramadık. Hiçbir şey yolunda gitmiyor."
+    }
+  ]
+}

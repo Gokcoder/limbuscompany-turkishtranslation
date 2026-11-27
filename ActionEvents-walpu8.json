@@ -1,0 +1,235 @@
+{
+  "dataList": [
+    {
+      "id": 971090,
+      "name": "Punishing Bird",
+      "desc": "Qliphoth Aşırı Yüklenmesi sireni koridor boyunca yüksek sesle çalıyor.\nAşırı yüklenmiş muhafaza ünitesinin penceresinden sevimli, küçük bir kuş görüyoruz.\nBu ünitenin yanındaki duvara bir not bantlanmış—\"İçgörü Çalışması etkilidir.\"\nQliphoth Sayacı şimdiden 10'a düşmüş, ama etrafta hiç Ajan görünmüyor.\n\n\"Sanırım, şey, Bayan Hod ya da bir başkası önceki ziyaretlerimizden birinde bizi buna benzer bir şey hakkında uyarmıştı...?\"\n\"Hımm. Erime Göstergesi'ndeki bir artışın Sınavların gelişini tetikleyebileceği söylenmişti.\"\n\"Ne? O zaman elinizi çabuk tutsanız iyi olur! Aceleyle içeri girin, hepiniz!\"\n\"İ-içeri <i>bizim</i> girmemizin iyi bir fikir olduğundan emin misin?\"\n\nBunu burada bırakıp devam etsek sorun olur mu?",
+      "options": [
+        {
+          "message": "Kül Takımyıldızının Lütfu'na sahip Sinner'a Abnormality üzerinde \"İçgörü Çalışması\" yapmasını emret.\n<size=75%><color=#a16a3b>\"Kül Takımyıldızının Lütfu\" E.G.O Gift'i ile açılan seçenek</color></size>",
+          "messageDesc": "Bir Kanama E.G.O Gift'i kazanmak için seçin",
+          "result": [
+            "Minik kuş, öfkeli bir tüy yumağı gibi Sinner'ı gagalayıp durdu ama Sinner, Lütuf sayesinde Çalışmayı tamamlamayı başardı.\nBu durum minik kuşun hoşuna gitmiş olmalı ki tüneğinden sarkan kolyeyi alıp Sinner'ın boynuna geçirdi."
+          ]
+        },
+        {
+          "message": "Bir Sinner'a \"İçgörü Çalışması\" yapmasını emret.",
+          "messageDesc": "Sloth ve Wrath Avantaj kontrolü. Geçerseniz bir Kanama E.G.O Gift'i kazanırsınız.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Koridordan ayrıl.",
+          "messageDesc": "Özel bir etkisi yok",
+          "result": [
+            "<Aranızda bu şeyi nasıl idare edeceğini bilen var mı?>\n\".......\"\n<... Hadi sıvışalım.>\n\nNasıl idare edeceğimiz hakkında hiçbir fikrimiz olmayan bir Abnormality üzerinde Çalışma yapmak için aceleyle içeri dalmaktan hayır gelmez.\nQliphoth Sayacı 0'a düşmeden önce koridordan hızla uzaklaştık."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971091,
+      "name": "1.76 MHz",
+      "desc": "Qliphoth Aşırı Yüklenmesi sireni koridor boyunca yüksek sesle çalıyor.\nAşırı yüklenmiş muhafaza ünitesinin içine bakıyoruz ama bir tür gri, kumlu parazit görüntüsüyle örtülmüş.\nBu ünitenin yanındaki duvara bir not bantlanmış—\"Baskı Çalışması etkilidir.\"\nQliphoth Sayacı şimdiden 10'a düşmüş, ama etrafta hiç Ajan görünmüyor.\n\n\"Sanırım, şey, Bayan Hod ya da bir başkası önceki ziyaretlerimizden birinde bizi buna benzer bir şey hakkında uyarmıştı...?\"\n\"Hımm. Erime Göstergesi'ndeki bir artışın Sınavların gelişini tetikleyebileceği söylenmişti.\"\n\"Ne? O zaman elinizi çabuk tutsanız iyi olur! Aceleyle içeri girin, hepiniz!\"\n\"İ-içeri <i>bizim</i> girmemizin iyi bir fikir olduğundan emin misin?\"\n\nBunu olduğu gibi bırakıp devam etsek sorun olur mu?",
+      "options": [
+        {
+          "message": "Travma Kalkanı'na sahip Sinner'a Abnormality üzerinde \"İçgörü Çalışması\" yapmasını emret.\n<size=75%><color=#a16a3b>\"Travma Kalkanı\" E.G.O Gift'i ile açılan seçenek</color></size>",
+          "messageDesc": "Bir Çöküş E.G.O Gift'i kazanmak için seçin",
+          "result": [
+            "Yardım çığlıkları atan kederli sesler ve patlama gürültüleri Sinner'ın üzerine çöktü ama Travma Kalkanı sayesinde kendisine verilen Çalışmayı güvenle tamamlamayı başardı.\nSinner dışarı çıktığında göğsüne, muhafaza ünitesinin içinde duyulanlara benzer sesler çıkaran bir radyo takılıydı."
+          ]
+        },
+        {
+          "message": "Bir Sinner'a \"Baskı Çalışması\" yapmasını emret.",
+          "messageDesc": "Lust ve Gloom Avantaj kontrolü. Geçerseniz bir Çöküş E.G.O Gift'i kazanırsınız.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Koridordan ayrıl.",
+          "messageDesc": "Özel bir etkisi yok",
+          "result": [
+            "<Aranızda bu şeyi nasıl idare edeceğini bilen var mı?>\n\".......\"\n<... Hadi sıvışalım.>\n\nNasıl idare edeceğimiz hakkında hiçbir fikrimiz olmayan bir Abnormality üzerinde Çalışma yapmak için aceleyle içeri dalmaktan hayır gelmez.\nQliphoth Sayacı 0'a düşmeden önce koridordan hızla uzaklaştık."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971092,
+      "name": "Dinlenme İçin Seçim Olayı",
+      "desc": "Personel dinlenme odasında, E.G.O Gear kuşanmış hâlde etrafta dikilip kendi aralarında sohbet eden çalışanlarla karşılaşıyoruz.\nHer birinin elinde beyaz bir kahve kupası var.\n\n\"Eh? Sizi buralarda daha önce görmedim. Hangi departmandansınız?\"",
+      "options": [
+        {
+          "message": "Onlara Üst Katman'dan geldiğimizi söyle ve E.G.O Gift'lerimizi göster.\n<size=75%><color=#a16a3b>\"Morun Öğleni\" ve \"Nefret ve Umutsuzluk\" Paketlerinden 5+ Tema Paketi'ne özel E.G.O Gift'i taşıyarak açılan seçenek</color></size>",
+          "messageDesc": "Anahtar Kelimesiz bir E.G.O Gift kazanmak için seçin",
+          "result": [
+            "Taşıdığımız çeşit çeşit E.G.O Gift'leri gördüklerinde gözlerinden bir acıma ifadesi geçiyor.\n\n\"Buna rağmen hâlâ tek parçasınız.\"\n\"Üst Katman'da işler nasıl? Orada iş yükünün epey ağır olduğunu duymuştum.\"\n\nÇalışanlardan biri teselli çemberinden kısa süreliğine ayrılıp elinde bir kupa kahveyle geri dönüyor.\n\n\"Hadi, başınızı dik tutun. Bir günü daha sağ atlatalım, ha?\""
+          ]
+        },
+        {
+          "message": "Onlara Disiplin Ekibi'nden olduğumuzu söyle.",
+          "messageDesc": "Özel bir etkisi yok",
+          "result": [
+            "\"... Öyle mi? Pekâlâ.\"\n\nPersonel dinlenme odasına rahatsız edici, gergin bir sessizlik çöküyor.\nKahveleri bile ılıyana kadar birkaç berbat dakika boyunca öylece dikildik."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971093,
+      "name": "Alriune Seçim Olayı (#1)",
+      "desc": "Asansör kapısı karanlık, ışıksız bir koridora açılıyor.\nKoridorun duvarlarını ve zeminini sarmış taze, açmakta olan çiçeklerin canlı ve yoğun kokusunu alabiliyoruz.\n\nÇiçek yatağının üzerinde uyuşuk bir şekilde yatan çalışanlar var; sanki ağır bir uykuya dalmış gibi gözleri kapalı.",
+      "options": [
+        {
+          "message": "Çalışanları kurtarmaya çalış.",
+          "messageDesc": "Sonraki seçimin sonucuna bağlı olarak bir Çöküş E.G.O Gift'i kazanın",
+          "result": [
+            "Onlar için henüz çok geç değil.\nBelki onları asansöre taşıyarak kurtarabiliriz."
+          ]
+        },
+        {
+          "message": "Onlardan vazgeç.",
+          "messageDesc": "Özel bir etkisi yok",
+          "result": [
+            "Onlar için çok geç olabilir.\nBu koridorun etrafından dolaşmanın başka bir yolunu bulmalıyız."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971094,
+      "name": "Alriune Seçim Olayı (#2)",
+      "desc": "Çalışanları asansöre taşımayı bitirdiğimiz sırada,\nkoridorun ortasından yankılanan tüyler ürpertici bir çığlık duyduk.\n\nOrada, paniğe kapılmış hâlde kıvrılıp top olmuş çalışanlar gördük...\n... ve üzerlerine eğilmiş, gövdesi seramik bir bebeği andıran gözsüz bir canavar.\n\nTam o anda, canavarın ayaklarının dibinde büyük bir çiçek açtı.",
+      "options": [
+        {
+          "message": "Paniğe kapılmış çalışanları da kurtar.",
+          "messageDesc": "Sonraki seçimin sonucuna bağlı olarak bir Çöküş E.G.O Gift'i kazanın",
+          "result": [
+            "Paniğe kapılmış çalışanlar asansöre taşındı."
+          ]
+        },
+        {
+          "message": "Bu sefer onlardan vazgeç.",
+          "messageDesc": "Bir Çöküş E.G.O Gift'i kazanmak için seçin",
+          "result": [
+            "Çalışanları geride bırakarak geri döndük."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971095,
+      "name": "Alriune Seçim Olayı (#3)",
+      "desc": "Gözsüz canavarın ayaklarının dibinde devasa bir çiçek daha açıyor.\nKurtarabildiğimiz herkesi kurtardık.\nŞimdi ne yapacağız?",
+      "options": [
+        {
+          "message": "Canavarı bastır.",
+          "messageDesc": "Bir Çöküş E.G.O Gift'i kazanmak için seçin",
+          "result": [
+            "En azından onu bastırmayı denemeliyiz.\nCanavara yaklaştığımızda, ayaklarının altında bir çiçek daha açtı.\n\nO anda tavandan yemyeşil, canlı yapraklar fışkırdı ve pembe çiçeklerden oluşan bir sağanak hâlinde üzerimize saçıldı.\nBir anlığına dönüp duran taç yaprak fırtınasıyla kör olmuş gibi kaldık, ta ki Sinner'ların hepsi başlarını tutup acı içinde bağırmaya başlayana kadar.\n\nÇiçek fırtınası dindiğinde, canavar ortalıkta görünmüyordu."
+          ]
+        },
+        {
+          "message": "Geri dön.",
+          "messageDesc": "Bir Çöküş E.G.O Gift'i kazanmak için seçin",
+          "result": [
+            "Koridora sinen o tekinsiz kokuda insanı tedirgin eden bir şeyler var.\nBilinçsiz çalışanların üzerinden işe yarar ne bulduysak alıp kaçtık."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971096,
+      "name": "Queen Bee Gift Seçenekleri",
+      "desc": "Laboratuvardaki çalışan sakin bir sesle konuşmaya başladı.\n\n\"Ah, tam zamanında geldiniz. Üstler, deneğin İçgörü Çalışması dışındaki Çalışma türlerine verdiği tepkileri gözlemlememizi emretti.\"\n\"Endişelenmeyin, pek karmaşık olmayacak. Sadece nefesinizi tutun, şu et parçasını alın ve arılara verin.\n\"Çok zahmet olmayacaksa yardımınıza gerçekten minnettar olurum.\"\n\nBakışlarını takip ederek muhafaza ünitesinin gözetleme monitörüne baktım; kamerası, gövdesi daha çok bir arı kovanını andıran devasa bir arıya çevriliydi.",
+      "options": [
+        {
+          "message": "Kabul et.",
+          "messageDesc": "Wrath ve Sloth Avantaj kontrolü. Geçerseniz bir Yanık E.G.O Gift'i kazanırsınız.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Reddet.",
+          "messageDesc": "Özel bir etkisi yok",
+          "result": [
+            "\"Ah, pekâlâ. Bu Abnormality'yi daha önce hiç idare etmedim ama görünüşe göre içeri kendim girmek zorundayım.\"\n\nÇalışan muhafaza ünitesinden çıktığında durmadan boynunu ve kollarını kaşımaya başladı.\nOnu kaşıntılı dertleriyle baş başa bırakıp oradan ayrıldık."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971097,
+      "name": "Singing Machine Gift Seçenekleri",
+      "desc": "Muhafaza ünitesinin içinde ağlayan biri var.\nİçeri göz attığımızda, çalışanlarınkinden farklı bir kıyafet giymiş şüpheli bir figür gördük.\nVarlığımızı fark edince birden gülümseyerek bize yaklaştı.\n\n\"E-enstrümanımı kusursuz bir doğrulukla akort etmem gerekiyor ama bana yardım edecek kimsem yok.\"\n\"Müziği... sever misiniz? Bana yardım edin, size enstrümanlarımdan birini vereyim.\"\n\"N-ne dersiniz? Anlaştık mı?\"",
+      "options": [
+        {
+          "message": "Yardım etmeyi kabul et ve bir gitar iste.",
+          "messageDesc": "Wrath ve Lust Avantaj kontrolü. Geçerseniz bir Kanama E.G.O Gift'i kazanırsınız.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Yardım etmeyi kabul et ve bir bas gitar iste.",
+          "messageDesc": "Wrath ve Lust Avantaj kontrolü. Geçerseniz bir Kanama E.G.O Gift'i kazanırsınız.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Yardım etmeyi reddet.",
+          "messageDesc": "Özel bir etkisi yok",
+          "result": [
+            "\"... Hayır. Onu... O kusursuz, harikulade şarkıyı tekrar duymam gerek. Eğer duyamazsam...\"\n\"O-o müziği kendi ellerimle yeniden çalmalıyım. Enstrümanları kendi başıma akort edemezsem bunu nasıl yaparım?\"\n\nBakışlarını Sinner'lara çeviriyor; gözlerindeki delilik açıkça okunuyor.\nHuzursuz olarak muhafaza ünitesinden hızla uzaklaştık."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971098,
+      "name": "Singing Machine Gift Seçeneği 2 - Uyum Gitarı",
+      "desc": "Sonunda doğru akort edilen enstrümanın sesi çok daha iyi çıkıyor.\nBize verdiği enstrümanı incelediğimizde, bundan böyle işimize çok yarayacağı açıktı.\nOndan daha fazla enstrüman almanın bir yolu olup olmadığını sorduk.\n\n\"H-hayır. O güzel müziği artık duyamıyorum.\"\n\"... Ben tatmin olana kadar müziği çalmaya devam edin. O-o zaman size fazladan bir enstrüman daha veririm.\"",
+      "options": [
+        {
+          "message": "Anlaşmayı kabul et.",
+          "messageDesc": "Wrath ve Lust Avantaj kontrolü. Başarılı olursan bir Kanama E.G.O Gift'i kazanırsın.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Ayrıl. Bu kadarı yeterli.",
+          "messageDesc": "Belirli bir etkisi yok",
+          "result": [
+            "\"Bununla bir süre boyunca bolca güzel müzik çalabileceğim. Teşekkür ederim.\"\n\nMüzik sesi muhafaza odasından uzaklaştıkça cılızlaşırken oradan ayrıldık."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971099,
+      "name": "Şarkı Söyleyen Makine Gift Seçeneği 2 - Kendi Kendine Çalan Bas",
+      "desc": "Enstrüman nihayet doğru akort edilmiş, kulağa çok daha iyi geliyor.\nBize verdiği enstrümanı incelediğimizde, bundan sonraki yolculuğumuzda bize çok yardımcı olacağı açıktı.\nOndan daha fazla enstrüman almanın bir yolu olup olmadığını sorduk.\n\n\"H-hayır. Artık o güzel müziğini duyamıyorum.\"\n\"... Ben tatmin olana kadar müziği çalmaya devam et. O z-zaman sana fazladan bir enstrüman veririm.\"",
+      "options": [
+        {
+          "message": "Anlaşmayı kabul et.",
+          "messageDesc": "Wrath ve Lust Avantaj kontrolü. Başarılı olursan bir Kanama E.G.O Gift'i kazanırsın.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Ayrıl. Bu kadarı yeterli.",
+          "messageDesc": "Belirli bir etkisi yok",
+          "result": [
+            "\"Bununla bir süre boyunca bolca güzel müzik çalabileceğim. Teşekkür ederim.\"\n\nMüzik sesi muhafaza odasından uzaklaştıkça cılızlaşırken oradan ayrıldık."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10207_1",
+      "desc": "Identity Edinme",
+      "dlg": "Muhafaza Altındaki Abnormality T-01-54 üzerinde çalışmaya başlanıyor."
+    },
+    {
+      "id": "lobby_morning_10207_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Günaydın, Yönetici. Lütfen bugünün Abnormality'ler için sıralanmış Çalışma listesini benimle paylaşın, ekibe ileteceğim."
+    },
+    {
+      "id": "lobby_noon_10207_1",
+      "desc": "Öğlen Selamı",
+      "dlg": "Görünüşe göre Görevliler birlikte güzel bir öğle yemeği yiyorlar. Biz Kontrol Ekibi Ajanları grup halinde yemek yemeyi pek tercih etmeyiz... Ama Malkuth Hanım'ın bizden bunu yapmamızı isteyip istemeyeceğini merak etmeden duramıyorum."
+    },
+    {
+      "id": "lobby_night_10207_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Çalışma ilerlemesi %95 seviyesinde. Bugünkü hedef PE-Box kotamıza ulaşmakta sorun yaşamayacağız. İyi iş çıkardınız."
+    },
+    {
+      "id": "smalltalk_10207_1",
+      "desc": "Sohbet #1",
+      "dlg": "'Forsaken Murderer' mı? Hm. Herhangi bir Çalışma türüne karşı özel bir tercihi olmamasıyla öne çıktığını söyleyebilirim. Ancak Baskılama Çalışması'ndan kaçınmak yerinde olacaktır."
+    },
+    {
+      "id": "smalltalk_10207_2",
+      "desc": "Sohbet #2",
+      "dlg": "Atanan çalışan bu Çalışma hakkında yeterli bir anlayışa sahip olduğu sürece önümüzde pek bir sorun öngörmüyorum. Fakat kötü bir sonuç, Abnormality'lerin muhafazayı ihlal etmesine yol açabilir."
+    },
+    {
+      "id": "smalltalk_10207_3",
+      "desc": "Sohbet #3",
+      "dlg": "Bize tahsis edilen E.G.O kıyafetleri yeterli görünüyor. Ancak zihinsel direnci daha zayıf olan çalışanlardan, deli gömleğinin etraflarında giderek daraldığı hissine kapıldıklarına dair raporlar alıyorum. Ne de olsa bu kıyafetler WHITE hasarına karşı zayıf..."
+    },
+    {
+      "id": "smalltalk_10207_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Bu E.G.O armağanı beklediğim kadar rahatsız edici değil. Gerçi bilgim dışında kuşanılmış."
+    },
+    {
+      "id": "smalltalk_10207_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Merak ediyorum: kafası yavaşça metale dönüşürken nasıl hissettiriyor? Bunu hissedebiliyor mu? Bu çekiç düşmanlarımızı ezerken kafası çınlıyor mu?"
+    },
+    {
+      "id": "neglect_10207_1",
+      "desc": "Boşta",
+      "dlg": "...Yine o çarpma sesleri..."
+    },
+    {
+      "id": "gacksung_10207_1",
+      "desc": "Uptie",
+      "dlg": "Kontrol Ekibi Kaptanı, Ajan Faust. Yönetici'nin emri doğrultusunda Yeşil Şafak İmtihanı'nı bastırma işlemi başlatılıyor."
+    },
+    {
+      "id": "formation_10207_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Hazırım."
+    },
+    {
+      "id": "battleentry_10207_1",
+      "desc": "Aşamaya Giriş",
+      "dlg": "Bastırma işlemine hazırlanılıyor."
+    },
+    {
+      "id": "battle_select_10207_1",
+      "desc": "Savaşta Seçilme",
+      "dlg": "Daha fazla Çalışma yapılmasını mı talep ediyorsunuz?"
+    },
+    {
+      "id": "battle_endcommand_10207_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Muhafaza İhlali doğrulandı."
+    },
+    {
+      "id": "battle_enemy_break_10207_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Varlık zayıflıyor."
+    },
+    {
+      "id": "battle_break_10207_1",
+      "desc": "Stagger",
+      "dlg": "Ah..."
+    },
+    {
+      "id": "battle_kill_10207_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Kaçan varlık etkisiz hale getirildi."
+    },
+    {
+      "id": "battle_dead_10207_1",
+      "desc": "Ölüm",
+      "dlg": "Bastırma Çalışması başarısız oldu..."
+    },
+    {
+      "id": "choice_success_p_10207_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Yeterli bir yan çalışmaydı."
+    },
+    {
+      "id": "choice_fail_n_10207_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Bu Çalışma benim güçlü yönlerimle örtüşmüyor... Bunu kayıtlara not edeceğim."
+    },
+    {
+      "id": "battle_clear_10207_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Bastırma Çalışması'nı burada sonlandırabiliriz. Yönetime dönülüyor."
+    },
+    {
+      "id": "battle_clear_ex_10207_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Tehdit Bastırıldı. Bu alarmlara aşina olmanızı tavsiye ederim. Faust, 50. güne ulaşmadan önce önümüzde daha çok gün olduğunu biliyor."
+    },
+    {
+      "id": "battle_defeat_10207_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Kontrol Ekibi'nin Bastırma Çalışması başarısız oldu. Diğer departmanlardan destek talep ediliyor..."
+    }
+  ]
+}

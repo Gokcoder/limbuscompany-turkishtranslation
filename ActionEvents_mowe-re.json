@@ -1,0 +1,116 @@
+{
+  "dataList": [
+    {
+      "id": 971080,
+      "name": "Dinlenirken bulunan Hardblood silahı",
+      "desc": "Neredeyse sonu gelmeyen Bloodbag sürüsüne karşı verdiğimiz savaşın ortasında...\n\n<Hm...?>\n\n... yerde tekinsiz bir nesneye rastladık.\n\nBloodbag'lerin silahlarına biraz benzese de onlardan ayırt edilmesini sağlayacak kadar fark vardı.\n\n\"Güçlü bir silah olmalı, değil mi?\"\n\n\"Oldukça tehlikeli bir silah olmalı.\"\n\n\"Doğrusu, pek de muammalı bir eşya!\"\n\nGörünüşe bakılırsa Sinner'lar bir fikir birliğine varmakta epey zorlanıyor.\n\n... O şeyi alıp almayacağımıza karar vermek bana kalmış gibi duruyor.",
+      "options": [
+        {
+          "message": "Silahı al.",
+          "messageDesc": "Bir Bleed E.G.O Gift'i kazanmak için seç",
+          "result": [
+            "Her ne şekilde olursa olsun, muhtemelen işimize yarayacaktır.\n\nKısa bir dinlenmenin ardından Sinner'lar hedefe doğru yoluna devam etti.\n\n... Ama hiçbirimiz, silahı tutan Sinner'ın gözlerini kan lekelerinden alamadığını fark etmedi."
+          ]
+        },
+        {
+          "message": "Silahı alma.",
+          "messageDesc": "Özel bir etkisi yok",
+          "result": [
+            "Böyle gizemli bir kalıntıyı yanımızda taşıyacak değildim.\n\nSinner'lar, hafif bir hayal kırıklığına rağmen bir sonraki hedefe doğru yoluna devam etti."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971081,
+      "name": "Bloodbag'e dönüşmüş bir W Corp. Temizlik Ajanının üzerinde işe yarar bir ekipman parçası var.",
+      "desc": "Bloodbag'e dönüşen W Corp. Ajanları, trendeki diğer Bloodbag'lere kıyasla çok daha zorlu düşmanlardı.\n\nOnları alt ettikten sonra, savaşın enkazı arasında tuhaf görünümlü bir ekipman bulduk.\n\nDaha önce o zırhlı eldiveni kullanan bir W Corp. Identity'si görmüştüm.\n\n\"Bu ekipman pıhtılaşmış kanla kaplanmış; bu haliyle kullanması zor olacak.\"\n\nGörünüşe göre onu tekrar çalışır hale getirmek için epey uğraşmamız gerekecek...",
+      "options": [
+        {
+          "message": "Pıhtılaşmış kanı söküp at.",
+          "messageDesc": "Wrath & Gloom Avantaj kontrolü. Bir Bleed E.G.O Gift'i kazanmak için geç.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Bırak.",
+          "messageDesc": "Özel bir etkisi yok",
+          "result": [
+            "Böyle bir şey için vaktimizi harcayacak lüksümüz yok.\n\nZırhlı eldiveni geride bırakıp yolumuza devam ettik."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971082,
+      "name": "Bloodbag'e dönüşmüş bir W Corp. Temizlik Ajanının cesedinde işe yarar bir ekipman parçası var.",
+      "desc": "Neredeyse tamamen onarılmış gibi görünüyor.\n\nAma belki de bir Sinner'ın yaralanma riskini göze almaya değmez.",
+      "options": [
+        {
+          "message": "Zırhlı eldiveni onar.",
+          "messageDesc": "Lust & Envy Avantaj kontrolü. Bir Charge E.G.O Gift'i kazanmak için geç.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Onarımdan vazgeç.",
+          "messageDesc": "Özel bir etkisi yok",
+          "result": [
+            "Böyle bir şey için vaktimizi harcayacak lüksümüz yok.\n\nPıhtılaşmış kanla kaplı zırhlı eldiveni geride bırakıp yolumuza devam ettik."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971083,
+      "name": "Tüccar bir yolcu",
+      "desc": "Bu bölüm yolcularla oldukça kalabalık görünüyor.\n\nAralarında, şaşırtıcı derecede sakin ve soğukkanlı bir yolcu dikkatimizi çekiyor.\n\n\"Yaklaşsanıza, lütfen...?\"\n\nUzatılmış ellerinde şüpheli görünümlü haplarla dolu bir şişe vardı.\n\nYolcu, şu anki akıl sağlığını elindeki bu haplara borçlu olduğunu açıklamaya koyuluyor.\n\n\"Kendiniz de biraz denemek ister miydiniz?\"",
+      "options": [
+        {
+          "message": "Hapları satın al.",
+          "messageDesc": "Tüm müttefiklerin HP ve SP'sini iyileştirmek için Cost harca",
+          "result": [
+            "Bedelini ödeyip hapları Sinner'lara dağıttım.\n\n\"Ooh... bu hiç de fena değilmiş.\"\n\nEtkileri oldukça belirgindi; haplar herkesi hem fiziksel hem de zihinsel olarak iyileştirmiş gibi görünüyordu.\n\n\"Lütfen, yine bekleriz...\"\n\nYolcular bize veda etti, biz de aynı şekilde karşılık verdikten sonra yolumuza devam ettik."
+          ]
+        },
+        {
+          "message": "Kısaca göz atıp ayrıl.",
+          "messageDesc": "Özel bir etkisi yok",
+          "result": [
+            "Bu kadar şüpheli bir şey için cebimizden para çıkarmaya gerek yok.\n\nYolumuza devam ettik."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971084,
+      "name": "Bir W Corp. Temizlik Ajanı, bir grup Bloodbag ile savaşıyor.",
+      "desc": "\"Bakın! Yalnız bir savaşçı, bir Bloodbag sürüsüyle çarpışıyor!\"\n\nSinner'lar, W Corp. üniforması giyen birine bakıyordu.\n\nOldukça yetenekli görünüyordu ancak Bloodbag'lerin ezici sayısı onu alt etmek üzereydi.\n\n<Yardım etmeliyiz—>\n\nFakat bu vagona doluşan başka bir Bloodbag sürüsü etrafımızı sararak sözümü kesti.\n\n\"Lanet olsun... savaşa hazırlanın!\"\n\n\"P-peki ya o yalnız savaşçı ne olacak?!\"\n\n\"Şey—\"",
+      "options": [
+        {
+          "message": "Ona bir E-Tipi Boyutsal Hançer ödünç ver.",
+          "messageDesc": "Bir Charge E.G.O Gift'i kazanmak için seç",
+          "result": [
+            "\"En azından bunun bir yardımı dokunur...!\"\n\nHançeri W Corp. Ajanına doğru fırlattık...\n\n... ve tam da dişlerini ona geçirmek üzere olan bir Bloodbag'in kafasının arkasına tam isabet ettirdik. Ajan hızla hançeri çekip kendini savunmak için kullandı.\n\nOrtalığı temizlemeyi bitirdiğimizde bize teşekkür etti ve hançeri geri verdi.\n\n\"Araya girdiğiniz için teşekkürler! Bir saniye daha geç kalsaydınız ben de o canavar—\"\n\nDehşete kapılan Ajan sözünü yarıda kesip bu kasvetli düşünceden uzaklaştı.\n\n\"Geri çekiliyorum. Şunu alın—pek bir şey değil ama umarım işinize yarar.\""
+          ]
+        },
+        {
+          "message": "W Corp. Ajanına yardım etmesi için bir Sinner gönder.",
+          "messageDesc": "Envy & Wrath Avantaj kontrolü. Bir Charge E.G.O Gift'i kazanmak için geç.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Kimseyi gönderme.",
+          "messageDesc": "Tüm müttefikler SP kaybeder",
+          "result": [
+            "Bizim de başa çıkmamız gereken kendi Bloodbag payımız olduğundan, önce kendimizi kurtarmaya karar verdik.\n\nÇok geçmeden W Corp. Ajanı, durmak bilmeyen Bloodbag sürüsünün içinde kaybolup gitti.\n\nİzdihamın arasından birilerinin kendisini kurtarması için yalvaran acı dolu çığlıklarını duyabiliyorduk ama... herhangi bir şey yapmamız için artık çok geçti."
+          ]
+        }
+      ]
+    }
+  ]
+}

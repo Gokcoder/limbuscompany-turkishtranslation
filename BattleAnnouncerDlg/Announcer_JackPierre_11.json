@@ -1,0 +1,120 @@
+{
+  "dataList": [
+    {
+      "id": "announcer_cheer_11_1",
+      "dlg": "- Jack~ Bıçaklar bilendi mi?\n- Hı-hı. Hazır."
+    },
+    {
+      "id": "announcer_cheer_11_2",
+      "dlg": "- Vay, şuraya bak! Yürüyen malzemeler!\n- Hepsini öldürdüklerinde etleri toplamamız yeterli olacak."
+    },
+    {
+      "id": "announcer_specialcheer_11_1",
+      "dlg": "- Uykulu görünüyorlar.... Ölüyorlar.\n- Eğer nalları dikerlerse onları malzeme olarak kullanabiliriz. Ne dersin, Jack?"
+    },
+    {
+      "id": "announcer_specialcheer_11_2",
+      "dlg": "- Kıyma olmak istemiyorsan dikkat et, hı?\n- Endişelenme, Pierre. Bu sadece önceden yumuşatılmış etimiz olacağı anlamına gelir."
+    },
+    {
+      "id": "announcer_enemy_break_11_1",
+      "dlg": "- Oh. Taze olanlardan getirmek hoşuma gidiyor.\n- Market alışverişini böyle mi yapıyorsun, Jack?"
+    },
+    {
+      "id": "announcer_ally_break_11_1",
+      "dlg": "- Ah, gardınızı mı düşürdünüz?\n- Orada kendilerini öldürtecekler."
+    },
+    {
+      "id": "announcer_killenemy_11_1",
+      "dlg": "- Malzemeler ayıklandı. Biraz dağınık oldu gerçi.\n- Değil mi~? Malzemeleri kemiğine kadar doğramak, turta için et hazırlamanın en iyi yolu değil."
+    },
+    {
+      "id": "announcer_ally_dead_11_1",
+      "dlg": "- Malzeme toplamaya çıkmışken malzemeye dönüşmek mi...?\n- Tam acemiler. Değil mi, Pierre?"
+    },
+    {
+      "id": "announcer_enemy_adv_11_1",
+      "dlg": "- Ah, bu işten hayır gelmez!\n- Kıyma olmadan önce kaçsanız iyi olur."
+    },
+    {
+      "id": "announcer_ally_advex_11_1",
+      "dlg": "- Sanırım sonunda kazanacaklar... ama iki tarafın da eti tamamen bozuldu.\n- Cık. Bunu satamayız."
+    },
+    {
+      "id": "announcer_danger_11_1",
+      "dlg": "- Malzeme için gerçekten bu kadar ileri gitmek zorunda mısınız?\n- Jack, kendini böyle bir durumda bulursan kaçsan iyi olur, tamam mı?"
+    },
+    {
+      "id": "announcer_enemy_specialskill_11_1",
+      "dlg": "- Malzemeler debelenip duruyor.\n- Ne kadar debelenirlerse etleri o kadar yumuşar. Harika!"
+    },
+    {
+      "id": "announcer_enemy_specialgimmick_11_1",
+      "dlg": "- Hı? Neye hazırlanıyorlar...?\n- Saklanalım."
+    },
+    {
+      "id": "announcer_advatk_physical_11_1",
+      "dlg": "- Temiz kesim.\n- İşte buna kusursuz bir et kesimi denir!"
+    },
+    {
+      "id": "announcer_disadvatk_physical_11_1",
+      "dlg": "- Ah, cidden yapacağın şey bu mu...?\n- Eti sertleştireceksin."
+    },
+    {
+      "id": "announcer_advatk_attr_11_1",
+      "dlg": "- Et için bıçak, kemik için testere!\n- Katılıyorum, Pierre."
+    },
+    {
+      "id": "announcer_disadvatk_attr_11_1",
+      "dlg": "- Garip bir alet seçimi.\n- Peh... Tek yaptıkları silahlarını köreltmek."
+    },
+    {
+      "id": "announcer_enemy_specialbuff_11_1",
+      "dlg": "- Malzemeler bugün pek bir canlı görünüyor.\n- Görünüşe göre ete bir şeyler yapmışlar."
+    },
+    {
+      "id": "announcer_enemy_specialdebuff_11_1",
+      "dlg": "- Yorgun görünüyorlar.\n- Et sertleşmesin diye onları tam da şimdi dövmen lazım~"
+    },
+    {
+      "id": "announcer_ally_specialbuff_11_1",
+      "dlg": "- Bayağı enerjik görünüyorsunuz.\n- Onlara el turtası falan mı yaptın, Pierre? Bayağı doyurucu."
+    },
+    {
+      "id": "announcer_ally_specialdebuff_11_1",
+      "dlg": "- Bozuk et yemiş olmalılar.\n- Değil mi...? Hiç mutlu görünmüyorlar."
+    },
+    {
+      "id": "announcer_enemy_destroy_11_1",
+      "dlg": "- Vaaay~ Malzemenin koca bir parçasını kesip kopardılar!\n- Hı-hı. Bana gurme bir kesim gibi göründü."
+    },
+    {
+      "id": "announcer_enemy_destroy_11_2",
+      "dlg": "- Az önce kopardıkları parça. Gidip alabilir miyim?\n- Neden olmasın? Keyfine bak, Jack~"
+    },
+    {
+      "id": "announcer_round_takebigdmg_11_1",
+      "dlg": "- Ah, ah... Can yakıcı görünüyor.\n- Malzemeleri önce bağlamak lazımdı."
+    },
+    {
+      "id": "announcer_round_takebigdmg_11_2",
+      "dlg": "- Bu iş için donanımınız bile var mı sizin?\n- Tedarikçi sözleşmesini gözden geçirmek gerekecek, Pierre."
+    },
+    {
+      "id": "announcer_round_givebigdmg_11_1",
+      "dlg": "- Biraz fazla olmadı mı?\n- Evet! Yavaş olun biraz~ Kemiklerini kırmamaya dikkat edin, yoksa içinde kemik parçaları olan turtalar servis etmek zorunda kalırız!"
+    },
+    {
+      "id": "announcer_round_givebigdmg_11_2",
+      "dlg": "- Az önce kopardığın et parçaları var ya? Buraya göndermeden önce onları ayıklasan iyi edersin.\n- Zaten kemiklerinde pek et olduğunu sanmıyorum..."
+    },
+    {
+      "id": "announcer_multikillenemy_11_1",
+      "dlg": "- Oldukça verimli bir ayıklamaydı...\n- J-Jack! Senin de böyle bir şey öğrenmeyi denemen lazım!"
+    },
+    {
+      "id": "announcer_equip_11_1",
+      "dlg": "- Pierre burada~\n- Ben de Jack.\n- Bugün ne pişirsek acaba?"
+    }
+  ]
+}

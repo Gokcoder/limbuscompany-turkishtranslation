@@ -1,0 +1,144 @@
+{
+  "dataList": [
+    {
+      "id": "get_10710_1_A",
+      "desc": "Identity Edinme",
+      "dlg": "İçimde yanan bu öfke alevini ne tutuşturdu…?\\n…Hayır. Neden yandığının bir önemi yok; önemli olan, onların yıkımını getirecek o parçalayıp yok eden fırtına olmam."
+    },
+    {
+      "id": "lobby_morning_10710_1_A",
+      "desc": "Sabah Selamı",
+      "dlg": "Malikanede güneşin doğduğu kadar erken uyanırım ormanın sabahına. İntikamımı bilemek için bundan daha iyi bir yer yok."
+    },
+    {
+      "id": "lobby_noon_10710_1",
+      "desc": "Öğle Selamı",
+      "dlg": "O sünepe 'Genç Efendi'ye öğle yemeği için bir fincan siyah çay ikram ediyorlardır şimdi. Heh heh... Gövdesinden parçalayıp kopardığım kolunun güdüğü, o yara... eminim sızlıyordur."
+    },
+    {
+      "id": "lobby_night_10710_1_A",
+      "desc": "Akşam Selamı",
+      "dlg": "Akşam ziyafetlerine beni bir kez bile davet etmediler, zaten davet edilmeyi de hiç istemedim. Yine de... pek neşeli görünüyorlardı sanırım.\\n... Bakalım ben döndüğümde de gülümsemeye devam edebilecekler mi."
+    },
+    {
+      "id": "smalltalk_10710_1_A",
+      "desc": "Sohbet #1",
+      "dlg": "Hm... zamanın anlamını çoktan unutmuşken bir saat benim ne işime yarar ki?\\nYine de... malum bir 'sözün' vaktinin hızla yaklaştığını hissediyorum."
+    },
+    {
+      "id": "smalltalk_10710_2_A",
+      "desc": "Sohbet #2",
+      "dlg": "Burası bir ormana göre fazlasıyla sessiz, değil mi...? Bunun sebebi, buradaki tüm canlıları kendime katmış olmam.\\nO sessizliğin içinde, bir şeylere dair... anılar yükselip sonra silinip gidiyor. Ne kadar... huzursuz edici."
+    },
+    {
+      "id": "smalltalk_10710_3",
+      "desc": "Sohbet #3",
+      "dlg": "Gençliğimde benimle ilgilenen bir kadın vardı bir zamanlar. Ama işte buradayım, yakında kılıcımı onun kılıcıyla sınayacağım.\\nFakat bu kez, vaktiyle onun bana yaptığı gibi ben onu kanatlarımın altına alacağım."
+    },
+    {
+      "id": "smalltalk_10710_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Hah, öfkenin seni ele geçirmesine izin vermenin verdiği o yoğun coşkuyu hissediyor musun?!\\nBurada her türlü derin düşüncenin hiçbir anlamı yok; ne senin için ne de benim için. Geriye kalan tek şey, fırtınanın dövdüğü bu tepelerde bu işi bir kez ve sonsuza dek halletmek!\\nFırtına dindiğinde burada kim ayakta kalacak, merak ediyorum doğrusu."
+    },
+    {
+      "id": "smalltalk_10710_5_A",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Bazen kendimi bir sorunun tuzağına düşmüş hâlde buluyorum: Beni bu malikaneye böylesine bağlayan ne? ... Gözlerinin ardında cevabın titrek ışığını görüyorum.\\nBelki de başını kesip gözlerini oysam, göz çukurlarının oyuklarında yatan o bilgiyi bulurum. Ama o gerçeğin ortaya çıkması hiçbir şeyi değiştirmeyecek."
+    },
+    {
+      "id": "neglect_10710_1_A",
+      "desc": "Boşta",
+      "dlg": "Kılıcımın cam parçaları mat ve sisle örtülü. Onların ötesinde... hiçbir şey göremiyorum. Kılıcımı ne uğruna biliyorum ben...?"
+    },
+    {
+      "id": "gacksung_10710_1",
+      "desc": "Uptie Etme",
+      "dlg": "Vadedilen ziyafetin şafağı, av günü doğuyor. Saçlarımın ucunda bile hissedebiliyorum... Wuthering Heights'ın yıkımının pek yakın olduğunu."
+    },
+    {
+      "id": "formation_10710_1_A",
+      "desc": "Konuşlandırma",
+      "dlg": "Bu uğultu... fırtına olmalı."
+    },
+    {
+      "id": "battleentry_10710_1",
+      "desc": "Sahne Girişi",
+      "dlg": "Ey Wild Hunt..."
+    },
+    {
+      "id": "battle_select_10710_1",
+      "desc": "Savaşta Görüntülenme 1",
+      "dlg": "(Çılgınca Kahkaha)"
+    },
+    {
+      "id": "battle_select_10710_2",
+      "desc": "Savaşta Görüntülenme 2",
+      "dlg": "(Çılgınca Kahkaha)"
+    },
+    {
+      "id": "battle_select_10710_3",
+      "desc": "Savaşta Görüntülenme 3",
+      "dlg": "(Çılgınca Kahkaha)"
+    },
+    {
+      "id": "battle_endcommand_10710_1",
+      "desc": "Saldırıya Başlama",
+      "dlg": "... İdamına hazırlan...!"
+    },
+    {
+      "id": "battle_enemy_break_10710_1",
+      "desc": "Düşman Stagger Oldu",
+      "dlg": "Fırtınanın içinde..."
+    },
+    {
+      "id": "battle_break_10710_1",
+      "desc": "Stagger Oldu",
+      "dlg": "Tekrar! Fırtına dinene kadar tekrar ve tekrar!"
+    },
+    {
+      "id": "battle_kill_10710_1",
+      "desc": "Öldürmede 1",
+      "dlg": "... Mezarında uyuyacaksın."
+    },
+    {
+      "id": "battle_kill_10710_2",
+      "desc": "Öldürmede 2",
+      "dlg": "... Çığlık atacaksın."
+    },
+    {
+      "id": "battle_kill_10710_3",
+      "desc": "Öldürmede 3",
+      "dlg": "... Parçalara ayrılacaksın."
+    },
+    {
+      "id": "battle_dead_10710_1",
+      "desc": "Ölüm",
+      "dlg": "Ölümde bile... ben... yine..."
+    },
+    {
+      "id": "choice_success_p_10710_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Av için..."
+    },
+    {
+      "id": "choice_fail_n_10710_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Av başarısız oldu... önemi yok. Bu acı sadece pençelerimi daha da bileyecek."
+    },
+    {
+      "id": "battle_clear_10710_1_A",
+      "desc": "Zafer Çığlığı",
+      "dlg": "İleri yürü, benim Wild Hunt'ım. Yolumuzda durmaya cüret edenler, yalnızca bu alaya, bu dipsiz öfkenin sonuna uzanan bu yürüyüşe katılacaklar...!"
+    },
+    {
+      "id": "battle_clear_ex_10710_1_A",
+      "desc": "Ek Koşul Tamamlandı",
+      "dlg": "... Bitti mi? Gerçekten hepsini katlettim mi? Öyleyse neden... neden bu öfke dinmiyor...?"
+    },
+    {
+      "id": "battle_defeat_10710_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Ne acınası bir hâl bu böyle... önemi yok. Geri döneceğim. Wuthering Heights'ı dişlerimin arasında ezdiğim güne dek tekrar ve tekrar geri döneceğim."
+    }
+  ]
+}

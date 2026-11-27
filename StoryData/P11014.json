@@ -1,0 +1,456 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "teller": "Dehşete Kapılmış Sivil",
+      "title": "Hongyuan",
+      "content": "A-ama Daguanyuan, Aile Reisi savaşının bittiğini ilan etmemiş miydi?"
+    },
+    {
+      "id": 1,
+      "teller": "Endişeli Sivil",
+      "title": "Hongyuan",
+      "content": "... Bildiğim kadarıyla evet."
+    },
+    {
+      "id": 2,
+      "teller": "Dehşete Kapılmış Sivil",
+      "title": "Hongyuan",
+      "content": "O zaman... güpegündüz ana caddeden aşağı yürüyüp duran bunlar da neyin nesi...?"
+    },
+    {
+      "id": 3,
+      "content": "Gölgelerin kısaldığı saatte, kızıl ibikli dövüş horozları güneşin altında kasvetle yürüyor."
+    },
+    {
+      "id": 4,
+      "content": "Ne bir nal sesi ne de bir davul gümbürtüsü vardı ama Hongyuan'da yaşayan herkes bu sürüyü görünce dehşetle sinmekten kendini alamıyordu."
+    },
+    {
+      "id": 5,
+      "teller": "Dehşete Kapılmış Sivil",
+      "title": "Hongyuan",
+      "content": "Onlar... Daguanyuan'a doğru yürüyor gibiler..."
+    },
+    {
+      "id": 6,
+      "teller": "Endişeli Sivil",
+      "title": "Hongyuan",
+      "content": "Y-yoksa ihanet mi?"
+    },
+    {
+      "id": 7,
+      "teller": "Dehşete Kapılmış Sivil",
+      "title": "Hongyuan",
+      "content": "İmkânsız... Jia ailesinden Ishmael'in kuvveti görece zayıf olabilirdi ama... hepimiz gördük, değil mi?"
+    },
+    {
+      "id": 8,
+      "teller": "Endişeli Sivil",
+      "title": "Hongyuan",
+      "content": "... Evet, zaferi... tartışılmazdı. Cesurdu, hırslıydı ve daha da önemlisi... meşruydu."
+    },
+    {
+      "id": 9,
+      "teller": "Dehşete Kapılmış Sivil",
+      "title": "Hongyuan",
+      "content": "Öyleyse bunlar da neyin nesi—? H-hayır, üzerinde fazla durmayalım. En iyisi geri dönüp kendimizi içeri kilitleyelim. O vahşi canavarlar işini görürken dışarıda yakalanmak istemeyiz...!"
+    },
+    {
+      "id": 10,
+      "content": "Tezgâhlarını açmaya hazırlanan tüccarlar dükkânlarını geri kapatıp kendilerini içeri kilitledi; dışarı çıkmak üzere olan çocuklar ise ebeveynleri tarafından hızla içeri çekildi."
+    },
+    {
+      "id": 11,
+      "content": "Heishou gerçekten de korkunç bir güce sahip olabilir ama sanki biraz aşırı tepki veriyor gibiler."
+    },
+    {
+      "id": 12,
+      "content": "Horozların, Heishou Pack'lerin ne en güçlü ne de en korku salan canavarları olduğunu söylemeye bile gerek yok."
+    },
+    {
+      "id": 13,
+      "content": "Ama Hongyuan sakinlerinden hiçbiri bu davranışı garip bulmadı."
+    },
+    {
+      "id": 14,
+      "content": "... Hongyuan'daki herkes bilirdi ki horozlar sokaklara indiyse, Hongyuan'ın bir yerinde topyekûn bir savaş patlak vermiş demektir."
+    },
+    {
+      "id": 15,
+      "model": "싱클레어",
+      "title": "Heishou Pack - You Şubesi",
+      "content": "Shi Xiaoling'in odasına vardığımızda, Hongyuan'da ışıkları kapatmaya başlamış olurlar herhâlde..."
+    },
+    {
+      "id": 16,
+      "model": "싱클레어",
+      "title": "Heishou Pack - You Şubesi",
+      "content": "... peki efendimiz bu görev için neden bizi seçti acaba? Gece vakti genelde yılanların ve tavşanların işi değil midir?"
+    },
+    {
+      "id": 17,
+      "teller": "Dövüş Horozu",
+      "title": "Heishou Pack - You Şubesi",
+      "content": "Saklanıp gizli kapaklı iş çevirmeye gerek yok da ondan. Şikâyetçi değilim. Kendi aramızda dövüşmekten, pençelerimizi kendi insanlarımıza geçirmekten bıkmadın mı?"
+    },
+    {
+      "id": 18,
+      "model": "싱클레어",
+      "title": "Heishou Pack - You Şubesi",
+      "content": "Orası... sanırım doğru."
+    },
+    {
+      "id": 19,
+      "content": "Barış zamanlarında horozların yapacak pek bir işi olmaz."
+    },
+    {
+      "id": 20,
+      "content": "En fazla muhafız olarak çağrılırlar ama o zaman bile kimse onlara gerçekten tüm güçleriyle saldırmaları için bir bahane vermeye kalkışmaz."
+    },
+    {
+      "id": 21,
+      "content": "Ama... bu efendi öyle değil."
+    },
+    {
+      "id": 22,
+      "teller": "Dövüş Horozu",
+      "title": "Heishou Pack - You Şubesi",
+      "content": "Shi ailesinden Xiaoling, ha... H Corp. yönetim kurulu üyesi değil miydi o? Diğer yönetim kurulu üyeleri bunu duyunca pek sevinmeyecektir, eminim..."
+    },
+    {
+      "id": 23,
+      "model": "싱클레어",
+      "title": "Heishou Pack - You Şubesi",
+      "content": "Belki de efendimiz büyük bir şey planlıyordur."
+    },
+    {
+      "id": 24,
+      "model": "싱클레어",
+      "title": "Heishou Pack - You Şubesi",
+      "content": "Bir savaş meydanında harcandığım sürece piyon olarak kullanılıp bir kenara atılmayı dert etmem... ama şu anki efendimizin bizi öyle boşuna harcayacağını pek sanmıyorum."
+    },
+    {
+      "id": 25,
+      "teller": "Dövüş Horozu",
+      "title": "Heishou Pack - You Şubesi",
+      "content": "Öyle olsa gerek... hakkını vermek lazım, gerçekten bir bildiği var. Diğer şubeleri yönlendirme biçimi kesinlikle görülmeye değer."
+    },
+    {
+      "id": 26,
+      "model": "싱클레어",
+      "title": "Heishou Pack - You Şubesi",
+      "content": "Yine de... umarım yönetim kurulu karşılık verir."
+    },
+    {
+      "id": 27,
+      "model": "싱클레어",
+      "title": "Heishou Pack - You Şubesi",
+      "content": "Verirlerse kendi askerlerini de gönderirler, değil mi? Ah, çok heyecan verici! Hep peş peşe, durmadan dövüşlerin içinde olmayı istemişimdir..."
+    },
+    {
+      "id": 28,
+      "content": "Bir yönetim kurulu üyesinin makamına yakışır şekilde, içeri girdiğimiz oda hayranlık uyandıracak kadar genişti..."
+    },
+    {
+      "id": 29,
+      "content": "... ve zeminle tavan arasındaki mesafeyi neredeyse kestiremeyecekleri kadar akıl almaz derecede yüksekti."
+    },
+    {
+      "id": 30,
+      "content": "Ama bunların hiçbiri çocuğu yıldırmadı; neşeyle silahını kavrayıp ilerlemeye devam etti."
+    },
+    {
+      "id": 31,
+      "model": "싱클레어",
+      "title": "Heishou Pack - You Şubesi",
+      "content": "Efendimiz bunun bir imha harekâtı olmasını emretti, o hâlde kat kat temizleyelim."
+    },
+    {
+      "id": 32,
+      "content": "Kendisini bekleyen o mutlak dövüş sevincine doğru."
+    },
+    {
+      "id": 34,
+      "teller": "Hanenin Genç Efendisi",
+      "title": "???",
+      "content": "B-bu kadar savunma fazlasıyla yeterli olmalı, değil mi?"
+    },
+    {
+      "id": 35,
+      "teller": "Mimari Mühendis",
+      "title": "Hongyuan",
+      "content": "Efendim, odanız tepeden tırnağa her türlü ölümcül tuzakla dolu. Yılanlar ve tavşanlar bile buraya sızmakta zorlanır."
+    },
+    {
+      "id": 36,
+      "teller": "Mimari Mühendis",
+      "title": "Hongyuan",
+      "content": "Güvensizlik önergesi oylamaya sunulana kadar hayatta kalmanız ve gizli çıkıştan kaçmanız yeterli—"
+    },
+    {
+      "id": 37,
+      "teller": "Hizmetkâr",
+      "title": "???",
+      "content": "E-efendim, acil durum! Horozlar geldi! Dövüş horozları bu kata çıkıyor!"
+    },
+    {
+      "id": 38,
+      "teller": "Mimari Mühendis",
+      "title": "Hongyuan",
+      "content": "... Ne?"
+    },
+    {
+      "id": 40,
+      "model": "싱클레어",
+      "title": "Heishou Pack - You Şubesi",
+      "content": "Aa bakın, herkes buradaymış."
+    },
+    {
+      "id": 41,
+      "content": "Gerçekten de buraya çıkarken tüm tuzakları tetiklemiş gibi görünüyorlardı."
+    },
+    {
+      "id": 42,
+      "content": "Kapının önünde duran horoz sürüsü neredeyse lime lime olmuştu; derileri ve etleri paramparça sarkıyor, tüyleri kırılmış ve kana bulanmıştı..."
+    },
+    {
+      "id": 43,
+      "content": "... Ama kan çanağına dönmüş gözleri yalnızca çılgın bir vahşetle parlıyordu."
+    },
+    {
+      "id": 44,
+      "content": "Acı ve mücadele onlara sadece güç veriyor gibiydi; zira her hareketleri heyecandan adeta titriyordu."
+    },
+    {
+      "id": 45,
+      "model": "싱클레어",
+      "title": "Heishou Pack - You Şubesi",
+      "content": "……."
+    },
+    {
+      "id": 46,
+      "teller": "Asker",
+      "title": "???",
+      "content": "Bu çılgın horozlarla pazarlık edilmez, efendim! Kaçmalısınız!"
+    },
+    {
+      "id": 47,
+      "content": "Askerler saldırmak için harekete geçti ama dövüş sarhoşu olmuş horozlara denk değillerdi."
+    },
+    {
+      "id": 48,
+      "content": "Omuzlarına bir savaş baltası saplamayı bir şekilde başardıklarında bile horozların çırpınışları daha da vahşileşiyordu..."
+    },
+    {
+      "id": 49,
+      "content": "Bacakları kırıldığında ise bir darbe daha vurabilmek için kollarıyla kendilerini yerde sürüklüyorlardı."
+    },
+    {
+      "id": 50,
+      "content": "Horozların çılgın dansı nihayet dengini buldu... ama ancak askerlerin çoğu yok edildikten sonra."
+    },
+    {
+      "id": 51,
+      "teller": "Onur Konuğu",
+      "title": "???",
+      "content": "Demek meşhur horozlar bunlarmış, ha?"
+    },
+    {
+      "id": 52,
+      "content": "Oldukça büyük, pahalı görünümlü bir atölye teçhizatı odayı süpürdü..."
+    },
+    {
+      "id": 53,
+      "content": "... ve bir anda aşırı hevesli iki horozu ezip pelteye çevirdi."
+    },
+    {
+      "id": 54,
+      "content": "Belki de bir umut ışığı görmüşlerdi..."
+    },
+    {
+      "id": 55,
+      "content": "Hayatta kalanların hepsi hanenin onur konuğunun arkasına saklanmaya koştu."
+    },
+    {
+      "id": 56,
+      "teller": "Onur Konuğu",
+      "title": "???",
+      "content": "Aile Reisi savaşının bittiğini sanıyordum. Yoksa haberlerden biraz geri mi kaldım?"
+    },
+    {
+      "id": 57,
+      "teller": "Hanenin Genç Efendisi",
+      "title": "???",
+      "content": "S-sadece bizi koruyun! Bizi kurtarın, karşılığını fazlasıyla ödeyeceğiz... Lütfen..."
+    },
+    {
+      "id": 58,
+      "teller": "Onur Konuğu",
+      "title": "???",
+      "content": "Haah... görünen o ki bu gece acil durum sözleşme ücreti keseceğim."
+    },
+    {
+      "id": 59,
+      "model": "싱클레어",
+      "title": "Heishou Pack - You Şubesi",
+      "content": "……."
+    },
+    {
+      "id": 60,
+      "teller": "Onur Konuğu",
+      "title": "???",
+      "content": "Pekâlâ! Gelin ba— ha? Ha?!"
+    },
+    {
+      "id": 61,
+      "content": "Kendinden emin bir şekilde öne çıktı... ama şaşkına döndü."
+    },
+    {
+      "id": 62,
+      "content": "Horozların hiçbiri onun peşinden gelmiyordu."
+    },
+    {
+      "id": 63,
+      "content": "Silahını savurup bir horozun bacağını eziyor ama hiçbiri o tarafa dönüp bakmıyor bile."
+    },
+    {
+      "id": 64,
+      "content": "Horozlar onun peşinde değildi... takıntılı bir şekilde ailenin ve askerlerinin peşindeydiler."
+    },
+    {
+      "id": 65,
+      "teller": "Onur Konuğu",
+      "title": "???",
+      "content": "S-sizi lanet korkak tavuklar, buraya gelin! Benimle dövüşün!"
+    },
+    {
+      "id": 66,
+      "model": "싱클레어",
+      "title": "Heishou Pack - You Şubesi",
+      "content": "Üzgünüm, biz horozlar iyi bir dövüş istemeyiz."
+    },
+    {
+      "id": 67,
+      "model": "싱클레어",
+      "title": "Heishou Pack - You Şubesi",
+      "content": "Biz sadece daha fazla dövüş arıyoruz, hepsi bu."
+    },
+    {
+      "id": 68,
+      "content": "Konuk, tüm çabasına rağmen ailenin yalnızca bir veya iki önemli üyesini koruyabildi... ama yaşanan katliamı durduramadı."
+    },
+    {
+      "id": 69,
+      "content": "Kaotik bir kılıç fırtınasında onlarca can yitip gitti; horozların alevli kılıçları ise tüm saklanma yerlerini yakıp küle çevirdi."
+    },
+    {
+      "id": 70,
+      "content": "Gerçekten de horozlar iyi bir dövüş aramıyordu."
+    },
+    {
+      "id": 71,
+      "content": "Olabilen en fazla dövüşe girmek istiyorlardı. Ve kendilerini en hararetli çarpışmalara bulamak için dövüş horozları güçlülerden yüz çevirir, bunun yerine başka savaş alanları aramaya giderlerdi."
+    },
+    {
+      "id": 72,
+      "content": "Ama onlardan biri, çocuk, anlaşılmaz bir bakışla sessizce konuğun gözlerinin içine bakıyordu... ardından yavaşça ona doğru yürüdü."
+    },
+    {
+      "id": 73,
+      "teller": "Onur Konuğu",
+      "title": "???",
+      "content": "Sen..."
+    },
+    {
+      "id": 74,
+      "content": "Bu noktada konuk sık nefes alıp veriyordu; kolları yorulmuş, iki yanına sarkmıştı. Bacaklarındaki titreme, ayakta zor durduğunu ele veriyordu."
+    },
+    {
+      "id": 75,
+      "content": "Ve çocuğun gözlerindeki bakışın, avını süzen bir avcınınkine dönüştüğünü fark etti."
+    },
+    {
+      "id": 76,
+      "model": "싱클레어",
+      "title": "Heishou Pack - You Şubesi",
+      "content": "Eğer gerçekten güçlü olsaydın... horozlara fazla gelecek kadar güçlü olsaydın... o zaman bizim sürümüze bakıyor olmazdın.\\nKarşına bir kaplan çıkardı."
+    },
+    {
+      "id": 77,
+      "model": "싱클레어",
+      "title": "Heishou Pack - You Şubesi",
+      "content": "Yeni efendimiz... Heishou'yu yönetmekte özellikle maharetlidir."
+    },
+    {
+      "id": 78,
+      "model": "싱클레어",
+      "title": "Heishou Pack - You Şubesi",
+      "content": "... Kan Alevi kılıcını tutuşturma vakti."
+    },
+    {
+      "id": 79,
+      "content": "Konuk çocuğun darbesini zar zor savuşturmayı başardı ama o tek çarpışma bile tükendiğini, tek bir horozla bile baş edemeyeceğini anlamasına yetti."
+    },
+    {
+      "id": 80,
+      "content": "Korumayı kabul ettiği kişileri yüzüstü bırakıp arkasını dönüp kaçtı ama az önce ezip pelteye çevirdiği yerdeki horozlardan biri aniden kendine gelip ayak bileğini yakaladı."
+    },
+    {
+      "id": 81,
+      "teller": "Onur Konuğu",
+      "title": "???",
+      "content": "Bırak, lanet olası! Bırak!"
+    },
+    {
+      "id": 82,
+      "content": "Gerisine gelince... çocuğun neredeyse hiçbir şey yapmasına gerek kalmadı."
+    },
+    {
+      "id": 83,
+      "content": "Kan ve savaşla sarhoş olmuş horozlar, bitmek bilmeyen bir ölüm şöleninde dans ediyordu."
+    },
+    {
+      "id": 84,
+      "teller": "Onur Konuğu",
+      "title": "???",
+      "content": "Durun, ben... teslim oluyorum! Bana bir Anamnaworm yedirin, sözleşme imzalatın... efendiniz ne isterse!"
+    },
+    {
+      "id": 85,
+      "model": "싱클레어",
+      "title": "Heishou Pack - You Şubesi",
+      "content": "Ah, ama bunu yapamayız. Kan Alevi kılıcı bir kez yanmaya başladı mı... sönmesine izin veremem."
+    },
+    {
+      "id": 86,
+      "model": "싱클레어",
+      "title": "Heishou Pack - You Şubesi",
+      "content": "Bir şey bilmek ister misin? Kılıç, kanın yağa sürtünmesiyle yanmaya devam ediyor."
+    },
+    {
+      "id": 87,
+      "model": "싱클레어",
+      "title": "Heishou Pack - You Şubesi",
+      "content": "Bu da demek oluyor ki... kan dökmeyi durduramayız."
+    },
+    {
+      "id": 88,
+      "content": "Belki çocuğun efendisi konuğu kanatları altına alırdı. Ne de olsa oldukça yetenekli biriydi."
+    },
+    {
+      "id": 89,
+      "content": "Ama ne yazık ki onun şanssızlığına, çocuk ve horoz sürüsü 'Hongyuan'ın geleceği' gibi böylesine görkemli şeyler düşünmüyordu."
+    },
+    {
+      "id": 90,
+      "teller": "Onur Konuğu",
+      "title": "???",
+      "content": "Khk..."
+    },
+    {
+      "id": 91,
+      "content": "... Onlar sadece öldürmekten mutluydu."
+    }
+  ]
+}

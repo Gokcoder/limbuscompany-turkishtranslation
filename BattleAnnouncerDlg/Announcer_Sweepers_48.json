@@ -1,0 +1,132 @@
+{
+  "dataList": [
+    {
+      "id": "announcer_cheer_48_1",
+      "dlg": "- Bir aileden duyulan bir söylentiye göre, Hongyuan'da yakında yeni bir kardeş katli trajedisi yaşanacakmış.\\n- Ne acı bir gelişme, evet, ama bizim için bir fırsat! Ziyafet mekânlarımızın sayısı artacak!"
+    },
+    {
+      "id": "announcer_cheer_48_2",
+      "dlg": "- Çocuklarınız nasıl, sevgili komşu?\\n- Çok endişe verici gelişmeler görüyorum... Meraklı yabancılar yüzünden inimizi kilitlemenin önemini onlara defalarca tembihliyorum... ama yine de unutuyorlar.\\n- Gençlerin eğitimi gerçekten zahmetli bir iş."
+    },
+    {
+      "id": "announcer_specialcheer_48_1",
+      "dlg": "Birileri ailenin ve ziyafetinin önüne çıkıyor..."
+    },
+    {
+      "id": "announcer_specialcheer_48_2",
+      "dlg": "- Darboğaz! Darboğaz! Yol tıkanıp durdu!\\n- Buradaki bir gecikme... eksik bir süpürmeye yol açar. İlerlemeliyiz, komşularım!"
+    },
+    {
+      "id": "announcer_enemy_break_48_1",
+      "dlg": "Önümüzde bir şölen hazırlandı. Beslenmeye ihtiyacı olan tüm komşuları o ziyafete yönlendiriyorum."
+    },
+    {
+      "id": "announcer_ally_break_48_1",
+      "dlg": "Düşüyoruz! Yuvarlanıyoruz! Çakılıyoruz! Dikkatli olun, sevgili komşular, yoksa siz de savrulup süpürülürsün<size=90%>üü</size><size=80%>üü</size><size=70%>üz!!</size>"
+    },
+    {
+      "id": "announcer_killenemy_48_1",
+      "dlg": "Çöp doğrulandı! Topla! İmha et!"
+    },
+    {
+      "id": "announcer_ally_dead_48_1",
+      "dlg": "- Bir komşumuzun daha hayatı söndü. Bu trajedi karşısında tarif edilemez bir kederle doluyum.\\n- Toplayın! En azından düşen komşularımızın yakıt kalıntılarını toplayıp yeniden değerlendirmeliyiz!"
+    },
+    {
+      "id": "announcer_enemy_adv_48_1",
+      "dlg": "- Backstreet'leri izinsiz olan her şeyden arındırmalıyız. Bir ailenin ölümüne yas tutun ama geriye bakmayın.\\n- İleri! İleri! Durmadan ilerliyoruz!"
+    },
+    {
+      "id": "announcer_ally_adv_48_1",
+      "dlg": "- Bu kadar az kesintiyle yemek yemeyeli... çok uzun zaman olmuştu.\\n- Önümüzdekilerin hiçbiri dalgalara dayanacak gibi görünmüyor. Bu gece yalnızca Sweeper'ların gecesi olacak—tamamen bize ait bir gece."
+    },
+    {
+      "id": "announcer_ally_advex_48_1",
+      "dlg": "- Onları duyuyorum! Komşularımız yüksek ve net bir şekilde sesleniyor!\\n- Komşularımızın ve ailelerimizin yakıtını geri alıp yeniden eksiksiz hale gelen bizlerin aksine, onlar bitkin düşmüş durumda.\\n- İlerleyişimizi sürdürmek için bir fırsat."
+    },
+    {
+      "id": "announcer_danger_48_1",
+      "dlg": "- B-bu geceki üçüncü dalga biz miyiz?\\n- Evet, biziz. Gece sona eriyor. Ailelerimizin ve komşularımızın yemek saati bitmek üzere."
+    },
+    {
+      "id": "announcer_enemy_specialskill_48_1",
+      "dlg": "- Onları duyuyorum! Komşularımız mı sesleniyor...?\\n- Bu komşularımızın çıkardığı bir ses değil. Teyakkuzda olun. İleride Heishou'lar olabilir. Çatışmaya hazırlanın."
+    },
+    {
+      "id": "announcer_enemy_specialgimmick_48_1",
+      "dlg": "Yeniden Yapılanma Günü yakında başlayacak. Lütfen binaların ani hareketlerine dikkat edin, sevgili komşular."
+    },
+    {
+      "id": "announcer_advatk_physical_48_1",
+      "dlg": "Kanca dirençle karşılaşmadan saplanıyor. Yakıt nispeten kolay bir şekilde çekilecek."
+    },
+    {
+      "id": "announcer_disadvatk_physical_48_1",
+      "dlg": "Dur! Derhal dur! Tavanın üstünde bir konut var! Kancanı geri çek, sevgili komşu!"
+    },
+    {
+      "id": "announcer_advatk_attr_48_1",
+      "dlg": "- İkamet süresi... <i>az önce</i> doldu.\\n- Doldu mu! Öyleyse toplanıp imha edilecek bir çöpten ibaret!"
+    },
+    {
+      "id": "announcer_disadvatk_attr_48_1",
+      "dlg": "Aktif ikamet süresi doğrulanıyor. E-es geçilecek."
+    },
+    {
+      "id": "announcer_enemy_specialbuff_48_1",
+      "dlg": "- Anormallik! Terslik! Yürüyüşümüzü engelleyenler olağandışı belirtiler gösteriyor!\\n- Ama durmamalıyız... Dikkatle... ilerleyelim."
+    },
+    {
+      "id": "announcer_enemy_specialdebuff_48_1",
+      "dlg": "Yürüyüşümüzü engelleyenler yorgun düştü! Zamanı gelince onları süpürüp atacağız!"
+    },
+    {
+      "id": "announcer_ally_specialbuff_48_1",
+      "dlg": "Komşularımız yakıt dolu tanklarla geldi. Bu çok rahatlatıcı bir gelişme."
+    },
+    {
+      "id": "announcer_ally_specialdebuff_48_1",
+      "dlg": "- Görünüşe göre bir çıkmaza girdik.\\n- Önemi yok! Varış noktamız bir, gitmemiz gereken yön de öyle!"
+    },
+    {
+      "id": "announcer_enemy_destroy_48_1",
+      "dlg": "İzinsiz bir yapı yıkıldı."
+    },
+    {
+      "id": "announcer_enemy_destroy_48_2",
+      "dlg": "- Parçala! Yık! Erit! Neşeli, görkemli bir ziyafet!\\n- Heyecanlanmak için henüz erken... Backstreet'lerde temizlenecek daha çok çöp var."
+    },
+    {
+      "id": "announcer_round_takebigdmg_48_1",
+      "dlg": "- Yine mi?!\\n- Çok fazla komşumuz öldürüldü. Hongyuan'ın geceleri zaten yeterince uzun... Bu insanlar neden... bizimkine de göz dikiyor?"
+    },
+    {
+      "id": "announcer_round_takebigdmg_48_2",
+      "dlg": "- Dünün gecesi, bugününki ve yarınınki... Bize ait olmalıydı. Bizim için.\\n- Bu kadar geç bir saatte bile pek çok grup sokakların kontrolü için çekişiyor. Ailelerimiz açlık çekmeye başlamadan önce bu durum Anne'ye bildirilmeli."
+    },
+    {
+      "id": "announcer_round_givebigdmg_48_1",
+      "dlg": "Bolluk! Bereket saati geldi çattı!"
+    },
+    {
+      "id": "announcer_round_givebigdmg_48_2",
+      "dlg": "Yönünü kaybetme! Ziyafet yeri burası! Ayrılmadan önce yakıt rezervlerini ağzına kadar doldur, sevgili komşu!"
+    },
+    {
+      "id": "announcer_multikillenemy_48_1",
+      "dlg": "- Ne harika bir ziyafet. Bu cömert ikram için teşekkür ederim.\\n- B-böyle birbirimize yardım etmek... mutlu aileler, mutlu komşular ve mutlu çocuklar demek."
+    },
+    {
+      "id": "announcer_battle_win_48_1",
+      "dlg": "- Tüm komşular doyurucu bir ziyafetin tadını çıkardı.\\n- Anne'miz pek memnun! Sevincinin dalga dalga yükseldiğini şimdiden hissedebiliyorum!"
+    },
+    {
+      "id": "announcer_battle_defeat_48_1",
+      "dlg": "- Mesai bitti! Paydos! İne dönelim—çocuklarımız bekliyor!\\n- Ç-çabuk dönelim... Gün ışığında suretlerimizi göstermek... Backstreet'lerin sakinlerini rahatsız edebilir."
+    },
+    {
+      "id": "announcer_equip_48_1",
+      "dlg": "- Süpürün! Saat, her şeyi tertemiz süpürmemizi emrediyor!\\n- Hongyuan sokakları son zamanlarda gerçekten çalkantılı bir hal aldı—ama komşularımızla omuz omuza vererek bu zorluğun üstesinden gelebiliriz.\\n- B-bugün kazasız belasız bir süpürme dilerim..."
+    }
+  ]
+}

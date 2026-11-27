@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10303_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Yaşasın, adalet erişti! Tüm alçakları aynı yıkıma sürükleyeceğim!"
+    },
+    {
+      "id": "lobby_morning_10303_1",
+      "desc": "Sabah Selamlaması",
+      "dlg": "Şşşt, sessiz olun, Yönetici Hazretleri. Pusu manevralarımı çalışıyordum. Ayak seslerimi duyabildiniz mi?"
+    },
+    {
+      "id": "lobby_noon_10303_1",
+      "desc": "Öğlen Selamlaması",
+      "dlg": "Görüyorsunuz ya, Yönetici Hazretleri, dünyanın kopardığı fırtınalara göğüs gerip direnmeyi arzuluyorum. Bu çalkantıya değse gerek; zira gökyüzünde çıplak gözün görebileceğinden çok daha fazla yıldız vardır."
+    },
+    {
+      "id": "lobby_night_10303_1",
+      "desc": "Akşam Selamlaması",
+      "dlg": "Parlak aya baktığımda gençliğimdeki o tutkunun yeniden alevlendiğini hissediyorum."
+    },
+    {
+      "id": "smalltalk_10303_1",
+      "desc": "Sohbet #1",
+      "dlg": "Belki de kötüler sandığımızdan daha yakındadırlar. Ah, boş laflar bunlar. Söylediklerimi unutun gitsin."
+    },
+    {
+      "id": "smalltalk_10303_2",
+      "desc": "Sohbet #2",
+      "dlg": "Düşmanı tek bir ses bile çıkarmadan vurmayı öğrenmek bana pek büyük zahmete mal oldu."
+    },
+    {
+      "id": "smalltalk_10303_3",
+      "desc": "Sohbet #3",
+      "dlg": "Hı? Gözünüze kederle dolu mu görünüyorum? Elbette yanılıyorsunuz. Yalnızca düşüncelere dalmıştım."
+    },
+    {
+      "id": "smalltalk_10303_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Yönetici Hazretleri, herkesin benim gibi adalet namına haklı savaşlar verdiğini sanırdım. Tüm bu siyasi entrikalar ve türeyen hiziplerin karmaşası… Aklım almıyor…"
+    },
+    {
+      "id": "smalltalk_10303_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Orta kademe yöneticilik vazifesi… hakikaten pek çetin bir işmiş, bilhassa zihin için… Siz de bu mücadeleye göğüs gerdiniz mi, Yönetici Hazretleri?"
+    },
+    {
+      "id": "neglect_10303_1",
+      "desc": "Boşta",
+      "dlg": "Gölgelerin arasına mı gizlendiniz?"
+    },
+    {
+      "id": "gacksung_10303_1",
+      "desc": "Uptie İşlemi",
+      "dlg": "Ben… daha büyük gayret göstereceğim! İzleyin beni, Yönetici Hazretleri!"
+    },
+    {
+      "id": "formation_10303_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Şu kötülerin peşine düşeceğim!"
+    },
+    {
+      "id": "battleentry_10303_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Bu alçaklar ne gibi menfur işler çevirmişler?"
+    },
+    {
+      "id": "battle_select_10303_1",
+      "desc": "Savaşta İncelenme",
+      "dlg": "Sürpriz bir saldırı hazırlıyordum—beni fark edebildiniz mi?"
+    },
+    {
+      "id": "battle_endcommand_10303_1",
+      "desc": "Saldırı Başlatma",
+      "dlg": "Şu kötüleri alt edelim!"
+    },
+    {
+      "id": "battle_enemy_break_10303_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Kendine gelmene bir an bile fırsat vermeyeceğim!"
+    },
+    {
+      "id": "battle_break_10303_1",
+      "desc": "Stagger Olma",
+      "dlg": "Ağh…"
+    },
+    {
+      "id": "battle_kill_10303_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Onları yere serdim!"
+    },
+    {
+      "id": "battle_allydead_10303_1",
+      "desc": "Müttefik Ölümü",
+      "dlg": "İntikamını alıp o alçağı alt edeceğim!"
+    },
+    {
+      "id": "choice_success_p_10303_1",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Adaletim meyvesini verdi!"
+    },
+    {
+      "id": "choice_fail_n_10303_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Hayır, boyun eğmeyeceğim!"
+    },
+    {
+      "id": "battle_clear_10303_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Adalet ay ışığı altında yeşerecektir!"
+    },
+    {
+      "id": "battle_clear_ex_10303_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "En karanlık gecede en parlak yıldız doğar! İşte tam da öyle bir andayız!"
+    },
+    {
+      "id": "battle_defeat_10303_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Artık emin değilim. Ay küçülüyor. Adaletin yerini bulacağına dair bir umut var mıdır?"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "dataList": [
+    {
+      "id": 97102702,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "\"Mm, pekâlâ. Birinci sınıf koltuklar hakkında epey kötü şeyler duymuştum ama... oldukça ikna edicisin.\"\n\n\"Boş ver gitsin, zaten bu yolculuktan bir ton para kazandım. Paraya kıyıp birinci sınıf bir bilet alacağım.\"\n\nYolcu, {0} tarafından yapılan tutkulu tavsiye üzerine birinci sınıf bilet almaya ikna olmuş görünüyor.\n\n\"Tavsiyen için teşekkürler, yabancı.\"\n\nYolcu cebinden kâğıt bir kupon çıkarır; {0} da kendisine uzatılan bu kuponu alır.\n\n\"Bunu abone olduğum dergilerden birinden almıştım. Senin olsun.\""
+      ],
+      "failureDesc": [
+        "\"Sen W Corp. çalışanı değilsin, değil mi...?\"\n\n\"Bilmem ki, bu fikri bana satmak için fazla çabalıyor gibisin.\"\n\n\"Bir düşüneyim.\"\n\nSöylediklerine rağmen, yolcunun ekonomi bileti almaya kesin karar verdiği açıkça anlaşılıyor."
+      ]
+    },
+    {
+      "id": 97102901,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim öne atılacak?",
+      "successDesc": [
+        "Temizlik Ajanlarının ayaklarının dibinde işe yarar birkaç teçhizat duruyor.\n\nEğer bunlar W Corp. teknolojisiyse... gelecekteki savaşlarda işimize yarayabilirler.\n\n{0}, eşyaların bulunduğu yere doğru usulca sürünür.\n\nBloodbag'ler henüz orada {0} olduğunu fark etmedi."
+      ],
+      "failureDesc": [
+        "Temizlik Ajanlarının ayaklarının dibinde işe yarar birkaç teçhizat duruyor.\n\nEğer bunlar W Corp. teknolojisiyse... gelecekteki savaşlarda işimize yarayabilirler.\n\n{0}, eşyaların bulunduğu yere doğru usulca sürünür.\n\nHışırt.\n\n{0}, kıyafetini bir şeye taktı... Gerilen kumaşın sesi sessiz tren vagonunda yankılanır.\n\nÇok geçmeden Bloodbag'lerden biri orada {0} olduğunu fark eder ve silahını savurmaya başlar."
+      ]
+    },
+    {
+      "id": 97103001,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "Bir yolcunun bedeninden örülmüş biyo-kablolar {0} yönüne doğru uzanır.\n\n{0}, bu nahoş ve iğrenç hisse dişini sıkarak katlanır ve tüm bu süreç boyunca kıpırdamadan durur.\n\nBirkaç dakika sonra bir ses, biyometrik doğrulamanın tamamlandığını bildirir. Kablo eski yerine geri çekilir.\n\n{0} durduğu noktada, ayaklarının dibinde bir şey var."
+      ],
+      "failureDesc": [
+        "Bir yolcunun bedeninden örülmüş biyo-kablolar {0} yönüne doğru uzanır.\n\nKıvranan bu yığın ve verdiği iğrenç his {0} için dayanılmazdır; derhal kabloları kesmek için harekete geçer.\n\nSayısız kan damarı, kemik parçası ve iç organ kaynar su gibi çalkalanır.\n\nKalın bir başka kablo daha {0} yönüne doğru uzanır...\n\n...ama bir sonraki vagona geçmeyi başardık.\n\n{0}, kalbinin tam üzerine bir şey yerleştirilmiş olduğunu görür."
+      ]
+    },
+    {
+      "id": 97103101,
+      "title": "",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim inceleyecek?",
+      "successDesc": [
+        "Yardım etmek için yapabileceğimiz pek bir şey yok.\n\nProtez bedeni incelerken {0} mekanik bir parçayı işaret eder.\n\nSahibi artık hareket edemiyor olsa da mekanik parçalar hâlâ çalışır durumda.\n\nBir anlığına, tren varış noktasına ulaştığında bozulmuş bir protezi de eski hâline döndürüp döndüremeyeceklerini merak ediyorum.\n\nYolcuların kıyafetlerinin bile eski hâline döndürüldüğü düşünülürse, muhtemelen aynı durum protezler için de geçerli olacaktır.\n\nO hâlde bir süreliğine tek bir parçayı ödünç almamızda bir sakınca yoktur, değil mi?\n\nBenim isteğim üzerine {0} protezi sökmeye koyuldu."
+      ],
+      "failureDesc": [
+        "Yardım etmek için yapabileceğimiz hiçbir şey yok.\n\nTek yapabileceğimiz, tren vardığında yeniden yapılandırma sürecinin sorunsuz geçmesini ummak."
+      ]
+    }
+  ]
+}

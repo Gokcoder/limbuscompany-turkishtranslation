@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10606_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Şu WARP trenleri biraz fazla sıkışık oluyor, sizce de öyle değil mi?"
+    },
+    {
+      "id": "lobby_morning_10606_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Sabahları kalkmakta pek zorlanmıyorum... Ama her gün aynı işi yapmak oldukça çabuk sıkmaya başladı."
+    },
+    {
+      "id": "lobby_noon_10606_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Mmm~ Bugün hava ne güzel! Uğradığım dükkânda da harika içecekler yapıyorlar. ... Gerçi içeri dönüp daha fazla treni temizlemeye hazırlanmam gerekecek."
+    },
+    {
+      "id": "lobby_night_10606_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Biliyor musunuz, bazen şu gece trenleri için geç saatlere kadar çalışırken zamanın nasıl geçtiğini unutuyorum. Tren peronları da hep ışıl ışıl aydınlatılıyor ya."
+    },
+    {
+      "id": "smalltalk_10606_1",
+      "desc": "Sohbet #1",
+      "dlg": "Büyükannem burada çalışmamı söyledi ama aynı şeyleri tekrar tekrar yapmak biraz sıkıcı oluyor doğrusu~"
+    },
+    {
+      "id": "smalltalk_10606_2",
+      "desc": "Sohbet #2",
+      "dlg": "Acaba şirket destekli geziler düzenlerler mi hiç? Tren temizlik ajanlarıyız sonuçta, epey yerinde olurdu. Ah, tabii WARP trenlerine binmek istediğimden değil~"
+    },
+    {
+      "id": "smalltalk_10606_3",
+      "desc": "Sohbet #3",
+      "dlg": "Aa~ Herkes giderek daha da sessizleşti. Yüzleri de asık görünüyor... Acaba etrafta bir grip salgını mı var?"
+    },
+    {
+      "id": "smalltalk_10606_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Oh be... Herkes yine paramparça olmuş. Anlaşılan bir keresinde yolcular koltuklarında uslu uslu dua ediyorlarmış. Ne kadar da kolay bir işmiş o!"
+    },
+    {
+      "id": "smalltalk_10606_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Tren temizleme işi zor mu? Şey... daha tuhaf yolcuları temizlemek gerektiğinde zorlaşabiliyor.\\nAh, psikolojik olarak mı sordunuz? Hım... Yok canım, alt tarafı bir iş, değil mi? Üzerinde pek düşünmüyorum."
+    },
+    {
+      "id": "neglect_10606_1",
+      "desc": "Bekleme",
+      "dlg": "Mm, sakıncası yoksa ailemden gelen mektuplara bir göz atacağım~"
+    },
+    {
+      "id": "gacksung_10606_1",
+      "desc": "Uptie",
+      "dlg": "Aa, bu yeni bir ders mi? Umarım bu seferlik yeni bir şey hakkındadır~"
+    },
+    {
+      "id": "formation_10606_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Temizliğe tamamen hazırım~"
+    },
+    {
+      "id": "battleentry_10606_1",
+      "desc": "Aşama Girişi",
+      "dlg": "Temizliğe başlama vakti."
+    },
+    {
+      "id": "battle_select_10606_1",
+      "desc": "Savaşta İncelenme",
+      "dlg": "Eyvahlar olsun~ Biz temizlik yaparken içeri girmemeniz gerekiyor."
+    },
+    {
+      "id": "battle_endcommand_10606_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Sorunlu yolcularla ilgileniyorum."
+    },
+    {
+      "id": "battle_enemy_break_10606_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Sakin olun ve kıpırdamadan yatın şimdi~"
+    },
+    {
+      "id": "battle_break_10606_1",
+      "desc": "Stagger",
+      "dlg": "Ah!"
+    },
+    {
+      "id": "battle_kill_10606_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Pekâlâ, uzuvlarını ve gövdelerini şu tarafa alalım~"
+    },
+    {
+      "id": "battle_dead_10606_1",
+      "desc": "Ölüm",
+      "dlg": "Ah... Alt tarafı... basit bir temizlik olması gerekmiyor muydu...?"
+    },
+    {
+      "id": "choice_success_p_10606_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Hıhım. Bu basitti."
+    },
+    {
+      "id": "choice_fail_n_10606_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Tuhaf... El kitapları bana bunu böyle yapmamı öğretmişti."
+    },
+    {
+      "id": "battle_clear_10606_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Pekâlâ, bu da aradan çıktığına göre kısa bir mola için bir kafeye uğramalıyım."
+    },
+    {
+      "id": "battle_clear_ex_10606_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Oo~ Bugünkü işi her zamankinden çok daha hızlı bitirdik, değil mi? Belki de sizde bir temizlik ajanı kumaşı vardır~"
+    },
+    {
+      "id": "battle_defeat_10606_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Yolcular bu sefer biraz fazla taşkındı..."
+    }
+  ]
+}

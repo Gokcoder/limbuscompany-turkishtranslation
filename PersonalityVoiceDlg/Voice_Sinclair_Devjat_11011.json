@@ -1,0 +1,129 @@
+{
+  "dataList": [
+    {
+      "id": "get_11011_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Sanırım bu paketi şununla birleştirebilirim ve... bakalım bunun nereye gitmesi gerekiyor... B-bu sefer ayrıştırma süreci neden bu kadar karmaşık?"
+    },
+    {
+      "id": "lobby_morning_11011_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Son zamanlarda gece geç saat teslimat sözleşmelerindeki artış yüzünden pek iyi uyuyamıyorum...\\nŞimdi biraz uyumaya çalışacağım."
+    },
+    {
+      "id": "lobby_noon_11011_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Soğukta teslimat yaparken sefer tasları genelde kaskatı donuyor.\\nBu yüzden bazı Fixer'lar yemeklerini kendilerine verilen Kurye Sandıklarında saklıyor ama... bu Devyat' Birliği kurallarının ihlali..."
+    },
+    {
+      "id": "lobby_night_11011_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Gece seyahat etmek tehlikeli ama... başka seçeneğim yok.\\nBackstreet'lerdeki Gece'den önce teslim edilmesi gereken bir paket var."
+    },
+    {
+      "id": "smalltalk_11011_1",
+      "desc": "Sohbet #1",
+      "dlg": "Devyat' Birliği Fixer'larının her Bölgenin kültürü hakkında güncel kalması önemlidir.\\nHız bir yana, yanlışlıkla bir Wing'in Tabusunu ya da bir Sendikanın kuralını çiğnememeye de dikkat etmeliyiz."
+    },
+    {
+      "id": "smalltalk_11011_2",
+      "desc": "Sohbet #2",
+      "dlg": "Neden doğrudan arabayla gitmediğimi mi soruyorsunuz? Şey... Yürüyerek gidip Poludnitsa'nın kestirme yönlendirmelerini takip etmenin beni arabadan çok daha hızlı ulaştıracağına eminim."
+    },
+    {
+      "id": "smalltalk_11011_3",
+      "desc": "Sohbet #3",
+      "dlg": "Poludnitsa'ya çıkış eşiğini devreden çıkarttırarak çoğu riskli durumdan sağ çıkabilirim.\\nAma bu da ödememden çok fazla para kesilmesine yol açar... Tabii o sırada beni öldürmezse."
+    },
+    {
+      "id": "smalltalk_11011_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "<color=#9eada4><size=60%><i>[Olası teslimat gecikmesi tespit edildi: 200m ileride Sendika çatışması. Rota yeniden hesaplanıyor.]</i></size></color>\\nBugün çok fazla rota değişikliği var, ha... Sola mı dönüyoruz o zaman?\\n<color=#9eada4><size=60%><i>[Yeni rota bulundu; kurye yönlendiriliyor.]</i></size></color> Binaya... <i>tırmanmamı</i> mı istiyorsun?!"
+    },
+    {
+      "id": "smalltalk_11011_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Yalnızca bu boyutsal çantalardan haberi olmayan alt seviye Sendika fedaileri bize saldıracak kadar aptal oluyor. Zaten Kurye Sandıkları Koruma Moduyla kilitli, o yüzden...\\nAh, Parmakların üyeleri mi? Onlarla... genelde müşterilerimiz olarak karşılaşıyoruz."
+    },
+    {
+      "id": "neglect_11011_1",
+      "desc": "Bekleme",
+      "dlg": "Poludnitsa, sıkıldım. Bana bir şarkı çalabilir misin?\\n<color=#9eada4><size=60%><i>[Poludnitsa istenen işlevi desteklemiyor.]</i></size></color>\\nHa? Ama Rodya Hanım demişti ki—\\n<color=#9eada4><size=60%><i>[Düzeltme. Bu yapay zeka modeli istenen işlevi desteklemiyor.]</i></size></color>"
+    },
+    {
+      "id": "gacksung_11011_1",
+      "desc": "Uptie",
+      "dlg": "Ah, işin buraya varmamasını gerçekten ummuştum ama oraya vaktinde yetişmem gerek...! Poludnitsa, mod dönüşümünü başlat!\\n<color=#9eada4><size=60%><i>[Çekiç modu devrede. Bozulum parçacıklarının dalgalanmasına göre savurun.]</i></size></color>"
+    },
+    {
+      "id": "formation_11011_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Yeni bir teslimat siparişi mi var?"
+    },
+    {
+      "id": "battleentry_11011_1",
+      "desc": "Aşamaya Giriş",
+      "dlg": "Bir sonraki varış noktam..."
+    },
+    {
+      "id": "battle_select_11011_1",
+      "desc": "Savaşta Seçildi",
+      "dlg": "Şey... beni mi çağırdınız? Ah, Devyat' üzerinden bir şey mi sipariş ettiniz?"
+    },
+    {
+      "id": "battle_endcommand_11011_1",
+      "desc": "Saldırı Başlatma",
+      "dlg": "Hâlâ vaktim var..."
+    },
+    {
+      "id": "battle_enemy_break_11011_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Yoldan çekilebilir misiniz lütfen...?"
+    },
+    {
+      "id": "battle_break_11011_1",
+      "desc": "Stagger Yedi",
+      "dlg": "Nngh..."
+    },
+    {
+      "id": "battle_kill_11011_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "... Çekilin dedim!"
+    },
+    {
+      "id": "battle_dead_11011_1",
+      "desc": "Ölüm #1",
+      "dlg": "Poludnitsa... yardım et... <color=#9eada4><size=60%><i>[Yol bulma başarısız. Kurye yokluğu tespit edildi. Poludnitsa, Koruma Modu devreye alınıyor.]</i></size></color>"
+    },
+    {
+      "id": "battle_dead_11011_2",
+      "desc": "Ölüm #2",
+      "dlg": "H-hayır! Lütfen, lütfen bana bir şans daha ver! Daha önce hiç geç kalmamış— <color=#9eada4><size=60%><i>[Güncelleme. Teslimat başarısız. Kurye kısa süre içinde toplanacaktır. Hizmetiniz için teşekkürler. Poludnitsa, Koruma Modu devreye alınıyor.]</i></size></color>"
+    },
+    {
+      "id": "choice_success_p_11011_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "... Senin için bir daha böyle bir ayak işine koşturmayacağım."
+    },
+    {
+      "id": "choice_fail_n_11011_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "M-meşgulüm, tamam mı?"
+    },
+    {
+      "id": "battle_clear_11011_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "AAAHHHHH! Paketiniz teslim edildi! Geç kalmadım, değil mi? Teslimata tam vaktinde yetiştim, değil mi?"
+    },
+    {
+      "id": "battle_clear_ex_11011_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Bu paket beklenenden daha erken teslim edilecek. Müşteri bunu duyduğuna sevinecektir."
+    },
+    {
+      "id": "battle_defeat_11011_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Hıh... hıh... N-neredeyse geldim, Poludnitsa! Sadece beş dakikaya daha ihtiyacım var, lütfen...!"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "dataList": [
+    {
+      "id": "860801_log_1_1",
+      "content": "<color=#ebcaa2>{0}</color> %{2} {1}/% <color=#ebcaa2>kazanır</color> "
+    },
+    {
+      "id": "860801_log_1_2",
+      "content": "<color=#ebcaa2>{0}</color> <color=#e30000>{2}</color> {1} hasarı alır"
+    },
+    {
+      "id": "860501_success_1",
+      "content": "<color=#ebcaa2>{0}</color> %{2} {1}/% <color=#ebcaa2>kazanır</color> "
+    },
+    {
+      "id": "860501_success_2",
+      "content": "<color=#ebcaa2>{0}</color> <color=#fe4b48>{1} SP kaybeder</color>"
+    },
+    {
+      "id": "860501_failure_1",
+      "content": "<color=#ebcaa2>{0}</color> <color=#fe4b48>{1} SP kaybeder</color>"
+    },
+    {
+      "id": "862901_1_1",
+      "content": "<color=#ebcaa2>Tüm müttefikler</color> <color=#80c9ff>{0} SP iyileşir.</color>"
+    },
+    {
+      "id": "862901_1_2",
+      "content": "Minus Coin Identity'ler bunun yerine <color=#fe4b48>{0} SP kaybeder</color>"
+    },
+    {
+      "id": "862901_1_3",
+      "content": "Sonraki turdan itibaren tüm müttefikler bu Karşılaşma boyunca +{0} Maks. Hız kazanır"
+    },
+    {
+      "id": "862901_1_4",
+      "content": "Tüm müttefikler Karşılaşmanın geri kalanı boyunca {0} kazanır."
+    },
+    {
+      "id": "862901_2_1",
+      "content": "Tüm müttefikler <color=#80c9ff>{0} SP iyileşir</color>"
+    },
+    {
+      "id": "862901_2_2",
+      "content": "Minus Coin Identity'ler bunun yerine <color=#fe4b48>{0} SP kaybeder</color>"
+    },
+    {
+      "id": "862901_2_3",
+      "content": "Tüm müttefikler bu Karşılaşma boyunca %{1} {0}/% kazanır"
+    },
+    {
+      "id": "862901_2_4",
+      "content": "Tüm müttefikler Karşılaşmanın geri kalanı boyunca {0} kazanır"
+    },
+    {
+      "id": "862901_3_1",
+      "content": "Tüm müttefikler <color=#80c9ff>{0} SP iyileşir</color>"
+    },
+    {
+      "id": "862901_3_2",
+      "content": "Minus Coin Identity'ler bunun yerine <color=#fe4b48>{0} SP kaybeder</color>"
+    },
+    {
+      "id": "862901_3_3",
+      "content": "Tüm müttefikler bu Karşılaşma boyunca %{1} {0}/% kazanır"
+    },
+    {
+      "id": "862901_3_4",
+      "content": "Tüm müttefikler Karşılaşmanın geri kalanı boyunca {0} kazanır"
+    },
+    {
+      "id": "862902_1_1",
+      "content": "<color=#ebcaa2>Tüm müttefikler</color> <color=#80c9ff>{0} SP iyileşir.</color>"
+    },
+    {
+      "id": "862902_1_2",
+      "content": "Minus Coin Identity'ler bunun yerine <color=#80c9ff>{0} SP iyileşir</color>"
+    },
+    {
+      "id": "862902_2_1",
+      "content": "Tüm yatkınlıklar için {0} E.G.O kaynağı kazan"
+    },
+    {
+      "id": "862902_3_1",
+      "content": "Tüm müttefikler bu Karşılaşma boyunca %{1} {0}/% kazanır"
+    },
+    {
+      "id": "862903_success_1",
+      "content": "Tüm müttefiklerin {0} Potency ve Count değerini yarıya indir"
+    },
+    {
+      "id": "862903_failure_1",
+      "content": "Hiçbir şey olmadı."
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "dataList": [
+    {
+      "id": 836601,
+      "title": "",
+      "prevDesc": "",
+      "eventDesc": "Eğitim Ekibi koridorlarına geri döndük.\n\nİş Eğitimi el kitabına göre, Mor Öğle'nin şok dalgasından sağ çıkmak için Fiziksel Müdahale Kalkanı'na ihtiyacımız olacak.\n\nEğitim Ekibi'nin Sephirah'ı Hod'un bize söylediklerini hatırlayarak koridorda birbirimize sokulup bekledik. Çok geçmeden daha önceki mermilerin aynısı bize isabet etti.\n\nMermilerin isabet ettiği Sinner'ların etrafında kırmızı bariyerler oluşmaya başladı.\n\n'Bakalım... Programa göre, bir sonraki Öğle gelene kadar biraz vaktimiz var.'\n\nSinner'lardan biri koridor duvarlarına asılmış bir Acil Durum Müdahale el kitabı fark etti.\n\nÜzerinde, Güvenlik Ekibi'ne bağlı Yenileyici sistemlerini etkinleştirmek için koridorlara yerleştirilmiş bir konsolun nasıl kullanılacağına dair talimatlar vardı.\n\n'Denemeye değer görünüyor.'\n\nAcele edersek, Öğle gelmeden önce Yenileyici'yi etkinleştirebiliriz.",
+      "behaveDesc": "Yenileyici'yi kim etkinleştirecek?",
+      "successDesc": [
+        "{0} el kitabını okurken yüzü aydınlanıyor.\n\nÇok geçmeden yapılan bir anons, Yenileyici Ayırıcısı'nın değiştirildiğini ve Yenileyici'nin işlevlerinin çoğunun yeniden etkinleştirildiğini bildiriyor."
+      ],
+      "failureDesc": [
+        "{0} el kitabını tekrar tekrar okudukça yüzü kararıyor.\n\nTıkanmış olmalı; bir süre gözlerini kısarak kağıda bakıp durdu...\n\n... ve sonunda {0}, Yenileyici'nin temel işlevlerini yeniden etkinleştirmeyi başardı.\n\nBir sonraki Sınav'a pek vakit kalmadı.\n\nBu konsolla uğraşacak daha fazla zamanımız yok. Aceleyle lobiye geri döndük."
+      ]
+    },
+    {
+      "id": 97103201,
+      "title": "",
+      "prevDesc": "",
+      "eventDesc": "",
+      "behaveDesc": "Jeneratörü kim inceleyecek?",
+      "successDesc": [
+        "Ağların arasından bakınca... içlerinde gezinen küçük örümcekler görünüyor.\n\nVe bunların sıradan birer örümcek ağı olmadığı anlaşılıyor.\n\nZemini yutan karanlık aydınlanıyor; kırmızı gözler parlayıp kaynaşıyor.\n\n[{0}] bakışlarını o kırmızı gözlerden ayırmayı başarıp cızırtılar çıkaran jeneratörü incelemeye başlıyor. Neyse ki arızalı parçayı tespit etmek uzun sürmüyor.\n\n[{0}] arızalı parçayı dikkatlice çıkarıyor...\n\n... ve birdenbire jeneratörün cızırtısı kesiliyor, muhafaza biriminin kapısı gürültüyle kapanıyor.\n\nÖrümcekler [{0}]'in üzerine tırmanmaya başlıyor."
+      ],
+      "failureDesc": [
+        "Ağların arasından bakınca... içlerinde gezinen küçük örümcekler görünüyor.\n\nVe bunların sıradan birer örümcek ağı olmadığı anlaşılıyor.\n\nZemini yutan karanlık aydınlanıyor; kırmızı gözler parlayıp kaynaşıyor.\n\n[{0}] bakışlarını o kırmızı gözlerden ayırmayı başarıp cızırtılar çıkaran jeneratörü incelemeye başlıyor. Neyse ki arızalı parçayı tespit etmek uzun sürmüyor.\n\n[{0}] arızalı parçayı çekip çıkarınca muhafaza birimi ağır, yankılanan bir gürültüyle sarsılıyor.\n\nGürültüden ürken birkaç örümcek atılıp Sinner'ları ısırıyor."
+      ]
+    },
+    {
+      "id": 97103301,
+      "title": "",
+      "prevDesc": "",
+      "eventDesc": "",
+      "behaveDesc": "Eşyaları kim toplayacak?",
+      "successDesc": [
+        "'Etkilerini bilmediğimiz bir gazla uğraşmak berbat bir strateji! Bence gazı bırakıp sadece Enkephalin'i alalım.'\n\n'Hıh, ne saçmaladığını bile bilmiyorsun.'\n\nSinner'lar çok geçmeden iki gruba ayrılıp birbirleriyle tartışmaya başlıyor.\n\nTartışma uzayıp giden bir münakaşaya dönüşmeye başladığında, [{0}] hem Enkephalin'i hem de gaz tüpünü yerden aldı.\n\n'Sizin böyle didişerek vakit kaybetmenize izin vermek yerine en başından bunu yapmalıydım.'\n\nOrada gereğinden fazla vakit kaybetmiş olmalıyız.\n\nKoridordan çıktığımız anda, daha önce bulunduğumuz yönden üzerimize doğru hızla gelen devasa bir şeyle karşılaşıyoruz.\n\nHemen aksi yöne doğru koştuk."
+      ],
+      "failureDesc": [
+        "'Etkilerini bilmediğimiz bir gazla uğraşmak berbat bir strateji! Bence gazı bırakıp sadece Enkephalin'i alalım.'\n\n'Hıh, ne saçmaladığını bile bilmiyorsun.'\n\nSinner'lar çok geçmeden iki gruba ayrılıp birbirleriyle tartışmaya başlıyor.\n\nTartışma uzayıp giden bir münakaşaya dönüşmeye başladığında, [{0}] hem Enkephalin'i hem de gaz tüpünü yerden aldı.\n\n'Hım. Çıkışımız fazla gecikti.'\n\nOrada gereğinden fazla vakit kaybetmiş olmalıyız.\n\nKoridordan çıktığımız anda, daha önce bulunduğumuz yönden üzerimize doğru hızla gelen devasa bir şeyle karşılaşıyoruz.\n\nKaçmak için artık çok geç."
+      ]
+    },
+    {
+      "id": 97103401,
+      "title": "",
+      "prevDesc": "",
+      "eventDesc": "",
+      "behaveDesc": "Hangi samimi Sinner dua edecek?",
+      "successDesc": [
+        "[{0}] kafatasının önünde dua ediyor.\n\nKime dua ettiğini duyamıyoruz.\n\nNe için dua ettiğini duyamıyoruz.\n\nBu kutsallıktan yoksun yerde bunun bir dua olup olmadığını bile bilemiyoruz.\n\nKafatasının göz çukurlarından yargılayıcı bir bakış süzülüyor.\n\nZaman zaman dişlerini birbirine vurarak tehditkar bir ses çıkarsa da [{0}], Kafatası'nın kendisine zarar vermeyeceğinden emin bir şekilde sakinliğini koruyor.\n\nBu dindar ritüel sona erdiğinde, büyük Kafatası'nın yerinde gizemli bir ışıkla yıkanan tek başına bir korkuluk duruyor."
+      ],
+      "failureDesc": [
+        "[{0}] kafatasının önünde dua ediyor.\n\nKime dua ettiğini duyamıyoruz.\n\nNe için dua ettiğini duyamıyoruz.\n\nBu kutsallıktan yoksun yerde bunun bir dua olup olmadığını bile bilemiyoruz.\n\nKafatasının göz çukurlarından yargılayıcı bir bakış süzülüyor.\n\nZaman zaman dişlerini birbirine vurarak tehditkar bir ses çıkarıyor. [{0}] gergin bir şekilde kafatasına göz atıp endişeyle hafifçe ürperiyor.\n\nBu dindar ritüel sona erdiğinde, büyük Kafatası'nın yerinde gizemli bir ışıkla yıkanan tek başına bir korkuluk duruyor."
+      ]
+    },
+    {
+      "id": 97103402,
+      "title": "",
+      "prevDesc": "",
+      "eventDesc": "",
+      "behaveDesc": "Hangi Sinner iradesini yüksek sesle dile getirecek?",
+      "successDesc": [
+        "[{0}] kafatasının önünde yüksek sesle okumaya başlıyor.\n\nOkuduklarının içeriğini duyamıyoruz ama sanki günahlarını itiraf ediyormuş gibi sakin ve dürüst.\n\nTavanda hiçbir açıklık olmamasına rağmen [{0}] üzerine bir ışık huzmesi yağıyor.\n\nIşık vurduğunda, kafatasının taktığı dikenli tacın aynısı [{0}]'in başının üzerine konuyor.\n\n[{0}] sözlerini bitirdiğinde, tüm Sinner'lar huzurlu bir ifadeyle gözlerini kapatıyor."
+      ],
+      "failureDesc": [
+        "[{0}] kafatasının önünde yüksek sesle okumaya başlıyor.\n\nOkuduklarının içeriğini duyamıyoruz ama sanki günahlarını itiraf ediyormuş gibi sakin ve dürüst.\n\nTavanda hiçbir açıklık olmamasına rağmen [{0}] üzerine bir ışık huzmesi yağıyor.\n\nIşık vurduğunda, kafatasının taktığı dikenli tacın aynısı [{0}]'in başının üzerine konuyor.\n\nTacın dikenleri kafa derisine batmaya başlayınca [{0}] kısa bir an acı içinde kıvranıyor; ancak acı gelip geçici.\n\nBir süre sonra, sanki belli bir kavrayışa ulaşmış gibi ifadesi yumuşarken [{0}] gözlerini kapatıyor."
+      ]
+    },
+    {
+      "id": 97103601,
+      "title": "",
+      "prevDesc": "",
+      "eventDesc": "",
+      "behaveDesc": "Hediyeleri kim geri alacak?",
+      "successDesc": [
+        "{0}, harıl harıl hediyeleri paketlemekte olan gnomlara yaklaştı.\n\nBir an boş ifadelerle {0}'e baktılar, ardından hep bir ağızdan aletlerini göğe kaldırdılar.\n\n'İnsan-om!!'\n\n'İnsan stoğumuz bayağı azalmıştı-om! Ne kadar da yerinde-om!!'\n\n'Alalım şunu-om!'\n\nGnomlar {0}'in etrafını sardı ve biz daha bir şey yapamadan Sinner'ı hızla bir hediye kutusunun içine paketlemeye başladı.\n\n{0}'in içine tıkıştırılmakta olduğu kutuyu hemen kapıp olay yerinden kaçtık.\n\n{0} epey sarsılmış görünüyor ki neredeyse bir hediyeye dönüştürülecek olduğu düşünülürse bu gayet makul bir tepki.",
+        "{0}, harıl harıl hediyeleri paketlemekte olan gnomlara yaklaştı.\n\nBir an boş ifadelerle {0}'e baktılar, ardından hep bir ağızdan aletlerini göğe kaldırdılar.\n\n'İnsan-om!!'\n\n'İnsan stoğumuz bayağı azalmıştı-om! Ne kadar da yerinde-om!!'\n\n'Alalım şunu-om!'\n\nGnomlar {0}'in etrafını sardı ve biz daha bir şey yapamadan Sinner'ı hızla bir hediye kutusunun içine paketlemeye başladı.\n\n{0}'in içine tıkıştırılmakta olduğu kutuyu hemen kapıp olay yerinden kaçtık.\n\n{0} epey sarsılmış görünüyor ki neredeyse bir hediyeye dönüştürülecek olduğu düşünülürse bu gayet makul bir tepki."
+      ],
+      "failureDesc": [
+        "{0}, harıl harıl hediyeleri paketlemekte olan gnomlara yaklaştı.\n\nBir an boş ifadelerle {0}'e baktılar, ardından hep bir ağızdan aletlerini göğe kaldırdılar.\n\n'İnsan-om!!'\n\n'İnsan stoğumuz bayağı azalmıştı-om! Ne kadar da yerinde-om!!'\n\n'Alalım şunu-om!'\n\nGnomlar {0}'in etrafını sardı ve biz daha bir şey yapamadan Sinner'ı hızla bir hediye kutusunun içine paketlemeye başladı.\n\n{0}'i kurtarmak için hemen gnomlara doğru atıldık ama...\n\n{0} çoktan bir hediyeye dönüştürülmüştü..."
+      ]
+    },
+    {
+      "id": 97103701,
+      "title": "",
+      "prevDesc": "",
+      "eventDesc": "",
+      "behaveDesc": "Kim yaklaşacak?",
+      "successDesc": [
+        "{0} her adım attığında ahşap döşeme tahtaları gıcırdıyor.\n\nYatağın etrafındaki ışıklar, bizi ona yaklaşmamamız için uyarmak istercesine uğursuzca dans ediyor.\n\n{0} yatağın altına bakmak için dikkatlice eğiliyor.\n\nDevrilmiş, sönük bir fener ve bir şamdan var.\n\nEn kötü korkularımızdan eser yok.\n\nYatağın altında hiçbir şey yaşamıyor.",
+        "{0} her adım attığında ahşap döşeme tahtaları gıcırdıyor.\n\nYatağın etrafındaki ışıklar, bizi ona yaklaşmamamız için uyarmak istercesine uğursuzca dans ediyor.\n\n{0} yatağın altına bakmak için dikkatlice eğiliyor.\n\nDevrilmiş, sönük bir fener ve bir şamdan var.\n\nEn kötü korkularımızdan eser yok.\n\nYatağın altında hiçbir şey yaşamıyor."
+      ],
+      "failureDesc": [
+        "{0} her adım attığında ahşap döşeme tahtaları gıcırdıyor.\n\nYatağın etrafındaki ışıklar, bizi ona yaklaşmamamız için uyarmak istercesine uğursuzca dans ediyor.\n\n{0} yatağın altına bakmak için dikkatlice eğiliyor.\n\nMerakımıza yenik düşüp baktığımız oradaki karanlık, boğucu bir sessizlikten ibaret.\n\n{0} eğilmiş vaziyette tamamen donakalmış bir halde orada duruyor, ardından yavaşça yataktan uzaklaşıyor.\n\nBir şey döşeme tahtalarını tırmalıyor. Sanki işaret almışız gibi hemen arkamızı dönüp o odadan apar topar çıkıyoruz.\n\nYatağın altında bir canavar yaşıyor."
+      ]
+    }
+  ]
+}

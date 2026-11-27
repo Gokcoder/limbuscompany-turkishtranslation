@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10216_1",
+      "desc": "Identity Kazanımı",
+      "dlg": "Siyah iğneler. Düzensiz, atipik bir örüntünün sembolleri. Faust doğru tahmin etmiş. Bu olayın mimarı... o kişiymiş gibi görünüyor."
+    },
+    {
+      "id": "lobby_morning_10216_1",
+      "desc": "Sabah Selamlaması",
+      "dlg": "Sabahın erken saatlerinde ılık çay içmek, tıbbi açıdan sirkadiyen ritmin düzenlenmesi ve mide-bağırsak sistemi reflekslerinin uyarılması için tavsiye edilir.... *öhö* Ancak seçeneklerinizi başka içecek türlerine doğru genişletmenizi önerebilir miyim, Herr Gregor?\n... Eğer bu fikre karşıysanız, en azından odayı biraz olsun havalandırmayı düşünün lütfen."
+    },
+    {
+      "id": "lobby_noon_10216_1",
+      "desc": "Öğle Selamlaması",
+      "dlg": "Tam öğle vakti, şehir merkezinin göbeğinde böylesi ani bir patlama... Bu olay, sıradan şehir şiddeti gerçekliğini pek yansıtmıyor. Esneklik sınırlarının çok ötesinde şişmiş balonların eşzamanlı ve uyarısız patlaması gibi; tek farkla, şişenler aslında insanlardı ve her yöne binlerce iğne saçtılar. Bu fenomeni kelimelere dökmek gerekirse... belki de en yakın benzetme bu olurdu."
+    },
+    {
+      "id": "lobby_night_10216_1",
+      "desc": "Akşam Selamlaması",
+      "dlg": "Henüz mesaiyi bitirmediniz mi, Herr Gregor? <color=#a1591e>Henüz değil... Sen de biriken işleri eritmek için mi kaldın?</color> Hayır. Faust kendisine verilen tüm görevleri tamamlamış olsa da henüz günü sonlandırmayacak; lütfen kalan iş yükünü Faust ile paylaşmaktan çekinmeyin. <color=#a1591e>Teşekkürler, gerçekten... Ama zorunda olmadığın halde seni bu saate kadar burada tutan ne?</color> Şahsen araştırmak istediğim... bir şey var. <color=#a1591e>Tahmin edeyim... Beyin Sapı Odak Rezonatörü, değil mi? Nereden geldiğinin izini sürmeye çalışıyorsun.</color> ... Doğru."
+    },
+    {
+      "id": "smalltalk_10216_1",
+      "desc": "Sohbet #1",
+      "dlg": "İnanılır gibi değil... Ancak bu gözlem, insanı \"büyü\"nün—ya da en azından kabaca bu şekilde tanımlanabilecek bir şeyin—var olduğu varsayımına yöneltiyor... Hayır, Faust daha iyi bir açıklama bulunamadığından, bunun henüz Faust tarafından kataloglanmamış Outskirts kökenli bir şeyi içerdiği hipotezine itibar etmeyi yeğler. Belki de bu mesele, Faust'un diğer Faust'larla görüşmesini gerektiriyordur."
+    },
+    {
+      "id": "smalltalk_10216_2",
+      "desc": "Sohbet #2",
+      "dlg": "Saplanan iğnelerin binaların yapısal gövdesini eritebilmesi inkâr edilemez derecede sorunlu olsa da... Asıl tehlikeli olan, yol açtıkları zincirleme reaksiyon: siviller ve yoldan geçenler yalnızca bu iğnelerin isabet etmesiyle patlıyor."
+    },
+    {
+      "id": "smalltalk_10216_3",
+      "desc": "Sohbet #3",
+      "dlg": "Bu tür tekdüze angaryaları Faust'a emanet etmek, operasyonel kapasitesinin devasa bir israfından başka bir şey değildir. Sinclair, ssanghwa-cha demleme konusunda kesinlikle kayda değer bir yeteneğe sahipsin, ancak bu Büronun kadrolu 5. Seviye Çay Demleyicisi olmak için Fixer olarak kaydolmadığına inanıyorum. Lütfen bunun yerine bu görevi devral.\n<color=#a1591e>Sadece görevlerinden kaytarıp işini onun üstüne yıkmadığına emin misin?</color>\n... Lütfen bu saçma şakaları bırakın, Herr Gregor. Bunun Sinclair'in bir Fixer olarak gelişimine hiçbir şekilde katkısı yok."
+    },
+    {
+      "id": "smalltalk_10216_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Yesterday's Promise... Faust, yalnızca Bin İğne olayının değil, son zamanlarda City genelinde meydana gelen bir dizi olayın da arkasındaki beynin sen olduğunu biliyor.\nGeriye kalan tek şey, başlangıç noktası olduğun söylenen o \"sözleşme\" hakkında izi sürülebilir bir ipucu toplamak..."
+    },
+    {
+      "id": "smalltalk_10216_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Faust aradığı gerçeğe ulaşacaksa... Öncelik, bu Büronun aylık kirasını ödemek olmalı.\nBüromuz bir Nest'te bulunduğu için ödenecek kira astronomik düzeyde... Ancak Herr Gregor, \"Kütüphane\" hakkındaki bu sözleşmeyi halletmenin bizi en az 3 ay ayakta tutacağını söyledi. Önce şu Kütüphanecilerle ilgilenelim ve iblisin gerçek doğasına yönelik araştırmayı yavaş yavaş ilerletelim."
+    },
+    {
+      "id": "neglect_10216_1",
+      "desc": "Boşta",
+      "dlg": "Yeterince boş vaktimiz var. Bu arada masraf hesaplamalarımızı tamamlayacağım. Sinclair? Bana sütlü çay, lütfen."
+    },
+    {
+      "id": "gacksung_10216_1",
+      "desc": "Uptie",
+      "dlg": "Sohbeti kısa keselim, ne dersiniz? Herr Gregor, Sinclair... Derhal harekete geçelim."
+    },
+    {
+      "id": "formation_10216_1",
+      "desc": "Konuşlanma",
+      "dlg": "Bu talep münhasıran bizim Büromuza mı atandı?"
+    },
+    {
+      "id": "battleentry_10216_1",
+      "desc": "Aşama Girişi",
+      "dlg": "Rakipler saldırıya geçmeden önce Faust önleyici bir vuruş gerçekleştirecek."
+    },
+    {
+      "id": "battle_select_10216_1",
+      "desc": "Savaşta Seçildiğinde",
+      "dlg": "Burası pek çok tehlike barındırıyor. Kendinizi zorlamanıza gerek yok; lütfen geride kalın ve destek sağlamaya odaklanın."
+    },
+    {
+      "id": "battle_endcommand_10216_1",
+      "desc": "Saldırı Başlatma",
+      "dlg": "Bıçaklar fırlatılıyor."
+    },
+    {
+      "id": "battle_enemy_break_10216_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Fena bir deneme değil."
+    },
+    {
+      "id": "battle_break_10216_1",
+      "desc": "Stagger Oldu",
+      "dlg": "Hıngh..."
+    },
+    {
+      "id": "battle_kill_10216_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Becerilerinizden faydalanamadığınızı söylemek yeterli olacaktır."
+    },
+    {
+      "id": "battle_dead_10216_1",
+      "desc": "Ölüm",
+      "dlg": "Hata... Faust'un—hayır, benim beceriksizliğimde..."
+    },
+    {
+      "id": "choice_success_p_10216_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Bazen bu Büroyu ayakta tutan tek çalışan üye Faust'muş gibi geliyor."
+    },
+    {
+      "id": "choice_fail_n_10216_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Şimdiye kadar her sorumluluk benim üzerimdeydi. Bunu size emanet etmek istiyorum."
+    },
+    {
+      "id": "battle_clear_10216_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Bizim seviyemizdeki bir Büronun altından kalkabileceği... yeterince basit bir talep olmalıydı.\n*iç çekiş* Her halükârda, hedefin en azından bir kısmını başarmayı bildik. Sınırlı bir memnuniyet kabul edilebilir."
+    },
+    {
+      "id": "battle_clear_ex_10216_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Başlangıçta öngörülen aşırı zorlayıcı komplikasyonlar olmadan, sorunsuzca sonuçlandı... Bu, Faust'un muhtemelen hafife aldığı yetkinliğinize atfedilebilecek bir sonuç.\nBu fırsatı değerlendirelim ve talep doğrultusunda Zwei Association Kitabı'nı alalım."
+    },
+    {
+      "id": "battle_defeat_10216_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Ev partisi... iptal edilmek zorunda kalacak, Herr Gregor. Sinclair... Acaba yara almadan kaçmayı başarabildi mi..."
+    }
+  ]
+}

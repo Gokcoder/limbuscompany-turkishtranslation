@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10405_1",
+      "desc": "Identity Edinme",
+      "dlg": "Saçmalık. B.B.'ye düşürüldüğüme inanamıyorum."
+    },
+    {
+      "id": "lobby_morning_10405_1",
+      "desc": "Sabah Selamlaması",
+      "dlg": "Sabah derslerine odaklan... Beni de rahatsız etme."
+    },
+    {
+      "id": "lobby_noon_10405_1",
+      "desc": "Öğle Selamlaması",
+      "dlg": "Öğle yemeği mi...? U.D. Bu saatte dışarıda olmak başlı başına zahmet."
+    },
+    {
+      "id": "lobby_night_10405_1",
+      "desc": "Akşam Selamlaması",
+      "dlg": "Gece oldu demek... Tren yakında varır. Nihayet eğlenceli bir şey."
+    },
+    {
+      "id": "smalltalk_10405_1",
+      "desc": "Sohbet #1",
+      "dlg": "\"Sadece bir temizlik işi\" mi...? Ha, bu sıradan bir temizlik değil. Bu bir sanat biçimi."
+    },
+    {
+      "id": "smalltalk_10405_2",
+      "desc": "Sohbet #2",
+      "dlg": "Bu tren kapılarından her geçtiğimde bambaşka sanat tarzları beni karşılar. Binlerce yıl boyunca yoğrulup bilenmiş, eşsiz ve izole bir sanat tarihini gözlemleme fırsatı. Büyüleyici, değil mi?"
+    },
+    {
+      "id": "smalltalk_10405_3",
+      "desc": "Sohbet #3",
+      "dlg": "Yeni yetmeleri şımartmaya değil, temizlik işine gönderilmeliyim... Hey, sen. Üst yönetime şikayette falan bulun."
+    },
+    {
+      "id": "smalltalk_10405_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Bazı... Ham sanat eserleri sendeleyerek yürüyebilir, hatta koşabilir. Genelde birden fazla yolcunun tek bir bedende kaynaşmış halidir. Sırf bunun bile güzel bir manzara olduğunu söylemeliyim... Hepsinin eninde sonunda parçalanıp ayrılması yazık."
+    },
+    {
+      "id": "smalltalk_10405_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Bu işin en sevdiğim yanı mı...? Pekala, iyi dinle. Bu sanat eserlerinin her birinin, kendi rızalarıyla bu trene binerken neye bulaştıklarını bilmemeleri.\nYa da belki bilmeyi umursamamış olmalarıdır. Nefis bir ironi, değil mi?"
+    },
+    {
+      "id": "neglect_10405_1",
+      "desc": "Boşta Bekleme",
+      "dlg": "Hmmm... Huzursuzlanıyorum. Ne zaman işe koyulacağız artık?"
+    },
+    {
+      "id": "gacksung_10405_1",
+      "desc": "Uptie Yapma",
+      "dlg": "Hıh. Demek yeteneklerimi kabul ediyorsun. O halde beni bebek bakıcılığına değil, düzgün bir saha görevine ver."
+    },
+    {
+      "id": "formation_10405_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Nihayet, saha görevi."
+    },
+    {
+      "id": "battleentry_10405_1",
+      "desc": "Sahne Girişi",
+      "dlg": "Temizlik vakti."
+    },
+    {
+      "id": "battle_select_10405_1",
+      "desc": "Savaşta Seçim",
+      "dlg": "Çekil yolumdan. Şu an... havamdayım."
+    },
+    {
+      "id": "battle_endcommand_10405_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Eserime tanık ol."
+    },
+    {
+      "id": "battle_enemy_break_10405_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Şimdiden tamamlanmaya yaklaştı..."
+    },
+    {
+      "id": "battle_break_10405_1",
+      "desc": "Stagger Durumu",
+      "dlg": "Ha."
+    },
+    {
+      "id": "battle_kill_10405_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Son dokunuşlar."
+    },
+    {
+      "id": "battle_dead_10405_1",
+      "desc": "Ölüm",
+      "dlg": "Hah, bu da... epey avan—gart..."
+    },
+    {
+      "id": "choice_success_p_10405_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "S.Y."
+    },
+    {
+      "id": "choice_fail_n_10405_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "B.O.K."
+    },
+    {
+      "id": "battle_clear_10405_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "İdare ederdi. Şimdi, sonraki treni bekleyelim."
+    },
+    {
+      "id": "battle_clear_ex_10405_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Epey iyi bir sergiydi. Böylesine hoş bir sanat koleksiyonu oldukları için onlara teşekkür mü etsem?"
+    },
+    {
+      "id": "battle_defeat_10405_1",
+      "desc": "Yenilgi Ağıtı",
+      "dlg": "Berbat. ...Hayır. Sanırım L2'ye tenzil edilmek bana daha çok saha görevi kazandırır."
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10611_1",
+      "desc": "Identity Edinme",
+      "dlg": "Ateş etmeyin şimdi. Net bir atış açısı yakalar yakalamaz peşlerine düşeceğiz."
+    },
+    {
+      "id": "lobby_morning_10611_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Günaydın, hadi biraz silah temizleyelim~ Kusursuz durumda olduklarından emin olun! Çatışmanın ortasında tutukluk yapmalarını istemeyiz, değil mi?"
+    },
+    {
+      "id": "lobby_noon_10611_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Öğle yemeğinden sonra atış talimi yapmaya ne dersiniz? Mermiler pahalı tabii ama canınızdan daha pahalı olamazlar, değil mi?\nCidden ama. Bunların gerçekten o kadar pahalı olduğunu mu düşünüyorsunuz? Hım... ne tuhaf. Açıkçası ben düşündüğümden çok daha ucuz oldukları için epey şaşırmıştım."
+    },
+    {
+      "id": "lobby_night_10611_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Dışarısı kararıyor... Görünüşe göre konuşma başlamak üzere~\nLideri Heathcliff'e bırakıp iş bittikten sonra muhtemelen üzerimize akın edecek müritlerle ilgilenmeye odaklanacağız. Planı hatırlıyorsunuz, değil mi?"
+    },
+    {
+      "id": "smalltalk_10611_1",
+      "desc": "Sohbet #1",
+      "dlg": "Atelier Logic idare eder ama onları S sınıfı Workshop'larla kıyaslamam.\nBir keresinde ağabeyimin bir şekilde eline geçirdiği S sınıfı bir ateşli silah görmüştüm ve bizim Office'te kullandıklarımızdan çok daha iyiydi."
+    },
+    {
+      "id": "smalltalk_10611_2",
+      "desc": "Sohbet #2",
+      "dlg": "Office'imizin asıl cazibesi, mermilere yeterince hızlı tepki veremeyen daha zayıf düşmanları çabucak biçebilmemiz.\nAa, peki ya mermilere tepki verebilen düşmanlar? Kaçarız elbette~"
+    },
+    {
+      "id": "smalltalk_10611_3",
+      "desc": "Sohbet #3",
+      "dlg": "Head'in insanların sönük bir şekilde ölmesini istediğini sanmıyorum. Ama sönük bir ölüm <i>nedir </i>ki zaten?\nÖlümlere her türlü anlamlı etiketi yapıştırabiliriz ama günün sonunda ölüm yine ölümdür."
+    },
+    {
+      "id": "smalltalk_10611_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Ha ha, mermiler çeliği delemez diye orada kendinizi güvende mi hissediyordunuz?\nSize kötü bir haberim var... çeliği parçalamak Head'in Taboo'sunu çiğnemez~"
+    },
+    {
+      "id": "smalltalk_10611_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Trajik olduğunu biliyorum ama öylece dışarı fırlamamanız gereken bazı siperler vardır. Pozisyonunuzu ayarlamaya çalışırken ekipmanınızın parçalanması... talihsiz bir durum, değil mi?"
+    },
+    {
+      "id": "neglect_10611_1",
+      "desc": "Boşta",
+      "dlg": "Hım? Hem paramız hem de cephanemiz mi bitti? Ha ha... Görünüşe göre ailemi aramam gerekecek~"
+    },
+    {
+      "id": "gacksung_10611_1",
+      "desc": "Uptie Yapma",
+      "dlg": "Göğse üç atış ve... görünüşe göre işi sağlama almak için kafalarına sıkmama bile gerek kalmayacak."
+    },
+    {
+      "id": "formation_10611_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Bir başkasının komutası altına girmeyeli epey olmuştu."
+    },
+    {
+      "id": "battleentry_10611_1",
+      "desc": "Aşamaya Giriş",
+      "dlg": "Beni koruyun, lütfen~"
+    },
+    {
+      "id": "battle_select_10611_1",
+      "desc": "Savaşta Görüntülenme",
+      "dlg": "Gergin misiniz? Derin, çok derin bir nefes alın; işe yarayacaktır."
+    },
+    {
+      "id": "battle_endcommand_10611_1",
+      "desc": "Saldırıya Başlama",
+      "dlg": "Hedef görüş alanında. Saat bir yönünde."
+    },
+    {
+      "id": "battle_enemy_break_10611_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Ne yaptığınızı pek bilmiyorsunuz, değil mi~?"
+    },
+    {
+      "id": "battle_break_10611_1",
+      "desc": "Stagger Olma",
+      "dlg": "Ah...!"
+    },
+    {
+      "id": "battle_kill_10611_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Sıradaki hedef."
+    },
+    {
+      "id": "battle_dead_10611_1",
+      "desc": "Ölüm",
+      "dlg": "Görünüşe göre hafife alınan ben olmuşum…"
+    },
+    {
+      "id": "choice_success_p_10611_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Bir planla her şey idare edilebilir hâle gelir."
+    },
+    {
+      "id": "choice_fail_n_10611_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Hmm~ Pek işe yaramadı. Şimdi ne yapıyoruz?"
+    },
+    {
+      "id": "battle_clear_10611_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Hak edilmiş bir zaferdi doğrusu. Herkes iyi mi?"
+    },
+    {
+      "id": "battle_clear_ex_10611_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Sözleşme ücreti artı koruma ücreti eksi mermi masrafları... Vay canına~ görünüşe göre bu sefer zararları kendi cebimden karşılamam gerekmeyecek!"
+    },
+    {
+      "id": "battle_defeat_10611_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Sözleşmeyi iptal edin. Herkes, geri çekilsin!\nElinizdeki de ne? Aa. Dediğim gibi, her zaman yeni silahlar alabiliriz. Atın gitsin, sizi yavaşlatmaktan başka bir işe yaramaz."
+    }
+  ]
+}

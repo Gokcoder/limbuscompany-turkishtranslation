@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10808_1",
+      "desc": "Identity Edinme",
+      "dlg": "Güverteye hoş geldin, acemi! Sağlam ve yolculuğa hazır olduğuna güveniyorum, değil mi?"
+    },
+    {
+      "id": "lobby_morning_10808_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Oyalanmayı bırakın! Aranızda tek bir tembel görürsem onu kendi ellerimle direğe bağlarım! Yas değil, sabah vakti; canlanın biraz, tayfa!"
+    },
+    {
+      "id": "lobby_noon_10808_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Şu Deniz Kızı yüzgeci kurusunun tadını nasıl buldun? Sevsen iyi edersin. Epey bir süre boyunca başlıca rızkımız bu olacak. Heh."
+    },
+    {
+      "id": "lobby_night_10808_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Saat geç olabilir ama gardınızı düşürmeyin. Dalgalar gece gündüz demeden her an üzerimize çullanabilir. Gözünüzü dört açın, anlaşıldı mı?"
+    },
+    {
+      "id": "smalltalk_10808_1",
+      "desc": "Sohbet #1",
+      "dlg": "Denizin akıl almaz dehşetinden korkmayız biz! Dik durun! Onlara dişlerinizi gösterip gür bir kahkaha patlatın! Pequod mürettebatı olmak bunu gerektirir!"
+    },
+    {
+      "id": "smalltalk_10808_2",
+      "desc": "Sohbet #2",
+      "dlg": "Kaptan kamarasından içeri kimse girmeyecek! Paylaşacak bir şeyiniz varsa gidin rotacıyla paylaşın. Büyük Göl'ün Dalgaları karşısında sinip sızlanan ahmakları dinlemekten bıktım usandım."
+    },
+    {
+      "id": "smalltalk_10808_3",
+      "desc": "Sohbet #3",
+      "dlg": "Balinalar... muazzam ama bir o kadar da gizemli canavarlardır. Benim yanımda onları avlama iznine sahip olmayı büyük bir onur sayın...\\nHah, iddia ediyorum ki Balina Avcılığı'na olan tutkumun eşi benzeri yoktur!"
+    },
+    {
+      "id": "smalltalk_10808_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Zıpkıncılar! Zıpkınlarınızı sıkıca bağlayın! Dümenciler, dümeni alabanda sancağa kırın! KÜREKÇİLER!! Kendinize gelin ve ASILIN KÜREKLERE!!!"
+    },
+    {
+      "id": "smalltalk_10808_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Tüm tayfa, emrime kulak verin! ... En şanlı saatimiz geldi çattı! Bu gece Balina'yı avlıyoruz!\\nBu gece, Her Şeyi Solduran Kızıl Balina'yı avlıyoruz!"
+    },
+    {
+      "id": "gacksung_10808_1",
+      "desc": "Uptie Yapma",
+      "dlg": "Gök gürültüsü ve şimşekler... Evet, hayatımızın savaşı yakında başlayacak! Tüm kötülüklerin kaynağı olan Balina'yı avlayacağız! Hahahahahaha!"
+    },
+    {
+      "id": "neglect_10808_1",
+      "desc": "Boşta",
+      "dlg": "Haah... İyi rüzgâr bunlar. Fırtına öncesi bu sessizliğin tadını çıkarıyorum."
+    },
+    {
+      "id": "formation_10808_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Rotayı Balina'ya çevirin."
+    },
+    {
+      "id": "battleentry_10808_1",
+      "desc": "Aşama Girişi",
+      "dlg": "Gazları yakın ve motorları ateşleyin!"
+    },
+    {
+      "id": "battle_select_10808_1",
+      "desc": "Savaşta İncelenme",
+      "dlg": "Çene çalacak vaktiniz varsa Balina'ya odaklanın!"
+    },
+    {
+      "id": "battle_endcommand_10808_1",
+      "desc": "Saldırı Başlatma",
+      "dlg": "Tüm tayfa! HÜCUM!"
+    },
+    {
+      "id": "battle_enemy_break_10808_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Düşmanlarımız siniyor! İşte gidişatı tersine çevirme fırsatımız!"
+    },
+    {
+      "id": "battle_break_10808_1",
+      "desc": "Stagger Durumu",
+      "dlg": "Hngh...! Yerlerinizi koruyun! Düşmanın gözü benim üzerimde; bu fırsatı kullanıp onlara vurun!"
+    },
+    {
+      "id": "battle_kill_10808_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Güzel! Tek bir tanesi bile kalmayana dek hepsini biçmeden durmayın! İşimiz bitene kadar nefes almak yok!"
+    },
+    {
+      "id": "battle_dead_10808_1",
+      "desc": "Ölüm",
+      "dlg": "B-Ben Kaptan Ishmael'im! Burada... düşmeyeceğim...!"
+    },
+    {
+      "id": "choice_success_p_10808_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Elbette. Pusulam seni hiç yanlış yola sürükledi mi?"
+    },
+    {
+      "id": "choice_fail_n_10808_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Lanet olsun... Suç sende, Yönetici!"
+    },
+    {
+      "id": "battle_clear_10808_1",
+      "desc": "Zafer Narası",
+      "dlg": "Bu sıradan sonucu kutlamayın! Gözünüzü bu çocukça zaferin ötesine dikin; bizim Balina'mız bundan çok daha büyük, çok daha şer!"
+    },
+    {
+      "id": "battle_clear_ex_10808_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Fena değil, hiç fena değil... Ama hâlâ Balina'ya ulaşamadık! Gaz türbinlerini tekrar ateşleyin, tayfa! Ve—"
+    },
+    {
+      "id": "battle_defeat_10808_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Sizi işe yaramaz sefiller! Burada diz çökmeye nasıl cüret edersiniz? Hiçbirinize yenilmenizi emrettiğimi hatırlamıyorum!"
+    }
+  ]
+}

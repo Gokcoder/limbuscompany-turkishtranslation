@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10603_1",
+      "desc": "Identity Edinme",
+      "dlg": "Beni buraya getirmeyi kim seçti? Sonuçlarına katlanabileceğini mi sanıyorsun?"
+    },
+    {
+      "id": "lobby_morning_10603_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Şafak vakti bana göre değil. İnsanlar neden erken kalkıp enerjilerini boşa harcamaya karar verir ki, merak ediyorum doğrusu?"
+    },
+    {
+      "id": "lobby_noon_10603_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Vay~ Birilerini parçalamak için ne kadar da güzel bir gün~ Öyle değil mi, Dante? …Aha, şaka yapıyordum tabii ki."
+    },
+    {
+      "id": "lobby_night_10603_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Duyduğuma göre Rodya oldukça yetenekli bir kumarbazmış, doğru mu? Belki ondan bir iki el oynamayı rica ederim?"
+    },
+    {
+      "id": "smalltalk_10603_1",
+      "desc": "Sohbet #1",
+      "dlg": "Dante, o sıkıcı kıyafeti çıkarıp bir yöneticiye daha iyi yakışacak, daha özgün bir şeyler giymeye ne dersin? İstersen sana biraz kıyafet ödünç verebilirim."
+    },
+    {
+      "id": "smalltalk_10603_2",
+      "desc": "Sohbet #2",
+      "dlg": "Şimdi… Bana kızgın falan değilsin, değil mi Dante? Yüz ifadelerini göremiyorum da, bu yüzden biraz içimi kemirip duruyordu~"
+    },
+    {
+      "id": "smalltalk_10603_3",
+      "desc": "Sohbet #3",
+      "dlg": "Bıçak nasıl mı tutulur? Çok basit. Canın nasıl istiyorsa öyle kavra ve keyfine göre yukarı, aşağı, sağa sola savur."
+    },
+    {
+      "id": "smalltalk_10603_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Bak, şans dediğin… kazanılan bir şeydir. Öylece oturup beklersen hayat sana büyük ikramiyeyi sunmaz~"
+    },
+    {
+      "id": "smalltalk_10603_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Seni daha sonra arkadaşlarımla tanıştırırım~ Biraz kaba konuşabilirler ama tanıdıkça hepsi çok iyidir~"
+    },
+    {
+      "id": "neglect_10603_1",
+      "desc": "Boşta",
+      "dlg": "Hay Allah, görünüşe göre birileri kendi canına pek kıymet vermiyor, ha?"
+    },
+    {
+      "id": "gacksung_10603_1",
+      "desc": "Uptie Yapma",
+      "dlg": "Ah, beni şımartıyorsun~ Gerçi buna hayır demem~"
+    },
+    {
+      "id": "formation_10603_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Sıra bende mi?"
+    },
+    {
+      "id": "battleentry_10603_1",
+      "desc": "Aşama Girişi",
+      "dlg": "Hadi biraz ısınalım~"
+    },
+    {
+      "id": "battle_select_10603_1",
+      "desc": "Savaşta Seçilme",
+      "dlg": "Yardımıma mı ihtiyacın var, Dante?"
+    },
+    {
+      "id": "battle_endcommand_10603_1",
+      "desc": "Saldırı Başlatma",
+      "dlg": "Umarım şans benden yana olur~"
+    },
+    {
+      "id": "battle_enemy_break_10603_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Nasıl, Dante? Gördün mü?"
+    },
+    {
+      "id": "battle_break_10603_1",
+      "desc": "Stagger Olma",
+      "dlg": "Ahk!"
+    },
+    {
+      "id": "battle_kill_10603_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Çok kolaydı~"
+    },
+    {
+      "id": "battle_allydead_10603_1",
+      "desc": "Müttefik Ölümü",
+      "dlg": "Belki de şansımdan biraz ödünç vermeliydim?"
+    },
+    {
+      "id": "choice_success_p_10603_1",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Şans, beceriyle el ele gider."
+    },
+    {
+      "id": "choice_fail_n_10603_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Hmm… Talih benden yana değil."
+    },
+    {
+      "id": "battle_clear_10603_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Eh, bu resmen çocuk oyuncağıydı~"
+    },
+    {
+      "id": "battle_clear_ex_10603_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Amanım, işimiz şimdiden bitti bile~ Artık gidebilirim, değil mi?"
+    },
+    {
+      "id": "battle_defeat_10603_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Bu… olamaz~?"
+    }
+  ]
+}

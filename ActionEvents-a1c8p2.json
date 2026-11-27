@@ -1,0 +1,496 @@
+{
+  "dataList": [
+    {
+      "id": 10801,
+      "name": "막힌길_뚫기",
+      "subDesc": "",
+      "desc": "Yıkık dökük bir duvar yolumuzu kapatıyor.\nÜzerinde \"Giriş kartlarınızı buradan alın\" yazan bir etiket bulunan bir cihaz var. Yanında ise bir tür kadran duruyor.\n\n'Görünüşe göre bizi öyle kolayca geçirmeyecekler.'\n'Bu cihazlardan özellikle anlayan biri var mı? Ben pek çözemedim...'",
+      "options": [
+        {
+          "message": "Cihazla etkileşime geç.",
+          "messageDesc": "",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10802,
+      "name": "부적_떼기",
+      "subDesc": "",
+      "desc": "Duvara yapıştırılmış birkaç tılsım var.\n\nDuvardaki zar zor seçilen çatlaklardan esen rüzgarı hissedebiliyorum.\n\n'Görünüşe göre diğer tarafta bir şey var.'\n\nBelki burada gizli bir geçit vardır?\n\nSinner'lar odayı incelemek için biraz duraksıyor ve üzerinde farklı renklerdeki tılsımların göze çarpacak şekilde dizildiği bir duvar buluyorlar.\n\n'Ohh~ Bunlar ana yönlerin her birine karşılık gelen renkler olmalı~'\n'Anlaşılan bu tılsımları doğru sırayla sökmemiz gerekecek.'\n\nTılsımları sökmeyi deneyelim mi?",
+      "options": [
+        {
+          "message": "Bir tılsım sökmeyi deneyelim.",
+          "messageDesc": "",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1080201,
+      "name": "부적_떼기_북",
+      "subDesc": "",
+      "desc": "Batıdaki mavi tılsımın üzerinde bir şeyler yazıyor.\n\nGörünüşe göre bunun sökülecek ilk tılsım olduğunu belirtiyorlar.\n\nTılsımı söktüğümde duvarlar titremeye başlıyor.\n\nSırada hangisini sökmeliyim?",
+      "options": [
+        {
+          "message": "Merkez",
+          "messageDesc": "",
+          "result": [
+            "Duvarların titremesi duruyor ama bir terslik var gibi.\n\nVe tam o anda, sunucunun neşeli sesi hoparlörlerden gümbürdemeye başlıyor.\n\n'Bulmacayı çözemeyen yarışmacılar cezalandırılmalı, sizce de öyle değil mi?'\n\nTahta bir şeylerin takırdama sesi duyuluyor...\nVe birkaç kapı hızla açılırken tahta kuklalar dışarı fırlıyor."
+          ]
+        },
+        {
+          "message": "Doğu",
+          "messageDesc": "",
+          "result": [
+            "Duvarların titremesi duruyor ama bir terslik var gibi.\n\nVe tam o anda, sunucunun neşeli sesi hoparlörlerden gümbürdemeye başlıyor.\n\n'Bulmacayı çözemeyen yarışmacılar cezalandırılmalı, sizce de öyle değil mi?'\n\nTahta bir şeylerin takırdama sesi duyuluyor...\nVe birkaç kapı hızla açılırken tahta kuklalar dışarı fırlıyor."
+          ]
+        },
+        {
+          "message": "Güney",
+          "messageDesc": "",
+          "result": [
+            "Duvarların titremesi duruyor ama bir terslik var gibi.\n\nVe tam o anda, sunucunun neşeli sesi hoparlörlerden gümbürdemeye başlıyor.\n\n'Bulmacayı çözemeyen yarışmacılar cezalandırılmalı, sizce de öyle değil mi?'\n\nTahta bir şeylerin takırdama sesi duyuluyor...\nVe birkaç kapı hızla açılırken tahta kuklalar dışarı fırlıyor."
+          ]
+        },
+        {
+          "message": "Kuzey",
+          "messageDesc": "",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1080202,
+      "name": "부적_떼기_중앙",
+      "subDesc": "",
+      "desc": "Kuzeydeki kırmızı tılsımı söküyorum.\n\nDuvarlar artık çok daha şiddetli titriyor.\n\nSırada hangisini sökelim?",
+      "options": [
+        {
+          "message": "Merkez",
+          "messageDesc": "",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Doğu",
+          "messageDesc": "",
+          "result": [
+            "Duvarların titremesi duruyor ama bir terslik var gibi.\n\nVe tam o anda, sunucunun neşeli sesi hoparlörlerden gümbürdemeye başlıyor.\n\n'Bulmacayı çözemeyen yarışmacılar cezalandırılmalı, sizce de öyle değil mi?'\n\nTahta bir şeylerin takırdama sesi duyuluyor...\nVe birkaç kapı hızla açılırken tahta kuklalar dışarı fırlıyor."
+          ]
+        },
+        {
+          "message": "Güney",
+          "messageDesc": "",
+          "result": [
+            "Duvarların titremesi duruyor ama bir terslik var gibi.\n\nVe tam o anda, sunucunun neşeli sesi hoparlörlerden gümbürdemeye başlıyor.\n\n'Bulmacayı çözemeyen yarışmacılar cezalandırılmalı, sizce de öyle değil mi?'\n\nTahta bir şeylerin takırdama sesi duyuluyor...\nVe birkaç kapı hızla açılırken tahta kuklalar dışarı fırlıyor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1080203,
+      "name": "부적_떼기_서",
+      "subDesc": "",
+      "desc": "Merkezdeki sarı tılsımı söküyorum.\n\nDuvarlar artık çok daha şiddetli titriyor.\n\nSırada hangisini sökelim?",
+      "options": [
+        {
+          "message": "Doğu",
+          "messageDesc": "",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Güney",
+          "messageDesc": "",
+          "result": [
+            "Duvarların titremesi duruyor ama bir terslik var gibi.\n\nVe tam o anda, sunucunun neşeli sesi hoparlörlerden gümbürdemeye başlıyor.\n\n'Bulmacayı çözemeyen yarışmacılar cezalandırılmalı, sizce de öyle değil mi?'\n\nTahta bir şeylerin takırdama sesi duyuluyor...\nVe birkaç kapı hızla açılırken tahta kuklalar dışarı fırlıyor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1080204,
+      "name": "부적_떼기_끝",
+      "subDesc": "",
+      "desc": "Doğudaki beyaz tılsımı söküyorum.\n\nDuvarlar her an yıkılacakmış gibi titriyor.\n\nSökecek sadece bir tılsım kaldı.",
+      "options": [
+        {
+          "message": "Güney",
+          "messageDesc": "",
+          "result": [
+            "Duvar yıkılıyor ve ileriye doğru yeni bir yol açılıyor.\n\nEnkazın arasına saçılmış parıldayan birkaç sikke buluyorum."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10803,
+      "name": "붉은_출입증_획득_전투",
+      "subDesc": "",
+      "desc": "Öhöm. Sen Jia Baoyu... ve klanı olmalısın, değil mi?'\n\n'Ben, şey... duvarlar aniden yerden fırlayınca grubumdan ayrı düştüm.'\n\n'Bazıları hala benimle ama bu halde pek uzağa gidebileceğimi sanmıyorum...'\n\n'Grubumun geri kalanının nerede olduğunu bulmama yardım edebilir misin?'\n\n'Hey, bugün bana yardım edersen, Aile Reisi olduğumda ben de seni kollarım.'\n\n'Hadi ama dostum. Yardım et şuna!'",
+      "options": [
+        {
+          "message": "Giriş Kartını ver.\n<size=75%><color=#a16a3b>'Yıpranmış Giriş Kartı' ile açılan seçenek</color></size>",
+          "messageDesc": "Bir Eser kazan",
+          "result": [
+            "Bu herif epey sinir bozucu...\n\nAma önümüzde daha kaç dövüş olduğunu bilmiyorken onunla kavga çıkarmamız için hiçbir sebep yok. Zaten saldırgan da davranmıyor.\n\nKavga başlatmak yerine ona kullanılmış giriş kartını uzatıyorum.\n\n'Biz de buna benzer bir şey bulmuştuk ama... pek işe yaramaz çıktı.'\n\n'Umarım bu daha iyidir. Neyse... sanırım senin kartınla benimkini değiş tokuş edeceğim. İster at ister sakla, sana kalmış.'\n\n'Ha, bir de... başka bir adaydan şu tuhaf Bolus'u almıştım. Bana biraz şüpheli göründü, o yüzden... icabına bakmayı sana bırakıyorum.'\n\n'Şimdilik bu kadar. Hey, bir dahaki karşılaşmamızda bu kadar yumuşak davranmayacağım, o yüzden ayağını denk al.'"
+          ]
+        },
+        {
+          "message": "Onu ortadan kaldır ve sikkelerini al.",
+          "messageDesc": "Bir çatışma başlat. Sikke kazanmak için galip gel.",
+          "result": [
+            "Tam Sinner'lara illa dövüşmemiz gerekmediğini açıklayacaktım ki...\n\n... yani, ona illa yardım etmemiz mi gerekiyor?\n\nBunun yerine Sinner'lara onu pataklayıp sikkelerini almamızın daha iyi olacağını öneriyorum. Sinner'ların çoğu onaylayarak başını sallıyor.\n\n'N-ne oluyor lan? Cidden mi? Benimle mi dövüşeceksiniz? Benim kim olduğumdan haberiniz var mı sizin? Ben seçkin Shi ailesinin—'\n\nSinner'lar, konuşma gereğinden fazla uzamadan onu pataklamaya başlıyor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10804,
+      "name": "죄수_꽃뜯기",
+      "subDesc": "",
+      "desc": "<i>Biri boş bir ağıt yakar,\nDiğeri beyhude bir arzuyla yanıp tutuşur.\nBiri suyun yüzündeki aydır, bir yansıma,\nDiğeri ise aynadaki bir çiçeğin suretidir.</i>\n\nMahkumların bedenlerinin üzerinde çiçekler açmış.\nHiçbir hareket göremiyorum... görünüşe göre hepsi ölmüş.\n\n'Bu çiçekler... H Corp.'un güçlendirici özelliklerini taşıyor.'\n'Önümüzdeki savaşlarda muhtemelen bir avantaj sağlayacaklardır.'\n\nHangi çiçeği koparalım?",
+      "options": [
+        {
+          "message": "Nilüfer",
+          "messageDesc": "Bir Eser kazanmak için seç",
+          "result": [
+            "Nilüfer çiçeğini koparıyoruz.\nÇiçek küçük bir Bolus'a dönüşüyor,\ndiğer çiçekler ise aynada açıyor.\n\nMahkumlar huzur içinde yatsın...\nÖlülere saygımızı sunduktan sonra yolumuza devam ediyoruz."
+          ]
+        },
+        {
+          "message": "Kızıl Örümcek Zambağı",
+          "messageDesc": "Bir Eser kazanmak için seç",
+          "result": [
+            "Kızıl örümcek zambağını koparıyoruz.\nÇiçek küçük bir Bolus'a dönüşüyor,\ndiğer çiçekler ise aynada açıyor.\n\nMahkumlar huzur içinde yatsın...\nÖlülere saygımızı sunduktan sonra yolumuza devam ediyoruz."
+          ]
+        },
+        {
+          "message": "İsimsiz Ot",
+          "messageDesc": "Bir Eser kazanmak için seç",
+          "result": [
+            "İsimsiz otu koparıyoruz.\nOt küçük bir Bolus'a dönüşüyor,\ndiğer çiçekler ise aynada açıyor.\n\nMahkumlar huzur içinde yatsın...\nÖlülere saygımızı sunduktan sonra yolumuza devam ediyoruz."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10805,
+      "name": "환_도박",
+      "subDesc": "",
+      "desc": "Yeni bir odaya giriyoruz ve masanın üzerindeki bir Bolus'un yanında bağlı bir mahkum görüyoruz.\nOrada, sanki birinin gelmesini bekliyormuş gibi dikilen bir aday var.\n\n'Ah, artık bu özel oyunun başlaması için yeterli kişiye ulaştık!'\n\n'Lütfen dikkatinizi masadaki Bolus'a verin! Onu iyice inceleyin!'\n\n'Bu, şu anda burada, H Corp'ta geliştirilmekte olan bir Bolus; henüz seri üretimle piyasaya sürülmedi.'\n\n'Görünüşe göre alındığında yaşam gücünüzü yenilemeye yardımcı olabiliyormuş ama... bakalım bu ne kadar doğru, görelim değil mi?'\n\n'Sizce bu gerçekten başarılı bir yeni ürün mü, yoksa... bir fiyasko mu?'\n\n'Şimdi sikkelerinizle bahis oynama zamanı! Tahmin edin—başarılı mı, yoksa fiyasko mu?'\n\n'Bu soruyu doğru bilen aday havuzdaki tüm sikkeleri kazanır!'",
+      "options": [
+        {
+          "message": "Başarılı.",
+          "messageDesc": "",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Fiyasko.",
+          "messageDesc": "",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1080501,
+      "name": "환_도박_코인_성공",
+      "subDesc": "",
+      "desc": "Diğer aday 'fiyasko' üzerine bahis oynuyor.\n\nKaç sikke ortaya koyalım?",
+      "options": [
+        {
+          "message": "1 sikke.\n<size=75%><color=#a16a3b>1 veya daha fazla sikke taşırken açılan seçenek</color></size>",
+          "messageDesc": "Bahsi kazanarak birkaç sikke elde et\nBahsi kaybedersen ortaya koyduğun sikkeleri teslim et",
+          "result": [
+            "Bir sikke bahis oynuyoruz, diğer aday da bir sikke koyuyor.\n\n'Pekala, bakalım neler olacak o zaman!'\n\nMahkum Bolus'u yutuyor ama huzurlu görünüyor.\nBiraz daha bekliyoruz ve mahkumun üzerinden büyüyen çiçek daha da canlanıyor.\n\n'Ne harika! Görünüşe göre Bolus başarılı oldu!'\n'Başarılı olacağına bahis oynayan aday sikkeleri kazanır...'\n'...fiyasko olacağına bahis oynayan aday ise sikkelerini teslim etmek zorundadır!'",
+            "Bir sikke bahis oynuyoruz, diğer aday da bir sikke koyuyor.\n\n'Pekala, bakalım neler olacak o zaman!'\n\nMahkum Bolus'u yutuyor ve hemen acı içinde çığlık atmaya başlıyor.\nBir dakika boyunca çılgınca kıvranıp çırpındıktan sonra bilincini yitirerek yere yığılıyor.\n\n'Ah, ne yazık. Bir fiyaskoymuş.'\n'Fiyasko olacağına bahis oynayan aday sikkeleri kazanır...'\n'...başarılı olacağına bahis oynayan aday ise sikkelerini teslim etmek zorundadır!'"
+          ]
+        },
+        {
+          "message": "2 sikke.\n<size=75%><color=#a16a3b>2 veya daha fazla sikke taşırken açılan seçenek</color></size>",
+          "messageDesc": "Bahsi kazanarak makul miktarda sikke elde et\nBahsi kaybedersen ortaya koyduğun sikkeleri teslim et",
+          "result": [
+            "İki sikke bahis oynuyoruz, diğer aday da iki sikke koyuyor.\n\n'Pekala, bakalım neler olacak o zaman!'\n\nMahkum Bolus'u yutuyor ama huzurlu görünüyor.\nBiraz daha bekliyoruz ve mahkumun üzerinden büyüyen çiçek daha da canlanıyor.\n\n'Ne harika! Görünüşe göre Bolus başarılı oldu!'\n'Başarılı olacağına bahis oynayan aday sikkeleri kazanır...'\n'...fiyasko olacağına bahis oynayan aday ise sikkelerini teslim etmek zorundadır!'",
+            "İki sikke bahis oynuyoruz, diğer aday da iki sikke koyuyor.\n\n'Pekala, bakalım neler olacak o zaman!'\n\nMahkum Bolus'u yutuyor ve hemen acı içinde çığlık atmaya başlıyor.\nBir dakika boyunca çılgınca kıvranıp çırpındıktan sonra bilincini yitirerek yere yığılıyor.\n\n'Ah, ne yazık. Bir fiyaskoymuş.'\n'Fiyasko olacağına bahis oynayan aday sikkeleri kazanır...'\n'...başarılı olacağına bahis oynayan aday ise sikkelerini teslim etmek zorundadır!'"
+          ]
+        },
+        {
+          "message": "3 sikke.\n<size=75%><color=#a16a3b>3 veya daha fazla sikke taşırken açılan seçenek</color></size>",
+          "messageDesc": "Bahsi kazanarak büyük bir deste sikke elde et\nBahsi kaybedersen ortaya koyduğun sikkeleri teslim et",
+          "result": [
+            "Üç sikke bahis oynuyoruz, diğer aday da üç sikke koyuyor.\n\n'Pekala, bakalım neler olacak o zaman!'\n\nMahkum Bolus'u yutuyor ama huzurlu görünüyor.\nBiraz daha bekliyoruz ve mahkumun üzerinden büyüyen çiçek daha da canlanıyor.\n\n'Ne harika! Görünüşe göre Bolus başarılı oldu!'\n'Başarılı olacağına bahis oynayan aday sikkeleri kazanacak!'\n'Ayrıca, cesaretiniz için işte bir bonus sikke!'\n'Fiyasko olacağına bahis oynayan aday, lütfen sikkelerinizi teslim edin!'",
+            "Üç sikke bahis oynuyoruz, diğer aday da üç sikke koyuyor.\n\n'Pekala, bakalım neler olacak o zaman!'\n\nMahkum Bolus'u yutuyor ve hemen acı içinde çığlık atmaya başlıyor.\nBir dakika boyunca çılgınca kıvranıp çırpındıktan sonra bilincini yitirerek yere yığılıyor.\n\n'Ah, ne yazık. Bir fiyaskoymuş.'\n'Fiyasko olacağına bahis oynayan aday sikkeleri kazanacak!'\n'Ayrıca, cesaretiniz için işte bir bonus sikke!'\n'Başarılı olacağına bahis oynayan aday, lütfen sikkelerinizi teslim edin!'"
+          ]
+        },
+        {
+          "message": "Kumar bu riske değmez. Geri çekilelim.",
+          "messageDesc": "",
+          "result": [
+            "'Ah, olamaz... Bu küçük kumar sizi fazla mı korkuttu?'\n\n'Böyle korkak bir yürekle ileride bu oyunda yolunuzu bulmanız biraz zor olabilir!'\n\nKumar her zaman risk taşır.\nMahkumu ve diğer adayı geride bırakarak odadan ayrılıyoruz."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1080502,
+      "name": "환_도박_코인_실패",
+      "subDesc": "",
+      "desc": "Diğer aday 'başarı' üzerine bahse giriyor.\\n\\nKaç Coin ortaya koymalıyız?",
+      "options": [
+        {
+          "message": "1 Coin.\\n<size=75%><color=#a16a3b>1 veya daha fazla Coin taşırken seçim açılır</color></size>",
+          "messageDesc": "Bahsi kazanırsan birkaç Coin elde edersin\\nBahsi kaybedersen ortaya koyduğun Coin'leri teslim edersin",
+          "result": [
+            "Bir Coin ortaya koyuyoruz, diğer aday da bir Coin koyuyor.\\n\\n'Pekâlâ, bakalım neler olacak o zaman!'\\n\\nMahkûm Bolus'u yutuyor ve hemen acı içinde çığlık atmaya başlıyor.\\nBir dakika boyunca vahşice kıvranıp çırpındıktan sonra bilincini yitirip yere yığılıyor.\\n\\n'Ah, ne yazık. Başarısız oldu.'\\n'Başarısız olacağına bahse giren aday Coin'leri kazanır...'\\n'... başarılı olacağına bahse giren aday ise Coin'lerini teslim etmelidir!'",
+            "Bir Coin ortaya koyuyoruz, diğer aday da bir Coin koyuyor.\\n\\n'Pekâlâ, bakalım neler olacak o zaman!'\\n\\nMahkûm Bolus'u yutuyor ama huzurlu görünüyor.\\nBiraz daha bekliyoruz ve hükümlüden filizlenen çiçek daha da canlanıyor.\\n\\n'Ne harika! Görünüşe göre Bolus başarılı oldu!'\\n'Başarılı olacağına bahse giren aday Coin'leri kazanır...'\\n'... başarısız olacağına bahse giren aday ise Coin'lerini teslim etmelidir!'"
+          ]
+        },
+        {
+          "message": "2 Coin.\\n<size=75%><color=#a16a3b>2 veya daha fazla Coin taşırken seçim açılır</color></size>",
+          "messageDesc": "Bahsi kazanırsan makul miktarda Coin elde edersin\\nBahsi kaybedersen ortaya koyduğun Coin'leri teslim edersin",
+          "result": [
+            "İki Coin ortaya koyuyoruz, diğer aday da iki Coin koyuyor.\\n\\n'Pekâlâ, bakalım neler olacak o zaman!'\\n\\nMahkûm Bolus'u yutuyor ve hemen acı içinde çığlık atmaya başlıyor.\\nBir dakika boyunca vahşice kıvranıp çırpındıktan sonra bilincini yitirip yere yığılıyor.\\n\\n'Ah, ne yazık. Başarısız oldu.'\\n'Başarısız olacağına bahse giren aday Coin'leri kazanır...'\\n'... başarılı olacağına bahse giren aday ise Coin'lerini teslim etmelidir!'",
+            "İki Coin ortaya koyuyoruz, diğer aday da iki Coin koyuyor.\\n\\n'Pekâlâ, bakalım neler olacak o zaman!'\\n\\nMahkûm Bolus'u yutuyor ama huzurlu görünüyor.\\nBiraz daha bekliyoruz ve hükümlüden filizlenen çiçek daha da canlanıyor.\\n\\n'Ne harika! Görünüşe göre Bolus başarılı oldu!'\\n'Başarılı olacağına bahse giren aday Coin'leri kazanır...'\\n'... başarısız olacağına bahse giren aday ise Coin'lerini teslim etmelidir!'"
+          ]
+        },
+        {
+          "message": "3 Coin.\\n<size=75%><color=#a16a3b>3 veya daha fazla Coin taşırken seçim açılır</color></size>",
+          "messageDesc": "Bahsi kazanırsan yüklü miktarda Coin elde edersin\\nBahsi kaybedersen ortaya koyduğun Coin'leri teslim edersin",
+          "result": [
+            "Üç Coin ortaya koyuyoruz, diğer aday da üç Coin koyuyor.\\n\\n'Pekâlâ, bakalım neler olacak o zaman!'\\n\\nMahkûm Bolus'u yutuyor ve hemen acı içinde çığlık atmaya başlıyor.\\nBir dakika boyunca vahşice kıvranıp çırpındıktan sonra bilincini yitirip yere yığılıyor.\\n\\n'Ah, ne yazık. Başarısız oldu.'\\n'Başarısız olacağına bahse giren aday Coin'leri kazanacak!'\\n'Ayrıca, cesaretin için işte sana fazladan bir bonus Coin!'\\n'Başarılı olacağına bahse giren aday, lütfen Coin'lerini teslim et!'",
+            "Üç Coin ortaya koyuyoruz, diğer aday da üç Coin koyuyor.\\n\\n'Pekâlâ, bakalım neler olacak o zaman!'\\n\\nMahkûm Bolus'u yutuyor ama huzurlu görünüyor.\\nBiraz daha bekliyoruz ve hükümlüden filizlenen çiçek daha da canlanıyor.\\n\\n'Ne harika! Görünüşe göre Bolus başarılı oldu!'\\n'Başarılı olacağına bahse giren aday Coin'leri kazanacak!'\\n'Ayrıca, cesaretin için işte sana fazladan bir bonus Coin!'\\n'Başarısız olacağına bahse giren aday, lütfen Coin'lerini teslim et!'"
+          ]
+        },
+        {
+          "message": "Kumar bu riske değmez. Geri çekilelim.",
+          "messageDesc": "",
+          "result": [
+            "'Ah, olamaz... Bu küçük kumar senin için fazla mı korkutucuydu?'\\n\\n'Böyle korkak bir yürekle ileride bu oyunda yolunu bulmak biraz zor olabilir!'\\n\\nKumar her zaman risk taşır.\\nMahkûmu ve diğer adayı geride bırakıp odadan ayrılıyoruz."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10806,
+      "name": "낭떠러지_도전",
+      "subDesc": "",
+      "desc": "<i>Ne bilgelik ne de erdem değiştirebilir geçmişi ve geleceği,\\nve insan bağları ile kader yabancılara çevirir komşuları.</i>\\n\\n'Hoş geldiniz, adaylar! Bodrum katına kadar gelebildiğiniz için tebrikler!'\\n\\n'Hepinizin o çok istediği Coin'leri toplamak için burada çok daha fazla fırsat olduğunu biliyor muydunuz?'\\n\\n'Hatta o kadar çok fırsat var ki... tam ayaklarınızın altında, şu çukurun içinde bir tane var!'\\n\\n'Coin'leri kapmak için bu karanlık inişi göze almaya kim cesaret edecek?!'\\n\\nÇukur, bina yıkıntılarının zifiri karanlığına açılıyor. Bunun muhtemelen epey tehlikeli bir yolculuk olacağını anlamak için aşağı inmemize gerek yok.\\n\\nCoin'lere gerçekten ihtiyacımız var ama... bu göze alınamayacak kadar büyük bir risk olabilir. Ya yaralanırsak, ya da daha kötüsü, ölürsek?\\n\\nNe yapmalıyız?",
+      "options": [
+        {
+          "message": "İçeri atla.",
+          "messageDesc": "Lust, Gluttony ve Envy Avantaj kontrolü yap. Geçersen Coin kazanırsın.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Atlama.",
+          "messageDesc": "",
+          "result": [
+            "Coin toplamak önemli ama oyunun bu kadar erken bir aşamasında Sinner'ların hayatını hiç uğruna tehlikeye atmak istemiyorum. Çok fazla belirsizlik var.\\nÇukura inmeden yolumuza devam etmeye karar veriyoruz."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10807,
+      "name": "죄인_고문",
+      "subDesc": "",
+      "desc": "Odaya girdiğimizde Hongyuan'lı bir hükümlüyü duvara bağlı halde buluyoruz.\\nÖnünde kırbaçlar ve coplar gibi çeşitli cezalandırma araçları duruyor.\\n\\n'Karşınızda oturan bu adam H Corp.'un bir mahkûmudur. Ağır bir suç işlemiş bir hükümlüdür.'\\n'Hükümlüyü cezalandırın adaylar, karşılığında Coin ile ödüllendirileceksiniz!'\\n\\nNe yapmalıyız?",
+      "options": [
+        {
+          "message": "Hükümlüyü cezalandır.",
+          "messageDesc": "Gluttony ve Pride Avantaj kontrolü yap. Geçersen Coin kazanırsın.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Onu cezalandırmayacağız. Kurallarına göre oynamayı reddet.",
+          "messageDesc": "Bir çatışma başlat. Kazanırsan Coin elde edersin.",
+          "result": [
+            "Mahkûm zaten bir deneyin yan etkisi yüzünden büyük bir acı çekiyor gibi görünüyor.\\nElbette, sözde bir hükümlü ama... onu cezalandırmak için ne bir sebebimiz ne de hakkımız olduğunu düşünüyorum...\\nSinner'larla kısa bir fikir alışverişinin ardından, bunun yerine acısına son vermeye karar veriyorum."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10808,
+      "name": "항아리_보기_뽀개기",
+      "subDesc": "",
+      "desc": "Ortasında bir sürü küpün bulunduğu yeni bir odaya giriyoruz.\\nAcaba bunlar Xue Pan'ın kullanmaya fırsat bulamadığı küpleri mi?\\n\\nKüplerden birinin çatlayıp aralandığını fark ediyorum.\\nİçinden bir ses geliyor...\\n\\nBelki birisi orada mahsur kalmıştır ama...\\n... bu şeylerle uğraşmak iyi bir fikir mi bilmiyorum.\\n\\nNe yapmalıyız?",
+      "options": [
+        {
+          "message": "Küpün içine göz at.",
+          "messageDesc": "Gloom Avantaj kontrolü yap. Geçersen bir Eser kazanırsın.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Küpü parçala.",
+          "messageDesc": "Bir çatışma başlat. Kazanırsan Coin elde edersin.",
+          "result": [
+            "Bu şüpheli küpleri açıp içlerine bakarak gereksiz bir risk almış oluruz.\\nOnları burada bırakmak sadece bizim için değil... onlarla temas eden herkes için de tehlike oluşturacaktır.\\n\\nBiraz düşündükten sonra bu odadaki tüm küpleri kırmaya karar veriyoruz."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10809,
+      "name": "타임어택_인형_전투",
+      "subDesc": "",
+      "desc": "<i>Kin, sonsuz ağırlıkta intikamcı bir döngüdür,\\nher karşılaşma ve kavuşma değişmez bir kaderdir;\\nbu yüzden geçmiş yaşamın karması ölçer, son uçuştan önceki dünyevi kalışı.</i>\\n\\n<i>Ömrün günbatımındaki zenginlik pek nadir bir talihtir;\\nbunu anlayanlar evlerini terk edip tapınaklara gider,\\nona kapılanlarsa boş havayla doldurur vakitlerini.</i>\\n\\n<i>Kuşlar, karınları yemle doyunca kanat çırpıp uçar ormana;\\nbembeyaz kar tarlası lekesiz kalır, tek bir ayak izi bile bozmaz saflığını.</i>\\n\\n'Az önce bir sürü Coin kaybetmiş bir aday görüyorum!'\\n'İzleyicilerden biri ona toparlanması için bir fırsat sunmak istiyor!'\\n'Eh, görünüşe göre... kaybettiğiniz Coin'leri telafi etmeniz için size birkaç tahta kukla göndermemiz gerekecek!'",
+      "options": [
+        {
+          "message": "Çatışmaya katıl.",
+          "messageDesc": "Bir çatışma başlat. Kazanırsan Coin elde edersin.",
+          "result": [
+            "Kaybettiğimiz Coin'leri telafi etmemiz gerekiyor. Tahta kuklalara meydan okuyalım.\\nSinner'lar ve ben bu konuda hemfikiriz."
+          ]
+        },
+        {
+          "message": "Çatışmaya katılma.",
+          "messageDesc": "",
+          "result": [
+            "Şu anda Coin'den çok dinlenmeye ihtiyacımız var."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10810,
+      "name": "공포_견디기_내기",
+      "subDesc": "",
+      "desc": "<i>Dereler dökülen taçyapraklarla kızıla döner,\\nve dile gelmez keder uçsuz bucaksız, sayısız bir kök ağına dönüşür;\\nbu yüzden dinmeyen kin, bahar melteminden başka kimseyi suçlamaz.</i>\\n\\nOdada, üzerlerinden gizemli iki cihazın sarktığı iki büyük küp var.\\nKüplere yaklaştığımız anda sunucunun sesi hoparlörlerden yankılanıyor.\\n\\n'Kendinize biraz Coin kazanmak için bir şans daha!'\\n'Şartlar basit: o küplerin içinde dayanabildiğiniz kadar uzun süre kalın.'\\n'Öyle kolay kolay sarsılmayacak bir hane üyesini içeri gönderin ve Coin'lerinizi kapın! Kolay, değil mi?'",
+      "options": [
+        {
+          "message": "Bir Sinner seç.",
+          "messageDesc": "",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10811,
+      "name": "붉은_출입증_사용",
+      "subDesc": "",
+      "desc": "<i>Bahar düşü rüzgârdaki bulutlar gibi dağılır,\\nve dökülen taçyapraklar akıntıda süzülüp gider;\\nbu yüzden her oğula ve kıza şu soruyu sorarız:\\nböyle boş bir ıstırabın peşinde neden dolanıp durursunuz?</i>\\n\\nBu odada başka bir aday daha var.\\nEşikten içeri adım attığımız anda arkamızdaki kapı kapanıyor ve sunucunun sesi hoparlörlerden bir kez daha yankılanıyor.\\n\\n'Rakip adayı alt edin ve <i>çok daha iyi</i> fırsatlar barındıran yeni bir yol bulma şansı kazanın!'\\n\\n'Ama... bu dövüşün fazla sıkıcı olmasını istemeyiz, değil mi? İşe biraz değişken katalım.'\\n\\nAğır bir gümleme sesiyle birlikte yerden şüpheli duman bulutları sızmaya başlıyor. Dumanı soluyan Sinner'lar şiddetle öksürmeye başlıyor.\\n... Bu hiç hayra alamet değil.",
+      "options": [
+        {
+          "message": "Çatışmaya katıl.",
+          "messageDesc": "Bir çatışma başlat. Kazanırsan Coin elde eder ve haritada yeni bir yol açarsın.",
+          "result": [
+            "Sinner'lar çok fazla hasar almadan düşmanları hızlıca alt edelim."
+          ]
+        },
+        {
+          "message": "Kapının kilidini açmak ve çıkmak için Giriş Kartını kullan.\\n<size=75%><color=#a16a3b>'Kırmızı Giriş Kartı' ile seçim açılır</color></size>",
+          "messageDesc": "Haritada yeni bir yol açılır",
+          "result": [
+            "Başka bir adayla dövüşmek için hiç uygun bir zaman değil.\\n\\nBuradan çıkmanın bir yolu olup olmadığını düşünürken, üzerinde kart okuyucu bulunan bir kilit mekanizması fark ediyoruz.\\nHey, belki de daha önce karşılaştığımız adayın bize verdiği giriş kartını kullanabiliriz.\\nBelki işe yarar diye kartı okuyucuya okutuyorum.\\n\\n<i>Giriş onaylandı.</i>\\n\\nKapı bir bip sesiyle açılıyor.\\nKapı açılır açılmaz odadan sıvışıyoruz...\\n... ve diğer aday fark etmeden oradan ayrılıyoruz."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10812,
+      "name": "가문_기물_획득",
+      "subDesc": "",
+      "desc": "'Pekâlâ, bu odaya hangi yöntemle gelmiş olursanız olun... tebrikleri hak ettiniz!'\\n'Bu gizli odayı bulmanızın ödülü olarak... işe yarar bir eser almaktan çekinmeyin! Ama sadece bir tane.'\\n'Ayrıca... bu eserlerden bazıları yeterince Coin'i olmayanlar için yasak olabilir!'\\n'Lütfen dikkatli seçin. Bunlar büyük hanelerin kıymetli eserleridir.'\\n\\nHangisini seçmeliyiz?",
+      "options": [
+        {
+          "message": "Shi Ailesi'nin Eseri",
+          "messageDesc": "",
+          "result": [
+            "En soldaki kutuyu açıyorum.\\nİçinde Shi ailesi üyelerinin kullandığının aynısı bir balta var.\\n\\nDoğru hatırlıyorsam, bu balta güç toplayarak kuvvetli dalgalanmalar yaratabiliyordu...\\nBu, Sinner'ların işine yarayacaktır.\\n\\nEseri alıp odadan ayrılıyoruz.",
+            "En soldaki kutuyu açıyorum.\\nİçinde Shi ailesi üyelerinin kullandığının aynısı bir balta var.\\n\\nDoğru hatırlıyorsam, bu balta güç toplayarak kuvvetli dalgalanmalar yaratabiliyordu...\\nBu, Sinner'ların işine yarayacaktır.\\n\\nEseri alıp odadan ayrılıyoruz."
+          ]
+        },
+        {
+          "message": "Wang Ailesi'nin Eseri\\n<size=75%><color=#a16a3b>10 veya daha fazla Coin taşırken seçim açılır</color></size>",
+          "messageDesc": "",
+          "result": [
+            "Soldan ikinci kutuyu açıyorum.\\nİçinde Wang ailesi üyelerinin kullandığının aynısı bir tılsım var.\\n\\nBu tılsımların her biri özel bir güce sahip gibi görünüyordu... epey işe yarayacaklardır.\\nBu, Sinner'ların işine yarayacaktır.\\n\\nEseri alıp odadan ayrılıyoruz.",
+            "Soldan ikinci kutuyu açıyorum.\\nİçinde Wang ailesi üyelerinin kullandığının aynısı bir tılsım var.\\n\\nBu tılsımların her biri özel bir güce sahip gibi görünüyordu... epey işe yarayacaklardır.\\nBu, Sinner'ların işine yarayacaktır.\\n\\nEseri alıp odadan ayrılıyoruz."
+          ]
+        },
+        {
+          "message": "Xue Ailesi'nin Eseri\\n<size=75%><color=#a16a3b>20 veya daha fazla Coin taşırken seçim açılır</color></size>",
+          "messageDesc": "",
+          "result": [
+            "Sağdan ikinci kutuyu açıyorum.\\nİçinde Xue ailesinin gezgin savaşçılarının kullandığının aynısı bir podao var.\\n\\nBu kılıç devasaydı ama... onu sanki tüy kadar hafifmiş gibi savuruyorlardı.\\nBu, Sinner'ların işine yarayacaktır.\\n\\nEseri alıp odadan ayrılıyoruz.",
+            "Sağdan ikinci kutuyu açıyorum.\\nİçinde Xue ailesinin gezgin savaşçılarının kullandığının aynısı bir podao var.\\n\\nBu kılıç devasaydı ama... onu sanki tüy kadar hafifmiş gibi savuruyorlardı.\\nBu, Sinner'ların işine yarayacaktır.\\n\\nEseri alıp odadan ayrılıyoruz."
+          ]
+        },
+        {
+          "message": "Jia Ailesi'nin Eseri\\n<size=75%><color=#a16a3b>25 veya daha fazla Coin taşırken seçim açılır</color></size>",
+          "messageDesc": "",
+          "result": [
+            "En sağdaki kutuyu açıyorum.\\nİçinde Jia ailesine ait, uğurlu bir renge sahip bir Bolus var.\\n\\nH Corp.'un Singularity'lerinden biri olduğu düşünüldüğünde etkileyici özelliklere sahip olmalı.\\nBu, Sinner'ların işine yarayacaktır.\\n\\nEseri alıp odadan ayrılıyoruz.",
+            "En sağdaki kutuyu açıyorum.\\nİçinde Jia ailesine ait, uğurlu bir renge sahip bir Bolus var.\\n\\nH Corp.'un Singularity'lerinden biri olduğu düşünüldüğünde etkileyici özelliklere sahip olmalı.\\nBu, Sinner'ların işine yarayacaktır.\\n\\nEseri alıp odadan ayrılıyoruz."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10813,
+      "name": "막바지_보너스",
+      "subDesc": "",
+      "desc": "<i>Mutluluk ve kahkaha birer yanılsamadan ibarettir.\\nKeder ve yas da birer yanılsamadan ibarettir.\\nAçgözlülük, hasret ve özlem ise yalnızca kişinin boşluğunun tezahürleridir.</i>\\n\\nDar bir koridorda başka bir adayın hanesiyle karşılaşıyoruz.\\n\\n'İsterseniz kozlarınızı paylaşabilirsiniz ama... adayların karşılıklı rızasıyla...'\\n'Sanırım bu savaşı daha ilginç bir oyuna dönüştürebiliriz.'\\n'Yine de karar ikinize kalmış!'",
+      "options": [
+        {
+          "message": "Onlarla savaş.",
+          "messageDesc": "Bir çatışma başlat. Kazanarak Coin elde et.",
+          "result": [
+            "Zaten büyük ihtimalle üstünlük bizdeyken kumar oynamaya gerek yok.\nHer zaman yaptığımız gibi onlarla savaşmaya karar veriyoruz."
+          ]
+        },
+        {
+          "message": "Bahse gir.\n<size=75%><color=#a16a3b>5 veya daha fazla Coin taşırken açılan seçenek</color></size>",
+          "messageDesc": "Lust ve Gluttony Avantaj kontrolü yap. Başarılı olursan Coin kazan, başarısız olursan Coin kaybet.",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1081302,
+      "name": "막바지_보너스_내기_패배",
+      "subDesc": "",
+      "desc": "Yani, Coin'lerimizi teslim etmek <i>zorunda</i> mıyız?\nNeden onları pataklayıp Coin'lerimizi geri almıyoruz ki?\nAslında... hey, onları pataklayıp <i>onların</i> Coin'lerini de almamızı engelleyen hiçbir şey yok!\n\nSoru şu... yapmalı mıyız?",
+      "options": [
+        {
+          "message": "Onlarla savaş.",
+          "messageDesc": "- Bir çatışma başlat. Kazanarak Coin elde et.",
+          "result": [
+            "'Bir başka gün, son derece keskin bir muhakeme örneği daha, Baş Yönetici!'\n'Hüü... Yönetici Hazretleri... neden böyle bir alçaklık edersin...?'\n\nSinner'lar, rakip adayın üzerine atılmadan önce kararım hakkında yorum yapıyor."
+          ]
+        },
+        {
+          "message": "Geri çekil.",
+          "messageDesc": "",
+          "result": [
+            "Oyunu bileklerinin hakkıyla kazandılar. Yenilgiyi olgunlukla kabullenip yolumuza devam edelim.\n\nİsteksiz de olsa Coin'leri bırakıp yolumuza devam ediyoruz."
+          ]
+        }
+      ]
+    }
+  ]
+}

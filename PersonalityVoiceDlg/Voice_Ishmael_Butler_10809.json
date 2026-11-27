@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10809_1",
+      "desc": "Identity Edinme",
+      "dlg": "Ah, şurada biraz toz kalmış. Unutma. Efendimizin solunum rahatsızlığı var, bu yüzden... Yok, ben kendim hallederim."
+    },
+    {
+      "id": "lobby_morning_10809_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Günaydın, Efendim. Umarım rahat bir uyku çekmişsinizdir. Unutmayın, kahvaltıdan sonra katılmanız gereken bir randevunuz var. Enerjinizi yüksek tutmak için her öğünü aksatmadan yediğinizden emin olun."
+    },
+    {
+      "id": "lobby_noon_10809_1",
+      "desc": "Öğleden Sonra Selamı",
+      "dlg": "Emirleriniz doğrultusunda, öğle yemeğine gelecek konukları beklerken ön kapıyı temizlemeye odaklandık.\\nAh, çakılların üzerindeki o kırmızı leke sadece dün geceki davetsiz misafirlerle ilgilenirken kalan iz— Hemen icabına bakarım."
+    },
+    {
+      "id": "lobby_night_10809_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Bu gece nöbet sırası bende. Ortaya çıkabilecek her türlü sorunun hızla ve sessizce halledileceğinden emin olabilirsiniz. Rahat bir gece geçirmeniz için elimden gelenin en iyisini yapacağım, Efendim."
+    },
+    {
+      "id": "smalltalk_10809_1",
+      "desc": "Sohbet #1",
+      "dlg": "Belki de içkiye... biraz daha az düşkün olabilirsiniz. Leydi Ryōshū bunu öğrenirse malikânedeki her bir içki şişesine el koyacaktır.\\nUyumakta güçlük çekiyorsanız mutfak ekibine doyurucu bir gece atıştırmalığı hazırlamaları için haber verebilirim."
+    },
+    {
+      "id": "smalltalk_10809_2",
+      "desc": "Sohbet #2",
+      "dlg": "Leydi Ryōshū son zamanlarda oldukça gergin... muhtemelen av çok yaklaştığı için. Bıçaklarımı ve çatallarımı o kadar çok parlattım ki neredeyse ayna gibi kullanabilirim."
+    },
+    {
+      "id": "smalltalk_10809_3",
+      "desc": "Sohbet #3",
+      "dlg": "Dışarısının oldukça soğuk olduğunu biliyorum ama rüzgâr bu kadar sert esmediğinde pencerelerinizi mutlaka açık tutun. Olabildiğince çok temiz havaya ihtiyacınız var, Efendim. Aksi takdirde sağlığınız asla düzelmez.\\n... Sizin için de uygunsa, kısa bir süreliğine kabul salonunda vakit geçirebilir misiniz? Siz yokken odayı ısıtacağım."
+    },
+    {
+      "id": "smalltalk_10809_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Başlarını çevirecek vakitleri bile olmayacak. Efendimizin topraklarına ayak basmaya cüret eden her davetsiz misafiri... güzel bir tabak lokmalık biftek gibi doğrayıp dilimleyeceğim."
+    },
+    {
+      "id": "smalltalk_10809_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Av için toplanıyoruz, demek... Elbette ben de katılacağım. Efendimizin güvenliği için, avın başarısı için...\\nUğultulu fırtınanın içinden geçerek görevimi sonuna kadar tamamlayacağım."
+    },
+    {
+      "id": "gacksung_10809_1",
+      "desc": "Uptie",
+      "dlg": "Hanenizin hizmetindeki bir Kâhyayım. En üst düzey yetkinlik dışında ne sunabilirim ki?\\nHastalığınızdan faydalanmaya çalışan her aptalı temizleyeceğim."
+    },
+    {
+      "id": "neglect_10809_1",
+      "desc": "Boşta",
+      "dlg": "... Efendim? Başka bir yerde durmayı düşünür müsünüz acaba? Siz ortada dururken odayı temizlemek... biraz zor oluyor. Şu tarafa lütfen..."
+    },
+    {
+      "id": "formation_10809_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Temizlik vakti."
+    },
+    {
+      "id": "battleentry_10809_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Kâhya boyutsal evrak çantası hazır."
+    },
+    {
+      "id": "battle_select_10809_1",
+      "desc": "Savaşta Seçildiğinde",
+      "dlg": "Evet? Yardımcı olabileceğim bir şey var mı?"
+    },
+    {
+      "id": "battle_endcommand_10809_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Tozlarını alacağım."
+    },
+    {
+      "id": "battle_enemy_break_10809_1",
+      "desc": "Düşman Stagger",
+      "dlg": "En eski, kabuk bağlamış kirler bile..."
+    },
+    {
+      "id": "battle_break_10809_1",
+      "desc": "Stagger Oldu",
+      "dlg": "Hah...!"
+    },
+    {
+      "id": "battle_kill_10809_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "... Sonunda tozu alınır."
+    },
+    {
+      "id": "battle_dead_10809_1",
+      "desc": "Ölüm",
+      "dlg": "Özür... dilerim... Efendim. Görevimde... başarısız oldum..."
+    },
+    {
+      "id": "choice_success_p_10809_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Elbette. Ben işinin ehli bir Kâhyayım."
+    },
+    {
+      "id": "choice_fail_n_10809_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "B-bu... özür dilerim."
+    },
+    {
+      "id": "battle_clear_10809_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Biraz gürültü çıkardık ama hepsini çöpe attık. Gerçi Leydi Ryōshū'nun bundan memnun kalıp kalmayacağından emin değilim."
+    },
+    {
+      "id": "battle_clear_ex_10809_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Geride tek bir toz zerresi bile bırakmadık. Eminim Efendimiz gece boyunca neler olduğunu fark etmeyecektir bile."
+    },
+    {
+      "id": "battle_defeat_10809_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Görünüşe göre Leydi Ryōshū'dan bir azar daha işiteceğim. Eh, elden ne gelir?"
+    }
+  ]
+}

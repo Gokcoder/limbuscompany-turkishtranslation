@@ -1,0 +1,151 @@
+{
+  "dataList": [
+    {
+      "id": 971068,
+      "name": "You kolu Heishou'sunu cezalandır.",
+      "desc": "\"Hey, tam zamanında geldiniz. Dinleyin, tavsiyenize ihtiyacım var.\"\n\nBirbirine öfkeyle bakan, böcek gibi gözleri kan çanağına dönmüş ve açıkça sinirli olan iki Heishou'nun bulunduğu bir odaya girdik.\n\nBana, Xichun'un hizmetindeki You kolundan bir Heishou'nun başka bir Heishou ile tartışmaya girdiğini anlattılar.\n\n\"... Olayın özeti bu. Neyse ki ikisi de benim kollarımdan. Aksi takdirde basit bir ceza yetmezdi.\"\n\nXichun'un da dediği gibi, kavgayı başlatan You kolu Heishou'sunu cezalandırmaya karar vermiş görünüyorlardı.\n\n\"Bu konuda ne yapmalıyım?\"",
+      "options": [
+        {
+          "message": "Heishou - You'nun pençesini—Xueyan Kılıcı'nı al.",
+          "messageDesc": "Wrath & Gluttony Avantaj kontrolü. Geçersen bir Burn E.G.O Gift'i kazanırsın.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Heishou'yu bir haftalık bağlı gözaltı cezasına çarptır.",
+          "messageDesc": "",
+          "result": [
+            "\"... Hm, evet. Ben de aynısını yapmayı düşünüyordum.\"\n\nXichun, Heishou'yu gözaltı cezasına çarptırdı.\n\n\"İradeniz emrimdir. Bir daha asla böyle bir olay yaşanmayacak, söz veriyorum.\n\nYou kolu Heishou'su kendi kollarını memnuniyetle bağladı.\n\n... Xichun bu çözümü pek tatmin edici bulmuşa benzemiyor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971069,
+      "name": "Şüpheli Kırmızı Kumaş",
+      "desc": "Okul sonrası bir öğleden sonra.\n\nXichun, Sinner'ları ofisine davet etti.\n\nSinner'lardan biri yerde duran kırmızı bir kumaş parçasını fark edip bunun ne olduğunu sorar—ancak Xichun yalnızca merakla başını yana eğer.\n\n\"O benim değil. Bu... tuhaf. Eski Jia Mu'nun tüm eşyalarını temizlediğimi sanıyordum...\"\n\nKırmızı kumaş, uğursuz ve kararmış kana benzeyen bir sıvıyla ıslanmıştı.",
+      "options": [
+        {
+          "message": "İhtiyacı yoksa onu yanımıza almayı teklif et.",
+          "messageDesc": "Pride & Gluttony Avantaj kontrolü. Geçersen bir Slash E.G.O Gift'i kazanırsın.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Ona buna ihtiyacımız olmadığını söyle.",
+          "messageDesc": "",
+          "result": [
+            "\"Anladım. O zaman bu şeyi buradan çıkaralım.\"\n\nVarlığından rahatsız olan Jia Xichun, kırmızı kumaşı alıp yakması için bir hizmetkar çağırır.\n\nHizmetkar, onun isteği üzerine tuhaf bir yüz ifadesi takınır... ama muhtemelen önemli bir şey değildir."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971070,
+      "name": "Jia Xichun İçin Ofis Saatleri",
+      "desc": "Aile Reisi olma hakkını kanıtlamak için elinden geleni yapan Jia Xichun için bir ders günü daha.\n\nDersten sonra...\n\n... Jia Xichun, bugünkü dersleri veren Sinner'ları ziyarete geldi.\n\n\"Millet, ofis saati mi? Bugünkü derste tam olarak anlayamadığım bazı şeyler vardı da...\"\n\nSinner'lar... ya da daha doğrusu öğretmenler, Jia Xichun'un sorularına kulak kesildi.",
+      "options": [
+        {
+          "message": "Zhi—Bilgelik (智) kavramını açıkla.",
+          "messageDesc": "Zhi (智) ile ilgili bir E.G.O Gift kazanmak için seç",
+          "result": [
+            "\"Yeniden Yapılanma Günleri'nde hareketli odaların işleyişindeki örüntüleri ve istisnaları anlamak için...\"\n\n\"Yalnızca görme duyuna güvenmek yerine kalbinin rehberliğini takip ederek...\"\n\n\"Ve işte tam da bu yüzden psikolojik şok, fiziksel acıdan çok daha üstün bir yöntemdir...\"\n\n\"Zhi\" konusunda uzmanlaşmış bazı Sinner'lar, onun sorularını yanıtlamak için öne çıkar.\n\nBirkaç söz alışverişinin ardından Xichun bize kendinden emin bir şekilde başını sallar.\n\n\"Teşekkürler. Anlamadığım başka bir şey olursa yine gelirim.\""
+          ]
+        },
+        {
+          "message": "Yong—Cesaret (勇) kavramını açıkla.",
+          "messageDesc": "Yong (勇) ile ilgili bir E.G.O Gift kazanmak için seç",
+          "result": [
+            "\"İlk adım derin bir nefes alıp etrafına bakmaktır. Çevrende mutlaka bir ipucu vardır ve iyi bir zar atışı—Ah, demek istediğim—\"\n\n\"Her şey özgüvende bitiyor, tamam mı? Eline berbat kartlar gelmiş olsa bile o parlak gülümsemeni koru...\"\n\n\"Doğru, evlat! Unutma, her şey o bakışta gizli...\"\n\n\"Yong\" konusunda uzmanlaşmış bazı Sinner'lar, onun sorularını yanıtlamak için öne çıktı.\n\nBirkaç söz alışverişinin ardından Xichun bize kendinden emin bir şekilde başını sallar.\n\n\"Teşekkürler. Anlamadığım başka bir şey olursa yine gelirim.\""
+          ]
+        },
+        {
+          "message": "Ren—İnsanlık (仁) kavramını açıkla.",
+          "messageDesc": "Ren (仁) ile ilgili bir E.G.O Gift kazanmak için seç",
+          "result": [
+            "\"Aynadaki solak benlik, el sıkışmanı kabul etmeyi bilmeyen bir solak benliktir...\"\n\n\"Saygıdeğer Fixer Yue Fei konusundan bahsedecek olursam, hakikaten yoldaşlarıyla son derece sadık bir bağa sahip olduğu söylenebilir...\"\n\n\"Yani Ç.A. için Ç.G.'den bakmalısın.\"\n\n\"... Yani çocukları anlamak için bir çocuğun gözünden bakmalısın, diyor.\"\n\n\"Ren\" konusunda uzmanlaşmış bazı Sinner'lar, onun sorularını yanıtlamak için öne çıktı.\n\nBirkaç söz alışverişinin ardından Xichun bize kendinden emin bir şekilde başını sallar.\n\n\"Teşekkürler. Anlamadığım başka bir şey olursa yine gelirim.\""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971071,
+      "name": "Jia Xichun İçin Ofis Saatleri",
+      "desc": "Aile Reisi olma hakkını kanıtlamak için elinden geleni yapan Jia Xichun için bir ders günü daha.\n\nDersten sonra...\n\n... Jia Xichun, bugünkü dersleri veren Sinner'ları ziyarete geldi.\n\n\"Millet, ofis saati mi? Bugünkü derste tam olarak anlayamadığım bazı şeyler vardı da...\"\n\nSinner'lar... ya da daha doğrusu öğretmenler, Jia Xichun'un sorularına kulak kesildi.",
+      "options": [
+        {
+          "message": "Zhi—Bilgelik (智) kavramını açıkla.",
+          "messageDesc": "Zhi (智) ile ilgili bir E.G.O Gift kazanmak için seç",
+          "result": [
+            "\"Yeniden Yapılanma Günleri'nde hareketli odaların işleyişindeki örüntüleri ve istisnaları anlamak için...\"\n\n\"Yalnızca görme duyuna güvenmek yerine kalbinin rehberliğini takip ederek...\"\n\n\"Ve işte tam da bu yüzden psikolojik şok, fiziksel acıdan çok daha üstün bir yöntemdir...\"\n\n\"Zhi\" konusunda uzmanlaşmış bazı Sinner'lar, onun sorularını yanıtlamak için öne çıkar.\n\nBirkaç söz alışverişinin ardından Xichun bize kendinden emin bir şekilde başını sallar.\n\n\"Teşekkürler. Anlamadığım başka bir şey olursa yine gelirim.\""
+          ]
+        },
+        {
+          "message": "Yong—Cesaret (勇) kavramını açıkla.",
+          "messageDesc": "Yong (勇) ile ilgili bir E.G.O Gift kazanmak için seç",
+          "result": [
+            "\"İlk adım derin bir nefes alıp etrafına bakmaktır. Çevrende mutlaka bir ipucu vardır ve iyi bir zar atışı—Ah, demek istediğim—\"\n\n\"Her şey özgüvende bitiyor, tamam mı? Eline berbat kartlar gelmiş olsa bile o parlak gülümsemeni koru...\"\n\n\"Doğru, evlat! Unutma, her şey o bakışta gizli...\"\n\n\"Yong\" konusunda uzmanlaşmış bazı Sinner'lar, onun sorularını yanıtlamak için öne çıktı.\n\nBirkaç söz alışverişinin ardından Xichun bize kendinden emin bir şekilde başını sallar.\n\n\"Teşekkürler. Anlamadığım başka bir şey olursa yine gelirim.\""
+          ]
+        },
+        {
+          "message": "Ren—İnsanlık (仁) kavramını açıkla.",
+          "messageDesc": "Ren (仁) ile ilgili bir E.G.O Gift kazanmak için seç",
+          "result": [
+            "\"Aynadaki solak benlik, el sıkışmanı kabul etmeyi bilmeyen bir solak benliktir...\"\n\n\"Saygıdeğer Fixer Yue Fei konusundan bahsedecek olursam, hakikaten yoldaşlarıyla son derece sadık bir bağa sahip olduğu söylenebilir...\"\n\n\"Yani Ç.A. için Ç.G.'den bakmalısın.\"\n\n\"... Yani çocukları anlamak için bir çocuğun gözünden bakmalısın, diyor.\"\n\n\"Ren\" konusunda uzmanlaşmış bazı Sinner'lar, onun sorularını yanıtlamak için öne çıktı.\n\nBirkaç söz alışverişinin ardından Xichun bize kendinden emin bir şekilde başını sallar.\n\n\"Teşekkürler. Anlamadığım başka bir şey olursa yine gelirim.\""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971072,
+      "name": "Jia Xichun İçin Ofis Saatleri",
+      "desc": "Aile Reisi olma hakkını kanıtlamak için elinden geleni yapan Jia Xichun için bir ders günü daha.\n\nDersten sonra...\n\n... Jia Xichun, bugünkü dersleri veren Sinner'ları ziyarete geldi.\n\n\"Millet, ofis saati mi? Bugünkü derste tam olarak anlayamadığım bazı şeyler vardı da...\"\n\nSinner'lar... ya da daha doğrusu öğretmenler, Jia Xichun'un sorularına kulak kesildi.",
+      "options": [
+        {
+          "message": "Zhi—Bilgelik (智) kavramını açıkla.",
+          "messageDesc": "Zhi (智) ile ilgili bir E.G.O Gift kazanmak için seç",
+          "result": [
+            "\"Yeniden Yapılanma Günleri'nde hareketli odaların işleyişindeki örüntüleri ve istisnaları anlamak için...\"\n\n\"Yalnızca görme duyuna güvenmek yerine kalbinin rehberliğini takip ederek...\"\n\n\"Ve işte tam da bu yüzden psikolojik şok, fiziksel acıdan çok daha üstün bir yöntemdir...\"\n\n\"Zhi\" konusunda uzmanlaşmış bazı Sinner'lar, onun sorularını yanıtlamak için öne çıkar.\n\nBirkaç söz alışverişinin ardından Xichun bize kendinden emin bir şekilde başını sallar.\n\n\"Teşekkürler. Anlamadığım başka bir şey olursa yine gelirim.\""
+          ]
+        },
+        {
+          "message": "Yong—Cesaret (勇) kavramını açıkla.",
+          "messageDesc": "Yong (勇) ile ilgili bir E.G.O Gift kazanmak için seç",
+          "result": [
+            "\"İlk adım derin bir nefes alıp etrafına bakmaktır. Çevrende mutlaka bir ipucu vardır ve iyi bir zar atışı—Ah, demek istediğim—\"\n\n\"Her şey özgüvende bitiyor, tamam mı? Eline berbat kartlar gelmiş olsa bile o parlak gülümsemeni koru...\"\n\n\"Doğru, evlat! Unutma, her şey o bakışta gizli...\"\n\n\"Yong\" konusunda uzmanlaşmış bazı Sinner'lar, onun sorularını yanıtlamak için öne çıktı.\n\nBirkaç söz alışverişinin ardından Xichun bize kendinden emin bir şekilde başını sallar.\n\n\"Teşekkürler. Anlamadığım başka bir şey olursa yine gelirim.\""
+          ]
+        },
+        {
+          "message": "Ren—İnsanlık (仁) kavramını açıkla.",
+          "messageDesc": "Ren (仁) ile ilgili bir E.G.O Gift kazanmak için seç",
+          "result": [
+            "\"Aynadaki solak benlik, el sıkışmanı kabul etmeyi bilmeyen bir solak benliktir...\"\n\n\"Saygıdeğer Fixer Yue Fei konusundan bahsedecek olursam, hakikaten yoldaşlarıyla son derece sadık bir bağa sahip olduğu söylenebilir...\"\n\n\"Yani Ç.A. için Ç.G.'den bakmalısın.\"\n\n\"... Yani çocukları anlamak için bir çocuğun gözünden bakmalısın, diyor.\"\n\n\"Ren\" konusunda uzmanlaşmış bazı Sinner'lar, onun sorularını yanıtlamak için öne çıktı.\n\nBirkaç söz alışverişinin ardından Xichun bize kendinden emin bir şekilde başını sallar.\n\n\"Teşekkürler. Anlamadığım başka bir şey olursa yine gelirim.\""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971073,
+      "name": "Birisi Heishou Pack - Wu Kolu teçhizatını elden çıkarmış",
+      "desc": "8. Bölge Backstreet'lerinin karaborsası ilginç ama bir o kadar da tehlikeli eşyalarla doluydu.\n\nSaç dökülmesi pahasına seni daha zeki yapan Bolus'lar.\n\nHer türlü harika mutfağı tatmış birine ait bir Anamnaworm.\n\nAncak dikkatimizi çeken şey...\n\n\"...? Onun orada ne işi var?\"\n\n\"Dante, o şeyin çalıntı mal olduğu belli. Belki de... onu 'araklayabiliriz', ne demek istediğimi anlıyorsan?\"",
+      "options": [
+        {
+          "message": "Tüccarı azarlayıp teçhizatın bizden çalındığını iddia et",
+          "messageDesc": "Sloth & Gluttony Avantaj kontrolü. Geçersen bir Tremor E.G.O Gift'i kazanırsın.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Teçhizatın parasını öde.",
+          "messageDesc": "Tremor E.G.O Gift'i kazanmak için seç",
+          "result": [
+            "Eşyanın çalıntı mal olup olmadığıyla ilgili gereksiz bir sorun çıkarmadan parasını ödemek en iyisi.\n\n\"Gözünüz keskinmiş, baylar ve bayanlar.\"\n\nTüccar, belli ki bu işten bir an önce sıyrılmak istediğinden teçhizatı yok pahasına sattı.\n\n\"Bunlar... doğrulanmış bilgilere göre \"Wu\" kolunun teçhizatına benzerlik gösteriyor.\n\nGörünüşe göre kendimize kayıp bir Heishou Pack - Wu Kolu teçhizatı edinmiş olduk."
+          ]
+        }
+      ]
+    }
+  ]
+}

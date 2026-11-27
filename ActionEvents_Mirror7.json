@@ -1,0 +1,254 @@
+{
+  "dataList": [
+    {
+      "id": 971085,
+      "name": "Etimi Feda Ediyorum",
+      "desc": "Kiremit çatının uzun saçakları, nüfuz edilemez bir gölge düşürüyor. Gölgenin içine gömülmüş bir siluet, duvara yaslanmış halde altında dikiliyor.\n\nKısa bir sessizlikle bizi süzdükten sonra alçak bir sesle bir soru mırıldanıyor.\n\n\"Düşmanının kemiklerini yarmak uğruna... etini feda etmeye hazır mısın?\"\n\"Eğer böyle bir kararlılık taşıyorsan, bu kılıcı al.\"\n\nİlk bakışta bile, siluetin uzattığı elindeki kılıçta insanı huzursuz eden bir hava var.",
+      "options": [
+        {
+          "message": "Kılıcı al.",
+          "messageDesc": "Lanetli bir E.G.O Gift kazanmak için seç",
+          "result": [
+            "\"Etini feda et ki kemiklerini alabilesin. Şeftali ağacını kurtarmak için erik ağacını feda etmeye hazır ol.\" (肉斬骨斷, 李代桃僵)\n\"Biçilme kararlılığı, kişinin çok daha derin bir yara açmasına izin verir.\"\n\nKılıcı aldığımız an, \"biçilme kararlılığının\" ağırlığı üzerimize çöktü."
+          ]
+        },
+        {
+          "message": "Kılıcı alma.",
+          "messageDesc": "",
+          "result": [
+            "\"Kesmeyi reddedenlerin ne kılıca ne de kararlılığa ihtiyacı vardır.\"\n\nBununla birlikte siluet, kılıcı beline geri koydu ve tek kelime etmeden uzaklaştı."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971086,
+      "name": "T Corp. Zaman Ön Ödeme Aygıtı",
+      "desc": "Daha iyi günler görmüş eski bir reklam panosunun arkasında, üzerinde yarı solmuş bir T Corp. logosu bulunan bir otomat duruyor.\n\nMakine oldukça uzun; silindirik gövdesi boyunca düzinelerce ince saat ibresi tıkırdayıp dönüyor ve altında bir tanıtım sloganı yazıyor.\n\n\"Zaman ödünç almayı bırakın!\"\n\"Kullanılabilir zamanınızla ön ödeme yapın, sıkıştığınızda gecikmeden zaman satın alın!\"\n\nMakinenin yanında kullanıcıların ellerini sokması için küçük bir yuva var.\nBir dakika, yuvanın altında neredeyse okunmayacak kadar küçük puntolarla yazılmış uyarılar bulunuyor.\n\n<Ne diyor burada yahu?>\n\"Bu cihazın kullanımı üzerine, kullanıcının belirli bir miktarda zamansal kaynak ödemesi yapması şartıyla, kullanıcıya geçici bir zaman kıtlığı uygulanacaktır <i>aç parantez</i> işbu sözleşmenin amaçları doğrultusunda, bahsedilen \"geçici zaman kıtlığı\" T Corp. Değişken Zaman Ölçeğine dayandırılacaktır; ancak bir gün veya daha uzun herhangi bir miktar A Corp. Standart Zaman Ölçeğine göre ölçülecektir <i>kapa parantez</i>; alınan zaman ön ödemesi, makine içindeki yardımcı biriktirme ünitesine otomatik olarak yatırılıp biriktirilecek ve kullanıcının bir dizi prosedürü yerine getirerek çekim talebinde bulunması veya kılavuzda belirtilen iade koşullarının sağlanması durumunda, kullanıcının günlük toplam saatleri ile ayrı bir formülle hesaplanan çıkarımsal hızlandırma oranı sübvansiyonlarının toplanması suretiyle kullanıcıya sunulmaya hazır hale getirilecektir; bu değişikliklerin kullanıcının hesap bakiyesine yansıtılmasındaki kesin süre, sıra ve sınırlamalar, cihazın açıklandığı üzere hizmet şartları tarafından belirlenir—\"\n\n\"P-pekâlâ. Bu ağdalı metnin tamamını baştan sona okumaya lüzum yok.\"\n\n\"Durun bir dakika, bu Koleksiyoncuların kollarına taktığı şeylerden biri değil mi?\"",
+      "options": [
+        {
+          "message": "Aygıtı kullan.",
+          "messageDesc": "Lanetli bir E.G.O Gift kazanmak için seç",
+          "result": [
+            "Eh, harcayacak vaktimiz varken bir miktar yatırsak fena olmaz.\n\n\"Görünüşe göre bu aygıt, T Corp. Tahsilat Personeli'nin eldivenlerine yerleştirilmiş olanlardan pek de farklı olmayan bir mekanizmayla çalışıyor, Yönetici.\"\n\n\"Ödemenin geçtiğinden emin misiniz? Hiç farklı hissetmiyorum.\"\n\n<…….>\n\nSinner'ların yavaşlamış konuşmalarını arkamda bırakarak aceleyle ilerledim."
+          ]
+        },
+        {
+          "message": "Aygıtı kullanma.",
+          "messageDesc": "",
+          "result": [
+            "Şu sıralar zamanımız pek de bol sayılmaz.\n\nAygıtı kullanmadan oradan ayrılmaya karar verdik."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971087,
+      "name": "O Günün Ses Kayıtları",
+      "desc": "Üzerinde solmuş bir etiket bulunan eski bir ses kayıt cihazı görüyoruz.\n\n<i><Lobotomy Corporation ■■ Şubesi Hayatta Kalan Mülakat Kayıtları></i>\n\n\"Oynat\" tuşu kullanılmaktan aşınmış ve pürüzsüzleşmiş—sanki birisi ona yüzlerce kez basmış gibi.",
+      "options": [
+        {
+          "message": "Kaydı oynat.",
+          "messageDesc": "Lanetli bir E.G.O Gift kazanmak için seç",
+          "result": [
+            "\"Araştırmacı ■■■■■■■■■. Mülakata başlamaya hazır mıyız?\"\n\n\"Ne zaman başlayacağını seçme yetkisinin tamamen sizde olduğunu ikimiz de bilirken, öne sürülmesi son derece anlamsız bir soru.\"\n\n\"Haha... Pekâlâ o zaman. Doğrudan konuya girelim.\"\n\n\"■■■'deki ■■■■■ ■■■■■■, ■■■■ ■■■■ vakasına gelirsek... olay gerçekleştiğinde durum nasıldı?\"\n\n\"Tüm tesis sarsılmaya ve çökmeye başladı. Ardından anons geldi: 100 saniye içinde tesis gömülmesi başlatılıyor.\"\n\n\"100 saniye... evet, kulağa oldukça kısa geliyor ama ■ Corp.'ta uygulanan teknoloji ve nakliye birimlerinin mevcudiyeti göz önüne alındığında, bu tahliye için yeterli bir süre olmalıydı.\"\n\n\"Bildiğiniz üzere ■■■ Şubesi, daha yüksek Risk Seviyelerine sahip çok sayıda Abnormality barındıran büyük tesislerden biriydi. Örneğin ■■■ ■■■ veya ■■.\"\n\n\"Ve doğal olarak, bu varlıklardan bazıları tesisin kontrolünü ele geçirme yeteneğine sahipti.\"\n\n\"Asansörler dahil çıkışların çoğu devre dışıydı. Gelen yalnızca tek bir kaçış kapsülümüz vardı.\"\n\n\"Orada bulunanlar arasında insan kaynağı değeri en yüksek birey olarak ben görüldüm—mevcut herhangi bir kaçış aracının ayrılması gereken tek personel.\"\n\n\"Diğerleri de oldukça rasyonel bir şekilde, tahliye edilecek kişinin ben olmam gerektiği konusunda hemfikir oldu.\"\n\n\"Hepsi bu.\"\n\n\"... Kulağa olağanüstü derecede sakin geliyorsunuz. Sanki başınıza bile gelmemiş bir olayı anlatıyormuş gibi.\"\n\n\"Gereksiz eklemeler tartışılan konunun özünü değiştirmeyecektir, sizce de öyle değil mi?\"\n\n\"Sözcüklere anlamsız duygusallık katmaktan daha verimsiz hiçbir şey olamaz.\"\n\n\"Onlar için üzülmüyor musunuz? En ufak bir pişmanlık kırıntısı bile yok mu?\"\n\n\"Hiç.\"\n\n\"Özür dileme duygusunun ön koşulu, bunu alması gereken kişilerin varlığıdır.\"\n\n\"Bu koşul benim için geçerli değil. Dolayısıyla, bu tür duygusallıklara kapılmama gerek yok.\"\n\nSes kaydında araştırmacı, soruları tekdüze bir kayıtsızlıkla yanıtlamaya devam etti.\n\nKayıt sert, kulak tırmalayıcı bir parazitle kesildi ve ardında boş bir sessizlik bıraktı."
+          ]
+        },
+        {
+          "message": "Ayrıl.",
+          "messageDesc": "",
+          "result": [
+            "Bazen en iyi seçenek geri çekilmektir.\n\nKaydı oynatmadan yolumuza devam etmeye karar verdik."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971088,
+      "name": "Yinelenen İnanç ve Vaat",
+      "desc": "Üzerinde eski bir rulet çarkı duran bir masanın iki yanında dikilen iki tuhaf yaşam formuna rastlıyoruz.\n\n\"Şansını denemek ister misin? Talihin yüzüne güldüğü kişileri bir ödül bekliyor.\"\n\"Kaybet. Ödül yok. İstemiyorsan git.\"\n\nİşaret ettikleri eski rulet çarkının üzerine garip semboller kazınmış.\n\nSembollere bir anlam veremiyoruz ama onlardaki bir şey bakışlarımızı sürekli kendine çekiyor.\n\nNe yapmalıyız?",
+      "options": [
+        {
+          "message": "Ruleti çevir.",
+          "messageDesc": "Cost kazanmak veya kaybetmek için seç",
+          "result": [
+            "Gözlerimizi dönen rulet çarkından alamıyoruz.\n\nRulet, sarı yuvayı kıl payı geçmeden tam üzerinde duruyor.\n\n\"Ah, bu bir zafer!\"\n\"Sen. Şanslı.\"",
+            "Gözlerimizi dönen rulet çarkından alamıyoruz.\n\nRulet, mavi yuvayı kıl payı geçmeden tam üzerinde duruyor.\n\n\"Sen. İflas. Defol.\"\n\"Kötü oldu, kaybettin. Bu da sana ödül parası yok demek.\"\n\nOdanın dışına eli boş bir şekilde atıldık."
+          ]
+        },
+        {
+          "message": "Dur.",
+          "messageDesc": "",
+          "result": [
+            "\"Akıllıca. Seçim.\"\n\"Demek korkak olduğunu kanıtlıyorsun.\"\n\nOdadan çıkıp kurtuluyoruz."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 97108801,
+      "name": "Yinelenen İnanç ve Vaat 2",
+      "desc": "\"Bir tur daha, ne dersin? Bu sefer ödül iki katı.\"\n\"Git. Eğer. İstemiyorsan.\"",
+      "options": [
+        {
+          "message": "Ruleti çevirmeye devam et.",
+          "messageDesc": "Cost kazanmak veya kaybetmek için seç",
+          "result": [
+            "Gözlerimizi dönen rulet çarkından alamıyoruz.\n\nRulet, sarı yuvayı kıl payı geçmeden tam üzerinde duruyor.\n\n\"Ah, bu bir zafer!\"\n\"Sen. Şanslı.\"",
+            "Gözlerimizi dönen rulet çarkından alamıyoruz.\n\nRulet, mavi yuvayı kıl payı geçmeden tam üzerinde duruyor.\n\n\"Sen. İflas. Defol.\"\n\"Kötü oldu, kaybettin. Bu da sana ödül parası yok demek.\"\n\nOdanın dışına eli boş bir şekilde atıldık."
+          ]
+        },
+        {
+          "message": "Dur.",
+          "messageDesc": "Cost kazanmak için seç",
+          "result": [
+            "\"Bilge kişi ne zaman duracağını bilir.\"\n\"Bilgeler. Kumar. Oynamaz.\"\n\nRulet çarkının bir zamanlar bakışlarım üzerinde kurduğu manyetik çekimi artık hissetmiyorum.\n\nElimizde bir çuval parayla odadan ayrılıyoruz."
+          ]
+        },
+        {
+          "message": "\"Rulet çarkını istiyorum.\" de.",
+          "messageDesc": "Bir E.G.O Gift kazanmak için seç",
+          "result": [
+            "\"Böyle. Kurallar. Yok.\"\n\"Bu gerçekten de oldukça ilginç bir seçim olurdu.\"\n\nTuhaf yaratıklar bir anlığına yapboz parçalarını şakırdattı, ardından rulet çarkının içinde kayboldular.\n\nRuleti aldık ve yolumuza devam ettik."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 97108802,
+      "name": "Yinelenen İnanç ve Vaat 3",
+      "desc": "\"Son bir oyuna ne dersin?\"\n\"Unutma. Her zaman. Ölçülü.\"",
+      "options": [
+        {
+          "message": "Ruleti çevirmeye devam et.",
+          "messageDesc": "Cost kazanmak veya kaybetmek için seç",
+          "result": [
+            "Gözlerimizi dönen rulet çarkından alamıyoruz.\n\nRulet, sarı yuvayı kıl payı geçmeden tam üzerinde duruyor.\n\n\"İşte tertemiz bir zafer!\"\n\"Son. Şans. Kırıntın. Bir daha. Asla. Geri gelme.\"\n\nAğır para çuvalını aldığımız an, rulet çarkı ve tuhaf yaratıklar ortadan kayboluyor.",
+            "Gözlerimizi dönen rulet çarkından alamıyoruz.\n\nRulet, mavi yuvayı kıl payı geçmeden tam üzerinde duruyor.\n\n\"Kötü oldu, kaybettin. Bu da sana ödül parası yok demek.\"\n\"İçime. Doğmuştu. Bir daha. Asla. Geri gelme.\"\n\nOradan eli boş bir şekilde kapı dışarı edildik."
+          ]
+        },
+        {
+          "message": "Dur.",
+          "messageDesc": "Cost kazanmak için seç",
+          "result": [
+            "\"Bilge kişi ne zaman duracağını bilir.\"\n\"Bilgeler. Kumar. Oynamaz.\"\n\nRulet çarkının bir zamanlar bakışlarım üzerinde kurduğu manyetik çekimi artık hissetmiyorum.\n\nElimizde bir çuval parayla odadan ayrılıyoruz."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971089,
+      "name": "Tavukçuluk Hatırası",
+      "desc": "'Eunbong's Bar & Fryers!'\n'555-0102-0386-2664'ü tuşlayın! Yani 555-0102-Sıfır-EUN-BONG!'\n\nBu garip, akılda kalıcı reklam müziğini takip ettik ve kendimizi tuhaf bir şekilde tanıdık gelen bir makinenin önünde dikilirken bulduk.\n\n\"Hey, bu bir peluş kapma makinesi. İçinde... Ha, bunlar...\"\n<... Burada neden Bongy peluşları var?>\n\"O adam bize verdiği şeyin paha biçilemez, eşi benzeri olmayan bir hazine olduğunu söylememiş miydi? Başka hiçbir yerde benzerinin bulunmadığını?\"\n\"... Böyle bir vaadin Mirror Dungeon'da pek bir hükmü yoktur.\"\n\"Hımm. Bu, deneyimin henüz tanımlanmamış bir tuhaflığı olabilir.\"\n\"Millet, bir saniye. Şu peluşa bakın—az önce dikişlerinin arasından altın bir parıltı gördüm! Bunların içinde kesin para var!\n\nPeluş kapma makinesinin içinde çeşitli tasarımlarda Bongy peluşları var.\nHangisine yönelmeliyiz?",
+      "options": [
+        {
+          "message": "Küçük Bongy peluşunu al.",
+          "messageDesc": "Cost kazanmak için seç",
+          "result": [
+            "Küçük bir Bongy peluşu bizim için kolay bir kazanç olmalı.\n\nKıskacı peluşların üzerine dikkatlice yönlendiriyorum ve küçük peluşu azami özenle kavrıyorum... ve her nasılsa, yolun yarısında düşmeden teslimat oluğuna kadar ulaşmayı başarıyor. Bölmeden ağır, metalik bir <i>tıkırtı</i> yankılanıyor.\n\n\"Kulağa ağır geliyor. Acaba içinde pahalı bir şey mi var?\"\n\"Herhalde yani! Az önce o altın parıltıyı görmedin mi? Ver şunu bana, Dante!\"\n\"Ne halt ediyorsun sen—\"\n\"Karnını ortadan ikiye yaracağım!\"\n\"Little Sir Bongy!!!!!!\"\n\nSinner'lardan biri Bongy peluşunun karnını kesip açıyor ve içinden madeni paralar dökülmeye başlıyor.\nBiz paraları saymakla meşgulken reklam müziği yavaşça kısıldı ve çok geçmeden peluş kapma makinesiyle birlikte ortadan kayboldu."
+          ]
+        },
+        {
+          "message": "Orta boy Bongy peluşunu al.",
+          "messageDesc": "Cost kazanmak için seç (ek Cost kazanma şansı)",
+          "result": [
+            "Kapılmaya uygun bir noktada duran orta boy Bongy Peluşunu gözümüze kestirdik ve şansımızı denemeye karar verdik.\n\nKıskacı peluşların üzerine dikkatlice yönlendiriyorum ve orta boy peluşu azami özenle kavrıyorum... ve her nasılsa, yolun yarısında düşmeden teslimat oluğuna kadar ulaşmayı başarıyor. Bölmeden ağır, metalik bir <i>tıkırtı</i> yankılanıyor. <i>İki kez.</i>\n\n\"Ooh... Seçilen Bongy'nin hemen yanı başında daha küçük boyutlarda bir Bongy daha var; doğrusu \"bir taşla iki kuş\" deyimi buraya pek yakışırdı. İki kanatlı bize yalnızca rızık vermekle kalmadı, zenginlik de bahşetti.\"\n<Eh, içeriden bir şıngırtı geldiğini duyuyorum. Madeni para olabilir mi?>\n\"Sen ne sanıyorsun? Ver şunu bana, Dante!\"\n\"Ne halt ediyorsun sen—\"\n\"Karınlarını ortadan ikiye yaracağım!\"\n\"Little Sir Bongy! Ve Littlest Sir Bongy!!!!!\"\n\nSinner'lardan biri her iki Bongy peluşunun da karnını kesip açıyor ve içlerinden madeni paralar dökülmeye başlıyor.\nBiz paraları saymakla meşgulken reklam müziği yavaşça kısıldı ve çok geçmeden peluş kapma makinesiyle birlikte ortadan kayboldu.",
+            "Kıskacı peluşların üzerine dikkatlice yönlendiriyorum ve orta boy peluşu azami özenle kavrıyorum... ama her nasılsa olukta sıkışıp kalıyor.\nNeyse ki hemen yanındaki küçük bir peluş tok bir sesle oluktan dışarı düşüyor.\n\n\"Yırtılmış... Oluktan fırlamadan önce sıkışmış olmalı.\"\n\"Hımm? Hey, ver şunu bana, Dante!\n\"Ne halt ediyorsun sen—\"\n\"Peluşun içi madeni parayla doldurulmuş. Şansa bak!\"\n\nSinner'lardan biri Bongy peluşunun karnını kesip açıyor ve içinden madeni paralar dökülmeye başlıyor.\nBiz paraları saymakla meşgulken reklam müziği yavaşça kısıldı ve çok geçmeden peluş kapma makinesiyle birlikte ortadan kayboldu."
+          ]
+        },
+        {
+          "message": "Dev Bongy peluşunu al.",
+          "messageDesc": "Cost kazanmak için seç (ek Cost kazanma şansı)",
+          "result": [
+            "O cılız küçük kıskaçlar bu devasa Bongy peluşunu kaldırabilir mi ki?\n\nPek emin değildim ama yine de kıskacı dikkatlice yönlendirip yakalamayı denedim.\n\nBebek içine düşerken ödül oluğundan ağır, metalik bir gümleme yükseldi.\n\n\"E-eyvahlar olsun! Little Sir Bongy'nin dikişleri tamamen patlamış!\n\"Düşüşün darbesine dayanamadı.\"\n\"Durun, şuna bakın! Dikişlerden bir şey dökülüyor~ Hey, bu para!\"\n\nBebeğin içine doldurulmuş madeni paraları avuçlayıp topladık.\nBiz paralarla meşgulken reklam müziği yavaşça kısıldı ve çok geçmeden peluş kapma makinesiyle birlikte ortadan kayboldu.",
+            "O cılız küçük kıskaçlar bu devasa Bongy peluşunu kaldırabilir mi ki?\n\nPek emin değildim ama yine de kıskacı dikkatlice yönlendirip yakalamayı denedim.\n\nBebek içine düşerken ödül oluğundan bir takırtı duyduk.\n\n\"Aşağı inmiyor... Sanırım sıkıştı.\"\n\"Dikişleri açılmış olmalı—dışarı madeni paralar dökülüyor.\"\n<Hiç olmazsa onları toplayalım.>\n\nBiz paraları saymakla meşgulken reklam müziği yavaşça kısıldı ve çok geçmeden peluş kapma makinesiyle birlikte ortadan kayboldu."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971110,
+      "name": "Bamboo-hatted Kim'in Geçmişi 1",
+      "desc": "\"Şey, affedersiniz...\"\n\nS Corp. sokaklarında ağır ağır etrafa bakınırken bir genç, bir anlığına kıpırdanıp tereddüt ettikten sonra yanımıza gelip yardım istedi.\n\nGenç, kendi konumunu yükseltmek arzusuyla S Corp.'taki bir kamu istihdam politikasına benzeyen Kraliyet Sınavı'na girdiğini ve yüksek bir derece elde etmeyi başardığını anlattı.\n\nSorunları da tam burada başlamıştı; bildiği kadarıyla kendisi gibi sınavı üstün başarıyla geçenlerin eve dönüş yol masrafları karşılanır ve yanlarına bir rehber verilirdi. Ama bir yanlış anlaşılma ya da başka bir şey olmuş olmalıydı, çünkü sınav alanından ayrıldığında ona eşlik edecek kimse yoktu.\n\nBu beklenmedik gelişme karşısında şaşkına dönen genç, refakatçisini aramak için sınav alanından uzaklaşmış, yönünü kaybetmiş ve kendini bu ara sokaklarda bulmuştu.\n\nYol tarifi konusunda ona yardım edip edemeyeceğimizi soruyor... Ne yapmalıyız?",
+      "options": [
+        {
+          "message": "\"Kusura bakma, biz de daha önce hiç buraya gelmedik.\"",
+          "messageDesc": "Belirli bir etkisi yok",
+          "result": [
+            "\"Ah, siz de mi bu sokaklara yabancısınız?\"\n\nGenç, hayal kırıklığıyla dilini şaklatarak uzaklaştı.\n\n\"... Hımm.\"\n\nGenç gözden kaybolur kaybolmaz, grubun arkasına doğru sıvışmış olan Bamboo-hatted Kim aniden derin bir iç çekti.\n\n\"Söyleyecek bir şeyiniz mi var, Hocam?\"\n\"Şey, o... benim. O genç benim.\"\n\n... Bu ani itiraf Sinner'ları kısa bir süreliğine afallattı.\n\n\"O zamanlar ne kadar gülünç göründüğünü bilmeden, kendi osuruğunu gururla koklayan kibirli bir aptaldım.\"\n\"Sınav, S Corp.'a ihanet etmiş belirli bir kişi hakkında bir deneme yazmaktı. Her zamanki gibi aptalca bir özgüvenle doluydum; tarihimize bir daha böyle bir utanç lekesi sürülmesin diye o hain sefili yerin dibine sokan uzun bir yazı kaleme aldım...\"\n\"... ve ancak eve vardığımda onun kim olduğunu anladım. Sınavda acımasızca yerden yere vurduğum o 'hain sefilin' kendi atamdan başkası olmadığını kim bilebilirdi ki?\"\n\n\"O-o halde sınavı geçmenize rağmen bir memuriyet makamına talip olmamanızın sebebi...\"\n\n\"Buna nasıl cüret edebilirdim, Aeng-du? Sence neden hiçbir refakatçi benim o aptal geçmiş halime rehberlik etmeye gönüllü olmadı?\"\n\"Çünkü S Corp.'ta benden başka herkes ne yaptığımı, kim olduğumu zaten biliyordu—bir sınavı geçmek uğruna kendi atasının adına ihanet eden bir alçak.\"\n\nKim, sanki hafif komik bir fıkra anlatıyormuş gibi sakin bir sesle mırıldandı, ardından önümüze geçip yürüdü...\n\n\"Ama fırçamı kırmam için beni utandırmalarına gerek yoktu, zira bunu çoktan kendim yapmıştım.\"\n\n... bir yandan da titreyen elini hızla diğer elinin altına gizlerken."
+          ]
+        },
+        {
+          "message": "\"Grubuma yardım edip edemeyeceklerini sorayım.\"",
+          "messageDesc": "Anahtar Kelimesiz bir E.G.O Gift kazanmak için Gluttony ve Pride Avantaj kontrolü yap.",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971111,
+      "name": "Bamboo-hatted Kim'in Geçmişi 2",
+      "desc": "S Corp. sokaklarında yolumuzu bulmaya çalışırken, kılıcına sarılmış, bakışları boşlukta gökyüzüne dalmış genç bir adamla karşılaşıyoruz.\n\n\"... Ah.\"\n\nBaktığımızı fark etmiş olmalı—başını bize çevirdi, şöyle bir süzdü, ardından oturduğu yere tekrar yığılırcasına yaslandı.\n\n\"Geçip gidin, ahali. Size zarar vermek gibi bir niyetim yok.\"\n\nSesi tanıdıktı... ama bir türlü çıkaramadım.\n\n\"Süzülüp giden bulutlarda bir hikmet arama, zira onlarda hiçbir cevap yok.\"\n\nTam kılıcına sarılmış adamın yanından geçip gidecekken Kim birdenbire lafa girdi.\nAh, o hâlde bu adam...\n\n\"... Beni tanıyor musun?\"\n\"İstenmemiş bir öğüt vermek için seni tanımam mı gerekir? İçimdeki işgüzar, dezavantajlı bir baduk oyununun yanından geçerken kendini tutamıyor işte.\"\n\nAdamın gözleri kısa bir şaşkınlıkla irileşti, ardından düşünceli bir sesle söze başladı.\n\n\"Benden daha yüksek <i>dan</i> seviyesinde bir oyuncusun, bunu anlayabiliyorum; o hâlde müsaade edersen senden biraz akıl danışmak isterim.\"\n\"Geçmişteki hamlelerimden utanıyorum, zira onursuz ve alay edilmeye layıktılar; bu yüzden kiralık bir kılıç olsam daha mı işe yarar bir hâle gelirim diye düşünmeye başlamıştım...\"\n\"Derken, lekesiz bir dürüstlüğe sahip, adil bir ruh beni bulup kılıcı olmamı istedi. Ne var ki benim pisliğimin onun ellerini de kirletmesinden korkuyorum.\"\n\"Ne dersin? Bu fırsatı değerlendirip bu hamleyi yapmalı mıyım? Yoksa...\"",
+      "options": [
+        {
+          "message": "Bamboo-hatted Kim'in yanıt vermesine izin ver.",
+          "messageDesc": "Bir Slash E.G.O Gift kazanmak için seç",
+          "result": [
+            "\"Geçmişteki hamlelerinden utanıyor olabilirsin, peki ya bundan ne çıkar?\"\n\n\"Oyun sana bir hamleyi geri alma merhametini tanımazken taşları koymaya devam etmekten başka ne çaren var?\"\n\n\"Ya bu oyunu sürdürmek tüm topraklarımı kaybetmeme yol açarsa?\"\n\n\"O zaman oyunu terk et.\"\n\"Sonuna kadar her şeyini vermişsin; eğer o son gerçekten acıysa elden ne gelir? En azından oyun bitene dek oynamaya devam et.\"\n\"Zaten akışa uyarak oynuyorsun, öyle değil mi?\"\n\n\".......\"\n\"Daha yeni tanışmış olmamıza rağmen bakışların iliklerime kadar işliyor sanki, yabancı.\"\n\"Şu 'işgüzarlığın' için teşekkürümden bir nişane olarak şunu kabul et.\"\n\nKafasında bir şimşek çakmış gibiydi; adamın—yani geçmişteki Bamboo-hatted Kim'in—gözlerinde bir ışık parladı, yerinden fırlayıp hızla uzaklaştı ama öncesinde elimize bir şey tutuşturmayı ihmal etmedi.\n\n\"... Bu kaybedilmiş oyunun gidişatını değiştirmek için elinizden bir şey geleceğinden değil ya.\"\nSanırım Kim'in fısıldadığını duydum."
+          ]
+        },
+        {
+          "message": "Onun yerine bir Sinner'ın yanıt vermesine izin ver.",
+          "messageDesc": "Seçilen Identity'yi iyileştirmek için Sloth & Pride Avantaj kontrolü yap.",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971112,
+      "name": "Bamboo-hatted Kim'in Geçmişi 3",
+      "desc": "Işıksız zindanın karanlığına dalmış bir siluet gözüme çarpıyor.\n\n\"Hah...\"\n\nBamboo-hatted Kim bir iç çekiyor, ama nefesini henüz tam vermeden...\n\n\"Kim var orada?!\"\n\nKeskin bir haykırış durgun havayı yarıyor. Buradaki biri bizi fark etmiş olmalı.\n\nNe yapmalıyız?",
+      "options": [
+        {
+          "message": "Mahkûmu gözleyen diğer muhafızlar olduğumuzu iddia et.",
+          "messageDesc": "Belirli bir etkisi yok",
+          "result": [
+            "\"En azından yalanlarınıza biraz özen gösterseydiniz ya?!\"\n\nAnlaşılan bu hâlimizle zindan muhafızı rolü yapmak fazla kolay çürütülebilen bir yalandı...\n\nÖfkeden kıpkırmızı kesilmiş kadın kılıcını çekip peşimize düşünce tabanları yağladık."
+          ]
+        },
+        {
+          "message": "Silahlarımızı çekip savaşa hazır hâlde bekle.",
+          "messageDesc": "Sonraki seçimin sonucuna bağlı olarak bir Slash E.G.O Gift kazan",
+          "result": [
+            "\"... Siz zindan muhafızı değilsiniz.\"\n\nBize seslenen kadın, silahlarımız çekili hâlde durmamıza rağmen bir anlığına orada dikilip bizi umursamazca tartmaya çalıştı. Ardından, saldırgan denemeyecek bir yürüyüşle bize doğru yaklaştı.\n\nAma bizimle konuşmak yerine, zindanın içinde oturan siluete seslendi.\n\n\"Açıklamak ister misin? Kim bunlar? Ve... neler oldu?\"\n\nHücrenin içindeki silueti konuşturmak için türlü sorular sormayı denediyse de bu tek taraflı konuşma bir süre boşuna sürüp gitti.\n\n\"... Hah. Çoktan ölmüş bir cesetle konuşsam daha iyi.\"\n\nBize dönmeden önce bıkkın bir iç çekti."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 97111201,
+      "name": "Bamboo-hatted Kim'in Geçmişi 3",
+      "desc": "\"Siz de onu ziyaret etmeye gelmediniz mi? Yoksa onunla aynı amacı paylaşanlardan mısınız?\"",
+      "options": [
+        {
+          "message": "Öyle olmadığınızı söyle.",
+          "messageDesc": "Belirli bir etkisi yok",
+          "result": [
+            "\"... Değil misiniz?\"\n\"O hâlde sizi... Kraliyet Sarayı'nın zindanına sızmış casuslardan başka bir şey olarak görmemem mi gerekir?\"\n\nKadın kendimizi açıklamamıza bir saniye bile fırsat vermeden silahını çekip üzerimize atılınca tabanları yağladık."
+          ]
+        },
+        {
+          "message": "Öyle olduğunuzu söyle ve durumu açıkla.",
+          "messageDesc": "Bir Slash E.G.O Gift kazanmak için Lust & Pride Avantaj kontrolü yap.",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    }
+  ]
+}

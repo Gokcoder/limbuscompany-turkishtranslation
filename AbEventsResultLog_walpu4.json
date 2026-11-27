@@ -1,0 +1,28 @@
+{
+  "dataList": [
+    {
+      "id": "836601_succeed_1",
+      "content": "Fiziksel Müdahale Kalkanı Etkinleştirildi"
+    },
+    {
+      "id": "836601_failed_1",
+      "content": "Fiziksel Müdahale Kalkanı Etkinleştirildi"
+    },
+    {
+      "id": "836602_1_1",
+      "content": "Tüm müttefikler <color=#00ff9c>30 HP iyileşir</color>"
+    },
+    {
+      "id": "836602_2_1",
+      "content": "Tüm müttefikler <color=#80c9ff>30 SP iyileşir</color>"
+    },
+    {
+      "id": "836602_3_1",
+      "content": "Tüm müttefikler <color=#00ff9c>her tur 3 HP iyileşir</color>"
+    },
+    {
+      "id": "836602_3_2",
+      "content": "Tüm müttefikler <color=#80c9ff>her tur 3 SP iyileşir</color>"
+    }
+  ]
+}

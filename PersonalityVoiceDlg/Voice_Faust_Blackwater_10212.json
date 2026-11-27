@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10212_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Bu yanıt yeterli olacaktır, efendim."
+    },
+    {
+      "id": "lobby_morning_10212_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Geceki görevin neticesi buradan incelenebilir. Her şey iradeniz doğrultusunda yerine getirildi."
+    },
+    {
+      "id": "lobby_noon_10212_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Efendimin tüm öğretilerini kavramaya giden doğrudan bir yol olmasa da güneş ışıldadığı müddetçe hepsini eksiksiz edinmeye çalışacağım. Bu, Faust'un uzmanlık alanıdır."
+    },
+    {
+      "id": "lobby_night_10212_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Gayem, gecenin ay parıltısıyla birlikte solup gitmektir. Yine de çağrılırsam, bulutların ardına sığınan ay gibi efendimin yanında duracağım."
+    },
+    {
+      "id": "smalltalk_10212_1",
+      "desc": "Sohbet #1",
+      "dlg": "Öğrenmenin, sorgulamanın ne faydası var...? Bir zamanlar zihnimi kemiren bir muammaydı. Efendim olmasaydı... Faust değil, yalnızca sıradan bir insan olurdum."
+    },
+    {
+      "id": "smalltalk_10212_2",
+      "desc": "Sohbet #2",
+      "dlg": "Bir Heishou yalnızca bir araç olabilir... ancak Faust farklıdır. Heishou - Mao Şubesi'nin bir canavarı olarak... bir Pinky olarak... Adım iade edilmiş hâlde, efendimin sadık bir kılıcı ve adanmış bir müridiyim."
+    },
+    {
+      "id": "smalltalk_10212_3",
+      "desc": "Sohbet #3",
+      "dlg": "Gesellschaft'a erişmek... gerekli, ancak bunu isteksizce yapıyorum. Bana tekrar tekrar talimat vermeye ve beni aydınlatmaya çalışıyorlar, fakat efendimin öğretilerini kavramak zaten günlerimin büyük çoğunluğunu alıyor.\n... Yine de kişi, öğrenme arayışı uğruna isteksizliğiyle yüzleşmelidir."
+    },
+    {
+      "id": "smalltalk_10212_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Bulut Yaran Tezahür(雲解顯現). Mao canavarları izimden gelmeli, zira efendim dizgini bana bahşetti."
+    },
+    {
+      "id": "smalltalk_10212_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Efendim, erdemli olanların güçlerini silaha dönüştürmediğini bizlere defalarca öğütledi.\nYine de... dudakları konuşmadan önce kılıcı savrulan benim gibi bir kaba kuvvet ehli bile erdeme doğru sebat ediyorsa... belki de bu, kişinin yürüyeceği bir güzergâh, bir yol(道)dur."
+    },
+    {
+      "id": "neglect_10212_1",
+      "desc": "Boşta Bekleme",
+      "dlg": "Ben de yüce insanlardan biri olmalıyım, zira içimde ne kin ne de tamah var. ... Efendim, gülmeyiniz."
+    },
+    {
+      "id": "gacksung_10212_1",
+      "desc": "Uptie İşlemi",
+      "dlg": "İradeniz anlaşılmıştır; o erdem tasavvuru tez vakitte hayata geçirilecektir."
+    },
+    {
+      "id": "formation_10212_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Yitirilen erdemi yeniden tesis etmek için."
+    },
+    {
+      "id": "battleentry_10212_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Usta Heishou, çarpışmaya."
+    },
+    {
+      "id": "battle_select_10212_1",
+      "desc": "Savaşta Görüntülenme",
+      "dlg": "Tereddüt etmeden emredin."
+    },
+    {
+      "id": "battle_endcommand_10212_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "İmkânsızlığın özünde beyhudelik yatar(不可違也). Dizginlenmeyeceğim."
+    },
+    {
+      "id": "battle_enemy_break_10212_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Beyhude."
+    },
+    {
+      "id": "battle_break_10212_1",
+      "desc": "Stagger Durumu",
+      "dlg": "... Hakikaten."
+    },
+    {
+      "id": "battle_kill_10212_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Aydınlanmanı şimdi bul."
+    },
+    {
+      "id": "battle_dead_10212_1",
+      "desc": "Ölüm",
+      "dlg": "... Lütfen bambu şapkamı düzeltin. Evet. Bu... kâfi..."
+    },
+    {
+      "id": "choice_success_p_10212_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Bir kılıcın çözüm niteliği taşıdığı zamanlar vardır."
+    },
+    {
+      "id": "choice_fail_n_10212_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Mevcut durumu okumakta başarısız oldum."
+    },
+    {
+      "id": "battle_clear_10212_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Daimî kusursuzluk imkânsızdır. Yine de mükemmelliğe doğru o sonsuz yaklaşımda sebat etmek, bunu önemsiz bir mesele hâline getirir."
+    },
+    {
+      "id": "battle_clear_ex_10212_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Bugün utanç duyulacak bir gün değildi, zira erdemi hâkim kılmaya katkıda bulundum. Yarını gururla karşılayacağım."
+    },
+    {
+      "id": "battle_defeat_10212_1",
+      "desc": "Yenilgi Ağıtı",
+      "dlg": "... Doğan güneş bana utanç getiriyor. ... Bugün sergilediğim yetersizlik, sıradan bir insan olduğum yıllardan farksızdı."
+    }
+  ]
+}

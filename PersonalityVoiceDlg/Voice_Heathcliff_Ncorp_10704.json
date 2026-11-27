@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10704_1",
+      "desc": "Identity Edinme",
+      "dlg": "Tamam, ben— ben… Dur, sen üstüm değilsin… Ne?"
+    },
+    {
+      "id": "lobby_morning_10704_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Günün bu saatinde işim başımdan aşkın. Konuşma benimle. Ah… Kitabımı nereye koydum ben?"
+    },
+    {
+      "id": "lobby_noon_10704_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Kâfirler arındırı— Gah. Az önce ne dedim ben? Lanet olsun… Yemeklerden sonra hep böyle oluyor."
+    },
+    {
+      "id": "lobby_night_10704_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Bu gece vaktinde uyuyabilecek miyim acaba… Fırsatın varken uyusan iyi edersin."
+    },
+    {
+      "id": "smalltalk_10704_1",
+      "desc": "Sohbet #1",
+      "dlg": "Kafamın etini yeme artık. Şu bölümü aklıma kazımam lazım, sen de hiç yardımcı olmuyorsun."
+    },
+    {
+      "id": "smalltalk_10704_2",
+      "desc": "Sohbet #2",
+      "dlg": "Umarım bir gün doğru düzgün bir yemek yiyebilirim. Şu bulamaç dolu konserveleri açmaktan gına geldi…"
+    },
+    {
+      "id": "smalltalk_10704_3",
+      "desc": "Sohbet #3",
+      "dlg": "Kâfi—! Ah, kahretsin… Çıkarsana şu iğrenç maskeyi! Az kalsın gebertmiştim seni!"
+    },
+    {
+      "id": "smalltalk_10704_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Gözlerimin altı mı çökmüş…? Evet, uyuyamadım. Son toplantıya beş dakika geç kaldım diye bütün gece kitabı ezberden okuttular."
+    },
+    {
+      "id": "smalltalk_10704_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Ben… bir çekicim… Pislikleri ezip yok etmek için… kavranacak olan…"
+    },
+    {
+      "id": "neglect_10704_1",
+      "desc": "Boşta",
+      "dlg": "…Kimse yok mu? Kısa bir… moladan zarar gelmez herhâlde."
+    },
+    {
+      "id": "gacksung_10704_1",
+      "desc": "Uptie Yapılıyor",
+      "dlg": "Bana mı…? Yok, bunların hiçbirini hak ettiğimi sanmıyorum… Gerçi ciddiyse reddedebileceğimden değil."
+    },
+    {
+      "id": "formation_10704_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Emredersin! Ah… Doğru ya."
+    },
+    {
+      "id": "battleentry_10704_1",
+      "desc": "Aşama Girişi",
+      "dlg": "Haaa… Vakti geldi."
+    },
+    {
+      "id": "battle_select_10704_1",
+      "desc": "Savaşta Seçildi",
+      "dlg": "Yine ne var…"
+    },
+    {
+      "id": "battle_endcommand_10704_1",
+      "desc": "Saldırı Başlıyor",
+      "dlg": "“Arın…dır.” Böyle miydi?"
+    },
+    {
+      "id": "battle_enemy_break_10704_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Kâfiri yok et…"
+    },
+    {
+      "id": "battle_break_10704_1",
+      "desc": "Stagger Oldu",
+      "dlg": "…Gah! Neredeyim…"
+    },
+    {
+      "id": "battle_kill_10704_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "…Biri daha gitti."
+    },
+    {
+      "id": "battle_dead_10704_1",
+      "desc": "Ölüm",
+      "dlg": "Kahretsin… Catherine…"
+    },
+    {
+      "id": "choice_success_p_10704_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Bana söyleneni yaptım."
+    },
+    {
+      "id": "choice_fail_n_10704_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Bana söyleneni yaptım ama yine de…"
+    },
+    {
+      "id": "battle_clear_10704_1",
+      "desc": "Zafer Narası",
+      "dlg": "Şimdi… geri mi dönüyoruz?"
+    },
+    {
+      "id": "battle_clear_ex_10704_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Böyle devam edersem… bir gün geri dönebileceğim, değil mi?"
+    },
+    {
+      "id": "battle_defeat_10704_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Hayır, olamaz! E—Eğer bu hâlde geri dönersem… Nrgh!"
+    }
+  ]
+}

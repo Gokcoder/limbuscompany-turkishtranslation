@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10309_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Öhöm~ Rahatsızlığım için affına sığınırım! Ben T Corp. Zaman Tahsilat Bürosu'nun 3. Sınıf Çalışanıyım! Ziyaretimizin sebebinden elbet haberdarsındır, değil mi?"
+    },
+    {
+      "id": "lobby_morning_10309_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Günaydınlar. Ah, yoksa senin için şimdiden öğle yemeği hazırlama vakti mi geldi? Telaşsız, ağır ağır bir kahvaltıdan mahrum kalınması yüreğimi dağlar... Acını anlıyorum."
+    },
+    {
+      "id": "lobby_noon_10309_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Burada, T Corp.'daki o zaten harika olan çalışan hakları listesinin en iyisi, hiç şüphesiz TT4 Protokolü ile etkinleşen uyku kapsülüdür!\\nHeh heh... Bu aygıt, T Corp. Günlük Standart Saati ile yalnızca otuz dakika geçmiş olmasına rağmen öğle arasında altı saatlik uzun bir uykunun tadını çıkarmama olanak tanır!"
+    },
+    {
+      "id": "lobby_night_10309_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Ah, işte gece yaklaşıyor. Ne kadar da büyüleyici, değil mi? İşten ayrılmadan evvel bej güneşin ufka adım adım süzülüşünü izlemek...\\nYine de itiraf etmeliyim ki paydos ettikten hemen sonra bu güzelliğin yerini zifiri karanlığa bırakması pek yazık."
+    },
+    {
+      "id": "smalltalk_10309_1",
+      "desc": "Sohbet #1",
+      "dlg": "Zaman Vergisi borçlarını ödemekten kaçınan pek çok kişi var; hele yetkisiz yollardan zaman 'bulan' yakalanmış olanları saymıyorum bile.\\nElbette biz Tahsildarlar, alacağımız olan her borcu faiziyle birlikte geri almayı biliriz, bu yüzden senin endişelenecek hiçbir şeyin yok!"
+    },
+    {
+      "id": "smalltalk_10309_2",
+      "desc": "Sohbet #2",
+      "dlg": "T Corp. çalışanı olmak, sana bu saat-ve-kimlik nişanının bahşedilmesini de güvence altına alır!\\nŞu küçük çark düğmesine dikkat kesil! Bunu çevirdiğim vakit... Görevlerimi tamamlamak için bana fazladan zaman bahşedilecek!"
+    },
+    {
+      "id": "smalltalk_10309_3",
+      "desc": "Sohbet #3",
+      "dlg": "Bir Wing'in tüyü olarak bir Nest'te ikamet etme iznine sahip olmak ne büyük bir şeref! City'de zamanın adil akışını sağlamak adına bir Wing'e yardım etmekten daha onurlu bir iş isteyemem doğrusu!"
+    },
+    {
+      "id": "smalltalk_10309_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "'Zaman'ın doğası hakikaten de kıvamlı bir sıvı kütlesini andırıyor. Zamanı tahsil ederken edindiğim izlenim buydu; onu çekerken tıpkı bir akıntı ya da sıvı gibiydi!"
+    },
+    {
+      "id": "smalltalk_10309_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Ah, üzerimde taşıdığım şu çarklı makineler hakkında daha fazla bilgi mi istersin? Bunlar benim zırhım, saha görevleri için bir 'dış iskelet'. Zamanın başarıyla geri alınabilmesi için bir tahsildarın güvenliği teminat altına alınmalı, öyle değil mi?"
+    },
+    {
+      "id": "neglect_10309_1",
+      "desc": "Boşta",
+      "dlg": "Ah~ beni oyalamak için zahmet etme! Benim Sınıfımdaki bir çalışan için bu yalnızca kısacık bir andır. Sen halletmen gereken işine bak, beni hiç dert etme!"
+    },
+    {
+      "id": "gacksung_10309_1",
+      "desc": "Uptie Yapılıyor",
+      "dlg": "Zaman Tahsilatı başlıyor. Mesafene dikkat et, yoksa senin kendi zamanın da çekilip alınır."
+    },
+    {
+      "id": "formation_10309_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Bir zaman borçlusu mu?! Saatlerinizi ve tahsilat kazmalarınızı kuşanın!"
+    },
+    {
+      "id": "battleentry_10309_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Tahsilat şimdi başlıyor."
+    },
+    {
+      "id": "battle_select_10309_1",
+      "desc": "Savaşta İncelenme",
+      "dlg": "Sözlerinde acele etmene lüzum yok! Zira dünyadaki tüm zama— zira dünyada makul miktarda zamana sahibim."
+    },
+    {
+      "id": "battle_endcommand_10309_1",
+      "desc": "Saldırı Başlatılıyor",
+      "dlg": "Derhal yapılacaktır!"
+    },
+    {
+      "id": "battle_enemy_break_10309_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Senden tahsil edilecek daha çok şey var! Sakın son nefesini vereyim deme!"
+    },
+    {
+      "id": "battle_break_10309_1",
+      "desc": "Stagger",
+      "dlg": "Ah...!"
+    },
+    {
+      "id": "battle_kill_10309_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Tüh... hedef hayatını kaybetti. Tahsilat durumu: erişilemez."
+    },
+    {
+      "id": "battle_dead_10309_1",
+      "desc": "Ölüm",
+      "dlg": "Tahsil edilmesi gereken daha pek çok zaman var..."
+    },
+    {
+      "id": "choice_success_p_10309_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Bir vazife daha ustalıkla tamamlandı!"
+    },
+    {
+      "id": "choice_fail_n_10309_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Aah... zamanımı pek de akıllıca kullanamadım..."
+    },
+    {
+      "id": "battle_clear_10309_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Mm, olağanüstü bir şey değildi. Gerekli zaman tahsil edildiğine göre, haydi dönelim."
+    },
+    {
+      "id": "battle_clear_ex_10309_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Eyvah, alacağımızdan fazlasını tahsil etmişim... Hm, yine de... borçlu ne yazık ki can verdiğine göre, kalan tüm zamanını T Corp. Zaman Mahzeni'ne iade etmek en adil olanı olacaktır, elbette!"
+    },
+    {
+      "id": "battle_defeat_10309_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Zaman tahsilat oranım taban seviyenin altında mı kalmış...? Ah, demek başarısızlığın ta kendisi oldum; zamanını en iyi şekilde değerlendirmeyi bilmeyen bir ahmak..."
+    }
+  ]
+}

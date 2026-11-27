@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10617_1",
+      "desc": "Identity Kazanımı",
+      "dlg": "<i>Arzula. Ve ööllççüüüüsssüüünnneee...</i>\nHm... Bandın bu kadar incelip uzaması ne yazık. Kötü olmuş, en sevdiklerimden biriydi. Gerçi bu metruk Ses'i bir daha yayınlamam gerekmeyecek."
+    },
+    {
+      "id": "lobby_morning_10617_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Bu bant özellikle parlak ve dolgun görünmüyor mu? Çünkü pek işi olmadı; açılış saatini duyuran ve müşterileri en son modalardan haberdar eden Ses her zaman çok dakiktir, bilirsiniz. Bu gidişle sesini nasıl çıkaracağını unutacağından neredeyse endişeleneceğim."
+    },
+    {
+      "id": "lobby_noon_10617_1",
+      "desc": "Öğlen Selamı",
+      "dlg": "Önce bantları güneş ışığının altında tam kararında bir süre—ne çok uzun, ne çok kısa—bekletir, sonra da güvenli bir şekilde gölgeye kaldırırız. Biraz güneş ışığı, kaydedilmiş Ses'in canlılığını gerçekten artırır. Ah, bir bant fazla ışığa maruz kalırsa ne olur diye merak ediyorsanız... Olması gereken Ses'i değil, kendi istediği Ses'i konuşmaya başlar. Bu süreçte gözümü üzerlerinden hiç ayırmamam gerekir!"
+    },
+    {
+      "id": "lobby_night_10617_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Şşt. Müsaade eder misiniz? ... Hah, bu mesaj O'nun her sezon sonunda bize bahşettiğiyle aynı. Tek bir hece bile şaşmamış; ahengi, vurguları, her kelimenin arasındaki duraksamalar ve kısa nefes alışlar tamamen aynı. O gerçekten de gizemli yollarla işliyor ama bunun ne kadarı O'nun tasarımı acaba, merak ediyorum."
+    },
+    {
+      "id": "smalltalk_10617_1",
+      "desc": "Sohbet #1",
+      "dlg": "Yayınlarımı dinleyen biri var mı diye merak etmeye başladığımda güneş ışığıyla biraz sohbet etmeyi severim. Bu büyük mağazada kimse beni onun kadar dikkatle dinlemiyor, bilirsiniz."
+    },
+    {
+      "id": "smalltalk_10617_2",
+      "desc": "Sohbet #2",
+      "dlg": "\"Doyabilecek olsan da doymayacaksın. Sefaya dalabilecek olsan da...\" Devamında ne geldiğini biliyor musunuz? ... Yayınlara dikkat ettiyseniz tahmin edebilmeniz gerekir... Dinliyordunuz, <i>değil mi?</i>"
+    },
+    {
+      "id": "smalltalk_10617_3",
+      "desc": "Sohbet #3",
+      "dlg": "Önceki Kızıl Tanrı'nın Ses'i hâlâ koridorlarda yankılanırken, Kayıp Çocuk Merkezi'ndeki çocuklar için ninniler veya Lüks Salon'un seçkin atmosferine yakışan klasik parçalar çalardım.\nArtık neden mi çalmıyorum? Şey, çünkü artık kimse o tür müzikleri duymak istemiyor. Tüm o hoş ezgiler öldü ve şuraya yığıldı."
+    },
+    {
+      "id": "smalltalk_10617_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Görünüşe göre artık kimse yıpranmış Ses'i umursamıyor. Beklendiği gibi, yeni doğan sahte tanrının Ses'ine ihtiyacım olacak.\nHmm... Hiçbir bağlılığa veya akıma tabi olmayan biri var... Belki bana sahte tanrının Ses'inin bir kaydını getirebilir."
+    },
+    {
+      "id": "smalltalk_10617_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Kızıl olanları büyülemenin iki yolu vardır. Biri, cümleyi tam tamamlamadan hemen önce durup onlara Ses'i dinletmektir. Diğeri ise... fuhu..."
+    },
+    {
+      "id": "neglect_10617_1",
+      "desc": "Boşta",
+      "dlg": "Ah, hâlâ modülasyonla uğraşıyorum—biraz bekleyebilir misiniz?"
+    },
+    {
+      "id": "gacksung_10617_1",
+      "desc": "Uptie",
+      "dlg": "O sahte Ses sizi yoldan çıkarmış—korkarım sizi bir battaniyenin altına sokup o kirlenmiş kulakları güzelce yıkamam gerekecek."
+    },
+    {
+      "id": "formation_10617_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Başıboş bir sesi yeterince uzun süre takip ederseniz, yolunuzu kaybetmeniz kaçınılmazdır."
+    },
+    {
+      "id": "battleentry_10617_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Arzula. O zaman... benliğin daha da büyüyecektir."
+    },
+    {
+      "id": "battle_select_10617_1",
+      "desc": "Savaşta İncelendiğinde",
+      "dlg": "Şşt. Sesinizi alçak tutun, lütfen. Yoksa kırmızı olanları ürkütürsünüz."
+    },
+    {
+      "id": "battle_endcommand_10617_1",
+      "desc": "Saldırıya Başlarken",
+      "dlg": "Kulak vermeye hazır mısınız?"
+    },
+    {
+      "id": "battle_enemy_break_10617_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Dinlemelisiniz, biliyor musunuz?"
+    },
+    {
+      "id": "battle_break_10617_1",
+      "desc": "Stagger Durumu",
+      "dlg": "... O teneke gibi çınlama..."
+    },
+    {
+      "id": "battle_kill_10617_1",
+      "desc": "Düşman Öldürüldüğünde",
+      "dlg": "Biraz sessizlik, lütfen."
+    },
+    {
+      "id": "battle_dead_10617_1",
+      "desc": "Ölüm",
+      "dlg": "Anlatı... burada sona eriyor..."
+    },
+    {
+      "id": "choice_success_p_10617_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Fuhu, dinlemeye zahmet ettiğiniz sürece çocuk oyuncağı~"
+    },
+    {
+      "id": "choice_fail_n_10617_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Eyvahlar olsun... araya biraz arka plan gürültüsü karışmış."
+    },
+    {
+      "id": "battle_clear_10617_1",
+      "desc": "Zafer Narası",
+      "dlg": "Yazık, olabileceği kadar iyi değil—bant tamamen aşınmış. Ama Marka Yöneticisi için yeterince iyi olmalı. Bu fırsatı değerlendirip battaniyemi yağlamalı ve birkaç yeni kayıt yapmalıyım."
+    },
+    {
+      "id": "battle_clear_ex_10617_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Obsidyen Tanrı şöyle buyurdu: Kirlenmiş olanlar düşecek, Altın Reçine'ye dokunulmayacak; Sisyphe sonsuza dek korunacaktır."
+    },
+    {
+      "id": "battle_defeat_10617_1",
+      "desc": "Yenilgi Ağıtı",
+      "dlg": "Battaniyeye sarılı bir Ses taklidi asla gerçeğinin yerini tutamazdı..."
+    }
+  ]
+}

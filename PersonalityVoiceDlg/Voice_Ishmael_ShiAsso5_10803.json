@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10803_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Kusursuz bir hızla… onları susturacağım."
+    },
+    {
+      "id": "lobby_morning_10803_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Sabahları her zaman sessiz olur. Gelip geçenlerin azlığı yüzünden suikast için de şaşırtıcı derecede elverişli bir vakit."
+    },
+    {
+      "id": "lobby_noon_10803_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Söylemek istediğin bir şey mi var? Dinlemek için bir anımı ayırabilirim."
+    },
+    {
+      "id": "lobby_night_10803_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Ay ışığı dağılıyor… Gölgelere karışmak için tam da uygun bir gün."
+    },
+    {
+      "id": "smalltalk_10803_1",
+      "desc": "Sohbet #1",
+      "dlg": "Her zaman izliyorum, Yönetici. Bir şeye ihtiyacın olduğunda seslenmen yeterli."
+    },
+    {
+      "id": "smalltalk_10803_2",
+      "desc": "Sohbet #2",
+      "dlg": "Sıradaki hedefimi ver. İşini çabucak bitireyim."
+    },
+    {
+      "id": "smalltalk_10803_3",
+      "desc": "Sohbet #3",
+      "dlg": "Heathcliff son zamanlarda sinirimi bozuyor… Yine de işe yarar sonuçlar getirdiğini inkâr edemem. Bu not mu? …Endişelenecek bir şey değil."
+    },
+    {
+      "id": "smalltalk_10803_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Eskiden olduğum yerde… sen de bizimle olsaydın işler farklı gelişir miydi?\\nO cehennem… biraz olsun katlanılabilir olur muydu?"
+    },
+    {
+      "id": "smalltalk_10803_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Kırmızı rengi severim. Koyu bir tonu, dinmeyen bir kanamanın ve hızla yaklaşan ölümün habercisidir.\\n…Üstelik senin kafanın da rengi."
+    },
+    {
+      "id": "neglect_10803_1",
+      "desc": "Boşta",
+      "dlg": "Baş Yönetici…? Benden gerçekten saklanabileceğini mi sanıyorsun?"
+    },
+    {
+      "id": "gacksung_10803_1",
+      "desc": "Uptie Etme",
+      "dlg": "Bu iyiliğin karşılığını, artık daha güvenilir ve verimli olan performansımla ödeyeceğim."
+    },
+    {
+      "id": "formation_10803_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Herkese eşit bir kader."
+    },
+    {
+      "id": "battleentry_10803_1",
+      "desc": "Aşama Girişi",
+      "dlg": "Hedefim o mu? Kolay olmalı."
+    },
+    {
+      "id": "battle_select_10803_1",
+      "desc": "Savaşta İncelenme",
+      "dlg": "Görevin ortasında yanıma gelmemen gerekiyor…"
+    },
+    {
+      "id": "battle_endcommand_10803_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Kimseye görünmeden."
+    },
+    {
+      "id": "battle_enemy_break_10803_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Sırada senin sesini kesmek var."
+    },
+    {
+      "id": "battle_break_10803_1",
+      "desc": "Stagger Durumu",
+      "dlg": "Ah!"
+    },
+    {
+      "id": "battle_kill_10803_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Tam bir sessizlik."
+    },
+    {
+      "id": "battle_allydead_10803_1",
+      "desc": "Müttefik Ölümü",
+      "dlg": "Hah… Saklansaydın bir şeyin olmazdı."
+    },
+    {
+      "id": "choice_success_p_10803_1",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Düşük rütbeli bir görev bile sayılmaz."
+    },
+    {
+      "id": "choice_fail_n_10803_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Bu görevin başarı ihtimalini sana söylediğimden eminim…"
+    },
+    {
+      "id": "battle_clear_10803_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Önceden belli bir sonuç. Sıradaki görevim ne?"
+    },
+    {
+      "id": "battle_clear_ex_10803_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Sorunsuz bir savaştı. Düşmanın tüm zayıflıklarını görebildim."
+    },
+    {
+      "id": "battle_defeat_10803_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Diğerlerinin yetişemeyeceği kadar hızlı mıydım?"
+    }
+  ]
+}

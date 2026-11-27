@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10308_1",
+      "desc": "Identity Edinme",
+      "dlg": "Şarap... adabı mı? İçki görgüsü mü? Doğrusu, bu mevzuya pek yabancıyım. Öhö, b-bu epey acıymış!"
+    },
+    {
+      "id": "lobby_morning_10308_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Günaydınlar sana! Hava biraz kasvetli olsa da, hm~ Şafağın şu taze kokusu pek hoş, değil mi?\nKeşif için tam da biçilmiş kaftan doğrusu!"
+    },
+    {
+      "id": "lobby_noon_10308_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Ah, kılıç hünerlerimi bilemek uğruna öğle yemeğinden feragat ettiğim çok olur.\nBunu geçelim, zira şimdi keşfimde olup bitenleri anlatmalıyım!"
+    },
+    {
+      "id": "lobby_night_10308_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Mm... Yemeğin yanında sıkça içki içilen bir kültürün varlığını duymuştum doğrusu. Lakin benim mizacıma hiç uymuyor... Ben sadece bol etli yukjeon (et kızartması) dilimleriyle tıka basa doymak istiyorum!"
+    },
+    {
+      "id": "smalltalk_10308_1",
+      "desc": "Sohbet #1",
+      "dlg": "Tek arzum dönüp durmak ve kılıcımın özgürce şakımasına izin vermek! 'Şarap adabı'nı öğrenmeye mecbur bırakılacağımı hiç ummazdım... \n... N-ne olur, Leydi Outis şikayetlerimi duymasın!"
+    },
+    {
+      "id": "smalltalk_10308_2",
+      "desc": "Sohbet #2",
+      "dlg": "Şişeden yudumla, kadehten yudumla... ne fark eder ki? Nihayetinde aynı boğazdan aşağı iniyor. Kılıçla böylesine alakasız bir mevzuya niçin bu kadar kafa yorulur, aklım almıyor.\nPeh, böyle ıvır zıvırlarla işim olmaz. Kurokumo Klanı'nın ne işler çevirdiğini mutlaka duymalısın."
+    },
+    {
+      "id": "smalltalk_10308_3",
+      "desc": "Sohbet #3",
+      "dlg": "Kılıcımın kavisiyle bir şeyi kesmenin, leziz bir ziyafetten çok daha tatmin edici olduğuna inanırım!\nKılıç kütleyi yarıp geçerken hissedilen o hafif direnç... pek heyecan verici, sence de öyle değil mi?"
+    },
+    {
+      "id": "smalltalk_10308_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Birkaç davetsiz misafirle karşılaşabileceğimizi sezmiştim! Bu vakitsiz kıpırtıdan anlamıştım doğrusu.\nBu saatte yollarda hiçbir yolcunun bulunmaması icap eder. Ben de tüm yanlışları düzelttim."
+    },
+    {
+      "id": "smalltalk_10308_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Kılıç yolunda talim yaparken havayı yarmak ile bu yolda yürürken hak edenleri biçmek arasında... pek az fark vardır.\nİlle de bir ayrım yapacak olursam... mm, diyebilirim ki tek fark ellerimdeki ağırlıktır."
+    },
+    {
+      "id": "neglect_10308_1",
+      "desc": "Boşta",
+      "dlg": "Ne de güzel bir ay ışığı... Acaba çarpışma kılıcımda çentik bırakmış mıdır...? Oh, keskin ağzında tek bir toz zerresi bile kalmamış."
+    },
+    {
+      "id": "gacksung_10308_1",
+      "desc": "Uptie Yapma",
+      "dlg": "Ah, dışarıdaki gürültüden başka bir şey değildi. Araştırmak için ufak bir yürüyüşe çıkmamın bir mahzuru var mıdır?"
+    },
+    {
+      "id": "formation_10308_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Hm? Ah, bana bir lahza müsaade et—önce şunu yutmam lazım..."
+    },
+    {
+      "id": "battleentry_10308_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Derhal oraya seğirtiyorum!"
+    },
+    {
+      "id": "battle_select_10308_1",
+      "desc": "Savaşta Görüntülenme",
+      "dlg": "Şu anda epey meşgulüm!"
+    },
+    {
+      "id": "battle_endcommand_10308_1",
+      "desc": "Saldırıya Başlama",
+      "dlg": "Ne kadar da heyecan verici!"
+    },
+    {
+      "id": "battle_enemy_break_10308_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Hm? Aha, tam isabet ettirememiş olmalıyım..."
+    },
+    {
+      "id": "battle_break_10308_1",
+      "desc": "Stagger Olma",
+      "dlg": "Ağh!"
+    },
+    {
+      "id": "battle_kill_10308_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Ah, sahiden! Et yaran bir histi bu!"
+    },
+    {
+      "id": "battle_dead_10308_1",
+      "desc": "Ölüm",
+      "dlg": "Aah, haah... Doğrusu, bir gün kendimin de... biçileceğini... tahmin etmiştim."
+    },
+    {
+      "id": "choice_success_p_10308_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Yaşasın! Başardım~!"
+    },
+    {
+      "id": "choice_fail_n_10308_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Öh-öhm~ S-sanırım bir hata ettim..."
+    },
+    {
+      "id": "battle_clear_10308_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Doğrusu kısa bir gezintiden ibaretti. Şimdi daha hafif bir yürekle dönüyorum... Leydi Outis'in beklediği yere. Tüh..."
+    },
+    {
+      "id": "battle_clear_ex_10308_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Kılıcımı gönlümce savurdum! Ah, ne ferahlatıcı, ne coşturucu! Artık o bitmek bilmez derslere katlanacak kadar sabrım olabilir!"
+    },
+    {
+      "id": "battle_defeat_10308_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Tekniklerimde bir kusur... Rehavete kapılmış olmalıyım. Yılmadan devam edeceğim..."
+    }
+  ]
+}

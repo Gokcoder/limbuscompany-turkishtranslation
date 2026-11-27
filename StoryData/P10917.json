@@ -1,0 +1,512 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "Hep zengin olmak istemişimdir."
+    },
+    {
+      "id": 1,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "......."
+    },
+    {
+      "id": 2,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "Şey... zengin olunca ne yapardım ki...?"
+    },
+    {
+      "id": 3,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "Ben, şey... o kadar ilerisini pek düşünmedim..."
+    },
+    {
+      "id": 4,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "Ah, doğru ya! Kumaş rezervasyonum! Hatırlattığın için sağ ol. Gitsem iyi olacak!"
+    },
+    {
+      "id": 5,
+      "content": "......."
+    },
+    {
+      "id": 6,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "Merhaba! Ayırttığım kumaşı almaya geldim. Hazır olacağı söylenmişti..."
+    },
+    {
+      "id": 7,
+      "model": "로쟈",
+      "title": "Tadilat Dükkanı",
+      "content": "O kefeninin onarıma ihtiyacı olmadığına emin misin? Olduğu gibi bırakmak içine siniyor mu?"
+    },
+    {
+      "id": 8,
+      "model": "싱클레어",
+      "teller": "???",
+      "title": "???",
+      "content": "......."
+    },
+    {
+      "id": 9,
+      "content": "Tadilat Dükkanı'nın içine güneş ışığı doluyor."
+    },
+    {
+      "id": 10,
+      "content": "İçeride Tadilatçı Hanım'la konuşan başka bir müşteri var. Omuzlarında soluk altın rengi bir pelerin asılı."
+    },
+    {
+      "id": 11,
+      "content": "Gelmek için tam doğru mevsim olduğunu düşünmüştüm. Ama benden önceki müşteriyi görünce biraz erken mi geldim diye merak ediyorum."
+    },
+    {
+      "id": 12,
+      "model": "로쟈",
+      "title": "Tadilat Dükkanı",
+      "content": "O makasla ne yapmak istediğini bilmiyorum ama..."
+    },
+    {
+      "id": 13,
+      "model": "로쟈",
+      "title": "Tadilat Dükkanı",
+      "content": "İçinde o arzu var... bir gün beni kesip atmaya geri geleceğini görebiliyorum."
+    },
+    {
+      "id": 14,
+      "model": "로쟈",
+      "title": "Tadilat Dükkanı",
+      "content": "O gün geldiğinde, kimin tadilat hizmetine başvuracağını biliyorsun."
+    },
+    {
+      "id": 15,
+      "content": "Müşteri, Tadilatçı Hanım konuşurken başını sallıyor. Ardından işi bitmiş olacak ki dönüp bana doğru yürüyor."
+    },
+    {
+      "id": 16,
+      "content": "Beni görünce şaşkınlıkla ağzı açık kalıyor... Sonra bir şey sayıyormuş gibi başını yana eğiyor."
+    },
+    {
+      "id": 17,
+      "content": "Onu bir yerden çıkarıp çıkaramayacağıma bakıyorum. Daha önce bir yerde karşılaşmış mıydık? Ama büyük mağazanın hiçbir yerinde bu tarz bir kıyafet gördüğümü hatırlamıyorum."
+    },
+    {
+      "id": 18,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "Ah... şey, merhaba. Tanıştığımıza memnun oldum..."
+    },
+    {
+      "id": 19,
+      "model": "싱클레어",
+      "teller": "???",
+      "title": "???",
+      "content": "......."
+    },
+    {
+      "id": 20,
+      "content": "Beceriksizce bir selamlama girişimiydi ama belki aradaki buzları eritmeye yardımcı olur diye düşünmüştüm..."
+    },
+    {
+      "id": 21,
+      "content": "Ama o, bir şeyi yeni çözmüş gibi kısık sesle kıkırdadı—daha doğrusu alayla güldü. Aklındaki her neyse kendine sakladı ve tek kelime etmeden çekip gitti."
+    },
+    {
+      "id": 22,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "...?"
+    },
+    {
+      "id": 23,
+      "model": "로쟈",
+      "title": "Tadilat Dükkanı",
+      "content": "Güneş ışığı harika hissettiriyor, biliyorum ama bütün gün karşısında mayışıp kalma. Dükkanların etrafında sendeleye sendeleye dolaşan şu Mankenler gibi olmak istemezsin."
+    },
+    {
+      "id": 24,
+      "model": "로쟈",
+      "title": "Tadilat Dükkanı",
+      "content": "Gel, biraz daha yaklaş. Orada durursan sıradaki müşteriler kuyruğun neresinde olduklarını şaşırır."
+    },
+    {
+      "id": 25,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "Ah, doğru. Kusura bakmayın."
+    },
+    {
+      "id": 26,
+      "model": "로쟈",
+      "title": "Tadilat Dükkanı",
+      "content": "Hâlâ az önce giden müşteriyi mi düşünüyorsun? Yüzünde hâlâ o ifade var."
+    },
+    {
+      "id": 27,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "Haha... Dükkanınızda bir Rouge müşterisi görmeyi beklemiyordum sadece. Sizinle işleri olacağını düşünmemiştim, Tadilatçı Hanım."
+    },
+    {
+      "id": 28,
+      "model": "로쟈",
+      "title": "Tadilat Dükkanı",
+      "content": "Kumaş aramaya gelen herkese kapım açık."
+    },
+    {
+      "id": 29,
+      "model": "로쟈",
+      "title": "Tadilat Dükkanı",
+      "content": "Noir'lar kendileri için bir dükkan işletmemi istediğinde onları bu yüzden görmezden gelip duruyorum. İnan bana, sormaktan da hiç bıkmıyorlar."
+    },
+    {
+      "id": 30,
+      "model": "로쟈",
+      "title": "Tadilat Dükkanı",
+      "content": "Seninki tamamen hazır. Şu diğerine son dokunuşları yapmam için bana bir dakika ver. Fazla uzun sürmez."
+    },
+    {
+      "id": 31,
+      "model": "로쟈",
+      "title": "Tadilat Dükkanı",
+      "content": "Böyle saf, asil bir malzemeye özen göstermek gerekir... Sonra devam etmek üzere kenara bırakabileceğin türden bir iş değil bu."
+    },
+    {
+      "id": 32,
+      "content": "Kucağında duran kumaşta daha önce hiç görmediğim bir parıltı vardı. Bugüne kadar pek çok kumaşa bakmıştım ama böylesi bir renge hiç rastlamamıştım."
+    },
+    {
+      "id": 33,
+      "content": "Şimdiye kadar gördüğüm kumaşların çoğunun içinde hangi malzemeden ne kadar olduğunu anlamak için iyice incelemek gerekirdi... Ama bu? Sadece bakarak bile yüksek saflıkta olduğunu anlayabiliyordum."
+    },
+    {
+      "id": 34,
+      "content": "Böyle bir kumaşı satın almak için kaç tane göz küresi gerekirdi kim bilir...? Değerini tahmin etmeye bile başlayamıyordum."
+    },
+    {
+      "id": 35,
+      "content": "Belki yüzlerce mevsim boyunca 1. Kat'ta göz küresi toplasam... Yok, kimi kandırıyorum ki? O bile bu kumaşa ulaşmama yetmezdi."
+    },
+    {
+      "id": 36,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "Üzerinde çalıştığınız o parça... Noir'ların yapmanızı istediği bir şey mi?"
+    },
+    {
+      "id": 37,
+      "model": "로쟈",
+      "title": "Tadilat Dükkanı",
+      "content": "Hı-hı. Marka Müdürleri istedi."
+    },
+    {
+      "id": 38,
+      "model": "로쟈",
+      "title": "Tadilat Dükkanı",
+      "content": "Zırhları için Altın Kumaş... yeterince \"erdemli\" ve \"yüce\" bir şey. İstekleri buydu."
+    },
+    {
+      "id": 39,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "Bunca güzel kumaş... sonunda zırh mı olacak? Gerçekten mi...?"
+    },
+    {
+      "id": 40,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "Ama elbise olarak harika olmaz mıydı...? Öyle çok daha güzel olurdu..."
+    },
+    {
+      "id": 41,
+      "model": "로쟈",
+      "title": "Tadilat Dükkanı",
+      "content": "......."
+    },
+    {
+      "id": 42,
+      "model": "로쟈",
+      "title": "Tadilat Dükkanı",
+      "content": "Kumaşın her bir katını üst üste bindirirsen... hem son derece dayanıklı hem de tüy gibi hafif bir zırh yapabilirsin."
+    },
+    {
+      "id": 43,
+      "model": "로쟈",
+      "title": "Tadilat Dükkanı",
+      "content": "Rouge'larla olan rekabetlerinde onlara üstünlük sağlayacak."
+    },
+    {
+      "id": 44,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "Rekabet... Ah, demek bu yüzden son zamanlarda rezervasyon yaptırmak bu kadar zordu."
+    },
+    {
+      "id": 45,
+      "model": "로쟈",
+      "title": "Tadilat Dükkanı",
+      "content": "Eh, ben Noir'ların toplu kumaş siparişiyle uğraşırken müşterilerin sıraya girmesi gerekebiliyor... Ufak tefek işlere ayıracak pek vaktim bile kalmıyor."
+    },
+    {
+      "id": 46,
+      "content": "İşi bitmiş olacak ki, Tadilatçı Hanım Altın Kumaş'ı özenle kenara bıraktı."
+    },
+    {
+      "id": 47,
+      "content": "Noir'ların siparişini bitirdiğine göre sonunda sıra bende... Mevsimlerdir bunu bekliyordum. Kumaşıma gerçekten kavuşacağım..."
+    },
+    {
+      "id": 48,
+      "model": "로쟈",
+      "title": "Tadilat Dükkanı",
+      "content": "Buyur bakalım. İstediğin işlemeli kumaş. İpliklerin birbirine nasıl dolandığını görüyor musun? O gür, yemyeşil orman desenini böyle oluşturdum."
+    },
+    {
+      "id": 49,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "Vay canına. Bunu manşetlerimin etrafına geçirirsem... bütün kıyafet çok daha zarif görünecek..."
+    },
+    {
+      "id": 50,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "Teşekkür ederim! Bir dahaki sefere kesinlikle yine size geleceğim!"
+    },
+    {
+      "id": 51,
+      "model": "로쟈",
+      "title": "Tadilat Dükkanı",
+      "content": "Ee, şimdi nereye gidiyorsun?"
+    },
+    {
+      "id": 52,
+      "content": "1. Kat'ta bildiğim iyi bir yere geri inmeyi düşünüyordum. Oradan biraz göz küresi toplayıp 4. Kat'a çıkacaktım."
+    },
+    {
+      "id": 53,
+      "content": "Üzerinde çalıştığım elbiseye yakışacak bir çanta bulmak için El Çantaları Salonu'na uğrayacaktım..."
+    },
+    {
+      "id": 54,
+      "content": "Ne var ki gözlerim başka hiçbir yerde durmuyordu. Dönüp dolaşıp tam da bıraktığı yerde duran o Altın Kumaş'a takılıyordu."
+    },
+    {
+      "id": 55,
+      "content": "Eğer bodrum katlarına inersem... kendim için bunun gibi malzemeler bulabilirsem..."
+    },
+    {
+      "id": 56,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "Sanırım... aslında bodrum katlarına doğru ineceğim."
+    },
+    {
+      "id": 57,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "B1. Kat'ta insanın canının istediği her şeyin tadını alabilen bir içecek varmış. Yani, şey... en azından öyle duydum."
+    },
+    {
+      "id": 58,
+      "model": "로쟈",
+      "title": "Tadilat Dükkanı",
+      "content": "Fuhu... Nereye varmaya çalıştığını anlıyorum. Ama bu kumaşın malzemelerini ele geçirmek umduğun kadar kolay olmayacak."
+    },
+    {
+      "id": 59,
+      "model": "로쟈",
+      "title": "Tadilat Dükkanı",
+      "content": "Yine de... hamalların söylediğine göre aşağıda yer üstündekilere hiç benzemeyen bir sürü şey varmış. En azından farklı bir şeyler bulabilirsin."
+    },
+    {
+      "id": 60,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "Peki, size kaç göz küresi borçluyum? Bu, geçen seferki gibi sadece 200 tane ödenmeyecek kadar güzel görünüyor..."
+    },
+    {
+      "id": 61,
+      "model": "로쟈",
+      "title": "Tadilat Dükkanı",
+      "content": "O mu...? Al gitsin. Ödeme yapmana gerek yok."
+    },
+    {
+      "id": 62,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "Bir dakika, cidden mi? Bedavaya mı veriyorsunuz?!"
+    },
+    {
+      "id": 63,
+      "model": "로쟈",
+      "title": "Tadilat Dükkanı",
+      "content": "B2. Kat'a inmeyi başarırsan bana bir iyilik yap yeter. Noir'lar arasında yaymanı istediğim ufak bir söylenti var."
+    },
+    {
+      "id": 64,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "Ah, bunu yapabilirim! Söylenti yaymakta iyiyimdir. Aslında biraz antrenmanım da var!"
+    },
+    {
+      "id": 65,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "4. Kat'ta dolaşmaya başlayan efsanevi kılıç söylentisini biliyor musunuz? 1. ve 3. Kat'a bizzat ben taşıdım! Size kadar ulaştı mı?"
+    },
+    {
+      "id": 66,
+      "model": "로쟈",
+      "title": "Tadilat Dükkanı",
+      "content": "... Pek sayılmaz. Ama müşterileri nasıl konuşturacağını biliyorsan bu benim için yeter de artar."
+    },
+    {
+      "id": 67,
+      "model": "로쟈",
+      "title": "Tadilat Dükkanı",
+      "content": "Duymalarını istediğim şey şu: 3. Kat'taki denge artık fazla dayanmayacak... Tamamen dağılmak üzere."
+    },
+    {
+      "id": 68,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "Şey, \"denge\" mi...?"
+    },
+    {
+      "id": 69,
+      "model": "로쟈",
+      "title": "Tadilat Dükkanı",
+      "content": "Rouge'ların Butikleri yeniden ayakları üzerinde durmaya başladı. Artık modayı onların belirlediğini rahatlıkla söyleyebilirsin."
+    },
+    {
+      "id": 70,
+      "model": "로쟈",
+      "title": "Tadilat Dükkanı",
+      "content": "Noir Marka Müdürü yetişmeye çalışmak için dört bir yana koşturup duruyor... ama bu, gidişatı tersine çevirmeye yetmeyecek."
+    },
+    {
+      "id": 71,
+      "model": "로쟈",
+      "title": "Tadilat Dükkanı",
+      "content": "Artık Rouge'lara yol gösteren bir Ses var... ve her hamleye verecek bir cevabı bulunuyor. Sanki her şeyi daha başlamadan önce çözmüş gibi."
+    },
+    {
+      "id": 72,
+      "model": "로쟈",
+      "title": "Tadilat Dükkanı",
+      "content": "İlmiklerin sökülmeye başladığını fark etmeden..."
+    },
+    {
+      "id": 73,
+      "model": "로쟈",
+      "title": "Tadilat Dükkanı",
+      "content": "Her neyse, iletmeni istediğim tek şey bu. Sana güveniyorum, sevgili müşterim."
+    },
+    {
+      "id": 74,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "Elbette! Mesajın tam söylediğiniz gibi yerine ulaşmasını sağlayacağım."
+    },
+    {
+      "id": 75,
+      "content": "Vedalaşıp tam çıkmak üzereydim ki kırmızı giyimli figürler birer birer Tadilat Dükkanı'ndan içeri süzülmeye başladı."
+    },
+    {
+      "id": 76,
+      "content": "Demek gerçekten de bir sürü Rouge müşterisi oluyormuş... Belki de onları görecek doğru zamanda hiç burada bulunmamıştım."
+    },
+    {
+      "id": 77,
+      "content": "Girişe doğru ilerlerken tam bunu düşünüyordum ki... önüme bir makas fırlayıp geldi."
+    },
+    {
+      "id": 78,
+      "content": "Makasa saplanmış kemikten bir çivi vardı... ve ancak o zaman Rouge'lardan birinin onu bana fırlattığını fark ettim. Makas çiviyi engellemişti."
+    },
+    {
+      "id": 79,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "Ha...?"
+    },
+    {
+      "id": 80,
+      "teller": "Saldırgan Müşteri",
+      "title": "Le Rouge",
+      "content": "Ucuz kurtuldun, Kaki."
+    },
+    {
+      "id": 81,
+      "teller": "Saldırgan Müşteri",
+      "title": "Le Rouge",
+      "content": "Bir Rouge deri paltosuyla Noir ayakkabıları mı kombinledin...? O uyuma bir kez bakmak bile seni en dibe doğru serbest düşüşe göndermeme yetti."
+    },
+    {
+      "id": 82,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "A-ama baksanıza birbirlerine ne kadar yakışıyorlar... Böyle çok daha güzel..."
+    },
+    {
+      "id": 83,
+      "model": "로쟈",
+      "title": "Tadilat Dükkanı",
+      "content": "*iç çeker* Sevgili müşterim... şimdi sırası değil."
+    },
+    {
+      "id": 84,
+      "model": "로쟈",
+      "title": "Tadilat Dükkanı",
+      "content": "Lafı uzatma da şu iplik makarası yığınının arkasındaki perdelerden çık. Düşmeyi tercih etmiyorsan hemen dükkandan dışarı at kendini."
+    },
+    {
+      "id": 85,
+      "model": "로쟈",
+      "title": "Tadilat Dükkanı",
+      "content": "Size gelince... Kumaş için gelmediğiniz kesin. Sizi o çocuk mu gönderdi?"
+    },
+    {
+      "id": 86,
+      "teller": "Saldırgan Müşteri",
+      "title": "Le Rouge",
+      "content": "Azizimiz bize yol gösterdi. Eğer son Noir işletmesini bile kapatacaksak, ilk hedefimiz Tadilat Dükkanları olmalı."
+    },
+    {
+      "id": 87,
+      "model": "로쟈",
+      "title": "Tadilat Dükkanı",
+      "content": "... Şu gözlere bak. Bunca açgözlülük, bunca arzu... alev alev yanıp geçiyor."
+    },
+    {
+      "id": 88,
+      "model": "로쟈",
+      "title": "Tadilat Dükkanı",
+      "content": "Belki de bu yüzden Noir'ın modasına en sonunda hiç ısınamadım. Siz Rouge'ların gözlerindeki o bakışı seviyorum, biliyor musunuz?"
+    },
+    {
+      "id": 89,
+      "model": "로쟈",
+      "title": "Tadilat Dükkanı",
+      "content": "Bu da demek oluyor ki sıradaki kısım sizin için hiç şaşırtıcı olmamalı:"
+    },
+    {
+      "id": 90,
+      "model": "로쟈",
+      "title": "Tadilat Dükkanı",
+      "content": "Eğer beni kesip atmak istiyorsanız... kendiniz de kırpılıp atılmaya hazırlıklı gelmiş olsanız iyi edersiniz."
+    },
+    {
+      "id": 91,
+      "model": "로쟈",
+      "title": "Tadilat Dükkanı",
+      "content": "Rassemble."
+    }
+  ]
+}

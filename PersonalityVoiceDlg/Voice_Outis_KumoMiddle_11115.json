@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_11115_1",
+      "desc": "Identity Edinme",
+      "dlg": "Ufaklık, Annenin sana ne dediğini hatırlıyor musun? Hoşuna gitmeyen bir şeyle karşılaşırsan gelip bana anlatabilirsin!"
+    },
+    {
+      "id": "lobby_morning_11115_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Bugün boş musun, Prenses? Ne? Fixer klipleri mi izliyorsun...? Eh, onları kaydedip sonra izleyemez misin?\nHım... Bugün \"Kriegsspiel\" oynayacağız. Annen için tahtayı minyatürlerle ve haritalarla hazırlar mısın,\nböylece İntikam'ı infaz edip döner dönmez başlayabiliriz? Bwahahaha! İşte benim kızım! Annesine asla hayır demez."
+    },
+    {
+      "id": "lobby_noon_11115_1",
+      "desc": "Öğlen Selamı",
+      "dlg": "Açıkçası bunca zaman sonra ödevlerle uğraşmak zorunda kalmaktan gözüm korkuyordu... Ama prensesimle birlikte yapmak o kadar da fena değil. Bir dakikaya hallederiz. \nHım... Ufaklığın istediği Fixer dergisini ve çizgi romanları aldım, bir de benim kıymetli dostuma sağlıklı meyveler—hastalıkları kovmaya iyi gelir. Heh, şimdiden sevinçten havalara uçtuğunu görür gibiyim."
+    },
+    {
+      "id": "lobby_night_11115_1",
+      "desc": "Akşam Selamı",
+      "dlg": "... Annen hâlâ izliyor.\nAh, canlı Fixer yayını mı izlemek istiyorsun? Hım. Elbette, annen şunu bitirir bitirmez istediğini izleyebilirsin. Sadece bir saatçik daha sürecek, senin için uygun mu?"
+    },
+    {
+      "id": "smalltalk_11115_1",
+      "desc": "Sohbet #1",
+      "dlg": "Sinsi ve korkak mı? Demek benden bir kez bile bahsetmemiş, ha? Middle'ın seninle Cinq gibi teke tek dövüşeceğini falan mı sandın?\nBwahahaha! Senin adına üzüldüm, çünkü ben bu kaotik, topyekûn kavgalara bayılırım!"
+    },
+    {
+      "id": "smalltalk_11115_2",
+      "desc": "Sohbet #2",
+      "dlg": "Şu elindeki bir Ferrum Scrapus minyatürü. Bacaklarının kendine özgü bir tasarımı var ama evet, hâlâ Iron Host serisinin bir parçası sayılır.\n... Ufaklık. Bunu daha önce konuşmuştuk. Ferrum Meteoris diğer Iron Host figürlerine <i>benzeyebilir</i> ve evet, insanlar onları hep aynı kefeye koyuyor ama kesinlikle, katiyen serinin bir parçası <i>değiller</i>.\n*iç çeker* Şunu karşı rafa koy."
+    },
+    {
+      "id": "smalltalk_11115_3",
+      "desc": "Sohbet #3",
+      "dlg": "Güney mi? Başa çıkması fazla çetrefilli İntikamlarla boğulmak üzere değiller mi? Bazıları Vazife sınıfına girecek kadar ağır bile görünüyor.\n... O <i>olay</i> yüzünden ailenin o tarafında Sadakat Haccı'na çıkabilecek yetkinlikte kimse kalmamış olmalı... Hah. İçler acısı bir durum ama ne yapabilirim ki? Büyük Abla'nın aile için bizzat sahneye çıkma vakti geldi. "
+    },
+    {
+      "id": "smalltalk_11115_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Hım... ellerinde hiçbir fiziksel kanıt yok, ifademde de tek bir çelişkiye düşmedim. Yine de... benden şüphelenmeye devam mı ediyorlar?\nHah. Bu efsanevi kılıç... ellerimde böylesine tatlı ve rahat dururken birkaç suçlayıcı parmağın ne önemi var?"
+    },
+    {
+      "id": "smalltalk_11115_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Kendi ailen içinse ufak bir fedakârlığın lafı bile olmaz.\nAilenin yanında tüm kalbimle durdum—sıra onlara geldiğinde Ağabeylerim, Ablalarım ve hatta küçük kızım bile ufak bir fedakârlığı dert etmemeli, değil mi? Yani... sadakat dediğimiz şey bu değilse nedir?"
+    },
+    {
+      "id": "neglect_11115_1",
+      "desc": "Boşta",
+      "dlg": "Bir, iki, üç... Tsk. Cebimi doldurmak için şu üç kuruşu gönderecek kadar akıllarını kaçırmış olmalılar. Hâlâ onların Büyük Ablası olduğumu bilmiyorlar mı? İçini <i>en az</i> on tane gıcır gıcır banknotla tıka basa doldurmaları gerekirdi."
+    },
+    {
+      "id": "gacksung_11115_1",
+      "desc": "Uptie",
+      "dlg": "... Aferin kızıma!"
+    },
+    {
+      "id": "formation_11115_1",
+      "desc": "Konuşlanma",
+      "dlg": "Bakalım... Örümcek Evi Özel Maddesi'ne göre..."
+    },
+    {
+      "id": "battleentry_11115_1",
+      "desc": "Aşama Girişi",
+      "dlg": "Okumaya bile gerek yok—elbette ki mutlak ve topyekûn imha!"
+    },
+    {
+      "id": "battle_select_11115_1",
+      "desc": "Savaşta Seçildi",
+      "dlg": "Şu tekinsiz ses... İçimde kötü bir his var. Gardını düşürme."
+    },
+    {
+      "id": "battle_endcommand_11115_1",
+      "desc": "Saldırı Başlıyor",
+      "dlg": "Ölüm bölgesine hoş geldin!"
+    },
+    {
+      "id": "battle_enemy_break_11115_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Pekâlâ, aşamaların tükendi mi, yoksa kolunda sakladığın başka sürprizler var mı?"
+    },
+    {
+      "id": "battle_break_11115_1",
+      "desc": "Stagger Oldu",
+      "dlg": "Haha! Çok uzun zaman olmuştu. Resmen nefesim kesildi!"
+    },
+    {
+      "id": "battle_kill_11115_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Oyun bitti!"
+    },
+    {
+      "id": "battle_dead_11115_1",
+      "desc": "Ölüm",
+      "dlg": "... Kılıcımı... almana izin vermeyeceğim. Asla..."
+    },
+    {
+      "id": "choice_success_p_11115_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Heh. Kas gücün varken ne diye kafanı yorasın ki?"
+    },
+    {
+      "id": "choice_fail_n_11115_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Bu aksilik City'de pek de büyütülecek bir şey değil."
+    },
+    {
+      "id": "battle_clear_11115_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Bu hızla sönük bir oyun sonuna doğru gidiyor. Stratejinin bu kadar acınası olduğunu bilseydim sana uyup uğraşmazdım bile.\nHadi şunu bitirelim. Sıkıcı olmaya başladı."
+    },
+    {
+      "id": "battle_clear_ex_11115_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Hahahaha! Eğleniyor musun, Ufaklık? Annen bir numara, değil mi?"
+    },
+    {
+      "id": "battle_defeat_11115_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Ne ucuz bir numara ama! Tsk. Şu an elim kolum dolu, o yüzden Kitap'a bir not düşüp sonra döneceğim.\nBunun yanına kâr kaldığını sanma."
+    }
+  ]
+}

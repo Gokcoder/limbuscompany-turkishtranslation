@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_11015_1",
+      "desc": "Identity Edinme",
+      "dlg": "Bu aciz benliğim henüz bir Yıldız adını hak etmiyor. Bu unvanı devralabileceğim gün gelene dek ustama hizmet etmeyi ve kendimi durmaksızın bilemeyi sürdüreceğim."
+    },
+    {
+      "id": "lobby_morning_11015_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Gün ağardı — ustama sabah hürmetimi sunmalıyım. Orada hoş karşılanmayacak olsam da, huzurlu bir uykunun tesellisini asla tadamamaya mahkûm ustamın dinmeyen azap içinde böyle inlediğini duymak... Evet, Ren'in (仁) — İnsanlık Erdemi'nin — emrettiği gibi hareket etmeliyim."
+    },
+    {
+      "id": "lobby_noon_11015_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Bir kez daha günün yarısı şimdiden akıp gitti. Aciz benliğim vaktin böyle boşa harcanmasından huzursuzluk duyuyor, zira bu bana varlığımın yaklaşan sonunu hatırlatıyor. Yine de...\\nDiğerlerinin çıkardığı kargaşa ve yıkıma her tanık olduğumda, kendimi aylaklığın erdemleri üzerine düşünürken buluyorum."
+    },
+    {
+      "id": "lobby_night_11015_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Ustam bu değersiz benliğimden hiçbir şey beklemediğine göre... Bugünlerin donukluğuna ve yarınların boşluğuna katlanabilmek için gecenin karanlığında kılıcımı parlatmalı ve bedenimin formunu ısrarla keskinleştirmeliyim."
+    },
+    {
+      "id": "smalltalk_11015_1",
+      "desc": "Sohbet #1",
+      "dlg": "Thumb'ın çocuğu... görünüşe göre Bakıcı Baba tarafından bir kez daha acımasızca hırpalanmış. Çırağına sert bir elle eğitim vermek elbette büyük önem taşır ancak bu ölçüsüzlük Li'ye (禮) — Edep Erdemi'ne — pek uymuyor.\\nÇocuğun, dövülüp toz toprağa bulanmasına rağmen, Bakıcı Baba'ya itaatkâr bir şekilde taze içki getirdiğini görüyorum..."
+    },
+    {
+      "id": "smalltalk_11015_2",
+      "desc": "Sohbet #2",
+      "dlg": "Müsaadenizle bir anlığına sessiz kalın. Aciz benliğimi Ev'in dışına çağıran bir görevin olmadığı böyle bir günde, sakınmam gereken belli bir kişi var. Burada dikkatle yürüyelim... <color=#ff9500>Ha? Bütün gün Örümcekler Evi'nde mi kaldın? İyi de, sana bahsettiğim şu <i>Sağanak Kılıç</i>'a baktın mı bari?</color>\\n<color=#ff9500>Hey, bekle! Nereye gidiyorsun?!</color>"
+    },
+    {
+      "id": "smalltalk_11015_3",
+      "desc": "Sohbet #3",
+      "dlg": "İnsan kalbinin derinlikleri gerçekten de akıl sır ermez. Şimdi çırağının başını okşayan o el — samimi bir şefkatten doğan bir jest mi, yoksa yalnızca Prescript'in emriyle yapılan bir hareket mi?"
+    },
+    {
+      "id": "smalltalk_11015_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Bu kılıcım benden önce gelenin kılıcını kusursuzca taklit edebilse de... Ev'in tek gerçek çırağının, aciz benliğimin asla ulaşmayı umamayacağı bir hünerine sahip olduğunu söylüyorlar.\\nOnun nasıl bir savaşçı olduğunu anlamak için yalnızca hayal gücüme güvenebiliyorum. Bu yüzden bu düşük benliğim eğitimde bu kılıcı savuruyor; durmadan canlandırarak, arzuladığım o zirveye yaklaşmaya çalışıyor."
+    },
+    {
+      "id": "smalltalk_11015_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Örümcekler Evi'nin Bakıcı Babalarının her biri Finger'ların üst kademelerinden kendi görevlerini alır; çırakları da sırası geldiğinde ya onlara bu görevde yardım eder ya da ayrı vazifeler üstlenir.\\nYine de... benden önce gelenin tüm o görevleri tek başına tamamladığını söylüyorlar.\\nHer Bakıcı Baba'nın savaş sanatını temsil eden öğretileri ve sınavları kendi benliğinde barındırmak — böyle bir mertebeye giden yol akıl almaz derecede çetin görünüyor."
+    },
+    {
+      "id": "neglect_11015_1",
+      "desc": "Boşta",
+      "dlg": "Bu diğer Bakıcı Babaları pek anlayamıyorum... Ama bazen, kendimi... kıskançlığa kapılmış buluyorum. İster şefkat ister hınç olsun, çırağına böylesine özen göstermek bir tür ilgiye işaret ediyor."
+    },
+    {
+      "id": "gacksung_11015_1",
+      "desc": "Uptie",
+      "dlg": "Ustamın bana bahşettiği nadir bir vazife. Ustamın bana emanet ettiği Ay Işığı Gök Kılıç'a (月下靑刀) leke sürmemek için bu fırsata değer vereceğim."
+    },
+    {
+      "id": "formation_11015_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Bir çağrı mı? Öyleyse memnuniyetle icabet ederim."
+    },
+    {
+      "id": "battleentry_11015_1",
+      "desc": "Aşamaya Giriş",
+      "dlg": "... Nihayet."
+    },
+    {
+      "id": "battle_select_11015_1",
+      "desc": "Savaşta Seçilme",
+      "dlg": "Hepsini devirecek tek ve dosdoğru bir darbe...!"
+    },
+    {
+      "id": "battle_endcommand_11015_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Göstermeme izin verin."
+    },
+    {
+      "id": "battle_enemy_break_11015_1",
+      "desc": "Düşman Stagger",
+      "dlg": "İnsan bu kadar kolay boyun eğmemeli."
+    },
+    {
+      "id": "battle_break_11015_1",
+      "desc": "Stagger Oldu",
+      "dlg": "Hngh...!"
+    },
+    {
+      "id": "battle_kill_11015_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "O eşsiz Kılıç Yolu'na bir adım daha yakın."
+    },
+    {
+      "id": "battle_dead_11015_1",
+      "desc": "Ölüm",
+      "dlg": "Böylesine fani bir hayat, mukadder bir ölüm... Ama bir Yıldız'ın adını devralamamak... en kederli pişmanlığım."
+    },
+    {
+      "id": "choice_success_p_11015_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Ustam bana ne kadar da ehemmiyetsiz işler emanet ediyor..."
+    },
+    {
+      "id": "choice_fail_n_11015_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Hiçbir sonuç sebepsiz değildir... The Pinky'nin bir üyesi olarak durmaya henüz layık olmamamın sebebi bu olmalı."
+    },
+    {
+      "id": "battle_clear_11015_1",
+      "desc": "Zafer Narası",
+      "dlg": "Çabalarım biraz... yetersizdi ama yılmayacağım. Bu hayatta bir Yıldız adını devralamasam bile, ustamın izinden gitmek bu değersiz benliğimi bileyip güçlendirecektir."
+    },
+    {
+      "id": "battle_clear_ex_11015_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Gösteriyi nasıl buldunuz? Aciz benliğim değerli bir şey kazandığına inanma eğiliminde. Bu düşen düşmanların başlarıyla geri dönersem... Belki o zaman, bu kez, ustam Dihui Yıldızı adından... ve onu hak etmeye nasıl yaklaştığımdan söz eder."
+    },
+    {
+      "id": "battle_defeat_11015_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Görünüşe göre aciz benliğimin faydası... burada son buldu. Bu kılıcım hâlâ yumuşak ve kör — ne hizmet ettiğim kırılgan, narin ustamı koruyabiliyor ne de Kılıç Yolu'nun en yüce zirvesine erişebiliyor. Nihayetinde, kayda değer hiçbir şey başaramadım..."
+    }
+  ]
+}

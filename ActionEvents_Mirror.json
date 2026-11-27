@@ -1,0 +1,1765 @@
+{
+  "dataList": [
+    {
+      "id": 900011,
+      "name": "",
+      "subDesc": "",
+      "desc": "Boş bir alanda,\ntek başına duran bir otomat buluyorsun.\n\nGücünü nereden alıyor…?\n\nHem bu kıyıya vuran dalga sesleri de neyin nesi?\n\nHer şeye rağmen bu boş arazi,\nSinner'larının biraz soluklanması için iyi bir yer gibi görünüyor.\n\nOtomatın önünde durduğunda sıra sıra düğmeler görüyorsun.",
+      "options": [
+        {
+          "message": "Birine bas.",
+          "result": [
+            "Tek bir dokunuşla,\nmakine art arda kutular fırlattı.\n\nKutuların hepsi mor.\n\nÜzerlerindeki gemi ve üzüm karalamalarının anlamını çözemiyorsun,\nama bir şekilde tanıdık, hatta… neşeli geliyorlar.\n\nİçmekte bir sakınca olmasa gerek.\n\nKutuları Sinner'lara dağıttın."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 900012,
+      "name": "",
+      "subDesc": "",
+      "desc": "Boş bir alanda,\ntek başına duran bir otomat buluyorsun.\n\nGücünü nereden alıyor…?\n\nHem bu kıyıya vuran dalga sesleri de neyin nesi?\n\nHer şeye rağmen bu boş arazi,\nSinner'larının biraz soluklanması için iyi bir yer gibi görünüyor.\n\nOtomatın önünde durduğunda sıra sıra düğmeler görüyorsun.",
+      "options": [
+        {
+          "message": "Birine bas.",
+          "result": [
+            "Tek bir dokunuşla,\nmakine art arda kutular fırlattı.\n\nKutuların hepsi mor.\n\nÜzerlerindeki gemi ve üzüm karalamalarının anlamını çözemiyorsun,\nama bir şekilde tanıdık, hatta… neşeli geliyorlar.\n\nİçmekte bir sakınca olmasa gerek.\n\nKutuları Sinner'lara dağıttın."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 900013,
+      "name": "",
+      "subDesc": "",
+      "desc": "Boş bir alanda,\ntek başına duran bir otomat buluyorsun.\n\nGücünü nereden alıyor…?\n\nHem bu kıyıya vuran dalga sesleri de neyin nesi?\n\nHer şeye rağmen bu boş arazi,\nSinner'larının biraz soluklanması için iyi bir yer gibi görünüyor.\n\nOtomatın önünde durduğunda sıra sıra düğmeler görüyorsun.",
+      "options": [
+        {
+          "message": "Birine bas.",
+          "result": [
+            "Tek bir dokunuşla,\nmakine art arda kutular fırlattı.\n\nKutuların hepsi mor.\n\nÜzerlerindeki gemi ve üzüm karalamalarının anlamını çözemiyorsun,\nama bir şekilde tanıdık, hatta… neşeli geliyorlar.\n\nİçmekte bir sakınca olmasa gerek.\n\nKutuları Sinner'lara dağıttın."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 900021,
+      "name": "",
+      "subDesc": "",
+      "desc": "İleride, bir tür ışık hüzmesi görüyorsun.\n\nYakından bakınca, sayısız uzun ayna olduğunu fark ediyorsun.\nHepsi birbirine dönük.\n\nOnları incelerken,\naynalardan birinin karşısına geçme isteği duyuyorsun.\n\nDört bir yanı yansımalarla kaplı bu oda sessiz ve ürpertici.",
+      "options": [
+        {
+          "message": "Birinin karşısına geç.",
+          "result": [
+            "Bilincini kaybetmiş gibisin.\n\nKendine geldiğinde,\nkendini sonsuz benliklerin yer aldığı bir düş diyarında buldun.\n\nOrada, aynaların ötesindeki sınırsız olasılıklar arasına yerleştirilmiş olanlarla karşılaştın."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 900031,
+      "name": "",
+      "subDesc": "",
+      "desc": "Makinenin bakımı iyi yapılmış gibi görünüyordu.\nYüzeyinde tek bir kir zerresi bile yoktu.\n\n[Lütfen bir ampul seçin ve masanın üzerine çıkın.]\n\nYanındaki ekranda yazan talimatlar bunlardı.\n\nEkranın arkasında kırmızı, yeşil ve beyaz gibi\nçeşitli renklerde sıvılar içeren ampuller görüyorsun.\n\nSoğuk ameliyat masasına dikkatlice çıkıyorsun.",
+      "options": [
+        {
+          "message": "Bir ampul seç.",
+          "result": [
+            "[Ampul seçimi onaylandı.]\n\nUğursuz bir mekanik kol aniden hareket etmeye başladı,\nseçimini alıp başka bir makineye taktı.\n\n[Acı geçicidir.]\n\nKol sertçe savruldu\nve Sinner'a kocaman bir iğne sapladı.\n\n[90 dB üzerinde gürültü tespit edildi.\n30 dakikadan uzun süre maruz kalmak\nkulak zarlarına kalıcı hasar verebilir.]\n\nEkran açıkça uyarıyordu,\nama bunun çığlığı hafifletmeye pek bir faydası olmadığı ortadaydı."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901001,
+      "name": "",
+      "subDesc": "",
+      "desc": "Gözlerinin önünde turuncu halkalar havada süzülüyor.\nIşıklar havada titreşip dans ederek bir pus oluşturuyor.\n\nİçeride bir şey yanarak ölüyor.\nAlevler sana da dokunsa kavrulur muydun?",
+      "options": [
+        {
+          "message": "Elini uzat.",
+          "messageDesc": "Bir Burn E.G.O Gift kazanmak için seç",
+          "result": [
+            "Pusun büyüsüne kapılıp bir parmağını uzatıyorsun,\nışıklardan birinin konmasını bekliyorsun.\n\nParıldayan bir küre usulca parmağına konuyor.\nArdından alevler onu sarıyor.\n\nBedenine bir başka parıltı daha yapışıyor, sonra dört, sonra sekiz.\nTamamen ışığa bürünene dek çoğalıyorlar."
+          ]
+        },
+        {
+          "message": "Arkanı dön.",
+          "result": [
+            "Elini uzatma dürtüsüne karşı koyarak,\nbu tekinsiz sıcaklıktan uzak durmanın daha iyi olacağına karar veriyorsun.\n\nBir anda omurgan boyunca soğuk bir ürpertinin tırmandığını hissediyorsun, ama doğru seçim bu olabilir.\n\nÇocuklar bile ateşle oynanmayacağını bilir."
+          ]
+        },
+        {
+          "message": "Pusun içine gir.",
+          "messageDesc": "2 Burn E.G.O Gift kazanmak için savaşı kazan",
+          "result": [
+            "Bir şey seni pusun içine çekiyor.\n\nKelebek biçimindeki sayısız çiçek kanat çırparak bir yıldız tarlası oluşturuyor.\n\nBir çiçek koparmak için eğildiğinde pusun içinden yakıcı bir sıcaklık üzerine hücum ediyor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901002,
+      "name": "",
+      "subDesc": "",
+      "desc": "Yukarıdan kan yağıyor; altın diyarı ise ötede uzanıyor.\nÖnündeki sarmal yüksek sesle ciyaklıyor.\n\nKaza kaza bu derinliğe ulaşmış olmalı.\nGözleri olmasa da gıcırdayarak sana doğru dönüyor.",
+      "options": [
+        {
+          "message": "Bakmaya devam et.",
+          "result": [
+            "Tuhaf hareketlerine özlem dolu gözlerle bakmayı sürdürüyorsun.\nSanki dikenli sarmallar kafanın içine kazınıyor gibi hissediyorsun.\n\nOyulmuş beyinden nefret ve küçümseme gayzerleri fışkırıyor.\nSanki bu duygular en başından beri içindeymiş gibi."
+          ]
+        },
+        {
+          "message": "Gözlerini kaçır.",
+          "messageDesc": "Wrath ve Gloom Avantaj kontrolü. Geçersen bir Anahtar Kelimesiz E.G.O Gift kazanırsın.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Sarmalı yakala.",
+          "messageDesc": "Bir Anahtar Kelimesiz E.G.O Gift ve bir Bleed E.G.O Gift kazanmak için savaşı kazan",
+          "result": [
+            "Bir Sinner gıcırdayan sarmalı yakaladı.\nRahatsız edici, metalik bir gürültü dönüp duruyor ve küçümseyen bakışı dört bir yana yayılıyor.\nSarmal, Sinner'ın kalbine saplanıyor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901003,
+      "name": "",
+      "desc": "Kül rengi ıssızlıkta bir feryat yankılanıyor.\nUzaklardan, dalgalanan bir sis duvarı yükseliyor.\n\nBiçimi bir insanı andırıyor.\nYine de beden bulmuş bir ruh ya da hayalet de olabilir.\n\nUmutsuzluk içinde ağlıyormuşçasına aralık duran ağzı kapkaranlık.",
+      "options": [
+        {
+          "message": "Sisin içine yürü.",
+          "messageDesc": "Wrath ve Lust Avantaj kontrolü. Geçersen bir Burn E.G.O Gift kazanırsın.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Sisin gözlerinin içine bak.",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901004,
+      "name": "",
+      "subDesc": "",
+      "desc": "İhtiyacı olanlara kan veriyor.\nVerebileceği tek kan ise kendi kanı.\n\nKan nakline ihtiyacı olmayanlar bile\nmakasla kanları akıtılarak kabul etmeye zorlanıyor.\n\nBu yüzden yolu, kana muhtaç alıcılarla dolu.",
+      "options": [
+        {
+          "message": "Kanı kabul et.",
+          "result": [
+            "Bir kan torbasını çekip bize uzattı.\n\nKabul ettiğimizi görünce,\nyerine çabucak boş bir tane astı.\n\nTorba tekinsiz bir hızla kanla doluyor.\n\nGörevini yerine getirmiş olarak yanımızdan salına salına geçti."
+          ],
+          "messageDesc": "Bir Anahtar Kelimesiz E.G.O Gift kazanmak için seç"
+        },
+        {
+          "message": "Kan bağışla.",
+          "result": [
+            "Bitmek bilmeyen kan bağışı\nacınası bir manzaraydı.\n\nBiz de kendi kanımızdan biraz paylaşmaya karar verdik.\n\nGIGIGIH.\nBağış yapma isteğimizi dile getirdiğimizde,\nhoşnutsuzluğunu belli edercesine haykırdı.\n\nSonra bir makas kaldırdı\nve kanını vermeye gönüllü olanın kolunu kesip kopardı.\n\nGIGIGIH.\nArdından kendi bedenine bağlı tüplerden birini çekip çıkardı\nve kesilen yaraya taktı.\n\nÇok geçmeden yeni bir kol uzadı.\nDökülen kan ise yerde kaldı."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901005,
+      "name": "",
+      "subDesc": "",
+      "desc": "Ormanı bir ağıt dolduruyor.\nBunun neye bu kadar kederlendiğini merak etmeden edemiyorsun.\n\nOrmanın ortasında bir tabut var.\nİçindekinin kaçmasını engellemeye yönelik umutsuz bir çabayla\nbirden fazla ip ve halatla bağlanmış.\n\nAncak tabut gürlemeye ve gıcırdamaya devam ediyor.",
+      "options": [
+        {
+          "message": "Tabutu aç.",
+          "messageDesc": "Wrath ve Gluttony Avantaj kontrolü. Geçersen bir Bleed E.G.O Gift kazanırsın.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Olduğu gibi bırak.",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901006,
+      "name": "",
+      "subDesc": "",
+      "desc": "“Kimsin ve seni buraya ne getirdi?”\n\nBir kâğıt parçası hışırdıyor.\n\n“Eh, benim için tam zamanında geldin;\nyapılması gereken acil bir işim var.\nİşi alır mısın?”\n\nÜzerinde berbat harfler yazılı başka bir kâğıt parçası uzattı.\nNe yazık ki bu çizgilerden ve noktalardan hiçbir anlam çıkaramıyorsun.\n\n“Ne dersin? Var mısın?”",
+      "options": [
+        {
+          "message": "Başını salla.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Başını iki yana salla.",
+          "messageDesc": "Lust ve Sloth Avantaj kontrolü. Geçersen bir Anahtar Kelimesiz E.G.O Gift kazanırsın.",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901007,
+      "name": "",
+      "subDesc": "",
+      "desc": "“Şu kelebeklere bak! Ne kadar da güzeller, değil mi?”\n\n“Şu gün batımına da bir göz at!\nİnsanın yürüyüşe çıkası geliyor gerçekten.”\n\n“Neden bir anlığına durup\nburada soluklanmıyorsun?”\n\nSarı bir şey sana sıcak bir şekilde el ediyor.",
+      "options": [
+        {
+          "message": "Mola ver.",
+          "messageDesc": "Bir Anahtar Kelimesiz E.G.O Gift kazanmak için seç",
+          "result": [
+            "“Buralara kadar gelmek yorucu değil miydi?”\n\n“Gerçekten, şu kelebeklere bir bak.\nSadece onları izlemek bile içini ısıtır.”\n\nSesin önerdiği gibi kelebeklere baktın.\nGerçekten de insanın içini bir sıcaklıkla dolduruyorlar.\n\n“Görünüşe göre bazıları peşine takılmak istiyor!”\n\nO güzel manzaralı yerden ayrıldıktan sonra bile\nbir kelebek sürüsü seni takip etmeye başladı."
+          ]
+        },
+        {
+          "message": "Görmezden gel ve git.",
+          "result": [
+            "“Çok meşgul olmalısın o hâlde!”\n\nBizi ilk selamladığı zamanki hareketin aynısını yaptı.\nBelki de en başından beri veda etmek için el sallıyordu.\n\n“Başka bir zaman artık!”"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901008,
+      "name": "",
+      "subDesc": "",
+      "desc": "Bir oyuncak ayı, gövdesine saplanmış çiviler yüzünden acı çekiyor.\n\nÜzerini süsleyen kan lekeleri,\nacı içinde geçirdiği tüm zamanın açık birer göstergesi.\n\nGözlerinin olması gereken çukurlar bomboş.\nİçlerinde kurumuş kırmızı izlerden başka bir şey kalmamış.\n\nBuna rağmen kollarını iki yana açmış duruyor,\nsarılma görevini yerine getirmek için çabalıyor.",
+      "options": [
+        {
+          "message": "Çivileri çıkar.",
+          "messageDesc": "Lust ve Gloom Avantaj kontrolü. Geçersen bir Bleed E.G.O Gift kazanırsın.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Yaralarını sar.",
+          "result": [
+            "Göğsündeki deliklere\nbandaj sardın.\n\nKan sızıp bandajları ıslatıyor.\nYara hâlâ sızlıyor gibi görünüyor.\n\nUzun süre dayanacağından emin olmak için\nbiraz daha sargı ekledin."
+          ]
+        },
+        {
+          "message": "Sinner'lara sarıl.",
+          "messageDesc": "2 Bleed E.G.O Gift kazanmak için savaşı kazan",
+          "result": [
+            "Gövdesinden fırlayan bunca çivi varken o oyuncak ayıya sarılmak çok zor olurdu.\n\nBunun yerine, nasıl tepki vereceğini görmek için Sinner'lara tek tek sarılmaya karar veriyorum.\n\nSinner'ların çoğu, bu ani tuhaflık karşısında şaşkına dönüp beni itiyor...\n\n... ama oyuncak ayı belli ki kıskanmış bir hâlde sabırsızca ayaklarını yere vuruyor.\n\nBelki de tüm istediği sevgiydi, ha?\n\nOyuncak ayı, kendisine de sarılmamızı istercesine üzerimize doğru atılıyor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901009,
+      "name": "",
+      "subDesc": "",
+      "desc": "Mumlar sessizce yanıp eriyor.\nHavadaki tek ses karalama sesleri.\n\nÜç göz sırayla,\nderiyle ciltlenmiş devasa bir kitaba dik dik bakıyor.\n\nNeyi kaynak aldığını,\nya da yazarken düşünüp taşınmadığını kestiremiyorsun;\nyine de elleri durmaksızın çalışıyor.\n\nYıkım ve kıyamet özlemiyle,\nyazıyor, yazıyor ve yazıyor.\n\nYazdığı satırların bir yer ve bir zaman için kehanetler olabileceğini hissediyorsun.",
+      "options": [
+        {
+          "message": "Mumları söndür.",
+          "messageDesc": "Bir Burn E.G.O Gift kazanmak için seç",
+          "result": [
+            "Mumları birer birer söndürdün.\n\nOrtam giderek karardı,\nama elleri durmuyor.\n\nGeriye kalan tek ışık\ntuttuğu tüy kalemin üzerindeydi.\n\nO bile nefeslerimizle söndü.\n\nSonra her yer zifiri karanlığa gömüldü.\n\nGeriye kalan tek şey\nelindeki kalem."
+          ]
+        },
+        {
+          "message": "Kitaba göz at.",
+          "result": [
+            "!@)(!@&)&*%(%@!@#*(#)*(%&!@#$\n\n@$*@)$ ?\n@#$!!@#* !\n@*()!%&$(^!!!!@&(@)"
+          ]
+        },
+        {
+          "message": "Mumları bir araya topla.",
+          "messageDesc": "2 Burn E.G.O Gift'i kazanmak için savaşı kazan",
+          "result": [
+            "Dağınık mumları tek bir noktada topladın.\\nToplanan mumların yanından bir rüzgâr esince alevler aniden yükselir.\\n@#$!!@#*!\\nAlev sütunu kitaba değdiği anda üç gözün tamamı birden dönüp Sinner'lara öfkeyle dikilir."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901010,
+      "name": "",
+      "subDesc": "",
+      "desc": "Kırmızı odada ara sıra bir çan çalıyor.\\nAğır, bastırıcı bir ses.\\n\\nHeykel bir şeyler mırıldanıyor.\\nSözlerini seçemiyorsun.\\n\\nAma ne olursa olsun,\\nbunun neşeli bir şey olmadığını hissediyorsun.\\n\\nHeykelin parmağında pirinç bir yüzük var.",
+      "options": [
+        {
+          "message": "Daha yakından dinle.",
+          "result": [
+            "Gözlerini kapatıp sese odaklanıyorsun.\\nNe söylüyor?\\n\\nBu şey düşüncelerini dile getiriyor.\\n\\nDüşüncelerini sözlere dökerek kendini boşalt.\\nGeriye hiçbir şey kalmayana dek içindeki her şeyi dışarı at.\\n\\nHeykelin benliğini unutma yolu bu.\\n\\nSen de kendi varlığının silindiğini hissediyorsun.",
+            "Gözlerini kapatıp sese odaklanıyorsun.\\nSöylediklerine daha dikkatli kulak verebiliyorsun.\\n\\nDüşüncelerini bir mantra biçiminde dile getiriyor.\\n\\nDüşüncelerini sözlere dökerek kendini boşaltıyor.\\n\\nÖyleyse onun öğretilerini özümseyeceksin.\\n\\nİçinden söküp attığı vaazla kendini doldur.\\n\\nO benliğini unuturken sen daha berrak bir benlik duygusu kazanıyorsun."
+          ]
+        },
+        {
+          "message": "Pirinç yüzüğü al.",
+          "messageDesc": "Lust & Gluttony Avantaj kontrolü. Anahtar Kelimesiz bir E.G.O Gift kazanmak için geç.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Bir madeni para koy.",
+          "messageDesc": "Anahtar Kelimesiz bir E.G.O Gift ve bir Sinking E.G.O Gift'i kazanmak için savaşı kazan",
+          "result": [
+            "Büyük Buda Murti'nin önüne bir madeni para koyuyorsun.\\nDinmeyen ilahilerin susmasıyla odanın duvarlarında yalnızca çanın boş yankısı çınlıyor.\\nBelki de kendini boşaltan bir suretin karşısında dünyevi bir dokunuş bir şeyi tetiklemiştir.\\nBuda Murti tarafından ele geçirilenler, ilahinin geride bıraktığı boşluğa üşüşmeye başlar."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901011,
+      "name": "",
+      "subDesc": "",
+      "desc": "Ara sokakta bir çöp yığını.\\nYağmurun getirdiği nem yüzünden havası boğucu ve nahoş.\\n\\nKöşede eski ve yırtık şemsiyelerden oluşan bir yığın duruyor.\\n\\nŞemsiyeler kıpırdandı.\\nYakından bakınca altında iri bir tilki olduğu görülüyor.\\n\\nŞemsiyelerin paslı demir telleri sırtına sıkıca saplanmış.",
+      "options": [
+        {
+          "message": "Şemsiyeleri çekip çıkar.",
+          "result": [
+            "Bu şemsiyeler ona acı veriyor gibi görünüyor.\\n\\nOnları zorla çekip çıkardığında, şemsiyelerle birlikte etinden parçalar da kopuyor.\\n\\nTilki keskin bir çığlık atıp bize ters ters baktı.\\n\\nArdından ağzındaki şemsiyeyle sana vurdu.\\n\\nDüşünmeden çözüm arayışına girme tavrını azarlıyor gibiydi."
+          ]
+        },
+        {
+          "message": "Tilkiyi okşa.",
+          "messageDesc": "Lust & Sloth & Pride Avantaj kontrolü. Anahtar Kelimesiz bir E.G.O Gift kazanmak için geç.",
+          "result": []
+        },
+        {
+          "message": "Toplanan şemsiyeleri al.",
+          "messageDesc": "Anahtar Kelimesiz bir E.G.O Gift ve bir Rupture E.G.O Gift'i kazanmak için savaşı kazan",
+          "result": [
+            "Yıpranmış ve yırtık şemsiyelerden oluşan bir yığın var. Artık yağan yağmuru durduramıyorlar.\\n\\nTilkinin neden şemsiyelerin altına gömülü kaldığını bilmenin yolu yok, ama belki hepsini kaldırmak başka bir yere gitmesine vesile olur.\\n\\nTilki eski ve yıpranmış şemsiyeyi ağzında nazikçe tutarak, onu elinden almamızı istemezcesine bize doğru ciyaklıyor.\\n\\nUzun bir düşüncenin ardından, ısırması umuduyla yıpranmış bir şemsiyeyi tilkinin ağzına geri veriyoruz."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901013,
+      "name": "",
+      "subDesc": "",
+      "desc": "Mumların sessizce titreyen sesini duyuyorsun.\\nBu dar odada ayakta duran tahta bir kukla buluyorsun.\\n\\nOdayı dolduran tılsımlar bir dilek için mi?\\n\\nBu tahta kuklanın dilediği bir şey var mı?",
+      "options": [
+        {
+          "message": "Kuklanın tılsımlarını sök.",
+          "messageDesc": "Bir Rupture E.G.O Gift'i kazanmak için seç",
+          "result": [
+            "Onları söktükten sonra kukla diz çöktü.\\n\\nAlmamak için yalvarıyor mu,\\nyoksa bu bir minnettarlık göstergesi mi?\\n\\nŞimdilik bilemeyeceksin."
+          ]
+        },
+        {
+          "message": "Duvardaki tılsımları sök.",
+          "messageDesc": "Sloth & Wrath Avantaj kontrolü. Ardından yapılacak seçime bağlı olarak bir Poise E.G.O Gift'i kazanma ihtimali"
+        },
+        {
+          "message": "Tüm tılsımları sök.",
+          "messageDesc": "Bir Rupture E.G.O Gift'i ve bir Poise E.G.O Gift'i kazanmak için savaşı kazan",
+          "result": [
+            "Odadaki her bir tılsımı sökmeye başlıyoruz.\\n\\nTahta kukla huzursuz ve endişeli bir şekilde oradan oraya volta atıyor.\\n\\nOnu görmezden gelip tılsımları sökmeye devam ediyoruz.\\n\\nTılsımları sökmeyi neredeyse bitirmişken tahta kukla, Sinner'lara artık yeter dercesine önlerinde dikilir."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 90101302,
+      "name": "",
+      "subDesc": "",
+      "desc": "",
+      "options": [
+        {
+          "message": "Devam et.",
+          "messageDesc": "Bir Poise E.G.O Gift'i kazanmak için seç",
+          "result": [
+            "Odadaki her tılsımı sökme\\ndürtüsüne uydun.\\n\\nSen söktükçe mumlar birer birer yandı…\\n\\nTa ki oda solgun bir\\naydınlıkla dolana dek.\\n\\nOrtadaki tahta kukla,\\nkendini bağlayan bir güçten kurtulmuş gibiydi.\\n\\nSana doğru yürüdü\\nve bir nesne uzattı."
+          ]
+        },
+        {
+          "message": "Dur.",
+          "result": [
+            "Hiçbir şey olmadı.\\nKukla orada öylece durup hafif sesler çıkarmaya devam etti.\\n\\nElindeki tılsımlar yapışkan bir kana dönüşerek\\nparmaklarının arasından kayıp gitti."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901014,
+      "name": "",
+      "subDesc": "",
+      "desc": "Sıcaklığın içinde acı dolu bir inilti yankılanıyor.\\nBir hayvandan mı yoksa insandan mı geldiğini kestirmek zor.\\n\\nYanan et kokusuyla birlikte\\nhavaya bir cızırtı yayılıyor.\\n\\n“Lütfen! Suya ihtiyacım var!\\nBana içecek su verecek kimse yok mu?”",
+      "options": [
+        {
+          "message": "Su ver.",
+          "messageDesc": "Anahtar Kelimesiz bir E.G.O Gift kazanmak için seç",
+          "result": [
+            "Ağzına biraz su döküyorsun,\\nama su anında buhara dönüşüyor.\\n\\nKavurucu bedeni tek bir damlanın bile girmesine izin vermiyor.\\n\\nİster haşlanmanın verdiği acıdan,\\nister dinmeyen susuzluğun öfkesinden olsun,\\nboğa duvarlara toslayarak çılgına dönüyor.\\n\\nBiz de onun öfkeli saldırısından nasibimizi alıyoruz."
+          ]
+        },
+        {
+          "message": "Su verme.",
+          "messageDesc": "Anahtar Kelimesiz bir E.G.O Gift kazanmak için seç",
+          "result": [
+            "Bedenini bile kaldıramayan\\nboğa büyük bir böğürtü koyuveriyor.\\n\\nGözlerini yaşartan kederli bir feryat bu.\\n\\nDerin, yaslı bir haykırış havada uzun süre yankılandı."
+          ]
+        },
+        {
+          "message": "Su iç.",
+          "messageDesc": "Anahtar Kelimesiz bir E.G.O Gift ve bir Burn E.G.O Gift'i kazanmak için savaşı kazan",
+          "result": [
+            "Oraya su dökmek biraz anlamsız görünüyor.\\nBunun yerine boğucu sıcakta terleyip kıvranan Sinner'lara su veriyorsun.\\nBoğa çaresizlikle kükrüyor...\\n... Ama en azından Sinner'ların her biri bir yudum su içebildi.\\nSen daha bunu aklından bile geçiremeden boğa sana doğru hücum etmeye başlıyor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901016,
+      "name": "",
+      "subDesc": "",
+      "desc": "Mağara iyi ve kötü kokularla dolu.\\n\\n“Ziyaretçim olmayalı epey oldu! Size güzel bir ikramda bulunmalıyım.”\\n\\n“Yiyecek konusunda şansınız yok, tüm yemekleri çoktan mideye indirdim.”\\n\\n“Gördüğünüz gibi elimde kalan tek şey bu bir kadeh peri şarabı.”\\n\\n“Bir yudum almak ister misiniz?”\\n\\nKalın, sümüksü bir el ikramını uzatıyor.",
+      "options": [
+        {
+          "message": "Başını salla.",
+          "result": [
+            "Kadeh berbat kokuyor.\\nÜzerine çiçekli oda spreyi sıkılmış\\nküflü bir ayakkabı gibi leş kokuyor.\\n\\nSıvının içinde perilerin uzuvları yüzüyor.\\n\\n“Buyurun, çekinmeyin!”"
+          ]
+        },
+        {
+          "message": "Başını iki yana salla.",
+          "messageDesc": "Bir Tremor E.G.O Gift'i kazanmak için seç",
+          "result": [
+            "İyi niyetli olabilecek bu teklifi geri çeviriyorsun.\\n\\n“Sahiden mi? Çekinmenize hiç gerek yok.”\\n\\nYeşil kütle, ikinci kez sorma zahmetine girmeden\\niçindekini tek dikişte yutuverdi.\\n\\n“Eh, ziyaretçiyi eli boş göndermek olmaz.\\nEn azından şu kadehi alsanıza?”\\n\\nİçine baktığında,\\nyeşil maddenin hâlâ orada olduğunu görüyorsun.\\n\\nAz önce ne içtiğini anlamanın hiçbir yolu yok."
+          ]
+        },
+        {
+          "message": "Eline vurup savuştur.",
+          "messageDesc": "2 Tremor E.G.O Gift'i kazanmak için savaşı kazan",
+          "result": [
+            "Kalın ellerindeki kadeh şangırdayarak yere düşüyor,\\nperi uzuvları ve yeşil sıvı her yere saçılıyor.\\n'Ne biçim ziyaretçisiniz siz! Ne büyük kabalık!'\\nKütlenin karnındaki ağız yarılıp açılıyor ve üzerimize ekşi bir sıvı püskürtüyor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 90101601,
+      "name": "",
+      "subDesc": "",
+      "desc": "",
+      "options": [
+        {
+          "message": "Herkesle paylaş.",
+          "result": [
+            "Kadeh tek bir kişi için oldukça büyük.\\n\\nHerkesle paylaşmaya karar veriyorsun\\nve kendi payını yavaşça yudumluyorsun.\\n\\nNahoş bir doku boğazını gıdıkladı,\\nama onun dışında şaşırtıcı derecede lezzetliydi."
+          ]
+        },
+        {
+          "message": "Tek bir kişinin hepsini içmesine izin ver.",
+          "result": [
+            "En çok susamış olana hepsini içirdin.\\n\\nGörünüşe göre tadı oldukça güzelmiş,\\nama sürekli öğürüp durdu.\\n\\nBoğazında tuhaf, rahatsız edici bir his var.\\nAyrıca peri eti parçalarının acı olduğundan yakındı.\\n\\nSusuzluğu dinmişti,\\nama yerini başka bir soruna bırakmış olabilirdi."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901017,
+      "name": "",
+      "subDesc": "",
+      "desc": "Doğruyu ve yanlışı kaydediyor.\\nGörevi, yukarıdakinin hükmünü kayda geçirmek.\\n\\nYazdıklarını değerlendirmiyor.\\nHüküm vermek bir kâtibin görevi değil.\\n\\nYazıcı sessizce zümrüt bir tablet uzattı.",
+      "options": [
+        {
+          "message": "Tableti oku.",
+          "messageDesc": "Anahtar Kelimesiz bir E.G.O Gift kazanmak için Gluttony & Pride Avantaj kontrolü yap."
+        },
+        {
+          "message": "Harfleri kazı.",
+          "result": [
+            "Harfleri kazımak için keskin bir alet kullanıyorsun.\\nHiçbir tepki vermeden öylece durdu.\\n\\nHükmünü geçerli kabul etmiş gibi görünüyor.\\n\\nBir noktada tablet çatlamaya başladı\\nve sonunda ufalanıp toza dönüştü."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901018,
+      "name": "",
+      "subDesc": "",
+      "desc": "Bu tabelada ne yazıyor?\\nÜzerindekini duyurmaya çalışarak kendini bir ağaca asmış.\\n\\nÇaresizliği neredeyse acınası.",
+      "options": [
+        {
+          "message": "Bir gül kopar.",
+          "messageDesc": "Gluttony & Envy Avantaj kontrolü. Bir Rupture E.G.O Gift'i kazanmak için geç."
+        },
+        {
+          "message": "Dikenli dalları çöz.",
+          "result": [
+            "Sarmaşıkları çözmeye çalışırken\\nsolgun et parçaları dökülüyor.\\n\\nSıkıştırıp acı verdiğini sandığın dikenli dallar,\\nironik bir şekilde bedeni bir arada tutuyormuş.\\n\\nEti dağılırken beden kıvranıyor.\\nYere serilen çiçek tomurcukları onun çığlıklarının yerini alıyor."
+          ]
+        },
+        {
+          "message": "Tabelayı devir.",
+          "messageDesc": "Bir Rupture E.G.O Gift'i ve bir Bleed E.G.O Gift'i kazanmak için savaşı kazan",
+          "result": [
+            "Bu kadar çaresizce neyi paylaşmaya çalıştığını anlamanın bir yolu yok.\\nAma kayda değer bir şeyi işaret ediyor olması pek olası değil.\\nSonradan yolunu şaşırtmasın diye Sinner'lardan birine tabelayı devirmesini emrediyorsun.\\n... Dikenli dallar aniden toplanmaya başlayıp tabelayı yeniden ayağa kaldırıyor. Dört bir yandan güller açmaya başlıyor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901019,
+      "name": "",
+      "subDesc": "",
+      "desc": "Çorak çamur düzlüğü tuz ve çürüme kokuyor.\nOrada kalan azıcık yeşim rengi deniz suyunun içinde\nhiçbir şey yok gibi görünüyor.\n\nÖnünde devasa bir istiridye yürüyor.\nAttığı her adımda pis kokulu, yeşil bir pislik püskürtüyor.\n\nBu kirliliğin kaynağı istiridye mi,\nyoksa pisliği kontrol altında tutmaya mı çalışıyor?",
+      "options": [
+        {
+          "message": "Yeşil maddeden örnek al.",
+          "messageDesc": "Gluttony ve Gloom Avantaj kontrolü. Geçersen bir Pierce E.G.O Gift kazanırsın."
+        },
+        {
+          "message": "Ona yaklaş.",
+          "result": [
+            "Yeşilliğin içinden bata çıka ilerliyorsun.\n\nAttığın her adımda, o pis çamur\nayaklara korkunç bir acı veriyor.\n\nArtık daha fazla ilerleyemiyorsun.\n\nBata çıka yürümekte zorlanmanın yanı sıra,\ndaha ileri gidersen bacaklarının eriyip döküleceğinden endişeleniyorsun.\n\nSen tereddüt ederken,\nistiridye uzaklara doğru yürüyüp gitti."
+          ]
+        },
+        {
+          "message": "Yeşil maddeyi ona fırlat.",
+          "messageDesc": "Bir Pierce E.G.O Gift ve bir Tremor E.G.O Gift kazanmak için savaşı kazan",
+          "result": [
+            "Yeşil maddeyi bir cam şişeye dolduruyorsun...\n... ve devasa istiridyenin ağzına fırlatıyorsun.\nAğzına pislik dolu bir şişe atarak onu hazırlıksız yakalamış olmalısın.\nİstiridye şişeyi tükürüyor ve pisliği yararak sana doğru hücum etmeye başlıyor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901020,
+      "name": "",
+      "subDesc": "",
+      "desc": "Önünde beyaz, ama bir şekilde karanlık çiçeklerle dolu bir tarla uzanıyor.\nGökyüzü kızıl, hava rüzgarlı ve kasvetli.\n\nTarlanın ortasında devasa bir çiçek dalgalanıyor.\n\nUzaktan el sallayan bir insanı andırıyor.",
+      "options": [
+        {
+          "message": "Ona yaklaş.",
+          "messageDesc": "Bir Bleed E.G.O Gift kazanmak için Gluttony ve Lust Avantaj kontrolü yap."
+        },
+        {
+          "message": "Sen de el salla.",
+          "messageDesc": "2 Bleed E.G.O Gift kazanmak için savaşı kazan",
+          "result": [
+            "Nostaljik bir hisle el sallıyorsun.\n\nBir anda tüm çiçekler kızıla boyandı,\naynı anda dönüp sana baktılar.\n\nBir süre bize dik dik baktıktan sonra,\nkızıl taçyaprakları üzerimize uçtu.\n\nSanki yarım yamalak bir selam vermenin cezası gibiydi."
+          ]
+        },
+        {
+          "message": "Tamamen görmezden gel.",
+          "result": [
+            "Başını çevirip yoluna devam ediyorsun.\nDevasa çiçek, belki de dikkatini çekmeye çalışarak şiddetle sarsılmaya başlıyor.\nBiraz doğal dışı, biraz da tedirgin edici görünüyor.\nAğzı açık bakakalan Sinner'ları toplayıp çiçek tarlasından uzaklaşıyorsun."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901021,
+      "name": "",
+      "subDesc": "",
+      "desc": "Boyutlar arasında mahsur kalmış zavallı bir yolcu görüyorsun.\nÇoğu kişi bu insanın kaybolduğunu asla fark etmeyecek.\n\nYani, ulaşım şirketi bilecektir elbette,\nama yolcunun hiç var olmadığını varsaymakla yetinecekler.\n\nKayıp ve terk edilmiş, bir çöp gibi fırlatılıp atılmış,\nCity'de artık hiçbir yeri kalmamış.",
+      "options": [
+        {
+          "message": "Gitmesi gereken yönü işaret et.",
+          "messageDesc": "Gloom ve Sloth Avantaj kontrolü. Geçersen Anahtar Kelimesiz bir E.G.O Gift kazanırsın."
+        },
+        {
+          "message": "Kıpırdamadan dur.",
+          "messageDesc": "Anahtar Kelimesiz bir E.G.O Gift ve bir Charge E.G.O Gift kazanmak için savaşı kazan",
+          "result": [
+            "Boş boş bizim yönümüze baktı.\n\nSonra bir şeyin farkına vararak sendeleyerek bize doğru yürümeye başladı.\n\nYaklaştıkça, o varlığın bir yolcu değil,\nbir şirket çalışanı olduğunu seçebildin.\n\nGöğsündeki kimlik kartı onu ele veriyordu.\n\nMahsur kalmış bu çalışan bize yaklaşıyor,\nprosedürleri uygulamaya hazırlanıyordu."
+          ]
+        },
+        {
+          "message": "Ona bizzat rehberlik et.",
+          "messageDesc": "Gloom ve Lust Avantaj kontrolü. Geçersen bir Charge E.G.O Gift kazanırsın.",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901022,
+      "name": "",
+      "subDesc": "",
+      "desc": "Bazen zihin başıboş gezinir.\n\nBöyle bir zihin nereye varır?\n\nEğer fiziksel bir varış noktası olsaydı,\nişte böyle görünürdü.\n\nBoş, insanımsı bir heykel,\no zihnin yerleşmeye karar vereceği yer olurdu.\n\nŞimdi kollarını uzatıyor, herhangi bir şeyi yakalamaya çalışıyor.",
+      "options": [
+        {
+          "message": "Elini tutmak için uzan.",
+          "messageDesc": "Anahtar Kelimesiz bir E.G.O Gift kazanmak için seç",
+          "result": [
+            "Elini tutmaya çalıştın,\nama ona dokunamadın.\n\nO bir yanılsamaydı—var olmaması gereken bir şeyin—görünür kılınmış hali.\n\nKolunu geri çekti,\nsanki o da anlamış gibi…\n\nSonra kendi kendini parçaladı,\nküçük bir heykele dönüştü."
+          ]
+        },
+        {
+          "message": "Onu reddet.",
+          "messageDesc": "Gloom, Gluttony ve Pride Avantaj kontrolü. Geçersen bir Tremor E.G.O Gift kazanırsın."
+        }
+      ]
+    },
+    {
+      "id": 901023,
+      "name": "",
+      "subDesc": "",
+      "desc": "Issız bir ovanın ortasında kin dolu bir ağaç dikiliyor.\n\nBurası gücenmişlik kokan bir havaya sahip.\nGökyüzünde uyumsuz bir şeyler hissediliyor.\n\nAğaçtan bir kol gibi uzanan tek bir ince dal fark ediyorsun.\n\nAğaç kıpırdamasa da, bir şey istiyor gibi görünüyor.",
+      "options": [
+        {
+          "message": "Su serp.",
+          "messageDesc": "Bir Rupture E.G.O Gift kazanma şansı için seç",
+          "result": [
+            "Ağacın etrafına su serptin.\n\nKısa sürede döküm bir tavadaymış gibi\nkaynayıp buharlaştı.\n\nAğaçta herhangi bir değişiklik görmüyorsun.\n\nBelki o ince dal biraz daha canlanmıştır?\nNe kadar bakarsan bak, söylemesi oldukça zor."
+          ]
+        },
+        {
+          "message": "İnce dalı kır.",
+          "messageDesc": "Bir Rupture E.G.O Gift kazanmak için seç",
+          "result": [
+            "Seni rahatsız eden o kol benzeri ince dalı kırdın.\n\nKulaklarına korkunç çığlıklardan oluşan bir kakofoni çarptı.\n\nÇığlıkların o ince daldan geldiğini fark ettin.\n\nSeni ne kadar ürkütse de, onu atarsan\nkorkunç sonuçlara katlanacağına dair güçlü bir hisse kapılıyorsun."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 90102301,
+      "name": "",
+      "subDesc": "",
+      "desc": "",
+      "options": [
+        {
+          "message": "Ona biraz daha su ver.",
+          "messageDesc": "Bir Rupture E.G.O Gift kazanma şansı için seç",
+          "result": [
+            "Bir kez daha deneyip etrafa baktığında,\nağaç ilk düşündüğünden daha canlı görünüyordu.\n\nO uğursuz aura da bir noktada kaybolmuştu.\n\nÇağlar süren susuzluğunu gerçekten gidermiş olabilir misin?\nİnce dal hışırdadı ve sana doğru uzandı.\n\nMinnettarlığının bir göstergesi olarak\nsana bir avuç hediye verdi.",
+            "Daha fazla su dökmeyi deniyorsun,\nama hâlâ bir anda buharlaşıyor.\n\nBelki de daha az emmeye başlamıştır?\nYakından bir kez daha baktığında hâlâ hiçbir değişiklik görünmüyor."
+          ]
+        },
+        {
+          "message": "İnce dalı kır.",
+          "messageDesc": "Bir Rupture E.G.O Gift kazanmak için seç",
+          "result": [
+            "Seni rahatsız eden o kol benzeri ince dalı kırdın.\n\nKulaklarına korkunç çığlıklardan oluşan bir kakofoni çarptı.\n\nÇığlıkların o ince daldan geldiğini fark ettin.\n\nSeni ne kadar ürkütse de, onu atarsan\nkorkunç sonuçlara katlanacağına dair güçlü bir hisse kapılıyorsun."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901024,
+      "name": "",
+      "subDesc": "",
+      "desc": "“Vırak-huu, vırak-huu, vırak-huu.”\nBir mağaranın içinde devasa bir kurbağa haykırıyor.\n\nKoyu mavi reçine lekeleri mağarayı kaplamış.\n\nBu reçine kasvet gibi.\nTam olarak gözyaşı ya da hüzün değil, bir kasvet özsuyu.\n\nKurbağa bu reçineyi taşıyor.",
+      "options": [
+        {
+          "message": "Haykırışını taklit et.",
+          "result": [
+            "“Vır-hıh, vırak-huu.”\nKurbağa sanki cevap veriyormuş gibi farklı bir ses çıkarıyor.\n\nOnaylayan bir yanıt gibi geliyor kulağa.\n\nUzun mavi dilini çıkarıp\ngrubumuzdan birini kapıyor.\n\nBir süre sonra, ağzından yürüyerek geri çıktılar.\n\nSırılsıklam olmuş gibiydiler…\nnemle ya da kasvetle.",
+            "“Vırak-hık, vırak-huu.”\nKurbağanın haykırışı boğuk ve ağır.\n\nDuyduğu şeyi anlamamış gibi görünüyor.\n\nBöyle birkaç kez daha bağırdıktan sonra,\nbulunduğu yerden zıplayarak uzaklaştı.\n\nGeriye kalan tek şey yapışkan mavi reçine."
+          ]
+        },
+        {
+          "message": "Otur ve bekle.",
+          "messageDesc": "Bir Tremor E.G.O Gift kazanmak için seç",
+          "result": [
+            "Belirsiz bir süre geçiyor.\n\nSen kurbağanın haykırışlarını bitirmesini beklerken,\ngöz kapaklarını yavaşça açıp kapayarak bize baktı.\n\nHızlı, kaygan bir sesle,\nuzun mavi bir dil\nbize doğru fırladı.\n\nDilinin üzerinde kurbağaya ait\nbir göz küresi vardı.\n\nOnu yerden aldığımızda,\nyoluna gitmeden önce diğer gözünü bize kırptı.\n\nKulak verdiğimiz için teşekkürü müydü bu?"
+          ]
+        },
+        {
+          "message": "Kulaklarını tıka.",
+          "messageDesc": "2 Tremor E.G.O Gift kazanmak için savaşı kazan",
+          "result": [
+            "\"İyi... misiniz, Baş Yönetici...?!\"\n\n<… Şey, evet?>\n\n\"Çünkü kafalarının yerinde bir saat var!\"\n\nKulaklarını tıkamaları kurbağanın haykırışına karşı hiç işe yaramıyor gibi; Sinner'lar acı içinde kıvranmaya başlıyor.\n\nSonra, birdenbire, biri bu kurbağadan bıktığına karar veriyor ve silahını çılgınca o varlığa doğru savuruyor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901025,
+      "name": "",
+      "subDesc": "",
+      "desc": "Meydanda bir kişi duruyor.\n\nBu tarafa bakıyor, kolunu sallıyor.\n\nKafasındaki oyuk bir göz olabilir,\nya da bir kurşun deliği.\n\nEğer öyleyse, elindeki altıpatların\nişi olmalı.\n\nO kişi silahı sana doğrultuyor.",
+      "options": [
+        {
+          "message": "Ona yaklaş.",
+          "messageDesc": "Anahtar Kelimesiz bir E.G.O Gift kazanmak için seç",
+          "result": [
+            "Doğrultulmuş silahtan korkmuyorsun.\n\nTetiği çekseler bile…\n\nHorozun kaç kez düştüğünün bir önemi yok.\n\nKurşunun o kişinin kafasına isabet edeceğini biliyorsun.\n\nGöz açıp kapayıncaya kadar,\nsilah kendi şakağına yöneldi\nve çok geçmeden ateşlendi.\n\nO kişi gitmişti,\nyerde kül rengi bir palto bırakarak."
+          ]
+        },
+        {
+          "message": "Eğil ve siper al.",
+          "result": [
+            "Kaçınırsan, yaklaşan talih yanından geçip gider.\n\nKaçındığını sandığın talihsizlikse dönüp seni bulur.\n\nSilah kendi kafasına doğrultulmuş olsa da,\nkurşun sana doğru geldi."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901026,
+      "name": "",
+      "subDesc": "",
+      "desc": "Bir göz kümesi bu tarafa bakıyor.\nOrtadaki şey bir ağaç dalı görünümünde, ama insan.\n\nCennet bazen derine kazılır;\nbazen de kalpte kendine bir yuva kurar.\n\nBir kez kök saldığında, o cennet\nyalnızca başkalarının gözlerinden görünür olur.",
+      "options": [
+        {
+          "message": "Gözlerini kapat.",
+          "messageDesc": "Anahtar Kelimesiz bir E.G.O Gift kazanmak için seç",
+          "result": [
+            "Gözler kapalı olsa bile, cennet oradadır.\n\nCennet bir kez yerleşti mi,\ngörmek istemediğin şeyden bakışlarını kaçırmanın\nhiçbir yolu yoktur.\n\nYani, yalnızca onun görmeni istediği şeyi\ngörebilirsin.\n\nGözler kapalı olmasına rağmen,\ngörüş açık kaldı.\n\nKapatmak sonsuza dek imkânsız olacak."
+          ]
+        },
+        {
+          "message": "Bakışa karşılık ver.",
+          "result": [
+            "Gözünü kırpmadan ona bakıyorsun.\n\nGözleri zerre kadar seğirmiyor.\n\nO gözler, konağın acı içinde kıvranmasını umursamıyor.\n\nGözlerin baktığı şey sen değilsin.\n\nArkamda bir yerlerdeki cennet olmalı."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901027,
+      "name": "",
+      "subDesc": "",
+      "desc": "Ah, ne kadar da mavi.\n\nMavinin saf tonu\nhiçbir şeyin yaklaşmasına izin vermiyor.\n\nYaklaşmaya çalıştığında, bedenin geri itiliyor.\nAma yine de, o kadar, o kadar mavi ki.\n\nO renge sahip olmayı arzuluyorsun.\n\nKarşı konulmaz cazibesi\nneredeyse seni parçalara ayırıyor.",
+      "options": [
+        {
+          "message": "İleri.",
+          "messageDesc": "Bir Blunt E.G.O Gift kazanmak için seç",
+          "result": [
+            "Mavi.\n\nMavi bu.\n\nBiz maviyiz.\n\nBen de maviyim.\n\nDERİNAMASOLGUNKASVETLİAMANEŞELİBUZGİBİAMA\nSICAKKESKİNAMAYUMUŞAKSERİNAMABUNALTICI"
+          ]
+        },
+        {
+          "message": "Geriye.",
+          "result": [
+            "Ne yazık ki bizler yalnızca birer kirliliğiz.\n\nGerçekten mavi olabilmek için,\ngerçek maviye sahip olan kişi\nkendi maviliğinde yalnız bırakılmalıdır.\n\nGeri püskürtüldük.\n\nTuhaf, iç açıcı bir aura\nbizi sardı."
+          ]
+        },
+        {
+          "message": "Oradan ayrıl.",
+          "result": [
+            "Aklını başına topladın ve arkanı döndün.\n\nOnun ayartmasına kapılmamalısın.\n\nGözlerini ondan uzak tutacak\nve böyle bir şeyi gördüğünü tamamen unutacaksın."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901028,
+      "name": "",
+      "subDesc": "",
+      "desc": "Dikenli sarmaşıklardan örülmüş,\nbelki de bir zamanlar kutlama için kullanılmış çiçeklerle dolu bir örümcek yuvası.\n\nTomurcuklar birinin kanıyla dolmuş gibi görünüyor.\nGelin ve damat aralarında sürünüyor.\n\nEtrafta hızla gezinirken\nellerinden ve ayaklarından kan sızıyor.\n\nGörünüşe göre altta kalan çok fazla kan kaybetmeden\nyer değiştiriyorlar.",
+      "options": [
+        {
+          "message": "Bir çiçek kopar.",
+          "messageDesc": "Anahtar Kelimesiz bir E.G.O Gift kazanmak için seç",
+          "result": [
+            "Kana bulanmış bir çiçeği kopardığında sevinç duydu.\n\nO tebrik çiçekleri\nartık bir lanet gibi davranıyor,\nyuvadan ayrılmalarını engelliyor olabilir.\n\nO çiçekler çift tarafından ekilip büyütülmemişti.\n\nTaç yapraklar,\nbirinin saflığıyla besleniyordu."
+          ]
+        },
+        {
+          "message": "Dikenli dalları sök.",
+          "result": [
+            "Bir sarmaşığı söktüğünde çığlık attı.\n\nOnlara ne kadar acı verse de orası hâlâ onların evi.\n\nOnu mahvedenlerden nefret edilecektir.\n\nBu acıya böylesine düşüncesizce yaklaşmak akıllıca olmayabilir.",
+            "Sarmaşıkları sökmeye çalıştın,\nama göründüklerinden daha sağlamdılar.\n\nBirkaç kez çekiştirdikten sonra\nelinde yalnızca avuçlarındaki sıyrıklar kaldı.\n\nOlan biteni sessizce izliyorlardı.\n\nHem üzgün\nhem de bir şekilde korkmuş görünüyorlardı."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901031,
+      "name": "",
+      "subDesc": "",
+      "desc": "Tek kelime etmeden ağır nesneler taşıyor.\n\nİşini yaparken\nelektronik ekrandaki sayı güncelleniyor gibi görünüyor.\n\nMakineler bir amaç için var olur.\nOna bir emir vermen gerektiğini hissediyorsun.",
+      "options": [
+        {
+          "message": "Bagaj taşımasını emret.",
+          "messageDesc": "Envy & Gluttony & Sloth Avantaj kontrolü. Geçersen bir Tremor E.G.O Gift kazanırsın."
+        },
+        {
+          "message": "Hiçbir şey yapmamasını emret.",
+          "result": [
+            "Amaçsız bir makine, çalışır durumda olsa bile\nvaroluşunun anlamını yitirmeye mahkûmdur.\n\nAmacı hiçbir şey yapmamak olan bir makine,\ntalimatını yerine getirmek için ne gerekiyorsa yapacaktır.\n\nYüksek bir kaynama sesiyle\nmakinenin gövdesi ısınmaya ve kızgın buhar püskürtmeye başlar.\n\nTehlikeli görünen bir renkte parladığını görünce\nhızla odadan kaçtık."
+          ]
+        },
+        {
+          "message": "Bagajları daha hızlı taşımasını emret.",
+          "messageDesc": "2 Tremor E.G.O Gift kazanmak için savaşı kazan",
+          "result": [
+            "Makine bagajları giderek daha hızlı taşımaya başlar.\nVakum tüplü ekranlardaki sayılar hızla yükselmeye, gövdesinden tüten buhar da artmaya başlar.\nMakinenin tüm bagajları taşıması pek uzun sürmez.\nArtık taşınacak hiçbir şey kalmadığından makine yavaşça bize doğru döner.\nSinner'lardan biri, 'Dur, biz bagaj değiliz!' diye bağırır ama bu sözler sağır kulaklara çarpar."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901032,
+      "name": "",
+      "subDesc": "",
+      "desc": "Karanlık bir şehir manzarası,\nama binalar ışıl ışıl aydınlatılmış.\n\nGörünüşe göre güçlerini\nmerkezdeki o devasa, vızıldayan buluttan alıyorlar.\n\nBulutun bir başı ve iki çift bacağı var.\nBir koyunu andırıyor.\n\n“Elektrikli koyun” acı çekiyor gibi görünüyor.\nGücü mü sömürülüyor?",
+      "options": [
+        {
+          "message": "Kabloları kes.",
+          "messageDesc": "Bir Slash E.G.O Gift kazanmak için seç",
+          "result": [
+            "Binalar bir anda karanlığa gömüldü.\n\nElektrikli koyun, gök gürültüsünü andıran bir feryat savurarak uzaklara doğru atıldı.\n\nIşıksız kasabada,\nkaranlıkta kalanların ağlayışları havayı dolduruyor.\n\nElektrikli koyunun bir zamanlar durduğu yerde küçücük bir nesne yatıyor."
+          ]
+        },
+        {
+          "message": "Elektrikli koyuna bir kablo daha bağla.",
+          "result": [
+            "Elektrikli koyun meliyor ve çığlık atıyor.\n\nAcı dolu feryadı havayı sarsarken\nışık parlamaları gözlere vuruyor.\n\nBinalar her zamankinden daha parlak aydınlanıyor.\n\nÇok geçmeden yaratığın bulutundaki ışık sönükleşti.\n\nAcaba rüya mı görüyor?\n\nKoyun sessizliğe gömüldükten sonra gözlerini kapatmış gibi görünüyordu."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901033,
+      "name": "",
+      "subDesc": "",
+      "desc": "“Bu kırkayak yüksek voltaj boşaltma kapasitesine sahiptir.”\n\nTanka yapıştırılmış tabelada böyle yazıyor.\n\nBurası bir akvaryum mu, yoksa bir laboratuvar mı?\n\nYaratığın boğumları her hareket ettiğinde kıvılcım saçıyor,\nbu da bağlantıların arızalı olduğuna işaret ediyor.\n\nTankın üzerinde iki düğme var.\n\nBiri şimşek şeklindeyken, diğeri su damlasına benziyor.",
+      "options": [
+        {
+          "message": "Şimşek şeklindeki düğmeye bas.",
+          "messageDesc": "Bir Rupture E.G.O Gift kazanmak için seç",
+          "result": [
+            "“Deşarj şiddetini artırmak için\nkırkayağa uyarım ve acı uygulayın.”\n\nDüğmelerin üzerindeki mesajda böyle yazıyor.\n\nGörünüşe göre bu düğme tam olarak bunu yapıyor.\n\nBastığında kısa bir süre mekanik bir ses duyuldu.\n\nAlttaki oluktan pil gövdesini andıran\nbir nesne düştü. \n\nKırkayak hareket etmiyor."
+          ]
+        },
+        {
+          "message": "Damla şeklindeki düğmeye bas.",
+          "messageDesc": "Envy & Wrath Avantaj kontrolü. Geçersen bir Charge E.G.O Gift kazanırsın."
+        },
+        {
+          "message": "İki düğmeye de art arda hızla bas.",
+          "messageDesc": "Bir Rupture E.G.O Gift ve bir Charge E.G.O Gift kazanmak için savaşı kazan",
+          "result": [
+            "“Deşarj şiddetini artırmak için kırkayağa uyarım ve acı uygulayın.”\n\nUyarı tabelasını görmezden gelip iki düğmeye de art arda hızla basmaya başlıyorsun.\n\nMakine gövdesinden pil gövdeleri fırlatmaya başlar.\n\nTank suyla dolar ve kırkayak kıvranmaya başlar.\n\nTankın cam penceresi bir anlığına çatlar—ardından elektrik yüklü su ve kırkayak dışarı fırlar."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901034,
+      "name": "",
+      "subDesc": "",
+      "desc": "Bu karanlık yer bir fabrika olabilir.\n\nKeskin bir mekanik ses havayı yarar.\nParlayan gözler üzerine dikilir.\n\nBir robot yavaşça yaklaşır.\n\nHer hareketinde dışarı fırlayan çıplak kablolardan anlaşıldığı üzere tamamlanmamış gibi görünmektedir.\n\nO sızıntı antifriz mi, yoksa kan mı?\n\nSen bunu merak ederken göğsündeki terminal yanıp sönerek canlanır.\n\nGörünüşe göre bir şeyler yazabilirsin.",
+      "options": [
+        {
+          "message": "[Merhaba] yaz.",
+          "messageDesc": "Bir Burn E.G.O Gift kazanmak için seç",
+          "result": [
+            "Robot iki kolunu da biraz zorlanarak kaldırır.\n\nTerminal sözlerini ekrana yazar:\n\n<Hoş Geldiniz, Değerli Misafir. Kasaba turundan keyif aldınız mı?\nSize bir hatıra vermek isteriz. :-)>\n\nTerminalde bir gülümseme belirir,\nama robotun hareketlerinde bir yardım yakarışı hissedersin."
+          ]
+        },
+        {
+          "message": "[Elveda] yaz.",
+          "result": [
+            "Terminalin ışığı kırmızıya döner ve uyarı sesleri çalmaya başlar.\n\nRobot acı çekiyormuş gibi şiddetle sarsılır.\n\n<Elveda. Elveda, ElvedaElvedaElvedaElvedaElvedaElvedaElvedaElvedaElveda>\n\nRobot gözlerinin önünde metal ve kan parçalarına ayrılarak patlamadan hemen önce tek bir kelime tüm ekranı kapladı."
+          ]
+        },
+        {
+          "message": "[Aptal] yaz.",
+          "messageDesc": "Bir Burn E.G.O Gift ve bir Charge E.G.O Gift kazanmak için savaşı kazan",
+          "result": [
+            "Robot kontrolsüzce titremeye başlar.\n\nKorkudan değil, hayır—öfkeden.\n\nBelki de terminale yazılan kelimenin ne anlama geldiğini biliyordur?\n\n<Düşman varlık tespit edildi. Düşman varlık tespit edildi.>\n\n<D63ICRQ1 kuralı uyarınca tahliye başlatılıyor!>\n\nRobot kollarını çılgınca savurmaya başlar."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 90103401,
+      "name": "",
+      "subDesc": "",
+      "desc": "",
+      "options": [
+        {
+          "message": "“Kasaba” hakkında bir açıklama iste.",
+          "result": [
+            "<Soru çözümlenemedi.>\n\nRobot başını yana eğdi.\n\nBaşını kaldırıp diğer yöne eğemese de\nekranda bir soru gösterir.\n\n<Kasaba turuna katılmadınız mı, Değerli Misafir?>\n\nGörünüşe göre bir cevap istiyor."
+          ]
+        },
+        {
+          "message": "Hatırayı al ve ayrıl."
+        }
+      ]
+    },
+    {
+      "id": 90103402,
+      "name": "",
+      "subDesc": "",
+      "desc": "",
+      "options": [
+        {
+          "message": "Gerçeği itiraf et.",
+          "result": [
+            "<O halde hatıra alamazsınız!>\n\nTerminal aniden yukarı doğru açıldı\nve senden bir şey kapmaya çalışan mekanik bir kol fırladı.\n\n<Lütfen el koyma işlemine işbirliği yapın! Yalan söylemek kötü bir davranıştır.>\n\nSen eğilip bükülerek koldan kaçtıkça\nkol giderek daha da hızlandı.\n\n<Lütfen işbirliği yapın,\nyoksa #A62GBFE1 Kuralı uyarınca cezalandırılabilirsiniz!>\n\nRobotun bitmek bilmeyen öfkesinden kaçarak\naceleyle oradan uzaklaştın."
+          ]
+        },
+        {
+          "message": "Tura katıldığını söyle.",
+          "result": [
+            "<Tur programında bir sorun oluşmuş olmalı.>\n\nBu sözleri yazdıktan sonra\nrobot bir süre hareketsiz kaldı.\n\nTam bozulup bozulmadığını merak etmeye başlamıştın ki\nterminal yanıp söndü.\n\n<Yöneticiye yapılan birden fazla isteğe yanıt alınamadı.>\n\n<Sistem Hatası. Sistem Hatası.>\n\n<Yeniden başlatılıyor…>\n\nBundan sonra mavi bir ekranda\nkarmaşık kelimeler kusmaya devam etti."
+          ]
+        },
+        {
+          "message": "Cevap vermeden ayrıl."
+        }
+      ]
+    },
+    {
+      "id": 901035,
+      "name": "",
+      "subDesc": "",
+      "desc": "“Burası benim mekânım.”\n\n“Burada herkes benim kurallarımla oynar, yoksa gününü görür!”\n\nKulağa korkunç sonuçları olabilirmiş gibi geliyor.\n\n“Haydi taş, kâğıt, makas oynayalım!”\n\n“Ben makas yapacağım. Ya sen?”",
+      "options": [
+        {
+          "message": "Taş yap.",
+          "result": [
+            "Burada kazanman gerektiğini hissettin.\n\nSıkılı yumruğuna dik dik baktı ve gülümsedi.\n\n“Kaybettin.”\n\nArdından kolunu kesip koparmak için\nkollarından birini devasa bir makasa dönüştürdü."
+          ]
+        },
+        {
+          "message": "Kâğıt yap.",
+          "messageDesc": "Anahtar Kelimesiz bir E.G.O Gift kazanmak için seç",
+          "result": [
+            "Kaybedip suyuna gitmek iyi bir fikir olabilir.\n\nAçık avucuna baktı ve somurttu.\n\n“Kazandın. Makas ancak etrafta kumaş varsa işe yarar.”\n\nArdından ödül olarak eline küçük bir kukla bıraktı.\n\n“Al bakalım, makas ve kumaştan yapılmış ödül bebek.”"
+          ]
+        },
+        {
+          "message": "Makas yap.",
+          "result": [
+            "Ne kazanmanın ne de kaybetmenin iyi biteceğini düşündün.\n\nHem senin hem de kendi ellerinin aynı şekli aldığını görünce\nepey sinirlendi.\n\n“Berabere. Makas yapmayacağımı mı sandın?”\n\n“Bana güvenmeyen tiplerle oynamam ben.”\nBuna benzer bir söz kulaklarında çınlarken\ndaha ne olduğunu anlamadan etrafındaki her şey tamamen değişmişti."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901012,
+      "name": "",
+      "subDesc": "",
+      "desc": "İnsan derisi giymiş bir şey, tıkırdayıp gıcırdayarak olduğu yerde dans ediyordu.\nÇok geçmeden beni fark etti.\nBir örümcek gibi tıkırdaya tıkırdaya yürüyüp benimle konuştu.\n\n\"Bu yüzü dün yaptım.\"\n\nFıp-pıp. Tık-tırt.\n\"Sence yarın nasıl bir yüz yapacağım?\"\n\nFıp. Tırt-tık.\n\"Nasıl bir yüz yapmalıyız?\"",
+      "options": [
+        {
+          "message": "Sanırım gülümseyeceğiz.",
+          "result": [
+            "\"Gülümsemek mi? Gülümsemek mi? Gülümsemek!\"\n\nGürültüden neredeyse ayırt edilemeyen ürkütücü bir kahkaha patlar.\n\n\"Gülümseyeceğim! Gülümseyeceğim!\"\n\nKırrt, fıp. Tırt-tık.\n\nSertleşmiş derinin gerilme sesleri ve aceleyle değişen yüzler.\n\nTüm o sesler fırtına gibi geçip gittikten sonra derimin alındığını fark ettim."
+          ]
+        },
+        {
+          "message": "Hiçbir ifade takınma.",
+          "messageDesc": "Bir Blunt E.G.O Gift kazanmak için seç",
+          "result": [
+            "\"Hiçbir ifade takınmamak mı?\"\n\n\"Bunu nasıl yaparım?\"\n\n\"Nasıl? Nasıl?\"\n\nKırrt, fıp. Tırt-tık.\n\nKafası karışmış sesler ve hızlı dönüşlerden oluşan puslu bir şamata havayı karıştırdı...\n\n\".......\"\n\nSonra, durduğu yerde yalnızca deriden bir maske kaldı."
+          ]
+        },
+        {
+          "message": "Çökene kadar ağla da ağla.",
+          "result": [
+            "\"Büüüüü!\"\n\nSayısız hayatın feryadı gibi hissettiren, kulak tırmalayıcı ağlamalar yükseldi.\n\n\"Ühü! Ühü!\"\n\nKafa karıştırıcı ağlayış nihayet durduğunda,\n\nO çoktan kaybolmuş, geride yalnızca yıpranmış zihinler bırakmıştı."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901015,
+      "name": "",
+      "subDesc": "",
+      "desc": "Hava yoğun bir buharla kaplı.\n\nBu sadece gaz halindeki su değil; buharın rengi kahverengi.\n\nBuhar perdesinin ötesinden bir ses duyuyorsun.\n\n\"Hmm! Doğru olanı doğrudan şişeden içmektir!\"\n\n\"Bu aralar batıdan gelenlerin tadı pek güzel.\"\n\n\"Hey sen! İçki sever misin?\"",
+      "options": [
+        {
+          "message": "Severim.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Sevmem.",
+          "messageDesc": "Bir Tremor E.G.O Gift kazanmak için seç",
+          "result": [
+            "\"Pöh! Sadece iyilerinin tadına bakmadığın için nefret ediyorsun~ Al bakalım!\"\n\nKarşılığında kesin bir ret geldi.\n\n\"Cidden mi...? Bu kıymetli şeyi içmeyecek misin?\"\n\nHâlâ reddediliyor.\n\n\"Cık... Bütün keyfim kaçtı şimdi.\"\n\nAlkol şişesini yere bıraktı ve buhar perdesinin içine geri yürüdü."
+          ]
+        },
+        {
+          "message": "Alkolsüz nasıl yaşanır bilmiyorum.",
+          "messageDesc": "Bir E.G.O Gift kazanmak için Sloth & Gluttony Avantaj kontrolü yap.",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901030,
+      "name": "",
+      "subDesc": "",
+      "desc": "Burası karanlık bir mağara.\n\nSert cisimlerin birbirine çarpma sesleri düzensiz aralıklarla gürültülü bir şekilde yankılanıyor.\n\nSes üç büyük kafatasından geliyor. Takırdayıp şakırdayarak bize yaklaşıyorlar.\n\nVücutları yok. Bu yüzden yuvarlanıyorlar. Yuvarlanırken bile durmaksızın ses çıkarıyorlar.\n\nAyaklarımızın dibine yuvarlanan üç kafatasına baktığımızda farklı ifadeleri olduğunu görüyoruz.\n\nİçlerinden birini seçmeli miyiz?",
+      "options": [
+        {
+          "message": "Gülen kafatasını seç."
+        },
+        {
+          "message": "Öfkeli kafatasını seç.",
+          "messageDesc": "Wrath & Envy Avantaj kontrolü. Geçersen bir Rupture E.G.O Gift kazanırsın."
+        },
+        {
+          "message": "Çıldırmış kafatasını seç.",
+          "messageDesc": "Lust & Gloom Avantaj kontrolü. Geçersen bir Pierce E.G.O Gift kazanırsın."
+        }
+      ]
+    },
+    {
+      "id": 901036,
+      "name": "",
+      "subDesc": "",
+      "desc": "Bu çiçek bir zamanlar minik ve güzel olabilecek bir güldü.\n\nAma şimdi, içinde tuttuğu kan acımasız bir koku yayıyor.\n\nİçip devleşerek bir pınardan taşan kanı içine çekti.\n\nSonu gelmeksizin.\n\nDallanmış kökleriyle kan akıntısını açgözlülükle yutup duruyor.",
+      "options": [
+        {
+          "message": "Kan içmesini durdurmak için pınarı tıka.",
+          "result": [
+            "Taşan kanı içememesi için pınar kapatıldı.\n\nAncak bu, gül için haksız bir davranış.\n\nPınarın taşmasına sebep olan gül değildi.\n\nSadece kanı sevdiği için buraya kök salmıştı.\n\nŞimdi en sevdiği şeyin kaynağı kuruduğuna göre, bizim kanımızı almaya çalışacak."
+          ]
+        },
+        {
+          "message": "Daha fazla kan akması için pınarın ağzını kır.",
+          "messageDesc": "Anahtar Kelimesiz bir E.G.O Gift kazanmak için seç",
+          "result": [
+            "Pınarın ağzı kırıldığında, geçmişte birine ait olması gereken kan bir şelale gibi akarak gülün üzerine döküldü.\n\nGül, sevinçten havalara uçmuşçasına köklerini sallayıp kan gölünün içine uzandı.\n\nBöylece boynunu büküp kanın içine battı.\n\nTam ortasında küçük bir çiçek açtı.\n\nBu onun ödülü olabilir mi? Onu dikkatlice yerden aldık."
+          ]
+        },
+        {
+          "message": "Ona Sinner'ların kanını ver",
+          "messageDesc": "Bir Bleed E.G.O Gift kazanmak için seç",
+          "result": [
+            "Pınarı dolduran kanın doğası nedir? Kimden—ya da neden—geliyor?\n\nOna o gizemli kanı vermek yerine Sinner'ların kanını vermeye karar veriyorum.\n\nKana bulanmış gül, yine de kanımıza hasret duyarak taçyapraklarını uzatıyor.\n\nGül, Sinner'ların kanını içiyor ve sapının dibinde daha küçük bir çiçek açıyor.\n\nBelki de kanımıza karşılık bize bir hediye veriyordur. Çiçeği dikkatlice alıyorum."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901037,
+      "name": "",
+      "subDesc": "",
+      "desc": "Gıcırdayan, ciyaklayan ve sarsılan bir şey önümüzde duruyor.\n\nİçinde pembe bir sıvı var.\n\nSıvı haznesi her sarsıldığında kabarıp iniyor.\n\nYa da devasa cam gövdeyi hareket ettiren şey sıvının kendi hareketidir.\n\nSıvı birden fazla şeyden ve varlıktan oluşuyor gibi görünüyor.\n\nHer damlanın kendi yüzü var.\n\nÜzgün görünen bir damla, kötü yüzlü akranları tarafından itilip kakılıyor.\n\nCam dev titriyor ve pembe bir damla dışarı fırlatılıyor.\n\nDamla ağlıyor.",
+      "options": [
+        {
+          "message": "Pembe damlayı teselli et.",
+          "messageDesc": "Lust & Pride Avantaj kontrolü. Geçersen Anahtar Kelimesiz bir E.G.O Gift kazanırsın.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Pembe damlayı pembe gövdesine geri koy.",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901038,
+      "name": "",
+      "subDesc": "",
+      "desc": "\"Her şeyi silerim.\"\n\n\"Temizlik yapmak keyiflidir.\"\n\n\"Diğerleriyle aynı olmayı severim.\"\n\n\"…….\"\n\n\"Açıkçası endişeliyim.\"\n\n\"Yanımdaki model, başkalarında olmayan birden fazla parçaya sahip olmakla övündü.\"\n\n\"Birini özel yapan şey bu mudur?\"\n\n\"Ben olduğum hâlimle özel miyim?\"",
+      "options": [
+        {
+          "message": "Sen özelsin.",
+          "result": [
+            "\"Hayır. Ben özel değilim.\"\n\nCevabı hiçe sayarak sert bir karşılık veriyor.\n\n\"Bana atandığı gibi, şimdikiyle aynı sıradan hayatı yaşamaya devam edeceğim.\"\n\nArdından şaşırtıcı bir hızla dönerek karanlığın içinde kayboldu."
+          ]
+        },
+        {
+          "message": "Özel değilsin.",
+          "messageDesc": "Anahtar Kelimesiz bir E.G.O Gift kazanmak için seç",
+          "result": [
+            "\"Özel değil miyim, özel değil miyim, özel değil miyim?\"\n\nGecikmeli bir yanıt verdikten sonra aniden gövdesindeki tüm temizlik aletlerini söküp duvarlara çarpmaya başladı.\n\nSanki kendine bir şeyler takmaya çalışıyormuş gibi kıvılcımlar saçarak gövdesini diğer nesnelere sürttü.\n\nAncak bir süre sonra durabildi.\n\n\"Belki de özel olmak istemişimdir.\"\n\nO boş ses kulaklara ulaştığında çoktan ortadan kaybolmuştu."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901039,
+      "name": "",
+      "subDesc": "",
+      "desc": "Odanın tavanı fazlasıyla yüksekti. Yine de o kadar dardı ki sıkışık bir alan gibi hissettiriyordu.\n\nYaşlı bir insana benzeyen bir şey sandalyede oturmuş, duvardaki tabloya bakıyordu. Kılı bile kıpırdamadı.\n\nArkasından koyu, yoğun ve yapışkan bir duman sürünerek çıkıyor.\n\nYalnızlık gözle görülür olsaydı, belki de böyle görünürdü.\n\n\"Senin gibi bir gencin bu odada ne işi var.\"\n\nGözleri hâlâ tabloya kilitli bir şekilde bize seslendi. Ne zamandır farkındaydı?\n\n\"Hikâyelerimi dinlemek ister misin?\"",
+      "options": [
+        {
+          "message": "Hikâyeleri dinlemeye istekli olduğunu söyle.",
+          "messageDesc": "Sonraki seçimin sonucuna bağlı olarak Anahtar Kelimesiz bir E.G.O Gift kazan",
+          "result": [
+            "\"Hikâyelerim o kadar uzun ki, senin gibi gençler bir tanesini dinlerken benim kadar yaşlanabilir.\"\n\n\"Bu uzun, upuzun hikâyeler... Sadece tek bir şekilde sona eriyor: Eve gitmek istedim ama başaramadım.\"\n\nBir özlemden kurtulmak istermiş gibi uzun bir iç çekişle söylüyor.\n\n\"Bu tabloyu duvardan indir ve yanında götür. Böylesi daha iyi olacak.\""
+          ]
+        },
+        {
+          "message": "Dinlemeden ayrıl.",
+          "result": [
+            "\".......\"\n\nCevap vermeden odadan çıkıp kapıyı kapatmaya çalıştık.\n\nO anda, daralan aralıktan ıssız dumanın kabarıp fışkırdığı görüldü.\n\nKapıyı hızla çarparak kapattım... ama bir duman bulutunun dışarı sızmasını engelleyemedim."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 90103901,
+      "name": "",
+      "subDesc": "",
+      "desc": "Ne yapacaksın?",
+      "options": [
+        {
+          "message": "Tabloyu al.",
+          "messageDesc": "Anahtar Kelimesiz bir E.G.O Gift kazanmak için seç",
+          "result": [
+            "Tabloyu duvardan indirdiğimizde sırtımıza ürpertici bir his çöktü.\n\nArkamızı döndüğümüzde, eskisinden çok daha fazla yapışkan dumanın fışkırdığını gördük.\n\n\"Tek evim oydu...\"\n\nKendini tutmaya çalışsa da mırıltısı neredeyse bir ağıt gibiydi.\n\nTabloyu geri asmaya çalıştığımızda...\n\n\"Hayır! Yapma... Sadece al onu. Kararımı verdim.\"\n\nDiye bağırdı.\n\n\"Al ve git, ben senin evini almadan önce. Hemen.\"\n\n...Yalvarışına uyup oradan aceleyle ayrıldık."
+          ]
+        },
+        {
+          "message": "Tabloyu olduğu gibi bırak.",
+          "result": [
+            "Tabloya yalnızca hayranlık duymak için bakmıyordu.\n\nBu bir bakıştan öteye geçip bir takıntıya, hatta bir tür bağlılığa dönüşmüştü.\n\nResmi almamaya karar verdik.\n\n\"Neden... Neden onu bırakıyorsunuz...\"\n\nSesi titrek olsa da içinde bir rahatlama hissi vardı.\n\n\"Evet... Burası geri dönemediğim evim. Sadece bakmak bile beni üzüyor... ama bunu bile yapamazsam içim rahat etmezdi.\"\n\n\"Tabloyu bırakmayı seçmeniz bana acı verse de... size teşekkür etmeliyim. Yolculuğunuzda yardımcı olması için bunun yerine şunu alın.\"\n\nBize parlayan bir şey uzattı ve tekrar tabloya dalıp gitti."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901040,
+      "name": "",
+      "subDesc": "",
+      "desc": "Karanlıkta yıldızlar mavi mavi parlıyor.\n\nYakından bakınca onların aslında yıldız olmadığı anlaşılıyor.\n\nEllerinde mavi misketlerle kollarını sallayan bir kişiydi.\n\n\"Bunlar yıldız.\"\n\nKişi, elinde tuttuklarının yıldız olduğunu iddia ediyor.\n\nSanki zihnimi okumuş ve ne düşündüğümü anlamış gibi.",
+      "options": [
+        {
+          "message": "Onların misket olduğunu söyle.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Yıldız olduklarını kabul et.",
+          "messageDesc": "Lust & Pride Avantaj kontrolü. Geçersen Anahtar Kelimesiz bir E.G.O Gift kazanırsın.",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901041,
+      "name": "",
+      "subDesc": "",
+      "desc": "Kırkayağa benzeyen yaratık çürümüş bir bez parçasına bürünmüş.\n\nBez, sanki bir cesedi örtmek için kullanılmış gibi çürüyen beden kokuyor.\n\nVücudunun her yerinde garip kitapçıklar asılı.\n\nYakından bakınca bunların dua kitapları olduğu anlaşılıyor.\n\nNeye inanıyor ve ne için dua ediyor?",
+      "options": [
+        {
+          "message": "Neye inandığını sor.",
+          "result": [
+            "Neye inandığı sorulduğunda başını aşağı eğiyor.\n\nTam yeri mi işaret ediyor diye merak ederken titremeye ve sayısız bacağını sallamaya başlıyor.\n\n\"Bu şey... öfkelenmiş gibi.\"\n\nAniden yerden güç alıp üzerime atıldı.\n\nİnanç yalnızca güvenli bir sığınak olarak işler.\n\nÖzünü sorgulamak... yapmamız gereken bir şey olmayabilirdi."
+          ]
+        },
+        {
+          "message": "Vücudundan dua kitaplarından birini al.",
+          "messageDesc": "Wrath & Gluttony Avantaj kontrolü yap. Geçersen bir Sinking E.G.O Gift kazanırsın.",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901042,
+      "name": "",
+      "subDesc": "",
+      "desc": "Bunlar yılanlar, böcekler ya da sağlanmış barışın bir sembolü olmalı.\n\nYakından bakıldığında, tel örgünün ve ona takılmış sayısız cesedin hareket ettiği görülebiliyor.\n\nAcı verici biçimlerde birbirine dolanmış bu et yığınları, geçmişte yapılan bir savaşta can verenlerin kalıntıları olmalı.\n\nŞimdi ise canlı bir varlık gibi hareket ederek Smoke War'un gerçekleşmiş olabileceği yerlerde dolaşıyor.\n\nJiletli tel seninle benim aramdaki aşılmış bir çizgi ve bir ayırıcıydı.\n\nAncak bu paslı, kana bulanmış tel şimdi ikimizi birbirine bağlıyor ve etlerimizle gözlerimiz buluşsun diye bizi sıkıştırıyor.",
+      "options": [
+        {
+          "message": "Gizlice yaklaşıp telin bir parçasını sök.",
+          "messageDesc": "Wrath & Pride Avantaj kontrolü. Geçersen bir Bleed E.G.O Gift kazanırsın.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Telin üzerine kanımı damlatmak için parmağımın ucunu kes.",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901043,
+      "name": "",
+      "subDesc": "",
+      "desc": "Tak- Tak- Tak-\n\nÇarpan plastiğin sesine bir sıvının çalkalanması eşlik ediyor.\n\nBir zamanlar bir şirketin çalışanı olmuş bir şeye benziyor.\n\nKimliği, artık yıpranmış resmî kıyafetinden ve çalışan kartından belli oluyor.\n\nKart neredeyse tanınmayacak kadar hırpalanmış ve kirlenmiş.\n\nKafasında Enkephalin dolu bir kutu taşıyan çalışan, kafasını bir muhafaza ünitesinin kapısına benzeyen şeye vurup duruyor.\n\nBoynuna kauçuk bir O-ring takılı. Enkephalin'in dökülmesini önlemek için orada olabilir mi?",
+      "options": [
+        {
+          "message": "Halkayı kes.",
+          "messageDesc": "Bir Charge E.G.O Gift kazanmak için Gloom & Envy Avantaj kontrolü yap.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Halkayı kesme.",
+          "result": [
+            "Tak- Tak- Tak- Kapıya vurmalar ve çalkalanma devam ediyor.\n\nİzlemeye ve dinlemeye devam ediyorum.\n\nDaha dikkatli dinleyince seslerin bir ritmi olduğu anlaşılıyor. Belki de bunda bulunacak bir keyif vardır."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901047,
+      "name": "",
+      "subDesc": "",
+      "desc": "Burası sis ve sarmaşıklarla dolu karanlık bir orman.\n\nÇürümüş ama hâlâ hareket eden bir elma telaşla bana doğru koşuyor.\n\n\"Lütfen yardım et, saklanmam gerek.\"\n\n\"Ben sadece zavallı, minik bir elmayım... Lanetlenip bir kenara atıldım.\"\n\nBen cevap veremeden elma küçük bedenini bacağımın arkasına sakladı.\n\n\".......\"\n\nSarmaşıklı ormanın sisleri arasından bir atın nal sesleri duyuluyor.\n\nSarmaşıklardan yapılmış devasa bir at bu.\n\nÜzerinde ise başı gülden oluşan bir varlık vardı.\n\nSarmaşık at önümde durup yeşil çimen kokan ağır nefesler veriyor.\n\n\"Birinin avındayım. Acilen icabına bakılması gerekiyor.\"\n\n\"Aradığım şey, haddini bilmeyip prenses olacak bir elma.\"\n\n\"Bu yoldan geçmiş olmalı. Hangi yöne gittiğini biliyor musun?\"",
+      "options": [
+        {
+          "message": "Doğruyu söyle.",
+          "messageDesc": "Wrath & Envy Avantaj kontrolü. Geçersen bir Rupture E.G.O Gift kazanırsın.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Bilmediğini söyle.",
+          "messageDesc": "2 Rupture E.G.O Gift kazanmak için savaşı kazan",
+          "result": [
+            "\"Bilmiyor musun? Anlıyorum. Bu masalın belirlenmiş gidişatı buysa, ona uyulmalıdır.\"\n\n\"Yine de... bacağının arkasına saklanan şu şeyi nasıl açıklayacaksın?\"\n\nVarlık bize düşmanca bir tavırla soruyor. Bacağımın arkasında titreyen elmayı fark etmiş olmalı.\n\nSinner'larla kısa bir istişareden sonra varlığa yalan söylemeyi denemeye karar verdim.\n\n\"... Onun bir elma değil, nar olduğunu mu söylüyorsun? Beni akılsız bir ahmak mı sanıyorsun? \"\n\n\"Bu kadar laf yeter. Yoldan çekil, yoksa gazabıma uğrarsın!\"\n\nVarlık, başının üzerinde çılgınca salladığı kementle üzerimize hücum ediyor."
+          ]
+        },
+        {
+          "message": "Yanlış yönü işaret et.",
+          "messageDesc": "Pride & Envy Avantaj kontrolü. Geçersen bir Rupture E.G.O Gift kazanırsın.",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901049,
+      "name": "",
+      "subDesc": "",
+      "desc": "Bir makinenin soğuk derisine sahip, kertenkeleye benzeyen devasa bir şey önümüzde duruyor.\n\nİnsan elini andıran uzun kuyruğu her yöne büküldükten sonra düzelip beni işaret ediyor.\n\n\"Hizmet ettiğim kişi göksel komutandır.\"\n\n\"Komutanın hizmetkârının görevi emirlere uymaktır.\"\n\n\"Bana ne emrettiğini söyle.\"",
+      "options": [
+        {
+          "message": "Ölümü emrediyorum.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Yaşamı emrediyorum.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Hiçbir emir verme.",
+          "messageDesc": "Gloom & Pride Avantaj kontrolü. Sinking E.G.O Gift kazanmak için geç.",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901051,
+      "name": "",
+      "subDesc": "",
+      "desc": "Takır-\n\nTakır-\n\nDelikli taşlardan oluşmuş bir dağ. Beyaz bir sisle örtülü.\n\nBirbirine çarpan taşların sesi duyuluyor.\n\nUzun uzuvlu ve taş gibi derili bir varlık, üst üste taş dizip bir kule yapıyor.\n\nAcaba bir dilek için yapılan bir taş kule mi?\n\nYoksa birini diri diri gömen bir taş yığını mı?",
+      "options": [
+        {
+          "message": "Kulenin üzerine bir taş koy.",
+          "messageDesc": "Sloth & Gloom Avantaj kontrolü. Poise E.G.O Gift kazanmak için geç.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Taş yığınını yık.",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901056,
+      "name": "",
+      "subDesc": "",
+      "desc": "Nemli ve kaygan, burası zümrüt orman.\n\nOldukça yapışkan görünen yeşil bir yağmur yağıyordu.\n\nYanında, şemsiye gibi büyük bir ot parçası tutan birini görüyorsun.\n\n'Ah canım, bu yağmurun altında kalmamanızı tavsiye ederim.'\n\n'Hadi, hepiniz şu şemsiyenin altına girin.'\n\n'Yağmurda durursanız başınızdan başlayarak eriyebilirsiniz.'",
+      "options": [
+        {
+          "message": "Şemsiyenin altına gir ve yağmur dinene kadar bekle.",
+          "messageDesc": "2 Poise E.G.O Gift kazanmak için savaşı kazan",
+          "result": [
+            "'Ne diyorsunuz, bu şemsiyenin altı çok rahat, değil mi?'\n\n'Bu lanet olası yağmur her seferinde tüm yemeğimi elimden alıyor.'\n\n'En azından sizin tadınız yerinizde kalabildiğine sevindim.'\n\n'Ah, yağmurun bir şeyleri eritmesinden mi endişelendiniz? Hahaha, tabii ki hayır. Aksine, yağmur sizi iyileştirirdi.'\n\n'Peki o zaman neden öyle dediğimi mi soruyorsunuz?'\n\n'Yani, o yağmura maruz kalsaydınız... İpeksi pürüzsüzlükteki deriyi kendi ellerimle soyma zahmetine girmek zorunda kalacaktım.'\n\n'Ama neyse ki... Bu beni o zahmetten kurtardı.'\n\nKonuşmasını bitirdiğinde, en mutlu anını yaşıyormuşçasına geniş bir gülümseme takındı.\n\nYağmur dinmeye başlamıştı."
+          ]
+        },
+        {
+          "message": "Yağmura göğüs gerip oradan ayrıl.",
+          "messageDesc": "Gluttony & Gloom Avantaj kontrolü. Poise E.G.O Gift kazanmak için geç.",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901057,
+      "name": "",
+      "subDesc": "",
+      "desc": "Betondan boş bir oda.\n\nYine de burada bir şey olabileceği yönündeki o ürpertici hissi üzerimden atamıyorum.\n\nDiğer Sinner'lar bana katılmayarak alayla burun kıvırıyor.\n\nOdada bir düğme var.",
+      "options": [
+        {
+          "message": "Düğmeye bas.",
+          "messageDesc": "Sonraki seçimin sonucuna bağlı olarak bir Charge E.G.O Gift kazan",
+          "result": [
+            "Düğmeye basınca odanın ışığı söndü.\n\nZifiri karanlıkta, cızırdayan bir silüet belirdi.\n\nBu şey yalnızca ışığın yokluğunda görülebiliyor, zira ışığa zıt yönde hareket ediyor.\n\nAma bu, ışığı görebildiği anlamına da gelmiyor.\n\nDoğrudan zihne yansıtılıyordu.\n\nBunun ışık spektrumlarına sığdırılamayacağını ve sığdırılmaması gerektiğini fark ediyorum.\n\nFarklı bir boyutta var oluyor; bu yüzden yalnızca o boyut aracılığıyla hissedilip görülebiliyor."
+          ]
+        },
+        {
+          "message": "Düğmeye basmadan ayrıl.",
+          "result": [
+            "O varlığı görmezden gelerek odadan çıkmaya karar verdik.\n\n\"Bak, sana hiçbir şey yok demiştim!\"\n\nBiri beni azarladı ve verecek bir cevabım olmadığı için sessiz kalmayı seçtim."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 90105701,
+      "name": "",
+      "subDesc": "",
+      "desc": "Ne yapacaksın?",
+      "options": [
+        {
+          "message": "Dokunmak için elini uzat.",
+          "result": [
+            "Uzanılan—ya da belki de sunulan—Sinner'ın eli, erimeden eriyip yok oluyor.\n\nSahip olduğu el kayboldu, ancak diğer boyuttan gelen bir el anında onun yerini aldı."
+          ]
+        },
+        {
+          "message": "Odadan çık.",
+          "messageDesc": "Bir Charge E.G.O Gift kazanmak için seç",
+          "result": [
+            "Çıkarken başka bir şey olmasa da boynumda bir şey buldum.\n\nGece görüş gözlüğü.\n\nZifiri karanlık ortamlara girmemiz gerekirse işimize yarayacaktır."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901059,
+      "name": "",
+      "subDesc": "",
+      "desc": "Sessiz ve huzurlu bir ormanın ortasında, narin bir ağaç dalı uzanıyor.\n\nÜzerinde yeşil bir parıltıya sahip küçük bir peri oturuyor.\n\nTek kelime etmeden bize el sallıyor, yanına gelip biraz dinlenmeye davet ediyor.\n\nGülümsüyor gibiydi ve belki de dans ediyordu.",
+      "options": [
+        {
+          "message": "Kısa bir mola ver.",
+          "messageDesc": "Sonraki seçimin sonucuna bağlı olarak bir Sinking E.G.O Gift kazan",
+          "result": [
+            "Peri bizi yaklaştırmak için el sallıyor.\n\nBizi daha rahat bir yere yönlendiriyor gibiydi. Ya da belki de inanmak istediğimiz şey buydu.\n\nUzun yolculuktan ayaklarımız ağrıyordu."
+          ]
+        },
+        {
+          "message": "Dinlenmeden yola devam et.",
+          "messageDesc": "Bir Sinking E.G.O Gift kazanmak için seç",
+          "result": [
+            "Dikkatsiz davranıp burada duramayız.\n\nAğaç dalları gitmemizi engellemek için üzerimize atıldı, ama kıl payı sıyrıldık.\n\nPerinin işaretinin gerçek anlamını öğrenmiş olduk.\n\n\"Bedava hediye diye bir şey yok,\" diye mırıldandı biri."
+          ]
+        },
+        {
+          "message": "Olduğun yerde mola ver.",
+          "messageDesc": "Bir Sinking E.G.O Gift kazanmak için seç",
+          "result": [
+            "El sallayan periyi görmezden gelip olduğunuz yerde kısa bir mola veriyorsunuz.\n\nYolculuğa devam etmek için toparlandığınızda, çevrenizde birkaç dalın büyüyüp sizi içeri hapsettiğini fark ediyorsunuz.\n\nNeyse ki dallardan oluşan duvarı kesip kendinize yol açarken tuzağın bir parçasını kapmayı başardınız, ama...\n\n... artık eskisinden bile daha yorgunsunuz. Mola da bu kadarmış."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 90105901,
+      "name": "",
+      "subDesc": "",
+      "desc": "Ne yapacaksın?",
+      "options": [
+        {
+          "message": "Yaklaş.",
+          "messageDesc": "2 Sinking E.G.O Gift kazanmak için savaşı kazan",
+          "result": [
+            "Perinin gülümsemesi tekinsiz bir sırıtışa dönüşüyor.\n\nHerkesin aynı şeyi hissetmesi için ortadaki tuhaflığı dile getirmeye gerek yoktu.\n\nGörünüşe göre bir şeylere güvenmememiz gerektiğini bilmemize rağmen yine de tuzağa düştük.\n\nBunun bedelini ödemek zorunda kalacağız."
+          ]
+        },
+        {
+          "message": "Ayrıl.",
+          "result": [
+            "Tereddüdümüzü fark eden, peri olduğuna inanmak istediğimiz o şey hiç vakit kaybetmeden üzerimize atılıyor.\n\nÖlümcül yaralardan kıl payı kurtulsak da ihanete uğramış hissettik."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901062,
+      "name": "",
+      "subDesc": "",
+      "desc": "Siyah ve beyazdan ibaret bir ara sokak.\n\nYolu aydınlatan tek sokak lambası manzarayı daha da puslu hale getiriyor.\n\nIşığın altında biri duruyor.\n\nPipipipip-\n\nAbnormality'nin elindeki cihaz alarm veriyor.\n\n'Geçen ay büyük şirketle yaptığım iş görüşmesinin sonuçları bugün açıklanıyor.'\n\n'Bu sokaktaki herkes sınavlara ve mülakatlara hazırlanır.'\n\n'Her şeylerini ortaya koyarak sonuçların açıklanmasını beklerler ve kaldıkları söylendiğinde uzaklara gidip kaybolurlar.'\n\n'Bu yüzden kafamı değiştirdim; başaramasam bile uçup gitmek istiyorum.'\n\n'Sonuçları benim için kontrol eder misin?'\n\nCihazda geçemediğine dair bir mesaj görünüyordu.\n\n'Ne yazıyor? Geçebildim mi?'",
+      "options": [
+        {
+          "message": "Gerçeği söyle.",
+          "messageDesc": "Bir Charge E.G.O Gift kazanmak için seç",
+          "result": [
+            "'Demek kaldım'.\n\nBir elinde tuttuğu ceket yere düşüyor.\n\nAynı anda, diğer elindeki plastik poşet hışırdamaya başlıyor.\n\n'Aslında iyi oldu, zaten kalacağımı tahmin ediyordum.'\n\n'Acaba ölünce nereye gidiyoruz?'\n\n'Son durağımızda açmış bir çiçek olacak mı?'\n\nHemen ardından, başındaki kelebek gökyüzüne uçtu ve boş beden yere yığıldı.\n\nVe yığılan bedene ait olması gereken kafa, kanlı poşetin içinden yuvarlanıp çıktı.\n\nPupanın geride bıraktığı ne kadar da ağır bir kabuk."
+          ]
+        },
+        {
+          "message": "Geçtiğini söyle.",
+          "result": [
+            "'Teşekkür ederim, artık gitmeliyim, oryantasyon neredeyse başlamak üzeredir.'\n\nBir elinde tuttuğu ceketi giyerek konuştu.\n\n'Artık buna ihtiyacım olmayacak.'\n\nVe kelebek polen taşımak için yürüyüp uzaklaşıyor.\n\nGideceği yere en azından küçük bir güneş ışığı huzmesinin vurmasını umabiliriz yalnızca."
+          ]
+        },
+        {
+          "message": "Onu teselli etmeye çalış.",
+          "messageDesc": "Gloom & Pride Avantaj kontrolü. Sinking E.G.O Gift kazanmak için geç.",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901063,
+      "name": "",
+      "subDesc": "",
+      "desc": "'Burası bir savaş alanı.'\n\n'Ve silahım birilerini havaya uçurmalı.'\n\nAbnormality, pompalı tüfeğini gürültüyle doldururken net bir şekilde konuştu.\n\n'Bu kanlı savaşta, bir gün şeytan bana bir anlaşma teklif etmek için yaklaştı.'\n\n'Her şeyi havaya uçurabilen bir silah vermeyi vadetti, ama şartı son merminin sevdiğim kişinin kafasına isabet etmesiydi.'\n\n'Silahı ve cephaneyi kahkahalarla kabul ettim.'\n\n'Sevdiğim kişi, ha….'\n\n'Hiç o kadar değer verdiğim insanlar olmuş muydu? Artık emin olamıyorum.'\n\n'Bu savaşa sevdiğim biri için katılmış olmalıyım, bu kadarını hatırlıyorum.'\n\nNişancının boynunda asılı eski bir madalyon fark ettim.\n\n'Bu sayede namluyu istediğim herkese doğrultmakta özgürüm. Nereye ateş edersem edeyim, bu pompalı tüfek herkesi sıfır mesafeden vurmuş gibi havai fişeğe çevirebiliyor, ne harika değil mi?'\n\n'Bahse girerim şu herifin de sevdiği biri vardı.'\n\n'Evet, az önce kafasını uçurduğum kişiden bahsediyorum.'\n\n'Benim hatırlamadığımı hatırlıyor olabilirler. Bu da işi fazlasıyla heyecanlı kılıyor.'\n\n'Sevdiklerini hatırlayan insanları öldürmeyi kastediyorum.'\n\nNişancı konuşurken silahını ateşlemeye devam ediyor.\n\nPompalı tüfek, nişancının kahkahaları kadar kolay ve hafifçe saçmalar püskürtüyor.\n\n'Bu arada, siz kimin tarafındasınız?'",
+      "options": [
+        {
+          "message": "Nişancıya boynundaki madalyona bakmasını söyle.",
+          "messageDesc": "Bir Poise E.G.O Gift kazanmak için seç",
+          "result": [
+            "Nişancı madalyonu açar açmaz çığlık attı.\n\n'Sen... Bana sevdiğimi hatırlattın. Bunun benim için ne anlama geldiğini biliyor musun?'\n\nÖfkeyle dolan nişancı silahını bana doğrultup tetiği çekti.\n\nAncak mermiler havada kayboldu ve nişancı yere yığılıp ağlamaya başladı.\n\n'Ben... artık sevdiğim insanları hatırlamak istemiyordum...'\n\nBir yerlerden tatmin olmuş bir kahkaha duyuluyordu."
+          ]
+        },
+        {
+          "message": "Nişancıya onun tarafında olduğunu söyle.",
+          "messageDesc": "Gloom & Pride Avantaj kontrolü. Pierce E.G.O Gift kazanmak için geç.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Nişancıya onun tarafında olmadığını söyle.",
+          "messageDesc": "Bir Poise E.G.O Gift ve bir Pierce E.G.O Gift kazanmak için savaşı kazan",
+          "result": [
+            "\"Ah, siz de ortalıkta duran şu hedeflerden birisiniz demek.\"\n\n\"Pekala o zaman, sizin de beyninizi diğerleri gibi dağıtmak zorunda kalacağım.\"\n\nKahkahalara boğulan nişancı pompalı tüfeğini doğrultur."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901067,
+      "name": "",
+      "subDesc": "",
+      "desc": "Kağıtlarla dolu bir oda görüyorum.\n\nBir zamanlar muhtemelen genişti, ama şimdi büyük kısmını kaplayan karalamalı kağıt yığınları yüzünden daracık kalmış.\n\nBu kağıt ve belge denizinde bir şey bu tarafa doğru yüzüyor.\n\nKağıtlardan oluşmuş yılan, benimle konuşmak için sürünerek yaklaştı.\n\n'Burası cehennem.'\n\n'Dünyadaki tüm insanların yapmayı ihmal ettiği ev ödevleri ve görevler için cehennem.'\n\n'İnsanlar bitiremedikleri bir ödevin büyük bir mesele olmadığını düşünebilir... Ne kadar da az şey biliyorlar.'\n\n'Ödevler tamamlanmak ve zamanında teslim edilmek istiyordu!'\n\n'Gecikmiş ve unutulmuş ödevlerin sonu burasıdır.'\n\n'Ardından sonsuza dek ertelendikleri, ebediyen acı çektikleri bir cehenneme atılırlar.'\n\n'Öğrenciler ne kadar da zalim! Bizi erteleyebileceğiniz küçük görevler olarak görmüş olabilirsiniz, ama biz teslim edilmekten başka hiçbir şey dilemedik!'\n\n'Sana şunu sorayım... Hiç bir ödevde geciktiğin oldu mu? Kaçınılmaz durumlar yüzünden olup olmaması önemli değil, zavallı bir ödevi yüzüstü bırakıp bırakmadığını söyle bana!'",
+      "options": [
+        {
+          "message": "Hiçbirini ertelemediğini söyle.",
+          "messageDesc": "Anahtar Kelimesiz bir E.G.O Gift kazanmak için seç",
+          "result": [
+            "'Güzel, güzel. Böyle devam et!'\n\n'Hiçbir ödevin geride kalmadığından emin olmaya devam et.'\n\nGüçlü bir güven duygusu hissediyorum.\n\nEğer bir gün halletmem gereken ödevler olursa, son teslim tarihinden önce teslim etsem iyi olacak."
+          ]
+        },
+        {
+          "message": "Ertelediğini söyle.",
+          "result": [
+            "'Şaşmamalı, buraya gelir gelmez...'\n\n'Bu kağıt yığını sana karşı öfkeyle hışırdıyordu. Onları duyabiliyor musun?'\n\n'Burada yazan senin adın, değil mi?'\n\nSolmuş kağıtların uğultusunu duyuyorsun; seni gördüklerine sevinmişler mi yoksa öfkelenmişler mi belli değil.\n\nGeçmişindeki hatalarla yüzleşmekten başka çare yok."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901076,
+      "name": "",
+      "subDesc": "",
+      "desc": "Burası bir hastane.\n\nHastane koridorunun her zaman olduğu gibi karanlık ve kasvetli.\n\nIşıkların titrediği koridorun sonundan devasa bir şey yaklaşıyor.\n\nPaslı tekerleklerin sesini çıkararak sabit bir hızla kayıp geliyor.\n\nTozlu hastane yatağına sıkıca bağlanmış bir kişi; geçmişte bir hasta olabilir miydi?\n\nOrada ne kadar süredir yattığını kestirmeye çalışmanın bir anlamı olmadığı düşüncesine vardığında,\n\nNihayet yatakla bir bütün olarak hareket etmeye başladı.\n\nÇok uzun bir sürenin ardından özgürce koşma hürriyetini kazanmış halde,\n\nTekerleklerini sürükleyerek vahşice üzerimize hücum ediyor.",
+      "options": [
+        {
+          "message": "Vücudundaki serum hortumunu çekip çıkar.",
+          "messageDesc": "Wrath & Lust Avantaj kontrolü. Anahtar Kelimesiz bir E.G.O Gift kazanmak için geç.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Kaç.",
+          "result": [
+            "Artık tekerleklerin sesini duymadığımızda durup arkamıza baktık.\n\nBizi kovalamaktan vazgeçmiş gibi koridorda hareketsiz duruyordu.\n\nBir gün, yatak çöktüğünde ve tekerlekleri artık dönemediğinde, sonunda hastaneden ayrılabilecek.\n\nSadece birkaç adım daha atarak oradan çıkabildik."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901077,
+      "name": "",
+      "subDesc": "",
+      "desc": "Burası terk edilmiş bir hastanenin ameliyathanesini andırıyor.\n\nBirkaç tangırtı ve gümbürtünün ardından, göz kamaştırıcı beyaz bir ışık parladı.\n\nIşık çok geçmeden birden fazla başı olan bir varlık tarafından kesiliyor.\n\nO başların hepsi maske ve cerrah bonesi takmış, aynı anda bana dönmüştü.\n\n'Ah, bir hasta gelmiş.'\n\n'Doğru, bir hasta gelmiş.'\n\n'Hastanın iyileştirilmesi gerekiyor.'\n\n'Neresi?'\n\n'Karın mı?'\n\n'Bacaklar mı?'\n\n'Hayır, başı. Frontal lob.'\n\nAmeliyata hazırlanırken her bir baş kendi fikrini söylüyor.",
+      "options": [
+        {
+          "message": "Ameliyatı kabul et.",
+          "messageDesc": "Anahtar Kelimesiz bir E.G.O Gift kazanmak için Sloth ve Gloom Avantaj kontrolü yap.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Işığı kır ve kaç.",
+          "result": [
+            "Kırılma sesiyle birlikte oda karanlığa gömüldü.\n\nTüm hayatını yoğun beyaz ışığın altında geçirmiş olan bu varlık, sıradan bir karanlığa karşı çaresizdi."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901078,
+      "name": "",
+      "subDesc": "",
+      "desc": "Uzun boyunlu şeyin kafasında bir çekiç var.\n\nBiraz oyuncağı andırsa da bunun bir Abnormality olduğuna hiç şüphe yok.\n\nDuruşu, o eğreti halinden her an devrilecekmiş gibi görünüyordu,\n\nVe tahmin edildiği gibi, çeliğin ağırlığına dayanamayan kafası yere çarptı.\n\nBu çekicin yeniden kaldırılabilmesi için sırtındaki şişenin doldurulması gerekebilir.",
+      "options": [
+        {
+          "message": "Bir Sinner'ın kanıyla doldur.",
+          "messageDesc": "Anahtar Kelimesiz bir E.G.O Gift kazanmak için Lust ve Gloom Avantaj kontrolü yap.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Sinner'lara kafasını ve şişeyi zorla kavratıp onu yukarı kaldırt.",
+          "result": [
+            "Kaldırıldıktan kısa bir süre sonra kafa bir anlığına titredi ve yeniden yere düştü.\n\n*güm*\n\nBoynunda zerre kadar güç kalmamıştı, amaçsızca aşağı doğru sarkıyordu.\n\nZeminin boğuk çınlamasını ve kırık boynu geride bırakarak yolumuza devam ettik."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901079,
+      "name": "",
+      "subDesc": "",
+      "desc": "Küpün içinden uzanan bu beş uzantı bir avuç içi olabilir mi?\n\nYoksa kafasını altın küpün içine sokmuş çıplak bir insan mı?\n\nBu kişi küpün içinde ne gördü de yüzünü içine gömdü? \n\nYetmezmiş gibi tüm bedeni, uzanabildiği her şeyi kavramaya çalışan bir ele dönüşmüş.\n\nDünyadaki her şeyi nihayet avucuna aldığında, tutuşu sonunda gevşeyecek mi?",
+      "options": [
+        {
+          "message": "Kafayı küpten çıkar.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Dev bedene sarıl ve onu salla.",
+          "messageDesc": "Gluttony ve Pride Avantaj kontrolü. Geçersen Anahtar Kelimesiz bir E.G.O Gift kazanırsın.",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901080,
+      "name": "",
+      "subDesc": "",
+      "desc": "Önümüzde uzun, geniş bir yol uzanıyor.\n\nGirişte elinde tabela tutan birini görüyorsun.\n\n'Burası tek yönlü bir yol. U dönüşü yasaktır.'\n\n'Bu yola girerseniz buraya geri dönmeniz yıllar alır.'\n\nSöylediği gibi, yol uzaklara doğru neredeyse sonsuzluğa uzanıyor gibi görünüyor.",
+      "options": [
+        {
+          "message": "Ana yola girmek yerine geldiğin yoldan geri dön.",
+          "messageDesc": "Anahtar Kelimesiz bir E.G.O Gift kazanmak için seç",
+          "result": [
+            "'Yol şu an boş görünebilir ama biraz ilerleyince göreceksin. Yolun arabalarla tıka basa dolu olduğunu ve kaplumbağa hızına düşeceğini.'\n\n'Geri dönmek de bir seçenek değil. Dönmeye karar verdiğin anda tam arkanda bir araba belirmiş olur.'\n\n'Doğru seçimi yaptın.'\n\nHafifçe gülümsedi.\n\nTabela, gelecekte bu otoyola girebilecek herkes için hâlâ yukarıda tutuluyordu."
+          ]
+        },
+        {
+          "message": "Ana yola girmek yerine ara yola sap.",
+          "result": [
+            "'İyi bir seçim değil.'\n\n'Bu yolu geçmek için herkes aynı kurallara uyuyor. Ne de olsa bu otoyol herkes için.'\n\n'Sana temin ederim ki trafik tanrısı böyle ucuz kestirmeleri affetmeyecektir.'\n\nAra yola saptığımızda, sırtımda hissettiğim o delici bakışlara uzunca bir süre katlanmak zorunda kaldım."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 902003,
+      "name": "",
+      "desc": "Kül rengi ıssızlıkta bir feryat yankılanıyor.\nUzaklardan dalgalanan bir sis duvarı yükseliyor.\n\nBiçimi bir insanı andırıyor.\nYine de şekle bürünmüş bir ruh ya da hayalet de olabilir.\n\nÇaresizlik içinde ağlıyormuş gibi ardına kadar açık duran ağzı zifiri karanlık.",
+      "options": [
+        {
+          "message": "Sisin içine yürü.",
+          "messageDesc": "Wrath ve Lust Avantaj kontrolü yap. Geçersen bir E.G.O Gift kazanırsın.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Sisin gözlerinin içine bak.",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 902005,
+      "name": "",
+      "subDesc": "",
+      "desc": "Ormanı bir ağıt dolduruyor.\nNeyin yasını bu kadar derinden tuttuğunu merak etmeden edemiyorsun.\n\nOrmanın ortasında bir tabut duruyor.\nİçindekinin kaçmasını önlemek için umutsuz bir çabayla olsa gerek,\nüzeri kat kat ipler ve halatlarla bağlanmış.\n\nAncak tabut gürlemeye ve gıcırdamaya devam ediyor.",
+      "options": [
+        {
+          "message": "Tabutu aç.",
+          "messageDesc": "Wrath ve Gluttony Avantaj kontrolü yap. Geçersen bir E.G.O Gift kazanırsın.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Olduğu gibi bırak.",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 902006,
+      "name": "",
+      "subDesc": "",
+      "desc": "“Kimsiniz ve sizi buraya ne getirdi?”\n\nBir kâğıt parçası hışırdar.\n\n“Pekâlâ, benim için tam zamanında geldiniz;\nhalledilmesi gereken acil bir işim var.\nİşi kabul etmez misiniz?”\n\nÜzerinde kargacık burgacık harfler yazılı başka bir kâğıt parçası uzattı.\nNe yazık ki bu çizgilerden ve noktalardan hiçbir anlam çıkaramıyorsun.\n\n“Ne dersiniz? Var mısınız?”",
+      "options": [
+        {
+          "message": "Başınla onayla.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Başını iki yana salla.",
+          "messageDesc": "Lust ve Sloth Avantaj kontrolü yap. Geçersen bir E.G.O Gift kazanırsın.",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901100,
+      "name": "",
+      "subDesc": "",
+      "desc": "Bloklar dönüyor, birbirine kenetleniyor ve gürültüyle sürtünüyor.\n\nVarlık, etrafındaki kil bebeklerin sunduğu her adakla şekil değiştiriyor.\n\nBazen blokları dönüyor, bazen de kızıl et parçaları büzülüp uzuyor.\n\nBitmek bilmeyen bir bozulma içindeki bedeninden yere bir şey düşüyor.\n\nSürekli değişimin ortasında itilip yerinden çıkan bloklarından biri yere düşmüş.\n\nKil bebekler bile şaşkınlık içinde adak sunmayı bırakıyor. Gözlerini bloğa dikiyorlar.",
+      "options": [
+        {
+          "message": "Bloğu yerden al.",
+          "messageDesc": "Wrath ve Lust Avantaj kontrolü. Geçersen bir Rupture E.G.O Gift kazanırsın.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Bloğu yerden alma.",
+          "result": [
+            "Bu ucube şeyle bu kadar içli dışlı olmaya hiç gerek yok.\nBloğu yerde bırakıp başka bir yol bulmak için oradan uzaklaşıyoruz."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901101,
+      "name": "",
+      "subDesc": "",
+      "desc": "Yıldırımın düştüğü yerden gök gürültüsünü andıran bir uluma yükseliyor.\n\nOrada çok başlı bir tazı yatıyor; sırtından birden fazla telefon direği fışkırmış.\n\nBoyutları farklı olsa da hepsinden mor kıvılcımların çaktığını görebiliyorum.\n\nTazı yaklaştığımızı henüz fark etmedi.\n\nKablosunu kesersek belki içlerinden birini alabiliriz.",
+      "options": [
+        {
+          "message": "Küçük bir telefon direği al.",
+          "messageDesc": "Pride ve Envy Avantaj kontrolü. Geçersen bir Charge E.G.O Gift kazanırsın.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Tüm telefon direklerini söküp çıkar.",
+          "messageDesc": "Bir Charge E.G.O Gift kazanmak için savaşı kazan",
+          "result": [
+            "Sinner'lara gördükleri her telefon direğini söküp çıkarmalarını söyledim.\n\nDireklerini bir süredir çekip çıkarıyor olmalılar...\n\nUysal tazı aniden ayağa fırlayıp gök gürültüsü gibi bir uluma koparıyor.\n\nGörünüşe göre savaşarak yolumuzu açmamız gerekecek."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901102,
+      "name": "",
+      "subDesc": "",
+      "desc": "Burası metallerin tiz gıcırtısı ve bir şeylere çarpan endüstriyel makine çekiçlerinin sesleriyle dolup taşıyor.\n\nGürültüyü takip etmek bizi plastik bir oyuncak maketine benzeyen bir fabrikaya götürdü.\n\nGizemli ürünler üreten bu dumanlar saçan fabrika durmaksızın çalışıp duruyor.\n\nFabrikadan büyük, sekizgen bir vida yuvarlanarak dışarı düşüyor.",
+      "options": [
+        {
+          "message": "Onu al.",
+          "messageDesc": "Bir Charge E.G.O Gift kazanmak için seç",
+          "result": [
+            "Devasa sekizgen vidayı yerden aldık.\n\nGiderek uzaklaşmamıza rağmen fabrikadan hiçbir tepki gelmiyor.\n\nSanki o vidaya hiç ihtiyacı yokmuş gibi çalışmaya ve duman püskürtmeye devam ediyor."
+          ]
+        },
+        {
+          "message": "Orada bırak.",
+          "result": [
+            "Ne olacağını görmek için bir süre orada dikilip bekledik. Vida sonunda yuvarlanarak fabrikaya geri döndü.\n\nFabrikanın bir parçası mıydı, yoksa fabrikanın bizzat ürettiği şey mi?\n\nBunu kesin olarak bilmemizin bir yolu olmasa da fabrikadan gelen metalik seslerin biraz daha uyumlu çıktığını söyleyebilirdim."
+          ]
+        },
+        {
+          "message": "Vidayı fabrikanın içine fırlat.",
+          "messageDesc": "Bir Charge E.G.O Gift ve bir Tremor E.G.O Gift kazanmak için savaşı kazan",
+          "result": [
+            "Devasa sekizgen vidayı yerden aldık ama pek işe yarar görünmüyor.\n\nOnu içeri geri fırlattım; metal bir nesneye sertçe çarparak çınladı.\n\nKısa bir duraksamanın ardından, fabrikanın içinden kulakları sağır eden bir gürültüyle bir şey fırladı.\n\n\"UyARI! UYaRI! MüdAHAlE mİ?! MiSiLLeMe!\""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901103,
+      "name": "",
+      "subDesc": "",
+      "desc": "Terk edilmiş bir meyhane.\n\nBoş mutfaktan sıcak, doyurucu bir yahni kokusu yükseliyor.\n\nO leziz kokunun izini sürmek bizi, kafası kazanı andıran kıvrılmış bir kertenkeleye götürüyor.\n\nKafasının içinde harıl harıl yanan bir ateş ve onun üzerinde sarkan mütevazı bir kazan var.\n\nKazanın içinde kadim bir yahni fokur fokur kaynıyor. O kadar uzun süredir kaynıyor ki içindeki ilk malzemelerin ne olduğunu anlamak imkânsız hale gelmiş.\n\nBu yahniyle ne yapılması gerektiğini düşünerek orada dikilirken, kazanın altından bir ses yankılanıyor.\n\nOrada, bizimle konuşan bilinçli bir ocak ateşi duruyor.\n\n'Burada yahninin tadını çıkaracak kimse kalmadı.'\n'Şu kazanı kaldırsanız olur mu?'",
+      "options": [
+        {
+          "message": "Yahniyi silip süpür.",
+          "result": [
+            "Kazan bırak dokunmayı, yerinden oynatamayacağımız kadar ağır ve sıcak görünüyor.\n\nSinner'larla yaptığımız tartışma sonucunda hepimiz bunun yerine yahninin tadına bakmaya karar verdik.\n\nSinner'ların söylediğine göre yahninin tadı... haşlanmış et ve gizemli sebzelere benziyormuş.\n\nBelli ki biraz sıradan olsa da epey lezzetliydi.\n\nOcak ateşi de görünüşe göre tatmin olmuş olacak ki sessizliğe bürünüyor."
+          ]
+        },
+        {
+          "message": "Kazanı al.",
+          "messageDesc": "Bir Burn E.G.O Gift kazanmak için Wrath ve Lust Avantaj kontrolü yap.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Ocak ateşini al.",
+          "messageDesc": "Bir Burn E.G.O Gift kazanmak için seç",
+          "result": [
+            "Kazanmış... yahniymiş... bunların hepsi konuşabilen bir ocak ateşinin yanında sönük kalıyor.\n\nSinner'larla konuştuktan sonra ocak ateşini almaya karar verdim.\n\n'Ne? B-beni mi alıyorsunuz? Ha? Neden?'\n'Ne oluyor be— Neden <i>beni</i> alıyorsunuz?'\n\nŞaşkına dönen ocak ateşi kafa karışıklığını dile getirmeye devam etti ama benim de ona verecek bir cevabım yoktu.\nYalnızca tik taklarla iletişim kurabildiğim düşünülürse söylediklerimi anlayabileceği de yoktu zaten...\nSorularına cevap vermeden aceleci adımlarla yürümeye devam ettim ve çok geçmeden ocak ateşi de sustu."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 901104,
+      "name": "",
+      "subDesc": "",
+      "desc": "Toprakta suyla dolmuş bir çukur var.\n\nİçinde yatan bir şey sürekli suyun yüzeyinde dalgalar oluşturuyor.\n\nYaklaştığımızda, o sığ su birikintisinde yüzen başsız bir balık olduğunu gördük.\n\nKafasının olmaması göze çarpsa da su sıçratma hareketleri oldukça canlı.\n\nAcıdan mı kıvranıyor?\n\nYoksa sadece suda yüzdüğü için mi mutlu?",
+      "options": [
+        {
+          "message": "Birlikte su sıçrat.",
+          "result": [
+            "Göğsümün üstüne su birikintisine atlayıp balıkla birlikte sular sıçrattım.\n\nBazı Sinner'lar da katılıp hep birlikte su sıçrattılar.\n\nNedense hepimiz kendimizi biraz daha iyi hissettik."
+          ]
+        },
+        {
+          "message": "Kesesini patlat.",
+          "messageDesc": "Bir Bleed E.G.O Gift kazanmak için savaşı kazan",
+          "result": [
+            "O balığın kanla dolu kesesi ona acı veriyor olmalı.\n\nBelki de ona ağırlık yapan o büyük kan kesesi olmadan daha rahat su sıçratabilir?\n\nSinner'lardan kan kesesini patlatmalarını istiyorum ama balık emrimi duyar duymaz saldırganlaşıp üzerimize doğru ilerliyor.\n\nTüm o su sıçratmaların kan kesesiyle pek bir ilgisi yokmuş anlaşılan."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10204_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Bu iğrenç pisliği arındırma yolundaki yüce görevde… bana katılacak mısın?"
+    },
+    {
+      "id": "lobby_morning_10204_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Vaazlara tam vaktinde yetiştin! Huhu, biraz övgüyü hak ediyorsun."
+    },
+    {
+      "id": "lobby_noon_10204_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Oh… Dışarıda öğle yemeği vakti mi gelmiş? Kihi… Kusura bakma, böyle şeyler hiç umurumda değil."
+    },
+    {
+      "id": "lobby_night_10204_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Arınma vakti geldi… Saflığın toprağından pisliği söküp atacağımız saat."
+    },
+    {
+      "id": "smalltalk_10204_1",
+      "desc": "Sohbet #1",
+      "dlg": "Acıyı kabullenmelisin! Onu aşmak zorundasın… Ancak o zaman yeniden doğabilirsin."
+    },
+    {
+      "id": "smalltalk_10204_2",
+      "desc": "Sohbet #2",
+      "dlg": "Gel, Faust'u takip et… Ellerim seni kavrayacak… Kihi."
+    },
+    {
+      "id": "smalltalk_10204_3",
+      "desc": "Sohbet #3",
+      "dlg": "İnsanı oluşturan şey et, kan… ve kemiktir. Geri kalan her şey pisliktir.\n…Senin şu maskene göz yumabilirim. Özünde bir giysi parçası sayılır."
+    },
+    {
+      "id": "smalltalk_10204_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Ellerin kirlendiğinde… onları yıkamıyor musun?\nKiki… Bak işte, pisliği temizlemek son derece doğal bir şey."
+    },
+    {
+      "id": "smalltalk_10204_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Şirketin… her zaman doğru cevabı olmaz. Bazen… kendi yolunu kendin çizmen gerekir, anlıyor musun?"
+    },
+    {
+      "id": "neglect_10204_1",
+      "desc": "Boşta",
+      "dlg": "Faust'u söyleyecek tek bir sözün olmadan burada mı bekletiyorsun…? Hah, bu seferlik affedildin."
+    },
+    {
+      "id": "gacksung_10204_1",
+      "desc": "Uptie",
+      "dlg": "Daha yükseğe… Daha da yükseğe! İlerleyeyim… daha saf bir bedene doğru… Huhu!"
+    },
+    {
+      "id": "formation_10204_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Elimde çekiçle."
+    },
+    {
+      "id": "battleentry_10204_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Bunun Faust'un katılımına değmesi iyi olur."
+    },
+    {
+      "id": "battle_select_10204_1",
+      "desc": "Savaşta Seçilme",
+      "dlg": "İtirafını sonraya sakla."
+    },
+    {
+      "id": "battle_endcommand_10204_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Arındır!"
+    },
+    {
+      "id": "battle_enemy_break_10204_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Topraktan…"
+    },
+    {
+      "id": "battle_break_10204_1",
+      "desc": "Stagger Durumu",
+      "dlg": "…Pes doğrusu."
+    },
+    {
+      "id": "battle_kill_10204_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "…toprağa!"
+    },
+    {
+      "id": "battle_dead_10204_1",
+      "desc": "Ölüm",
+      "dlg": "Henüz… bütün olamadım…"
+    },
+    {
+      "id": "choice_success_p_10204_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Elbette!"
+    },
+    {
+      "id": "choice_fail_n_10204_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Nasıl olur da…?"
+    },
+    {
+      "id": "battle_clear_10204_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Arınma bitti mi…? Hihi."
+    },
+    {
+      "id": "battle_clear_ex_10204_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "En saf dünyaya doğru!"
+    },
+    {
+      "id": "battle_defeat_10204_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Yenilgi mi…? Bu akıl almaz bir şey. Çekiçlerim nerede?"
+    }
+  ]
+}

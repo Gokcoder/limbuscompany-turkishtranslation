@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10114_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Majesteleri'nin Hongyuan'ı, sizin Hongyuan vizyonunuzla nihayetinde kesişiyor, genç Hanım.\nYolu kanla kaplı olsa da, açamadan solmuş düşlerinizi gerçekleştirmeye niyetliyim. Bu yüzden, genç Hanım... lütfen... bu sefil muhafızınızı asla bağışlamayın."
+    },
+    {
+      "id": "lobby_morning_10114_1",
+      "desc": "Sabah Selamlaması",
+      "dlg": "Şafak söker ve Nuanxiangwu'nun kızıl kapılarının ötesinde ışık parıldar. Her sabah gözlerimi ondan zorlukla ayırabiliyorum; zira ışıltısı genç Hanım'a pek benziyor."
+    },
+    {
+      "id": "lobby_noon_10114_1",
+      "desc": "Öğle Selamlaması",
+      "dlg": "Şimdi, genç Hanım'ın bana bir Heishou'nun güçlerini bastırmak için baskılayıcı Bolus vereceği vakittir. Efendimi yitirdikten sonra bir Adept olarak döndüğümden beri onu bir kez bile yutmadım... yine de nefesimi kesen bir şey var, sanki soluk borum tıkanmış gibi."
+    },
+    {
+      "id": "lobby_night_10114_1",
+      "desc": "Akşam Selamlaması",
+      "dlg": "Majesteleri'nin hükmü altında Daguanyuan geceleri sessizdir. Bu huzuru hoş karşılıyorum, ancak böylesine dilsiz bir dünyanın tuhaflığı yüreğimi derinden sızlatıyor."
+    },
+    {
+      "id": "smalltalk_10114_1",
+      "desc": "Sohbet #1",
+      "dlg": "Lord Hong Lu'ya duyduğum içerleme hâlâ içten içe kaynıyor. Yine de... ne ben ne de genç Hanım, Xianhuang Solucanı olarak açığa çıkan o korkunç hakikati biliyorduk. Bizi bundan önceden haberdar etmeye tenezzül etmemiş olsa da, bir zamanlar düşmanımız olan bir adama ne suç yükleyebilirim ki?"
+    },
+    {
+      "id": "smalltalk_10114_2",
+      "desc": "Sohbet #2",
+      "dlg": "Genç Hanım'ın yaşayabilmesi için ne yapmış olabileceğimi öğrenmek adına olayın kırıntıları üzerinde tekrar tekrar düşünüp duruyorum.\nNafile bir çaba, elbette. Pişmanlıklar ve geçmişe sığınmak ölüleri geri getiremez. Yine de... bu tefekkür ölmeyi reddediyor."
+    },
+    {
+      "id": "smalltalk_10114_3",
+      "desc": "Sohbet #3",
+      "dlg": "Zırh... <i>giymiyorum</i>. Wu Bolus'u etimi mutasyona uğrattı... üzerimde bir tür dış iskelet, âdeta bir at zırhı katmanı gibi büyüdü."
+    },
+    {
+      "id": "smalltalk_10114_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Öküzün kudretli boynuzları iyi bilinir; ancak açık ovalardaki uzun soluklu muharebelerde kişi küheylanlara güvenmeyi öğrenmelidir.\nBize dörtnala koşacak yeterli mesafeyi verin, toynak seslerimizin ivmesi savaşın bizzat seyrini değiştirecektir."
+    },
+    {
+      "id": "smalltalk_10114_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Böylece Hongyuan'da savaş ateşi yanar. Çürümüş ve irin bağlamış olanın derslerini elden kaçırmak, onun ülküsünün nezaketini unutmak, bu yangını başlatan şeydir.\nMajesteleri Hongyuan'ın ıslahını vaat ediyor, ancak... insanlığa inancını yitirmiş, insanların doğasında kötülükten başka bir şey görmeyen birine güven beslemekte zorlanıyorum."
+    },
+    {
+      "id": "neglect_10114_1",
+      "desc": "Boşta",
+      "dlg": "... Eğer bugün bütünüyle istirahat günü olacaksa, Nuanxiangwu'da kalacağım. Bana ihtiyacınız olursa oraya gelin."
+    },
+    {
+      "id": "gacksung_10114_1",
+      "desc": "Uptie",
+      "dlg": "Koşun, toynakların vuruşu. Yükselin, kum taneleri. Yankılanın, savaş çığlıkları. Dinlenin, zira kaçışınız çıkmaza varacak.\nBöylece Majesteleri'nin emrettiği üzere o başıbozuk asiyi yere serdim—o halde, Hongyuan, ilerle... korkusuzca."
+    },
+    {
+      "id": "formation_10114_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Wu Adept'i, Heishou Yi Sang. Hepsi bu."
+    },
+    {
+      "id": "battleentry_10114_1",
+      "desc": "Aşama Girişi",
+      "dlg": "Parabolikdüzçizgiboyuncahücumediyorum."
+    },
+    {
+      "id": "battle_select_10114_1",
+      "desc": "Savaşta İncelenme",
+      "dlg": "Asıl meseleye dönelim(閑話休題). Tek bir kişiye takılıp kalma; odağını savaş meydanına çevir."
+    },
+    {
+      "id": "battle_endcommand_10114_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Tek bir süvari, bin erin kudretini taşır...! (一騎當千)"
+    },
+    {
+      "id": "battle_enemy_break_10114_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Yüksüz bir yürekle ardına kadar açıl..."
+    },
+    {
+      "id": "battle_break_10114_1",
+      "desc": "Stagger Oldu",
+      "dlg": "... Büküldü."
+    },
+    {
+      "id": "battle_kill_10114_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "... ve bırak fırtına çiğneyip geçişine kılavuzluk etsin."
+    },
+    {
+      "id": "battle_dead_10114_1",
+      "desc": "Ölüm",
+      "dlg": "Toynaklarım pek hızlıydı... Beni vaktimden önce size getirdiler, genç Hanım..."
+    },
+    {
+      "id": "choice_success_p_10114_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Küheylan ileri atılır."
+    },
+    {
+      "id": "choice_fail_n_10114_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "... Yalnızca tırısa kalkmak istemedim. Hepsi bu."
+    },
+    {
+      "id": "battle_clear_10114_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Zafer haberi gelir, lakin coşku küheylanlar için değildir; sevincini ölçülü tut.\nZira çok geçmeden bir başka savaş meydanına sevk edileceğiz."
+    },
+    {
+      "id": "battle_clear_ex_10114_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Nice döngülerden biri artık kırıldı. Düşlediğiniz Hongyuan, genç Hanım... sakinlerinin korkusuzca serpilebileceği bir diyar, gerçekleşmeye bir adım daha yaklaştı.\nÖyleyse, kavuştuğumuz gün cömertlik gösterip benim için bir ziyafet verin. Yalnızca bu tek gaye uğruna kanla lekelenmiş meydanlarda durmaksızın dörtnala koşuyorum."
+    },
+    {
+      "id": "battle_defeat_10114_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "... Çabalar meyve vermedi. Genç Hanım'ın ülküsüne ulaşmak için çok fazla yıl gerekecek.\nMajesteleri bir sonraki hamleyi yapana dek bekleyeceğim. Yalnız başıma dörtnala koşmak için yüreğimde fazlasıyla korku var."
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_11109_1",
+      "desc": "Identity Edinme",
+      "dlg": "'F' alıyorsun, konu kapanmıştır. Hayır, itiraz kabul etmiyorum."
+    },
+    {
+      "id": "lobby_morning_11109_1",
+      "desc": "Sabah Selamlaması",
+      "dlg": "Henüz sabah. Sesini alçalt."
+    },
+    {
+      "id": "lobby_noon_11109_1",
+      "desc": "Öğle Selamlaması",
+      "dlg": "Böyle olmaz. Hiç olmaz hem de. Haa... Neden biraz hava almaya çıkmıyoruz? Günün bu saatinde nedense bütün ivmemi kaybediyorum."
+    },
+    {
+      "id": "lobby_night_11109_1",
+      "desc": "Akşam Selamlaması",
+      "dlg": "Bu işi halledene kadar hiçbirimiz uyumayacağız, anlaşıldı mı? Sabaha kadar çalışmamız gerekse bile umurumda değil; sadece bitirin şunu."
+    },
+    {
+      "id": "smalltalk_11109_1",
+      "desc": "Sohbet #1",
+      "dlg": "Şimdi bana yeteneklerin hakkında kısaca bilgi ver.\n'Komuta' ve 'danışmanlık' mı...? Şey... peki. Anlıyorum. Yine de bu eserin üretimine elinden geldiğince katkıda bulun. Grup projesi yapıyoruz; beleşçi kabul etmem."
+    },
+    {
+      "id": "smalltalk_11109_2",
+      "desc": "Sohbet #2",
+      "dlg": "Beyaz giymemizin sebebi aptal olup kolayca leke tuttuğunu bilmememiz değil.\nBeyaz giymemizin sebebi, yorucu sanat sürecinin sonunda türlü renklerle lekelenmiş kıyafetlerin tek başına takdiri hak eden birer sanat eseri olmasıdır."
+    },
+    {
+      "id": "smalltalk_11109_3",
+      "desc": "Sohbet #3",
+      "dlg": "Kural olarak, çoğu grup projesinde beş katılımcıdan biri ekip çalışmasına hiçbir katkısı olmayan, kurtarılamaz bir süprüntüdür.\nBu kurala göre bahse girerim bu grupta en az iki üç tane öyle üye vardır."
+    },
+    {
+      "id": "smalltalk_11109_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Bu dünyada fırçayla çizilenlerden daha fazla 'nokta' vardır. Bir delik. Bir yara. Bir bakış. Dikenli teller. Olasılıklar sonsuz."
+    },
+    {
+      "id": "smalltalk_11109_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Hey sen, bekle. Kıpırdama. Hm... kalbinde üç küçük delik açmama izin verir misin? Söylemeliyim ki oldukça büyüleyici bir—\n... Niye kaçıyorlar? Ekip! Buraya gelin ve derhal yakalayın şunları!"
+    },
+    {
+      "id": "neglect_11109_1",
+      "desc": "Boşta",
+      "dlg": "Gözlerin mi daldı? Odaklan."
+    },
+    {
+      "id": "gacksung_11109_1",
+      "desc": "Uptie Yapma",
+      "dlg": "Işık ve gölge hatlarının cazibesini anlıyor musun? Sayısız nokta kümesinden doğan güzelliği? Hayır mı? Öyleyse seni aydınlatmama izin ver."
+    },
+    {
+      "id": "formation_11109_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Beni ekibinde görmek istiyorsan, grubun geri kalanı da standartlarıma uysa iyi olur."
+    },
+    {
+      "id": "battleentry_11109_1",
+      "desc": "Aşama Girişi",
+      "dlg": "Herkes toplansın. Projemizi tartışma vakti."
+    },
+    {
+      "id": "battle_select_11109_1",
+      "desc": "Savaşta Görüntülenme",
+      "dlg": "Hâlâ kavramsallaştırma aşamasındayım. Çabuk ol."
+    },
+    {
+      "id": "battle_endcommand_11109_1",
+      "desc": "Saldırı Başlatma",
+      "dlg": "Makul bir görüş. Öyle yapalım."
+    },
+    {
+      "id": "battle_enemy_break_11109_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Taslak çizim tamamlandı. Şimdi çabuk olun ve üzerini boyayın."
+    },
+    {
+      "id": "battle_break_11109_1",
+      "desc": "Stagger Olma",
+      "dlg": "Ah..."
+    },
+    {
+      "id": "battle_kill_11109_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Bu eser tamamlandı. Döndüğümüzde eleştirisini yaparız."
+    },
+    {
+      "id": "battle_dead_11109_1",
+      "desc": "Ölüm",
+      "dlg": "Daha iyi... ekip arkadaşları bulmalıydım..."
+    },
+    {
+      "id": "choice_success_p_11109_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Grup projemizin övgüye değer bir değerlendirme almasını bekliyorum. Ve bunların hepsi benim sayemde."
+    },
+    {
+      "id": "choice_fail_n_11109_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "... Bu tür çileler, sanat yolunda yürümenin beklenen bir parçasıdır sadece."
+    },
+    {
+      "id": "battle_clear_11109_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Bu performansa 'B' veriyorum. Fena değil, harika da değil."
+    },
+    {
+      "id": "battle_clear_ex_11109_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "A+. Ne kadar da sanat dolu bir savaştı."
+    },
+    {
+      "id": "battle_defeat_11109_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Eğer 'komuta' dediğin bu rezaleti bir sanat olarak görüyorsan... seni dersten bırakmak zorundayım."
+    }
+  ]
+}

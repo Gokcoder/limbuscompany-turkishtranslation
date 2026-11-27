@@ -1,0 +1,302 @@
+{
+  "dataList": [
+    {
+      "id": 837901,
+      "name": "아파하는 테디 선택지 선택 이벤트",
+      "subDesc": "UNUSED TEXT",
+      "desc": "Pelüş bir ayı hüzünlü bir ifadeyle bize bakıyor. Vücuduna birkaç keskin çivi saplanmış.",
+      "options": [
+        {
+          "message": "Oyuncak ayıya sarıl.",
+          "messageDesc": "Abnormality'nin Clash Gücünü azaltmak için seç. Bir Lust kontrolünü geçersen seçilen Identity bir miktar HP kaybeder ama büyük ölçüde SP iyileştirir",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Başını çevir.",
+          "messageDesc": "Tüm Identity'ler SP kaybeder",
+          "result": [
+            "Belki de çiviler fazla tehditkâr görünüyordu.\n\nKimse pelüş ayıya yaklaşmak istemedi.\n\nOmuzları çöktü; belli ki incinmişti.\n\nÇoğu Sinner'ın bu karardan dolayı kendini kötü hissettiği açıktı."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10701,
+      "name": "",
+      "subDesc": "",
+      "desc": "Bu çarpık mekândaki soluk tabelaya yaklaştık.\n\n<i>La Manchaland'e Hoş Geldiniz.</i>\n\nO logonun altında iki tür bilet ve fiyatları yazılı.\n\nGörünüşe göre içeri girmek için buradan bir bilet almamız gerekecek...\n\nHangisini almalıyız?",
+      "options": [
+        {
+          "message": "Tam Günlük Bilet satın al",
+          "messageDesc": "Tüm müttefikler HP kaybeder. Bir E.G.O Gift elde edilir.",
+          "result": [
+            "Her Sinner, kendi Tam Günlük Biletinin bedelini kanıyla ödedi.\n\nBazıları bu karardan pek memnun olmasa da hepsi Tam Günlük Bilet almayı kabul etti.\n\nBu bilet elimizde olduğu sürece buradaki her eğlence alanını deneyimleyebilmeliyiz."
+          ]
+        },
+        {
+          "message": "Standart Bilet satın al",
+          "messageDesc": "Tüm müttefikler Bleed kazandıran E.G.O Gift'ler elde eder",
+          "result": [
+            "Daha girişte bu kadar çok kan kaybetmek akıllıca olmayabilir.\n\nSinner'larla konuştuktan sonra, kan ödemesi gerektirmeyen Standart Bilet'i seçmeye karar verdik.\n\nBiletin üzerinde bir uyarı yazıyor: 'ziyaretçiler bir eğlence alanına katılmadan önce belirli bir miktar kan ödemelidir'.\n\nHangi eğlence alanına gideceğimizi dikkatlice seçtiğimiz sürece kanımızın karşılığını daha iyi alabiliriz."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1070101,
+      "name": "",
+      "subDesc": "",
+      "desc": "Girişi geçip La Manchaland'in içine yürüdük.\n\nBu labirenti andıran lunaparktan kaçmak için önce hangi Bölgeyi ziyaret etmeliyiz?",
+      "options": [
+        {
+          "message": "Fantastik Kan Atışı oyununa katıl.",
+          "messageDesc": "Bir çatışma başlat. Kazanırsan bir E.G.O Gift elde edersin",
+          "result": [
+            "Belki de olabildiğince çok Bloodfiend yenersek çıkış yolu açılır.\n\nBazı Sinner'lar Fantastik Kan Atışı'nı tekrar denememizi önerdi.\n\n<i>Eğlence alanının sonuna ulaşan Maceracılara bir Zafer Nişanı bahşediyoruz!</i>\n\nÖnceden kaydedilmiş ses kaydıyla bir Bloodfiend bize tezahürat yapıyor.\n\nBunu daha önce bir kez yaptık; eminim tekrar yapabiliriz."
+          ]
+        },
+        {
+          "message": "Günah Çıkarma Kabini'ne git.",
+          "messageDesc": "Bir Pride kontrolü yap. Geçersen bir E.G.O Gift elde edersin.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Geçit Törenini İzle",
+          "messageDesc": "Bir E.G.O Gift elde et",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1070103,
+      "name": "",
+      "subDesc": "",
+      "desc": "Daha fazla vakit kaybetmeden Geçit Töreni Alanı'na ulaştık.\n\nGeçit Töreni boyunca öne doğru bir süre yürüdükten sonra, aniden yanımıza bir Bloodfiend geldi.\n\n\"Arka planda Geçit Töreni varken neden bir hatıra fotoğrafı çektirmiyorsunuz?\"\n\"Azıcık kan karşılığında bu anı son-su-za dek hatırlayabilirsiniz!\"\n\nNe yapmalıyız?",
+      "options": [
+        {
+          "message": "Kanla öde ve bir hatıra fotoğrafı çektir.",
+          "messageDesc": "Bazı Sinner'lar HP kaybeder. Bir E.G.O Gift elde edilir",
+          "result": [
+            "Bazı Sinner'lar fotoğraf çektirmek için kanla ödemeyi kabul etti.\n\nŞimdi hep birlikte grup fotoğrafı için yan yana dururken Don Quixote'nin yokluğunun acısını hissetmeden edemiyorum.\n\nFlaş patladıktan sonra beliren fotoğrafı aldığımızda, çarpık mekân normale dönerken Geçit Töreni de bizden çok, çok uzaklara doğru ilerledi.\n\nElimdeki fotoğraf kaybolmuş, yerini bir Bloodfiend maskesi almıştı."
+          ]
+        },
+        {
+          "message": "Buradan çık.",
+          "result": [
+            "Fotoğraflara harcayacak vaktimiz yok.\n\nGeçit Töreni'nin yanından yürüyüp geçmeye karar verdik."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10702,
+      "name": "",
+      "subDesc": "",
+      "desc": "Devasa bir muhafaza odasına açılan bir kapı görüyoruz.\n\nBu labirentten kaçmak için oradan geçmemiz gerekecek.\n\nOdaya giden yolun üzerinde yabancı bir makine var.\n\nLa Manchaland'in etkinlik dönemlerinde kullandığı bir çekiliş makinesi olmalı.\n\n<i>Çok işe yarar bir şey için azıcık kan!</i>\n\nÜzerinde süslü bir yazı tipiyle yazılmış bir reklam var.\n\nBelki de orada 'çok işe yarar bir şey' bulabiliriz?",
+      "options": [
+        {
+          "message": "Çekilişe katılmak için Kanla öde.",
+          "messageDesc": "Rastgele bir Sinner HP kaybeder. Rastgele bir şansla bir E.G.O Gift elde edilir",
+          "result": [
+            "Sinner kanıyla ödeme yaptığında çekiliş makinesi gürültüyle vızıldamaya başlar.\n\n<i>Kazandığınız... hiçbir şey!</i>\n\nHüzünlü bir melodi eşliğinde makine yavaşça durur ve sessizliğe bürünür.\n\nİstediğimiz şeyi çekme ihtimalimiz muhtemelen epey düşük.",
+            "Sinner kanıyla ödeme yaptığında çekiliş makinesi gürültüyle vızıldamaya başlar.\n\n<i>KAZANDINIZ! KAZANDINIZ!</i>\n\nYüksek ve neşeli bir melodi çalar, ardından makineden kandan yapılmış küp şeklinde bir kristal yuvarlanarak çıkar.\n\nBir işe yarayabilir."
+          ]
+        },
+        {
+          "message": "Çekiliş makinesini parçala.",
+          "messageDesc": "...",
+          "result": [
+            "Etrafta bizi durduracak kimse yoktu ki.\n\nBu çekiliş makinesini çalıştırmak için neden Sinner'ların kanıyla ödeyelim ki?\n\nŞu şeyi kırıp içindeki ödülü doğrudan alamaz mıyız?\n\nSinner'lara makineyi kırmalarını emrettim, bazıları da bunu yapmaya fazlasıyla hevesliydi.\n\nMakine tuhaf bir şekle bürünmeye başladı—derken önümüzde devasa bir peccatulum belirdi."
+          ]
+        },
+        {
+          "message": "Ayrıl.",
+          "result": [
+            "Orada işimize yarayacak bir şey olduğundan şüpheliyim.\n\nÇekiliş makinesini görmezden gelip ilerlemeye devam etmeye karar verdik."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1070201,
+      "name": "",
+      "subDesc": "",
+      "desc": "Azıcık kan bize hiçbir şey kazandırmadı.\n\nReklam metni bize yalan mı söylüyor?\n\nYoksa sadece şanssız mıydık?\n\nNe yapmalıyız?",
+      "options": [
+        {
+          "message": "Çekilişe katılmak için Kanla öde.",
+          "messageDesc": "Rastgele bir Sinner HP kaybeder. Rastgele bir şansla bir E.G.O Gift elde edilir",
+          "result": [
+            "Sinner kanıyla ödeme yaptığında çekiliş makinesi gürültüyle vızıldamaya başlar.\n\n<i>Kazandığınız... hiçbir şey!</i>\n\nHüzünlü bir melodi eşliğinde makine yavaşça durur ve sessizliğe bürünür.\n\nİstediğimiz şeyi çekme ihtimalimiz muhtemelen epey düşük.",
+            "Sinner kanıyla ödeme yaptığında çekiliş makinesi gürültüyle vızıldamaya başlar.\n\n<i>KAZANDINIZ! KAZANDINIZ!</i>\n\nYüksek ve neşeli bir melodi çalar, ardından makineden kandan yapılmış küp şeklinde bir kristal yuvarlanarak çıkar.\n\nBir işe yarayabilir."
+          ]
+        },
+        {
+          "message": "Çekiliş makinesini parçala.",
+          "messageDesc": "...",
+          "result": [
+            "Etrafta bizi durduracak kimse yoktu ki.\n\nBu çekiliş makinesini çalıştırmak için neden Sinner'ların kanıyla ödeyelim ki?\n\nŞu şeyi kırıp içindeki ödülü doğrudan alamaz mıyız?\n\nSinner'lara makineyi kırmalarını emrettim, bazıları da bunu yapmaya fazlasıyla hevesliydi.\n\nMakine tuhaf bir şekle bürünmeye başladı—derken önümüzde devasa bir peccatulum belirdi."
+          ]
+        },
+        {
+          "message": "Ayrıl.",
+          "result": [
+            "Orada işimize yarayacak bir şey olduğundan şüpheliyim.\n\nÇekiliş makinesini görmezden gelip ilerlemeye devam etmeye karar verdik."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10703,
+      "name": "",
+      "subDesc": "",
+      "desc": "\"Soylu Şövalye ve Yaveri en harika maceralarındayken...\"\n\n\"Ailelerinin geri kalanı, kendilerine sunulan o kıt rızkı ağır ağır çiğneyerek bekledi.\"\n\n\"Gerçi bunca bekleyişe değip değmediği belirsiz.\"\n\nBir yerlerden alaycı, bedensiz bir anlatım yankılanıyor.\n\nSinner'ların önünde, Aile'nin yediği o 'rızık' belirdi.",
+      "options": [
+        {
+          "message": "Hemobar'ı ye. (Tatsızdır.)",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Bırak.",
+          "result": [
+            "O şeyi yemeyi reddederek bir süre bekledik. Etrafımızdaki mekân bükülüp çarpıldıktan sonra önümüzde bir yol açıldı.\n\nDinlenecek vakit yok. İlerlemeye devam edelim."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1070301,
+      "name": "",
+      "subDesc": "",
+      "desc": "\"O kuru, tatsız 'yiyeceği' oburca yutuyorlar.\"\n\n\"Ama açlıkları bu tür takviyelerle yatışacak cinsten değil.\"\n\n\"O boşluk hissine katlanamayarak o yiyecekten daha fazla yemeye çalıştılar.\"\n\n\"Sanki o şeyle tıka basa doymak onları bu açlıktan kurtaracakmış gibi kendilerini ikna etmeye çalışıyorlardı.\"",
+      "options": [
+        {
+          "message": "Hemobar'ı ye.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Hemobar'ı ye.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Yemeyi bırak.",
+          "result": [
+            "O şeyi yemeyi reddederek bir süre bekledik. Etrafımızdaki mekân bükülüp çarpıldıktan sonra önümüzde bir yol açıldı.\n\nDinlenecek vakit yok. İlerlemeye devam edelim."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1070302,
+      "name": "",
+      "subDesc": "",
+      "desc": "\"Bir kez daha yiyeceği oburca yuttular.\"\n\n\"Yediler, yediler, ağızlarına artık daha fazla tıkıştıramayana kadar yediler.\"\n\n\"Ama ah, ne talihsizlik... <i>Hâlâ açtılar</i>.\"\n\n\"Aile bir kez daha akılsızca sofralarını o tatsız yiyecekle donatmaya başlar.\"",
+      "options": [
+        {
+          "message": "On hemobar ye.",
+          "messageDesc": "UYARI) Yemeye devam etmek, dezavantajı olan bir E.G.O Gift elde etmenize yol açacaktır",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "On hemobar ye.",
+          "messageDesc": "UYARI) Yemeye devam etmek, dezavantajı olan bir E.G.O Gift elde etmenize yol açacaktır",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "On hemobar ye.",
+          "messageDesc": "UYARI) Yemeye devam etmek, dezavantajı olan bir E.G.O Gift elde etmenize yol açacaktır",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Yemeyi bırak.",
+          "result": [
+            "O şeyi yemeyi reddederek bir süre bekledik. Etrafımızdaki mekân bükülüp çarpıldıktan sonra önümüzde bir yol açıldı.\n\nDinlenecek vakit yok. İlerlemeye devam edelim."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1070303,
+      "name": "",
+      "subDesc": "",
+      "desc": "\"Görünüşe göre onlar, o bitmek bilmeyen saflıklarıyla, hâlâ yeterince yemek yemediklerine inanıyorlar.\"\n\n\"Bakalım bu... anlamsız ziyafet ne kadar sürecek.\"",
+      "options": [
+        {
+          "message": "Hemobar'ları yemeye devam et.",
+          "messageDesc": "Dezavantajları olan bir E.G.O Gift elde et",
+          "result": [
+            "\"Aile o çaresiz dilekle yedi, yedi, durmadan yedi.\"\n\n\"Bu acı verici açlık belki geçer diye.\"\n\n\"Sonrasında gelen ise bir tür bekleyişti.\"\n\n\"Şövalye ile Yaveri maceralarından döndüğünde bu açlığın belki, sadece belki dineceğine dair.\"\n\n\"Ama dinmeyecek.\"\n\n\"Asla dinmeyecek.\"\n\nAnlatım sona erdiğinde aniden dipsiz bir açlık hissetmeye başlıyoruz.\n\nHer bir Sinner, acıya dönüşecek kadar şiddetli bir açlıkla iki büklüm oluyor.\n\nFakat karnımızı doyuracak vaktimiz bile olmadan yol açılıyor.\n\nSanırım ilerlemeye devam etmekten başka çaremiz yok."
+          ]
+        },
+        {
+          "message": "Hemobarları yemeye devam et.",
+          "messageDesc": "Dezavantajları olan bir E.G.O Gift kazan",
+          "result": [
+            "\"Aile o çaresiz dilekle yedi, yedi, durmadan yedi.\"\n\n\"Bu acı verici açlık belki geçer diye.\"\n\n\"Sonrasında gelen ise bir tür bekleyişti.\"\n\n\"Şövalye ile Yaveri maceralarından döndüğünde bu açlığın belki, sadece belki dineceğine dair.\"\n\n\"Ama dinmeyecek.\"\n\n\"Asla dinmeyecek.\"\n\nAnlatım sona erdiğinde aniden dipsiz bir açlık hissetmeye başlıyoruz.\n\nHer bir Sinner, acıya dönüşecek kadar şiddetli bir açlıkla iki büklüm oluyor.\n\nFakat karnımızı doyuracak vaktimiz bile olmadan yol açılıyor.\n\nSanırım ilerlemeye devam etmekten başka çaremiz yok."
+          ]
+        },
+        {
+          "message": "Hemobarları yemeye devam et.",
+          "messageDesc": "Dezavantajları olan bir E.G.O Gift kazan",
+          "result": [
+            "\"Aile o çaresiz dilekle yedi, yedi, durmadan yedi.\"\n\n\"Bu acı verici açlık belki geçer diye.\"\n\n\"Sonrasında gelen ise bir tür bekleyişti.\"\n\n\"Şövalye ile Yaveri maceralarından döndüğünde bu açlığın belki, sadece belki dineceğine dair.\"\n\n\"Ama dinmeyecek.\"\n\n\"Asla dinmeyecek.\"\n\nAnlatım sona erdiğinde aniden dipsiz bir açlık hissetmeye başlıyoruz.\n\nHer bir Sinner, acıya dönüşecek kadar şiddetli bir açlıkla iki büklüm oluyor.\n\nFakat karnımızı doyuracak vaktimiz bile olmadan yol açılıyor.\n\nSanırım ilerlemeye devam etmekten başka çaremiz yok."
+          ]
+        },
+        {
+          "message": "Hemobarları yemeye devam et.",
+          "messageDesc": "Dezavantajları olan bir E.G.O Gift kazan",
+          "result": [
+            "\"Aile o çaresiz dilekle yedi, yedi, durmadan yedi.\"\n\n\"Bu acı verici açlık belki geçer diye.\"\n\n\"Sonrasında gelen ise bir tür bekleyişti.\"\n\n\"Şövalye ile Yaveri maceralarından döndüğünde bu açlığın belki, sadece belki dineceğine dair.\"\n\n\"Ama dinmeyecek.\"\n\n\"Asla dinmeyecek.\"\n\nAnlatım sona erdiğinde aniden dipsiz bir açlık hissetmeye başlıyoruz.\n\nHer bir Sinner, acıya dönüşecek kadar şiddetli bir açlıkla iki büklüm oluyor.\n\nFakat karnımızı doyuracak vaktimiz bile olmadan yol açılıyor.\n\nSanırım ilerlemeye devam etmekten başka çaremiz yok."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10704,
+      "name": "",
+      "subDesc": "",
+      "desc": "Keskin dikenli bir çalı yığını yolumuzu kesiyor.\n\n\"Şövalye ile Yaveri çok ama çok uzun bir süre birlikte maceraya atıldı.\"\n\n\"Birlikte nice serüvenin tadını çıkardılar.\"\n\n\"Peki aralarından en ilginci hangisiydi?\"\n\nYine o anlatım.\n\nNe demeliyiz?",
+      "options": [
+        {
+          "message": "Hakikaten, dağ gibi devlere karşı verilen o muharebeydi",
+          "messageDesc": "Wrath ve Pride E.G.O kaynakları kazan",
+          "result": [
+            "\"Çok ama çok uzun zaman önce Şövalye ile Yaveri devlerle savaştı.\"\n\n\"Ama her seferinde Şövalye'nin zaferiyle bittiği için pek de heyecanlı değildi.\"\n\n\"İnsan merak etmeden duramıyor, sırada başka ne gibi maceralar var acaba.\""
+          ]
+        },
+        {
+          "message": "Kuşkusuz, dertli bir köyün şerden kurtarılışıydı",
+          "messageDesc": "Lust ve Gluttony E.G.O kaynakları kazan",
+          "result": [
+            "\"Şövalye ile Yaveri dertli köyü kurtardı.\"\n\n\"Gerçek güçlerini gizleyen iki kudretli varlık oldukları için bu onlar adına çok ama çok kolaydı.\"\n\n\"İnsan merak etmeden duramıyor, sırada başka ne gibi maceralar var acaba.\""
+          ]
+        },
+        {
+          "message": "Doğrusu, Mambrino'nun miğferi uğruna çıkılan serüvendi",
+          "messageDesc": "Gloom ve Envy E.G.O kaynakları kazan",
+          "result": [
+            "\"Uzun ve çetin bir yolculuğun ardından Şövalye ile Yaveri, Mambrino'nun yüce miğferini kendilerine aldı.\"\n\n\"Miğferin gerçek güçlerinden habersiz bir hâlde.\"\n\n\"İnsan merak etmeden duramıyor, sırada başka ne gibi maceralar var acaba.\""
+          ]
+        }
+      ]
+    }
+  ]
+}

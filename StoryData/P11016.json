@@ -1,0 +1,430 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "content": "Rüya kadar bulanık bir anıda,"
+    },
+    {
+      "id": 1,
+      "content": "Parıltısı henüz solmamış bir erdemi omzuma atmış hâlde, yanımdakilerle Grand Magasin'in katlarını inip çıkıyordum."
+    },
+    {
+      "id": 2,
+      "content": "Peşlerinden giderken ara sıra dönüp bana bakan insanlar vardı. Bazen göz hizamıza gelmek için diz çöktükleri bile olurdu."
+    },
+    {
+      "id": 3,
+      "content": "Onlarla yürürken açlık, sanki hiç var olmamış gibi zihnimin en derin köşesine çekiliyordu."
+    },
+    {
+      "id": 4,
+      "content": "Yine de en sona vardığımda kalmayı seçtim."
+    },
+    {
+      "id": 5,
+      "content": "Çünkü önümde serili duran şey gereğinden fazlaydı. Tek başıma ilgilenmem gerektiğini hissettiğim o kadar çok şey vardı ki."
+    },
+    {
+      "id": 6,
+      "content": "Doğduğumdan beri taşıdığım açlığın emrettiği, kendi doğamın gerektirdiği gibi, karmakarışık tabak yığınına uzandım."
+    },
+    {
+      "id": 7,
+      "content": "*çatırt*"
+    },
+    {
+      "id": 8,
+      "content": "Ve o sesle birlikte anı her seferinde kesilir."
+    },
+    {
+      "id": 9,
+      "model": "싱클레어",
+      "title": "Kızıl Tanrı",
+      "content": "\"Yeniden doğmak...\""
+    },
+    {
+      "id": 10,
+      "model": "싱클레어",
+      "title": "Kızıl Tanrı",
+      "content": "Bu, gün ışığının ardında bıraktığı bir şey olabilir mi?"
+    },
+    {
+      "id": 11,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "Olabilir. En azından sonundaki isme bakılırsa."
+    },
+    {
+      "id": 12,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "Pek bir anlam çıkaramadım, o yüzden... belki de dışarıdaki dünyayla ilgilidir?"
+    },
+    {
+      "id": 13,
+      "model": "싱클레어",
+      "title": "Kızıl Tanrı",
+      "content": "......."
+    },
+    {
+      "id": 14,
+      "model": "싱클레어",
+      "title": "Kızıl Tanrı",
+      "content": "Senin kendin de \"dışarıdan\" gelmemiş miydin?"
+    },
+    {
+      "id": 15,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "Yani, evet ama... pek emin değilim."
+    },
+    {
+      "id": 16,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "\"Dışarısı\"... artık çok eski çağlardan kalma bir şey gibi geliyor. Nasıl bir yer olduğunu bile hatırlamıyorum."
+    },
+    {
+      "id": 17,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "Ah, ama arkadaşlarım olduğunu hatırlıyorum yine de."
+    },
+    {
+      "id": 18,
+      "model": "싱클레어",
+      "title": "Kızıl Tanrı",
+      "content": "Arkadaşlar mı...?"
+    },
+    {
+      "id": 19,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "Hani birbirine güvenirsin, birbirinin yanında olursun ya... Onlar, şey... Ah! \"İnsanlar.\" Doğru ya. İnsanlardan bahsediyorum."
+    },
+    {
+      "id": 20,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "Ama arkadaşlarım burada değil, hem artık odaklanmam gereken daha önemli bir şey var."
+    },
+    {
+      "id": 21,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "Baksana, güzel bir şey yapmalıyım—gerçekten içime sinecek kıyafetler."
+    },
+    {
+      "id": 22,
+      "model": "싱클레어",
+      "title": "Kızıl Tanrı",
+      "content": "Geçen sezon da güzel kıyafetler yapmak istiyordun... şimdi de hâlâ aynı şeyi istiyorsun."
+    },
+    {
+      "id": 23,
+      "model": "싱클레어",
+      "title": "Kızıl Tanrı",
+      "content": "Neden... onları yapmak istiyorsun?"
+    },
+    {
+      "id": 24,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "Şey... Yani, güzel olurdu da ondan! O kadar hoş kıyafetler yapabilmek, demek istiyorum."
+    },
+    {
+      "id": 25,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "Hem ben hiç yapmayı planladığım kadar güzel kıyafetler dikmedim ki. Hatta bu büyük mağazaya gelmeseydim hayatım boyunca böyle bir şansım asla olmazdı!"
+    },
+    {
+      "id": 26,
+      "model": "싱클레어",
+      "title": "Kızıl Tanrı",
+      "content": "Beni, yani Rouge'ların Sesini takip etmeyi seçersen... İstediğin zaman güzel kıyafetler yapabilirsin."
+    },
+    {
+      "id": 27,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "Hmm... Sanırım öyle. Ama benim aklımdaki türden bir \"güzellik\" olacağını pek sanmıyorum."
+    },
+    {
+      "id": 28,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "Kırmızıyla siyahın biraz daha uyum içinde olduğu şeyleri seviyorum. İçine biraz mor karışmış... bir tutam da altınla parlatılmış!"
+    },
+    {
+      "id": 29,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "O da bittiğinde başka bir şey denemek istiyorum. Daha önce hiç yapmadığım bir şey."
+    },
+    {
+      "id": 30,
+      "model": "싱클레어",
+      "title": "Kızıl Tanrı",
+      "content": "Ama bu zor olmaz mı? Burada kıyafet alır, satar, yapar, giyersin... Başka bir şey yok ki."
+    },
+    {
+      "id": 31,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "......."
+    },
+    {
+      "id": 32,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "Hepsi bu kadar olsa bile... ben yine de başka bir şey denemek istiyorum."
+    },
+    {
+      "id": 33,
+      "teller": "Dubois",
+      "title": "Le Kaki",
+      "content": "Belki de farklı bir şey denersem, artık hepsi bu kadardan ibaret kalmaz."
+    },
+    {
+      "id": 34,
+      "model": "돈키호테",
+      "title": "Le Noir Marka Müdürü",
+      "content": "Düşmanlarımız el koymadan evvel, giysilerimizin ham maddelerini güvence altına almamız en hayırlısı olacaktır."
+    },
+    {
+      "id": 35,
+      "model": "돈키호테",
+      "title": "Le Noir Marka Müdürü",
+      "content": "Gelecek sezon modası geçecek giysileri şimdiden geri çağıralım..."
+    },
+    {
+      "id": 36,
+      "model": "싱클레어",
+      "title": "Kızıl Tanrı",
+      "content": "Bunun hiçbir faydası olmayacak."
+    },
+    {
+      "id": 37,
+      "model": "싱클레어",
+      "title": "Kızıl Tanrı",
+      "content": "Üzerinde çalışacak gerçek bir malzemeleri olmadıktan sonra, Grand Magasin'deki tüm ham maddeler bile onlara yardım edemez."
+    },
+    {
+      "id": 38,
+      "content": "Beğendiğimiz modaya uygun yeni parçalar üretip satışa sunmak elbette önemlidir ama bu yolla yeni müşteriler kazanmak birkaç sezon sürer."
+    },
+    {
+      "id": 39,
+      "content": "Bu yüzden Noir'lar Mankenlerini çıkışa yönlendirirken, Rouge'lar onları yakınında tutar... üzerinde çalışılacak malzemeler olarak."
+    },
+    {
+      "id": 40,
+      "content": "Grand Magasin'de tempoyu Le Noir ile Le Rouge belirliyor olabilir. Ama günün sonunda, neyin moda olduğuna çoğunluk karar verir."
+    },
+    {
+      "id": 41,
+      "content": "Dolayısıyla sayı üstünlüğü Rouge'ların yanındayken, üçüncü kattaki Maison du Noir'ı Boutique du Rouge'a dönüştürmek için fırsatı kollamam yeterli."
+    },
+    {
+      "id": 42,
+      "model": "돈키호테",
+      "title": "Le Noir Marka Müdürü",
+      "content": "Üçüncü katta saflarını toplayan o hadsizlerin neyin peşinde olduğu apaçık ortada değil midir?"
+    },
+    {
+      "id": 43,
+      "model": "돈키호테",
+      "title": "Le Noir Marka Müdürü",
+      "content": "Bize Altın Kumaş'tan zırhlar dokuyan Tadilatçı'yı katletmeye niyetlenmiş olmalılar."
+    },
+    {
+      "id": 44,
+      "model": "돈키호테",
+      "title": "Le Noir Marka Müdürü",
+      "content": "Üçüncü kata daha fazla satış danışmanı sevk edin. Mağazalarımıza daha çok müşterinin çekildiğinden emin olun."
+    },
+    {
+      "id": 45,
+      "model": "싱클레어",
+      "title": "Kızıl Tanrı",
+      "content": "Üçüncü kattaki Boutique du Rouge'un büyümesi sekteye mi uğramış? Sorun değil."
+    },
+    {
+      "id": 46,
+      "model": "싱클레어",
+      "title": "Kızıl Tanrı",
+      "content": "Le Noir tarafındaki müşteri akışı artsa bile en az 2 sezon dayanabilmeleri gerekir."
+    },
+    {
+      "id": 47,
+      "content": "Aralarındaki yakın bağlar göz ardı edilemese de, iplik eğirip kumaş dokuyanların hepsi Le Noir'ın safında değildir."
+    },
+    {
+      "id": 48,
+      "content": "Çünkü onlar da gün ışığı sağanağının altında içlerindeki özlemle yüzleştiler... ve Altın olana karşı bir arzu besliyorlar."
+    },
+    {
+      "id": 49,
+      "content": "Le Rouge'un peşinde olduğu değerde bir kıymet gördükleri sürece iş birliği mümkündür."
+    },
+    {
+      "id": 50,
+      "model": "싱클레어",
+      "title": "Kızıl Tanrı",
+      "content": "Kumaşı dokuyabilen tek kişi Tadilatçı, evet..."
+    },
+    {
+      "id": 51,
+      "model": "싱클레어",
+      "title": "Kızıl Tanrı",
+      "content": "... ama kullanılacak iplik kalmazsa, o—ya da herhangi biri—kumaşı neyden dokuyacak?"
+    },
+    {
+      "id": 52,
+      "content": "Duvarlardan biraz Altın Deri topladım. Bunlar, Sesimi duyan Rouge'lar tarafından alt kata taşınacak ticaret malları olacaktı."
+    },
+    {
+      "id": 53,
+      "content": "Le Noir'ın iplik tedarik hattını kesersek, Tadilatçı'yı ortadan kaldırmak için gücümüzü boşa harcamamıza gerek kalmaz."
+    },
+    {
+      "id": 54,
+      "content": "Üstelik bu anlaşma, Le Rouge'a B2 Kat Müdürü nezdinde yeni bir müttefik kazandıracak."
+    },
+    {
+      "id": 55,
+      "content": "Le Rouge'un yolunda ezici zaferleri yeni ezici zaferler izledi."
+    },
+    {
+      "id": 56,
+      "content": "Le Noir Marka Müdürü, Le Rouge'un yükselişini yavaşlatmak için elindeki her şeyi denedi,"
+    },
+    {
+      "id": 57,
+      "content": "ancak çabalarının hiçbiri öngörülerimin sınırlarından sapmadı."
+    },
+    {
+      "id": 58,
+      "content": "İşte bu yüzden... sezonlar dönmeye devam ettikçe kaygım da büyüdü durdu."
+    },
+    {
+      "id": 59,
+      "content": "Obsidyen Tanrı da Tasfiye'den önce yaşananları hatırlıyor olmalı..."
+    },
+    {
+      "id": 60,
+      "content": "Öyleyse Noir'lar köşeye sıkıştırılırken neden sadece seyirci kalıyor?"
+    },
+    {
+      "id": 61,
+      "content": "Bu soruya tatmin edici bir yanıt bulmayı hiç başaramadım..."
+    },
+    {
+      "id": 62,
+      "model": "돈키호테",
+      "title": "Le Noir Marka Müdürü",
+      "content": "......."
+    },
+    {
+      "id": 63,
+      "content": "... Le Rouge'u Le Noir karşısında mutlak zafere taşırken bile."
+    },
+    {
+      "id": 64,
+      "model": "돈키호테",
+      "title": "Le Noir Marka Müdürü",
+      "content": "... Tanrı böyle buyurdu..."
+    },
+    {
+      "id": 65,
+      "model": "싱클레어",
+      "title": "Kızıl Tanrı",
+      "content": "... dizginlerim serbest bırakılırsa Grand Magasin'in kaçınılmaz bir tükenişle yüzleşeceğini söyledi. Öyle değil mi?"
+    },
+    {
+      "id": 66,
+      "model": "싱클레어",
+      "title": "Kızıl Tanrı",
+      "content": "Ve beni ne pahasına olursa olsun durdurmanı emretmiş olmalı, ama başarının mümkün olup olmadığını söylemeyi ihmal etmiş."
+    },
+    {
+      "id": 67,
+      "content": "Tam anlamıyla uçurumun kenarına itilen Le Noir, Lüks Salon'u geri almak için ölüm kalım kuşatmasına girişti. Öngörülebilir bir başka seçimdi bu."
+    },
+    {
+      "id": 68,
+      "content": "Beni gafil avlamak için muhtemelen özellikle bu sezonu seçtiler ama..."
+    },
+    {
+      "id": 69,
+      "content": "... benim için bu, daha önce zaten deneyimlediğim bir şeyin tekrarından ibaretti."
+    },
+    {
+      "id": 70,
+      "model": "싱클레어",
+      "title": "Kızıl Tanrı",
+      "content": "Belki de bu, Obsidyen Tanrı'nın işleyişindeki \"akıl sır ermez yollardan\" bir diğeridir sadece."
+    },
+    {
+      "id": 71,
+      "model": "싱클레어",
+      "title": "Kızıl Tanrı",
+      "content": "Le Noir Marka Müdürü'nün Ses'ten aralıklarla yeni mesajlar duyduğunu biliyorum, dolayısıyla Le Rouge Devi gibi ortadan kaybolduğuna inanmıyorum."
+    },
+    {
+      "id": 72,
+      "model": "싱클레어",
+      "title": "Kızıl Tanrı",
+      "content": "Nihai amacının ne olduğunu bilmiyorum, Obsidyen Tanrı..."
+    },
+    {
+      "id": 73,
+      "content": "Açlık yeniden kabarıyor, boşluk bir kez daha amansızca içime doluyor."
+    },
+    {
+      "id": 74,
+      "content": "Ve tıpkı bir zamanlar olduğu gibi, Rouge'ların dilekleri ve beklentileri nefes alacak zerre kadar yer bırakmadan tepeden tırnağa içimi dolduruyor."
+    },
+    {
+      "id": 75,
+      "model": "싱클레어",
+      "title": "Kızıl Tanrı",
+      "content": "... ama önce, önümde duran her şeyi yutup tüketeceğim."
+    },
+    {
+      "id": 76,
+      "content": "Nihayetinde büyük mağazayı tükettim. İlk sondan çıkardığım dersler beni iğrenç bir biçimde şişip kabarma kaderinden kurtardı ama bunun hiçbir önemi yoktu."
+    },
+    {
+      "id": 77,
+      "content": "Bodrum katları, korkunç ve sonu gelmeyen bir ölüm ve yeniden doğuş döngüsünün mekânından başka bir şeye dönüşmedi..."
+    },
+    {
+      "id": 78,
+      "content": "... ve solup giden altın ışığın altında, Grand Magasin'in görünmeyen köşelerinden Néant'lar belirmeye başladı."
+    },
+    {
+      "id": 79,
+      "content": "Bu olaylar silsilesi içinde, Grand Magasin'in bir şeye... <i>dahil edildiğini</i> anlamaya başladım."
+    },
+    {
+      "id": 80,
+      "content": "Görünüşte rastgele, kısmi Tasfiyeler gelip geçti; sanki yukarıdaki güçler bir şeyi sınıyor gibiydi. Ve her döngünün sonunda büyük mağaza biraz daha boşalmış hâlde kaldı."
+    },
+    {
+      "id": 81,
+      "content": "Ve bir kez daha, sezon değişiyor."
+    },
+    {
+      "id": 82,
+      "content": "Hayır, bu sezonların çarkı değil. Çok daha büyük bir döngü dönmeye başlıyor, ağır ağır..."
+    },
+    {
+      "id": 83,
+      "model": "싱클레어",
+      "title": "Kızıl Tanrı",
+      "content": "... Çağların Çarkı."
+    }
+  ]
+}

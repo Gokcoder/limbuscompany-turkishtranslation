@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10609_1",
+      "desc": "Identity Edinme",
+      "dlg": "Demek cinayet mahalli burası?\nHmm... Ne kadar amatörce bir iş... Zamanları gerçekten çok kısıtlı olmalıymış."
+    },
+    {
+      "id": "lobby_morning_10609_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Günaydın~ Bugün hava biraz puslu, değil mi? Sanırım buralar hep böyle."
+    },
+    {
+      "id": "lobby_noon_10609_1",
+      "desc": "Öğlen Selamı",
+      "dlg": "Güneşin en sıcak olduğu saatler bunlar. Dünya, eşitsizlik vidalarıyla birbirine tutturulmuş kocaman bir makine gibi olsa da en azından güneş ışığı oldukça adil hissettiriyor, hımm?"
+    },
+    {
+      "id": "lobby_night_10609_1",
+      "desc": "Akşam Selamı",
+      "dlg": "... Aa! Sizmişsiniz! Geceleyin yüzünüzü gizlemeyin, olur mu~? Az kalsın sizi... yeniden dağıtımı hak eden biri sanacaktım. Ha ha."
+    },
+    {
+      "id": "smalltalk_10609_1",
+      "desc": "Sohbet #1",
+      "dlg": "Yurodiviye artık çok geniş bir alana yayıldı. Mm~ bu noktada birbirimizi neredeyse boynumuzdaki bu atkıdan tanımak zorunda kalıyoruz!"
+    },
+    {
+      "id": "smalltalk_10609_2",
+      "desc": "Sohbet #2",
+      "dlg": "Hm... örgütümüz hakkında pek karmaşık bir şey yok. City, işlerin gidişatından ve Wing'lerin tutumundan memnun olmayan insanlarla ağzına kadar dolu. Biz de aynı düşüncedeki bu mutsuz insanların biraz daha... inisiyatif almış bir topluluğuyuz sadece."
+    },
+    {
+      "id": "smalltalk_10609_3",
+      "desc": "Sohbet #3",
+      "dlg": "Bu monoklü eskiden bir Atölyede çalışan yoldaşlarımızdan biri icat etti. Bakın. Şuradaki kadranı çevirdiğimde... merakımı cezbeden şeyleri daha yakından görebiliyorum!"
+    },
+    {
+      "id": "smalltalk_10609_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Pekâlâ... kanıt ipliklerini birbirine bağlayalım. Bu bölgede açıkça keskin bir cismin izi var. Kan sıçramalarının açısına bakın. Şimdi de şuradaki kurumuş çamura. Bakalım monoklümün ardından nasıl görünüyorlar...\n... Ah, kurbanın son nefesini verdiği yer tam olarak burası."
+    },
+    {
+      "id": "smalltalk_10609_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Bu davaya Nest'leri ya da Wing'leri karıştıramayız. Bir Yurodivy'nin yaptığı şey... Yurodiviye içinde kalır.\nAnlaşmazlıklar kaçınılmazdır, bilirsiniz ya? Arada bir böyle şeyler olması gayet normal~"
+    },
+    {
+      "id": "neglect_10609_1",
+      "desc": "Bekleme",
+      "dlg": "Mm~ Hm~ Ah, lolipopum bitmiş."
+    },
+    {
+      "id": "gacksung_10609_1",
+      "desc": "Uptie",
+      "dlg": "Tamam, düşünelim. Katil ben olsaydım bunu nasıl yapardım? Sadece ağır ağır üzerine düşünmem gerekiyor ve...\n... Hehe, sanırım er ya da geç gerçeği bulacağım, hımm?"
+    },
+    {
+      "id": "formation_10609_1",
+      "desc": "Konuşlanma",
+      "dlg": "Hmm, yola koyulalım mı?"
+    },
+    {
+      "id": "battleentry_10609_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Davaya geçelim."
+    },
+    {
+      "id": "battle_select_10609_1",
+      "desc": "Savaşta Seçilme",
+      "dlg": "Dava hakkında bilmek istediğiniz bir şey var mı?"
+    },
+    {
+      "id": "battle_endcommand_10609_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Onları kendi ellerimizle indireceğiz!"
+    },
+    {
+      "id": "battle_enemy_break_10609_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Büyük davaya karşı koymayın~"
+    },
+    {
+      "id": "battle_break_10609_1",
+      "desc": "Stagger",
+      "dlg": "Ngh… Eyvah."
+    },
+    {
+      "id": "battle_kill_10609_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Hepimiz için işi kolaylaştırın, olur mu?"
+    },
+    {
+      "id": "battle_dead_10609_1",
+      "desc": "Ölüm",
+      "dlg": "Ah... demek... böyle susturuluyorum..."
+    },
+    {
+      "id": "choice_success_p_10609_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Cevap, bu merceğin ardında her zaman kendini gösterir~"
+    },
+    {
+      "id": "choice_fail_n_10609_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Ups... Sanırım bu değilmiş?"
+    },
+    {
+      "id": "battle_clear_10609_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Ah, bu çok tatmin ediciydi. Mm~ Biliyor musunuz, geride bıraktığımız bu dağınıklık aslında pek hoş görünmüyor. Hatta birilerinin aleyhimize tanıklık etmesine bile yol açabilir. Temizleyeyim mi?"
+    },
+    {
+      "id": "battle_clear_ex_10609_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Büyük davaya direnenlerin başına ne geldiğini onlara güzelce gösterdik! Hm... sırada neyi hedef almalıyız?"
+    },
+    {
+      "id": "battle_defeat_10609_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Şey... Sorun değil. Yurodiviye başarısızlıklara yabancı değildir. Ama en azından oldukça ısrarcıyızdır. Büyük zafer için denemeye, denemeye ve tekrar denemeye devam edeceğiz!"
+    }
+  ]
+}

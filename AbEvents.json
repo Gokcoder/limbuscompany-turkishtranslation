@@ -1,0 +1,666 @@
+{
+  "dataList": [
+    {
+      "id": 800101,
+      "title": "백설선택지1",
+      "eventDesc": "Binlerce parçaya ayrılmış bir kalp tüm gözlerden saklanmalıydı; bu yüzden toprağın altına gömülüp kendi etrafında düğümlendi.\n\nYine de birisinin bu dikenli kökleri söküp çıkarması gerekiyor,\nçünkü gün yüzüne çıkmadan kalabilecek hiçbir yara yoktur.\n\nSinner'lar birbirlerine baktılar.\nDelici, keskin bir acıyla sarmalanmak rüyalarda bile kaçınılacak bir şeydi.",
+      "prevDesc": "Yerde büyüyen sarmaşıklar başa bela.\nBelki onlardan kurtulmak için bir fırsat çıkar?",
+      "behaveDesc": "Kuru toprağın altüst edilmesi gerekiyor.\nBu görevi hangi Sinner üstlenecek?",
+      "successDesc": [
+        "{0} titrek adımlarla yürüdü.\nÇıplak elleriyle kökleri kazıp çıkardı.\n\nEllerinde başkalarının şüpheleri vardı.\nSinner fark etti ki…\n\nYara iyileşebilirdi ama güvensizlik kalbinde derin kökler salabilirdi."
+      ],
+      "failureDesc": [
+        "{0} hiçbir şeyi kökünden sökemedi.\nSonuçta kolay bir iş değildi; birbirine öylesine sıkı dolanmıştı ki ne başı ne sonu seçilebiliyordu.\n\nKendine sımsıkı tutunan dayanıklı lif ağı genişlemeye devam etti\nve Sinner'lar acı çekmeyi sürdürecek."
+      ]
+    },
+    {
+      "id": 800102,
+      "title": "백설선택지2",
+      "eventDesc": "Toprak hafifçe titremeye başladı.\nSinner'lar sessiz kaldı, ancak birbirlerinin bakışlarından paylaştıkları o tek düşünceyi okuyabiliyorlardı:\n“Geri kalanımız acı çekmekten kurtulsun diye içimizden biri öne çıkıp bu acıya katlanmalı değil mi?”",
+      "prevDesc": "백설 선택지 2 뜰 예정",
+      "behaveDesc": "Yerde küçük bir çatlak bulundu.\nOnu kim kapatacak?",
+      "successDesc": [
+        "Kök, {0}'ın göğsünü delip gökyüzüne doğru uzanıyor.\nSinner nefes almaya çalışıyor, ama bu seni hiç ilgilendirmez."
+      ],
+      "failureDesc": [
+        "Kökler her bir Sinner'ı şişlerken fısıldıyor:\n“Hepimiz bu acıyı hissetmeliyiz.”\n“Senin hüznün nasıl üzerime kasvet çökertiyorsa, acı da eşit şekilde hissedilmeli.”\nBinlerce kök, tek bir bütün hâlinde herkesin etine saplanıyor."
+      ]
+    },
+    {
+      "id": 800104,
+      "title": "백설선택지4",
+      "eventDesc": "Hayatın karşılıksız acımasızlığını kanıtlarcasına, bunca acıya katlanılmasına rağmen cesetten tek bir çiçek bile açmamış gibiydi.\nBunun yerine Sinner'lar üzerinde bitmiş meyveler keşfetti.\n\nBiri ağzındaki tükürüğü yutarken duyulur bir ses çıkardı.\nBir Sinner ile beslenmiş meyvenin tadını bilme arzusu büyümeye başlıyor.",
+      "prevDesc": "백설 선택지 4 뜰 예정",
+      "behaveDesc": "Sonunda bir Sinner meyveye uzandı.\nAralarından kim bir ısırık aldı?",
+      "successDesc": [
+        "{0} meyveden bir ısırık aldı.\nDili saf bir hazla ıslandı.\n\nYine de bu daha çok bir lanet gibi; zira başka hiçbir tat bir daha onu harekete geçiremeyecek."
+      ],
+      "failureDesc": [
+        "Bir şey Sinner'ı içten içe kemiriyordu.\nTatlıya aç bir böcekten bile daha aşağılayıcı bir şeydi; hayır, bir duyguydu bu, bayağı bir his.\n\nSinner etrafına baktı.\nArtık her şeyi kıskanıyordu, kendini sevmeyi bir daha başaramayacaktı."
+      ]
+    },
+    {
+      "id": 800105,
+      "title": "백설선택지5",
+      "eventDesc": "Sinner'lar onun yüzüne dikkatle baktı.\nİçindeki yıpranmış anıları süzdüler…\n\nHaşerelerin açtığı deliklere kadar.\n\nBir elma parlak bir kırmızıya olgunlaştığında doruğuna ulaşmaz.\nElma kahverengileşip çatladığında, buruşup aşağılık yaratıkları kendine çektiğinde…\nİşte o zaman altın saadetine ermiştir.\n\nSinner'lar elmayı yere sermenin tam zamanı olduğunu biliyordu.",
+      "prevDesc": "Meyve yeniden verdi.\nBelki de onu temelli yok etmek için bir şanstır?",
+      "behaveDesc": "Elma saldırıya açık.\nSaadet anında elmayı yere indirecek Sinner kimdi?",
+      "successDesc": [
+        "{0} elmayı yere indirdi.\nDüşüşünden boğuk bir gümleme yükseldi.\n\nMeyvenin can suyu çoktan çekilmişti; geriye yalnızca beyhudelik kalmıştı.\nBu saldırı Sinner'lara kısa bir nefes alma fırsatı verdi."
+      ],
+      "failureDesc": [
+        "{0} elmaya vuramadı.\nSendelemesine neden olan şey Sinner'ın tereddüt eden kalbi olmalıydı.\n\nZihin ne kadar da yüzeysel bir şeydir.\nHer zihinde, kendini küçümsemeyi seven bir aşağılık duygusu bulursun."
+      ]
+    },
+    {
+      "id": 800801,
+      "title": "구더기사과선택지1",
+      "eventDesc": "Elmanın gövdesi parçalandı ama azgın meyve büyümeye devam etti.\nGolden Bough gerçekten orada olabilir miydi?\n\n“Gidip bir bakacağım!”\ndedi Yuri diğerlerine.\n\nBöcek kollu Sinner bu durumdan endişeli görünüyor.\nAcaba onunla birlikte gitmek mi istiyor?",
+      "prevDesc": "Belki de Golden Bough elmanın içindedir?",
+      "behaveDesc": "Yuri'yi oraya tek başına gönderemezsin.\nHangi Sinner onu güvende tutabilecek?",
+      "successDesc": [
+        "Meyvenin çatlamış kabuğu, sanki her an sıçrayacakmış gibi birden zangırdamaya başladı.\n\n{0} kaçmayı başardı ama görünüşe göre Yuri kaçamadı.\nMeyvenin eti eriyerek yeni bir beden oluşturdu.\n\nBunun için kendini fazla suçlu hissetme. Bir can kaybı, iki can kaybından iyidir."
+      ],
+      "failureDesc": [
+        "Meyvenin çatlamış kabuğu, sanki her an sıçrayacakmış gibi birden zangırdamaya başladı.\n\n{0} bunu zamanında fark edemeyecek kadar meşguldü.\nUzaklaşmayı başardı ama yaralanmaktan kurtulamadı.\n\nYuri ise fark etmekte daha da geç kaldı. Meyvenin eti çoktan onunla eriyip yeni bir beden oluşturmuştu.\n\nTalihsiz bir durum, ama elimizden gelen bir şey yok. Bizimkilerden biri de yaralandı üstelik."
+      ]
+    },
+    {
+      "id": 800201,
+      "prevDesc": "Abnormality öfkeli görünüyor.\nBir şey istiyor gibi, ama ona ne vermeliyiz?"
+    },
+    {
+      "id": 800202,
+      "title": "아즈텍원판선택지2",
+      "eventDesc": "Görünüşe göre Sinner'lardan birinin kil bir bebeğin işini yapması gerekecek.",
+      "behaveDesc": "Abnormality'yi kim yatıştıracak?",
+      "successDesc": [
+        "Görünüşe göre {0}'ın kanı yeterince tazeydi.\nDoyuma ulaşan Abnormality bir süreliğine sakinleşti."
+      ],
+      "failureDesc": [
+        "{0}'ın kanını pek beğenmemiş gibi görünüyor.\nAbnormality eskisinden de öfkeli duruyor."
+      ]
+    },
+    {
+      "id": 800203,
+      "prevDesc": "Abnormality'nin yaydığı ısı herkesi tüketiyor.\nGazabını dindirmek için bir adak sunmamız gerekecek."
+    },
+    {
+      "id": 800204,
+      "title": "아즈텍원판선택지4",
+      "eventDesc": "Görünüşe göre Sinner'lardan birinin kil bir bebeğin işini yapması gerekecek.",
+      "behaveDesc": "Aralarında kimin kalbi en soğuktur?",
+      "successDesc": [
+        "{0}, Abnormality'nin hararetini soğutmayı başardı.\nAlev cılız bir titremeye dönüştü."
+      ],
+      "failureDesc": [
+        "Belki de {0} düşündüğümüzden daha sıcaktı.\nAbnormality şimdi çok daha şiddetli bir alev püskürtüyor."
+      ]
+    },
+    {
+      "id": 800205,
+      "prevDesc": "Tehlikeli bir parıltı seziyorsun.",
+      "behaveDesc": "Yıldızlar ışıldıyor.\nParladıklarında hepimizin gözlerini kör edecekler.\nYıldızlar nasıl bir hediyeden hoşlanır?"
+    },
+    {
+      "id": 800206,
+      "title": "아즈텍원판선택지6",
+      "eventDesc": "Görünüşe göre Sinner'lardan birinin kil bir bebeğin işini yapması gerekecek.",
+      "behaveDesc": "Kimin sesi yıldızları uyutabilir?",
+      "successDesc": [
+        "{0}'ın ninnisi yıldızları derin bir uykuya daldırdı.\nYıldız ışıkları bir süreliğine bizi rahat bırakacak."
+      ],
+      "failureDesc": [
+        "{0}'ın ninnisi yıldızları uyandırdı.\nGörünüşe göre bizi cezalandırmak üzereler.\n\nAkıl almaz parlaklıkta bir ışık hepimizin gözlerini yakacak.\nBelki de kavrulmuş göz çukurlarımızın önünde kozmos kendini gösterir."
+      ]
+    },
+    {
+      "id": 801201,
+      "prevDesc": "Düşmanı alt ettin ama şimdi yeniden ayağa kalktı. Neler oluyor?"
+    },
+    {
+      "id": 801202,
+      "prevDesc": "Büyük Olana saldır!"
+    },
+    {
+      "id": 801501,
+      "prevDesc": "Pembe kurdele şeritleri bu tarafa doğru süzülüyor."
+    },
+    {
+      "id": 801502,
+      "title": "분홍신선택지2",
+      "eventDesc": "Arzuların düğümü çözülmeli.",
+      "prevDesc": "“Kendine gel! Sana ne söylüyorsa hepsi yalan!”\n\nBiri bağırdı.\n\nBu uyarı sayesinde kurdelelerin açgözlülük süsleriyle bezeli olduğunu fark ettin.\nArzu yüklü o düğümü çözmelisin.",
+      "behaveDesc": "Düğümü kim çözebilir?",
+      "successDesc": [
+        "“Aargh…”\n\n“Başım zonkluyor.”\n\n“Nnh… Tam da güzelleşiyordu.”\n\nTakımı bağlayan kurdeleler dağılıp eriyerek yok oldu.\n\n“Özgürlük! Hürriyet!”\n\nKulağına tanıdık gelmeyen bir ses çalınıyor ama şimdilik önce Sinner'ların toparlanmasına yardım etmelisin."
+      ],
+      "failureDesc": [
+        "Pembe kurdeleler sonunda herkesi sarmaladı.\nNe karşı koyacak ne de düşünecek gücü kendinde bulabiliyorsun.\n\nGörünüşe göre…\n\nSonsuza dek kaçamayacaksın."
+      ]
+    },
+    {
+      "id": 10100201,
+      "title": "Ebedi İstirahat",
+      "eventDesc": "Bir asker enkazın altında kalmış, acı içinde nefes almaya çalışıyordu.\n\n“Lütfen öldürün beni… Çok acıyor.”\n\nBu insanı görmezden gelemezsin.",
+      "prevDesc": "",
+      "behaveDesc": "Bu askeri huzura kavuşturma görevini kim üstlenecek?",
+      "successDesc": [
+        "“Teşekkür… ederim…”\n\nBıçakla askerin hayatına son darbe indirildi.\nBıçağın ucundan yükselen insani ritim çok geçmeden kesildi ve asker ebedi istirahate uğurlandı."
+      ],
+      "failureDesc": [
+        "“Gyaagh…!”\n\nBıçak yanlış yere indi.\nAskerin kanlı öksürükleri ve dehşet dolu yüzü sanki bir ömür boyu sürdü.\n\nAcı içindeki askerin son nefesini vermesi uzun sürdü.\nO gözlerdeki son şey pişmanlık ve nefretti."
+      ]
+    },
+    {
+      "id": 10200201,
+      "title": "Aşırı Şiddet İçeren Coşkulu Eğitici Eğlence!",
+      "eventDesc": "“Kırmızı rengi sevmek! Kırmızı rengi sevmek! Sev onu! Sev onu!”\n\nBir grup siborg garip bir ritim eşliğinde bağırdı.\n\n“Kırmızı 4!!!”\n\nSayıyı coşkuyla haykırarak ruleti çevirdiler.\nArdından Sinner'lardan birine bir rulet topu uzattılar.",
+      "prevDesc": "",
+      "behaveDesc": "Görünüşe göre topun 4'ten büyük bir kırmızı bölmeye girmesi gerekiyor.\nTopu kim çevirmeli?",
+      "successDesc": [
+        "“Kaybetmek! Yenilgi!! Ögh-ahk!”\n\n“Yükseltilmiş” krupiye vızıldayıp kıvılcımlar saçarak yere yığıldı.\nSon çırpınışları bile ritmikti."
+      ],
+      "failureDesc": [
+        "“Dayak yemek! İyice hırpalanmak, pestili çıkmak!”\n\nSiborg, topun yanlış bölmeye yuvarlandığını gördüğü anda devasa kolunu savurup Sinner'a sertçe vurdu.\n\nSinner yere yığılınca oyun durmak zorunda kaldı…"
+      ]
+    },
+    {
+      "id": 10200202,
+      "title": "Aşırı Şiddet İçeren Coşkulu Eğitici Eğlence!",
+      "eventDesc": "“Vakit yok artık~ Kalmaya~ Y. A. R. A. L. I!”\n\nKıkırdayan siborglar ruletin başına döndü.\n\n“Sarı rengi sevmek! Sarı rengi sevmek! Sarı! Sarı! Sarı!”\n\n“Sarı 6!!!”",
+      "prevDesc": "",
+      "behaveDesc": "Bu sefer topun 6'dan yüksek bir sayıya sahip sarı bir cebe girmesi gerekiyor.\nTopu kim çevirmeli?",
+      "successDesc": [
+        "“Hepsini kaybettik! Yine boşa gitti!! Yaa-aaa-aargh!”\n\n“Yükseltilmiş” krupiye vızıldayıp kıvılcımlar saçarak yere yığıldı."
+      ],
+      "failureDesc": [
+        "“Yumruk geliyor sana~! Hazır mısın? Dikkat-dikkat-hazır ol!”\n\nSayborg, Sinner'a vurmak için devasa kolunu savurdu.\n\nSinner yere yığılınca oyun durmak zorunda kaldı…"
+      ]
+    },
+    {
+      "id": 10200203,
+      "title": "Aşırı Şiddet İçeren Heyecan Verici Eğitici Eğlence!",
+      "eventDesc": "“Eğlenceye hayır denmez! Zerre. Kadar. Bile!”\n\nŞarkı söyleyen sayborg grubu çarkı çevirir.\n\n“Mavi rengi seviyoruz! Mavi rengi seviyoruz! Maviş! Maviş! Maviş!”\n\n“Mavi 8!!!”",
+      "prevDesc": "",
+      "behaveDesc": "Bu sefer topun 8'den yüksek bir sayıya sahip mavi bir cebe girmesi gerekiyor.\nTopu kim çevirmeli?",
+      "successDesc": [
+        "“Her şey! Suya düştü!! Kahretsin!”\n\n“Yükseltilmiş” krupiye vızıldayıp kıvılcımlar saçarak yere yığıldı.\n\nDiğer tüm sayborglar da aynı anda onunla birlikte bozuldu.\nKazandık mı…?\n\nTeneke yığınlarının arasında parlayan bir şey fark ettin.\nDikkatlice yerden aldın."
+      ],
+      "failureDesc": [
+        "PAT!\n\nSayborg, Sinner'a vurmak için devasa kolunu savurdu.\n\n“OYUN BİTTİ! Teselli ödülü zamanı!”\nSayborg grubu bize doğru bir şey fırlattıktan sonra uzaklaştı."
+      ]
+    },
+    {
+      "id": 1030201,
+      "title": "Mühürlü Bir Kapının Önünde",
+      "eventDesc": "Çelik kalın ama bir Sinner'ın onu aralaması imkânsız olmayabilir.\nBunu yapmak için doğru kişi kim olurdu?",
+      "prevDesc": "",
+      "behaveDesc": "Bu kapıyı kim açabilir?",
+      "successDesc": [
+        "{0} tüm gücüyle kapıyı itti.\n\n“Hıııh…”\n\nKapı azar azar sarsıldı ama yerinden oynamayı reddetti.\n\n“Tamam, bu kadar yeter…”\n\nSinner'ı durdurmaya çalıştım ama {0} tamamen kapıya odaklanarak itmeye devam etti.\n\nBir süre sonra…\n\n“İşte!”\n\nKapı açıldı.\nArkasında gizli bir yol vardı."
+      ],
+      "failureDesc": [
+        "{0} tüm gücüyle kapıyı itti.\n\n“…Olmuyor.”\n\nKapı yerinden kıpırdamadı bile.\n\nO kapının arkasında ne olduğunu ne kadar bilmek istesen de…\nŞimdilik odadan ayrılmaktan başka çare yoktu."
+      ]
+    },
+    {
+      "id": 1030202,
+      "title": "Mühürlü Bir Kapının Önünde",
+      "eventDesc": "Kaba kuvvet dışında geçmenin bir yolu olmalı.\nBelki etrafa iyice bakmak bir şeyler ortaya çıkarabilir.",
+      "prevDesc": "",
+      "behaveDesc": "Dikkatli bir Sinner bu işte iyi olurdu…",
+      "successDesc": [
+        "{0} kapının etrafına bakındı.\n\n“……”\n\nDuvardaki bir şeyle uğraştıktan sonra,\n{0} zafer kazanmışçasına homurdandı.\n\n“Ha?!”\n\nKapı açılmıştı.\n\nGörünüşe göre kapının yanında çıkıntı yapan bir tuğla varmış.\n{0} tuğlayı yerine kaydırınca kapının açıldığını açıkladı ve içeri girdi.\n\nKapının arkasında gizli bir yol vardı."
+      ],
+      "failureDesc": [
+        "{0} kapının etrafına bakındı.\n\nAncak epey uğraşmasına rağmen hiçbir şey bulamadı.\n\n“Neyse artık…”\n\nOdayı geride bırakmaktan başka çaremiz yoktu."
+      ]
+    },
+    {
+      "id": 1030301,
+      "title": "İlk Kapı",
+      "eventDesc": "Orman sık ama yine de içinde boşluklar var.\n\nDikkatli ilerlersek Inquisitor'lara arkadan saldırabiliriz.\nBu bize yaklaşan savaşta büyük bir avantaj sağlar.",
+      "prevDesc": "",
+      "behaveDesc": "Pusu kurmak için ormanda gizlice ilerlemeye en uygun kişi kim?",
+      "successDesc": [
+        "{0} yavaşça ormana girdi.\nÇok geçmeden birkaç Inquisitor yere yığıldı.\n\n“Kâfirler! Kâfirler burada!”\n\nHepsini tek seferde indiremesek de düzenlerini bozmaya yetti.\nKalanları da hallettikten sonra geçebileceğiz."
+      ],
+      "failureDesc": [
+        "{0} yavaşça ormana girdi.\nÇok geçmeden kapıda bir kargaşa koptu.\n\n“Ne oluyor?”\n\n“Bir kâfire benziyor; burada ne işi var?”\n\n“Ayağı takılmış olmalı.”\n\n…Görünüşe göre pusu başarısız oldu."
+      ]
+    },
+    {
+      "id": 1030302,
+      "title": "İlk Kapı",
+      "eventDesc": "Biraz gürültü çıkararak dikkatlerini dağıtabiliriz.\nSorun bunu nasıl yapacağımız…\n\n“Duyduk duymadık demeyin—zira bir planım var!”\n\nOnu dinlesek fena olmaz.\n\n…Tam olarak en iyi fikir olduğundan emin değilsin ama zarar da gelmez.",
+      "prevDesc": "",
+      "behaveDesc": "O halde bunu uygulamaya koymaktan kim sorumlu olacak?",
+      "successDesc": [
+        "{0} harekete geçti.\n\n“Durun, o da ne…”\n“Hey, gidip bir bakalım.”\n\nKapıyı koruyan Inquisitor'lar gürültünün kaynağını araştırmak için nöbet yerlerinden ayrıldı.\n\n“İşte şaşırtmaca böyle işler! Tam da dediğim gibi! Başından sonuna kusursuz bir plan!”\n\nPlanın sahibi gururla haykırır.\n\nDürüst olmak gerekirse bu kadar iyi işe yaramasını beklemiyordum…\nKalan Inquisitor'ları hallettikten sonra geçebileceğiz."
+      ],
+      "failureDesc": [
+        "{0} harekete geçti.\n\n“…Bir kâfir! Çivileri fırlatın!”\n\n“O yönden geliyorlardı, orada bir düzine başka kâfir daha gördüm.”\n\n…Elbette böyle olacaktı.\nArtık onlarla yüz yüze savaşmaktan başka çare yok."
+      ]
+    },
+    {
+      "id": 1030501,
+      "title": "Yargıcı Kim Yargılar",
+      "eventDesc": "“Kâfirler! Kâfirler ortaya çıktı!”\n\nSinner'lar yaklaşınca Inquisitor'lar kurbanlarını bir kenara atıp üzerimize hücum etti.\n\n“Sizi alçaklar!”\n\nSinclair en önde onlara karşı durdu.\nAma o çekiç, Sinclair'in silahının durdurabileceği kadar küçük olmayabilir.",
+      "prevDesc": "",
+      "behaveDesc": "Bununla gerçekten Sinclair mi ilgilenmeli?\nYoksa saldırıyı savuşturması için başka bir Sinner'a mı emir vermelisin?",
+      "successDesc": [
+        "Bununla {0} ilgilenirse en iyisi olacağını düşündün.\nÇekiç geri sekti ve Inquisitor'lar bu karşılık karşısında sarsıldı.\n\nŞimdi öne geçerek savaşın gidişatını lehimize çevirebiliriz.",
+        "Ne de olsa bu her şeyden önce onun savaşı.\n\n“Raaaah!!”\n\nSinclair baltalı mızrağını çekicin sapına kilitleyip darbeyi yana savurdu.\n\nLiderlerinin saldırısı boşa çıkınca Inquisitor'lar paniğe kapıldı.\nŞimdi öne geçerek savaşın gidişatını lehimize çevirebiliriz."
+      ],
+      "failureDesc": [
+        "Saldırıyı savuşturma görevini {0} üstlendi ama…\nDevasa çekicin hızı durdurulamadı.\n\nGeri çekilmek zorunda kalan {0}, Inquisitor'lar tarafından kuşatıldı.\nBu dezavantajla savaşmaya devam etmeliyiz."
+      ]
+    },
+    {
+      "id": 1030601,
+      "title": "Çürüyen Bir Cesedin Hatırası",
+      "eventDesc": "Ivır zıvır ve süs eşyalarına kolayca kapılan bir Sinner, eşyayı almak için bu korkunç yığını karıştırmaya muhtemelen gönüllü olacaktır.\nÖte yandan bu tür şeylere ilgi duymayan biri bu emri yerine getirmekten hiç hoşlanmayacaktır.",
+      "prevDesc": "",
+      "behaveDesc": "İçeri girip eşyayı kim almalı?",
+      "successDesc": [
+        "{0} yelelerin arasında bükülmüş bir N Corp. mührü buldu.\n\nBir cesedin içine elini sokmaya değmemiş olabilir ama ileride bir yerde mutlaka işe yarayacaktır.\n\nMührü aldın ve manzara karşısında öğüren Sinner'ları teselli ederek odadan ayrıldın."
+      ],
+      "failureDesc": [
+        "{0} yeleleri karıştırıp eşeledi ama sonunda hiçbir şey bulamadı.\n\n“Öğh… Gıh…”\n\nCeset kurcalandıkça {0} daha da çok öğürdü.\n…Bunun üzerine daha fazla gitmeye değmez.\n\n{0} elinden geleni yaptı diyerek odadan ayrıldık.\nBir şey kaybettik ve hiçbir şey kazanamadık.",
+        "{0} yeleleri karıştırıp eşeledi ama sonunda hiçbir şey bulamadı.\n\n“Öğh… Gıh…”\n\nCeset kurcalandıkça {0} daha da çok öğürdü.\n…Bunun üzerine daha fazla gitmeye değmez.\n\n{0} elinden geleni yaptı diyerek odadan ayrıldık.\nBir şey kaybettik ve hiçbir şey kazanamadık."
+      ]
+    },
+    {
+      "id": 1030801,
+      "title": "İltihaplanma Ayini",
+      "eventDesc": "“…Olmaz. Diğer yolu çok fazla Inquisitor koruyor.”\n\nBir Sinner'a çevreyi gözetlettik ve görünüşe göre en az dirençle karşılaşacağımız yol burası.\nYakıcı bir iradeye sahip biri bu acıya katlanabilir.",
+      "prevDesc": "",
+      "behaveDesc": "Bu yoldan geçmesi için kim gönderilmeli?",
+      "successDesc": [
+        "{0} kızgın yolda yalınayak koştu.\nDiğerleri yanan etin keskin kokusuyla yüzünü buruşturdu.\n\nAcı içinde inleyen {0} karşı tarafa ulaşmayı başardı…\n\nÖnünde kırmızı mühürlü bir sunak ve bir kol yükseldi.\n{0} kolu çektiğinde yol hızla soğudu.\nGeri kalanımız yoldan güvenle geçebildi."
+      ],
+      "failureDesc": [
+        "{0} kızgın yolda yalınayak koştu.\nDiğerleri yanan etin keskin kokusuyla yüzünü buruşturdu.\n\n{0} bu acı dolu ilerleyişin neredeyse yarısına gelmişti ki…\n\nDaha fazla dayanamayıp hızla geri döndü.\nGörünüşe göre bu yolu kullanamayacağız.\nDiğer yoldan gidip oradaki kalabalık Inquisitor'larla uğraşmamız gerekecek.",
+        "Don Quixote ilan eder:\n\n'Yalınayak yürümeyeceğim!'"
+      ]
+    },
+    {
+      "id": 1031001,
+      "title": "Yüzleşme Ayini",
+      "eventDesc": "Görünüşe göre ayini başlatmak için sandalyeye oturmak gerekiyor.\nNe tür bir ayin olduğu belirsiz… ama kapıyı açmanın tek yolu bu.",
+      "prevDesc": "",
+      "behaveDesc": "Sandalyeye hangi Sinner oturtulacak?",
+      "successDesc": [
+        "{0} sandalyeye oturdu.\n…Korkunç çığlıklar odayı doldurdu.\nYüzünden durmaksızın gözyaşları süzüldü.\n\nÇok geçmeden kase gözyaşlarıyla doldu.\nKapıdaki sunağın üzerine konduğunda sunak aşağı kaydı ve kapı açıldı.\n\n“Hah, hıh… Hık.”\n\nGözleri titriyordu.\nNe gördüğünü sormamak muhtemelen en iyisi.\n\n“…Kapının ötesinde bir mühür var.”\n\nMavi mührü alıp odadan ayrıldık."
+      ],
+      "failureDesc": [
+        "{0} sandalyeye oturdu.\n…Korkunç çığlıklar odayı doldurdu.\nYüzünden durmaksızın gözyaşları süzüldü.\n\nAma kaseyi doldurmaya yetmedi.\nGörünüşe göre Sinner o kadar şok olmuştu ki gözyaşları bile akmakta zorlanıyordu.\nKederle sarsılan {0} ayağa kalkarken ona yardım edip odadan ayrıldık."
+      ]
+    },
+    {
+      "id": 1031201,
+      "title": "Kefaret Ayini",
+      "eventDesc": "Birinin dikenlerin üzerine basıp kendi uzuvlarını delmesi gerekiyor.",
+      "prevDesc": "",
+      "behaveDesc": "Dikenlere kim gönderilmeli?",
+      "successDesc": [
+        "{0} dikenlerle kaplı düzeneğin üzerine çıktı.\nSinner titreyen gözlerle arkasına baktığında sessizce başını salladın.\n\n…Salonda korkunç bir çığlık yankılandı.\n\nÇok geçmeden kapı gürültüyle açıldı.\nİçeride alınmayı bekleyen turuncu bir mühür vardı.\nMührü alıp vücudu delik deşik olmuş {0} ile birlikte salondan çıktık."
+      ],
+      "failureDesc": [
+        "{0} dikenlerle kaplı düzeneğin üzerine çıktı.\nSinner titreyen gözlerle arkasına baktığında sessizce başını salladın.\n\n…Salonda korkunç bir çığlık yankılandı.\n\nAma hiçbir tepki gelmedi.\nBelki de Sinner yeterince acı çekmemişti?\n{0} bu ayini birkaç kez daha denese de kapı yine açılmadı."
+      ]
+    },
+    {
+      "id": 1031401,
+      "title": "Sonuç Ayini",
+      "eventDesc": "Başka bir yol yok gibi görünüyor; tek seçeneğimiz konuşmak.",
+      "prevDesc": "",
+      "behaveDesc": "Aramızda en iyi konuşan kim?",
+      "successDesc": [
+        "{0}, Inquisitor'a yaklaştı.\n\n“…Sen, ağzı iyi laf yapan kişi. Sözlerin ikna ediciydi.”\n\nBir süre konuştuktan sonra Inquisitor kapıyı bizim için açtı."
+      ],
+      "failureDesc": [
+        "{0}, Inquisitor'a yaklaştı.\n\n“……”\n\nAncak Inquisitor sessizliğini koruyor.\n\n“…Reddedildi.”\n\nArada sırada sadece ret sözcükleri duyabiliyorduk.\n{0} sonunda konuşmaktan vazgeçip yanımıza döndü.\n…Görünüşe göre yumruklarımızla konuşmamız gerekecek."
+      ]
+    },
+    {
+      "id": 103003,
+      "title": "던전 103003 선택지",
+      "eventDesc": "Kapalı kapının üzerindeki yazıtta şöyle yazıyor:\n\nDehşetini ve korkularını kanıtla\nBu kabı gözyaşlarınla doldur",
+      "prevDesc": "",
+      "behaveDesc": "Aramızda en çok gözyaşını kim dökebilir?",
+      "successDesc": [
+        "{0} tarafından dökülen gözyaşları kaseyi doldurdu.\nKaide yere alçaldı ve kapı açıldı."
+      ],
+      "failureDesc": [
+        "{0} kaseyi dolduracak kadar gözyaşı dökemedi.\nKapıyı herkesin ortak gücüyle itip açmak zorunda kaldık."
+      ]
+    },
+    {
+      "id": 103004,
+      "title": "던전 103004 선택지 : 짓무름의 의식",
+      "eventDesc": "Kıpkırmızı kesilmiş bir geçidin diğer tarafında bir kapı görüyorsun.\nYanındaki tabelada şöyle yazıyor:\n\nZayıflığını ve iltihabını kanıtla\nİlerleyerek kendine bir yol dağla",
+      "prevDesc": "",
+      "behaveDesc": "Bu kızgın geçidi kim geçebilir?",
+      "successDesc": [
+        "{0} yanan yolda yalınayak yürüdü.\nSinner karşı tarafa ulaştığında kapının yanında bir panel yükseldi.\n\n{0} paneli kullanınca geçit soğudu.\nGeri kalanımız güvenle karşıya geçebildi."
+      ],
+      "failureDesc": [
+        "{0}, yanan yola çıplak ayakla adım attı.\nAncak Sinner sıcağa dayanamayıp arkasını dönerek geri geldi.\nKavurucu geçidi hep birlikte aşmak zorunda kaldık."
+      ]
+    },
+    {
+      "id": 103005,
+      "title": "던전 103004 선택지 : 속죄의 의식",
+      "eventDesc": "Büyük kapının üzerinde bir yazı yer alıyor.\n\nYalnızca tövbe edenler yol bulabilir\nDikenlerle sar kendini, kırbaçla kefaret öde",
+      "prevDesc": "",
+      "behaveDesc": "Tövbe etmede en iyi kim olur?",
+      "successDesc": [
+        "{0}, dikenlerle kaplı düzeneğin üzerine çıktı.\nSalonda acı dolu bir çığlık yankılandı.\n\nÇok geçmeden kapı gürültüyle açıldı.\nGörünüşe göre {0} duygusal yüklerinden kurtulmuş."
+      ],
+      "failureDesc": [
+        "{0}, dikenlerle kaplı düzeneğin üzerine çıktı.\nSalonda bir çığlık yankılandı.\nFakat hiçbir karşılık gelmedi.\n\nAyini birkaç kez denedikten sonra ancak geçebildik."
+      ]
+    },
+    {
+      "id": 10300601,
+      "title": "던전 103006 2차 선택지",
+      "eventDesc": "Önce konuşarak anlaşmayı deneyelim.",
+      "prevDesc": "",
+      "behaveDesc": "Hangi Sinner Engizisyoncuları ikna edebilir?",
+      "successDesc": [
+        "{0} bir Engizisyoncu'ya yaklaşıp etkileyici bir konuşma yaptı.\nKısa bir tartışmanın ardından bize yolu açtılar."
+      ],
+      "failureDesc": [
+        "{0}, diyalog kurmaya çalışmak için bir Engizisyoncu'ya yaklaştı.\nBirkaç kısa sözün ardından Engizisyoncu, Sinner'ımızı tekmeleyip uzaklaştırdı.\n\nGörünüşe göre bugün kılıç kalemden keskin."
+      ]
+    },
+    {
+      "id": 802501,
+      "title": "늑대선택지1",
+      "eventDesc": "Pozisyonunu aldıktan sonra üzerimize doğru atılıyor.\nBeklenenden daha hızlı yaklaşıyor.",
+      "prevDesc": "Kurt yere çömeliyor!\nAtılmaya mı hazırlanıyor?",
+      "behaveDesc": "Bu telaşlı canavarı kim durdurabilir?",
+      "successDesc": [
+        "Çevik canavar olduğu yerde durduruldu.\nŞimdi tetikte bir duruşla bize ters ters bakıyor.\n\nAma bu durum uzun sürmeyecektir.\nBelki de bu, ona o yara izlerini bırakan acıyı hatırlatır…"
+      ],
+      "failureDesc": [
+        "Kurdun ilerleyişi ve ardından gelen saldırısı engellenemedi.\nGözle takip edilemeyecek kadar hızlı bir şeyi durdurma şansımız var mıydı ki?\n\nSaldırı ciddi bir yara bıraktı."
+      ]
+    },
+    {
+      "id": 802801,
+      "title": "뱀선택지1",
+      "eventDesc": "Saldırganlığı dinmiyor.\nBeklenenden daha çabuk kritik bir noktaya ulaşabilir.",
+      "prevDesc": "Aurasında bir farklılık var!\nÖfkesi taştı mı?",
+      "behaveDesc": "Canavarın gazabını kim durduracak?",
+      "successDesc": [
+        "Sinner, öfkeli düşmana güçlü bir saldırı indirdi.\nBu beklenmedik hamle karşısında şaşkına dönmüş görünüyor.\n\nBu bizim fırsatımız olabilir.\nYa da daha büyük bir tehdit…"
+      ],
+      "failureDesc": [
+        "Canavara karşı bir hamle yapılmaya çalışıldı.\n\nAncak beklendiği üzere ıskaladı ve düşmanımızı daha da öfkelendirdi."
+      ]
+    },
+    {
+      "id": 802901,
+      "title": "크로머선택지1",
+      "eventDesc": "Kromer sakin ve soğukkanlı görünmeye çalışıyor.\nFakat elindeki çivi bir kama gibi parlıyor, bu sahte sükuneti parçalamayı bekliyor.",
+      "prevDesc": "Kromer'in bakışlarında uğursuz bir şey var.\nGözleri nefret ve özlemle dolu!",
+      "behaveDesc": "Kromer'in sivri silahına göğsünü kim gerecek?",
+      "successDesc": [
+        "Kromer beklenmedik karşı saldırıyla sarsıldı.\nNefret dolu gözleri bir anlığına odağını kaybetti.\n\nElindeki keskin silah kimseyi delemedi.\nHuzur verici bir sessizlik içinde yere düştü."
+      ],
+      "failureDesc": [
+        "Kromer bir an sendeledi ama karşı saldırıdan ustalıkla sıyrıldı.\nBunu bekliyormuşçasına geri çekiliyor ve avını arayan bir avcı gibi grubumuza dik dik bakıyor.\n\nBirileri o nefretin ve özlemin kurbanı olmak zorunda."
+      ]
+    },
+    {
+      "id": 803001,
+      "title": "크로머선택지2",
+      "eventDesc": "Kromer ağır ağır nefes alıyor. Belki de dönüşümün bir yan etkisidir.\n\nDuruşu dengesiz, gözleri ise başka yerlere dalmış durumda.\n\nOdağı dağılmışken kritik bir darbe indirebiliriz.",
+      "prevDesc": "Kromer yorulmaya başlıyor. Yakında bir açık verecektir.",
+      "behaveDesc": "Bu fırsatı kim yakalayabilecek?",
+      "successDesc": [
+        "{0}, dikkatini dağıtmak için Kromer'in et yığınının etrafında döndü.\n\nÇok geçmeden gardını düşürdü.\n{0} bu fırsatı kaçırmayıp yıkıcı bir darbe indirdi.\n\nBu oldukça etkili görünüyordu. Kromer'in bedeninde derin, silinmez bir yara açıldı.\nİşinin bittiği an bu olabilir mi?"
+      ],
+      "failureDesc": [
+        "{0}, dikkatini dağıtmak için Kromer'in et yığınının etrafında döndü.\n\n“…Ah.”\n\nAncak bilinmeyen bir sebepten ötürü {0} olduğu yerde kaskatı kesildi.\n\nKıvranan etlerini yakından görmenin verdiği dehşet miydi, yoksa Kromer'in gözlerinin saldığı korku mu?\n\nSilahını çekmeye bile yeltenemeden yanına geri döndü. Zihnen tükenmiş görünüyor.\n\nBu konuda yapabileceğin pek bir şey yok. Onunla her zamanki gibi savaş."
+      ]
+    },
+    {
+      "id": 803101,
+      "title": "단수어선택지1",
+      "prevDesc": "Şu başsız şeyin karnı son sınırına kadar gerilmiş gibi görünüyor.",
+      "eventDesc": "Karnı kırmızı bir sıvıyla dolmuş.\nHer an dışarı püskürtecekmiş gibi duruyor.\nKesik boynunun çevresinde fokurdayan kan sıçramaları görülüyor.",
+      "behaveDesc": "Boğazını kim tıkayıp kapatabilir?",
+      "successDesc": [
+        "{0} hızla koşup boynuna doğru baktı.\nSinner'ın kesik bir boğazı mühürleyecek hiçbir aracı yoktu.\nKısa bir kafa yormanın ardından {0} silahıyla karnını yarıp açtı.\nSıvı yere döküldü ve biriken tüm basıncını kaybetti."
+      ],
+      "failureDesc": [
+        "{0} hızla koşup boynunu kesti.\nAncak zaten kesilmiş bir boğazı kısaltmak o kanlı akıntıyı zayıflatmayacaktı.\n\n“Bir hata.”\n\nBir Sinner yorum yaptı ama olan olmuştu.\nTek bir şans vardı ve o da heba edildi."
+      ]
+    },
+    {
+      "id": 803201,
+      "title": "골목파수견선택지1",
+      "prevDesc": "Gök gürültüsünü andıran kükremeler yükseliyor ve mor kıvılcımlar huzursuzca çatırdıyor.\nNereye gidecekler?",
+      "eventDesc": "Direkler arasında mor şimşekler sıçrıyor.\nEğer yakalanmazlarsa kötü bir şey olacak.",
+      "behaveDesc": "O baş belası yıldırımları kim yakalayacak?",
+      "successDesc": [
+        "{0} silahını yere sapladı.\n“Beynini mi yaktın?”\nBiri bağırdı ama bu endişenin yersiz olduğu çok geçmeden anlaşıldı.\nDevasa yıldırım Sinner'ın silahına doğru çekildi ve toprağa emildi.\n“…Sonra da iletilecek.”\nGerçekten de geri püskürtülen kıvılcımlar silahın yakınındaki elektrik direğine sıçradı.\nİronik bir şekilde, ara sokağın kralı elektriğe çarpıldı."
+      ],
+      "failureDesc": [
+        "{0} silahını yere sapladı.\nSinner, kontrolden çıkan kıvılcımları toprağa yönlendirmeye çalışıyordu.\n“…Çok alçak. Buraya düşmeyecek.”\nGerçekten de devasa yıldırım hiç tereddüt etmeden doğrudan elektrik direklerine yöneldi.\n“Hey, bu biraz… vahim görünmüyor mu?”\nNe yazık ki ara sokağın kralı artık kızıl yıldırımlara hükmediyordu."
+      ]
+    },
+    {
+      "id": 851001,
+      "title": "Hıçkıran Kurbağa",
+      "prevDesc": "Kurbağa derin bir nefes alıyor gibi görünüyor.",
+      "eventDesc": "Kurbağa derin bir nefes alıp karnını şişirmişti.\nKocaman, yuvarlak gözlerinde bir iki mavi gözyaşı birikti.\nAğzını açtığı an bu mağara kasvetli bir havayla dolacak.\nEn iyisi nefesini kesmek olacak.",
+      "behaveDesc": "Feryadının yükselmesini kim durduracak?",
+      "successDesc": [
+        "“Bunun biraz acımasızca olabileceğinden endişeleniyorum…”\n\n{0}, şişmiş ses kesesinin ortasına bir yumruk indirdi.\n\n“Pfarhk!”\n\nMağarada sönen bir balonun sesi yankılandı.\n\n“Vıraahk…”\n\nYeniden ince bir hale büzülen kurbağa burnunu çekti. İstediği gibi avaz avaz ağlayamadığı için hayal kırıklığına uğramış olmalıydı.\n\n“Ne kasvetli.”\n\nAğızda kötü bir tat bırakmış olsa da… fırsat her zaman fırsattır."
+      ],
+      "failureDesc": [
+        "{0} kurbağaya yaklaştı.\n\n“Vırak!”\n\nBelki de Sinner biraz fazla temkinli davranmıştı.\n\n{0} kurbağanın yanına vardığında ağzı çoktan açılmaya başlamış, sarsıcı derecede kasvetli bir ses dışarı sızmıştı.\n\n“Vırahuu… Vırahık… Vırahuu…”\n\n{0}, kederin pençesinde bilincini yitirdi.\nŞimdi tıpkı kurbağa gibi yalnızca ağlıyor."
+      ]
+    },
+    {
+      "id": 851901,
+      "title": "Kqe-1j-23",
+      "prevDesc": "Mekanik kol yere uzanıyor. Peşinde olduğu şey ne?",
+      "eventDesc": "Mekanik kukla kablolarını yere uzattı.\nArdından o kablolar kökler gibi zeminin altına gömüldü.\nZeminden elektrik çekmeye mi çalışıyor?\n\nRobotun terminali şunu yazdı:\n\n<Lütfen İş Birliği Yapın!>\n\n“…Bir dakika, bu şarj olurken hiçbir şey yapamayacağı anlamına gelmiyor mu?”\n\nSinner'lar onun isteğine pek kulak asacak gibi görünmüyor.",
+      "behaveDesc": "Şarj olma girişimini kim sabote edebilir?",
+      "successDesc": [
+        "{0} hızla harekete geçti.\nMekanik kukla hareketsiz duruyordu—mükemmel bir fırsat.\nÇok geçmeden etrafta net bir ses yankılandı.\nSinner, kuklanın kapasitörünü parçalayan güçlü bir saldırı indirdi.\n\n<Lütfen İş Biiiir… Csdk…ppra…@#@%!%^#$>\n\nTerminal kapanmadan hemen önce rastgele harflerle doldu.\nNe kusursuz bir darbeydi, değil mi?"
+      ],
+      "failureDesc": [
+        "{0} hızla harekete geçti.\nMekanik kukla hareketsiz duruyordu—mükemmel bir fırsat.\nAma ne yazık ki…\n\n“B-Bekle!”\n\nDiğerleri uyarmaya fırsat bulamadan {0} silahıyla kuklanın zemine bağladığı kablolara vurdu.\nYüksek voltajlı bir akıma azıcık bile iletken olan bir şeyle dokunmanın sonuçları olacağını söylemeye gerek yok.\n{0} elektrik çarpmasıyla kaskatı kesildi.\nNeyse ki şok ölümcül değildi ama makine hareket etmeye başladı… şimdi kablolarını yerden çekiyor.\nDurum bundan ibaret.\nİşler her zaman planlandığı gibi gitmiyor, değil mi?"
+      ]
+    },
+    {
+      "id": 852701,
+      "title": "Suretim Boşalır",
+      "prevDesc": "Heykel her zamanki gibi huzurlu görünüyor. Ne düşünüyor olabilir?",
+      "eventDesc": "Sadece ona bakarak bile huzur buluyormuşsun gibi hissediyorsun.\nHeykel, herkesin ızdırabını ve kederini kucaklıyor gibi görünüyor.\nİçinde benlik yok—yalnızca herkes var.\nİnsanın savaşma iradesini kaybetmesi gayet anlaşılır.\nAncak hiç kimse bir başkasının acısını tamamen onun yerine omuzlayamaz.\nHepimiz onun sahte merhametine kapılmadan önce birinin heykeli kırması gerekiyor.",
+      "behaveDesc": "Bu aldatıcı heykeli kim kırabilecek?",
+      "successDesc": [
+        "{0} başını iki yana salladı.\nEtrafına bakındığında Sinner, diğer herkesin heykeli selamlayıp eğildiğini gördü. Bazıları tuhaf mantralar da mırıldanıyordu.\n{0}, bu dinginliğin beyin yıkamanın bir sonucu olduğunu fark etti.\nBu gerçeği anladıklarında müritlerin ne hissettiğini anlatmaya gerek yok.\nGüçlü bir saldırı heykeli paramparça etti ve herkesin aklı başına geldi."
+      ],
+      "failureDesc": [
+        "{0}, taş gibi ağırlaşan adımlarla heykele doğru yürüdü.\nHerkes başını eğip heykeli selamlamakla meşgul olduğu için kimse Sinner'ı durduramadı.\n{0} yol boyunca bir tür mantra mırıldandı.\nYakından dinlendiğinde bunun bir itiraf olduğu anlaşılıyordu. Sinner zihnindeki tüm olumsuz geçmişi ve düşünceleri döküyordu.\n{0}, bunları anlattıkça yüreğinin hafiflediğini ve bağışlanmaya yaklaştığını hissetti ama böyle bir şey gerçekleşmeyecekti.\nSahte bodhisattva itirafa pek aldırış etmiyor, yalnızca gücünü toplamak için zaman kazanıyordu.\nVe şimdi…\nSüre doldu."
+      ]
+    },
+    {
+      "id": 91030201,
+      "title": "Kümes Tutkusunun Tangosu",
+      "eventDesc": "Elinde dikiş malzemeleri tutan tavuk, masum tavuk gözleriyle yalvarıyor.\nBirinin bunu yapması gerek. O gözlere kayıtsız kalınamaz.",
+      "behaveDesc": "Bu iş için kimin eli yatkın?",
+      "successDesc": [
+        "{0} tereddütle öne çıktı.\n“Mmm…”\nİğneyle ipliği alan Sinner, tavuğun arkasına oturdu.\nBeceriksiz ama dikkatli ellerle, standart bir yöntemle dikişi dikmeye başladı.\n“Gıdak.”\nNeyse ki iğnenin acısını hissetmiyor gibiydi.\nDikiş bittiğinde, teşekkür eder gibi Sinner'ın kucağına zıpladı.\n“Gıdaak!”\n{0} hoş bir şaşkınlık içindeydi."
+      ],
+      "failureDesc": [
+        "{0} kendinden emin bir şekilde öne çıktı.\n“Bakalım…”\nİğneyle ipliği alan Sinner, tavuğun arkasına oturdu.\nAncak başlangıçtaki özgüvenine rağmen dikişleri giderek yamulmaya başladı.\n“Gıdaaak!”\n{0} işini bitiremeden tavuk Sinner'ı itip uzaklaştırdı.\n“…Baştan neden kendin yapmadın ki?”\nKendi dikişini atmak için malzemeleri geri kaptı ve gözden kayboldu.\n{0} şaşkına dönmüştü."
+      ]
+    },
+    {
+      "id": 804501,
+      "title": "Shock Centipede",
+      "prevDesc": "Kırkayak, kıvrılacakmış gibi kıvranıyor.",
+      "eventDesc": "Shock Centipede'nin gövdesi tek bir noktada kıvrılmaya başlıyor.\n\"Görünüşe göre elektrik birikiyor.\"\nSinner'ın da işaret ettiği gibi, kıvrılmış gövdesinin merkezinden kıvılcımlar sıçrıyor.\nOnu durdurmak iyi bir fikir olabilir.",
+      "behaveDesc": "Onu kim durdurabilecek?",
+      "successDesc": [
+        "[{0}], Shock Centipede'nin kabuğuna vurdu.\n\"Ohh...!\"\nSert görünen zırhında bir çatlak açıldı.\nKırkayağı gerçekten durdurabilmiş olabilir mi?\nBu, nadir bir fırsat olmalı."
+      ],
+      "failureDesc": [
+        "[{0}], Shock Centipede'nin kabuğuna vurdu.\nNe yazık ki...\nBiriken güç dışarı mı fırladı?\nGök gürültüsünü andıran bir patlamayla birlikte Kırkayağın merkezinden muazzam kıvılcım sağanakları fışkırdı.\nDoğal olarak [{0}], şok dalgasıyla savruldu.\nNeyse ki bu sadece Sinner'ı uzağa itti ve pek zarar vermedi...\nAma Kırkayak oldukça öfkeli görünüyor.\nKendimizi hazırlasak iyi olur, değil mi?"
+      ]
+    },
+    {
+      "id": 804601,
+      "title": "Drifting Fox",
+      "prevDesc": "O paçavra şemsiyeler bu tilkiyi gerçekten koruyabilir mi?",
+      "eventDesc": "Drifting Fox'un etrafına eski şemsiyeler dizilmiş.\nEski, yıpranmış, delik deşik şemsiyeler.\nŞemsiyeler, tilkiyi korumaya çalışarak Wing'ler bilir ne zamandır orada dikiliyormuş gibi görünüyor, ama bu işi pek de iyi becerdikleri söylenemez.\n\"…….\"\nDerken, bir Sinner yavaşça ona doğru yürüdü.\nTilki yaklaşan Sinner'ı fark etti, ama ne hırlıyor ne de neşeyle gevşiyor.\nHer zamanki yerini koruyarak kıpırdamadan duruyor.",
+      "behaveDesc": "Tilkiye kim yaklaştı?",
+      "successDesc": [
+        "[{0}] tilkiye doğru yürüyüp yıpranmış bir şemsiyenin altına girdi.\nŞemsiye olmasına rağmen sayısız yağmur damlasının içinden geçmesine izin veriyordu.\nÜrpertici rüzgarlar ve nemli hava, şemsiyenin altındaki Sinner'ı yalayıp geçiyor.\n\"…….\"\nAma [{0}] gökyüzünü görmek için başını yukarı kaldırdı ve derin anlamlı bir gülümseme takındı.\nSanki Sinner, yağmurun bir gün dineceğini biliyormuş gibi."
+      ],
+      "failureDesc": [
+        "[{0}] tilkiye doğru yürüyüp yıpranmış bir şemsiyenin altına girdi.\nŞemsiye olmasına rağmen sayısız yağmur damlasının içinden geçmesine izin veriyordu.\nÜrpertici rüzgarlar ve nemli hava, şemsiyenin altındaki Sinner'ı yalayıp geçiyor.\n\"…Haah.\"\n[{0}] derin bir iç çekerek omuzlarını düşürdü.\nUzaktan fark etmesi kolay olmayabilir,\nama şemsiyenin altındaki kişinin hissettiği kasvet ve ıslaklığın birikimi olmalıydı."
+      ]
+    },
+    {
+      "id": 804701,
+      "title": "So That No One Will Cry",
+      "prevDesc": "Lanetli tahta bebek hareket etmeyi kesti.\nNeler oluyor olabilir?",
+      "eventDesc": "Tahta bebek, hiçbir şey olmuyormuş gibi olduğu yerde durdu.\nBaşı, tılsımlarını inceliyormuş gibi hafifçe aşağı eğikti...\nYa da belki Sinner'ların tılsımlarına bakıyor olabilirdi.\n\"…….\"\nBüyülenmiş gibi, Sinner'lar tahta bebeğe doğru yürümeye başladı.\nSanki az önce savaştıklarını unutmuşlardı.\nVe bedenlerine dolanmış tılsımları çıkarmaya başladılar.\nNeler oluyor böyle?",
+      "behaveDesc": "Tılsımları kim toplayıp geri verecek?",
+      "successDesc": [
+        "[{0}] çıkarılan tılsımları topladı ve tahta bebeğin önünde durdu.\nSessizce bakıyor gibi görünüyor.\nYa da belki sadece Sinner'ın vicdanı ona öyleymiş gibi hissettiriyordu.\nTılsımları ait oldukları yere geri verme arzusu.\n[{0}] tılsım destesini vermek için kolunu uzattı...\nBir mıknatıs tarafından çekiliyormuş gibi, tılsımlar bebeğe doğru uçtu.\n\"Kimse ağlamasın diye...\"\n[{0}] bu sözü mırıldandıktan sonra kendi yerine döndü."
+      ],
+      "failureDesc": [
+        "[{0}] çıkarılan tılsımları topladı ve tahta bebeğin önünde durdu.\n\"…….\"\nBebek hafifçe gıcırdadı, ardından [{0}] yönüne bir el uzattı.\nTılsımları geri alacağını düşünen [{0}] desteyi uzattı,\n\"Ah!\"\nTahta el yönünü değiştirip Sinner'ın bedenine dokundu.\nO anda üzerindeki tüm tılsımlar kıvranmaya başladı ve yapışkan bir kana dönüşerek eridi.\n…Bu pek hayra alamet değil, öyle değil mi?"
+      ]
+    },
+    {
+      "id": 804801,
+      "title": "Fairy Gentleman",
+      "prevDesc": "Havayı sarhoş edici bir koku kaplıyor, neredeyse başınızı döndürebilir.",
+      "eventDesc": "Fairy Gentleman neşeli bir kahkahayla konuştu.\n\"Huhu... Bu kadarının bir dikişte içileceğini düşünmemiştim.\"\nKısa bir hıçkırık da duyuldu.\n\"Kabul ediyorum, beni birazcık hazırlıksız yakaladı... Sadece birazcık.\"\nPeri ardından elindeki kadehi ağzına götürdü.\n\"Hey! Şu şey ayılmaya mı çalışıyor?\"\n\"Bu alçağın aklını karışık tutmalıyız!\"\n…Görünüşe göre perinin kadehten içmesi engellenmeli.",
+      "behaveDesc": "Beyefendinin elinden kadehi kim alacak?",
+      "successDesc": [
+        "[{0}], beyefendinin dağ gibi göbeğinin önünde durdu.\n\"Ah, ayrıcalıklı bir misafir olsan bile bunu seninle paylaşamam.\"\nİstemek yerine, [{0}] sadece periye dik dik baktı.\n\"...Öhöm.\"\nTek bir kasını bile kıpırdatmadan, tamamen hareketsiz.\n\"...T-Tamam, tamam! Sana... birazcık verebilirim.\"\n[{0}] başını iki yana salladı.\n\"Bana... hepsini sana vermemi mi söylüyorsun?\"\nSinner başıyla onayladı.\n\"Seni...\"\n\"Fuu, haha. Pekala, kaybettim. Bu senin olsun.\"\n[{0}] nihayet hafifçe gülümseyerek kadehi aldı."
+      ],
+      "failureDesc": [
+        "[{0}], beyefendinin dağ gibi göbeğinin önünde durdu.\n\"Ah, ayrıcalıklı bir misafir olsan bile bunu seninle paylaşamam.\"\nİstemek yerine, [{0}] sadece periye dik dik baktı.\n\"...Öhöm.\"\nTek bir kasını bile kıpırdatmadan, tamamen hareketsiz.\n\"...Öyle dikilmen cevabımı değiştirmeyecek, biliyorsun değil mi?\"\nCoşkulu bir kahkahanın ardından peri, kadehin içindekilerin tamamını midesine indirdi.\n\"Sana ne kadar değer versem de sahip olduğum her şeyi veremem, değil mi? Haha.\"\nYenilgiye uğrayan [{0}] geri döndü."
+      ]
+    },
+    {
+      "id": 1040101,
+      "title": "Drone Arama",
+      "prevDesc": "",
+      "eventDesc": "Arama konusunda iyi bir Sinner yardımcı olabilmeli.",
+      "behaveDesc": "Bu işte en verimli kim olacak?",
+      "successDesc": [
+        "[{0}], enkazı karıştırırken ellerinde birkaç yara açıldı.\nNeyse ki içinde küçük bir ampul bulmayı başardık.\n\"Onca zahmetten sonra...\"\nDiğer Sinner'lar, nihayetinde boşa çıkan bu ganimet karşısında iç çekti.\n...Bir dahaki sefere onlar için saati geri çevireceğime söz vererek odadan ayrılmak zorunda kaldık."
+      ],
+      "failureDesc": [
+        "Kırık enkaz parçaları beklenenden daha keskindi.\n\"…!\"\n[{0}], enkazı karıştırırken ellerinde birkaç yara açıldı.\n\"Sanırım hiçbir şey yok.\"\nBirkaç dakika daha aradıktan sonra işe yarar hiçbir şey bulunamadı.\n\"…….\"\nSinner'ların sitemkar bakışlarını sırtımda hissediyorum."
+      ]
+    },
+    {
+      "id": 1040301,
+      "title": "Yumurtayı Dürtükleme",
+      "prevDesc": "",
+      "eventDesc": "Abnormality'lerden hediye alma deneyimlerimizi düşünürsek,\nburada zindanı keşfetmemize yardımcı olacak bir şey elde edebiliriz.",
+      "behaveDesc": "Bu işte en etkili kim olacak?\nNarin bir elin işi daha kolay olacaktır.",
+      "successDesc": [
+        "\"Vay!\"\n[{0}] yumurtaya dokundu. Yumurta parlamaya başladı.\nHemen ardından sertleşti ve eşsiz bir şekle sahip bir mücevhere dönüştü.\n\"Bunu almaya değer görünüyor.\"\n[{0}] oldukça yorgun görünüyordu, ancak görebildiğimiz kadarıyla bedeninde ters giden bir şey yoktu.\nMücevheri yanımıza alarak oradan ayrıldık."
+      ],
+      "failureDesc": [
+        "\"Vay!\"\n[{0}] yumurtaya dokundu. Yumurta parlamaya başladı.\nAncak yumurta çok geçmeden ufalanıp toza dönüştü.\n\"Ugh...\"\nElinde gizemli bir yara açıldı.\nVe Sinner da yorgun görünüyordu.\n...[{0}] için teselli sözleri söyleyerek odadan ayrıldık."
+      ]
+    },
+    {
+      "id": 1040401,
+      "title": "Satır ve Sütun Seçimi",
+      "prevDesc": "",
+      "eventDesc": "Daha yakından baktığında, orada başka bir şey daha görür gibi oluyorsun.\nKeskin gözlere sahip bir Sinner iyi bir şey elde edebilir.",
+      "behaveDesc": "Kim bir göz atacak?",
+      "successDesc": [
+        "[{0}] dolaba baktı.\nSinner gizli bir çekmece keşfetti. Çekmecede bir dizi işe yarar eşya vardı.\nHemen ardından etraf bulanıklaşmaya başladı ve dolap kayboldu."
+      ],
+      "failureDesc": [
+        "[{0}] dolaba baktı.\nBelki de Sinner kafa yormakla çok fazla vakit geçirdi; etraf bulanıklaşmaya başladı ve dolap kayboldu."
+      ]
+    },
+    {
+      "id": 1040801,
+      "title": "Konuşmayı Dene",
+      "prevDesc": "",
+      "eventDesc": "Tüm Sinner'lar pencereye doğru döndü.",
+      "behaveDesc": "Figürlerle kim konuşacak?",
+      "successDesc": [
+        "<i>Çaresizceağladım.\nAh ▽ ! Acıçekiyorum.\nŞöylebirdüşünürüm:\nNasılağlamalıyım.\n\n[{0}] penceredeki figürlerle konuştuğunda, kıvranarak ortadan kayboldular.\nArdından pencereden bir parça düştü.\nOnu alıp odadan ayrıldık.</i>",
+        "<i>Çaresizceağladım.\nAh ▽ ! Acıçekiyorum.\nŞöylebirdüşünürüm:\nNasılağlamalıyım.\n\n[{0}] penceredeki figürlerle konuştuğunda, kıvranarak ortadan kayboldular.\nArdından pencereden bir parça düştü.\nOnu alıp odadan ayrıldık.</i>"
+      ],
+      "failureDesc": [
+        "…………..\n[{0}] konuşmayı denedi, ancak hiçbir yanıt gelmedi.\nÇok geçmeden figürler kıvranarak ortadan kayboldular.\n\"Ne yani, şarkı söylememizi falan mı istediler?\"\nSinner'ların söylenmeleri eşliğinde odadan ayrıldık."
+      ]
+    },
+    {
+      "id": 805002,
+      "title": "Yoluna çık.",
+      "prevDesc": "",
+      "eventDesc": "",
+      "behaveDesc": "Dongrang'ı durduracak mısın?",
+      "successDesc": [
+        "[{0}], Dongrang'ın saldırısını savuşturmayı başardı.\n\n\"Haah... Baş belası oluyorsunuz.\"\n\nDongrang, silahı geri sekerken mırıldandı.\nAcı gülüşünün altında soğuk bir öfke yatıyordu."
+      ],
+      "failureDesc": [
+        "[{0}], Dongrang'ı durdurmaya çalıştı ama ne yazık ki...\n\n\"Haha, ne kadar da beyhude bir şey yapıyorsunuz.\"\n\nBelki de saldırı beklenenden daha güçlüydü. Savrulan taraf Sinner oldu.\n\n\"Haah... Baş belası oluyorsunuz.\"\n\"Başarım için... birer tohum olmanızı çok daha fazla tercih ederdim.\"\n\nAlaycı sırıtışının altında soğuk bir öfke yatıyordu."
+      ]
+    },
+    {
+      "id": 805004,
+      "title": "Yoluna çık.",
+      "prevDesc": "",
+      "eventDesc": "",
+      "behaveDesc": "Dongrang'ı tekrar durduracak mısın?",
+      "successDesc": [
+        "[{0}], dikkati başka yerdeyken silahını Dongrang'a sapladı.\n\n\"Kgh...\"\n\nSaldırı başarılı olmuş gibi görünüyor.\nDongrang'ın hazırlandığı hamle gerçekleşmedi.\n\n\"Nerede durduğunuzu anlıyorum...\"\n\n\"O halde Yi Sang ve onun idealiyle birlikte hepinizi ortadan kaldıracağım.\""
+      ],
+      "failureDesc": [
+        "{0}], dikkati başka yerdeyken silahını Dongrang'a sapladı.\n\n\"Ne büyük bir beceriksizlik.\"\n\nAncak savunmasındaki açık gibi görünen şey sadece onun tuzağıydı.\nSinner, onun saldırısıyla savruldu.\n\n\"Hah, nerede durduğunuzu anlıyorum...\"\n\n\"Bana başka seçenek bırakmıyorsunuz. Yi Sang ve onun idealiyle birlikte hepinizi ortadan kaldıracağım.\""
+      ]
+    },
+    {
+      "id": 805006,
+      "title": "Yoluna çık.",
+      "prevDesc": "",
+      "eventDesc": "\"…….\"\n\nYi Sang öne çıktı.\n\n\"Dongrang'ın sonunu... benim getirmem konusunda ısrar etmeliyim.\"\n\n\"...En ideali bu olacaktır.\"",
+      "behaveDesc": "……",
+      "successDesc": [
+        "Yi Sang, Dongrang'ın yolunu kesmeyi başardı.\n\n\"Yi Sang...\"\n\n\"Yalvarırım, bunu şimdi bitir... Dongrang.\"\n\n\"Haha... Nasıl yapabilirim?\"\n\n\"Sonunda, birilerinin... gözyaşı... dökmesi gerekiyor, öyle değil mi...?\"\n\nDongrang, bedenine saplı olan silahı daha da derine çekti.\n\n\"…!\"\n\n\"Bunu böyle bitirelim... Yi Sang...\""
+      ],
+      "failureDesc": [
+        ""
+      ]
+    },
+    {
+      "id": 805901,
+      "title": "Fairy Longlegs",
+      "prevDesc": "Gökyüzü yine kapanmış gibi görünüyor. Neden sürekli o gölgeyi düşürüyor?",
+      "eventDesc": "Perinin büyüttüğü dev bitki, boyu kadar kalındı da.\n\nElbette bunun avantajları da vardı.\n\nBir binanın sütununun arkasına saklanır gibi, bir Sinner perinin görüş alanından kaçmayı başardı.\n\nArdından Sinner dikkatlice gövdeye vurdu.",
+      "behaveDesc": "Gövdeye kim vurdu?",
+      "successDesc": [
+        "Gövdeye vura vura, [{0}] elini ayağını birbirine katarak bitkiye tırmandı.\n\nSinner o kadar yükseğe tırmandı ki diğerleri ve peri küçücük noktalar gibi görünüyordu.\n\nBitki sonsuz uzunlukta gibi görünüyordu, ama onun da bir sonu vardı.\n\nNihayet [{0}], en tepedeki devasa yaprağın üzerine çıktı.\n\nSonra Sinner dikkatlice kenara doğru yürüdü...\n\nVe yaprakta bir delik açarak biriken suyun perinin kafasına dökülmesini sağladı.\n\nPeri şaşkın bir halde epeyce telaşlanıyor."
+      ],
+      "failureDesc": [
+        "Gövdeye vura vura, [{0}] elini ayağını birbirine katarak bitkiye tırmandı.\n\nSinner o kadar yükseğe tırmandı ki diğerleri ve peri küçücük noktalar gibi görünüyordu.\n\nBitki sonsuz uzunlukta gibi görünüyordu, ama onun da bir sonu vardı.\n\nNihayet [{0}], en tepedeki devasa yaprağın üzerine çıktı.\n\nAma belki de Sinner, yaprağın üzerinde biriken su miktarını hesaba katmayı başaramadı...\n\n[{0}] yaprağa adımını atar atmaz ayağı kaydı ve dosdoğru yere düştü.\n\n...Sinner'ın ölmemiş olması bir şans sayılabilir."
+      ]
+    }
+  ]
+}

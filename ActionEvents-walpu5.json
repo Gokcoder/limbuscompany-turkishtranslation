@@ -1,0 +1,88 @@
+{
+  "dataList": [
+    {
+      "id": 971038,
+      "name": "",
+      "desc": "Mavi bir aurayla dolu bu yerin ortasında, gölgeli bir varlık bize yaklaşıyor ve elini uzatıyor.\n\nVarlığın avucunda bir mermi duruyor. Uğursuz bir aurayla titreşiyor.\n\n'Bu, ne olursa olsun asla ıskalamayan büyülü bir mermidir.'\n\n'Ama... tek bir şartı var. Son mermi her zaman en çok sevdiğin kişiye doğru uçar.'\n\n'Yine de bu mermiyi ateşlemeye razıysan ya da vurmak istediğin biri varsa... bunu sana bahşedebilirim.'",
+      "options": [
+        {
+          "message": "Şüpheni dile getir.",
+          "messageDesc": "Anahtar Kelimesiz bir E.G.O Gift kazanmak için Pride & Envy Advantage kontrolü yap.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Mermiyi bizzat ateşlemeye istekli olduğunu belirt.",
+          "messageDesc": "Bir Pierce E.G.O Gift kazanmak için Wrath & Pride Advantage kontrolü yap.",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971039,
+      "name": "",
+      "desc": "Yakın bir mesafeden silah sesleri yankılanıyor.\n\nSesin peşinden gittiğimizde, karşımızda yalnızca bir çarpışmanın kanlı kalıntılarını bulduk.\n\nSavaşanlar çoktan olay yerinden ayrılmış olmalı; burası sessiz.\n\nArtık hareketsiz kalmış birkaç dişli, kan lekeli zemine saçılmış durumda.\n\nAralarında sağlam bir sandalye duruyor.\n\nSandalyenin üzerinde hâlâ dönmekte olan bir dişli var.",
+      "options": [
+        {
+          "message": "Otur.",
+          "messageDesc": "Bir Poise E.G.O Gift kazanmak için Pride & Envy Advantage kontrolü yap.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Yanından geçip git.",
+          "messageDesc": "",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971040,
+      "name": "",
+      "desc": "Kendimizi oldukça boş görünen bir ofis binasında bulduk.\n\nBurada yaklaşan kontratlarının ayrıntılarını tartışan Fixer'lar vardı.\n\n'Anlaşıldı. Bu kontrat için yalnızca iki keskin nişancı tüfeği getireceğiz.'\n\n'Her ihtimale karşı bir saldırı tüfeğine de ihtiyacımız var derim.'\n\n'Bana uyar.'\n\nTartışma biter bitmez Fixer'lar çantalarını sırtlanıp odadan ayrıldı.",
+      "options": [
+        {
+          "message": "Masayı incele.",
+          "messageDesc": "Bir Pierce E.G.O Gift kazanmak için Pride & Envy Advantage kontrolü yap.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Onları dışarıya kadar takip et.",
+          "messageDesc": "",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971041,
+      "name": "",
+      "desc": "Silah montajı sesleri ve çevrilen kitap sayfalarının hışırtısı duyuluyor.\n\nBurası bir tür eğitim tesisine benziyor. Üstelik epey de ciddi.\n\nBelki Sinner'lar eğitmenlerden birinden bir şeyler öğrenebilir.",
+      "options": [
+        {
+          "message": "CQB öğren.",
+          "messageDesc": "Bir Poise E.G.O Gift kazanmak için Wrath & Lust Advantage kontrolü yap.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Savaş sanatını öğren.",
+          "messageDesc": "Anahtar Kelimesiz bir E.G.O Gift kazanmak için Wrath & Envy Advantage kontrolü yap.",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10903_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Ooo~ Demek sensin? Bana patronluk taslayacak olan kişi sen misin?"
+    },
+    {
+      "id": "lobby_morning_10903_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Gerçekten bu kadar geç mi uyandın? Kafanda alarm falan yok mu senin?"
+    },
+    {
+      "id": "lobby_noon_10903_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Hava tam egzersiz yapmalık. Öylece durup izleyecek misin? Eh, buyur izle o zaman."
+    },
+    {
+      "id": "lobby_night_10903_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Sessiz bir gece. Ay da pek parlak değil… Sızmak için biçilmiş kaftan."
+    },
+    {
+      "id": "smalltalk_10903_1",
+      "desc": "Sohbet #1",
+      "dlg": "Aranıza katıldığım için minnettar olmalısın. Burada işinin ehli biriyle laflıyorsun."
+    },
+    {
+      "id": "smalltalk_10903_2",
+      "desc": "Sohbet #2",
+      "dlg": "Şunu söyleyeyim~ Buradaki ekip benim seviyemin çok altında. Özellikle de şu sürekli çığlık atan tip… Histeri belirtisi değil mi bu?"
+    },
+    {
+      "id": "smalltalk_10903_3",
+      "desc": "Sohbet #3",
+      "dlg": "Uzun uzadıya anlatmaya gerek yok. Sadece nereye gideceğimi ve neyle ilgileneceğimi söyle. Gerisini ben hallederim."
+    },
+    {
+      "id": "smalltalk_10903_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Başta bu kadar özgüvenli değildim. …Sadece böyle olmak zorunda kaldım."
+    },
+    {
+      "id": "smalltalk_10903_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Dürüst olmak gerekirse Ön Gözlem Departmanı'ndakiler harcanabilir görülüyor. Personeli düşünmeden tehlikenin ortasına atıyorlar. Boşuna tam beş bölümü yok… Gerçi hakkını yemeyeyim, maaşı iyi."
+    },
+    {
+      "id": "neglect_10903_1",
+      "desc": "Boşta",
+      "dlg": "Epey boş vaktin var anlaşılan, ha? Buralarda aylaklık etmeyi bırakıp şunları belgelemede bana yardım etsene, tatlım."
+    },
+    {
+      "id": "gacksung_10903_1",
+      "desc": "Uptie",
+      "dlg": "Sonunda terfi mi? Masada ne var? Zam mı? Artçı Ekip'e transfer mi? …İkisi de değil mi? Püh."
+    },
+    {
+      "id": "formation_10903_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Ah, aman be. Göreve hazırım~"
+    },
+    {
+      "id": "battleentry_10903_1",
+      "desc": "Bölüm Girişi",
+      "dlg": "Tamam, tamam. Görev bölgesine geçiyorum~ Rodya kapattı!"
+    },
+    {
+      "id": "battle_select_10903_1",
+      "desc": "Savaşta İncelenme",
+      "dlg": "Hm? Bir şeye mi ihtiyacın var?"
+    },
+    {
+      "id": "battle_endcommand_10903_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Rodya, düşman kuvvetleriyle temasa geçiyor!"
+    },
+    {
+      "id": "battle_enemy_break_10903_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Hedef etkisiz hale getirildi."
+    },
+    {
+      "id": "battle_break_10903_1",
+      "desc": "Stagger Durumu",
+      "dlg": "Tsk…!"
+    },
+    {
+      "id": "battle_kill_10903_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Hedefin etkisizleştirildiği doğrulandı!"
+    },
+    {
+      "id": "battle_allydead_10903_1",
+      "desc": "Müttefik Ölümü",
+      "dlg": "Kahretsin, yaralı bir birimimiz var! …Yoksa daha mı kötü?"
+    },
+    {
+      "id": "choice_success_p_10903_1",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Kırmızı kablo olduğunu içimden hissetmiştim!"
+    },
+    {
+      "id": "choice_fail_n_10903_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Hmm… Yoksa kırmızı kabloyu mu kesmem gerekiyordu…?"
+    },
+    {
+      "id": "battle_clear_10903_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Aah, aah. Gözlem tamamlandı~ Bu biraz fazla çocuk oyuncağı değil mi?"
+    },
+    {
+      "id": "battle_clear_ex_10903_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Tüm görev hedefleri tamamlandı! Üsse dönüyorum~ Rodya kapattı!"
+    },
+    {
+      "id": "battle_defeat_10903_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Pöh… Görev başarısız. Tsk, ne moral bozucu bir durum."
+    }
+  ]
+}

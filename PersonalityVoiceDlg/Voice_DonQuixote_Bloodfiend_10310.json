@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10310_1",
+      "desc": "Identity Edinme",
+      "dlg": "Aileye iyi bakılacak.\n... Ne de olsa senin yüzüstü bıraktıklarını çekip çevirme yükü hep benim omuzlarıma bindi."
+    },
+    {
+      "id": "lobby_morning_10310_1",
+      "desc": "Sabah Karşılaması",
+      "dlg": "Güneş doğuyor... İnsanlar birazdan gelmeye başlar. Mutluluğa gömülmüş cahillikleriyle, yüzlerinde gülümsemeler ve kahkahalarla.\nOysa Aile alay konusu edilip, kurumuş boğazlarını tutarak bu yakıcı susuzluğa katlanmaya zorlanıyor..."
+    },
+    {
+      "id": "lobby_noon_10310_1",
+      "desc": "Öğle Karşılaması",
+      "dlg": "Kale kapılarını kilitlemenin, Şövalye'nin kapıyı durmaksızın çalmasını engelleyeceğini hiç sanmıyorum. Baba, gözlerindeki o bildik ışıltıyla Şövalye'yi içeri almamızı emredecek ve...\nHaah... Sırf şu saat bile baş ağrısı sebebi oldu."
+    },
+    {
+      "id": "lobby_night_10310_1",
+      "desc": "Akşam Karşılaması",
+      "dlg": "Günah çıkarma kabininin hiç sönmeyen ışıkları, terzi odasından gelen dinmek bilmez dikiş makinesi sesleri, Geçit Töreni talim salonundan yankılanan yorgun ayak sesleri...\nAile açlıktan kıvranırken, acı çekerken ve Baba'nın düşüne hapsolmuşken bu maskaralığa daha fazla tahammül edemem."
+    },
+    {
+      "id": "smalltalk_10310_1",
+      "desc": "Sohbet #1",
+      "dlg": "Baba'nın gücü ve iradesi herkesten üstündür. ... Tam da bu yüzden bizim çektiğimiz acının ve kana duyduğumuz özlemin derinliğini asla kavrayamayacak. Ölümün bize nasıl yaklaştığını hiçbir zaman anlamayacak."
+    },
+    {
+      "id": "smalltalk_10310_2",
+      "desc": "Sohbet #2",
+      "dlg": "Kendi Kindred'larımı yaratmadım çünkü... Başta yalnızlıktan hoşlanıyordum. Sonrasında ise sebebim, sorumluluğumun mevcut olanın ötesine taşmasını istememem oldu.\nVe şimdi... Baba beyhude bir düş uğruna sorumluluklarından kaçarken, küçük kız kardeşimin Çocuklarını korumakla zaten yeterince meşgulüm."
+    },
+    {
+      "id": "smalltalk_10310_3",
+      "desc": "Sohbet #3",
+      "dlg": "'Adaletin erdemli Fixer'ı' mı? Bu sadece bir yanılsama. Beyaz Ay Şövalyesi'nin vaaz ettiği cesaret, merhamet ve tevazu, insan zihninden uydurulmuş kavramlardan ibaret.\nBakalım insanlar da bizim kıvrandığımız o aynı özlemle sınansaydı, böyle bir 'erdem' konusunda ısrar etmeye devam edebilirler miydi?"
+    },
+    {
+      "id": "smalltalk_10310_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Birlikte yaşama dair o yaldızlı düşünün döşediği yolun sonunda, Çocuklarını evlerinin sığınağından dışarı atmış sorumsuz bir Baba'nın yıkımı yatıyor.\nÇektiğimiz acılara duyduğun endişe neredeydi? Neden—neden fedakârlık yükü hep bizim sırtımızdaydı?!"
+    },
+    {
+      "id": "smalltalk_10310_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Birlikte yaşamak diye bir şey kalmadı; ziyafet vakti başlasın. Biçin onları, gördüğünüz her insanı öldürün. Kanlarında yıkanın ve bastırılmış duygularınızın bentlerini yıkın.\nSonrasında ise üzerimizde bu kan kokusuyla kalbe saplanmış o kazığın başına döneceğiz... ve artık dizginlenmemiş seslerimizle haykıracağız. Bundan böyle, Bloodfiend'lere yakışır şekilde yaşayacağımızı."
+    },
+    {
+      "id": "neglect_10310_1",
+      "desc": "Boşta",
+      "dlg": "... Kes sesini; artık tek bir dahiyane fikre daha tahammülüm yok. O hayalperest hezeyanlara kulak asarak yeterince vakit kaybettim."
+    },
+    {
+      "id": "gacksung_10310_1",
+      "desc": "Uptie",
+      "dlg": "Tatlı mıydı o içi boş, çocuksu düşün? Artık ondan uyanma vaktin geldi. Bir zamanlar başkalarının ellerine terk ettiklerinin sorumluluğunu al.\nBize kin besle, ey Baba. Çünkü biz de sana kin besleyeceğiz."
+    },
+    {
+      "id": "formation_10310_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Her şeyin sorumluluğunu ben üstleneceğim."
+    },
+    {
+      "id": "battleentry_10310_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "La Manchaland'e isyan geliyor."
+    },
+    {
+      "id": "battle_select_10310_1",
+      "desc": "Savaşta İncelenme",
+      "dlg": "Ben... tek kelime edemiyorum."
+    },
+    {
+      "id": "battle_endcommand_10310_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Aile için..."
+    },
+    {
+      "id": "battle_enemy_break_10310_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Bu saplanıştan..."
+    },
+    {
+      "id": "battle_break_10310_1",
+      "desc": "Stagger Durumu",
+      "dlg": "Bu hiçbir şey."
+    },
+    {
+      "id": "battle_kill_10310_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "... oluk oluk aksın."
+    },
+    {
+      "id": "battle_dead_10310_1",
+      "desc": "Ölüm",
+      "dlg": "Bahsettiğin... 'ceza' bu muydu, Rahip...?"
+    },
+    {
+      "id": "choice_success_p_10310_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Şimdilik galip geldik ama geleceğimizde bizi neyin beklediğini bilmiyorum."
+    },
+    {
+      "id": "choice_fail_n_10310_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "... Hatan imkânsız bir şeye bel bağlamaktı. Başarısızlığa mahkûmdu."
+    },
+    {
+      "id": "battle_clear_10310_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Böylesine cılız bir sonuç için babama baş kaldırma günahını işlemedim. Ailemden daha fazlasını doyurmak için kan akmaya devam etmeli..."
+    },
+    {
+      "id": "battle_clear_ex_10310_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Kan boğazlarımızı ıslattığında, o derin susuzluktan da Baba'ya karşı duyduğumuz suçluluktan da azat olacağız. Öyleyse için, kendinizden geçene dek için; çünkü bu varoluşun bize izin verdiği tek düş bu."
+    },
+    {
+      "id": "battle_defeat_10310_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Beklenen buydu, zira Baba'nın sahip olduğu güce sahip değiliz.\nBu yüzden şimdilik geri çekiliyoruz, fakat daha fazla kan dökülürse..."
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10206_1",
+      "desc": "Identity Edinme",
+      "dlg": "Hoş geldiniz. Siparişinizi buradan alacağım."
+    },
+    {
+      "id": "lobby_morning_10206_1",
+      "desc": "Sabah Selamlaması",
+      "dlg": "Bu kafeterya her zaman kalabalıktır ancak şu an en yoğun saati. Gayet anlaşılabilir bir durum; zira bir fincan çay içmeden günü geçirmek, yarı uyanık bir zihinle sendeleyerek ilerlemek demektir."
+    },
+    {
+      "id": "lobby_noon_10206_1",
+      "desc": "Öğle Selamlaması",
+      "dlg": "Çalışma verimliliğini artırdığı bilindiği göz önüne alındığında, kısa bir kuşluk molası veya ikindi çayı için vakit ayırmak akıllıca bir yönetim tercihidir. Siparişinizi buradan alacağım."
+    },
+    {
+      "id": "lobby_night_10206_1",
+      "desc": "Akşam Selamlaması",
+      "dlg": "Gece vardiyasında veya fazla mesaide çalışan meslektaşlarımız için geç saatlere kadar sipariş alıyoruz. Bu gece görevde değilseniz, içine bir tutam Sherry veya Brendi katılmış güzel bir çay demleyebilir miyim?"
+    },
+    {
+      "id": "smalltalk_10206_1",
+      "desc": "Sohbet #1",
+      "dlg": "Bu kafeterya, Seven Association'ın çayı dünyadaki her şeyden çok seven üyeleri tarafından işletilen bir personel tesisidir. Vardiyaların tamamı gönüllülük esasına dayanır ve mesai dışı saatlerimizde olağan görevlerimize döneriz. Ah, elbette elde edilen tüm kârın daha kaliteli çay yaprakları ve demlikler satın almaya gittiğini söylemeye gerek bile yok."
+    },
+    {
+      "id": "smalltalk_10206_2",
+      "desc": "Sohbet #2",
+      "dlg": "SÜT!.. çay dökülmeden önce fincanın içinde olmalıdır. Bizim... tavsiye ettiğimiz yöntem budur."
+    },
+    {
+      "id": "smalltalk_10206_3",
+      "desc": "Sohbet #3",
+      "dlg": "Biraz... buz mu isterdiniz? Özür dilerim ancak bu işletmede buzlu 'çay' servis edilmemektedir.\\nSizin için bir sakıncası yoksa, siyah çayın neden daha yüksek sıcaklıklarda içilmesi gerektiğini izah etmek için bir dakikanızı alabilir miyim?"
+    },
+    {
+      "id": "smalltalk_10206_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Ah, şu an meşgulüm.\\nÇay üzerine yaptığımız sohbetlerden her zaman keyif alsam da şimdilik beklemesi gerekecek."
+    },
+    {
+      "id": "smalltalk_10206_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Kusursuz bir iş ahlakı ve tam, saf lezzette çay demleme yeteneği. Faust bunları iki temel amacı olarak görmektedir."
+    },
+    {
+      "id": "neglect_10206_1",
+      "desc": "Bekleme",
+      "dlg": "Çayınızı gereğinden fazla demlemek, saf olmayan tatların yüzeye çıkmasına izin vermektir. Lütfen bundan kaçının."
+    },
+    {
+      "id": "gacksung_10206_1",
+      "desc": "Uptie",
+      "dlg": "Elbette. İhtiyaç duyduğunuz her an beni çağırabilirsiniz. Tabii çay saati değilse."
+    },
+    {
+      "id": "formation_10206_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Acil bir sipariş, öyle değil mi?"
+    },
+    {
+      "id": "battleentry_10206_1",
+      "desc": "Aşamaya Giriş",
+      "dlg": "Sizinle sahada buluşacağım."
+    },
+    {
+      "id": "battle_select_10206_1",
+      "desc": "Savaşta Görüntülenme",
+      "dlg": "Çay soğumadan."
+    },
+    {
+      "id": "battle_endcommand_10206_1",
+      "desc": "Saldırı Başlatma",
+      "dlg": "Kusursuz."
+    },
+    {
+      "id": "battle_enemy_break_10206_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Parçalanmış çay yaprakları gibi."
+    },
+    {
+      "id": "battle_break_10206_1",
+      "desc": "Stagger",
+      "dlg": "Ah…"
+    },
+    {
+      "id": "battle_kill_10206_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Elde edilecek başka bilgi kalmadı."
+    },
+    {
+      "id": "battle_dead_10206_1",
+      "desc": "Ölüm",
+      "dlg": "Haah... Ama... sıradaki vardiyamı devralacak... kimsem yok..."
+    },
+    {
+      "id": "choice_success_p_10206_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Titiz bir gözlemin sonucu."
+    },
+    {
+      "id": "choice_fail_n_10206_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "... Daha dikkatli gözlemlemeliydim."
+    },
+    {
+      "id": "battle_clear_10206_1",
+      "desc": "Zafer Sözü",
+      "dlg": "Bu görev başarıyla sonuçlandı. Ah, şimdi kafeteryadaki vardiyama gitmem gerekiyor. Öyleyse müsaadenizle..."
+    },
+    {
+      "id": "battle_clear_ex_10206_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Sütlü çay, lütfen. Karıştırılmamış, dökülmüş olsun. Gerçekten de çay, insanın kendi kendine servis etmesindense kendisine servis edildiğinde daha lezzetli oluyor."
+    },
+    {
+      "id": "battle_defeat_10206_1",
+      "desc": "Yenilgi Sözü",
+      "dlg": "Bu... beklenmedikti. Yeterince çay içmemiş olmalıyız. Bir sonraki denememizden önce çay için biraz mola verelim."
+    }
+  ]
+}

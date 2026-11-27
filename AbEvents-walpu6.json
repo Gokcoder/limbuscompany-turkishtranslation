@@ -1,0 +1,43 @@
+{
+  "dataList": [
+    {
+      "id": 97106001,
+      "title": "",
+      "prevDesc": "",
+      "eventDesc": "",
+      "behaveDesc": "Kim konuşacak?",
+      "successDesc": [
+        "Değişim kaçınılmazdır; yalnızca doğal akışın bir parçasıdır.\n\nHakikatin değiştirdiği kimseler de öyledir.\n\nİyiliğin tarafında kalmaya çalışan biri, dünyada hiç kötülük kalmadığını fark edince onun boşluğunu bizzat kendi doldurmaya geldi.\n\nVe işte burada, korumaya ant içtiği her şeyin toza döndüğünü görünce umutsuzluğa kapılan kişi var.\n\nDeğişim eninde sonunda her şeyin başına gelir.\n\nDeğişimleri kabullenmek için dökülen gözyaşlarını topla ve kılıcı keskinleştir, zira akışın önüne geçilemez."
+      ],
+      "failureDesc": [
+        "Bu yarım yamalak empati girişimi, karanlığa batmış olanı dipsiz kara denizin daha da derinlerine sürüklemekten başka bir işe yaramıyor.\n\nBir kırıntı dahi umut bulmayı başaramayan şövalye, şimdi umutsuzluğun ağır boyunduruğuyla derinliklere çakılacak,\n\ntıpkı diğerleri gibi insanların hafızasından silinip gidecek."
+      ]
+    },
+    {
+      "id": 97106002,
+      "title": "",
+      "prevDesc": "",
+      "eventDesc": "",
+      "behaveDesc": "Kim konuşacak?",
+      "successDesc": [
+        "O tek kelimede, 'korumak' sözcüğünde ne kadar da büyük bir yük taşıyordu?\n\nŞövalye, aktarılanlardan sarsılarak tepki veriyor.\n\nKendisiyle aynı acıyı taşıdığını dile getiren Sinner'a acımış olmalı;\n\nartık çok fazla kâğıt görmüş körelmiş bir kurşun kalem ucu gibi işlevini yitirmiş olsa da...\n\n... ona gölgeleri ışıldayan bir lütuf bahşediyor."
+      ],
+      "failureDesc": [
+        "Bu yarım yamalak empati girişimi, karanlığa batmış olanı dipsiz kara denizin daha da derinlerine sürüklemekten başka bir işe yaramıyor.\n\nBir kırıntı dahi umut bulmayı başaramayan şövalye, şimdi umutsuzluğun ağır boyunduruğuyla derinliklere çakılacak,\n\ntıpkı diğerleri gibi insanların hafızasından silinip gidecek."
+      ]
+    },
+    {
+      "id": 97106101,
+      "title": "",
+      "prevDesc": "",
+      "eventDesc": "",
+      "behaveDesc": "Bu düşünceyi kim aktarabilir?",
+      "successDesc": [
+        "\"Bu... doğru mu?\"\n\n{0} her ne dediyse buna tamamen katılıyor gibi görünmese de, bu sözler endişesini biraz olsun hafifletmeyi başarmışa benziyor.\n\n\"Teşekkürler. Sanırım... her şeyi fazla olumsuz düşünüyormuşum.\"\n\nKız, {0}'a bir şey uzatırken ışıl ışıl gülümsüyor.\n\n\"Bu, arkadaşlığımızın bir nişanesi. Lütfen kabul et!\"\n\n\"Ve ortalıkta kötülük kol gezerken beni çağırmayı unutma, tamam mı?\"\n\n... Ama bu neşeli tavrın daha ne kadar süreceğinden emin değilim."
+      ],
+      "failureDesc": [
+        "\"... Saçmalıyorsun.\"\n\nBu işe yaramadı.\n\nTitremesi aniden duruyor. Kız bir sonuca varmış gibi görünüyor.\n\n\"Olması gereken bu... Eğer kötü olursam, iyi olan ben tekrar var olabilir.\"\n\nYavaşça havaya yükseliyor; ardından bir yerlerden gök mavisi mızraklar belirip onu delip geçiyor.\n\nİçinden, bir yumurtayı kırarcasına tekinsiz, yılanımsı bir yaratık ortaya çıkıyor ve hızla Muhafaza Ünitesi'nden dışarı sürünüyor."
+      ]
+    }
+  ]
+}

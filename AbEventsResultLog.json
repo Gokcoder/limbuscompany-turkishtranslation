@@ -1,0 +1,524 @@
+{
+  "dataList": [
+    {
+      "id": "800101_whitesnow_success_1_1",
+      "content": "<color=#ebcaa2>[{0}] etkileri</color> <color=#e30000>sona erdi.</color>"
+    },
+    {
+      "id": "800101_whitesnow_failure_1_1",
+      "content": "<color=#ebcaa2>Hiçbir şey olmadı.</color>"
+    },
+    {
+      "id": "800105_whitesnow_success_1_1",
+      "content": "<color=#ebcaa2>[{0}]</color> <color=#f8c200>kırıldı!</color>"
+    },
+    {
+      "id": "800105_whitesnow_success_1_2",
+      "content": "<color=#ebcaa2>[{0}] Stagger oldu!</color>"
+    },
+    {
+      "id": "800105_whitesnow_failure_1_1",
+      "content": "<color=#ebcaa2>Hiçbir şey olmadı.</color>"
+    },
+    {
+      "id": "800801_muckwormedapple_success_1_1",
+      "content": "<color=#ebcaa2>Altın Elma yeni bir beden oluşturdu!</color>"
+    },
+    {
+      "id": "800801_muckwormedapple_failure_1_1",
+      "content": "<color=#ebcaa2>[{0}]</color> <color=#e30000>[{1}] HP kaybeder.</color>"
+    },
+    {
+      "id": "800801_muckwormedapple_failure_1_2",
+      "content": "[{0}] biriminin tüm parçaları %{1} tur boyunca {3} {2}/% kazanır."
+    },
+    {
+      "id": "800801_muckwormedapple_failure_1_3",
+      "content": "<color=#ebcaa2>Altın Elma yeni bir beden oluşturdu!</color>"
+    },
+    {
+      "id": "800201_aztec_circle_1_1",
+      "content": "<color=#ebcaa2>[{0}] biriminin tüm parçaları</color> %{2} [{1}]/% <color=#ebcaa2>kazanır.</color>"
+    },
+    {
+      "id": "800202_aztec_circle_success_1_1",
+      "content": "<color=#ebcaa2>[{0}]</color> <color=#e30000>{1} HP kaybeder.</color>"
+    },
+    {
+      "id": "800202_aztec_circle_success_1_2",
+      "content": "<color=#ebcaa2>[{0}] biriminin tüm parçaları</color> %{2} [{1}]/% <color=#ebcaa2>kazanır.</color>"
+    },
+    {
+      "id": "800202_aztec_circle_failure_1_1",
+      "content": "<color=#ebcaa2>[{0}]</color> <color=#e30000>{1} HP kaybeder.</color>"
+    },
+    {
+      "id": "800202_aztec_circle_failure_1_2",
+      "content": "<color=#ebcaa2>[{0}]</color> <color=#fe4b48>{1} SP kaybeder.</color>"
+    },
+    {
+      "id": "800202_aztec_circle_failure_1_3",
+      "content": "<color=#ebcaa2>[{0}] biriminin tüm parçaları</color> %{2} [{1}] ve {4} [{3}]/% <color=#ebcaa2>kazanır.</color>"
+    },
+    {
+      "id": "800203_aztec_circle_1_1",
+      "content": "<color=#ebcaa2>[{0}]</color> <color=#e30000>{1} HP kaybeder.</color>"
+    },
+    {
+      "id": "800203_aztec_circle_1_2",
+      "content": "<color=#ebcaa2>[{0}] üzerindeki [{1}]</color> <color=#e30000>sona erdi.</color>"
+    },
+    {
+      "id": "800204_aztec_circle_success_1_1",
+      "content": "<color=#ebcaa2>[{0}]</color> <color=#e30000>{1} HP kaybeder.</color>"
+    },
+    {
+      "id": "800204_aztec_circle_success_1_2",
+      "content": "<color=#ebcaa2>[{0}]</color> <color=#e30000>{1} HP kaybeder.</color>"
+    },
+    {
+      "id": "800204_aztec_circle_success_1_3",
+      "content": "<color=#ebcaa2>[{0}] üzerindeki [{1}]</color> <color=#e30000>sona erdi.</color>"
+    },
+    {
+      "id": "800204_aztec_circle_failure_1_1",
+      "content": "<color=#ebcaa2>[{0}]</color> <color=#e30000>{1} HP kaybeder.</color>"
+    },
+    {
+      "id": "800204_aztec_circle_failure_1_2",
+      "content": "<color=#ebcaa2>[{0}]</color> <color=#fe4b48>{1} SP kaybeder.</color>"
+    },
+    {
+      "id": "800204_aztec_circle_failure_1_3",
+      "content": "<color=#ebcaa2>[{0}]</color> <color=#e30000>{1} HP kaybeder.</color>"
+    },
+    {
+      "id": "800204_aztec_circle_failure_1_4",
+      "content": "<color=#ebcaa2>Tüm Sinner'lara</color> %{1} [{0}]/% <color=#ebcaa2>uygulandı.</color>"
+    },
+    {
+      "id": "800206_aztec_circle_success_1_1",
+      "content": "<color=#ebcaa2>[{0}]</color> <color=#e30000>{1} HP kaybeder.</color>"
+    },
+    {
+      "id": "800206_aztec_circle_success_1_2",
+      "content": "<color=#ebcaa2>Tüm Sinner'lar</color> <color=#fe4b48>{0} SP kaybeder.</color>"
+    },
+    {
+      "id": "800206_aztec_circle_success_1_3",
+      "content": "<color=#ebcaa2>Abnormality Bastırıldı!</color>"
+    },
+    {
+      "id": "800206_aztec_circle_failure_1_1",
+      "content": "<color=#ebcaa2>[{0}]</color> <color=#e30000>{1} HP kaybeder.</color>"
+    },
+    {
+      "id": "800206_aztec_circle_failure_1_2",
+      "content": "<color=#ebcaa2>Tüm Sinner'lar</color> <color=#fe4b48>{0} SP kaybeder.</color>"
+    },
+    {
+      "id": "800206_aztec_circle_failure_1_3",
+      "content": "<color=#ebcaa2>[{0}] biriminin tüm parçaları</color> %{2} [{1}] ve {4} [{3}]/% <color=#ebcaa2>kazanır.</color>"
+    },
+    {
+      "id": "801201_reinforcedHuman_1_1",
+      "content": "<color=#ebcaa2>Fabrika inceleniyor…</color>"
+    },
+    {
+      "id": "801201_reinforcedHuman_1_2",
+      "content": "<color=#ebcaa2>Fabrikayı incelememeye karar verdik.</color>"
+    },
+    {
+      "id": "801202_reinforcedHuman_1_1",
+      "content": "<color=#ebcaa2>“Evet” tuşuna basıldı.</color>"
+    },
+    {
+      "id": "801202_reinforcedHuman_2_1",
+      "content": "<color=#ebcaa2>“Hayır” tuşuna basıldı.</color>"
+    },
+    {
+      "id": "801202_reinforcedHuman_1_2_1",
+      "content": "<color=#ebcaa2>Tüm Identity'ler</color> <color=#e30000>{0} HP kaybeder.</color>"
+    },
+    {
+      "id": "801202_reinforcedHuman_1_2_2",
+      "content": "<color=#ebcaa2>Tüm Cyborg'lar</color> <color=#ebcaa2>[Upgrade Factory at Work] Passive'lerini</color> <color=#e30000>kaybetti!</color>"
+    },
+    {
+      "id": "801202_reinforcedHuman_2_2",
+      "content": "<color=#ebcaa2>Tüm düşmanlar</color> <color=#ebcaa2>[Upgrade Factory at Work] Passive'lerini</color> <color=#e30000>kaybetti!</color>"
+    },
+    {
+      "id": "801502_pinkshoe_success_1_1",
+      "content": "<color=#ebcaa2>Kalan turlar boyunca tüm düşmanlar</color> %{1} [{0}] ve {3} [{2}]/% <color=#ebcaa2>kazanır.</color>"
+    },
+    {
+      "id": "801502_pinkshoe_success_1_2",
+      "content": "<color=#ebcaa2>Tüm düşmanlar artık [{0}] olmayacak.</color>"
+    },
+    {
+      "id": "801502_pinkshoe_failure_1_1",
+      "content": "<color=#ebcaa2>Tüm müttefikler</color> <color=#e30000>{0} HP kaybeder.</color>"
+    },
+    {
+      "id": "801502_pinkshoe_failure_1_2",
+      "content": "<color=#ebcaa2>Tüm müttefikler</color> %{1} [{0}]/% <color=#ebcaa2>kazanır.</color>"
+    },
+    {
+      "id": "801502_pinkshoe_failure_1_3",
+      "content": "<color=#ebcaa2>Tüm düşmanlar %[{0}]/% olur.</color>"
+    },
+    {
+      "id": "102001_action_4_1",
+      "content": "<color=#ebcaa2>Tüm müttefikler</color> <color=#e30000>{0} HP kaybeder.</color>"
+    },
+    {
+      "id": "102001_action_4_2",
+      "content": "<color=#ebcaa2>Tüm müttefikler</color> <color=#fe4b48>{0} SP kaybeder.</color>"
+    },
+    {
+      "id": "102002_action_1_1",
+      "content": "<color=#ebcaa2>[Rodion]</color> <color=#80c9ff>{0} SP yeniler.</color>"
+    },
+    {
+      "id": "102002_action_1_2",
+      "content": "<color=#ebcaa2>[Rodion]</color> <color=#fe4b48>{0} SP kaybeder.</color>"
+    },
+    {
+      "id": "102002_action_2_2",
+      "content": "<color=#ff8000>Çatışma Başladı!</color>"
+    },
+    {
+      "id": "1020201_success_1_1",
+      "content": "<color=#ebcaa2>[{0}]</color> <color=#80c9ff>{1} SP yeniler.</color>"
+    },
+    {
+      "id": "1020201_failure_1_1",
+      "content": "<color=#ebcaa2>[{0}]</color> <color=#e30000>{1} HP kaybeder.</color>"
+    },
+    {
+      "id": "1020203_success_1_1",
+      "content": "<color=#ebcaa2>Tüm müttefikler</color> <color=#80c9ff>{0} SP yeniler.</color>"
+    },
+    {
+      "id": "1020203_success_1_2",
+      "content": "<color=#ebcaa2>[Rodion]</color> <color=#80c9ff>{0} SP yeniler.</color>"
+    },
+    {
+      "id": "1020203_failure_1_1",
+      "content": "<color=#ebcaa2>[{0}]</color> <color=#e30000>{1} HP kaybeder.</color>"
+    },
+    {
+      "id": "acquire_ego_gift",
+      "content": "<color=#ebcaa2>Bir E.G.O Gift elde edildi!</color>"
+    },
+    {
+      "id": "disappear_ego_gift",
+      "content": "<color=#ebcaa2>‘{0}’ E.G.O Gift'i</color> <color=#e30000>sona erdi.</color>"
+    },
+    {
+      "id": "acquire_ego_gift_if_win",
+      "content": "<color=#ebcaa2>Bir E.G.O Gift kazanmak için savaşı kazan!</color>"
+    },
+    {
+      "id": "chracter_mp_decrease",
+      "content": "<color=#ebcaa2>[{0}]</color> <color=#fe4b48>{1} SP kaybeder.</color>"
+    },
+    {
+      "id": "chracter_mp_increase",
+      "content": "<color=#ebcaa2>[{0}]</color> <color=#80c9ff>{1} SP yeniler.</color>"
+    },
+    {
+      "id": "chracter_hp_increase",
+      "content": "<color=#ebcaa2>[{0}]</color> <color=#00ff9c>{1} HP yeniler.</color>"
+    },
+    {
+      "id": "chracter_hp_decrease",
+      "content": "<color=#ebcaa2>[{0}]</color> <color=#e30000>{1} HP kaybeder.</color>"
+    },
+    {
+      "id": "chracter_hp_mp_decrease",
+      "content": "<color=#ebcaa2>[{0}]</color> <color=#e30000>{1} HP<color=#ebcaa2> ve <color=#fe4b48>SP kaybeder.</color>"
+    },
+    {
+      "id": "all_ally_hp_decrease",
+      "content": "<color=#ebcaa2>Tüm müttefikler</color> <color=#e30000>{0} HP kaybeder.</color>"
+    },
+    {
+      "id": "all_ally_hp_increase",
+      "content": "<color=#ebcaa2>Tüm müttefikler</color> <color=#e30000>{0} HP yeniler.</color>"
+    },
+    {
+      "id": "all_ally_mp_decrease",
+      "content": "<color=#ebcaa2>Tüm müttefikler</color> <color=#fe4b48>{0} SP kaybeder.</color>"
+    },
+    {
+      "id": "all_ally_hp_mp_decrease",
+      "content": "<color=#ebcaa2>Tüm müttefikler</color> <color=#e30000>{0} HP<color=#ebcaa2> ve <color=#fe4b48>SP kaybeder.</color>"
+    },
+    {
+      "id": "all_ally_add_buff",
+      "content": "<color=#ebcaa2>Tüm müttefikler</color> %{1} {0}/% <color=#ebcaa2>kazanır!</color>"
+    },
+    {
+      "id": "all_ally_add_buff_during_next_n_battle",
+      "content": "<color=#ebcaa2>Tüm müttefikler sonraki {0} savaş boyunca</color> %{2} {1}/% <color=#ebcaa2>kazanır.</color>"
+    },
+    {
+      "id": "all_enemy_apply_buff",
+      "content": "<color=#ebcaa2>Tüm düşmanlara</color> %{1} {0}/% <color=#ebcaa2>uygulandı!</color>"
+    },
+    {
+      "id": "character_apply_buff_during_next_n_battle",
+      "content": "<color=#ebcaa2>[{0}] sonraki {1} savaş boyunca</color> %{3} {2}/% <color=#ebcaa2>kazanır.</color>"
+    },
+    {
+      "id": "battle_occurrence",
+      "content": "<color=#ebcaa2>Çatışma Başladı!</color>"
+    },
+    {
+      "id": "nothing_happend",
+      "content": "<color=#ebcaa2>Hiçbir şey olmadı.</color>"
+    },
+    {
+      "id": "unlock_hidden_node",
+      "content": "<color=#ebcaa2>Haritada yeni bir yol belirdi!</color>"
+    },
+    {
+      "id": "enemy_wave_decrease",
+      "content": "<color=#ebcaa2>Düşman dalgaları {0} azaldı!</color>"
+    },
+    {
+      "id": "803001_cromer_success_1_1",
+      "content": "<color=#ebcaa2>[{0}] Stagger oldu!</color>"
+    },
+    {
+      "id": "803001_cromer_failure_1_1",
+      "content": "<color=#ebcaa2>[{0}]</color> <color=#fe4b48>{1} SP kaybeder.</color>"
+    },
+    {
+      "id": "all_ally_mp_increase",
+      "content": "<color=#ebcaa2>Tüm müttefikler</color> <color=#80c9ff>{0} SP iyileşir.</color>"
+    },
+    {
+      "id": "ally_own_skill_attribute_hp_increase",
+      "content": "%{0} Affinity Saldırı Skill'ine/% <color=#ebcaa2>sahip Identity'ler</color> <color=#00ff9c>{1} HP</color> <color=#ebcaa2>iyileşir.</color>"
+    },
+    {
+      "id": "ally_not_own_skill_attribute_hp_increase",
+      "content": "%{0} Affinity Saldırı Skill'ine/% <color=#ebcaa2>sahip olmayan Identity'ler</color> <color=#00ff9c>{1} HP</color> <color=#ebcaa2>iyileşir.</color>"
+    },
+    {
+      "id": "ally_own_skill_attribute_hp_decrease",
+      "content": "%{0} Affinity Saldırı Skill'ine/% <color=#ebcaa2>sahip Identity'ler</color> <color=#e30000>{1} HP hasar</color> <color=#ebcaa2>alır.</color>"
+    },
+    {
+      "id": "ally_not_own_skill_attribute_hp_decrease",
+      "content": "%{0} Affinity Saldırı Skill'ine/% <color=#ebcaa2>sahip olmayan Identity'ler</color> <color=#e30000>{1} HP hasar</color> <color=#ebcaa2>alır.</color>"
+    },
+    {
+      "id": "ally_own_skill_attribute_mp_increase",
+      "content": "%{0} Affinity Saldırı Skill'ine/% <color=#ebcaa2>sahip Identity'ler</color> <color=#80c9ff>{1} SP</color> <color=#ebcaa2>iyileşir.</color>"
+    },
+    {
+      "id": "ally_not_own_skill_attribute_mp_increase",
+      "content": "%{0} Affinity Saldırı Skill'ine/% <color=#ebcaa2>sahip olmayan Identity'ler</color> <color=#80c9ff>{1} SP</color> <color=#ebcaa2>iyileşir.</color>"
+    },
+    {
+      "id": "ally_own_skill_attribute_mp_decrease",
+      "content": "%{0} Affinity Saldırı Skill'ine/% <color=#ebcaa2>sahip Identity'ler</color> <color=#fe4b48>{1} SP hasar</color> <color=#ebcaa2>alır.</color>"
+    },
+    {
+      "id": "ally_not_own_skill_attribute_mp_decrease",
+      "content": "%{0} Affinity Saldırı Skill'ine/% <color=#ebcaa2>sahip olmayan Identity'ler</color> <color=#fe4b48>{1} SP hasar</color> <color=#ebcaa2>alır.</color>"
+    },
+    {
+      "id": "852701_statue_success_1_1",
+      "content": "<color=#ebcaa2>[{0}] Stagger oldu!</color>"
+    },
+    {
+      "id": "852701_statue_failure_1_1",
+      "content": "<color=#ebcaa2>[{0}] üzerindeki Karma çözüldü.</color>"
+    },
+    {
+      "id": "852701_statue_failure_1_2",
+      "content": "Karma her Sinner'a rastgele vurur!"
+    },
+    {
+      "id": "852701_statue_failure_1_3",
+      "content": "<color=#ebcaa2>[{0}] Stagger oldu!</color>"
+    },
+    {
+      "id": "851901_kqe_success_1_1",
+      "content": "<color=#ebcaa2>[{0}] tüm</color> [{1}] <color=#ebcaa2>etkisini harcar.</color>"
+    },
+    {
+      "id": "851901_kqe_success_1_2",
+      "content": "<color=#ebcaa2>[{0}] Stagger oldu!</color>"
+    },
+    {
+      "id": "851901_kqe_success_1_3",
+      "content": "<color=#ebcaa2>[{0}]</color> %{2} [{1}]/% <color=#ebcaa2>kazanır.</color>"
+    },
+    {
+      "id": "851901_kqe_failure_1_1",
+      "content": "<color=#ebcaa2>[{0}]</color> %{2} [{1}] ve {4} [{3}]/% <color=#ebcaa2>kazanır.</color>"
+    },
+    {
+      "id": "851901_kqe_failure_1_2",
+      "content": "<color=#ebcaa2>[{0}]</color> %{2} [{1}]/% <color=#ebcaa2>kazanır.</color>"
+    },
+    {
+      "id": "851001_cryingtoad_success_1_1",
+      "content": "<color=#ebcaa2>[{0}] Stagger oldu!</color>"
+    },
+    {
+      "id": "851001_cryingtoad_success_1_2",
+      "content": "<color=#ebcaa2>[{0}]</color> <color=#80c9ff>{1} SP iyileşir.</color>"
+    },
+    {
+      "id": "851001_cryingtoad_failure_1_1",
+      "content": "<color=#ebcaa2>[{0}]</color> <color=#fe4b48>{1} SP kaybeder.</color>"
+    },
+    {
+      "id": "803101_waterFish_success_1_1",
+      "content": "<color=#ebcaa2>[{0}] gövdesi</color> <color=#e30000>{1} HP kaybeder.</color>"
+    },
+    {
+      "id": "803101_waterFish_failure_1_1",
+      "content": "<color=#ebcaa2>[{0}]</color> <color=#e30000>[{1}]</color> <color=#ebcaa2>Skill'ini kullanır!</color>"
+    },
+    {
+      "id": "803201_lightningBeast_success_1_1",
+      "content": "<color=#ebcaa2>[{0}]</color> {2} <color=#e30000>[{1}]</color> <color=#ebcaa2>kazanır.</color>"
+    },
+    {
+      "id": "803201_lightningBeast_failure_1_1",
+      "content": "<color=#ebcaa2>[{0}]</color> <color=#e30000>[{1}]</color> Skill'ini <color=#ebcaa2>kullanır!</color>"
+    },
+    {
+      "id": "804501_electriccentipede_success_1_1",
+      "content": "<color=#ebcaa2>[{0}] %{2} [{1}]/% kaybeder</color>"
+    },
+    {
+      "id": "804501_electriccentipede_success_1_2",
+      "content": "<color=#ebcaa2>[{0}] biriminin tüm parçaları</color> %{2} [{1}]/% <color=#ebcaa2>kazanır</color>"
+    },
+    {
+      "id": "804501_electriccentipede_failure_1_1",
+      "content": "<color=#ebcaa2>[{0}] %{2} [{1}]/% kazanır</color>"
+    },
+    {
+      "id": "804501_electriccentipede_failure_1_2",
+      "content": "<color=#ebcaa2>[{0}]</color> %{2} [{1}]/% <color=#ebcaa2>kazanır</color>"
+    },
+    {
+      "id": "804801_gentlefairy_success_1_1",
+      "content": "<color=#ebcaa2>[{0}]</color> <color=#00ff9c>{1} HP iyileşir</color>"
+    },
+    {
+      "id": "804801_gentlefairy_success_1_2",
+      "content": "<color=#ebcaa2>[{0}]</color> %{2} [{1}], {4} [{3}] ve {6} [{5}]/% <color=#ebcaa2>kazanır</color>"
+    },
+    {
+      "id": "804801_gentlefairy_failure_1_1",
+      "content": "<color=#ebcaa2>[{0}]</color> <color=#00ff9c>{1} HP iyileşir</color>"
+    },
+    {
+      "id": "804801_gentlefairy_failure_1_2",
+      "content": "<color=#ebcaa2>[{0}]</color> %{2} [{1}], {4} [{3}] ve {6} [{5}]/% <color=#ebcaa2>kazanır</color>"
+    },
+    {
+      "id": "804601_umbrellafox_success_1_1",
+      "content": "<color=#ebcaa2>Tüm [{0}] birimleri</color> <color=#00ff9c>Maks. HP'nin {1} kadarı hasar alır</color>"
+    },
+    {
+      "id": "804601_umbrellafox_success_1_2",
+      "content": "<color=#ebcaa2>[{0}]</color> <color=#00ff9c>{1} SP kaybeder</color>"
+    },
+    {
+      "id": "804601_umbrellafox_failure_1_1",
+      "content": "<color=#ebcaa2>[{0}]</color> <color=#00ff9c>{1} SP kaybeder</color>"
+    },
+    {
+      "id": "804701_nobodygonnacry_success_1_1",
+      "content": "<color=#ebcaa2>So That No One Will Cry,</color> 5 Reattached Curse Talisman <color=#ebcaa2>kazanır</color>"
+    },
+    {
+      "id": "804701_nobodygonnacry_success_1_2",
+      "content": "[{0}] sonraki tur <color=#00ff9c>{2} {1}</color> kazanır"
+    },
+    {
+      "id": "804701_nobodygonnacry_failure_1_1",
+      "content": "<color=#ebcaa2>[{0}]</color> <color=#ebcaa2>üzerindeki tüm {1} kaldırıldı</color>"
+    },
+    {
+      "id": "805002_egoawakendongrang_success_1_1",
+      "content": "<color=#ebcaa2>[{0}]</color> {2} <color=#e30000>[{1}]</color> <color=#ebcaa2>kazanır.</color>"
+    },
+    {
+      "id": "805002_egoawakendongrang_success_1_2",
+      "content": "<color=#ebcaa2>[{0}]</color> {2} <color=#e30000>[{1}]</color> <color=#ebcaa2>kazanır.</color>"
+    },
+    {
+      "id": "805002_egoawakendongrang_failure_1_1",
+      "content": "<color=#ebcaa2>[{0}]</color> <color=#e30000>{1} HP</color> ve <color=#fe4b48>{2} SP</color> <color=#ebcaa2>kaybeder</color>"
+    },
+    {
+      "id": "805002_egoawakendongrang_failure_1_2",
+      "content": "<color=#ebcaa2>Tüm müttefikler</color> {1} <color=#e30000>[{0}]</color> <color=#ebcaa2>kazanır</color>"
+    },
+    {
+      "id": "805004_egoawakendongrang_success_2_1",
+      "content": "<color=#ebcaa2>[{0}]</color> {2} <color=#e30000>[{1}]</color> <color=#ebcaa2>kazanır.</color>"
+    },
+    {
+      "id": "805004_egoawakendongrang_success_2_2",
+      "content": "<color=#ebcaa2>Tüm müttefikler</color> {1} <color=#e30000>[{0}]</color> <color=#ebcaa2>kazanır</color>"
+    },
+    {
+      "id": "805004_egoawakendongrang_success_2_3",
+      "content": "<color=#ebcaa2>[{0}]</color> {2} <color=#e30000>[{1}]</color> <color=#ebcaa2>kazanır.</color>"
+    },
+    {
+      "id": "805004_egoawakendongrang_failure_2_1",
+      "content": "<color=#ebcaa2>[{0}]</color> <color=#e30000>{1} HP</color> ve <color=#fe4b48>{2} SP</color> <color=#ebcaa2>kaybeder</color>"
+    },
+    {
+      "id": "805004_egoawakendongrang_failure_2_2",
+      "content": "<color=#ebcaa2>[{0}]</color> {2} <color=#e30000>[{1}]</color> <color=#ebcaa2>kazanır.</color>"
+    },
+    {
+      "id": "805006_egoawakendongrang_success_3_1",
+      "content": "Dongrang ile yüzleşildi"
+    },
+    {
+      "id": "805006_egoawakendongrang_failure_3_1",
+      "content": "Dongrang ile yüzleşildi"
+    },
+    {
+      "id": "805801_success_1_1",
+      "content": "<color=#ebcaa2>[{0}]</color> <color=#e30000>{1} HP kaybeder.</color>"
+    },
+    {
+      "id": "805801_failure_1_1",
+      "content": "<color=#ebcaa2>[{0}]</color> {2} <color=#e30000>[{1}]</color> <color=#ebcaa2>kazanır.</color>"
+    },
+    {
+      "id": "805801_failure_1_2",
+      "content": "<color=#ebcaa2>[{0}]</color> {2} <color=#e30000>[{1}]</color> <color=#ebcaa2>kazanır.</color>"
+    },
+    {
+      "id": "805901_success_1_1",
+      "content": "<color=#ebcaa2>[{0}]</color> <color=#e30000>{1} HP kaybeder.</color>"
+    },
+    {
+      "id": "805901_success_1_2",
+      "content": "<color=#ebcaa2>[{0}]</color> {2} <color=#e30000>[{1}]</color> <color=#ebcaa2>kazanır.</color>"
+    },
+    {
+      "id": "805901_failure_1_1",
+      "content": "<color=#ebcaa2>[{0}]</color> <color=#e30000>{1} HP kaybeder.</color>"
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10105_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Heyhat, görünen o ki bu meseleye dahil olmamız gerekecek."
+    },
+    {
+      "id": "lobby_morning_10105_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Böylece düzeni hiç değişmeyen, sıradan bir sabah daha. Sözleşmeyle ilgili bir meseleniz varsa, lütfen ofisimizde rahatınıza bakın."
+    },
+    {
+      "id": "lobby_noon_10105_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Hmm... Günün yarısı kaldı. Haliniz nicedir?"
+    },
+    {
+      "id": "lobby_night_10105_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Gecenin bu vaktine dek çalışıyor olmam acınası görünebilir... ancak yapılacak iş olduğunu gösterdiğinden büsbütün ideal dışı da sayılmaz.\\nBu şehirdeki nice Ofis, çoğu kez doğru dürüst tek bir sözleşme bile almadan günler geçirir."
+    },
+    {
+      "id": "smalltalk_10105_1",
+      "desc": "Sohbet #1",
+      "dlg": "Bir talebi kabul edeceksek, evvela resmi bir sözleşme hazırlanıp imzalanmalıdır.\\nEh... gözünüzün korkmasına lüzum yok. İki taraf arasında yapılan basit bir ahitten ibarettir."
+    },
+    {
+      "id": "smalltalk_10105_2",
+      "desc": "Sohbet #2",
+      "dlg": "Abla şu an... dışarıda bir işle meşgul. Kendisine iletmeniz gereken bir söz varsa bana söyleyebilirsiniz.\\n... İletişim bilgilerini istemek... pek akıllıca olmayabilir. Diyalog kurmak için pek de ideal bir halde olmadığını kesinlikle söyleyebilirim."
+    },
+    {
+      "id": "smalltalk_10105_3",
+      "desc": "Sohbet #3",
+      "dlg": "Bu silahı mı soruyorsunuz? Evet, bir atölyenin el işçiliğidir.\\nModifikasyon mu...? Hmm, neden modifikasyona ihtiyaç duyulsun ki? Yapısına müdahale etmeyi ben de düşünmüyorum."
+    },
+    {
+      "id": "smalltalk_10105_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Birliklerden gelen sözleşmelerle Wing'lerden gelen sözleşmelerin taşıdığı önem düzeyi büsbütün farklıdır. Bir Wing ile sözleşme yapmak, yetkinliğimizin takdir edildiği anlamına gelir.\\nDolayısıyla R Corp.'tan gelen bu sözleşme de... ehemmiyeti büyük bir meseledir."
+    },
+    {
+      "id": "smalltalk_10105_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Çekincelerim olsa da... bunun fevkalade bir fırsat olabileceğinin de farkındayım.\\nAbla'ya kâfi bir destek olabildiğim müddetçe bu sözleşmeyi yerine getirebileceğimizi umuyorum."
+    },
+    {
+      "id": "neglect_10105_1",
+      "desc": "Boşta Bekleme",
+      "dlg": "Bu boş vakti belgelerimizi tasnif etmek için değerlendireceğim. Böyle zamanlarda... insan boş durmamalı."
+    },
+    {
+      "id": "gacksung_10105_1",
+      "desc": "Uptie İşlemi",
+      "dlg": "Hm. Bu epey ağır bir sorumluluk. Beklentilerinize layık olmak için elimden gelenin en iyisini yapacağım."
+    },
+    {
+      "id": "formation_10105_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Yola çıkıyoruz, öyle mi? Müsaade edin size refakat edeyim."
+    },
+    {
+      "id": "battleentry_10105_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Hepimiz için müspet bir tecrübe olması dileğiyle."
+    },
+    {
+      "id": "battle_select_10105_1",
+      "desc": "Savaşta İncelenme",
+      "dlg": "Durum şu ana dek oldukça... ideal seyretti."
+    },
+    {
+      "id": "battle_endcommand_10105_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Sükûnetinizi koruyun."
+    },
+    {
+      "id": "battle_enemy_break_10105_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Bu bir fırsat."
+    },
+    {
+      "id": "battle_break_10105_1",
+      "desc": "Stagger Durumu",
+      "dlg": "Ah..."
+    },
+    {
+      "id": "battle_kill_10105_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Endişe edilecek bir şey yoktu."
+    },
+    {
+      "id": "battle_dead_10105_1",
+      "desc": "Ölüm",
+      "dlg": "...Kendimden de ancak bu kadarını beklerdim."
+    },
+    {
+      "id": "choice_success_p_10105_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Görünen o ki kumarım meyvesini verdi."
+    },
+    {
+      "id": "choice_fail_n_10105_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "... Bu kumarın risklerini yanlış hesaplamışım."
+    },
+    {
+      "id": "battle_clear_10105_1",
+      "desc": "Zafer Nidası",
+      "dlg": "... Sözleşme yerine getirildi. Başımıza daha fazla bela açılmadan buradan uzaklaşalım."
+    },
+    {
+      "id": "battle_clear_ex_10105_1",
+      "desc": "Ek Koşullar Tamamlandı",
+      "dlg": "Metanetimizi koruduğumuz takdirde bu ayarda bir sözleşme bize hiçbir zorluk çıkarmayacaktır."
+    },
+    {
+      "id": "battle_defeat_10105_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Fazlasıyla hata yaptım... Özür dilerim. Size hiçbir faydam dokunmadı."
+    }
+  ]
+}

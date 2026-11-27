@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10512_1",
+      "desc": "Identity Edinme",
+      "dlg": "Benimle konuşmadan önce üç kez, iyice düşün. Bugün yeterince dil kopardım."
+    },
+    {
+      "id": "lobby_morning_10512_1",
+      "desc": "Sabah Selamlaması",
+      "dlg": "Hazır olan ilk kişiden başlayarak sabah raporlarına geçin. Geçmişte de defalarca belirttiğim gibi, 'hazır' olma durumu çeşitli adımları ve prosedürleri kapsar: amaç, yöntem, süreç, sonuç... ve en önemlisi, görgü kurallarına eksiksiz riayet. Bu ölçüte göre 'hazır' olmayanlar yaşamaya layık görülmeyecektir."
+    },
+    {
+      "id": "lobby_noon_10512_1",
+      "desc": "Öğle Selamlaması",
+      "dlg": "Öğlen oldu ve çöpler hâlâ burada... Burada önemli bir müşteriyi ağırlamayı beklediğim için bunların temizlenmesi konusunda ısrar ettiğimi hatırlıyorum.\\n... Hm, anlaşılan temizlik için de kimse kalmamış. Sanırım gözdağı unsurları da bu görüşmelerde önemli bir etken olabilir."
+    },
+    {
+      "id": "lobby_night_10512_1",
+      "desc": "Akşam Selamlaması",
+      "dlg": "Gecenin bu kadar geç bir saatinde beni ziyaret etmenin oldukça görgüsüzce olduğunu düşünmüyor musun? Konumun sana doğrudan gözlerimin içine bakma hakkı tanısa bile...\\n... Anlıyorum. O hâlde görgü kuralları, bu saatte burada ağırlanmayı hak ettiğini buyurur. Nezaketsizliğim için özür dilerim."
+    },
+    {
+      "id": "smalltalk_10512_1",
+      "desc": "Sohbet #1",
+      "dlg": "Shi ailesinden bir sözleşme bekleniyordu, ancak böylesine seçkin bir rütbeden birinin ziyareti... beklenmiyordu.\\nBu kişinin özel bir görüşme talep etmesinden saygın bir konuma sahip biri olacağını çıkarabilirdim, ama... hm. Kesinlikle seni beklemiyordum."
+    },
+    {
+      "id": "smalltalk_10512_2",
+      "desc": "Sohbet #2",
+      "dlg": "Taze çekilmiş iki dişle kırmızı şarap iyi bir eşleşme oluşturuyor, bu özel durumla adeta bir <i>mariage</i>. Neredeyse bir sanat eseri gibi.\\n... Hm. Görünüşe göre House of Spiders'a yaptığım son ziyaret konuşmamı etkilemiş. 'Sanat' gibi kelimeler kullanmak... bir Thumb Capo'suna yakışmaz."
+    },
+    {
+      "id": "smalltalk_10512_3",
+      "desc": "Sohbet #3",
+      "dlg": "Tek bir Tigermark Mermisi'nin değeri, bu kaliteli purolardan üç tanesinin değerine eşittir. Haznesindeki tüm mühimmatı tüketerek düşmanıma savurmak, bir kutu dolusu puroyu kaybetmek gibidir, yine de...\\n... bazen iyi bir dövüş, bir deste purodan daha değerlidir. Tutumluluk uğruna bu fırsatı kaçırmak ihmal olurdu."
+    },
+    {
+      "id": "smalltalk_10512_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "... Görüyorum ki mühimmatımın bedeline değersin. Dizginlenemez gücümle yüzleşmeye hazırlan.\\nBu 'heyecan'... ne kadar nadir bir his."
+    },
+    {
+      "id": "smalltalk_10512_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "İnsan, dişleriyle parçalanmaya hazır olmadan kaplan avına çıkmamalıdır. Öyleyse kendini hazır hissettiğini varsayıyorum?\\nBen Meursault. Thumb Capo'su, Doğu'nun On Kılıcı'ndan biri. Şimdi tüm gücümle seninle savaşacağım."
+    },
+    {
+      "id": "neglect_10512_1",
+      "desc": "Boşta",
+      "dlg": "Bana doğrudan hitap etmemen senin açından yerinde bir karardı. Mesajını iletmek için benim konumumun altında olan bir üstünü bul."
+    },
+    {
+      "id": "gacksung_10512_1",
+      "desc": "Uptie",
+      "dlg": "Tiantui Yıldızı'nın kılıcının adının gizli kalması gerekmesi gerçekten üzücü... ancak burada bu eksiklik bir başkası tarafından gideriliyor; kanatlı bir kaplan gibi kükreyebileyim diye. Bu beni tatmin ediyor."
+    },
+    {
+      "id": "formation_10512_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Umarım bu görev varlığıma değer."
+    },
+    {
+      "id": "battleentry_10512_1",
+      "desc": "Aşama Girişi",
+      "dlg": "Ava çıkıyoruz demek? Oh, iyi... İçim yanıyor."
+    },
+    {
+      "id": "battle_select_10512_1",
+      "desc": "Savaşta Görüntüleme",
+      "dlg": "... Görgü kuralları kavramı sana tamamen yabancı olmalı."
+    },
+    {
+      "id": "battle_endcommand_10512_1",
+      "desc": "Saldırı Başlatma",
+      "dlg": "Hazır mısın?"
+    },
+    {
+      "id": "battle_enemy_break_10512_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Gerçekten elinden gelenin en iyisi bu mu?"
+    },
+    {
+      "id": "battle_break_10512_1",
+      "desc": "Stagger Olma",
+      "dlg": "Keh... Bak sen, bu oldukça iyiydi."
+    },
+    {
+      "id": "battle_kill_10512_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Öylece dikilip durman kelleni kaybetmene mal oldu."
+    },
+    {
+      "id": "battle_dead_10512_1",
+      "desc": "Ölüm",
+      "dlg": "Püf... orospu çocuğu..."
+    },
+    {
+      "id": "choice_success_p_10512_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Umarım bu bir sözleşmedir. Küstahça bir istek idiyse iki kolunu da koparmak zorunda kalabilirim."
+    },
+    {
+      "id": "choice_fail_n_10512_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "... Canını almayacağım. Bu görevde başarısız olmanın bir telafisi olarak."
+    },
+    {
+      "id": "battle_clear_10512_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Hayal kırıklığı. Gerçekten elinden gelenin en iyisi bu mu?\\nBana üstünün adını ve yerini ver. Bu çabaya değmesi için onun kellesini almalıyım."
+    },
+    {
+      "id": "battle_clear_ex_10512_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Bu dünyada beni heyecanlandıran pek fazla şey yoktur. Ancak... bu o nadir durumlardan biri.\\nBu danstan keyif aldım. Gözden kaçırdığım mermi kovanlarını alabilirsin; bahşiş say."
+    },
+    {
+      "id": "battle_defeat_10512_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Açık konuşayım. Bu karşılaşmadan sağ çıkmamın herhangi bir yolu var mı? Ya da maddi bir tazminat yeterli olacaksa bir rakam söyle.\\n... Değilse, o zaman... hah. Görünüşe göre kellemi kaybedeceğim."
+    }
+  ]
+}

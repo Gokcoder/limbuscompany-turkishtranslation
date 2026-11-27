@@ -1,0 +1,25 @@
+{
+  "dataList": [
+    {
+      "id": 863001,
+      "title": "Meşum Kurşun",
+      "eventDesc": "'Durun.'\n\n'Artık hatırlamıyorum bile. En başından beri gerçekten var olup olmadıklarını bile anımsayamıyorum.'\n\n'Ama siz... siz hâlâ sevdiklerinizi hatırlıyorsunuz.'\n\n'Kafataslarınızı parçalayacağım. Her birinizin.'\n\nNişancının boynundan eski bir kolye sarkıyor.\n\nBelki de bu savaşı çözmenin anahtarı bu olabilir.",
+      "behaveDesc": "Kolyeden kim bahsedecek?",
+      "successDesc": [
+        "{0}, nişancıya boynundan sarkan kolyeyi açmasını söyler.\n\nNişancı görünmez bir güç tarafından çekilmişçesine kolyeyi kavrayıp açar... ardından silahını sıkıca kavrayarak çığlık atar.\n\n'Hayır...! Onları hatırlamak istemiyorum! Sevdiğim insanları... onları hatırlamak istemiyorum!'\n\n'Ah... lütfen.... gülümsemeyi kes. Gülümsemeyi kes dedim!'\n\n'Uzak dur benden! Kapa çeneni!'\n\nNişancı, sesi ıstırapla lekelenmiş bir hâlde tetiği çeker...\n\nAncak mermilerin ardındaki güç çoktan fazlasıyla zayıflamıştır."
+      ],
+      "failureDesc": [
+        "{0}, nişancıya boynundan sarkan kolyeyi açmasını söyler.\n\nAncak nişancı söyleneni yapmak yerine kolyeyi kavrayıp avucunun içinde gizler. Sırıtarak silahının namlusunu bizim yönümüze doğrultur.\n\n'…….'\n\nGeri tepme kolyeyi sarsar.\n\nAma nişancı tetiği çekmeye devam eder. Hiçbir şey değişmemiştir."
+      ]
+    },
+    {
+      "id": 863301,
+      "title": "Dört Yüz Gül",
+      "prevDesc": "Gül daha fazla kan için yanıp tutuşuyor.",
+      "eventDesc": "",
+      "behaveDesc": "",
+      "successDesc": [],
+      "failureDesc": []
+    }
+  ]
+}

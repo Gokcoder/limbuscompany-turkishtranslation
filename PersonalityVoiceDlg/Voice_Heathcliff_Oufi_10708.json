@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10708_1",
+      "desc": "Identity Edinme",
+      "dlg": "Şimdi, her iki tarafın da karşılıklı katılımıyla sözleşmeyi incelemeye geçeceğiz. Aptalca bir şey yapıp birbirimizin vaktini boşa harcamayalım, tamam mı?"
+    },
+    {
+      "id": "lobby_morning_10708_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Başımın etini yeme... Daha sabahın körü. Bugün katılmam gereken beş ayrı sözleşme var, bari sabahı dinlenerek geçirmeme izin ver."
+    },
+    {
+      "id": "lobby_noon_10708_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Sırada.. inceleyeceğimiz... Rica ederim, katılımcı arabulucu olarak sözleşme yazımının ortasında katılımcıların yemek yemesine izin veremem. Sonra bir şeyler yersin."
+    },
+    {
+      "id": "lobby_night_10708_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Hey sen, uyan. Henüz en önemli maddelerin üzerinden bile geçmedik. Tamam, tamam. En az senin kadar ben de eve gitmek istiyorum, o yüzden iş birliği yap. Anlaştık mı?"
+    },
+    {
+      "id": "smalltalk_10708_1",
+      "desc": "Sohbet #1",
+      "dlg": "Öufi'nin başlıca alanı sözleşmelere arabuluculuk ve gözlemcilik yapmaktır. Eğer zavallının biri şartları yerine getirmeyi reddeder ya da sözleşmenin icrasını engellerse... hıh, o zaman onları uymaya zorlamak zorunda kalırız."
+    },
+    {
+      "id": "smalltalk_10708_2",
+      "desc": "Sohbet #2",
+      "dlg": "Bu aşırı gösterişli, rahatsız kıyafetlerden pek hoşlandığımı söyleyemem ama... görünüşe göre bunlar sözleşme infazcılarının otoritesini falan temsil ediyormuş.\nNeyse, üniformasız yakalanamayacağıma göre... alışmak zorundayım sanırım. Hem *bayağı* da gösterişliymiş."
+    },
+    {
+      "id": "smalltalk_10708_3",
+      "desc": "Sohbet #3",
+      "dlg": "Öufi'nin silahları uzuv kesme konusunda uzmanlaşmıştır. Sözleşmeyi yerine getiremeyenleri ya da ilgili yönetmelikleri çiğneyenleri infaz etmek işimizin önemli bir parçasıdır. En azından öyle diyorlar."
+    },
+    {
+      "id": "smalltalk_10708_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Eh... olan olmuş artık. Sözleşme sırasında herkesin önünde bağırıp çağırarak kriz geçireceğine resmî bir şikâyet dilekçesi verseydin. Bu yaptığına engelleme denir."
+    },
+    {
+      "id": "smalltalk_10708_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Öufi'nin gözetimindeki bir sözleşme, şartlar ne olursa olsun yerine getirilmelidir. Suya düşemez ve düşmemelidir.\n...Bu, kan dökülmesini gerektirse bile."
+    },
+    {
+      "id": "neglect_10708_1",
+      "desc": "Boşta",
+      "dlg": "... Tam bir sessizlik de sözleşmeyi usulünce incelemeyi ihmal etme kapsamına girebilir. Bir şey söyle."
+    },
+    {
+      "id": "gacksung_10708_1",
+      "desc": "Uptie",
+      "dlg": "Bu son uyarındı. Şimdi, sözleşmenin icrasının engellendiği tespit edildiğine göre... hepinizin ağzını burnunu kırmak zorundayım!"
+    },
+    {
+      "id": "formation_10708_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Yine bozulmuş bir sözleşme, ha?"
+    },
+    {
+      "id": "battleentry_10708_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Katılım sağlıyorum."
+    },
+    {
+      "id": "battle_select_10708_1",
+      "desc": "Savaşta İncelenme",
+      "dlg": "Üçüncü bir tarafın izinsiz müdahalesi de yasaktır."
+    },
+    {
+      "id": "battle_endcommand_10708_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Sana ayağını denk al demiştim!"
+    },
+    {
+      "id": "battle_enemy_break_10708_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Şimdi beni dinlemeye başlasan iyi edersin."
+    },
+    {
+      "id": "battle_break_10708_1",
+      "desc": "Stagger",
+      "dlg": "Ah..."
+    },
+    {
+      "id": "battle_kill_10708_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Yolumuzdaki bir engel daha eksildi işte."
+    },
+    {
+      "id": "battle_dead_10708_1",
+      "desc": "Ölüm",
+      "dlg": "Beni öldürebilirsiniz... ama Öufi... sözleşmenin sonuna kadar eksiksiz icra edilmesini sağlayacaktır.."
+    },
+    {
+      "id": "choice_success_p_10708_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Sözleşmede belirtildiği üzere."
+    },
+    {
+      "id": "choice_fail_n_10708_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "... Sözleşmenin şartlarını yanlış mı anladım?"
+    },
+    {
+      "id": "battle_clear_10708_1",
+      "desc": "Zafer Narası",
+      "dlg": "Sözleşmenin icrasını engellemenin sonuçları ne olursa olsun uygulanacaktır. Öufi'den bir başkası daha gelecek... o yüzden dört gözle bekle, hıh."
+    },
+    {
+      "id": "battle_clear_ex_10708_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Katılım tamamlandı. Sözleşme harfiyen yerine getirildiğine göre... burada yapacak pek bir işim kalmadı!"
+    },
+    {
+      "id": "battle_defeat_10708_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Bir sözleşme daha suya düştü. Hah... bu performans değerlendirmelerine bile yansımıyor. Cık, yakında bir sonraki vakaya geçsem iyi olacak."
+    }
+  ]
+}

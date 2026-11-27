@@ -1,0 +1,80 @@
+{
+  "dataList": [
+    {
+      "id": 971104,
+      "name": "LCE, Ring'in Sanat Eserini Kurtarıyor",
+      "desc": "LCE araştırmacıları, ellerinde Örümcekler Evi'nden kurtarılan çeşitli eşyalar taşıyarak telaşla oradan oraya koşuşturuyor.\n\nYığının içindeki bir şeyi fark edip ona ağzımız açık bakakaldık; ta ki araştırmacılardan biri sonunda bizimle konuşmaya karar verene kadar.\n\n\"Ah, bunlar Ring'in galerisine benzeyen Koridor'dan alınan örnekler. Bileşen analizini bitirdik, o yüzden istediğinizi alabilirsiniz.\"\n\nNe yapmalıyız?",
+      "options": [
+        {
+          "message": "Kemik ve kas dokusundan yapılmış bir şey al.",
+          "messageDesc": "Lust ve Envy Avantaj kontrolü. Başarılı olursan bir Charge E.G.O Gift kazanırsın."
+        },
+        {
+          "message": "Et ve hayvan postundan yapılmış bir şey al.",
+          "messageDesc": "Lust ve Gloom Avantaj kontrolü. Başarılı olursan bir Sinking E.G.O Gift kazanırsın."
+        },
+        {
+          "message": "Geri dön.",
+          "messageDesc": "Özel bir etkisi yok",
+          "result": [
+            "İnsan neden bu et ve kürk yığınlarını almayı düşünsün ki zaten?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971105,
+      "name": "Ring'in Fovizm Ekolü Galerisi",
+      "desc": "Bilinmeyen bir kaynaktan çalan yumuşak, sakinleştirici bir müzik kulaklarımızı okşuyor.\n\nSesi takip ederek birden fazla sanat eseri barındıran bir alana ulaştık.\n\nMuhtemelen Ring'in galerilerinden birine girdiğimizi fark ederek temkinli bir şekilde etrafı incelemeye başladık... ve bir sanat eseri kaidesiyle karşılaştık—ancak üzerinde hiçbir eser yoktu.\n\nTek elle kaldırılabilecek kadar küçüktü, bu yüzden yanımıza almamız pek sorun olmazdı.\n\nAlmalı mıyız?",
+      "options": [
+        {
+          "message": "Al.",
+          "messageDesc": "Lust Avantaj kontrolü. Başarılı olursan bir Bleed E.G.O Gift kazanırsın."
+        },
+        {
+          "message": "Bırak.",
+          "messageDesc": "Özel bir etkisi yok",
+          "result": [
+            "Şu an için pek bir işe yarayacak gibi görünmüyor. Bu kağıt ağırlığıyla kendimizi yavaşlatmaya gerek yok.\n\nKaideyi geride bırakmaya karar verdik."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971106,
+      "name": "Middle'ın Sessiz Koridoru",
+      "desc": "Ucu bucağı olmayan vitrinlerle dolu salonu keşfediyoruz. Tavan o kadar yüksek ki nerede bittiğini bile göremiyoruz.\n\nBaşta kaç tane oyuncak kutusunun yanından geçtiğimizi saymaya çalıştım ama kısa süre sonra sayıyı şaşırdım...\n\n\"Bu da ne?\"\n\n... ve tek başına, mağrur bir ihtişamla dikilen eklemli bir el modeline rastladık.\n\nParmakları, aralarında bir şey—bir muşta—kavramış gibi yumruk şeklinde bükülmüştü.\n\nBelki onu yumruğun arasından söküp alabilirsek işimize yarayabilir?",
+      "options": [
+        {
+          "message": "Al.",
+          "messageDesc": "Envy Avantaj kontrolü. Başarılı olursan bir Blunt E.G.O Gift kazanırsın."
+        },
+        {
+          "message": "Bırak.",
+          "messageDesc": "Özel bir etkisi yok",
+          "result": [
+            "Gerçi bunu ne için kullanabileceğimizden emin değilim...\n\nAyrıca oyuncak kutularının dışında, tek başına öylece duruşu da bana epey şüpheli geldi. Onu orada bırakmaya karar verdik."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971107,
+      "name": "Ring'in Fovizm Ekolü Galerisi",
+      "desc": "Bilinmeyen bir kaynaktan çalan yumuşak, sakinleştirici bir müzik kulaklarımızı okşuyor.\n\nSesi takip ederek birden fazla sanat eseri barındıran bir alana ulaştık.\n\nMuhtemelen Ring'in galerilerinden birine girdiğimizi fark ederek temkinli bir şekilde etrafı incelemeye başladık... ve bir sanat eseri kaidesiyle karşılaştık—ancak üzerinde hiçbir eser yoktu.\n\nTek elle kaldırılabilecek kadar küçüktü, bu yüzden yanımıza almamız pek sorun olmazdı.\n\nAlmalı mıyız?",
+      "options": [
+        {
+          "message": "Al.",
+          "messageDesc": "Lust Avantaj kontrolü. Başarılı olursan bir Bleed E.G.O Gift kazanırsın."
+        },
+        {
+          "message": "Bırak.",
+          "messageDesc": "Özel bir etkisi yok",
+          "result": [
+            "Şu an için pek bir işe yarayacak gibi görünmüyor. Bu kağıt ağırlığıyla kendimizi yavaşlatmaya gerek yok.\n\nKaideyi geride bırakmaya karar verdik."
+          ]
+        }
+      ]
+    }
+  ]
+}

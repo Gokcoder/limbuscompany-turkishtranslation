@@ -1,0 +1,197 @@
+{
+  "dataList": [
+    {
+      "id": 971055,
+      "name": "Tuhaf Makine",
+      "desc": "Tuhaf görünümlü bir makine var. Önünde ise bir madeni para duruyor.\n\nMakinenin üzerinde ışıldayan, parıldayan bir para yuvası var—adeta parayı içine atmamız için bizi cezbediyor.\n\nMakineye doğru yürüdüğümüzde bir yerlerden bedensiz, mekanik bir ses yankılanıyor.\n\n\"Şansını dene!\"\n\nBu ses nereden geldi? Makinenin içinden mi, yoksa bana fısıldayan bu mekanın kendisi miydi?\n\nDalgınlıkla parayı yerden alıp makinenin para yuvasına doğru yürüdükten sonra kendimi zor tutuyorum. Bunu iyice düşünmeliyim.",
+      "options": [
+        {
+          "message": "Sadece parayı al.",
+          "messageDesc": "",
+          "result": [
+            "Yakından bakınca bu para zindanda işimize yarayabilir.\n\n... Küçük bir kazanç için bile olsa vaktinde durmasını bilmeliyiz. Bu parayı, nasıl bir şey olduğunu kestiremeyeceğimiz bilinmez, gizemli bir sonuç uğruna şu şüpheli makinede kumar oynamaktan çok daha iyi.\n\nParayı cebimize atıp makineden uzaklaşıyoruz."
+          ]
+        },
+        {
+          "message": "Parayı yuvaya at.",
+          "messageDesc": "???",
+          "result": [
+            "Yuva, bir tıkırtıyla parayı içine çekiyor.\n\n“#%^*@%@!!#@$%”\n\nMakine tarif edilemez, tuhaf ve tekinsiz bir ses çıkarıyor. Bir an sonra, havalandırma deliğine benzeyen bir düzeneğinden dışarı bir şey tükürüyor.\n\nNe olduğunu anlamamıza bile fırsat kalmadan hızla bir yerlere fırlayıp gidiyor.",
+            "Yuva, bir tıkırtıyla parayı içine çekiyor.\n\n\"……\"\n\nSonra hiçbir şey olmuyor.\n\n\"Ah, kahretsin! Parayı yuttu!\"\n\nSinner'lardan biri makineyi dövmek için sert adımlarla öne atılıyor ama ne olacağını görmemize bile fırsat kalmadan makine hızla bir yerlere fırlayıp gidiyor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971056,
+      "name": "La Manchaland Karnavalı",
+      "desc": "\"Bu sonsuza dek... bu ebediyen... kutsanmış karnavalda...\"\n\nGeçit töreni izleyicilere mutlu nida ve gülümsemeler getiriyor. Nereden ve nasıl bakarsak bakalım gösterişli ve şatafatlı.\n\nTıpkı şarkı sözlerindeki gibi... karnaval gerçekten de sonsuza dek sürmek üzere ebediyen kutsanmış gibi hissettiriyor.\n\n\"Ah.\"\n\nBiri kısa bir acı çığlığı atıyor ve paslı bir şırınga şangırtıyla yere düşüyor.\n\n\"K-kan! Kan!\"\n\"S-sadece bir damla, lütfen...!\"\n\nHerkes çılgınca şırıngaya doğru atılırken geçit töreni anında dağılıyor.\nEtraflarında kimin ya da neyin olduğunun farkında bile değillermiş gibi; yollarına çıkan her şeyi paramparça etmeye hazır görünüyorlar.\n\nOnları durdurmalı mıyız?",
+      "options": [
+        {
+          "message": "Onları durdurmaya çalış.",
+          "messageDesc": "Lust ve Sloth Advantage kontrolü. Başarırsan bir Bleed E.G.O Gift kazanırsın."
+        },
+        {
+          "message": "Onları görmezden gel.",
+          "messageDesc": "",
+          "result": [
+            "Hiçbir şey olmadı."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971057,
+      "name": "Atlıkarınca",
+      "subDesc": "",
+      "desc": "Bu... bir atlıkarınca mı?\n\nBu karanlık mekanda neredeyse kör edici parlaklıkta ışıldayan, akkor gibi bir yapı var.\n\n“…….”\n\n\"Aman, bir sorun mu var?\"\n\n\"Hı? Y-yok, endişelenecek bir şey değil.\"\n\nAtlıkarınca bazı Sinner'ların zihnini meşgul ediyor gibi görünüyor.\n\nUğramalı mıyız?",
+      "options": [
+        {
+          "message": "Atlıkarıncaya uğra.",
+          "messageDesc": "Lust ve Sloth Advantage kontrolü. Başarırsan bir Anahtar Kelimesiz E.G.O Gift kazanırsın."
+        },
+        {
+          "message": "Tehlikeli görünüyor. Yolumuza devam edelim.",
+          "result": [
+            "Hiçbir şey olmadı."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971058,
+      "name": "Kırılmış Geçmiş Bir Günün Uyku Tulumu",
+      "subDesc": "",
+      "desc": "Bir şey ağır ağır nefes alıyor. Tuhaf bir biçime sahip olan kaynağı ise orada yatıyor.\n\nBir Abnormality gibi görünüyor. Şey nefes almakta bile zorlanıyor—her nefesi zahmetli ve düzensiz.\n\nYoksa... ağlıyor mu?",
+      "options": [
+        {
+          "message": "Nefes alışını dinle.",
+          "messageDesc": "Pride ve Envy Advantage kontrolü yap. Başarırsan bir Poise E.G.O Gift kazanırsın."
+        },
+        {
+          "message": "Kulaklarını tıka.",
+          "result": [
+            "Bu acı dolu nefes alışını dinlemek yürek parçalayıcı.\n\nO saf his öylesine eziciydi ki midemi bulandırıyordu. Sinner'lar da pek iyi durumda değildi; ya başlarını tutuyorlar ya da yavaş yavaş soğuk terler döküyorlardı.\n\n\"K-kulaklarınızı tıkayın. Sanırım bu... bu ses beni delirtiyor.\"\n\nDiğer Sinner'lara da aynısını yapmalarını söylüyorum ve yavaş yavaş kendimizi daha iyi hissetmeye başlıyoruz.\n\n... Abnormality bir süre daha o sesi çıkarmaya devam ettikten sonra tamamen sessizliğe gömüldü."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971059,
+      "name": "Kırılmış Dört Yüz Gül",
+      "subDesc": "",
+      "desc": "Kana bulanmış taçyaprakları öylesine kızıl ki neredeyse kanıyor sanılabilir.\n\nTaçyapraklarını beslemek için bir yerlerden kan çeken sapları bükülmüş, koyu ve kırmızı.\n\nAcımasız ve keskin dikenler gövdesini sarmış.\n\nAma merak ağır basıyor—belki bir dikenini koparmak kanamasına yol açar?",
+      "options": [
+        {
+          "message": "Bir diken kopar.",
+          "messageDesc": "Lust ve Envy Advantage kontrolü. Başarırsan bir Bleed E.G.O Gift kazanırsın."
+        },
+        {
+          "message": "Bunu yapma.",
+          "result": [
+            "Fazla merakın kediyi öldürdüğünü herkes bilir.\n\nBu sefer onu gereksiz yere kışkırtmayalım."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971064,
+      "name": "Günlük Yaşam",
+      "desc": "\"Ah, orada...!\"\n\nArkama döndüğümde birinin korkulukların kenarında tehlikeli bir şekilde sendelediğini... ve ardından düştüğünü görüyorum.\n\nDüşüyor... ne çok yüksek ne de çok alçak bir yerden süzülen bir tüy gibi, suyun içinde yavaşça batan biri gibi.\n\n\"DİKKAT ET!!!\"\n\nSinner'lardan biri tehlikeye karşı bizi uyarmak için var gücüyle bağırıyor.\n\nHepimiz o kişinin düştüğü yere doğru koştuk ama oraya vardığımızda hâlâ düşmekte olduğu görülüyordu; hatta nefesimizi toplayacak vaktimiz bile oldu.\n\nDüşüşünün o ağırbaşlı yavaşlığı, onu yakalamanın usulca süzülen bir kağıt parçasını tutmak kadar kolay ve hafif olup olmayacağını düşündürdü bana.\n\n\"... Bu durumda bir etken olarak kütle pek göz ardı edilemez. Düştükleri o ağır hıza rağmen, eğer onları aniden durduracak olursak...\"\n\n\"Omurgalarının yavaşça un ufak oluşunun her milisaniyesini ve ardından gelen o kesinlikle nihai ıstırabın dakikalara yayılışını izlemek zorunda kalırız.\"\n\n\"Öğk...\"\n\nYere çarpmadan önce hâlâ biraz vaktimiz var. Düşüşünü yumuşatacak bir şey bulmalıyız...",
+      "options": [
+        {
+          "message": "Düşüşünü yumuşatacak bir şey bul.",
+          "messageDesc": "Bir Tremor E.G.O Gift kazanmak için Lust ve Sloth Advantage kontrolü yap.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Düşen sivili yakalamak için kollarımızı uzat.",
+          "messageDesc": "",
+          "result": [
+            "\"O kadar uğraşmaya gerek yok. Hadi çocuklar. Size nasıl yapıldığını göstereyim.\"\n\nSinner'lar düşen kişinin altında küçük bir çember oluşturdu ve düşüşünü başarıyla yumuşattı.\n\n\"Ç-çok teşekkür ederim...\"\n\nBize teşekkür etti ve taşıdığı şeylerin küçük bir kısmını bize verdi.\n\n... Çok yavaşça. Ama Sinner'lar bu noktada buna alışmıştı, bu yüzden onu uğurlamadan önce hepimiz sabırla bekledik.",
+            "\"O kadar uğraşmaya gerek yok. Hadi çocuklar. Size nasıl yapıldığını göstereyim.\"\n\nSinner'lar düşen kişinin altında küçük bir çember oluşturdu ve düşüşünü başarıyla yumuşattı.\n\n\"Ç-çok teşekkür ederim...\"\n\nBize teşekkür etti ve taşıdığı şeylerin küçük bir kısmını bize verdi.\n\nAma Sinner'lardan birinin bileğini burktuğunu gördüğüme neredeyse eminim..."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971065,
+      "name": "",
+      "desc": "\"Durun! Bu bölge dışarıdan gelenlere kapalıdır!\"\n\nMuhtemelen bir T Corp. çalışanı olan uzun silindir şapkalı bir adam bizi durduruyor.\n\n\"Buradan yalnızca T Corp. ile sözleşmeli olanlar ya da özel izin belgesine sahip kişiler geçebilir.\"\n\nNe yapmamız gerektiğinden emin olamadan şaşkınlıkla öylece dikildiğimizi fark edince yan tarafı işaret edip devam ediyor.\n\n\"Hmm, görünüşe göre buradan geçme hakkınız var. Belki de geçiş kartınızı kaybetmişsinizdir.\"\n\n\"Şurada, yan tarafta yenisinin çıkarılmasını talep edebilirsiniz. Gidip şansınızı orada deneyin.\"",
+      "options": [
+        {
+          "message": "Geçiş kartı al.",
+          "messageDesc": "Lust ve Sloth Advantage kontrolü. Başarırsan bir Anahtar Kelimesiz E.G.O Gift kazanırsın.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Bir sözleşme al.",
+          "messageDesc": "Bir çatışma başlat. Kazanırsan bir Anahtar Kelimesiz E.G.O Gift kazanırsın.",
+          "result": [
+            "\"Şey, T Corp. olarak buralarda biraz başımız dertte. Bulabilirsek dışarıdan gelecek yardımı memnuniyetle karşılarız.\"\n\n\"Bunlardan biri de Yurodiviye—bir manifesto mu ne yayımlamışlar, burada olay çıkarmayı düşünüyorlarmış. Onları ortadan kaldırırsanız, ayrı bir geçiş izni alma sürecinden geçmenize gerek kalmadan size bir rozet verebiliriz.\" Sanki sözleşmiş gibi, kendimizi dikkat çekici atkılar takmış bir grup insanla çevrili bulduk."
+          ]
+        },
+        {
+          "message": "Warning Notice'i sun.",
+          "messageDesc": "Bir çatışma başlat. Kazanırsan bir Anahtar Kelimesiz E.G.O Gift kazanırsın.",
+          "result": [
+            "\"... Pekala? Ama... neden?\"\n\n\"O uyarı fişini sunmaktan nasıl bir çıkarınız olabilir ki?\"\n\n\"Yani, isimlerinizi sistemde aratacaktım, bu da hepinizin uyarıldığını gösterecekti; yani benim için sadece an meselesiydi—bir dakika, siz benim vaktimden tasarruf etmeye mi çalışıyordunuz?\"\n\n\"Eh, bu jestinizi takdir ediyorum çocuklar. Daha fazla vakit kaybetmeyelim de şu işi bitirelim.\"\n\nArdından, sanki sözleşmiş gibi, resepsiyon masasının önüne bir kepenk iniyor ve bir siren çalmaya başlıyor.\n\n... Çok geçmeden etrafımız T Corp. çalışanlarıyla sarıldı."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971066,
+      "name": "",
+      "desc": "Bir köşeyi dönüyoruz ve oldukça kabaca çizilmiş bir posterle karşılaşıyoruz.\n\nPosterin üzerinde, yol tarifi içeren küçük bir notun yanında kısa bir tanıtım yazıyor.\n\n'Vaktin azalıyor ama öfkeyle mi yanıp tutuşuyorsun? O halde gel ve Yurodiviye'ye katıl.\n\nAdaletsizliğin seni çiğneyip geçmesine razı mısın?\n\nYoksa onun yıkımı için yaşamayı mı yeğlersin?\n\nArzula bunu, tüm benliğinle arzula!\n\nBu posteri al, tren biletin olsun.\n\n■■■ sokağında, yüzünü ■■ caddesine dön ve günde 120 km hızla yürü. Tek başına.'",
+      "options": [
+        {
+          "message": "Posteri al ve nottaki talimatları takip et.",
+          "messageDesc": "Bir Tremor E.G.O Gift kazanmak için Lust, Sloth ve Gluttony Advantage kontrolü yap.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Posteri görmezden gel.",
+          "messageDesc": "",
+          "result": [
+            "İnsanı meraklandırıyor doğrusu: Yurodiviye ne için adam topluyor olabilir? Ama bu izin peşinden gitmek vakit kaybı gibi görünüyor.\n\nGözlerimi posterden ayırıp Sinner'larla birlikte adımlarımı hızlandırıyorum."
+          ]
+        },
+        {
+          "message": "Chalice of Trickle-down'ı göster.",
+          "messageDesc": "Bir Tremor E.G.O Gift kazanmak için seç",
+          "result": [
+            "Uzaktan biri yaklaşıyor.\n\n\"Bir dakika, o kadeh...\"\n\n\"Elbette, hikayelerini duymuştum. Bizim rengimizi giymese de servetin yeniden dağıtımı için canla başla çalışan birini...\"\n\n\"Aynen böyle devam et yoldaş... bu makine işine yarayacaktır, al bunu.\"\n\nBelli ki yanlış anlamıştı. Ellerime bir şey bırakmadan önce omzuma hafifçe vurdu."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971067,
+      "name": "",
+      "desc": "Uzaklardan çaresiz bir ses yankılanıyor.\n\n\"Bize katılın. Adaletsizlikleri birlikte yıkalım.\"\n\nBaşka bir ses konuşuyor.\n\n\"Onların zavallı, sefil ölümlerinden zaman kurtarıyoruz. Bu kutsal bir eylem.\"\n\nBaşka bir ses heyecanla konuşuyor.\n\n\"Bize katıl dostum. Hayalet hırsızlardan biri ol. Şu herifleri bilirsin, değil mi? Centilmen hırsızlar, adalete hizmet eden hırsızlar... Hımm, yoksa biz daha çok adaletin gaspçıları mıyız?\"\n\n... Belki de bunu onları kandırmak için bir fırsat olarak kullanabiliriz.",
+      "options": [
+        {
+          "message": "Onlara katılıyormuş gibi yap.",
+          "messageDesc": "Lust ve Sloth Advantage kontrolü yap. Başarırsan Cost kazanırsın.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Reddet.",
+          "messageDesc": "",
+          "result": [
+            "\"Reddediyor musunuz...? Bizi reddettiniz mi...?\"\n\n\"Hayır, böylesi daha iyi. Varlığımızın gizliliğinin açığa çıkma vakti henüz gelmedi.\"\n\n\"Zaten onlara en başından beri hiç güvenmemiştim!\"\n\n\"Biraz daha dikkatli olamaz mıydın? Her şeyi duydular bile! Amacımızı!\"\n\nSesler bir anlığına kendi aralarında tartışıyor gibi görünüyor, ardından figür nihayet bize yaklaşıyor.\n\n\"Bu konuşmayı hiç yapmamışız gibi unutun. Görünüşe göre teklifimiz, kendi aramızda bile düzgün bir anlaşmaya varılmadan aceleyle yapılmış.\""
+          ]
+        }
+      ]
+    }
+  ]
+}

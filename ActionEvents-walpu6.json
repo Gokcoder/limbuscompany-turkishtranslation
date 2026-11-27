@@ -1,0 +1,88 @@
+{
+  "dataList": [
+    {
+      "id": 971060,
+      "name": "Umutsuzluk Şövalyesi Muhafaza Ünitesi",
+      "desc": "Bu; inanç ve ihanet döngüsünü defalarca yaşamış, geriye yalnızca siyah gözyaşlarıyla dışa vurulan o duygunun kaldığı bir umutsuzluk Abnormality'si.\n\nBir zamanlar kendini şövalye ve adaletin koruyucusu ilan eden o kahramandan eser yok.\n\nBir vakitler değişmez sanılan pek çok şey değişti; bir zamanlar sarsılmaz olan gururu ise yıpranıp aşındı.\n\nGözyaşlarının bitmek bilmeyen pınarı olan göz çukuru artık simsiyah çarpılmış; altında yalnızca koyu, yanık bir gözyaşı damlası kalmış.",
+      "options": [
+        {
+          "message": "Her şey eninde sonunda değişir.",
+          "messageDesc": "Sinking E.G.O Gift'i kazanmak için Gloom, Pride ve Envy Avantaj kontrolü yap.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Ben de başkalarını korumakta başarısız oldum.",
+          "messageDesc": "Bir E.G.O Gift kazanmak için Gloom, Pride ve Envy Avantaj kontrolü yap.",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971061,
+      "name": "Nefret Kraliçesi Muhafaza Ünitesi",
+      "desc": "Muhafaza Ünitesi'nin kapısı açıktı.\n\nÜnitenin içinde, kasvetin ortasında yere kıvrılmış, kendi kendine fısıldayıp mırıldanan bir kız vardı.\n\n\"Bu dünyada iyilik de var, kötülük de.\"\n\n\"Işığın olduğu yerde karanlık da vardır. Tamamen tek taraflı olamaz.\"\n\n\"Ben iyiyim, öyleyse onlar kötü.\"\n\n\"Ben seçilmiş biriyim.\"\n\n\"Ben gereksiz miyim?\"\n\n\"Barıştan... nefret mi ediyorum...?\"\n\nKaygı. Saplantı. Takıntı. Tükenmişlik.\n\nEtrafında, sanki tam da bu sözlerin somutlaşmış hali gibi karanlık bir enerji yayılıyor.",
+      "options": [
+        {
+          "message": "Yalnızca iyi ve kötüyle tanımlanan ikili bir dünyada yaşamıyoruz.",
+          "messageDesc": "Charge E.G.O Gift'i kazanmak için Wrath, Pride ve Envy Avantaj kontrolü yap.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Ya barışa bir son verseydin?",
+          "messageDesc": "Charge E.G.O Gift'i kazanmak için seç",
+          "result": [
+            "\"... Evet.\"\n\nTitreme aniden kesiliyor. Kız bir sonuca varmış gibi görünüyor.\n\n\"Barış olmadığı sürece yeniden var olabilirim.\"\n\nYavaşça havaya yükseliyor; ardından bir yerlerden gök mavisi mızraklar belirip onu delip geçiyor.\n\nİçinden, sanki bir yumurtayı kırıp çıkıyormuş gibi tekinsiz, yılanımsı bir yaratık beliriyor ve hızla Muhafaza Ünitesi'nden dışarı sürünüyor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971062,
+      "name": "Lobotomy Corporation Merkez Komuta",
+      "desc": "Merkez Komuta Ekibi'nden bir Memurun masasında bir rapor duruyor.\n\n<GÜN ■■, ■■ ■■ Araştırma Servisi Olay Sonrası Raporu>\n\nRapor kısmen sansürlenmişti ancak yeni geliştirilmiş bir tür kalkan mermisinden bahsediyor gibiydi.\n\n'Travma Kalkanı, kullanıcısını dış kaynaklı psikolojik hasarlardan ■■■■■■■ ■■■■ veya ■■■■■■■■■ boyunca koruyabilir.'\n\n'Eğer Kalkan mermisi ■■■■■■ gerekirse, yöneticiden veya bir ■■■■■■■■'dan yardım talep edin.'\n\nAğır biçimde sansürlenmiş raporun yanında 'Travma Kalkanı numunesi ve kullanım kılavuzu' etiketli bir kutu duruyor.",
+      "options": [
+        {
+          "message": "Al.",
+          "messageDesc": "Anahtar Kelimesiz E.G.O Gift kazanmak için seç",
+          "result": [
+            "\"Geçen sefer hani şu... Eğitim Ekibi'ndeki olayı hatırlıyor musunuz? Bu, orada bana isabet eden ampule... biraz benziyor.\"\n\n\"Hedefi koruma amacı bakımından ne kadar benzer görünse de aynı adı taşımadığı anlaşılıyor.\"\n\nEğer Sinner'ların dediği gibi üzerimizde gerçekten olumlu bir etkisi varsa, kesinlikle işimize yarayacaktır.\n\nNumuneyi aldık."
+          ]
+        },
+        {
+          "message": "Bırak.",
+          "messageDesc": "",
+          "result": [
+            "Tam olarak anlamadığımız bir şeyle uğraşmayalım. Ya beklenmedik bir şey olursa?\n\nOlduğu gibi bırakmaya karar verdik."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971063,
+      "name": "Lobotomy Corporation Deposu",
+      "desc": "Lobotomy Corporation'daki bir depo odasındayız.\n\nİçi et parçalarına benzeyen şeylerle dolu, bozuk bir makine var.\n\n\"O... ne öyle? Neden bir depo odasında öylece duruyor?\"\n\n\"Faust, bunun değiştirildikten sonra elden çıkarılmış önceki bir Sephirah yinelemesinin kalıntıları olduğunu açıklıyor.\"\n\n\"... Yani bu bir ceset mi?\"\n\n\"Tam olarak değil. Yalnızca anıları sıfırlanır; değiştirme işlemiyle birlikte Sephirah'nın ilk üretim anındaki birebir aynı versiyonu yeniden üretilir.\"\n\n\"Tıpkı bizim geri sarılmamıza benzeyen bir şekilde.\"\n\n\"Evet, biraz bizim gibi, ha?\"\n\nOrtam biraz garipleşti.\n\nYönetici olarak havayı yumuşatmak için ne söyleyebilirim?",
+      "options": [
+        {
+          "message": "İyi iş çıkaracağımızı biliyorum. Her zamanki gibi.",
+          "messageDesc": "Anahtar Kelimesiz E.G.O Gift kazanmak için seç",
+          "result": [
+            "\"Ne kadar da olumlu bir tavır~\"\n\n\"Ooo~ Dante, yoksa hissettiğim şey özgüven mi?\"\n\nEndişelerime rağmen bu sözler ekibin moralini bir anda yükseltmeyi başardı."
+          ]
+        },
+        {
+          "message": "Başarısız da olabiliriz. Her zamanki gibi.",
+          "messageDesc": "Anahtar Kelimesiz E.G.O Gift kazanmak için seç",
+          "result": [
+            "\"Bu şey... böyle bir anda söylenecek laf mı şimdi.\"\n\n\"Seni gidi ahmak, bunun yalnızca Baş Yönetici'nin ince mizah anlayışının bir göstergesi, bu garip sessizliğe biçilmiş kaftan bir deva olduğunu kavrayamıyor musun?\"\n\n\"Ne...?\"\n\nEndişelerime rağmen bu sözler ekibin moralini bir anda yükseltmeyi başardı."
+          ]
+        }
+      ]
+    }
+  ]
+}

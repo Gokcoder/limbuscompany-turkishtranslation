@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10806_1",
+      "desc": "Identity Kazanımı",
+      "dlg": "Beni mi çağırdın? Ah, dilim yandı... Neyse, nasıl yardımcı olabilirim?"
+    },
+    {
+      "id": "lobby_morning_10806_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Her ne kadar sık sık kaba kuvvete başvursak da... sabahları hâlâ halletmemiz gereken evrak işleri var. Toplantılar da cabası."
+    },
+    {
+      "id": "lobby_noon_10806_1",
+      "desc": "Öğlen Selamı",
+      "dlg": "Pekâlâ~ Önce gidip bir şeyler yiyelim. Yine etli erişte olursa gelmeyecek misin? Yani, bu civarda o kadar güzel yemek yapan başka neresi var ki?"
+    },
+    {
+      "id": "lobby_night_10806_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Haah... Belki de gece antrenmanları için güneş gözlüğü takmalıyım. Titreşen bunca alev gözlerimi yoruyor."
+    },
+    {
+      "id": "smalltalk_10806_1",
+      "desc": "Sohbet #1",
+      "dlg": "Bu mekân mı? Elbette, sık sık giderim. Müdavimiyim."
+    },
+    {
+      "id": "smalltalk_10806_2",
+      "desc": "Sohbet #2",
+      "dlg": "Bu kıyafetin işlemeleri ay taşıyla yapılmış. Üst şubelerde bu tür süslü işlerden daha fazla olduğunu duydum."
+    },
+    {
+      "id": "smalltalk_10806_3",
+      "desc": "Sohbet #3",
+      "dlg": "İyi anlaşıyor gibi mi görünüyoruz? Eh... Neden böyle bir izlenim edindiğini anlayabiliyorum. Sonuçta neredeyse her zaman bir araya gelip omuz omuza çalışıyoruz.\nHıh, ama yine de benimle yemek yemeye pek sık gelmiyorlar."
+    },
+    {
+      "id": "smalltalk_10806_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Liu Association her türlü dövüş sanatını ve tekniğini öğrenme fırsatı sunuyor, Bajiquan şahsen benim favorimdi."
+    },
+    {
+      "id": "smalltalk_10806_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Ah... Kesici silahlarla nasıl başa çıktığımızı mı bilmek istiyorsun? Heh, bu ceket öyle şeylerle kolay kolay delinmez. Üst şubelerdeki iş arkadaşlarımın kullandığı kumaş daha fazlasını bile durdurabiliyordur, sanırım?"
+    },
+    {
+      "id": "gacksung_10806_1",
+      "desc": "Uptie",
+      "dlg": "...Anlıyorum. İşlerim daha da yoğunlaşacak, değil mi? Eh, buna hazırlanmak için antrenman yapacağım."
+    },
+    {
+      "id": "neglect_10806_1",
+      "desc": "Boşta",
+      "dlg": "Hmm... Bir sonraki öğünde ne yiyeceğime... baksam mı?"
+    },
+    {
+      "id": "formation_10806_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Yanındayım."
+    },
+    {
+      "id": "battleentry_10806_1",
+      "desc": "Sahne Girişi",
+      "dlg": "Ön safa ben geçeceğim."
+    },
+    {
+      "id": "battle_select_10806_1",
+      "desc": "Savaşta İncelendi",
+      "dlg": "Mesafeni koru. Yaralanacaksın."
+    },
+    {
+      "id": "battle_endcommand_10806_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Bunu bir anda bitireceğim."
+    },
+    {
+      "id": "battle_enemy_break_10806_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Birincisi tamam..."
+    },
+    {
+      "id": "battle_break_10806_1",
+      "desc": "Stagger Oldu",
+      "dlg": "Kgh..."
+    },
+    {
+      "id": "battle_kill_10806_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Doğru çöpe!"
+    },
+    {
+      "id": "battle_dead_10806_1",
+      "desc": "Ölüm",
+      "dlg": "Ah... Bir kâse... etli erişte... hiç fena... olmazdı."
+    },
+    {
+      "id": "choice_success_p_10806_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Bu hiç dert değil."
+    },
+    {
+      "id": "choice_fail_n_10806_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Tch... Başarısız oldum."
+    },
+    {
+      "id": "battle_clear_10806_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Bu... o kadar da kötü değildi, sence de öyle değil mi?"
+    },
+    {
+      "id": "battle_clear_ex_10806_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Oh be~ Güzel iş çıkardık. Dönüşte biraz etli erişte yemeye ne dersin?"
+    },
+    {
+      "id": "battle_defeat_10806_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Görünüşe göre... daha fazla deneyime ve antrenmana ihtiyacım var..."
+    }
+  ]
+}

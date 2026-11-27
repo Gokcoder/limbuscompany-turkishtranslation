@@ -1,0 +1,477 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Devyat' Kuzey 3. Kısım",
+      "content": "Sen de amma tuhaf derecede işine bağlı bir kızmışsın ha~?"
+    },
+    {
+      "id": 1,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Devyat' Kuzey 3. Kısım",
+      "content": "Dışarısı bu kadar soğukken peşimden buralara kadar geleceğini hiç beklemezdim."
+    },
+    {
+      "id": 2,
+      "teller": "Röportajcı",
+      "title": "???",
+      "content": "Bunu bir profesyonel olarak… görevlerimin bir uzantısı sayın."
+    },
+    {
+      "id": 3,
+      "content": "Röportajcı burnunu çekip titreyerek ve bir eliyle not defterini sıkıca tutarak yanıt verir."
+    },
+    {
+      "id": 4,
+      "content": "Neredeyse hiç dinmeyen bir kar fırtınasının estiği, City'nin kuzeyindeki Backstreet'lerden birindedirler."
+    },
+    {
+      "id": 5,
+      "content": "Fakirlerin en fakiri bile uykuya dalmak için burayı seçmeye cesaret edemez."
+    },
+    {
+      "id": 6,
+      "content": "Çocuk, iş arkadaşları ve röportajcı, karın ve dondurucu rüzgârın içinden güçlükle ilerliyorlardı."
+    },
+    {
+      "id": 7,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Devyat' Kuzey 3. Kısım",
+      "content": "Hmm... Sanırım Devyat' ne kadar popüler olsa da insanlar burada işleri gerçekte nasıl yürüttüğümüzü pek bilmiyor."
+    },
+    {
+      "id": 8,
+      "teller": "Röportajcı",
+      "title": "???",
+      "content": "Evet! Çoğu kişi sizi sadece dünyanın her yerine pahalı veya nadir eşyalar teslim eden Fixer'lar olarak biliyor."
+    },
+    {
+      "id": 9,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Devyat' Kuzey 3. Kısım",
+      "content": "Evet~ Daha güvenli teslimatlar genelde daha bilindik nakliye şirketleri veya Fixer Büroları tarafından halledilir."
+    },
+    {
+      "id": 10,
+      "teller": "Röportajcı",
+      "title": "???",
+      "content": "Yani epey tehlikeli bir iş olmalı, değil mi? Başka seçenekler varken neden bu Dernekte çalışmaya başladınız—"
+    },
+    {
+      "id": 11,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Devyat' Kuzey 3. Kısım",
+      "content": "Mm... Çünkü maaşı iyi?"
+    },
+    {
+      "id": 12,
+      "content": "... Elbette maaşının iyi olduğu konusunda yalan söylemiyordu."
+    },
+    {
+      "id": 13,
+      "content": "Ancak ağır borç batağındaki pek çok Fixer'ın sonunda Devyat' Derneği için çalışmaya başladığı gerçeğini de kasten es geçmişti."
+    },
+    {
+      "id": 14,
+      "content": "Elbette burada kendi daha çılgın geçmişinin ayrıntılarına girmek istemiyordu."
+    },
+    {
+      "id": 15,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Devyat' Kuzey 3. Kısım",
+      "content": "... Ooh, rüzgâr diniyor."
+    },
+    {
+      "id": 16,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Devyat' Kuzey 3. Kısım",
+      "content": "Millet! Burada kısa bir mola verip bir şeyler yiyelim."
+    },
+    {
+      "id": 17,
+      "content": "Çocuk yakınındaki iş arkadaşlarına seslenir; hepsi bıkkınlık içinde hep bir ağızdan iç çektikten sonra teslimat sandıklarını açmak için uzanırlar."
+    },
+    {
+      "id": 18,
+      "teller": "Röportajcı",
+      "title": "???",
+      "content": "Ooh...! Demek meşhur Kurye Sandığı dedikleri bunlar, ha?"
+    },
+    {
+      "id": 19,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Devyat' Kuzey 3. Kısım",
+      "content": "Evet, yani. Alt tarafı süslü bir teslimat sandığına havalı bir isim takmışlar. Bir sürü eşya taşırken bayağı kullanışlı oluyor... Hop!"
+    },
+    {
+      "id": 20,
+      "teller": "Poludnitsa",
+      "title": "Kurye Sandığı",
+      "content": "[Teslimat koordinatları dışında yetkisiz kilit açma tespit edildi.]"
+    },
+    {
+      "id": 21,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Devyat' Kuzey 3. Kısım",
+      "content": "Şşt! Sessiz ol."
+    },
+    {
+      "id": 22,
+      "teller": "Röportajcı",
+      "title": "???",
+      "content": "Az önce o çanta mı..? Ah, yapay zekâ etkinleştirmeli, değil mi?"
+    },
+    {
+      "id": 23,
+      "content": "İnsanlarınkine benzer bir benlik duygusuna sahip Yapay Zekâlar çok uzun zaman önce yasaklanmış olsa da..."
+    },
+    {
+      "id": 24,
+      "content": "... basit, küçük çaplı asistan düzeyindeki Yapay Zekâlar City'de hâlâ oldukça sık kullanılıyordu."
+    },
+    {
+      "id": 25,
+      "content": "Çocuğun hafifçe vurduğu o sandık da bu tür Yapay Zekâlara bir örnekti."
+    },
+    {
+      "id": 26,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Devyat' Kuzey 3. Kısım",
+      "content": "Hıhı~ Bu kızın adı Poludnitsa. Bahse girerim çoğu insan bunlardan haberdar bile değildir."
+    },
+    {
+      "id": 27,
+      "teller": "Röportajcı",
+      "title": "???",
+      "content": "Ooh, evet, evet! Devyat' Fixer'larının sandıklarıyla konuştuğuna dair bazı tanık ifadeleri duymuştum... Demek adları... Polud... nitsa... anlaşıldı."
+    },
+    {
+      "id": 28,
+      "teller": "Röportajcı",
+      "title": "???",
+      "content": "Hepimiz sizin... şey, aklınızı kaçırdığınızı sanmıştık. Her gün bu yıpratıcı yolculuklara çıkmak eninde sonunda insanı etkiler, değil mi?"
+    },
+    {
+      "id": 29,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Devyat' Kuzey 3. Kısım",
+      "content": "... İnsanların hakkımızda böyle düşündüğünden hiç haberim yoktu."
+    },
+    {
+      "id": 30,
+      "content": "Derin bir iç çekti, beyaz nefesi havaya dağıldı ve sandıktan bir şey çıkardı."
+    },
+    {
+      "id": 31,
+      "content": "Başta bir fasulye tanesinden bile küçüktü ama çantadan çıktıkça büyüdü..."
+    },
+    {
+      "id": 32,
+      "content": "... ve çok geçmeden avuç içi büyüklüğünde bir enerji barı boyutuna ulaştı."
+    },
+    {
+      "id": 33,
+      "teller": "Röportajcı",
+      "title": "???",
+      "content": "Biliyordum. Demek o sandıklar sıradan birer kap değilmiş!"
+    },
+    {
+      "id": 34,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Devyat' Kuzey 3. Kısım",
+      "content": "Evet, biz bir Derneğiz, biliyorsun değil mi? Bu şeye kendi boyutunun beş katı büyüklüğünde bir eşyayı tıkıştırabilirsin."
+    },
+    {
+      "id": 35,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Devyat' Kuzey 3. Kısım",
+      "content": "Üstelik yüzlerce kiloluk eşyaları taşırken bile... onları buraya bir kez sokmayı başardık mı ağırlıklarını neredeyse hiç hissetmeyiz."
+    },
+    {
+      "id": 36,
+      "teller": "Röportajcı",
+      "title": "???",
+      "content": "Hmm... bu çantanın işlevleri uzayın kendisini bükebiliyor ve içindeki eşyanın kütlesi neredeyse hiç hissedilmiyor... hm... anlıyorum!"
+    },
+    {
+      "id": 37,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Devyat' Kuzey 3. Kısım",
+      "content": "B-bunlar bayağı karmaşık kavramlar, ha... Dieci Güney hakkındaki makalenin teknik kısımlara pek girmediğini hatırlıyorum."
+    },
+    {
+      "id": 38,
+      "teller": "Röportajcı",
+      "title": "???",
+      "content": "Ah, ben kuzeyde bilim ve mühendislik okudum. Sanırım bu bazen yazılarıma da sızıyor, ha ha. Editörümüz bile ne yazdığımı unutup konudan saptığım için beni azarlıyor."
+    },
+    {
+      "id": 39,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Devyat' Kuzey 3. Kısım",
+      "content": "... E-enerji barı falan ister misin?"
+    },
+    {
+      "id": 40,
+      "teller": "Poludnitsa",
+      "title": "Kurye Sandığı",
+      "content": "[Uyarı. Yetkisiz eşyaların depolanması tavsiye edilmez.]"
+    },
+    {
+      "id": 41,
+      "teller": "Röportajcı",
+      "title": "???",
+      "content": "Şey, uh... Poludnitsa bu fikirden pek hoşlanmamış gibi."
+    },
+    {
+      "id": 42,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Devyat' Kuzey 3. Kısım",
+      "content": "Eh, kafana takma. Dernek genelde böyle şeylere göz yumar, özellikle de görev bizi böyle sert koşulların tam ortasından geçiriyorsa."
+    },
+    {
+      "id": 43,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Devyat' Kuzey 3. Kısım",
+      "content": "Ne de olsa önemli olan tek şey... teslimatı zamanında yapmamız."
+    },
+    {
+      "id": 44,
+      "content": "Röportajcı, çocuğun sesinin kısa süreliğine karardığını hemen fark etti."
+    },
+    {
+      "id": 45,
+      "teller": "Röportajcı",
+      "title": "???",
+      "content": "Zamanında yetişemezseniz... ne olur?"
+    },
+    {
+      "id": 46,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Devyat' Kuzey 3. Kısım",
+      "content": "Yarama tuz basıp duruyorsun, farkındasın değil mi...? O da..."
+    },
+    {
+      "id": 47,
+      "content": "Tam o sırada kendilerine doğru hızla atılan bir şeyin saldırgan sesi ortamın gürültüsünü delip geçti."
+    },
+    {
+      "id": 48,
+      "teller": "Röportajcı",
+      "title": "???",
+      "content": "Iıh..."
+    },
+    {
+      "id": 49,
+      "teller": "Poludnitsa",
+      "title": "Kurye Sandığı",
+      "content": "[Düşman kuvvetler tespit edildi. Poludnitsa yüksek güçlü teslimat modu manevraları etkinleştiriliyor.]"
+    },
+    {
+      "id": 50,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Devyat' Kuzey 3. Kısım",
+      "content": "Off. İti an çomağı hazırla, değil mi? Kar fırtınası biraz dinince hırsızlar deliklerinden çıkmaya başlamış anlaşılan."
+    },
+    {
+      "id": 51,
+      "content": "Çocuk enerji barının kalan yarısını ağzına attı, ayağa fırladı ve devasa teslimat sandığını omzuna savurdu."
+    },
+    {
+      "id": 52,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Devyat' Kuzey 3. Kısım",
+      "content": "Polu, yırtılma enerjisi kilidini aç!"
+    },
+    {
+      "id": 53,
+      "teller": "Poludnitsa",
+      "title": "Kurye Sandığı",
+      "content": "[Yetkilendirildi. Egzoz yakınında risk altında hiçbir eşya bulunmadığını doğrulayın.]"
+    },
+    {
+      "id": 54,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Devyat' Kuzey 3. Kısım",
+      "content": "Sadece sağ kalırlarsa benim için risk oluşturacak şeyler var!"
+    },
+    {
+      "id": 55,
+      "content": "Cümlesini bitirdiği anda sandığının bir ucundan devasa bir bıçak fırladı,"
+    },
+    {
+      "id": 56,
+      "content": "ve hiç tereddüt etmeden bıçağı düşmanlarına doğru savurdu."
+    },
+    {
+      "id": 57,
+      "teller": "Röportajcı",
+      "title": "???",
+      "content": "Ooh..."
+    },
+    {
+      "id": 58,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Devyat' Kuzey 3. Kısım",
+      "content": "... Hey, sen. Dışarıda güvende olduğundan emin misin? Korkmuyor musun?"
+    },
+    {
+      "id": 59,
+      "teller": "Röportajcı",
+      "title": "???",
+      "content": "Evet! Bu benim uzmanlık alanım. Böyle şeyleri epey sık gördüm."
+    },
+    {
+      "id": 60,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Devyat' Kuzey 3. Kısım",
+      "content": "Zor hayat, ha?"
+    },
+    {
+      "id": 61,
+      "teller": "Röportajcı",
+      "title": "???",
+      "content": "Röportaj yaptığım kişilerin hepsinin çok güçlü olması da işime yaradı tabii, yani endişelenecek hiçbir şeyim yoktu. Bugün de farklı olmayacağından eminim!"
+    },
+    {
+      "id": 62,
+      "content": "... Bu doğru değildi ama röportajcı istediği cevapları almak için ne söylemesi gerektiğini iyi biliyordu."
+    },
+    {
+      "id": 63,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Devyat' Kuzey 3. Kısım",
+      "content": "Hıh, nasıl da yağ çekmeye çalışıyor şuna bak~"
+    },
+    {
+      "id": 64,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Devyat' Kuzey 3. Kısım",
+      "content": "İyi bakalım, sana biraz daha bilgi vereyim!"
+    },
+    {
+      "id": 65,
+      "content": "Çocuk, Kurye Sandığı'nın işlevlerini anlatırken bile sandığını savurmayı bırakmaz."
+    },
+    {
+      "id": 66,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Devyat' Kuzey 3. Kısım",
+      "content": "Ne zaman! Bir teslimata geç kalmak üzere olsak! Bu konuşan sandık! "
+    },
+    {
+      "id": 67,
+      "teller": "Hırsız",
+      "title": "???",
+      "content": "Khhh..."
+    },
+    {
+      "id": 68,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Devyat' Kuzey 3. Kısım",
+      "content": "Gücümüzü artırır! Çünkü! Teslimata geç kalmak! Tehlikelidir!"
+    },
+    {
+      "id": 69,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Devyat' Kuzey 3. Kısım",
+      "content": "O yüzden... teslimatımı bir an önce halletmeye çalışıyorum!"
+    },
+    {
+      "id": 70,
+      "teller": "Röportajcı",
+      "title": "???",
+      "content": "Anlıyorum!"
+    },
+    {
+      "id": 71,
+      "teller": "Röportajcı",
+      "title": "???",
+      "content": "Peki... neden tehlikeli...?"
+    },
+    {
+      "id": 72,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Devyat' Kuzey 3. Kısım",
+      "content": "... Şey."
+    },
+    {
+      "id": 73,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Devyat' Kuzey 3. Kısım",
+      "content": "Yani, patronunun kötü tarafına denk gelmek istemezsin, değil mi? Aynı hesap."
+    },
+    {
+      "id": 74,
+      "teller": "Röportajcı",
+      "title": "???",
+      "content": "S-sanırım öyle..."
+    },
+    {
+      "id": 75,
+      "content": "Çocuk yalan söyledi."
+    },
+    {
+      "id": 76,
+      "content": "Teslimat için kalan süre azaldıkça, sandığın dışarı saldığı enerji miktarı da giderek artar."
+    },
+    {
+      "id": 77,
+      "content": "Enerji birikip birikir, ta ki kullanıcısına zarar vermeye başlayana... ve sonunda yerinde sadece sandığı bırakana kadar."
+    },
+    {
+      "id": 78,
+      "model": "로쟈",
+      "teller": "Rodion",
+      "title": "Devyat' Kuzey 3. Kısım",
+      "content": "Ne, altında özel bir şey mi var sanmıştın? Hadi ama, hepimizi patronlarımızdan azar işitme korkusu motive etmiyor mu?"
+    },
+    {
+      "id": 79,
+      "content": "Ama bu gerçeği paylaşmak istemiyordu."
+    },
+    {
+      "id": 80,
+      "content": "Çünkü bunu yapmak, bu Poludnitsa'nın geçmişte kaç tane kullanıcısı olduğuna dair duyduğu endişeyi de ele verirdi..."
+    },
+    {
+      "id": 81,
+      "content": "... ya da onun da giderek uzayan 'eski kullanıcılar' listesine nasıl katılabileceğine dair endişesini."
+    },
+    {
+      "id": 82,
+      "content": "Ve röportajcı bu endişeyi kesinlikle fark edip raporuna yazardı. Mümkünse bundan kaçınmayı tercih ederdi."
+    }
+  ]
+}

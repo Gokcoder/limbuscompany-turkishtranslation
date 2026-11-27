@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10314_1",
+      "desc": "Identity Edinme",
+      "dlg": "\"Göz göze gelenler ve gelmeyenler.\" \"72 dakika.\" \"Öldür.\" Bu sensin.\nKaçmayasın, zira B-Buyruk seni işaret etmektedir."
+    },
+    {
+      "id": "lobby_morning_10314_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Yüce Büyülü Çağrı Cihazı ve Rocinante benim için pek âlâ birer yoldaştır, lakin... s-saçımı tarama hususunda bana hiç yardım etmezler...\nHer sabah daha da bir kabarıp dağılır, en nihayetinde b-bu... saç modeline dönüşür."
+    },
+    {
+      "id": "lobby_noon_10314_1",
+      "desc": "Öğlen Selamı",
+      "dlg": "Açlık vakti yakındır. Ben... Eğer dışarıda yemek yeme fırsatı bahşedilirse, t-taze karides ve sarımsaklı bir tabaktan başka hiçbir şey arzulamam.\nDe hele, senin canın ne çeker— ... Hım. Hımhım... A-acaba, bugün biraz çikolata tatmayı aklından geçirdin mi?"
+    },
+    {
+      "id": "lobby_night_10314_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Evde misin, Efendim? Hım... ben yokken bir Buyruğu yerine getirmek üzere ayrılmış olmalı.\nE-efendimin odasında yalnız kalmayı hiç istemem, zira siyah ve beyazdan gayrı hiçbir şey yoktur orada... Lakin y-yan odaya yapacağım bir ziyaretin de hoş karşılanmayacağını tahmin ederim... Mmmh... Ne etmeli...? "
+    },
+    {
+      "id": "smalltalk_10314_1",
+      "desc": "Sohbet #1",
+      "dlg": "Bir vakitler y-yeis birikintisine düşerdim, zira diğerlerine bahşedildiği gibi bana bir kılıç verilmemişti.\nE-elbette, artık bana neden kılıç verilmediğinin hikmetine erdim. B-bakınız! Hakikaten kullanması en kolay silah değildir, lakin bu E.G.O... bizzat Buyruk tarafından seçilmiş t-tek ve yegâne <i>kılıcımdır</i>."
+    },
+    {
+      "id": "smalltalk_10314_2",
+      "desc": "Sohbet #2",
+      "dlg": "Hım... Hımmm... \"Beş kişiyle karşılaş.\" \"Adaletsiz olanlar.\" \"Künt travma.\"\nR-Rocinante, hazır mısın? Yüce Büyülü Çağrı Cihazı Efendi bize pek harika bir Buyruk bahşetti... Dörtnala atılma vaktidir!"
+    },
+    {
+      "id": "smalltalk_10314_3",
+      "desc": "Sohbet #3",
+      "dlg": "B-ben nazik kimseleri pek severim! Gerçi Örümcekler Evi'ndeki yoldaşlarım pek de yumuşak huylu ruhlar sayılmazlar...\nNngh... Döndüğümde, dikkatsizliğim yüzünden yolumu kaybettiğimi söyleyip yine bana zorbalık edecekler. E-efendim... Nazik efendimi özlemeye başladım."
+    },
+    {
+      "id": "smalltalk_10314_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "... İyi ve kötünün tanımlarına dair s-sarsılmaz bir inanca erişmek için... B-Buyruklara körü körüne inanmaktan fazlası gerekir.\nEfendim, b-benim oldukça yetenekli biri olduğumu buyurdu. Buyrukları yalnızca mutlak emirler olarak değil, kaderim olarak... benliğimin bir parçası olarak görme yeteneği."
+    },
+    {
+      "id": "smalltalk_10314_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "\"Genişçe uzanır gölgeler her yana, küçük gölgeler ise şaşkınlıkla yere serilir.\" ... Ah, bu Yüce Büyülü Çağrı Cihazı'nın bildirdiği Buyruk değil, efendimin benim E.G.O'ma bakarken sarf ettiği sözlerdir!\n... Onların üzerinde tam 73 saat kafa yordum, lakin idrakim hâlâ bulanık... Neden efendimin sözlerini a-anlamak Buyrukların kendisinden bile daha güç?"
+    },
+    {
+      "id": "neglect_10314_1",
+      "desc": "Bekleme",
+      "dlg": "... Ah. Hakikaten, endişe beni sardığında, z-zihnim sık sık böyle derin düşüncelere dalar."
+    },
+    {
+      "id": "gacksung_10314_1",
+      "desc": "Uptie",
+      "dlg": "Kalplerinde bir sarmal olmaksızın buralarda dolananlar... efendimin amansız gazabını göze almış demektir.\nEvet, ne Yüce Büyülü Çağrı Cihazı ne de Rocinante böylesi ruhlara hoşgörü gösterir. Sen de katılmaz mısın?"
+    },
+    {
+      "id": "formation_10314_1",
+      "desc": "Konuşlandırma",
+      "dlg": "... İşte burada."
+    },
+    {
+      "id": "battleentry_10314_1",
+      "desc": "Sahne Girişi",
+      "dlg": "... Ve bir kez daha, Buyruğun İradesi benimkiyle örtüşmektedir."
+    },
+    {
+      "id": "battle_select_10314_1",
+      "desc": "Savaşta İncelenme",
+      "dlg": "Lütfen biraz bekle. Yüce Büyülü Çağrı Cihazı'nın ilettiği Buyrukları çözmek, doğrusu, p-pek güçtür..."
+    },
+    {
+      "id": "battle_endcommand_10314_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Öngörülemez kıl."
+    },
+    {
+      "id": "battle_enemy_break_10314_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Sarsıldın."
+    },
+    {
+      "id": "battle_break_10314_1",
+      "desc": "Stagger",
+      "dlg": "Guuh... B-bu pek fena acıtır..."
+    },
+    {
+      "id": "battle_kill_10314_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Çoktan yazılmış bir kaderdir bu."
+    },
+    {
+      "id": "battle_dead_10314_1",
+      "desc": "Ölüm",
+      "dlg": "... Lütfen... o-ona söyle... elimden... gelenin en iyisini yaptım..."
+    },
+    {
+      "id": "choice_success_p_10314_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Gördün mü? Hakikaten, Buyruk mutlaktır!"
+    },
+    {
+      "id": "choice_fail_n_10314_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Yüce Büyülü Çağrı Cihazı'nın fısıldadığı, yalnızca Buyruğun İradesiydi."
+    },
+    {
+      "id": "battle_clear_10314_1",
+      "desc": "Zafer Nidası",
+      "dlg": "B-bir kez daha, bugün Buyruğun İradesini kusursuzca yerine getirdim. L-lütfen, bunu senden istemekten h-hicap duysam da, acaba efendime bu gayretli çabamın haberini ulaştırabilir misin?\n... Yüce Çağrı Cihazı'nın büyüsü tükenmiş değil... l-lakin neden cevabını esirgiyor...?"
+    },
+    {
+      "id": "battle_clear_ex_10314_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Eğer... eğer, olur da bir sonraki imtihanı aşabilirsem... o vakit kendimi efendimin a-ailesi olarak ilan edebilirim.\nE-eğer bu gerçekleşirse... artık ne soğuk bilirim ne de yalnızlık..."
+    },
+    {
+      "id": "battle_defeat_10314_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "... Efendimin sözlerinden... ve Yüce Çağrı Cihazı'nın Buyruğundan... daha fazlasını işitmek isterdim..."
+    }
+  ]
+}

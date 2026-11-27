@@ -1,0 +1,56 @@
+{
+  "dataList": [
+    {
+      "id": 97104301,
+      "title": "Biz 'numuneleriz'.",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "\"Oho, ne ilginç bir tepki. Senkronizasyon oranı da fena değil.\"\n\nBelki de araştırmacı gördüklerinden hoşlanmıştır?\n\nAraştırmacı gözlemlerini çeşitli kağıtlara karaladıktan sonra {0} ile işini bitirip onu serbest bıraktı.\n\n{0} ekipmanı çıkardı ve iade etmek için araştırmacının önüne uzattı, ancak araştırmacı karşılık olarak yalnızca başını iki yana salladı.\n\n\"Ekipman sana tam oturmuş gibi görünüyor. Yanında götür.\""
+      ],
+      "failureDesc": [
+        "\"Hm, vücudun için fazla mı stresli oldu? Belki de bu senin için pek uygun bir eşleşme değildi.\"\n\nAraştırmacı kaşlarını çatıyor; sonuçlardan pek memnun olmadığı açık.\n\n{0} da kaşlarını çatıyor—ama daha çok acıdan.\n\n\"Pekala, belki de buna alışman biraz zaman alacaktır. Yanına al ve alışmaya çalış.\"\n\n\"Birkaç kez daha dene, tamamen dayanılmaz gelirse bana geri getirirsin.\""
+      ]
+    },
+    {
+      "id": 97104401,
+      "title": "Ye.",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "{0}, araştırmacının iksirinden bir yudum alır almaz yüzü şaşkınlıkla aydınlanıyor.\n\nİksir {0} üzerindeki yoğun stresi epey azaltmışa benziyor—gözleri adeta parlıyor.\n\n\"Bu klinik deney başarılı oldu. Gönüllü olduğunuz için teşekkürler.\"\n\n\"Lütfen, bunu alın. En yeni ilaç serilerimizden biri.\""
+      ],
+      "failureDesc": [
+        "{0}, araştırmacının iksirinden bir yudum alır almaz yüzünü tiksintiyle buruşturuyor.\n\n{0} pek iyi görünmüyor—hatta daha da kötüsü, tadından dolayı öğürmekten kendini alamıyor.\n\n\"Bu klinik deney başarısız oldu sanırım... Kusura bakmayın.\"\n\n\"En azından bunu yanınıza alın. En yeni ilaç serilerimizden biri.\""
+      ]
+    },
+    {
+      "id": 97104701,
+      "title": "Kabul et ve araştır.",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim kabul edecek?",
+      "successDesc": [
+        "\"Böyle gerçek bir heves görmeyi seviyorum. Evet... Tavrın hoşuma gitti. Bunu yanına al.\"\n\n\"Araştırmalarında işine yarayacaktır.\"\n\nEkipmanı bize verdikten sonra araştırmacılar Sinner'ların yanına yürüdü ve onları muayene etmeye başladı.\n\nİşleri bittiğinde Sinner'ların hepsi yeniden sapasağlamdı."
+      ],
+      "failureDesc": [
+        "\"En azından biraz hevesliymiş gibi yapmayı denesenize?\"\n\n\"Neyse, en azından tamamen iyileştiğinizden emin olacağız. Öyle hoşnutsuz bakmayın.\"\n\nAraştırmacılar Sinner'ların yanına yürüdü ve onları muayene etmeye başladı.\n\nİşleri bittiğinde Sinner'ların hepsi yeniden sapasağlamdı."
+      ]
+    },
+    {
+      "id": 97104801,
+      "title": "Etrafı dikkatlice incele.",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim aramaya gidecek?",
+      "successDesc": [
+        "Bir şey fark eden {0}, duvardaki bir noktayı işaret ediyor.\n\nSayısız karalanmış harfin arasında küçük bir çatlak var. Elimi dikkatlice açıklığa uzatıyorum ve—\n\nAha, parmak uçlarımın bir karta değdiğini hissedebiliyorum. Birileri onu oraya saklamış olmalı.\n\nBu daha sonra işimize yarayabilir."
+      ],
+      "failureDesc": [
+        "Bir şey fark eden {0}, duvardaki bir noktayı işaret ediyor.\n\nSayısız karalanmış harfin arasında küçük bir çatlak var. Elimi dikkatlice açıklığa uzatıyorum ve—\n\nParmak uçlarımın, yüzeyi kanla yapış yapış olmuş bir iyileştirme ampulüne değdiğini hissediyorum.\n\nBelki de bu ampul yüzünden bir kavga çıkmıştır.\n\nBu yerin dört bir yanında hâlâ dinmemiş bir umutsuzluk ve ölümün izleri var.\n\nAmpulü kullanıp yolumuza devam ettik, ancak herkesin yüzüne kasvetli bir ifade yerleşmişti."
+      ]
+    }
+  ]
+}

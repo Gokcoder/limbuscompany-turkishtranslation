@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10402_1",
+      "desc": "Identity Acquisition -> Identity Edinme",
+      "dlg": "Sen… Sanatın zirvesini hiç gördün mü? Ben onu bulmak için buradayım."
+    },
+    {
+      "id": "lobby_morning_10402_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Sabah egzersizi mi? Neden böyle bir şey yapayım ki? Kılıcımı keyfime göre savururum."
+    },
+    {
+      "id": "lobby_noon_10402_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Ö.Y.Y. Yani bugün öğle yemeği yemeyeceğim, pas geçtim."
+    },
+    {
+      "id": "lobby_night_10402_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Alacakaranlık çöktüğünde gizli bilgiler deliklerinden çıkar. İşte o zaman kafalarına indirirsin darbeyi."
+    },
+    {
+      "id": "smalltalk_10402_1",
+      "desc": "Sohbet #1",
+      "dlg": "Kılıcı her seferinde aynı şekilde savurmak düpedüz sıkıcı."
+    },
+    {
+      "id": "smalltalk_10402_2",
+      "desc": "Sohbet #2",
+      "dlg": "Kaynaklarım diyor ki… benim dışımda herkes ahmak."
+    },
+    {
+      "id": "smalltalk_10402_3",
+      "desc": "Sohbet #3",
+      "dlg": "Gün gelip kendi kılıç tekniğimi icat etmek istiyorum. Hey, benimle bir idman yapsana."
+    },
+    {
+      "id": "smalltalk_10402_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Bilgiyi herkesten hızlı iletmek için… her şeyi tane tane anlatmaya vaktin yoktur. S.Ö.D. (Anladın, değil mi? Sanat örnekte durur, Dante.)"
+    },
+    {
+      "id": "smalltalk_10402_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Kafan… şimdiye dek gördüğüm hiçbir teknolojiye benzemiyor. Eğer bir gün kendi kelleni uçurman gerekirse bu işi diğer aptallara değil, bana bırak."
+    },
+    {
+      "id": "neglect_10402_1",
+      "desc": "Boşta",
+      "dlg": "Hıh, zaten gidebileceğin pek bir yer de yok."
+    },
+    {
+      "id": "gacksung_10402_1",
+      "desc": "Uptie Etme",
+      "dlg": "Hıh, yapacağını biliyordum."
+    },
+    {
+      "id": "formation_10402_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Çoktan S.Ö.D."
+    },
+    {
+      "id": "battleentry_10402_1",
+      "desc": "Aşamaya Giriş",
+      "dlg": "Sana sanatı göstereceğim."
+    },
+    {
+      "id": "battle_select_10402_1",
+      "desc": "Savaşta İncelendi",
+      "dlg": "Aradığın bilgiyi buldun mu?"
+    },
+    {
+      "id": "battle_endcommand_10402_1",
+      "desc": "Saldırı Başlatılıyor",
+      "dlg": "Harekete geçme vakti. Ahmaklar."
+    },
+    {
+      "id": "battle_enemy_break_10402_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Zayıf noktalarını çözdüm."
+    },
+    {
+      "id": "battle_break_10402_1",
+      "desc": "Stagger Oldu",
+      "dlg": "Ghh!"
+    },
+    {
+      "id": "battle_kill_10402_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "K.V.S."
+    },
+    {
+      "id": "battle_allydead_10402_1",
+      "desc": "Müttefik Ölümü",
+      "dlg": "B.B.S."
+    },
+    {
+      "id": "choice_success_p_10402_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Tıpkı istihbarattaki gibi. Sanatsal."
+    },
+    {
+      "id": "choice_fail_n_10402_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Her şeyi aldın mı artık? Yeni beklentiler, Dante."
+    },
+    {
+      "id": "battle_clear_10402_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Zirveye ulaşmak için hâlâ önümde uzun bir yol var."
+    },
+    {
+      "id": "battle_clear_ex_10402_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Gerçekten de bu… K.V.S."
+    },
+    {
+      "id": "battle_defeat_10402_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Görünüşe göre bu eser… bir fiyaskoymuş."
+    }
+  ]
+}

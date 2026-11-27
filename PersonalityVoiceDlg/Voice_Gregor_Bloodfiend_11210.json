@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_11210_1",
+      "desc": "Identity Edinme",
+      "dlg": "Onları Baba'nın yerine bağışlayabilsem de... o, beni affedecek merhameti içinde bulamayacaktır."
+    },
+    {
+      "id": "lobby_morning_11210_1",
+      "desc": "Sabah Selamı",
+      "dlg": "La Manchaland yakında açılıyor. Acaba... bugün Aile'den kaç kişi ziyaretime gelecek? Bugün onlara kaç kez 'Her şey yoluna girecek' demek zorunda kalacağım, merak ediyorum."
+    },
+    {
+      "id": "lobby_noon_11210_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Bir zamanlar hemobarların yüceliğine inandığım olmuştu.\\nDişlerimi bu tuğlaya her geçirişim, o inancın ardındaki ahmaklığı bana hatırlatıyor."
+    },
+    {
+      "id": "lobby_night_11210_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Beni ziyarete gelen Kardeşlerin ellerine hiç dikkatlice baktın mı? Toprağı kazmaktan elleri, tırnakları hep parçalanmış, sökülmüş...\\nAma onlara söyleyebileceğim tek bir şey var. Ne olursa olsun yaşamaya devam etmeleri gerektiği. Bu zorluğa göğüs germemiz gerektiği."
+    },
+    {
+      "id": "smalltalk_11210_1",
+      "desc": "Sohbet #1",
+      "dlg": "Tek gıdamız insanların bize verdiği kan. Ah, ne kadar da tatlı.\\nYine de Aile'nin mutluluğu bu toprakların altında sonsuza dek gömülü kalıyor..."
+    },
+    {
+      "id": "smalltalk_11210_2",
+      "desc": "Sohbet #2",
+      "dlg": "Etkinlik alanımda insanlara danışmanlık verirken öğrendiğim bir şey var.\\nAilemin tek bir çaresiz, durmadan tekrarlanan sorusu—hatta bir dileği—var: Bu susuzluğa nasıl dayanabiliriz? Ama insanların dertleri o kadar... çeşitli ki."
+    },
+    {
+      "id": "smalltalk_11210_3",
+      "desc": "Sohbet #3",
+      "dlg": "Buna da katlanılmalı... Bu, kendim için bir terbiye. Baba'nın... macerasına çıkmasaydı bana vereceği ceza."
+    },
+    {
+      "id": "smalltalk_11210_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Biliyorum. Bu susuzluğu bastırmaya, bir saniyeliğine bile unutmaya çalışmak... hepsi boşuna. Hepsini bizzat denedim.\\nAma... onları bu... basmakalıp sözlerle oyalamaktan başka ne yapabilirim ki? Onlara söyleyebileceğim başka bir şey biliyorsan, lütfen... Ben...! Ben de bilmek istiyorum."
+    },
+    {
+      "id": "smalltalk_11210_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Kan... istiyorum... hayır. Aklından bile geçirme. Ah... Baba şimdi nerededir acaba? Miğferi, o Yadigâr'ı buldu mu?"
+    },
+    {
+      "id": "neglect_11210_1",
+      "desc": "Boşta",
+      "dlg": "Bugün kanı düşündün mü? Ben düşündüm. Peki ya dün? Evet, dün ne oldu? Dün de kanı düşündün mü? Elbette düşündüm. Öyleyse ya yarın? Yarın da kanı düşünecek misin? Emin misin? Hayır, düşünmemeliyiz. Ama kanı düşünmeden durabilir miyiz? Biz Bloodfiend'leriz."
+    },
+    {
+      "id": "gacksung_11210_1",
+      "desc": "Uptie Yapma",
+      "dlg": "Bu utanç maskelenebilse de... yüzeyin altındaki susuzluk yakamı bırakmıyor."
+    },
+    {
+      "id": "formation_11210_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Dileğin buysa."
+    },
+    {
+      "id": "battleentry_11210_1",
+      "desc": "Aşama Girişi",
+      "dlg": "Bugün sağduyu benimle olsun."
+    },
+    {
+      "id": "battle_select_11210_1",
+      "desc": "Savaşta Görüntüleme",
+      "dlg": "Danışmanlık için daha sonra gelebilir misin? Şu an biraz... meşgulüm de."
+    },
+    {
+      "id": "battle_endcommand_11210_1",
+      "desc": "Saldırı Başlatma",
+      "dlg": "Sen de mi bir günahkârsın?"
+    },
+    {
+      "id": "battle_enemy_break_11210_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Bu da affedilecektir..."
+    },
+    {
+      "id": "battle_break_11210_1",
+      "desc": "Stagger Olma",
+      "dlg": "Acıya... katlanılmalı..."
+    },
+    {
+      "id": "battle_kill_11210_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "... şimdi huzura er, sonsuza dek."
+    },
+    {
+      "id": "battle_dead_11210_1",
+      "desc": "Ölüm",
+      "dlg": "Hıh. Nihayet... açlıktan... kurtuldum..."
+    },
+    {
+      "id": "choice_success_p_11210_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Senin için... her zaman buradayım. Yine... canını sıkan bir şey olursa, dilediğin zaman uğramaktan çekinme."
+    },
+    {
+      "id": "choice_fail_n_11210_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Sadece... biraz zamana ihtiyacım var. Kandan... başka hiçbir şey düşünemiyorum..."
+    },
+    {
+      "id": "battle_clear_11210_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Bu sadece... geçici bir susuzluk. Bu zafer sarhoşluğunun beni onu gidermeye zorlamasına izin vermemeliyim. Elbette hayır."
+    },
+    {
+      "id": "battle_clear_ex_11210_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Kan... o kadar çok kan... taşıyor ki... Verin bana! Bir yudum— hayır, bir damla kan bile olur! Baba beni bunun için asla affetmeyecek olsa bile... Buna ihtiyacım var!!"
+    },
+    {
+      "id": "battle_defeat_11210_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Sadece Babama karşı gelmekle kalmadım... kan da aradım...\\nBu başarısızlık, hak ettiğim aşağılanmadır."
+    }
+  ]
+}

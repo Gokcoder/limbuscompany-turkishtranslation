@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10802_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Of, formaliteleri geçelim. Ne yapmam gerekiyor?"
+    },
+    {
+      "id": "lobby_morning_10802_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Normalde sabahımı meditasyon yaparak geçiririm. Zihnimi dikkat dağıtıcı şeylerden arındırmam gerek."
+    },
+    {
+      "id": "lobby_noon_10802_1",
+      "desc": "Öğlen Selamı",
+      "dlg": "Haah, öğle vakti herkes neden bu kadar gürültülü? Yemeklerini sessizce yiyemiyorlar mı?"
+    },
+    {
+      "id": "lobby_night_10802_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Oh… Sonunda biraz huzur ve sessizlik bulabildim. Lütfen benimle konuşmayın. Dinlenmeye ihtiyacım var."
+    },
+    {
+      "id": "smalltalk_10802_1",
+      "desc": "Sohbet #1",
+      "dlg": "Knh… Bir saniye verin. Ba—başım çatlayacak gibi… Ahh… Şimdi daha iyiyim. Son zamanlarda çok sık olmaya başladı."
+    },
+    {
+      "id": "smalltalk_10802_2",
+      "desc": "Sohbet #2",
+      "dlg": "Her an odaklanmış kalmalıyım. Başka bir deyişle, sizinle önemsiz laf kalabalığına girecek lüksüm yok."
+    },
+    {
+      "id": "smalltalk_10802_3",
+      "desc": "Sohbet #3",
+      "dlg": "Unh… Eğer boynuzlarımın kırılacakmış gibi titreştiğini görürseniz, herkese tahliye olmalarını söyleyin…"
+    },
+    {
+      "id": "smalltalk_10802_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Yönetici, varsayımsal konuşuyorum… en ufak bir ihtimalle aklımı kaçırırsam…\\nEğer öyle bir şey olursa… saatiniz bunu da geri alabilir mi?"
+    },
+    {
+      "id": "smalltalk_10802_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Akıl sağlığımı sıkı dizginler altında tutmak… uykumda bile bilinçli kontrolü sürdürmeyi gerektiriyor.\\nDerin bir uykunun nasıl hissettirdiğini artık hatırlamıyorum."
+    },
+    {
+      "id": "neglect_10802_1",
+      "desc": "Boşta",
+      "dlg": "En sevmediğim şeylerden birini yapıyorsunuz: beni buraya çağırıp sonra öylece bırakıyorsunuz."
+    },
+    {
+      "id": "gacksung_10802_1",
+      "desc": "Uptie",
+      "dlg": "Hngh… Haah, gücümün daha da arttığını hissediyorum… ama baş ağrım da kötüleşti…"
+    },
+    {
+      "id": "formation_10802_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Kngh… Ben—hazırım."
+    },
+    {
+      "id": "battleentry_10802_1",
+      "desc": "Aşama Girişi",
+      "dlg": "Acele edip işimize bakalım."
+    },
+    {
+      "id": "battle_select_10802_1",
+      "desc": "Savaşta İncelendi",
+      "dlg": "Aklım başımda… şimdilik."
+    },
+    {
+      "id": "battle_endcommand_10802_1",
+      "desc": "Saldırı Başlatılıyor",
+      "dlg": "Of… Çatışmaya giriyorum."
+    },
+    {
+      "id": "battle_enemy_break_10802_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Zihniniz… fazla kolay dağılıyor."
+    },
+    {
+      "id": "battle_break_10802_1",
+      "desc": "Stagger'landı",
+      "dlg": "Argh!"
+    },
+    {
+      "id": "battle_kill_10802_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Of… Gürültü biraz azaldı."
+    },
+    {
+      "id": "battle_allydead_10802_1",
+      "desc": "Müttefik Ölümü",
+      "dlg": "Urgh… Başım… Çok fazla gürültü var…"
+    },
+    {
+      "id": "choice_success_p_10802_1",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Görev… tamamlandı."
+    },
+    {
+      "id": "choice_fail_n_10802_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Özür dilerim. …Nrh, başım zonkluyor."
+    },
+    {
+      "id": "battle_clear_10802_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Ne… büyük şans… Aklım başımdayken bunu bitirmeyi başardık."
+    },
+    {
+      "id": "battle_clear_ex_10802_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Hngh… Elektrik deşarjı fazla yoğundu. Canımı yakıyor ama… en azından bitti."
+    },
+    {
+      "id": "battle_defeat_10802_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Gah… Başım… Diğer herkesin zihni yerinde mi?"
+    }
+  ]
+}

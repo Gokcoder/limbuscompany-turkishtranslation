@@ -1,0 +1,552 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "LCE Araştırma Ekibi Şefi",
+      "content": "Demek henüz hiç Abnormality yönetimi işi üstlenmedin."
+    },
+    {
+      "id": 1,
+      "teller": "Acemi Araştırmacı",
+      "title": "LCE Araştırma Ekibi",
+      "content": "Hayır, efendim! Henüz bana... bir görev verilmedi. Şey, yani Araştırmacı..."
+    },
+    {
+      "id": 2,
+      "model": "이상",
+      "teller": "Yi Sang",
+      "title": "LCE Araştırma Ekibi",
+      "content": "Yi Sang."
+    },
+    {
+      "id": 3,
+      "teller": "Acemi Araştırmacı",
+      "title": "LCE Araştırma Ekibi",
+      "content": "Ah, evet. Geçen gün Araştırmacı Yi Sang da bana öyle söylemişti."
+    },
+    {
+      "id": 4,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "LCE Araştırma Ekibi Şefi",
+      "content": "Hmm... Anlıyorum. Al bakalım, şunu tut."
+    },
+    {
+      "id": 5,
+      "teller": "Acemi Araştırmacı",
+      "title": "LCE Araştırma Ekibi",
+      "content": "Şey..."
+    },
+    {
+      "id": 6,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "LCE Araştırma Ekibi Şefi",
+      "content": "Bir nevi gelenek diyebilirsin. Bizim ekipte, günün beklenen verimine dair en... evet, \"iddialı\" tahmini yapan kişi ekipteki herkese kahve ısmarlar."
+    },
+    {
+      "id": 7,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "LCE Araştırma Ekibi",
+      "content": "Doğruluk payını gözeterek düzeltmek gerekirse; günün beklenen verimine dair en \"uçuk\" tahmini yapan kişi."
+    },
+    {
+      "id": 8,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "LCE Araştırma Ekibi Şefi",
+      "content": "Aynı şeyi söylerken kelime oyunları üzerinden tartışmaya girmesek daha iyi."
+    },
+    {
+      "id": 9,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "LCE Araştırma Ekibi",
+      "content": "Hesaplamalarınızdaki o devasa hata payını örtbas etmeye yönelik art niyetli bir çabanız olduğunu seziyorum."
+    },
+    {
+      "id": 10,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "LCE Araştırma Ekibi Şefi",
+      "content": "... Al şu bardağı artık. Elim yanmaya başladı."
+    },
+    {
+      "id": 11,
+      "teller": "Acemi Araştırmacı",
+      "title": "LCE Araştırma Ekibi",
+      "content": "Ah, özür dilerim!"
+    },
+    {
+      "id": 12,
+      "content": "Loş koridorda, bir kahve otomatı titreşen birkaç ışığın arasında belirgin parıltısıyla göze çarpıyor."
+    },
+    {
+      "id": 13,
+      "content": "Çocuk ve diğer çocuklar—yani ekip arkadaşları—gece geç saatlere sarkan mesailerinde her zamanki gibi ellerinde birer bardakla kahve otomatının etrafında toplanmış durumda."
+    },
+    {
+      "id": 14,
+      "content": "Bu gece, yeni atanan araştırmacının da aralarına katılmasıyla dört kişiler."
+    },
+    {
+      "id": 15,
+      "model": "이상",
+      "teller": "Yi Sang",
+      "title": "LCE Araştırma Ekibi",
+      "content": "Faust Hanım, ekip liderimizi bu denli aşırı kışkırtmaktan kaçınmak istemez misiniz?"
+    },
+    {
+      "id": 16,
+      "model": "이상",
+      "teller": "Yi Sang",
+      "title": "LCE Araştırma Ekibi",
+      "content": "Siz de pekâlâ biliyorsunuz ki, gün içinde meydana gelen o üç prosedür hatası olmasaydı ekip liderinin hesaplamaları ideal biçimde örtüşecekti."
+    },
+    {
+      "id": 17,
+      "teller": "Acemi Araştırmacı",
+      "title": "LCE Araştırma Ekibi",
+      "content": "Ah, bir dakika..."
+    },
+    {
+      "id": 18,
+      "teller": "Acemi Araştırmacı",
+      "title": "LCE Araştırma Ekibi",
+      "content": "Bendim, değil mi...? Bugünkü eğitimim sırasında yaptığım iş..."
+    },
+    {
+      "id": 19,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "LCE Araştırma Ekibi Şefi",
+      "content": "Bardağı almayacak mısın?"
+    },
+    {
+      "id": 20,
+      "content": "Çocuk, yeni gelenin dudaklarından dökülecek özrü daha çıkmadan bastırarak kahveyi gelişigüzel acemi araştırmacının ellerine tutuşturdu, ardından bir sigara daha yaktı."
+    },
+    {
+      "id": 21,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "LCE Araştırma Ekibi Şefi",
+      "content": "Kontrol edilemeyen bir başka değişken diyelim. Bu tür projelere dair hesaplamalarıma normalde hataları dahil etmem. Bu ikisinin bahislerimizde beni alt etmek için sıkça kullandığı kör noktam da bu zaten."
+    },
+    {
+      "id": 22,
+      "teller": "Acemi Araştırmacı",
+      "title": "LCE Araştırma Ekibi",
+      "content": "... Özür dilerim."
+    },
+    {
+      "id": 23,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "LCE Araştırma Ekibi Şefi",
+      "content": "Özür dilemeni gerektirecek bir durum yok, öyle değil mi?"
+    },
+    {
+      "id": 24,
+      "content": "Çocuk kahvesinden bir yudum aldı ve sakin bir ifadeyle yeni geleni süzdü."
+    },
+    {
+      "id": 25,
+      "content": "Bu soğukkanlı bakış, acemi araştırmacının içinde cılız bir umut uyandırdı—Araştırma Ekibi Şefi'nin belki cesaretlendirici bir şeyler söyleyeceğine, herkesin bir yerden başlaması gerektiğine ve hataların da bu sürecin bir parçası olduğuna dair bir iki laf edeceğine dair bir umut. Ancak..."
+    },
+    {
+      "id": 26,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "LCE Araştırma Ekibi Şefi",
+      "content": "Doğuştan dâhi olup olmaman senin kontrolündeki bir değişken değil. İnsanlığın geri kalanının benim seviyemde performans göstermesini beklediğim için hata bende."
+    },
+    {
+      "id": 27,
+      "teller": "Acemi Araştırmacı",
+      "title": "LCE Araştırma Ekibi",
+      "content": "Ah. Anlıyorum..."
+    },
+    {
+      "id": 28,
+      "content": "Yeni gelen, şaşkınlıktan donakalmış halde öylece dikilebildi. Çocuğun ses tonunda kibirden eser yoktu—sözlerini öylesine olağan, sanki dünyanın en bariz, en sağduyulu gerçeklerinden birini dile getiriyormuş gibi söylemişti."
+    },
+    {
+      "id": 29,
+      "model": "이상",
+      "teller": "Yi Sang",
+      "title": "LCE Araştırma Ekibi",
+      "content": "Lütfen anlayış gösteriniz. Sizin de fark ettiğiniz üzere, sözlerinde hiçbir kötü niyet barınmamaktadır."
+    },
+    {
+      "id": 30,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "LCE Araştırma Ekibi Şefi",
+      "content": "Kulağa kinayeli gibi mi geldi?"
+    },
+    {
+      "id": 31,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "LCE Araştırma Ekibi",
+      "content": "Her zaman."
+    },
+    {
+      "id": 32,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "LCE Araştırma Ekibi Şefi",
+      "content": "Hmm... Sanırım buna daha dikkat etmeye çalışacağım. Tabii uğraşmaya değer bulursam."
+    },
+    {
+      "id": 33,
+      "content": "Çocuk dudaklarını şapırdattı ve kâğıt bardaktan bir yudum daha aldı."
+    },
+    {
+      "id": 34,
+      "content": "Ekibin geri kalanı onun bunu söyleyişini şimdiden 30'dan fazla kez duymuştu..."
+    },
+    {
+      "id": 35,
+      "content": "Yine de bunu yüzüne vurmaya tenezzül etmediler. Sonuçta birisi ansızın tavrını gündeme getirdi diye değişecek biri olmadığını biliyorlardı—bu yüzden çocuğun gelip geçici öz eleştirisini sessiz bir alayla geçiştirip konuyu kapatmaya karar verdiler."
+    },
+    {
+      "id": 36,
+      "content": "Çocuğun oldukça nahoş bir ilk izlenim bırakabildiğini biliyorlardı..."
+    },
+    {
+      "id": 37,
+      "content": "... ama aynı zamanda, onunla kısa bir süre vakit geçirmenin bile aslında altın gibi bir kalbe sahip olduğunu anlamaya yettiğini de biliyorlardı."
+    },
+    {
+      "id": 38,
+      "content": "Ve eğer bir gün birileri, onun katlanmak zorunda kaldığı geçmişini duyacak olursa..."
+    },
+    {
+      "id": 39,
+      "content": "... o nahoş ilk izlenim, yerini sempatiye ve onun huzura ermesi için sessiz bir temenniye bırakırdı."
+    },
+    {
+      "id": 40,
+      "teller": "Acemi Araştırmacı",
+      "title": "LCE Araştırma Ekibi",
+      "content": "... lerim."
+    },
+    {
+      "id": 41,
+      "teller": "Acemi Araştırmacı",
+      "title": "LCE Araştırma Ekibi",
+      "content": "Özür dilerim, özür dilerim, çok özür dilerim..."
+    },
+    {
+      "id": 42,
+      "content": "Birkaç gün sonra..."
+    },
+    {
+      "id": 43,
+      "content": "Tanıdık uyarı sireni çaldı, ardından araştırma ekibinin koridorunda hızla yankılanan aceleci ayak sesleri duyuldu."
+    },
+    {
+      "id": 44,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "LCE Araştırma Ekibi Şefi",
+      "content": "Kendine bu kadar yüklenmene gerek yok. Bir yönetim işini diğeriyle karıştırmak, LCE Departmanı kurulduğundan beri 3 ya da 4 kez yaşanmıştır diyebilirim."
+    },
+    {
+      "id": 45,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "LCE Araştırma Ekibi Şefi",
+      "content": "Gerçi işin aslı, o hatalardan sorumlu olan araştırmacılar artık bu departmanda aramızda değiller."
+    },
+    {
+      "id": 46,
+      "teller": "Acemi Araştırmacı",
+      "title": "LCE Araştırma Ekibi",
+      "content": "Ahh..."
+    },
+    {
+      "id": 47,
+      "content": "Çocuk ve E.G.O teçhizatlı ekip arkadaşları Peccatula'ları birer birer etkisiz hale getirirken, acemi araştırmacı—ister yeni atanan E.G.O teçhizatındaki tecrübesizliğinden, ister saf panikten—onların arkasında sinmekten başka bir şey yapamıyordu."
+    },
+    {
+      "id": 48,
+      "model": "이상",
+      "teller": "Yi Sang",
+      "title": "LCE Araştırma Ekibi",
+      "content": "Faust Hanım. En rasyonel çözüm, Peccatulum Irae ile benim ilgilenmem olacaktır."
+    },
+    {
+      "id": 49,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "LCE Araştırma Ekibi",
+      "content": "O halde onu size bırakıyorum."
+    },
+    {
+      "id": 50,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "LCE Araştırma Ekibi",
+      "content": "Uyarı vermeden atılıp hücum etme eğilimindedir. Çaylağınıza ulaşamadığından emin olsanız iyi olur."
+    },
+    {
+      "id": 51,
+      "model": "이상",
+      "teller": "Yi Sang",
+      "title": "LCE Araştırma Ekibi",
+      "content": "Öyle bir endişeye mahal olmayacaktır...!"
+    },
+    {
+      "id": 52,
+      "teller": "Acemi Araştırmacı",
+      "title": "LCE Araştırma Ekibi",
+      "content": "Özür dile— Hayır, hayır, bunları söylemenin sırası değil..."
+    },
+    {
+      "id": 53,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "LCE Araştırma Ekibi Şefi",
+      "content": "Güzel. Bunu fark ettiğini görmek sevindirici. Özür dileyecek vaktin varsa, bunu kıdemlilerini gözlemleyip onlardan bir şeyler öğrenmek için kullan."
+    },
+    {
+      "id": 54,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "LCE Araştırma Ekibi Şefi",
+      "content": "Benim ne yaptığımın derdine düşme. Her halükârda, seninki gibi sıradan zihinlerin kolayca erişebileceği bir düzey değil bu."
+    },
+    {
+      "id": 55,
+      "teller": "Acemi Araştırmacı",
+      "title": "LCE Araştırma Ekibi",
+      "content": "... Söz veriyorum, bu iş biter bitmez E.G.O analizine odaklanıp daha iyi olacağım. Artık kendi yükümü taşımayı öğrenmemin vakti geldi..."
+    },
+    {
+      "id": 56,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "LCE Araştırma Ekibi Şefi",
+      "content": "Son sözlerini ediyormuş gibi konuşmaya devam edersen, yakında başkaları senin cesedinin yükünü taşımak zorunda kalacak."
+    },
+    {
+      "id": 57,
+      "model": "이상",
+      "teller": "Yi Sang",
+      "title": "LCE Araştırma Ekibi",
+      "content": "Şef Gregor... Ngh! İşiniz henüz bitmedi mi?"
+    },
+    {
+      "id": 58,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "LCE Araştırma Ekibi Şefi",
+      "content": "Neredeyse bitti sayılır."
+    },
+    {
+      "id": 59,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "LCE Araştırma Ekibi",
+      "content": "Bu ifade artık üç kez tekrarlandı... Giderek güvenilirliğini yitiriyor. Mevcut hasar oranı %23 seviyesinde. Teçhizatınız uzun süre dayanmayacaktır."
+    },
+    {
+      "id": 60,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "LCE Araştırma Ekibi Şefi",
+      "content": "Tehlikeyi abartıyorsun. Önceki dayanıklılık testi sonucu %57'ye kadar kabul edilebilir sınırlar içinde kalmıştı, öyle değil mi? Ve... yanlış hatırlamıyorsam %41 civarında kendi kendini onarım mekanizması devreye girecek."
+    },
+    {
+      "id": 61,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "LCE Araştırma Ekibi",
+      "content": "O test kontrollü laboratuvar koşullarında yürütülmüştü. Güvenilirliği tartışmalıdır."
+    },
+    {
+      "id": 62,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "LCE Araştırma Ekibi Şefi",
+      "content": "İşte bu yüzden şu an burada, gerçek çatışma verisi toplamakla meşgulüm."
+    },
+    {
+      "id": 63,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "LCE Araştırma Ekibi",
+      "content": "*iç çeker*"
+    },
+    {
+      "id": 64,
+      "content": "Peccatula'lar kendi başlarına nadiren muhafaza alanlarından kaçabilseler de, diğer Abnormality'lerin veya Distortion'ların müdahalesi ve etkisi bu durumu oldukça sık yaşanan bir olaya dönüştürüyordu."
+    },
+    {
+      "id": 65,
+      "content": "Ve böyle günlerde... çocuk, araştırması için taze veriler toplamakla meşgul olur."
+    },
+    {
+      "id": 66,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "LCE Araştırma Ekibi Şefi",
+      "content": "Kendi E.G.O'sunu filizlendirmek şöyle dursun, Distortion'a bile dönüşememiş posaların son durağı."
+    },
+    {
+      "id": 67,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "LCE Araştırma Ekibi Şefi",
+      "content": "1. Sınıf Peccatula Gözlemi sırasında parçaları birleştirmek için yalnızca yazılı betimleme bile yeterli olmuştu..."
+    },
+    {
+      "id": 68,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "LCE Araştırma Ekibi Şefi",
+      "content": "Ama 3. Sınıftan itibaren... bu varlıkların oldukça anormal göründüğüne katılmaz mısın? Benlik tamamen yitirilmiş, geriye yalnızca günahların tezahürü kalmış olmalıydı."
+    },
+    {
+      "id": 69,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "LCE Araştırma Ekibi Şefi",
+      "content": "İnsan ister istemez soruyor: Nasıl günahkâr bir yaşam böyle canavarlara... hem de yalnızca birer yan ürün olarak yol açabilir?"
+    },
+    {
+      "id": 70,
+      "model": "이상",
+      "teller": "Yi Sang",
+      "title": "LCE Araştırma Ekibi",
+      "content": "Felsefi düşüncelerinizi bir kenara bırakın da önce bize yardım edin...!"
+    },
+    {
+      "id": 71,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "LCE Araştırma Ekibi Şefi",
+      "content": "Haklısın, haklısın... %91."
+    },
+    {
+      "id": 72,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "LCE Araştırma Ekibi Şefi",
+      "content": "Her neyse, sanırım kendi araştırmam sayesinde yakında cevaba ulaşacağım... konuyu o zaman yeniden ele alırız."
+    },
+    {
+      "id": 73,
+      "model": "이상",
+      "teller": "Yi Sang",
+      "title": "LCE Araştırma Ekibi",
+      "content": "Hah...! Sakın yine bu süreçte kendi ömrünüzü tüketen bir deney daha düzenliyor olmayasınız?"
+    },
+    {
+      "id": 74,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "LCE Araştırma Ekibi Şefi",
+      "content": "<i>'Vefat eden çalışanın cesedi toplanmış ve Araştırma Tesisi içindeki belirlenmiş alana nakledilmiştir.'</i> Eğer hayatım bir ölüm raporundaki böylesine sıkıcı bir satırdan ibaret olarak son bulacaksa, ardımda ismimi taşıyan bir veri külliyatı bırakmayı çok daha fazla tercih ederim."
+    },
+    {
+      "id": 75,
+      "teller": "Acemi Araştırmacı",
+      "title": "LCE Araştırma Ekibi",
+      "content": "E-Ekip Liderim... Bir gün, ben de sizinle aynı inanca sahip olacağım..."
+    },
+    {
+      "id": 76,
+      "model": "이상",
+      "teller": "Yi Sang",
+      "title": "LCE Araştırma Ekibi",
+      "content": "Böyle sözlere kulak asmayınız. O beyaz önlüğü sırtınıza geçireli henüz ne kadar oldu ki, şimdiden ondan bir kefen biçmeye kalkıyorsunuz... Çaylağımın ölüm raporunu elime almak gibi bir arzum yoktur."
+    },
+    {
+      "id": 77,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "LCE Araştırma Ekibi Şefi",
+      "content": "Ağzımdan aldın lafı, Yi Sang. Özellikle o Uyum Seviyesi deneylerinde korkusuzlukla aptallık arasındaki o ince çizgide yürüdüğünü fark etmediğimi sanma..."
+    },
+    {
+      "id": 78,
+      "model": "이상",
+      "teller": "Yi Sang",
+      "title": "LCE Araştırma Ekibi",
+      "content": "Öhöm..."
+    },
+    {
+      "id": 79,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "LCE Araştırma Ekibi Şefi",
+      "content": "... Ölüm raporu almaktan kaçınmak isteyen biri varsa o da benimdir. Sıradan zihinler kendi sınırları içinde kalmalı. Anlaşıldı mı?"
+    },
+    {
+      "id": 80,
+      "model": "파우스트",
+      "teller": "Faust",
+      "title": "LCE Araştırma Ekibi",
+      "content": "Hasar oranı %43'e ulaştı...!"
+    },
+    {
+      "id": 81,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "LCE Araştırma Ekibi Şefi",
+      "content": "Tamam, tamam!"
+    },
+    {
+      "id": 82,
+      "content": "Tarayıcı çok geçmeden bir uyarı sesi çıkardı. Çocuk dizlerindeki tozu silkeleyerek ayağa kalktı ve bakışlarını koridorda hâlâ dalga dalga ilerleyen Peccatula sürülerine çevirdi."
+    },
+    {
+      "id": 83,
+      "content": "Omuzları boyunca elektrik akımı kıvılcımları çatırdıyordu."
+    },
+    {
+      "id": 84,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "LCE Araştırma Ekibi Şefi",
+      "content": "Her zamanki gibi, bu tür konuşmalar ekip içinde kalacak."
+    },
+    {
+      "id": 85,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "LCE Araştırma Ekibi Şefi",
+      "content": "Başkalarının yanında ağzınızı sıkı tutacağınıza güveniyorum."
+    },
+    {
+      "id": 86,
+      "content": "Çocuğun ekip lideri olarak sahip olduğu berbat üne rağmen, ekip üyeleri onu iki sebepten ötürü baş araştırmacıları olarak gönüllüce kabul ediyordu:"
+    },
+    {
+      "id": 87,
+      "content": "İlki, boş konuşan biri olmamasıydı—kuşkusuz, gerçek bir dâhiydi."
+    },
+    {
+      "id": 88,
+      "content": "İkincisi ise..."
+    },
+    {
+      "id": 89,
+      "model": "그레고르",
+      "teller": "Gregor",
+      "title": "LCE Araştırma Ekibi Şefi",
+      "content": "Bunları yalnızca size söylememe izin veriyorum... çünkü siz benim ekibimsiniz."
+    },
+    {
+      "id": 90,
+      "content": "... o buz gibi dış görünüşünün altında, ekibini kimsenin fark edemeyeceği kadar derinden önemseyen biri olmasıydı."
+    }
+  ]
+}

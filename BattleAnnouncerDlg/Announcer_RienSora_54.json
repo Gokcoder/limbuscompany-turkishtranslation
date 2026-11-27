@@ -1,0 +1,136 @@
+{
+  "dataList": [
+    {
+      "id": "announcer_cheer_54_1",
+      "dlg": "- Kâğıt Parçası. Eşlik et. Gözlemle. On üç... Sanırım bunlar olmalı.\n- Eminim size zaten bilgi verilmiştir ama bizi hiç umursamayın. Bizim tek yapmamız gereken, her birimize verilen Prescript'leri icra edip yerine getirmek."
+    },
+    {
+      "id": "announcer_cheer_54_2",
+      "dlg": "- B-Bay Rien, Yoshihide ablam geri döndükten s-sonra bile... arada sırada sizinle böyle dışarı çıkabilir m-miyim?\n- Şimdiden böyle soruları düşünmek için biraz erken gibi. Ama... neden olmasın.\n- B-Bunu duyduğuma sevindim, hehe."
+    },
+    {
+      "id": "announcer_specialcheer_54_1",
+      "dlg": "*bip* Ü-üzgünüm... Yardım etmek istiyorum ama P-Prescript'in İradesi y-yapmamam gerektiğini söylüyor."
+    },
+    {
+      "id": "announcer_specialcheer_54_2",
+      "dlg": "- Hm. Eve dönmek için hazırlanmaya başlasak iyi olur.\n- H-hâlâ biraz u-umut var gibi görünüyor ama e-epey zayıf."
+    },
+    {
+      "id": "announcer_enemy_break_54_1",
+      "dlg": "Prescript'ten şüphe edilmemeli. Mm. O yüzden bir dahaki sefere tereddüt etmeyin ve... <i>derine</i> saplamayı unutmayın."
+    },
+    {
+      "id": "announcer_ally_break_54_1",
+      "dlg": "Hepiniz çok i-iyi insanlarsınız... O hâlde tehlikedeki a-arkadaşlarınıza yardım edeceksiniz, değil mi?"
+    },
+    {
+      "id": "announcer_killenemy_54_1",
+      "dlg": "Ü-üzücü ama ö-ölümün kaçınılmazdı."
+    },
+    {
+      "id": "announcer_ally_dead_54_1",
+      "dlg": "Bu da sizin kaderiniz. Görünüşe göre City'nin size pek ihtiyacı yokmuş."
+    },
+    {
+      "id": "announcer_enemy_adv_54_1",
+      "dlg": "Dünyaya bu kadar derin bir kin beslememeye çalışın. Acı içinde haykırabilirsiniz ama City'nin sert, değişmez duvarları size yalnızca yankı geri döndürecektir."
+    },
+    {
+      "id": "announcer_ally_adv_54_1",
+      "dlg": "- Kader bazen böyle nazik olmasını da bilir.\n- N-ne demek istiyorsunuz? P-Prescript'ler her zaman böyle nazik değil midir zaten?\n- ... Sora. Herkes tanrının lütfuyla kutsanmaz. Birileri seviliyorsa, başka birilerinden de nefret edilmesi gerekir."
+    },
+    {
+      "id": "announcer_ally_advex_54_1",
+      "dlg": "- Bu oldukça karmaşık Prescript'i çözmek için bir ipucuna rastlamış olmalılar.\n- Ç-çok e-endişelenmeyin. Kader zaten çoktan t-taşa kazınmış durumda."
+    },
+    {
+      "id": "announcer_danger_54_1",
+      "dlg": "- Prescript'inizi tamamlamak için pek v-vaktiniz kalmadı... O-olamaz, ne yapacağız? Prescript i-icra edilmeden kalamaz...\n- Hm. Belki de kader yanınızdan ayrılmadan acele etmelisiniz."
+    },
+    {
+      "id": "announcer_enemy_specialskill_54_1",
+      "dlg": "*bip* 【Nefes tersine akar, yarayı solması için özenle katla ve kemikten daha kadim bir sesle kapıları aç.】"
+    },
+    {
+      "id": "announcer_enemy_specialskill_54_2",
+      "dlg": "*bip* 【Öteki tarafın nefesi. Katlanmış yara. Uzak bir ses. Kapıları aç.】 D-dikkat edin."
+    },
+    {
+      "id": "announcer_enemy_specialgimmick_54_1",
+      "dlg": "- Bir tavsiye: dünya yalnızca çatallardan ve kaşıklardan ibaret değil... İkisini bir araya getirmek de bir cevap olabilir.\n- Ç-çataşık gibi mi?\n- Doğru. Kaşatal gibi."
+    },
+    {
+      "id": "announcer_advatk_physical_54_1",
+      "dlg": "O silahı savururken ağırlığı avuçlarınıza çöktüğü anda fark etmiş olmalısınız—kazanan kurayı çektiğinizi."
+    },
+    {
+      "id": "announcer_disadvatk_physical_54_1",
+      "dlg": "Bu yöntem... sizinle pek bağdaşmıyor gibi."
+    },
+    {
+      "id": "announcer_advatk_attr_54_1",
+      "dlg": "Vay canına... B-bu yorumu da çok beğendim!"
+    },
+    {
+      "id": "announcer_disadvatk_attr_54_1",
+      "dlg": "B-bunun d-doğru yorum olduğundan emin misiniz? Belki bir kez daha o-okumalısınız..."
+    },
+    {
+      "id": "announcer_enemy_specialbuff_54_1",
+      "dlg": "... Önünüze böylesi çetin sınavlar çıkarıldığına göre, yerine getirmeniz beklenen bir şey olmalı."
+    },
+    {
+      "id": "announcer_enemy_specialdebuff_54_1",
+      "dlg": "*hafifçe güler* Ne kadar da hoş ifadeleri var. Biraz yavaşlayıp bu manzaranın tadını çıkarmaya ne dersiniz?"
+    },
+    {
+      "id": "announcer_ally_specialbuff_54_1",
+      "dlg": "P-panik yapmayın! Bu da P-Prescript'in İradesi olmalı."
+    },
+    {
+      "id": "announcer_ally_specialdebuff_54_1",
+      "dlg": "Prescript'i i-icra edemediniz. Neden... Onu neden böyle hayal kırıklığına uğrattınız ki...?"
+    },
+    {
+      "id": "announcer_enemy_destroy_54_1",
+      "dlg": "O Prescript için böyle yöntemlere başvurmak... ilginç bir seçim."
+    },
+    {
+      "id": "announcer_enemy_destroy_54_2",
+      "dlg": "- M-muhteşem... 【Körü kör et】 Prescript'ini böyle çözeceğinizi h-hiç düşünmemiştim...!\n- Artık kolları da alındığına göre, bir sonraki Prescript'inizin icrası için kaderleri mühürlenmiş oldu."
+    },
+    {
+      "id": "announcer_round_takebigdmg_54_1",
+      "dlg": "Vah... Kaybeden kurayı çektiniz."
+    },
+    {
+      "id": "announcer_round_takebigdmg_54_2",
+      "dlg": "- Koruması gereken şeyi koruyamayanlardan geriye ne kalır bilir misin?\n- B-bilmiyorum...\n- ... Hiçbir şey. İçi tamamen oyulmuş, bomboş bir kabuğa dönüşürler."
+    },
+    {
+      "id": "announcer_round_givebigdmg_54_1",
+      "dlg": "Bunun zihninizi kemirmesine izin vermeyin. İnsanın serpilebilmesi için başkalarının acısına ihtiyacı vardır."
+    },
+    {
+      "id": "announcer_round_givebigdmg_54_2",
+      "dlg": "- Siz yalnızca City'nin İradesi tarafından verilen Prescript'i takip ediyordunuz. Utanç ya da vicdan azabı gibi karmaşık duygulara kapılacak kadar haddini aşmaya gerek yok, öyle değil mi?\n- Onlar için ne kadar üzgün hissettiğinizi a-anlıyorum ama ne olursa olsun P-Prescript <i>mutlaka</i> icra edilmeli."
+    },
+    {
+      "id": "announcer_multikillenemy_54_1",
+      "dlg": "- Vay be... Ç-çok havalıydı!\n- Görünüşe göre yakında pelerinlerini uzatacak kumaşı alacaklar."
+    },
+    {
+      "id": "announcer_battle_win_54_1",
+      "dlg": "- *bip* İ-İcra tamamlandı.\n- *bip* İcra tamamlandı."
+    },
+    {
+      "id": "announcer_battle_defeat_54_1",
+      "dlg": "Evet, sonları her zaman sonraya saklamak en iyisidir."
+    },
+    {
+      "id": "announcer_equip_54_1",
+      "dlg": "- Proselyte'lara destek ol... Ah, böyle bir Prescript için Bay Rien'in yanımda olması n-ne güzel olurdu...!\n- *bip* ... Hazır olduğunda haber ver. Görünüşe göre sana eşlik edeceğim.\n- B-benimle aynı Prescript'i mi aldınız, Bay R-Rien...?! Ah... Bir kez daha P-Prescript'in İradesi benimkiyle örtüşmüş olmalı. Hehe."
+    }
+  ]
+}

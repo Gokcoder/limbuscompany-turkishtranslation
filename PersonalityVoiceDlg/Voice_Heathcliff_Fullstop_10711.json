@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10711_1",
+      "desc": "Identity Edinme",
+      "dlg": "Mermi sürüldü, atışa hazır. Mermi tipi... Atelier Logic Yüksek Hızlı Parçalayıcı Mermi. Pekâlâ, o zaman. Ateş etmeye hazırım."
+    },
+    {
+      "id": "lobby_morning_10711_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Dışarıda... sabah mı olmuş? Etkinliğin başlamasına daha bayağı zaman var herhâlde. Haah... ah, sırtım."
+    },
+    {
+      "id": "lobby_noon_10711_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Daha öğle vaktinden akşam yemeğine mi hazırlanıyorlar? Belli ki büyük bir iş dönecek. Mermilerimin hepsinin sağlam durumda olduğundan emin olmalıyım..."
+    },
+    {
+      "id": "lobby_night_10711_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Akşam yemeğinden sonra liderleri müritlerin önünde vaaza başladığında atışı yapacağım. Tek bir mermi yeter."
+    },
+    {
+      "id": "smalltalk_10711_1",
+      "desc": "Sohbet #1",
+      "dlg": "Yanlarından sıvışmanın bu kadar kolay olacağını sanmazdım. Doğrusu, kafana bir dişli tıkıştırmanın onları nasıl böyle ağzının içine baktırır hâle getirdiğini pek anlamıyorum...\nNeyse, beklediğimden kolay olacak. Yakalama görevinin daha zor olacağını düşünmüştüm."
+    },
+    {
+      "id": "smalltalk_10711_2",
+      "desc": "Sohbet #2",
+      "dlg": "Silah üreten pek fazla Atölye yok... silah kullanan pek fazla Fixer Ofisi de yok... Eh, bu yüzden bu işleri kapmakta hiç zorlanmıyoruz herhâlde."
+    },
+    {
+      "id": "smalltalk_10711_3",
+      "desc": "Sohbet #3",
+      "dlg": "Dişli Kilisesi'nin yaptıklarından hazzetmiyorum. Tabii ki etmiyorum. Ama... o ayrı, sözleşme ayrı. Fazla kafaya takmanın âlemi yok, yoksa nişanımı bozarım.\nBu kadar pahalıyken her atışı yerini buldurmazsam yaptığım masrafın karşılığını düzgünce alamam."
+    },
+    {
+      "id": "smalltalk_10711_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Kahretsin— ıskaladım! Hâlbuki tam kafasına temiz bir atış yapmıştım... Ne halt dönüyor o 'lider'de?!"
+    },
+    {
+      "id": "smalltalk_10711_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Vay anasını, şu işi cidden çabuk bitirmemiz lazım... Bu silah uzun süre dayanacak şekilde yapılmamış! Çatışma biraz daha uzarsa aşırı ısınıp namlusu patlayabilir!\nHey, parlak bir fikrin var mı?"
+    },
+    {
+      "id": "neglect_10711_1",
+      "desc": "Boşta",
+      "dlg": ".... Hıh, kısa bir şekerleme yapmışım herhâlde. ...Tch. Hâlâ başlamalarını bekliyoruz, ha?"
+    },
+    {
+      "id": "gacksung_10711_1",
+      "desc": "Uptie",
+      "dlg": "Tüh, lanet olsun, bizi gördüler! Geri çekilin! Karşılık vereceğim...!"
+    },
+    {
+      "id": "formation_10711_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Şey, bu sözleşme için yanıma kaç mermi alayım?"
+    },
+    {
+      "id": "battleentry_10711_1",
+      "desc": "Aşamaya Giriş",
+      "dlg": "Her mermiyi boşa harcamamaya bakalım. Tek atış, tek leş."
+    },
+    {
+      "id": "battle_select_10711_1",
+      "desc": "Savaşta İncelendiğinde",
+      "dlg": "... Nefesimi tutmuşken benimle çene çalmaya kalkma, tamam mı?"
+    },
+    {
+      "id": "battle_endcommand_10711_1",
+      "desc": "Saldırıya Başlarken",
+      "dlg": "Ateş açıyorum!"
+    },
+    {
+      "id": "battle_enemy_break_10711_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Güzel, şimdilik çocuk oyuncağı gibi gidiyor...!"
+    },
+    {
+      "id": "battle_break_10711_1",
+      "desc": "Stagger",
+      "dlg": "Ngh, lanet olsun..."
+    },
+    {
+      "id": "battle_kill_10711_1",
+      "desc": "Düşman Öldürüldüğünde",
+      "dlg": "Kafasına temiz bir atış. Tam isabet."
+    },
+    {
+      "id": "battle_dead_10711_1",
+      "desc": "Ölüm",
+      "dlg": "Dalga mı geçiyorsun... Ben daha bitmedim..."
+    },
+    {
+      "id": "choice_success_p_10711_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Oldu mu, keyfin yerine geldi mi şimdi?\nBir keskin nişancıdan böyle saçma sapan işler istemek de neyin nesi...?"
+    },
+    {
+      "id": "choice_fail_n_10711_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Dediğim gibi, ben sadece silah sıkan sıradan bir herifim, tamam mı? İnsan niye ki..."
+    },
+    {
+      "id": "battle_clear_10711_1",
+      "desc": "Zafer Narası",
+      "dlg": "Biri daha gitti... Umarım işi halletmişizdir. Buna gereğinden fazla mermi harcamamış olsam iyi olur."
+    },
+    {
+      "id": "battle_clear_ex_10711_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Hah, o kadarcık ateş gücüyle bizi durdurabileceğinizi mi sandınız? Hadi, şu heriflerin geride bıraktığı silahları yağmalayalım."
+    },
+    {
+      "id": "battle_defeat_10711_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Daha dikkatli nişan almalıydım... Yoksa yanlış mühimmat mı seçtim...? Hah, neyse... Mühim olan yeterince iyi olmamamdı."
+    }
+  ]
+}

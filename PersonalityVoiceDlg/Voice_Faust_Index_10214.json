@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10214_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Prescript'in İradesi hakkında meraka kapılıp kafa yorabilirsiniz, ancak sorgulamanın onun uygulanmasında hiçbir ağırlığı yoktur. Mutlak olana yalnızca itaat edilebilir."
+    },
+    {
+      "id": "lobby_morning_10214_1",
+      "desc": "Sabah Selamlaması",
+      "dlg": "Sabahları bir litre meyve suyu içip ısındıktan sonra Proxy'lere eşlik etmek üzere yola çıkıyorum. Bu Prescript'in belirlenmiş bir zaman sınırı yok; dolayısıyla onu sürekli olarak yerine getirme hâlindeyim."
+    },
+    {
+      "id": "lobby_noon_10214_1",
+      "desc": "Öğlen Selamlaması",
+      "dlg": "... Belirlenen süre doldu. Prescript'in son teslim vakti öğlene kadardı. ... Talihsiz bir durum, ancak dün karşılaştığım tüm insanlar arasında bana gülümseyen beşinci kişi sizdiniz; bu yüzden sol kulak memenizi keserek devam etmeliyim.\nDireniş göstermek pek akıllıca değil. Bu tür vakalar, neredeyse her seferinde etin daha derinden ve daha genişçe kesilmesini emreden yeni Prescript'lerle sonuçlanır."
+    },
+    {
+      "id": "lobby_night_10214_1",
+      "desc": "Akşam Selamlaması",
+      "dlg": "\"6 ay geçmeden Backstreet'lerin gece ışıklarını üç kez yar.\" ... Bu Prescript'i yerine getirmenin kesin yöntemini henüz belirleyebilmiş değilim.\nBu yüzden her gece, neon ışıklı ara sokaklarda gece tefekkürü içinde adımlıyorum."
+    },
+    {
+      "id": "smalltalk_10214_1",
+      "desc": "Sohbet #1",
+      "dlg": "Prescript'in İradesi ile City'nin İradesinin bir ve aynı olduğu söylenir. Bu doğru olsun ya da olmasın, Prescript'in niyeti kavranabilecek bir şey değildir; tıpkı benim Prescript'i takip etmemin Faust'un anlamasını gerektirmemesi gibi. Şeylerin gerçek değeri yalnızca Prescript'i üstlenmekte ve yerine getirmekte yatar."
+    },
+    {
+      "id": "smalltalk_10214_2",
+      "desc": "Sohbet #2",
+      "dlg": "Zaman zaman Prescript, Faust'u anımsatıyor. Prescript, Messenger'ları aracılığıyla City'de harıl harıl yol alıyor; tıpkı Faust'un bir zamanlar merakının peşinden giderken yaptığı gibi.\nFakat artık bu tür anlar bir kenara bırakılmalı. Prescript'in götürdüğü yere gidin; City'nin İradesi vakti geldiğinde kendini gösterecektir."
+    },
+    {
+      "id": "smalltalk_10214_3",
+      "desc": "Sohbet #3",
+      "dlg": "Faust, bilgi biriktirmenin ve yorumlamanın City içinde nihayetinde beyhude olduğu gerçeğine kör görünüyor.\nBelki de bu cehalet, benim erişim haklarımı ele geçirmeye yönelik... her seferinde başarısız olan girişimlerini açıklıyordur. Bu da Prescript'in İradesi olmalı."
+    },
+    {
+      "id": "smalltalk_10214_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "İşaret parmağı yönü gösterir; tıpkı yürümemiz gereken yolu belirten Prescript gibi. Index adını buradan alır.\nBunların hiçbiri salt tesadüf değildir. Bireyler Prescript'e karşı gelmek için birleşseler bile, böylesi bir direniş de Prescript'in İradesi dâhilindedir."
+    },
+    {
+      "id": "smalltalk_10214_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Bir Proxy veya Messenger olarak atanmak Faust için özel bir cazibe taşımaz; bu tür şeyler Faust'un karar vereceği konular değildir.\nBu insanları biçmek, Prescript'i teslim almak, Index içinde herhangi bir rol üstlenmek—hepsi aynı şeydir."
+    },
+    {
+      "id": "neglect_10214_1",
+      "desc": "Boşta",
+      "dlg": "Hmm. Işığın çokgen bir ayna üzerinden kırılması... \"Işıkları yar\" Prescript'inin uygun bir yorumu bu olamaz."
+    },
+    {
+      "id": "gacksung_10214_1",
+      "desc": "Uptie",
+      "dlg": "Yeni bir Prescript ulaştı: \"Boğazına bıçak dayandığında direnen yedi Backstreet sakininin başını vur.\" Hesap tutuyor; karşımda yedi kişi duruyorsunuz. Başlıyorum."
+    },
+    {
+      "id": "formation_10214_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Prescript teslim alındı."
+    },
+    {
+      "id": "battleentry_10214_1",
+      "desc": "Sahne Girişi",
+      "dlg": "Prescript'in işaret ettiği yere."
+    },
+    {
+      "id": "battle_select_10214_1",
+      "desc": "Savaşta Seçildiğinde",
+      "dlg": "Sohbet etmek Prescript'in ihlali değildir."
+    },
+    {
+      "id": "battle_endcommand_10214_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Prescript'in emrettiği gibi—kılıcım iner."
+    },
+    {
+      "id": "battle_enemy_break_10214_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Lütfen bekleyin. Beş kez daha yarılmanız gerekiyor."
+    },
+    {
+      "id": "battle_break_10214_1",
+      "desc": "Stagger",
+      "dlg": "Iıh..."
+    },
+    {
+      "id": "battle_kill_10214_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Tamamlandı."
+    },
+    {
+      "id": "battle_dead_10214_1",
+      "desc": "Ölüm",
+      "dlg": "Prescript... ölümü mü işaret etti...? Değilse... bu kimin... iradesi olabilir...?"
+    },
+    {
+      "id": "choice_success_p_10214_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Sonuçlandırıldı."
+    },
+    {
+      "id": "choice_fail_n_10214_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Prescript bu başarısızlığı talep etti."
+    },
+    {
+      "id": "battle_clear_10214_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Prescript'i yerine getirmeyi ihmal edenlerin icabına sırayla bakılıyor. Şu görevi yerine getirdiğim için süreç biraz gecikiyor: \"663 tel saç kesip bir zarfa koy ve 3 Numaralı Bilet Kapısına bırak.\" Endişelenecek bir durum yok."
+    },
+    {
+      "id": "battle_clear_ex_10214_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Prescript yerine getirildi. Netliği, uygulanmasını basit ve elverişli kıldı. Direnen çok kişi olsa da tanık olduğunuz üzere başkaldırıları anlamsız çıktı."
+    },
+    {
+      "id": "battle_defeat_10214_1",
+      "desc": "Yenilgi Ağıtı",
+      "dlg": "... Bunu Prescript'in bir başarısızlığı olarak görmüyorum—başarısız olan benim ve bu da Prescript'in tasarımının bir parçası. Ben City'den silinip gidecek bir zerreden ibaretim ve yakında yerimi almak üzere başka bir Proselyte ya da Proxy gelecektir.\nPrescript'in işaret ettiği yön bu olmalı."
+    }
+  ]
+}

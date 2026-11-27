@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_11112_1",
+      "desc": "Identity Edinme",
+      "dlg": "Tavşanın adı yoktur. Gölgelerde pusuya yatmış bir hayvandan başka bir şey değilim."
+    },
+    {
+      "id": "lobby_morning_11112_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Çağrınız olmadan gölge güneşin altında dağılır gider. Günün işlerine odaklanabilirsiniz, lordum."
+    },
+    {
+      "id": "lobby_noon_11112_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Öğle yemeğiniz hazır. Şimdi, bu yemek sırasında gerçekleşeceğini öngördüğünüz saldırıya hazırlanmak için gölgelere çekiliyorum."
+    },
+    {
+      "id": "lobby_night_11112_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Hepsi mevzide. Bize en ufak bir işaret verin; bu tavşan sürüsü inip bizzat ayı—düşmanlarınızın göreceği o son ışığı—karartacaktır."
+    },
+    {
+      "id": "smalltalk_11112_1",
+      "desc": "Sohbet #1",
+      "dlg": "Hadsize kaçsa da size bir nasihat vermeliyim. Bizi elinizdeki birer alet olarak yakınınızda tutun, lordum; ama asla yüreğinize yakın tutmayın. Karanlıkta pusuya yatan hayvanların sadakati makama aittir, onu taşıyana değil."
+    },
+    {
+      "id": "smalltalk_11112_2",
+      "desc": "Sohbet #2",
+      "dlg": "Bir gölgenin düştüğü yerden iki gölge daha filizlenir. Yakalanacak olursak iz bırakmayan toz gibi dağılır gideriz; sizi ne duymuş ne de görmüş oluruz, lordum."
+    },
+    {
+      "id": "smalltalk_11112_3",
+      "desc": "Sohbet #3",
+      "dlg": "Diğer Heishou'lara ilgim yok; zira onlar hakkında bilmem gereken her şeyi zaten biliyorum. Hangi Sürüyü kullandığınızı ya da kullandıklarınızın bireysel özelliklerini bana bildirmenize gerek yok.\nYine de onlardan söz edecek olursanız, bu yalnızca çok geçmeden unutulacak geçici bir gölge oyunundan ibaret olacaktır."
+    },
+    {
+      "id": "smalltalk_11112_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Burada yapılacak başka bir şey kalmadı, lordum. Diğer tavşanlar diş geçirecek başka hedefler aramak için binayı tarıyor.\nBaşka bir emriniz yoksa izninizi isteyeceğim... ancak pusuda bekleyen diğer hayvanlara karşı tetikte olacağım."
+    },
+    {
+      "id": "smalltalk_11112_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Karanlığın örtüsü hayvanlara büyük bir avantaj sağlar...\nAnlıyor musun? Bu tavşan gözlerini sana diktiği an hayatın elinden gitmişti."
+    },
+    {
+      "id": "neglect_11112_1",
+      "desc": "Boşta",
+      "dlg": "……."
+    },
+    {
+      "id": "gacksung_11112_1",
+      "desc": "Uptie",
+      "dlg": "Düşmanınız ortadan kaldırıldı. Şimdi nereye sıçramalıyım?"
+    },
+    {
+      "id": "formation_11112_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Emrinizi kabul ediyorum."
+    },
+    {
+      "id": "battleentry_11112_1",
+      "desc": "Aşama Girişi",
+      "dlg": "Zifiri gecenin içinden."
+    },
+    {
+      "id": "battle_select_11112_1",
+      "desc": "Savaşta Seçildi",
+      "dlg": "Lordum, bizzat burada bulunmanız— Hayır, lordum. Lütfen, iradenizi buyurun."
+    },
+    {
+      "id": "battle_endcommand_11112_1",
+      "desc": "Saldırı Başlatma",
+      "dlg": "Onları biçip geçeceğim."
+    },
+    {
+      "id": "battle_enemy_break_11112_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Ne acınası bir feryat."
+    },
+    {
+      "id": "battle_break_11112_1",
+      "desc": "Stagger Yedi",
+      "dlg": "... Kah."
+    },
+    {
+      "id": "battle_kill_11112_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "İşin bitti."
+    },
+    {
+      "id": "battle_dead_11112_1",
+      "desc": "Ölüm",
+      "dlg": "Burada ölebilirim... ama... Mao şubesi..."
+    },
+    {
+      "id": "choice_success_p_11112_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Zahmetsizce halledildi."
+    },
+    {
+      "id": "choice_fail_n_11112_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "... Bunu halletmeye daha uygun bir tavşan bulalım."
+    },
+    {
+      "id": "battle_clear_11112_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Emrinizi yerine getirdim. Mao şubesi ciddi kayıplar verdi, yine de endişelenmenize gerek yok. Boşluğu doldurmak için daha nicelerimiz ortaya çıkacaktır."
+    },
+    {
+      "id": "battle_clear_ex_11112_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Artık gölgelerdeler. Sweeper'lar gece mesailerini bitirdiğinde, gün yeniden ağardığında, gidenlerin izini sürenler eli boş dönecek. Karanlık, güneşin ışığında dağılır."
+    },
+    {
+      "id": "battle_defeat_11112_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Benim başarısızlığım, Heishou Sürümüzün başarısızlığı değildir. Ben yalnızca nice hayvandan biriyim... zira ben hiç kimseyim, hiçbir şeyim. Bu başarısızlığı silmek için sürüler halinde daha niceleri gelecektir."
+    }
+  ]
+}

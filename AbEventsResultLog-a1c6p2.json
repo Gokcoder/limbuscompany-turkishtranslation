@@ -1,0 +1,28 @@
+{
+  "dataList": [
+    {
+      "id": "816401_success_1",
+      "content": "<color=#ebcaa2>[{0}]</color>, karşılaşmanın geri kalanında %{2} {1}/% ve %{4} {3}/% kazanır"
+    },
+    {
+      "id": "816401_success_2",
+      "content": "<color=#ebcaa2>Tüm müttefikler karşılaşmanın geri kalanında %{1} {0}/% kazanır</color>"
+    },
+    {
+      "id": "816401_success_3",
+      "content": "<color=#ebcaa2>[{0}]</color> için, Tremor Burst kaynaklı söz konusu etki de dahil olmak üzere yükseltilen Stagger eşiği miktarını iki katına çıkar"
+    },
+    {
+      "id": "816401_failure_1",
+      "content": "<color=#ebcaa2>[{0}]</color>, karşılaşmanın geri kalanında %{2} {1}/% ve %{4} {3}/% kazanır"
+    },
+    {
+      "id": "816401_failure_2",
+      "content": "<color=#ebcaa2>Tüm müttefikler karşılaşmanın geri kalanında %{1} {0}/% kazanır</color>"
+    },
+    {
+      "id": "816401_failure_3",
+      "content": "<color=#ebcaa2>[{0}]</color> için, Tremor Burst kaynaklı söz konusu etki de dahil olmak üzere yükseltilen Stagger eşiği miktarını iki katına çıkar"
+    }
+  ]
+}

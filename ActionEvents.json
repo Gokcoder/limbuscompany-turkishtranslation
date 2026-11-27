@@ -1,0 +1,1173 @@
+{
+  "dataList": [
+    {
+      "id": 101001,
+      "name": "İnsan Adağı",
+      "subDesc": "Uzakta kilden bebekler görüyorsun.",
+      "desc": "Cesetleri karıştırıp bir şey arıyorlar.\nKulaklarda durmaksızın bir adak talep eden sesler yankılanıyor.\nHer an üzerimize atlayacakmış gibi görünüyorlar.\n\nYakınlarda nefes almakta güçlük çeken, ölmek üzere olan birini görüyorsun.\nBu kişiyi adak olarak sunmalı mısın?\nYoksa…",
+      "options": [
+        {
+          "message": "Kişiyi adak olarak sun.",
+          "messageDesc": "Tüm müttefikler SP kaybeder. Bir E.G.O Gift kazan.",
+          "result": [
+            "Tatmin olan kilden bebekler, yakında cesede dönüşecek bedeni uzaklara taşıdı."
+          ]
+        },
+        {
+          "message": "Kişiyi adak olarak sunma.",
+          "messageDesc": "Bir çatışma başlar. Daha güçlü bir E.G.O Gift kazanmak için galip gel.",
+          "result": [
+            "Eylemsizliğine öfkelenen kilden bebekler size saldırdı."
+          ]
+        },
+        {
+          "message": "Bir Sinner'ı adak olarak sun.",
+          "messageDesc": "……",
+          "result": [
+            "“Vidaların mı gevşedi, Yönetici?”\n\nSinner'lar verdiğin karardan pek hoşnut görünmüyor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10100101,
+      "name": "İnsan Adağı",
+      "subDesc": "Uzakta kilden bebekler görüyorsun.",
+      "desc": "Görünüşe göre Sinner'lar söz konusu bile olamaz.\n\nBu ölmek üzere olan kişiyi adak olarak sunmalı mısın?\nYoksa…",
+      "options": [
+        {
+          "message": "Kişiyi adak olarak sun.",
+          "messageDesc": "Tüm müttefikler SP kaybeder. Bir E.G.O Gift kazan.",
+          "result": [
+            "Tatmin olan kilden bebekler, yakında cesede dönüşecek bedeni uzaklara taşıdı."
+          ]
+        },
+        {
+          "message": "Kişiyi adak olarak sunma.",
+          "messageDesc": "Bir çatışma başlar. Daha güçlü bir E.G.O Gift kazanmak için galip gel.",
+          "result": [
+            "Eylemsizliğine öfkelenen kilden bebekler size saldırdı."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 101002,
+      "name": "Ebedi İstirahat",
+      "desc": "Cılız bir ses duyuyorsun.\n\n“Lütfen, yardım edin…”\n\nSesi takip mi edeceksin? Yoksa…",
+      "options": [
+        {
+          "message": "Sesin kaynağını kontrol et.",
+          "messageDesc": "Bir Pride kontrolü yap. Bir E.G.O Gift kazan.",
+          "result": [
+            "Enkazın altında ezilmiş bir asker acı içinde nefes almaya çalışıyordu.\n\n“Lütfen öldürün beni… Çok acıyor.”\n\nBu kişiyi görmezden gelemezsin.\nBu askeri huzura kavuşturma emri kime verilecek?"
+          ]
+        },
+        {
+          "message": "Sesi görmezden gel.",
+          "messageDesc": "",
+          "result": [
+            "Duyuların sana bir oyun oynamış olabilirdi.\nUğuldayan rüzgârın insan sesiyle karıştırılması pek de nadir rastlanan bir durum değildir.\n\nAceleyle yoluna devam etmeye karar verdin."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 101003,
+      "name": "Dayanılmaz Olanla Karşılaşma",
+      "subDesc": "Çatırdama sesleri sinirlerini bozuyor.",
+      "desc": "Dar bir geçitten ilerlerken bir hamamböceği sürüsü yolun ortasına doluştu.\nBu hışırdayan manzara neredeyse mide bulandırıcı.\n\nYanlarından geçip gidecek misin? Yoksa…",
+      "options": [
+        {
+          "message": "Bu iğrenç sürünün yanından dikkatlice geç.",
+          "messageDesc": "Tüm müttefikler SP kaybeder",
+          "result": [
+            "“Iyyyy… Bir tanesi bacağıma çıktı!”\n\nHerkes geçidi aşmayı başardı ancak duydukları tiksinti yüzlerinden açıkça okunuyordu.\nBu deneyim onları bitkin düşürmüş gibi görünüyor."
+          ]
+        },
+        {
+          "message": "Bu kadarı yeter. Sinner'larla birlikte hamamböceklerini ez.",
+          "messageDesc": "Gregor çok fazla SP kaybeder. Bir çatışma başlar. Bir E.G.O Gift kazanmak için galip gel.",
+          "result": [
+            "“Tch…”\n\nGregor hoşnutsuz bir ifadeyle bu katliamdan başını çevirdi.\nKısa süre sonra öfkeli bir böcek-asker güruhu üzerimize doğru hücum etti."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 102001,
+      "name": "Şüpheli Derecede Parıltılı Otomat",
+      "subDesc": "subDesc가 뭘까?",
+      "desc": "Fabrikanın ortasında, üzerinde büyük düğmeler bulunan bir otomatla karşılaşıyorsun.\n\nRenkli ve gösterişliler…\nİçinden onlara basmak için güçlü bir dürtü geliyor.\n\nHangisine basacaksın?",
+      "options": [
+        {
+          "message": "Yumruk simgeli kırmızı düğmeye bas.",
+          "messageDesc": "Bir E.G.O Gift kazan",
+          "result": [
+            "“Tebrikler! Tebrikler!”\n\nOluktan aşağı gürültüyle bir şey düştü.\n\nOyuncak bir yumruğa benziyor."
+          ]
+        },
+        {
+          "message": "Ayak simgeli sarı düğmeye bas.",
+          "messageDesc": "Bir E.G.O Gift kazan",
+          "result": [
+            "“Tebrikler! Tebrikler!”\n\nOluktan aşağı gürültüyle bir şey düştü.\n\nOyuncak bir ayağa benziyor."
+          ]
+        },
+        {
+          "message": "Kalp simgeli yeşil düğmeye bas.",
+          "messageDesc": "Bir E.G.O Gift kazan",
+          "result": [
+            "“Tebrikler! Tebrikler!”\n\nOluktan aşağı gürültüyle bir şey düştü.\n\nOyuncak bir vidaya benziyor."
+          ]
+        },
+        {
+          "message": "Tüm düğmelere aynı anda bas.",
+          "messageDesc": "3 E.G.O Gift kazan. Ama…",
+          "result": [
+            "“Hata! Hata!”\n\nOtomat sarsılmaya başladı.\n\n“H-Hey, nesi var bu şeyin?”\n\n“Ah, açgözlülük etmemen gerektiğini bilmeliyd—”\n\nSinner sözünü bitiremeden makine patladı ve havaya bir sürü oyuncak parçası saçıldı."
+          ]
+        },
+        {
+          "message": "Hiçbir şeye basma.",
+          "result": [
+            "Bunun gibi tuhaf dürtülere karşı koymalısın.\nBilinmeyenle uğraşmak kesinlikle kötü bir fikir.\n\nHiçbir şeye dokunmadan otomatın yanından ayrıldın."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 102002,
+      "name": "Aşırı Şiddet İçeren Coşku Dolu Eğlence!",
+      "subDesc": "subDesc가 뭘까?",
+      "desc": "Geçitten çıktığında devasa bir ruletin etrafında toplanmış bir grup siborg görüyorsun.\n\n“Ah. Son. Derece. Heyecanlı. İnanılmaz. Eğlenceli.”\n“Ö—LÜM OYUNU!”\n\nGarip ritimlerle tezahürat yaparak sana doğru yaklaşıyorlar.\nGörünüşe göre bir rulet oyunu oynamanı istiyorlar. Ne yapmalısın?",
+      "options": [
+        {
+          "message": "Meydan okumayı kabul et.",
+          "messageDesc": "Rodion SP kazanır. Wrath, Sloth ve Gloom kontrolleri yap. Tüm müttefiklerin SP'sini iyileştirmek ve bir E.G.O Gift kazanmak için başarılı ol.",
+          "result": [
+            "“Parladığım yerin burası olduğunu biliyorsun!”\n\nRodya öne doğru adım atarken gururla haykırdı.\nYüzünde beklenti ve heyecan karışımı bir ifade görebiliyorsun."
+          ]
+        },
+        {
+          "message": "Oyunu boş ver! Savaşta hepsini ez.",
+          "messageDesc": "Rodion SP kaybeder. Bir çatışma başlar. Bir E.G.O Gift kazanmak için galip gel.",
+          "result": [
+            "Şimdi oyun oynamanın hiç sırası değil.\nŞu çılgın siborgların icabına bakıp yolumuza devam edelim.\n\n“…Peh.”\n\nRodya hoşnutsuzlukla dudaklarını büzdü, ancak her Sinner'a her zaman istediğini veremeyeceğini biliyorsun."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 102003,
+      "name": "Mutlu musun?",
+      "subDesc": "subDesc가 뭘까?",
+      "desc": "Pembe çerçevenin içinde kalın bir cam kapı sağlam bir şekilde duruyordu.\nYukarıdaki elektronik ekran aniden yanıp sönerek bir soru sordu.\n\n“Mutlu musun?”\n\nCevabın ne olacak?",
+      "options": [
+        {
+          "message": "Elbette mutluyum.",
+          "result": [
+            "“Ne harika!”\n\nEkran yeşil bir ışık saçtı ve kapı bizim için açıldı.\nGörünüşe göre ilerleyebiliriz."
+          ]
+        },
+        {
+          "message": "Değilim.",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10200301,
+      "name": "Mutlu musun? 2",
+      "subDesc": "subDesc가 뭘까?",
+      "desc": "“Seni mutluluğa götürebilecek bir çift pembe ayakkabı var.”\n\nVitrin kırmızı renkte parladı.\n\n“Onları denemek ister misin?”",
+      "options": [
+        {
+          "message": "Ayakkabıları dene.",
+          "messageDesc": "Bir E.G.O Gift kazan",
+          "result": [
+            "Cam kapı açıldı ve bahsedilen pembe ayakkabıları ortaya çıkardı.\n\nOnları giydiğinde, kurdele şeritlerinin bacaklarına dolandığını hissedebiliyordun.\nVücudunu sıkıca sarıyorlar ama bu rahatsız edici bir his değil.\n\nArtık… her yere gidebilirmişsin gibi hissediyorsun."
+          ]
+        },
+        {
+          "message": "Ayakkabıları giyme.",
+          "messageDesc": "Bir çatışma başlat.",
+          "result": [
+            "“Pembe ayakkabıların ihtişamından sakınma!”\n\nSen geri çekilirken ayakkabıların üzerindeki ışık söndü.\n\n“Seni gitmek istediğin her yere götürecekler!”\n\nVitrin çılgınca titreyip yanıp sönmeye başladı\nve pembe kurdelelere sarılı bir grup insan sendeleyerek kapıdan içeri girdi."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10301,
+      "name": "Zemberek Mekanizmalı Eski Bir Oda",
+      "subDesc": "subDesc가 뭘까?",
+      "desc": "Bu harap odada bir makine var.\nYaylarla süslenmiş makinenin tam ortasında uzun, hantal bir kol duruyor.\n\nOnu çekme… dürtüsü… giderek… daha da… güçleniyor.\n\nNe yapacaksın?",
+      "options": [
+        {
+          "message": "Makineyi kullan.",
+          "messageDesc": "Olumlu bir etki için %50 şans; olumsuz bir etki için %50 şans"
+        },
+        {
+          "message": "Odadan ayrıl.",
+          "result": [
+            "Artık çocuk değilsin. Bunun gibi basit dürtülere karşı koyabilirsin.\nİki kez düşünmeden ayartmaya kapılmak asla iyi bir fikir değildir.\n\n“Evet, iyi düşündün.”\n\nSen ve Sinner'lar odadan ayrıldınız."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1030101,
+      "name": "Zemberek Mekanizmalı Eski Bir Oda",
+      "subDesc": "subDesc가 뭘까?",
+      "desc": "Anlık bir düşünceyi eyleme dökmek, yasaklanmış marşmelovlara uzanan bir çocuk kadar dürtüsel ve dizginsizdir.\n\nKolu aşağı çektiğinde, hemen ardından bir takırtı sesi duyulur.\nYaylar dönmeye başlar; bazıları yavaş, bazıları hızlı.\nBazıları saat yönünde, diğerleri saat yönünün tersine.\n\nMakinenin gümbürtüsünün giderek vahşileşmesini izlerken endişeye kapılıyorsun.",
+      "options": [
+        {
+          "message": "Kolu çek.",
+          "messageDesc": "Bir E.G.O Gift kazanmak için %50 şans. Başarısızlık HP ve SP hasarıyla sonuçlanır.",
+          "result": [
+            "Makine nihayet durdu.\n\n“Ha… Şuna da bak!”\n\nZeminden küçük ahşap bir sandık yükseldi.\nDikkatlice açtığında içinde bir demet meşale buluyorsun.\n\nÇok fazla sayılmaz ama karanlıkta sana anlık bir rahatlama sağlayacaktır.\nMeşaleleri alıp odadan çıkıyorsun.",
+            "Makine nihayet durdu.\n\n“N-Neler oluyor?!”\n\nMakinenin yerine şimdi oda titremeye ve çatlamaya başladı.\nBir an sonra tavan yarıldı ve binlerce çivinin aşağıya doğru yağmasına yol açtı.\n\n“Dışarı, çabuk!”\n\n“Lanet olsun, onunla uğraşmanın kötü bir fikir olduğunu söylemiştim!”\n\nSen ve Sinner'lar odayı hızla tahliye ettiniz, ancak yara almadan kurtulamadınız."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10302,
+      "name": "Mühürlü Bir Kapının Önünde",
+      "subDesc": "subDesc가 뭘까?",
+      "desc": "Odanın bir kenarında çelik bir kapı duruyor.\nGüç kullanarak kolayca kırılamayacak veya aşılamayacak kadar kalın görünüyor.\n\n“Bu kadar sıkı korunduğuna göre bunun arkasında kesinlikle çok değerli bir şey olmalı~!”\n\nSinner haklı olabilir, kapının ardında bir hazine bekliyor olabilir.\nNe yapmalısın?",
+      "options": [
+        {
+          "message": "Zorla aç.",
+          "messageDesc": "Bir Wrath kontrolü yap. Başarılı olursan haritada yeni bir yol açılır."
+        },
+        {
+          "message": "Çözüm için etrafa bak.",
+          "messageDesc": "Bir Sloth kontrolü yap. Başarılı olursan haritada yeni bir yol açılır."
+        },
+        {
+          "message": "Odadan ayrıl.",
+          "result": [
+            "Gereksiz riskler almaktansa bilinen yoldan gitmek daha güvenli olmalı.\n\n“Off~ Yemin ederim içeride kesin bir şey var!”\n\nBazı Sinner'lar şikayet etse de onları vazgeçmeye ikna ettin."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10303,
+      "name": "İlk Kapı",
+      "subDesc": "subDesc가 뭘까?",
+      "desc": "Uzakta büyük bir kapı görüyorsun.\nSivri çitlerde ve taş duvarlarda tekinsiz bir hava var.\n\nBu bölgeden geçmenin tek yolu burası gibi görünüyor, ancak çok sayıda Inquisitor tarafından korunuyor.\nOnlara karşı yapabileceğimiz bir şey var mı?",
+      "options": [
+        {
+          "message": "Onlara arkadan saldır.",
+          "messageDesc": "Bir Pride kontrolü yap, ardından bir çatışma başlat. Başarılı olursan tüm müttefikleri güçlendirir ve dalga sayısını 1 azaltırsın."
+        },
+        {
+          "message": "Dikkatlerini dağıt.",
+          "messageDesc": "Bir Lust kontrolü yap, ardından bir çatışma başlat. Başarılı olursan dalga sayısını 2 azaltırsın."
+        },
+        {
+          "message": "Doğrudan yüzleş.",
+          "messageDesc": "3 dalganın tamamıyla bir çatışma başlat.",
+          "result": [
+            "Bazen en basit çözüm en iyisidir.\nSaçma bir numara denemek için bir Sinner'ı grubumuzdan ayırmak bizi dezavantajlı duruma düşürebilir.\n\nOnlarla kafa kafaya yüzleşelim."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10304,
+      "name": "Sandıklarla Dolu Bir Oda",
+      "subDesc": "subDesc가 뭘까?",
+      "desc": "Zemine düzinelerce eski, kırık sandık saçılmıştı.\n\n“Iyy, örümcek ağları…”\n\nEtrafı temizlediğinde, altta gömülü özellikle büyük üç sandık buldun.\n\n“Bunların hepsi kilitli.”\n\n“Anahtar delikleri aynı şekle benziyor!”\n\n“…Ne yazık ki anahtar yumuşak bir yapıya sahip. Bir kilide sokulduktan sonra onu tekrar kullanmak mümkün olmayacaktır.”\n\nGörünüşe göre sadece bir deneme hakkın var.\nHangisini açmalısın?",
+      "options": [
+        {
+          "message": "İlk sandığı aç.",
+          "messageDesc": "Savunmayı artıran bir E.G.O Gift kazan.",
+          "result": [
+            "“Bu…”\n\nSandığın içinde yıpranmış bir miğfer vardı.\n\n“Oho?! Bu bir şövalyenin layık ekipmanı değil midir?!”\n\nBir Sinner heyecanla miğferi silip temizler.\nHer şey düşünüldüğünde fena bir ganimet değil.\nMiğferi (ve ona hayran kalan Sinner'ımızı) alıp odadan ayrıldık."
+          ]
+        },
+        {
+          "message": "İkinci sandığı aç.",
+          "messageDesc": "Tremor saldırılarını güçlendiren bir E.G.O Gift kazanmak için %50 şans.",
+          "result": [
+            "“Bu…”\n\nSandığın içinde eski bir tokmak vardı.\nSapındaki çatlaklar kullanılabilirliği konusunda daha fazla soru işareti uyandırıyordu.\n\n“Bu şey kesinlikle işe yaramaz görünüyor!”\n\nSinner'lar görünüşe göre pişmanlık verici olan bu seçimden duydukları hayal kırıklığını dile getirdiler.\nAncak sen, tokmağın seninle konuşuyormuş\nve onu almanı istiyormuş gibi hissediyorsun.\n\n“Ne, bunu yanında mı götüreceksin?”\n\nSinner'lar onu hurda olarak görse de\ntokmağı yanımıza almak iyi bir fikir gibi görünüyordu.",
+            "“…Boş mu?”\n\nSandığın içinde hiçbir şey yoktu.\nBizi karşılayan tek şey, dış havayla temas edince havalanan minik toz ve kir zerrecikleriydi.\n\n“Sana şunu seçmeliydik demiştim~”\n\n“Hayır, büyük ihtimalle o da boş çıkacaktı.”\n\nSinner'ların şikayetlerini görmezden gelmeye çalışarak odadan çıktın."
+          ]
+        },
+        {
+          "message": "Üçüncü sandığı aç.",
+          "messageDesc": "Bleed saldırılarını güçlendiren bir E.G.O Gift kazanmak için %50 şans.",
+          "result": [
+            "“Bu…”\n\nSandığın içinde paslanmış bir çivi vardı.\nBir demet çivi değil; sadece pas ve tozla kaplı, biraz büyükçe tek bir çivi.\n\n“Ne alaka…”\n\nSinner'lar anahtarın bunun için harcanmış olması gerçeği karşısında yıkılmış görünüyorlardı.\n\n“Ganimeti öylece çöpe atamayız. Eğer kullanmayacaksan bana ver.”\n\nBir Sinner eşyaya ilgi gösteriyordu, bu yüzden onu kendisine verip yoluna devam ettin.",
+            "“…Boş mu?”\n\nSandığın içinde hiçbir şey yoktu.\nBizi karşılayan tek şey, dış havayla temas edince havalanan minik toz ve kir zerrecikleriydi.\n\n“Sana şunu seçmeliydik demiştim~”\n\n“Hayır, büyük ihtimalle o da boş çıkacaktı.”\n\nSinner'ların şikayetlerini görmezden gelmeye çalışarak odadan çıktın."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10305,
+      "name": "Yargıcı Kim Yargılar",
+      "subDesc": "subDesc가 뭘까?",
+      "desc": "N Corp. Inquisitor'ları birilerine işkence etmekle meşguldü.\n\n“GİAAAAH!”\n\nDar odayı filtreli bir çığlık doldurur.\nKurbanları protez vücutlu insanlardır.\n\n“……”\n\nSinclair tek kelime etmedi, ancak öfke ve korku dolu gözleri işkencecilere dikilmişti.\nDüzensiz aralıklarla ağır ağır nefes alıyor, vücudu titriyordu; her an ileri atılacakmış gibi görünüyordu.\n\nOnu durduracak mısın?\nYoksa…",
+      "options": [
+        {
+          "message": "İşkencenin bitmesini bekle.",
+          "messageDesc": "Belirli Identity'ler SP kaybeder",
+          "result": [
+            "Manzara izlemesi korkunç olsa da biz yiğit şövalyeler değiliz.\nBilge bir yönetici, çocuksu bir dürtü uğruna tüm Sinner'larını kaybetmeyi göze almaz.\nBu durumda…\n\n“…Anlaşıldı.”\n\nElini omzuna koyduğunda Sinclair sana öfkeli bir bakış attı, ancak çok geçmeden başını öne eğip boyun eğdi.\n\n…Umarım doğru karar budur.\nİşkence bitene kadar izleyip beklemeye karar verdin."
+          ]
+        },
+        {
+          "message": "İşkenceyi durdur.",
+          "messageDesc": "Bir Wrath kontrolü yap, ardından bir çatışma başlat. ‘A Sign’ kazanmak için kontrolde Sinclair'i kullan. Başarılı olursan tüm düşmanları zayıflatırsın.",
+          "result": [
+            "Yiğit şövalyeler olmayabiliriz.\nYine de ahlakı bir kenara bıraksak bile, ilerlemek için onlarla savaşmamız gerekecek.\n\n“…Gerçekten ciddi misin?”\n\nPlanını Sinclair'e açıkladığında şaşkınlıkla sana dönüp baktı.\n\n“Beni durduracağını sanmıştım…”\n\nEndişeyle konuştu ama yine de bu karardan memnun görünüyordu.\n\n“Anladım. Yapacağım.”\n\nSinclair, diğer Sinner'larla birlikte Inquisitor'ların bulunduğu yere doğru koştu."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10306,
+      "name": "Çürüyen Bir Cesedin Hatırası",
+      "subDesc": "subDesc가 뭘까?",
+      "desc": "“Öğk, bu koku da ne…”\n\nSinner'lar bu koku saldırısı karşısında yüzlerini buruşturdu.\nBakışlarını takip ettiğinde yerde yığılmış bir Inquisitor buluyorsun.\n\n“Kesinlikle ölmüş…”\n\nKoku çürüyen cesetten geliyor olmalı.\nHerkes yaklaşmakta tereddüt ederken parıldayan bir şey görüyorsun.\n\nKıvranan yelelerin arasında bir şey var gibi görünüyor…\nNe yapacaksın?",
+      "options": [
+        {
+          "message": "Ölü Inquisitor'ı incele.",
+          "messageDesc": "Bir Gluttony kontrolü yap. Başarılı olursan bir E.G.O Gift kazanırsın. Başarısız olursan HP ve SP kaybedersin."
+        },
+        {
+          "message": "Dokunmadan ayrıl.",
+          "result": [
+            "Kesin önemli bir şey değildir.\nGerçekten ihtiyacımız olursa daha sonra her zaman geri alabiliriz.\n\nBu kadar belirsiz bir şey uğruna Sinner'larının zihinlerine zarar vermeyi göze almak istemezsin."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10307,
+      "name": "[Yar. Dım. Et. Ya. Rdım.]",
+      "subDesc": "subDesc가 뭘까?",
+      "desc": "Kapalı kapının ardında kesik kesik mekanik sesler duyuyorsun.\n\n“Bir yardım çığlığına benziyor…”\n\nDikkatini yoğunlaştırdığında ayak sesleri duymaya başlıyorsun.\n\n“Çelik… Bunlar çelik şıngırtıları…”\n\nSinclair olduğu yerde donakaldı.\nGörünüşe göre bir Engizisyoncu onların peşinden geliyor.\nNe yapacaksın?",
+      "options": [
+        {
+          "message": "Protezliyi serbest bırak.",
+          "messageDesc": "Sinclair SP yeniler. Bir çatışma başlar. Kazanırsan bir E.G.O Gift elde edersin.",
+          "result": [
+            "“…Sana güvenebileceğimi biliyordum.”\n\nNe yapması gerektiğini söyler söylemez Sinclair ileri atıldı.\nTahmin ettiğin gibi, bir grup protezli insan iplerle bağlanmıştı.\n\n“Buradan çıkın, çabuk!”\n\nİplerini çözer çözmez aceleyle odadan kaçtılar.\n\n“Tch… Kâfirler!”\n\nOdadan çıkmakta biraz geç kaldık; içeri giren Engizisyoncular haykırdı.\nGörünüşe göre çatışma kaçınılmaz.",
+            "“…Sana güvenebileceğimi biliyordum.”\n\nNe yapması gerektiğini söyler söylemez Sinclair ileri atıldı.\nTahmin ettiğin gibi, bir grup protezli insan iplerle bağlanmıştı.\n\n“Buradan çıkın, çabuk!”\n\nİplerini çözer çözmez aceleyle odadan kaçtılar.\n\n“Piç kuruları, basit bir teşekkür bile etmediler.”\n\nSinner'lardan bazıları söylendi,\nama Sinclair yaptığı şeyden memnun görünüyordu.\n\nOnları yatıştırıp odadan ayrıldık."
+          ]
+        },
+        {
+          "message": "Protezliyi geride bırak.",
+          "messageDesc": "Sinclair SP kaybeder.",
+          "result": [
+            "“H—Hayır… Nasıl…”\n\nSinclair verdiğin kararla sarsılmış görünüyor.\nHer ne kadar talihsiz bir durum olsa da o insanları kurtarmaya çalışırken güç kaybetmek, yaklaşan çarpışmalar için ölümcül bir kayıp olurdu.\n\n[Y. Ya. Yardım. Y. Yar…]\n\nAcıklı feryatlarını arkamızda bırakarak aceleyle oradan uzaklaştık."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10308,
+      "name": "İrin Ayini",
+      "subDesc": "subDesc가 뭘까?",
+      "desc": "Geçit kıpkırmızı kor halindeydi.\n\n“Uf, bu ayakkabılarımı eritir.”\n\nSinner'lar yola dikkatlice yaklaştı ama bunaltıcı sıcaktan hemen geri çekildi.\nGeçidin önündeki tabelada bir şey yazılıydı:\n\nİnsanlığını kanıtla\nVe zayıflık ile irinin içinden\nSeferberlikle kendine bir yol dağla\n\nBunun ne anlama geldiğini çözmek hiç zaman almadı.\n…Ne yapacaksın?",
+      "options": [
+        {
+          "message": "N Corp. Mührünü göster.",
+          "messageDesc": "Yalnızca [N Corp. Mührü] E.G.O Gift'ine sahipsen kullanılabilir.",
+          "result": [
+            "“Kendimizi çoktan kanıtladık, değil mi?”\n\nBir Sinner fikir yürüttü.\nBu sana elinde bir kanıt olduğunu hatırlattı.\n\n“Doğru… Mühür!”\n\nMührü tabelaya dokundurunca geçit bir anda soğudu.\nSorunsuzca ilerleyebildik."
+          ]
+        },
+        {
+          "message": "Kızgın yoldan yürü.",
+          "messageDesc": "Wrath kontrolü yap. Başarılı olursan bir E.G.O Gift elde edersin. Başarısız olursan 3 dalgalı bir çatışma başlar."
+        },
+        {
+          "message": "Başka bir yol ara.",
+          "messageDesc": "%50 ihtimalle 3 dalgalı bir çatışma başlar.",
+          "result": [
+            "Herhangi bir Sinner'ı bu kavurucu geçitten geçirmek fazlasıyla tehlikeli görünüyor.\n\nÜstelik biri karşıya geçmeyi başarsa bile, diğerleri için yolu kolaylaştıracak bir şey olup olmadığını da bilmiyorsun.\nFark edilmemeye dikkat ettiğiniz sürece başka bir güzergâh izleyebileceğinizi düşünüyorsun.\n\nNe yazık ki devriye gezen bir grup Engizisyoncu sizi fark etti.",
+            "Herhangi bir Sinner'ı bu kavurucu geçitten geçirmek fazlasıyla tehlikeli görünüyor.\n\nÜstelik biri karşıya geçmeyi başarsa bile, diğerleri için yolu kolaylaştıracak bir şey olup olmadığını da bilmiyorsun.\nFark edilmemeye dikkat ettiğiniz sürece başka bir güzergâh izleyebileceğinizi düşünüyorsun.\n\nNeyse ki fark edilmeden geçmeyi başardınız."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10309,
+      "name": "Bağnazlık Kabı",
+      "subDesc": "subDesc가 뭘까?",
+      "desc": "Çivi ve çekiç oymalarıyla süslenmiş bir kaide görüyorsun.\n\n“N Corp. ile bir ilgisi olmalı.”\n\nBir Sinner mırıldanıyor ve sen de ona katılıyorsun.\nN Corp. hakkında biraz bilgi edinmeye çalışmalı mısın? Yoksa…",
+      "options": [
+        {
+          "message": "Kaidedeki kitabı incele.",
+          "messageDesc": "Bir E.G.O Gift elde et",
+          "result": [
+            "Kaidenin üzerinde, N Corp. Engizisyoncularının sıkça taşıdığı görülen kalın bir kitap duruyordu.\nBu fırsatı değerlendirip birkaç sayfasına göz atıyorsun…\n\n“Öff…”\n\nAnlaşılmaz içerik sadece başını ağrıtmaya yaradı.\nŞimdilik yanında tutup daha sonra okumaya karar veriyorsun."
+          ]
+        },
+        {
+          "message": "Gürültüden uzak durup ayrıl.",
+          "result": [
+            "Zaten yeterince şey biliyoruz.\nŞüpheli yerleri kurcalamaya değmez."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10310,
+      "name": "Yüzleşme Ayini",
+      "subDesc": "subDesc가 뭘까?",
+      "desc": "Kapalı kapının üzerindeki yazıtta şöyle yazıyor:\n\nDehşetini ve korkularını kanıtla\nBu kabı gözyaşlarıyla doldur\n\nEtrafına bakındığında, sözü edilen kabı pek de hoş görünmeyen bir sandalyenin yanında buluyorsun.\nNe yapacaksın?",
+      "options": [
+        {
+          "message": "Ayini gerçekleştir.",
+          "messageDesc": "Gloom kontrolü yap. Seçilen Identity SP kaybeder. Başarılı olursan bir E.G.O Gift elde edersin."
+        },
+        {
+          "message": "Odadan ayrıl.",
+          "result": [
+            "Nasıl işlediğinden bile emin olmadığın bir ayini denemek fazla tehlikeli.\nOdadan ayrıldık."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10311,
+      "name": "İnsan Parçaları Sergisi",
+      "subDesc": "subDesc가 뭘까?",
+      "desc": "Ana alanın bir köşesinde sıra sıra dizilmiş cam kaplar buluyorsun.\nİçlerinde kurumuş organlar ve hâlâ canlıymış gibi hareket eden yaşam parçaları var.\n\n“Acınası bir sergi…”\n\nKaplar kolayca açılabiliyor. İstersen parçalardan birini alabilirsin.\nNe yapacaksın?",
+      "options": [
+        {
+          "message": "Parlayan kafatasını al.",
+          "messageDesc": "Düşük canda iyileşme sağlayan bir E.G.O Gift elde et.",
+          "result": [
+            "Parlayan kafatasını aldın.\nHafifçe ışık saçıyor ve ondan garip bir sıcaklık yayıldığını hissediyorsun.\n\nDiğer kaplar açılmıyor. Görünüşe göre yalnızca bir tane alabiliyorsun.\nSeçtiğin eşyayı alıp oradan ayrıldın."
+          ]
+        },
+        {
+          "message": "Kanayan eli al.",
+          "messageDesc": "Düşük canda güçlendirme sağlayan bir E.G.O Gift elde et.",
+          "result": [
+            "Kanlı parmaklar dikkatini çekti.\nElini uzatıp kabı açtığında, kesik kısımdan hâlâ kan damladığını fark ediyorsun.\nOnu durmaksızın seğiren bir parmağından tutup alıyorsun.\n\nDiğer kaplar açılmıyor. Görünüşe göre yalnızca bir tane alabiliyorsun.\nSeçtiğin eşyayı alıp oradan ayrıldın."
+          ]
+        },
+        {
+          "message": "Kıvranan dili al.",
+          "messageDesc": "Bir Clash kazandıktan sonra avantaj sağlayan bir E.G.O Gift elde et.",
+          "result": [
+            "Kıvranıp duran dil gözüne çarpıyor.\nKabı açıp onu kavradığında avucunun içinde çırpınmaya başlıyor.\n\nDil sanki seninle alay ediyormuş gibi hissediyorsun, bu yüzden başka bir parça almaya çalışıyorsun ama…\n\nDiğer kaplar açılmıyor. Görünüşe göre yalnızca bir tane alabiliyorsun.\nSeçtiğin eşyayla yetinip oradan ayrılmak zorundasın."
+          ]
+        },
+        {
+          "message": "Hiçbir şey alma.",
+          "result": [
+            "Hiçbir şey almamaya karar veriyorsun.\n\nÜrpertici organlara dokunmakla uğraşmak istemezsin.\nBöylece oradan ayrıldık."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10312,
+      "name": "Kefaret Ayini",
+      "subDesc": "subDesc가 뭘까?",
+      "desc": "Büyük kapının üzerinde bir yazı var:\n\nYalnızca tövbe edenler ilerleyebilir\nDikenlere bat, kırbaçlanarak kefaret öde\n\nGörünüşe göre kendimizi dikenlere saplamamızı istiyor.\nNe yapacaksın?",
+      "options": [
+        {
+          "message": "Ayini gerçekleştir.",
+          "messageDesc": "Wrath kontrolü yap. Seçilen Identity HP kaybeder. Başarılı olursan bir E.G.O Gift elde edersin."
+        },
+        {
+          "message": "Odadan ayrıl.",
+          "result": [
+            "Bunda göze alınamayacak kadar büyük bir risk var.\nBirinin kendini dikenlerin üzerine atmasını emretmenin hiçbir anlamı yok.\n\nOdadan ayrıldık."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10314,
+      "name": "Sonuç Ayini",
+      "subDesc": "subDesc가 뭘까?",
+      "desc": "Korkunç bir biçimde dönüşüme uğramış N Corp. Engizisyoncuları kapıda nöbet tutuyordu.\nSaldırmak için hamle yaptın ama hiçbir şekilde düşmanca davranıyor gibi görünmüyorlar.\n\n“Yalnızca. İstisnai… olanlara. İzin verilir. Bu, yere.”\n\n“Geçmek… için. Kendini. Layık, olduğunu. Kanıtlayacaksın.”\n\n“Kendini kanıtlamak” derken tam olarak neyi kastettiklerinden emin değilsin.\nNe yapmalısın?",
+      "options": [
+        {
+          "message": "Ayinleri geçtiğine dair kanıt sun.",
+          "messageDesc": "Yalnızca [N Corp. Mührü] E.G.O Gift'ine veya Masumiyet, Gözyaşı ve Kefaret Nişanlarının üçüne birden sahipsen kullanılabilir.",
+          "result": [
+            "Şimdiye kadar topladıklarını hatırladın.\nEkibinin başından geçenler birer sınavdıysa, aldığınız şeyler de “layık” olduğunuzun kanıtı olmalıydı.\n\n“…Geçebilirsiniz.”\n\nEngizisyoncular tuhaf seslerle inleyerek kapıyı açtı.\n\n“Bunu, yanınıza… alın.”\n\nEşyayı alıp kapıdan geçtik."
+          ]
+        },
+        {
+          "message": "Sözcükleri kullan.",
+          "messageDesc": "Lust kontrolü yap. Başarılı olursan ilerlersin. Başarısız olursan zorlu bir çatışma başlar."
+        },
+        {
+          "message": "Şiddete başvur.",
+          "messageDesc": "‘Bir İşaret’ elde et. Zorlu bir çatışma başlar.",
+          "result": [
+            "Görünüşe göre şiddet en doğrudan çözümümüz olacak.\n\n“…Kâ-fir.”\n\nO titreyen çeneden dökülen ses, saf bir düşmanlıktan başka bir şey olamaz.\n\n“Yardım etmeme izin verin… Yönetici.”\n\nSinclair silahını daha sıkı kavradı; gözlerinde sessiz bir kararlılık yanıyordu."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 103001,
+      "name": "Engizisyon",
+      "subDesc": "사용 안하는 선택지",
+      "desc": "Bir N Corp. Engizisyoncusuyla karşılaştın.\n\nSaldırmak yerine bize protezlerden nefret edip etmediğimizi soruyor.\nNe söylemelisin?",
+      "options": [
+        {
+          "message": "Engizisyoncuya katıl.",
+          "result": [
+            "Engizisyoncuya katıldın.\nGülüp uzaklaştı."
+          ]
+        },
+        {
+          "message": "Engizisyoncunun iddiasını reddet.",
+          "result": [
+            "Engizisyoncunun sözlerine karşı çıktın.\nSinclair sessizce başıyla seni onayladı.\nÖfkelenen Engizisyoncu astlarını çağırdı."
+          ]
+        },
+        {
+          "message": "Sessiz kal.",
+          "result": [
+            "Engizisyoncuya sessizce dik dik baktın.\nSana olan ilgisini kaybedip uzaklaştı."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 103002,
+      "name": "Fanatizm",
+      "subDesc": "사용 안하는 선택지",
+      "desc": "N Corp. Engizisyoncuları protezli insanlara işkence ediyor.\nSinclair'ın korku ve öfkeden titrediğini görüyorsun.\nNe yapacaksın?",
+      "options": [
+        {
+          "message": "İşkencenin bitmesini bekle.",
+          "result": [
+            "İzlemesi ne kadar acı verici olsa da gereksiz bir çatışmaya yol açabilir.\nİşlerini bitirmelerini beklemeliyiz."
+          ]
+        },
+        {
+          "message": "İşkenceyi durdur.",
+          "result": [
+            "Kaçınabileceğimiz bir kavgaya girmek anlamına gelse bile öylece oturup izleyemeyiz.\nKararlı bir şekilde Sinclair silahını sıkıca kavradı."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 103006,
+      "name": "Liyakat Sınavı",
+      "subDesc": "사용 안하는 선택지",
+      "desc": "Garip biçimli N Corp. Engizisyoncuları kapıyı koruyor.\n\n“Yalnızca… layık olanlar… girebilir.”\n\n“Geçmek için… değerini… göstereceksin.”\n\nNe yapacaksın?",
+      "options": [
+        {
+          "message": "Ayinleri geçtiğine dair kanıt sun.",
+          "result": [
+            "Engizisyonculara o ritüellerden aldığın nişanları gösterdin.\n\nSessizce kapıyı açtılar.\nİçeri geçerken sana bir şey verdiler."
+          ]
+        },
+        {
+          "message": "Sözcükleri kullan."
+        },
+        {
+          "message": "Şiddet kullan.",
+          "result": [
+            "Yapabileceğimiz tek şey savaşmak.\nBunu şiddetle halledelim."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 800201,
+      "name": "아즈텍원판 선택지1",
+      "subDesc": "사용 안하는 텍스트",
+      "desc": "Birini sakinleştirmenin pek çok yolu vardır,\nama bu Abnormality en çok hediyeleri seviyor gibi görünüyor.\nTaze bir miktar kan onu yatıştırabilir.",
+      "options": [
+        {
+          "message": "Kilden bir bebek sun.",
+          "result": [
+            "Adak olarak canlı bir kil bebek verdin.\nDoygunluğa ulaşan Abnormality bir anlığına sakinleşti."
+          ]
+        },
+        {
+          "message": "Bir Sinner sun.",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 800203,
+      "name": "아즈텍원판 선택지3",
+      "subDesc": "사용 안하는 텍스트",
+      "desc": "Alevi zayıflatmak için serin suya ihtiyacın olacak.\nYanımızda hiç su kovası taşımadığımıza göre, bunun yerine serinkanlı birini sunmalıyız.",
+      "options": [
+        {
+          "message": "Kilden bir bebek sun.",
+          "result": [
+            "Adak olarak canlı bir kil bebek verdin.\nAlev cılız bir titremeye dönüştü."
+          ]
+        },
+        {
+          "message": "Bir Sinner sun.",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 800205,
+      "name": "아즈텍원판 선택지5",
+      "subDesc": "사용 안하는 텍스트",
+      "desc": "Yıldızlar parıldıyor.\nIşıldadıklarında hepimizin gözlerini kör edecekler.\nYıldızlar nasıl bir hediyeden hoşlanır?",
+      "options": [
+        {
+          "message": "Bir Sinner sun.",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 801201,
+      "name": "강화인간 선택지1",
+      "subDesc": "사용 안하는 텍스트",
+      "desc": "Bu siborglar nasıl olup da sürekli geri geliyor?\nSinner'lar aralarında tartışıyordu.\n\n“Belki de o varlıklar canlı değildir.\nBu sayede ölmeleri de mümkün olmazdı.”\n\n“Hayır, burada felsefe yapmayacağız.”\n\n“Hmm~ Bana daha çok tuğla duvarı yeniden örmek gibi göründü.”\n\n“…Sanırım arkadaki şu fabrikadan bir ses duyuyorum.”\n\nGrup bakışlarını siborgların arkasındaki fabrikaya çevirdi.\nAz öncesine kadar sessiz olan yerden metalik tangırtılar geliyordu.\n\nBelki de şu tekinsiz tesise bir göz atmalısın?",
+      "options": [
+        {
+          "message": "Fabrikayı incele.",
+          "result": [
+            "Fabrikayı kontrol etmeye karar verdin.\nAma yine de tedbir olarak önce siborgların icabına bakmak isteyebilirsin.\n\nBelki de en büyük olanı etkisiz hale getirerek içeri sızmak için yeterli zamanı kazanabilirsin?"
+          ]
+        },
+        {
+          "message": "Öyle bilinmez bir tehlikenin içine yürüyemeyiz. Onlarla savaşmaya devam et.",
+          "result": [
+            "“Gerçekten öyle bir yere girmek zorunda mıyız?”\n\nBir Sinner açıkça konuştu.\nHaklı bir nokta. Risk almaya gerek yok.\n\nEğer geri gelmeye devam ederlerse, biz de bir daha gelemeyene kadar onları dövmeye devam ederiz."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 801202,
+      "name": "강화인간 선택지2",
+      "subDesc": "사용 안하는 텍스트",
+      "desc": "Planlandığı gibi en büyük siborgu yere mıhlayıp zamanında fabrikaya ulaştın.\n\n“Ha, bu da…”\n\n“Bir tür oyuncak fabrikasına benziyor.”\n\nSinner'lar devasa mekanizma hakkında yorum yapıyor.\n\n“Ah! Gelin de şu tuhaf şeye bakın!”\n\nSinner, üzerinde birkaç düğme bulunan bir kontrol panelini işaret etti.\n\n<YAŞADIĞIN CITY'Yİ SEVİYOR MUSUN?>\n\nHangisine basmalısın?",
+      "options": [
+        {
+          "message": "Evet.",
+          "messageDesc": "Devam etmek için düğmeye bas.",
+          "result": [
+            "",
+            "Anormal girdi.\n\n“Ha? Artık bunların hiçbirine basamıyorum…”\n\nTesis gömme işlemi başlıyor: 3, 2…\n\n“Çıkın buradan!!”\n\nKısa bir uyarının ardından fabrika büyük bir gürültüyle patladı.\nÇalışmasını durdurmayı başardın ama Sinner'lar da patlamaya yakalandı.\n\nÖnce buradan çıkmamız gerekiyor gibi, ne dersin?"
+          ]
+        },
+        {
+          "message": "Hayır.",
+          "messageDesc": "Durdurmak için düğmeye bas.",
+          "result": [
+            "",
+            "Anormal girdi.\n\n“Ha? Artık bunların hiçbirine basamıyorum…”\n\nTesis gömme işlemi başlıyor: 3, 2…\n\n“Çıkın buradan!!”\n\nKısa bir uyarının ardından fabrika büyük bir gürültüyle patladı.\nÇalışmasını durdurmayı başardın ama Sinner'lar da patlamaya yakalandı.\n\nÖnce buradan çıkmamız gerekiyor gibi, ne dersin?",
+            "Üç girdi algılandı.\nAcil Durum Protokolü #3 çalıştırılıyor: Tesis Kapatma.\n\n“Durmuş gibi görünüyor.”\n\nMakineler kısa bir süre vızıldadıktan sonra durdu.\nBununla birlikte siborglar artık yeniden canlanamayacaktır.\n\nFabrikanın dışına çıkalım, ne dersin?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 801203,
+      "name": "강화인간 선택지2-그렇다",
+      "subDesc": "사용 안하는 텍스트",
+      "desc": "Güçlendirme devam ediyor.\n\nSen\ngüçlü\nolmak\nzorundasın.\n\nLütfen girdiyle devam edin.\n\n<YAŞADIĞIN CITY'Yİ SEVİYOR MUSUN?>\n\nHangisine basmalısın?",
+      "options": [
+        {
+          "message": "Evet.",
+          "messageDesc": "Devam etmek için düğmeye bas.",
+          "result": [
+            "",
+            "Anormal girdi.\n\n“Ha? Artık bunların hiçbirine basamıyorum…”\n\nTesis gömme işlemi başlıyor: 3, 2…\n\n“Çıkın buradan!!”\n\nKısa bir uyarının ardından fabrika büyük bir gürültüyle patladı.\nÇalışmasını durdurmayı başardın ama Sinner'lar da patlamaya yakalandı.\n\nÖnce buradan çıkmamız gerekiyor gibi, ne dersin?"
+          ]
+        },
+        {
+          "message": "Hayır.",
+          "messageDesc": "Durdurmak için düğmeye bas.",
+          "result": [
+            "",
+            "Anormal girdi.\n\n“Ha? Artık bunların hiçbirine basamıyorum…”\n\nTesis gömme işlemi başlıyor: 3, 2…\n\n“Çıkın buradan!!”\n\nKısa bir uyarının ardından fabrika büyük bir gürültüyle patladı.\nÇalışmasını durdurmayı başardın ama Sinner'lar da patlamaya yakalandı.\n\nÖnce buradan çıkmamız gerekiyor gibi, ne dersin?",
+            "Üç girdi algılandı.\nAcil Durum Protokolü #3 çalıştırılıyor: Tesis Kapatma.\n\n“Durmuş gibi görünüyor.”\n\nMakineler kısa bir süre vızıldadıktan sonra durdu.\nBununla birlikte siborglar artık yeniden canlanamayacaktır.\n\nFabrikanın dışına çıkalım, ne dersin?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 801204,
+      "name": "강화인간 선택지2-아니다",
+      "subDesc": "사용 안하는 텍스트",
+      "desc": "Hatalı girdi.\n\nSen\ngüçlü\nolmak\nzorundasın.\n\nLütfen cevabınızı tekrar girin.\n\nUYARI: Düğmeye üç kez basılması tesisin kapanmasına neden olacaktır.\n\n<YAŞADIĞIN CITY'Yİ SEVİYOR MUSUN?>\n\nHangisine basmalısın?",
+      "options": [
+        {
+          "message": "Evet.",
+          "messageDesc": "Devam etmek için düğmeye bas.",
+          "result": [
+            "",
+            "Anormal girdi.\n\n“Ha? Artık bunların hiçbirine basamıyorum…”\n\nSaha gömme işlemi başlatılıyor: 3, 2…\n\n“Çıkın buradan!!”\n\nKısa bir uyarının ardından fabrika devasa bir gürültüyle patladı.\nÇalışmasını durdurmayı başardın ama Sinner'lar da patlamanın ortasında kaldı.\n\nÖnce buradan çıkmak gerek gibi görünüyor, ne dersin?"
+          ]
+        },
+        {
+          "message": "Hayır.",
+          "messageDesc": "Durdurmak için düğmeye bas.",
+          "result": [
+            "",
+            "Anormal girdi.\n\n“Ha? Artık bunların hiçbirine basamıyorum…”\n\nSaha gömme işlemi başlatılıyor: 3, 2…\n\n“Çıkın buradan!!”\n\nKısa bir uyarının ardından fabrika devasa bir gürültüyle patladı.\nÇalışmasını durdurmayı başardın ama Sinner'lar da patlamanın ortasında kaldı.\n\nÖnce buradan çıkmak gerek gibi görünüyor, ne dersin?",
+            "Üç girdi algılandı.\nAcil Durum Protokolü #3 çalıştırılıyor: Tesis Kapatma.\n\n“Durmuş gibi görünüyor.”\n\nMakineler kısa bir süre vızıldadıktan sonra durdu.\nBununla birlikte siborglar artık yeniden canlanamayacak.\n\nFabrikanın dışına çıkalım, ne dersin?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 801501,
+      "name": "분홍신 선택지1",
+      "subDesc": "사용 안하는 텍스트",
+      "desc": "Uçuşan kurdelelerin arasından bir ses süzülüyor.\n\n“Arzun nedir?”\n\n“Beni giy.”\n\n“Seni gitmek istediğin her yere taşırım.”\n\nBu sözler son derece şüpheli ama nedense Sinner'lar ne yapacaklarına karar vermekte zorlanıyor.\n\nSen ne diyorsun?",
+      "options": [
+        {
+          "message": "Ayakkabıları giy.",
+          "result": [
+            "“Evet… Bu harika.”\n\n“Her şey pürüzsüz.”\n\nSinner'lar hayranlıklarını dile getirdi.\nO kurdeleler parlak pembe ayakkabı çiftlerine dönüşmüştü.\n\nArtık herkes istediği yere gidebilecek.\n\nMuhtemelen."
+          ]
+        },
+        {
+          "message": "Reddet.",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 201001,
+      "name": "Otomat ve Okyanus Dalgaları",
+      "subDesc": "사용 안하는 텍스트",
+      "desc": "İleride Sinner'ların dinlenebileceği boş bir alan görüyorsun.\n\nOrada, üzerinde bir sürü düğme bulunan bir otomat buluyorsun.\nİçecekler de görünüyor ama üzerlerindeki resimlerin neyi temsil ettiğini çıkaramıyorsun.\nNe yapacaksın?",
+      "options": [
+        {
+          "message": "Risk almaya gerek yok. Sinner'larla burada dinlen.",
+          "result": [
+            "Biraz zaman geçti.\n\nBu mola sayesinde ekip enerjisini biraz toplamış görünüyor."
+          ]
+        },
+        {
+          "message": "Hoşlarına gidebilecek birkaç içecek al, ikram olsun.",
+          "result": [
+            "Tek bir basışla,\nmakine peş peşe kutular fırlattı.\n\nBütün kutular mor renkli.\n\nÜzerlerine karalanmış gemi ve üzüm çizimlerinin anlamını çözemiyorsun,\nama nedense tanıdık, hatta… neşeli geliyorlar.\n\nİçmekte bir sakınca olmasa gerek.\n\nKutuları Sinner'lara dağıttın."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 201002,
+      "name": "Ayna Odası",
+      "subDesc": "사용 안하는 텍스트"
+    },
+    {
+      "id": 201003,
+      "name": "강화앰플교환삽입소",
+      "subDesc": "사용 안하는 텍스트"
+    },
+    {
+      "id": 910301,
+      "name": "Tavuk Çekişmesi",
+      "desc": "Birileri yolu kapatmış.\nBir terasta oturmuş, birbirlerine bağırıyorlar.\n“Şu sulu parçaya bak! Leziz etin liflerinden süzülen o zengin su… Tavuk dediğin budur!”\n“Yanlış. Bu parçanın tadı tertemiz, dile bulaşan tek bir damla yağ yok. Asıl mesele budur.”\nİkisi aynı anda dönüp sana bakıyor.\n“Hey sen! Hangisi daha iyi, söyle bize!”",
+      "options": [
+        {
+          "message": "Tavuk tavuktur işte, ne fark eder.",
+          "messageDesc": "Bir E.G.O Gift kazan.",
+          "result": [
+            "“Bu… doğru.”\n“Çürütülemez bir argüman.”\nEllerini indirip sakinleştiler.\n“Ne tuhaf bir şey için kavga ediyormuşuz.”\n“Haklı… Tek gerçek, tavuğun her zaman haklı olduğudur.”\nHararetli bir el sıkışmanın ardından ikisi ellerindeki tavuk kovasını sana verdi.\n“Senin gibi bilge bir gurme her iki parçayı da hak ediyor. Lütfen, al bunu, ısrar ediyoruz.”"
+          ]
+        },
+        {
+          "message": "Tabii ki baget, bol sulu ve lezzetli.",
+          "messageDesc": "Bir E.G.O Gift kazan.",
+          "result": [
+            "“Gördün mü! Baget daha iyi!”\n“Sen iyi tattan anlamıyorsun.”\nElinde tavuk göğsü tutan kişi şaşkın bir iç çekti.\n“Hey! İşte ödülün. Sen de bir bageti hak ettin.”\nMemnun kalan bagetli kişi kovadan bir tane daha çıkarıp sana uzattı.\n“O budu hakkıyla taşıyacağına güveniyorum!”\nTam olarak neye güvenildiğinden emin olamayarak elinde bagetle masadan ayrıldın."
+          ]
+        },
+        {
+          "message": "Elbette göğüs, lekesiz ve tertemiz.",
+          "messageDesc": "Bir E.G.O Gift kazan.",
+          "result": [
+            "“Yok artık! Şu lezzet şöleninden vaz mı geçiyorsun…?”\n“O sadece su değil, yağ. Göğüs sağlıklıdır, hafiftir, porsiyonu boldur ve yemesi kolaydır; açıkça en makul seçim budur.”\nElinde tavuk göğsü tutan kişi hoşnut bir şekilde konuştu.\n“Al bakalım, senin için bir ödül. Bu göğsü al.”\nKovadan irice bir parça çıkarıldı.\n“Kazanımlarınla bol şans. Umarım sağlıklı kalırsın.”\nTam olarak ne kazanman gerektiğinden emin olamayarak elinde tavuk göğsüyle masadan ayrıldın."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 910302,
+      "name": "Kümes Tutkusunun Tangosu",
+      "desc": "Gürültülü alanın bir bölümünü parlak bir spot ışığı aydınlatıyor.\nGörünüşe göre tavuklar bir… baloya katılıyor.\n“Bu tango.”\nDans mı yoksa boğuşma mı olduğu belirsiz hareketlerine bakarken, içlerinden birinden sos sızdığını fark ediyorsun.\nBunun farkında değil gibi…",
+      "options": [
+        {
+          "message": "Dürüstçe uyar.",
+          "messageDesc": "Bir Lust kontrolü yap. Başarılı olursan bir E.G.O Gift kazan.",
+          "result": [
+            "“Bana kulak ver!!!!! Bedeninden sos sızmakta!!!!!!”\n“O kadar bağırma be aptal…”\nSızıntıdan haberdar edilen tavuk hızla kanatlarını sırtında —ya da sırtına benzeyen kısmında— gezdirdi.\nNe yazık ki dikişindeki düğüm gevşemişti.\n“Kieegh, kiiierg…”\nTek başına yapamadığını mı söylüyor? Arkasında damlayan bir sos izi bırakarak yaklaştı ve ellerinde —yani kanatlarında— biraz iplikle bir iğne tuttu.\nSırtını dikmeni mi istiyor?"
+          ]
+        },
+        {
+          "message": "Hiçbir şey görmedin.",
+          "messageDesc": "Bir E.G.O Gift kazanmak için seç",
+          "result": [
+            "“Onlara haber vermemeli miyiz?”\n“Evet ama~ Şu an epey mutlu görünüyorlar, değil mi? Oturup biraz daha izlemekten zarar gelmez, ha?”\n“Tüm sosunu kaybettiğinde ona ne olacak?”\n“Belki de sadece az baharatlı bir tavuğa dönüşür.”\nZamanla sızıntı durdu.\n“Kiehg!”\nHafiflediğini mi fark etti acaba? Birdenbire son derece teknik bir hareket sergiledi.\n“Hayret verici.”\nEtrafındaki tavuklar danslarını bırakıp gösteriyi büyülenmiş halde izledi. Çok geçmeden tezahüratı andıran çığlıklar atarak gösteriyi yapan tavuğa yaklaştılar.\nKutlama niyetine o özel tavuğu havaya atıp tutarak ışıktan uzaklaştılar.\nGeriye sadece… dökülen sos kaldı."
+          ]
+        },
+        {
+          "message": "Birkaç üstü kapalı ipucu ver.",
+          "messageDesc": "Bir E.G.O Gift kazanma şansı %50.",
+          "result": [
+            "“Mm-mmm~ Vay canına, nefis bir koku alıyorum! Bu koku nereeedeeen geliyoooor acaba~?!”\n“…Daha inandırıcı bir oyunculuk beklemek aptallık olurdu sanırım.”\nSinner'ın sesi tavukların tutkulu danslarını bir anda durdurmasına neden oldu.\nBirbirlerinin sırtlarını inceleyerek kısa sürede sızıntının kaynağını buldular.\n“Kieh, kierg.”\n“Giiegh.”\nPanik yapmadan sırtını —ya da sırtına benzeyen kısmını— dikmek için biraz iplikle iğne getirdiler.\nUzmanlıkları kusursuzdu.\nDikiş bittiğinde karanlığın içine doğru koştular.\nGeriye sadece kullandıkları iplik ve iğne kaldı."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10401,
+      "name": "Drone Arayışı",
+      "desc": "Kırık bir K Corp. drone'u yerde yuvarlanıyor.\nSinner'ları yalnızca yıldızı görebildiğim yerlerde diriltebiliyorum, bu yüzden o zamana kadar...\nİçini ararsak kullanabileceğimiz bir ampul bulabiliriz.",
+      "options": [
+        {
+          "message": "Drone'un içini karıştır.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Ayrıl.",
+          "messageDesc": "Hiçbir şey olmadı.",
+          "result": [
+            "\"Neye bakıyorsun? Alınabilecek hiçbir şey olmadığı ortada.\"\n...Daha yakından bakmak işe yarar bir şey bulmamızı sağlayabilirdi ama keskin parçalar ve enkaz, kaçınabileceğimiz bir yaralanmaya yol açacak gibi görünüyor.\nSessizce odadan ayrıldık."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1040102,
+      "name": "Drone Arayışı",
+      "desc": "Drone'a bir şans daha verelim mi?",
+      "options": [
+        {
+          "message": "Drone'un içini karıştır.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Tekrar ayrıl.",
+          "messageDesc": "Hiçbir şey olmadı.",
+          "result": [
+            "Yeni bir yaralanmayı göze almanın anlamı yoktu.\nŞanssızlığımızdan yakınarak odadan ayrıldık."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10402,
+      "name": "Kullanılacak Bir Ampul",
+      "desc": "İçi K Corp'un ampulleriyle dolu.\n\"Oo~ Ne güzel! Hey Dante, şunlardan en azından bir tanesini alamaz mıyız?\"\n\"Olumsuz. Ampul enjektörü yalnızca bu odada bulunuyor, dolayısıyla bunları buranın dışında kullanmak mümkün olmayacaktır.\"\n...Ne yapacağız?",
+      "options": [
+        {
+          "message": "Ampulü kullan.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Ampulü kullanma.",
+          "messageDesc": "Hiçbir şey olmadı.",
+          "result": [
+            "Hakkında pek bir şey bilmediğim bu nesneleri Sinner'lar üzerinde denemenin iyi bir fikir olup olmadığından emin değilim.\nOdadan ayrılmaya karar verdik."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1040201,
+      "name": "Kullanılacak Bir Ampul",
+      "desc": "\"Bakın, ampullerin üzerinde uyarılar yazılı!\"\nCam şişelere göz gezdirirken üzerlerine iliştirilmiş ufak notlar görebiliyordum.\nAncak yazı düzgün okunamayacak kadar sıktı.\n\"Eksik parçalar… yetersiz… dur? Bunun ne dediğine dair hiçbir fikrim yok.\"\n\"Sayın Yönetici! Görünüşe göre bu cihazın iki modu var: tekli ve grup!\"\nSeçim yapmak kesinlikle bana kalmış görünüyor.\nNe yapacağız?",
+      "options": [
+        {
+          "message": "Ampulü herkes için kullan.",
+          "messageDesc": "HP kaybetmiş tüm müttefikler tamamen iyileşir.\nHP'si dolu olan müttefikler HP ve SP kaybeder.",
+          "result": [
+            "Tüm Sinner'ların bundan faydalanmasının bir zararı olmaz herhalde.\n'Grup' düğmesine bastım.\n\"Igh!\"\n\"Bu tuhaf... Birdenbire midem bulanmaya başladı.\"\nBirkaç Sinner acıyla inledi.\nOrtak noktalarının ne olduğunu düşününce... hepsinin yarasız olduğunu fark ettim.\n\"Bu, sağlıklı bireylere uygulanabilecek bir şey olmasa gerek.\"\n...Bir dahaki sefere daha dikkatli olsam iyi olur."
+          ]
+        },
+        {
+          "message": "Ampulü en kötü durumdaki Sinner üzerinde kullan.",
+          "messageDesc": "En düşük HP'ye sahip müttefikin HP'si tamamen yenilenir.",
+          "result": [
+            "{affectedTarget} en perişan haldeki Sinner gibi görünüyordu, bu yüzden onu enjektörün önüne dikip 'tekli' düğmesine bastık.\n...Sinner çok daha iyi görünüyor!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10403,
+      "name": "Yumurtayı Dürtüklemek",
+      "desc": "\"Bunlar... yumurta mı?\"\n\"Lütfen dikkatli olun. Bir Abnormality olabilir.\"\nDüşününce, K Corp.'un kurduğu yer altı laboratuvarının L Corp. şubesinden gelen yumurtaları da yönettiği söylenmişti.\n\"Vay, hey... Bu şey kıpırdıyor mu?\"\nSinner'ın da gözlemlediği gibi, bir yumurta hareket etmeye başlar.\nNe yapacağız?",
+      "options": [
+        {
+          "message": "Yumurtalara dokun.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Yumurtalara dokunma.",
+          "messageDesc": "Hiçbir şey olmadı.",
+          "result": [
+            "\"Başka ne yapacağız? Kaçmamız lazım!\"\nBundan daha doğru bir söz olamazdı. Hızla odadan kaçtık."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10404,
+      "name": "Satır ve Sütun Seçimi",
+      "desc": "Alan büküldü ve içinden bir dolap belirdi.\nÇekmecelerinde bazı eşyalar görüyorsun.",
+      "options": [
+        {
+          "message": "Yakından bak."
+        }
+      ]
+    },
+    {
+      "id": 10405,
+      "name": "Bir Dilek Tut",
+      "desc": "\"Yukarıdakiler... yıldız mı?\"\nYukarı baktığımızda, bir çatlaktan gece gökyüzüne benzeyen bir manzara gördük.\n\"Bakın, kayan bir yıldız!!\"\nKayan bir yıldız düşerken dilek tutmanın onu gerçekleştirebileceğini duymuştum.\nBelki denemeliyiz?",
+      "options": [
+        {
+          "message": "Dilek tut.",
+          "messageDesc": "%50 ihtimalle bir E.G.O Gift kazanılır",
+          "result": [
+            "\"Romantik.\"\nHerkes gözlerini kapatıp sessizce bir dilek tuttu.\nBu bir karşılık uyandırmış olabilir mi?\nGözler açıldığında yerde parıldayan bir parça vardı. \n\"Hmm, bunu kim diledi acaba?\"\nSinner'lar yorum yaptı ama belki de dileklerle hiç ilgisi yoktu.\nParçayı alıp oradan ayrıldık.",
+            "\"Romantik.\"\nHerkes gözlerini kapatıp sessizce bir dilek tuttu.\n...Ancak hiçbir şey olmadı.\n\"Kimdi o! İçinizden biri ortasında gözlerini açmış olmalı!\"\nÖfkelenen bir Sinner'ı yatıştırarak odadan ayrıldık."
+          ]
+        },
+        {
+          "message": "Ayrıl.",
+          "messageDesc": "Hiçbir şey olmadı.",
+          "result": [
+            "O hayalperest masal gerçekten doğru olsaydı, gerçek kafamı çoktan geri almış olurdum.\nZamanımızı boşa harcamaktansa bu seçimin daha iyi olduğuna inanarak odadan ayrıldık."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10406,
+      "name": "Çiçeğe Yaklaşmak",
+      "desc": "<i>OvanınortasındaBirÇiçekAğacıdurur.\nYakınında(近處)başkaÇiçekAğacıyoktur.\nÇiçekAğacı\nŞevkle(熱心)Çiçekleraçmışhaldedururdu\nTıpkıDüşüncelerindekiÇiçekAğaçlarınıŞevkledüşündüğügibi.</i>\n\nNe yapacaksın?",
+      "options": [
+        {
+          "message": "Çiçeğe yaklaş.",
+          "result": [
+            "<i>ÇiçekAğacıDüşüncelerindekiÇiçekAğacınaulaşamaz.</i>\n\nGüçlü bir şok dalgası herkesi geri iterek yaklaşmamızı engelledi."
+          ]
+        },
+        {
+          "message": "Ayrıl.",
+          "result": [
+            "<i>ÇiçekAğacıDüşüncelerindekiÇiçekAğacınaulaşamaz.\nDeligibikoştum.\nSanki tek birÇiçekAğacı için(爲)yapıyormuşumgibi, BöylesineTuhafbirTaklityaptım.</i>\n\nTam ayrılmak üzereyken ağaç dağılıp yok oldu.\nYerinde kalan dalı aldın."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10407,
+      "name": "Koş",
+      "desc": "Mekân bükülüyor.\nAynı anda arkadan tanıdık bir haykırış duyuluyor.\nBir şekilde daha önce yumurtaya dönüştürdüğümüz bir Abnormality'nin haykırışını andırıyor.\n\"Koşmaya başlayın!!\"\nOn üç Sinner gelişigüzel bir şekilde yoldan aşağı fırladı.\n\"Şuraya!\"\n\"B-Burası çıkmaz sokak gibi görünüyor...\"\nSinner'lar korkmuş görünüyor... Yine de oraya girecek miyiz?",
+      "options": [
+        {
+          "message": "Koş.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Koşma.",
+          "messageDesc": "Bir çatışma başlar. Kazanırsan bir E.G.O Gift elde edersin.",
+          "result": [
+            "Çıkmaz sokağa koşmanın elbette tek bir sonucu olabilirdi.\n\"Kgh!\"\nAbnormality, Sinner'lara tosladı.\n\"Seni inatçı boğa...\"\nBaşka çaremiz yok. Bir kez daha bastırılması gerekiyor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1040701,
+      "name": "Koş.",
+      "desc": "Kapalı sokaktan aşağı koşmaya devam ediyoruz.\n\"B-Böyle gidersek o şeye çarpacağız!\"\n\"Kovalamaca uzadıkça o boğa daha da hızlanacak...\"\nHuzursuzluk elle tutulur düzeyde.\nNe yapmalıyız?",
+      "options": [
+        {
+          "message": "Koş.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Koşma.",
+          "messageDesc": "Bir çatışma başlar. Kazanırsan bir E.G.O Gift elde edersin.",
+          "result": [
+            "Başka yolu yok.\nKoşmayı bırakıp kaçınılmaz dövüş için biraz enerji saklasak daha iyi...\n\"Kgh!\"\nAbnormality, Sinner'lara tosladı.\n\"Seni inatçı boğa...\"\nBaşka çaremiz yok. Bir kez daha bastırılması gerekiyor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1040702,
+      "name": "Koş.",
+      "desc": "Yine de koşmaya devam ediyoruz.\n\"Endişelenecek başka durumlar olmasaydı daha iyi olurdu.\nBir Sinner tuhaf bir laf mırıldandı.\n\"Ha?!\"\nTam o sırada önümüzdeki duvar geniş bir alana dönüştü.\nŞimdi ne yapacağız?",
+      "options": [
+        {
+          "message": "Koş.",
+          "messageDesc": "Bir çatışma başlar. Kazanırsan bir E.G.O Gift elde edersin.",
+          "result": [
+            "Geçit boyunca koşmaya devam ettik.\nNereye çıkabileceğine dair hiçbir fikrimiz olmasa da...\n\"Ne?\"\nNe kadar süre koştuk?\nKendimizi Abnormality ile savaşmaya uygun bir arenada bulduk.\n\"Seni inatçı boğa...\"\nBaşka çaremiz yok. Bir kez daha bastırılması gerekiyor."
+          ]
+        },
+        {
+          "message": "Koşma.",
+          "messageDesc": "Bir E.G.O Gift kazan.",
+          "result": [
+            "Koşunun sonu burası.\nO korkunç şey üzerimize hücum edecek ve bunu bilmek işi iki kat daha korkutucu kılıyor.\nAma yine de, bir şekilde iyi olacağımıza dair bir his vardı içimde.\n\"Ah...\"\nAbnormality içimizden geçip bilinmezliğe doğru kayboldu.\nArdında bıraktığı izde mavi bir sıvı bulduk."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10408,
+      "name": "Konuşmayı Dene",
+      "desc": "Pencerede gizemli figürler parıldıyor.\nBir şey yapmalı mıyız?",
+      "options": [
+        {
+          "message": "Konuşmayı Dene.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Sessiz kal.",
+          "result": [
+            "Keşke o sessizlik azarlanabilseydi.\nBirgökcisminiparçalasaydınhiçdeğilsebirazsesçıkardı.\nPencere aniden paramparça oldu ve parçaları Sinner'ların üzerine döküldü.\nTüm Sinner'lar yaralandı.\n\"...Fiziksel olarak acıttı.\"\nVücutlarımıza saplanmış birkaç cam parçasıyla odadan ayrıldık."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 805001,
+      "name": "Yoluna çık.",
+      "desc": "Dongrang artık denekler için acıma hissetmiyor.\n\nTeknolojisi takdir edilmese bile...\nMemleketindeki sarı buzağıyı düşündüğünde bile...\nArtık üzülmüyor.\n\n\"Geçmişin tamamı işe yaramaz. Hepsini yakacağım.\"\n\n\"Ve Yi Sang, senin de gitmeni istiyorum.\"\n\nDongrang, Yi Sang'a doğru atılmaya başlar.",
+      "options": [
+        {
+          "message": "Yoluna çık.",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 805003,
+      "name": "Yoluna çık.",
+      "desc": "\"Geçmişin tamamını... silmeye karar verdim.\"\n\n\"Başka bir deyişle, Yi Sang ortadan kalktığında sizinle hiçbir işim kalmayacak.\"\n\nDongrang oldukça hoşnutsuz görünerek kaşlarını çattı.\n\n\"Yine de... Neden sürekli araya giriyorsunuz?\"\n\nDongrang güçlü bir saldırıya hazırlanıyor gibi görünüyor. Belki bu açıktan faydalanılabilir.",
+      "options": [
+        {
+          "message": "Yoluna çık.",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 805005,
+      "name": "Yoluna çık.",
+      "desc": "\"Gerçekten de zamanımı böyle boşa harcamamalıyım.\"\n\nAni bir farkındalığa varan Dongrang olduğu yerde durdu.\nVe sanki gökyüzündeki yıldızlara bakıyormuş gibi tavana baktı.\n\n\"Tam şu anda... Ağlamadan geçirdiği her saniye için kaybediyorum.\"\n\n\"Dünyayı değiştirecek fırsatlar ve zaman... dağılıp gidiyor.\"\n\nDongrang ardından kan çanağına dönmüş gözlerle dik dik baktı.\n\n\"Yi Sang... Sensin, bunun bitmesi için gitmesi gereken tek kişi sensin!\"",
+      "options": [
+        {
+          "message": "Yoluna çık.",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1040402,
+      "name": "Bir Satır ve Sütun Seçmek",
+      "desc": "Gizli bölmede birçok nesne belirdi.\nGelecek çatışmalar için faydalı olabilirler.\nNe almalıyız?",
+      "options": [
+        {
+          "message": "İkinci satır, beşinci sütundaki çekmeceyi seç.",
+          "messageDesc": "Bir E.G.O Gift kazan.",
+          "result": [
+            "İkinci satır, beşinci sütundaki çekmeceden eşyayı aldın.\nGizemli, yeşil bir kütle.\nBaktığında bir şekilde maskeyi andırıyor.\nÇok geçmeden alan bulanıklaşmaya başladı ve dolap kayboldu."
+          ]
+        },
+        {
+          "message": "Beşinci satır, sekizinci sütundaki çekmeceyi seç.",
+          "messageDesc": "Bir E.G.O Gift kazan.",
+          "result": [
+            "Beşinci satır, sekizinci sütundaki çekmeceden eşyayı aldın.\nGizemli, mavi bir kütle.\nBaktığında bir şekilde bıçağı andırıyor.\nÇok geçmeden alan bulanıklaşmaya başladı ve dolap kayboldu."
+          ]
+        },
+        {
+          "message": "Altıncı satır, birinci sütundaki çekmeceyi seç.",
+          "messageDesc": "Bir E.G.O Gift kazan.",
+          "result": [
+            "Altıncı sıra, birinci sütundaki çekmeceden eşyayı çıkardın.\nGizemli, sarı bir kütle.\nBakınca bir nevi çiçeği andırıyor.\nÇok geçmeden etraf bulanıklaşmaya başladı ve dolap gözden kayboldu."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 910303,
+      "name": "Hell's Chicken Zindanı Yenilemesi - Başlangıç Noktası Seçimi",
+      "desc": "Derinlikler Zindanı'nın girişinde duruyoruz.\n\nBoş bir alanda, tek başına duran bir otomatla karşılaşıyoruz.\n\nGücünü nereden alıyor acaba...?\n\nÜstelik bu tekinsiz his de nereden çıktı...?\n\nOtomatın önünde durduğumuzda, sıra sıra dizilmiş düğmeler görüyoruz.",
+      "options": [
+        {
+          "message": "Üst sıradaki düğmelerden birine bas.",
+          "messageDesc": "Bir Burn E.G.O Gift kazan",
+          "result": [
+            "Makineden tok bir sesle bir E.G.O Gift düşüyor.\n\nNe olur ne olmaz diye diğer düğmelere de basmayı deniyoruz ama makine tepki vermiyor.\n\nİçimizdeki o dinmeyen dejavu hissine kapılmış halde yolumuza devam etmeye karar veriyoruz."
+          ]
+        },
+        {
+          "message": "Orta sıradaki düğmelerden birine bas.",
+          "messageDesc": "Bir Rupture E.G.O Gift kazan",
+          "result": [
+            "Makineden tok bir sesle bir E.G.O Gift düşüyor.\n\nNe olur ne olmaz diye diğer düğmelere de basmayı deniyoruz ama makine tepki vermiyor.\n\nİçimizdeki o dinmeyen dejavu hissine kapılmış halde yolumuza devam etmeye karar veriyoruz."
+          ]
+        },
+        {
+          "message": "Alt sıradaki düğmelerden birine bas.",
+          "messageDesc": "Anahtar Kelimesiz bir E.G.O Gift kazan",
+          "result": [
+            "Makineden tok bir sesle bir E.G.O Gift düşüyor.\n\nNe olur ne olmaz diye diğer düğmelere de basmayı deniyoruz ama makine tepki vermiyor.\n\nİçimizdeki o dinmeyen dejavu hissine kapılmış halde yolumuza devam etmeye karar veriyoruz."
+          ]
+        }
+      ]
+    }
+  ]
+}

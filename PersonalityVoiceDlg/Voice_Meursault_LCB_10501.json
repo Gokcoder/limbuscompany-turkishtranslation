@@ -1,0 +1,109 @@
+{
+  "dataList": [
+    {
+      "id": "get_10501_1",
+      "desc": "Identity Edinme",
+      "dlg": "Meursault. Bana bu şekilde hitap edin, Yönetici."
+    },
+    {
+      "id": "lobby_morning_10501_1",
+      "desc": "Sabah Selamlaması",
+      "dlg": "Şirket kuralları, çalışanların belirlenen saatlerde uyanması gerektiğini söyler. Görünüşe göre çoğu Sinner bu gerçeğin farkında değil, siz de öyle."
+    },
+    {
+      "id": "lobby_noon_10501_1",
+      "desc": "Öğleden Sonra Selamlaması",
+      "dlg": "Öğleden sonramı nasıl geçirmeyi planladığımı sorarsanız… Ne yapılacağını belirten hiçbir kural yok."
+    },
+    {
+      "id": "lobby_night_10501_1",
+      "desc": "Akşam Selamlaması",
+      "dlg": "Günün vakitlerini birbiriyle karşılaştırmam gerekirse, gündüzü geceye tercih ederim. Karanlık görüşü engeller ve görmesi zor olanı anlamak da zordur."
+    },
+    {
+      "id": "smalltalk_10501_1",
+      "desc": "Sohbet #1",
+      "dlg": "Benimle bir işiniz mi var, Yönetici? Belirli bir nedeniniz varsa, lütfen açıkça belirtin."
+    },
+    {
+      "id": "smalltalk_10501_2",
+      "desc": "Sohbet #2",
+      "dlg": "İnsanlar daha sık gülümsememi öneriyor. Siz de bunu ister misiniz, Yönetici?"
+    },
+    {
+      "id": "smalltalk_10501_3",
+      "desc": "Sohbet #3",
+      "dlg": "…Benimle konuşmaya devam ediyorsunuz. Kurallar bunu yapmanızı mı teşvik ediyor?"
+    },
+    {
+      "id": "neglect_10501_1",
+      "desc": "Boşta",
+      "dlg": "Siz dönene kadar burada bekleyeceğim."
+    },
+    {
+      "id": "formation_10501_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Evet, eğer istediğiniz buysa."
+    },
+    {
+      "id": "battleentry_10501_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Kurallar öyle diyorsa."
+    },
+    {
+      "id": "battle_select_10501_1",
+      "desc": "Savaşta İncelenme",
+      "dlg": "Bir sorun mu var, Yönetici?"
+    },
+    {
+      "id": "battle_endcommand_10501_1",
+      "desc": "Saldırıya Başlama",
+      "dlg": "Emri kurallara göre yerine getireceğim."
+    },
+    {
+      "id": "battle_enemy_break_10501_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Bir sonraki emrinizi bekliyorum."
+    },
+    {
+      "id": "battle_break_10501_1",
+      "desc": "Stagger Durumunda",
+      "dlg": "Gh!"
+    },
+    {
+      "id": "battle_kill_10501_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Gerektiği gibi halledildi."
+    },
+    {
+      "id": "battle_allydead_10501_1",
+      "desc": "Müttefik Ölümü",
+      "dlg": "Lütfen bununla kurallara göre ilgilenin."
+    },
+    {
+      "id": "choice_success_p_10501_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Başardım."
+    },
+    {
+      "id": "choice_fail_n_10501_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Başarısız oldum."
+    },
+    {
+      "id": "battle_clear_10501_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Yalnızca emirlere uydum."
+    },
+    {
+      "id": "battle_clear_ex_10501_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Yapılması gereken buydu; iltifatlar gereksiz."
+    },
+    {
+      "id": "battle_defeat_10501_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Stratejiyi gözden geçirmenizi rica ediyorum."
+    }
+  ]
+}

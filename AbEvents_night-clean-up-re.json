@@ -1,0 +1,30 @@
+{
+  "dataList": [
+    {
+      "id": 97110802,
+      "title": "Heishou Sonrası Seçim Gelişimi",
+      "prevDesc": "",
+      "eventDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "Mao kolu hakkında bildiklerine dayanarak {0}, Heishou'ları ikna etmeye çalışıyor.\n\nNeyse ki bu onları ikna etmeye yetmiş gibi görünüyor—Heishou'lar bize bir Mao Bolus verdikten sonra olay yerinden ayrıldılar."
+      ],
+      "failureDesc": [
+        "Mao kolu hakkında bildiklerine dayanarak {0}, Heishou'ları ikna etmeye çalışıyor.\n\nAncak {0} yanlış ya da şüpheli bir şey söylemiş olmalı, çünkü onu dinlemeyi bitirir bitirmez oradan kovulduk."
+      ]
+    },
+    {
+      "id": 97110901,
+      "title": "Garip Bir Şekilde Tanıdık Müzik Seti",
+      "prevDesc": "",
+      "eventDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "{0} gizlice müzik setini aldı.\n\nOnu yan sokağa götürüp \"oynat\" tuşuna bastık ve ara sokakları elektronik dans müziğiyle inlettik.\n\nAniden patlayan müzikle irkilen yakındaki Middle üyeleri, nöbet tuttukları yerlerden ayrılıp o ara sokağa doğru yöneldiler.\n\n<Az önceki yol şimdi açılmış olmalı. Onlar geri dönmeden aceleyle geçelim.>\n\nMüziği kapatıp artık açık olan asıl yola gizlice geri döndük.\n\nÖnümüzdeki yol açıldığı için sorunsuzca geçebildik."
+      ],
+      "failureDesc": [
+        "{0} müzik setini alır almaz, cihaz ara sokaklarda yankılanacak kadar yüksek sesle elektronik dans müziği çalmaya başladı.\n\nAniden yükselen müzikle alarma geçen Middle haydutları, derhal üzerimize doğru koşmaya başladı."
+      ]
+    }
+  ]
+}

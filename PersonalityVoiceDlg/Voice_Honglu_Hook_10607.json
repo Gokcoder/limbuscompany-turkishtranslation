@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10607_1",
+      "desc": "Identity Edinme",
+      "dlg": "Vay canına~ Bu Ofiste önüne geleni öldürüp bir de üstüne övgü mü alabiliyoruz?"
+    },
+    {
+      "id": "lobby_morning_10607_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Soğuktan titremeden kahvaltı yapmayalı bayağı olmuştu~ Sokaklarda yemek yemeye alışmışım."
+    },
+    {
+      "id": "lobby_noon_10607_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Aman aman~ Dün o kadar çok insanı parçalarken kaslarıma kramp girdi galiba~ Başkalarının heyecanına kapılmayı gerçekten bırakmalıyım."
+    },
+    {
+      "id": "lobby_night_10607_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Günün bu karanlık saatlerine bayılıyorum. Sadece işim için elverişli değil, gölgelerin arasından insanları ürkütmek de çok eğlenceli~ Backstreet'lerdeki Gece hariç günün en keyifli vakti."
+    },
+    {
+      "id": "smalltalk_10607_1",
+      "desc": "Sohbet #1",
+      "dlg": "Temsilcimiz ne kadar da iyi bir adam, bizim gibi katil Sendikalardan adam topluyor. Bizim gibilerin Fixer olarak çalışacağı hiç aklıma gelmezdi!"
+    },
+    {
+      "id": "smalltalk_10607_2",
+      "desc": "Sohbet #2",
+      "dlg": "Hook Ofisi... Hm. Burada ne kadar süre çalışırım bilmem. Daha önünde çok yol var... Ama Ofislerin nasıl olduğunu bilirsin. Kurulmaları ne kadar kolaysa, hiçbir uyarı vermeden kapanmaları da bir o kadar kolaydır."
+    },
+    {
+      "id": "smalltalk_10607_3",
+      "desc": "Sohbet #3",
+      "dlg": "Ofisimizin adının pek akılda kalıcı olduğunu sanmıyorum. Kendimi tanıttığımda bile insanların aklında pek bir şey canlanmıyor gibi...?"
+    },
+    {
+      "id": "smalltalk_10607_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Hm, hm. Öyle kısık sesle konuşma. Biraz... sinir bozucu oluyor. Ölümünü daha da acılı hâle getirmeyelim, olmaz mı?"
+    },
+    {
+      "id": "smalltalk_10607_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "O Atölyeden gelen bu biyonik ekipman gerçekten çok kullanışlı. Görünüşe göre diğerlerinden daha kolay takılıyormuş da. Üstelik tıpkı kendi uzuvlarım gibi hareket ediyorlar. Sökmek, parçalamak, süslemek... Pek çok işe yarıyor~"
+    },
+    {
+      "id": "neglect_10607_1",
+      "desc": "Boşta",
+      "dlg": "Mm~ Yine boş zaman. Bize verecekleri iş gerçekten bu kadar az mı?"
+    },
+    {
+      "id": "gacksung_10607_1",
+      "desc": "Uptie Yapma",
+      "dlg": "Katılıyorum, iyi iş çıkardım~ Bana biraz daha iş getir de asıl neler yapabildiğimi göstereyim. Getireceksin, değil mi?"
+    },
+    {
+      "id": "formation_10607_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Sözleşmemiz var mı?"
+    },
+    {
+      "id": "battleentry_10607_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Bugün ne kadar söküp parçalasam acaba?"
+    },
+    {
+      "id": "battle_select_10607_1",
+      "desc": "Savaşta Seçilme",
+      "dlg": "Ah, onları öyle asmamam mı gerekiyordu?"
+    },
+    {
+      "id": "battle_endcommand_10607_1",
+      "desc": "Saldırı Başlatma",
+      "dlg": "Buraya... gel!"
+    },
+    {
+      "id": "battle_enemy_break_10607_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Hmm~ Uzatmanın anlamı yok."
+    },
+    {
+      "id": "battle_break_10607_1",
+      "desc": "Stagger Yeme",
+      "dlg": "Eyvah..."
+    },
+    {
+      "id": "battle_kill_10607_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Şu işi bir an önce bitirelim, tamam mı?"
+    },
+    {
+      "id": "battle_dead_10607_1",
+      "desc": "Ölüm",
+      "dlg": "Ah... hamlelerimi... önceden tahmin ediyorlarmış..."
+    },
+    {
+      "id": "choice_success_p_10607_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Hm, kolaydı. Ben önden gidiyorum!"
+    },
+    {
+      "id": "choice_fail_n_10607_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Bana iyi olduğum bir iş ver. Böyle bir şey değil."
+    },
+    {
+      "id": "battle_clear_10607_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Bundan pek zevk almadım. Benim için yeterince uzun dayanamadılar."
+    },
+    {
+      "id": "battle_clear_ex_10607_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Haah~ Sanırım sonunda hayatımı düzene sokmaya başlıyorum! Para biriktirmeye devam edip kendime daha iyi ekipmanlar almalıyım."
+    },
+    {
+      "id": "battle_defeat_10607_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Ne...? Fixer'ların kafalarına göre insan öldürmesine izin yok mu...? Demek bana yalan söylemişler..."
+    }
+  ]
+}

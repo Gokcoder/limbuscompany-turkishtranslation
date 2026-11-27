@@ -1,0 +1,134 @@
+{
+  "dataList": [
+    {
+      "id": "get_10910_1",
+      "desc": "Identity Edinme",
+      "dlg": "Oh be... Bu kadar dinlenme yeter. Hadi yola devam edelim millet. Sıcak kalmayı unutmayın~"
+    },
+    {
+      "id": "lobby_morning_10910_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Iıh... Burası gün ortasında bile buz gibi. Yolda her uyumaya çalıştığımda donarak ölmekten korkuyorum.\\nNeyse, beni öldürecek kadar soğursa sandık termal koruma işlevini otomatik olarak devreye sokar herhalde..."
+    },
+    {
+      "id": "lobby_noon_10910_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Evet, bakalım... 17. kontrol noktasındayız. Iıh~ Öğle yemeğini burada yiyelim, ne dersiniz? Üç öğün üst üste enerji barı kemirmekten bıkmadınız mı? Açıl bakalım, Polu!"
+    },
+    {
+      "id": "lobby_night_10910_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Güneş batar batmaz hemen uyumaya hazırlansak iyi olur. Uzanacağınız zemini düzleştirmeyi de unutmayın...\\nVaktimiz azaldığı için gece boyu ilerlemeye çalıştığımızda ne olduğunu bilmek ister misiniz? Az kalsın bir buz yarığına düşüp ölüyordum."
+    },
+    {
+      "id": "smalltalk_10910_1",
+      "desc": "Sohbet #1",
+      "dlg": "Yani, teslimat işini keyfimden yapmıyorum. Başlarda bir amaç duygusu vardı gerçi ama...\\nAh! Yine de City'nin dört bir yanını gezerken o manzaraları görmeye bayılıyorum."
+    },
+    {
+      "id": "smalltalk_10910_2",
+      "desc": "Sohbet #2",
+      "dlg": "Bu sandıklara neredeyse her şeyi sığdırabiliyorsunuz~ Maksimum kapasiteyi aşmadığı sürece tabii... Yine de içine ne tıkarsanız tıkayın ağırlığının değişmemesi bayağı büyük bir artı! <color=#9eada4><size=60%><i>[UYARI. Belirlenmemiş teslimat eşyalarının izinsiz depolanması—]</i></size></color> Ehehe, şşt, sus bakalım Polu!"
+    },
+    {
+      "id": "smalltalk_10910_3",
+      "desc": "Sohbet #3",
+      "dlg": "Ah... ne, bu sandık mı? Yok, bize kişiye özel sandık vermiyorlar. Hmm~ bu sandık kaç kişinin elinden geçmiştir acaba... Ha, evet. Biri teslimatta öldüğünde, sandığı alması için birilerini göndeririz ve sandık onların olur. Onlar da ölünce başkası gidip alır, işte... anladınız siz, değil mi? Ha ha."
+    },
+    {
+      "id": "smalltalk_10910_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Harika~ Çocuk oyuncağına benziyor. Ayaklarınızı sürümeyi bırakın da harekete geçelim millet! Sonra da teslimat ücretinden kesinti yapıldı diye bana sızlanmaya kalkmayın sakın~"
+    },
+    {
+      "id": "smalltalk_10910_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Iıh, çok ağır... Güneydekilerin daha ince bir çanta taşıdığını duymuştum, kuzeydeki bizlere niye böyle hantal bir şey yüklüyorlar ki? Bunu sağa sola savururken omzumu çıkaracakmışım gibi hissediyorum."
+    },
+    {
+      "id": "neglect_10910_1",
+      "desc": "Boşta",
+      "dlg": "Hmm... Buralarda bir yere bir paket kurutulmuş et saklamıştım sanki... <color=#9eada4><size=60%><i>[Teslimat koordinatları dışında izinsiz kilit açma tespit edildi]</i></size></color> Kahretsin, o veriyi nasıl sileceğim ben?! <color=#9eada4><size=60%><i>[İzinsiz davranış tespit edildi]</i></size></color>"
+    },
+    {
+      "id": "gacksung_10910_1",
+      "desc": "Uptie",
+      "dlg": "Kurye Sandığı aktivasyon seviyesi 1... Tamamdır, 3'e çıkmadan şu işi halledelim!"
+    },
+    {
+      "id": "formation_10910_1",
+      "desc": "Konuşlandırma 1",
+      "dlg": "İş çıktı gibi... Hadi bakalım, Polu. <color=#9eada4><size=60%><i>[Etkinleştiriliyor]</i></size></color>"
+    },
+    {
+      "id": "formation_10910_2",
+      "desc": "Konuşlandırma 2",
+      "dlg": "Eh, bu Poludnitsa biraz sıkıcı ama en azından işini biliyor~"
+    },
+    {
+      "id": "battleentry_10910_1",
+      "desc": "Aşamaya Giriş",
+      "dlg": "Millet, geç kalacağız! Koşun!"
+    },
+    {
+      "id": "battle_select_10910_1",
+      "desc": "Savaşta Seçilme",
+      "dlg": "Sonra konuşalım, olur mu? Teslimata geç kalamam."
+    },
+    {
+      "id": "battle_endcommand_10910_1",
+      "desc": "Saldırı Başlatma",
+      "dlg": "Çekilin yolumdan, hadi!"
+    },
+    {
+      "id": "battle_enemy_break_10910_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Vaktimi boşa harcayıp durmayın..."
+    },
+    {
+      "id": "battle_break_10910_1",
+      "desc": "Stagger",
+      "dlg": "Iıh..."
+    },
+    {
+      "id": "battle_kill_10910_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "...ve çekilin yolumdan!"
+    },
+    {
+      "id": "battle_dead_10910_1",
+      "desc": "Ölüm #1",
+      "dlg": "Ah... Ben de... sıradan bir sandık kurtarma görevine dönüşeceğim demek..."
+    },
+    {
+      "id": "battle_dead_10910_2",
+      "desc": "Ölüm #2",
+      "dlg": "H-hayır, dur! Hemen harekete geçiyorum, tama— <color=#9eada4><size=60%><i>[Sandık Etkinleştirildi]</i></size></color>"
+    },
+    {
+      "id": "choice_success_p_10910_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Bitti. Mutlu musunuz şimdi? Aman be, sanki vaktim çokmuş gibi..."
+    },
+    {
+      "id": "choice_fail_n_10910_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Ah... Bu işlerde pek iyi değilim. Off, ne zaman kaybı..."
+    },
+    {
+      "id": "battle_clear_10910_1",
+      "desc": "Zafer Narası",
+      "dlg": "Beklediğimden çok daha uzun sürdü ama... eh, teslimat kutusu tarafından yutulmaktan iyidir. Pekala, yola koyulalım!"
+    },
+    {
+      "id": "battle_clear_ex_10910_1",
+      "desc": "Ek Koşul Tamamlandı",
+      "dlg": "Mm~ bolca vaktimiz var. Burada bir yemek molası verebiliriz bence, ne dersiniz? Millet, yemek vakti!"
+    },
+    {
+      "id": "battle_defeat_10910_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "...B-bu savaşı hemen tekrar denemeliyiz. Hadi, üstlerine gidelim hemen. Teslimata gerçekten geç kalabilirim... O-o zaman..."
+    }
+  ]
+}

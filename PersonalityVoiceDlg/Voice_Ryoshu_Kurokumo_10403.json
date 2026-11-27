@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10403_1",
+      "desc": "Identity Edinme",
+      "dlg": "Yoluma çıkarsa… gölgeler bile kılıcımdan kurtulamaz."
+    },
+    {
+      "id": "lobby_morning_10403_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Kılıcımı biliyorum. Güne başlamak için bundan daha anlamlı bir şey yok."
+    },
+    {
+      "id": "lobby_noon_10403_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Kılıcımı temizliyorum. Öğleni geçirmek için bundan daha uygun bir şey yok."
+    },
+    {
+      "id": "lobby_night_10403_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Kılıcımı parlatıyorum. Günü bitirmek için bundan daha layık bir şey yok."
+    },
+    {
+      "id": "smalltalk_10403_1",
+      "desc": "Sohbet #1",
+      "dlg": "Tek başıma hareket etmeyi severim. Diğerleri sadece ayağıma dolanır. Ah, bir istisna var."
+    },
+    {
+      "id": "smalltalk_10403_2",
+      "desc": "Sohbet #2",
+      "dlg": "Gereksiz laf etmemek en iyisi. Bazıları bunu dövüş daveti sanabilir."
+    },
+    {
+      "id": "smalltalk_10403_3",
+      "desc": "Sohbet #3",
+      "dlg": "Anlaşabildiğim tek kişi Rodya. Kılıç tokuşturabileceğim biri, anlıyor musun?"
+    },
+    {
+      "id": "smalltalk_10403_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Bu otobüste çok fazla insan var. Şimdikinin dörtte biri yeterdi. Ne dersin?"
+    },
+    {
+      "id": "smalltalk_10403_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Daha yüksek bir sanatsal seviyeye ulaşmak içinse… bu iyiliği kabul etmeye hazırım."
+    },
+    {
+      "id": "neglect_10403_1",
+      "desc": "Boşta",
+      "dlg": "Hey, cidden tek kelime etmeden ortadan mı kayboldun? Ne cüretkâr bir saatsin."
+    },
+    {
+      "id": "gacksung_10403_1",
+      "desc": "Uptie Etme",
+      "dlg": "Sana nihai kılıç ustalığını göstereceğim."
+    },
+    {
+      "id": "formation_10403_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Kılıcım hazır."
+    },
+    {
+      "id": "battleentry_10403_1",
+      "desc": "Aşamaya Giriş",
+      "dlg": "Keskin bir kılıçla neler ifade edebileceğimi görmek ister misin?"
+    },
+    {
+      "id": "battle_select_10403_1",
+      "desc": "Savaşta İncelenme",
+      "dlg": "Kavga çıkarmaya çalışmıyorsun, değil mi?"
+    },
+    {
+      "id": "battle_endcommand_10403_1",
+      "desc": "Saldırı Başlatma",
+      "dlg": "Sadece yoluma çıkma."
+    },
+    {
+      "id": "battle_enemy_break_10403_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Ağzı kör mü kalmış?"
+    },
+    {
+      "id": "battle_break_10403_1",
+      "desc": "Stagger Yeme",
+      "dlg": "Tch!"
+    },
+    {
+      "id": "battle_kill_10403_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Oldukça iyi bilenmiş."
+    },
+    {
+      "id": "battle_allydead_10403_1",
+      "desc": "Müttefik Ölümü",
+      "dlg": "Bir süreliğine bir gürültü kaynağı eksildi."
+    },
+    {
+      "id": "choice_success_p_10403_1",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Anlaşmaya vardık."
+    },
+    {
+      "id": "choice_fail_n_10403_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Fazla zahmetliydi."
+    },
+    {
+      "id": "battle_clear_10403_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Bakın da görün, aptallar. Kılıç böyle kullanılır."
+    },
+    {
+      "id": "battle_clear_ex_10403_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Sanırım tatmin edici miktarda kan gördüm."
+    },
+    {
+      "id": "battle_defeat_10403_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Kendim halletseydim saniyeler içinde işini bitirirdim."
+    }
+  ]
+}

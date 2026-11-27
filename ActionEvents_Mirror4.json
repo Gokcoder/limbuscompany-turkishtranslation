@@ -1,0 +1,262 @@
+{
+  "dataList": [
+    {
+      "id": 971001,
+      "name": "Tavuk Çekişmesi",
+      "desc": "Birkaç kişi yolu kapatıyor.\nBir verandada oturmuş, birbirlerine bağırıyorlar.\n“Şu sulu parçaya bak! Leziz etin liflerinden süzülen o yoğun lezzet… Tavuk dediğin böyle olur!”\n“Yanlış. Bu parçanın temiz bir tadı var, dili kirleten tek bir damla yağ bile yok. Asıl tavuk budur.”\nİkisi aynı anda dönüp sana bakıyor.\n“Hey sen! Söyle bakalım, hangisi daha iyi!”",
+      "options": [
+        {
+          "message": "Tavuk tavuktur, tabii ki.",
+          "messageDesc": "Bir Burn E.G.O Gift ve bir Rupture E.G.O Gift kazanmak için seç",
+          "result": [
+            "“Bu… doğru.”\n“Karşı çıkılamaz bir nokta.”\nEllerini indirip sakinleştiler.\n“Ne tuhaf bir şey yüzünden kavga ediyormuşuz.”\n“Haklı… Tek gerçek, tavuğun her zaman haklı olduğudur.”\nHararetli bir tokalaşmanın ardından ikisi de sana tavuk kovalarını verdi.\n“Senin gibi bilge bir gurme her iki parçayı da hak ediyor. Lütfen bunu al, ısrar ediyoruz.”"
+          ]
+        },
+        {
+          "message": "Kesinlikle baget, dopdolu ve sulu.",
+          "messageDesc": "Bir Burn E.G.O Gift kazanmak için seç",
+          "result": [
+            "“Gördün mü! Baget daha iyi!”\n“Sen iyi tattan anlamıyorsun.”\nElinde tavuk göğsü tutan kişi şaşkınlıkla iç geçirdi.\n“Hey! İşte ödülün. Sen de bir bageti hak ediyorsun.”\nMemnuniyetle, elinde baget olan kişi kovadan bir tane daha çıkarıp sana uzattı.\n“O budu layığıyla taşıyacağına güveniyorum!”\nTam olarak neye güvenildiğinden emin olamadan, elinde bagetle masadan ayrıldın."
+          ]
+        },
+        {
+          "message": "Elbette göğüs, lekesiz ve tertemiz.",
+          "messageDesc": "Bir Rupture E.G.O Gift kazanmak için seç",
+          "result": [
+            "“İmkânı yok! Bu sulu lezzet şöleninden vaz mı geçiyorsun…?”\n“O sadece su değil, yağ. Göğüs sağlıklıdır, hafiftir, porsiyonu büyüktür ve yemesi kolaydır; açıkçası mantıklı olan seçim budur.”\nElinde tavuk göğsü tutan kişi hoşnut bir şekilde konuştu.\n“Al, bu da senin ödülün. Şu göğsü al.”\nKovadan iri bir parça çıkarıldı.\n“Kazanımlarınla bol şans. Umarım sağlıklı kalırsın.”\nTam olarak ne kazanman gerektiğinden emin olamadan, elinde tavuk göğsüyle masadan ayrıldın."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971003,
+      "name": "Kümes Tutkusunun Tangosu",
+      "desc": "Gürültülü alanın bir kısmını parlak bir spot ışığı aydınlatıyor.\nGörünüşe göre tavuklar bir… baloya katılıyor.\n“Bu tango.”\nDans mı yoksa boğuşma mı olduğu belirsiz hareketlerine bakarken, içlerinden birinden sos sızdığını fark ediyorsun.\nBunun farkında değilmiş gibi görünüyor…",
+      "options": [
+        {
+          "message": "Ona dürüstçe haber ver.",
+          "messageDesc": "Sonraki seçimin sonucuna bağlı olarak bir Bleed E.G.O Gift kazan",
+          "result": [
+            "“Beni dinle!!!!! Bedeninden sos sızıyor!!!!!!”\n“O kadar yüksek sesle bağırma, şapşal…”\nSızıntıdan haberdar edilen tavuk, kanatlarını hızla sırtında—daha doğrusu sırtı gibi görünen yerde—gezdirdi.\nNe yazık ki dikişindeki düğüm gevşemişti.\n“Kieegh, kiiierg…”\nKendi başına yapamayacağını mı söylemeye çalışıyor? Ardında damlayan bir sos izi bırakarak yaklaştı ve ellerinde—yani kanatlarında—biraz iplik ile bir iğne uzattı.\nSırtını dikmeni mi istiyor?"
+          ]
+        },
+        {
+          "message": "Hiçbir şey görmedin.",
+          "messageDesc": "Keywordless bir E.G.O Gift kazanmak için seç",
+          "result": [
+            "“Onlara haber vermemeli miyiz?”\n“Evet ama~ Şu an oldukça mutlu görünüyorlar, değil mi? Biraz daha oturup izlemenin zararı olmaz, değil mi?”\n“Tüm sosunu kaybettiğinde ona ne olacak?”\n“Belki de sadece az baharatlı bir tavuğa dönüşür.”\nZamanla sızıntı durdu.\n“Kiehg!”\nBelki de hafiflediğini fark etmiştir? Birdenbire son derece teknik bir hareket sergiledi.\n“Hayret verici.”\nEtrafındaki tavuklar danslarını bırakıp büyülenmiş bir şekilde performansını izledi. Çok geçmeden, tezahürata benzeyen çığlıklar atarak dansçının yanına yaklaştılar.\nKutlama niyetine o özel olanı havaya atıp tutarak ışıktan çıkıp gittiler.\nGeriye kalan tek şey… dökülen sostu."
+          ]
+        },
+        {
+          "message": "Üstü kapalı birkaç ipucu ver.",
+          "messageDesc": "%50 şansla Keywordless bir E.G.O Gift kazanmak için seç.",
+          "result": [
+            "“Mm-mmm~ Vay canına, lezzetli bir şeyler kokuyor! Acaba bu koku neredeeen geliyoooor~?!”\n“…Daha inandırıcı bir oyunculuk beklemekle aptallık etmişim sanırım.”\nSinner'ın sesi tavukların tutkulu danslarını bir anda durdurmasına neden oldu.\nBirbirlerinin sırtlarını inceleyerek çok geçmeden sızıntının kaynağını buldular.\n“Kieh, kierg.”\n“Giiegh.”\nPanik yapmadan, sırtını—ya da sırtı gibi görünen yeri—dikmek için biraz iplik ve iğne getirdiler.\nUzmanlıkları kusursuzdu.\nDikiş işi bittikten sonra karanlığa doğru sıvıştılar.\nGeriye sadece kullandıkları iplik ve iğne kaldı."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971012,
+      "name": "Kara Defter Seçimi",
+      "subDesc": "",
+      "desc": "\"Buradan sonrası biz Kurokumo Clan'ın bölgesi.\"\n\n\"Yolumuzu kullanmak için haraç ödemeniz gerektiğini anlamak bu kadar zor mu? Ha?\"\n\nKurokumo Clan kıyafetleri giymiş insanlar silahsız sivillerin yolunu kesmiş, onları tehdit ediyor.\n\n\"... Sanırım bu bahane bizim bölgemize de ayak basmaları için yeterli olmuş.\"\n\nAeng-du öfkesini gizlemiyor. Dişlerini sıkıyor.\n\nOnlar hakkında ne yapmalıyız?",
+      "options": [
+        {
+          "message": "Sivilleri kurtar.",
+          "messageDesc": "Sonraki seçimin sonucuna bağlı olarak Keywordless bir E.G.O Gift kazan"
+        },
+        {
+          "message": "Görmezden gel.",
+          "result": [
+            "\"City'de sıradan bir gün, sıradan bir gasp daha.\"\n\nSinner'lardan biri iç geçirerek mırıldanıyor.\n\n\"......\"\n\nAeng-du bir şey yapmamız için yalvaran gözlerle orada dikiliyor ama öne çıkmıyor.\n\nGereksiz savaşlardan kaçınmalıyız...\n\n... önümüzdeki zorluklardan sağ çıkıp bu yolun sonunda bizi bekleyen Distortion'a uğramış Bamboo-hatted Kim ile yüzleşeceksek.\n\nKargaşayı görmezden gelip uzaklaşırken ağzımızda tatsız bir his kaldı."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 97101202,
+      "name": "Kara Defter Seçimi #2",
+      "subDesc": "",
+      "desc": "\"Teşekkürler, çok teşekkür ederiz...\"\n\nKurokumo Clan tehdidinden kurtulan sivillerin her biri eğilip bize teşekkür ediyor.\n\n\"Ama... Buralı gibi giyinmemişsiniz.\"\n\n\"Sormamızda bir sakınca yoksa... siz kimsiniz acaba?\"",
+      "options": [
+        {
+          "message": "Sadece buradan geçmekte olduğunu söyle.",
+          "result": [
+            "\"Ha...?\"\n\nSiviller şaşkın görünüyor.\n\n\"Arkanızda bu kadar insanla sadece... 'buradan geçiyor' musunuz?\"\n\nBelki de cevap vermeden önce biraz daha düşünmeliydim...\n\n\"Kurokumo Clan ile hiçbir ilginiz yoksa neden bize yardım edesiniz ki...?\"\n\nŞaşkınlıkları açıkça belli olacak şekilde birbirlerine baktılar.\n\n\"Y-yine de teşekkürler.\"\n\n\"İ-iyi yolculuklar size!\"\n\nBunun üzerine aceleyle olay yerinden ayrıldılar."
+          ]
+        },
+        {
+          "message": "Blade Lineage'dan olduğunu söyle.",
+          "messageDesc": "Pride Advantage testi. Keywordless bir E.G.O Gift kazanmak için geç."
+        }
+      ]
+    },
+    {
+      "id": 971013,
+      "name": "Paslı Kabza Seçimi",
+      "subDesc": "",
+      "desc": "\"Burası bir taverna olmalı...\"\n\nBu bar veya han oldukça kalabalık ve müşteriler hararetle sohbet ediyor. Hepsinin keyfi oldukça yerinde görünüyor.\n\nKalabalığın arasındaki üçlü ise oldukça gürültülü bir şekilde tartışıyor ve birbirlerini parmakla gösteriyor.\n\n\"Hayır, HAYIR! Bunun neden bir tartışma konusu olduğunu bile anlamıyorum! Kılıç kesmek için yapılmış bir silahtır ve bir kılıcı kullanmanın 'doğru' yolu onunla biçmektir.\"\n\n\"Ne dediğinden haberin yok! Tüm gücünle tek bir noktaya sapla, düşmanın kesinlikle yere serilecektir!\"\n\n\"... İkiniz de yanılıyorsunuz. Yarım yamalak kesme ve saplamalarınız onları kızdırmaktan başka bir işe yaramaz. Hemen ayağa kalkarlar!\"\n\n\"Kafalarına küt tarafıyla—kabzayla ya da kınla—vurup onları temelli yere serin! Ayağa kalkamayacak kadar sersemletin!\"\n\nÜçlü oldukça ciddi bir şey hakkında konuşuyor gibi göründüğünden tartışmalarını dinlemek için durmuştuk...\n\nAniden bize doğru dönüp seslendiler.\n\n\"Hey siz! Ekibiniz silah kullanmayı iyi biliyor gibi, yanılıyor muyum?\"\n\n\"Cevap verin bize. Kılıç kullanmanın en iyi yolu nedir?\"\n\n\"Elbette kılıcı kullanmanın en iyi yolu Slash'tir, öyle değil mi?\"\n\nBuna ne demeliyim?",
+      "options": [
+        {
+          "message": "Doğru. Kılıç kullanırken en iyi yol Slash'tir.",
+          "messageDesc": "Lust ve Pride Advantage testi. Bir Slash E.G.O Gift kazanmak için geç."
+        },
+        {
+          "message": "Doğru değil. Slash, Pierce ve Blunt'ın hepsinin kullanım alanı vardır.",
+          "result": [
+            "\"Hm.\"\n\nÜçü birden bariz bir şekilde huzursuzlanıyor.\n\n\"Doğru cevap bu, değil mi?\"\n\n\"Kesinlikle kitabi bir cevap.\"\n\n\"Doğru cevabın ne olduğunu bilmiyor değiliz yani...\"\n\nHepsi sinirli bir şekilde kendi kadehlerinden birer yudum alıyor.\n\n\"Ne yani, burada savaşa hazırlanan generaller gibi oturup silahlar hakkında konuştuğumuzu mu sandınız?\"\n\n\"Midemizde içki varken üzerine tartışması eğlenceli bir konu sadece. Bu ruhsuz cevapla tüm havayı mahvettiniz...\"\n\n\"Peh, boş verin. Yolunuza gidin o zaman!\"\n\nBizden yüz çevirip içmeye geri döndüler; ilgilerini açıkça kaybetmişlerdi."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971014,
+      "name": "Çatlamış ve Kırık Kılıç Seçimi",
+      "subDesc": "",
+      "desc": "\"Bu tuhaf... bu sis de...\"\n\nNe zaman olduğunu bilmiyorum ama etrafımıza kalın bir sis tabakası çökmüştü.\n\n\"Böylesi bir gece gezintisine dair bir hikâye duymuştum. Bu hikâyede, habersiz bir yolcu dikkatsizce puslu bir sisin içine dalar ve kendini uhrevi bir varlığın karşısında bulur—\"\n\n\"AAAGH! Kes şunu, kes artık!\"\n\nSinner'lar yüksek sesle birbirleriyle atışmaya başladığı sırada, yolumuzun üzerinde bulanık bir şeyin dikildiğini fark ettim.\n\n\"O şey... dans mı ediyor?\"\n\nBeyazlar giymiş gizemli bir şey, elinde büyük bir kılıçla önümüzde zarifçe dans ediyordu.\n\nBakışları benimkilerle buluştuğunda... ya da ben öyle sandığımda...\n\n... elimde kınında bir kılıç belirivermişti.\n\nBununla ne yapmamı istiyor?",
+      "options": [
+        {
+          "message": "Kılıcı çekmek üzereymişim gibi bir duruş al.",
+          "messageDesc": "Lust ve Gloom Advantage testi. Bir Bleed E.G.O Gift kazanmak için geç."
+        },
+        {
+          "message": "Kılıcı kınından çıkarıp yanımda tut.",
+          "messageDesc": "Pride ve Wrath Advantage testi. Bir Poise E.G.O Gift kazanmak için geç."
+        },
+        {
+          "message": "Kılıcı bırak, gidelim.",
+          "result": [
+            "İlgilenmemiz gereken bir Abnormality değil ve şirket de onlarla çatışmamız gerektiğini hiç söylemedi.\n\nBilinmeyen varlıklara karşı savaşmaktan her zaman kaçınmalıyım.\n\nSinner'larla birlikte olay yerinden kaçmadan önce kılıcı yere fırlattım.\n\nAğlamaklı bir kahkaha, dönüş yolum boyunca beni takip ediyor gibiydi."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971016,
+      "name": "Kızıl Püskül Seçimi",
+      "subDesc": "",
+      "desc": "Taş bir çitin yanından yürürken iki ses duyuyoruz. İki yolcunun ikisi de kılıç taşıyor.\n\n\"Buradaki insanlara acıyorum...\"\n\n\"Eh, bir Wing'in kararı tüyleri için mutlaktır. Bu konuda yapabilecekleri pek bir şey yok.\"\n\nİçlerinden biri göze çarpıyor; kıyafetleri onu yerlilerden ayırıyor. Belki de buralı değillerdir.\n\n\"Yine de Kurokumo Clan'ın buraya kadar sızmasına izin vermek mi? Bu kadarı da fazla.\"\n\n\"Wing, kanatlarını çırpmaktan başka hiçbir şeyi umursamaz. Geri kalan her şey önemsizleşir.\"\n\nGörünüşe göre şu anki S Corp. hakkında konuşuyorlar.\n\n\"Demek başka yabancılar da var. Ne büyük tesadüf.\"\n\nİkili oldukları yerde durup bize doğru dönüyor.\n\n\"Kurokumo Clan... hayır. Onların kıyafetlerini giymiyorsunuz. Backstreet'lerin kaosunda birkaç kuruş kazanmaya çalışan köylülere de benzemiyorsunuz...\"\n\n\"Pekâlâ, o zaman. Siz yabancılar mevcut durum hakkında ne düşünüyorsunuz?\"\n\nBuna nasıl cevap vermeliyim?",
+      "options": [
+        {
+          "message": "Burası City. Büyük çaplı çatışmalara karışan küçük balıkların başına gelen şey budur.",
+          "messageDesc": "Gloom ve Pride Advantage testi. Bir Slash E.G.O Gift kazanmak için geç."
+        },
+        {
+          "message": "Bu konu hakkında bir düşüncem yok. Yine de yazık.",
+          "result": [
+            "\"Yazık diyorsun...\"\n\nKılıç taşıyan adam kollarını kavuşturup iç geçiriyor.\n\n\"Elbette, olaya bakmanın bir yolu da bu sanırım. Düşünce gerçekten de özgür kalmalı.\"\n\n\"Yine de, bu konu hakkında hiçbir düşüncen yoksa, acıma hissetmenin de başlı başına bir günah olabileceğini bil.\"\n\nİkili uzaklaşıyor. İkisinin de yüzünde karanlık bir ifade var."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971017,
+      "name": "Bambu Şapka ve Dopo Cübbesi Seçimi",
+      "subDesc": "",
+      "desc": "Önünde parıldayan mavi harfler süzülüyor.\n\nBu benzer kelimelerin diziliş biçimi, ne söylemeye çalıştığını anlamayı zorlaştırıyor.\n\nDoğru olana doğru, yanlış olana yanlış demek doğru değildir,\n\nfakat bu, yanlış olana doğru ve doğru olana yanlış demenin yanlış olduğu anlamına gelmez.\n\nYanlış olana doğru ve doğru olana yanlış demek yanlış değildir,\n\nve doğru olana doğru, yanlış olana yanlış demek ise, nihayetinde bu yanlışın doğru olduğunu söylemektir.\n\n... Bu sözler hakkındaki izlenimimi mi istiyor?\n\nNeden bahsediyor bu?",
+      "options": [
+        {
+          "message": "Neyin 'doğru' neyin 'yanlış' olduğu... hangisinin hangisi olduğunu ayırt etmek gerçekten o kadar önemli mi? Asıl önemli olanın başka bir şey olduğunu söyle.",
+          "messageDesc": "Lust ve Pride Advantage testi. Bir Poise E.G.O Gift kazanmak için geç."
+        },
+        {
+          "message": "Yine de doğru olanın doğru olduğu söylenmelidir.",
+          "messageDesc": "Gloom ve Pride Advantage testi. Bir Slash E.G.O Gift kazanmak için geç."
+        }
+      ]
+    },
+    {
+      "id": 971021,
+      "name": "Fabrika İşçisi",
+      "subDesc": "",
+      "desc": "Sıradan, yoğun mu yoğun bir saat fabrikası.\n\n\"!@#$!#$#!$@#$!$#@$.\"\n\nParlak rugan ayakkabılar ve tertemiz bir takım elbise giymiş, fabrikanın sahibi olduğu açıkça belli olan bir adam, kirli ve yağ lekeli iş kıyafetleri içindeki çalışanlarına bağırıyor.\n\nGözüne bir şey takılmış olacak ki çalışanlardan birine öfkeyle dik dik bakıp avazı çıktığı kadar bağırmaya başlıyor.\n\nZaten işiyle meşgul olan çalışan telaşlanıp bir şeyler söylemeye çalışıyor. Ancak ağzını açması bile asırlar sürüyor.\n\nFabrika sahibi iletişim kurmak için bıkkınlıkla bir kayıt cihazı çıkarıyor ama bunun da bir faydası olmuyor.\n\n\"Güvenlik kamerasını az önce kontrol ettim. İki koca saattir kestiriyormuşsun! Açıkla şunu.\"\n\n\"G… … … e… … …\"\n\n\"… … r… … … ç…\"\n\n\"Daha hızlı konuşamıyor musun be adam?!\"\n\nBelki bu durumu çözecek bir şeyler vardır buralarda?",
+      "options": [
+        {
+          "message": "Fabrikanın etrafına bir göz at.",
+          "messageDesc": "Gluttony ve Pride Advantage testi. Bir Tremor E.G.O Gift kazanmak için geç."
+        },
+        {
+          "message": "Fabrika sahibine ve çalışana dikkatlice bak.",
+          "messageDesc": "Gloom ve Sloth Advantage testi. Bir Tremor E.G.O Gift kazanmak için geç."
+        }
+      ]
+    },
+    {
+      "id": 971022,
+      "name": "T Corp. Vergi Tahsilatı",
+      "subDesc": "",
+      "desc": "Rastgele bir T Corp. sokağı. Bir Tahsilat Görevlisi birinden vergi topluyor.\n\n\"Ödemenizi zamanla mı yapacaksınız, yoksa nakit olarak mı?\"\n\n\"Dediğim gibi, Zaman Vergilerimizi zaten eksiksiz ödedik! Hem üç yüz milyon Ahn da ne demek? Bu saçmalık...!\"\n\n\"Kayıtlar, bağış hediye vergisi nedeniyle ek Zaman Vergisi yükümlülüklerinizin biriktiğini gösteriyor.\"\n\n\"Olamaz. Backstreet'lerdeki o çocuklara zamanımı verdiğim için mi bu?\"\n\n\"Onlara sadece üç yüz saat verdim, bu nasıl olur da üç yüz milyon Ahn vergiye dönüşür?! Bunun hiçbir mantığı yok!\"\n\n\"T Corp. bünyesindeki vergi hesaplamaları her zaman olağanüstü derecede kesindir.\"\n\nZaman Tahsildarı, vatandaşı etkisiz hale getirmek için üzerine doğru yürüyor.",
+      "options": [
+        {
+          "message": "Onlarla konuş.",
+          "messageDesc": "Gloom ve Sloth Advantage testi. Keywordless bir E.G.O Gift kazanmak için geç."
+        },
+        {
+          "message": "Uzaklaş.",
+          "result": [
+            "Görünüşe göre Tahsilat Bürosu'nda kendini bir şekilde savunmak zorunda kalacak.\n\nAraya girsen bile değiştirebileceğin bir şey yok zaten.\n\n... Aniden T Corp.'u böyle bir yere dönüştüren şeyin tam da bu tür düşünceler olduğunu fark ediyorsun. Hızla arkana dönüp müdahale etmeye çalışıyorsun...\n\n... Ama Zaman Tahsildarı vatandaştan zamanını çoktan çekip almış, onu neredeyse duracak kadar yavaşlatmıştı."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971023,
+      "name": "T Corp. Sokakları",
+      "subDesc": "",
+      "desc": "Her kesimden insan, gün içinde harcayacakları farklı saatlerle, değişen hızlarda konuşup hareket ediyor.\n\nBu tuhaf eşitsizlikten yükselen sesler sokağı bir uyumsuzlukla dolduruyor.\n\nO kaosun içinde iki kişi dikkatini çekiyor.\n\nZengin görünümlü bir genç, bariz zaman bolluğuna rağmen caddelere doğru hızlı adımlarla yürüyor...\n\n... ve yoksul görünümlü yaşlı bir adam, bariz zaman darlığına rağmen yüzünde telaşsız bir ifadeyle yavaşça bir ara sokağa doğru yürüyor.\n\nKimi takip etmeli?",
+      "options": [
+        {
+          "message": "Genci takip et.",
+          "messageDesc": "Pride ve Gluttony Avantaj kontrolü. Başarılı olursan bir Tremor E.G.O Gift kazanırsın."
+        },
+        {
+          "message": "Yaşlı adamı takip et.",
+          "messageDesc": "Sloth ve Lust Avantaj kontrolü. Başarılı olursan bir Tremor E.G.O Gift kazanırsın."
+        },
+        {
+          "message": "Kimseyi takip etme.",
+          "result": [
+            "Kendi işine bakan, kendi zamanını dilediği gibi harcayan iki insan işte.\n\nNeden peşlerine düşelim ki? Biz de zamanımızı dilediğimiz gibi harcayalım.\n\nZihninde zaman eşitsizliğine dair düşünceler dolanırken sokak boyunca yürümeye devam ediyorsun."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971024,
+      "name": "Yurodiviye Sığınağı",
+      "subDesc": "",
+      "desc": "Yurodiviye'nin gizli sığınağı. Bir Yurodivy, Aziz'in kendilerine verdiği metinleri hararetle okuyor.\n\n\"Yalnızca sanayiciler, burjuvazi ve Wing'ler için var olan bir makinenin dişlilerinden başka bir şeye dönüşmedik.\"\n\n\"Sermayenin yarattığı dar kişisel çıkarlar ve kalpsiz bağlar dışında Yurttaşlar arasında başka ne, hangi insani ilişki kaldı?\"\n\n\"Bu yüzden, sikke dediğimiz o soğuk, hissiz metali bir kenara atacağız; bunun yerine, ihtiyaçlarımıza göre birbirimizle sıcaklığımızı takas edeceğiz!\"\n\n\"Varlıklılar için Nest'lerin yasaları ayrıcalıklarını koruyan birer kalkandır; oysa yoksullar için bizi prangaya vuran zincirlerdir!\"\n\n\"Öyleyse Nest'in yasalarına karşı geleceğiz! Onlara yoksulların gazabını göstereceğiz!\"\n\n\"Yurodiviye'nin kaybedecek hiçbir şeyi yok, zincirlerinden başka; kazanacağı ise açlığın olmadığı bir dünya!\"\n\nYurodivy aniden bizim yönümüzü işaret ediyor.\n\nGörünüşe göre bir şeyler söylememiz gerekecek.",
+      "options": [
+        {
+          "message": "C-City'nin Yurodiviye'si, Birleşin!",
+          "messageDesc": "Wrath, Envy ve Gluttony Avantaj kontrolü. Başarılı olursan bir Tremor E.G.O Gift kazanırsın."
+        },
+        {
+          "message": "Fikir hoşuma gitti ama bunun düzgün işleyeceğine pek ihtimal vermiyorum.",
+          "result": [
+            "Sinner sözünü bitirir bitirmez oda bir anda buz gibi bir sessizliğe gömülüyor.\n\nLiderleri gibi görünen Yurodivy kapıyı işaret edip gitmeni söylüyor.\n\nBir olay çıkmadan oradan ayrılıyorsun."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971025,
+      "name": "Zaman Öldürme Olay Yeri",
+      "subDesc": "",
+      "desc": "Time Ripper'ın bir kurbanını görüyorsun.\n\nUzay-zamansal yer değiştirme süperpozisyonu olgusu yüzünden ona dokunamıyorsun bile.\n\nBurada yardım etmek için yapabileceğin bir şey var mı?",
+      "options": [
+        {
+          "message": "Yardım etmeye çalış.",
+          "messageDesc": "Sloth, Gluttony ve Pride Avantaj kontrolü. Başarılı olursan Anahtar Kelimesiz bir E.G.O Gift kazanırsın."
+        },
+        {
+          "message": "Onu görmezden gel ve yoluna devam et.",
+          "result": [
+            "Time Ripper'ın peşine düşmen gerekiyor.\n\nKaybedecek zaman yok."
+          ]
+        }
+      ]
+    }
+  ]
+}

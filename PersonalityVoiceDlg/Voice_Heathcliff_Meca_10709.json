@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10709_1",
+      "desc": "Identity Edinme",
+      "dlg": "Bugün de bok gibi yavaş geçiyor, ha...?"
+    },
+    {
+      "id": "lobby_morning_10709_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Umarım Ofis'te bizi bekleyen bir saha kontratı vardır. Bütün sabah içeride kıçımı devirip oturmaktan iyidir."
+    },
+    {
+      "id": "lobby_noon_10709_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Afiyet olsun beyler. Ben ofiste biraz kestireceğim herhalde."
+    },
+    {
+      "id": "lobby_night_10709_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Mesai bitiminde niye suratımın asık olduğunu mu merak ediyorsun? Yarın yine mesaiye başlayacak olma fikri tam bir kâbus da ondan."
+    },
+    {
+      "id": "smalltalk_10709_1",
+      "desc": "Sohbet #1",
+      "dlg": "X Corp. alaşım üst kabuk kazı kontratı mı? Eh, kafa yormadan biraz hamallık yapmak için fena sayılmaz herhalde...\nKazı ekipmanlarını da kiralıyorlar mı bari?"
+    },
+    {
+      "id": "smalltalk_10709_2",
+      "desc": "Sohbet #2",
+      "dlg": "Kulak zarlarımın duyma frekansını genişleten bir zımbırtı taktırdım ama ne kadar gürültü varsa hepsini yükseltiyor... İyice sinir bozucu olmaya başladı.\nBelki başka bir şeyle değiştiririm? Ama masrafı... tsk, bir şekilde hallolur herhalde."
+    },
+    {
+      "id": "smalltalk_10709_3",
+      "desc": "Sohbet #3",
+      "dlg": "Hey, saat kafa. O yanan kafan kadar havalı bir şey görmek ister misin?\nÖn kollarımı dikey eksende döndürebiliyorum. İnsan dirsekleri bunu yapamaz, değil mi? Şuna bir dikizle, bak~!"
+    },
+    {
+      "id": "smalltalk_10709_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "MultiCrack Ofisi sadece protezli Fixer'ların başvurusunu kabul ediyor. Protez vücuda sahip olmak çatışmada korkuyu köreltiyormuş da bilmem neymiş.\nEee, çoğu da tam bu yüzden nalları dikiyor ya zaten. Acı hissetmeden neresinin yaralandığını nereden bilecekler?"
+    },
+    {
+      "id": "smalltalk_10709_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "İş gezimiz... ha, T Corp.'a mı? O malikânenin olduğu yer. Bak sen şu işe, artık kendime saygın bir kariyer edindiğime göre gidip—\n... Hah, değmez be. Ne diye o lanet olası malikâneye geri dönmeyi düşündüm ki sanki? O deliğe tekrar sürünerek girmem için... hiçbir sebep yok."
+    },
+    {
+      "id": "neglect_10709_1",
+      "desc": "Boşta",
+      "dlg": "... *Esner*"
+    },
+    {
+      "id": "gacksung_10709_1",
+      "desc": "Uptie",
+      "dlg": "Hey, baksana... Bu gebermiş! Cidden gövdene birkaç delik açıldı diye hemen tahtalı köyü mü boyladın?"
+    },
+    {
+      "id": "formation_10709_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Oooh...! Saha kontratı mı?"
+    },
+    {
+      "id": "battleentry_10709_1",
+      "desc": "Aşama Girişi",
+      "dlg": "Hop, dur bakalım... Daha tam şarj olmadım."
+    },
+    {
+      "id": "battle_select_10709_1",
+      "desc": "Savaşta Seçilme",
+      "dlg": "Hadi, dökül bakalım."
+    },
+    {
+      "id": "battle_endcommand_10709_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Çekilin önümden! İlk ben dalacağım!"
+    },
+    {
+      "id": "battle_enemy_break_10709_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Şimdi kıpırdamadan dur bakalım, seni..."
+    },
+    {
+      "id": "battle_break_10709_1",
+      "desc": "Stagger",
+      "dlg": "Ha...?"
+    },
+    {
+      "id": "battle_kill_10709_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Hey, şimdiden geberdin mi?"
+    },
+    {
+      "id": "battle_dead_10709_1",
+      "desc": "Ölüm",
+      "dlg": "Ha, bunun beni öldüreceğini hiç sanmazdım..."
+    },
+    {
+      "id": "choice_success_p_10709_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Galiba böyle çalışması gerekiyordu... ha, başardım."
+    },
+    {
+      "id": "choice_fail_n_10709_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Hay sıçayım, devreleri yaktım. Niye bana bunu yaptırdın ki?"
+    },
+    {
+      "id": "battle_clear_10709_1",
+      "desc": "Zafer Narası",
+      "dlg": "Kontratı bitirmesine bitirdik de... hım, nasıl desem? Pek... tatmin edici değil..."
+    },
+    {
+      "id": "battle_clear_ex_10709_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Tamamdır, müşterilerimiz şunları ne hale getirdiğimizi görünce bayram edecektir. Dönelim artık."
+    },
+    {
+      "id": "battle_defeat_10709_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Bir şey söylemenin sırası mı değil mi emin değilsen, hiç ağzını açma. Zaten şu berbat olan kontrat yüzünden tepem atmış durumda..."
+    }
+  ]
+}

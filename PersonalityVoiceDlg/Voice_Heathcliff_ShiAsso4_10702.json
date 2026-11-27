@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10702_1",
+      "desc": "Identity Edinme",
+      "dlg": "Herkese eşit ölüm mü ne… Tsk. Her neyse, ben ortalığı dağıtmaya geldim."
+    },
+    {
+      "id": "lobby_morning_10702_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Kahretsin… Alarmı bangır bangır çalarken uyumaya devam eden kimdi lan? Ödeteceğim ona…"
+    },
+    {
+      "id": "lobby_noon_10702_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Öğle yemeğine… Çiğ bir şeyler istiyorum. Şöyle kanı damlayan cinsinden."
+    },
+    {
+      "id": "lobby_night_10702_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Hiç kızıl ay gördün mü, dostum? Harika bir şey. İlk görüşte vuruldum resmen."
+    },
+    {
+      "id": "smalltalk_10702_1",
+      "desc": "Sohbet #1",
+      "dlg": "…Yaralarım için mi endişeleniyorsun? Lanet olsun, amma sinir bozucu. Bir daha sakın bana böyle bir şey deme."
+    },
+    {
+      "id": "smalltalk_10702_2",
+      "desc": "Sohbet #2",
+      "dlg": "Ötecek tek bir görgü tanığı bile sağ kalmadıysa, bu suikasttır—daha ne lazım? Herifler başımın etini yiyip duruyor bu konuda."
+    },
+    {
+      "id": "smalltalk_10702_3",
+      "desc": "Sohbet #3",
+      "dlg": "Sürekli şah damarından bıçaklamak açıkçası sıkıcı. Hatta düpedüz zevksiz, öyle değil mi?"
+    },
+    {
+      "id": "smalltalk_10702_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Bizimkiler saçma sapan zırvalayıp duruyor. Yok iç huzurmuş da sessizlikmiş de bilmem ne… Hepimiz için en iyisi ortalığın anasını ağlatıp yolumuza bakmak değil mi?"
+    },
+    {
+      "id": "smalltalk_10702_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Şu saati pek söylenmeden çevirmen hoşuma gidiyor. Geçen gün birinin omzuma açtığı o deliği iyileştirmek de bayağı bela olmuştur herhâlde."
+    },
+    {
+      "id": "neglect_10702_1",
+      "desc": "Boşta",
+      "dlg": "Nereye kayboldun? Lanet olsun, Ishmael olsaydı saniyeler içinde bulurdu…"
+    },
+    {
+      "id": "gacksung_10702_1",
+      "desc": "Uptie Yapma",
+      "dlg": "Sen dur diyene kadar onları doğramaya devam edebilirim!"
+    },
+    {
+      "id": "formation_10702_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Pekâlâ, pişman olmayacağın bir iş çıkaracağım!"
+    },
+    {
+      "id": "battleentry_10702_1",
+      "desc": "Sahne Girişi",
+      "dlg": "Gördüğüm her şeyi ezmem yeterli, değil mi?"
+    },
+    {
+      "id": "battle_select_10702_1",
+      "desc": "Savaşta Seçilme",
+      "dlg": "Tamam, kimin işini bitirmemi istiyorsun?"
+    },
+    {
+      "id": "battle_endcommand_10702_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Tamamdır, gidip doğrayayım şunları!"
+    },
+    {
+      "id": "battle_enemy_break_10702_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Nasıl? Geberesiye acıyor, değil mi?"
+    },
+    {
+      "id": "battle_break_10702_1",
+      "desc": "Stagger Yeme",
+      "dlg": "Tsk…!"
+    },
+    {
+      "id": "battle_kill_10702_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Hedef temizlendi~"
+    },
+    {
+      "id": "battle_allydead_10702_1",
+      "desc": "Müttefik Ölümü",
+      "dlg": "Baş edecek becerin yoksa açıkta dolanmayacaksın."
+    },
+    {
+      "id": "choice_success_p_10702_1",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Baksana. Süreci boş ver, sonunda her şey tıkırında halloldu, değil mi?"
+    },
+    {
+      "id": "choice_fail_n_10702_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Bana uymayan bir işe gönderildiğim ilk sefer değil."
+    },
+    {
+      "id": "battle_clear_10702_1",
+      "desc": "Zafer Narası",
+      "dlg": "Çocuk oyuncağıydı. Bıçaklayacak başka bir şey var mı?"
+    },
+    {
+      "id": "battle_clear_ex_10702_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Hepsi benim için birer avdı."
+    },
+    {
+      "id": "battle_defeat_10702_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Kılıcım işinin daha bitmediğini söylüyor! Dostum, geri dalıyoruz!"
+    }
+  ]
+}

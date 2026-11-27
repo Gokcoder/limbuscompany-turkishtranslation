@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10816_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Beğeninize uygun bir kıyafet bulabildiniz mi? *kıkırdar* Buyurun, dokununca nasıl hissettirdiğine bir bakın. Derler ki, parmak uçlarınız kumaşa değmeden Rouge modasının gerçek değerini anlayamazsınız."
+    },
+    {
+      "id": "lobby_morning_10816_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Noir tarafı son zamanlarda pek sıcak bir güneşin tadını çıkarıyor. Belki de o sefil istifçilerin kendilerine sakladığı Altın Post'u kazıyıp sökme mevsimi gelmiştir."
+    },
+    {
+      "id": "lobby_noon_10816_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Müşterilerimizden aldığımız etin ve derinin çoğunu kıyafet yapımında kullanıyoruz. Ama ara sıra... kendim de biraz tatmaktan hoşlanıyorum.\\nBazen malzemeyi daha iyi hissetmenin tek yolu... dişlerinizin arasında ezilip... dilinize konduğu o hissi bizzat yaşamaktır."
+    },
+    {
+      "id": "lobby_night_10816_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Sezon dışı dönemlerde kısa bir yürüyüşe çıktığımda, mağazanın dört bir yanına saçılmış Altın Post parçaları görürüm sık sık—duvar çatlaklarında, mankenlerin içine sıkışmış hâlde...\\nAltın Post'tan dikilen kıyafetler her akımın öncüsü olur, hatta çoğu zaman tüm sezona damgasını vuracak kadar etki yaratır."
+    },
+    {
+      "id": "smalltalk_10816_1",
+      "desc": "Sohbet #1",
+      "dlg": "Yüksek satış hacmi gibi basit ölçütlerle çekebileceğiniz ilginin bir sınırı vardır. Alt katlar sezon bitmeden stoklarını eritmek için didinip günü kurtarabilir ama burada, yukarıda... gerçekten önemli olan soruları sorarız: Ürünümüzü <i>kim</i> alıyor ve onu <i>nasıl</i> alıyor? Katın diğer tarafındaki o aptal Noir'lar bunu kavrayamıyor gibi, bu yüzden onlardan bir adım öndeyim."
+    },
+    {
+      "id": "smalltalk_10816_2",
+      "desc": "Sohbet #2",
+      "dlg": "Sevgili müşterim, bu elbisenin ederinin üstünde olduğunu düşünmüyorsunuzdur herhâlde? Sizin gibi seçici gözlere aşikâr olacağı üzere, benim tasarladığım kıyafetlerde çok daha cömert oranda Altın Post bulunur. Sırf sahte reklamlarla fiyat şişirmek için içine üç beş kırıntı koyan alt kattaki kıyafetlerden tamamen farklı bir sınıftalar."
+    },
+    {
+      "id": "smalltalk_10816_3",
+      "desc": "Sohbet #3",
+      "dlg": "Dükkânımda dolanan o delilere ve çektikleri sıkıntılara hiç sempati duymuyor değilim. Gün ışığının kulaklarıma fısıldadığı o Ses... öyle sıcak... ve şefkatliydi ki... Sanki tüm acılarımı tek tek sarıp sarmalayabilirmiş gibi hissetmiştim."
+    },
+    {
+      "id": "smalltalk_10816_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "O Ses inancım olsa da hiçbir zaman tanrım olmadı. Yalvarıp yakardım ama bana yalnızca sonsuz tekrarla incelip yıpranmış aynı basmakalıp sözleri geri verdi.\\nOysa yeni Tanrımız, o kıymetli varlık... dualarımızı asla yanıtsız bırakmaz—ve sorularımıza karşılık vermekten de geri durmaz."
+    },
+    {
+      "id": "smalltalk_10816_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Kulaklarımda fısıldayan o Ses'i ilk duyduğumda... o kıymetli varlık yaptığım mendili lütfedip kabul ettiğinde... sevinçten patlayacak gibi hissetmiştim.\\nO kıymetli varlığın kederimiz içinde biz sürüye yol göstereceğine inancım tam... Ve nihayetinde biz Rouge'ları, Grand Magasin'deki Altın Post'un son zerresini bile söküp almaya yönlendirecek ki onun sıcacık örtüsü altında huzur bulabilelim."
+    },
+    {
+      "id": "gacksung_10816_1",
+      "desc": "Uptie",
+      "dlg": "Arzula...! Tüket...! Altın Post, Noir'ların istifçi ellerinde heba oluyor—onları duvarlardan söküp alın! Tek bir kırıntı bile kalmasın!"
+    },
+    {
+      "id": "neglect_10816_1",
+      "desc": "Boşta",
+      "dlg": "Giyin... Arzula... Ses silinmiş olabilir ama onu bir türlü unutamıyorum."
+    },
+    {
+      "id": "formation_10816_1",
+      "desc": "Konuşlandırma",
+      "dlg": "O kıymetli varlığın yoluna çıkmaya cüret eden her şeyi kendi ellerimle devireceğim."
+    },
+    {
+      "id": "battleentry_10816_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Eğer vazifem buysa...!"
+    },
+    {
+      "id": "battle_select_10816_1",
+      "desc": "Savaşta Seçildiğinde",
+      "dlg": "Hm... Bu kılıkla giderseniz çoğu yer sizi kapıdan çevirir. Bir ara dükkânıma uğramaya ne dersiniz?"
+    },
+    {
+      "id": "battle_endcommand_10816_1",
+      "desc": "Saldırı Başlatılıyor",
+      "dlg": "Ses'ini bana yeniden fısılda!"
+    },
+    {
+      "id": "battle_enemy_break_10816_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Aptal..."
+    },
+    {
+      "id": "battle_break_10816_1",
+      "desc": "Stagger",
+      "dlg": "Yine... mıhlandım..."
+    },
+    {
+      "id": "battle_kill_10816_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Ve... doğruca çıkışa!"
+    },
+    {
+      "id": "battle_dead_10816_1",
+      "desc": "Ölüm",
+      "dlg": "Ah... Yine yere yığılıyorum..."
+    },
+    {
+      "id": "choice_success_p_10816_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Bu başarıyı mümkün kılan, Beşik'teki o kıymetli varlığın uyanışıdır."
+    },
+    {
+      "id": "choice_fail_n_10816_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "... İnancım bu aksilikle sarsılacak kadar zayıf değil."
+    },
+    {
+      "id": "battle_clear_10816_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Le Rouge... bu sezon satışlarda Le Noir'ı geride bıraktı. Ama bu, o kıymetli varlığı tatmin etmeye hiç yetmez. Noir'ların Altın Post'unun son parçasını da söküp kendimize alana dek bu sefer asla bitmeyecek..."
+    },
+    {
+      "id": "battle_clear_ex_10816_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Birçok Sezon sürdü ama o kıymetli varlığın lütfu sayesinde bu kattaki Noir'lara nihayet çıkış kapısı gösterilecek.\\nPekâlâ, o zaman. Tadilat vakti çoktan geldi—şu kasvetli, iç karartıcı Noir dekorunu ortadan kaldırıp her yeri şatafatlı Rouge güzelliğiyle donatalım. Yalnızca Le Rouge'un sunabileceği moda için can atan daha nice müşterimiz olacak!"
+    },
+    {
+      "id": "battle_defeat_10816_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Aargh... Ses, ben—Ses gitti...! Beni neden terk ettin?! Hayır, hayır, hayır...! Tekrar... o mantrayı bir kez daha okumalıyım. Ses'i hatırla... Sözler'i hatırla...!"
+    }
+  ]
+}

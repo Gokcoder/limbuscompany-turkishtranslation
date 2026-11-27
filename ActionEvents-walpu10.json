@@ -1,0 +1,137 @@
+{
+  "dataList": [
+    {
+      "id": 971121,
+      "name": "Örnek Fixer",
+      "desc": "Boğucu derecede dar bir sokağın köşesinde baş başa vermiş, birlikte bir dergiyi inceleyen iki genç Fixer gördüm.\\nİçlerinden biri, en az kendi boyunun iki katı birine göre dikilmiş gibi duran uzun bir palto giymişti. Eteklerini çekiştirip durarak paltoyu az da olsa üzerine oturuyormuş gibi göstermeye çalışması komik bir görüntü oluşturuyordu.\\n\\n\"Nasıl görünüyorum? Olmuş mu?\"\\n\"O Fixer'ın parodisine benzemeye başlamışsın, belki. Güven bana dostum. <i>Onun</i> giydiği paltodan giysen bile, kıyafetin adamı gösterebileceği bir sınır var.\"\\n\"Tch... Gerçekten mi? Yine de en azından kendimi havalı hissetmeme yardımcı olmalı... Hem Fixer olmak tam da bu kafa yapısıyla ilgili değil midir...?\"\\n\\nDiğer Fixer alaycı bir nefes verdi, ardından bize doğru eğilip yüksek sesle fısıldadı.\\n\\n\"Ah, buralarda gerçek Fixer'lar gördüğüme ne kadar sevindim. Fixer'sınız, <i>değil mi</i>? En azından öyle görünüyorsunuz. Şu çocuğa biraz akıl versenize? Zavallı herif son 30 dakikadır yakasını yüz farklı şekilde kaldırıp duruyor.\"",
+      "options": [
+        {
+          "message": "Genç Fixer'a birkaç samimi tavsiye ver.",
+          "messageDesc": "Sloth Avantaj kontrolü. Geçerseniz Anahtar Kelimesiz bir E.G.O Gift kazanırsınız.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "\"O palto sana çok yakışmış.\" (Yalan)",
+          "messageDesc": "Özel bir etkisi yok",
+          "result": [
+            "\"Şey... Havalı palto, dostum.\"\\n\\n\"Valla... beni kandırabilirdin. Üzerine... özel dikim takım elbise gibi oturmuş.\"\\n\\nGenç Fixer iltifatların karşısında mutlulukla sırıttı.\\n\\n\"Öyle değil mi? Şimdi şuna bak. Şu silahı omzuma şöyle umursamazca yaslayacağım... ve bam! Nasıl görünüyorum?\"\\n\\n... Heykel gibi heybetli bir çizgi roman karakterine benzemeye çalışan küçük bir çocuğa benziyor.\\n\\nOnun bu sözde girişimi ile derginin kapağındaki Fixer arasında gidip gelerek baktıkça, aralarındaki farkın sadece giyim kuşamdan ibaret olmadığını yavaş yavaş idrak etmeye başladık; bu metafiziksel bir şeydi—bir \"enerji\" meselesiydi.\\n\\nBu tek kişilik defileyi bir süre izlemek zorunda kalmak, Sinner'ların sabrını yavaş yavaş tüketti ve sonunda bazıları dayanamayıp söze girdi.\\n\\n\"Sormamda bir sakınca yoksa, genç efendi—zat-ı aliniz 'cosplay' sanatını icra etme girişiminde bulunuyor olmalısınız, değil mi? Hım... Doğrusunu söylemek gerekirse, birtakım fizyolojik farklılıkların taklit edilemeyeceğini kabul ediyorum; lakin boyunuza posunuza daha münasip bir palto aramanızı şiddetle tavsiye ederim...\"\\n\\n\"Aynen, dostum. Kesinlikle. Şu zımbırtıyı giyip bir hafta ortalıkta dolaş, anında dergilere haber olursun. Hangi köşeye çıkacağını sorma ama.\"\\n\\n\"... Hepiniz çok acımasızsınız.\"\\n\\nFixer öfkeyle homurdanıp o uzun paltoyu ardında sürükleyerek bizden uzaklaştı.\\n\\n\"*öksürük* Sanırım dürüst bir konuşma yapmak... bir yaklaşım olabilirdi. Vaktinizi boşa harcadığım için kusura bakmayın.\""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971122,
+      "name": "Dawn Office",
+      "desc": "Gizemli, hoş bir acılığa sahip bir kokunun peşine takılarak üzerinde \"Dawn Office\" yazan bir tabelanın altında durduk.\\n\\nİçeri adım attığımızda, bir kanepede uzanmış evrakları okuyan yaşlı bir adam ve gözlüklü genç bir adamın onun önüne dikkatle dumanı tüten bir çay fincanı koyduğunu gördük.\\n\\n\"Hım... Bir kontrat için mi buradasınız?\"\\n\"Ah, sanırım kokuyu alıp geldiniz. Bu çayın oldukça hoş bir aroması var, değil mi? Herkese fazlasıyla yetecek kadar demledik, o yüzden bir iki fincan almaktan çekinmeyin.\"\\n\"Buradaki <i>herkese</i> yetecek kadar değil, Usta...\"\\n\\nGözlüklü Fixer çaydanlığa endişeli bir bakış attı.\\n\\n\"O zaman lütfen benimkini alın. Ne de olsa misafirler önce gelir.\"",
+      "options": [
+        {
+          "message": "Bir fincan Ssanghwa-cha al.",
+          "messageDesc": "Tüm müttefiklerin HP ve SP değerlerini iyileştirmek için seçin",
+          "result": [
+            "Çay fincanlarını kavrayan ellerimize huzur verici bir sıcaklık yayıldı.\\nİlk yudumdaki acılıkla Sinner'ların yüzleri kısa süreliğine buruşsa da, her yudumun ardından damakta tatlı bir his kalıyordu.\\n\\nFincanlarımızı bitirdiğimizde, farkında olmadan kasılmış olan omuzlarımız nihayet gevşemişti.\\n\\n\"Meşgul olmanın bir sakıncası yok ama güzel bir fincan çayla kendinize kısa bir soluklanma payı bırakın.\"\\n\"Herkesin rahatlayacağı bir ana ihtiyacı vardır, hım?\"\\n\\nKendi tavsiyesine uyan yaşlı adam, biz çayımızı içerken bizi oraya neyin getirdiğini bir kez bile sormadı."
+          ]
+        },
+        {
+          "message": "Kendi ssanghwa-cha partimizi demleyelim.",
+          "messageDesc": "Wrath Avantaj kontrolü. Geçerseniz Anahtar Kelimesiz bir E.G.O Gift kazanırsınız.",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971123,
+      "name": "Umutsuzluk Şövalyesi",
+      "desc": "Karanlık bir geçidin sonunda, mavi renkte parlayan bir kılıcın yanında yalnız bir şövalye duruyor.\\n\\nYaklaştığımızda, şövalye elini uzatmadan önce yaralarımıza sessizce bakıyor.\\n\\n\"Demek... hâlâ korunacak bir şeyler var.\"\\n\\nUzatılan elin etrafında dipsiz bir keder asılı dururken, hemen yanında süzülen kılıcın ucu sonu gelmez bir umutsuzluğa bulanmış gibi görünüyor.",
+      "options": [
+        {
+          "message": "Kutsamayı kabul et.",
+          "messageDesc": "Pride Avantaj kontrolü. Geçerseniz Anahtar Kelimesiz bir E.G.O Gift kazanırsınız.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Kutsamayı reddet.",
+          "messageDesc": "Özel bir etkisi yok",
+          "result": [
+            "Hiçbir şey olmadı."
+          ]
+        },
+        {
+          "message": "Gözyaşlarıyla Bilenmiş Kılıcı sun.\\n<size=75%><color=#a16a3b>\"Gözyaşlarıyla Bilenmiş Kılıç\" E.G.O Gift'i ile açılan seçenek</color></size>",
+          "messageDesc": "Bir Sinking E.G.O Gift'i kazanmak için seçin",
+          "result": [
+            "\"Bu kılıç...\"\\n\\nŞövalye, sunduğumuz kılıcın üzerine nazikçe elini koyuyor. Gözünden soğuk, siyah bir gözyaşı damlası düşüp kılıcın ağzına süzülüyor.\\n\\n\"Asla tutulamayacak yeminlerden... dövülüp bilenmiş bir kılıç...\"\\n\"Bende kalan tek şey bu boş gurur... ama lütfen, al onu...\"\\n\\nKılıcı Şövalye'den teslim alıyoruz. Kılıcı tutan kolumuza akıl almaz bir umutsuzluk tırmanıyor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 97112302,
+      "name": "Umutsuzluk Şövalyesi",
+      "desc": "Karanlık bir geçidin sonunda, mavi renkte parlayan bir kılıcın yanında yalnız bir şövalye duruyor.\\n\\nYaklaştığımızda, şövalye elini uzatmadan önce yaralarımıza sessizce bakıyor.\\n\\n\"Demek... hâlâ korunacak bir şeyler var.\"\\n\\nUzatılan elin etrafında dipsiz bir keder asılı dururken, hemen yanında süzülen kılıcın ucu sonu gelmez bir umutsuzluğa bulanmış gibi görünüyor.",
+      "options": [
+        {
+          "message": "Kutsamayı kabul et.",
+          "messageDesc": "Pride Avantaj kontrolü. Geçerseniz Anahtar Kelimesiz bir E.G.O Gift kazanırsınız.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Kutsamayı reddet.",
+          "messageDesc": "Özel bir etkisi yok",
+          "result": [
+            "Hiçbir şey olmadı."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971124,
+      "name": "Wedge Office",
+      "desc": "Zarif, eski moda bir kapının üzerinde \"Wedge Office\" yazan bir tabela asılı.\\n\\nTemkinlice kapıyı çalıyoruz ve ufak tefek iki Fixer kapıyı açıp bizi karşılıyor.\\n\\n\"Siz ikiniz bize kontrat vermeye mi geldiniz?\"\\n\"Bir ziyaretçiye böyle mi hitap edilir? Daha kibar olmalısın.\"\\n\"Of, başlama yine. Ne dememi istiyorsun?\"\\n\"Bir kontrat <i>talep etmeye</i> mi geldiğinizi <i>sorabilir miyim</i>?\"\\n\"... Bunun neresi daha 'kibar' oluyor şimdi?\"\\n\"Buna 'profesyonel üslup' denir. Ne kadar cahil olabilirsin ki?\"\\n\\nİkiz gibi görünen iki Fixer birbiriyle didişirken, arka odadan şık siyah paltolu bir adam çıkıp bizi selamlıyor.\\n\\n\"Daha önce tanıştığımızı sanmıyorum. Bir talebi olan müşterilere benzemiyorsunuz... İş mi arıyorsunuz?\"",
+      "options": [
+        {
+          "message": "Onlarla çalışıp çalışamayacağımızı sor.",
+          "messageDesc": "Anahtar Kelimesiz bir E.G.O Gift kazanmak için seçin",
+          "result": [
+            "\"Bizimle çalışmak mı istiyorsunuz?\"\\n\\nBizi bir anlığına süzüyor, ardından yavaşça başını iki yana sallıyor.\\n\\n\"Dövüşte yetenekli görünüyorsunuz ama sadece size bakarak savaş analizi ve karar verme becerilerinizi değerlendirmemin bir yolu yok.\"\\n\\n\"Henüz bizimle uyum içinde çalışabileceğinizden şüpheliyim.\"\\n\\n\"Yine de kardeş Office'imiz size daha uygun olabilir.\"\\n\\nMasasının çekmecesinden beyaz bir kravat çıkarıp bize uzatıyor.\\n\\n\"Bunu Dawn Office'e götürün. Onlar dövüş yeteneğine bizden daha çok değer verirler.\"\\n\\nAyağa kalkıyor ve diğer iki Fixer ile birlikte bizi kapıya kadar geçiriyor.\\n\\n\"Belki bir gün tekrar karşılaşırız.\""
+          ]
+        },
+        {
+          "message": "Kardeş Office'ten gelen yeni acemiler olduğumuzu iddia et.",
+          "messageDesc": "Bir Tremor E.G.O Gift'i kazanmak için seçin",
+          "result": [
+            "Bizi tek tek tepeden tırnağa süzüyor, ardından hafif bir şüpheyle soruyor.\\n\\n\"Hangi kardeş Office'miş o?\"\\n\\nTereddüt ediyoruz ve adamın ifadesi daha da kuşkulu bir hal alıyor. Derken...\\n\\n\"Ş-şüphesiz Dawn Office'tir!\"\\n\\n\"Öyle mi? Salvador yeni birilerini işe aldığından hiç bahsetmemişti.\"\\n\\n\"G-gerçekten de, şey...\"\\n\\nHazırlıksız yakalandığımız için cevaplarımızı geveleyip durduk; kendimizi Dawn Office'in çaylakları gibi göstermek adına bildiğimiz ne varsa çaresizce bir araya getirmeye çalıştık.\\n\\n\"... Anlıyorum. Sanırım şimdi anladım.\"\\n\\nAyağa kalkıyor, portmantodan siyah bir şapka alıp bize uzatıyor.\\n\\n\"Fixer Office'leri hakkında dersinize kesinlikle iyi çalışmışsınız.\"\\n\\n\"Ama benden size bir tavsiye: Bir dahaki sefere biri sorduğunda, kendinizi açıklamak için bu kadar çırpınmayın. Bu sizi sadece daha şüpheli gösterir.\"\\n\\n\"Size söylüyorum, kahkahayı patlatmamak için kendimi zor tuttum.\"\\n\\n\"Yalanlar da pratik ister, bilirsiniz.\"\\n\\nŞapkayı alıp dışarı çıkıyoruz. Kapı kapanır kapanmaz içeriden kahkaha sesleri yükseliyor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971125,
+      "name": "Wedge Office",
+      "desc": "Bir ara sokağa gizlenmiş bir tezgahın başında, boyları birbirinden belirgin şekilde farklı iki Fixer bir memurla tartışıyor.\\n\\n\"Temiz bir kesikti, biliyorsunuz. Tüm mesele hallolduktan sonra kafayı geri aldık.\"\\n\\n\"Azizim, gerçekten de sırf sigorta dolandırıcılığı yapmak için bu kadar pahalı bir staz-koruma ambalajına para ödeyeceğimizi mi sanıyorsunuz?\"\\n\\n\"Poliçeye göre, size yardımcı olabilmemiz için geri dönüp gövdeyi de getirmeniz gerekiyor—\"\\n\\n\"Hadi oradan. Ciddi olamazsın.\"\\n\\nDaha kısa boylu olan Fixer sesini alçak tutsa da, sözleri sigorta memurunu bıçak gibi kesiyor.\\n\\n\"Ben burada sadece bir çalışanım. Sigorta poliçenizin şartlarına uymak zorundayım.\"\\n\\n\"O zaman uy. Sorun ne? Gerçekten sinirlerimi bozmaya başladın.\"\\n\\n... Görünüşe göre bir sigorta talebi üzerinde anlaşmazlık yaşanıyor.\\n\\nNasıl ilerlemeliyiz?",
+      "options": [
+        {
+          "message": "Sigorta memurunun tarafını tut.",
+          "messageDesc": "Bir Tremor E.G.O Gift'i kazanmak için seçin",
+          "result": [
+            "\"Kanıtlayacak bir yol yoksa, sözleşme şartlarına göre hareket etmeniz gerekir...\"\\n\\n\"City'de böyle şeyler her zaman olur, bilirsiniz.\"\\n\\n\"Bize dolandırıcı mı diyorsunuz? Beni gerçekten çileden çıkarıyorsunuz.\"\\n\\nUfak tefek Fixer mızrağını tam bize doğru çevirmeye başlamışken...\\n\\n\"Tüm saygımla söylüyorum Hanımefendi, bu davranışınıza devam ederseniz sizi zor kullanarak dışarı çıkarmaktan başka çaremiz kalmayacak.\"\\n\\nAmire benzeyen bir çalışan, elinde sivri uçlu bir bastonla öne çıkıyor.\\n\\n\"Geri dönelim. ... Bunun yerine uygun bir protez gövde bulmamız gerekecek.\"\\n\\n\"Lanet sigorta şirketleri. Hep aynı zırvalık.\"\\n\\n\"Bir dahaki sefere, poliçenizi dikkatle okuyun.\"\\n\\nİki Fixer staz-koruma kutularını alıp gidiyor.\\n\\n\"Durumun çok çirkinleşmesine dakikalar kalmıştı. Sahi, sizin sigortanız var mı? Tam da bunun gibi anlaşmazlıklar için biçilmiş kaftan bir poliçemiz mevcut. Beni bir dinlesenize? Sadece danışmanlık aldığınız için bile ücretsiz bir hediye kazanacaksınız! Şimdi, bu planın ilk maddesi...\"\\n\\nMemurun satış konuşmasından sıyrılmak, ayırmaya niyetli olduğumuzdan çok daha fazla vaktimizi alıyor.\\n\\nKaybettiğimiz bunca zamana karşılık elimizde kalan tek şey küçük bir promosyon hediyesi oluyor."
+          ]
+        },
+        {
+          "message": "Fixer'ların tarafını tut.",
+          "messageDesc": "Bir Pierce E.G.O Gift'i kazanmak için seçin",
+          "result": [
+            "\"Hım... Burada özel bir madde var...\"\\n\\n\"Özel bir madde mi...? Nerede?\"\\n\\nFixer'ların elinde tuttuğu sigorta belgelerine daha yakından bakıyoruz.\\n\\nNeredeyse şeffaf, küçücük bir yazıyla eklenmiş maddede, sebep ne olursa olsun ilk talebin kapsam dahilinde olduğu belirtiliyor.\\n\\n\"... Bunu kabul ettiğimi hatırlamıyorum...\"\\n\\n\"İmzalamadan önce her şeyi dikkatlice okumanı söylemiştim.\"\\n\\n\"... Her neyse. İşimize yaradı. Neyse, yani kapsam dahilinde, değil mi?\"\\n\\n\"... Kahretsin, bu ilk nesil poliçe, değil mi? Şartları çok aleyhte olduğu için yayınlandıktan bir gün sonra revize etmiştik... Pekala, burada bekleyin. Talebinizi yazılı olduğu şekilde işleme alacağız.\"\\n\\nSigorta memuru öfkeyle evrakları buruşturup söylenerek içeri çekiliyor.\\n\\n\"Teşekkürler. Keskin gözleriniz varmış.\"\\n\\n\"Şu an size verecek başka pek bir şeyimiz yok... Alın, şunu alın.\"\\n\\n\"Hasarlı ama malzemesi pahalıdır. İyi bir Workshop bunun için hatırı sayılır bir meblağ ödeyecektir.\"\\n\\nKısa bir süre sonra, iki Fixer staz-koruma kutularını yerden alıp memurun yönlendirmesiyle içeri giriyor."
+          ]
+        }
+      ]
+    }
+  ]
+}

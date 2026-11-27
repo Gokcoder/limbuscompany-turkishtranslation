@@ -1,0 +1,120 @@
+{
+  "dataList": [
+    {
+      "id": "announcer_cheer_17_1",
+      "dlg": "- Tamam! Hadi başlayalım, ne dersiniz?\n- Off, burası ne kadar dar böyle! Sahada onların yanına katılamaz mıyım?\n- Lütfen sözleşmeye sadık kalabilir miyiz, Abla...?"
+    },
+    {
+      "id": "announcer_cheer_17_2",
+      "dlg": "- Rahat olun! Şu herifler büyütülecek bir şey değil, tamam mı? Yere serin şunları~!\n- Bunu biraz fazla hafife almıyor musun...? Yani, sahada olan sen değilsin ama yine de..."
+    },
+    {
+      "id": "announcer_specialcheer_17_1",
+      "dlg": "- Ah, şu bayağı...\n- Evet, o bayağı ölümcül görünüyordu."
+    },
+    {
+      "id": "announcer_specialcheer_17_2",
+      "dlg": "- Herkes epey hırpalanmış görünüyor... geri çekilmeyi düşünseniz mi?\n- ... Her şey boka sardı, değil mi?\n- Abla, lütfen..."
+    },
+    {
+      "id": "announcer_enemy_break_17_1",
+      "dlg": "- Ooh~ Hepsi zilzurna sarhoş gibi görünüyor! Şunlara bak, bir o yana bir bu yana sallanıyorlar...\n- ... *Gerçekten* sarhoş olduklarını sanmıyorum ama... bu iyi bir fırsat."
+    },
+    {
+      "id": "announcer_ally_break_17_1",
+      "dlg": "- Müttefiklerinizden birinin durumu pek iç açıcı değil.\n- Ne olur ne olmaz, gözünüzü ondan ayırmayın.\n- Bir saniye bekleyin, millet. Tam ihtiyacınız olan şey buralarda bir yerde olacaktı..."
+    },
+    {
+      "id": "announcer_killenemy_17_1",
+      "dlg": "- Her şey sırayla, tamam mı? Göz açıp kapayıncaya kadar hepsi bitmiş olacak~\n- Keşke sen de bir seferde sadece bir şişe diksen kafana..."
+    },
+    {
+      "id": "announcer_ally_dead_17_1",
+      "dlg": "Mm... Sanırım bazı kayıplar kaçınılmaz."
+    },
+    {
+      "id": "announcer_enemy_adv_17_1",
+      "dlg": "- Eh, her şey boka sardı, değil mi? Sorun değil! Hâlâ dişinizi tırnağınıza takıp toparlayabilirsiniz!\n- Abla, lütfen... Müşterilerimiz bunu duyunca ne düşünecek?\n- Eyvah..."
+    },
+    {
+      "id": "announcer_ally_advex_17_1",
+      "dlg": "- Başta onlardan pek umudum yoktu ama...\n- Evet, savaşın gidişatını gerçekten tersine çevirdiler."
+    },
+    {
+      "id": "announcer_danger_17_1",
+      "dlg": "- Vay canına, şu kadehi bir saniye kenara bırakayım. İşler bayağı kızıştı!\n- Cidden mi...? Hayatları tehlikede! Maç izlemeye gelmiş gibi davranmayı kes."
+    },
+    {
+      "id": "announcer_enemy_specialskill_17_1",
+      "dlg": "- Oo, tehlike çanları çalıyor. Büyük bir şey geliyor.\n- Evet... Onlarda bir gariplik olduğunu hissedebiliyorum.\n- Değil mi? Ürkütücü bir sessizlik var... Sanki yağmur yağacakmış gibi."
+    },
+    {
+      "id": "announcer_enemy_specialgimmick_17_1",
+      "dlg": "- Mika. Bana mı öyle geliyor, yoksa karmaşık bir hamle yapmaya mı hazırlanıyorlar?\n- Evet. Savaş boyunca topladıkları bilgileri gözden geçirip düşmanın ne planladığını çözseler iyi olur."
+    },
+    {
+      "id": "announcer_advatk_physical_17_1",
+      "dlg": "- Kaaah~ İşte görmek istediğim manzara bu! Şerefinize, millet!\n- Güzel, tam can evinden vurdunuz."
+    },
+    {
+      "id": "announcer_disadvatk_physical_17_1",
+      "dlg": "- Mm... bu pek etkili olmadı ama sanırım her zaman %100 verimli olamazsınız.\n- Öyle değil mi—\n- Abla... lütfen sesini kes."
+    },
+    {
+      "id": "announcer_advatk_attr_17_1",
+      "dlg": "- Oho, demek öyle şeylerle böyle başa çıkılıyormuş. Bunu not alayım...\n- Ne karalıyorsun oraya öyle, Mika? Boş ver bütün bunları, önemli olan tavırdır, kızım~"
+    },
+    {
+      "id": "announcer_disadvatk_attr_17_1",
+      "dlg": "- Aklınıza gelen en iyi hamle gerçekten bu muydu...?\n- Yumurta kırmadan omlet yapılmaz, Rain. Büyük resme odaklan."
+    },
+    {
+      "id": "announcer_enemy_specialbuff_17_1",
+      "dlg": "- Ooh, enerjilerini sevdim~ Beni de partiye alırlar mı dersin?\n- Abla. Onlar bizim düşmanımız."
+    },
+    {
+      "id": "announcer_enemy_specialdebuff_17_1",
+      "dlg": "- Hepsinin morali epey bozuk görünüyor... İşte fırsatınız.\n- Evet, sanki orada birileri ölmüş gibi!"
+    },
+    {
+      "id": "announcer_ally_specialbuff_17_1",
+      "dlg": "- Hey, sanırım cihazdaki şu şey işlerin yolunda gittiğini gösteriyor.\n- Bunu anlamak için o zımbırtıya ihtiyacım yok! Harika gidiyorsunuz, millet!"
+    },
+    {
+      "id": "announcer_ally_specialdebuff_17_1",
+      "dlg": "- Şey, ıı... kötü bir şey mi oldu?\n- İş yerinde sürtüşmeler her zaman olur, değil mi? Şey... Sizi tamamen anlıyorum!"
+    },
+    {
+      "id": "announcer_enemy_destroy_17_1",
+      "dlg": "- O parçayı resmen paramparça ettiler!\n- Kaah~ İşte bu cuk oturdu~!"
+    },
+    {
+      "id": "announcer_enemy_destroy_17_2",
+      "dlg": "- Görünüşe göre o parçayı kırmak işe yaradı. Artık rahat bir nefes alabilirler.\n- Aynen. Kırılan o parçanın oluşturduğu tehlike için endişelenmeye gerek kalmadı."
+    },
+    {
+      "id": "announcer_round_takebigdmg_17_1",
+      "dlg": "- Vay be, sanki yerin çatladığını duydum...\n- Çıkış sensörü bir saniyeliğine aşırı yüklendi... İyi olacaklar mı?"
+    },
+    {
+      "id": "announcer_round_takebigdmg_17_2",
+      "dlg": "- Bu epey yıkıcı bir darbeydi...\n- Acaba bütün o hasarı onaracak aletleri var mıdır?\n- Eh, biraz tükürük ve biraz kol gücüyle halledilemeyecek—\n- Abla, şşşt..."
+    },
+    {
+      "id": "announcer_round_givebigdmg_17_1",
+      "dlg": "- İşte buna 'cüretkâr bir karar' denir, baylar ve bayanlar!\n- Sen nesin, spor spikeri mi...?\n- Tamam ama *gerçekten* iyi bir karardı."
+    },
+    {
+      "id": "announcer_round_givebigdmg_17_2",
+      "dlg": "- Bu harikaydı! Ben bile gaza geldim.\n- Bunun gibi daha fazla Clash olursa, galibiyeti kapmaları an meselesi."
+    },
+    {
+      "id": "announcer_multikillenemy_17_1",
+      "dlg": "- Vay be, bayağı havalı bir teknolojiymiş, ha?\n- O teknolojiye erişimimiz olsaydı... günde çok daha fazla sözleşme alabilirdik.\n- Ve o da bir o kadar daha şarap şişesi devirirdi..."
+    },
+    {
+      "id": "announcer_equip_17_1",
+      "dlg": "- Iı... şey, bu sözleşmeyi açıklamak gerekirse...\n- Mika, sanırım kayıt cihazı şimdiden çalışıyor.\n- Ha?! H-hayır, o hâlâ zilzurna sarhoş—\n- Önemli olan tavırdır, millet! Hadi iş başına!"
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10110_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Ölüme dair hissiyatını pek iyi anlıyorum. Yüreğindeki dürtüleri bir anlığına dindirip benimle biraz daha hasbihâl etmeye ne dersin?"
+    },
+    {
+      "id": "lobby_morning_10110_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Sabahın bu erken saatinde seni rahatsız ettiğim için özür dilerim. Umarım seni bir rüyadan çekip koparmamışımdır."
+    },
+    {
+      "id": "lobby_noon_10110_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Öğle yemeği yemedim; zira evvelki sohbetimiz üzerine tefekküre dalmam öğlenin büyük kısmını alıp götürdü.\nSanırım sen de başkalarının yasını tutarken aynısını yapmışsındır, pek de yerindedir."
+    },
+    {
+      "id": "lobby_night_10110_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Bu, günün son idare işi olacak. Sen de epey bitkin görünüyorsun; acı düşünceleri ardında bırakıp kısa bir uykunun tatlılığına sığınmaya ne dersin?"
+    },
+    {
+      "id": "smalltalk_10110_1",
+      "desc": "Sohbet #1",
+      "dlg": "İnsanlar hayattan son kez ayrıldıklarında nereye giderler? Epey düşündürücü bir sual sordun. Bir vakitler yaşamın sonuna dair tefekkürlerimi kaleme almıştım; belki daha sonra bunu mütalaa etme fırsatımız olur."
+    },
+    {
+      "id": "smalltalk_10110_2",
+      "desc": "Sohbet #2",
+      "dlg": "On üç vasiyetimi kaleme alırken bile, öldüğümde kimsenin ardımdan yas tutmayacağına inanmaktan kendimi alamadım.\nVefatıma ağıt yakacak birilerinin olması güzel olurdu, lakin burada yaşayanların yüreğinde ölüleri yâd etmeye yer yok."
+    },
+    {
+      "id": "smalltalk_10110_3",
+      "desc": "Sohbet #3",
+      "dlg": "Silahın namlusu kelebekten kurşunlar ateşlemez; yalnızca silahın doğrultulduğu yerde, hem diri hem ölü kelebekler açar."
+    },
+    {
+      "id": "smalltalk_10110_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Sırtlamam için bana bahşettiğin bu tabut, bu armağan... epey ağır bir yük taşıyor. Bir zamanlar sana ait olup şimdilerde içimde yuva kuran kelebekler de hafif bir yürekle ateşlenemez.\nBu ağıda en ufak bir ciddiyetsizlik gölgesinin dahi düşmesinden imtina ederim. ... Bu yüzden, tetiklerini çekerken yüreğimi vakarla kuşatmam en doğrusudur."
+    },
+    {
+      "id": "smalltalk_10110_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Taziye sunarken gösterişli, süslü sözlere hacet yok. Kimileri bu tabutu sırtlanan yas tutucunun herkesin hasretle beklediği kurtarıcı olduğunu söyler, lakin...\n... Ben yalnızca bir Wing'e takılı kalmış bir tüyüm; varlığımın bundan gayrı hiçbir kıymeti yok; zira ben de artık polen taşımayan bir kelebeğe dönüşme yolunda kanat çırpmaktayım."
+    },
+    {
+      "id": "neglect_10110_1",
+      "desc": "Boşta",
+      "dlg": "Eğer ecelimle buluşacak olursam, pencerenin ardındaki kelam deliğini sıkıca kapatmaya niyetliyim. Ancak o vakit üzerime konmuş olan kelebek kanat çırpıp uzaklaşacaktır."
+    },
+    {
+      "id": "gacksung_10110_1",
+      "desc": "Uptie",
+      "dlg": "Sırtlandığım ağır bir armağan; her iki avucumda bir çift başıboş ruh, parmaklarım birbirine her zamankinden daha sıkı kenetli.\nŞimdi istikametimiz neresidir?"
+    },
+    {
+      "id": "formation_10110_1",
+      "desc": "Konuşlandırma",
+      "dlg": "İdare mi, yoksa ağıt mı?"
+    },
+    {
+      "id": "battleentry_10110_1",
+      "desc": "Sahne Girişi",
+      "dlg": "Ölüm dürtüleri bastırıldı; mefhum mühürlendi."
+    },
+    {
+      "id": "battle_select_10110_1",
+      "desc": "Savaşta Seçilme",
+      "dlg": "Yas esnasında boş kelam yersizdir."
+    },
+    {
+      "id": "battle_endcommand_10110_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Lütfen, öne çıkın."
+    },
+    {
+      "id": "battle_enemy_break_10110_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Endişe etmeden geceye karışın."
+    },
+    {
+      "id": "battle_break_10110_1",
+      "desc": "Stagger",
+      "dlg": "Mm..."
+    },
+    {
+      "id": "battle_kill_10110_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Zira siz uyurken hatıranız bana emanet olacak."
+    },
+    {
+      "id": "battle_dead_10110_1",
+      "desc": "Ölüm",
+      "dlg": "Bir kelebeğin... küçük kanatları... bu diyardan... uçup gitmiş olabilir mi...?"
+    },
+    {
+      "id": "choice_success_p_10110_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Bastırma çalışması daha yeğlenir bir netice verdi."
+    },
+    {
+      "id": "choice_fail_n_10110_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Bağlılık çalışması pek... uyumsuz bir tercih oldu."
+    },
+    {
+      "id": "battle_clear_10110_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Ebedî uykuya dalanlar için gönülden bir çiçek. İçlerindeki kelebekler yeşersin."
+    },
+    {
+      "id": "battle_clear_ex_10110_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Biri, göçüp giden ölülere bir tebrik; diğeri, yaşamla bağlı kalanlara bir ağıttır bu iki tabancanın. Öyleyse cümleniz vakara teslim olun; artık onlara kederlenmeyin."
+    },
+    {
+      "id": "battle_defeat_10110_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Kırık bir aynanın bağrında solmakta olan kelebeği görüyorum. Avare bir kelebeği yeşertemem, lakin ağıt yakma vazifesi benimdir; dolayısıyla bu melankoli de bana aittir."
+    }
+  ]
+}

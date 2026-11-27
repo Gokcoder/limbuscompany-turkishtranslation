@@ -1,0 +1,519 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "content": "Bir kumarhanede gözlemcilerin bulunması, orada oynanan oyunların tamamen adil ve dürüst olacağını garanti etmez. Bu ahlaki bir zorunluluk bile değildir."
+    },
+    {
+      "id": 1,
+      "content": "Bazen kuralın kendisi, biz gözlemcilerin gözünden kaçabildikleri sürece oyuncuların özgürce hile yapabileceğini belirtir; ya da birtakım el çabukluklarını fark etsek bile, masadaki başka biri itiraz etmediği sürece müdahale etmek zorunda olmadığımızı."
+    },
+    {
+      "id": 2,
+      "content": "Bugün gözlemlemek için çağrıldığımız kurallar ise..."
+    },
+    {
+      "id": 3,
+      "teller": "Yaygaracı Kumarbaz",
+      "title": "J Corp. Sakini",
+      "content": "Hah! 8 Kkeut! Benden 8 puan!"
+    },
+    {
+      "id": 4,
+      "teller": "Homurdanan Kumarbaz",
+      "title": "J Corp. Sakini",
+      "content": "Ah, lanet olsun! Benimkini 2 puanla geçti!"
+    },
+    {
+      "id": 5,
+      "content": "... \"Yüz Çiçeğin Girdabı\"ydı."
+    },
+    {
+      "id": 6,
+      "content": "Adının hakkını veren topyekûn bir çiçek savaşını, yani Hwatu oyunlarını gözlemlemek için çağrılmıştık; türlü taç yapraklarının serpilip saçıldığı o karmaşanın, zehirli otları gözlerden gizlediği bir savaş alanını."
+    },
+    {
+      "id": 7,
+      "content": "Dolayısıyla, haddini bilip kirli numaralarını göze batırmadan yapanları görmezden gelirken..."
+    },
+    {
+      "id": 8,
+      "content": "*şak*"
+    },
+    {
+      "id": 9,
+      "teller": "Yaygaracı Kumarbaz",
+      "title": "J Corp. Sakini",
+      "content": "Ne oluyor be?!"
+    },
+    {
+      "id": 10,
+      "content": "... zehirli bir çiçek fazla büyüyüp serpildiğinde ve diğer çiçeklerin öfkesini üzerine çektiğinde... onu kökünden kesip atarız."
+    },
+    {
+      "id": 11,
+      "teller": "Homurdanan Kumarbaz",
+      "title": "J Corp. Sakini",
+      "content": "...?! G-gözlemci mi? Y-yardımcı olabileceğimiz bir şey var mı...?"
+    },
+    {
+      "id": 12,
+      "model": "이스마엘",
+      "teller": "Ishmael",
+      "title": "Jeong Ofisi Temsilcisi",
+      "content": "\"Edebinizle oynayın. Numaralarınızı abartırsanız yakalarız.\""
+    },
+    {
+      "id": 13,
+      "model": "이스마엘",
+      "teller": "Ishmael",
+      "title": "Jeong Ofisi Temsilcisi",
+      "content": "Hatırlıyor musunuz? Bugünkü oyunlar başlamadan önce bu kuralı herkesle paylaştığıma eminim."
+    },
+    {
+      "id": 14,
+      "teller": "Homurdanan Kumarbaz",
+      "title": "J Corp. Sakini",
+      "content": "L-lanet olsun, biliyordum! O şerefsizin bütün gece hile yaptığını biliyordum!"
+    },
+    {
+      "id": 15,
+      "teller": "Homurdanan Kumarbaz",
+      "title": "J Corp. Sakini",
+      "content": "Vay canına! Altın kademe gerçekten bambaşka bir seviyeymiş! Gümüş kademe oyunlarda o hilebazları yakalayacak böyle keskin gözlü gözlemciler yoktu!"
+    },
+    {
+      "id": 16,
+      "content": "... Bu kumarhaneler bir... üyelik sistemiyle işliyor."
+    },
+    {
+      "id": 17,
+      "content": "Söz konusu üyelik sistemi Gümüş'ten Elmas'a kadar çok kademeli; elbette yüksek kademeler J Corp.'un kumarhanelerindeki konuklara ek ayrıcalıklar sağlıyor ama asıl önemli olan..."
+    },
+    {
+      "id": 18,
+      "content": "... basamakları tırmandıkça daha üst kademe oyunlardaki masalara oturma hakkı kazanılması."
+    },
+    {
+      "id": 19,
+      "content": "Üst kademe üyeliklerle birlikte bahisler büyür, büyük oynayanlar gelir ve kumarhanelerin değişmez belası olan hilebazlara ve düzenbazlara karşı güvenlik seviyesi artar."
+    },
+    {
+      "id": 20,
+      "content": "Bu yüzden kumarbazlar, üyelik kademesi sisteminde hep daha yukarı çıkmayı hayal eder."
+    },
+    {
+      "id": 21,
+      "content": "Gümüş kademe oyunlarda biz gözlemcileri neredeyse hiç tutmazlar. Elbette ucuza çalışmıyoruz ama zaten Gümüş kademe oyunların küçük ölçeği bu denli bir denetimi pek gerektirmez."
+    },
+    {
+      "id": 22,
+      "content": "Altın kademe ise bizim gibilerin sahneye çıkmaya başladığı yerdir. Bu profesyonel seviyedeki oyunları gözlemlemek ve eli biraz fazla uzun olan katılımcıları yakalamak için tutuluruz... tıpkı şunun gibi."
+    },
+    {
+      "id": 23,
+      "teller": "Yaygaracı Kumarbaz",
+      "title": "J Corp. Sakini",
+      "content": "Hadi ama dostum. Bu gece şansımın yaver gittiğini biliyorum da hile mi? Cidden mi? Kalbimi kırıyorsun."
+    },
+    {
+      "id": 24,
+      "teller": "Yaygaracı Kumarbaz",
+      "title": "J Corp. Sakini",
+      "content": "Oyunu durduracaksan elinde kapı gibi kanıt olsa iyi edersin."
+    },
+    {
+      "id": 25,
+      "model": "이스마엘",
+      "teller": "Ishmael",
+      "title": "Jeong Ofisi Temsilcisi",
+      "content": "Sen de buralarda yenisin herhâlde. Gümüş kademe tavırlarının burada sökeceğini mi sanıyorsun? Hâlâ odadaki en gürültücü kişi olarak denetimden sıyrılabileceğin o izbe kumarhanelerden birinde misin?"
+    },
+    {
+      "id": 26,
+      "model": "이스마엘",
+      "teller": "Ishmael",
+      "title": "Jeong Ofisi Temsilcisi",
+      "content": "Dinle. Birbiri ardına oyunları göz göre göre kendi lehine çevirmek için dilek gücü kullanmana seyirci kalamam, tamam mı?"
+    },
+    {
+      "id": 27,
+      "teller": "Homurdanan Kumarbaz",
+      "title": "J Corp. Sakini",
+      "content": "Cidden mi, dilek gücü mü? Seni küçük—"
+    },
+    {
+      "id": 28,
+      "teller": "Yaygaracı Kumarbaz",
+      "title": "J Corp. Sakini",
+      "content": "Ciddi misin sen? Kolumdaki şu dövmeden mi bahsediyorsun? Özel bir şey değil ki, bildiğin kırkayak dövmesi! Ne oldu, gözüne çok mu iğrenç geldi?"
+    },
+    {
+      "id": 29,
+      "model": "이스마엘",
+      "teller": "Ishmael",
+      "title": "Jeong Ofisi Temsilcisi",
+      "content": "Hım. Amma komik görünümlü bir \"kırkayak\"mış seninki. Zavallıcığın sadece 10 bacağı var. Boyutuna bakılırsa sürünmesine bile zor yeter."
+    },
+    {
+      "id": 30,
+      "teller": "Homurdanan Kumarbaz",
+      "title": "J Corp. Sakini",
+      "content": "Biliyordum! Az önce daha fazla bacağı vardı!"
+    },
+    {
+      "id": 31,
+      "teller": "Yaygaracı Kumarbaz",
+      "title": "J Corp. Sakini",
+      "content": "N-ne ima ediyorsun—"
+    },
+    {
+      "id": 32,
+      "content": "Aman ne güzel. Şuna bak, kolunun her yerine su döküyor."
+    },
+    {
+      "id": 33,
+      "teller": "Yaygaracı Kumarbaz",
+      "title": "J Corp. Sakini",
+      "content": "Pekâlâ! Şuna iyi bakın. Dilek gücü dövmesi çıkartması olsaydı, böyle ovalayınca... silinip giderdi, değil mi? Ama—"
+    },
+    {
+      "id": 34,
+      "model": "이스마엘",
+      "teller": "Ishmael",
+      "title": "Jeong Ofisi Temsilcisi",
+      "content": "Bu bahanenin daha önce Gümüş kademe oyunlarda işine yaradığını tahmin edebiliyorum."
+    },
+    {
+      "id": 35,
+      "model": "이스마엘",
+      "teller": "Ishmael",
+      "title": "Jeong Ofisi Temsilcisi",
+      "content": "Ama bu işin içinde yeterince uzun süredir bulunan herkes, dilek güçlerini doğrudan deriye dövme olarak işleyen işlemlerden haberdardır."
+    },
+    {
+      "id": 36,
+      "teller": "Yaygaracı Kumarbaz",
+      "title": "J Corp. Sakini",
+      "content": "B-ben...!"
+    },
+    {
+      "id": 37,
+      "teller": "Homurdanan Kumarbaz",
+      "title": "J Corp. Sakini",
+      "content": "Heh, müstahak sana. Gözlemcinin huzurunda saygısızlık edersen olacağı bu—"
+    },
+    {
+      "id": 38,
+      "model": "이스마엘",
+      "teller": "Ishmael",
+      "title": "Jeong Ofisi Temsilcisi",
+      "content": "Sen ne saçmalıyorsun bakalım, hilebaz?"
+    },
+    {
+      "id": 39,
+      "teller": "Homurdanan Kumarbaz",
+      "title": "J Corp. Sakini",
+      "content": "Ha...?"
+    },
+    {
+      "id": 40,
+      "content": "Bakalım... en güçlü dalgalanmaları nerede hissetmiştim...?"
+    },
+    {
+      "id": 41,
+      "content": "Zaten o dilek gücü kullanıcısını yakalayabilmem de onun sayesindeydi."
+    },
+    {
+      "id": 42,
+      "content": "Hah, buldum."
+    },
+    {
+      "id": 43,
+      "model": "이스마엘",
+      "teller": "Ishmael",
+      "title": "Jeong Ofisi Temsilcisi",
+      "content": "O Hwatu kartının içine çip yerleştirmişsin, değil mi? Böylece yüzü kapalıyken bile hangi kart olduğunu anlayabiliyorsun."
+    },
+    {
+      "id": 44,
+      "teller": "Homurdanan Kumarbaz",
+      "title": "J Corp. Sakini",
+      "content": "Affedersiniz, ben—"
+    },
+    {
+      "id": 45,
+      "model": "이스마엘",
+      "teller": "Ishmael",
+      "title": "Jeong Ofisi Temsilcisi",
+      "content": "Dinleyin, millet."
+    },
+    {
+      "id": 46,
+      "model": "이스마엘",
+      "teller": "Ishmael",
+      "title": "Jeong Ofisi Temsilcisi",
+      "content": "Burası J Corp. Hem dilek gücünün hem de \"her şeyi güvenle kilitleyebilen\" Singularity'nin doğduğu yer."
+    },
+    {
+      "id": 47,
+      "model": "이스마엘",
+      "teller": "Ishmael",
+      "title": "Jeong Ofisi Temsilcisi",
+      "content": "Bugünlerde kart gibi ufak tefek şeyleri kilitlemenin biraz daha ucuzladığını biliyorum ama..."
+    },
+    {
+      "id": 48,
+      "content": "*çat*"
+    },
+    {
+      "id": 49,
+      "model": "이스마엘",
+      "teller": "Ishmael",
+      "title": "Jeong Ofisi Temsilcisi",
+      "content": "... kartların içine çip saklamak... bu o kadar bariz bir hile ki. Şu numaranın aynısını haftada en az iki kez görüyorum."
+    },
+    {
+      "id": 50,
+      "teller": "Homurdanan Kumarbaz",
+      "title": "J Corp. Sakini",
+      "content": "O-olamaz... Ama... ama bu kilitleri açmanın kelimenin tam anlamıyla imkânsız olduğunu söylemişlerdi...?"
+    },
+    {
+      "id": 51,
+      "model": "이스마엘",
+      "teller": "Ishmael",
+      "title": "Jeong Ofisi Temsilcisi",
+      "content": "Benim gibi profesyonel bir gözlemcinin yanında F Corp. Çok Amaçlı Kilit Açıcı Peri taşımayacağını düşünmek de iyi cesaretmiş..."
+    },
+    {
+      "id": 52,
+      "model": "이스마엘",
+      "teller": "Ishmael",
+      "title": "Jeong Ofisi Temsilcisi",
+      "content": "Her neyse, belirlenen kurallar gereği ikinizin de ellerinden vazgeçmesi gerekiyor. Kollarınızı uzatın lütfen—"
+    },
+    {
+      "id": 53,
+      "teller": "Yaygaracı Kumarbaz",
+      "title": "J Corp. Sakini",
+      "content": "... A..."
+    },
+    {
+      "id": 54,
+      "teller": "Yaygaracı ve Homurdanan Kumarbazlar",
+      "title": "J Corp. Sakini",
+      "content": "... Ah, sikerim böyle işi!!!"
+    },
+    {
+      "id": 56,
+      "content": "*of* Bu insanlar yaptıklarının bedelini ödemeyi ne zaman kabullenecek acaba?"
+    },
+    {
+      "id": 57,
+      "content": "Hile yaparken yakalandığını kabul et, ellerini kaybet, ne var bunda? Neden ortalığı birbirine katıp sonunda bağırsakların yere saçılmış hâlde kıvranarak geberesin ki?"
+    },
+    {
+      "id": 58,
+      "model": "이스마엘",
+      "teller": "Ishmael",
+      "title": "Jeong Ofisi Temsilcisi",
+      "content": "Güzel denemeydi..."
+    },
+    {
+      "id": 59,
+      "teller": "Homurdanan Kumarbaz",
+      "title": "J Corp. Sakini",
+      "content": "Ngh, o mermi bana bir servete mal olmuştu lan..."
+    },
+    {
+      "id": 60,
+      "model": "이스마엘",
+      "teller": "Ishmael",
+      "title": "Jeong Ofisi Temsilcisi",
+      "content": "... ama umarım biz gözlemcileri alt edebileceğinizi sanmamışsınızdır."
+    },
+    {
+      "id": 61,
+      "content": "Kaçanı sağ omzundan sol kalçasına doğru biç..."
+    },
+    {
+      "id": 62,
+      "content": "... borudan bozma silah taşıyan o aptala gelince, kollarını kesip ardından karnından yatay olarak ikiye böl."
+    },
+    {
+      "id": 63,
+      "content": "Vay, ne hoş. Tam da Parlak (光) şeklini aldı."
+    },
+    {
+      "id": 64,
+      "content": "İronik. Bütün gece kovaladıkları şey bu değil miydi? Sanırım sonunda buldular."
+    },
+    {
+      "id": 66,
+      "model": "이스마엘",
+      "teller": "Ishmael",
+      "title": "Jeong Ofisi Temsilcisi",
+      "content": "Verdiğimiz rahatsızlık için özür dileriz, herkes. Sorun çözüldü, lütfen oyunlarınıza dönün."
+    },
+    {
+      "id": 67,
+      "content": "Ve... topukluyorlar."
+    },
+    {
+      "id": 68,
+      "content": "Neyse. Bundan sonra Altın kademe kumarbazların oyunlarına geri dönecek cesareti olmasını beklememeliydim herhâlde."
+    },
+    {
+      "id": 69,
+      "content": "Evet... Bir gün gerçekten Elmas kademe bir oyunu gözlemlemek isterim."
+    },
+    {
+      "id": 70,
+      "teller": "???",
+      "title": "???",
+      "content": "Oldukça etkileyiciydi."
+    },
+    {
+      "id": 71,
+      "model": "이스마엘",
+      "teller": "Ishmael",
+      "title": "Jeong Ofisi Temsilcisi",
+      "content": "...?"
+    },
+    {
+      "id": 72,
+      "content": "Ne...? Bu adam ne zamandır burada oturuyor?"
+    },
+    {
+      "id": 73,
+      "model": "이스마엘",
+      "teller": "Ishmael",
+      "title": "Jeong Ofisi Temsilcisi",
+      "content": "Affedersiniz, siz de mi oynuyordunuz?"
+    },
+    {
+      "id": 74,
+      "teller": "???",
+      "title": "???",
+      "content": "Elbette. Herkes J Corp. Singularity'sini ve türevlerini öylesine fütursuzca kullanıyordu ki... oynadıkları oyunun böylesi bir oyun olduğunu düşündüm."
+    },
+    {
+      "id": 75,
+      "teller": "???",
+      "title": "???",
+      "content": "\"Yüz Çiçeğin Girdabı\" kuralıydı, değil mi? Ortalık zevkime göre biraz fazla hararetlenmeye başlayınca serinleyip saklanmaya karar vermiştim."
+    },
+    {
+      "id": 76,
+      "model": "이스마엘",
+      "teller": "Ishmael",
+      "title": "Jeong Ofisi Temsilcisi",
+      "content": "Saklandınız mı...?"
+    },
+    {
+      "id": 77,
+      "teller": "???",
+      "title": "???",
+      "content": "Eh, bugünlerde Altın kademe oyunların nasıl oynandığını görmek için uğramıştım sadece... Görüyorum ki pek az şey değişmiş."
+    },
+    {
+      "id": 78,
+      "teller": "???",
+      "title": "???",
+      "content": "Demek Jeong Ofisi Temsilcisi sizsiniz, öyle mi?"
+    },
+    {
+      "id": 79,
+      "model": "이스마엘",
+      "teller": "Ishmael",
+      "title": "Jeong Ofisi Temsilcisi",
+      "content": "……."
+    },
+    {
+      "id": 80,
+      "teller": "???",
+      "title": "???",
+      "content": "Fark etmeyi öğrenmeniz gereken daha çok teknik var ama... sezgileriniz güçlü."
+    },
+    {
+      "id": 81,
+      "teller": "???",
+      "title": "???",
+      "content": "Yine de asıl dikkatimi çeken, sonrasında ortalığı ne kadar temiz topladığınız oldu."
+    },
+    {
+      "id": 82,
+      "teller": "???",
+      "title": "???",
+      "content": "Çok ilgi çekici."
+    },
+    {
+      "id": 83,
+      "model": "이스마엘",
+      "teller": "Ishmael",
+      "title": "Jeong Ofisi Temsilcisi",
+      "content": "Şey, bir dakika. Siz ne—"
+    },
+    {
+      "id": 84,
+      "content": "Gümüş saçlı beyefendiyi tam gitmeden durduracakken zihnimde ani bir düşünce belirdi."
+    },
+    {
+      "id": 85,
+      "content": "O karmaşaya rağmen onu fark edebilmiş olmalıydım, oysa tam önümde dururken bile varlığını sezemedim. Başka açıklaması yok. Kesinlikle..."
+    },
+    {
+      "id": 86,
+      "model": "이스마엘",
+      "teller": "Ishmael",
+      "title": "Jeong Ofisi Temsilcisi",
+      "content": "\"Peçe\" mi...?"
+    },
+    {
+      "id": 87,
+      "model": "이스마엘",
+      "teller": "Ishmael",
+      "title": "Jeong Ofisi Temsilcisi",
+      "content": "O algı kilitleme teknolojisi aşırı pahalı değil miydi...?"
+    },
+    {
+      "id": 88,
+      "content": "O teknolojiyi üzerinde sıradan bir paltoymuş gibi taşıyıp geziniyorsa, o hâlde..."
+    },
+    {
+      "id": 89,
+      "model": "이스마엘",
+      "teller": "Ishmael",
+      "title": "Jeong Ofisi Temsilcisi",
+      "content": "Elmas kademede olmalı... Hatta Mavi Elmas..."
+    },
+    {
+      "id": 90,
+      "content": "Bu hem bir fırsat hem de bir uyarı."
+    },
+    {
+      "id": 91,
+      "content": "Fırsat, çünkü farkında olmadan üst kademe bir oyuncuda olumlu bir izlenim bırakmayı başardım; bu da müşteri çevremizi genişletebilir..."
+    },
+    {
+      "id": 92,
+      "content": "... ve bir uyarı, çünkü o \"fark etmeyi öğrenmem gereken daha çok tekniği\" yakalayamazsam, büyük oynayanların masalarında bir gözlemci olarak asla sağ kalamam."
+    },
+    {
+      "id": 93,
+      "model": "이스마엘",
+      "teller": "Ishmael",
+      "title": "Jeong Ofisi Temsilcisi",
+      "content": "... Vay canına. İşte bu, parayla bile satın alınamayacak bir şey."
+    },
+    {
+      "id": 94,
+      "content": "Bunun başka bir açıklaması yok. Görünüşe göre bugünkü oyunların en büyük kazananı..."
+    },
+    {
+      "id": 95,
+      "content": "... benim."
+    }
+  ]
+}

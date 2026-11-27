@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10904_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Sonunda beni kullanmaya karar verdin…! Ufu, kesinlikle pişman olmayacaksın."
+    },
+    {
+      "id": "lobby_morning_10904_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Kavrayan'ın verdiği sabah vaazları beni büyülemekten asla geri kalmıyor… Sen de biraz dinlemek ister misin?"
+    },
+    {
+      "id": "lobby_noon_10904_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Yemeğin güzel miydi? Ah, ben mi? Ben en saf hâlime ulaşmak için oruç tutuyorum."
+    },
+    {
+      "id": "lobby_night_10904_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Bakalım, bugün arındırılacak bölge… Ah, buradaymışsın. Bu gece biraz meşgulüm. Yapacak bir arındırma işim var da, o yüzden sonra konuşalım. Fuhu."
+    },
+    {
+      "id": "smalltalk_10904_1",
+      "desc": "Sohbet #1",
+      "dlg": "Ey Kavrayan… Çünkü Kavrayan böyle arzuluyor…"
+    },
+    {
+      "id": "smalltalk_10904_2",
+      "desc": "Sohbet #2",
+      "dlg": "Protezler… İnsan neden böyle şeyleri üzerine takar ki, anlamıyorum. “Peki kolu kopan biri ne yapsın o zaman?” Peh, yani, o anki acının tadını çıkaramaz mısın? Sonrasında ne olacağını niye dert ediyorsun ki?"
+    },
+    {
+      "id": "smalltalk_10904_3",
+      "desc": "Sohbet #3",
+      "dlg": "Daha çok yakın zamanda Mittelhammer oldum. Tüm o küçük Klein'lar arasındaki en inançlı kişi olduğum için kazandım bunu! Fuhu, kendimle acayip gurur duyuyorum…"
+    },
+    {
+      "id": "smalltalk_10904_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Sen… Kâfir misin yoksa? O saat— Ah, sadece maske mi? Ahaha, anladım… Az kalsın ortalık fena karışacaktı. Yeni tanıştığım birini çiviyle deşmeme ramak kalmıştı."
+    },
+    {
+      "id": "smalltalk_10904_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Fuhu, kuhuhu…! D-deştiğim her kâfirle birlikte… kendimi giderek daha da bütünleşmiş hissediyorum…! …Öhöm. Ne zamandır oradaydın? Sana göstermek için pek de uygun bir davranış değildi."
+    },
+    {
+      "id": "neglect_10904_1",
+      "desc": "Boşta",
+      "dlg": "…3:9'da der ki, “Kavrayan çekiçlerini çağırdı…” Ah, bana aldırma. Sadece doktrinlerimi çalışıyorum."
+    },
+    {
+      "id": "gacksung_10904_1",
+      "desc": "Uptie",
+      "dlg": "Yemin ederim, sana yemin ederim! Bu iyiliğin karşılığını vereceğim… Fuhu!"
+    },
+    {
+      "id": "formation_10904_1",
+      "desc": "Konuşlanma",
+      "dlg": "Bekliyordum."
+    },
+    {
+      "id": "battleentry_10904_1",
+      "desc": "Aşamaya Giriş",
+      "dlg": "Kâfirler… çelikle cezalandırılacak."
+    },
+    {
+      "id": "battle_select_10904_1",
+      "desc": "Savaşta Görüntülenme",
+      "dlg": "Beni mi çağırdın?"
+    },
+    {
+      "id": "battle_endcommand_10904_1",
+      "desc": "Saldırı Başlatma",
+      "dlg": "Arındır!"
+    },
+    {
+      "id": "battle_enemy_break_10904_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Kâfir sendeliyor."
+    },
+    {
+      "id": "battle_break_10904_1",
+      "desc": "Stagger Olma",
+      "dlg": "Ne büyük zayıflık!"
+    },
+    {
+      "id": "battle_kill_10904_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Ölümünle tövbe edeceksin."
+    },
+    {
+      "id": "battle_dead_10904_1",
+      "desc": "Ölüm",
+      "dlg": "Bu… olamaz…"
+    },
+    {
+      "id": "choice_success_p_10904_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Güvenini boşa çıkarmadım. Fuhu."
+    },
+    {
+      "id": "choice_fail_n_10904_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "…En baştan tekrar çalışacağım."
+    },
+    {
+      "id": "battle_clear_10904_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "İnanca adanmış bir zafer."
+    },
+    {
+      "id": "battle_clear_ex_10904_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Ahaha! B-Bununla birlikte daha da yüce bir makama yükseleceğim…!"
+    },
+    {
+      "id": "battle_defeat_10904_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Bu… aşağılanma… unutulmayacak…"
+    }
+  ]
+}

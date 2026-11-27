@@ -1,0 +1,89 @@
+{
+  "dataList": [
+    {
+      "id": 971051,
+      "name": "",
+      "desc": "Gece derinleşiyor.\n\nAysız, boğucu gece göğünün altında pencereden yeşim rengi bir ışık süzülüyor.\n\nSinner ile konuşurken bir şey aniden ışığı kesmiş gibi göründü.\n\nTetikte beklediğimiz sırada biri odaya dalıp bize doğru kesici bir silah savurdu.\n\nNeyse ki bir Sinner silahını çekerek davetsiz misafirin saldırısını savurdu.\n\nGörevin başarısız olduğuna kanaat getirmiş olmalılar.\n\nKarşımızdaki kişi, olay yerinden kaçmadan önce bir anlığına sessizce bize baktı.",
+      "options": [
+        {
+          "message": "Kaçan davetsiz misafirin peşine düş.",
+          "messageDesc": "Bir Rupture E.G.O Gift kazanmak için Gluttony ve Pride Avantaj kontrolü yap.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Davetsiz misafirin kaçışını sadece izle.",
+          "messageDesc": "",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971052,
+      "name": "",
+      "desc": "Uzakta durup bir şeyler tartışan Middle adamlarını fark ediyoruz.\n\nMuhtemelen İntikam Kitaplarına adı yazılmış bir hedefi arıyorlar.\n\nYaklaşmamız üzerine yolumuzu kesip bize bir fotoğraf gösteriyorlar.\n\n\"Daha önce böyle bir herif gördünüz mü?\"",
+      "options": [
+        {
+          "message": "\"Sanırım onu daha önce gördüm\" de.",
+          "messageDesc": "Bir Blunt E.G.O Gift kazanmak için Gluttony, Pride ve Envy Avantaj kontrolü yap.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "\"Hayır, daha önce hiç görmedim.\" de.",
+          "messageDesc": "",
+          "result": [
+            "Bizi sorun çıkarmadan bırakmaya karar verene kadar onlara boş, masum gözlerle baktık."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971053,
+      "name": "",
+      "desc": "Karanlık bir iç mekana denk geliyoruz.\n\nKoyu renk giysili insanlar bir grup halinde duruyor. Hepsi bambu şapka takıyor.\n\nGörünüşe göre bu grup düşman bekliyor; harıl harıl bir şeye hazırlanıyorlar.\n\n\"Bu gece birinin efendimizin peşine düşeceğine dair istihbarat ele geçirdik.\"\n\n\"Destek ekibi, burada kalın ve bir sonraki emri bekleyin.\"\n\n\"Operasyon ekibi, düşmanın sızma noktalarına gidin ve gelişlerine hazırlanın.\"\n\n\"Hepiniz görevinizi biliyorsunuz. Görevinize sadık kalın.\"",
+      "options": [
+        {
+          "message": "Emirleri bekle.",
+          "messageDesc": "Bir Rupture E.G.O Gift kazanmak için Gluttony ve Pride Avantaj kontrolü yap.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Operasyon ekibini takip et.",
+          "messageDesc": "Bir Rupture E.G.O Gift kazanmak için Gluttony ve Pride Avantaj kontrolü yap.",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971054,
+      "name": "",
+      "desc": "Gecenin saatin kaç olduğunu kestirmenin imkansızlaştığı o vaktindeyiz.\n\nKeşif için otobüsten inmiştik ki aniden uğursuz bir sarsıntı hissediyorum.\n\nSarsıntının kaynağına döndüğümde, kırmızı ışıkları yanıp sönen devasa bir Sweeper selinin üzerimize doğru akın ettiğini görüyorum.\n\nArdından gelen her şeyi silip süpürecekler.\n\nNe kadar tereddüt edersek, o kadar yaklaşıyorlar.",
+      "options": [
+        {
+          "message": "Yakınlarda bir sığınak bul.",
+          "messageDesc": "Anahtar Kelimesiz bir E.G.O Gift kazanmak için Gluttony ve Pride Avantaj kontrolü yap.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Otobüse doğru koş.",
+          "messageDesc": "%50 ihtimalle bir Savaş Karşılaşması başlar. Kazanırsan Anahtar Kelimesiz bir E.G.O Gift elde edersin.",
+          "result": [
+            "Ancak Mephistopheles'e var gücümüzle geri koşarak hepimiz içeri girebiliyoruz.\n\nArkamızdan kapıyı kapattıktan hemen sonra Sweeper'ların amansız dalgası yanımızdan geçip gidiyor.",
+            "Mephistopheles'e doğru hızla geri koşuyoruz ama görünüşe göre bir saniye geç kaldık.\n\nSürü üzerimize çullanmadan önce arkamızı dönmeye bile vaktimiz olmuyor."
+          ]
+        }
+      ]
+    }
+  ]
+}

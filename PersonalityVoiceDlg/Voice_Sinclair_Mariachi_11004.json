@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_11004_1",
+      "desc": "Identity Edinme",
+      "dlg": "Selamlar… Buranın… eğlenceyle coşacağım yer olduğu söylendi."
+    },
+    {
+      "id": "lobby_morning_11004_1",
+      "desc": "Sabah Selamlaması",
+      "dlg": "Ferah bir sabah. Bugüne enerjik bir başlangıç yapalım."
+    },
+    {
+      "id": "lobby_noon_11004_1",
+      "desc": "Öğleden Sonra Selamlaması",
+      "dlg": "Ne tembel bir öğleden sonra… Uykum geldiğinde elimdeki çalgıları rastgele bir ritimle sallar dururum. İşte böyle, bir de şöyle."
+    },
+    {
+      "id": "lobby_night_11004_1",
+      "desc": "Akşam Selamlaması",
+      "dlg": "Ölülerin en sevdiği saatler… Sen ne zaman uyursun, Dante?"
+    },
+    {
+      "id": "smalltalk_11004_1",
+      "desc": "Sohbet #1",
+      "dlg": "Ah… Müziğimi mi duymak istiyorsun? Hım… Madem ısrar ediyorsun, bir şeyler sallayayım."
+    },
+    {
+      "id": "smalltalk_11004_2",
+      "desc": "Sohbet #2",
+      "dlg": "Dövüşte kafanı boş tutmalısın. Her şey ritimle ilgili. Canlı kal ama hiçbir vuruşu kaçırma."
+    },
+    {
+      "id": "smalltalk_11004_3",
+      "desc": "Sohbet #3",
+      "dlg": "Zihnin bulandığında ne yaparsın, Yönetici? Benimle müzik çalmayı öğrenmeye ne dersin? Bana çok yardımı dokunmuş bir şeydir."
+    },
+    {
+      "id": "smalltalk_11004_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Her zaman böyle değildim. Bir gün tesadüfen müzik ve dansla karşılaştım… Kendi ruhuma açılan bir pencere oldular."
+    },
+    {
+      "id": "smalltalk_11004_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Izdırabı, korkuyu, kaygıyı ve sana yük olan her şeyi üzerinden atmanın bir yolunu biliyorum. Sadece kendini ritme bırak, o sana yol gösterecektir."
+    },
+    {
+      "id": "neglect_11004_1",
+      "desc": "Boşta Bekleme",
+      "dlg": "…Performansımı beğenmedin mi?"
+    },
+    {
+      "id": "gacksung_11004_1",
+      "desc": "Uptie İşlemi",
+      "dlg": "Sana daha neşeli müziklerle karşılık vereceğim."
+    },
+    {
+      "id": "formation_11004_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Hadi sallayalım."
+    },
+    {
+      "id": "battleentry_11004_1",
+      "desc": "Aşamaya Giriş",
+      "dlg": "Doğru seçim bu mu…?"
+    },
+    {
+      "id": "battle_select_11004_1",
+      "desc": "Savaşta Görüntülendiğinde",
+      "dlg": "Ne oldu, Dante…?"
+    },
+    {
+      "id": "battle_endcommand_11004_1",
+      "desc": "Saldırıya Başlarken",
+      "dlg": "Kafanı patlatacağım."
+    },
+    {
+      "id": "battle_enemy_break_11004_1",
+      "desc": "Düşman Stagger Olduğunda",
+      "dlg": "Sırada senin kafan var."
+    },
+    {
+      "id": "battle_break_11004_1",
+      "desc": "Stagger Oldu",
+      "dlg": "Ih!"
+    },
+    {
+      "id": "battle_kill_11004_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Fazla kolay."
+    },
+    {
+      "id": "battle_allydead_11004_1",
+      "desc": "Müttefik Ölümü",
+      "dlg": "Sırada kim var…?"
+    },
+    {
+      "id": "choice_success_p_11004_1",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Düşündüğümden daha kolaydı."
+    },
+    {
+      "id": "choice_fail_n_11004_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Dilediğim gibi olmadı…"
+    },
+    {
+      "id": "battle_clear_11004_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Tam biraz heveslenmeye başlamıştım ki… şimdiden bitti."
+    },
+    {
+      "id": "battle_clear_ex_11004_1",
+      "desc": "Ek Koşullar Karşılandı",
+      "dlg": "Bugünkü performans tatmin ediciydi. Beni sonuna kadar eğlendirdi."
+    },
+    {
+      "id": "battle_defeat_11004_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Her zaman yeniden deneyebiliriz. Bir kez daha sallamayacağımızı kim söyledi?"
+    }
+  ]
+}

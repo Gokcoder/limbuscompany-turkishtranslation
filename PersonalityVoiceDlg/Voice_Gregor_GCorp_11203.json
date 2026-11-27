@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_11203_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Çalışan Gregor, göreve hazır! Görevinize katılmak benim için bir onur, Yönetici!"
+    },
+    {
+      "id": "lobby_morning_11203_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Günaydın, Yönetici! Sabah yoklamasında hiçbir sorun yoktu!"
+    },
+    {
+      "id": "lobby_noon_11203_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Öğle vakti geldi, Yönetici! Kalan görevleri gereken özenle yerine getireceğim!"
+    },
+    {
+      "id": "lobby_night_11203_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Bildirilecek bir durum yok, Yönetici Dante!"
+    },
+    {
+      "id": "smalltalk_11203_1",
+      "desc": "Sohbet #1",
+      "dlg": "Yönetici! Buradaki hayata hâlâ alışmaya çalışıyorum… ama herkesin yardımı sayesinde bir sıkıntım yok. Rodya Hanım sık sık hoş olmayan yorumlar yapıyor ama… Haha, sorun değil."
+    },
+    {
+      "id": "smalltalk_11203_2",
+      "desc": "Sohbet #2",
+      "dlg": "Düşmanlarımla tereddüt etmeden savaşacağım. Modifikasyon prosedürünü yaptırma şerefine nail olduğum gün kararımı vermiştim."
+    },
+    {
+      "id": "smalltalk_11203_3",
+      "desc": "Sohbet #3",
+      "dlg": "Ha, bu kol mu? Onunla gurur duyuyorum. Uzaktan çaresizce izlemek yerine… savaşın ortasına dalabilmek benim için muazzam bir nimet."
+    },
+    {
+      "id": "smalltalk_11203_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Güçlendirme… Pişman değilim. Tek bir kötü yanı var ama… bir daha asla sivil hayata dönemeyecek olmam."
+    },
+    {
+      "id": "smalltalk_11203_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Bu aralar… ne yaptığım üzerine pek düşünmemeye çalışıyorum. Aksi hâlde buna katlanmak fazlasıyla yıpratıcı oluyor."
+    },
+    {
+      "id": "neglect_11203_1",
+      "desc": "Beklemede",
+      "dlg": "Yönetici? Geçici bir ara verdiğinizi görüyorum. Beklemede olacağım."
+    },
+    {
+      "id": "gacksung_11203_1",
+      "desc": "Uptie İşlemi",
+      "dlg": "Selamlar! Size elimden gelen en iyi şekilde yardım etmeye devam edeceğim, Yönetici!"
+    },
+    {
+      "id": "formation_11203_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Benim için bir onur, Yönetici!"
+    },
+    {
+      "id": "battleentry_11203_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Elimden gelenin en iyisini yapacağım!"
+    },
+    {
+      "id": "battle_select_11203_1",
+      "desc": "Savaşta Seçildiğinde",
+      "dlg": "Yönetici Onbaşı Gregor tekmil veriyor!"
+    },
+    {
+      "id": "battle_endcommand_11203_1",
+      "desc": "Saldırı Başlatılıyor",
+      "dlg": "Anlaşıldı!"
+    },
+    {
+      "id": "battle_enemy_break_11203_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Temiz bir darbe indirdim!"
+    },
+    {
+      "id": "battle_break_11203_1",
+      "desc": "Stagger Durumu",
+      "dlg": "Ngh…"
+    },
+    {
+      "id": "battle_kill_11203_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Birini indirdim!"
+    },
+    {
+      "id": "battle_allydead_11203_1",
+      "desc": "Müttefik Ölümü",
+      "dlg": "Bunu telafi etmek için daha çok çalışacağım…"
+    },
+    {
+      "id": "choice_success_p_11203_1",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Harika bir strateji, Yönetici!"
+    },
+    {
+      "id": "choice_fail_n_11203_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Bu konuda bana güvendiniz… ama yine de başaramadım."
+    },
+    {
+      "id": "battle_clear_11203_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Her şey sizin sayenizde, Yönetici. Taktiksel dehanız parladı."
+    },
+    {
+      "id": "battle_clear_ex_11203_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Bu zafer tamamen sizin sayenizde, Baş Yönetici."
+    },
+    {
+      "id": "battle_defeat_11203_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Demek… savaş dedikleri buymuş. Tamamen yetersizmişim."
+    }
+  ]
+}

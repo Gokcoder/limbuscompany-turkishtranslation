@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10209_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Affedersiniz. Bu hanenin bir ikramı olarak bir fincan ikindi çayı buyurun.\nLütfen buradaki vaktinizin tadını çıkarın."
+    },
+    {
+      "id": "lobby_morning_10209_1",
+      "desc": "Sabah Selamlaması",
+      "dlg": "Kahvaltınız için muhallebi ve bir kadeh şaraptan oluşan sade bir sofra hazırladık. Lütfen rahatlayın ve keyfini çıkarın; bu öğünün ardından bir fincan siyah çay ikram edilecektir."
+    },
+    {
+      "id": "lobby_noon_10209_1",
+      "desc": "Öğle Selamlaması",
+      "dlg": "Bu malikâne nadiren güneş ışığı alır. Baş Kâhya Outis'in emirleri doğrultusunda odun sobasına yakıt eklendi. Dilerseniz alevin başında ısının."
+    },
+    {
+      "id": "lobby_night_10209_1",
+      "desc": "Akşam Selamlaması",
+      "dlg": "Soğuğa karşı hazırlık olarak sıcak, kalın bir ördek tüyü yatak hazırlandı. Lütfen huzurlu bir gece geçirin.\nBir av hakkındaki toplantıya katılmak üzere ayrılmamız gerekiyor."
+    },
+    {
+      "id": "smalltalk_10209_1",
+      "desc": "Sohbet #1",
+      "dlg": "Baş Kâhya Outis, bizim yerimize Hanımefendi ile gece gündüz görüşür. Bazı geceler Hanımefendi ile olan iletişimi gün doğumuna dek sürer."
+    },
+    {
+      "id": "smalltalk_10209_2",
+      "desc": "Sohbet #2",
+      "dlg": "Bodrumdan gelen bir... kargaşa duyabilirsiniz. Kâhyalar av hazırlığı için talim yapıyor; lütfen çarpışan metal seslerinin zihninizi endişelendirmesine izin vermeyin."
+    },
+    {
+      "id": "smalltalk_10209_3",
+      "desc": "Sohbet #3",
+      "dlg": "Bu çay, Devyat' Birliği tarafından buraya teslim edilen yaprakların kırılmadan doğrudan demlenmesiyle hazırlanır. Bu çay çeşidinin, Wuthering Heights'ın nesiller boyunca aktarılan en üstün mükemmelliğini temsil ettiğini söylemek abartı olmaz."
+    },
+    {
+      "id": "smalltalk_10209_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Ah, gürültü sizi rahatsız mı etti? İçten özürlerimizi sunarız. Mülkte davetsiz bir misafir belirmişti... ve Kâhyaların onları mülkü terk etmeye ikna etmesi epey çaba gerektirdi.\nLütfen anlayış gösterin."
+    },
+    {
+      "id": "smalltalk_10209_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Elbette davetsiz misafirlere müdahale sırasında oluşan her türlü hasar veya leke, bu malikânenin temizlik konusunda uzman seçkin Kâhyaları tarafından giderilecektir.\nEfendimizin endişelenmesine gerek yok; her şey eski haline döndürülecektir."
+    },
+    {
+      "id": "neglect_10209_1",
+      "desc": "Boşta",
+      "dlg": "... Eğer varlığım düşüncelerinizi bölüyorsa, oda yalnızca sizin kullanımınız için boşaltılacaktır."
+    },
+    {
+      "id": "gacksung_10209_1",
+      "desc": "Uptie Yapma",
+      "dlg": "... Bu taraftan gelin, sevgili misafirler. Her türlü davetsiz misafir için, bu saygısızlıktan dolayı içtenlikle özür dilesek de, mülkü derhal terk etmenizi rica etmek zorundayız."
+    },
+    {
+      "id": "formation_10209_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Her an çağrılmaya hazırım."
+    },
+    {
+      "id": "battleentry_10209_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Faust misafirleri karşılayacak."
+    },
+    {
+      "id": "battle_select_10209_1",
+      "desc": "Savaşta Seçilme",
+      "dlg": "Hoşunuza gitmeyen bir şey mi var?"
+    },
+    {
+      "id": "battle_endcommand_10209_1",
+      "desc": "Saldırıya Başlama",
+      "dlg": "... Bu taraftan, lütfen."
+    },
+    {
+      "id": "battle_enemy_break_10209_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Ne kadar da görgüsüzce."
+    },
+    {
+      "id": "battle_break_10209_1",
+      "desc": "Stagger Durumu",
+      "dlg": "Hıh..."
+    },
+    {
+      "id": "battle_kill_10209_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Lütfen mülkü terk edin. Derhal."
+    },
+    {
+      "id": "battle_dead_10209_1",
+      "desc": "Ölüm",
+      "dlg": "En derin özürlerimi sunarım, Leydi Outis, Hanımefendi. Görevlerimi... yerine getirmekte başarısız oldum..."
+    },
+    {
+      "id": "choice_success_p_10209_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Zahmetsizce."
+    },
+    {
+      "id": "choice_fail_n_10209_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Bu eksiklikler beklenmedikti..."
+    },
+    {
+      "id": "battle_clear_10209_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Davetsiz misafirlerle gerektiği gibi ilgilenildi. Av için olası birkaç aksaklık noktası tespit edildi. Bunlar giderilecektir."
+    },
+    {
+      "id": "battle_clear_ex_10209_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Kusursuz bir müdahale. Bu başarının, Baş Kâhya'nın avını zafere taşımamız için bize ilham vermesine izin verin."
+    },
+    {
+      "id": "battle_defeat_10209_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "En içten özürlerimi sunarım; müdahalemiz kabul edilebilir olmaktan çok uzaktı. ... Sizi hayal kırıklığına uğratmamak için elimden gelenin en iyisini yapacağım."
+    }
+  ]
+}

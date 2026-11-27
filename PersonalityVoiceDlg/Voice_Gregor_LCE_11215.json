@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_11215_1",
+      "desc": "Identity Edinme",
+      "dlg": "Pekâlâ, mütevazı araştırma ekibimize hoş geldin diyeyim. Şunu al; bugün bir iddiayı kaybettim, o yüzden herkese birer fincan kahve ısmarlamam gerekiyor."
+    },
+    {
+      "id": "lobby_morning_11215_1",
+      "desc": "Sabah Selamlaması",
+      "dlg": "Ah... Laboratuvar turumun vakti mi geldi? Kusura bakma ama sabah turunda benim yerime bakabilir misin? Öğleden sonra bir tane daha yaparım. Vücudumun uyku çağrısını geri çevirirsem ölümlülüğümü ciddi ciddi düşünmem gereken bir noktaya gelebilirim."
+    },
+    {
+      "id": "lobby_noon_11215_1",
+      "desc": "Öğle Selamlaması",
+      "dlg": "Gördün mü? Vücutlarımız şu an aşırı karbonhidrat tüketiminin yol açtığı yemek sonrası uyku hâliyle boğuşuyor; kafein takviyesi için en ideal zaman şimdi. Önerdiğim kahve takviyesi saatleri şöyle: 1 saat sonra, 2 saat 30 dakika sonra, 4 saat sonra, 6 saat sonra ve 6 saat 30 dakika sonra."
+    },
+    {
+      "id": "lobby_night_11215_1",
+      "desc": "Akşam Selamlaması",
+      "dlg": "Hâlâ mesaiyi bitirmedin mi? Seni burada bulacağımı tahmin etmiştim. Eh, ikimizin de geceyi burada işte geçireceği şimdiden kesinleştiğine göre, bir dakikalığına buraya gelsene. Sana ilginç bir şey göstereyim; gerçi fazla mesai için pek uygun bir telafi sayılmaz elbette.\\nYakında başka bir departman düzenli kontrolden geçmek için bizi ziyaret edecek..."
+    },
+    {
+      "id": "smalltalk_11215_1",
+      "desc": "Sohbet #1",
+      "dlg": "Gerçekten de başkalarına önderlik etmek acı çekmektir... Gerçi iş arkadaşlarımla aramdaki uyumsuzlukları pek dert etmem.\\nAma istemediğim hâlde herkesin önüne geçip liderliği üstlenmeye zorlanmak... İşte buna katlanamıyorum."
+    },
+    {
+      "id": "smalltalk_11215_2",
+      "desc": "Sohbet #2",
+      "dlg": "Potansiyeller... zalim bir kelime. Bir lanet... ya da bir hortlak gibi, o iyimserlik yanılgısını doğuruyor.\\nGerçi hakkını vermek gerek... Büyücülüğün ve ruhların gerçek olduğuna inansaydık hayat <i>gerçekten de</i> daha büyüleyici olurdu, değil mi?"
+    },
+    {
+      "id": "smalltalk_11215_3",
+      "desc": "Sohbet #3",
+      "dlg": "Bir dakika. Bu rapor... Bunu sen mi hazırladın? Ya uykusuzluk sonunda beni ele geçirdi ya da buraya kaydettiğin veriler gülünç derecede hedeften sapmış... Üstelik herhangi bir mantıksal düşünceden yoksun, baştan savma deney tasarımına hiç girmeyeyim bile.\\n... Ah. Yine de biraz çaba harcadığını görebiliyorum. Gidip biraz dinlensene. Bütün gece uyanık kalmak sihirli bir şekilde iyi bir rapor ortaya çıkarmaz. Böyle işler daha berrak, daha entelektüel bir zihin gerektirir."
+    },
+    {
+      "id": "smalltalk_11215_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Bu başa çıkmak zorunda kaldığımız ilk Peccatula muhafaza ihlali değil ama... *püf* 3. Sınıf Peccatula ihlali... zorlu bir iş. Yi Sang, Faust; savaşı şimdilik ikinize bırakıyorum.\\nBirden fazla rakibe karşı yapılan E.G.O çarpışmaları hakkında bir hasar raporu derleme fırsatını kaçırırsam ihmalkârlık etmiş olurum."
+    },
+    {
+      "id": "smalltalk_11215_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "... Böylece çakıl taşları yuvarlana yuvarlana en sonunda bu dağ gibi yığına dönüştü; Distortion bile olamamış tortuların son durağına. Potansiyelleri durdurulamaz, yokuş aşağı bir atalet olarak tezahür etmiş olmalı ve... *nefes verir*"
+    },
+    {
+      "id": "neglect_11215_1",
+      "desc": "Boşta",
+      "dlg": "Rüya görmüş olmalıyım. *iç çeker* Hâlâ... her şeyi hatırlıyorum."
+    },
+    {
+      "id": "gacksung_11215_1",
+      "desc": "Uptie",
+      "dlg": "Yapısal analizör etkinleştiriliyor... Mm. Çalışıyor. Pekâlâ, şu şekli kafanıza iyice kazıyın, çünkü Monolith ile tura atarsam... dönüşeceğim şey pekâlâ bu olabilir.\\nZayıf noktalarına şimdiden iyi bakın ki sonra beni tek hamlede indirebilesiniz. Anlaşıldı mı?"
+    },
+    {
+      "id": "formation_11215_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Fiziksel güç kullanımını bir araştırmacıya emanet etmek, söylemeliyim ki, pek de iyi düşünülmemiş bir düzenleme."
+    },
+    {
+      "id": "battleentry_11215_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Bu işin üstesinden gelebilecek kimse yoksa... bu çıkmazı çözmek bana düşer."
+    },
+    {
+      "id": "battle_select_11215_1",
+      "desc": "Savaşta Seçildiğinde",
+      "dlg": "Deney devam ediyor. Değişkenleri kontrol ederken dikkatli olun."
+    },
+    {
+      "id": "battle_endcommand_11215_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Hadi bir test ve deneme yapalım."
+    },
+    {
+      "id": "battle_enemy_break_11215_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Takdire şayan bir çaba. Ancak..."
+    },
+    {
+      "id": "battle_break_11215_1",
+      "desc": "Stagger Durumu",
+      "dlg": "Ngh... Hah."
+    },
+    {
+      "id": "battle_kill_11215_1",
+      "desc": "Düşman Öldürüldüğünde",
+      "dlg": "... Pek de kayda değer bir şey değil."
+    },
+    {
+      "id": "battle_dead_11215_1",
+      "desc": "Ölüm",
+      "dlg": "Eh... Benim de pek olağanüstü olduğum söylenemezdi herhâlde..."
+    },
+    {
+      "id": "choice_success_p_11215_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Çalışma Sonucu: İyi. Hm. Beklendiği gibi daha yüksek tepki hızı."
+    },
+    {
+      "id": "choice_fail_n_11215_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Çalışma Sonucu: Kötü. Eh, kabulümdür. Üretim oranı arttı."
+    },
+    {
+      "id": "battle_clear_11215_1",
+      "desc": "Zafer Nidası",
+      "dlg": "Görünüşe göre test sonuçlarında biraz şüpheli bir düzensizlik var. Sorun değil. Sıradan zihinlerden başarısızlık beklenir; bunu aşmak için çaba göstermek ise ideal araştırmacıyı tanımlayan şeydir.\\nİtiraf etmeliyim ki böyle bir çabayı oldukça etkileyici buluyorum. Başarısızlığı telafi etmek benim hiç yapmadığım, hiç yapmak zorunda kalmadığım bir şey."
+    },
+    {
+      "id": "battle_clear_ex_11215_1",
+      "desc": "Ek Koşullar Sağlandığında",
+      "dlg": "Hm... Pekâlâ. Bu raporu doğrudan üstlere ileteceğim. Veriler umut verici görünüyor. Ah, sen oradaki, şimdi iyice dinlendin mi? Öyleyse bu raporu benim yerime teslim et... ve şunu da al. Senin deneyinle ilgili bir rapor. Birkaç düzeltme yaptım; testi tekrar çalıştır.\\nHmm...? Neden teşekkür ediyorsun ki? Sana yardım elimi yalnızca üstün zekâmın bir gereği olarak uzattım."
+    },
+    {
+      "id": "battle_defeat_11215_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Wrath çirkin bir duygudan başka bir şey değil, o kadar. Yine de... geçmişin bu tür yeniden canlandırmalarında duygusal dalgalanmalar kaçınılmaz olarak yaşanabiliyor. *püf*"
+    }
+  ]
+}

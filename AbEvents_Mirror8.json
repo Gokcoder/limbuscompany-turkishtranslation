@@ -1,0 +1,95 @@
+{
+  "dataList": [
+    {
+      "id": 97111501,
+      "title": "Le Rouge Günlük Giyim Salonu, 1. Kat",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "\"Cidden bu eski sezon artıklarını mı giyeceksiniz?\"\n\nSatış görevlisi bizi tepeden tırnağa şöyle bir süzdü.\n\n\"İyi, alın bakalım. Üstünüzdekilerden anlaşıldığı kadarıyla, kıyafet diyebildiğiniz sürece kirli ambalaj kağıdına bile sarınırsınız herhalde.\"\n\nLe Rouge satış görevlisinin bir kenara fırlattığı kıyafetleri topladık."
+      ],
+      "failureDesc": [
+        "\"Etrafta dilenmek yerine yarı zamanlı bir iş bulup biraz göz küresi kazansanız iyi edersiniz.\"\n\nSatış görevlisinin yüzündeki dokunaçlar dimdik kesilip seğirmeye başladı.\n\n\"Zaten başım yeterince kalabalık, bir de bu dilenciler sinirimi bozuyor! Defolup gi—\"\n\n\"...Hm, aslında... Yeni sezon için zaten malzememiz eksik...\"\n\n\"Sizler gayet iş görürsünüz.\""
+      ]
+    },
+    {
+      "id": 97111601,
+      "title": "Sous Chef",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "\"Ehehe~ Tabii ki! Hadi, bir tadına bak, duydun mu?\"\n\n{0}, gözlerini sımsıkı yumup gazozdan bir yudum aldı...\n\n\"...Ha. Bu aslında...\"\n\nGörünüşe göre şaşırtıcı derecede güzeldi.\n\nÖdeme olarak birkaç madeni para uzattık ama Sous Chef yalnızca şaşkın bir bakışla karşılık verdi.\n\n\"Bunlar da... neyin nesi, duydun mu? Ödeyecek göz küreniz olmadan gazozumu mu içtiniz diyorum, duydun mu?!\"\n\n\"O zaman en azından <i>bir şeyle</i> katkıda bulunmanız gerek, duydun mu?\"\n\n\"*koklar* *koklar* ... Ah! Şu böcek-böcek böcek kolu! Bir kere yalayayım, duydun mu?\"\n\nSous Chef'in Gregor'un kolunu yalamasına izin vermekten başka çaremiz yoktu. Bu, keyfini yerine getirmiş olmalı ki bize bir bardak daha verildi."
+      ],
+      "failureDesc": [
+        "\"Ehehe~ Tabii ki! Hadi, bir tadına bak, duydun mu?\"\n\n{0}, gözlerini sımsıkı yumup gazozdan bir yudum aldı...\n\n\"...!\"\n\n{0} gazozu yutmaya dayanamayıp olduğu gibi geri tükürdü.\n\nYere döküldüğü anda, yakındaki Yemek Alanı müşterileri üşüşüp döküleni yalamaya başladı.\n\n\"Ne büyük israf, duydun mu?! Her birine birer bardak satıp 30 göz küresi kazanabilirdim, duydun mu?\"\n\n\"Derhal Yemek Alanı'ndan çıkın, duydun mu? Defolun, duydun mu?!\"\n\nToplanan kalabalığın arasından aceleyle sıyrılıp kaçtık."
+      ]
+    },
+    {
+      "id": 97111701,
+      "title": "Le Noir, 3. Kat",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "\"Hm... göz küresi yok mu?\"\n\n\"Burada o tür paraları kabul etmiyoruz...\"\n\nNoir satış görevlisi bize etkilenmemiş bir bakış attı. {0} öne çıkıp Le Noir'ın estetiğine dair coşkulu bir övgüye girişti.\n\nNoir'ların pratikliğini, Altın Reçine'yi korumaya olan bağlılıklarını ve bu ilkelerden asla ödün vermeden sürdürdükleri zarafeti övdü; ardından tüm bunları, aradaki o dar kesişim noktasından bir şekilde getirdiğimiz madeni paralara bağladı.\n\n... Açıkçası dikkate değer bir hitabetti.\n\n\"... Le Noir dışından bir müşterinin felsefemizi ve estetiğimizi bu denli iyi anlayabileceğini düşünmek...\"\n\n\"Böyle bir müşterimiz olmayalı kaç sezon geçti kim bilir...? Hatta Maison açıldığından beri ilk olabilirsiniz.\"\n\n\"Pekala. Göz küresi değiller... ama paraları kabul edeceğiz.\"\n\nMaison du Noir'dan bir kıyafet satın aldık."
+      ],
+      "failureDesc": [
+        "\"Hm... göz küresi yok mu?\"\n\n\"Burada o tür paraları kabul etmiyoruz...\"\n\nNoir satış görevlisi bize etkilenmemiş bir bakış attı. {0} öne çıkıp Le Noir'ın estetiğine dair coşkulu bir övgüye girişti.\n\nNoir'ların pratikliğini, Altın Reçine'yi korumaya olan bağlılıklarını ve bu ilkelerden asla ödün vermeden sürdürdükleri zarafeti övdü. Ama tam tüm bunları getirdiğimiz madeni paralara bağlamaya çalışırken...\n\n\"B-bir dakika. Le Noir'ın felsefesini ve estetiğini takdir ettiğinizi gayet net anlıyoruz.\"\n\n\"Fakat ne yazık ki...\"\n\n\"Bu ayrı bir mesele. Ödeme ise bambaşka.\"\n\n\"Hakkı neyse onu talep etmeliyiz. Aksi takdirde giysinin kendi değeri düşer.\"\n\nNoir satış görevlileri teklifi kibarca reddedip bizi girişe kadar geçirdi."
+      ]
+    },
+    {
+      "id": 97111801,
+      "title": "Tek-bacak, Dört-bacak",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "\"*iç çeker* Günün tüm sinirini tepeden tırnağa hissetmem yetmezmiş gibi, bir sürü önemsiz İki-bacak da sürünerek içeri doluşuyor. Bu kadar çok bacakla doğan yaratıklar ne kadar kaba ve sefil olduklarını fark etmekten gerçekten aciz mi?\"\n\nTek-bacak bizi epey bir süre azarladı. İçini döktükten sonra tatmin olmuş olacak ki sonunda zıplayarak uzaklaştı.\n\n\"Teşekkür ederim... Benim gibi hakir birini savunacağınız kimin aklına gelirdi...\"\n\n\"Pek bir şey değil ama... lütfen bunu kabul edin; kendinizden bu kadar aşağıda biri için yaptıklarınızın naçizane bir teşekkür nişanesi olarak...\""
+      ],
+      "failureDesc": [
+        "\"Fazla bacaklı medeniyetsiz yaratıklardan tam da beklenecek hareket.\"\n\n\"Üstünüze vazife olmayan işlere burnunuzu sokmak aşağılık doğanızda mı var? Ne bayağı.\"\n\n\"Sizinle bir kelime daha harcamaya niyetim yok. O zarafetten yoksun ayaklarınızı çevirip gidin. Sen de, sefil mahluk—arkamdan depoya gel.\"\n\n... Dört-bacak'ı geride bıraktık. Yüzünü örten siyah kumaş, gözyaşlarıyla yavaş yavaş ıslanıyordu."
+      ]
+    },
+    {
+      "id": 97111901,
+      "title": "Palet ve Macun",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Hangi Sinner gitmeli?",
+      "successDesc": [
+        "\"Geldin mi bile? Teşekkürler. Çoğu müşteriden çok daha naziksiniz.\"\n\n\"......\"\n\n\"Size biraz boya da verirdim ama... şu sıralar işler birikti, o yüzden ayıracak hiç kalmadı. Bunun yerine şunu alın.\"\n\n\"Ve hayır, aklınızdan o geçiyorsa söyleyeyim, çöpümü elden çıkarmıyorum. Artık diz parçası olarak işe yaramaz ama içine işlemiş boya epey nadirdir. O renklerin bazıları artık üretilemiyor bile.\"\n\nBir parça kıkırdak aldık."
+      ],
+      "failureDesc": [
+        "Epey zaman geçti ama {0} hala dönmedi.\n\n\"Arka taraf bayağı karanlık... Acaba şu Needlekin'lerle dolu geçide mi saptı?\"\n\nAceleyle geçitten aşağı iniyoruz ve {0}'ı, bir grup Needlekin'in başlarının üstünde taşıyarak bir yere götürdüğünü görüyoruz.\n\n... {0}'ı geri almalıyız. Hem de çabuk."
+      ]
+    },
+    {
+      "id": 97112001,
+      "title": "Annette",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Ona kimin kafasını göstermeliyiz?",
+      "successDesc": [
+        "\"Demek... içi böyle görünüyormuş.\"\n\nTadilatçı, {0}'ın açık kafasının içine bakarken mırıldandı.\n\n\"Teşekkürler, boş vaktimi biraz daha az sıkıcı hale getirdi. Artık yeterince gördüm. Seni geri dikeceğim.\n\n\"Al bakalım. Neyi kesip atmayı planlıyorsun bilmem ama <i>kırt-kırt</i> işlerin için bunu alabilirsin.\""
+      ],
+      "failureDesc": [
+        "\"Ah... görünüşe göre bu, oraya katlayıp kaldırdığın bir şeymiş. Üzgünüm. Gizli çekmeceni açmak istememiştim.\"\n\n\"Tekrar kapatabileceğimi sanmıyorum... şunu al—bir özür olarak kabul et.\"\n\n{0}, kafası hala açık bir şekilde kıpırdamadan duruyor."
+      ]
+    },
+    {
+      "id": 97111702,
+      "title": "Le Noir, 3. Kat",
+      "eventDesc": "",
+      "prevDesc": "",
+      "behaveDesc": "Kim öne çıkacak?",
+      "successDesc": [
+        "\"{0}, Boutique du Rouge ile iğneleyici karşılaştırmalar yapmaya başladı; Le Noir'ın kıyafetlerini üstü kapalı bir şekilde küçümsüyordu.\n\nSatış görevlilerinin yüzleri siyah kumaşın ardına gizlenmişti ama ifadelerinin sertleştiğini anlamak hiç zor değildi.\n\n\"... Bunu sadece kıyafetlerimizi hiç giymediğiniz için söylüyorsunuz.\"\n\n\"Yok deri şöyle... yok kumaş böyle... Nereden biliyorsunuz? Kıyafetlerimizi denemeden bile nereden bilebilirsiniz ki?\"\n\n\"Bizi... Rouge'ların \"moda\" dediği o çöple kıyaslamaya nasıl cüret edersiniz?\"\n\n{0}, Noir'ların öfkeli çıkışlarına aldırış etmeyip devam etti ve her sözüyle daha da açık seçik hale geldi.\n\n\"... Pekala. Madem işi böyle yürütmek istiyorsunuz.\"\n\n\"Moda sektöründe çalışmanın en berbat yanı da bu ya; oltaya getirildiğini bile bile müşterinin haksız olduğunu kanıtlamak için yine de zararı göze alırsın... *inler*\"\n\n\"Üstünüze giyin... <i>ondan sonra</i> konuşun.\"\n\nÖfkeden köpüren Noir satış görevlileri elimize bir kıyafet tutuşturdu."
+      ],
+      "failureDesc": [
+        "\"{0}, Boutique du Rouge'un estetiğine dair coşkulu bir övgüye girişti ama... hiçbiri yerini bulmadı.\n\n\"Ham denim ile kenar örgüsünü bile ayırt edemiyor musunuz?\"\n\n\"Dimi örgü ile bezayağı örgüyü karıştırdınız... Hah. Bu saçma sapan zırvalarınızı dinlerken kulaklarım çürüyor.\"\n\n\"Modadan anladığınızı sanmıştım. Meğer güzellikten zerre anlamayan çekilmez müşterilermişsiniz.\"\n\n\"Giyiminizden anlamalıydım zaten. Demek o ucube Rouge budalalarının tarafındasınız, öyle mi?\"\n\n\"*iç çeker* Hala nazikçe rica ederken gidin.\"\n\nNoir satış görevlileri yakamızdan tutup bizi dışarı attı."
+      ]
+    }
+  ]
+}

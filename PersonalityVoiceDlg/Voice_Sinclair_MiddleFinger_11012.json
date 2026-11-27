@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_11012_1",
+      "desc": "Identity Edinme",
+      "dlg": "Bugün listedeki herkesin üstünü çizdik ve... Pekâlâ, Büyük Abi'ye o saç kuponu hırsızlarının peşine düşmeye hazır olduğumuzu söyleme vakti."
+    },
+    {
+      "id": "lobby_morning_11012_1",
+      "desc": "Sabah Selamı",
+      "dlg": "Hı-hı. Sana da günaydın. ... Hey, aklında olsun, görünüşe göre Büyük Abla yemek vaktinde yanımıza gelecekmiş. ... Panik yapma, hazırlıklar için hemen yanında olacağım."
+    },
+    {
+      "id": "lobby_noon_11012_1",
+      "desc": "Öğle Selamı",
+      "dlg": "Kusura bakma, bugün öğle yemeğine katılamayacağım. Doğuya gitmek için hazırlanmaya başlamam lazım."
+    },
+    {
+      "id": "lobby_night_11012_1",
+      "desc": "Akşam Selamı",
+      "dlg": "Her şey yolunda mı? Peh... gün batmış bile, ha. Görünüşe göre Küçük Kardeş bizim 'işleri' kontrol etmeye çıkmış, biz de... hm. Kitap'taki daha kolay hedeflerden birkaçını halletmekle başlayalım. Büyük Abi'ye ayak uydurmak istiyorsak programımızı boşaltmamız gerekecek."
+    },
+    {
+      "id": "smalltalk_11012_1",
+      "desc": "Sohbet #1",
+      "dlg": "Yakında H Corp.'ta şu Yeniden Yapılanma Günleri'nden biri var, değil mi? Bu, Backstreet'lerin labirentinde saklanan bütün haşerelerin sürünerek dışarı çıkmasını sağlayacaktır... İntikam Kitabı'nın iğrenç kaçakları, kâğıt israfları... Bu fırsatı değerlendirip çöpleri temizleyelim."
+    },
+    {
+      "id": "smalltalk_11012_2",
+      "desc": "Sohbet #2",
+      "dlg": "Normalde bu bizim doğudaki ailemizin yetki alanına girerdi ama... Büyük Abi'miz bu vakayla bizzat ilgilenmeyi kafasına koymuştu."
+    },
+    {
+      "id": "smalltalk_11012_3",
+      "desc": "Sohbet #3",
+      "dlg": "Görünüşe göre... 8. Bölge'deki bir ailenin İntikam listesi bizimkine eklenmiş. Demek biz bu herifleri halledeceğiz, onlar da doğuda olay çıkarmamıza göz yumacak, ha. Neydi o laf? Al gülüm ver gülüm, aynen öyle."
+    },
+    {
+      "id": "smalltalk_11012_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "İkimiz için de işleri zorlaştırıyorsun. Karşı koyup ortalığı berbat etmek yerine neden cezanı kabullenmiyorsun?\\nAdın kitaba bir kez yazıldı mı, nereye gidersen git Middle'ın senin izini sürmek için hiçbir şeyden çekinmeyeceğini biliyorsun, değil mi?"
+    },
+    {
+      "id": "smalltalk_11012_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Büyük Abi'mizin ricasına karşılık şu bir iki iyiliği kabul ederek bize gerçekten büyük bir kıyak geçiyorlar. Fazlasıyla cömertler.\\nEn azından teşekkür niyetine onlara birkaç pahalı Bolus hediye etmeliyiz..."
+    },
+    {
+      "id": "neglect_11012_1",
+      "desc": "Bekleme",
+      "dlg": "... 8. Bölge'de gezilecek yerler hakkında birkaç tavsiye ister misin, Büyük Abi?"
+    },
+    {
+      "id": "gacksung_11012_1",
+      "desc": "Uptie",
+      "dlg": "Aha... Tamam, tamam. Sesinizi kesin, teker teker. Büyük Abi nereye gidiyordu demiştin?"
+    },
+    {
+      "id": "formation_11012_1",
+      "desc": "Konuşlandırma",
+      "dlg": "H Corp. ve 8. Bölge boyunca sana rehberlik etmem konusunda bana güvenebilirsin."
+    },
+    {
+      "id": "battleentry_11012_1",
+      "desc": "Sahneye Giriş",
+      "dlg": "Her seferinde tek bir İntikamı halledelim."
+    },
+    {
+      "id": "battle_select_11012_1",
+      "desc": "Savaşta İncelenme",
+      "dlg": "İşimize burnunu sokan kim?"
+    },
+    {
+      "id": "battle_endcommand_11012_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Onları toz olana dek döveceğim."
+    },
+    {
+      "id": "battle_enemy_break_11012_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Direnme."
+    },
+    {
+      "id": "battle_break_11012_1",
+      "desc": "Stagger Durumu",
+      "dlg": "Seni... küçük... pislik!"
+    },
+    {
+      "id": "battle_kill_11012_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "... Güzel, artık şunun üstünü kitaptan çizebilirim."
+    },
+    {
+      "id": "battle_dead_11012_1",
+      "desc": "Ölüm",
+      "dlg": "Heh... heh. Beni öldürmek adını kitaptan silmeyecek."
+    },
+    {
+      "id": "choice_success_p_11012_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Rehberliğimi faydalı bulduğuna sevindim, Büyük Abi."
+    },
+    {
+      "id": "choice_fail_n_11012_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "... Şu şeyi doğrudan ikiye bölsek nasıl olur?"
+    },
+    {
+      "id": "battle_clear_11012_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Sonunda intikamımızı aldık ama bu süreçte aileden pek çok kişi öldü. Daha birkaç saat önce birlikte yemek yediklerim bile... İntikamınızı... alacağım, yemin ederim alacağım."
+    },
+    {
+      "id": "battle_clear_ex_11012_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Büyük Abi, iyi çıkarılmış bir işin ödülü olarak bize birkaç kaplumbağa Bolus'u verdi. Daha önce 8. Bölge'ye hiç gitmemiş Abi'ler ve Abla'lar için ufak bir bilgi—bunlar fena halde nadirdir. O yüzden kendinizi şanslı sayın."
+    },
+    {
+      "id": "battle_defeat_11012_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "... Başarısız olmamız umurumda değil. Bu benim başarısızlığım, Middle'ın değil.\\nVe Middle borçlarını her zaman öder."
+    }
+  ]
+}

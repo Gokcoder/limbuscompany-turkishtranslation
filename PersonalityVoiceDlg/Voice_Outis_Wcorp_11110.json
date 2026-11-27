@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_11110_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Tren temizlik görevine başlanıyor. Şu yolcuları koltuklarına geri götürelim."
+    },
+    {
+      "id": "lobby_morning_11110_1",
+      "desc": "Sabah Selamlaması",
+      "dlg": "Sabahları midemi boş tutmayı tercih ederim. Yolcularımızın görüntüsüne alışabiliyorum ama kokusu... Kokuya alışmak oldukça güç."
+    },
+    {
+      "id": "lobby_noon_11110_1",
+      "desc": "Öğle Selamlaması",
+      "dlg": "Öğle yemeğinde genellikle her WARP tren istasyonu peronunda satılan seçkin hazır yemek kutularından yerim.\\nDuyduğuma göre, merkezdeki istasyonda satılan yemek kutusu aralarındaki en iyisiymiş. Fırsatınız olursa mutlaka tatmanızı tavsiye ederim."
+    },
+    {
+      "id": "lobby_night_11110_1",
+      "desc": "Akşam Selamlaması",
+      "dlg": "Beni düşünmeyin, Sayın Yönetici. Karargâhınıza dönebilirsiniz.\\nVardiyam yine günün son trenine... Yani yarının ilk trenine kadar uzuyor. Bir süre daha burada olacağım..."
+    },
+    {
+      "id": "smalltalk_11110_1",
+      "desc": "Sohbet #1",
+      "dlg": "Bazı... talihsiz olayların yol açtığı bilet indirimi ve ekonomi vagonu biletlerinin yaygınlaştırılması, iş yükümüzü birkaç kat artıran asıl sebep olsa gerek."
+    },
+    {
+      "id": "smalltalk_11110_2",
+      "desc": "Sohbet #2",
+      "dlg": "Şimdi iyi izleyin. Eğer yolcular vagonun içine barikat kurduysa... İçeri girmeden önce uzayı yırtarak kapıyı parçalayın. Ancak bir uyarı: Bunu yalnızca tren tamamen durduktan sonra yapın."
+    },
+    {
+      "id": "smalltalk_11110_3",
+      "desc": "Sohbet #3",
+      "dlg": "Görevimiz doğru genomları tespit edip eşleştirmek, parçaları yeniden bir araya getirmek ve yolcuları koltuklarına geri götürmektir.\\nYolcuları etkisiz hâle getirmek birincil hedefimiz değil; yalnızca sürecin bir parçasıdır."
+    },
+    {
+      "id": "smalltalk_11110_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Bazı Temizlik Ajanları bu iş koluna uygun olmadıklarını düşünüyor ama... Bir lider, isteksiz astlarından da nasıl faydalanacağını bilmelidir.\\nGenellikle gereksiz fikirlere kapılmadıkları için işe yarayacakları bir an mutlaka gelecektir."
+    },
+    {
+      "id": "smalltalk_11110_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Lütfen trendeki manzaranın sizi rahatsız etmesine izin vermeyin. Çoğu Wing için bunun olağan bir işleyiş olduğundan oldukça eminim.\\nEğer bu görüntü midenizi kaldırıyorsa daha sonra gelmenizi öneririm. Çünkü temizlik süreci boyunca bu et parçalarını görmeye devam edeceksiniz."
+    },
+    {
+      "id": "neglect_11110_1",
+      "desc": "Bekleme",
+      "dlg": "... Bir türlü dönemiyorum. Günler geçip giderken ne kadar çok trene binersem bineyim."
+    },
+    {
+      "id": "gacksung_11110_1",
+      "desc": "Uptie",
+      "dlg": "Eve dönüş yolu...! Ah... hâlâ çalkantılı."
+    },
+    {
+      "id": "formation_11110_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Tüm Temizlik personeli yerlerine. Vardiyanız başlamak üzere."
+    },
+    {
+      "id": "battleentry_11110_1",
+      "desc": "Sahne Girişi",
+      "dlg": "Boyutsal Dalgalanma Eldivenleri şarj edildi ve kullanıma hazır."
+    },
+    {
+      "id": "battle_select_11110_1",
+      "desc": "Savaşta İncelenme",
+      "dlg": "Lütfen bu tren temizlenene kadar bekleyin. Ardından sorularınızı yanıtlayacağım."
+    },
+    {
+      "id": "battle_endcommand_11110_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Teçhizat şarjları test ediliyor. Hepsini tek seferde temizleyelim."
+    },
+    {
+      "id": "battle_enemy_break_11110_1",
+      "desc": "Düşman Stagger'ı",
+      "dlg": "Yolcunun etkisiz hâle getirildiği doğrulandı."
+    },
+    {
+      "id": "battle_break_11110_1",
+      "desc": "Stagger",
+      "dlg": "Hıh..."
+    },
+    {
+      "id": "battle_kill_11110_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Etkisiz hâle getirme tamamlandı. Yolcu yeniden yapılandırma prosedürü başlamaya hazır."
+    },
+    {
+      "id": "battle_dead_11110_1",
+      "desc": "Ölüm",
+      "dlg": "Demek sonum böyleymiş... sonu görünmeyen bu başıboş yolda..."
+    },
+    {
+      "id": "choice_success_p_11110_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Ekipteki herkesin el kitabını harfiyen okuduğundan emin oldum. Bu yalnızca beklenen bir sonuçtu."
+    },
+    {
+      "id": "choice_fail_n_11110_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "... El kitabının güncellenmesi gerekiyor."
+    },
+    {
+      "id": "battle_clear_11110_1",
+      "desc": "Zafer Söylemi",
+      "dlg": "Temizlik tamamlandı. Şimdi, yolcuların yanında olduğumuza göre gördüklerinizi olmamış sayın. Gördüğünüz veya duyduğunuz hiçbir şey hakkında tek kelime etmeyin."
+    },
+    {
+      "id": "battle_clear_ex_11110_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Beklenenden çok daha erken bitirdik. Bir sonraki treni beklerken dinlenin. Ben bu sırada raporla ilgileneceğim."
+    },
+    {
+      "id": "battle_defeat_11110_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "... Temizlik başarısız. Teçhizat şarjı... sıfırda. Geri... dönemiyorum..."
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10503_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Varış noktanızı söyleyin, sizi oraya yönlendireyim."
+    },
+    {
+      "id": "lobby_morning_10503_1",
+      "desc": "Sabah Selamlaması",
+      "dlg": "Anlam veremediğim pek çok şey var, işe geç kalanlar da bunlardan biri. Zamanında gelmenin bir çalışanın yerine getirmesi gereken temel bir gereklilik olduğuna inanıyorum."
+    },
+    {
+      "id": "lobby_noon_10503_1",
+      "desc": "Öğleden Sonra Selamlaması",
+      "dlg": "Bu saatlerde kendimi sık sık güneş ışığına maruz bırakırım. Bu durum, mesleğimin doğasının onu sık görmemi engellemesine bağlanabilir."
+    },
+    {
+      "id": "lobby_night_10503_1",
+      "desc": "Akşam Selamlaması",
+      "dlg": "Benimle sohbet etmekten keyif alan çok az kişi vardır. Bu da sizi tuhaf biri yapıyor, Yönetici."
+    },
+    {
+      "id": "smalltalk_10503_1",
+      "desc": "Sohbet #1",
+      "dlg": "Cesetlere aşinayım. Ancak aşinalık, hoşnutluk garantisi vermez."
+    },
+    {
+      "id": "smalltalk_10503_2",
+      "desc": "Sohbet #2",
+      "dlg": "Don Quixote, W Corp.'a katılmaktan gurur duyduğunu söylüyor. Bunu oldukça ilginç buldum."
+    },
+    {
+      "id": "smalltalk_10503_3",
+      "desc": "Sohbet #3",
+      "dlg": "Olur da bir gün WARP trenine binerseniz bana haber verebilirsiniz, Yönetici. Parçalarınızı bizzat ben toplarım."
+    },
+    {
+      "id": "smalltalk_10503_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Başkalarıyla empati kurmak gerçekten bu kadar önemliyse… bunu şirket yönergelerinde belirtmeleri gerekirdi."
+    },
+    {
+      "id": "smalltalk_10503_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "W Corp.'ta özellikle çok fazla istifa görülürdü. İşten ayrılan çalışanların yüzlerinde her zaman bol miktarda gözyaşı ve tükürük olurdu. Davranışlarını anlamak için aktif bir çaba göstermedim."
+    },
+    {
+      "id": "neglect_10503_1",
+      "desc": "Bekleme",
+      "dlg": "Zamanında döndüğünüzden emin olun."
+    },
+    {
+      "id": "gacksung_10503_1",
+      "desc": "Uptie İşlemi",
+      "dlg": "Terfiler… Buna alışkınım."
+    },
+    {
+      "id": "formation_10503_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Anlaşıldı, sizi varış noktanıza ulaştıracağım."
+    },
+    {
+      "id": "battleentry_10503_1",
+      "desc": "Aşamaya Giriş",
+      "dlg": "Varış noktamıza doğru."
+    },
+    {
+      "id": "battle_select_10503_1",
+      "desc": "Savaşta İncelendi",
+      "dlg": "Kesinlikle tuhaf bir bireysiniz."
+    },
+    {
+      "id": "battle_endcommand_10503_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Engeller ortadan kaldırılıyor."
+    },
+    {
+      "id": "battle_enemy_break_10503_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Pek eğlendiğim söylenemez."
+    },
+    {
+      "id": "battle_break_10503_1",
+      "desc": "Stagger Durumu",
+      "dlg": "Hıh!"
+    },
+    {
+      "id": "battle_kill_10503_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Bu kalıntıları toplamam gerekmeyecek."
+    },
+    {
+      "id": "battle_allydead_10503_1",
+      "desc": "Müttefik Ölümü",
+      "dlg": "Kalıntılarını daha sonra toplayacağım."
+    },
+    {
+      "id": "choice_success_p_10503_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Yalnızca prosedürleri takip ettim."
+    },
+    {
+      "id": "choice_fail_n_10503_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "Bu prosedürlerde yoktu."
+    },
+    {
+      "id": "battle_clear_10503_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Buradaki cesetler, üzerinde çalıştıklarımdan daha dayanıklı."
+    },
+    {
+      "id": "battle_clear_ex_10503_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Hepsi uygun parçalara ayrıldı."
+    },
+    {
+      "id": "battle_defeat_10503_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "Alışmak için gerekli bir adım."
+    }
+  ]
+}

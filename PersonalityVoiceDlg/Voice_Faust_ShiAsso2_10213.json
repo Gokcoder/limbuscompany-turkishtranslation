@@ -1,0 +1,129 @@
+{
+  "dataList": [
+    {
+      "id": "get_10213_1",
+      "desc": "Identity Acquisition -> Identity Edinimi",
+      "dlg": "Yağmur döver uyanık kalpleri,\nAra sokaklar dolar ayak izleriyle;\nGerisi sessizliktir."
+    },
+    {
+      "id": "lobby_morning_10213_1",
+      "desc": "Sabah Selamlaması",
+      "dlg": "Association'ın yalnızca geceleri faaliyet gösterdiği asılsız bir söylentidir; operasyonlarımızı yürüttüğümüz belirli bir zaman dilimi yoktur, zira bunlar her hedefe göre değişen, pratikliğe dayalı kararlardır. İlk ışık ile şafağın erken kokusu arasındaki o eşikte de varlığımızı sürdürürüz."
+    },
+    {
+      "id": "lobby_noon_10213_1",
+      "desc": "Öğle Selamlaması",
+      "dlg": "Bir fincan çay içmek için bir an durmayacak mısınız? Sürekli iş yükü altında ezilirken bile mola vermeyi asla unutmamak gerekir. Bu basit gerçeği göz ardı etmek, yarını görmemesi gereken bir hayatı yaşatmak zorunda kalmaya bile yol açabilir."
+    },
+    {
+      "id": "lobby_night_10213_1",
+      "desc": "Akşam Selamlaması",
+      "dlg": "Saat geç oldu. Dinlenin ve kendinizi gereksiz yere gece havasına maruz bırakmayın. ... Faust bu saatte yalnızca tek bir yaşam türü görmeyi tercih eder: hareketli hedefler."
+    },
+    {
+      "id": "smalltalk_10213_1",
+      "desc": "Sohbet #1",
+      "dlg": "Suikastlar için tek bir doğru yöntem yoktur. Her şey—bir kılıç, bir ok, hatta yerdeki bir çakıl taşı bile—bu iş için etkili bir araç olabilir.\nHer şube, yalnızca kendi çevresine daha iyi uyan farklı silahlar seçmiştir. Bizim içinse bu, yaybıçak olmuştur."
+    },
+    {
+      "id": "smalltalk_10213_2",
+      "desc": "Sohbet #2",
+      "dlg": "Bu işte arzın talebin çok gerisinde kalıp kalmadığı merak edilebilir... ve Faust da bir dereceye kadar bunu düşünmektedir. Ne de olsa kin, tıpkı bu sağanak yağmur gibi City'yi basıyor.\n... İşte bu yüzden... bu işi yalnızca birkaç kişinin yerine getirebilmesi kaçınılmaz."
+    },
+    {
+      "id": "smalltalk_10213_3",
+      "desc": "Sohbet #3",
+      "dlg": "Doğrudan yapılan bir atış her zaman hedefini bulur. Bulmamışsa, bunun tek bir açıklaması olabilir: hedefe karşı aşırı ve gereksiz bir bağlılık.\nHedefin yüzü yoktur, geçmişi yoktur, ailesi ya da dostları yoktur. Bunları görenlerin bu işte yeri yoktur."
+    },
+    {
+      "id": "smalltalk_10213_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Adaletsizliklerle dolu bu City'de bile adil kalan tek bir şey vardır: ölüm.\nIslak kaldırıma diz çökmüş dilenci için de adalet... onu tepeden aşağılayan tefeci için de.\n... Her iki kontrat da tamamlandı."
+    },
+    {
+      "id": "smalltalk_10213_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "Elbette yaylar her durumda kullanılabilen araçlar değildir; bu yüzden üzerinde bir bıçak da bulunur. Hem menzilli hem de yakın dövüş için donanımlı bir suikastçı, oldukça... çetin bir rakip olur."
+    },
+    {
+      "id": "neglect_10213_1",
+      "desc": "Boşta",
+      "dlg": "... Yağmuru birlikte dinleyecek misiniz?"
+    },
+    {
+      "id": "gacksung_10213_1",
+      "desc": "Uptie Yapma",
+      "dlg": "Oku gezle, çek, bırak—hedefi delip geçer ve yere serer. Hata payı çok düşük, basit bir el işçiliğidir."
+    },
+    {
+      "id": "formation_10213_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Hedef belirlendi mi?"
+    },
+    {
+      "id": "battleentry_10213_1",
+      "desc": "Aşamaya Giriş",
+      "dlg": "Uchiokoshi."
+    },
+    {
+      "id": "battle_select_10213_1",
+      "desc": "Savaşta Seçilme 1",
+      "dlg": "Doğru anı bekliyorum."
+    },
+    {
+      "id": "battle_select_10213_2",
+      "desc": "Savaşta Seçilme 2",
+      "dlg": "... Hedef kilitlendi."
+    },
+    {
+      "id": "battle_endcommand_10213_1",
+      "desc": "Saldırıya Başlama",
+      "dlg": "Yağan sağanak sizi gömsün."
+    },
+    {
+      "id": "battle_enemy_break_10213_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Akciğerden temiz bir atış."
+    },
+    {
+      "id": "battle_break_10213_1",
+      "desc": "Stagger Yedi",
+      "dlg": "Mm..."
+    },
+    {
+      "id": "battle_kill_10213_1",
+      "desc": "Düşman Öldürüldü",
+      "dlg": "Tam isabet."
+    },
+    {
+      "id": "battle_dead_10213_1",
+      "desc": "Ölüm",
+      "dlg": "Yine de, adalet evrensel bir kavramdır yalnızca—benim için... bile."
+    },
+    {
+      "id": "choice_success_p_10213_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Bir suikastçı için temel düzeyde bir iş."
+    },
+    {
+      "id": "choice_fail_n_10213_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "... Fazla yukarı nişan aldım."
+    },
+    {
+      "id": "battle_clear_10213_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Kontrat yerine getirildi. Yakın dövüşe başvurmak zorunda kalmak üzücü olsa da... her zamanki gibi hiç tanık kalmadı."
+    },
+    {
+      "id": "battle_clear_ex_10213_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "Bardaktan boşanırcasına yağan yağmur damlaları düşen okları gizler ve sağanağın içinde kendilerini neyin öldürdüğünü bilmeden can verirler. Doğu şubesi böyle öldürür."
+    },
+    {
+      "id": "battle_defeat_10213_1",
+      "desc": "Yenilgi Ağıtı",
+      "dlg": "Bu yaya kendi kanımı katmış olsam da... ne fırsat ne de şans benden yanaydı. Bir kontratı tamamlayamamanın bedeli ölüm olduğundan... ölüm sınırının yanlış tarafına kaydığım için sonum bu olacak."
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "dataList": [
+    {
+      "id": 971042,
+      "name": "",
+      "desc": "Derinlikler Zindanı'nın başlangıç noktasındayız.\n\nKendimizi E.G.O ekipmanı atölyesine benzeyen bir odada bulduk.\n\n'Yetenek testinde %100 senkronizasyon oranının altında puan aldıysanız, buradan yalnızca tek bir E.G.O alın.'\n\nUğursuz bir uyarı tabelası hepimizi karşılıyor ve hoparlörden aynı sözler durmaksızın tekrarlanıyor.\n\nSinner'lar, burada E.G.O ekipmanı alabileceğimizi söyleyen tabelaya kapılıp bakmaya gidiyorlar... ama orada bulduklarımız E.G.O Gift'ler.\n\n\"Ha? Bunlar E.G.O ekipmanı değil ki. Bunlar... şu hediyelerden falan, değil mi?\"\n\n\"Görünüşe göre E.G.O burada E.G.O Gift'ler şeklinde tezahür ediyor.\"\n\n\"Hm. Hepsini birden alamaz mıyız?\"\n\n\"Burası bir Derinlikler Zindanı. Alışılagelmiş Mirror Dungeon'lardan farklı olduğu için kurallarına uyulması şiddetle tavsiye edilir.\"\n\nNe yapmalıyız?",
+      "options": [
+        {
+          "message": "Alevli eldiveni al.",
+          "messageDesc": "Bir Burn E.G.O Gift'i kazanmak için seç",
+          "result": [
+            "İçinde bulunduğumuz duruma en uygun olanı bu gibi görünüyor.\n\n'Combustion Gloves' E.G.O Gift'ini alıyoruz."
+          ]
+        },
+        {
+          "message": "Üzerinde dikenli çıkıntılar olan savaş botlarını al.",
+          "messageDesc": "Bir Rupture E.G.O Gift'i kazanmak için seç",
+          "result": [
+            "İçinde bulunduğumuz duruma en uygun olanı bu gibi görünüyor.\n\n'Spiked Combat Boots' E.G.O Gift'ini alıyoruz."
+          ]
+        },
+        {
+          "message": "Temizlik solüsyonu spreyini al.",
+          "messageDesc": "Anahtar kelimesiz bir E.G.O Gift kazanmak için seç",
+          "result": [
+            "İçinde bulunduğumuz duruma en uygun olanı bu gibi görünüyor.\n\n'Illusory Hunt' E.G.O Gift'ini alıyoruz."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971043,
+      "name": "",
+      "desc": "Çeşitli belgeleri tutkuyla inceleyen bir grup araştırmacıyla karşılaştık.\n\nİki konu üzerine tartışıyorlar: duygular ve alev.\n\n\"Normal alevler Abnormality'lere pek zarar vermiyor gibi görünüyor. Peki bu neden işe yarıyor acaba...?\"\n\n\"Belki de daha yoğun öfkeli duygular, ateşin ısısının hem Abnormality'ler hem de Distortion'lar gibi bilinmezin varlıklarına dokunabilmesi için alan açıyordur.\"\n\nKonuşmalarını dikkatle dinlediğimizi fark etmiş olmalılar—içlerinden biri gözlerinde bir parıltıyla bize yaklaşıyor.\n\n\"Bu deneye katılmayı kabul eden 'denek' siz misiniz?\"\n\n\"Öyleyse, şunu bir deneyin.\"\n\nAraştırmacının elinde bir ateşleme bujisine... ya da bir tür test cihazına benzeyen bir şey vardı.",
+      "options": [
+        {
+          "message": "Yanlış kişiye geldiniz.",
+          "messageDesc": "",
+          "result": [
+            "\"Ne? Denek değil misiniz?\"\n\n\"O zaman ne cehennem arıyorsunuz burada? Çıkın dışarı, hemen!\"\n\nDışarı atıldık."
+          ]
+        },
+        {
+          "message": "'Denek' biziz.",
+          "messageDesc": "Bir Burn E.G.O Gift'i kazanmak için Wrath & Lust Advantage kontrolü yap.",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971044,
+      "name": "",
+      "desc": "Telaşlı görünen bir laboratuvarda birkaç araştırmacı harıl harıl koşturuyor.\n\nBir şey mi kaçtı, yoksa başka bir şey mi oldu?\n\nBiz orada öylece karmaşaya bakakalırken biri Sinner'ların yanına yürüdü.\n\n\"Çekilin yolumdan!\"\n\n\"A-aslında, biliyor musunuz? Tam zamanında geldiniz.\"\n\n\"Şunu yiyin. Hadi ama, klinik deney raporunun son teslim tarihine çok az vaktimiz kaldı!\"",
+      "options": [
+        {
+          "message": "Ye.",
+          "messageDesc": "Bir Rupture E.G.O Gift'i kazanmak için Gluttony & Gloom Advantage kontrolü yap.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Bunu yemeyeceğiz. Ne olduğunu bile bilmiyoruz.",
+          "messageDesc": "",
+          "result": [
+            "\"Öyleyse defolun gidin yolumdan!\"\n\nAraştırmacı bizi kenara itti."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971045,
+      "name": "",
+      "desc": "Muhafaza ünitesinin içinde Ardor Blossom Moth'u görüyoruz.\n\nKüçük, kızıl alev parçacıkları onu bir hale gibi çevreliyor.\n\nAlevli kanatlar bir an sönüyor, hemen ardından yeniden gürül gürül parlıyor.\n\nEtrafındaki her şeyi ateşe vermek için durmak bilmeyen bir çaba.\n\n\"Ne güzel bir örnek şu Ardor Blossom Moth. Gözlemlerinizi tamamladınız mı?\"\n\n\"Son zamanlarda bu Abnormality hakkında çok şey öğreniyoruz.\"\n\n\"Hâlâ pek çok bilinmeyen var ama yine de.\"\n\n\"Sözü açılmışken, işte size ani bir soru. Ardor Blossom Moth'tan hangi E.G.O Gift'i elde edebilirsiniz?\"",
+      "options": [
+        {
+          "message": "Subaquatic Blossom",
+          "messageDesc": "Bir Burn E.G.O Gift'i kazanmak için doğru cevabı seç",
+          "result": [
+            "\"…….\"\n\n\"Bir dahaki sefere daha dikkatli olun.\"\n\nAraştırmacı yanımızdan geçip gitti."
+          ]
+        },
+        {
+          "message": "Hellterfly’s Dream",
+          "messageDesc": "Bir Burn E.G.O Gift'i kazanmak için doğru cevabı seç",
+          "result": [
+            "\"Tam isabet. Ardor Blossom Moth'u iyi tanıyorsunuz.\"\n\n\"Ama hepsi bu değil. Son zamanlarda bunlardan da vermeye başladı.\"\n\n\"Şunu yanınıza alın. Kafa dengi birine denk geldiğime sevindim.\"\n\nYanan, titrek bir alev alıyorsunuz. Doğrudan Ardor Blossom Moth'un kendisinden gelmiş gibi görünüyor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971046,
+      "name": "",
+      "desc": "Muhafaza ünitesinin içinde Faelantern'ı görüyoruz.\n\nCamgöbeği renginde bir peri, ağacın cılız, kadim dallarına doğru süzülüp usulca birinin üzerine konuyor.\n\nPeriyi taşıyan dal, sanki bizi yanlarına çekmek istercesine sallanıyor...\n\nKöklerinin altındaki gölgelerden sayısız parlak sarı göz parıldıyor.\n\n\"Ne güzel bir örnek şu Faelantern. Gözlemlerinizi tamamladınız mı?\"\n\n\"Son zamanlarda bu Abnormality hakkında çok şey öğreniyoruz.\"\n\n\"Hâlâ pek çok bilinmeyen var ama yine de.\"\n\n\"Sözü açılmışken, işte size ani bir soru. Faelantern'dan hangi E.G.O Gift'i elde edebilirsiniz?\"",
+      "options": [
+        {
+          "message": "Midwinter Nightmare",
+          "messageDesc": "Bir Rupture E.G.O Gift'i kazanmak için doğru cevabı seç",
+          "result": [
+            "\"Tam isabet. Faelantern'ı iyi tanıyorsunuz.\"\n\n\"Ama hepsi bu değil. Son zamanlarda bunlardan da vermeye başladı.\"\n\n\"Şunu yanınıza alın. Kafa dengi birine denk geldiğime sevindim.\"\n\nKemiksi bir dal parçası alıyorsunuz. Doğrudan Faelantern'ın kendisinden gelmiş gibi görünüyor."
+          ]
+        },
+        {
+          "message": "Concavity",
+          "messageDesc": "Bir Rupture E.G.O Gift'i kazanmak için doğru cevabı seç",
+          "result": [
+            "\"…….\"\n\n\"Bir dahaki sefere daha dikkatli olun.\"\n\nAraştırmacı yanımızdan geçip gitti."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971047,
+      "name": "",
+      "desc": "Bu koridorun sonunda, bir grup araştırmacı doğal olmayan bir şekilde karanlık görünen bir yerin önünde tartışıyor.\n\nVarlığımızı fark edince yüzleri aydınlanıyor ve bize yaklaşıyorlar.\n\n\"Lütfen, bizim için ilerideki şu alanı araştırır mısınız?\"\n\n\"Kabul ederseniz elimizden geldiğince size yardım ederiz.\"",
+      "options": [
+        {
+          "message": "Kabul et ve araştır.",
+          "messageDesc": "Tüm müttefikleri iyileştir\nAnahtar kelimesiz bir E.G.O Gift kazanmak için Pride & Envy Advantage kontrolü yap.",
+          "result": [
+            ""
+          ]
+        },
+        {
+          "message": "Reddet.",
+          "messageDesc": "",
+          "result": [
+            "\"Pekâlâ, çekip gidin.\"\n\n\"İyi bir fırsatı kaçıran biz değiliz.\"\n\nAraştırmacıların hepsi bir an bile tereddüt etmeden arkasını döndü."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 971048,
+      "name": "",
+      "desc": "Duvara bıçaklarla dağınık, çılgınca harfler kazınmış.\n\nBu vahşi harflerden, onları yazanların duyduğu saf dehşeti ve çaresizliği neredeyse hissedebiliyorum.\n\nYakından bakıldığında, derin izler dehşet içinde yazılmış bir hikâyeyi anlatıyor.\n\n'Üzerimize üşüşüyorlar canavarlar onları duyuyorum nefes alışlarını hepimizi öldürecekler'\n\n'Kurtarın beni lütfen biri herhangi biri kurtarsın beni ölmek istemiyorum lütfen'\n\n'İnsanı deliliğe sürükleyen şey korkudur. Canavarlar yakında, ayak seslerinin gümbürtüsünü hissedebiliyorum. Geliyorlar…'\n\nDuvarda yarım kalmış cümleler yazılı.\n\nÖlüm, aralarına derin izler kazımış.",
+      "options": [
+        {
+          "message": "Görmezden gel ve devam et.",
+          "messageDesc": "",
+          "result": [
+            "Burayı kurcalamaktan iyi bir şey çıkması mümkün değil. Bu, Sinner'lar için iyi olmayacaktır.\n\nO yerden hızla uzaklaşmaya karar verdik."
+          ]
+        },
+        {
+          "message": "Etrafa biraz daha bakın.",
+          "messageDesc": "Anahtar kelimesiz bir E.G.O Gift kazanmak için Wrath & Gloom Advantage kontrolü yap.",
+          "result": [
+            ""
+          ]
+        }
+      ]
+    }
+  ]
+}

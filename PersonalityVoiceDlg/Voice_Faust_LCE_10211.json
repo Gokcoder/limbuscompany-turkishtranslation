@@ -1,0 +1,124 @@
+{
+  "dataList": [
+    {
+      "id": "get_10211_1",
+      "desc": "Identity Edinimi",
+      "dlg": "Deneğin çatışma tehdit seviyesi: orta-yüksek. Ancak belirli koşullar altındaki kendi kendini imha eden doğası göz önüne alındığında... Ardor Blossom Moth nihai kodu: WAW-5."
+    },
+    {
+      "id": "lobby_morning_10211_1",
+      "desc": "Sabah Selamlaması",
+      "dlg": "Bu sabah tamamlanması gereken görevler şunlardır: Distortion ilerleme oranı kontrolü, Peccatula popülasyonu denetimi ve Abnormality muhafaza çalışması.\nBugün yapılacak çok iş var."
+    },
+    {
+      "id": "lobby_noon_10211_1",
+      "desc": "Öğle Selamlaması",
+      "dlg": "Temizlik departmanının Artçı Ekibi yeni bir Abnormality yakaladı; şu anda bu tesise nakledilmekte.\nBugünkü ayrılmış öğle yemeği vaktini... yeni Abnormality için araştırma süresiyle değiştirmemiz en doğrusu olabilir."
+    },
+    {
+      "id": "lobby_night_10211_1",
+      "desc": "Akşam Selamlaması",
+      "dlg": "Yi Sang. Tutkun takdire şayan, ancak geciken uyku saati araştırma katkılarının verimliliğini olumsuz etkileyebilir. LCE, çalışanlarının mesai bitiminde zamanında ayrılmasını teşvik eder—\n... Pekâlâ, salt sözlerin onu yerinden kıpırdatacağını sanmıyorum. <color=#d4e1e8>B-bir saniye, şimdilik ışıkları açık bırakmanı istirham ediyorum. Hâlâ çok—</color>"
+    },
+    {
+      "id": "smalltalk_10211_1",
+      "desc": "Sohbet #1",
+      "dlg": "Mm. LCE Baş araştırmacısı pozisyonuna uygunluğu ölçen tek kıstas liyakat olsaydı, o rol haklı olarak Faust'a verilirdi.\nYine de... şu anki hâlimle orası benim yerim değil."
+    },
+    {
+      "id": "smalltalk_10211_2",
+      "desc": "Sohbet #2",
+      "dlg": "Kişi Faust düzeyinde bir dâhi olmadığı sürece, Distortion'lara ve Abnormality'lere yalnızca temel istatistikler ve teorilerle donanmış olarak yaklaşmamalıdır.\nDiğer unsurlar arasında eğilimleri tespit edip okuyabilecek bir sezgi, akademik tutku ve... biraz da şans yer alır."
+    },
+    {
+      "id": "smalltalk_10211_3",
+      "desc": "Sohbet #3",
+      "dlg": "LCE, Enkephalin'i PE-Box formunda çıkarıyor ve hatta eski bir L Corp. şube araştırmacısını bile istihdam ediyor... LCE'nin, önemli olan her bakımdan Lobotomy Corporation'ın halefi olduğunu söylemek abartı olmaz.\nHâlâ aradaki farkı kapatmakla epey meşgul olsak da, bir gün onları aşacağız."
+    },
+    {
+      "id": "smalltalk_10211_4",
+      "desc": "Uptie Sonrası Sohbet 1",
+      "dlg": "Kanatlar aslında insan uzuvlarının bir parçası olmadığı için, bu E.G.O teçhizatıyla yapılan ilk uçuş denemeleri birkaç... deneme yanılmayla sonuçlandı. Bu deneyimden ders çıkararak, belki de deney sektörünün tavanlarını biraz yükseltmek akıllıca olacaktır."
+    },
+    {
+      "id": "smalltalk_10211_5",
+      "desc": "Uptie Sonrası Sohbet 2",
+      "dlg": "LCE'deki araştırmacıların çoğu yeni bilgi vaadine kapıldı—tıpkı bir alev titremesine çekilen güveler gibi.\nFaust da öyle. Belki de bu E.G.O'nun atanmasını açıklayan budur."
+    },
+    {
+      "id": "neglect_10211_1",
+      "desc": "Boşta",
+      "dlg": "... Gözleminizi tamamladıysanız cihazı kapatmanız önerilir."
+    },
+    {
+      "id": "gacksung_10211_1",
+      "desc": "Uptie",
+      "dlg": "Yalayan alevlere kapılanlar, arkalarında tek bir iz bile kalmadan küle dönecektir."
+    },
+    {
+      "id": "formation_10211_1",
+      "desc": "Konuşlandırma",
+      "dlg": "Bu seferki ne tür bir deney?"
+    },
+    {
+      "id": "battleentry_10211_1",
+      "desc": "Sahne Girişi",
+      "dlg": "Denek türü tespit edildi."
+    },
+    {
+      "id": "battle_select_10211_1",
+      "desc": "Savaşta İncelenme",
+      "dlg": "Mesafenizi koruyun. Bu alev uzağa yayılır."
+    },
+    {
+      "id": "battle_endcommand_10211_1",
+      "desc": "Saldırı Başlangıcı",
+      "dlg": "Denek bastırma işlemine geçiliyor."
+    },
+    {
+      "id": "battle_enemy_break_10211_1",
+      "desc": "Düşman Stagger",
+      "dlg": "Yapısal bütünlük çöküşü doğrulandı."
+    },
+    {
+      "id": "battle_break_10211_1",
+      "desc": "Stagger Olma",
+      "dlg": "Hngh..."
+    },
+    {
+      "id": "battle_kill_10211_1",
+      "desc": "Düşman Öldürme",
+      "dlg": "Denek yakılarak imha edildi."
+    },
+    {
+      "id": "battle_dead_10211_1",
+      "desc": "Ölüm",
+      "dlg": "Bu deney... başarısızlıkla sonuçlanacak..."
+    },
+    {
+      "id": "choice_success_p_10211_2",
+      "desc": "Kontrol Başarılı",
+      "dlg": "Deney başarılı. Beklendiği gibi."
+    },
+    {
+      "id": "choice_fail_n_10211_1",
+      "desc": "Kontrol Başarısız",
+      "dlg": "... Yeni değişken tespit edildi. Hipotezin güncellenmesi gerekecek."
+    },
+    {
+      "id": "battle_clear_10211_1",
+      "desc": "Zafer Çığlığı",
+      "dlg": "Deney tamamlandı. Önceki araştırma verilerine kıyasla bir ilerleme yok. Başarısızlık sayılmaz, ancak buna başarı demek de pek mümkün değil."
+    },
+    {
+      "id": "battle_clear_ex_10211_1",
+      "desc": "Ek Koşullar Sağlandı",
+      "dlg": "E.G.O Senkronizasyon oranı normal. Denek davranış örüntüsü çıkarımı tamamlandı. Bu başarı düzeyinde bir sonraki araştırmaya geçmek uygun görünüyor."
+    },
+    {
+      "id": "battle_defeat_10211_1",
+      "desc": "Yenilgi Feryadı",
+      "dlg": "... E.G.O:Ardor Blossom Star hasar seviyesi %70'te. Deneyin sürdürülmesi mümkün değil. ... Bu deneye devam etmeden önce daha fazla hazırlık yapılması gerekiyor gibi görünüyor."
+    }
+  ]
+}
