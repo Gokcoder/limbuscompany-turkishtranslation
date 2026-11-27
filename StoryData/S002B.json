@@ -2,7 +2,7 @@
   "dataList": [
     {
       "id": 0,
-      "content": "Bir yerlerden uluyan bir canavar sesi duyuyorum."
+      "content": "Bir yerlerden bir canavarın ulumasını duyuyorum."
     },
     {
       "id": 1,
@@ -10,16 +10,16 @@
     },
     {
       "id": 2,
-      "place": "Mephistopheles'in İçinde",
+      "place": "Mephistopheles'in İçi",
       "teller": "???",
       "title": "???",
-      "content": "Kıpır kıpır oldular. Uyandılar mı?"
+      "content": "Kıpır kıpırlar. Uyandılar mı?"
     },
     {
       "id": 3,
       "teller": "???",
       "title": "???",
-      "content": "Nihayet uyandın. Elimizde kalıp ölseydin biraz hayal kırıklığına uğrardım."
+      "content": "Nihayet uyandın. Elimizde kalıp gitseydin biraz hayal kırıklığına uğrardım."
     },
     {
       "id": 4,
@@ -31,7 +31,7 @@
       "model": "눈이붉은자",
       "teller": "Kızıl Gözlü Adam",
       "title": "???",
-      "content": "Sabah değil ama ferah olduğu söylenebilir sanırım. Nasıl hissediyorsun, Dante?"
+      "content": "Sabah değil ama ferah sayılabilir sanırım. Nasıl hissediyorsun, Dante?"
     },
     {
       "id": 6,
@@ -45,30 +45,30 @@
       "model": "눈이붉은자",
       "teller": "Kızıl Gözlü Adam",
       "title": "???",
-      "content": "Saat gibi tik-tak ediyorsun… *iç çeker* bu dil engeli epey baş ağrıtacak."
+      "content": "Saat gibi tik-tak edip duruyor… *iç çeker* bu dil engeli epey baş ağrıtacak."
     },
     {
       "id": 8,
       "model": "베르길리우스",
-      "content": "Bana Vergilius diyebilirsin. Beni duyabiliyorsan Dante, bir işaret ver."
+      "content": "Bana Vergilius diyebilirsin. Beni duyabiliyorsan bir işaret ver, Dante."
     },
     {
       "id": 9,
-      "content": "Ona hemen başımla onay verdim. Düşmanca görünmüyordu."
+      "content": "Ona hızlıca başımı salladım. Düşmanca görünmüyordu."
     },
     {
       "id": 10,
       "model": "베르길리우스",
-      "content": "Güzel. En azından duyma yetin çalışıyor. Sürme vakti, Charon."
+      "content": "Güzel. En azından işitmen sağlam. Sürme vakti, Charon."
     },
     {
       "id": 11,
       "model": "카론",
-      "content": "Şimdi kalkıyoruz. Vroom-vroom."
+      "content": "Kalkışa geçiliyor. Vroom-vroom."
     },
     {
       "id": 12,
-      "content": "Derin bir bataklığın dibinden yankılanıyormuş gibi ağır bir kükreme ve titreşimler yükseldi."
+      "content": "Derin bir bataklığın dibinden yankılanırcasına ağır bir gürültü ve titreşim yükseldi."
     },
     {
       "id": 13,
@@ -76,7 +76,7 @@
     },
     {
       "id": 14,
-      "content": "Bir otobüs… Geçmişte böyle bir araca hiç binip binmediğimden emin değilim."
+      "content": "Bir otobüs… Geçmişte hiç böyle bir araca binip binmediğimden emin değilim."
     },
     {
       "id": 15,
@@ -85,7 +85,7 @@
     },
     {
       "id": 16,
-      "content": "Hayır anlamında başımı iki yana salladım. Kafamın artık şıngırdayan bir tür mekanizma olduğu az önce aklıma gelmişti."
+      "content": "Hayır anlamında başımı iki yana salladım. Başımın artık tıkırdayan bir tür mekanizma olduğu az önce aklıma gelmişti."
     },
     {
       "id": 17,
@@ -94,35 +94,35 @@
     },
     {
       "id": 18,
-      "content": "Başımı salladım. Kendimi kesinlikle bir aptal gibi hissediyordum."
+      "content": "Başımı salladım. Kendimi tam bir aptal gibi hissediyordum."
     },
     {
       "id": 19,
       "model": "베르길리우스",
-      "content": "Ne kadar da pürüzsüz. Diğerlerinizin de bu işaret dili iletişimini benimsemesine ne engel var?"
+      "content": "Gayet akıcı. Geri kalanınızın da bu jestlere dayalı iletişimi benimsemesine ne engel var?"
     },
     {
       "id": 20,
       "model": "베르길리우스",
-      "content": "Siz ne dersiniz, Bayan Faust?"
+      "content": "Ne dersiniz, Bayan Faust?"
     },
     {
       "id": 21,
       "model": "파우스트",
-      "content": "Faust saygıyla reddedecektir."
+      "content": "Faust nazikçe reddedecektir."
     },
     {
       "id": 22,
       "model": "파우스트",
-      "content": "Önümüzdeki durumların, \"pürüzsüz\" bir işaret dili iletişimi için bize fiziksel özgürlük tanıyacağını pek sanmıyorum."
+      "content": "Önümüzdeki durumların, \"akıcı\" bir jest iletişimi için bize fiziksel özgürlük tanıyacağını pek sanmıyorum."
     },
     {
       "id": 23,
-      "content": "Ormanda benimle konuşan kişi oydu."
+      "content": "Ormanda benimle konuşan kişi o."
     },
     {
       "id": 24,
-      "content": "Güneş ışığı olmadan bile parıldayan gümüş rengi saçları oldukça gizemli bir hava saçıyor."
+      "content": "Güneş ışığı olmadan bile parıldayan gümüş rengi saçları, oldukça gizemli bir hava saçıyor."
     },
     {
       "id": 25,
@@ -138,12 +138,12 @@
     },
     {
       "id": 27,
-      "content": "Düşününce, kızıl gözlü adam da bana böyle sesleniyordu."
+      "content": "Düşününce, kızıl gözlü adam da bana öyle sesleniyordu."
     },
     {
       "id": 28,
       "model": "파우스트",
-      "content": "Senin adın Dante. Hafıza kaybı seni oldukça ağır etkilemiş olmalı."
+      "content": "Adınız Dante. Hafıza kaybı sizi epey ağır etkilemiş olmalı."
     },
     {
       "id": 29,
@@ -155,7 +155,7 @@
     {
       "id": 30,
       "model": "파우스트",
-      "content": "Zamanla alışırsın."
+      "content": "Zamanla alışırsınız."
     },
     {
       "id": 31,
@@ -169,12 +169,12 @@
       "model": "프롤로그단테2",
       "teller": "Dante",
       "title": "Ben",
-      "content": "<Az önce bana saldıran grup—ve şu Vergi miydi neydi o adam—benden tik-tak sesinden başka bir şey duymuyor gibiydi.>"
+      "content": "<Az önce bana saldıran grup—ve şu Vergie miydi neydi o adam—benden tik-tak sesinden başka bir şey duymuyor gibiydi.>"
     },
     {
       "id": 33,
       "model": "파우스트",
-      "content": "Faust, söylemek istediğin şeyi duyabiliyor."
+      "content": "Faust, söylemek istediklerinizi duyabiliyor."
     },
     {
       "id": 34,
@@ -186,12 +186,12 @@
     {
       "id": 35,
       "model": "파우스트",
-      "content": "Eski zamanlardan kalma varsayımlar, kafa değişiminin beraberinde getirdiği yan etkilerden biri olmalı."
+      "content": "Eski devirlerden kalma varsayımlar, kafa değişiminizle birlikte gelen yan etkilerden biri olmalı."
     },
     {
       "id": 36,
       "model": "파우스트",
-      "content": "İletişim kurmak için ses telleri veya dil gibi ses organlarının gerekli olduğunu düşünmek anakronik bir yaklaşım."
+      "content": "İletişim kurmak için ses telleri veya dil gibi ses organlarının şart olduğunu düşünmek anakronik bir yaklaşım."
     },
     {
       "id": 37,
@@ -203,52 +203,52 @@
     {
       "id": 38,
       "model": "파우스트",
-      "content": "… Sözlerinin alıcısını tek bir kişiyle sınırlayabilir ya da aynı anda herkesle konuşmayı seçebilirsin."
+      "content": "… Sözlerinizin muhatabını tek bir kişiyle sınırlayabilir ya da aynı anda herkesle konuşmayı seçebilirsiniz."
     },
     {
       "id": 39,
       "model": "파우스트",
-      "content": "Ah, küçük bir açıklama: \"herkes\" kapsamı Sinners ile sınırlıdır."
+      "content": "Ah, küçük bir açıklama: \"herkes\" kapsamı yalnızca Sinner'larla sınırlıdır."
     },
     {
       "id": 40,
       "model": "프롤로그단테2",
       "teller": "Dante",
       "title": "Ben",
-      "content": "<Sinners mı?>"
+      "content": "<Sinner'lar mı?>"
     },
     {
       "id": 41,
       "model": "파우스트",
-      "content": "Arkanda oturan insanlar…"
+      "content": "Arkanızda oturan kişiler…"
     },
     {
       "id": 42,
       "model": "파우스트",
-      "content": "Az öncesine kadar senin yerine savaşan o kişiler."
+      "content": "Az öncesine kadar sizin yerinize savaşan o kişiler."
     },
     {
       "id": 43,
       "teller": "???",
       "title": "???",
-      "content": "Ooo! Demek yolculuğumuzun kadrosunu tamamlayan son parça sensin! Bu anı ne kadar da arzulamıştım!"
+      "content": "Oooh! Demek yolculuğumuzun kadrosunu tamamlayan son parça sensin! Bu anı nasıl da hasretle bekledim!"
     },
     {
       "id": 44,
       "teller": "???",
       "title": "???",
-      "content": "Söyle bakalım ahbap, eski kafatasını nereye okuttun?"
+      "content": "Söylesene dostum, eski kafatasını nereye okuttun?"
     },
     {
       "id": 45,
       "teller": "???",
       "title": "???",
-      "content": "Demek sendin. Omurgamı tekrar tek parça haline getirdiğin için sağ ol. Yuva'da cerrah falan mıydın?"
+      "content": "Demek sendin. Omurgamı tekrar tek parça haline getirdiğin için sağ ol. Nest'te cerrah falan mıydın?"
     },
     {
       "id": 46,
       "model": "베르길리우스",
-      "content": "Çenenizi kapalı tutun. Bir sürü gürültünün kakofonisini duymaktan daha tatsız bir şey yok."
+      "content": "Çenenizi kapalı tutun. Gürültü kakofonisi duymaktan daha tatsız bir şey yoktur."
     },
     {
       "id": 47,
@@ -258,17 +258,17 @@
     {
       "id": 48,
       "model": "베르길리우스",
-      "content": "En önde oturandan başlayarak kendinizi tanıtmanız için size zaman tanıyacağım. Konuşun."
+      "content": "En önde oturandan başlayarak kendinizi tanıtmanız için size süre tanıyacağım. Konuş."
     },
     {
       "id": 49,
       "model": "그레고르",
-      "content": "Neden hep en öndekiler ilk başlar ki…? Öncülük etmekten bıktım."
+      "content": "Neden hep en öndekiler ilk başlar ki…? Öne atılmaktan bıktım artık."
     },
     {
       "id": 50,
       "model": "그레고르",
-      "content": "Bizim patronumuz olacağını duymuştum, ya da… evet, yöneticimiz."
+      "content": "Patronumuz olacağını duymuştum, ya da… evet, yöneticimiz."
     },
     {
       "id": 51,
@@ -278,17 +278,17 @@
     {
       "id": 52,
       "model": "그레고르",
-      "content": "Aynen, bu yüzden seninle tanışmayı gerçekten merak ediyordum ve…"
+      "content": "Aynen, o yüzden seninle tanışmayı bayağı merak ediyordum, ve…"
     },
     {
       "id": 53,
       "model": "그레고르",
-      "content": "Şey… Hmm, cık. Doğru kelimeleri seçmek her zaman zor iştir."
+      "content": "Şey… Hımm, cık. Doğru kelimeleri seçmek her zaman zor iş."
     },
     {
       "id": 54,
       "model": "그레고르",
-      "content": "Eski kafana ne yaptığını bilmem ama sanırım herkesin anlatacak bir hikâyesi vardır."
+      "content": "Eski kafana ne yaptığını bilmem ama herkesin anlatacak bir hikâyesi vardır herhalde."
     },
     {
       "id": 55,
@@ -301,22 +301,22 @@
     {
       "id": 57,
       "model": "로쟈",
-      "content": "Greg! O sadece senin “dostun” ya da “ahbabın” değil~ Bizi paraya boğacak kişiyle konuşuyorsun!"
+      "content": "Greg! O senin öyle sıradan \"dostun\" ya da \"ahbabın\" değil~ Bizi paraya boğacak kişiyle konuşuyorsun!"
     },
     {
       "id": 58,
       "model": "그레고르",
-      "content": "Greg…?"
+      "content": "Greg mi…?"
     },
     {
       "id": 59,
       "model": "단테",
-      "content": "<Zengin mi? O da nereden çıktı?>"
+      "content": "<Para mı? O da nereden çıktı?>"
     },
     {
       "id": 60,
       "model": "로쟈",
-      "content": "Bakalım sana nasıl seslenmek daha iyi… Dante! Umarım birbirimize adımızla hitap etmemizin sakıncası yoktur. Bana Rodya da diyebilirsin~"
+      "content": "Bakalım sana nasıl hitap etsem daha iyi… Dante! Umarım senli benli olmamız sorun olmaz. Bana da Rodya diyebilirsin~"
     },
     {
       "id": 61
@@ -324,12 +324,12 @@
     {
       "id": 62,
       "model": "로쟈",
-      "content": "Bence bizim yöneticimiz olmanın... şey, iyi bir sebebi var."
+      "content": "Bence bizim yöneticimiz olmanın... şey, geçerli bir sebebi vardır."
     },
     {
       "id": 63,
       "model": "로쟈",
-      "content": "Eminim eskiden Yuva'da büyük bir adamdın, değil mi? Eski alışkanlıkların geri gelmeye başladığında paraya para demeyeceğiz… Fuhu…"
+      "content": "Eminim eskiden Nest'te büyük bir adamdın, değil mi? Eski alışkanlıkların geri gelmeye başladığında paraya para demeyeceğiz… Fuhu…"
     },
     {
       "id": 64,
@@ -348,7 +348,7 @@
     {
       "id": 67,
       "model": "로쟈",
-      "content": "Aa, ne sıkıcı~ Bu kadar mı?"
+      "content": "Aa, sıkıcı~ Bu kadar mı?"
     },
     {
       "id": 68,
@@ -360,22 +360,22 @@
     },
     {
       "id": 70,
-      "content": "Bu çocuk fena halde gergin görünüyor; bu şirkete kendi isteğiyle mi katıldı acaba?"
+      "content": "Bu çocuk fena halde gergin görünüyor; bu şirkete kendi rızasıyla mı katıldı acaba?"
     },
     {
       "id": 71,
       "model": "싱클레어",
-      "content": "… S—Söylemem gereken başka bir şey var mı? Bu benim ilk kurumsal işim…"
+      "content": "… S-Söylemem gereken başka bir şey var mı? Bu benim ilk kurumsal işim…"
     },
     {
       "id": 72,
       "model": "로쟈",
-      "content": "Eh, önümüzdeki günlerde işin inceliklerini öğrenirsin."
+      "content": "Neyse, önümüzdeki günlerde işin inceliklerini öğrenirsin."
     },
     {
       "id": 73,
       "model": "로쟈",
-      "content": "Pekâlâ o zaman, sırada sen varsın, inek dostum!"
+      "content": "Pekâlâ o zaman, sıradaki sen ol bakalım, inek dostum!"
     },
     {
       "id": 74,
@@ -393,25 +393,25 @@
     {
       "id": 77,
       "model": "이상",
-      "content": "Hı-hı. Lafı hiç dolandırmaz."
+      "content": "Hı-hı. Laf kalabalığına lüzum yok."
     },
     {
       "id": 78,
-      "content": "Esprili bir şey mi söyleyecek diye bekledim..."
+      "content": "Nüktedanlık falan mı yapıyor diye biraz bekledim..."
     },
     {
       "id": 79,
-      "content": "Ama o, ilgisizce camdan dışarı boş boş baktı."
+      "content": "Ama o, ilgisizce pencereden dışarıyı boş boş seyretmekle yetindi."
     },
     {
       "id": 80,
       "model": "이스마엘",
-      "content": "*iç çeker* İnanamıyorum size. Düzgün tanışmak topluma uyum sağlamanın ilk adımı değil midir?"
+      "content": "*iç çeker* İnanamıyorum size. Düzgünce tanışmak topluma uyum sağlamanın ilk adımı değil midir?"
     },
     {
       "id": 81,
       "model": "이스마엘",
-      "content": "Lütfen bana Ishmael deyin."
+      "content": "Bana Ishmael diyebilirsiniz, lütfen."
     },
     {
       "id": 82
@@ -419,25 +419,25 @@
     {
       "id": 83,
       "model": "이스마엘",
-      "content": "Parçalanmış bedenlerimizi birbirine yapıştırdığını duydum. Seninle çalışmayı dört gözle bekliyorum."
+      "content": "Parçalanmış bedenlerimizi tekrar bir araya getirdiğinizi duydum. Sizinle çalışmayı dört gözle bekliyorum."
     },
     {
       "id": 84,
-      "content": "Yerine dönmeden önce nazikçe eğilip selam verdi."
+      "content": "Yerine dönmeden önce kibarca eğilerek selam verdi."
     },
     {
       "id": 85,
-      "content": "Uyumsuz biri olmadığını bu kadar vurgulayan birine göre pek de cana yakın hissettirmiyordu."
+      "content": "Uyumsuz olmamaya bu kadar vurgu yapan birine göre pek de cana yakın hissettirmiyordu."
     },
     {
       "id": 86,
       "model": "히스클리프",
-      "content": "Hayal kırıklığına uğrattığım için kusura bakma, zira uyum sağlamak pek umurumda değil."
+      "content": "Hayal kırıklığına uğrattığım için kusura bakma ama uyum sağlamak pek umurumda değil."
     },
     {
       "id": 87,
       "model": "히스클리프",
-      "content": "Adım Heathcliff. Eskiden profesyonel yıkıcıydım—hem mülk hem de insan fark etmeksizin."
+      "content": "Adım Heathcliff. Eskiden profesyonel yıkıcıydım—hem mülklerin hem de insanların."
     },
     {
       "id": 88
@@ -455,7 +455,7 @@
     {
       "id": 91,
       "model": "히스클리프",
-      "content": "Bana emir verebileceğini sanan ukala moruklara ölümcül alerjim var."
+      "content": "Bana patronluk taslayabileceğini sanan küstah moruklara karşı ölümcül alerjim vardır."
     },
     {
       "id": 92,
@@ -464,7 +464,7 @@
     {
       "id": 93,
       "model": "돈키호테",
-      "content": "Nihayet konuşma sırası bana geldi! Ben Don Quixote!"
+      "content": "Nihayet konuşma sırası bende! Ben Don Quixote!"
     },
     {
       "id": 94
@@ -482,32 +482,32 @@
     {
       "id": 97,
       "model": "돈키호테",
-      "content": "Fixer'ın ne olduğunu mu bilmek istersin? Sorunu yanıtlayabilirim! Fixer'lar Şehir'in koruyucularıdır!"
+      "content": "Fixer'ın ne olduğunu bilmek ister misin? Sorunu yanıtlayabilirim! Fixer'lar, City'nin koruyucularıdır!"
     },
     {
       "id": 98,
       "model": "돈키호테",
-      "content": "Ah! Belki de Şehir'i hatırlamakta güçlük çekiyorsundur! Şöyle ki—"
+      "content": "Ah! Belki City'yi hatırlamakta da güçlük çekiyorsundur! O—"
     },
     {
       "id": 99,
       "model": "베르길리우스",
-      "content": "Bunun kısa bir tanışma olduğunu söylemiştim sanırım."
+      "content": "Kısa bir tanışma olacağını söylediğimi hatırlıyorum."
     },
     {
       "id": 100,
       "model": "돈키호테",
-      "content": "Igh…"
+      "content": "Ngh…"
     },
     {
       "id": 101,
       "model": "베르길리우스",
-      "content": "Bana iki kere söyletme. Sıradaki."
+      "content": "İki kere söyletme bana. Sıradaki."
     },
     {
       "id": 102,
       "model": "홍루",
-      "content": "Benim adım Hong Lu. Umarım iyi anlaşabiliriz."
+      "content": "Benim adım Hong Lu. Umarım iyi anlaşırız."
     },
     {
       "id": 103
@@ -515,30 +515,30 @@
     {
       "id": 104,
       "model": "홍루",
-      "content": "Vay, şuna da bak! Ne kadar da büyüleyici bir kafan var öyle? Bugünlerde popüler bir model herhalde?"
+      "content": "Vay canına, şuna da bak! Ne kadar da büyüleyici bir kafan var öyle? Bu aralar popüler bir model herhalde?"
     },
     {
       "id": 105,
       "model": "단테",
-      "content": "<Hayır, bu öyle bir şey değil…>"
+      "content": "<Hayır, bu öyle bir şey…>"
     },
     {
       "id": 106,
       "model": "홍루",
-      "content": "Yine de benim tarzım değil."
+      "content": "Yine de pek benim tarzım değilmiş."
     },
     {
       "id": 107,
       "model": "히스클리프",
-      "content": "... Senin tavrının derdi ne?"
+      "content": "... Senin tavrının derdi ne lan?"
     },
     {
       "id": 108,
-      "content": "Heathcliff sopasını savurmaktan sadece saniyeler uzak görünüyordu…"
+      "content": "Heathcliff sopasını savurmaya ramak kalmış gibi görünüyordu…"
     },
     {
       "id": 109,
-      "content": "Ama kendisine dikilen kızıl bakışı fark edince homurdanıp yerine oturdu."
+      "content": "Ama üzerine dikilen Red Gaze'i fark edince homurdanıp yerine geri oturdu."
     },
     {
       "id": 110,
@@ -551,16 +551,16 @@
     {
       "id": 112,
       "model": "료슈",
-      "content": "Tanıştığımıza shū-phesiz memnun oldum."
+      "content": "Tanıştığımıza mem-shū-n oldum."
     },
     {
       "id": 113,
       "model": "료슈",
-      "content": "... Pff."
+      "content": "... Pfft."
     },
     {
       "id": 114,
-      "content": "Tam olarak nerede gülmem gerekiyordu?"
+      "content": "Tam olarak neresine gülmem gerekiyordu?"
     },
     {
       "id": 115,
@@ -578,7 +578,7 @@
     {
       "id": 118,
       "model": "뫼르소",
-      "content": "Bu özel bir şey değil. Sadece normal davranıyorum."
+      "content": "Özel bir durum değil. Yalnızca normal davranıyorum."
     },
     {
       "id": 119,
@@ -592,7 +592,7 @@
     },
     {
       "id": 121,
-      "content": "Onda ciddi şekilde ters giden bir şeyler var gibiydi ama ne olduğunu tam çıkaramadım."
+      "content": "Onda ciddi anlamda ters giden bir şeyler var gibiydi ama ne olduğunu tam çıkaramadım."
     },
     {
       "id": 122,
@@ -601,7 +601,7 @@
     },
     {
       "id": 123,
-      "content": "Beni tepeden tırnağa süzme şekli biraz ürkütücüydü."
+      "content": "Beni tepeden tırnağa süzüşü biraz göz korkutucuydu."
     },
     {
       "id": 124,
@@ -610,12 +610,12 @@
     },
     {
       "id": 125,
-      "content": "Ona eğilip selam vermek zorunda kalacakmışım gibi hissettim ama elinin bir hareketiyle beni durdurdu."
+      "content": "Neredeyse önünde eğilmek zorunda hissedecektim ama bir el hareketiyle beni durdurdu."
     },
     {
       "id": 126,
       "model": "오티스",
-      "content": "Lütfen, yöneticimi asla önümde eğdirmem."
+      "content": "Lütfen, yöneticimin önümde eğilmesine asla müsaade edemem."
     },
     {
       "id": 127,
@@ -638,7 +638,7 @@
     {
       "id": 131,
       "model": "오티스",
-      "content": "Bize liderlik edecek niteliklere sahip olduğunuzu ilk bakışta anlamıştım."
+      "content": "Bize liderlik edecek vasıflara sahip olduğunuzu ilk bakışta anlamıştım."
     },
     {
       "id": 132,
@@ -648,36 +648,36 @@
     {
       "id": 133,
       "model": "오티스",
-      "content": "Çoğu insan yüzleşme sonucunda gürültü ve sürtüşme çıkarırken..."
+      "content": "İnsanların çoğu karşı karşıya geldiklerinde gürültü ve sürtüşme çıkarırken..."
     },
     {
       "id": 134,
       "model": "오티스",
-      "content": "... bazıları kafa kafaya gelmekten karşılıklı fayda sağlayabilir."
+      "content": "... bazıları da kafa kafaya çarpışmaktan karşılıklı fayda devşirmeyi başarır."
     },
     {
       "id": 135,
       "model": "오티스",
-      "content": "Tıpkı kılıcını en iyi şekilde bilemek için sert bileği taşları arayan biri gibi."
+      "content": "Tıpkı kılıcını en iyi şekilde bilemek için sağlam bir bileği taşı arayan biri gibi."
     },
     {
       "id": 136,
       "model": "오티스",
-      "content": "Ve kılıcım sizin emrinizdedir, Baş Yönetici. Size eşsiz bir sadakatle hizmet edeceğim."
+      "content": "Ve benim kılıcım sizin emrinizdedir, Baş Yönetici. Size eşsiz bir sadakatle hizmet edeceğim."
     },
     {
       "id": 137,
       "model": "단테",
-      "content": "<B-bu iç rahatlatıcı… Teşekkürler.>"
+      "content": "<İ-içimi rahatlattın… Teşekkürler.>"
     },
     {
       "id": 138,
-      "content": "Her ne kadar “kabalığıyla” neyi kastettiğini anlamasam da ona onaylayarak başımı salladım."
+      "content": "\"Kabalığı\" ile neyi kastettiğini anlamasam da onaylarcasına başımı salladım."
     },
     {
       "id": 139,
       "model": "이스마엘",
-      "content": "Birine “sefil şey” dedikten hemen sonra bu kadar tutkuyla yağ çekebilme yeteneğine hayran kaldım."
+      "content": "Az önce \"sefil şey\" dediğiniz birine bu kadar çabuk ve böylesine tutkuyla yalakalık yapabilmenize hayran kaldım."
     },
     {
       "id": 140,
@@ -694,22 +694,22 @@
     {
       "id": 143,
       "model": "파우스트",
-      "content": "Hayatında bir kez bile yolunun kesişmesinin senin için şans olduğu bir dahi."
+      "content": "Hayatınızda bir kez bile yolunuzun kesişmesiyle şanslı sayılacağınız bir dâhi."
     },
     {
       "id": 144,
       "model": "단테",
-      "content": "<Hım…>"
+      "content": "<Hımm…>"
     },
     {
       "id": 145,
       "model": "파우스트",
-      "content": "Tepkin ikna olmadığını gösteriyor, Dante."
+      "content": "Tepkiniz ikna olmadığınızı gösteriyor, Dante."
     },
     {
       "id": 146,
       "model": "파우스트",
-      "content": "Neyse, sorun değil. Zamanı gelince öğreneceksin."
+      "content": "Eh, sorun değil. Vakti geldiğinde her şeyi öğreneceksiniz."
     },
     {
       "id": 147,
@@ -719,12 +719,12 @@
     {
       "id": 148,
       "model": "파우스트",
-      "content": "Faust'un gerçekten de nadir ve parlak bir zihin olduğunu."
+      "content": "Faust'un gerçekten de nadir ve parlak bir zekâya sahip olduğunu."
     },
     {
       "id": 149,
       "model": "파우스트",
-      "content": "Malum ağaç devrildiğinde, yere çarpması kesin bir gerçektir. Gözlemcinin bunu algılayamaması, meselenin hakikatiyle ilgisizdir."
+      "content": "Malum ağaç devrildiğinde yere çarpması kesin bir gerçektir. Gözlemcinin bunu algılayamaması meselenin hakikatiyle hiçbir ilgisi olmayan bir durumdur."
     },
     {
       "id": 150,
@@ -739,7 +739,7 @@
     {
       "id": 152,
       "model": "베르길리우스",
-      "content": "Dante, iş tanımını açıklayayım."
+      "content": "Dante, görev tanımını açıklayayım."
     },
     {
       "id": 153,
@@ -749,41 +749,41 @@
     {
       "id": 154,
       "model": "파우스트",
-      "content": "Bir yöneticinin iş tanımını açıklamak üzere olup olmadığını soruyor."
+      "content": "Yöneticilik görev tanımını mı açıklayacağınızı soruyor."
     },
     {
       "id": 155,
-      "content": "Düşününce, kızıl gözlü adam Sinners'ın aksine beni duyamıyordu."
+      "content": "Düşününce, Sinner'ların aksine kızıl gözlü adam beni duyamıyordu."
     },
     {
       "id": 156,
       "model": "베르길리우스",
-      "content": "Doğrudur, Baş Yönetici Dante. Az önce kendini tanıtan 12 Sinners ile birlikte Inferno'ya bir yolculuğa çıkacaksın."
+      "content": "Doğrudur, Baş Yönetici Dante. Az önce kendini tanıtan 12 Sinner ile birlikte Inferno'ya doğru bir yolculuğa çıkacaksın."
     },
     {
       "id": 157,
       "model": "단테",
-      "content": "<Inferno mu…? Neden cehenneme gideyim ki?>"
+      "content": "<Inferno mu…? Neden cehenneme gidecekmişim?>"
     },
     {
       "id": 158,
       "model": "파우스트",
-      "content": "Neden Inferno'ya seyahat etmesi gerektiğini soruyor."
+      "content": "Neden Inferno'ya gitmeleri gerektiğini soruyor."
     },
     {
       "id": 159,
       "model": "베르길리우스",
-      "content": "Hmm… Çünkü yolun sonunda hazine bekliyor. Bu yeterli olur mu?"
+      "content": "Hımm… Çünkü yolun sonunda hazine bekliyor. Bu yeterli olur mu?"
     },
     {
       "id": 160,
       "model": "단테",
-      "content": "<Ben… Yani eskiden bir hazine avcısı falan mıydım?>"
+      "content": "<Ben… Yani eskiden hazine avcısı falan mıydım?>"
     },
     {
       "id": 161,
       "model": "파우스트",
-      "content": "Seni hiç anlayamıyor gibi görünüyor."
+      "content": "Sizi hiç anlayamıyor gibi görünüyor."
     },
     {
       "id": 162,
@@ -793,12 +793,12 @@
     {
       "id": 163,
       "model": "베르길리우스",
-      "content": "Anılarını ve orijinal kafanı geri istiyorsan beni dinlemek zorundasın."
+      "content": "Anılarını ve asıl kafanı geri istiyorsan sözümü dinlemek zorundasın."
     },
     {
       "id": 164,
       "model": "단테",
-      "content": "<Yani… Onları geri istiyorum tabii ama…>"
+      "content": "<Yani… Geri istiyorum elbette, ama…>"
     },
     {
       "id": 165,
@@ -808,7 +808,7 @@
     {
       "id": 166,
       "model": "베르길리우스",
-      "content": "Bayan Faust, Dante işbirliği yapmayı reddetmeye devam ederse ne yapacağız? Bu öngördüğümüz bir senaryo değildi."
+      "content": "Bayan Faust, Dante iş birliği yapmayı reddetmeye devam ederse ne yapacağız? Öngördüğümüz bir senaryo değildi bu."
     },
     {
       "id": 167,
@@ -818,12 +818,12 @@
     {
       "id": 168,
       "model": "파우스트",
-      "content": "Dante, tüm görevlerini tamamladığında…"
+      "content": "Dante, tüm görevlerinizi tamamladığınızda…"
     },
     {
       "id": 169,
       "model": "파우스트",
-      "content": "Suret'i kazıyabileceksin."
+      "content": "Aspect'i nakşedebileceksiniz."
     },
     {
       "id": 170,
@@ -832,7 +832,7 @@
     },
     {
       "id": 171,
-      "content": "Suret. Zihnimi delip geçen bir kelime. Anılarım gitmiş olsa da temel içgüdülerim buna güçlü bir şekilde tepki veriyor."
+      "content": "Aspect. Zihnimi delip geçen bir kelime. Anılarım gitmiş olsa da derinlerdeki içgüdülerim buna güçlü bir tepki veriyor."
     },
     {
       "id": 172,
@@ -841,7 +841,7 @@
     {
       "id": 173,
       "model": "파우스트",
-      "content": "Gördün mü? Şimdi başını sallıyor."
+      "content": "Gördünüz mü? Şimdi başını sallıyor."
     },
     {
       "id": 174,
@@ -851,12 +851,12 @@
     {
       "id": 175,
       "model": "베르길리우스",
-      "content": "Bu arada Charon, otobüs neden hareket etmiyor? Uyukluyor muydun?"
+      "content": "Bu arada, Charon, otobüs neden hareket etmiyor? Uyukluyor muydun?"
     },
     {
       "id": 176,
       "model": "카론",
-      "content": "Otobüs şoförü sadece dinlenme yerlerinde kestirir, Verg."
+      "content": "Otobüs şoförü sadece dinlenme tesislerinde kestirir, Verg."
     },
     {
       "id": 177,
@@ -866,7 +866,7 @@
     {
       "id": 178,
       "model": "베르길리우스",
-      "content": "Sana söylemiştim, Charon. Otobüsle ilgili bir şey olursa bana hemen haber vermelisin."
+      "content": "Sana söyledim, Charon. Otobüsle ilgili bir şey olursa bana hemen haber vermelisin."
     },
     {
       "id": 179,
@@ -886,71 +886,71 @@
     {
       "id": 182,
       "model": "베르길리우스",
-      "content": "Bizi Inferno'dan geçirecek en uygun sandal."
+      "content": "Bizi Inferno'nun karşı kıyısına geçirecek en münasip kayık."
     },
     {
       "id": 183,
       "model": "베르길리우스",
-      "content": "Sen de katılmıyor musun, Dante?"
+      "content": "Katılmıyor musun, Dante?"
     },
     {
       "id": 184,
-      "content": "Nereye varmaya çalıştığından emin değildim, bu yüzden ona cevap vermek yerine başımı çevirip camdan dışarı baktım."
+      "content": "Nereye varmaya çalıştığından emin olamadığım için ona cevap vermek yerine başımı çevirip pencereden dışarı baktım."
     },
     {
       "id": 185,
       "model": "베르길리우스",
-      "content": "Görünüşe göre Arka Sokaklar'da yaşayan bir başka pis Sıçan sürüsü."
+      "content": "Görünüşe göre Backstreet'lerde yaşayan başka bir pis Fare sürüsü."
     },
     {
       "id": 186,
       "model": "베르길리우스",
-      "content": "Tam zamanı, Dante. Komuta etmeyi pratik etmek için mükemmel hedefler olacaklardır."
+      "content": "Tam da sırası, Dante. Emir verme pratiği yapman için mükemmel hedefler olacaklardır."
     },
     {
       "id": 187,
       "model": "파우스트",
-      "content": "Dante, ilk savaşımız sırasında pek çok ayrıntıyı atladım."
+      "content": "Dante, ilk savaşımız sırasında pek çok ayrıntıyı atlamıştım."
     },
     {
       "id": 188,
       "model": "파우스트",
-      "content": "Sonuçta vaktimiz dardı."
+      "content": "Ne de olsa vaktimiz dardı."
     },
     {
       "id": 189,
       "model": "파우스트",
-      "content": "Ancak stratejik becerilerini geliştirmezsen, yolumuzda yalnızca yenilgi ve katliam yatar."
+      "content": "Ancak stratejik becerilerinizi geliştirmezseniz, yolumuzun sonunda bizi yalnızca yenilgi ve katliam bekler."
     },
     {
       "id": 190,
       "model": "파우스트",
-      "content": "Ve karşılığında, bizi diriltmek için tekrar tekrar anlamsız acılara katlanmak zorunda kalacaksın."
+      "content": "Ve karşılığında, bizi diriltmek için tekrar tekrar anlamsız acılara katlanmak zorunda kalırsınız."
     },
     {
       "id": 191,
       "model": "단테",
-      "content": "<Acı… sizi diriltmek için mi? Yani, az önce olan şey…>"
+      "content": "<Sizi diriltmek için… acı mı? Yani az önce olanlar…>"
     },
     {
       "id": 192,
       "model": "파우스트",
-      "content": "Evet, sen “saati geri aldığın” için hayata döndürüldük."
+      "content": "Evet, siz \"saati geri çevirdiğiniz\" için hayata döndürüldük."
     },
     {
       "id": 193,
       "model": "베르길리우스",
-      "content": "Bu açıklamanın acil bir önceliği var gibi görünmüyor, Bayan Faust."
+      "content": "Bu açıklamanın şu an için acil bir gerekliliği yok gibi görünüyor, Bayan Faust."
     },
     {
       "id": 194,
       "model": "베르길리우스",
-      "content": "Çeneyi sonraya saklayın. Sinners, otobüsten inin."
+      "content": "Lâfı sonraya saklayın. Sinner'lar, otobüsten inin."
     },
     {
       "id": 195,
       "model": "파우스트",
-      "content": "… Savaşın unsurlarını ayrıntılı olarak açıklamama izin ver."
+      "content": "… Savaşın unsurlarını detaylandırmama müsaade edin."
     }
   ]
 }

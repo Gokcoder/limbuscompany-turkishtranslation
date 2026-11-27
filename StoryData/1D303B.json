@@ -2,7 +2,7 @@
   "dataList": [
     {
       "id": 0,
-      "place": "Duman Savaşı Merkez Cephesi",
+      "place": "Duman Savaşı'nın Merkez Cephesi",
       "model": "그레고르",
       "content": "Hâlâ bir savaş alanındayız..."
     },
@@ -10,24 +10,24 @@
       "id": 1,
       "model": "유리",
       "teller": "Yuri",
-      "title": "8. Seviye Fixer",
-      "content": "... Az önceki yerin aynısı. Yine de bir şeyler değişmiş."
+      "title": "8. Derece Fixer",
+      "content": "... Az öncekiyle aynı yer. Ama bir şeyler değişmiş."
     },
     {
       "id": 2,
-      "content": "Arkadan biri gelip aniden Heathcliff'in gömleğinden çekiştirdi."
+      "content": "Arkadan biri yaklaşıp aniden Heathcliff'in gömleğinden çekiştirdi."
     },
     {
       "id": 3,
       "teller": "Tomah",
-      "title": "Anımsanan Asker",
-      "content": "Aklınızı mı kaçırdınız? Hemen sığınağa geçin! O bombanın patlamasına maruz kalırsanız hızla yaşlanırsınız."
+      "title": "Hatırlanan Asker",
+      "content": "Aklınızı mı kaçırdınız? Hemen sığınağa girin! O bombanın patlamasına maruz kalırsanız hızla yaşlanırsınız."
     },
     {
       "id": 4,
       "teller": "Tomah",
-      "title": "Anımsanan Asker",
-      "content": "Yanımızdaki Yuva huzurevine döndü; bastonsuz yürüyemiyorlar bile!"
+      "title": "Hatırlanan Asker",
+      "content": "Yanımızdaki Nest huzurevine döndü; bastonsuz yürüyemiyorlar bile!"
     },
     {
       "id": 5,
@@ -37,20 +37,20 @@
     {
       "id": 6,
       "teller": "Tomah",
-      "title": "Anımsanan Asker",
-      "content": "Ama hiç merak etmeyin, çünkü Yönetici Gregor bizimle!"
+      "title": "Hatırlanan Asker",
+      "content": "Ama merak etmeyin, çünkü Yönetici Gregor bizimle!"
     },
     {
       "id": 7,
       "teller": "Tomah",
-      "title": "Anımsanan Asker",
+      "title": "Hatırlanan Asker",
       "content": "Bizim gibi yan etkilere maruz kalmıyor, üstelik kendini yenileyebiliyor da!"
     },
     {
       "id": 8,
       "teller": "Tomah",
-      "title": "Anımsanan Asker",
-      "content": "Ameliyatını da bizzat en yetenekli direktörümüz Hermann yaptı."
+      "title": "Hatırlanan Asker",
+      "content": "Bizzat en yetenekli direktörümüz Hermann tarafından ameliyat edildi."
     },
     {
       "id": 9,
@@ -60,8 +60,8 @@
     {
       "id": 10,
       "teller": "Tomah",
-      "title": "Anımsanan Asker",
-      "content": "Sizin gibi bir kahraman artçı birliklerde kalmamalı. Sizi ben götüreyim!"
+      "title": "Hatırlanan Asker",
+      "content": "Sizin gibi bir kahraman artçı birliklerde olmamalı. Sizi ben taşırım!"
     },
     {
       "id": 11,
@@ -75,8 +75,8 @@
     {
       "id": 13,
       "teller": "Tomah",
-      "title": "Anımsanan Asker",
-      "content": "Neden kaçıyorsunuz? G Corp. sancağımızı göklere kaldırıp ön saflarda başı çekmeniz gerekir!"
+      "title": "Hatırlanan Asker",
+      "content": "Neden kaçıyorsunuz? G Corp. sancağımızı yüksekte tutarak ön saflarda öncülük ediyor olmalısınız!"
     },
     {
       "id": 14,
@@ -86,27 +86,27 @@
     {
       "id": 15,
       "model": "그레고르",
-      "content": "Bunların hiçbirini asla istemedim... Ne o ameliyatı, ne de savaşı..."
+      "content": "Bunların hiçbirini hiç istemedim... Ne o prosedürü, ne de savaşı..."
     },
     {
       "id": 16,
       "teller": "Tomah",
-      "title": "Anımsanan Asker",
-      "content": "Başı çek... Başı... B..."
+      "title": "Hatırlanan Asker",
+      "content": "Öncülük edin... Öncülük... Ö..."
     },
     {
       "id": 17,
-      "content": "Tomah'ın ağzı yırtılarak açılır ve derisinin altından bir çift uzun anten dışarı fırlamaya başlar."
+      "content": "Tomah'ın ağzı yırtılarak açılır ve derisinin altından bir çift uzun anten çıkmaya başlar."
     },
     {
       "id": 18,
       "model": "로쟈",
-      "content": "Öff... Yine mi bunlarla dövüşeceğiz? Midem bulanacak..."
+      "content": "Öğk... Bunlarla yine mi dövüşeceğiz? Midem bulanacak şimdi..."
     },
     {
       "id": 19,
       "model": "오티스",
-      "content": "Bu ne biçim zayıflık gösterisi? İtaatsizlikten cezalandırılmak mı istiyorsun?"
+      "content": "Bu ne biçim bir zayıflık gösterisi? İtaatsizlikten cezalandırılmak mı istiyorsun?"
     },
     {
       "id": 20,
@@ -116,12 +116,12 @@
     {
       "id": 21,
       "model": "오티스",
-      "content": "Mükemmel bir plan, Baş Yönetici. Ne zaman saldırıp ne zaman geri çekileceğini bilmek, bir komutanda bulunması gereken üstün bir niteliktir."
+      "content": "Mükemmel bir plan, Yönetici Efendim. Ne zaman saldırıp ne zaman geri çekileceğini bilmek bir komutanın en üstün vasfıdır."
     },
     {
       "id": 22,
       "model": "히스클리프",
-      "content": "... Bunun derdi ne be?"
+      "content": "... Ne derdi var bunun be?"
     },
     {
       "id": 23,
@@ -131,7 +131,7 @@
     {
       "id": 24,
       "model": "이스마엘",
-      "content": "Anlamıyorum. Şirket bünyesindeki her çalışanın modifikasyon geçirdiğini duymuştum ama bu kadar iğrenç olamaz."
+      "content": "Anlamıyorum. Şirket bünyesindeki her çalışanın modifikasyon geçirdiğini duymuştum ama bu kadar iğrenç olamazdı."
     },
     {
       "id": 25,
@@ -141,71 +141,71 @@
     {
       "id": 26,
       "model": "파우스트",
-      "content": "Bu yol Gregor'un \"anılarıyla\" değil, \"kalbiyle\" döşendi."
+      "content": "Bu yol Gregor'un \"anıları\" tarafından değil, \"kalbi\" tarafından döşenmiştir."
     },
     {
       "id": 27,
       "model": "유리",
       "teller": "Yuri",
-      "title": "8. Seviye Fixer",
-      "content": "... Kendi müttefikleri hakkında kalbinde hissettikleri bunlarmış."
+      "title": "8. Derece Fixer",
+      "content": "... Kendi müttefikleri hakkında kalbinde hissettikleri bunlar."
     },
     {
       "id": 28,
       "model": "유리",
       "teller": "Yuri",
-      "title": "8. Seviye Fixer",
-      "content": "Wing'inizdeki tüm çalışanlar... güçlendirme ameliyatını oldu mu?"
+      "title": "8. Derece Fixer",
+      "content": "Wing'inizdeki tüm çalışanlar... bu güçlendirme prosedürünü geçirdi mi?"
     },
     {
       "id": 29,
       "model": "그레고르",
-      "content": "... Çoğu oldu."
+      "content": "... Çoğu geçirdi."
     },
     {
       "id": 30,
       "model": "유리",
       "teller": "Yuri",
-      "title": "8. Seviye Fixer",
-      "content": "Kendi rızalarıyla mı yapıldı? Bu çok..."
+      "title": "8. Derece Fixer",
+      "content": "Bu kendi rızalarıyla mı yapıldı? Bu çok..."
     },
     {
       "id": 31,
       "model": "그레고르",
-      "content": "L Corp.'daki insanlar kendilerini Abnormality'lere sunmaya rıza göstermiş miydi?"
+      "content": "L Corp.'taki insanlar kendilerini Abnormality'lere kurban etmeye rıza göstermiş miydi?"
     },
     {
       "id": 32,
       "model": "유리",
       "teller": "Yuri",
-      "title": "8. Seviye Fixer",
-      "content": "O... Sözleşmede yazdığını duymuştum."
+      "title": "8. Derece Fixer",
+      "content": "Şey... Sözleşmede bunun yazılı olduğunu duymuştum."
     },
     {
       "id": 33,
       "model": "유리",
       "teller": "Yuri",
-      "title": "8. Seviye Fixer",
-      "content": "Ama bize asla düzgün bilgi verilmedi... Verimli yönetim için bu tür bürokratik işlemlerin atlanması gerektiğini söylediler..."
+      "title": "8. Derece Fixer",
+      "content": "Yine de bize hiçbir zaman düzgün bilgi verilmedi... Verimli yönetim için bu tür bürokrasilerin atlanması gerektiğini söylediler..."
     },
     {
       "id": 34,
       "model": "유리",
       "teller": "Yuri",
-      "title": "8. Seviye Fixer",
+      "title": "8. Derece Fixer",
       "content": "Korkuyla yüzleşmemiz gerektiğini."
     },
     {
       "id": 35,
       "model": "유리",
       "teller": "Yuri",
-      "title": "8. Seviye Fixer",
+      "title": "8. Derece Fixer",
       "content": "Yani... şirkete katılan herkes, bilerek ya da bilmeyerek bunu kabul etmiş oldu."
     },
     {
       "id": 36,
       "model": "그레고르",
-      "content": "... Bizde de işlerin nasıl yürüdüğünü tahmin edebiliyorsundur o zaman."
+      "content": "... Bizim için nasıl işlediğini tahmin edebilirsin o zaman."
     }
   ]
 }

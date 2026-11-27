@@ -4,12 +4,12 @@
       "id": 0,
       "place": "4. Bölge - LC Şubesi İçi",
       "model": "히스클리프",
-      "content": "Ha? Bu kadar mıydı?"
+      "content": "Ha? Hepsi bu kadar mı?"
     },
     {
       "id": 1,
       "model": "이스마엘",
-      "content": "Abnormality'lerin bastırılmasının bile tehlikeli bir iş olduğu, çok güçlü yaratıklar oldukları söylenirdi..."
+      "content": "Abnormality'lerin bastırılmasının bile tehlikeli bir iş olacak kadar güçlü olduklarını duymuştum..."
     },
     {
       "id": 2,
@@ -24,21 +24,21 @@
     {
       "id": 4,
       "model": "파우스트",
-      "content": "... Abnormality'leri zayıflatan bir güç. Asıl amacı, onları muhafaza altında güvenli bir şekilde gözetlemektir."
+      "content": "... Abnormality'leri zayıflatan bir güç. Asıl amacı, onları muhafaza altındayken güvenle denetlemektir."
     },
     {
       "id": 5,
       "model": "파우스트",
-      "content": "Daha fazla Golden Bough toplama görevimize devam ettikçe, caydırıcılık da zayıflayacaktır. Bu seferki savaş pek karmaşıklaşmadı ama..."
+      "content": "Daha fazla Golden Bough toplama görevimize devam ettikçe caydırıcılık da zayıflayacaktır. Bu seferki çatışma pek karmaşıklaşmadı ama..."
     },
     {
       "id": 6,
       "model": "이스마엘",
-      "content": "Yani ileride, hayatımızı kaç kez ortaya koyarsak koyalım öldüremeyeceğimiz Abnormality'lerle karşı karşıya kalabiliriz."
+      "content": "Yani ileride, canımızı kaç kez ortaya koyarsak koyalım öldüremeyeceğimiz Abnormality'lerle karşı karşıya kalabiliriz."
     },
     {
       "id": 7,
-      "content": "Bu korkunç bir düşünce..."
+      "content": "Bu korkutucu bir düşünce..."
     },
     {
       "id": 8,
@@ -48,12 +48,12 @@
     {
       "id": 9,
       "model": "오티스",
-      "content": "Hiç şüphesiz yere serildi. Hepsi sizin olağanüstü komutanız sayesinde, Baş Yönetici."
+      "content": "Hiç şüphesiz yere serildi. Tamamen sizin olağanüstü komutanız sayesinde, Baş Yönetici."
     },
     {
       "id": 10,
       "model": "단테",
-      "content": "<Öylece gökyüzüne fırlamış olamaz, değil mi...?>"
+      "content": "<Gökyüzüne fırlayıp gitmiş olamaz, değil mi...?>"
     },
     {
       "id": 11,
@@ -74,15 +74,15 @@
     },
     {
       "id": 14,
-      "content": "Yuri halsizce bir şeyi işaret etti."
+      "content": "Yuri isteksizce bir şeyi işaret etti."
     },
     {
       "id": 15,
-      "content": "Aya'yı kaybetmenin şoku onu fena halde sarsmış olmalıydı ama yine de dayanıp dik durduğunu görünce..."
+      "content": "Aya'yı kaybetmenin şoku onu epey sarsmış olmalıydı ama yine de dayanıp başını dik tuttuğunu görmek..."
     },
     {
       "id": 16,
-      "content": "Onu birkaç sözle teselli etmeye çalışmak yerine kendi haline bırakmanın en iyisi olacağını düşündüm."
+      "content": "Onu birkaç sözle teselli etmeye çalışmak yerine kendi hâline bırakmanın en iyisi olacağını düşündüm."
     },
     {
       "id": 17,
@@ -92,7 +92,7 @@
     {
       "id": 18,
       "model": "파우스트",
-      "content": "O, Abnormality'nin çekirdeği. Uygun önlemlerle bastırıldığında, bu yoğunlaşmış yumurta biçimine indirgenir."
+      "content": "O, Abnormality'nin çekirdeği. Uygun yöntemlerle bastırıldığında bu yoğunlaşmış yumurtamsı forma indirgenir."
     },
     {
       "id": 19,
@@ -104,24 +104,24 @@
     {
       "id": 20,
       "model": "히스클리프",
-      "content": "<i>Çatlayacak</i> mı? Şaka yapıyor olmalısın..."
+      "content": "<i>Çatlayacak</i> mı? Dalga geçiyor olmalısın..."
     },
     {
       "id": 21,
       "model": "이스마엘",
-      "content": "Yani o şeylerin kalıcı olarak öldürülemeyeceğini mi söylüyorsun?"
+      "content": "Yani bu şeyleri kalıcı olarak öldürmek mümkün değil mi?"
     },
     {
       "id": 22,
       "model": "파우스트",
-      "content": "Abnormality'ler basitçe ölemez. L Corp.'un devasa enerji üretimine katkıda bulunan etkenlerden biri de budur."
+      "content": "Abnormality'ler basitçe ölemezler. Bu, L Corp.'un devasa enerji üretimine katkıda bulunan etkenlerden biridir."
     },
     {
       "id": 23,
       "model": "유리",
       "teller": "Yuri",
       "title": "8. Derece Fixer",
-      "content": "Eskiden burada çalışırken işim çekirdekleri tekrar muhafaza birimlerine koymaktı... Artık işler değişti."
+      "content": "Eskiden burada çalışırken işim, çekirdekleri muhafaza birimlerine geri koymaktı... Artık işler değişti."
     },
     {
       "id": 24,
@@ -131,19 +131,19 @@
     {
       "id": 25,
       "model": "파우스트",
-      "content": "Limbus Company'nin bu tür Abnormality'lerle ilgilenmeye adanmış bir departmanı var. Yumurtanın alınmasını onlar halledecektir."
+      "content": "Limbus Company'nin bu tür Abnormality'lerle ilgilenmeye adanmış bir departmanı vardır. Yumurtanın geri alınmasını onlar halledecektir."
     },
     {
       "id": 26,
       "model": "유리",
       "teller": "Yuri",
       "title": "8. Derece Fixer",
-      "content": "Doğru... \"Artçı Ekip\" miydi? Oryantasyon sırasında onlar hakkında bir şeyler duyduğumu hatırlıyorum."
+      "content": "Doğru... \"After Team\" miydi? Oryantasyon sırasında onlar hakkında bir şeyler duyduğumu hatırlıyorum."
     },
     {
       "id": 27,
       "model": "로쟈",
-      "content": "Onları şimdi aramana engel olan ne?"
+      "content": "Şimdi onları aramanı engelleyen ne?"
     },
     {
       "id": 28,
@@ -158,7 +158,7 @@
     {
       "id": 30,
       "model": "파우스트",
-      "content": "Endişelenmeye gerek yok. Golden Bough'u aldıktan sonra istesek de istemesek de geri dönmek zorunda kalacağız."
+      "content": "Endişelenmeye gerek yok. Golden Bough'u aldığımızda istesek de istemesek de geri dönmek zorunda kalacağız."
     }
   ]
 }

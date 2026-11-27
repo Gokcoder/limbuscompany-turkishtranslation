@@ -2,7 +2,7 @@
   "dataList": [
     {
       "id": 0,
-      "place": "Mephistopheles'in İçinde",
+      "place": "Mephistopheles'te",
       "model": "카론",
       "content": "Yol açık. Ama Verg, Mephi onları ezip rahatça geçebilirdi."
     },
@@ -14,11 +14,11 @@
     {
       "id": 2,
       "model": "단테",
-      "content": "<O zaman beni bütün o dövüşten geçirmenin ne anlamı vardı?>"
+      "content": "<O hâlde beni onca dövüşün içine sokmanın ne anlamı vardı?>"
     },
     {
       "id": 3,
-      "content": "Vergilius, tıkırdayan kafamı ve telaşlı el kol hareketlerimi görünce araya girdi."
+      "content": "Vergilius, tıkırdayan başımı ve telaşlı hareketlerimi görünce araya girdi."
     },
     {
       "id": 4,
@@ -33,12 +33,12 @@
     {
       "id": 6,
       "model": "베르길리우스",
-      "content": "Koşmak zorunda kalmadan önce kendi ayakların üzerinde yürümek için önüne çıkan her fırsatı değerlendirsen iyi olur."
+      "content": "Koşmak zorunda kalmadan önce kendi ayakların üzerinde yürümek için karşına çıkan her fırsatı değerlendirsen iyi olur."
     },
     {
       "id": 7,
       "model": "베르길리우스",
-      "content": "Ayrıca… Dante."
+      "content": "Dahası… Dante."
     },
     {
       "id": 8,
@@ -48,7 +48,7 @@
     {
       "id": 9,
       "model": "베르길리우스",
-      "content": "Ben ise… rehberim. Yolculuğumuzun \"nereye\" ve \"nasıl\" olacağına ben karar veririm."
+      "content": "Ve ben… rehberim. Yolculuğumuzun \"nereye\" ve \"nasıl\" olacağına ben karar veririm."
     },
     {
       "id": 10,
@@ -73,7 +73,7 @@
     {
       "id": 14,
       "model": "베르길리우스",
-      "content": "Tik tak sesi duydum. Ne dedi, Bayan Faust?"
+      "content": "Tik tak sesleri duydum. Ne dedi, Bayan Faust?"
     },
     {
       "id": 15,
@@ -83,12 +83,12 @@
     {
       "id": 16,
       "model": "베르길리우스",
-      "content": "Onaylamak için biraz fazla laf kalabalığı. Bundan böyle başını sallaman yeterli olacaktır, Dante."
+      "content": "Onaylamak için biraz fazla gevezece. Bundan böyle başını sallaman yeterli olacaktır, Dante."
     },
     {
       "id": 17,
       "model": "카론",
-      "content": "Haydi, Mephi, gidiyoruz. Vuhu."
+      "content": "Hadi, Mephi, gidiyoruz. Vuhu."
     },
     {
       "id": 18,
@@ -98,7 +98,7 @@
     {
       "id": 19,
       "model": "카론",
-      "content": "Aşırı. Heyecanlı. Havada yürümek üzere, diye bildiriyor Charon."
+      "content": "Aşırı. Heyecanlı. Ayakları yerden kesilmek üzere, diye bildiriyor Charon."
     },
     {
       "id": 20,
@@ -127,7 +127,7 @@
     },
     {
       "id": 25,
-      "content": "İç çekişiyle birlikte otobüs sarsıldı ve gürleyerek ileri doğru hareket etmeye başladı."
+      "content": "İç çekişiyle birlikte otobüs sarsıldı ve gürültüyle ileri doğru hareket etmeye başladı."
     },
     {
       "id": 26

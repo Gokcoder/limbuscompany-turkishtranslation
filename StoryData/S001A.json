@@ -6,7 +6,7 @@
       "model": "표범",
       "teller": "Panther",
       "title": "???",
-      "content": "Anlamıyorum. Bu çapulcular Lion'ı alt etmeyi mi başardı?"
+      "content": "Anlamıyorum. Bu hiç kimseler Lion'ı alt etmeyi mi başardı?"
     },
     {
       "id": 1,
@@ -16,7 +16,7 @@
     {
       "id": 2,
       "model": "그레고르",
-      "content": "Az önce dövüştüğünüz birinden bunları duymak biraz garip, biliyorum ama eminim bunu konuşarak hallede—"
+      "content": "Az önce dövüştüğünüz birinden duymak biraz tuhaf gelebilir ama eminim bunu konuşarak hallede—"
     },
     {
       "id": 3,
@@ -31,12 +31,12 @@
     {
       "id": 5,
       "model": "이상",
-      "content": "… pek ideal değil."
+      "content": "… hiç ideal değil."
     },
     {
       "id": 6,
       "model": "이스마엘",
-      "content": "*iç çekiş* Onlara karşı koymaya çalışmanın saçma bir fikir olduğunu biliyordum."
+      "content": "*iç çeker* Onlara karşı koymaya çalışmanın saçma bir fikir olduğunu biliyordum."
     },
     {
       "id": 7,
@@ -46,21 +46,21 @@
     {
       "id": -1,
       "model": "늑대",
-      "teller": "Lion",
+      "teller": "Wolf",
       "title": "???",
-      "content": "Aah~ Bayağı da ağırdan almışım. Hadi şu işi gerçekten bitirelim!"
+      "content": "Kıçını yerden kaldırmaya niyetin var mı, Lion? Bununla uğraşacak vaktimiz yok."
     },
     {
       "id": -1,
       "model": "사자",
       "teller": "Lion",
       "title": "???",
-      "content": "Aah~ Bayağı da ağırdan almışım. Hadi şu işi gerçekten bitirelim!"
+      "content": "… Biliyor musun, haklısın. Gereğinden fazla uzatmaya lüzum yok."
     },
     {
       "id": 8,
       "model": "로쟈",
-      "content": "Şaka mı yapıyorsunuz? Daha başlamadım bile…"
+      "content": "Dalga mı geçiyorsunuz? Daha yeni başlıyordum…"
     },
     {
       "id": 9,
@@ -72,12 +72,12 @@
       "model": "프롤로그단테2",
       "teller": "Dante",
       "title": "Ben",
-      "content": "<Ne oluyor be? Benim yerime savaşacağınızı söylemiştiniz!>"
+      "content": "<Ne oluyor be? Benim yerime dövüşeceğinizi söylemiştiniz!>"
     },
     {
       "id": 11,
       "model": "파우스트",
-      "content": "Söz konusu savaşları kazanacağımıza dair bir söz vermedik."
+      "content": "Söz konusu dövüşleri kazanacağımıza dair bir söz vermedik."
     },
     {
       "id": 12,
@@ -89,14 +89,14 @@
     {
       "id": 13,
       "model": "파우스트",
-      "content": "Ve görünen o ki hayatta kalan tek kişi benim."
+      "content": "Ve görünüşe göre hayatta kalan tek kişi benim."
     },
     {
       "id": 14,
       "model": "프롤로그단테2",
       "teller": "Dante",
       "title": "Ben",
-      "content": "<T-tamam. Yani bunun olmasını mı planlamıştınız?>"
+      "content": "<T-tamam. Yani bunun böyle olmasını zaten istiyor muydunuz?>"
     },
     {
       "id": 15,
@@ -134,21 +134,21 @@
       "model": "프롤로그단테2",
       "teller": "Dante",
       "title": "Ben",
-      "content": "<Onca tantanayla gelip sinekler gibi ölmek…>"
+      "content": "<Onca tantanayla gelip sinek gibi ölmek mi…>"
     },
     {
       "id": 21,
       "model": "프롤로그단테2",
       "teller": "Dante",
       "title": "Ben",
-      "content": "<Kahretsin… Onun söylediklerini tekrarladığımdan beri geçmişe dair hiçbir şey hatırlayamıyorum.>"
+      "content": "<Ah… Onun söylediklerini tekrarladığımdan beri geçmişe dair tek bir şey bile hatırlayamıyorum.>"
     },
     {
       "id": -1,
       "model": "사자",
       "teller": "Lion",
       "title": "???",
-      "content": "Aah~ Bayağı da ağırdan almışım. Hadi şu işi gerçekten bitirelim!"
+      "content": "Aah~ Keyfimi bayağı sürdüm. Hadi şu işi artık bitirelim!"
     },
     {
       "id": 22,
@@ -161,7 +161,7 @@
       "id": 23,
       "teller": "???",
       "title": "???",
-      "content": "Bu mesajı Yılan'a ilet, sahte aslan."
+      "content": "Bu mesajı Serpent'e ilet, sahte aslan."
     },
     {
       "id": 24,
@@ -175,14 +175,14 @@
       "model": "사자",
       "teller": "Lion",
       "title": "???",
-      "content": "Grh… GAAAH!!"
+      "content": "Hgh… GAAAH!!"
     },
     {
       "id": 26,
       "model": "늑대",
       "teller": "Wolf",
       "title": "???",
-      "content": "Kızıl...? Ama neden?"
+      "content": "The Red...? Ama neden?"
     },
     {
       "id": 27,
@@ -196,28 +196,28 @@
       "model": "눈이붉은자",
       "teller": "Kızıl Gözlü Adam",
       "title": "???",
-      "content": "Neden sadece o ikisini parçalara ayırdığımı biliyor musun?"
+      "content": "Neden sadece o ikisinin uzuvlarını kopardığımı biliyor musun?"
     },
     {
       "id": 29,
       "model": "눈이붉은자",
       "teller": "Kızıl Gözlü Adam",
       "title": "???",
-      "content": "Çünkü diğerlerini taşıyıp buradan apar topar sıvışmak için birinizin sağlam kalması gerekiyor."
+      "content": "Çünkü diğerlerini sırtlayıp buradan apar topar defolup gitmeniz için birinizin tek parça kalması gerekiyordu."
     },
     {
       "id": 30,
       "model": "눈이붉은자",
       "teller": "Kızıl Gözlü Adam",
       "title": "???",
-      "content": "Ve onlara yardım edebilecek tek kişi de sensin."
+      "content": "Ve onlara yardım edebilecek geriye kalan tek kişi sensin."
     },
     {
       "id": 31,
       "model": "표범",
       "teller": "Panther",
       "title": "???",
-      "content": "… Kızıl Bakış."
+      "content": "… The Red Gaze."
     },
     {
       "id": 32,
@@ -231,21 +231,21 @@
       "model": "눈이붉은자",
       "teller": "Kızıl Gözlü Adam",
       "title": "???",
-      "content": "Böyle yaralarla, eminim patronun gösterdiğin çabayı takdir edecektir. Bunları birer onur nişanı say."
+      "content": "Böyle yaralarla, eminim patronunuz gösterdiğiniz çabayı takdir edecektir. Bunları birer şeref nişanı sayın."
     },
     {
       "id": 34,
       "model": "눈이붉은자",
       "teller": "Kızıl Gözlü Adam",
       "title": "???",
-      "content": "Tabii…"
+      "content": "Tabii eğer…"
     },
     {
       "id": 35,
       "model": "눈이붉은자",
       "teller": "Kızıl Gözlü Adam",
       "title": "???",
-      "content": "Burada sonunu bulmak istemiyorsan."
+      "content": "Sonunuzu burada bulmak istemiyorsanız."
     },
     {
       "id": 36,
@@ -259,7 +259,7 @@
       "model": "프롤로그단테2",
       "teller": "Dante",
       "title": "Ben",
-      "content": "<Kimsin… Sen de onlardan biri misin?>"
+      "content": "<Kimsin… Onlardan biri misin?>"
     },
     {
       "id": 38,
@@ -280,14 +280,14 @@
       "model": "눈이붉은자",
       "teller": "Kızıl Gözlü Adam",
       "title": "???",
-      "content": "Tek ihtiyacımız olan..."
+      "content": "Sadece..."
     },
     {
       "id": 41,
       "model": "눈이붉은자",
       "teller": "Kızıl Gözlü Adam",
       "title": "???",
-      "content": "... geri sarmak için biraz zaman."
+      "content": "... geri sarmak için biraz zamana ihtiyacımız var."
     },
     {
       "id": 42,
@@ -298,11 +298,11 @@
     },
     {
       "id": 43,
-      "content": "<color=#b01c37>Birdenbire göğsüme, sanki kalbim paramparça ediliyormuş gibi dayanılmaz bir ağrı saplanıyor.</color>"
+      "content": "<color=#b01c37>Göğsümde, sanki kalbim paramparça ediliyormuş gibi dayanılmaz, keskin bir acı aniden tüm benliğimi sarıyor.</color>"
     },
     {
       "id": 44,
-      "content": "<color=#b01c37>Ardından kaburgalarımda, bağırsaklarımda, midemde ve akciğerlerimde ani sızılar çakıyor.</color>"
+      "content": "<color=#b01c37>Ardından kaburgalarımda, bağırsaklarımda, midemde ve akciğerlerimde şimşek gibi çakan sancılar.</color>"
     },
     {
       "id": 45,
@@ -313,14 +313,14 @@
     },
     {
       "id": 46,
-      "content": "Acının nereden geldiğini bile kestiremiyordum artık. Bedenimin bükülüp parçalandığını hissederken saf bir ıstırap çığlığı attım."
+      "content": "Artık acının nereden geldiğini bile ayırt edemiyordum. Bedenimin burkulup yarıldığını hissederken saf bir ıstırap çığlığı kopardım."
     },
     {
       "id": 47,
       "model": "프롤로그단테2",
       "teller": "Dante",
       "title": "Ben",
-      "content": "<Sen… Grgh…>"
+      "content": "<Sen… Hgh…>"
     },
     {
       "id": 48,
@@ -328,7 +328,7 @@
     },
     {
       "id": 49,
-      "content": "… etrafımdaki parçalanmış bedenlerin akıl almaz bir şekilde yenilenmesiydi..."
+      "content": "… etrafımdaki parçalanmış bedenlerin akıl almaz bir şekilde yenilenmeye başlaması ..."
     },
     {
       "id": 50,
@@ -339,7 +339,7 @@
     },
     {
       "id": 51,
-      "content": "... ve kızıl gözlü adamın sesi."
+      "content": "... ve kızıl gözlü adamın sesiydi."
     }
   ]
 }

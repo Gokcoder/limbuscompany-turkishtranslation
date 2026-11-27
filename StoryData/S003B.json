@@ -4,12 +4,12 @@
       "id": 0,
       "place": "Mephistopheles'te",
       "model": "베르길리우스",
-      "content": "Eskisinden çok daha işe yarar görünüyorsun, Dante."
+      "content": "Öncekinden çok daha işe yarar görünüyorsun, Dante."
     },
     {
       "id": 1,
       "model": "단테",
-      "content": "<Yine de biri hariç hepsi elimizden kaçtı. Peşlerinden gitmemiz gerekmez mi?>"
+      "content": "<Gerçi biri hariç hepsi kaçtı. Peşlerinden gitmemiz gerekmez mi?>"
     },
     {
       "id": 2,
@@ -19,12 +19,12 @@
     {
       "id": 3,
       "model": "베르길리우스",
-      "content": "Endişelenmeye gerek yok… Zaten gideceğimiz yön orasıydı. Charon?"
+      "content": "Endişelenmeye gerek yok… Zaten o yöne gidiyorduk. Charon?"
     },
     {
       "id": 4,
       "model": "카론",
-      "content": "Gazı köklüyorum. Heyecanlı bir yolculuğa var mısınız?"
+      "content": "Tam gaz. Heyecanlı bir yolculuk başlıyor."
     }
   ]
 }

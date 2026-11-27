@@ -2,29 +2,29 @@
   "dataList": [
     {
       "id": 0,
-      "place": "Mephistopheles'te",
+      "place": "Mephistopheles'in İçinde",
       "model": "이스마엘",
-      "content": "Bir saniye."
+      "content": "Bana bir saniye ver."
     },
     {
       "id": 1,
       "model": "파우스트",
-      "content": "Ne var?"
+      "content": "Nedir?"
     },
     {
       "id": 2,
       "model": "이스마엘",
-      "content": "Bu şirkete, önümde hiçbir engel olmadan ilerleyebileceğim söylendiği için katıldım."
+      "content": "Bu şirkete, engellenmeden ilerleyebileceğim söylendiği için katıldım."
     },
     {
       "id": 3,
       "model": "이스마엘",
-      "content": "Ama şu an… sanki birer Fareymişiz gibi anlamsız bir şiddetin içine sıkışıp kaldık."
+      "content": "Ama şu an… sanki Rat'lermişiz gibi anlamsız bir şiddetin içine saplanıp kaldık."
     },
     {
       "id": 4,
       "model": "돈키호테",
-      "content": "Anlamsız değildir! Bize saldıran kötüleri alt etmekteyiz!"
+      "content": "Anlamsız değildir! Bize saldıran kötüleri bertaraf etmekteyiz!"
     },
     {
       "id": 5,
@@ -34,7 +34,7 @@
     {
       "id": 6,
       "model": "이스마엘",
-      "content": "... Her neyse, eğer tek yapacağımız kiralık haydutlar gibi insanları dövmekse, yakın gelecekte buradaki işimi yeniden gözden geçirmem gerekebilir."
+      "content": "... Her neyse, eğer tek yapacağımız şey kiralık serseriler gibi insanları dövmekse, yakın gelecekte buradaki işimi yeniden gözden geçirmem gerekebilir."
     },
     {
       "id": 7,
@@ -44,12 +44,12 @@
     {
       "id": 8,
       "model": "파우스트",
-      "content": "... İstifaya izin verilmiyor."
+      "content": "... İstifaya izin verilmemektedir."
     },
     {
       "id": 9,
       "model": "이스마엘",
-      "content": "... Yalanlar üzerine kurulu olduğu düşünülürse, sözleşmemizin bu noktada gerçekten bir hükmü olduğuna inanıyor musun?"
+      "content": "... Yalanlar üzerine kurulu olduğunu düşünürsek, bu noktada sözleşmemizin gerçekten bir hükmü kaldığını mı sanıyorsun?"
     },
     {
       "id": 10,
@@ -59,7 +59,7 @@
     {
       "id": 11,
       "model": "파우스트",
-      "content": "Çünkü en başından beri ortada bir yalan yoktu."
+      "content": "Çünkü en başından beri ortada hiçbir yalan yoktu."
     },
     {
       "id": 12,
@@ -69,12 +69,12 @@
     {
       "id": 13,
       "model": "파우스트",
-      "content": "Mephistopheles'in yalnızca basit bir ulaşım aracı olarak inşa edildiğini sanmıyordun, değil mi?"
+      "content": "Mephistopheles'in sadece sıradan bir ulaşım aracı olarak inşa edildiğini düşünmedin, değil mi?"
     },
     {
       "id": 14,
       "model": "카론",
-      "content": "Mephi hep aç. Durmadan ağlıyor."
+      "content": "Mephi hep aç. Sürekli ağlıyor."
     },
     {
       "id": 15,
@@ -84,7 +84,7 @@
     {
       "id": 16,
       "model": "파우스트",
-      "content": "Motor yakıtı “sindirdiğinde”, ortaya bir yan ürün çıkar…"
+      "content": "Motor yakıtı “sindirdiğinde”, bir yan ürün ortaya çıkar…"
     },
     {
       "id": 17,
@@ -94,7 +94,7 @@
     {
       "id": 18,
       "model": "파우스트",
-      "content": "Eminim Yi Sang bunu iyi biliyordur. Aynadan tüm olasılıklar çekildiğinde…"
+      "content": "Eminim Yi Sang da bunu çok iyi biliyordur. Aynadan tüm olasılıklar çekildiğinde…"
     },
     {
       "id": 19,
@@ -104,7 +104,7 @@
     {
       "id": 20,
       "model": "이상",
-      "content": "Aynadaki benlik benim yansımam mıdır, yoksa büsbütün başka bir varlık mı?"
+      "content": "Aynadaki benlik benim yansımam mı, yoksa büsbütün başka bir varlık mı?"
     },
     {
       "id": 21,

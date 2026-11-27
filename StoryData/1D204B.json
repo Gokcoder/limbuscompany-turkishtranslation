@@ -2,7 +2,7 @@
   "dataList": [
     {
       "id": 0,
-      "place": "4. Bölge - LC Şubesi İç Mekanı",
+      "place": "4. Bölge - LC Şubesi İçi",
       "model": "단테",
       "content": "<Tüm çalışanları öldürenler o Abnormality'ler miydi?>"
     },
@@ -11,34 +11,34 @@
       "model": "유리",
       "teller": "Yuri",
       "title": "8. Derece Fixer",
-      "content": "Bundan şüpheliyim. Tahminim doğruysa..."
+      "content": "Hiç sanmam. Eğer tahminim doğruysa..."
     },
     {
       "id": 2,
       "model": "오티스",
-      "content": "Lütfen gözünüzü önünüzden ayırmayın, Baş Yönetici. Onlardan bir tane daha var."
+      "content": "Lütfen gözünüzü önünüzden ayırmayın, İdari Yönetici. Onlardan biri daha var."
     },
     {
       "id": 3,
-      "content": "Heykel kafası takmış insansı bir varlık duvara yığılmış haldeydi."
+      "content": "Heykel başı takmış insansı bir varlık duvara yığılmış hâldeydi."
     },
     {
       "id": 4,
       "model": "석상머리",
       "teller": "Heykel Kafa",
-      "title": "Hayatta Kalan mı?",
-      "content": "Merhaba...? Siz de... kura çekmeye mi... geldiniz...?"
+      "title": "Hayatta Kalan Biri mi?",
+      "content": "Merhaba...? Siz de... kura... çekmeye mi geldiniz...?"
     },
     {
       "id": 5,
       "model": "석상머리",
       "teller": "Heykel Kafa",
-      "title": "Hayatta Kalan mı?",
-      "content": "Bütün kimlik kartlarınızı toplayın... ve bana... verin... Sonra kazananı bulacağız."
+      "title": "Hayatta Kalan Biri mi?",
+      "content": "Tüm kimlik kartlarınızı toplayın... ve bana... verin... Sonra kazananı bulacağız."
     },
     {
       "id": 6,
-      "content": "Eli, bir çalışan kimlik kartının askısını zar zor kavrıyordu. Üzerinde “Alex” adı yazılıydı."
+      "content": "Eli, bir çalışan kimlik kartının askısını güçlükle kavrıyordu. Üzerinde “Alex” adı yazılıydı."
     },
     {
       "id": 7,
@@ -50,7 +50,7 @@
     {
       "id": 8,
       "model": "히스클리프",
-      "content": "Aklını mı kaçırmış bu? Kazananlar falan diye ne saçmalıyor?"
+      "content": "Kafayı mı sıyırmış bu? Kazananlar falan diye ne zırvalıyor?"
     },
     {
       "id": 9,
@@ -63,32 +63,32 @@
       "id": 10,
       "model": "석상머리",
       "teller": "Heykel Kafa",
-      "title": "Hayatta Kalan mı?",
-      "content": "O tarafa gitmemelisiniz... Sizi bulacaklar..."
+      "title": "Hayatta Kalan Biri mi?",
+      "content": "O tarafa gitmemelisiniz... Sizi bulurlar..."
     },
     {
       "id": 11,
       "model": "유리",
       "teller": "Yuri",
       "title": "8. Derece Fixer",
-      "content": "... Ona insan kurban etmek zorunda kaldınız, değil mi?"
+      "content": "... Ona insan kurban etmeniz gerekiyordu, değil mi?"
     },
     {
       "id": 12,
       "model": "석상머리",
       "teller": "Heykel Kafa",
-      "title": "Hayatta Kalan mı?",
-      "content": "Kura çekme sırası... sizde..."
+      "title": "Hayatta Kalan Biri mi?",
+      "content": "Çekme sırası... sizde..."
     },
     {
       "id": 13,
       "model": "단테",
-      "content": "<İnsanlar mı...?>"
+      "content": "<İnsan mı...?>"
     },
     {
       "id": 14,
       "model": "이스마엘",
-      "content": "İnsan kurban edilmezse ne olur?"
+      "content": "İnsan kurban edilmezse ne oluyor?"
     },
     {
       "id": 15,
@@ -100,12 +100,12 @@
     {
       "id": 16,
       "model": "이스마엘",
-      "content": "Sanırım kaçtı ve önüne geleni öldürmeye başladı."
+      "content": "Herhâlde kaçıp önüne geleni öldürmeye başladı."
     },
     {
       "id": 17,
       "model": "히스클리프",
-      "content": "Hah! O “Abnormality” de ne ödlek bir herifmiş. Kurbanlarının ensesine mi indiriyormuş?"
+      "content": "Ha! O “Abnormality” pek bir ödlek herifmiş desene. Kurbanlarının ensesine mi indiriyor?"
     },
     {
       "id": 18,
@@ -117,54 +117,54 @@
     {
       "id": 19,
       "model": "히스클리프",
-      "content": "Gözlerinize mil mi çekildi, nedir? O yaralar besbelli insan eliyle açılmış. Birbirlerinin ağzını burnunu kırdıkları ortada."
+      "content": "Gözünüz mü kör oldu, nedir? Şu yaraları bal gibi insanlar açmış. Birbirlerini gebertene kadar dövdükleri besbelli."
     },
     {
       "id": 20,
       "model": "히스클리프",
-      "content": "Bu mankafalar kavgada birbirlerini gebertmiş."
+      "content": "Bu mankafalar kavgada birbirini öldürmüş."
     },
     {
       "id": 21,
       "model": "유리",
       "teller": "Yuri",
       "title": "8. Derece Fixer",
-      "content": "A—ama neden böyle bir şey yapsınlar ki?"
+      "content": "A—ama bunu neden yapsınlar ki?"
     },
     {
       "id": 22,
       "model": "히스클리프",
-      "content": "Gün gibi ortada."
+      "content": "Gün gibi ortada işte."
     },
     {
       "id": 23,
       "model": "히스클리프",
-      "content": "Şube gömüldükten sonra bile bir süre idare edebileceklerini düşünmüşlerdir herhalde."
+      "content": "Şube gömüldükten sonra bile bir süre idare edebileceklerini düşünmüşlerdir."
     },
     {
       "id": 24,
       "model": "히스클리프",
-      "content": "İnsan kurbanı akışını düzenli tutarsak belki sonunda kurtarma ekibi gelir diye."
+      "content": "İnsan kurbanlarını düzenli verip duralım da belki sonunda kurtarma ekibi gelir demişlerdir."
     },
     {
       "id": 25,
       "model": "히스클리프",
-      "content": "Birkaç ay kurayı sürdürmüşler işte, her kurbanla kendilerine zaman kazana kazana."
+      "content": "Herhâlde birkaç ay boyunca kurayı sürdürmüşler, her kurbanla kendilerine zaman kazandırmışlar."
     },
     {
       "id": 26,
       "model": "히스클리프",
-      "content": "Gelgelelim bir sorun var: Kısa çöpü çeken sence her seferinde sesini çıkarmadan ölüme gider mi?"
+      "content": "Gelgelelim sorun şu: kısa çöpü çekenin hep sesini çıkarmadan gideceğini mi sandın?"
     },
     {
       "id": 27,
       "model": "히스클리프",
-      "content": "Ben onların yerinde olsam, kendimi öldürteceğime en yakınımdaki herifin kafasını ezerdim."
+      "content": "Yerlerinde olsam, kendimi öldürteceğime en yakınımdaki herifin kafasını patlatırım daha iyi."
     },
     {
       "id": 28,
       "model": "히스클리프",
-      "content": "Ben öleceğime o ölsün, öyle değil mi?"
+      "content": "Ben öleceğime o ölsün, haksız mıyım?"
     },
     {
       "id": 29,
@@ -174,19 +174,19 @@
     {
       "id": 30,
       "model": "이스마엘",
-      "content": "Ve son hayatta kalan... heykel kafalılara ait taş maskeyi taktı..."
+      "content": "Ve hayatta kalan son kişi... heykel kafalılara ait taş maskeyi taktı..."
     },
     {
       "id": 31,
       "model": "이스마엘",
-      "content": "Kurban edilmekten kurtulacağına inanarak."
+      "content": "Bunun kendisini kurban edilmekten kurtaracağına inanarak."
     },
     {
       "id": 32,
       "model": "유리",
       "teller": "Yuri",
       "title": "8. Derece Fixer",
-      "content": "Olamaz. Alex sırf kendi paçasını kurtarmak için adam öldürecek biri değil—"
+      "content": "Olamaz. Alex sırf kendi canını kurtarmak için birini öldürecek biri değil—"
     },
     {
       "id": 33,
@@ -197,24 +197,24 @@
       "id": 34,
       "model": "석상머리",
       "teller": "Heykel Kafa",
-      "title": "Hayatta Kalan mı?",
-      "content": "Size... bir tavsiye vereyim..."
+      "title": "Hayatta Kalan Biri mi?",
+      "content": "Size... bir ipucu vereyim..."
     },
     {
       "id": 35,
       "model": "석상머리",
       "teller": "Heykel Kafa",
-      "title": "Hayatta Kalan mı?",
-      "content": "Onlar peşinize düşmeden... kendi ayaklarınızla gitmeniz... sizin için çok daha iyi olur... Kehehe... Kehe..."
+      "title": "Hayatta Kalan Biri mi?",
+      "content": "Onlar peşinize düşmeden... kendi ayağınızla gitseniz... çok daha iyi olur... Kehehe... Kehe..."
     },
     {
       "id": 36,
       "model": "오티스",
-      "content": "Yolumuza devam edelim. Bu kişi çok geçmeden ölecektir."
+      "content": "Yolumuza devam edelim. Bu kişi çok geçmeden can verecektir."
     },
     {
       "id": 37,
-      "content": "Herkes ilerlerken Yuri olduğu yerde kaldı ve heykel başlı kişiye bakmaya devam etti."
+      "content": "Diğerleri yoluna devam ederken Yuri olduğu yerde kalıp heykel kılıklı şahsa bakmayı sürdürdü."
     },
     {
       "id": 38,
@@ -227,8 +227,8 @@
       "id": 39,
       "model": "석상머리",
       "teller": "Heykel Kafa",
-      "title": "Hayatta Kalan mı?",
-      "content": "Beni geride bırak, Yuri... Lütfen git..."
+      "title": "Hayatta Kalan Biri mi?",
+      "content": "Beni geride bırak, Yuri... Lütfen bırak beni..."
     },
     {
       "id": 40,

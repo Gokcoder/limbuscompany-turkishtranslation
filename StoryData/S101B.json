@@ -6,7 +6,7 @@
     },
     {
       "id": 0,
-      "place": "Mephistopheles'in İçinde",
+      "place": "Mephistopheles'te",
       "model": "카론",
       "content": "Verg."
     },
@@ -17,19 +17,19 @@
     },
     {
       "id": 2,
-      "content": "Bu gevezelik nihayet gözlerimi açmamı sağladı."
+      "content": "Sonunda gözlerimi açmamı sağlayan şey bu gevezelikler oldu."
     },
     {
       "id": 3,
-      "content": "Ne de olsa can sıkıntısını uzak tutmak söz konusu olduğunda, görüşünü kapatmanın üstüne yoktur."
+      "content": "Ne de olsa can sıkıntısını uzak tutmak istediğinde görüşünü kapatmaktan daha iyi bir yöntem yoktur."
     },
     {
       "id": 4,
-      "content": "Zaten varış noktası benim için meçhul olan bir otobüste yapacak pek başka bir şey de yoktu..."
+      "content": "Zaten nereye gittiğini bilmediğim bir otobüste yapacak pek başka bir şey de yoktu..."
     },
     {
       "id": 5,
-      "content": "Kafamın ve anılarımın olmayışı da kesinlikle yardımcı olmuyordu."
+      "content": "Başımın ve anılarımın olmayışı da pek yardımcı olmuyordu doğrusu."
     },
     {
       "id": 6,
@@ -39,12 +39,12 @@
     {
       "id": 7,
       "model": "베르길리우스",
-      "content": "Pekâlâ, devam et."
+      "content": "Pekâlâ, devam edelim."
     },
     {
       "id": 8,
       "model": "카론",
-      "content": "Tamam. Şimdi tümsekler geliyor."
+      "content": "Tamam. Şimdi hoplamalar geliyor."
     },
     {
       "id": 9,
@@ -53,15 +53,15 @@
     },
     {
       "id": 10,
-      "content": "Cama yapışmış yığınlar usulca eriyip içeri ışık sızmasına izin veriyor."
+      "content": "Cama yapışan öbekler yavaşça eriyip dağılıyor ve içeri ışık sızmasına izin veriyor."
     },
     {
       "id": 11,
-      "content": "Otobüste oturanların çoğu —Sinners— gözlerinde farklı ifadelerle bakışlarını ileriye dikmiş durumda."
+      "content": "Otobüste oturan insanların çoğu—Sinner'lar—gözlerinde farklı ifadelerle bakışlarını ileriye dikiyor."
     },
     {
       "id": 12,
-      "content": "Oldukça korkunç bir manzara gibi gelmişti ama diğerlerinin tepkilerine bakılırsa, Şehir'de bu tür bir şiddet olağan karşılanıyor olmalı."
+      "content": "Oldukça vahşi bir manzara gibi gelmişti ama diğerlerinin tepkilerine bakılırsa City'de bu tür şiddet olayları olağan karşılanıyor olmalıydı."
     },
     {
       "id": 13,
@@ -70,16 +70,16 @@
     },
     {
       "id": 14,
-      "content": "Tamamen uyanmışken tekrar kestirmeye çalışmak biraz garip hissettiriyordu. Tam o sırada, göze çarpan derecede uzamış sakalları olan bir adam dikkatimi çekti."
+      "content": "Tamamen uyanmışken yeniden kestirmeye çalışmak biraz tuhaf geldi. Tam o sırada, yüzündeki göze çarpan uzamış kirli sakalıyla bir adam dikkatimi çekti."
     },
     {
       "id": 15,
       "model": "단테",
-      "content": "<Bö― şey, Gözlüklü. Şu an nereye gittiğimizi biliyor musun?>"
+      "content": "<Bö― Yani, Gözlüklü. Şu an nereye gittiğimizi biliyor musun?>"
     },
     {
       "id": 16,
-      "content": "... Sakallarından çok daha dikkat çekici bir özelliği dilimin sürçmesine neden oldu."
+      "content": "... Sakalından çok daha dikkat çekici bir özelliği yüzünden dilim sürçtü."
     },
     {
       "id": 17,
@@ -94,16 +94,16 @@
     {
       "id": 19,
       "model": "그레고르",
-      "content": "Tıpkı sana saat kafa değil de Dante denmesi gibi."
+      "content": "Tıpkı senin adının saat kafa değil Dante olması gibi."
     },
     {
       "id": 20,
-      "content": "... Bir bahane bulamadığım için sadece hafifçe başımı sallamakla yetindim."
+      "content": "... Söyleyecek bir bahane bulamadığım için hafifçe başımı sallamakla yetindim."
     },
     {
       "id": 21,
       "model": "그레고르",
-      "content": "Hey, Otobüsçü Kız. Nereye gidiyoruz?"
+      "content": "Söyle bakalım, Otobüsçü Kız. Nereye gidiyoruz?"
     },
     {
       "id": 22,
@@ -113,7 +113,7 @@
     {
       "id": 23,
       "model": "카론",
-      "content": "Tıpkı sana \"böcek adam\" değil de Gregor denmesi gibi."
+      "content": "Tıpkı senin adının \"böcek adam\" değil Gregor olması gibi."
     },
     {
       "id": 24,
@@ -128,17 +128,17 @@
     {
       "id": 26,
       "model": "그레고르",
-      "content": "Haha, cidden yakaladı."
+      "content": "Haha, gerçekten de öyle yaptı."
     },
     {
       "id": 27,
       "model": "카론",
-      "content": "... Verg şöyle dedi:"
+      "content": "... Verg dedi ki:"
     },
     {
       "id": 28,
       "model": "카론",
-      "content": "“Sinners, 4. Bölge'ye gidecek.”"
+      "content": "“Sinner'lar 4. Bölge'ye gidecek.”"
     },
     {
       "id": 29,
@@ -148,22 +148,22 @@
     {
       "id": 30,
       "model": "돈키호테",
-      "content": "Orası Çimen Bakiresi'nin memleketi olarak bilinir! Kahramanımızın yolculuğunun başlangıç noktasıdır. Ve orası..."
+      "content": "Orası Çimen Bakiresi'nin diyarı olarak bilinir! Kahramanın yolculuğunun başlangıcıdır orası. Ve ayrıca..."
     },
     {
       "id": 31,
       "model": "히스클리프",
-      "content": "Kahretsin, çenen durmuyor be, dır dır dır..."
+      "content": "Lanet olsun, çenen durmuyor be, dırdır da dırdır..."
     },
     {
       "id": 32,
       "model": "히스클리프",
-      "content": "Şu çeneni kapasan da biraz huzur bulsak olmaz mı?"
+      "content": "Çeneni kapayıp biraz kafa dinlememize izin veremez misin?"
     },
     {
       "id": 33,
       "model": "돈키호테",
-      "content": "Ama ben henüz birkaç saniye öncesine kadar sessizliğimi korumaktaydım!"
+      "content": "Ama birkaç dakika öncesine kadar sessizliğimi korumaktaydım!"
     },
     {
       "id": 34,
@@ -173,17 +173,17 @@
     {
       "id": 35,
       "model": "이스마엘",
-      "content": "... Hey, burada sesi en çok çıkanın sen olduğunun farkında mısın?"
+      "content": "... Hey, burada daha çok gürültü yapanın kendin olduğunun farkında mısın?"
     },
     {
       "id": 36,
       "model": "히스클리프",
-      "content": "... Kızım, öldürsün ya da öldürmesin acı acıdır. Şimdi o çeneni bir daha aç da gör bakalım ne oluyor."
+      "content": "... Kızım, öldürse de öldürmese de acı acıdır. Şimdi o çeneni bir daha aç da gör bakalım ne oluyor."
     },
     {
       "id": 37,
       "model": "이스마엘",
-      "content": "Mantıklı bir şey söyledim diye hemen şiddete mi başvuruyorsun? Ne kadar da zarifsin."
+      "content": "Haklı bir noktaya parmak basıyorum ve sen doğrudan şiddete başvuruyorsun? Ne kadar da zarif."
     },
     {
       "id": 38,
@@ -192,16 +192,16 @@
     },
     {
       "id": 39,
-      "content": "Bir an için kendi kendime düşündüm:"
+      "content": "Bir an için kendimi şunu düşünürken buldum:"
     },
     {
       "id": 40,
-      "content": "Araya girmeli miyim? Yönetici olarak otoritemi vakar ve zarafetle göstereceğim kısım burası mı? Silik bir anı beni bir şeyler yapmaya zorluyor."
+      "content": "Araya girmeli miyim? Yönetici olarak otoritemi vakar ve zarafetle göstereceğim kısım burası mı? Silik bir anı beni bir şeyler yapmaya dürtüyor."
     },
     {
       "id": 41,
       "model": "단테",
-      "content": "<Sakin olun millet, kendinizi kaybetmeniz pek akıllıca d―>"
+      "content": "<Durun biraz arkadaşlar, soğukkanlılığınızı kaybetmeniz hiç―>"
     },
     {
       "id": 42,
@@ -216,12 +216,12 @@
     {
       "id": 44,
       "model": "료슈",
-      "content": "DİLİM."
+      "content": "K.E.S.İ.M."
     },
     {
       "id": 45,
       "model": "료슈",
-      "content": "Durmadan İnleyen Lüzumsuz İtleri Mıhlamak."
+      "content": "Kulak Ezen Sesleri İnfazla Mühürlemek."
     },
     {
       "id": 46,
@@ -231,31 +231,31 @@
     {
       "id": 47,
       "model": "돈키호테",
-      "content": "Anlamsız şiddet affedilmeyecektir! Adaleti ben tesis edeceğim!"
+      "content": "Anlamsız şiddet affedilmeyecektir! Adaleti bizzat tecelli ettireceğim!"
     },
     {
       "id": 48,
       "model": "로쟈",
-      "content": "Off~ Böyle olacağını biliyordum, üstüme kan sıçrattınız. Bakın, cidden benim yanımda mı kavga etmek zorundasınız?"
+      "content": "Ah~ Böyle olacağını biliyordum, kıyafetlerime kan sıçrattınız. Bakın, gerçekten hemen yanı başımda kavga etmek zorunda mısınız?"
     },
     {
       "id": 49,
       "model": "단테",
-      "content": "<Bu... düpedüz delilik...>"
+      "content": "<Bu... delilik resmen...>"
     },
     {
       "id": 50,
-      "content": "Daha varış noktamıza bile ulaşmadan şimdiden üç kişi öldü. Hem de iç kavga yüzünden."
+      "content": "Henüz varacağımız yere bile ulaşmadan üç kişi öldü bile. Üstelik hepsi de iç çekişme yüzünden."
     },
     {
       "id": 51,
       "model": "베르길리우스",
-      "content": "İki dakika gözümü ayırsam hemen işler çığırından çıkıyor, değil mi."
+      "content": "Bir dakika bile gözümü ayırsam işler çığırından çıkıyor, değil mi?"
     },
     {
       "id": 52,
       "model": "베르길리우스",
-      "content": "Siz dördünüz. Önümüzdeki bir ay boyunca temizlik nöbetindesiniz."
+      "content": "Siz dördünüz. Önümüzdeki bir ay boyunca temizlik nöbeti."
     },
     {
       "id": 53,
@@ -265,29 +265,29 @@
     {
       "id": 54,
       "model": "로쟈",
-      "content": "Bir dakika! Çamaşırlarımı da yıkamalarını söyle. Kan lekesi şarap gibi kolay çıkmıyor. Bu kıyafet pek ucuz değildi, biliyorsun..."
+      "content": "Bir saniye! Benim çamaşırlarımı da yıkamalarını söyle. Kan lekesi şarap gibi kolay çıkmıyor. Bu kıyafet hiç de ucuz değildi, biliyorsun..."
     },
     {
       "id": 55,
-      "content": "Yere serilmiş cansız müstakbel temizlikçilere kimse dönüp bakmıyor bile."
+      "content": "Yere serilmiş cansız müstakbel hademelere kimse dönüp bakmıyor bile."
     },
     {
       "id": 56,
-      "content": "Belki de sınırsız dirilmelerini şimdiden çantada keklik görüyorlardır."
+      "content": "Belki de sınırsız dirilişlerini şimdiden çantada keklik görüyorlardır."
     },
     {
       "id": 57,
-      "content": "Sorun şu ki, onları tam olarak nasıl geri getireceğimi ben bile bilmiyorum..."
+      "content": "Sorun şu ki, onları tam olarak nasıl geri getireceğimi bile bilmiyorum..."
     },
     {
       "id": 58,
       "model": "베르길리우스",
-      "content": "Dante, saati geri sarmanı istiyorum."
+      "content": "Dante, saati geri çevirmeni istiyorum."
     },
     {
       "id": 59,
       "model": "단테",
-      "content": "<Saati... geri sarmak mı?>"
+      "content": "<Saati... geri çevirmek mi?>"
     },
     {
       "id": 60,
@@ -311,34 +311,34 @@
     },
     {
       "id": 64,
-      "content": "Vergilius, Faust'a yorgun bir baş selamı verip beni işaret etti."
+      "content": "Vergilius, Faust'a yorgun bir baş selamı verip eliyle beni işaret ediyor."
     },
     {
       "id": 65,
-      "content": "Faust hafifçe iç geçirdi ama yine de koltuğuma geldi; muhtemelen görev bilinciyle."
+      "content": "Hafifçe iç çekti ama muhtemelen görev bilinciyle yine de oturduğum yere geldi."
     },
     {
       "id": 66,
       "model": "파우스트",
-      "content": "İlk tanıştığımız gün yaptığın şeyle aynı, Dante. Gerçi o daha çok içgüdüsel bir tepkiydi sanırım."
+      "content": "İlk tanıştığımız gün yaptığın şeyin aynısı, Dante. Gerçi sanırım o daha çok içgüdüsel bir tepkiydi."
     },
     {
       "id": 67,
       "model": "파우스트",
-      "content": "Şimdi tekrar deneyelim. Gözlerini kapat."
+      "content": "Şimdi, tekrar deneyelim. Gözlerini kapat."
     },
     {
       "id": 68,
-      "content": "Kapatacak gözlerim olmasa da, görüşümü karartmak daha önce yaptığım bir şeydi."
+      "content": "Kapatacak gözlerim olmasa da görüşümü karartmak daha önce yaptığım bir şey."
     },
     {
       "id": 69,
-      "content": "Burada Faust'un talimatına uymamak için hiçbir sebebim yoktu."
+      "content": "Burada Faust'un talimatına uymamak için bir nedenim yoktu."
     },
     {
       "id": 70,
       "model": "파우스트",
-      "content": "Aslında o kapı her yerde."
+      "content": "Aslında kapı her yerdedir."
     },
     {
       "id": 71,
@@ -347,16 +347,16 @@
     },
     {
       "id": 72,
-      "content": "Bunun üzerine, görüşüme usulca sızan ince bir ışık hüzmesi hissettim."
+      "content": "Bunun üzerine görüşüme sızan ince bir ışık huzmesi hissettim."
     },
     {
       "id": 73,
-      "content": "Tıpkı gözlerimi açar gibi, ışığın bana gelmesine izin verdim."
+      "content": "Gözlerimi açar gibi ışığın bana ulaşmasına izin verdim."
     },
     {
       "id": 74,
       "place": "???",
-      "content": "Ve sonra... önümde uçsuz bucaksız bir boşluk uzandı."
+      "content": "Ve ardından... önümde uçsuz bucaksız bir boşluk uzandı."
     },
     {
       "id": 75,
@@ -368,88 +368,88 @@
     },
     {
       "id": 77,
-      "content": "Hoş bir manzara değildi."
+      "content": "Hiç de hoş bir manzara değildi."
     },
     {
       "id": 78,
-      "content": "Boşluktan boğucu bir sıcaklık dalgası ve acı dolu çığlıklar sızıyordu."
+      "content": "Aralıktan boğucu bir sıcaklık dalgası ve ızdırap dolu feryatlar sızıyor."
     },
     {
       "id": 79,
-      "content": "Dinmek bilmeyen ağıtların ve feryatların sesiyle aklım neredeyse kararacaktı."
+      "content": "Dinmeyen feryatların ve ağıtların sesiyle zihnim neredeyse kararıyor."
     },
     {
       "id": 80,
-      "content": "Yine de kendimi kapıya yaklaşırken, sanki dünyanın en doğal şeyiymiş gibi kollarını kavrarken buldum."
+      "content": "Yine de kendimi kapıya yaklaşırken ve sanki dünyanın en doğal şeyiymiş gibi kulplarını kavrarken buluyorum."
     },
     {
       "id": 81,
-      "content": "Oldukça ağır görünmesine rağmen kapı pek direnç göstermeden açıldı."
+      "content": "Oldukça ağır görünmesine rağmen kapı pek direnç göstermeden açılıyor."
     },
     {
       "id": 82,
-      "content": "Elimi kapının iç kısmında gezdirdim. İçeride binlerce, on binlerce uyumsuz feryat yankılanıyordu."
+      "content": "Elimi kapının iç kısmında gezdiriyorum. İçeride binlerce, on binlerce kulak tırmalayan feryat yankılanıyor."
     },
     {
       "id": 83,
-      "content": "Ve daha da içeri uzanarak bana doğru uzatılmış birkaç eli kavradım."
+      "content": "Ve daha da derine uzanarak bana doğru açılmış birkaç eli kavrıyorum."
     },
     {
       "id": 84,
-      "content": "Her biri kendi damgasını taşıyan farklı günahların geçmişlerinin elimden koluma doğru tırmandığını hissedebiliyordum."
+      "content": "Her biri kendi damgasını taşıyan farklı günahların geçmişlerinin elimden yukarı, koluma doğru tırmandığını hissedebiliyorum."
     },
     {
       "id": 85,
-      "content": "Acıyı paylaşmaya amade misin?"
+      "content": "Acıyı paylaşmaya hazır mısın?"
     },
     {
       "id": 86,
-      "content": "Bu bir soru muydu? Yoksa boyun eğmem için bir baskı mı?"
+      "content": "Bu bir soru muydu? Yoksa boyun eğmeye zorlayan bir baskı mı?"
     },
     {
       "id": 87,
-      "content": "Tüm gücümle, elime tutunan Sinners'ı kapıdan dışarı çektim."
+      "content": "Tüm gücümle elime tutunan Sinner'ları kapıdan çekip çıkarıyorum."
     },
     {
       "id": 88,
       "model": "단테",
-      "content": "<... RAAAAAHH!>"
+      "content": "<... RAAAAAHHH!>"
     },
     {
       "id": 89,
-      "content": "Boynuma ve başıma korkunç bir ağrı yayıldı."
+      "content": "Boynuma ve başıma korkunç bir acı yayılıyor."
     },
     {
       "id": 90,
-      "content": "Ölümü bile yeğleyeceğim kadar dayanılmaz bir işkenceydi ve dinmek bilmiyordu."
+      "content": "Ölümü bile yeğleyeceğim kadar dayanılmaz bir işkence—ve bir türlü dinmek bilmiyor."
     },
     {
       "id": 91,
-      "content": "Kemiklerimin ve kaslarımın birbirine dolanıp bükülme hissi sanki bir sonsuzluk boyunca sürdü."
+      "content": "Kemiklerin ve kasların birbirine dolanıp bükülme hissi sonsuzluk gibi gelen bir süre boyunca devam ediyor."
     },
     {
       "id": 92,
-      "content": "Bu duruma alışkın olmayan bacaklarım dayanılmaz acı altında büküldü ve kan gölünün ortasına diz çöktüm."
+      "content": "Alışık olmayan bacaklarım dayanılmaz acının altında bükülüyor ve kan gölünün üzerine diz çöküyorum."
     },
     {
       "id": 93,
-      "content": "Ve sonra şunu gördüm:"
+      "content": "Ve sonra onu görüyorum:"
     },
     {
       "id": 94,
-      "content": "Acı daha da şiddetlendikçe, kırmızı ve koyu kıvamlı sıvının titreşen yüzeyi fokurdayıp etrafa sıçrıyordu."
+      "content": "Acı daha da şiddetlenirken köpürüp sıçrayan o kırmızı, kıvamlı sıvının titreşen yüzeyini."
     },
     {
       "id": 95,
-      "content": "Çok geçmeden zemini kaplayan kan pıhtılaştı ve üç ayrı kütle hâlinde birleşti."
+      "content": "Çok geçmeden, zemine sinen kan pıhtılaşıp üç ayrı kütle hâlinde birleşti."
     },
     {
       "id": 96,
-      "content": "Sonra sonsuza dek sürecekmiş gibi görünen o acı bir anda yok oldu."
+      "content": "Sonra sonsuza dek sürecekmiş gibi gelen acı bir anda yok oluverdi."
     },
     {
       "id": 97,
-      "place": "Mephistopheles'in İçinde",
+      "place": "Mephistopheles'te",
       "model": "히스클리프",
       "content": "Mmgh..."
     },
@@ -460,63 +460,63 @@
     },
     {
       "id": 99,
-      "content": "Kan öbekleri havaya yükselip uçuşurken, görüşümdeki o korkunç kızıl pus dağıldı ve yeniden sarsılarak ilerleyen otobüse döndüm."
+      "content": "Kan kütleleri havalanıp uçup giderken görüşümdeki o korkunç kızıl pus dağıldı ve yeniden sarsılarak ilerleyen otobüse döndüm."
     },
     {
       "id": 100,
       "model": "료슈",
-      "content": "Keh... Kafasız kalıp geri dönmek nasıl bir duygu? Kalbin küt küt attı mı?"
+      "content": "Keh... Kellen uçtuktan sonra geri dönmek nasıl bir hismiş? Kalbin küt küt attı mı?"
     },
     {
       "id": 101,
-      "content": "Heathcliff kendine gelir gelmez boynunu ovuşturdu, birkaç küfür savurdu ve ağır adımlarla Ryōshū'nun üzerine yürüdü."
+      "content": "Heathcliff kendine gelir gelmez boynunu ovuşturuyor, tıslar gibi birkaç küfür savuruyor ve ağır adımlarla Ryōshū'nun üzerine yürüyor."
     },
     {
       "id": 102,
       "model": "단테",
-      "content": "<Dur bir dakika, seni daha yeni geri getirdim, hemen başka bir kavgaya mı giriyorsun?>"
+      "content": "<Bir dakika, seni daha yeni geri getirdim ve hemen başka bir kavgaya mı giriyorsun?>"
     },
     {
       "id": 103,
-      "content": "Heathcliff, öfkeden gözü dönmüş bir hâlde hışımla bana dönüp dik dik baktı."
+      "content": "Heathcliff öfkeden gözü dönmüş bir hâlde hızla bana dönüp ters ters bakıyor."
     },
     {
       "id": 104,
       "model": "히스클리프",
-      "content": "Bizi geri getirmek zaten senin işin, değil mi?"
+      "content": "Bizi geri getirmek zaten senin işin, öyle değil mi?"
     },
     {
       "id": 105,
       "model": "히스클리프",
-      "content": "İşin bittiyse çekil önümden, yoksa kafa dediğin o lanet saati parçalarım."
+      "content": "İşin bittiyse toz ol, yoksa kafa dediğin o lanet saati tuzla buz ederim."
     },
     {
       "id": 106,
       "model": "싱클레어",
-      "content": "L-lütfen, durun! Dante çok acı çekiyor gibi görünüyor. Gerçekten durmalıy—"
+      "content": "L-lütfen, durun! Dante çok acı çekiyor gibi görünüyor. Gerçekten durmalı—"
     },
     {
       "id": 107,
-      "content": "Heathcliff, Sinclair'in sözünü bitirmesini beklemedi ve çelik sopasını gencin kafatasına indirdi."
+      "content": "Heathcliff, Sinclair'in sözünü bitirmesini beklemeden çelik sopasını gencin kafatasına indiriyor."
     },
     {
       "id": 108,
       "model": "싱클레어",
-      "content": "Körgh... Grk..."
+      "content": "Öğhk... Ghh..."
     },
     {
       "id": 109,
-      "content": "Otobüsün içi, can çekişen Sinclair'in boğuk ve anlaşılmaz hırıltılarıyla doldu."
+      "content": "Sinclair can çekişirken çıkardığı boğuk, anlaşılmaz hırıltılar otobüsün içini doldurdu."
     },
     {
       "id": 110,
       "model": "히스클리프",
-      "content": "Bir dahaki sefere o saat kafanı dağıtırım. Anlaşıldı mı?"
+      "content": "Bir dahaki sefere, Saat Kafa, ezilecek olan senin kafan olacak. Yeterince açık mı?"
     },
     {
       "id": 111,
       "model": "이스마엘",
-      "content": "Göründüğün kadar aşağılık bir herifmişsin meğer."
+      "content": "Göründüğün kadar pislik biriymişsin gerçekten."
     },
     {
       "id": 112,
@@ -525,20 +525,20 @@
     },
     {
       "id": 113,
-      "content": "Heathcliff sopasını daha sıkı kavrarken Ishmael de gürzünü savurmaya hazırlandı."
+      "content": "Heathcliff sopasını daha sıkı kavrarken Ishmael de gürzünü savurmaya hazırlanıyor."
     },
     {
       "id": 114,
-      "content": "... Ölümün eşiğinden döndükten sonra bile aynı enkazlar olarak kalan bir grup insanı yönetme işine nasıl bulaştım ben?"
+      "content": "... Kelimenin tam anlamıyla ölümden döndükten sonra bile aynı enkazlar olarak kalan bir grup insanı yönetir hâle nasıl geldim?"
     },
     {
       "id": 115,
-      "content": "Zihnim bunlarla meşgulken, uğursuz bir soğukluk içeri süzüldü ve otobüsteki gerginliği mutlak bir sessizliğe dondurdu."
+      "content": "Zihnim dağılırken içeri sızan uğursuz bir ürperti, otobüsteki gerginliği mutlak bir sessizliğe dondurdu."
     },
     {
       "id": 116,
       "model": "베르길리우스",
-      "content": "... Ah. Görünüşe göre adamakıllı bir disiplinin vakti çoktan gelmiş."
+      "content": "... Ah. Görünüşe göre düzgün bir disiplinin vakti çoktan gelmiş."
     },
     {
       "id": 117,
@@ -552,11 +552,11 @@
     },
     {
       "id": 119,
-      "content": "Az önce birbirlerinin boğazına sarılmak üzere olan Sinners bir anda oldukları yerde çakılıp kaldı..."
+      "content": "Birbirlerinin gırtlağına sarılmaya ramak kalmış Sinner'lar bir anda oldukları yerde çakılı kaldı..."
     },
     {
       "id": 120,
-      "content": "... bir çift kızıl göz, dondurucu ve merhametsiz bir bakışla üzerlerinde gezinirken."
+      "content": "... bir çift kızıl göz, dondurucu ve acımasız bir bakışla üzerlerinde gezinirken."
     },
     {
       "id": 121,
@@ -566,17 +566,17 @@
     {
       "id": 122,
       "model": "베르길리우스",
-      "content": "Otobüsün içinde silah çarpışması sesi duymayacağım."
+      "content": "Otobüsün içinde silah şakırtısı duymayacağım."
     },
     {
       "id": 123,
       "model": "베르길리우스",
-      "content": "Şu andan itibaren bu kuralı çiğneyen olursa..."
+      "content": "Bu andan itibaren aranızdan kim bu kuralı bozarsa..."
     },
     {
       "id": 124,
       "model": "베르길리우스",
-      "content": "İşim bitmeden önce sizi öldürmem için bana yalvaracaksınız."
+      "content": "İşim bittiğinde sizi öldürmem için bana yalvaracaksınız."
     },
     {
       "id": 125,
@@ -585,7 +585,7 @@
     },
     {
       "id": 126,
-      "content": "Sessizliği bozan tek ses Sinclair'in ölüm hırıltılarıydı."
+      "content": "Sessizliği bozan tek şey Sinclair'in can çekişme sesleriydi."
     },
     {
       "id": 127,
@@ -603,11 +603,11 @@
     },
     {
       "id": 130,
-      "content": "Hemen başımı iki yana salladım; bunu kendime bir kez daha yaşatmama imkân yoktu. Öyle çok acıyordu ki ölüm bile düpedüz merhamet gibi görünüyordu."
+      "content": "Hızla başımı iki yana salladım—kendimi bir daha o şeyden geçirmem mümkün değildi. Öylesine acıyordu ki ölüm yanında resmen merhametli kalırdı."
     },
     {
       "id": 131,
-      "content": "Vergilius'un yüzündeki gülümseme gölgesi silinip gitti ve ifadesi sertleşti."
+      "content": "Vergilius'un yüzündeki gülümseme gölgesi silinirken ifadesi sertleşiyor."
     },
     {
       "id": 132,
@@ -617,12 +617,12 @@
     {
       "id": 133,
       "model": "베르길리우스",
-      "content": "Ah, eğer korktuğun şey acıysa... Başını bu yüzden iki yana sallıyorsan, bu konuda sana memnuniyetle yardımcı olurum."
+      "content": "Ah, eğer korktuğun şey acıysa... Başını bu yüzden sallıyorsan, bu konuda sana memnuniyetle yardımcı olurum."
     },
     {
       "id": 134,
       "model": "베르길리우스",
-      "content": "İşim bittiğinde saati geri sarmanın ıstırabı gözünü bile kırpmaz. Acı eşiğini yükseltmenin kesin bir yolu, sence de öyle değil mi?"
+      "content": "İşim bittiğinde geri sarmanın ızdırabı gözünü bile kırptırmayacak. Acı eşiğini yükseltmenin kesin bir yolu, sence de öyle değil mi?"
     },
     {
       "id": 135,
@@ -632,27 +632,27 @@
     {
       "id": 136,
       "model": "베르길리우스",
-      "content": "Sen... Bu müdahale hiç yerinde değil."
+      "content": "Sen... Bu müdahale hiç sırası değil."
     },
     {
       "id": 137,
       "model": "오티스",
-      "content": "Şirkete katıldığımda amirimin siz değil, Baş Yönetici olacağı söylenmişti."
+      "content": "Şirkete katıldığımda amirimin siz değil, Baş Yönetici olacağı bildirilmişti."
     },
     {
       "id": 138,
       "model": "오티스",
-      "content": "Yöneticimizin başını iki yana sallayarak niyetini gayet net ortaya koyduğunu söyleyebilirim."
+      "content": "Yöneticimizin başını sallayarak niyetini gayet net bir şekilde belli ettiğini söyleyebilirim."
     },
     {
       "id": 139,
       "model": "베르길리우스",
-      "content": "Anlaşılan yaver de şimdi devreye girmeye karar verdi, öyle mi?"
+      "content": "Anlıyorum, demek şimdi de yaver araya girmeye karar verdi, öyle mi?"
     },
     {
       "id": 140,
       "model": "베르길리우스",
-      "content": "O hâlde sana da niyetimi gayet net bir şekilde göstereyim."
+      "content": "O hâlde sana da kendimi gayet net bir şekilde ifade edeyim."
     },
     {
       "id": 141,
@@ -660,24 +660,24 @@
     },
     {
       "id": 142,
-      "content": "Yönetici olarak ne yapmam gerektiğini, hatta bu rolü üstlenmeyi hak edip etmediğimi bile bilmiyorum..."
+      "content": "Yönetici olarak ne yapmam gerektiğini ya da bu görevi üstlenmeyi hak edip etmediğimi pek bilmiyorum..."
     },
     {
       "id": 143,
-      "content": "... ama en azından işlerin daha büyük bir felakete sürüklenmesini engellemem gerektiğini hissettim."
+      "content": "... ama en azından işlerin daha da büyük bir karmaşaya sürüklenmesini engellemem gerektiğini hissettim."
     },
     {
       "id": 144,
-      "content": "Tek bir Sinner'ı geri getirmek, 12'sini birden diriltmekten daha az acı verecektir..."
+      "content": "Tek bir Sinner'ı geri getirmek, 12'sini birden diriltmekten daha az acıtmalı..."
     },
     {
       "id": 145,
       "model": "단테",
-      "content": "<Outis... Saati geri saracağım. Sorun değil.>"
+      "content": "<Outis... Saati geri saracağım. Sorun yok.>"
     },
     {
       "id": 146,
-      "content": "Vergilius, Outis'e geri çekilmesi için telaşla işaret ettiğimi yakaladı ve gözlerindeki kızıl parıltı söndü."
+      "content": "Vergilius, Outis'e geri çekilmesi için telaşla işaret ettiğimi görünce gözlerindeki kızıl parıltı söndü."
     },
     {
       "id": 147,
@@ -691,28 +691,28 @@
     },
     {
       "id": 149,
-      "content": "Outis'in söyleyecek daha çok şeyi varmış gibi görünüyordu ama hemen geri çekilip hazır ola geçti."
+      "content": "Outis'in söyleyecek daha çok şeyi var gibiydi ama hızla geri çekilip hazır ola geçti."
     },
     {
       "id": 150,
-      "content": "Kızıl kapı beni bir kez daha karşıladı; beraberinde kemiklerimin ve kaslarımın birbirine dolanıp bükülmesinin o mide bulandırıcı hissini de getirerek."
+      "content": "Kızıl kapı beni yeniden karşıladı; beraberinde kemiklerimin ve kaslarımın birbirine girip büküldüğü o mide bulandırıcı hissi de getirdi."
     },
     {
       "id": 151,
-      "content": "Bundan böyle acıyı kendi kendime tarif etmeye çalışmaktan vazgeçmeye karar verdim."
+      "content": "Bundan böyle kendi kendime acıyı tarif etmeye çalışmaktan vazgeçmeye karar verdim."
     },
     {
       "id": 152,
-      "content": "Zaten adını koyabileceğim türden bir işkence değildi bu."
+      "content": "Zaten hiçbir zaman adlandırabileceğim türden bir işkence değil."
     },
     {
       "id": 153,
       "model": "싱클레어",
-      "content": "... Te-teşekkür ederim..."
+      "content": "... T-teşekkür ederim..."
     },
     {
       "id": 154,
-      "content": "Sinclair acı dolu bir iniltiyle ayağa kalktı ve minnetle eğilip selam verdikten sonra sendeleyerek koltuğuna döndü."
+      "content": "Sinclair acı dolu bir iniltiyle ayağa kalktı ve sendeleyerek koltuğuna dönmeden önce minnetle eğildi."
     }
   ]
 }

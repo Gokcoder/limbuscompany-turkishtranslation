@@ -2,23 +2,23 @@
   "dataList": [
     {
       "id": 0,
-      "place": "4. Bölge'nin Arka Sokakları'ndan Biri",
+      "place": "4. Bölge'nin Backstreet'lerinden Biri",
       "model": "로쟈",
-      "content": "Cidden, en son ne zaman karnımı bir güzel doyurabildim? Yemin ederim şu metal yığını bizden iyi besleniyor..."
+      "content": "Cidden, en son ne zaman tıka basa doymuştum ki? Yemin ederim, şu metal yığını bizden daha iyi besleniyor..."
     },
     {
       "id": 1,
       "model": "파우스트",
-      "content": "Tüm öğünlerin uygun porsiyonlara ayrıldığını unutmayın."
+      "content": "Tüm öğünlerin uygun miktarlarda porsiyonlandığını unutmayın."
     },
     {
       "id": 2,
       "model": "로쟈",
-      "content": "Bu kadarı beni ayakta tutmaya bile yetmez!"
+      "content": "Bu kadarı beni kendine getirmeye bile yetmez!"
     },
     {
       "id": 3,
-      "content": "Uzaklardan Heathcliff'in “Bunu tok karnına mı yapıyorum sanıyorsun?!” diye bağırdığını duyar gibi oldum ama Rodya hiçbir şey duymamış gibi davrandı."
+      "content": "Uzaktan Heathcliff'in “Sence bunu tok karnına mı yapıyorum?!” diye bağırdığını duyar gibi oldum ama Rodya hiçbir şey duymamış gibi davranıyordu."
     },
     {
       "id": 4,
@@ -27,27 +27,27 @@
     {
       "id": 5,
       "model": "단테",
-      "content": "<Bu otobüs kan veya protein gibi şeylerle mi çalışıyor?>"
+      "content": "<Bu otobüs kan ya da protein gibi şeylerle mi çalışıyor?>"
     },
     {
       "id": 6,
       "model": "파우스트",
-      "content": "Lobotomy Corporation tarafından çıkarılan bir enerji kaynağı olan Enkephalin ile."
+      "content": "Bu, Lobotomy Corporation tarafından çıkarılan bir enerji kaynağı olan Enkephalin."
     },
     {
       "id": 7,
       "model": "이스마엘",
-      "content": "Eski L Corp., değil mi? Enerji üretmek için Singularity'sini kullandığını duymuştum... gerçi Wing düştüğüne göre geriye sadece enkazı kaldı."
+      "content": "Önceki L Corp., değil mi? Enerji üretmek için Singularity'sini kullandığını duymuştum... gerçi Wing düştüğüne göre geriye sadece enkazı kalmıştır."
     },
     {
       "id": 8,
       "model": "파우스트",
-      "content": "Doğru, bu yüzden bugünlerde nadir bulunur hale geldi."
+      "content": "Doğru, bu yüzden de bugünlerde nadir bulunur hale geldi."
     },
     {
       "id": 9,
       "model": "파우스트",
-      "content": "Ancak Mephistopheles, Enkephalin'i bedenden zorla çıkarabilme kapasitesine sahiptir."
+      "content": "Ancak Mephistopheles, bedenden zorla Enkephalin çıkarabilme kapasitesine sahiptir."
     },
     {
       "id": 10,
@@ -56,7 +56,7 @@
     },
     {
       "id": 11,
-      "content": "Bir otobüsün çiğneyen ağzına, bir de diğer Sinner'lara emirler yağdıran Outis'e bakarken bu kelimeye takılıp kalmaktan kendimi alamadım."
+      "content": "Otobüsün çiğneyip duran ağzı ile diğer Sinner'lara emirler yağdıran Outis arasında bakışlarımı gezdirirken bu kelimeye takılıp kalmaktan kendimi alamadım."
     },
     {
       "id": 12,
@@ -75,7 +75,7 @@
     {
       "id": 15,
       "model": "파우스트",
-      "content": "İnsan şunu sorabilir: \"O halde neden tüm bedeni besliyoruz?\"—cevabı basitçe kanlarının ve kas dokularının da yakıta işlenebilmesidir."
+      "content": "\"O halde neden tüm bedeni besliyoruz?\" diye sorulabilir; bunun yanıtı basitçe, kanlarının ve kas dokularının da yakıt olarak işlenebilmesidir."
     },
     {
       "id": 16,
@@ -89,16 +89,16 @@
     },
     {
       "id": 18,
-      "content": "Faust, aracın yakıtının büyük kısmının şube tesislerinden alındığını ve insan bedenlerinden Enkephalin toplamanın uzun vadede yeterli olmayacağını anlatmaya devam etti..."
+      "content": "Faust, aracın yakıtının büyük kısmının şube tesislerinden alındığını ve insan bedenlerinden Enkephalin elde etmenin uzun vadede yeterli olmayacağını anlatmaya devam etti..."
     },
     {
       "id": 19,
-      "content": "Ama çoğunu anlayamadım."
+      "content": "Yine de çoğu kafamın üstünden uçup gitti."
     },
     {
       "id": 20,
       "model": "단테",
-      "content": "<... Pekâlâ, bu karmaşıkmış. Ama zorlu bir işin içinde olduğunuzu anlıyorum.>"
+      "content": "<... Eh, epey karmaşıkmış. Ama işinin zor olduğunu anladım.>"
     },
     {
       "id": 21,
@@ -108,7 +108,7 @@
     {
       "id": 22,
       "model": "그레고르",
-      "content": "Asıl ağır işi yapan biri varsa o da biziz... Hey! Yönetici Dostum! Daha fazlası geliyor!"
+      "content": "Ağır işi yapan biri varsa o da biziz... Hey! Yönetici Ahbap! Gelenler var!"
     }
   ]
 }

@@ -2,24 +2,24 @@
   "dataList": [
     {
       "id": 0,
-      "place": "Mephistopheles'in İçinde",
+      "place": "Mephistopheles'te",
       "model": "이스마엘",
-      "content": "Anlıyorum… Demek bütün mesele buymuş."
+      "content": "Anlıyorum… Demek mesele buymuş."
     },
     {
       "id": 1,
       "model": "파우스트",
-      "content": "Sabırsızlanmana gerek yok, Ishmael. Otobüs yoluna devam ettikçe doğal olarak…"
+      "content": "Sabırsızlanmaya gerek yok, Ishmael. Otobüs yolculuğuna devam ettikçe, doğal olarak…"
     },
     {
       "id": 2,
       "model": "베르길리우스",
-      "content": "Rastgele serserilerin canını okumaktan çok daha önemli görevler üstlenmeye başlayacaksın."
+      "content": "Doğal olarak rastgele serserilerin canını okumaktan daha önemli görevler üstlenmeye başlayacaksınız."
     },
     {
       "id": 3,
       "model": "베르길리우스",
-      "content": "Hedeflerine ulaşmak için can attığını biliyorum… ama en azından biraz sabretmeye çalış."
+      "content": "Hedeflerinize ulaşmak için sabırsızlandığınızı biliyorum… ama en azından biraz sabırlı olmaya çalışın."
     },
     {
       "id": 4,
@@ -29,22 +29,22 @@
     {
       "id": 5,
       "model": "파우스트",
-      "content": "Bu sistem ayna dünyalarındaki sınırsız olasılıklarımızdan birini çekip çıkardığı için anılarımızın bir kısmının üzerine yazılmış olacaktır."
+      "content": "Bu sistem, ayna dünyalarındaki sınırsız olasılıklarımızdan birini çekip çıkararak çalıştığı için, anılarımızın bir kısmının üzerine yazacaktır."
     },
     {
       "id": 6,
       "model": "파우스트",
-      "content": "Kısa sürede alışırsın."
+      "content": "Kısa sürede alışırsınız."
     },
     {
       "id": 7,
       "model": "로쟈",
-      "content": "Hop, bir saniye… Kulağa biraz tehlikeli geliyor, öyle değil mi?"
+      "content": "Vay, bir dakika… Kulağa biraz tehlikeli geliyor, değil mi?"
     },
     {
       "id": 8,
       "model": "로쟈",
-      "content": "Ya sonunda artık eski ben olmazsam? Heheh."
+      "content": "Ya sonunda artık eski ben olamazsam? Heheh."
     },
     {
       "id": 9,
@@ -54,17 +54,17 @@
     {
       "id": 10,
       "model": "파우스트",
-      "content": "Kendinizi Theseus'un Gemisi sanmayın."
+      "content": "Kendinizi Theseus'un Gemisi'yle karıştırmayın."
     },
     {
       "id": 11,
       "model": "파우스트",
-      "content": "Identity'leri ve onların anılarını ödünç aldığınız doğru olsa da sistem, kendi varlığınız üzerindeki kontrolü korumanızı sağlayacak şekilde tasarlanmıştır."
+      "content": "Identity'leri ve onların anılarını ödünç aldığınız doğru olsa da, sistem kendi varlığınız üzerindeki kontrolü korumanızı sağlayacak şekilde tasarlanmıştır."
     },
     {
       "id": 12,
       "model": "이상",
-      "content": "Yansımanız ne kadar farklı olursa olsun, aynadan uzaklaştığınız anda silinip gitmeye mahkûmdur."
+      "content": "Yansıman ne denli farklı olursa olsun, aynadan uzaklaştığın vakit silinip gitmeye mahkûmdur."
     },
     {
       "id": 13,
@@ -84,22 +84,22 @@
     {
       "id": 16,
       "model": "파우스트",
-      "content": "Evet, bunun bir tür yeniden doğuş ve dönüşüm olduğu söylenebilir sanırım."
+      "content": "Evet, bunun bir tür yeniden doğuş ve başkalaşım olduğu söylenebilir sanırım."
     },
     {
       "id": 17,
       "model": "로쟈",
-      "content": "Vay canına, böyle süslü kelimeleri nereden öğrendin?"
+      "content": "Vay canına, böyle havalı kelimeleri nereden öğrendin?"
     },
     {
       "id": 18,
       "model": "오티스",
-      "content": "Zamanla kaptım. Önceki mesleğim her kesimden insanla tanışmayı gerektiriyordu."
+      "content": "Kulak dolgunluğu işte. Önceki mesleğim hayatın her kesiminden insanla tanışmayı gerektiriyordu."
     },
     {
       "id": 19,
       "model": "그레고르",
-      "content": "Dönüşüm, ha…"
+      "content": "Başkalaşım, ha…"
     },
     {
       "id": 20,
@@ -109,7 +109,7 @@
     {
       "id": 21,
       "model": "베르길리우스",
-      "content": "Önce otobüse doğru yol alıyoruz. İsteyeceğinizden bile fazla vakit geçireceksiniz birlikte, o yüzden bu tartışmayı sonraya bırakın."
+      "content": "Önce otobüse doğru ilerliyoruz. İsteyeceğinizden çok daha fazla vakti bir arada geçireceksiniz, o yüzden bu tartışmayı sonraya bırakın."
     }
   ]
 }

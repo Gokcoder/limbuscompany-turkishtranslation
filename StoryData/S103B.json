@@ -2,16 +2,16 @@
   "dataList": [
     {
       "id": 0,
-      "place": "4. Bölge'nin Arka Sokaklarından Biri",
-      "content": "Otobüsün yan tarafı kabarıp ikiye yarılırken derinden, boğuk bir gürültü yükselir."
+      "place": "4. Bölge'nin Backstreet'lerinden Biri",
+      "content": "Otobüsün yan tarafı kabarıp yarılırken derin, boğuk bir gürültü yükseliyor."
     },
     {
       "id": 1,
-      "content": "Otobüsün ardına kadar açılmış ağzının önündeki zemine bir sürü insan silüeti saçılmıştı; kimilerinin bilinci hâlâ yerindeydi, kimileri ise artık tek parça değildi."
+      "content": "Otobüsün ardına kadar açılmış ağzının önündeki zemine bir sürü insan bedeni saçılmıştı—bazılarının bilinci hâlâ yerindeydi, diğerleri ise artık tek parça değildi."
     },
     {
       "id": 2,
-      "content": "Ardından o ağız daha da genişledi ve daha uygun bir kelime bulamadığım için söylüyorum, bedenleri <i>çiğnemeye</i> başladı. Her ısırık hızlı ve açgözlüydü."
+      "content": "Ardından o devasa ağız daha da genişledi ve tabiri caizse bedenleri <i>çiğnemeye</i> başladı. Her ısırık hızlı ve oburcaydı."
     },
     {
       "id": 3,
@@ -20,33 +20,33 @@
     },
     {
       "id": 4,
-      "content": "Ryōshū bu manzarayı, her anının tadını çıkarmaya kararlıymış gibi bariz bir memnuniyetle izliyordu..."
+      "content": "Ryōshū, sanki her anının tadını çıkarmaya kararlıymış gibi bu manzarayı bariz bir memnuniyetle izliyordu..."
     },
     {
       "id": 5,
-      "content": "Kenarda duran Sinclair ise gözle görülür şekilde sarsılmıştı."
+      "content": "Bir kenarda duran Sinclair, gözle görülür biçimde sarsılmış görünüyordu."
     },
     {
       "id": 6,
       "model": "싱클레어",
-      "content": "Buradaki herkes çok... Etrafımız delilerle sarılı. Siz de öyle düşünüyorsunuz, değil mi?"
+      "content": "Buradaki herkes çok... Etrafımız deli insanlarla çevrili. Siz de öyle düşünüyorsunuz, değil mi?"
     },
     {
       "id": 7,
-      "content": "Verdiği tepki, Sinners'ın nasıl bir geçmiş taşıdığını merak etmeme neden oldu."
+      "content": "Bu tepkisi, Sinner'ların nasıl bir geçmişe sahip olduğunu merak etmeme yol açtı."
     },
     {
       "id": 8,
       "model": "단테",
-      "content": "<Sadece emin olmak için... Hiçbiriniz katılmaya zorlanmadınız, değil mi?>"
+      "content": "<Sadece emin olmak için soruyorum... Hiçbiriniz katılmaya zorlanmadınız, değil mi?>"
     },
     {
       "id": 9,
-      "content": "Kafamın yerine bir saat geçirilmeden önce ne olduğu tam bir muamma, ama anlayabildiğim kadarıyla şirkete resmen zorla sokulmuştum."
+      "content": "Kafamın yerine bir saat geçirilmeden önce neler olduğu tam bir muamma, ama anladığım kadarıyla ben şirkete resmen zorla sokulmuştum."
     },
     {
       "id": 10,
-      "content": "Ve belki de benden pek farklı değillerdir—ta ki..."
+      "content": "Belki de benden pek farklı değillerdir—ya da ben öyle sanıyordum, ta ki..."
     },
     {
       "id": 11,
@@ -55,12 +55,12 @@
     },
     {
       "id": 12,
-      "content": "Sinclair, sanki açık bir yarasına basmışım gibi başını öne eğdi."
+      "content": "Sinclair, sanki hassas bir noktasına dokunmuşum gibi başını eğdi."
     },
     {
       "id": 13,
       "model": "싱클레어",
-      "content": "Doğru ya. Bu benim seçimimdi. Tüm bunlara alışacağım... değil mi?"
+      "content": "Doğru. Bu benim seçimimdi. Tüm bunlara alışacağım... değil mi?"
     },
     {
       "id": 14,
@@ -69,7 +69,7 @@
     {
       "id": 15,
       "model": "돈키호테",
-      "content": "Şirket beni çağırmamış olsa dahi girişeceğim bir vazifeydi bu! Bakın, ötedeki şer ordusu yaklaşmakta!"
+      "content": "Şirket beni çağırmamış olsa dahi yapacağım iş budur! Bakın, şu şer ordusu yaklaşmakta!"
     }
   ]
 }

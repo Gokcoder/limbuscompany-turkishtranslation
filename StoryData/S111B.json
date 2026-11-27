@@ -3,21 +3,21 @@
     {
       "id": 0,
       "place": "4. Bölge - L Corp. Şubesi İçi",
-      "content": "L Corp.'un köhneleşmiş şube tesisi binasına girdik."
+      "content": "L Corp. şube tesisinin harap olmuş binasına girdik."
     },
     {
       "id": 1,
-      "content": "Önümüzdeki karanlığa doğru ilerledikçe, yeraltı katından yükselen o berbat koku daha da keskinleşiyordu."
+      "content": "Önümüzdeki karanlığın derinliklerine ilerledikçe, yeraltı katından yükselen o berbat koku daha da keskinleşiyordu."
     },
     {
       "id": 2,
       "model": "싱클레어",
-      "content": "Öğh... Bu koku... Çok berbat..."
+      "content": "Öğh... Şu koku... Korkunç..."
     },
     {
       "id": 3,
       "model": "이상",
-      "content": "Mm... Atıkların ciğerlerimde toplandığını hissedebiliyorum."
+      "content": "Mm... Ciğerlerimde biriken atığı hissedebiliyorum."
     },
     {
       "id": 4,
@@ -27,39 +27,39 @@
     {
       "id": 5,
       "model": "파우스트",
-      "content": "Sizi son bir kez uyarayım: Eğer burada ölürseniz, Dante savaş bittikten sonra bile sizi diriltemez."
+      "content": "Son kez uyarayım: Burada ölürseniz, Dante savaş bittikten sonra bile sizi diriltemez."
     },
     {
       "id": 6,
       "model": "홉킨스",
       "teller": "Hopkins",
-      "title": "8. Derece Fixer",
+      "title": "8. Seviye Fixer",
       "content": "Diriltmek mi...?"
     },
     {
       "id": 7,
       "model": "아야",
       "teller": "Aya",
-      "title": "8. Derece Fixer",
-      "content": "Popüler bir şaka falan olmalı~ Of, şu günlerde Şehir'de dönen hikâyelere yetişemiyorum bile~"
+      "title": "8. Seviye Fixer",
+      "content": "Popüler bir şaka falan olsa gerek~ Aman, şu sıralar City'de dönen hikâyeleri takip bile edemiyorum~"
     },
     {
       "id": 8,
-      "content": "Bizi yanlış anlamış gibi görünüyorlardı ama Faust bu konuda bir yorum yapmadığı için ben de lafa girmemeye karar verdim..."
+      "content": "Bizi yanlış anlamış gibiydiler ama Faust'un bu konuda hiçbir yorum yapmadığını görünce ben de lafa girmemeye karar verdim..."
     },
     {
       "id": 9,
-      "content": "... çünkü artık gözlerimizin önündeki o çürük kokunun kaynağını neredeyse seçebiliyorduk."
+      "content": "... çünkü o çürümüş kokunun kaynağını artık gözlerimizin önünde neredeyse seçebiliyorduk."
     },
     {
       "id": 10,
       "model": "단테",
-      "content": "<Görünüşe göre bir süredir ölüler.>"
+      "content": "<Görünüşe göre bir süredir ölülermiş.>"
     },
     {
       "id": 11,
       "model": "오티스",
-      "content": "Keskin bir gözlem, Baş Yönetici. Cesetler aktif çürüme evresine ulaşmış durumda."
+      "content": "Keskin bir gözlem, İdari Yönetici. Cesetler aktif çürüme evresine ulaşmış."
     },
     {
       "id": 12,
@@ -74,12 +74,12 @@
     {
       "id": 14,
       "model": "로쟈",
-      "content": "Hım... Bir şey mi oldu, Gregor tatlım? Böceklerden mi korkuyorsun?"
+      "content": "Hı... Bir şey mi oldu, Gregor canım? Böceklerden mi korkuyorsun?"
     },
     {
       "id": 15,
       "model": "그레고르",
-      "content": "... Bak, insanların suratına ölü böcek sokacak kadar çocukça davranmayacağına inanıyorum ama..."
+      "content": "... Şimdi, insanların suratına ölü böcek sokacak kadar çocukça davranmayacağına inanmakla birlikte..."
     },
     {
       "id": 16,
@@ -89,17 +89,17 @@
     {
       "id": 17,
       "model": "그레고르",
-      "content": "Yine de olur da biriniz― Gah! Çek şunu! Komik mi sanıyorsun?!"
+      "content": "Ama yine de içinizden bir― Gah! Çek şunu! Komik mi sanıyorsun?!"
     },
     {
       "id": 18,
       "model": "로쟈",
-      "content": "Pöh... Yani, <i>gerçekten</i> çok komik~ Kimin aklına gelirdi ki bunca insan arasından senin şu börtü böcekten korkacağın..."
+      "content": "Pff... Yani, cidden <i>çok</i> komik ama~ Bunca insan arasından senin şu börtü böcekten korkacağın kimin aklına gelirdi..."
     },
     {
       "id": 19,
       "model": "로쟈",
-      "content": "... Greg? Seni bu kadar çok mu rahatsız etti?"
+      "content": "... Greg? O kadar rahatsız mı oldun?"
     },
     {
       "id": 20,
@@ -109,12 +109,12 @@
     {
       "id": 21,
       "model": "오티스",
-      "content": "Hey sen! Bu haylazlığı derhal kes. Yöneticimize fazladan endişe yaratma!"
+      "content": "Hey sen! Şu muzipliği derhâl kes. Yöneticimize fazladan dert çıkarma!"
     },
     {
       "id": 22,
       "model": "파우스트",
-      "content": "Bir dakika... buradaki şu ceset hâlâ sıcak."
+      "content": "Bir dakika... buradaki ceset, hâlâ sıcak."
     },
     {
       "id": 23,
@@ -123,39 +123,39 @@
     },
     {
       "id": 24,
-      "content": "Yuri’nin yüzüne çöken kasvet, cesetleri inceledikten sonra dağıldı."
+      "content": "Yuri'nin yüzüne çöken kasvet, cesetleri inceledikten sonra dağıldı."
     },
     {
       "id": 25,
       "model": "유리",
       "teller": "Yuri",
-      "title": "8. Derece Fixer",
-      "content": "Bunlar bizim... yani, Lobotomy Corporation’ın çalışanları değil."
+      "title": "8. Seviye Fixer",
+      "content": "Bunlar bizim... yani, Lobotomy Corporation'ın çalışanları değil."
     },
     {
       "id": 26,
       "model": "이스마엘",
-      "content": "Duyduğuma göre gömülü kalan bu tesisler artık tam bir altın madeni olarak görülüyor, vurgun peşindeki her türden insanı buraya çekiyormuş."
+      "content": "Duyduğuma göre bu gömülü tesisler artık tam bir altın madeni olarak görülüyormuş, vurgun peşindeki her türlü tipi kendine çekiyormuş."
     },
     {
       "id": 27,
       "model": "이스마엘",
-      "content": "Görünüşe göre “Lobotomy Rüyası” ya da “Enkephalin Hücumu” gibi tabirler Fixer’lar ve Sendikalar arasında yayılmaya başlamış."
+      "content": "“Lobotomy Rüyası” ya da “Enkephalin Akını” gibi tabirler Fixer'lar ve Sendikalar arasında yayılmaya başlamış görünüşe göre."
     },
     {
       "id": 28,
       "model": "료슈",
-      "content": "LR, E-Hücum... Kulağa hoş geliyor..."
+      "content": "LD, E-Rush... Kulağa hoş geliyor..."
     },
     {
       "id": 29,
       "model": "이스마엘",
-      "content": "*iç çeker* Katkın için gerçekten minnettarım. O uzun sessizliğe kesinlikle değdi."
+      "content": "*iç çeker* Katkın için çok teşekkürler. Uzun sessizliğine kesinlikle değdi."
     },
     {
       "id": 30,
       "model": "이상",
-      "content": "İngilizcenin böylesine laubali bir kullanımı, asıl manayı bulandırmaya meyilli değil midir?"
+      "content": "İngilizceyi böylesine gelişigüzel kullanmak asıl anlamı bulandırmaya meyilli değil midir?"
     },
     {
       "id": 31,
@@ -165,17 +165,17 @@
     {
       "id": 32,
       "model": "이스마엘",
-      "content": "Ha, her zamankinden çok daha fazla konuşuyor gibisin, Yi Sang."
+      "content": "Hı, her zamankinden çok daha fazla konuşuyor gibisin, Yi Sang."
     },
     {
       "id": 33,
       "model": "이상",
-      "content": "Bu tuhaf mı yansıyor?"
+      "content": "Bu dışarıdan garip mi görünüyor?"
     },
     {
       "id": 34,
       "model": "파우스트",
-      "content": "Zaten hiçbir zaman pek sessiz biri değildi."
+      "content": "Kendisi hiçbir zaman pek sessiz biri değildi."
     },
     {
       "id": 35,
@@ -185,26 +185,26 @@
     {
       "id": 36,
       "model": "오티스",
-      "content": "Keskin gözlü daha fazla uşağın olması fena bir şey değil."
+      "content": "Keskin gözlü yaverlerin sayısının artması kötü bir şey değil."
     },
     {
       "id": 37,
       "model": "오티스",
-      "content": "Bunu sürdürmeni isterim. Yürüyüşe geçelim."
+      "content": "Böyle devam etmeni isterim. İlerleyelim."
     },
     {
       "id": 38,
       "model": "이상",
-      "content": "Burada kendini kaptan gibi gösteriyorsun. O rolün yöneticiye ait olduğunu söylemeye cüret ederim."
+      "content": "Kendini buranın komutanıymış gibi gösteriyorsun. Cüret edip söyleyeyim ki o rol yöneticiye aittir."
     },
     {
       "id": 39,
       "model": "오티스",
-      "content": "... Lütfen küstahlığımı bağışlayın, Baş Yönetici."
+      "content": "... Lütfen küstahlığımı bağışlayın, İdari Yönetici."
     },
     {
       "id": 40,
-      "content": "Gafil avlanmış gibi kaşlarını çatan Outis, özür dileyerek önümde eğildi."
+      "content": "Hazırlıksız yakalanmış gibi kaşlarını çatan Outis, özür dileyerek önümde eğiliyor."
     },
     {
       "id": 41,
@@ -213,37 +213,37 @@
     },
     {
       "id": 42,
-      "content": "Cesetlerin çoğunun uzuvları tuhaf şekillerde başkalaşım geçirmişti."
+      "content": "Cesetlerin çoğunun uzuvları tuhaf şekillerde mutasyona uğramıştı."
     },
     {
       "id": 43,
-      "content": "Birinin bağırsaklarından böcek kanatları fırlamıştı, bir diğerinin ise korkunç şekilde bükülmüş antenleri sarkıyordu."
+      "content": "Birinin bağırsaklarından böcek kanatları fırlamıştı, bir diğerininse korkunç biçimde bükülmüş antenleri sarkıyordu."
     },
     {
       "id": 44,
       "model": "유리",
       "teller": "Yuri",
-      "title": "8. Derece Fixer",
-      "content": "Bunlar az önce karşılaştığımız serserilere biraz benziyorlar, değil mi?"
+      "title": "8. Seviye Fixer",
+      "content": "Bunlar az önce karşılaştığımız haydutlara biraz benziyor, değil mi?"
     },
     {
       "id": 45,
       "model": "이스마엘",
-      "content": "Şu böcek kafalı insanları mı diyorsun?"
+      "content": "Şu böcek kafalı tipleri mi diyorsun?"
     },
     {
       "id": 46,
       "model": "오티스",
-      "content": "Sessiz olun, ileride Üniforma Tangolar görüyorum."
+      "content": "Sessiz olun, ileride Üniformalı Tango'lar görüyorum."
     },
     {
       "id": 47,
-      "content": "Outis’in belirttiği gibi, koridorun ilerisinde birden fazla silüet seçilebiliyordu."
+      "content": "Outis'in belirttiği gibi, koridorun sonunda birden fazla silüet seçilebiliyordu."
     },
     {
       "id": 48,
       "model": "로쟈",
-      "content": "(Üniforma... <i>ne</i>? O da ne?)"
+      "content": "(Üniformalı... <i>ne</i>? O da neymiş?)"
     },
     {
       "id": 49,
@@ -253,19 +253,19 @@
     {
       "id": 50,
       "model": "오티스",
-      "content": "... Hı-hım."
+      "content": "... Hıhı."
     },
     {
       "id": 51,
-      "content": "Eminim hepimizin aklına Outis’in neyi kastettiğine dair aynı şey gelmişti:"
+      "content": "Eminim hepimiz Outis'in neyi kastettiği konusunda aynı şeyi düşünüyorduk:"
     },
     {
       "id": 52,
-      "content": "Faust’un bahsettiği, bu tesiste dolaşıyor olabilecek o gizemli \"Abnormality\"ler."
+      "content": "Faust'un bahsettiği, bu tesiste dolaşıyor olabilecek o esrarengiz \"Abnormality'ler\"."
     },
     {
       "id": 53,
-      "content": "O gölgeli silüetler bunlar olabilirdi."
+      "content": "O karanlık silüetler onlar olabilirdi."
     },
     {
       "id": 54,
@@ -290,13 +290,13 @@
       "id": 58,
       "teller": "Çarpık Gazi",
       "title": "G Corp. Kalıntısı",
-      "content": "Ha? Buralardaki tek insanlar biziz sanıyordum."
+      "content": "Ha? Buralarda bir tek biz varız sanıyordum."
     },
     {
       "id": 59,
       "teller": "Kaba Gazi",
       "title": "G Corp. Kalıntısı",
-      "content": "Girişteki ekibimizi mi atlatmışlar? Bu leşçiler de birbiri ardına gelip duruyor."
+      "content": "Girişteki ekibimizi mi atlatmışlar? Bu leşçiller de ardı arkası kesilmeden gelip duruyor."
     },
     {
       "id": 60,
@@ -307,7 +307,7 @@
       "id": 61,
       "teller": "Kaba Gazi",
       "title": "G Corp. Kalıntısı",
-      "content": "Cesetler mi?! Sizi piçler, sakın..."
+      "content": "Cesetler mi?! Sizi piçler, yoksa..."
     },
     {
       "id": 62,
@@ -319,7 +319,7 @@
       "id": 63,
       "teller": "Kaba Gazi",
       "title": "G Corp. Kalıntısı",
-      "content": "... Hangi delikten çıktığınızı bilmiyorum pislikler ama beni iyi dinleyin."
+      "content": "... Hangi delikten çıktığınızı bilmem pislikler ama beni iyi dinleyin."
     },
     {
       "id": 64,
@@ -331,43 +331,43 @@
       "id": 65,
       "teller": "Kaba Gazi",
       "title": "G Corp. Kalıntısı",
-      "content": "O kattaki her şey sizin olsun. Biz de burada alabildiğimizi alıp yolumuza..."
+      "content": "O kattaki her şey sizin olsun. Biz de burada bulabildiklerimizi alıp yolumuza..."
     },
     {
       "id": 66,
       "teller": "Kaba Gazi",
       "title": "G Corp. Kalıntısı",
-      "content": "... bakarız. Ha, haha."
+      "content": "... gideriz. Ha, haha."
     },
     {
       "id": 67,
       "model": "그레고르",
-      "content": "Tch, demek beni tanıdınız ha."
+      "content": "Tsk, demek beni tanıdınız ha."
     },
     {
       "id": 68,
-      "content": "Askerin gözleri Gregor’un yüzüne değdiği an..."
+      "content": "Askerin gözleri Gregor'un yüzüne değdiği anda..."
     },
     {
       "id": 69,
-      "content": "Sahte samimiyet maskeleri tuzla buz oldu."
+      "content": "O incecik nezaket maskeleri tuzla buz oldu."
     },
     {
       "id": 70,
       "teller": "Çarpık Gazi",
       "title": "G Corp. Kalıntısı",
-      "content": "Seni kahrolası hain..."
+      "content": "Seni lanet olası hain..."
     },
     {
       "id": 71,
       "model": "그레고르",
-      "content": "Ahh, siz de cepheye sürülmüş olmalısınız. Gerçek hayatta o el ilanlarındakinden daha iyi görünmüyor muyum?"
+      "content": "Ahh, demek siz de ön cepheye gönderilmişsiniz. Gerçek hayatta o broşürlerdekinden daha iyi görünmüyor muyum?"
     },
     {
       "id": 72,
       "teller": "Çarpık Gazi",
       "title": "G Corp. Kalıntısı",
-      "content": "Kes zırvalamayı! Eskiden senin suratına selam durduğuma inanamıyorum."
+      "content": "Kes zırvalamayı! Bir zamanlar senin suratına selam çaktığıma inanamıyorum."
     },
     {
       "id": 73,
@@ -378,55 +378,55 @@
       "id": 74,
       "teller": "Kaba Gazi",
       "title": "G Corp. Kalıntısı",
-      "content": "Tek bir yan etki bile yaşamadın, değil mi? O lanet olası ayrıcalığın sayesinde normal bir hayat sürebildin."
+      "content": "Tek bir yan etki bile yaşamadın, değil mi? O lanet olası ayrıcalığın sayesinde normal bir hayat sürdün."
     },
     {
       "id": 75,
       "teller": "Kaba Gazi",
       "title": "G Corp. Kalıntısı",
-      "content": "Bize bir şans bile verilmedi, ikiyüzlü şerefsiz. Savaşı kaybettiğimiz an bizi çöp gibi fırlatıp attılar."
+      "content": "Bize bir şans bile verilmedi, seni ikiyüzlü herif. Savaşı kaybettiğimiz an bizi çöp gibi fırlatıp attılar."
     },
     {
       "id": 76,
       "model": "그레고르",
-      "content": "... Ben de aynı şekilde kapı dışarı edildim, biliyorsun değil mi? Askerin hayatı bu değil midir zaten? Kullanılıp atılmak?"
+      "content": "... Ben de aynı şekilde kapı dışarı edildim, biliyorsun. Askerin hayatı bu değil midir zaten? Kullanılıp atılmak?"
     },
     {
       "id": 77,
       "model": "그레고르",
-      "content": "Görüyorum ki siz de hayatınızı buradan devam ettirmeye karar vermişsiniz; gerçek haşereler gibi çöplerin ve pisliğin içinde eşelenerek."
+      "content": "Görüyorum ki sen de hayatını buradan devam ettirmeye karar vermişsin, gerçek haşereler gibi çöplerin ve pisliklerin içini karıştırarak."
     },
     {
       "id": 78,
       "model": "오티스",
-      "content": "Dur! Düşmanını kışkırtmaktan hayır gelmez!"
+      "content": "Dur! Düşmanı kışkırtmaktan hayır gelmez!"
     },
     {
       "id": 79,
       "model": "그레고르",
-      "content": "Sen de orduda görev yaptın. Bunun nereye gideceğini biliyorsun."
+      "content": "Sen de askerlik yaptın. Bunun nereye varacağını biliyorsun."
     },
     {
       "id": 80,
       "model": "그레고르",
-      "content": "Buradan dövüşmeden çıkamayacağız."
+      "content": "Bu işten dövüşmeden sıyrılamayız."
     },
     {
       "id": 81,
       "teller": "Çarpık Gazi",
       "title": "G Corp. Kalıntısı",
-      "content": "... Geçmenize izin verecektik, gerçekten verecektik."
+      "content": "... Geçmenize izin vermeyi planlıyorduk, gerçekten."
     },
     {
       "id": 82,
       "teller": "Kaba Gazi",
       "title": "G Corp. Kalıntısı",
-      "content": "Ama şimdi seni de o hain arkadaşını da kıymaya çevireceğim."
+      "content": "Ama şimdi, seni de o hain arkadaşını da kıyma yapacağım."
     },
     {
       "id": 83,
       "model": "히스클리프",
-      "content": "Hadi oradan. Enkephalin’le yukarı çıkmamızı bekleyip bizi sırtımızdan bıçaklayacak ve mallara konacaktınız."
+      "content": "Hadi oradan. Enkephalin'le yukarı çıkmamızı bekleyip arkamızdan bıçaklayacak, sonra da malı götürecektiniz."
     },
     {
       "id": 84,
@@ -436,12 +436,12 @@
     {
       "id": 85,
       "model": "히스클리프",
-      "content": "Çoktan dibin de dibine vurmuşlar. Onlardan zerre kadar şeref beklememek lazım, değil mi?"
+      "content": "Bunlar dibin de dibini çoktan boylamış. Onurmuş şerefmiş zerre umursamalarını bekleme, tamam mı?"
     },
     {
       "id": 86,
       "model": "히스클리프",
-      "content": "Zengin ya da meteliksiz, ortada bir çıkar olduğu sürece insanlar birbirini satar. Aksini düşünüyorsan fazla safsın."
+      "content": "Zengin olsun meteliksiz olsun, ortada bir çıkar varsa insanlar birbirini satar. Aksini düşünecek kadar safsın."
     }
   ]
 }

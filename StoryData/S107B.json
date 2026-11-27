@@ -2,22 +2,22 @@
   "dataList": [
     {
       "id": 0,
-      "place": "Mephistopheles'in İçinde",
+      "place": "Mephistopheles'te",
       "model": "유리",
       "teller": "Yuri",
-      "title": "8. Seviye Fixer",
-      "content": "Şimdi Charon, söyle bakalım, burası doğu mu batı mı?"
+      "title": "8. Derece Fixer",
+      "content": "Şimdi söyle bakalım Charon, burası doğu mu yoksa batı mı?"
     },
     {
       "id": 1,
       "model": "카론",
-      "content": "Charon sadece iki yön bilir: Mephi'nin önü ve arkası."
+      "content": "Charon sadece iki yön biliyor: Mephi'nin önü ve arkası."
     },
     {
       "id": 2,
       "model": "유리",
       "teller": "Yuri",
-      "title": "8. Seviye Fixer",
+      "title": "8. Derece Fixer",
       "content": "Yön duygusu sıfır olan bir şoförle buraya kadar nasıl geldiniz?"
     },
     {
@@ -27,47 +27,47 @@
     },
     {
       "id": 4,
-      "content": "Şoför koltuğunda üç kafa bir haritanın üzerine eğilmişti."
+      "content": "Sürücü koltuğunun orada üç kafa bir haritanın üzerine eğilmişti."
     },
     {
       "id": 5,
-      "content": "Gerçi içlerinden biri diğerlerinden biraz daha farklı bir yükseklikte olabilirdi."
+      "content": "Gerçi içlerinden biri diğerlerinden biraz farklı bir yükseklikte duruyor olabilirdi."
     },
     {
       "id": 6,
       "model": "로쟈",
-      "content": "Pft... Chiquita~ Sen de onlara katılmayacak mısın?"
+      "content": "Pff... Chiquita~ Sen de onlara katılmayacak mısın?"
     },
     {
       "id": 7,
       "model": "돈키호테",
-      "content": "Affedersiniz?! Ben çocuk değilim! Ve kesinlikle ufak tefek de değilim!"
+      "content": "Affedersin ama ne dedin?! Ben çocuk değilim! Ve kesinlikle küçük de değilim!"
     },
     {
       "id": 8,
-      "content": "Don Quixote'nin yumruğunu göğe doğru kaldırıp Rodya'ya sallamasını izlerken, göz ucuyla onlara yönelen buruk bir bakış fark ettim."
+      "content": "Don Quixote'nin Rodya'ya karşı yumruğunu havaya kaldırıp sallamasını izlerken, göz ucuyla onlara yönelen acı bir bakış fark ettim."
     },
     {
       "id": 9,
       "model": "단테",
-      "content": "<... Yuri'nin zor bir çocukluk geçirmiş olabileceğini düşünmeye başlıyorum.>"
+      "content": "<... Yuri'nin zor bir çocukluk geçirmiş olabileceğini düşünmeye başladım.>"
     },
     {
       "id": 10,
-      "content": "Gregor bana doğru hızlıca bir bakış attı, başını iki yana salladı ve çenesini eline yaslayıp tekrar şoför tarafını izlemeye koyuldu."
+      "content": "Gregor bana kısa bir bakış attı, başını iki yana salladı ve çenesini eline yaslayarak sürücü tarafını izlemeye geri döndü."
     },
     {
       "id": 11,
       "model": "그레고르",
-      "content": "... En gençlerinden biri de sayılmaz gerçi. Bazı Yuvalar eskiden eline bıçak alabilecek yaştaki herkesi askere alırdı."
+      "content": "... En küçüklerinden de sayılmazdı üstelik. Bazı Nest'ler, elinde bıçak tutabilecek yaştaki herkesi askere alırdı."
     },
     {
       "id": 12,
-      "content": "Yuvalar... Yanlış hatırlamıyorsam bir Yuvanın temel olarak bir Bölgenin merkezi olduğunu anlatmışlardı."
+      "content": "Nest'ler... Yanlış hatırlamıyorsam, bir Nest'in temel olarak bir Bölge'nin merkezi olduğunu anlatmışlardı."
     },
     {
       "id": 13,
-      "content": "Görünüşe göre Yuvalar geçmişte birbirleriyle savaşa giriyormuş."
+      "content": "Görünüşe göre Nest'ler eskiden birbirleriyle savaşa giriyormuş."
     },
     {
       "id": 14,
@@ -77,17 +77,17 @@
     {
       "id": 15,
       "model": "그레고르",
-      "content": "Çok sık değil ama elbette ki yaşanıyordu."
+      "content": "Çok sık değil ama bal gibi de olurdu."
     },
     {
       "id": 16,
       "model": "그레고르",
-      "content": "... Savaşlar hakkında bilgi edinmek mi istiyorsun, Yönetici Dostum?"
+      "content": "... Savaşları öğrenmek ilgini mi çekti, Yönetici Dostum?"
     },
     {
       "id": 17,
       "model": "단테",
-      "content": "<Ah, ayrıntıları pek merak etmiyorum aslında, sadece yönetici olarak bilmem gereken bilgileri topluyorum...>"
+      "content": "<Ah, ayrıntıları pek merak etmiyorum, sadece yönetici olarak bilmem gereken bilgileri topluyorum...>"
     },
     {
       "id": 18,
@@ -95,37 +95,37 @@
     },
     {
       "id": 19,
-      "content": "Gözlerinde sanki şoför koltuğunun ötesine bakıyormuş gibi uzaklara dalmış bir ifade vardı."
+      "content": "Gözlerinde sanki sürücü koltuğunun ötesine bakıyormuş gibi dalgın bir ifade vardı."
     },
     {
       "id": 20,
       "model": "그레고르",
-      "content": "Yanlış anlama, Yönetici Dostum. Seni yargıladığım falan yok. Hatta bir patron için gayet dürüst ve doğru bir tavır olduğunu söyleyebilirim."
+      "content": "Yanlış anlama, Yönetici Dostum. Seni eleştirdiğim falan yok. Hatta bir patron için gayet dürüstçe bir tavır olduğunu söyleyebilirim."
     },
     {
       "id": 21,
-      "content": "Cebinden bir sigara paketi çıkarırken ağır ağır konuşmaya devam etti."
+      "content": "Cebinden bir paket sigara çıkararak ağır ağır devam etti."
     },
     {
       "id": 22,
       "model": "그레고르",
-      "content": "Yine de bana sorarsan cehalet mutluluktur—bence hâlâ fırsatın varken bunun tadını çıkarmalısın."
+      "content": "Yine de bana sorarsan cehalet mutluluktur; elindeyken tadını çıkar derim."
     },
     {
       "id": 23,
       "model": "그레고르",
-      "content": "Savaş, insana yapışıp bir daha asla peşini bırakmayan türden bir bilgidir."
+      "content": "Savaş, insanın yakasına yapışıp bir daha bırakmayan türden bir bilgidir."
     },
     {
       "id": 24,
-      "content": "Başka tek bir söz etmeden sigarasını yaktı."
+      "content": "Başka bir söz etmeden sigarasını yaktı."
     },
     {
       "id": 25,
       "model": "유리",
       "teller": "Yuri",
-      "title": "8. Seviye Fixer",
-      "content": "Hayır, o kavşaktan sağa dönmen gerekiyordu!"
+      "title": "8. Derece Fixer",
+      "content": "Hayır, o kavşaktan sağa dönmeliydin!"
     },
     {
       "id": 26,
@@ -135,7 +135,7 @@
     {
       "id": 27,
       "model": "카론",
-      "content": "Ahh... Şoförlüğün çilesi işte."
+      "content": "Ah... Bir şoförün çilesi."
     },
     {
       "id": 28,
@@ -144,11 +144,11 @@
     },
     {
       "id": 29,
-      "content": "Gregor kıs kıs güldü, her nefes verişinde duman dolu ağzından birer bulut yükseliyordu."
+      "content": "Gregor kıkırdadı; her gülüşünde dumanla dolu ağzından bir nefes dışarı süzüldü."
     },
     {
       "id": 30,
-      "content": "Başından neler geçtiğini hâlâ merak ediyordum ama şimdilik başka şeylere odaklanmam gerektiği konusunda haklı."
+      "content": "Neler yaşadığını hâlâ merak ediyordum ama şimdilik başka şeylere odaklanmam gerektiği konusunda haklı."
     },
     {
       "id": 31,
@@ -157,29 +157,29 @@
     {
       "id": 32,
       "model": "베르길리우스",
-      "content": "Didişmeyi bırakın artık. Daha fazla düşman yaklaşıyor."
+      "content": "Didişmeyi kesin artık. Yeni düşmanlar yaklaşıyor."
     },
     {
       "id": 33,
-      "teller": "Baş Serseri",
-      "title": "4. Bölge Arka Sokakları",
-      "content": "Arkadaşlarımı o otobüsün içine tıktınız, sizi hasta herifler! Delirdiniz mi?"
+      "teller": "Serseri Başı",
+      "title": "4. Bölge Backstreet'leri",
+      "content": "Arkadaşlarımı o otobüse tıktınız, hasta herifler! Delirdiniz mi siz?"
     },
     {
       "id": 34,
-      "teller": "Baş Serseri",
-      "title": "4. Bölge Arka Sokakları",
-      "content": "Bunun bedelini ödeyeceksiniz! Otobüsü alıp gidecektik sadece ama şimdi hepinizin kanını dökmem gerekecek!"
+      "teller": "Serseri Başı",
+      "title": "4. Bölge Backstreet'leri",
+      "content": "Bunun bedelini ödeyeceksiniz! Otobüsü alıp gidecektik sadece ama şimdi hepinizin kanını akıtmak zorundayım!"
     },
     {
       "id": 35,
       "model": "카론",
-      "content": "Verg, yakıt huysuzlanıyor. Çok ağız gürültü yapınca Charon'un başı dönüyor."
+      "content": "Verg, yakıt huysuzlanıyor. Çok fazla ağız gürültü yapınca Charon'un başı dönüyor."
     },
     {
       "id": 36,
       "model": "베르길리우스",
-      "content": "Endişelenecek bir şey yok, Charon. Yakında çenelerini kapatacaklar."
+      "content": "Endişelenecek bir şey yok, Charon. Çok geçmeden çenelerini kapatacaklar."
     },
     {
       "id": 37,

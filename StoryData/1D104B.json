@@ -2,47 +2,47 @@
   "dataList": [
     {
       "id": 0,
-      "place": "4. Bölge - LC Şubesi İç Mekânı",
+      "place": "4. Bölge - LC Şubesi İçi",
       "model": "파우스트",
-      "content": "Pekâlâ, sanırım burası da en az diğerleri kadar iş görür."
+      "content": "Pekâlâ, burası da diğerleri kadar uygun sanırım."
     },
     {
       "id": 1,
-      "content": "Kapıyı açar açmaz Faust aniden yanıma doğru yürüyüp yolumu kesti."
+      "content": "Kapıyı açar açmaz Faust aniden yanıma yürüyüp yolumu kesti."
     },
     {
       "id": 2,
       "model": "파우스트",
-      "content": "Dante, gözlerinizi kapatın ve karanlıkta saklanan yıldızı arayın."
+      "content": "Dante, gözlerini kapat ve karanlıkta saklanan yıldızı ara."
     },
     {
       "id": 3,
       "model": "파우스트",
-      "content": "Parlak olmasa da varlığını belli etmek için göz kırpar; hakikatin yıldızı."
+      "content": "Parlak olmasa da kendini belli etmek için göz kırpmaya devam eder—hakikatin yıldızı."
     },
     {
       "id": 4,
       "model": "단테",
-      "content": "<Yıldız mı... Bu seferki canımı yakmayacak, değil mi?>"
+      "content": "<Yıldız mı... Bu seferki acıtmayacak, değil mi?>"
     },
     {
       "id": 5,
       "model": "파우스트",
-      "content": "Yalnızca yerini tespit edeceğiniz için size herhangi bir acı vermemesi gerekir."
+      "content": "Sadece yerini tespit edeceğin için sana herhangi bir acı vermemeli."
     },
     {
       "id": 6,
-      "content": "Faust'un bunu söyleyiş tarzında içime sinmeyen bir şey vardı ama ona güvenmeye karar verip görüşümü kapattım."
+      "content": "Faust'un bunu söyleyiş tarzında beni rahatsız eden bir şey vardı ama ona güvenmeye karar verip görüşümü kapattım."
     },
     {
       "id": 7,
       "model": "파우스트",
-      "content": "Gözlerinizi açtığınızda, o çok uzak görünen yıldız..."
+      "content": "Gözlerini açtığında, o kadar uzak görünen yıldız..."
     },
     {
       "id": 8,
       "model": "파우스트",
-      "content": "... bakışlarınıza karşılık veriyor olacak."
+      "content": "...bakışlarına karşılık veriyor olacak."
     },
     {
       "id": 9,
@@ -57,34 +57,34 @@
     {
       "id": 11,
       "model": "파우스트",
-      "content": "Pek sayılmaz. Sizin aracılığınızla artık hepimiz görebiliyoruz."
+      "content": "Tam olarak değil. Senin sayende artık hepimiz onu görebiliyoruz."
     },
     {
       "id": 12,
       "model": "파우스트",
-      "content": "Bir zindanın içinde olsak da artık yıldız aracılığıyla yeteneğinizin nimetlerinden faydalanabiliriz."
+      "content": "Bir zindanın içinde olmamıza rağmen artık yıldız aracılığıyla senin yeteneğinden faydalanabiliriz."
     },
     {
       "id": 13,
       "model": "이스마엘",
-      "content": "O hâlde şu saati biraz çabuk çevirebilir misin lütfen? Sanırım omzum çıktı."
+      "content": "Öyleyse şu saat işini biraz çabuk halledebilir misin lütfen? Sanırım omzum çıktı."
     },
     {
       "id": 14,
       "model": "유리",
       "teller": "Yuri",
       "title": "8. Seviye Fixer",
-      "content": "Saat mi? Sadece süs değil miydi o?"
+      "content": "Saat mi? Sadece gösteriş için değil miydi?"
     },
     {
       "id": 15,
       "model": "그레고르",
-      "content": "Tek yaptığı bu değil. Gerçekten harika bir gücü var. Gelip bir bakmalısın, Yuri."
+      "content": "Tek yaptığı bu değil. Bayağı havalı bir gücü var. Gelip bir bakmalısın, Yuri."
     },
     {
       "id": 16,
       "model": "단테",
-      "content": "<... Çektiğim acıyı kimse fark etmeyecek mi?>"
+      "content": "<...Çektiğim acıyı kimse fark etmeyecek mi?>"
     }
   ]
 }

@@ -2,9 +2,9 @@
   "dataList": [
     {
       "id": 0,
-      "place": "4. Bölge - LC Şubesi İçi",
+      "place": "4. Bölge - LC Şubesi İç Mekanı",
       "model": "이스마엘",
-      "content": "Burada ya da ileride o eski askerlere dair hiçbir iz göremiyorum."
+      "content": "Buralarda ya da ileride o eski askerlerden hiçbir iz göremiyorum."
     },
     {
       "id": 1,
@@ -13,49 +13,49 @@
     },
     {
       "id": 2,
-      "content": "İlerledikçe, oldukça uzun süredir burada olduğu anlaşılan cesetlerle karşılaştık."
+      "content": "İlerledikçe, oldukça uzun bir süredir burada yatıyor gibi görünen cesetlerle karşılaştık."
     },
     {
       "id": 3,
       "model": "유리",
       "teller": "Yuri",
-      "title": "8. Seviye Fixer",
-      "content": "Bunlar bizim... yani L Corp. çalışanları..."
+      "title": "8. Derece Fixer",
+      "content": "Bunlar bizim— yani, L Corp.'un çalışanları..."
     },
     {
       "id": 4,
       "model": "이상",
-      "content": "Küt alet izleri görüyorum. Aslında tüm cesetlerde aynı izler var."
+      "content": "Küt alet izleri görüyorum. Hatta tüm cesetlerde aynı izler mevcut."
     },
     {
       "id": 5,
       "model": "유리",
       "teller": "Yuri",
-      "title": "8. Seviye Fixer",
-      "content": "Bir yönetim raporu... Bu belge, Abnormality'leri kontrol altında tutma talimatlarını içeriyor."
+      "title": "8. Derece Fixer",
+      "content": "Bir yönetim raporu... Bu belge, Abnormality'leri kontrol altında tutmaya dair talimatları içeriyor."
     },
     {
       "id": 6,
       "model": "유리",
       "teller": "Yuri",
-      "title": "8. Seviye Fixer",
-      "content": "Ama bir Abnormality'yi yönetmekle görevli çalışanlar genellikle talimatları en ince ayrıntısına kadar kusursuzca ezberler... Bunlara ihtiyaç duymazlardı. Öyleyse neden...?"
+      "title": "8. Derece Fixer",
+      "content": "Ama bir Abnormality'yi yönetmekle görevli çalışanlar talimatları genellikle en ince ayrıntısına kadar kusursuzca ezberler... Bunlara ihtiyaçları olmazdı. Öyleyse neden...?"
     },
     {
       "id": 7,
       "model": "이상",
-      "content": "Sanırım Abnormality kaçtığında hiçbirinin elinde gerekli bilgi yoktu..."
+      "content": "Korkarım Abnormality kaçtığında hiçbiri gerekli bilgiye sahip değildi..."
     },
     {
       "id": 8,
       "model": "히스클리프",
-      "content": "... Hmh."
+      "content": "... Hıh."
     },
     {
       "id": 9,
       "model": "유리",
       "teller": "Yuri",
-      "title": "8. Seviye Fixer",
+      "title": "8. Derece Fixer",
       "content": "Eğer yumurtalar henüz muhafaza altına alınmadıysa... durum bu olabilir."
     },
     {
@@ -66,7 +66,7 @@
     {
       "id": 11,
       "model": "이스마엘",
-      "content": "Nasıl bir Abnormality bunca insanı katletmiş olabilir ki...?"
+      "content": "Nasıl bir Abnormality bunca insanı katletmiş olabilir...?"
     },
     {
       "id": 12,
@@ -77,8 +77,8 @@
       "id": 13,
       "model": "홉킨스",
       "teller": "Hopkins",
-      "title": "8. Seviye Fixer",
-      "content": "... Bilirsiniz, Büromuz geçenlerde oldukça pahalı bir ekipman satın aldı."
+      "title": "8. Derece Fixer",
+      "content": "... Bakın, bizim Ofis geçenlerde oldukça pahalı bir ekipman satın aldı."
     },
     {
       "id": 14,
@@ -89,8 +89,8 @@
       "id": 15,
       "model": "홉킨스",
       "teller": "Hopkins",
-      "title": "8. Seviye Fixer",
-      "content": "Kaynaklar, belirli bir kattan sonra toksin seviyelerinin yükselmeye başlayacağını söylüyordu."
+      "title": "8. Derece Fixer",
+      "content": "Kaynaklar, belirli bir kattan sonra toksin seviyelerinin yükselmeye başlayacağını öngörüyordu."
     },
     {
       "id": 16,
@@ -100,63 +100,63 @@
     {
       "id": 17,
       "model": "돈키호테",
-      "content": "Hiçbir savaş zorluklar olmadan kazanılma― Pöf, öğh! *öhö*"
+      "content": "Hiçbir cenk meşakkatsiz veril― Öhö, öğğ! *öksürür*"
     },
     {
       "id": 18,
       "model": "홉킨스",
       "teller": "Hopkins",
-      "title": "8. Seviye Fixer",
+      "title": "8. Derece Fixer",
       "content": "Sürekli maruz kalmanın kanamaya yol açabileceği de söylenmişti."
     },
     {
       "id": 19,
       "model": "로쟈",
-      "content": "Ngh... Peki sen nasıl bu kadar iyisin?"
+      "content": "Igh... Peki sen nasıl iyisin?"
     },
     {
       "id": 20,
       "model": "유리",
       "teller": "Yuri",
-      "title": "8. Seviye Fixer",
+      "title": "8. Derece Fixer",
       "content": "Bu... Çalışanlara dağıtılan Abnormality karşıtı gaz bombası."
     },
     {
       "id": 21,
       "model": "유리",
       "teller": "Yuri",
-      "title": "8. Seviye Fixer",
-      "content": "Biri... *öhö* patlamış olmalı... buradaki cesetlerin arasında bir yerde..."
+      "title": "8. Derece Fixer",
+      "content": "Biri... *öksürür* buradaki cesetlerin arasında bir yerde... patlamış olmalı..."
     },
     {
       "id": 22,
       "model": "홉킨스",
       "teller": "Hopkins",
-      "title": "8. Seviye Fixer",
+      "title": "8. Derece Fixer",
       "content": "Evet. Görünüşe göre bu bölgede toksisite seviyesi epey yüksek."
     },
     {
       "id": 23,
-      "content": "Biz farkına varmadan Hopkins çoktan bir gaz maskesi takmıştı."
+      "content": "Biz farkına bile varmadan Hopkins gaz maskesini takmıştı."
     },
     {
       "id": 24,
       "model": "로쟈",
-      "content": "Hey, peki ya biz?"
+      "content": "Hey, peki ya biz ne olacağız?"
     },
     {
       "id": 25,
       "model": "파우스트",
-      "content": "Bize herhangi bir ek malzeme tahsis edilmedi."
+      "content": "Bize herhangi bir ek teçhizat tahsis edilmedi."
     },
     {
       "id": 26,
       "model": "히스클리프",
-      "content": "Seni kaypak sıçan, bunu biliyordun demek? Adi pislik, sen tam bir— Ngh..."
+      "content": "Seni sinsi sıçan, bunu biliyor muydun? Aşağılık pislik herifin tekis— Igh..."
     },
     {
       "id": 27,
-      "content": "Heathcliff cümlesini tamamlayamadan tek dizinin üzerine çöktü."
+      "content": "Heathcliff sözünü tamamlayamadan bir dizinin üzerine çöktü."
     },
     {
       "id": 28,
@@ -166,120 +166,120 @@
     {
       "id": 29,
       "model": "파우스트",
-      "content": "Sakin kalmaya çalışın, hareketi en aza indirin ve düzenli aralıklarla nefes alın."
+      "content": "Sakin kalmaya çalışın, hareketinizi en aza indirin ve düzenli aralıklarla nefes alın."
     },
     {
       "id": 30,
       "model": "유리",
       "teller": "Yuri",
-      "title": "8. Seviye Fixer",
-      "content": "Hopkins... Neden... *öhö* Neden beni uyarmadın?"
+      "title": "8. Derece Fixer",
+      "content": "Hopkins... Neden... *öksürür* Neden beni uyarmadın?"
     },
     {
       "id": 31,
       "model": "홉킨스",
       "teller": "Hopkins",
-      "title": "8. Seviye Fixer",
+      "title": "8. Derece Fixer",
       "content": "Ah, benim de sana bir sorum var, Yuri."
     },
     {
       "id": 32,
       "model": "홉킨스",
       "teller": "Hopkins",
-      "title": "8. Seviye Fixer",
-      "content": "Büromuzun değerli fonlarını senin gibi bir yükün harcayacağı pahalı zımbırtılara çarçur etmesine neden göz yumayım ki?"
+      "title": "8. Derece Fixer",
+      "content": "Senin gibi bir ayak bağının çarçur etmesi için Ofisimizin değerli bütçesini neden pahalı ekipmanlara harcatayım ki?"
     },
     {
       "id": 33,
       "model": "유리",
       "teller": "Yuri",
-      "title": "8. Seviye Fixer",
+      "title": "8. Derece Fixer",
       "content": "......"
     },
     {
       "id": 34,
       "model": "홉킨스",
       "teller": "Hopkins",
-      "title": "8. Seviye Fixer",
+      "title": "8. Derece Fixer",
       "content": "Gerçekçi olalım. Başından beri aramıza katılabilmiş olman bile bir mucize."
     },
     {
       "id": 35,
       "model": "홉킨스",
       "teller": "Hopkins",
-      "title": "8. Seviye Fixer",
-      "content": "Aya senden hoşlanmış, sana ayrıcalık tanımış olabilir... Ama artık öldüğüne göre kimin umurunda?"
+      "title": "8. Derece Fixer",
+      "content": "Aya sana ayrıcalık tanıyacak kadar kanı ısınmış olabilir... Ama artık öldüğüne göre kimin umurunda?"
     },
     {
       "id": 36,
       "model": "히스클리프",
-      "content": "Sinsi herif... Kendinle nasıl yaşayabiliyorsun...?"
+      "content": "Şerefsiz herif... Nasıl yüzün kızarmadan yaşıyorsun...?"
     },
     {
       "id": 37,
       "model": "홉킨스",
       "teller": "Hopkins",
-      "title": "8. Seviye Fixer",
+      "title": "8. Derece Fixer",
       "content": "Saçmalama, bir Fixer için her şey mübahtır."
     },
     {
       "id": 38,
       "model": "홉킨스",
       "teller": "Hopkins",
-      "title": "8. Seviye Fixer",
-      "content": "Kızıl Bakış'ın yanında birileri olduğunu duymak merakımı gıdıklamıştı ama görünüşe bakılırsa..."
+      "title": "8. Derece Fixer",
+      "content": "Red Gaze'in yanında birileri olduğunu duyunca meraklanmıştım ama görünen o ki..."
     },
     {
       "id": 39,
       "model": "홉킨스",
       "teller": "Hopkins",
-      "title": "8. Seviye Fixer",
-      "content": "Tek bir araştırma bile yapmadan bu ölüm tuzaklarının ortasına dalmanın iyi bir fikir olduğunu sanan bir avuç derme çatma kaçıktan ibaretmişsiniz."
+      "title": "8. Derece Fixer",
+      "content": "En ufak bir araştırma bile yapmadan bu ölüm tuzaklarının ortasına dalmayı iyi fikir sanan derme çatma bir deliler sürüsüymüşsünüz."
     },
     {
       "id": 40,
       "model": "히스클리프",
-      "content": "İnanamıyorum... şu şerefsizin elini kolunu sallayarak gitmesine izin vermek zorundayız..."
+      "content": "İnanamıyorum... şu adi herifin elini kolunu sallayarak gitmesine izin vereceğimize..."
     },
     {
       "id": 41,
-      "content": "Düşmanca tavrı sezen Hopkins geri çekildi ve çıkışa doğru hızla koştu."
+      "content": "Düşmanlığı sezen Hopkins geri çekildi ve hızla çıkışa doğru koştu."
     },
     {
       "id": 42,
       "model": "홉킨스",
       "teller": "Hopkins",
-      "title": "8. Seviye Fixer",
-      "content": "Neyse, en azından sayenizde kucak dolusu Enkephalin kapmayı başardım."
+      "title": "8. Derece Fixer",
+      "content": "Eh, en azından sayenizde bir kucak dolusu Enkephalin kapmayı başardım."
     },
     {
       "id": 43,
       "model": "홉킨스",
       "teller": "Hopkins",
-      "title": "8. Seviye Fixer",
-      "content": "Raporuma hepinizin kaybolduğunu yazacağım, çünkü \"boğularak ölüm\" fazla utanç verici."
+      "title": "8. Derece Fixer",
+      "content": "Raporuma hepinizin kaybolduğunu yazacağım, çünkü “boğularak ölüm” fazlasıyla utanç verici."
     },
     {
       "id": 44,
       "model": "홉킨스",
       "teller": "Hopkins",
-      "title": "8. Seviye Fixer",
-      "content": "Hadi eyvallah."
+      "title": "8. Derece Fixer",
+      "content": "Bay bay."
     },
     {
       "id": 45,
       "model": "유리",
       "teller": "Yuri",
-      "title": "8. Seviye Fixer",
+      "title": "8. Derece Fixer",
       "content": "......"
     },
     {
       "id": 46,
-      "content": "Yuri yere yığıldı, burnundan ellerine akan kanı izledi."
+      "content": "Yuri yere yığıldı ve burnundan ellerine süzülen kanı izledi."
     },
     {
       "id": 47,
-      "content": "Ve tek olan o değildi. Rodya, Heathcliff ve diğer Sinners da kanlar içinde kıvranıyordu."
+      "content": "Ve tek olan o değildi. Rodya, Heathcliff ve diğer Sinner'lar da kanlar içinde kıvranıyordu."
     },
     {
       "id": 48,
@@ -289,28 +289,28 @@
     {
       "id": 49,
       "model": "그레고르",
-      "content": "Tsk, bunu ondan bir hatıran olsun diye yanıma almıştım..."
+      "content": "Tüh, onu hatırlayacağın bir hatıran olsun diye bunu yanıma almıştım..."
     },
     {
       "id": 50,
-      "content": "Elinde Hopkins'in taktığıyla aynı türde bir gaz maskesi tutuyordu."
+      "content": "Elinde Hopkins'in taktığı türden bir gaz maskesi tutuyordu."
     },
     {
       "id": 51,
       "model": "유리",
       "teller": "Yuri",
-      "title": "8. Seviye Fixer",
+      "title": "8. Derece Fixer",
       "content": "Ama neden..."
     },
     {
       "id": 52,
       "model": "그레고르",
-      "content": "Demek Bayan Aya, o— *öhö* —seni kolluyormuş, ha...? Öyleyse bu senin sayılır."
+      "content": "Demek Bayan Aya sana— *öksürür* —göz kulak oluyordu, ha...? Öyleyse bu senin sayılır."
     },
     {
       "id": 53,
       "model": "그레고르",
-      "content": "Bizim hazırlıksız kaçıklar ekibine gelince... bir çıkış yolumuz var. Bizi merak etme."
+      "content": "Bizim hazırlıksız deliler sürüsüne gelince... bir çıkış yolumuz var. Bizi dert etme."
     },
     {
       "id": 54,
@@ -320,34 +320,34 @@
       "id": 55,
       "model": "유리",
       "teller": "Yuri",
-      "title": "8. Seviye Fixer",
+      "title": "8. Derece Fixer",
       "content": "... Haklı olduğunu biliyorum."
     },
     {
       "id": 56,
       "model": "유리",
       "teller": "Yuri",
-      "title": "8. Seviye Fixer",
-      "content": "Benim gibi bağlantıları olmayan birinin, gece gündüz ne kadar ayak işlerine koşarsa koşsun bir Büro tarafından takdir edilmesinin zor olduğunu biliyorum."
+      "title": "8. Derece Fixer",
+      "content": "Benim gibi arkasında kimsesi olmayan birinin, gece gündüz ne kadar ayak işlerine koşarsa koşsun bir Ofis tarafından takdir edilmesinin zor olduğunu biliyorum."
     },
     {
       "id": 57,
       "model": "유리",
       "teller": "Yuri",
-      "title": "8. Seviye Fixer",
-      "content": "Şubenin kilitlenmesine sadece 3 dakika kalmıştı..."
+      "title": "8. Derece Fixer",
+      "content": "Şubenin kilitlenmesine yalnızca 3 dakika kalmıştı..."
     },
     {
       "id": 58,
       "teller": "Anons",
       "title": "L Corp.",
-      "content": "[TESİS GÖMME İŞLEMİ BAŞLATILIYOR.]"
+      "content": "[TESİS GÖMÜLME İŞLEMİ BAŞLATILIYOR.]"
     },
     {
       "id": 59,
       "model": "유리",
       "teller": "Yuri",
-      "title": "8. Seviye Fixer",
+      "title": "8. Derece Fixer",
       "content": "Kapılar üzerime kapanmak üzereydi."
     },
     {
@@ -366,95 +366,95 @@
       "id": 62,
       "model": "유리",
       "teller": "Yuri",
-      "title": "8. Seviye Fixer",
+      "title": "8. Derece Fixer",
       "content": "Peki ne yapmam gerekiyordu?"
     },
     {
       "id": 63,
       "model": "유리",
       "teller": "Yuri",
-      "title": "8. Seviye Fixer",
-      "content": "Hayatta kalmam bu kadar yanlış mı?"
+      "title": "8. Derece Fixer",
+      "content": "Hayatta kalmış olmam bu kadar mı yanlış?"
     },
     {
       "id": 64,
       "model": "유리",
       "teller": "Yuri",
-      "title": "8. Seviye Fixer",
+      "title": "8. Derece Fixer",
       "content": "İş arkadaşlarımla birlikte diri diri gömülmeli miydim?"
     },
     {
       "id": 65,
       "model": "유리",
       "teller": "Yuri",
-      "title": "8. Seviye Fixer",
-      "content": "Sırf Abnormality'lerin dışarı çıkmasını önlemek için tüm bina kilitleniyordu!"
+      "title": "8. Derece Fixer",
+      "content": "Koca bina sırf Abnormality'lerin dışarı çıkmasını engellemek için mühürleniyordu!"
     },
     {
       "id": 66,
       "model": "그레고르",
-      "content": "*hırıltı* Bu bir günah. Burada, aşağıda öyle."
+      "content": "*hırıldar* Günah. Buralarda öyle."
     },
     {
       "id": 67,
       "model": "이스마엘",
-      "content": "*öhö* *öhö* Bu biraz acıttı doğrusu, Gregor..."
+      "content": "*öksürür* *tıksırır* Bu biraz ağır oldu, Gregor..."
     },
     {
       "id": 68,
-      "content": "Bir an boş boş durdum, sonra kendime gelip Sinners'a baktım."
+      "content": "Bir an boş boş öylece dikildim, ardından kendime gelip Sinner'lara doğru baktım."
     },
     {
       "id": 69,
-      "content": "Yarısı şimdiden yerde ölü yatıyordu ve Ishmael'in başı da son sözlerini söyledikten hemen sonra öne düştü."
+      "content": "Yarısı çoktan yerde cansız yatıyordu ve Ishmael de son sözlerini söyledikten hemen sonra başını önüne eğdi."
     },
     {
       "id": 70,
       "model": "유리",
       "teller": "Yuri",
-      "title": "8. Seviye Fixer",
-      "content": "Bir günah..."
+      "title": "8. Derece Fixer",
+      "content": "Günah..."
     },
     {
       "id": 71,
       "model": "그레고르",
-      "content": "Ama... *hırıltı* ne olmuş yani, dostum..."
+      "content": "Ama... *hırıldar* ne olmuş yani, dostum..."
     },
     {
       "id": 72,
       "model": "그레고르",
-      "content": "Kimseyi umursamadan yaşamaya devam etmelisin."
+      "content": "Kimsenin umurunda değilmiş gibi yaşamaya devam etmelisin."
     },
     {
       "id": 73,
       "model": "그레고르",
-      "content": "*öhö* Olmuş bitmiş şeyler için kendini suçlamak... yüreğini tüketir..."
+      "content": "*öksürür* Olup bitenlerin suçunu kendine yüklemek... yüreğini tüketir..."
     },
     {
       "id": 74,
       "model": "유리",
       "teller": "Yuri",
-      "title": "8. Seviye Fixer",
+      "title": "8. Derece Fixer",
       "content": "......"
     },
     {
       "id": 75,
-      "content": "Gregor da son nefesini verince, hayatta kalanlar yalnızca Yuri ve ben olduk."
+      "content": "Gregor son nefesini verdikten sonra geriye yalnızca Yuri ve ben kaldık."
     },
     {
       "id": 76,
       "model": "단테",
-      "content": "<Şey... B-bizim için fazla endişelenme. Onları geri götürüp diriltebilirim.>"
+      "content": "<Şey... B-bizim için çok endişelenme. Onları oraya geri götürüp diriltebilirim.>"
     },
     {
       "id": 77,
-      "content": "Yuri'nin duyabildiği tek şeyin mekanik tik tak sesleri olduğunu biliyordum, yine de sözlerimi ona iletmek için elimden geleni yaptım."
+      "content": "Yuri'nin duyabildiği tek şeyin mekanik tik taklar olduğunu biliyordum, yine de sözlerimi ona aktarmak için elimden geleni yaptım."
     },
     {
       "id": 78,
       "model": "유리",
       "teller": "Yuri",
-      "title": "8. Seviye Fixer",
+      "title": "8. Derece Fixer",
       "content": "... Biliyorum."
     },
     {
@@ -463,34 +463,34 @@
     },
     {
       "id": 80,
-      "content": "Uzun, ağır ve garip bir kasvetin ardından zehirli gaz nihayet dağıldı."
+      "content": "Uzun, ağır ve kasvetli bir bekleyişin ardından zehirli gaz nihayet dağıldı."
     },
     {
       "id": 81,
       "model": "유리",
       "teller": "Yuri",
-      "title": "8. Seviye Fixer",
+      "title": "8. Derece Fixer",
       "content": "... Görünüşe göre artık sorun yok."
     },
     {
       "id": 82,
       "model": "단테",
-      "content": "<Hmm? Ah, evet.>"
+      "content": "<Hım? Ah, evet.>"
     },
     {
       "id": 83,
       "model": "유리",
       "teller": "Yuri",
-      "title": "8. Seviye Fixer",
-      "content": "Sana yardım edeyim. Hadi gidip adamlarını hayata döndürelim."
+      "title": "8. Derece Fixer",
+      "content": "Sana yardım edeyim. Hadi gidip ekibini hayata döndürelim."
     },
     {
       "id": 84,
-      "content": "Bunun üzerine Yuri gaz maskesini çıkardı ve Sinners'ı teker teker sakin bir şekilde omuzlarında taşıdı."
+      "content": "Bunun üzerine Yuri gaz maskesini çıkardı ve Sinner'ları tek tek omzuna alıp sakin bir şekilde taşıdı."
     },
     {
       "id": 85,
-      "content": "Yüzündeki ifadeye nasıl karşılık vereceğimi bilemediğim için sessiz kalmaya karar verdim."
+      "content": "Yüzündeki ifadeye nasıl karşılık vereceğimi bilemediğimden sessiz kalmaya karar verdim."
     }
   ]
 }

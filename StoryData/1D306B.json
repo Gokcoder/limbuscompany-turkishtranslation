@@ -2,19 +2,19 @@
   "dataList": [
     {
       "id": 0,
-      "place": "4. Bölge - LC Şubesi İçi",
+      "place": "4. Bölge - LC Şubesi İç Kısmı",
       "model": "파우스트",
       "content": "Dante, bu muhafaza ünitesinde diğerlerinden farklı bir şey var gibi görünüyor, öyle değil mi?"
     },
     {
       "id": 1,
       "model": "단테",
-      "content": "<Evet, gerçekten de öyle... Bir dakika, bu―?>"
+      "content": "<Evet, gerçekten de öyle... Bekle, yoksa bu―?>"
     },
     {
       "id": 2,
       "model": "파우스트",
-      "content": "Evet, Golden Bough'un kök saldığı Abnormality'yi büyük ihtimalle orada bulabiliriz."
+      "content": "Evet, büyük ihtimalle Golden Bough'un kök saldığı Abnormality'yi bulabileceğimiz yer burası."
     },
     {
       "id": 3,
@@ -26,7 +26,7 @@
       "model": "유리",
       "teller": "Yuri",
       "title": "8. Seviye Fixer",
-      "content": "Baksana, Gregor..."
+      "content": "Şey, Gregor..."
     },
     {
       "id": 5,
@@ -38,7 +38,7 @@
     {
       "id": 6,
       "model": "그레고르",
-      "content": "... Olur, kulağa hoş geliyor. Eminim hoşuna gidecektir."
+      "content": "... Evet, kulağa hoş geliyor. Eminim hoşuna gidecektir."
     },
     {
       "id": 7,

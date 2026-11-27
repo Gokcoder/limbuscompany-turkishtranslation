@@ -3,7 +3,7 @@
     {
       "id": 0,
       "place": "4. Bölge - LC Şubesi İçi",
-      "content": "Bir kat daha aşağı indik."
+      "content": "Bir alt kata daha indik."
     },
     {
       "id": 1,
@@ -20,17 +20,17 @@
     {
       "id": 3,
       "model": "파우스트",
-      "content": "Her kat, kendi alanını belirleyen bir Abnormality tarafından mesken tutulmuş olmalı."
+      "content": "Her kat, kendi bölgesini işaretleyen bir Abnormality tarafından tutuluyor olmalı."
     },
     {
       "id": 4,
       "model": "로쟈",
-      "content": "Cidden mi?! Daha fazlası mı var?"
+      "content": "Cidden mi?! Bunlardan daha fazla mı var?"
     },
     {
       "id": 5,
       "model": "그레고르",
-      "content": "Peki... Karşımıza ne çıkacağına dair tüm bu bilgileri nereden öğrendin?"
+      "content": "Peki... Karşımıza ne çıkacağına dair bütün bu bilgileri nereden öğrendin?"
     },
     {
       "id": 6,
@@ -42,22 +42,22 @@
       "model": "유리",
       "teller": "Yuri",
       "title": "8. Seviye Fixer",
-      "content": "Rehber, Öncü Ekip'in önceden keşif yaptığını söylemişti."
+      "content": "Rehberde, Öncü Ekip'in önceden keşif yaptığı yazıyordu."
     },
     {
       "id": 8,
       "model": "그레고르",
-      "content": "... Demek bunu sadece personelle bağlantın olduğu için biliyorsun."
+      "content": "... Yani bunu sadece personelle bağlantıların olduğu için biliyorsun."
     },
     {
       "id": 9,
       "model": "파우스트",
-      "content": "Bu bilgi, benim söylediklerimle çelişmiyor."
+      "content": "Bu bilgi, söylediğimle çelişmiyor."
     },
     {
       "id": 10,
       "model": "오티스",
-      "content": "Her halükârda bu, her katta en az bir büyük tehditle karşılaşmayı beklememiz gerektiği anlamına geliyor."
+      "content": "Her hâlükârda bu, her katta en az bir büyük tehdit beklememiz gerektiği anlamına geliyor."
     },
     {
       "id": 11,
@@ -67,12 +67,12 @@
     {
       "id": 12,
       "model": "파우스트",
-      "content": "Faust'un ağzından lafı aldınız."
+      "content": "Sözleri doğrudan Faust'un ağzından aldın."
     },
     {
       "id": 13,
       "model": "이상",
-      "content": "Niyetlerin henüz dile getirilmeden aktarılabilmesi ideal bir şey değil midir?"
+      "content": "Niyetlerin henüz sözcüklere dökülmeden aktarılabilmesi ideal bir durum değil midir?"
     },
     {
       "id": 14,
@@ -82,7 +82,7 @@
     {
       "id": 15,
       "model": "단테",
-      "content": "<Artık çantada keklik görüldüğümü hissetmeye başlıyorum...>"
+      "content": "<Artık kıymetimin bilinmediğini hissetmeye başlıyorum...>"
     }
   ]
 }

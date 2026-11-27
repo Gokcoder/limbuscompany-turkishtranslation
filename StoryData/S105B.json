@@ -2,13 +2,13 @@
   "dataList": [
     {
       "id": 0,
-      "place": "4. Bölge'nin Arka Sokaklarından Biri",
+      "place": "4. Bölge'nin Backstreet'lerinden Biri",
       "model": "베르길리우스",
-      "content": "Hey! Bu kadarı yeter. Misafirimiz her an burada olabilir."
+      "content": "Hey! Bu kadar yeter. Misafirimiz her an burada olabilir."
     },
     {
       "id": 1,
-      "content": "Vergilius başını pencereden uzatarak söyledi."
+      "content": "dedi Vergilius, başını pencereden uzatarak."
     },
     {
       "id": 2,
@@ -18,33 +18,33 @@
     {
       "id": 3,
       "model": "파우스트",
-      "content": "Bu bir zindana ilk gidişimiz olduğu için bir rehbere ihtiyacımız olacağını belirledim."
+      "content": "Bu bir zindana yapacağımız ilk sefer olduğu için bir rehbere ihtiyacımız olacağını belirledim."
     },
     {
       "id": 4,
       "model": "유리",
       "teller": "Yuri",
       "title": "8. Seviye Fixer",
-      "content": "Affedersiniz... Limbus Company'den gelenler siz misiniz?"
+      "content": "Afedersiniz... Limbus Company'den gelenler siz misiniz?"
     },
     {
       "id": 5,
-      "content": "Biri bariz bir tereddütle bize doğru yaklaşıyor."
+      "content": "Biri, tereddüt ettiği belli olan adımlarla bize yaklaşıyor."
     },
     {
       "id": 6,
       "model": "유리",
       "teller": "Yuri",
       "title": "8. Seviye Fixer",
-      "content": "Öyle görünüyorsunuz..."
+      "content": "Görünüşe bakılırsa öylesiniz..."
     },
     {
       "id": 7,
-      "content": "Otobüs yemeğini neredeyse bitirmiş, son kemik parçalarını çiğniyordu."
+      "content": "Otobüs yemeğini neredeyse bitirmiş, son kemik parçalarını kıtırdatıyordu."
     },
     {
       "id": 8,
-      "place": "Mephistopheles'te",
+      "place": "Mephistopheles'in İçinde",
       "content": "Yuri kendini tanıtmadan önce bunu kayıtsızca izledi."
     },
     {
@@ -52,66 +52,66 @@
       "model": "유리",
       "teller": "Yuri",
       "title": "8. Seviye Fixer",
-      "content": "Ben Yuri, eski L Corp.'un eski bir çalışanıyım. Sizinle çalışmayı dört gözle bekliyorum."
+      "content": "Ben Yuri, önceki L Corp.'un eski bir çalışanıyım. Sizinle çalışmayı dört gözle bekliyorum."
     },
     {
       "id": 10,
       "model": "단테",
-      "content": "<\"Eski\" L Corp. mu? Yani...>"
+      "content": "<\"Önceki\" L Corp. mı? Yani...>"
     },
     {
       "id": 11,
       "model": "그레고르",
-      "content": "Lobotomy Corporation olmalı."
+      "content": "Lobotomy Corporation olsa gerek."
     },
     {
       "id": 12,
       "model": "파우스트",
-      "content": "Doğru. Lobotomy Corporation'ın eski şube tesislerini—yani düşmüş L Corp.'u—keşfetmeye devam edeceğiz."
+      "content": "Doğru. Lobotomy Corporation'ın—yani çökmüş L Corp.'un—eski şube tesislerini keşfetmek üzere yola çıkacağız."
     },
     {
       "id": 13,
       "model": "이스마엘",
-      "content": "Senin yerinde olsam, biri benden özellikle rica etse bile bu işi kabul etmezdim."
+      "content": "Yerinizde olsam, biri özellikle benden rica etse bile bu işi kabul etmezdim."
     },
     {
       "id": 14,
       "model": "이스마엘",
-      "content": "Düşmüş bir Wing olduğunu düşünürsek, buradaki işinin sonunun pek hoş anılar bıraktığından şüpheliyim."
+      "content": "Çökmüş bir Wing olduğu düşünülürse, buradaki işinizin sonunun pek hoş anılar bıraktığını sanmıyorum."
     },
     {
       "id": 15,
       "model": "로쟈",
-      "content": "Neden bahsediyorsun? Düşmüş Wing olsun ya da olmasın, yüklü bir ödeme en acımasız işi bile hoş bir anıya çevirir."
+      "content": "Neler diyorsun öyle? Çökmüş Wing olsun ya da olmasın, yüklü bir ödeme en berbat işi bile tatlı bir anıya dönüştürür."
     },
     {
       "id": 16,
       "model": "그레고르",
-      "content": "Hım, o tesislerin şu anda bile canavarlarla kaynadığını duymuştum..."
+      "content": "Hım, duyduğuma göre o tesisler hâlâ canavarlarla kaynıyormuş..."
     },
     {
       "id": 17,
       "model": "파우스트",
-      "content": "\"Canavar\" değil—Abnormality'ler. Her halükârda, söylediğin doğru. Ancak orası o varlıklardan çok daha önemli şeylere de ev sahipliği yapıyor."
+      "content": "\"Canavar\" değil, Abnormality'ler. Yine de söylediğiniz doğru. Ancak orası o varlıklardan çok daha önemli şeylere de ev sahipliği yapıyor."
     },
     {
       "id": 18,
       "model": "파우스트",
-      "content": "Bu şube tesislerinin en derin bölgelerinde, henüz yeni oluşmaya başlamış bitki benzeri büyümeler var: L Corp. teknolojisinin özü."
+      "content": "Bu şube tesislerinin en derin bölgelerinde, henüz yeni oluşmaya başlamış bitki benzeri yapılar bulunuyor: L Corp. teknolojisinin özü."
     },
     {
       "id": 19,
       "model": "베르길리우스",
-      "content": "Dante, birkaç gün önce söylediklerimi hatırlıyorsan, sana zamanla Suretini kazıma şansı sunmuştum."
+      "content": "Dante, birkaç gün önce söylediklerimi hatırlıyorsan, sana günün birinde Aspect'ini kazıma şansı sunmuştum."
     },
     {
       "id": 20,
       "model": "베르길리우스",
-      "content": "Bu \"öz\"—yani Golden Bough'lar—geri alındığında, bu iş çocuk oyuncağı olacak."
+      "content": "Bu \"öz\"—yani Golden Bough'lar—geri alındığında, gerisi çocuk oyuncağı olacak."
     },
     {
       "id": 21,
-      "content": "\"Suret\" kelimesini duymak hâlâ başımı ağrıtıyor."
+      "content": "\"Aspect\" kelimesini duymak hâlâ başımı ağrıtıyor."
     },
     {
       "id": 22,
@@ -120,7 +120,7 @@
     {
       "id": 23,
       "model": "파우스트",
-      "content": "Hatırlayamadığın şeyleri hatırlamaya çalışarak beynini yormana gerek yok. Zamanı gelince hepsi geri dönecektir."
+      "content": "Hatırlayamadığınız şeyleri hatırlamaya çalışarak zihninizi yormanıza gerek yok. Zamanı gelince hepsi geri gelecektir."
     },
     {
       "id": 24,
@@ -128,12 +128,12 @@
     },
     {
       "id": 25,
-      "content": "Pekâlâ, şimdilik mevcut benliğimin kavrayabildiği şeylere odaklanmalıyım."
+      "content": "Pekâlâ, şimdilik şu anki benliğimin kavrayabildiği şeylere odaklanmalıyım."
     },
     {
       "id": 26,
       "model": "단테",
-      "content": "<Ve eğer araştırdığımız yer Lobotomy Corp. ise... biraz Enkephalin de bulabiliriz.>"
+      "content": "<Hem Lobotomy Corp.'u didik didik edeceksek... biraz Enkephalin'e de denk gelebiliriz.>"
     },
     {
       "id": 27,
@@ -143,19 +143,19 @@
     {
       "id": 28,
       "model": "이스마엘",
-      "content": "Şanslıysak biraz E.G.O da kapabiliriz, yani bir taşla üç kuş."
+      "content": "Şanslıysak biraz E.G.O da kapabiliriz, yani bir taşla üç sıçan."
     },
     {
       "id": 29,
-      "content": "E.G.O mu? Bu da başımı yana eğmeme neden olan bir başka bilinmeyen terim..."
+      "content": "E.G.O mu? Başımı yana eğmeme neden olan bir başka bilinmeyen terim daha..."
     },
     {
       "id": 30,
-      "content": "Ama her neyse, otobüste bir misafirimiz varken kendi aramızda konuşmaya devam etmek oldukça kaba görünüyordu."
+      "content": "Ama her halükârda, araçta bir misafirimiz varken kendi aramızda konuşmaya devam etmek epey kabaca görünüyordu."
     },
     {
       "id": 31,
-      "content": "...Ve görünüşe göre, böyle düşünen tek kişi ben değildim."
+      "content": "...Ve görünüşe göre böyle düşünen tek kişi ben değildim."
     },
     {
       "id": 32,
@@ -168,12 +168,12 @@
     },
     {
       "id": 34,
-      "content": "Belli ki alışık olmadığı bir yüz ifadesini zorlamaktan göz kenarları seğirdi, ama ben fark etmemiş gibi davrandım."
+      "content": "Alışık olmadığı belli olan bir yüz ifadesini zorlamaktan gözlerinin kenarları seğiriyordu ama fark etmemiş gibi davrandım."
     },
     {
       "id": 35,
       "model": "돈키호테",
-      "content": "Görüyorum ki sen onurlu bir Fixer'sın! Tüm Fixer'ların asil kahraman kokusu yaydığı söylenir!"
+      "content": "Bana öyle geliyor ki sen onurlu bir Fixer'sın! Derler ki tüm Fixer'lar kahramanların o asil kokusunu yayarmış!"
     },
     {
       "id": 36,
@@ -182,12 +182,12 @@
     {
       "id": 37,
       "model": "이스마엘",
-      "content": "Bu fikri sana kim verdi bilmiyorum ama Fixer'lar asil ya da kahraman olmaktan çok uzaktır. Alacağın tek koku, ücretli kölelerin sefil kokusudur."
+      "content": "Bu fikri kafana kim soktu bilmiyorum ama Fixer'lar asil ya da kahraman olmaktan çok uzaktır. Alacağın tek koku, ücretli kölelerin sefil kokusudur."
     },
     {
       "id": 38,
       "model": "그레고르",
-      "content": "...Bu kadar kısa sürede başka bir iş bulmak kolay olmamıştır. Yine de iyi idare ediyorsun."
+      "content": "...Bu kadar kısa sürede başka bir iş bulmak kolay olmamıştır. İyi dayanmışsınız."
     },
     {
       "id": 39,
@@ -199,12 +199,12 @@
     {
       "id": 40,
       "model": "이스마엘",
-      "content": "Aha. Bu, buraya sürünerek geri dönmeye neden karar verdiğini açıklıyor."
+      "content": "Aha. Bu, neden buraya sürünerek geri dönmeye karar verdiğini açıklıyor."
     },
     {
       "id": 41,
       "model": "이스마엘",
-      "content": "Eski iş yerinden geriye kalanlarda büyük bir bulgu karşılığında sana ekip liderliği ya da benzeri bir pozisyon mu vaat ettiler?"
+      "content": "Eski iş yerinden geriye kalanlarda büyük bir keşif yapman karşılığında sana ekip liderliği ya da ona benzer bir şey mi vadettiler?"
     },
     {
       "id": 42,
@@ -216,7 +216,7 @@
     {
       "id": 43,
       "model": "그레고르",
-      "content": "D-doğru. Kalıcı bir yer hedefliyorsan güçlü bir performans ölüm kalım meselesi haline geliyor."
+      "content": "D-doğru. Kadrolu bir yer hedefliyorsan iyi performans göstermek ölüm kalım meselesine dönüşüyor."
     },
     {
       "id": 44,
@@ -226,12 +226,12 @@
     {
       "id": 45,
       "model": "그레고르",
-      "content": "(Hey, bu alaycılık da neyin nesi? Canını sıkan bir şey mi var?)"
+      "content": "(Hey, bu iğnelemeler de neyin nesi? Canını sıkan bir şey mi var?)"
     },
     {
       "id": 46,
       "model": "이스마엘",
-      "content": "...Bilmem, şu an duyduğum her bir şey sinirlerime dokunuyor."
+      "content": "...Bilmiyorum, şu an duyduğum her şey sinirime dokunuyor."
     },
     {
       "id": 47,
@@ -239,22 +239,22 @@
     },
     {
       "id": 48,
-      "content": "İkisinin arasında gidip gelen bakışların ardından, Gregor da başını kaşıyarak kendi koltuğuna döndü."
+      "content": "İkisine bir göz atan Gregor da başını kaşıyarak koltuğuna döndü."
     },
     {
       "id": 49,
       "model": "단테",
-      "content": "<Ben... bu insanların etrafında olmaya asla alışamayacağım sanırım.>"
+      "content": "<Ben... sanırım bu insanların yanında olmaya asla alışamayacağım.>"
     },
     {
       "id": 50,
       "model": "베르길리우스",
-      "content": "İşini kolaylaştırmak istiyorsan çabuk uyum sağlamaya bak, Dante."
+      "content": "İşini kolaylaştırmak istiyorsan çabuk uyum sağlasan iyi olur, Dante."
     },
     {
       "id": 51,
       "model": "베르길리우스",
-      "content": "...Charon, gitme vakti. Misafirimiz yerine oturdu."
+      "content": "...Charon, gitme vakti. Misafirimiz yerini aldı."
     },
     {
       "id": 52,

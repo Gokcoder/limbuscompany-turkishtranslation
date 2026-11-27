@@ -10,14 +10,14 @@
     },
     {
       "id": 1,
-      "content": "Diğerleri selamlaşmakla meşgulken Vergilius beni tenha bir köşeye çağırdı."
+      "content": "Diğerleri selamlaşmakla meşgulken Vergilius beni kuytu bir köşeye çağırdı."
     },
     {
       "id": 2,
       "model": "베르길리우스2",
       "teller": "Vergilius",
       "title": "Rehber",
-      "content": "Seni önceden uyarayım; bu rehberler sadece 8. Seviye Fixer'lar."
+      "content": "Seni şimdiden uyarayım, rehberler sadece 8. Seviye Fixer'lar."
     },
     {
       "id": 3,
@@ -29,30 +29,30 @@
       "model": "베르길리우스2",
       "teller": "Vergilius",
       "title": "Rehber",
-      "content": "... Yani başlıca görevleri ayak işleri olan alt kademe ameleler."
+      "content": "... Yani başlıca işleri ayakçılık olan düşük rütbeli ameleler demek."
     },
     {
       "id": 5,
       "model": "베르길리우스2",
       "teller": "Vergilius",
       "title": "Rehber",
-      "content": "Onlardan faydalan ama bel bağlama."
+      "content": "Onları kullan ama onlara bel bağlama."
     },
     {
       "id": 6,
       "model": "단테",
-      "content": "<Başka bir deyişle, pek güvenilir değiller.>"
+      "content": "<Başka bir deyişle, yeterince güvenilir değiller.>"
     },
     {
       "id": 7,
-      "content": "Dediklerini anladığımı göstermek için başımı salladım."
+      "content": "Ne demek istediğini anladığımı belirtmek için başımı salladım."
     },
     {
       "id": 8,
       "model": "베르길리우스2",
       "teller": "Vergilius",
       "title": "Rehber",
-      "content": "... Şu otobüste doğru düzgün konuşabildiğim tek kişi sen olabilirsin."
+      "content": "... Otobüste doğru düzgün konuşabileceğim tek kişi sen olabilirsin."
     },
     {
       "id": 9,
@@ -63,7 +63,7 @@
     },
     {
       "id": 10,
-      "content": "Vergilius çarpık bir gülümsemeyle omzuma hafifçe vurdu, ardından ağır adımlarla otobüse geri döndü."
+      "content": "Vergilius çarpık bir gülümsemeyle omzuma hafifçe vurdu, ardından ağır ağır otobüse doğru geri yürüdü."
     }
   ]
 }
