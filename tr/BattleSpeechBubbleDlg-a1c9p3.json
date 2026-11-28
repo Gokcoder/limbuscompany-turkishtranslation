@@ -1,0 +1,1509 @@
+{
+  "dataList": [
+    {
+      "id": "9SV-BAT1-BR3-3",
+      "desc": "베스파 9스킬 1",
+      "dlg": "Delip geçiyorum."
+    },
+    {
+      "id": "9SV-BAT1-BR3-5",
+      "desc": "베스파 9스킬 2",
+      "dlg": "Saplandı."
+    },
+    {
+      "id": "9SV-BAT1-12",
+      "desc": "베스파 모제스 붉은숨 상호작용",
+      "dlg": "Anlaşıldı."
+    },
+    {
+      "id": "9SV-BAT1-13",
+      "desc": "베스파 모제스 붉은점 이후 공간참",
+      "dlg": "... Onu biçip indireceğim."
+    },
+    {
+      "id": "9SV-BAT1-BR4-5-01",
+      "desc": "베스파 10스킬",
+      "dlg": "Her şey burada bitiyor."
+    },
+    {
+      "id": "9SV-BAT1-BR4-5",
+      "desc": "베스파 10스킬",
+      "dlg": "Her şey burada bitiyor."
+    },
+    {
+      "id": "9SV-BAT2-03",
+      "desc": "모제스 붉은숨 차징",
+      "dlg": "Ezra. Vespa. Beni korurken LCB personeline destek olun."
+    },
+    {
+      "id": "9SV-BAT2-03-1",
+      "desc": "모제스 붉은숨 차징",
+      "dlg": "Ezra. Vespa. Beni korurken LCB personeline destek olun."
+    },
+    {
+      "id": "9SV-BAT2-04",
+      "desc": "모제스 붉은숨 모으는 스킬",
+      "dlg": "Hayatım boyunca geçmişimin her korkunç anı etrafımda dönüp duruyor."
+    },
+    {
+      "id": "9SV-BAT2-05",
+      "desc": "모제스 1차 붉은점 1",
+      "dlg": "*puf* Tüm o kin, ağzına kadar dolu."
+    },
+    {
+      "id": "9SV-BAT2-06",
+      "desc": "모제스 1차 붉은점 2",
+      "dlg": "Kızıl Nokta."
+    },
+    {
+      "id": "9SV-BAT2-07",
+      "desc": "모제스 2차 붉은점",
+      "dlg": "Kızıl... Nokta."
+    },
+    {
+      "id": "9SV-BAT11-03",
+      "desc": "알리사 40000703 사용시",
+      "dlg": "Canavarlar...! Hepinizi yakıp kül edeceğim!"
+    },
+    {
+      "id": "9SV-BAT11-04-1",
+      "desc": "알리사 40000705 사용시",
+      "dlg": "Üzgünüm Patron. Ama onları alt etmek için bundan daha iyi bir şey gelmiyor aklıma."
+    },
+    {
+      "id": "9SV-BAT11-04-2-01",
+      "desc": "알리사 40000705 사용시",
+      "dlg": "O korkunç şeyleri yakıp kül edebildiğim sürece...! Kendimi seve seve ateşe atarım...!"
+    },
+    {
+      "id": "9SV-BAT11-04-2",
+      "desc": "알리사 40000705 사용시",
+      "dlg": "O korkunç şeyleri yakıp kül edebildiğim sürece...! Kendimi seve seve ateşe atarım...!"
+    },
+    {
+      "id": "9SV-BAT11-05",
+      "desc": "알리사 전투 중 체력이 낮아져서 전투 불능 상태가 될 때",
+      "dlg": "Nngh... İkinizi de öldüreceğime söz veriyorum... Ne pahasına olursa olsun..."
+    },
+    {
+      "id": "9SV-BAT5-01",
+      "desc": "호엔하임 3스킬",
+      "dlg": "E.G.O Uyumu artırılıyor... Ateş."
+    },
+    {
+      "id": "9SV-BAT5-02",
+      "desc": "호엔하임 3스킬 현혹",
+      "dlg": "Düzgün bir araştırmacının... sahte taklitlerle işi olmaz!"
+    },
+    {
+      "id": "9SV-BAT5-03",
+      "desc": "호엔하임 과출력 3스킬",
+      "dlg": "Önümüzdeki yolu... aydınlatalım ki kurtarmam gereken hayatları iyice görebileyim."
+    },
+    {
+      "id": "9SV-BAT5-04",
+      "desc": "호엔하임 과출력 상태 진입",
+      "dlg": "Demek sen... Bu ormanın canavarı sensin."
+    },
+    {
+      "id": "9SV-BAT5-05",
+      "desc": "호엔하임 리타이어",
+      "dlg": "Kahretsin..."
+    },
+    {
+      "id": "9SV-BAT6-BR1-1-01",
+      "desc": "에즈라 알라스 1스킬 1",
+      "dlg": "İvme Yumruğu!"
+    },
+    {
+      "id": "9SV-BAT6-BR1-1-02",
+      "desc": "에즈라 알라스 1스킬 2",
+      "dlg": "İvme Yumruğu!"
+    },
+    {
+      "id": "9SV-BAT6-BR1-1-03",
+      "desc": "에즈라 알라스 1스킬 3",
+      "dlg": "İvme Yumruğu!"
+    },
+    {
+      "id": "9SV-BAT6-BR1-1-04",
+      "desc": "에즈라 알라스 1스킬 4",
+      "dlg": "İvme Yumruğu!"
+    },
+    {
+      "id": "9SV-BAT6-BR1-1-05",
+      "desc": "에즈라 알라스 1스킬 5",
+      "dlg": "İvme Yumruğu!"
+    },
+    {
+      "id": "9SV-BAT6-BR1-1",
+      "desc": "에즈라 알라스 1스킬 6",
+      "dlg": "İvme Yumruğu!"
+    },
+    {
+      "id": "9SV-BAT6-BR1-3-01",
+      "desc": "에즈라 알라스 1스킬 7",
+      "dlg": "Vuuş... Güm!!"
+    },
+    {
+      "id": "9SV-BAT6-BR1-3",
+      "desc": "에즈라 알라스 1스킬 8",
+      "dlg": "Vuuş... Güm!!"
+    },
+    {
+      "id": "9SV-BAT6-BR2-1-01",
+      "desc": "에즈라 나미르 1스킬 1",
+      "dlg": "Beş kat ağırlık!"
+    },
+    {
+      "id": "9SV-BAT6-BR2-1",
+      "desc": "에즈라 나미르 1스킬 2",
+      "dlg": "Beş kat ağırlık!"
+    },
+    {
+      "id": "9SV-BAT6-BR2-2-01",
+      "desc": "에즈라 나미르 1스킬 3",
+      "dlg": "Acı Yumruklar Modunu Devreye Sok!"
+    },
+    {
+      "id": "9SV-BAT6-BR2-2-02",
+      "desc": "에즈라 나미르 1스킬 4",
+      "dlg": "Acı Yumruklar Modunu Devreye Sok!"
+    },
+    {
+      "id": "9SV-BAT6-BR2-2",
+      "desc": "에즈라 나미르 1스킬 5",
+      "dlg": "Acı Yumruklar Modunu Devreye Sok!"
+    },
+    {
+      "id": "9SV-BAT6-BR2",
+      "desc": "에즈라 나미르 1스킬 6",
+      "dlg": "Baharatlı Yumruklar Modu Etkin!"
+    },
+    {
+      "id": "9SV-BAT6-BR3-3-01",
+      "desc": "에즈라 네스터 망치 1",
+      "dlg": "Darbeyi dağıt!"
+    },
+    {
+      "id": "9SV-BAT6-BR3-3",
+      "desc": "에즈라 네스터 망치 2",
+      "dlg": "Darbeyi dağıt!"
+    },
+    {
+      "id": "9SV-BAT6-BR3-4-01",
+      "desc": "에즈라 네스터 망치 3",
+      "dlg": "Bir! İki! Dağıt!"
+    },
+    {
+      "id": "9SV-BAT6-BR3-4-02",
+      "desc": "에즈라 네스터 망치 4",
+      "dlg": "Bir! İki! Dağıt!"
+    },
+    {
+      "id": "9SV-BAT6-BR3-4",
+      "desc": "에즈라 네스터 망치 4",
+      "dlg": "Bir! İki! Dağıt!"
+    },
+    {
+      "id": "9SV-BAT6-BR3-7-01",
+      "desc": "에즈라 스크류 망치 1",
+      "dlg": "Burgu Çekiç!"
+    },
+    {
+      "id": "9SV-BAT6-BR3-7-02",
+      "desc": "에즈라 스크류 망치 2",
+      "dlg": "Burgu Çekiç!"
+    },
+    {
+      "id": "9SV-BAT6-BR3-7",
+      "desc": "에즈라 스크류 망치 3",
+      "dlg": "Burgu Çekiç!"
+    },
+    {
+      "id": "9SV-BAT6-BR3-8",
+      "desc": "에즈라 스크류 망치 4",
+      "dlg": "Döööön..."
+    },
+    {
+      "id": "9SV-BAT6-BR3-10",
+      "desc": "에즈라 스크류 망치 5",
+      "dlg": "... ve del!"
+    },
+    {
+      "id": "9SV-BAT6-BR4-1-01",
+      "desc": "에즈라 유리아 도끼 1",
+      "dlg": "Topyekûn Saldırı Modu, Mk. 17!"
+    },
+    {
+      "id": "9SV-BAT6-BR4-1",
+      "desc": "에즈라 유리아 도끼 2",
+      "dlg": "Topyekûn Saldırı Modu, Mk. 17!"
+    },
+    {
+      "id": "9SV-BAT6-BR4-2-01",
+      "desc": "에즈라 유리아 도끼 3",
+      "dlg": "YuRia Baltası!"
+    },
+    {
+      "id": "9SV-BAT6-BR4-2-02",
+      "desc": "에즈라 유리아 도끼 4",
+      "dlg": "YuRia Baltası!"
+    },
+    {
+      "id": "9SV-BAT6-BR4-2-03",
+      "desc": "에즈라 유리아 도끼 5",
+      "dlg": "YuRia Baltası!"
+    },
+    {
+      "id": "9SV-BAT6-BR4-2",
+      "desc": "에즈라 유리아 도끼 6",
+      "dlg": "YuRia Baltası!"
+    },
+    {
+      "id": "9SV-BAT6-BR4-5-01",
+      "desc": "에즈라 유리아 도끼 7",
+      "dlg": "AL BUNUUUUU!"
+    },
+    {
+      "id": "9SV-BAT6-BR4-5-02",
+      "desc": "에즈라 유리아 도끼 8",
+      "dlg": "AL BUNUUUUU!"
+    },
+    {
+      "id": "9SV-BAT6-BR4-5",
+      "desc": "에즈라 유리아 도끼 9",
+      "dlg": "AL BUNUUUUU!"
+    },
+    {
+      "id": "9SV-BAT6-BR4-8",
+      "desc": "에즈라 유리아 도끼 10",
+      "dlg": "Darmadağın!"
+    },
+    {
+      "id": "9SV-BAT6-BR5-1",
+      "desc": "에즈라 가드 1",
+      "dlg": "Takım Lideri! Her zamanki gibi sana güveniyorum!"
+    },
+    {
+      "id": "9SV-BAT6-BR5-3",
+      "desc": "에즈라 가드 2",
+      "dlg": "Karşındaki benim!"
+    },
+    {
+      "id": "9SV-BAT6-06-1",
+      "desc": "에즈라 원호방어 1",
+      "dlg": "Bu hiçbir şey değil. Bize bırakın!"
+    },
+    {
+      "id": "9SV-BAT6-06-2",
+      "desc": "에즈라 원호방어 2",
+      "dlg": "Önce beni geçmen gerekecek!"
+    },
+    {
+      "id": "9SV-BAT6-06-3",
+      "desc": "에즈라 원호방어 3",
+      "dlg": "Çaylağımızın tüm sahneyi çalmasına asla izin vermem!"
+    },
+    {
+      "id": "9SV-BAT6-07-01",
+      "desc": "에즈라 모제스 붉은숨 상호작용",
+      "dlg": "Yakaladım!!"
+    },
+    {
+      "id": "9SV-BAT6-07-02",
+      "desc": "에즈라 모제스 붉은숨 상호작용",
+      "dlg": "Yakaladım!!"
+    },
+    {
+      "id": "9SV-BAT6-07",
+      "desc": "에즈라 모제스 붉은숨 상호작용",
+      "dlg": "Yakaladım!!"
+    },
+    {
+      "id": "9SV-BAT3-BR3-1-01",
+      "desc": "중지 아비 3스킬 이제 1",
+      "dlg": "Bu oyuncaklar..."
+    },
+    {
+      "id": "9SV-BAT3-BR3-1",
+      "desc": "중지 아비 3스킬 이제 2",
+      "dlg": "Bu oyuncaklar..."
+    },
+    {
+      "id": "9SV-BAT3-BR3-2-01",
+      "desc": "중지 아비 3스킬 갖고놀기 1",
+      "dlg": "... eğlenceli..."
+    },
+    {
+      "id": "9SV-BAT3-BR3-2",
+      "desc": "중지 아비 3스킬 갖고놀기 2",
+      "dlg": "... eğlenceli..."
+    },
+    {
+      "id": "9SV-BAT3-BR3-3-01",
+      "desc": "중지 아비 3스킬 질렸다 1",
+      "dlg": "... değil artık!"
+    },
+    {
+      "id": "9SV-BAT3-BR3-3",
+      "desc": "중지 아비 3스킬 질렸다 2",
+      "dlg": "... değil artık!"
+    },
+    {
+      "id": "9SV-BAT3-BR5-1-01",
+      "desc": "중지 아비 반격 1",
+      "dlg": "Gel buraya!"
+    },
+    {
+      "id": "9SV-BAT3-BR5-1",
+      "desc": "중지 아비 반격 2",
+      "dlg": "Gel buraya!"
+    },
+    {
+      "id": "9SV-BAT3-06_1",
+      "desc": "중지 아비 검 단계 1 -> 2",
+      "dlg": "Harika, bu dövüş için bir katman açmaya dünden razıyım!"
+    },
+    {
+      "id": "9SV-BAT3-06_2",
+      "desc": "중지 아비 검 단계 2 -> 3",
+      "dlg": "İlginç... Demek bir Color Fixer'la savaşta karşılaşmak böyle bir hismiş!"
+    },
+    {
+      "id": "9SV-BAT3-06_3",
+      "desc": "중지 아비 검 단계 3 -> 4",
+      "dlg": "Beni tüm gücümü ortaya koymaya zorluyorsun... Hah!"
+    },
+    {
+      "id": "9SV-BAT3-BR7-2",
+      "desc": "중지 아비 4단계 2스킬 1",
+      "dlg": "Uyarıyorum, ortalık bayağı ısınacak."
+    },
+    {
+      "id": "9SV-BAT3-BR7-3",
+      "desc": "중지 아비 4단계 2스킬 2",
+      "dlg": "Cehennem gibi sıcak!"
+    },
+    {
+      "id": "9SV-BAT3-BR8-4-01",
+      "desc": "중지 아비 4단계 3스킬",
+      "dlg": "Hah! Tam on ikiden!"
+    },
+    {
+      "id": "9SV-BAT3-BR8-4",
+      "desc": "중지 아비 4단계 3스킬",
+      "dlg": "Hah! Tam on ikiden!"
+    },
+    {
+      "id": "9SV-BAT3-BR9-1-01",
+      "desc": "중지 아비 4단계 반격 1",
+      "dlg": "Gel buraya!"
+    },
+    {
+      "id": "9SV-BAT3-BR9-1-02",
+      "desc": "중지 아비 4단계 반격 2",
+      "dlg": "Gel buraya!"
+    },
+    {
+      "id": "9SV-BAT3-BR9-1",
+      "desc": "중지 아비 4단계 반격 3",
+      "dlg": "Gel buraya!"
+    },
+    {
+      "id": "9SV-BAT3-11",
+      "desc": "중지 아비 원한 버프 최대치 턴시작시",
+      "dlg": "*iç çeker* Bunu not bile etmeyeceğim. Doğrudan infaz!"
+    },
+    {
+      "id": "9SV-BAT3-11-01",
+      "desc": "중지 아비 원한 버프 최대치 턴시작시",
+      "dlg": "*iç çeker* Bunu not bile etmeyeceğim. Doğrudan infaz!"
+    },
+    {
+      "id": "9SV-BAT3-13",
+      "desc": "중지 아비 스킬 2회 피격시",
+      "dlg": "Seni...!"
+    },
+    {
+      "id": "9SV-BAT3-13-01",
+      "desc": "중지 아비 스킬 2회 피격시",
+      "dlg": "Seni...!"
+    },
+    {
+      "id": "9SV-BAT3-12-1",
+      "desc": "중지 아비 중지 제자가 조건을 만족하여 칭찬 받았다! 버프 획득 시",
+      "dlg": "Helal olsun! İşte bu, ufaklık!"
+    },
+    {
+      "id": "9SV-BAT3-12-2",
+      "desc": "중지 아비 중지 제자가 조건을 만족하여 칭찬 받았다! 버프 획득 시",
+      "dlg": "Aferin! Al sana bir aferin çıkartması."
+    },
+    {
+      "id": "9SV-BAT3-12-3",
+      "desc": "중지 아비 중지 제자가 조건을 만족하여 칭찬 받았다! 버프 획득 시",
+      "dlg": "İşte benim küçük kızım!"
+    },
+    {
+      "id": "9SV-BAT18-14",
+      "desc": "검지 제자 스테이지 시작 시",
+      "dlg": "... E-eğer bu sınavı geçebilirsem... Ben de ablam Yoshihide gibi B-Bay Rien'in kızı olabilirim!"
+    },
+    {
+      "id": "9SV-BAT18-17",
+      "desc": "검지 제자 턴 시작 시, 압박감 또는 압박감-신이 처음으로 3이 되었을 때 <하>",
+      "dlg": "\"Saat,\" \"dönüş yolu,\" \"saf beyaz.\" L-lütfen karışmayın. A-ablam tamamlanmalı. Prescript için... ve benim için."
+    },
+    {
+      "id": "9SV-BAT18-25",
+      "desc": "검지 제자 133706 사용 시",
+      "dlg": "En büyük umudum... Ben s-sadece onun peşinden gidiyorum."
+    },
+    {
+      "id": "9SV-BAT18-26",
+      "desc": "검지 제자 사망 시",
+      "dlg": "... İ-ikisi de aynı şey değil miydi? İ-içimdeki o derin özlemle... Prescript..."
+    },
+    {
+      "id": "9SV-BAT4-01",
+      "desc": "소지 제자 스테이지 시작 시",
+      "dlg": "Demek ki... benlikten sıyrılma hali, Muga dedikleri buymuş... Kendi benliğini bile unutmuş."
+    },
+    {
+      "id": "9SV-BAT4-02",
+      "desc": "소지 제자 사망 시",
+      "dlg": "Ustamı kurtarmayı başaramadım... En büyük, en acı pişmanlığım budur..."
+    },
+    {
+      "id": "9SV-BAT13-BR2-2-01",
+      "desc": "중지 제자 skill 2",
+      "dlg": "Bir, iki! Üç! Hiyah!"
+    },
+    {
+      "id": "9SV-BAT13-BR2-2-02",
+      "desc": "중지 제자 skill 2",
+      "dlg": "Bir, iki! Üç! Hiyah!"
+    },
+    {
+      "id": "9SV-BAT13-BR2-2",
+      "desc": "중지 제자 skill 2",
+      "dlg": "Bir, iki! Üç! Hiyah!"
+    },
+    {
+      "id": "9SV-BAT13-03",
+      "desc": "중지 제자 skill 3",
+      "dlg": "Vay be... Tıpkı 24. Bölümdeki o son savaş gibi!"
+    },
+    {
+      "id": "9SV-BAT13-03-01",
+      "desc": "중지 제자 skill 3",
+      "dlg": "Nihai tekniğimi tadın! Menekşe~ Yıkım Darbesi!!!"
+    },
+    {
+      "id": "9SV-BAT13-05",
+      "desc": "중지 제자 많이 피격되어 원한이 쌓인 상태",
+      "dlg": "Yeter artık, beni gerçekten çok sinirlendirdiniz...! Bu klişeden sonra ne olduğunu biliyorsunuz, değil mi?!"
+    },
+    {
+      "id": "9SV-BAT13-06-01",
+      "desc": "중지 제자 중지 아비 쪽 상호작용 패시브 발동 시",
+      "dlg": "Babam tam bir efsane değil mi?"
+    },
+    {
+      "id": "9SV-BAT13-06-02",
+      "desc": "중지 제자 중지 아비 쪽 상호작용 패시브 발동 시",
+      "dlg": "Vay be~ Bunu en ön sıradan izlediğime inanamıyorum!"
+    },
+    {
+      "id": "9SV-BAT13-06",
+      "desc": "중지 제자 중지 아비 쪽 상호작용 패시브 발동 시",
+      "dlg": "Ooo, babam birazdan hepinizin tozunu atacak!"
+    },
+    {
+      "id": "9SV-BAT13-07",
+      "desc": "중지 제자 스킬 2회 피격 시 잘 봐둬라 딸! 1 감소",
+      "dlg": "Bunun hesabını sizden soracağım...!"
+    },
+    {
+      "id": "9SV-BAT7-08",
+      "desc": "엄지 제자 타겟 지정 패턴 발동 시",
+      "dlg": "Bu düşmanla yüzleşeceğim."
+    },
+    {
+      "id": "9SV-BAT7-09-2",
+      "desc": "엄지 제자 타겟 지정 패턴 발동 시",
+      "dlg": "Üzerime düşeni yapıyorum."
+    },
+    {
+      "id": "9SV-BAT7-09-1",
+      "desc": "엄지 제자 원호 방어 시",
+      "dlg": "Beni geçemeyeceksin."
+    },
+    {
+      "id": "9SV-BAT7-09-3",
+      "desc": "엄지 제자 원호 방어 시",
+      "dlg": "Ağh."
+    },
+    {
+      "id": "9SV-BAT8-BR4-1",
+      "desc": "엄지 아비 4스킬",
+      "dlg": "Siktir git!"
+    },
+    {
+      "id": "9SV-BAT8-BR4-2",
+      "desc": "엄지 아비 4스킬",
+      "dlg": "Bugün kendine pek mi güveniyorsun? Öyleyse bunu savuştur, şerefsiz."
+    },
+    {
+      "id": "9SV-BAT8-BR4-4",
+      "desc": "엄지 아비 4스킬",
+      "dlg": "Nefretime karşılık ver."
+    },
+    {
+      "id": "9SV-BAT8-BR5-2-01",
+      "desc": "엄지 아비 5스킬",
+      "dlg": "Dalgınlığın seni toprağın altına gömecek!"
+    },
+    {
+      "id": "9SV-BAT8-06-1",
+      "desc": "엄지 아비 6스킬",
+      "dlg": "Hahahahaha!"
+    },
+    {
+      "id": "9SV-BAT8-06-3",
+      "desc": "엄지 아비 6스킬",
+      "dlg": "Ve av sona eriyor!"
+    },
+    {
+      "id": "9SV-BAT8-06-4-01",
+      "desc": "엄지 아비 6스킬",
+      "dlg": "Hepinizi kıyma yapacağım!"
+    },
+    {
+      "id": "9SV-BAT8-07-1",
+      "desc": "엄지 아비 7스킬",
+      "dlg": "Evet, hepinizden nefret ediyorum! Lanet olası Famiglia'dan, sizden ve Ticket'tan da!"
+    },
+    {
+      "id": "9SV-BAT8-07-2",
+      "desc": "7스킬2",
+      "dlg": "Ticket'tan da her şeye burnunu sokan aptallarından da bıktım usandım; hepinizin cehenneme kadar yolu var!"
+    },
+    {
+      "id": "9SV-BAT8-08",
+      "desc": "회피 스킬로 회피 성공 시 공통",
+      "dlg": "Ne o, bir darbe indirmekte zorlanıyor musun?"
+    },
+    {
+      "id": "9SV-BAT8-09",
+      "desc": "회피 스킬로 회피 성공 시 상대가 인격일 경우1",
+      "dlg": "Benim zamanımda gözlerimin içine bakmaya bile cesaret edemezdin."
+    },
+    {
+      "id": "9SV-BAT8-09-01",
+      "desc": "회피 스킬로 회피 성공 시 상대가 인격일 경우2",
+      "dlg": "Bu gidişle ceketimin eteğine bile dokunamayacaksın."
+    },
+    {
+      "id": "9SV-BAT8-10",
+      "desc": "회피 스킬로 회피 성공 시 상대가 베르길리우스일 경우1",
+      "dlg": "Ne demiştim? Bu göz bende olduğu sürece seninle başa çıkabilirim."
+    },
+    {
+      "id": "9SV-BAT8-10-01",
+      "desc": "회피 스킬로 회피 성공 시 상대가 베르길리우스일 경우2",
+      "dlg": "Seni açık bir kitap gibi okuyorum."
+    },
+    {
+      "id": "9SV-BAT8-11-1",
+      "desc": "회피 스킬로 실패시",
+      "dlg": "Ne oluyor—"
+    },
+    {
+      "id": "9SV-BAT8-11-2",
+      "desc": "회피 스킬로 실패시",
+      "dlg": "Siktir!"
+    },
+    {
+      "id": "9SV-BAT8-11-2-01",
+      "desc": "회피 스킬로 실패시",
+      "dlg": "Siktir!"
+    },
+    {
+      "id": "9SV-BAT8-11-2-02",
+      "desc": "회피 스킬로 실패시",
+      "dlg": "Siktir!"
+    },
+    {
+      "id": "9SV-BAT8-11-2-03",
+      "desc": "회피 스킬로 실패시",
+      "dlg": "Siktir!"
+    },
+    {
+      "id": "9SV-BAT8-12",
+      "desc": "엄지 아비 과부하된 예지안(버프)이 있을 때, 턴 시작 시",
+      "dlg": "... Cık. Şimdiden aşırı mı ısındı?"
+    },
+    {
+      "id": "9SV-BAT8-12-01",
+      "desc": "엄지 아비 과부하된 예지안(버프)이 있을 때, 턴 시작 시",
+      "dlg": "Siktir... Yine mi!"
+    },
+    {
+      "id": "9SV-BAT8-13",
+      "desc": "엄지 아비 베르길리우스와 엄지 아비가 맵에 등장한 후",
+      "dlg": "Lucio! Şu yemleri temizlemeyi bitirdin mi— Hah, tahmin ettiğim gibi. Aptal."
+    },
+    {
+      "id": "9SV-BAT8-14-1",
+      "desc": "엄지 아비 신을 얻은 턴 시작시",
+      "dlg": "Bunu mahvetmenize izin verirsem namerdim! On yıllarca lanet bir köpek gibi çalışıp rütbeleri tırmandıktan sonra asla...!"
+    },
+    {
+      "id": "9SV-BAT8-14-2",
+      "desc": "흐트러짐 해제하고, 다음 턴 시작 시",
+      "dlg": "Siktirin gidin! Ben Valencina della Famiglia Bognatelli'yim...! Bu lanet olası çöplükte çürümeyi reddediyorum!"
+    },
+    {
+      "id": "9SV-BAT8-15",
+      "desc": "엄지 아비 2페이즈에서 엄지 제자가 전투 불능 되고 혼자서 전투 할 때",
+      "dlg": "Geri çekil Lucio, ayak bağı oluyorsun! Dinle, Ticket'a unuttuğu her şeyi yeniden öğretmeden ölmek yok, capisce?"
+    },
+    {
+      "id": "9SV-BAT9-01",
+      "desc": "바퀴황제 1스킬",
+      "dlg": "Sız. İstila et."
+    },
+    {
+      "id": "9SV-BAT9-02",
+      "desc": "바퀴황제 2스킬",
+      "dlg": "Sız. İstila et. Serpil."
+    },
+    {
+      "id": "9SV-BAT9-03",
+      "desc": "바퀴황제 3스킬",
+      "dlg": "Kaotik, bihaber... Tüketim."
+    },
+    {
+      "id": "9SV-BAT9-04",
+      "desc": "바퀴황제 4스킬",
+      "dlg": "Duyuyorum. Pencerenin dışından gelen o iğrenç, tıkırtılı yankıyı."
+    },
+    {
+      "id": "9SV-BAT9-05",
+      "desc": "바퀴황제 5스킬",
+      "dlg": "Her köşeyi didikle, her yüksekliğe üşüş ve kanatlan."
+    },
+    {
+      "id": "9SV-BAT9-06",
+      "desc": "바퀴황제 6스킬",
+      "dlg": "Çoğal. İstila et. Dehşet saç... Düşüşümüzün derinliklerinde... Dönüş."
+    },
+    {
+      "id": "9SV-BAT9-07",
+      "desc": "바퀴황제 7스킬",
+      "dlg": "Önüne çıkan her şey... ezilip toza dönüşecek."
+    },
+    {
+      "id": "9SV-BAT9-08",
+      "desc": "바퀴황제 8스킬",
+      "dlg": "Ziyafet. Sefahat."
+    },
+    {
+      "id": "9SV-BAT9-09",
+      "desc": "바퀴황제 9스킬",
+      "dlg": "Günün birinde, ansızın... Kâbusundan uyanacak ve sürünen ölümün adımlarını takip ettiğini fark edeceksin."
+    },
+    {
+      "id": "9SV-BAT9-10",
+      "desc": "바퀴황제 수비 스킬",
+      "dlg": "Tehdidi bertaraf et."
+    },
+    {
+      "id": "9SV-BAT9-11",
+      "desc": "바퀴황제 그레고르 3페이즈 시작한 최초 턴 시작 시",
+      "dlg": "Tiksinti. İhmal. Hor görme. Tecrit. Hepsi de tanıdık bir sessizlik."
+    },
+    {
+      "id": "9SV-BAT9-12-01",
+      "desc": "바퀴황제 그레고르 턴 시작 시 바퀴황제의 방어 벌레가 0일 때",
+      "dlg": "Boş, tuhaf... gölgeli ve itici... bir köşe mi?"
+    },
+    {
+      "id": "9SV-BAT9-12",
+      "desc": "바퀴황제 그레고르 턴 시작 시 바퀴황제의 방어 벌레가 0일 때",
+      "dlg": "Boş, tuhaf... gölgeli ve itici... bir köşe mi?"
+    },
+    {
+      "id": "9SV-BAT9-13",
+      "desc": "바퀴황제 그레고르 턴 시작 시 바퀴황제가 방어 벌레를 얻었을 때",
+      "dlg": "Sürü kaynaşıp çoğalsın. En zifiri karanlık bela olup yayılsın."
+    },
+    {
+      "id": "9SV-BAT9-14-1",
+      "desc": "보이스 비어있는 턴 시작 시",
+      "dlg": "Yürü. Yürü. Tüket."
+    },
+    {
+      "id": "9SV-BAT9-14-2",
+      "desc": "보이스 비어있는 턴 시작 시",
+      "dlg": "Üre. Tüket. Sil."
+    },
+    {
+      "id": "9SV-BAT9-14-3",
+      "desc": "보이스 비어있는 턴 시작 시",
+      "dlg": "Sil. Yenilen. Yürü."
+    },
+    {
+      "id": "9SV-BAT10-02-1",
+      "desc": "베르길리우스 엄지 제자와 합을 할 때, 혹은 원호 방어로 공격을 막았을 때",
+      "dlg": "Yoluma çıkmamalıydın."
+    },
+    {
+      "id": "9SV-BAT10-02-2",
+      "desc": "베르길리우스 엄지 제자와 합을 할 때, 혹은 원호 방어로 공격을 막았을 때",
+      "dlg": "Bu sonucu değiştirmeyecek."
+    },
+    {
+      "id": "9SV-BAT10-02-3",
+      "desc": "베르길리우스 엄지 제자와 합을 할 때, 혹은 원호 방어로 공격을 막았을 때",
+      "dlg": "Hım. Ne zahmet."
+    },
+    {
+      "id": "9SV-BAT10-03-1",
+      "desc": "베르길리우스 엄지 아비가 베르길리우스의 공격을 회피했을 때",
+      "dlg": "... Öngörü, öyle mi?"
+    },
+    {
+      "id": "9SV-BAT10-03-2",
+      "desc": "베르길리우스 엄지 아비가 베르길리우스의 공격을 회피했을 때",
+      "dlg": "O Yadigâr sonsuza dek işe yaramayacak."
+    },
+    {
+      "id": "9SV-BAT10-03-3",
+      "desc": "베르길리우스 엄지 아비가 베르길리우스의 공격을 회피했을 때",
+      "dlg": "Bunu ne kadar sürdürebileceğini sanıyorsun?"
+    },
+    {
+      "id": "9SV-BAT10-04-1-01",
+      "desc": "신-붉은시선 사용한 턴 시작 시",
+      "dlg": "Yalnızca gözlerin görebildiğine duyulan bu mutlak takıntı... İnsana özgü bir lanet."
+    },
+    {
+      "id": "9SV-BAT10-04-1",
+      "desc": "베르길리우스 엄지 아비에게 공격 적중시",
+      "dlg": "Yalnızca gözlerin görebildiğine duyulan bu mutlak takıntı... İnsana özgü bir lanet."
+    },
+    {
+      "id": "9SV-BAT10-04-2",
+      "desc": "엄지 아비 흐트러짐 발생했을때",
+      "dlg": "Bedelini ödeme vakti."
+    },
+    {
+      "id": "9SV-BAT10-04-3",
+      "desc": "베르길리우스 엄지 아비에게 공격 적중시",
+      "dlg": "O ıvır zıvıra fazla bel bağlamışsın. Ahmaklık."
+    },
+    {
+      "id": "9SV-BAT10-05-1",
+      "desc": "베르길리우스 인격이 1명 죽은 상태로 턴 시작시",
+      "dlg": "Dante. Mevcut koşullar altında bakışlarını buradan ayırmanın zor olabileceğini anlıyorum. Fakat... buradaki ölümlerin dikkatini dağıtmasına izin vermek yerine kendi savaşına odaklanman en iyisi olur."
+    },
+    {
+      "id": "9SV-BAT10-05-2",
+      "desc": "베르길리우스 인격이 1명 죽은 상태로 턴 시작시",
+      "dlg": "Dante, buradaki ölümlerin bakışlarını dağıtmasına izin vermek yerine 4 Numaralı Sinner'a dikkatini versen iyi olur."
+    },
+    {
+      "id": "9SV-BAT10-06",
+      "desc": "베르길리우스 바퀴황제의 공격으로 특수 공격으로 합 패배후 다음 턴 시작 시",
+      "dlg": "... Hım. Uyum sağlamış."
+    },
+    {
+      "id": "9SV-BAT10-07",
+      "desc": "베르길리우스 턴 시작 시 바퀴황제의 방어 벌레가 0일 때",
+      "dlg": "Belki de... İmparator'un saltanatı nihayet sona eriyordur."
+    },
+    {
+      "id": "9SV-BAT10-07-01",
+      "desc": "베르길리우스 턴 시작 시 바퀴황제의 방어 벌레가 0일 때",
+      "dlg": "Belki de... İmparator'un saltanatı nihayet sona eriyordur."
+    },
+    {
+      "id": "9SV-BAT10-08",
+      "desc": "베르길리우스 ego 발현 시",
+      "dlg": "Hayatımı ortaya koyacağım.\\nKi her şeyi bu gözlere kazıyabileyim...\\nama onlara tutsak olmayayım..."
+    },
+    {
+      "id": "9SV-BAT10-09",
+      "desc": "베르길리우스 바퀴황제의 133909 스킬과 합 승리 후 다음 턴 시작 시",
+      "dlg": "... Zaten bu kadar yol geldik. Bu akışı korumaya devam edeceğim."
+    },
+    {
+      "id": "9SV-BAT14-01",
+      "desc": "소지 아비 기믹 패턴의 턴 시작시",
+      "dlg": "Bana kim olduğumu sorma. Anlamsız bir soru."
+    },
+    {
+      "id": "9SV-BAT14-02-1",
+      "desc": "소지 아비 기믹 스킬 시전 1~4",
+      "dlg": "Endişeyle bekledim."
+    },
+    {
+      "id": "9SV-BAT14-02-2",
+      "desc": "소지 아비 기믹 스킬 시전 1~4",
+      "dlg": "Çaresizce umdum."
+    },
+    {
+      "id": "9SV-BAT14-02-3",
+      "desc": "소지 아비 기믹 스킬 시전 1~4",
+      "dlg": "Hesaba sığmaz biçimde suçladım."
+    },
+    {
+      "id": "9SV-BAT14-02-4",
+      "desc": "소지 아비 기믹 스킬 시전 1~4",
+      "dlg": "Endişeyle bekledim."
+    },
+    {
+      "id": "9SV-BAT14-03-01",
+      "desc": "소지 아비 망을 최대 3개까지 생성하여 공격하는 필살기",
+      "dlg": "Hınç Mang'ı (怨望)."
+    },
+    {
+      "id": "9SV-BAT14-03-02",
+      "desc": "소지 아비 망을 최대 3개까지 생성하여 공격하는 필살기",
+      "dlg": "Hınç Mang'ı (怨望), Beyhudelik Mang'ı (非望)."
+    },
+    {
+      "id": "9SV-BAT14-03",
+      "desc": "소지 아비 망을 최대 3개까지 생성하여 공격하는 필살기",
+      "dlg": "Hınç Mang'ı (怨望), Beyhudelik Mang'ı (非望), Keder Mang'ı (落望). Öfkelenecek geriye kalan... yalnızca bu sefil yüreğim."
+    },
+    {
+      "id": "9SV-BAT14-04",
+      "desc": "소지 아비 플레이어 측에 부여된 [시간] 버프가 모두 소멸할 시",
+      "dlg": "Bu kılıç... kesip koparmaya yetecek kadar güçlü değildi."
+    },
+    {
+      "id": "9SV-BAT14-05",
+      "desc": "소지 아비 페이즈 전환된 턴 시작시 흐트러짐",
+      "dlg": "... Henüz değil. Henüz... geri dönmek istemiyorum."
+    },
+    {
+      "id": "9SV-BAT14-07-01",
+      "desc": "소지 아비 망을 최대 3개까지 생성하여 공격하는 필살기",
+      "dlg": "Hınç Mang'ı (怨望)."
+    },
+    {
+      "id": "9SV-BAT14-07-02",
+      "desc": "소지 아비 망을 최대 3개까지 생성하여 공격하는 필살기",
+      "dlg": "Hınç Mang'ı (怨望), Beyhudelik Mang'ı (非望)."
+    },
+    {
+      "id": "9SV-BAT14-07",
+      "desc": "소지 아비 망을 최대 3개까지 생성하여 공격하는 필살기",
+      "dlg": "Hınç Mang'ı (怨望), Beyhudelik Mang'ı (非望), Keder Mang'ı (落望). Öfkelenecek geriye kalan... yalnızca bu sefil yüreğim."
+    },
+    {
+      "id": "9SV-BAT14-08",
+      "desc": "소지 아비 필살기 전조 기믹 처리 성공",
+      "dlg": "Göz ucuyla bakınca, o hınç körelebilir..."
+    },
+    {
+      "id": "9SV-BAT14-09",
+      "desc": "소지 아비 필살기 전조 기믹 처리 실패",
+      "dlg": "Yine de öğle vakti de akşam vakti de unutulup gider, günün sonunu bile ikiye bölerken."
+    },
+    {
+      "id": "9SV-BAT14-10-1",
+      "desc": "소지 아비 발악기 패턴 진입 1",
+      "dlg": "Bundan söz edebilirim elbette, ama hiç hatırlanacak mı?"
+    },
+    {
+      "id": "9SV-BAT14-10-2",
+      "desc": "소지 아비 발악기 패턴 진입 2",
+      "dlg": "O gün ortancalar açmıştı, yine de dönen olmadı;"
+    },
+    {
+      "id": "9SV-BAT14-10-3",
+      "desc": "소지 아비 발악기 패턴 진입 3",
+      "dlg": "Verilen o birkaç söz bile unutulmuşluğa gömüldü."
+    },
+    {
+      "id": "9SV-BAT14-10-4",
+      "desc": "소지 아비 발악기 패턴 진입 4",
+      "dlg": "Öyleyse en iyisi... onları burada kesip atmak."
+    },
+    {
+      "id": "9SV-BAT12-BR3-7",
+      "desc": "미래 싱클레어 3스",
+      "dlg": "O protezleri... üzerinden söküp temizleyeyim."
+    },
+    {
+      "id": "9SV-BAT12-04-1",
+      "desc": "미래 싱클레어 3스",
+      "dlg": "Bir zamanlar ben de cevabı bilgide aramıştım."
+    },
+    {
+      "id": "9SV-BAT12-04-2",
+      "desc": "미래 싱클레어 3스",
+      "dlg": "Ama artık bilginin hiçbir cevap barındırmadığını anladım."
+    },
+    {
+      "id": "9SV-BAT12-04-3",
+      "desc": "미래 싱클레어 3스",
+      "dlg": "Bu tekniğin yanına bir şişe şarap ne de güzel giderdi..."
+    },
+    {
+      "id": "9SV-BAT12-04-4",
+      "desc": "미래 싱클레어 3스",
+      "dlg": "Görünüşe göre geçmişteki halim de epey çetin savaşlar atlatmış."
+    },
+    {
+      "id": "9SV-BAT12-05-1",
+      "desc": "미래 싱클레어 강화 3스",
+      "dlg": "Hayatımı şekillendiren o yegâne öğretiyi sana göstereyim."
+    },
+    {
+      "id": "9SV-BAT12-05-2-01",
+      "desc": "미래 싱클레어 강화 3스",
+      "dlg": "Çileyle dolu bu yalnız yol, kendi seçtiğim yol."
+    },
+    {
+      "id": "9SV-BAT12-05-2",
+      "desc": "미래 싱클레어 강화 3스",
+      "dlg": "Çileyle dolu bu yalnız yol, kendi seçtiğim yol."
+    },
+    {
+      "id": "9SV-BAT12-05-3",
+      "desc": "미래 싱클레어 강화 3스",
+      "dlg": "Sesin boşluğu, biçimin boşluğu ve... zihnin boşluğu."
+    },
+    {
+      "id": "9SV-BAT12-07-1-01",
+      "desc": "미래 싱클레어 약지 아비 필살기 종료 시, 약지 제자 필살기 종료 시",
+      "dlg": "Bu tür bir sanat pek benim zevkime göre değil."
+    },
+    {
+      "id": "9SV-BAT12-07-1",
+      "desc": "미래 싱클레어 약지 아비 필살기 종료 시, 약지 제자 필살기 종료 시",
+      "dlg": "Bu tür bir sanat pek benim zevkime göre değil."
+    },
+    {
+      "id": "9SV-BAT12-07-2",
+      "desc": "미래 싱클레어 약지 아비 필살기 종료 시, 약지 제자 필살기 종료 시",
+      "dlg": "Sanırım yeterince dinledim."
+    },
+    {
+      "id": "9SV-BAT12-07-3",
+      "desc": "미래 싱클레어 약지 아비 필살기 종료 시, 약지 제자 필살기 종료 시",
+      "dlg": "Sanatı gereğinden fazla açıklamamak gerekir."
+    },
+    {
+      "id": "9SV-BAT15-01-01",
+      "desc": "약지 아비 133101 사용시",
+      "dlg": "Daha derinlere inelim mi? Bakalım içinde başka ne güzellikler saklı."
+    },
+    {
+      "id": "9SV-BAT15-01",
+      "desc": "약지 아비 133101 사용시",
+      "dlg": "Daha derinlere inelim mi? Bakalım içinde başka ne güzellikler saklı."
+    },
+    {
+      "id": "9SV-BAT15-04",
+      "desc": "약지 아비 133104 사용시\\n\\n강력한 필살기",
+      "dlg": "Duyuyor musun? Tibia'nın melodisini, humerus çifti ile 24 kaburganın o ahenkli uyumunu dinle!"
+    },
+    {
+      "id": "9SV-BAT15-04-01",
+      "desc": "약지 아비 133104 사용시\\n\\n강력한 필살기",
+      "dlg": "Toplardamarlar ve atardamarlar. İçinden akacak o iki tonlu kızıl... Aah...! Muazzam bir sanat!"
+    },
+    {
+      "id": "9SV-BAT15-05",
+      "desc": "약지 아비 약지 제자에게 133105 사용시",
+      "dlg": "Albina. Corporism sanatını sergileme vakti geldi."
+    },
+    {
+      "id": "9SV-BAT15-06-2-01",
+      "desc": "약지 아비 수감자 또는 조력자에게 133105 사용시",
+      "dlg": "İzleyicilerden böylesine coşkulu bir katılım... hiç fena değil!"
+    },
+    {
+      "id": "9SV-BAT15-06-2",
+      "desc": "약지 아비 수감자 또는 조력자에게 133105 사용시",
+      "dlg": "İzleyicilerden böylesine coşkulu bir katılım... hiç fena değil!"
+    },
+    {
+      "id": "9SV-BAT15-07",
+      "desc": "약지 아비 133108 사용시 (133101의 강화 버전)",
+      "dlg": "Galerinin kapanış saati geldi, millet. Hoşça kalın!"
+    },
+    {
+      "id": "9SV-BAT15-08-1-01",
+      "desc": "약지 아비 원호 방어 발동 시 (133107 사용전)",
+      "dlg": "Her türlü şikâyetinizi bana iletin—bu galerinin Maestro'suna!"
+    },
+    {
+      "id": "9SV-BAT15-08-1",
+      "desc": "약지 아비 원호 방어 발동 시 (133107 사용전)",
+      "dlg": "Her türlü şikâyetinizi bana iletin—bu galerinin Maestro'suna!"
+    },
+    {
+      "id": "9SV-BAT15-08-2-01",
+      "desc": "약지 아비 원호 방어 발동 시 (133107 사용전)",
+      "dlg": "Vandalizm yasaktır!"
+    },
+    {
+      "id": "9SV-BAT15-08-2",
+      "desc": "약지 아비 원호 방어 발동 시 (133107 사용전)",
+      "dlg": "Vandalizm yasaktır!"
+    },
+    {
+      "id": "9SV-BAT15-09",
+      "desc": "약지 아비 흐트러짐 상태 해제 시",
+      "dlg": "İzleyicilerin böylesine alçaltıcı bir manzaraya tanık olmasına izin veremem."
+    },
+    {
+      "id": "9SV-BAT15-10",
+      "desc": "약지 아비 134504 합 패배시",
+      "dlg": "O gözler... o beden... Sensin. Eserimi eleştirecek olan o saygın değerlendirici sensin!"
+    },
+    {
+      "id": "9SV-BAT15-10-01",
+      "desc": "약지 아비 134504 합 패배시",
+      "dlg": "Nasıl buldun? Lütfen, konuş... İzlenimini benimle paylaş!"
+    },
+    {
+      "id": "9SV-BAT15-11-01",
+      "desc": "약지 아비 134508 사용시",
+      "dlg": "Corporism sanatı budur! Tüm canlılığı ve coşkusuyla sunmama izin ver!"
+    },
+    {
+      "id": "9SV-BAT15-11",
+      "desc": "약지 아비 134508 사용시",
+      "dlg": "Corporism sanatı budur! Tüm canlılığı ve coşkusuyla sunmama izin ver!"
+    },
+    {
+      "id": "9SV-BAT15-12",
+      "desc": "약지 아비 각성 싱클레어가 약지 제자를 공격할 때, 해당 공격을 원호 방어 시",
+      "dlg": "Hayır, Albina'ya değil! Bırak <i>ben</i> duyayım!"
+    },
+    {
+      "id": "9SV-BAT15-13",
+      "desc": "약지 아비 약지 제자 사망 후 다음 턴 시작 시",
+      "dlg": "Albina'nın üzerinde bıraktığın yaralar, onu bir başyapıta yüceltecek."
+    },
+    {
+      "id": "9SV-BAT15-14",
+      "desc": "약지 아비 흐트러짐 상태 해제 시",
+      "dlg": "Dahası var! Sana henüz göstermediğim çok şey var."
+    },
+    {
+      "id": "9SV-BAT16-13-1",
+      "desc": "약지 제자 133604 사용시",
+      "dlg": "Seni parçalara ayıracağım... her bir ilham kıvılcımıyla."
+    },
+    {
+      "id": "9SV-BAT16-13-2",
+      "desc": "약지 제자 133604 사용시",
+      "dlg": "Diyaframın ne kadar da esnek yaylanıyor... Bana daha fazlasını göster. İç benliğini göster bana."
+    },
+    {
+      "id": "9SV-BAT16-14-1",
+      "desc": "약지 제자 133605 사용시\n\n강력한 필살기",
+      "dlg": "Bu sefer tamamlayacağım. Maestro'nun onayına layık bir başyapıt...!"
+    },
+    {
+      "id": "9SV-BAT16-14-2",
+      "desc": "약지 제자 133605 사용시\n\n강력한 필살기",
+      "dlg": "Kulaklarını dik ve dinle. Fascia'nın kalp atışını dinle... yaşamın bu nabız gibi atan sesini."
+    },
+    {
+      "id": "9SV-BAT16-15",
+      "desc": "약지 제자 더하기 코인 약화 1 이상, 위력 감소 1 이상일 때 133605 공격 종료 시",
+      "dlg": "Özür dilerim, Fascia. Çok acele ettim..."
+    },
+    {
+      "id": "9SV-BAT16-16",
+      "desc": "약지 제자 턴 시작 시 흐트러짐 상태면",
+      "dlg": "Ne kadar da adanmış bir gözlem... sanatım onurlandı."
+    },
+    {
+      "id": "9SV-BAT16-18-1",
+      "desc": "약지 제자 원호 방어 발동 시 (133607 사용전)",
+      "dlg": "Lütfen sanat eserine dokunmayın."
+    },
+    {
+      "id": "9SV-BAT16-18-2",
+      "desc": "약지 제자 원호 방어 발동 시 (133607 사용전)",
+      "dlg": "Vandalizm eylemlerinden hoşlanmam."
+    },
+    {
+      "id": "9SV-BAT16-19",
+      "desc": "약지 제자 약지 아비 필살기 사용으로 작품명 티비아 소멸하고, 아군 정신력 회복 시",
+      "dlg": "Eklemlerin dengelendiği o mutlak kusursuzluğa bak. Kan kırmızısının kusursuz harmanı. Che bello."
+    },
+    {
+      "id": "9SV-BAT16-20-1",
+      "desc": "약지 제자 134605 합 패배시",
+      "dlg": "Bu titreme... Fascia, korkuyor musun?"
+    },
+    {
+      "id": "9SV-BAT16-20-2",
+      "desc": "약지 제자 134605 합 패배시",
+      "dlg": "Fascia... çığlık atıyor..."
+    },
+    {
+      "id": "9SV-BAT16-21",
+      "desc": "약지 제자 각성 싱클레어가 약지 아비를 공격할 때, 해당 공격을 원호 방어 시",
+      "dlg": "Benim de görmeme izin ver. Senin seyrettiğin o sanatı."
+    },
+    {
+      "id": "9SV-BAT17-01",
+      "desc": "검지 아비 스테이지 시작 시",
+      "dlg": "... Eğer seni burada bırakırsam, bir daha asla eve dönmeyeceksin. Seni kalmaya zorlayabilirdim, ama bundan elime hiçbir şey geçmezdi. Yine de... bu boş pişmanlığın kalbimi kemirmesine izin vermekten iyidir, değil mi? Hah. Pekâlâ. Başlayalım."
+    },
+    {
+      "id": "9SV-BAT17-03",
+      "desc": "검지 아비 턴 종료 시, 해금 - I 얻을 때",
+      "dlg": "Bir düşte ilerlerken, benlikten eser yok. (無我夢中)"
+    },
+    {
+      "id": "9SV-BAT17-04",
+      "desc": "검지 아비 턴 종료 시, 해금 - II 얻을 때",
+      "dlg": "Avīci ve Raurava Naraka'sı gibi. (阿鼻叫喚)"
+    },
+    {
+      "id": "9SV-BAT17-05",
+      "desc": "검지 아비 턴 종료 시, 해금 - III 얻을 때",
+      "dlg": "Sureti bile bozulana dek kesilip parçalanmış. (支離滅裂)"
+    },
+    {
+      "id": "9SV-BAT17-07",
+      "desc": "검지 아비 료슈와 합을 진행하여 검지 아비가 처음으로 합 승리 시",
+      "dlg": "Alışkanlıklarını avucumun içi gibi biliyorum."
+    },
+    {
+      "id": "9SV-BAT17-08",
+      "desc": "검지 아비 료슈와 합을 진행하여 검지 아비가 처음으로 료슈를 흐트러뜨릴 시",
+      "dlg": "Tu es belle à force d'être."
+    },
+    {
+      "id": "9SV-BAT17-09",
+      "desc": "검지 아비 료슈와 합을 진행하여 검지 아비가 처음으로 합 패배 시",
+      "dlg": "Haha. Etkileyici!"
+    },
+    {
+      "id": "9SV-BAT17-10",
+      "desc": "검지 아비 해방 스택 (9일 경우, 다음 턴에 Furioso) 0 -> 1 될 때",
+      "dlg": "Bir."
+    },
+    {
+      "id": "9SV-BAT17-11",
+      "desc": "검지 아비 해방 스택 (9일 경우, 다음 턴에 Furioso) 1 -> 2 될 때",
+      "dlg": "İki."
+    },
+    {
+      "id": "9SV-BAT17-12",
+      "desc": "검지 아비 해방 스택 (9일 경우, 다음 턴에 Furioso) 2 -> 3 될 때",
+      "dlg": "Trois."
+    },
+    {
+      "id": "9SV-BAT17-13",
+      "desc": "검지 아비 해방 스택 (9일 경우, 다음 턴에 Furioso) 3 -> 4 될 때",
+      "dlg": "Dört."
+    },
+    {
+      "id": "9SV-BAT17-14",
+      "desc": "검지 아비 해방 스택 (9일 경우, 다음 턴에 Furioso) 4 -> 5 될 때",
+      "dlg": "Beş."
+    },
+    {
+      "id": "9SV-BAT17-15",
+      "desc": "검지 아비 해방 스택 (9일 경우, 다음 턴에 Furioso) 5 -> 6 될 때",
+      "dlg": "Altı."
+    },
+    {
+      "id": "9SV-BAT17-16",
+      "desc": "검지 아비 해방 스택 (9일 경우, 다음 턴에 Furioso) 6 -> 7 될 때",
+      "dlg": "Yedi. İki kaldı."
+    },
+    {
+      "id": "9SV-BAT17-17",
+      "desc": "검지 아비 해방 스택 (9일 경우, 다음 턴에 Furioso) 7 -> 8 될 때",
+      "dlg": "Sekiz. Bir kaldı."
+    },
+    {
+      "id": "9SV-BAT17-18",
+      "desc": "검지 아비 해방 스택 (9일 경우, 다음 턴에 Furioso) 8 -> 9 될 때",
+      "dlg": "Neuf. İnfaz edildi."
+    },
+    {
+      "id": "9SV-BAT17-19",
+      "desc": "검지 아비 134707 (적당히 강한 스킬 1) 사용 시",
+      "dlg": "\"Kalbi deş ve baş aşağı as.\""
+    },
+    {
+      "id": "9SV-BAT17-20",
+      "desc": "검지 아비 134708 (적당히 강한 스킬 2) 사용 시",
+      "dlg": "\"Çekiçle vur ve ağırlığın altında ez.\""
+    },
+    {
+      "id": "9SV-BAT17-21",
+      "desc": "검지 아비 134709 (적당히 강한 스킬 3) 사용 시",
+      "dlg": "\"Kılıçla didikle ve kemir.\""
+    },
+    {
+      "id": "9SV-BAT17-22",
+      "desc": "검지 아비 134711 (Furioso 닮은 스킬 - 1페이즈 강력한 스킬) 처음으로 준비되었을 때, 대사",
+      "dlg": "Bunca şeyden sonra... Bu gün de geldi çattı."
+    },
+    {
+      "id": "9SV-BAT17-23",
+      "desc": "검지 아비 134711 (Furioso 닮은 스킬 - 1페이즈 강력한 스킬) 처음 이후로 준비될 때마다, 대사",
+      "dlg": "Biliyorsun, değil mi tatlım? Hamlelerimi tahmin etmeye çalışmak nafile."
+    },
+    {
+      "id": "9SV-BAT17-24-01",
+      "desc": "검지 아비 134711 (Furioso 닮은 스킬 - 1페이즈 강력한 스킬) 공격 시 대사 1",
+      "dlg": "Gitmen için hiçbir sebep yok, canım. Çünkü her şeyi unuttun. Hiçbir şeyin yok."
+    },
+    {
+      "id": "9SV-BAT17-24",
+      "desc": "검지 아비 134711 (Furioso 닮은 스킬 - 1페이즈 강력한 스킬) 공격 시 대사 1",
+      "dlg": "Gitmen için hiçbir sebep yok, canım. Çünkü her şeyi unuttun. Hiçbir şeyin yok."
+    },
+    {
+      "id": "9SV-BAT17-25",
+      "desc": "검지 아비 134711 (Furioso 닮은 스킬 - 1페이즈 강력한 스킬) 공격 시 대사 2",
+      "dlg": "Tek bir çıkış yolu var. Geldiğin yol—eve giden yol."
+    },
+    {
+      "id": "9SV-BAT17-26-1",
+      "desc": "검지 아비 [2페이즈 넘어가는 연출 (가면 벗겨짐)]",
+      "dlg": "Bu yarayı... tedavi etmenin bir anlamı yoktu."
+    },
+    {
+      "id": "9SV-BAT17-26-2",
+      "desc": "검지 아비 [2페이즈 넘어가는 연출 (가면 벗겨짐)]",
+      "dlg": "Nasıl olsa eve döndüğünde yeniden yanacaktı..."
+    },
+    {
+      "id": "9SV-BAT17-26-3",
+      "desc": "검지 아비 [2페이즈 넘어가는 연출 (가면 벗겨짐)]",
+      "dlg": "Alışsan iyi olur, değil mi?"
+    },
+    {
+      "id": "9SV-BAT17-26-5",
+      "desc": "검지 아비 [2페이즈 넘어가는 연출 (가면 벗겨짐)]",
+      "dlg": "Tatlım, sadece kalsaydın her şey yoluna girerdi. Örümceklerin Evi'nin yok olması gerekmiyor."
+    },
+    {
+      "id": "9SV-BAT17-26-6",
+      "desc": "검지 아비 [2페이즈 넘어가는 연출 (가면 벗겨짐)]",
+      "dlg": "O yüzden lütfen... gitme."
+    },
+    {
+      "id": "9SV-BAT17-28",
+      "desc": "검지 아비 134807 (적당히 강한 스킬 1) 사용 시",
+      "dlg": "\"Donmuş kandan uzun şeritlerle sar.\""
+    },
+    {
+      "id": "9SV-BAT17-29",
+      "desc": "검지 아비 134808 (적당히 강한 스킬 2) 사용 시",
+      "dlg": "\"Sessizce el çırp, sedasızca biç.\""
+    },
+    {
+      "id": "9SV-BAT17-30",
+      "desc": "검지 아비 134809 (적당히 강한 스킬 3) 사용 시",
+      "dlg": "\"Bilenmiş bir kılıçla, dökülen yaprakların kokusu ve bir şelalenin kükreyişi gibi haykır.\""
+    },
+    {
+      "id": "9SV-BAT17-31",
+      "desc": "검지 아비 134811 (Furioso 닮은 스킬 - 2페이즈 강력한 스킬) 처음으로 준비되었을 때, 대사",
+      "dlg": "Dışarıda dolaşmana gerek yok. Olman gereken cehennem burası."
+    },
+    {
+      "id": "9SV-BAT17-32-01",
+      "desc": "검지 아비 134811 (Furioso 닮은 스킬 - 2페이즈 강력한 스킬) 처음 이후에 준비될 때마다, 대사",
+      "dlg": "Sen buraya, bu cehenneme aitsin."
+    },
+    {
+      "id": "9SV-BAT17-32",
+      "desc": "검지 아비 134811 (Furioso 닮은 스킬 - 2페이즈 강력한 스킬) 처음 이후에 준비될 때마다, 대사",
+      "dlg": "Sen buraya, bu cehenneme aitsin."
+    },
+    {
+      "id": "9SV-BAT17-33",
+      "desc": "검지 아비 134811 (Furioso 닮은 스킬 - 2페이즈 강력한 스킬) 사용 시 대사 1",
+      "dlg": "Uydurma bir hayat yaşayan kalın kafalı bir aptal. Sen busun. Benim kim olduğuma gelince..."
+    },
+    {
+      "id": "9SV-BAT17-34",
+      "desc": "검지 아비 134811 (Furioso 닮은 스킬 - 2페이즈 강력한 스킬) 사용 시 대사 2",
+      "dlg": "Özgür olmak için çok uzağa geldin. İstiyorsan kaç... ama tanrıların askerleri peşini bırakmayacak."
+    },
+    {
+      "id": "9SV-BAT17-35-01",
+      "desc": "검지 아비 134812 (Furioso 닮은 스킬 - 2페이즈 매우 강력한 스킬) 준비되었을 때, 대사",
+      "dlg": "Bunu kesip atamazsın, tatlım.\n... Bu, öyle kolayca koparabileceğin bir şey değil."
+    },
+    {
+      "id": "9SV-BAT17-35",
+      "desc": "검지 아비 134812 (Furioso 닮은 스킬 - 2페이즈 매우 강력한 스킬) 준비되었을 때, 대사",
+      "dlg": "Bunu kesip atamazsın, tatlım.\n... Bu, öyle kolayca koparabileceğin bir şey değil."
+    },
+    {
+      "id": "9SV-BAT17-36-01",
+      "desc": "검지 아비 134812 (Furioso 닮은 스킬 - 2페이즈 매우 강력한 스킬) 사용 시 대사 1",
+      "dlg": "Bana bu kadar kin besleme, sevgili kızım. O ayrı, bu ayrı."
+    },
+    {
+      "id": "9SV-BAT17-36",
+      "desc": "검지 아비 134812 (Furioso 닮은 스킬 - 2페이즈 매우 강력한 스킬) 사용 시 대사 1",
+      "dlg": "Bana bu kadar kin besleme, sevgili kızım. O ayrı, bu ayrı."
+    },
+    {
+      "id": "9SV-BAT17-37-01",
+      "desc": "검지 아비 134812 (Furioso 닮은 스킬 - 2페이즈 매우 강력한 스킬) 사용 시 대사 2",
+      "dlg": "Gökleri bile sıyırıp at... ve kızımı benden çalmaya çalışan her şeyi bertaraf et."
+    },
+    {
+      "id": "9SV-BAT17-37",
+      "desc": "검지 아비 134812 (Furioso 닮은 스킬 - 2페이즈 매우 강력한 스킬) 사용 시 대사 2",
+      "dlg": "Gökleri bile sıyırıp at... ve kızımı benden çalmaya çalışan her şeyi bertaraf et."
+    },
+    {
+      "id": "9SV-BAT17-38",
+      "desc": "검지 아비 료슈 쓰러뜨리면서 플레이어가 게임 패배할 경우",
+      "dlg": "Senin kaderin bu değil. Çık oradan, Yoshihide."
+    },
+    {
+      "id": "9SV-BAT99-01",
+      "desc": "료슈 2페이즈",
+      "dlg": "Sanki... kalmayı seçecekmişim gibi konuşuyorsun."
+    },
+    {
+      "id": "9SV-BAT99-03",
+      "desc": "9장 종료 이후 에고 대사",
+      "dlg": "OSHARE\n(Araya İçin Yakıcı Cehennem Ateşini Aş, Gerçekliğin Yok Oluşuna)"
+    },
+    {
+      "id": "7SV-BV-010",
+      "desc": "산초, 스테이지 시작시",
+      "dlg": "... Kan..."
+    },
+    {
+      "id": "7SV-BV-011",
+      "desc": "산초, 2턴 시작 시",
+      "dlg": "... Kan tüketmeliyim..."
+    },
+    {
+      "id": "7SV-BV-012",
+      "desc": "산초, 수감자 사망시",
+      "dlg": "Daha fazlasına... ihtiyacım var..."
+    },
+    {
+      "id": "7SV-BV-014-1_4",
+      "desc": "산초, 4스킬",
+      "dlg": "Yok oluş."
+    },
+    {
+      "id": "7SV-BV-014-1_4-01",
+      "desc": "산초, 4스킬",
+      "dlg": "Yok oluş."
+    },
+    {
+      "id": "7SV-BV-014-1_5",
+      "desc": "산초, 4스킬",
+      "dlg": "Bu bana kalmış."
+    },
+    {
+      "id": "7SV-BV-014-1_5-01",
+      "desc": "산초, 4스킬",
+      "dlg": "Bu bana kalmış."
+    },
+    {
+      "id": "7SV-BV-016",
+      "desc": "산초, 6스킬",
+      "dlg": "... Çağlayarak akacak."
+    },
+    {
+      "id": "7SV-BV-017",
+      "desc": "산초, 7스킬",
+      "dlg": "Evet... Ölümün kucağında yatan sizler için..."
+    },
+    {
+      "id": "7SV-BV-018-1_3",
+      "desc": "산초, 8스킬",
+      "dlg": "Kazığa Geç."
+    },
+    {
+      "id": "7SV-BV-018-1_3-01",
+      "desc": "산초, 8스킬",
+      "dlg": "Kazığa Geç."
+    },
+    {
+      "id": "7SV-BV-018-1_3-02",
+      "desc": "산초, 8스킬",
+      "dlg": "Kazığa Geç."
+    },
+    {
+      "id": "7SV-BV-020-1_3",
+      "desc": "산초, 10스킬",
+      "dlg": "... Susuzluk..."
+    },
+    {
+      "id": "7SV-BV-021_1",
+      "desc": "산초, 11스킬",
+      "dlg": "Dünyadaki tüm kan...!"
+    },
+    {
+      "id": "7SV-BV-021_2",
+      "desc": "산초, 11스킬",
+      "dlg": "Ailenin hak ettiği...!"
+    },
+    {
+      "id": "7SV-BV-005",
+      "desc": "뒤틀린 호엔하임, 수감자를 파악 중이라는 느낌의 대사. 타이밍은 준비 패턴 때, 턴 시작 시 대사",
+      "dlg": "Davranış örüntülerinizi şimdiden tespit etmem en iyisi olur."
+    },
+    {
+      "id": "7SV-BV-006",
+      "desc": "뒤틀린 호엔하임, 수감자를 파악 완료했다는 느낌의 대사. 타이밍은 강력한 스킬 패턴 때, 턴 시작 시 대사",
+      "dlg": "Yeterince veri topladım."
+    },
+    {
+      "id": "7SV-BV-007",
+      "desc": "뒤틀린 호엔하임, 직전 선택지 효과로 적응 패시브가 부적응으로 변경되었을 때, 턴 시작 시 대사",
+      "dlg": "... Açıklamamı kabul etmeyi hâlâ reddediyor musunuz? Pekâlâ, benim için fark etmez. Zaten anlayasınız diye söylenmedi. Ya da kabul edesiniz diye."
+    },
+    {
+      "id": "7SV-BV-008",
+      "desc": "뒤틀린 호엔하임, 직전 선택지 효과로 방어기제 패시브가 엉성한 방어기제로 변경되었을 때, 턴 시작 시 대사",
+      "dlg": "Eh, kaçacak hiçbir yer yok. İçinde bulunduğumuz bu derinlikler—ne de olsa bütünüyle \"benim\"."
+    },
+    {
+      "id": "7SV-BV-009",
+      "desc": "뒤틀린 호엔하임, 직전 선택지 효과로 확증편향 패시브가 자기 의심으로 변경되었을 때, 턴 시작 시 대사",
+      "dlg": "Ölüler konuşmaz. Ve geride kalan o sessizliği doldurmak da yaşayanlara düşer."
+    },
+    {
+      "id": "7SV-BV-001-1",
+      "desc": "검열된 직원들, 사망 시 랜덤",
+      "dlg": "Bizi… geride… bıraktınız…"
+    },
+    {
+      "id": "7SV-BV-001-2",
+      "desc": "검열된 직원들, 사망 시 랜덤",
+      "dlg": "Buradan ç...kmamız la...zım..."
+    },
+    {
+      "id": "9SV-BAT3-06_2-01",
+      "desc": "중지 아비 검 단계 2 -> 3 (거울던전용)",
+      "dlg": "İlginç... Demek savaşta bir ■■■■■ ■■■■■ ile karşılaşmak böyle bir hismiş!"
+    }
+  ]
+}

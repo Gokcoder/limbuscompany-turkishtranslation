@@ -1,0 +1,558 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Bitmeyen Ceset Tepesi",
+      "content": "Göz alabildiğine uzanan ceset yığınları görüyorum."
+    },
+    {
+      "id": 1,
+      "content": "Engizisyoncular bir şeye tapınıyormuş gibi hep birlikte kollarını kaldırmışlardı."
+    },
+    {
+      "id": 2,
+      "content": "Kromer ise en yüksek tepede duruyordu."
+    },
+    {
+      "id": 3,
+      "content": "Ellerini bir sunağın üzerindeki Golden Bough'a doğru dua eder gibi uzatmıştı."
+    },
+    {
+      "id": 4,
+      "model": "파우스트",
+      "content": "Benliğin derinlikleri çoktan açılmış. Görünüşe göre bizden önce birileri Bough ile rezonansa girmiş."
+    },
+    {
+      "id": 5,
+      "model": "그레고르",
+      "content": "Ne halt ediyor bunlar? Ellerini ne diye havaya kaldırıyorlar?"
+    },
+    {
+      "id": 6,
+      "model": "파우스트",
+      "content": "…Dua."
+    },
+    {
+      "id": -1,
+      "model": "파우스트",
+      "content": "Bir zamanlar… insanlar tanrılara inanırmış, en azından öyle duymuştum."
+    },
+    {
+      "id": -1,
+      "model": "//효과음",
+      "content": "Ding-dong-dang-dong (Okul zil sesi)"
+    },
+    {
+      "id": 7,
+      "model": "이스마엘",
+      "content": "…Bu ses de ne?"
+    },
+    {
+      "id": 8,
+      "model": "히스클리프",
+      "content": "Bu fena hâlde tanıdık geliyor… Nedense sinir bozucu bir şekilde içimi gıcıklıyor… ve hiç hoş değil…"
+    },
+    {
+      "id": 9,
+      "model": "그레고르",
+      "content": "…Okul zili bu. Bizim ufaklık okuldan bu kadar nefret ediyormuş demek, ha."
+    },
+    {
+      "id": 10,
+      "content": "Bu şakacı sohbet Sinner'ların havasını biraz olsun yumuşatmış gibiydi."
+    },
+    {
+      "id": 11,
+      "content": "Biri hariç."
+    },
+    {
+      "id": 12,
+      "content": "Bu derinliklerin asıl sahibi olması gereken kişi hâlâ huzursuz görünüyordu."
+    },
+    {
+      "id": 13,
+      "model": "싱클레어",
+      "content": "H-Hayır… Anılarımı göstermek istemiyorum, onlar, onlar…"
+    },
+    {
+      "id": 14,
+      "content": "Ne yazık ki yalvarışlarının bu diyar üzerinde hiçbir hükmü yoktu."
+    },
+    {
+      "id": 15,
+      "model": "크로머",
+      "teller": "Kromer",
+      "title": "Nagel und Hammer",
+      "content": "Pekâlâ, herkes! Beni dinleyin!"
+    },
+    {
+      "id": 16,
+      "model": "N사심문관1",
+      "teller": "Bir Engizisyoncu",
+      "title": "Nagel und Hammer",
+      "content": "Kavrayan böyle buyurur."
+    },
+    {
+      "id": 17,
+      "model": "N사심문관2",
+      "teller": "Diğer Engizisyoncu",
+      "title": "Nagel und Hammer",
+      "content": "Kavrayan böyle buyurur."
+    },
+    {
+      "id": 18,
+      "model": "크로머",
+      "teller": "Kromer",
+      "title": "Nagel und Hammer",
+      "content": "O kâfirler kutsal ayinimizi bozmakla kalmıyor, şimdi de kutsamak hakkımız olan sununun peşine düşüyorlar!"
+    },
+    {
+      "id": 19,
+      "model": "N사심문관1",
+      "teller": "Bir Engizisyoncu",
+      "title": "Nagel und Hammer",
+      "content": "Yüz karası ve kirlenmişlerdir."
+    },
+    {
+      "id": 20,
+      "model": "N사심문관2",
+      "teller": "Diğer Engizisyoncu",
+      "title": "Nagel und Hammer",
+      "content": "Yüz karası ve kirlenmişlerdir."
+    },
+    {
+      "id": 21,
+      "model": "크로머",
+      "teller": "Kromer",
+      "title": "Nagel und Hammer",
+      "content": "İleri atılın ve ölün! Sonunuzdan korkmayın!"
+    },
+    {
+      "id": 22,
+      "model": "크로머",
+      "teller": "Kromer",
+      "title": "Nagel und Hammer",
+      "content": "Altın sunu bizde olduğu sürece, tekrar tekrar hayata döndürüleceksiniz!"
+    },
+    {
+      "id": 23,
+      "model": "N사심문관1",
+      "teller": "Bir Engizisyoncu",
+      "title": "Nagel und Hammer",
+      "content": "Korkmayacağız, zira Kavrayan bizimledir."
+    },
+    {
+      "id": 24,
+      "model": "N사심문관2",
+      "teller": "Diğer Engizisyoncu",
+      "title": "Nagel und Hammer",
+      "content": "Korkmayacağız, zira Kavrayan bizimledir."
+    },
+    {
+      "id": 25,
+      "model": "크로머",
+      "teller": "Kromer",
+      "title": "Nagel und Hammer",
+      "content": "Ve… Sinclair."
+    },
+    {
+      "id": 26,
+      "model": "크로머",
+      "teller": "Kromer",
+      "title": "Nagel und Hammer",
+      "content": "Çabuk buraya gel. Sen benim ellerime aitsin."
+    },
+    {
+      "id": 27,
+      "model": "N사심문관1",
+      "teller": "Bir Engizisyoncu",
+      "title": "Nagel und Hammer",
+      "content": "Kavrayan'ın ellerinde kullanılmaktan daha büyük bir sevinç yoktur."
+    },
+    {
+      "id": 28,
+      "model": "N사심문관2",
+      "teller": "Diğer Engizisyoncu",
+      "title": "Nagel und Hammer",
+      "content": "Kavrayan'ın ellerinde kullanılmaktan daha büyük bir sevinç yoktur."
+    },
+    {
+      "id": 29,
+      "model": "싱클레어",
+      "content": "B—Ben…"
+    },
+    {
+      "id": 30,
+      "model": "크로머",
+      "teller": "Kromer",
+      "title": "Nagel und Hammer",
+      "content": "Sinclair."
+    },
+    {
+      "id": 31,
+      "model": "크로머",
+      "teller": "Kromer",
+      "title": "Nagel und Hammer",
+      "content": "Madeni parayı getirdin mi?"
+    },
+    {
+      "id": 32,
+      "place": "Gürültülü Sınıf",
+      "model": "싱클레어",
+      "content": "…Herkes sohbet etmek için bir araya toplandığından teneffüsler her zaman cıvıl cıvıldır."
+    },
+    {
+      "id": 33,
+      "model": "싱클레어",
+      "content": "Yetişkinler sık sık bizi uzaktan izler ve bunu iç ısıtan bir manzara sanırdı."
+    },
+    {
+      "id": 34,
+      "model": "싱클레어",
+      "content": "Ama fark etmedikleri bir şey var."
+    },
+    {
+      "id": 35,
+      "model": "싱클레어",
+      "content": "Yakından bakıldığında, bu neşeli sohbetlerin kıskançlık, gösteriş, kibir ve kurnazlıkla dolup taştığı görülür."
+    },
+    {
+      "id": 36,
+      "model": "싱클레어",
+      "content": "Çocuklar sinsi yaratıklardır."
+    },
+    {
+      "id": 37,
+      "teller": "Anıdaki Sınıf Arkadaşı",
+      "title": "Öğrenci",
+      "content": "Duyduğuma göre yan sınıftaki Rahul'un iki kolunu da babası ameliyat edecekmiş. Hem de daha önce hiç görülmemiş yeni bir teknolojiyle. Ne havalı değil mi?"
+    },
+    {
+      "id": 38,
+      "teller": "Anıdaki Okul Arkadaşı",
+      "title": "Öğrenci",
+      "content": "Şu bütün dergi kapaklarındaki oyuncuyu biliyor musun? Annemin kliniğinde göz nakli yaptıracağını söylemiş miydim? Bekleme listesi o kadar uzunmuş ki sırasını öne aldırmak için bizzat yalvarmış."
+    },
+    {
+      "id": 39,
+      "model": "싱클레어",
+      "content": "Sınıf arkadaşlarımın böbürlenerek anlattığı her hikâyeyle birlikte daha da huzursuzlanıyorum."
+    },
+    {
+      "id": 40,
+      "model": "싱클레어",
+      "content": "Ben ne anlatabilirim ki? Bana dikilmiş beklenti dolu gözleri her an alaycı bakışlara dönüşecekmiş gibi geliyordu."
+    },
+    {
+      "id": 41,
+      "model": "싱클레어",
+      "content": "B-Bu aslında bir sır ama…"
+    },
+    {
+      "id": 42,
+      "model": "싱클레어",
+      "content": "Gerginlikle yutkundum."
+    },
+    {
+      "id": 43,
+      "model": "싱클레어",
+      "content": "Belki de benden bir hikâye anlatmamı falan istemiyorlardı."
+    },
+    {
+      "id": 44,
+      "model": "싱클레어",
+      "content": "Ama meraklı bakışlarını üzerimde tutmak zorundaydım."
+    },
+    {
+      "id": 45,
+      "model": "싱클레어",
+      "content": "Bakışlarını çevirdikleri an dışlanacağımı kesin olarak biliyordum."
+    },
+    {
+      "id": 46,
+      "model": "싱클레어",
+      "content": "Babam… P Şirketi ile bir sözleşme imzaladı. Üzerinde çalıştığı teknolojiyi görüp tam destek vermeyi kabul ettiler."
+    },
+    {
+      "id": 47,
+      "model": "싱클레어",
+      "content": "Tanrım, bunu ağzımdan kaçırırken aklım neredeydi?"
+    },
+    {
+      "id": 48,
+      "model": "싱클레어",
+      "content": "Yaşıtlarımdan soyutlanma korkusuyla, düşüncesizce kendi sonumu hazırladım."
+    },
+    {
+      "id": 49,
+      "model": "싱클레어",
+      "content": "Belki çocukça bir dürtünün, belki de diğer öğrenciler tarafından takdir edilme arzusunun etkisindeydim."
+    },
+    {
+      "id": 50,
+      "model": "싱클레어",
+      "content": "“Bak Emil, bu işimiz için gizli bir anlaşma. Tek bir kişiye bile söylememelisin.”\\nIsrarcı uyarısı kafamda yankılandı—yüzünü görebiliyordum."
+    },
+    {
+      "id": 51,
+      "teller": "Anıdaki Sınıf Arkadaşı",
+      "title": "Öğrenci",
+      "content": "Vay canına… Gerçekten mi, Sinclair?"
+    },
+    {
+      "id": 52,
+      "teller": "Anıdaki Okul Arkadaşı",
+      "title": "Öğrenci",
+      "content": "P Şirketi mi? Şu Wing olan mı?! Vay be… Kıskandım."
+    },
+    {
+      "id": 53,
+      "model": "싱클레어",
+      "content": "Bir anda sohbetin merkezine oturdum. Sınıftaki diğer çocukların heyecanla parlayan gözlerinin bana çevrildiğini hissedebiliyorum."
+    },
+    {
+      "id": 54,
+      "model": "싱클레어",
+      "content": "Üstünlük duygusu gerçekten de çok tatlıydı."
+    },
+    {
+      "id": 55,
+      "model": "싱클레어",
+      "content": "Sanırım sapkınca bir ilgi açlığıyla hareket ediyordum."
+    },
+    {
+      "id": 56,
+      "teller": "Anıdaki Sınıf Arkadaşı",
+      "title": "Öğrenci",
+      "content": "Ha doğru, Sinclair! Senin operasyonun da yakında, değil mi? Hani şu protez işi."
+    },
+    {
+      "id": 57,
+      "model": "싱클레어",
+      "content": "E—Evet, tabii. Bana… en yeni modeli takacaklarını söylediler."
+    },
+    {
+      "id": 58,
+      "model": "싱클레어",
+      "content": "Yüzüme biraz olsun dikkatli baksalardı…"
+    },
+    {
+      "id": 59,
+      "model": "싱클레어",
+      "content": "İfademdeki isteksizliği fark ederlerdi."
+    },
+    {
+      "id": 60,
+      "model": "싱클레어",
+      "content": "Neyse ki kimse bunu dile getirmedi."
+    },
+    {
+      "id": 61,
+      "model": "싱클레어",
+      "content": "Teneffüs bitip sonunda yalnız kaldığımda, üzerime devasa bir suçluluk dalgası çöktü."
+    },
+    {
+      "id": 62,
+      "model": "싱클레어",
+      "content": "Bunu sır olarak saklamam gerekiyordu… Ya babam öğrenirse?"
+    },
+    {
+      "id": 63,
+      "model": "싱클레어",
+      "content": "Ah…"
+    },
+    {
+      "id": 64,
+      "model": "싱클레어",
+      "content": "Parmak ucumdan kan sızıyordu."
+    },
+    {
+      "id": 65,
+      "model": "싱클레어",
+      "content": "Ne zaman endişelensem tırnaklarımı yeme gibi kötü bir alışkanlığım vardı ve sonunda kendime zarar vermiştim."
+    },
+    {
+      "id": 66,
+      "model": "싱클레어",
+      "content": "Bu alışkanlıktan kurtulmak için tırnaklarımı olabildiğince kısa kesmeyi denemiştim…"
+    },
+    {
+      "id": 67,
+      "model": "싱클레어",
+      "content": "Ama bunun yerine etimi ısırabileceğim hiç aklıma gelmemişti."
+    },
+    {
+      "id": 68,
+      "model": "싱클레어",
+      "content": "Sıranın üzerine düşen kan damlalarını izlerken aklıma bir şey geldi."
+    },
+    {
+      "id": 69,
+      "model": "싱클레어",
+      "content": "Mezun olur olmaz protez takılacak…"
+    },
+    {
+      "id": 70,
+      "model": "싱클레어",
+      "content": "Ve o zaman bir daha asla canım yanmayacak, bir daha asla kanımı görmeyeceğim."
+    },
+    {
+      "id": 71,
+      "model": "싱클레어",
+      "content": "Ama… Bu gerçekten…"
+    },
+    {
+      "id": 72,
+      "model": "학생크로머",
+      "teller": "Kromer",
+      "title": "Öğrenci",
+      "content": "Kanıyorsun."
+    },
+    {
+      "id": 73,
+      "model": "싱클레어",
+      "content": "Biri neşeli bir ıslık çalarak sıramın üzerine gölge düşürdü."
+    },
+    {
+      "id": 74,
+      "model": "싱클레어",
+      "content": "Neredeyse hiç konuşmadığım bir sınıf arkadaşımdı, bu yüzden adını zar zor hatırlayabiliyordum."
+    },
+    {
+      "id": 75,
+      "model": "싱클레어",
+      "content": "Şaşkınlıkla, kekeleyerek tuhaf bir cevap verdim."
+    },
+    {
+      "id": 76,
+      "model": "싱클레어",
+      "content": "N-Ne… dedin?"
+    },
+    {
+      "id": 77,
+      "model": "학생크로머",
+      "teller": "Kromer",
+      "title": "Öğrenci",
+      "content": "Baksana, az önce söylediklerin… Gerçek mi?"
+    },
+    {
+      "id": 78,
+      "model": "싱클레어",
+      "content": "Şey, e-evet… Gerçek."
+    },
+    {
+      "id": 79,
+      "model": "학생크로머",
+      "teller": "Kromer",
+      "title": "Öğrenci",
+      "content": "Anlıyorum. Baban bayağı önemli biri olmalı, değil mi?"
+    },
+    {
+      "id": 80,
+      "model": "싱클레어",
+      "content": "Evet, şey… Sanırım."
+    },
+    {
+      "id": 81,
+      "model": "싱클레어",
+      "content": "Beklenmedik iltifatı beni utandırdı."
+    },
+    {
+      "id": 82,
+      "model": "싱클레어",
+      "content": "Sanki babamın büyüklüğü benimmiş gibi."
+    },
+    {
+      "id": 83,
+      "model": "학생크로머",
+      "teller": "Kromer",
+      "title": "Öğrenci",
+      "content": "Gerçi… Neden öyle bir yüz ifadesi takındın?"
+    },
+    {
+      "id": 84,
+      "model": "싱클레어",
+      "content": "H—Ha?"
+    },
+    {
+      "id": 85,
+      "model": "학생크로머",
+      "teller": "Kromer",
+      "title": "Öğrenci",
+      "content": "Hani… Kendi kendine düşünüyordun ya."
+    },
+    {
+      "id": 86,
+      "model": "싱클레어",
+      "content": "Sonra başını eğip sadece benim duyabileceğim bir sesle fısıldadı."
+    },
+    {
+      "id": 87,
+      "model": "학생크로머",
+      "teller": "Kromer",
+      "title": "Öğrenci",
+      "content": "İğrenç olduğunu."
+    },
+    {
+      "id": 88,
+      "model": "싱클레어",
+      "content": "Gözlerim fal taşı gibi açıldı."
+    },
+    {
+      "id": 89,
+      "model": "싱클레어",
+      "content": "Sadece ne düşündüğümü nasıl bildiğine şaşırdığım için değil…"
+    },
+    {
+      "id": 90,
+      "model": "싱클레어",
+      "content": "Onun gibi tamamen yabancı birinin sakladığım şeyi tam olarak çözebilmiş olması yüzünden."
+    },
+    {
+      "id": 91,
+      "model": "싱클레어",
+      "content": "N-Nasıl bildin?"
+    },
+    {
+      "id": 92,
+      "model": "싱클레어",
+      "content": "Sadece suçlamalarını inkâr ederek sıyrılabilirdim ama patavatsızca, şaşkın bir ifadeyle bunu sordum."
+    },
+    {
+      "id": 93,
+      "model": "학생크로머",
+      "teller": "Kromer",
+      "title": "Öğrenci",
+      "content": "Pffh… Çünkü… Bu konuda seninle aynı fikirdeyim."
+    },
+    {
+      "id": 94,
+      "model": "싱클레어",
+      "content": "Sen… Benimle aynı fikirde misin?"
+    },
+    {
+      "id": 95,
+      "model": "학생크로머",
+      "teller": "Kromer",
+      "title": "Öğrenci",
+      "content": "Seninle aynı frekansta olan insanların içini rahatça okuyabilirsin."
+    },
+    {
+      "id": 96,
+      "model": "학생크로머",
+      "teller": "Kromer",
+      "title": "Öğrenci",
+      "content": "Tanıştığımıza memnun oldum. Ben Kromer."
+    },
+    {
+      "id": 97,
+      "model": "싱클레어",
+      "content": "O günden beri…"
+    },
+    {
+      "id": 98,
+      "model": "싱클레어",
+      "content": "Kromer ile sık sık sohbet eden arkadaşlara dönüştük."
+    }
+  ]
+}

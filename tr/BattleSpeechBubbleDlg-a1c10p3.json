@@ -1,0 +1,509 @@
+{
+  "dataList": [
+    {
+      "id": "10SV-051_1",
+      "desc": "스킬2 (1/2)",
+      "dlg": "Uyum."
+    },
+    {
+      "id": "10SV-051_2",
+      "desc": "스킬2 (2/2)",
+      "dlg": "Sapla!"
+    },
+    {
+      "id": "10SV-052_1",
+      "desc": "스킬3 (1/2)",
+      "dlg": "Dökülün."
+    },
+    {
+      "id": "10SV-053_1",
+      "desc": "스킬4 랜덤 보이스1",
+      "dlg": "Tüketin. Ziyafet çekin."
+    },
+    {
+      "id": "10SV-053_2",
+      "desc": "스킬4 랜덤 보이스2",
+      "dlg": "Kendinizi doldurun. Tekrar doldurun."
+    },
+    {
+      "id": "10SV-054",
+      "desc": "스킬5",
+      "dlg": "Açlık hâlâ kemirirken dinlenmeyin."
+    },
+    {
+      "id": "10SV-055_1",
+      "desc": "스킬6 (준필살기) -> 합승리 시 혹은 일방 공격 시 보이스 출력 (1/2)",
+      "dlg": "Durmaksızın..."
+    },
+    {
+      "id": "10SV-055_2",
+      "desc": "스킬6 (준필살기) -> 합승리 시 혹은 일방 공격 시 보이스 출력 (2/2)",
+      "dlg": "İlerliyoruz!"
+    },
+    {
+      "id": "10SV-056_1",
+      "desc": "스킬7 (2페이즈 스킬) (1/3)",
+      "dlg": "Hiçbir parça bırakmayın."
+    },
+    {
+      "id": "10SV-056_2",
+      "desc": "스킬7 (2페이즈 스킬) (2/3)",
+      "dlg": "Tek bir kırıntı bile!"
+    },
+    {
+      "id": "10SV-056_3",
+      "desc": "스킬7 (2페이즈 스킬) (3/3)",
+      "dlg": "Hepsini yutun!"
+    },
+    {
+      "id": "10SV-057_1",
+      "desc": "스킬8 (2페이즈 스킬) (1/2)",
+      "dlg": "Hiçbir ziyafetin doyuramayacağı bir arzu."
+    },
+    {
+      "id": "10SV-057_2",
+      "desc": "스킬8 (2페이즈 스킬) (2/2)",
+      "dlg": "O boşluk."
+    },
+    {
+      "id": "10SV-058",
+      "desc": "스킬9 (필살기) (1/2)",
+      "dlg": "Bu anıları bile yutacağım..."
+    },
+    {
+      "id": "10SV-058-01",
+      "desc": "스킬9 (필살기) (2/2)",
+      "dlg": "... ve Rouge'ları doygunluğa ulaştıracağım!"
+    },
+    {
+      "id": "10SV-059",
+      "dlg": "Varlığım... doğam... açlığım... Hâlâ anlamıyorum."
+    },
+    {
+      "id": "10SV-059_1",
+      "desc": "스킬9 (기믹 수행이 완료된 상태로 필살기 발동) (1/4)",
+      "dlg": "Varlığım..."
+    },
+    {
+      "id": "10SV-059_2",
+      "desc": "스킬9 (기믹 수행이 완료된 상태로 필살기 발동) (2/4)",
+      "dlg": "Doğa..."
+    },
+    {
+      "id": "10SV-059_3",
+      "desc": "스킬9 (기믹 수행이 완료된 상태로 필살기 발동) (3/4)",
+      "dlg": "Açlık."
+    },
+    {
+      "id": "10SV-059_4",
+      "desc": "스킬9 (기믹 수행이 완료된 상태로 필살기 발동) (4/4)",
+      "dlg": "Hâlâ anlamıyorum."
+    },
+    {
+      "id": "10SV-061",
+      "desc": "꿈같은 기억 0 인 상태에서 스킬6 합 패배 시 파괴불가 코인으로 대사 출력",
+      "dlg": "Hatırlıyorum. Bana hediye ettiğin o güzel çiçekli ayakkabılarla Grand Magasin'de yürümüştüm."
+    },
+    {
+      "id": "10SV-062",
+      "desc": "꿈같은 기억 1 인 상태에서 스킬6 합 패배 시 파괴불가 코인으로 대사 출력",
+      "dlg": "Yine incittim... hiç acı çekmesinler istediğim o kişileri."
+    },
+    {
+      "id": "10SV-063",
+      "desc": "꿈같은 기억 2 인 상태에서 스킬6 합 패배 시 파괴불가 코인으로 대사 출력",
+      "dlg": "Ve yuttum... bana ucube diyenleri."
+    },
+    {
+      "id": "10SV-064",
+      "desc": "꿈같은 기억 3 인 상태에서 스킬6 합 패배 시 파괴불가 코인으로 대사 출력",
+      "dlg": "Doğamın güdümünde, görevime bağlı... erdemi kuşandım ve Le Rouge'un Sesi olarak yükseldim..."
+    },
+    {
+      "id": "10SV-065",
+      "desc": "꿈같은 기억 4 인 상태에서 스킬6 합 패배 시 파괴불가 코인으로 대사 출력",
+      "dlg": "Ve böylece... bir daha asla senin yanında yürüyemeyeceğim."
+    },
+    {
+      "id": "10SV-066",
+      "desc": "151714번 스킬 사용시 대사",
+      "dlg": "Doğanın dürtüsüne direnme."
+    },
+    {
+      "id": "10SV-067",
+      "desc": "2페이즈 시작 시",
+      "dlg": "Hâlâ o kadar çok sorum var ki... Ama artık onları sormama izin yok."
+    },
+    {
+      "id": "10SV-067-01",
+      "dlg": "Herkesin arzularını ve beklentilerini taşıyan Ses olarak, benim rolüm... yanıtlamak."
+    },
+    {
+      "id": "10SV-069",
+      "desc": "잔느 1페이즈 포착 스킬 장착",
+      "dlg": "Ma puce. Artık hayatı kadere dönüştürme vakti."
+    },
+    {
+      "id": "10SV-070_a",
+      "desc": "잔느 1페이즈 포착 기믹 성공 후 다음 턴 시작시 (마지막 남은 설계도 처치 완료)",
+      "dlg": "Dur. Bakışlarınla dünyamı—<i>onun</i> ve benim dünyamı—yerine çivileme."
+    },
+    {
+      "id": "10SV-070_b",
+      "desc": "잔느 1페이즈 포착 기믹 성공 후 다음 턴 시작시 (마지막 남은 설계도 처치 완료)",
+      "dlg": "Bana dik dik bakmayı kes. Benim hakkımda hiçbir şey anlamıyorsun. Kafanda ne olduğuma karar vermeyi bırak."
+    },
+    {
+      "id": "10SV-071",
+      "desc": "잔느 1페이즈 포착 기믹 어중간 성공 후 다음 턴 시작시 (설계도를 1~2명 죽였을 때)",
+      "dlg": "Eğer sonsuza dek böyle sürüklenebilirsem... o zaman bir daha asla korkmak zorunda kalmam."
+    },
+    {
+      "id": "10SV-072",
+      "desc": "잔느 1페이즈 포착 기믹 실패 후 다음 턴 시작시 (설계도를 한명도 못 죽였을 때)",
+      "dlg": "Tüm dünyayı... kalbimle boyayacağım. Hırçın renklerimle."
+    },
+    {
+      "id": "10SV-073",
+      "desc": "잔느 1페이즈 152203 (가중치 3 1페이즈 강한 스킬)",
+      "dlg": "Kalbime çivilenmiş duygular..."
+    },
+    {
+      "id": "10SV-073-01",
+      "dlg": "Görev mi? Pişmanlık mı? Sorumluluk mu?"
+    },
+    {
+      "id": "10SV-073-02",
+      "dlg": "Bırak gitsin. Hepsini."
+    },
+    {
+      "id": "10SV-074",
+      "desc": "잔느 1페이즈 152204 (회피 성공시)",
+      "dlg": "Bana ulaşamadın."
+    },
+    {
+      "id": "10SV-075",
+      "desc": "잔느 뫼르소가 흐트러지거나 체력 30% 미만일 때 (전투당 1회)",
+      "dlg": "Sen de anlaşılmak istiyorsun, değil mi? Neden kalbini gömüp kendini onların çivilerine sunuyorsun? Ma puce, bugün seni anlamakta çok zorlanıyorum."
+    },
+    {
+      "id": "10SV-076_a",
+      "desc": "잔느 2페이즈 왈츠 합 진행시 (2종)",
+      "dlg": "Marche!"
+    },
+    {
+      "id": "10SV-076_a-01",
+      "dlg": "Côté!"
+    },
+    {
+      "id": "10SV-076_a-02",
+      "dlg": "Assemblé!"
+    },
+    {
+      "id": "10SV-076_b",
+      "desc": "잔느 2페이즈 왈츠 합 진행시 (2종)",
+      "dlg": "Un!"
+    },
+    {
+      "id": "10SV-076_b-01",
+      "dlg": "Deux!"
+    },
+    {
+      "id": "10SV-076_b-02",
+      "dlg": "Trois!"
+    },
+    {
+      "id": "10SV-077",
+      "desc": "잔느 2페이즈 152304 (왈츠 합 기믹 실패시 사용하는 스킬)",
+      "dlg": "Asla kabul etmeyeceksen, hiç vermemeliydin."
+    },
+    {
+      "id": "10SV-078_a",
+      "desc": "잔느 2페이즈 152305 (왈츠 합 기믹 성공시 사용하는 스킬) (2종)",
+      "dlg": "Nasıl buldun? Güzel değil mi?"
+    },
+    {
+      "id": "10SV-078_b",
+      "desc": "잔느 2페이즈 152305 (왈츠 합 기믹 성공시 사용하는 스킬) (2종)",
+      "dlg": "Gördün mü? Birbirimizi anlıyoruz."
+    },
+    {
+      "id": "10SV-078_c",
+      "desc": "잔느 2페이즈 152305 (왈츠 합 기믹 성공시 사용하는 스킬) (2종)",
+      "dlg": "Ma puce... dünyam ancak sen içindeyken tamamlanabilir."
+    },
+    {
+      "id": "10SV-079",
+      "desc": "잔느 2페이즈 152306 (왈츠 합 기믹 실패시 사용하는 회피)",
+      "dlg": "Yanlış ayak. Adım bu değil!"
+    },
+    {
+      "id": "10SV-079-01",
+      "desc": "잔느 2페이즈 152306 (왈츠 합 기믹 실패시 사용하는 회피) (2종)",
+      "dlg": "Doğru tempo değil."
+    },
+    {
+      "id": "10SV-080_a",
+      "desc": "잔느 3페이즈 시작 전 연출 대사",
+      "dlg": "İlk adımda bana geldin, ikincide kaldın, üçüncüde ise uzaklaştın."
+    },
+    {
+      "id": "10SV-080_b",
+      "desc": "잔느 3페이즈 시작 전 연출 대사",
+      "dlg": "Peki... bundan sonra ne geliyor? Ayağın şimdi nereye basacak?"
+    },
+    {
+      "id": "10SV-080_c",
+      "desc": "잔느 3페이즈 시작 전 연출 대사",
+      "dlg": "Kayboldun mu...? O zaman bu dansın ilk adımındaki gibi, bana geri dön."
+    },
+    {
+      "id": "10SV-081_a",
+      "desc": "잔느 3페이즈 합 차단 스킬 장착시 (거의 매턴 들릴 거라 3종)",
+      "dlg": "Akılcılığı tartışmak için artık çok geç. Sahne—dünya—baştan beri hiç adil değildi. "
+    },
+    {
+      "id": "10SV-081_b",
+      "desc": "잔느 3페이즈 합 차단 스킬 장착시 (거의 매턴 들릴 거라 3종)",
+      "dlg": "Hepiniz bakışlarla kuşatılmışsınız. Adım atacak yeriniz bile kaldı mı?"
+    },
+    {
+      "id": "10SV-081_c",
+      "desc": "잔느 3페이즈 합 차단 스킬 장착시 (거의 매턴 들릴 거라 3종)",
+      "dlg": "Cehennem başkalarıdır. Yüzleşmek istemediğim korkunç, iğrenç bir cehennem."
+    },
+    {
+      "id": "10SV-081_d",
+      "desc": "잔느 3페이즈 합 차단 스킬 장착시 (거의 매턴 들릴 거라 3종)",
+      "dlg": "Sadece düşünmeyi bırak. Düşünmemeyi düşünmeyi bile bırak."
+    },
+    {
+      "id": "10SV-082",
+      "desc": "잔느 3페이즈 첫번째 왈츠 합 기믹이 나왔을 때 (거미 잔느로 처음 변신했을 때)",
+      "dlg": "Dansımıza devam etme vakti. Benim gördüğüm dünyada dans et. Benim vereceğim anlamın üzerinde dans et."
+    },
+    {
+      "id": "10SV-083",
+      "desc": "잔느 3페이즈 왈츠 합 기믹 뫼르소로 성공 시",
+      "dlg": "Ritmi bul. Forte... ve ardından piano."
+    },
+    {
+      "id": "10SV-084",
+      "desc": "잔느 3페이즈 왈츠 합 기믹 뫼르소로 실패 시",
+      "dlg": "Unutmuş olamazsın... Yoksa bana takılıyor musun?"
+    },
+    {
+      "id": "10SV-085",
+      "desc": "잔느 3페이즈 왈츠 합 기믹 실패 시 (뫼르소가 아닌 수감자로 대처 시)",
+      "dlg": "Hiçbiriniz bu duvara asla ulaşamayacaksınız."
+    },
+    {
+      "id": "10SV-086",
+      "desc": "잔느 3페이즈 설계도 사망 시",
+      "dlg": "Hiçbir şey bakışlarımın dayattığı gibi var olmuyor... Başım çok dönüyor."
+    },
+    {
+      "id": "10SV-087",
+      "desc": "잔느 3페이즈 거대 폼 필살기 스킬 대사",
+      "dlg": "Kaygım."
+    },
+    {
+      "id": "10SV-087-01",
+      "dlg": "Korkularım."
+    },
+    {
+      "id": "10SV-087-02",
+      "dlg": "Hisset bunu—yabancılaştıran bir bakışın altına çivilenmenin anlaşılmazlığını."
+    },
+    {
+      "id": "10SV-089",
+      "desc": "뫼르소가 흐트러지거나 체력 30% 미만일 때 (전투당 1회) 답 대사",
+      "dlg": "Beni anlayamazsın, Jeanne... bu yüzden denemeye devam ediyorsun. Ben de öyle yapacağım..."
+    },
+    {
+      "id": "10SV-089-01",
+      "desc": "뫼르소가 흐트러지거나 체력 30% 미만일 때 (전투당 1회) 답 대사",
+      "dlg": "Beni anlayamazsın, Jeanne... bu yüzden denemeye devam ediyorsun. Ben de öyle yapacağım..."
+    },
+    {
+      "id": "10SV-119",
+      "desc": "[1페이즈] 스테이지 시작 시의 명령 페이즈",
+      "dlg": "Ebediyet Çağı geldi çattı. Günahkâr acı çekecektir."
+    },
+    {
+      "id": "10SV-120_A",
+      "desc": "[1페이즈] 스킬 148504 사용하는 턴 시작 시의 명령 페이즈",
+      "dlg": "İntikam senin üzerine olsun."
+    },
+    {
+      "id": "10SV-120_B",
+      "desc": "[1페이즈] 스킬 148503 공격할 때",
+      "dlg": "Korkacaksın."
+    },
+    {
+      "id": "10SV-121",
+      "desc": "[1페이즈] 스킬 148504 공격할 때",
+      "dlg": "Lanetlenesin!"
+    },
+    {
+      "id": "10SV-122",
+      "desc": "[1페이즈] 스킬 148505 사용하는 턴 시작 시의 명령 페이즈",
+      "dlg": "Günahlarınla yüzleş. Cezanı çek."
+    },
+    {
+      "id": "10SV-123",
+      "desc": "[1페이즈] 스킬 148505 공격할 때",
+      "dlg": "İtaat et."
+    },
+    {
+      "id": "10SV-124",
+      "desc": "[2페이즈] 페이즈 전환 이후 첫 턴 시작 시의 명령 페이즈",
+      "dlg": "Günahkâr aklında tutsun.\\nTövbe etmeyenler...\\nToza dönecektir."
+    },
+    {
+      "id": "10SV-125_A",
+      "desc": "[2페이즈] 스킬 148603 합 시작 시 (대사 번갈아가며 사용)",
+      "dlg": "Günahını hatırla!"
+    },
+    {
+      "id": "10SV-125_B",
+      "desc": "[2페이즈] 스킬 148603 합 시작 시 (대사 번갈아가며 사용)",
+      "dlg": "Tövbe et!"
+    },
+    {
+      "id": "10SV-125_C",
+      "desc": "[2페이즈] 스킬 148603 합 시작 시 (대사 번갈아가며 사용)",
+      "dlg": "İşte, yargının kanıtı."
+    },
+    {
+      "id": "10SV-126",
+      "desc": "[2페이즈] 스킬 148607 사용하는 턴 시작 시의 명령 페이즈 (전투당 1회)",
+      "dlg": "Dünya kapandı...\nİmansızca direnenleri ve kendi paylarına düşenden kaçanları hiçbir huzur beklemeyecek..."
+    },
+    {
+      "id": "10SV-127",
+      "desc": "[2페이즈] 스킬 148608 사용하는 턴 시작 시의 명령 페이즈 (전투당 1회)",
+      "dlg": "Bir gün bin yıl gibidir... bin yıl da bir gün gibi. Ey haddi aşan, sonsuzluğu hesaba kat ve günahlarından tövbe et..."
+    },
+    {
+      "id": "10SV-128_A",
+      "desc": "[2페이즈] 스킬 148608 공격할 때 (강제 퇴장) (데드씬 A, B, C에 맞추어 사용)",
+      "dlg": "Ruhlar paramparça edilecek."
+    },
+    {
+      "id": "10SV-128_B",
+      "desc": "[2페이즈] 스킬 148608 공격할 때 (강제 퇴장) (데드씬 A, B, C에 맞추어 사용)",
+      "dlg": "Anlamadığın şeyin karşısında titre."
+    },
+    {
+      "id": "10SV-128_C",
+      "desc": "[2페이즈] 스킬 148608 공격할 때 (강제 퇴장) (데드씬 A, B, C에 맞추어 사용)",
+      "dlg": "Ahmakların gözleri kör edilecek.\nKendi suçundan başka hiçbir şey görme."
+    },
+    {
+      "id": "10SV-129_A",
+      "desc": "[2페이즈] 스킬 148607 공격할 때 (심판의 날) (대사 번갈아가며 사용)",
+      "dlg": "Yargı çekici, o günahkâr ve hilekâr kalbinin üzerine insin!"
+    },
+    {
+      "id": "10SV-129_B",
+      "desc": "[2페이즈] 스킬 148607 공격할 때 (심판의 날) (대사 번갈아가며 사용)",
+      "dlg": "Seni yargılıyorum... Hükmünü veriyorum... Seni mahkûm ediyorum...!"
+    },
+    {
+      "id": "10SV-130",
+      "desc": "[2페이즈] 스킬 148607 사용하는 턴 시작 시의 명령 페이즈 (10SV-126 처음 보이스 나온 이후에는 계속 이걸로 나옴)",
+      "dlg": "Düzene boyun eğ!"
+    },
+    {
+      "id": "10SV-131",
+      "desc": "[2페이즈] 스킬 148608 사용하는 턴 시작 시의 명령 페이즈 (10SV-127 처음 보이스 나온 이후에는 계속 이걸로 나옴)",
+      "dlg": "Kurallara itaat et...!"
+    },
+    {
+      "id": "10SV-132",
+      "desc": "[2페이즈] 스킬 148607 스킬로 합 시작 시 대상에게 정지 버프가 있는 경우",
+      "dlg": "Merhamete mi bel bağlıyorsun?"
+    },
+    {
+      "id": "10SV-133",
+      "desc": "[2페이즈] 스킬 148608 스킬로 합 시작 시 대상에게 박동 버프가 있는 경우",
+      "dlg": "Sahte bir tanrının parçası mı? Ey haddi aşan, görevini bırakma, yükünü de bir kenara atma."
+    },
+    {
+      "id": "10SV-134",
+      "desc": "[3페이즈] 페이즈 전환 이후 첫 턴 시작 시의 명령 페이즈",
+      "dlg": "Açıkçası, bu noktadan sonra büyük bir tövbe gösterisi bile kurtarmaz... Böyle inatla diretmeye devam edersen işini daha da zorlaştırırsın."
+    },
+    {
+      "id": "10SV-135",
+      "desc": "[3페이즈] 뫼르소에게 처음으로 합에서 패배할 때",
+      "dlg": "Bunun mala kasten zarar verme suçuna girdiğini biliyorsun, değil mi?"
+    },
+    {
+      "id": "10SV-136",
+      "desc": "[3페이즈] 뫼르소를 처음으로 공격할 때",
+      "dlg": "Tanrı'nın huzuruna çıktığında bunu tek başına yaparsın."
+    },
+    {
+      "id": "10SV-137_a",
+      "desc": "[3페이즈] 스킬 148708 사용하는 턴 시작 시의 명령 페이즈 (10SV-139 처음 보이스 나온 이후에는 계속 이걸로 나옴)",
+      "dlg": "Tanrı'nın huzurundasın."
+    },
+    {
+      "id": "10SV-137_b",
+      "desc": "[3페이즈] 스킬 148703 합 시작 시",
+      "dlg": "Tövbe etmeyecek misin?"
+    },
+    {
+      "id": "10SV-137_c",
+      "desc": "[3페이즈] 스킬 148707 공격할 때 (심판의 날)",
+      "dlg": "Yaptığına dosdoğru bak."
+    },
+    {
+      "id": "10SV-138",
+      "desc": "[3페이즈] 스킬 148707 사용하는 턴 시작 시의 명령 페이즈 (전투당 1회)",
+      "dlg": "\"Nihayetinde sonsuzluk, çaresizliğini gözler önüne serecek ve günahını ebedî kayda çivileyecek...\" Demeye çalıştığım şey bu."
+    },
+    {
+      "id": "10SV-139",
+      "desc": "[3페이즈] 스킬 148708 사용하는 턴 시작 시의 명령 페이즈 (전투당 1회)",
+      "dlg": "*iç çeker*... Sizinle uğraşmaktan epey yorulmaya başladım. Her mesaiye geldiğimde şu neşeli ekibinizle burun buruna gelmek artık gerçekten baş ağrıtıcı olmaya başladı."
+    },
+    {
+      "id": "10SV-140",
+      "desc": "[3페이즈] 스킬 148708 공격할 때 (강제 퇴장)",
+      "dlg": "Evet, bu işin sonunu getirecektir."
+    },
+    {
+      "id": "10SV-141",
+      "desc": "[3페이즈] 스킬 148709 공격할 때 (강제 퇴장 강화)",
+      "dlg": "Hiç bilmediğin bir anlayışın peşinden neden koşup duruyorsun? Vazgeçip tövbe etmek daha kolay olmaz mıydı?"
+    },
+    {
+      "id": "10SV-142",
+      "desc": "[3페이즈] 승률, 피해량 버튼 눌러서 무작위 수감자들에게 황금빛 못 꽂힐 때 (턴당 1회) [메타적인 기믹]",
+      "dlg": "\"Bağımsız yargı\"... Evet, biz buralarda pek öyle kelimeler kullanmayız."
+    },
+    {
+      "id": "10SV-143_a",
+      "desc": "[3페이즈] 스킬 148707 사용하는 턴 시작 시의 명령 페이즈 (10SV-138 처음 보이스 나온 이후에는 계속 이걸로 나옴)",
+      "dlg": "Tanrı böyle buyuruyor."
+    },
+    {
+      "id": "10SV-143_b",
+      "desc": "[3페이즈] 황금빛 못 꽂힌 스킬 연결할 경우 (턴당 1회) [메타적인 기믹] ",
+      "dlg": "\"Tanrı'nın hikmetinden sual olunmaz,\" ... Tıpkı bunun gibi."
+    },
+    {
+      "id": "10SV-144",
+      "desc": "[3페이즈] 20초 이상 정보창 보다가 해당 창에 못 꽂힐때 (전투 당 1회) [메타적인 기믹]",
+      "dlg": "Hey, ilahi gazaptan mola alabileceğini mi sandın?"
+    },
+    {
+      "id": "s1003V-416",
+      "desc": "[3페이즈] 턴 시작 시 시간을 되돌려서 체력을 전부 회복하는 기능이 더 이상 동작하지 않을 때",
+      "dlg": "...?"
+    }
+  ]
+}

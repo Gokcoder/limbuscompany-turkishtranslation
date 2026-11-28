@@ -1,0 +1,269 @@
+{
+  "dataList": [
+    {
+      "id": "10SV-004",
+      "desc": "수셰프 스킬4",
+      "dlg": "Gittikçe daha da leziz oluyor, duydun mu? Tadı bu dünyadan değil, duydun mu?"
+    },
+    {
+      "id": "10SV-005",
+      "desc": "수셰프 스킬5",
+      "dlg": "Sodanın içine girip katkıda bulunabilirsin, duydun mu?"
+    },
+    {
+      "id": "10SV-006",
+      "desc": "수셰프 스킬6",
+      "dlg": "Çabucak, kıtır kıtır doğra, duydun mu?"
+    },
+    {
+      "id": "10SV-007",
+      "desc": "수셰프 스킬7",
+      "dlg": "Katkıda bulundun, o yüzden bu müesseseden, duydun mu?"
+    },
+    {
+      "id": "10SV-008_a",
+      "desc": "수셰프 스킬8",
+      "dlg": "Bu benim gibi gerçek bir Sous Chef'i tatmin etmez, duydun mu?"
+    },
+    {
+      "id": "10SV-008_b",
+      "desc": "수셰프 스킬8",
+      "dlg": "O malzemeyi de istiyorum, duydun mu?"
+    },
+    {
+      "id": "10SV-009",
+      "desc": "수셰프 스킬9",
+      "dlg": "Asidi kaçıyor... Böyle olmaz, duydun mu?"
+    },
+    {
+      "id": "10SV-010",
+      "desc": "수셰프 특수 패턴1이 나오는 턴 시작 시 (전투당 1회)",
+      "dlg": "Mnnhnmhmhm~ Bu köpüklü tat... En iyisi bu, duydun mu? Boucher da sevinçten havalara uçacak, duydun mu?"
+    },
+    {
+      "id": "10SV-011",
+      "desc": "수셰프 특수 패턴2가 나오는 턴 시작 시 (전투당 1회)",
+      "dlg": "*koklar* *koklar* Nefis bir koku, duydun mu? Karnımı acıktırıyor, duydun mu...?"
+    },
+    {
+      "id": "10SV-024-01",
+      "desc": "붉은 신 스킬3",
+      "dlg": "Tiiii... Tak!"
+    },
+    {
+      "id": "10SV-024-02",
+      "desc": "붉은 신 스킬3",
+      "dlg": "Tiiii... Tak!"
+    },
+    {
+      "id": "10SV-026",
+      "desc": "붉은 신 스킬5",
+      "dlg": "Kahret... Hatırlıy...!! Ses...!!"
+    },
+    {
+      "id": "10SV-029",
+      "desc": "붉은 신 스킬8",
+      "dlg": "Bırak da d... şarkıyı"
+    },
+    {
+      "id": "10SV-031",
+      "desc": "붉은 신 스킬10",
+      "dlg": "Öfke! Ağlamayla... ço... uyuşuyor!"
+    },
+    {
+      "id": "10SV-032",
+      "desc": "붉은 신 수비 스킬",
+      "dlg": "Yüksek benzer... ne... denirdi... \"ninni\"..."
+    },
+    {
+      "id": "10SV-034",
+      "desc": "붉은 신 스킬13",
+      "dlg": "Çağrı... Yargı çağrısııı... Yönetici...!!!"
+    },
+    {
+      "id": "10SV-035-a",
+      "desc": "붉은 신 폭식 보유 1턴째 턴 시작",
+      "dlg": "Mışıl mışıl uyu... Bebeğim..."
+    },
+    {
+      "id": "10SV-035-b",
+      "desc": "붉은 신 폭식 보유 2턴째 턴 시작",
+      "dlg": "... Çöz... yalnızca en ipeksi... iplikleri..."
+    },
+    {
+      "id": "10SV-035-c",
+      "desc": "붉은 신 폭식 보유 3턴째 턴 시작",
+      "dlg": "Büyü... serpil ve güçlen..."
+    },
+    {
+      "id": "10SV-036-01",
+      "desc": "붉은 신 생명줄 부위 파괴 후 턴 시작",
+      "dlg": "*hıçkırır* Acıyor... acıyor...!!"
+    },
+    {
+      "id": "10SV-036-02",
+      "desc": "붉은 신 생명줄 부위 파괴 후 턴 시작",
+      "dlg": "*hıçkırır* Acıyor... acıyor...!!"
+    },
+    {
+      "id": "10SV-157",
+      "desc": "스테이지 시작시 (개전)",
+      "dlg": "Düzenimizi bozmadan önce o murdar alevinizi bizzat söndüreceğim."
+    },
+    {
+      "id": "10SV-158",
+      "desc": "3턴 시작시",
+      "dlg": "Bahane istemez! Kafana bir saat geçirerek kimliğini gizleyebileceğini mi sandın gerçekten? O küfürbaz kızıllık—Rouge'lardansın, biliyorum!"
+    },
+    {
+      "id": "10SV-159",
+      "desc": "146506스킬 사용시 (가장 강력한 스킬. 전투당 1회)",
+      "dlg": "Ebedi huzurumuz uğruna, Resin'i geri alacağım!"
+    },
+    {
+      "id": "10SV-160",
+      "desc": "5턴 시작시 (르루주가 아닌 것 같은데…)",
+      "dlg": "Ah—hmm... O altın izler... Golden Resin'inkilere pek benzemiyor..."
+    },
+    {
+      "id": "10SV-090",
+      "desc": "바늘이 왕 스테이지 시작 시",
+      "dlg": "Coşkulu... bir feryat...! Benim...! Z... iyafetim!"
+    },
+    {
+      "id": "10SV-091",
+      "desc": "바늘이 왕 1페이즈 3턴 시작 시",
+      "dlg": "Hnnnnnnh!! Es-ki... yan-kı... Benim...! Altın...?"
+    },
+    {
+      "id": "10SV-092",
+      "desc": "바늘이 왕 1페이즈 4턴 시작 시",
+      "dlg": "Nefes... sesi... sönüyor... hayır...! Çarpıntı... dur-mamalı!"
+    },
+    {
+      "id": "10SV-093",
+      "desc": "바늘이 왕 2페이즈 시작 시",
+      "dlg": "Hayır! Dayanamı... yorum! Açlık... ve... susuzluk...!"
+    },
+    {
+      "id": "10SV-094",
+      "desc": "바늘이 왕 149606 스킬 사용 시 (턴마다 1회)",
+      "dlg": "G... it...!"
+    },
+    {
+      "id": "10SV-094-01",
+      "desc": "바늘이 왕 149606 스킬 사용 시 (턴마다 1회)",
+      "dlg": "Getir... onu bana...!"
+    },
+    {
+      "id": "10SV-094-02",
+      "desc": "바늘이 왕 149606 스킬 사용 시 (턴마다 1회)",
+      "dlg": "Daha fazla... Daha fazla...! Yet... miyor...!"
+    },
+    {
+      "id": "10SV-095",
+      "desc": "바늘이 왕 149607 스킬 사용 시",
+      "dlg": "Pırıl! Pırıl... Pı... pırıl!"
+    },
+    {
+      "id": "10SV-096",
+      "desc": "바늘이 왕 짝수 턴 시작 시 (전투당 1회)",
+      "dlg": "K-ral'ın... a? -dına...!"
+    },
+    {
+      "id": "10SV-097",
+      "desc": "바늘이 왕 149609 스킬 사용 시",
+      "dlg": "Du-r...! Gül...! Ha...!"
+    },
+    {
+      "id": "10SV-098",
+      "desc": "바늘이 왕 149610 스킬 사용 시",
+      "dlg": "Ahh...! Hnnh..."
+    },
+    {
+      "id": "10SV-099",
+      "desc": "바늘이 왕 전투 패배 시",
+      "dlg": "Heh... Ha... H-a! H-a! H-a...!"
+    },
+    {
+      "id": "10SV-100",
+      "desc": "바늘이 3스킬 적중 시",
+      "dlg": "Kapa çeneni! Kapa çeneni!"
+    },
+    {
+      "id": "10SV-100-01",
+      "desc": "바늘이 3스킬 적중 시",
+      "dlg": "Kapa çeneni! Kapa çeneni!"
+    },
+    {
+      "id": "10SV-100-02",
+      "desc": "바늘이 3스킬 적중 시",
+      "dlg": "Kapa çeneni! Kapa çeneni!"
+    },
+    {
+      "id": "10SV-161",
+      "desc": "포레그 스테이지 시작 시 (개전)",
+      "dlg": "Yıkın beni... Bir daha ayaklarımla yeryüzünde yürümek istemiyorum..."
+    },
+    {
+      "id": "10SV-162",
+      "desc": "포레그 148203 스킬 사용시",
+      "dlg": "Lütfen! Koparın! Şu işe yaramaz bacaklarımı!"
+    },
+    {
+      "id": "10SV-163",
+      "desc": "포레그 148204 스킬 사용시(전투당 1회)",
+      "dlg": "Ah... ayak sesleri... her yerde ayak sesleri..."
+    },
+    {
+      "id": "10SV-164",
+      "desc": "원레그 스테이지 시작 시 (개전)",
+      "dlg": "Siz, aşağılık iki ayaklı yabancılar sürüsü, benim görkemli varlığıma meydan okumaya mı cüret ediyorsunuz?!"
+    },
+    {
+      "id": "10SV-165",
+      "desc": "원레그 148304 또는 148305 스킬 사용 시 (가장 강력한 스킬. 전투당 1회)",
+      "dlg": "Attığınız her adımda bu acıyı hatırlayın!"
+    },
+    {
+      "id": "10SV-166",
+      "desc": "원레그 148303 스킬 사용 시 (25% 확률 출력)",
+      "dlg": "Defedildiniz!"
+    },
+    {
+      "id": "10SV-145",
+      "desc": "스테이지 시작시 (개전. 일반 상태)",
+      "dlg": "Yalanlardan sıyrıl... Ve gerçek benliğimi kucakla..."
+    },
+    {
+      "id": "10SV-146",
+      "desc": "고치 상태 패턴 진입시 (전투당 1회)",
+      "dlg": "Ah... Ne kadar da sıcacık... Her kelime öyle yeni, öyle canlı... ve amansız... Konuş benimle, daha çok konuş benimle..."
+    },
+    {
+      "id": "10SV-147",
+      "desc": "146605스킬 사용시 ",
+      "dlg": "Mıhlandı!"
+    },
+    {
+      "id": "10SV-147-01",
+      "desc": "146605스킬 사용시 ",
+      "dlg": "Ve çivilendi!"
+    },
+    {
+      "id": "10SV-148",
+      "desc": "일반 상태 패턴 재 진입시 (전투당 1회)",
+      "dlg": "Daha fazla... Daha, daha, daha fazla! Ah, söyle bana! O sıcak sesinle!"
+    },
+    {
+      "id": "10SV-149",
+      "desc": "반격 스킬 발동 시 (전투당 1회. 한 턴에 여러번 출력)",
+      "dlg": "Arzula! Tüket!"
+    },
+    {
+      "id": "10SV-149-01",
+      "desc": "반격 스킬 발동 시 (전투당 1회. 한 턴에 여러번 출력)",
+      "dlg": "Mahvet! Yut!"
+    }
+  ]
+}

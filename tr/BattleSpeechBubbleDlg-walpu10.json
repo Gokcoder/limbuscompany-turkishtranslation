@@ -1,0 +1,284 @@
+{
+  "dataList": [
+    {
+      "id": "85SV-014",
+      "desc": "살바도르 4스킬",
+      "dlg": "... Şafak sökerken."
+    },
+    {
+      "id": "85SV-015",
+      "desc": "살바도르 5스킬",
+      "dlg": "Güneş yakında doğacak."
+    },
+    {
+      "id": "85SV-016",
+      "desc": "살바도르가 새벽사무소 인원 원호 방어",
+      "dlg": "Hey! Böyle işleri kıdemlilerine bırak, anlaşıldı mı?"
+    },
+    {
+      "id": "85SV-017",
+      "desc": "살바도르가 새벽사무소 인원 원호 공격",
+      "dlg": "Heh... İşte Ofisimizin gururu."
+    },
+    {
+      "id": "85SV-018",
+      "desc": "살바도르 - 턴 시작 시 5스킬 사용 조건 달성",
+      "dlg": "Paçayı sıyıracağını sanma."
+    },
+    {
+      "id": "85SV-019",
+      "desc": "살바도르 - 아군 유나 사망",
+      "dlg": "Hizmetlerin için teşekkürler, Yuna. Gözün arkada kalmasın—Ofisimiz iyi olacak."
+    },
+    {
+      "id": "85SV-020",
+      "desc": "살바도르 - 아군 필립 사망(도주)",
+      "dlg": "Anlaşılan hâlâ fazla ağır geldi..."
+    },
+    {
+      "id": "85SV-021",
+      "desc": "살바도르가 플레이어 처치",
+      "dlg": "Cesaretine büyük saygı duyuyorum."
+    },
+    {
+      "id": "85SV-023",
+      "desc": "유나 3스킬",
+      "dlg": "Kanat çırpan bir kelebek gibi."
+    },
+    {
+      "id": "85SV-024_2",
+      "desc": "유나 4스킬",
+      "dlg": "Kanatlarını açan bir kelebek gibi."
+    },
+    {
+      "id": "85SV-024_3",
+      "desc": "유나 4스킬",
+      "dlg": "Tepkili fırlatma. Tüm hedefleri parçalara ayırıyor."
+    },
+    {
+      "id": "85SV-025",
+      "desc": "유나가 새벽사무소 인원 원호 공격",
+      "dlg": "Yardım etmeme izin ver."
+    },
+    {
+      "id": "85SV-026",
+      "desc": "유나 - 턴 시작 시 4스킬 사용 조건 달성",
+      "dlg": "Rakipler saldırmaya başlamadan önce ilk biz vuralım."
+    },
+    {
+      "id": "85SV-027",
+      "desc": "유나 - 아군 살바도르 사망",
+      "dlg": "Philip'le ve Ofis'le senin yerine ilgileneceğim... Huzur içinde uyu, ihtiyar."
+    },
+    {
+      "id": "85SV-028",
+      "desc": "유나 - 아군 필립 사망(도주)",
+      "dlg": "Umarım tek başına idare edebilir..."
+    },
+    {
+      "id": "85SV-029",
+      "desc": "유나가 플레이어 처치",
+      "dlg": "Fena değildin ama yeteneklerini değerlendiremedin."
+    },
+    {
+      "id": "85SV-031",
+      "desc": "필립 - 3스킬",
+      "dlg": "Bu damgayla... seni dağlayacağım."
+    },
+    {
+      "id": "85SV-032",
+      "desc": "필립 - 아군 살바도르 사망",
+      "dlg": "Böyle bir durumda dayanmamın imkânı yok..."
+    },
+    {
+      "id": "85SV-033",
+      "desc": "필립 - 아군 유나 사망",
+      "dlg": "Hayır... Olamaz... Bu hiç beklenmedikti."
+    },
+    {
+      "id": "85SV-034",
+      "desc": "필립이 플레이어 처치",
+      "dlg": "Böyle durumlarda tereddüt etmeden saldırmak tek çözüm, değil mi...?"
+    },
+    {
+      "id": "85SV-034-01",
+      "desc": "필립이 플레이어 처치",
+      "dlg": "Bu... doğru cevap olmalı, değil mi...?"
+    },
+    {
+      "id": "85SV-035",
+      "desc": "필립 - 2차전 시작",
+      "dlg": "Önceki gibi olmayacak... Kaçmak istemiyorum."
+    },
+    {
+      "id": "85SV-036",
+      "desc": "필립 - 강화 3스킬",
+      "dlg": "... Yükseklere süzülmeliyim. O parlak güneşe doğru, daha da yüksek göklere!"
+    },
+    {
+      "id": "85SV-037",
+      "desc": "필립(2차) - 본인 사망(도주)시",
+      "dlg": "Yine tek başıma kaldım..."
+    },
+    {
+      "id": "85SV-038",
+      "desc": "필립 - 아군(쐐기사무소 인원) 사망 시",
+      "dlg": "Yardım edemedim... Ben... yine korktum..."
+    },
+    {
+      "id": "85SV-039",
+      "desc": "필립(2차)이 플레이어 처치",
+      "dlg": "Evet... Sadece daha cesur olmam gerekiyordu."
+    },
+    {
+      "id": "85SV-040",
+      "desc": "필립 - 3차전 시작",
+      "dlg": "Bu sefer bu savaşı kesinlikle bitireceğim."
+    },
+    {
+      "id": "85SV-041",
+      "desc": "필립 - 타오르는 일격",
+      "dlg": "Yalnızca yas tutan benliğim için... Benim için parlakça ağla, alevler!"
+    },
+    {
+      "id": "85SV-042",
+      "desc": "필립(3차) - 본인 사망(도주)시 - 강제 전송 장치",
+      "dlg": "Bekle... Neden... Hâlâ bunu bitirmem gerek!!!"
+    },
+    {
+      "id": "85SV-043",
+      "desc": "필립(3차)이 플레이어 처치",
+      "dlg": "Tereddüt etmek ilerlememe yardımcı olmayacak."
+    },
+    {
+      "id": "85SV-044",
+      "desc": "필립이 새벽사무소 인격을 만남",
+      "dlg": "O kıyafet... Nasıl...?"
+    },
+    {
+      "id": "85SV-046_6",
+      "desc": "오스카 - 3스킬",
+      "dlg": "Delindi. Şimdi, kıvran ve sarsıl."
+    },
+    {
+      "id": "85SV-046_6-01",
+      "desc": "오스카 - 3스킬",
+      "dlg": "Delindi. Şimdi, kıvran ve sarsıl."
+    },
+    {
+      "id": "85SV-047",
+      "desc": "오스카 - 턴 시작 시 전용 버프 최대치일때",
+      "dlg": "Azıcık hızlansam iyi olacak."
+    },
+    {
+      "id": "85SV-048_3",
+      "desc": "오스카 - 4스킬",
+      "dlg": "Hey, çocuklar. Her zamankine hazırlanın."
+    },
+    {
+      "id": "85SV-048_3-01",
+      "desc": "오스카 - 4스킬",
+      "dlg": "Hey, çocuklar. Her zamankine hazırlanın."
+    },
+    {
+      "id": "85SV-048_6",
+      "desc": "오스카 - 4스킬 추가타",
+      "dlg": "Kıvılcım!"
+    },
+    {
+      "id": "85SV-048_6-01",
+      "desc": "오스카 - 4스킬 추가타",
+      "dlg": "Kıvılcım!"
+    },
+    {
+      "id": "85SV-049",
+      "desc": "오스카가 아군 인원 원호 방어",
+      "dlg": "Yapabileceğim en az şey sorumluluğu üstlenmek."
+    },
+    {
+      "id": "85SV-050",
+      "desc": "오스카 - 파멜리 사망 시",
+      "dlg": "Bunların hepsi kişinin dikkatsizliğine bağlanabilir, değil mi?"
+    },
+    {
+      "id": "85SV-051",
+      "desc": "오스카 - 파멜라 사망 시",
+      "dlg": "Önüne dikkat etmen konusunda seni defalarca uyarmıştım..."
+    },
+    {
+      "id": "85SV-052",
+      "desc": "오스카 - 필립 사망(도주)시",
+      "dlg": "... Böyle baş belası bir ufaklığı yanıma almamalıydım. Ne ektiysem onu biçeceğim sanırım."
+    },
+    {
+      "id": "85SV-053",
+      "desc": "오스카가 플레이어 처치",
+      "dlg": "Tereddütlü hareketlerin sonucu ölümdür."
+    },
+    {
+      "id": "85SV-055",
+      "desc": "파멜리 - 1스킬 파멜라와 연계 성공 시",
+      "dlg": "Hah... Sen kendi işine baksana?!"
+    },
+    {
+      "id": "85SV-056",
+      "desc": "파멜리 - 3스킬",
+      "dlg": "Çarpışma!!"
+    },
+    {
+      "id": "85SV-057",
+      "desc": "파멜리 - 4스킬 파멜라와 연계 성공 시",
+      "dlg": "Benimle dalaşmayı bırak da düşmanı şişlemeye odaklan, ha?"
+    },
+    {
+      "id": "85SV-058",
+      "desc": "파멜리 - 오스카 사망 시",
+      "dlg": "... Durum epey zor ama bunun üstesinden gelmek zorundayım."
+    },
+    {
+      "id": "85SV-059",
+      "desc": "파멜리 - 파멜라 사망 시",
+      "dlg": "Hıh, ukalalık ederse olacağı bu. ... Umurumda değil, gerçekten değil."
+    },
+    {
+      "id": "85SV-060",
+      "desc": "파멜리가 플레이어 처치",
+      "dlg": "Sizin gibilere yenileceğimi mi sandınız?"
+    },
+    {
+      "id": "85SV-061",
+      "desc": "파멜리 - 필립 사망(도주)시",
+      "dlg": "O lanet veledin peşimize takılmasına izin vermemeliydim..."
+    },
+    {
+      "id": "85SV-064",
+      "desc": "파멜라 - 1스킬 파멜리와 연계 성공 시",
+      "dlg": "Yoluma çıkıyorsun, o yüzden pozisyonunda kal. Bedenine ikinci kez veda etmek mi istiyorsun?"
+    },
+    {
+      "id": "85SV-065_2",
+      "desc": "파멜라 - 3스킬",
+      "dlg": "... Çarpışma!"
+    },
+    {
+      "id": "85SV-066",
+      "desc": "파멜라 - 4스킬 파멜리와 연계 성공 시",
+      "dlg": "Lütfen geçen seferki gibi başını belaya sokma. Bunun ne kadar zahmetli olduğunu biliyor olmalısın."
+    },
+    {
+      "id": "85SV-067",
+      "desc": "파멜라 - 오스카 사망 시",
+      "dlg": "Bu hiç iyi hissettirmiyor... Tetikte olmalıyız."
+    },
+    {
+      "id": "85SV-068",
+      "desc": "파멜라 - 파멜리 사망 시",
+      "dlg": "Böyle bir iş yaparken her zaman beklememiz gereken şey bu."
+    },
+    {
+      "id": "85SV-069",
+      "desc": "파멜라가 플레이어 처치",
+      "dlg": "Pekâlâ, daha kaç tane kaldı?"
+    }
+  ]
+}

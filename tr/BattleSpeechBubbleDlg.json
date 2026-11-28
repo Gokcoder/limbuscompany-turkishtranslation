@@ -1,0 +1,4272 @@
+{
+  "dataList": [
+    {
+      "id": "battle_speechbubble_cromer_1",
+      "desc": "말풍선 특수 대사_크로머",
+      "dlg": "Aah... Yoksa... Sen...\nBenim Sinclair'im misin...?"
+    },
+    {
+      "id": "battle_speechbubble_10808_1",
+      "desc": "말풍선 특수 대사_피쿼드호 선장 이스마엘",
+      "dlg": "Her şey benim suçummuş, öyle mi...? Ne suçu?\nAksine, her şey benim sayemde oldu."
+    },
+    {
+      "id": "battle_speechbubble_10408_1",
+      "desc": "말풍선 특수 대사_에드가 가문 치프 버틀러 료슈",
+      "dlg": "S.A.D.\nBaşarısız bir Chief Butler'sın."
+    },
+    {
+      "id": "battle_react_10710_1",
+      "desc": "말풍선 특수 대사_와일드헌트 히스클리프",
+      "dlg": "Ne kadar da acınası bir karşılama!"
+    },
+    {
+      "id": "battle_react_10710_2",
+      "desc": "말풍선 특수 대사_와일드헌트 히스클리프",
+      "dlg": "... O küçümseyici gözlerini\noyacağım."
+    },
+    {
+      "id": "battle_react_10710_3",
+      "desc": "말풍선 특수 대사_와일드헌트 히스클리프",
+      "dlg": "Hâlâ anlayamıyor musun?\nSen... yalnızca bir avdan ibaretsin!"
+    },
+    {
+      "id": "battle_react_10710_4",
+      "desc": "말풍선 특수 대사_와일드헌트 히스클리프",
+      "dlg": "Sırılsıklam bir sokak köpeğine mi döndün şimdi?\nAh, bu sana senin yerini aldığım\no günü hatırlatmıyor mu?! HAHAHAHA!"
+    },
+    {
+      "id": "battle_react_10710_5",
+      "desc": "말풍선 특수 대사_와일드헌트 히스클리프",
+      "dlg": "Hıh, siz sözde bulaşıkçılar\nhangi cüretle bana bıçak çekersiniz?"
+    },
+    {
+      "id": "battle_react_10710_6",
+      "desc": "말풍선 특수 대사_와일드헌트 히스클리프",
+      "dlg": "Catherine...?! Benim, Heathcliff...!\nLütfen, bana bir kez daha sarıl!!!"
+    },
+    {
+      "id": "battle_react_10710_7",
+      "desc": "말풍선 특수 대사_와일드헌트 히스클리프",
+      "dlg": "Nasıl bir Heathcliff olduğunun önemi yok!\nBütün Catherine'lerimi kollarıma alacağım!!!"
+    },
+    {
+      "id": "battle_react_10310_10",
+      "desc": "말풍선 특수 대사_라만차랜드 실장 돈키호테",
+      "dlg": "... Aile için hayalinden mi vazgeçtin?\nHer nefesinde hayalinden\nsöz eden sen mi...?"
+    },
+    {
+      "id": "battle_react_10310_11",
+      "desc": "말풍선 특수 대사_라만차랜드 실장 돈키호테",
+      "dlg": "Hayır... o benim kız kardeşim gibi değil."
+    },
+    {
+      "id": "battle_react_10310_12",
+      "desc": "말풍선 특수 대사_라만차랜드 실장 돈키호테",
+      "dlg": "Daha üst bir Kindred'a kılıç kaldırmaya cüret mi ediyorsun?\nEvlatlık görevine ihanetin cezası seni bekliyor.\n... Sanırım beni de..."
+    },
+    {
+      "id": "battle_react_10310_13",
+      "desc": "말풍선 특수 대사_라만차랜드 실장 돈키호테",
+      "dlg": "O yaralar... bu dünyanın Rahibi de\naynı suçluluk duygusuyla kıvranıyor olmalı."
+    },
+    {
+      "id": "battle_1137_FirstKill",
+      "desc": "말풍선 특수 대사_가치우_첫킬",
+      "dlg": "Geri döndürülebilir olsa bile, bu hayati\nmücadelede ölümüne savaşmanızı bekliyorum."
+    },
+    {
+      "id": "8SV-015",
+      "desc": "가치우사용 시 대사 ",
+      "dlg": "Gün yüzüne çıkar."
+    },
+    {
+      "id": "8SV-016",
+      "desc": "가치우홍루 강제 타겟팅 1",
+      "dlg": "Örtülü olsa da, hâlâ orada yatıyor olmalı."
+    },
+    {
+      "id": "8SV-017",
+      "desc": "가치우홍루 강제 타겟팅 2",
+      "dlg": "Hâlâ gömülü mü kalacak?"
+    },
+    {
+      "id": "8SV-018",
+      "desc": "가치우홍루 강제 타겟팅 합 패배",
+      "dlg": "Bana iradeni göster."
+    },
+    {
+      "id": "8SV-019",
+      "desc": "가치우홍루 강제 타겟팅 합 승리",
+      "dlg": "Kalbindeki o acı yumağını... çözmek pek güç."
+    },
+    {
+      "id": "8SV-020",
+      "desc": "가치우광역기 사용시",
+      "dlg": "Dilini tutan şey yoldaşların mı?\nÖyleyse... hakikatini dile getirmeden önce\nbelki de onları sarsmak gerekiyordur."
+    },
+    {
+      "id": "8SV-021",
+      "desc": "가치우광역기  합 패배 후 다음턴",
+      "dlg": "Boşuna çabalamaktan korkma. Düşüncelerini dile getirdiğinde buna da vakit kalacaktır."
+    },
+    {
+      "id": "8SV-022",
+      "desc": "가치우대상 처치시",
+      "dlg": "Bir süre dinlen... saat dönene dek."
+    },
+    {
+      "id": "8SV-023",
+      "desc": "가치우묘 부리기",
+      "dlg": "Biç onları, Mao."
+    },
+    {
+      "id": "8SV-024",
+      "desc": "가치우자로 소환",
+      "dlg": "Sözüme kulak ver, Zilu."
+    },
+    {
+      "id": "8SV-025",
+      "desc": "뇌횡",
+      "dlg": "Hım... hiç de fena değilsiniz ha!\nMermi masrafıma değdirmeye devam edin bakalım!"
+    },
+    {
+      "id": "8SV-026",
+      "desc": "뇌횡사용 시: 탄환 충분 - 강력한 스킬",
+      "dlg": "Gözünüz burada olsun çocuklar!\nSakın kellenizi kaptırmayın şimdi!"
+    },
+    {
+      "id": "8SV-027",
+      "desc": "뇌횡사용 시: 탄환 부족 - 강력한 스킬",
+      "dlg": "Ee, bu da neymiş? Şimdilik başa çıkabiliyorsunuz ha?"
+    },
+    {
+      "id": "8SV-028",
+      "desc": "뇌횡턴 시작 : 매우 강력한 스킬",
+      "dlg": "Üstünüze büyük bir şey indirmek üzereyim!\nSakın ölüp de eğlenceyi bozmayın ha!"
+    },
+    {
+      "id": "8SV-029",
+      "desc": "뇌횡합 승리 : 매우 강력한 스킬",
+      "dlg": "Hadi oradan, şimdiden\ntükendiğinizi söylemeyin bana!"
+    },
+    {
+      "id": "8SV-030",
+      "desc": "뇌횡턴 시작 : [체력 n% 이하]에 버프 획득",
+      "dlg": "Hah, işte böyle.\nBeni iyice havaya sokuyorsunuz!"
+    },
+    {
+      "id": "8SV-031",
+      "desc": "뇌횡사용 시 : [체력 n% 이하] 필살기(",
+      "dlg": "O çenelerin arasında parçalanmayı göze almadan\nkaplan avına çıkılmaz, öyle değil mi?!"
+    },
+    {
+      "id": "8SV-032",
+      "desc": "뇌횡턴 시작 : [체력 n% 이하]에 버프 변경",
+      "dlg": "Dansı yarıda bırakmak olmaz.\nÖyle değil mi?"
+    },
+    {
+      "id": "8SV-034",
+      "desc": "가환E.G.O 침식률 n 이상",
+      "dlg": "Bu... iğrenç, mide bulandırıcı böceklere\ndaha fazla vakit harcayamam."
+    },
+    {
+      "id": "8SV-035",
+      "desc": "가환홍루메인타겟",
+      "dlg": "Değişmiş gibi davranma.\nHâlâ o zamanki çöpün tekisin... aşağılık herif!"
+    },
+    {
+      "id": "8SV-036",
+      "desc": "가환경멸나선모드",
+      "dlg": "... Bu da mı E.G.O'nun gücü?"
+    },
+    {
+      "id": "8SV-037",
+      "desc": "가환광역기사용시",
+      "dlg": "Bakın! Bu hor görü!\\nİğrenç pisliğin üzerine yağıyor!"
+    },
+    {
+      "id": "8SV-038",
+      "desc": "가환전투시작 : n인이상이 자신을 타겟",
+      "dlg": "Aptallık."
+    },
+    {
+      "id": "8SV-039",
+      "desc": "구보E.G.O 침식률 10 이상",
+      "dlg": "Dünün baharına kısa bir bakış attın.\\nBenim bile nadiren erişebildiğim bir anı."
+    },
+    {
+      "id": "8SV-040",
+      "desc": "구보난사 패턴 진입",
+      "dlg": "Geçmişteki bağlarının muhakemeni bulandırmasına izin verme.\\nHepsini havaya uçurmak istememe neden oluyor."
+    },
+    {
+      "id": "8SV-041",
+      "desc": "구보아군 살해 패턴 진입",
+      "dlg": "Daha büyük bir gaye uğruna\\nfedakârlıklar gereklidir."
+    },
+    {
+      "id": "8SV-042",
+      "desc": "구보체력 n% 미만 / 경멸 나선 모드 감상",
+      "dlg": "... Oh be. İşe yaradı."
+    },
+    {
+      "id": "8SV-051",
+      "desc": "가모사용 시 : 홍루 가두기",
+      "dlg": "Değerinin hakkını ver!"
+    },
+    {
+      "id": "8SV-052",
+      "desc": "가모사용 시 : 홍루 가두기 실패",
+      "dlg": "Ne cüretle!"
+    },
+    {
+      "id": "8SV-053",
+      "desc": "가모턴 시작 : 보옥 생성",
+      "dlg": "Ah, yüce Xianren! Shi Miyin mücevheri geri getirdi!\\nHongyuan'ı yeniden güzelleştirecek o güzel mücevheri…!"
+    },
+    {
+      "id": "8SV-054",
+      "desc": "가모턴 시작 : 보옥 파괴",
+      "dlg": "Küstah mütecavizler!\\nDışarıdan gelenler Daguanyuan'ın hazinesine göz dikemez!"
+    },
+    {
+      "id": "8SV-055",
+      "desc": "가모사용 시 : 버프 받기",
+      "dlg": "Beni kayırıyorsun, değil mi?\\nBiliyordum, sevgili Xianhuang Solucanı!"
+    },
+    {
+      "id": "8SV-056",
+      "desc": "가모가마 체력 0",
+      "dlg": "HAYIR!!!!!!"
+    },
+    {
+      "id": "8SV-057",
+      "desc": "가모사용 시 : 어르신 나무 소환",
+      "dlg": "Hongyuan'ın tüm bilgeliği...\\nBana ver, Miyin'e ver...!"
+    },
+    {
+      "id": "8SV-058",
+      "desc": "가모사용 시 : 어르신 나무 흡수",
+      "dlg": "Hongyuan'ın dipsiz tarihiyle bir ol!"
+    },
+    {
+      "id": "8SV-059",
+      "desc": "가모턴 시작 : 지고한 불사 흐트러짐 실패",
+      "dlg": "Yaşam ve ölümün boyunduruğunu aştık...\\nÖyleyse Hongyuan da sonsuza dek parlayacaktır!"
+    },
+    {
+      "id": "8SV-060",
+      "desc": "가모턴 시작 : 지고한 불사 흐트러짐",
+      "dlg": "Ahh... Vazifede ne utanç verici bir başarısızlık bu..."
+    },
+    {
+      "id": "8SV-061",
+      "desc": "가모사용 시 : 강한 광역기",
+      "dlg": "Bize itaat edeceksiniz!"
+    },
+    {
+      "id": "6SV-018-02",
+      "desc": "증오의 여왕 피격",
+      "dlg": "Ah...!"
+    },
+    {
+      "id": "6SV-019-003",
+      "desc": "증오의 여왕 타격",
+      "dlg": "Sevgiyle!"
+    },
+    {
+      "id": "6SV-019-004",
+      "desc": "증오의 여왕 타격",
+      "dlg": "Adalet Adına!"
+    },
+    {
+      "id": "6SV-020-001",
+      "desc": "증오의 여왕 타격",
+      "dlg": "Arcana Beats!"
+    },
+    {
+      "id": "6SV-020-001-01",
+      "desc": "증오의 여왕 타격",
+      "dlg": "Arcana Beats~!"
+    },
+    {
+      "id": "6SV-020-002",
+      "desc": "증오의 여왕 타격",
+      "dlg": "Yok ol~"
+    },
+    {
+      "id": "6SV-021",
+      "desc": "증오의 여왕 첫 등장",
+      "dlg": "Sevgi ve Adalet adına~ İşte Sihirli Kız geliyor!"
+    },
+    {
+      "id": "6SV-022",
+      "desc": "절망의 기사 첫 흐트러짐 이후 검 소환 패턴에 진입했을 때",
+      "dlg": "Demek sen de yutuldun, senpai… Bu döngü gerçekten durdurulamaz mı?"
+    },
+    {
+      "id": "6SV-023",
+      "desc": "아르카나 슬레이브 차징 시작 시",
+      "dlg": "Dinle beni, adaletten daha gök mavisi ve sevgiden daha kızıl olan sen…"
+    },
+    {
+      "id": "6SV-024",
+      "desc": "아르카나 슬레이브 차징 중",
+      "dlg": "Kadere gömülenlerin adına, ışığa bu yemini edeceğim."
+    },
+    {
+      "id": "6SV-025",
+      "desc": "아르카나 슬레이브 차징 중",
+      "dlg": "Önümüzde duran nefret dolu varlıkları işaretle;\\ngücün benimkiyle birleşsin ki,\\nsevginin gücünü herkese ulaştırabilelim!"
+    },
+    {
+      "id": "6SV-026",
+      "desc": "아르카나 슬레이브 발사 스킬 사용",
+      "dlg": "<i>ARCANA SLAVE!</i>"
+    },
+    {
+      "id": "6SV-027",
+      "desc": "제압 완료 후 퇴각 대사",
+      "dlg": "Onu... elinden geldiğince bastırıyordun..."
+    },
+    {
+      "id": "6SV-028",
+      "desc": "완전 제압 X, 아르카나 슬레이브 발사 후",
+      "dlg": "Hıh, hıh, hıh... Onu... onu alt ettik mi?!"
+    },
+    {
+      "id": "6SV-029",
+      "desc": "빈사 퇴각",
+      "dlg": "Herkesi... sonuna kadar... koruyacağıma yemin etmiştim…"
+    },
+    {
+      "id": "6SV-001_1",
+      "desc": "시간살인마 피격1",
+      "dlg": "Ah, bu acıttı!"
+    },
+    {
+      "id": "6SV-001_2",
+      "desc": "시간살인마 피격2",
+      "dlg": "\"Şundan kaçınamaz mıydın seni ahmak?!\""
+    },
+    {
+      "id": "6SV-001_3-03",
+      "desc": "시간살인마 피격4",
+      "dlg": "Ah!\n\"Hay aksi...\""
+    },
+    {
+      "id": "6SV-002_2",
+      "desc": "시간살인마 공격1",
+      "dlg": "Seni parçalara ayıracağız."
+    },
+    {
+      "id": "6SV-002_3",
+      "desc": "시간살인마 공격3",
+      "dlg": "Zaten o zamanı öldürecektin."
+    },
+    {
+      "id": "6SV-003_1",
+      "desc": "시간살인마 첫 등장",
+      "dlg": "Zamanlarını sökemiyor muyuz...?\n\"Seni lanet aptal!\"\n\"Oyuna geldik!\""
+    },
+    {
+      "id": "6SV-004_1",
+      "desc": "시간살인마 재 등장",
+      "dlg": "Ölmekte olan saatleri biçeriz.\n\"Vaktin bol! Ver şunu!\"\n\"500... hayır, 2000 saat keselim.\"\n\"Kendine gel, sersem herif!\""
+    },
+    {
+      "id": "6SV-005_1",
+      "desc": "시간살인마 2페이즈",
+      "dlg": "\"Lanet olsun... bitirelim şu işi.\"\n\"Bizden çok fazla zaman alıyorsun...!\"\nGetirisi götürüsünden fazla olacak. Sakin ol."
+    },
+    {
+      "id": "6SV-006_1",
+      "desc": "시간살인마 시간 살인 시간 사용전",
+      "dlg": "Onu kullanmaktan başka çaremiz yok.\n\"Hesabını doğru yaptığından emin ol. Herkesten eşit saat!\""
+    },
+    {
+      "id": "6SV-007",
+      "desc": "시간살인마 시간 살인 시간 사용",
+      "dlg": "Seni... doğrayacağız."
+    },
+    {
+      "id": "6SV-008",
+      "desc": "시간살인마 시간 살인 시간 사용후",
+      "dlg": "Kes— Kes sesini! Kendi içimizde kavga ediyoruz...! Bu tam bir zaman kaybı!"
+    },
+    {
+      "id": "battle_react_noVoice_10613_1",
+      "desc": "말풍선 특수 대사_홍원 군주 홍루_사화정",
+      "dlg": "Bu adayı hatırlamıyorum... Hım, ayna dünyası dedikleri bu yerde her türden zavallı herif Hiyerarklık makamı için yarışıyor gibi görünüyor."
+    },
+    {
+      "id": "battle_react_noVoice_10613_2",
+      "desc": "말풍선 특수 대사_홍원 군주 홍루_왕청산",
+      "dlg": "Burası aile gibi önemsiz bir şeye göre bir yer değil. Hongyuan'a dair hiçbir gayesi ve vizyonu olmayan sen, buraya ait değilsin."
+    },
+    {
+      "id": "battle_react_noVoice_10613_3",
+      "desc": "말풍선 특수 대사_홍원 군주 홍루_사사정",
+      "dlg": "Ne cahil bir budala. İnsanları canlarını vermeye zorlamaya gerek yoktur; zira yüce bir davanın peşinden gitmek, ölümü bile seve seve göze alacakları kendiliğinden doğurur."
+    },
+    {
+      "id": "battle_react_noVoice_10613_4",
+      "desc": "말풍선 특수 대사_홍원 군주 홍루_설반",
+      "dlg": "Şiddete karşı bunca isteksizliğine rağmen yine de az çok bir yeteneğin var gibi görünüyor. Acınası bir korkak bile akıntıya kapıldığında... bir deliye dönüşebiliyor."
+    },
+    {
+      "id": "battle_react_noVoice_10613_5",
+      "desc": "말풍선 특수 대사_홍원 군주 홍루_사이화",
+      "dlg": "Şu budalaya, şu soytarıya bakın; göklere karşı boş böbürlenmeler savuruyor ama gökyüzü hâlâ aynı ölçüde erişilmez."
+    },
+    {
+      "id": "battle_react_10613_6",
+      "desc": "말풍선 특수 대사_홍원 군주 홍루_가모1페",
+      "dlg": "Ha... ha ha! Ölümsüzlüğün cazibesine kapılmış şu kadim iblisleri biçmek için çıkacak her yeni fırsatı daima memnuniyetle karşılarım!"
+    },
+    {
+      "id": "battle_react_10613_7",
+      "desc": "말풍선 특수 대사_홍원 군주 홍루_가모2페",
+      "dlg": "O pisliğin içinde kıvranmaya devam et, Shi Miyin... Seni ikiye yardığımda mutluluğun, öfkenin, kederin ve sevincin tadını daha da artıracaktır bu!"
+    },
+    {
+      "id": "battle_react_10613_8",
+      "desc": "말풍선 특수 대사_홍원 군주 홍루_가치우1페",
+      "dlg": "Seni Hongyuan'da bir daha göreceğimi hiç düşünmezdim, ağabey... Fuhu, demek bu dünyada hayatta kalmayı başardın. Tıpkı benim gibi kendi yolunu çiziyor gibisin."
+    },
+    {
+      "id": "battle_react_10613_9",
+      "desc": "말풍선 특수 대사_홍원 군주 홍루_가치우3페",
+      "dlg": "Of... peki, tamam. O hâlde...\nHongyuan Lordu olarak, seni huzuruma kabul ediyorum."
+    },
+    {
+      "id": "battle_react_10613_10",
+      "desc": "말풍선 특수 대사_홍원 군주 홍루_가환",
+      "dlg": "Jia Huan'ın intikamını almak seni bu kadar etkilememeliydi, değil mi...? Önümde savunduğun o soğuk ve hesapçı pragmatizmin yerini ne zaman bu mide bulandırıcı, gecikmiş melodram gösterisi aldı?"
+    },
+    {
+      "id": "battle_react_10613_701",
+      "desc": "말풍선 특수 대사_홍원 군주 홍루_가모 보옥탈출",
+      "dlg": "Bu mide bulandırıcı beşiğin beni hapsetmesine hiçbir zaman izin vermedim, bugün de değişmeyecek! Asla!"
+    },
+    {
+      "id": "battle_react_10613_901",
+      "desc": "말풍선 특수 대사_홍원 군주 홍루_가치우_문답1스택",
+      "dlg": "Büyüleyici. Bu dünyada onunla böylesine ilginç diyaloglar kurulabileceği bana neden söylenmedi?"
+    },
+    {
+      "id": "battle_react_10613_902",
+      "desc": "말풍선 특수 대사_홍원 군주 홍루_가치우_문답2스택",
+      "dlg": "Yılların biriktirdiği o melun işleri temizleyecek şeyin insanlık ve edep eğitimi olduğunu mu öne sürüyorsun? İlk adımı gözden kaçırmış gibisin: O melun işleri tamamen ezerek yok et. Ancak o zaman insanlık ve edep bir anlam kazanır."
+    },
+    {
+      "id": "battle_react_10613_903",
+      "desc": "말풍선 특수 대사_홍원 군주 홍루_가치우_문답3스택",
+      "dlg": "Kötülük kökünden acımasızca sökülüp atılmalıdır (除惡務盡 斬草除根). Hongyuan Lordu olarak seçtiğim yol, başkalarından anlayış bekleme yükünden azade bir yoldur. Dolayısıyla ağabey—hayır, Jia Qiu, bu diyalog çıkmaza girmiştir."
+    },
+    {
+      "id": "battle_eE_10415_1",
+      "desc": "이스터 - 메인(상) - 루치오 조우 시",
+      "dlg": "Bir daha böyle bir taklide cüret edemeyesin diye seni parçalara ayıracağım."
+    },
+    {
+      "id": "battle_eE_10415_2",
+      "desc": "이스터 - 메인(상) - 렌 조우 시",
+      "dlg": "Sen... kimsin? Örümcekler Evi'nde senin gibi biri yoktu."
+    },
+    {
+      "id": "battle_eE_10415_3",
+      "desc": "이스터 - 메인(상) - 알비나 조우 시",
+      "dlg": "... En azından o zırh, o mide bulandırıcı görüntünü gizliyor."
+    },
+    {
+      "id": "battle_eE_10415_4",
+      "desc": "이스터 - 메인(중) - 소라 조우 시",
+      "dlg": "Seni şekilsiz bir şeye dönüştürene kadar doğrayıp geriye kalanları da terk edilmiş bir lağıma attığımda, belki o sinir bozucu bip sesi kesilir."
+    },
+    {
+      "id": "battle_eE_10415_5",
+      "desc": "이스터 - 메인(중) - 소지 아비 1차 조우 시",
+      "dlg": "... Burada da benim gibi bir şey mi var?"
+    },
+    {
+      "id": "battle_eE_10415_6",
+      "desc": "이스터 - 메인(하) - 소지 아비 2차 조우 시",
+      "dlg": "Varlığına dolanan her bir zaman ipliğini görebiliyorum."
+    },
+    {
+      "id": "battle_eE_10415_7",
+      "desc": "이스터 - 메인(하) - 소지 아비 3차 조우 시",
+      "dlg": "Ben kendimi silerken, umarım sen de kendini silebilirsin."
+    },
+    {
+      "id": "battle_eE_10415_8",
+      "desc": "이스터 - 메인(하) - 아라야 조우 시",
+      "dlg": "Yazık... Hiç görmek istemediğin o gökyüzünü gördün ve umutlanmaya başladın."
+    },
+    {
+      "id": "battle_eE_10415_9",
+      "desc": "이스터 - 메인(하) - 아라야 2페이즈 시작",
+      "dlg": "Bundan tekrar tekrar bahsedebilirsin, ama o yine de hatırlamayacaktır."
+    },
+    {
+      "id": "battle_eE_10415_10",
+      "desc": "이스터 - 메인(하) - 아라야 2페이즈 2턴",
+      "dlg": "O aynı çiçekler solarken bile geri dönmeyecektir."
+    },
+    {
+      "id": "battle_eE_10415_11",
+      "desc": "이스터 - 메인(하) - 아라야 2페이즈 3턴",
+      "dlg": "Ve ağlamak istemediğin tek bir gün bile geçmemiş olmalı."
+    },
+    {
+      "id": "battle_eE_10415_12",
+      "desc": "이스터 - 메인(하) - 아라야 2페이즈 4턴 (측은지심을 느끼고 있어야 함 / 연민이 있어야 한다)",
+      "dlg": "Evet. Öyleyse hepsini şimdi ve burada kesip kopar. Tek bir iplik bile kalmasın."
+    },
+    {
+      "id": "battle_eE_10415_13",
+      "desc": "이스터 - 메인(하) - 뤼엔 조우 시",
+      "dlg": "O berbat gürültü... Sensin. Burada kesip koparmam gereken kişi sensin."
+    },
+    {
+      "id": "battle_eE_10415_14",
+      "desc": "이스터 - 메인(하) - 뤼엔 퓨리오소 장착 시 (1페이즈)",
+      "dlg": "Bu günün gelmesini çok istemiş olmalısın. Yoksa tanrın mı istedi demeliydim?"
+    },
+    {
+      "id": "battle_eE_10415_15",
+      "desc": "이스터 - 메인(하) - 뤼엔 퓨리오소 장착 시 (2페이즈)",
+      "dlg": "Cehennemi hak eden ben değilim. Sensin."
+    },
+    {
+      "id": "battle_eE_10415_16",
+      "desc": "이스터 - 메인(하) - 뤼엔 최종 연출 턴",
+      "dlg": "Kesip <i>koparabilirim</i>.\\nBeni sarıp boğan bu iplerin ağırlığı altında ezilip ölmeden önce... Bu kılıcı kaldıracağım... ve hepsini kesip atacağım!"
+    },
+    {
+      "id": "battle_eE_10415_17",
+      "desc": "이스터 - 거던(히든) - 발렌치나 조우 시",
+      "dlg": "Benden açıklama istemeye hakkın yok. Seni canım istediği için doğruyorum; tıpkı senin de vaktiyle sadece stres atmak istedin diye beni tekmelediğin gibi."
+    },
+    {
+      "id": "battle_eE_10415_18",
+      "desc": "이스터 - 거던(히든) - 뤼엔 조우 시",
+      "dlg": "Ölümünün o tanrının planları arasında olmamasını yeğlerim. Yoksa kendi payıma düşen keyfi alma fırsatım olmaz."
+    },
+    {
+      "id": "battle_eE_10415_19",
+      "desc": "이스터 - 거던(히든) - 마티아스 조우 시",
+      "dlg": "O Relic, o zincirler, o çocuksu oyuncak koleksiyonun, hayatın... Değer verdiğin her bir şeyi tek tek bulup yok edeceğim."
+    },
+    {
+      "id": "battle_eE_10415_20",
+      "desc": "이스터 - 거던(히든) - 칼리스토 조우 시",
+      "dlg": "Kılıç seni biçip geçtiğinde, eserinin neredeyse tamamlandığını bilerek mutlu mu olacaksın? Yoksa tamamlandığına tanıklık edemeyeceğin için hayıflanacak mısın?"
+    },
+    {
+      "id": "battle_eE_10415_21",
+      "desc": "이스터 - 거던(히든) - 소라 조우 시",
+      "dlg": "O sinir bozucu çağrı cihazı... Arayashiki'nin seni lime lime doğramasına şaşmamalı."
+    },
+    {
+      "id": "battle_eE_10415_22",
+      "desc": "이스터 - 거던(히든) - 렌 조우 시",
+      "dlg": "... Tanıdık bir surete sahip bir yabancı. Ama nasıl? İplerimiz hiç birbirine dolanmadı ki."
+    },
+    {
+      "id": "battle_s3_10402_1",
+      "desc": "",
+      "dlg": "... Seni biçeceğim."
+    },
+    {
+      "id": "battle_s2_10403_1_2",
+      "desc": "",
+      "dlg": "Bitti."
+    },
+    {
+      "id": "battle_s2_10603_1_3",
+      "desc": "",
+      "dlg": "Ne eğlenceli!"
+    },
+    {
+      "id": "battle_s2_10804_1",
+      "desc": "",
+      "dlg": "Hedef doğrulandı."
+    },
+    {
+      "id": "battle_s3_10804_1_2",
+      "desc": "",
+      "dlg": "Ölüm teyit ediliyor."
+    },
+    {
+      "id": "battle_s3_10903_1_2",
+      "desc": "",
+      "dlg": "Gedik açılıyor!"
+    },
+    {
+      "id": "battle_s2_11004_1_1",
+      "desc": "",
+      "dlg": "Başlıyoruz!"
+    },
+    {
+      "id": "battle_s2_11103_1",
+      "desc": "",
+      "dlg": "Saldır!"
+    },
+    {
+      "id": "battle_s3_10504_1_2",
+      "desc": "",
+      "dlg": "Sessizlik."
+    },
+    {
+      "id": "battle_s3_10204_1_2",
+      "desc": "",
+      "dlg": "Kazığa geç!"
+    },
+    {
+      "id": "battle_s3_11104_1",
+      "desc": "",
+      "dlg": "Öngörü dahilinde."
+    },
+    {
+      "id": "battle_s3_11104_1-01",
+      "desc": "",
+      "dlg": "Her şey öngörü dahilinde!"
+    },
+    {
+      "id": "battle_s3_10404_1_1",
+      "desc": "",
+      "dlg": "U. (Kullanışlı,)"
+    },
+    {
+      "id": "battle_s3_10404_1_2",
+      "desc": "",
+      "dlg": "M.A. (etli ve...)"
+    },
+    {
+      "id": "battle_s3_10404_1_3",
+      "desc": "",
+      "dlg": "M. (ağız sulandıran)"
+    },
+    {
+      "id": "battle_s3_10404_1_4",
+      "desc": "",
+      "dlg": "I. (malzeme.)"
+    },
+    {
+      "id": "battle_s3_11005_1_1",
+      "desc": "",
+      "dlg": "O illet..."
+    },
+    {
+      "id": "battle_s3_11005_1_2",
+      "desc": "",
+      "dlg": "Tertemiz sıyırıp atacağım!"
+    },
+    {
+      "id": "battle_s3_11005_1_2_Back",
+      "desc": "",
+      "dlg": "Tertemiz sıyırıp atacağım."
+    },
+    {
+      "id": "battle_s3_10905_1_2",
+      "desc": "",
+      "dlg": "Hadi, takıl bakalım~!"
+    },
+    {
+      "id": "battle_s3_10705_1_1",
+      "desc": "",
+      "dlg": "Yayılın!"
+    },
+    {
+      "id": "battle_s3_11205_1_1-01",
+      "desc": "",
+      "dlg": "İşte bu kadar!"
+    },
+    {
+      "id": "battle_s3_10104_1_4",
+      "desc": "",
+      "dlg": "Çiçek aç."
+    },
+    {
+      "id": "battle_s3_11006_1_2-03",
+      "desc": "",
+      "dlg": "İstenildiği gibi!"
+    },
+    {
+      "id": "battle_s3_10806_1_5",
+      "desc": "",
+      "dlg": "Hıh. Külün her yerime bulaştı."
+    },
+    {
+      "id": "battle_s3_10506_1_1",
+      "desc": "",
+      "dlg": "Deşip geçiyorum!"
+    },
+    {
+      "id": "battle_s3_10305_1_3",
+      "desc": "",
+      "dlg": "İstirahat edebilirsin."
+    },
+    {
+      "id": "battle_s3_10807_1_2",
+      "desc": "",
+      "dlg": "Hah! Seni kırıp açacağım!"
+    },
+    {
+      "id": "battle_s3_11206_1_1_03_1",
+      "desc": "",
+      "dlg": "Bu kadar yakınlık yeter."
+    },
+    {
+      "id": "battle_s3_10206_1_1",
+      "desc": "",
+      "dlg": "Analiz..."
+    },
+    {
+      "id": "battle_s3_10206_1_2",
+      "desc": "",
+      "dlg": "Tamamlandı."
+    },
+    {
+      "id": "battle_s3_10907_1_1",
+      "desc": "",
+      "dlg": "Aydınlatıcı oldu mu?"
+    },
+    {
+      "id": "battle_s3_10207_1_4-01",
+      "desc": "",
+      "dlg": "Bastırma tamamlandı."
+    },
+    {
+      "id": "battle_s3_10106_1_3",
+      "desc": "",
+      "dlg": "Tek bir hamlede."
+    },
+    {
+      "id": "battle_s3_11207_1_01",
+      "desc": "",
+      "dlg": "Şu kolunu uçurayım da gör."
+    },
+    {
+      "id": "battle_s3_10306_1_1",
+      "desc": "",
+      "dlg": "Listeden biri daha eksildi."
+    },
+    {
+      "id": "battle_s3_10707_1",
+      "desc": "",
+      "dlg": "Kalp atmayı bıraktı."
+    },
+    {
+      "id": "battle_s3_11008_1-02",
+      "desc": "",
+      "dlg": "Uç çoktan hedefine ulaştı."
+    },
+    {
+      "id": "battle_s2_11107_1_1-01",
+      "desc": "",
+      "dlg": "Şarjör değiştiriliyor."
+    },
+    {
+      "id": "battle_s3_11107_1_2",
+      "desc": "",
+      "dlg": "Ateş!"
+    },
+    {
+      "id": "battle_s3_11107_1_2-01",
+      "desc": "",
+      "dlg": "Ateş!"
+    },
+    {
+      "id": "battle_s3_10608_1_1-01",
+      "desc": "",
+      "dlg": "Ben...!"
+    },
+    {
+      "id": "battle_s3_10608_1_1-02",
+      "desc": "",
+      "dlg": "Ben...!"
+    },
+    {
+      "id": "battle_s3_10608_1_1-03",
+      "desc": "",
+      "dlg": "Ben...!"
+    },
+    {
+      "id": "battle_s3_10608_1_1",
+      "desc": "",
+      "dlg": "Ben...!"
+    },
+    {
+      "id": "battle_s3_10608_1_3",
+      "desc": "",
+      "dlg": "Kilidini bizzat ben açacağım!"
+    },
+    {
+      "id": "battle_s3_10608_1_3-01",
+      "desc": "",
+      "dlg": "Kilidini bizzat ben açacağım!"
+    },
+    {
+      "id": "battle_s3_10608_1_3-02",
+      "desc": "",
+      "dlg": "Kilidini bizzat ben açacağım!"
+    },
+    {
+      "id": "battle_s3_10608_1_3-03",
+      "desc": "",
+      "dlg": "Kilidini bizzat ben açacağım!"
+    },
+    {
+      "id": "battle_special_10808_2",
+      "desc": "",
+      "dlg": "Savunun beni, denizcilerim!"
+    },
+    {
+      "id": "battle_special_10808_1-03",
+      "desc": "",
+      "dlg": "Hah, izlerini sürün!"
+    },
+    {
+      "id": "battle_s3_10808_1_1-01",
+      "desc": "",
+      "dlg": "Bakın...!"
+    },
+    {
+      "id": "battle_s3_10808_1_2",
+      "desc": "",
+      "dlg": "Bu ölümcül kararlılık!"
+    },
+    {
+      "id": "battle_s3_10808_1_3-01",
+      "desc": "",
+      "dlg": "Bu zıpkını körüklüyor!"
+    },
+    {
+      "id": "battle_s3_10808_1_2-01",
+      "desc": "",
+      "dlg": "Bu ölümcül kararlılık!"
+    },
+    {
+      "id": "battle_s3_10808_1_3",
+      "desc": "",
+      "dlg": "Bu zıpkını körüklüyor!"
+    },
+    {
+      "id": "battle_s3_10208_1_1",
+      "desc": "",
+      "dlg": "Neyin güzel olduğunu."
+    },
+    {
+      "id": "battle_s3_10208_1_3",
+      "desc": "",
+      "dlg": "Neyin olmadığını."
+    },
+    {
+      "id": "battle_s3_10508_1_1-01",
+      "desc": "",
+      "dlg": "Etimi Feda Ediyorum!"
+    },
+    {
+      "id": "battle_s3_10508_1_1-02",
+      "desc": "",
+      "dlg": "Etimi Feda Ediyorum."
+    },
+    {
+      "id": "battle_s3_10508_1_4",
+      "desc": "",
+      "dlg": "Kemiklerini Almak İçin!"
+    },
+    {
+      "id": "battle_s3_10508_1_4-03",
+      "desc": "",
+      "dlg": "Kemiklerini Almak İçin!"
+    },
+    {
+      "id": "battle_s3_10908_1_2",
+      "desc": "",
+      "dlg": "Delip geçildiğini fark etmeyeceksin bile."
+    },
+    {
+      "id": "battle_s3_10708_1_1",
+      "desc": "",
+      "dlg": "Bu, Öufi'nin meşru güç kullanımıdır."
+    },
+    {
+      "id": "battle_s3_11108_1_2-1",
+      "desc": "",
+      "dlg": "İzninizle şunu ortadan kaldırayım..."
+    },
+    {
+      "id": "battle_s3_11108_1_2-01",
+      "desc": "",
+      "dlg": "İğrenç şey."
+    },
+    {
+      "id": "battle_s3_11209_1",
+      "desc": "",
+      "dlg": "İşte orada..."
+    },
+    {
+      "id": "battle_s3_11209_2",
+      "desc": "",
+      "dlg": "... Can alıcı noktanı vurdum."
+    },
+    {
+      "id": "battle_s3_10408_1_1_4",
+      "desc": "",
+      "dlg": "Seni ebedi uykuya göndereceğim."
+    },
+    {
+      "id": "battle_special_10408_1",
+      "desc": "",
+      "dlg": "Hah...! Besleyen eli ısıran bir hayvan..."
+    },
+    {
+      "id": "battle_s3_11009_1_1",
+      "desc": "",
+      "dlg": "Bu damgayla..."
+    },
+    {
+      "id": "battle_s3_11009_1_2",
+      "desc": "",
+      "dlg": "Seni dağlayacağım."
+    },
+    {
+      "id": "battle_s3_11009_2_1",
+      "desc": "",
+      "dlg": "Bırak bu tutku..."
+    },
+    {
+      "id": "battle_s3_11009_2_2",
+      "desc": "",
+      "dlg": "Yakıp kül etsin."
+    },
+    {
+      "id": "battle_special_11009_2",
+      "desc": "",
+      "dlg": "Bu sefer kesinlikle... bu dövüşü bitireceğim."
+    },
+    {
+      "id": "battle_special_11009_1",
+      "desc": "",
+      "dlg": "Eğer keder silinmez damgam olduysa, o halde... onunla birlikte yükselmeyi seçiyorum."
+    },
+    {
+      "id": "battle_s3_10109_1_4-7",
+      "desc": "",
+      "dlg": "Geçer not."
+    },
+    {
+      "id": "battle_s3_11109_1_2-01",
+      "desc": "",
+      "dlg": "Fena değil."
+    },
+    {
+      "id": "battle_s3_11109_1_2-02",
+      "desc": "",
+      "dlg": "Kabul edilebilir."
+    },
+    {
+      "id": "battle_s3_10609_1_3_4",
+      "desc": "",
+      "dlg": "Bak, <i>bunu</i> da yapabiliyor."
+    },
+    {
+      "id": "battle_s0_10309_1",
+      "desc": "",
+      "dlg": "Zaman Tahsilatı yürütülüyor."
+    },
+    {
+      "id": "battle_s3_10309_1_3-02",
+      "desc": "",
+      "dlg": "Hızlanıyor!"
+    },
+    {
+      "id": "battle_s3_10510_1",
+      "desc": "",
+      "dlg": "Bilgiyle yüzleş..."
+    },
+    {
+      "id": "battle_s3_10510_1-01",
+      "desc": "",
+      "dlg": "... Boyun eğ!"
+    },
+    {
+      "id": "battle_s3_11110_1_4",
+      "desc": "",
+      "dlg": "Boyut sıkıştırılıyor!"
+    },
+    {
+      "id": "battle_s3_10210_1_txt",
+      "desc": "",
+      "dlg": "Çıktı En Üst Düzeye Çıkarılıyor."
+    },
+    {
+      "id": "battle_s2_10710_1_1_txt-01",
+      "desc": "",
+      "dlg": "Seni paramparça edeceğim."
+    },
+    {
+      "id": "battle_s2_10710_ride_1",
+      "desc": "",
+      "dlg": "Paramparça et onları, ey Dullahan!"
+    },
+    {
+      "id": "battle_s3_10710_1_1_txt",
+      "desc": "",
+      "dlg": "Pişmanlıklarının zindanında yok ol!"
+    },
+    {
+      "id": "battle_s3_10710_1_1_txt-01",
+      "desc": "",
+      "dlg": "Pişmanlıklarının zindanında yok ol!"
+    },
+    {
+      "id": "battle_s3_10710_ride_4",
+      "desc": "",
+      "dlg": "Fırtınalarla silin git."
+    },
+    {
+      "id": "battle_s3_10710_ride_1",
+      "desc": "",
+      "dlg": "Fırtınalar seni yutsun."
+    },
+    {
+      "id": "battle_s3_10710_large_2",
+      "desc": "",
+      "dlg": "Eğer kafese kapatılamıyorsan,"
+    },
+    {
+      "id": "battle_s3_10710_large_3",
+      "desc": "",
+      "dlg": "Pişmanlıklarını bizzat üzerine kazıyacağım!"
+    },
+    {
+      "id": "battle_s3_10710_down_1",
+      "desc": "",
+      "dlg": "Öyle olsun... Sahaya bizzat çıkacağım."
+    },
+    {
+      "id": "battle_s3_10110_1_txt",
+      "desc": "",
+      "dlg": "... Artık huzurla dinlen."
+    },
+    {
+      "id": "battle_s3_10410_1_txt",
+      "desc": "",
+      "dlg": "Daha fazlasını yut, son kırıntısına kadar."
+    },
+    {
+      "id": "battle_s3_10410_1_txt-01",
+      "desc": "",
+      "dlg": "Tam zamanı! Kurukafa Surat, Örümcek Kafa!"
+    },
+    {
+      "id": "battle_s3_10910_1_1-01",
+      "desc": "",
+      "dlg": "Polu! Bana biraz destek çık!\\n[Çıktı artışı talebi onaylandı.]"
+    },
+    {
+      "id": "battle_special_10910_1",
+      "desc": "",
+      "dlg": "Of. Şimdilik geri çekilmeliyim. Çok zorlarsam bu sandık beni öldürecek..."
+    },
+    {
+      "id": "battle_special_10910_3",
+      "desc": "",
+      "dlg": "Oh be. En azından kendime bir şans daha kazandım..."
+    },
+    {
+      "id": "battle_s3_10810_1_4-01",
+      "desc": "",
+      "dlg": "En İyi Savunma!"
+    },
+    {
+      "id": "battle_s3_10511_1_1",
+      "desc": "",
+      "dlg": "Şimdi sıra doruk noktasında."
+    },
+    {
+      "id": "battle_s4_11010_3-02",
+      "desc": "",
+      "dlg": "Büyük Kılıç... Savunma!"
+    },
+    {
+      "id": "battle_s3_11111_1_1-01",
+      "desc": "",
+      "dlg": "Dört gözle bekle!"
+    },
+    {
+      "id": "battle_s3_11111_1_1-03",
+      "desc": "",
+      "dlg": "Dört gözle bekle!"
+    },
+    {
+      "id": "battle_s3_11210_1",
+      "desc": "",
+      "dlg": "Kan... Kan!"
+    },
+    {
+      "id": "battle_s3_11210_1-03",
+      "desc": "",
+      "dlg": "Kan... Kan!"
+    },
+    {
+      "id": "battle_s3_11210_1-02",
+      "desc": "",
+      "dlg": "Kan... Kan!"
+    },
+    {
+      "id": "battle_s3_10911_1_6",
+      "desc": "",
+      "dlg": "Final başlasın."
+    },
+    {
+      "id": "battle_s3_11011_1_4",
+      "desc": "",
+      "dlg": "Çekil! Yoksa..."
+    },
+    {
+      "id": "battle_s3_11011_1_4-1",
+      "desc": "",
+      "dlg": "Canın yanacak!"
+    },
+    {
+      "id": "battle_special_11011_1",
+      "desc": "",
+      "dlg": "B-bir saniye, lütfen! Bir soluklanıp devam edelim."
+    },
+    {
+      "id": "battle_special_11011_2",
+      "desc": "",
+      "dlg": "Henüz geç kalmadım, değil mi...?"
+    },
+    {
+      "id": "battle_s2_10310_1_3",
+      "desc": "",
+      "dlg": "Boyun eğeceksin."
+    },
+    {
+      "id": "battle_s3_10310_1_3-01",
+      "desc": "",
+      "dlg": "Kazığa geçirileceksin!"
+    },
+    {
+      "id": "battle_s3_10310_1_3",
+      "desc": "",
+      "dlg": "Kazığa geçirileceksin!"
+    },
+    {
+      "id": "battle_s3_10611_1-01",
+      "desc": "",
+      "dlg": "Bu hayatına..."
+    },
+    {
+      "id": "battle_s3_10611_1-02-1",
+      "desc": "",
+      "dlg": "Son Nokta'yı koyuyorum!"
+    },
+    {
+      "id": "battle_s3_10611_1-01-1",
+      "desc": "",
+      "dlg": "Son Nokta'yı koyuyorum."
+    },
+    {
+      "id": "battle_special_10611_2_2",
+      "desc": "",
+      "dlg": "Sıra sende."
+    },
+    {
+      "id": "battle_special_10611_2_1-01",
+      "desc": "",
+      "dlg": "Şu işi bitirelim."
+    },
+    {
+      "id": "battle_special_10611_1_1",
+      "desc": "",
+      "dlg": "Şimdi, Heathcliff."
+    },
+    {
+      "id": "battle_special_10611_1_2",
+      "desc": "",
+      "dlg": "Atış hattı açık."
+    },
+    {
+      "id": "battle_special_10611_1_3",
+      "desc": "",
+      "dlg": "Tamamdır, şimdi atışını yapabilirsin."
+    },
+    {
+      "id": "battle_special_10611_3",
+      "desc": "",
+      "dlg": "Tamam, bu iş bende."
+    },
+    {
+      "id": "battle_special_10611_3-01",
+      "desc": "",
+      "dlg": "Tamam, bu iş bende."
+    },
+    {
+      "id": "battle_s3_10711_1_1",
+      "desc": "",
+      "dlg": "Tam on ikiden vuracağım."
+    },
+    {
+      "id": "battle_special_10711_1_1",
+      "desc": "",
+      "dlg": "Görüş hattı açık. Atışı yapıyorum!"
+    },
+    {
+      "id": "battle_special_10711_1_2",
+      "desc": "",
+      "dlg": "Arkanı kolluyorum, Hong Lu."
+    },
+    {
+      "id": "battle_special_10711_3_1-01",
+      "desc": "",
+      "dlg": "Beni koru!"
+    },
+    {
+      "id": "battle_special_10711_3_2",
+      "desc": "",
+      "dlg": "... Sana bırakıyorum, Hong Lu!"
+    },
+    {
+      "id": "battle_special_10711_4_1",
+      "desc": "",
+      "dlg": "Tsk. Önce ben geri çekiliyorum."
+    },
+    {
+      "id": "battle_special_10711_5_1",
+      "desc": "",
+      "dlg": "Hazırım. Yeni şarjör takıldı."
+    },
+    {
+      "id": "battle_special_10711_5_2",
+      "desc": "",
+      "dlg": "Yeni atış pozisyonu alındı."
+    },
+    {
+      "id": "battle_s3_10211_1_1",
+      "desc": "",
+      "dlg": "Tüm sınırların ötesinde yan..."
+    },
+    {
+      "id": "battle_s3_10211_0-1",
+      "desc": "",
+      "dlg": "... Ve alevlen!"
+    },
+    {
+      "id": "battle_s3_10211_0",
+      "desc": "",
+      "dlg": "Tüm sınırların ötesinde yan..."
+    },
+    {
+      "id": "battle_s3_10211_1_2-01",
+      "desc": "",
+      "dlg": "... Ve alevlen!"
+    },
+    {
+      "id": "battle_s3_10211_1_1-02",
+      "desc": "",
+      "dlg": "Tüm sınırların ötesinde yan..."
+    },
+    {
+      "id": "battle_s3_10211_1_2-02",
+      "desc": "",
+      "dlg": "... Ve alevlen!"
+    },
+    {
+      "id": "battle_s3_10211_1_3-02",
+      "desc": "",
+      "dlg": "Ateşin içine yürü."
+    },
+    {
+      "id": "battle_s3_10211_1_4-02",
+      "desc": "",
+      "dlg": "Yalayıp yutan alevler!"
+    },
+    {
+      "id": "battle_s3_10712_1_4",
+      "desc": "",
+      "dlg": "Hah, boğazın tamamen açıkta!"
+    },
+    {
+      "id": "battle_special_10712_1",
+      "desc": "",
+      "dlg": "Bizim ailemize bulaşmayacaksın!"
+    },
+    {
+      "id": "battle_special_10712_2",
+      "desc": "",
+      "dlg": "Hah... Hepiniz birden ölmeye mi susadınız?!"
+    },
+    {
+      "id": "battle_s3_10811_1_1-01",
+      "desc": "",
+      "dlg": "4. Biçim."
+    },
+    {
+      "id": "battle_s3_10811_1_3-02",
+      "desc": "",
+      "dlg": "Mürekkep Taşkını."
+    },
+    {
+      "id": "battle_special_10811_1",
+      "desc": "",
+      "dlg": "Atıl çatışmaya.\\nArkanı kolluyorum."
+    },
+    {
+      "id": "battle_s3_10112_1_1-03",
+      "desc": "",
+      "dlg": "Nihayetinde."
+    },
+    {
+      "id": "battle_s3_10112_1_3-02",
+      "desc": "",
+      "dlg": "Geriye yalnızca küller kalacak."
+    },
+    {
+      "id": "battle_s3_11211_1_3-02",
+      "desc": "",
+      "dlg": "GRAAAHHHHHH!!!"
+    },
+    {
+      "id": "battle_s3_11211_1_3-05",
+      "desc": "",
+      "dlg": "Geberin, haşereler..."
+    },
+    {
+      "id": "battle_s3_11211_1_3",
+      "desc": "",
+      "dlg": "GRAAAHHHHHH!!!"
+    },
+    {
+      "id": "battle_s3_11211_1_3-03",
+      "desc": "",
+      "dlg": "Geberin, haşereler..."
+    },
+    {
+      "id": "battle_s3_11211_1_3-01",
+      "desc": "",
+      "dlg": "GRAAAHHHHHH!!!"
+    },
+    {
+      "id": "battle_s3_11211_1_3-04",
+      "desc": "",
+      "dlg": "Geberin, haşereler..."
+    },
+    {
+      "id": "battle_s3_10411_1_4-04",
+      "desc": "",
+      "dlg": "Nefes borusu kesildi."
+    },
+    {
+      "id": "battle_s3_11112_1_3-01",
+      "desc": "",
+      "dlg": "Gölgelere gömül."
+    },
+    {
+      "id": "battle_s3_11012_1_3-02",
+      "desc": "",
+      "dlg": "Acıyor, değil mi?"
+    },
+    {
+      "id": "battle_s3_10612_1",
+      "desc": "",
+      "dlg": "Nngh... Arada kalmak istemiyorsan yolumdan çekil...!"
+    },
+    {
+      "id": "battle_s3_10912_1_3",
+      "desc": "",
+      "dlg": "Senin için çok mu uzak? Benim için... yeterince yakın!"
+    },
+    {
+      "id": "battle_s3_11212_1_3",
+      "desc": "",
+      "dlg": "Oradan değil—yanlış tahmin!"
+    },
+    {
+      "id": "battle_s3_10212_1_2",
+      "desc": "",
+      "dlg": "Açığı yarıp geç."
+    },
+    {
+      "id": "battle_s3_10212_1_2-01",
+      "desc": "",
+      "dlg": "Düzeltmek için."
+    },
+    {
+      "id": "battle_s3_10812_1_001",
+      "desc": "",
+      "dlg": "Fani bir hayat."
+    },
+    {
+      "id": "battle_s3_10812_1_003",
+      "desc": "",
+      "dlg": "... Bir alev gibi söndürüldü."
+    },
+    {
+      "id": "battle_s3_10512_1_2-02",
+      "desc": "",
+      "dlg": "Tüm mermiler ateşleniyor!"
+    },
+    {
+      "id": "battle_s3_10512_1_2-03",
+      "desc": "",
+      "dlg": "Tüm mermiler ateşleniyor."
+    },
+    {
+      "id": "battle_s4_10512_1",
+      "desc": "",
+      "dlg": "En azından mermilerimi sana harcamak boşa gitmez."
+    },
+    {
+      "id": "battle_s4_10512_2",
+      "desc": "",
+      "dlg": "Dizginsiz kudretimle yüzleşmeye hazırlan."
+    },
+    {
+      "id": "battle_s3_10512_1_2-01",
+      "desc": "",
+      "dlg": "... Tüm mermiler ateşleniyor."
+    },
+    {
+      "id": "battle_s3_11013_1_1",
+      "desc": "",
+      "dlg": "İtişli... ateş gücü!"
+    },
+    {
+      "id": "battle_s0_11013_1",
+      "desc": "",
+      "dlg": "Mühimmat ikmali için buradayım."
+    },
+    {
+      "id": "battle_s3_10113_1_3",
+      "desc": "",
+      "dlg": "Kıpırdama—senin üzerinden ateş açacağım."
+    },
+    {
+      "id": "battle_s2_10312_1_2-02",
+      "desc": "",
+      "dlg": "Sevgiyle!"
+    },
+    {
+      "id": "battle_s2_10312_1_3",
+      "desc": "",
+      "dlg": "Adalet adına!"
+    },
+    {
+      "id": "battle_s3_10312_1_4",
+      "desc": "",
+      "dlg": "Arcana Beats!"
+    },
+    {
+      "id": "battle_s3_10312_1_3",
+      "desc": "",
+      "dlg": "<i>ARCANA... SLAVE!</i>"
+    },
+    {
+      "id": "battle_s2_hysteric_10312_1_2",
+      "desc": "",
+      "dlg": "Sevgi ve adalet adına... ha."
+    },
+    {
+      "id": "battle_s3_hysteric_10312_1_4",
+      "desc": "",
+      "dlg": "*iç çeker* Arcana Beats."
+    },
+    {
+      "id": "battle_s3_hysteric_10312_1_3-02",
+      "desc": "",
+      "dlg": "Defol...! Ngh, agh..."
+    },
+    {
+      "id": "battle_s2_10913_1_1",
+      "desc": "",
+      "dlg": "Korumak için."
+    },
+    {
+      "id": "battle_s2_10913_1_1-01",
+      "desc": "",
+      "dlg": "Korumak için."
+    },
+    {
+      "id": "battle_s3_10913_1_1",
+      "desc": "",
+      "dlg": "Sadece bırak..."
+    },
+    {
+      "id": "battle_s3_10913_1_3",
+      "desc": "",
+      "dlg": "... Bırak her şey silinip gitsin."
+    },
+    {
+      "id": "battle_s2_11113_1_2",
+      "desc": "",
+      "dlg": "Hızlanıyor!"
+    },
+    {
+      "id": "battle_s2_11113_1_2-01",
+      "desc": "",
+      "dlg": "Hızlanıyor!"
+    },
+    {
+      "id": "battle_s3_11113_1_1",
+      "desc": "",
+      "dlg": "Tam salınım..."
+    },
+    {
+      "id": "battle_s3_11113_1_2",
+      "desc": "",
+      "dlg": "İnfaz ediliyor!"
+    },
+    {
+      "id": "battle_s3-1_10613_1_1",
+      "desc": "",
+      "dlg": "Başını bizzat kendim keseceğim."
+    },
+    {
+      "id": "battle_s3-2_10613_1_6-01",
+      "desc": "",
+      "dlg": "Tavşanlar peşine düşecek."
+    },
+    {
+      "id": "battle_s3-2_10613_1_8-01",
+      "desc": "",
+      "dlg": "Yılanlar delip geçecek."
+    },
+    {
+      "id": "battle_s3-2_10613_1_9-01",
+      "desc": "",
+      "dlg": "Atlar siper olacak."
+    },
+    {
+      "id": "battle_s3-2_10613_1_12-01",
+      "desc": "",
+      "dlg": "Horozlar saldıracak."
+    },
+    {
+      "id": "battle_s3-2_10613_1_10-01",
+      "desc": "",
+      "dlg": "Koyunlar paramparça edecek."
+    },
+    {
+      "id": "battle_s3-2_10613_1_6-02",
+      "desc": "",
+      "dlg": "Tavşan."
+    },
+    {
+      "id": "battle_s3-2_10613_1_8-02",
+      "desc": "",
+      "dlg": "Yılan."
+    },
+    {
+      "id": "battle_s3-2_10613_1_9-02",
+      "desc": "",
+      "dlg": "At."
+    },
+    {
+      "id": "battle_s3-2_10613_1_12-02",
+      "desc": "",
+      "dlg": "Horoz."
+    },
+    {
+      "id": "battle_s3-2_10613_1_10-02",
+      "desc": "",
+      "dlg": "Koyun."
+    },
+    {
+      "id": "battle_s3-2_10613_1_6",
+      "desc": "",
+      "dlg": "Bana kulak verin, Mao (卯)."
+    },
+    {
+      "id": "battle_s3-2_10613_1_8",
+      "desc": "",
+      "dlg": "Bana kulak verin, Si (巳)."
+    },
+    {
+      "id": "battle_s3-2_10613_1_9",
+      "desc": "",
+      "dlg": "Bana kulak verin, Wu (午)."
+    },
+    {
+      "id": "battle_s3-2_10613_1_12",
+      "desc": "",
+      "dlg": "Bana kulak verin, You (酉)."
+    },
+    {
+      "id": "battle_s3-2_10613_1_10",
+      "desc": "",
+      "dlg": "Bana kulak verin, Wei (未)."
+    },
+    {
+      "id": "battle_s3-2_10613_1_2",
+      "desc": "",
+      "dlg": "Bana kulak verin, Canavarlar."
+    },
+    {
+      "id": "battle_s3-2_10613_1_1",
+      "desc": "",
+      "dlg": "Yolumu açın."
+    },
+    {
+      "id": "battle_s3-2_10613_1_2-02",
+      "desc": "",
+      "dlg": "Yolumu açın."
+    },
+    {
+      "id": "battle_s2_10613_1_1",
+      "desc": "",
+      "dlg": "Size bizzat göstereceğim..."
+    },
+    {
+      "id": "battle_s2_10613_1_5",
+      "desc": "",
+      "dlg": "... Daguanyuan'ı nasıl ayıkladığımı."
+    },
+    {
+      "id": "battle_s3_10114_1_1",
+      "desc": "",
+      "dlg": "İlkine atıl."
+    },
+    {
+      "id": "battle_s3_10114_1_2",
+      "desc": "",
+      "dlg": "Ve ikincisine."
+    },
+    {
+      "id": "battle_s3_10114_1_3",
+      "desc": "",
+      "dlg": "Kır ve aş onları."
+    },
+    {
+      "id": "battle_s3_10114_1_1-01",
+      "desc": "",
+      "dlg": "İlkine atıl."
+    },
+    {
+      "id": "battle_s3_10114_1_2-01",
+      "desc": "",
+      "dlg": "Üç kez aş."
+    },
+    {
+      "id": "battle_s3_10114_1_3-01",
+      "desc": "",
+      "dlg": "Sayısızlığın kendisini aş."
+    },
+    {
+      "id": "battle_s3_10114_1_4",
+      "desc": "",
+      "dlg": "Hepsini kır ve aş!"
+    },
+    {
+      "id": "battle_special_10114_1",
+      "desc": "",
+      "dlg": "... Benim, Yi Sang. Görünüşüm garip olabilir ama ben hâlâ Yi Sang'ım. Benim, Küçük Hanım—seninle birlikte idealine doğru dörtnala koşan muhafız."
+    },
+    {
+      "id": "battle_special_10114_2",
+      "desc": "",
+      "dlg": "Önümden koş, Küçük Hanım. Senin için böylesi bir çaba, pekâlâ imkân dahilindedir."
+    },
+    {
+      "id": "battle_special_10114_3",
+      "desc": "",
+      "dlg": "Hepsine katlandım."
+    },
+    {
+      "id": "battle_special_10114_4",
+      "desc": "",
+      "dlg": "Kapı üstüne kapı, nice yapıyı kırıp geçeceğim!"
+    },
+    {
+      "id": "battle_s3_11014_1_6-02",
+      "desc": "",
+      "dlg": "Kıvılcımlan, Kanalevi Kılıcı!"
+    },
+    {
+      "id": "battle_s3_11014_1_5",
+      "desc": "",
+      "dlg": "Daha fazla!"
+    },
+    {
+      "id": "battle_s3_11014_1_7-01",
+      "desc": "",
+      "dlg": "Daha fazla, daha fazla, daha fazla!"
+    },
+    {
+      "id": "battle_s3_11014_1_3",
+      "desc": "",
+      "dlg": "Acımasızca."
+    },
+    {
+      "id": "battle_s3_11014_1_4-01",
+      "desc": "",
+      "dlg": "Kıvılcımlan, Kanalevi Kılıcı."
+    },
+    {
+      "id": "battle_special_10412_4_A",
+      "desc": "",
+      "dlg": "Kan sağanağı geliyor."
+    },
+    {
+      "id": "battle_s3_10412_1_1",
+      "desc": "",
+      "dlg": "Huşu'nun kefeninin altında yatan..."
+    },
+    {
+      "id": "battle_s3_10412_1_4",
+      "desc": "",
+      "dlg": "... Kızıl Küçümseme."
+    },
+    {
+      "id": "battle_s3_10412_1_4-01",
+      "desc": "",
+      "dlg": "... Kızıl Küçümseme."
+    },
+    {
+      "id": "battle_special_10412_1",
+      "desc": "",
+      "dlg": "Sıradaki bu mu? Bırak da bir el atayım."
+    },
+    {
+      "id": "battle_special_10412_2",
+      "desc": "",
+      "dlg": "Kurşununun bana isabet etmesine izin vermek de bir tür sanat olurdu doğrusu..."
+    },
+    {
+      "id": "battle_special_10412_2-01",
+      "desc": "",
+      "dlg": "Ama ölümümüzden sonra çıkacak ortak eserimizi yayınlamanın vakti henüz gelmedi."
+    },
+    {
+      "id": "battle_special_10412_3",
+      "desc": "",
+      "dlg": "Kurşununun bana isabet etmesine izin vermek de bir tür sanat olurdu doğrusu... *püf*"
+    },
+    {
+      "id": "battle_special_10412_4_B",
+      "desc": "",
+      "dlg": "Bakışların gözünü kör etmesine izin verme."
+    },
+    {
+      "id": "battle_s3_10311_1_3-04",
+      "desc": "",
+      "dlg": "İşte bitirici darbe!"
+    },
+    {
+      "id": "battle_s3_10311_1_3",
+      "desc": "",
+      "dlg": "İşte bitirici darbe!"
+    },
+    {
+      "id": "battle_s3_10311_1_3-03",
+      "desc": "",
+      "dlg": "İşte bitirici darbe!"
+    },
+    {
+      "id": "battle_s3_10311_1_3-02",
+      "desc": "",
+      "dlg": "İşte bitirici darbe!"
+    },
+    {
+      "id": "battle_s3_10311_1_3-01",
+      "desc": "",
+      "dlg": "İşte bitirici darbe!"
+    },
+    {
+      "id": "battle_s3_10213_1_4",
+      "desc": "",
+      "dlg": "Bu sefer ikiye bölünecekler."
+    },
+    {
+      "id": "battle_s3_10213_1_4-01",
+      "desc": "",
+      "dlg": "Bu sefer ikiye bölünecekler."
+    },
+    {
+      "id": "battle_s3_10213_1_4-02",
+      "desc": "",
+      "dlg": "Bu sefer ikiye bölünecekler."
+    },
+    {
+      "id": "battle_special_10213_1",
+      "desc": "",
+      "dlg": "Bu ok hedefinden şaşmayacak."
+    },
+    {
+      "id": "battle_special_10213_3",
+      "desc": "",
+      "dlg": "Bir canı koparan tek ok (一射絶命)."
+    },
+    {
+      "id": "battle_special_10213_5",
+      "desc": "",
+      "dlg": "... Nişan alıyorum."
+    },
+    {
+      "id": "battle_special_10213_5_1",
+      "desc": "",
+      "dlg": "Fırsat için beklemedeyim."
+    },
+    {
+      "id": "battle_s3_10513_1_4",
+      "desc": "",
+      "dlg": "Bu, alayın doruk noktasıdır... İşte karşınızda, Ouvertüre'ün finali."
+    },
+    {
+      "id": "battle_special_10513_1",
+      "desc": "",
+      "dlg": "Sana bahşediyorum... kralın lütfunu."
+    },
+    {
+      "id": "battle_special_10513_2",
+      "desc": "",
+      "dlg": "Ouvertüre."
+    },
+    {
+      "id": "battle_special_10513_3",
+      "desc": "",
+      "dlg": "Havai fişeklerin sesini duyabiliyorum... Vakit geldi mi yoksa...?"
+    },
+    {
+      "id": "battle_special_10513_4",
+      "desc": "",
+      "dlg": "Sıcak kan... Tüm benliğimi sarıyor."
+    },
+    {
+      "id": "battle_special_10513_5",
+      "desc": "",
+      "dlg": "Ey Anne...! Ne zamandır yanında bir kez daha yürümeyi arzuluyordum."
+    },
+    {
+      "id": "battle_s3_10713_1_1",
+      "desc": "",
+      "dlg": "Tamamen şarj oldu!"
+    },
+    {
+      "id": "battle_s3_10713_1_5",
+      "desc": "",
+      "dlg": "Seni ikiye böleceğim."
+    },
+    {
+      "id": "battle_special_10713_1",
+      "desc": "",
+      "dlg": "Hadi gel bakalım, alçak...! Sıkıysa yakala beni."
+    },
+    {
+      "id": "battle_s3_10813_1_1",
+      "desc": "",
+      "dlg": "Üçüncü Ay."
+    },
+    {
+      "id": "battle_s3_10813_1_4",
+      "desc": "",
+      "dlg": "Sakura (櫻花)! "
+    },
+    {
+      "id": "battle_special_10813_1",
+      "desc": "",
+      "dlg": "Hah, bu el boş çıktı... Sıradaki."
+    },
+    {
+      "id": "battle_special_10813_2",
+      "desc": "",
+      "dlg": "Sankō (三光)!"
+    },
+    {
+      "id": "battle_special_10813_3",
+      "desc": "",
+      "dlg": "Tsk. Ve \"Yağmur\" sağanak gibi iniyor."
+    },
+    {
+      "id": "battle_special_10813_3-01",
+      "desc": "",
+      "dlg": "Ameshikō (雨四光)!"
+    },
+    {
+      "id": "battle_special_10813_4",
+      "desc": "",
+      "dlg": "Turna."
+    },
+    {
+      "id": "battle_special_10813_5",
+      "desc": "",
+      "dlg": "Kiraz Çiçeği."
+    },
+    {
+      "id": "battle_special_10813_6",
+      "desc": "",
+      "dlg": "Söğüt ve Yağmur..."
+    },
+    {
+      "id": "battle_special_10813_7",
+      "desc": "",
+      "dlg": "Gokō (五光)!"
+    },
+    {
+      "id": "battle_s3_11213_1_4",
+      "desc": "",
+      "dlg": "Açıklarla doluydun."
+    },
+    {
+      "id": "battle_s3_11213_1_4-01",
+      "desc": "",
+      "dlg": "Açıklarla doluydun."
+    },
+    {
+      "id": "battle_s3_11213_1_5",
+      "desc": "",
+      "dlg": "Stiletto...!"
+    },
+    {
+      "id": "battle_s3_11213_1_5-01",
+      "desc": "",
+      "dlg": "Stiletto...!"
+    },
+    {
+      "id": "battle_special_11213_1",
+      "desc": "",
+      "dlg": "Duruşun bozulmuş, hmm?"
+    },
+    {
+      "id": "battle_special_11213_1-01",
+      "desc": "",
+      "dlg": "Ne kadar savruk."
+    },
+    {
+      "id": "battle_special_11213_2",
+      "desc": "",
+      "dlg": "Bu merhamete şükret."
+    },
+    {
+      "id": "battle_special_11213_3",
+      "desc": "",
+      "dlg": "Gözler."
+    },
+    {
+      "id": "battle_special_11213_4",
+      "desc": "",
+      "dlg": "Boğaz."
+    },
+    {
+      "id": "battle_special_11213_5",
+      "desc": "",
+      "dlg": "Kalp."
+    },
+    {
+      "id": "battle_special_11213_7",
+      "desc": "",
+      "dlg": "Savunmasız açıkların..."
+    },
+    {
+      "id": "battle_special_11213_8",
+      "desc": "",
+      "dlg": "Hepsini delip geçeceğim!"
+    },
+    {
+      "id": "battle_s3_10313_1_4",
+      "desc": "",
+      "dlg": "Khhh...! E-ez...!"
+    },
+    {
+      "id": "battle_s3_10714_1_1",
+      "desc": "",
+      "dlg": "Kan Pençeleri, alevlen (血爪炎化)!"
+    },
+    {
+      "id": "battle_special_10714_1",
+      "desc": "",
+      "dlg": "Lanet olsun, bunu içimde tutmaktan kafayı yiyecektim... heh heh. Gebertin hepsini!"
+    },
+    {
+      "id": "battle_special_10714_2",
+      "desc": "",
+      "dlg": "Kan Pençeleri, alevlen (血爪炎化)!"
+    },
+    {
+      "id": "battle_special_10714_2-01",
+      "desc": "",
+      "dlg": "Hahaha!"
+    },
+    {
+      "id": "battle_special_10714_2-02",
+      "desc": "",
+      "dlg": "Kanlı Gökler Altında Horoz'un Azgın Kılıçları (血天下鷄舞亂刀)!"
+    },
+    {
+      "id": "battle_special_10714_3",
+      "desc": "",
+      "dlg": "Alev Horozu'nun Ölüme Meydan Okuyuşu (炎鳥不死戰)... Hah...! Gerçekten buraya kadarmış diye düşündüm... Duyuyor musun beni?!"
+    },
+    {
+      "id": "battle_s3_10413_1_3",
+      "desc": "",
+      "dlg": "Havayı Adımla, Mızrağı Savur (踏空槍零)."
+    },
+    {
+      "id": "battle_s3_10413_1_3-01",
+      "desc": "",
+      "dlg": "Havayı Adımla, Mızrağı Savur (踏空槍零)."
+    },
+    {
+      "id": "battle_s3_10413_1_3-02",
+      "desc": "",
+      "dlg": "Havayı Adımla, Mızrağı Savur (踏空槍零)."
+    },
+    {
+      "id": "battle_s3_10413_1_3-03",
+      "desc": "",
+      "dlg": "Havayı Adımla, Mızrağı Savur (踏空槍零)."
+    },
+    {
+      "id": "battle_special_10413_1",
+      "desc": "",
+      "dlg": "Arkama geç."
+    },
+    {
+      "id": "battle_special_10413_1-01",
+      "desc": "",
+      "dlg": "Arkama geç."
+    },
+    {
+      "id": "battle_special_10413_1-02",
+      "desc": "",
+      "dlg": "Kasırga (回風)!"
+    },
+    {
+      "id": "battle_special_10413_1-03",
+      "desc": "",
+      "dlg": "Kasırga (回風)!"
+    },
+    {
+      "id": "battle_special_10413_2",
+      "desc": "",
+      "dlg": "Hongyuan Lordu mu diyorsun? Hah... Öyle mi? Dediğin doğruysa, o zaman bu sefer..."
+    },
+    {
+      "id": "battle_special_10413_3",
+      "desc": "",
+      "dlg": "Ne pahasına olursa olsun ölmene izin vermeyeceğim."
+    },
+    {
+      "id": "battle_s3_10914_1_4",
+      "desc": "",
+      "dlg": "Ahaha... Havai fişekler çok güzel değil mi?"
+    },
+    {
+      "id": "battle_s3_11114_1_1-01-1",
+      "desc": "",
+      "dlg": "Ateş!"
+    },
+    {
+      "id": "battle_s3_11114_1_4",
+      "desc": "",
+      "dlg": "Giriş engelleniyor. Ateş!"
+    },
+    {
+      "id": "battle_s3_11114_1_4-01",
+      "desc": "",
+      "dlg": "Giriş engelleniyor."
+    },
+    {
+      "id": "battle_s3_11114_1_4-02",
+      "desc": "",
+      "dlg": "Giriş engelleniyor. Ateş!"
+    },
+    {
+      "id": "battle_s3_11114_1_4-03",
+      "desc": "",
+      "dlg": "Giriş engelleniyor. Ateş!"
+    },
+    {
+      "id": "battle_special_11114_1",
+      "desc": "",
+      "dlg": "Zayıf nokta takviye edildi."
+    },
+    {
+      "id": "battle_special_11114_2",
+      "desc": "",
+      "dlg": "Taktiksel görüşü etkinleştir—Udjat."
+    },
+    {
+      "id": "battle_special_11114_3",
+      "desc": "",
+      "dlg": "Düşman engellendi."
+    },
+    {
+      "id": "battle_special_11114_4",
+      "desc": "",
+      "dlg": "Şarjör değiştiriliyor."
+    },
+    {
+      "id": "battle_s3_10214_1_4",
+      "desc": "",
+      "dlg": "... Yerine getirildi."
+    },
+    {
+      "id": "battle_s3_10214_1_4-01",
+      "desc": "",
+      "dlg": "... Yerine getirildi."
+    },
+    {
+      "id": "battle_s3_10214_1_4-02",
+      "desc": "",
+      "dlg": "... Yerine getirildi."
+    },
+    {
+      "id": "battle_s3_10214_1_4-03",
+      "desc": "",
+      "dlg": "... Yerine getirildi."
+    },
+    {
+      "id": "battle_s3_10214_1_4-04",
+      "desc": "",
+      "dlg": "... Yerine getirildi."
+    },
+    {
+      "id": "battle_special_10214_1",
+      "desc": "",
+      "dlg": "Biz yalnızca Prescript'imize itaat ederiz."
+    },
+    {
+      "id": "battle_special_10214_2",
+      "desc": "",
+      "dlg": "Bana yol gösteren İrade'yi hissetmek için görmeme gerek yok."
+    },
+    {
+      "id": "battle_special_10214_3",
+      "desc": "",
+      "dlg": "Yaşam ve ölüm, hepsi Prescript'in planını izler. Hiç korkum yok."
+    },
+    {
+      "id": "battle_special_10214_4",
+      "desc": "",
+      "dlg": "Prescript nasıl emrederse..."
+    },
+    {
+      "id": "battle_special_10214_5",
+      "desc": "",
+      "dlg": "Bu, Prescript'in İradesi'ydi. Bundan pişmanlık duymana gerek yok."
+    },
+    {
+      "id": "battle_s3_10314_1_4",
+      "desc": "",
+      "dlg": "*bip* S-sen hiç nazik olmadın."
+    },
+    {
+      "id": "battle_special_10314_1",
+      "desc": "",
+      "dlg": "Prescript'te belirsizliğe yer yoktur."
+    },
+    {
+      "id": "battle_special_10314_2",
+      "desc": "",
+      "dlg": "Kaçınılmaz."
+    },
+    {
+      "id": "battle_special_10314_2-01",
+      "desc": "",
+      "dlg": "Mutlak."
+    },
+    {
+      "id": "battle_special_10314_3",
+      "desc": "",
+      "dlg": "Karar ver. Kilidi aç. Aş."
+    },
+    {
+      "id": "battle_special_10314_4",
+      "desc": "",
+      "dlg": "Gelecek de geçmiş gibi olsun."
+    },
+    {
+      "id": "battle_special_10314_5",
+      "desc": "",
+      "dlg": "İrade'nin kilidini aç."
+    },
+    {
+      "id": "battle_special_10314_6",
+      "desc": "",
+      "dlg": "Vekâlet yerine getirildi."
+    },
+    {
+      "id": "battle_special_10314_7",
+      "desc": "",
+      "dlg": "Bu mukadder ölümdür."
+    },
+    {
+      "id": "battle_s3_10814_1_1",
+      "desc": "",
+      "dlg": "Ulti zamanı, değil mi?"
+    },
+    {
+      "id": "battle_s3_10814_1_1-01",
+      "desc": "",
+      "dlg": "Ulti zamanı, değil mi?"
+    },
+    {
+      "id": "battle_s3_10814_1_2",
+      "desc": "",
+      "dlg": "Al bakalım nihai hareketimi! Mor~ Parçalayan Darbe!!!"
+    },
+    {
+      "id": "battle_s3_10814_1_3",
+      "desc": "",
+      "dlg": "Iy, dur, belki de değil... Neyse. Her halükârda, Darbe!!!"
+    },
+    {
+      "id": "battle_special_10814_1",
+      "desc": "",
+      "dlg": "Baktığını yakaladım. Evet biliyorum, anne fena havalı."
+    },
+    {
+      "id": "battle_special_10814_2",
+      "desc": "",
+      "dlg": "Benimki Anneminki kadar iyi değil ama ben de aynı anda hem kesip hem cızırdatabilirim."
+    },
+    {
+      "id": "battle_special_10814_3",
+      "desc": "",
+      "dlg": "Öfke Göstergesi MAKS...!"
+    },
+    {
+      "id": "battle_special_10814_4",
+      "desc": "",
+      "dlg": "Ha? Bütün gün Örümcekler Evi'nde mi kaldın? Peki, sana bahsettiğim <i>Sağanak Kılıcı</i>'na baktın mı bari? Hey, dur! Nereye gidiyorsun?!"
+    },
+    {
+      "id": "battle_special_10814_5",
+      "desc": "",
+      "dlg": "Annem gelmiş geçmiş en havalı belalı!"
+    },
+    {
+      "id": "battle_s2_10814_1_1-02",
+      "desc": "",
+      "dlg": "Bir!"
+    },
+    {
+      "id": "battle_s2_10814_1_1-03",
+      "desc": "",
+      "dlg": "Bir!"
+    },
+    {
+      "id": "battle_s2_10814_1_1-04",
+      "desc": "",
+      "dlg": "Bir!"
+    },
+    {
+      "id": "battle_s2_10814_1_1-05",
+      "desc": "",
+      "dlg": "Bir!"
+    },
+    {
+      "id": "battle_s2_10814_1_1-06",
+      "desc": "",
+      "dlg": "Bir!"
+    },
+    {
+      "id": "battle_s2_10814_1_1-07",
+      "desc": "",
+      "dlg": "Bir!"
+    },
+    {
+      "id": "battle_s2_10814_1_2-02",
+      "desc": "",
+      "dlg": "İki!"
+    },
+    {
+      "id": "battle_s2_10814_1_2-03",
+      "desc": "",
+      "dlg": "İki!"
+    },
+    {
+      "id": "battle_s2_10814_1_2-04",
+      "desc": "",
+      "dlg": "İki!"
+    },
+    {
+      "id": "battle_s2_10814_1_2-05",
+      "desc": "",
+      "dlg": "İki!"
+    },
+    {
+      "id": "battle_s2_10814_1_2-06",
+      "desc": "",
+      "dlg": "İki!"
+    },
+    {
+      "id": "battle_s2_10814_1_2-07",
+      "desc": "",
+      "dlg": "İki!"
+    },
+    {
+      "id": "battle_s2_10814_1_3",
+      "desc": "",
+      "dlg": "Üç!"
+    },
+    {
+      "id": "battle_s2_10814_1_3-01",
+      "desc": "",
+      "dlg": "Üç!"
+    },
+    {
+      "id": "battle_s2_10814_1_3-02",
+      "desc": "",
+      "dlg": "Üç!"
+    },
+    {
+      "id": "battle_s2_10814_1_3-03",
+      "desc": "",
+      "dlg": "Üç!"
+    },
+    {
+      "id": "battle_s3_11214_1_5",
+      "desc": "",
+      "dlg": "Önümdeki yolu aydınlatacağım ki kurtarmam gereken hayatları net görebileyim."
+    },
+    {
+      "id": "battle_s3_11214_1_6",
+      "desc": "",
+      "dlg": "Ngh... Öyle bir berraklıkla görüyorum ki... kurtarmam gereken hayatı!"
+    },
+    {
+      "id": "battle_special_11214_1",
+      "desc": "",
+      "dlg": "Buraya gel. Seni gözeteceğim."
+    },
+    {
+      "id": "battle_s2_11015_1_4",
+      "desc": "",
+      "dlg": "Kılıcın kavisi, görüşümde."
+    },
+    {
+      "id": "battle_s2_11015_1_4-01",
+      "desc": "",
+      "dlg": "Kılıcın kavisi, görüşümde."
+    },
+    {
+      "id": "battle_s2_11015_1_4-02",
+      "desc": "",
+      "dlg": "Kılıcın kavisi, görüşümde."
+    },
+    {
+      "id": "battle_s2_11015_1_6",
+      "desc": "",
+      "dlg": "İkili Kesik."
+    },
+    {
+      "id": "battle_s2_11015_1_6-01",
+      "desc": "",
+      "dlg": "İkili Kesik."
+    },
+    {
+      "id": "battle_s2_11015_1_6-02",
+      "desc": "",
+      "dlg": "İkili Kesik."
+    },
+    {
+      "id": "battle_s2_11015_1_7",
+      "desc": "",
+      "dlg": "Üçlü Kesik. İnfaz edildi."
+    },
+    {
+      "id": "battle_s2_11015_1_7-01",
+      "desc": "",
+      "dlg": "Üçlü Kesik. İnfaz edildi."
+    },
+    {
+      "id": "battle_s2_11015_1_7-02",
+      "desc": "",
+      "dlg": "Üçlü Kesik. İnfaz edildi."
+    },
+    {
+      "id": "battle_s3_11015_1_5",
+      "desc": "",
+      "dlg": "Tüm sesleri boğ, tüm nefesleri tut..."
+    },
+    {
+      "id": "battle_s3_11015_1_6",
+      "desc": "",
+      "dlg": "O anlık boşluğa kılıcı sapla..."
+    },
+    {
+      "id": "battle_s3_11015_1_7",
+      "desc": "",
+      "dlg": "Bu, bir anda baş alan kılıçtır. Tanıklık et."
+    },
+    {
+      "id": "battle_s3_11015_1_8",
+      "desc": "",
+      "dlg": "...Ve böylece ay dolunaya erer."
+    },
+    {
+      "id": "battle_s3_10115_1_6",
+      "desc": "",
+      "dlg": "*bip* Hah... Dalgaların kıyıya vuruşunu duyuyorum."
+    },
+    {
+      "id": "battle_special_10115_1",
+      "desc": "",
+      "dlg": "Bir."
+    },
+    {
+      "id": "battle_special_10115_2",
+      "desc": "",
+      "dlg": "İki."
+    },
+    {
+      "id": "battle_special_10115_3",
+      "desc": "",
+      "dlg": "Üçüncüyü işaretler."
+    },
+    {
+      "id": "battle_special_10115_4",
+      "desc": "",
+      "dlg": "Dört."
+    },
+    {
+      "id": "battle_special_10115_5",
+      "desc": "",
+      "dlg": "Beş."
+    },
+    {
+      "id": "battle_special_10115_6",
+      "desc": "",
+      "dlg": "Altıncıyı işaretler."
+    },
+    {
+      "id": "battle_special_10115_7",
+      "desc": "",
+      "dlg": "Yedi. Kaldı iki."
+    },
+    {
+      "id": "battle_special_10115_8",
+      "desc": "",
+      "dlg": "Sekiz. Bir kaldı."
+    },
+    {
+      "id": "battle_special_10115_9",
+      "desc": "",
+      "dlg": "Dokuzuncuyu işaretler. İnfaz edildi."
+    },
+    {
+      "id": "battle_special_10115_10",
+      "desc": "",
+      "dlg": "Bir düşte yürürken, benlikten eser kalmaz (無我夢中)."
+    },
+    {
+      "id": "battle_special_10115_11",
+      "desc": "",
+      "dlg": "Avīci ve Raurava Naraka'sı gibi (阿鼻叫喚)."
+    },
+    {
+      "id": "battle_special_10115_12",
+      "desc": "",
+      "dlg": "Biçim bile dağılana dek kesilip parçalanmış (支離滅裂)."
+    },
+    {
+      "id": "battle_special_10115_13",
+      "desc": "",
+      "dlg": "Baştan sona neşeyle. Ne de olsa seçilmiş olan sensin."
+    },
+    {
+      "id": "battle_special_10115_14-1",
+      "desc": "",
+      "dlg": "...Haha. Canım kızım bu yaranın üzerimde nasıl yer ettiğini hatırlasaydı, gerçekten de pek hoş olurdu."
+    },
+    {
+      "id": "battle_special_10115_14-2",
+      "desc": "",
+      "dlg": "Hah. Kızım bu yanık hatırasını hatırlar mıydı acaba?"
+    },
+    {
+      "id": "battle_special_10115_15-1",
+      "desc": "",
+      "dlg": "Coşkuyu ve tutkuyu simüle et."
+    },
+    {
+      "id": "battle_special_10115_15-2",
+      "desc": "",
+      "dlg": "Yansıtıldı ve icra edildi."
+    },
+    {
+      "id": "battle_special_10115_16-1",
+      "desc": "",
+      "dlg": "*bip* Hermes'in İradesi."
+    },
+    {
+      "id": "battle_special_10115_16-2",
+      "desc": "",
+      "dlg": "Sempre furioso."
+    },
+    {
+      "id": "battle_special_10115_17",
+      "desc": "",
+      "dlg": "Ah, Don Quixote... *bip* Evet, eğer bu savaş yeterince iyi sonuçlanırsa... Övgümü hak edeceksin."
+    },
+    {
+      "id": "battle_s3_10514_1_1",
+      "desc": "",
+      "dlg": "Toz ateşlemesi. Saha testi başarılı."
+    },
+    {
+      "id": "battle_special_10514_1",
+      "desc": "",
+      "dlg": "Yeniden dolduruluyor."
+    },
+    {
+      "id": "battle_special_10514_2",
+      "desc": "",
+      "dlg": "Mermi bitti...!"
+    },
+    {
+      "id": "battle_special_10514_3",
+      "desc": "",
+      "dlg": "Nngh... Koloniyi savunun."
+    },
+    {
+      "id": "battle_special_10514_4",
+      "desc": "",
+      "dlg": "İkili yaylım ateşi."
+    },
+    {
+      "id": "battle_special_10514_5",
+      "desc": "",
+      "dlg": "Nişan almaya gerek yok."
+    },
+    {
+      "id": "battle_special_10514_6-1",
+      "desc": "",
+      "dlg": "Hedef doğrulandı."
+    },
+    {
+      "id": "battle_special_10514_6-2",
+      "desc": "",
+      "dlg": "Demiriğne mermisi."
+    },
+    {
+      "id": "battle_special_10514_6-3",
+      "desc": "",
+      "dlg": "Geçiş."
+    },
+    {
+      "id": "battle_special_10514_6-4",
+      "desc": "",
+      "dlg": "Parça tesirli mermi. Saha testi başarılı..."
+    },
+    {
+      "id": "battle_special_10514_6-5",
+      "desc": "",
+      "dlg": "Yakıcı mermi. Saha testi başarılı."
+    },
+    {
+      "id": "battle_special_10514_7",
+      "desc": "",
+      "dlg": "Fazla mühimmat geri alınıyor."
+    },
+    {
+      "id": "battle_s3_10414_1_2",
+      "desc": "",
+      "dlg": "Doğduğun toprağa geri dön."
+    },
+    {
+      "id": "battle_special_10414_1-1",
+      "desc": "",
+      "dlg": "Seri ateş!"
+    },
+    {
+      "id": "battle_special_10414_1-1-01",
+      "desc": "",
+      "dlg": "Seri ateş!"
+    },
+    {
+      "id": "battle_special_10414_1-2",
+      "desc": "",
+      "dlg": "Yelpaze atışı!"
+    },
+    {
+      "id": "battle_special_10414_1-2-01",
+      "desc": "",
+      "dlg": "Yelpaze atışı!"
+    },
+    {
+      "id": "battle_special_10414_1-3",
+      "desc": "",
+      "dlg": "Mermileri saymıyordun."
+    },
+    {
+      "id": "battle_special_10414_1-4",
+      "desc": "",
+      "dlg": "Bam. Bam."
+    },
+    {
+      "id": "battle_special_10414_2",
+      "desc": "",
+      "dlg": "Açan her şey solmaya mahkûmdur. Gereğinden fazla duran bir çiçek, yalnızca kendi değerini köreltir."
+    },
+    {
+      "id": "battle_special_10414_3",
+      "desc": "",
+      "dlg": "*ıslık* Atışı yapma vakti."
+    },
+    {
+      "id": "battle_special_10414_4",
+      "desc": "",
+      "dlg": "Mezarına dön... yaşamak isteyen her şeyle birlikte."
+    },
+    {
+      "id": "battle_s3_11215_1_3",
+      "desc": "",
+      "dlg": "Standart Batarya, geçici deşarj!"
+    },
+    {
+      "id": "battle_special_11215_1",
+      "desc": "",
+      "dlg": "Çıkış yapılandırması değiştiriliyor."
+    },
+    {
+      "id": "battle_special_11215_1-01",
+      "desc": "",
+      "dlg": "*püf* Güzelce kızardı."
+    },
+    {
+      "id": "battle_special_11215_2",
+      "desc": "",
+      "dlg": "Sana destek sağlayayım."
+    },
+    {
+      "id": "battle_special_11215_3",
+      "desc": "",
+      "dlg": "Aktarım sekansı tetikleniyor."
+    },
+    {
+      "id": "battle_special_11215_4",
+      "desc": "",
+      "dlg": "Öz-şarj etkinleştirildi."
+    },
+    {
+      "id": "battle_s3_400025_1",
+      "desc": "",
+      "dlg": "İdeal..."
+    },
+    {
+      "id": "battle_s3_400026_1",
+      "desc": "",
+      "dlg": "Ah... Dengemi gewiştirmem gewerek."
+    },
+    {
+      "id": "battle_s3_400027_1",
+      "desc": "",
+      "dlg": "Hyaaaaah!!!"
+    },
+    {
+      "id": "battle_s3_400028_1",
+      "desc": "",
+      "dlg": "S.Y.N.C."
+    },
+    {
+      "id": "battle_s3_400029_1",
+      "desc": "",
+      "dlg": "Mizan... plas."
+    },
+    {
+      "id": "battle_s3_400030_1",
+      "desc": "",
+      "dlg": "Damak tadıma göre değil!"
+    },
+    {
+      "id": "battle_s3_400031_1",
+      "desc": "",
+      "dlg": "Geber!!"
+    },
+    {
+      "id": "battle_s3_400032_1",
+      "desc": "",
+      "dlg": "Etlerini ver bana!"
+    },
+    {
+      "id": "battle_s3_400033_1",
+      "desc": "",
+      "dlg": "Iyy~ İğrenç!"
+    },
+    {
+      "id": "battle_s3_400034_1",
+      "desc": "",
+      "dlg": "Buraya gel!"
+    },
+    {
+      "id": "battle_s3_400035_1",
+      "desc": "",
+      "dlg": "Tanık ow bana, Yönetici Hocam!"
+    },
+    {
+      "id": "battle_s3_400036_1",
+      "desc": "",
+      "dlg": "Ben... böcek değilim!"
+    },
+    {
+      "id": "battle_s2_10215_1_1",
+      "desc": "",
+      "dlg": "O malzemeyi almam gerekecek."
+    },
+    {
+      "id": "battle_s3_10215_1_1",
+      "desc": "",
+      "dlg": "Kemiklerim çerçeve, etim dolgu—dış yüzey sanatı!"
+    },
+    {
+      "id": "battle_special_10215_1",
+      "desc": "",
+      "dlg": "İzin ver sana göstereyim—dış yüzey sanatını."
+    },
+    {
+      "id": "battle_special_10215_2",
+      "desc": "",
+      "dlg": "Vandalizm eylemlerinden hoşlanmam."
+    },
+    {
+      "id": "battle_special_10215_3",
+      "desc": "",
+      "dlg": "Her zamanki gibi içimde büyük bir ilham kıvılcımı yakıyorsun, Maestro!"
+    },
+    {
+      "id": "battle_s3_10614_1_2",
+      "desc": "",
+      "dlg": "Duyuyor musun? Tibia'nın melodisini, humerus çifti ile 24 kaburganın o ahenkli uyumunu dinle!"
+    },
+    {
+      "id": "battle_special_10614_1",
+      "desc": "",
+      "dlg": "İzleyicilerin böylesine aşağılayıcı bir manzaraya tanık olmasına izin veremem."
+    },
+    {
+      "id": "battle_special_10614_1-01",
+      "desc": "",
+      "dlg": "İzleyicilerin böylesine aşağılayıcı bir manzaraya tanık olmasına izin veremem."
+    },
+    {
+      "id": "battle_special_10614_2",
+      "desc": "",
+      "dlg": "Vandalizm yasaktır!"
+    },
+    {
+      "id": "battle_special_10614_3",
+      "desc": "",
+      "dlg": "Faust. Corporism sanatını sergileme vakti geldi."
+    },
+    {
+      "id": "battle_special_10614_4",
+      "desc": "",
+      "dlg": "Galerinin kapanış saati geldi, millet."
+    },
+    {
+      "id": "battle_special_10614_4-01",
+      "desc": "",
+      "dlg": "Galerinin kapanış saati geldi, millet."
+    },
+    {
+      "id": "battle_special_10614_4-1",
+      "desc": "",
+      "dlg": "Hoşça kalın."
+    },
+    {
+      "id": "battle_special_10614_4-01-1",
+      "desc": "",
+      "dlg": "Hoşça kalın."
+    },
+    {
+      "id": "battle_special_10614_4-02",
+      "desc": "",
+      "dlg": "Galerinin kapanış saati geldi, millet."
+    },
+    {
+      "id": "battle_special_10614_4-02-1",
+      "desc": "",
+      "dlg": "Hoşça kalın!"
+    },
+    {
+      "id": "battle_special_10614_4-03",
+      "desc": "",
+      "dlg": "Galerinin kapanış saati geldi, millet."
+    },
+    {
+      "id": "battle_special_10614_4-03-1",
+      "desc": "",
+      "dlg": "Hoşça kalın!"
+    },
+    {
+      "id": "battle_special_10614_5",
+      "desc": "",
+      "dlg": "Yazık. Daha derin yara izlerinin onu daha iyi bir esere dönüştüreceğini umuyordum."
+    },
+    {
+      "id": "battle_special_10614_6",
+      "desc": "",
+      "dlg": "Aah... Ne kadar da sanatsal!"
+    },
+    {
+      "id": "battle_special_10614_7",
+      "desc": "",
+      "dlg": "Kıpırdama... ve izle!"
+    },
+    {
+      "id": "battle_s3_10515_1_2",
+      "desc": "",
+      "dlg": "Plus fauve, plus profond."
+    },
+    {
+      "id": "battle_special_10515_1",
+      "desc": "",
+      "dlg": "Dramatik bir bitiş."
+    },
+    {
+      "id": "battle_special_10515_3",
+      "desc": "",
+      "dlg": "Pençe yaraları... Ne kadar da yerinde."
+    },
+    {
+      "id": "battle_special_10515_4",
+      "desc": "",
+      "dlg": "İlham verici. Teşekkür ederim."
+    },
+    {
+      "id": "battle_s3_10915_1_1",
+      "desc": "",
+      "dlg": "Az pişmiş sanat..."
+    },
+    {
+      "id": "battle_s3_10915_1_5",
+      "desc": "",
+      "dlg": "Bir ısırık al ve tekrar pişir!"
+    },
+    {
+      "id": "battle_special_10915_1_1",
+      "desc": "",
+      "dlg": "Fils nerveux."
+    },
+    {
+      "id": "battle_special_10915_1_2",
+      "desc": "",
+      "dlg": "Ahahahaha!"
+    },
+    {
+      "id": "battle_special_10915_1_3",
+      "desc": "",
+      "dlg": "Ana renklerle çiğ!"
+    },
+    {
+      "id": "battle_special_10915_2_1",
+      "desc": "",
+      "dlg": "Bir bakalım!"
+    },
+    {
+      "id": "battle_special_10915_2_2",
+      "desc": "",
+      "dlg": "Yeterince yoğun değil. Daha dolgun olmalı."
+    },
+    {
+      "id": "battle_special_10915_2_3",
+      "desc": "",
+      "dlg": "Fena değil, derim."
+    },
+    {
+      "id": "battle_special_10915_3",
+      "desc": "",
+      "dlg": "Gözde nakış işim—bir istisna yapıp sana göstereceğim."
+    },
+    {
+      "id": "battle_special_10915_4",
+      "desc": "",
+      "dlg": "Impasto!"
+    },
+    {
+      "id": "battle_special_10915_5",
+      "desc": "",
+      "dlg": "Tamamdır. Bir değerlendirme seansı için bu kadar süre yeterli."
+    },
+    {
+      "id": "battle_s3_10715_1_5",
+      "desc": "",
+      "dlg": "Hah... Acıyı üzerine bizzat kazıyacağım!"
+    },
+    {
+      "id": "battle_s3_10715_1_5-01",
+      "desc": "",
+      "dlg": "Hah... Acıyı üzerine bizzat kazıyacağım!"
+    },
+    {
+      "id": "battle_s3_10715_1_5-02",
+      "desc": "",
+      "dlg": "Hah... Acıyı üzerine bizzat kazıyacağım!"
+    },
+    {
+      "id": "battle_special_10715_1_1",
+      "desc": "",
+      "dlg": "Yeter bu kadar oyun."
+    },
+    {
+      "id": "battle_special_10715_1_2",
+      "desc": "",
+      "dlg": "Sesi aç!"
+    },
+    {
+      "id": "battle_special_10715_2",
+      "desc": "",
+      "dlg": "Hah!"
+    },
+    {
+      "id": "battle_special_10715_2_1",
+      "desc": "",
+      "dlg": "Tam ve mutlak..."
+    },
+    {
+      "id": "battle_special_10715_2_2",
+      "desc": "",
+      "dlg": "... İmha!"
+    },
+    {
+      "id": "battle_special_10715_3_1",
+      "desc": "",
+      "dlg": "Bücürler."
+    },
+    {
+      "id": "battle_special_10715_3_2",
+      "desc": "",
+      "dlg": "Defol git buradan!"
+    },
+    {
+      "id": "battle_special_10715_3_3",
+      "desc": "",
+      "dlg": "Bakalım buna dayanabilecek misin."
+    },
+    {
+      "id": "battle_special_10715_4",
+      "desc": "",
+      "dlg": "Buradaki tüm taraflar ve seyirci kalanlar için ceza... Derhâl yürürlüğe girmek üzere mutlak ve topyekûn imha!"
+    },
+    {
+      "id": "battle_special_10415_1",
+      "desc": "",
+      "dlg": "Sonunda kesilip atıldı."
+    },
+    {
+      "id": "battle_special_10415_1_2",
+      "desc": "",
+      "dlg": "İp Kesimi."
+    },
+    {
+      "id": "battle_special_10415_2",
+      "desc": "",
+      "dlg": "... İnatçı bir iplikmiş bu."
+    },
+    {
+      "id": "battle_special_10415_4",
+      "desc": "",
+      "dlg": "Biliyorsun, değil mi? Bu hamleleri öngörmek beyhude."
+    },
+    {
+      "id": "battle_special_10415_5",
+      "desc": "",
+      "dlg": "Senden de o Palermo tarzından da bıktım usandım—canın cehenneme!"
+    },
+    {
+      "id": "battle_special_10415_6",
+      "desc": "",
+      "dlg": "Uyarmadı deme, ortalık fena ısınacak! Cehennem gibi yanacak!"
+    },
+    {
+      "id": "battle_special_10415_7",
+      "desc": "",
+      "dlg": "Duyuyor musun? Her bir zaman ipliğimin seni yere sermek için haykıran o kulak tırmalayıcı çığlıklarını dinle!"
+    },
+    {
+      "id": "battle_special_10415_8",
+      "desc": "",
+      "dlg": "Bu anın sonuna dek parçalıyorum."
+    },
+    {
+      "id": "battle_special_10415_9",
+      "desc": "",
+      "dlg": "Av sona eriyor."
+    },
+    {
+      "id": "battle_special_10415_9_1",
+      "desc": "",
+      "dlg": "Bu hamleleri öngörmek beyhude."
+    },
+    {
+      "id": "battle_special_10415_9_2",
+      "desc": "",
+      "dlg": "Tam isabet!"
+    },
+    {
+      "id": "battle_special_10415_9_3",
+      "desc": "",
+      "dlg": "Hoşça kal."
+    },
+    {
+      "id": "battle_special_10415_10",
+      "desc": "",
+      "dlg": "Soluksuzca katlandım.\\nSefilce özlem duydum.\\nHesapsızca lanet ettim."
+    },
+    {
+      "id": "battle_special_10415_11",
+      "desc": "",
+      "dlg": "Geriye öfkeyle savrulacak... yalnızca ıssız bir kin kaldı."
+    },
+    {
+      "id": "battle_s3_10415_1",
+      "desc": "",
+      "dlg": "Son nefesim tükenene dek her şeyi parçalarken, öğle de akşam da silinip gider."
+    },
+    {
+      "id": "battle_s3_11115_1_1",
+      "desc": "",
+      "dlg": "Bu oyuncaklar..."
+    },
+    {
+      "id": "battle_s3_11115_1_2",
+      "desc": "",
+      "dlg": "... artık hiç..."
+    },
+    {
+      "id": "battle_s3_11115_1_3",
+      "desc": "",
+      "dlg": "... eğlenceli değil!"
+    },
+    {
+      "id": "battle_special_11115_1",
+      "desc": "",
+      "dlg": "Gel buraya!"
+    },
+    {
+      "id": "battle_special_11115_2_2",
+      "desc": "",
+      "dlg": "Uyarmadı deme, ortalık fena ısınacak!"
+    },
+    {
+      "id": "battle_special_11115_2_3",
+      "desc": "",
+      "dlg": "Cehennem gibi yanacak!"
+    },
+    {
+      "id": "battle_special_11115_3",
+      "desc": "",
+      "dlg": "Tam isabet!"
+    },
+    {
+      "id": "battle_special_11115_4",
+      "desc": "",
+      "dlg": "Çabanı takdir ettim—Artık bu dövüş için bir katmanı daha açmanın vakti geldi!"
+    },
+    {
+      "id": "battle_special_11115_5",
+      "desc": "",
+      "dlg": "Hahaha! İşte bu be!"
+    },
+    {
+      "id": "battle_special_11115_6",
+      "desc": "",
+      "dlg": "Gözlerini dört aç ve dikkatle izle!"
+    },
+    {
+      "id": "battle_special_11115_7",
+      "desc": "",
+      "dlg": "*iç çeker* Bunu deftere yazmaya bile değmez. Doğrudan infaz!"
+    },
+    {
+      "id": "battle_special_11115_8",
+      "desc": "",
+      "dlg": "İşte bu be! Aynen böyle, Evlat!"
+    },
+    {
+      "id": "battle_special_11115_9",
+      "desc": "",
+      "dlg": "Hatırlıyor musun, Evlat?"
+    },
+    {
+      "id": "battle_special_11115_9_01",
+      "desc": "",
+      "dlg": "Biz <i>aileyiz</i>. Aramızda ufak bir fedakârlığın lafı mı olur!"
+    },
+    {
+      "id": "battle_special_11115_10_2-03",
+      "desc": "",
+      "dlg": "Her şey aile için!"
+    },
+    {
+      "id": "battle_s2_10310_1_3-01",
+      "desc": "",
+      "dlg": "Boyun eğeceksin."
+    },
+    {
+      "id": "battle_react_10310_1-1",
+      "desc": "",
+      "dlg": "Akıyor... kan."
+    },
+    {
+      "id": "battle_react_10310_1-2",
+      "desc": "",
+      "dlg": "Sıcak... kan..."
+    },
+    {
+      "id": "battle_react_10310_1-3",
+      "desc": "",
+      "dlg": "Duygularla bezeli kan."
+    },
+    {
+      "id": "battle_react_10310_2",
+      "desc": "",
+      "dlg": "Silah yaratma konusunda Babamdan her zaman daha iyiydim."
+    },
+    {
+      "id": "battle_react_10310_3-4",
+      "desc": "",
+      "dlg": "Varyant Sancho Sertkan Sanatları 6."
+    },
+    {
+      "id": "battle_react_10310_3-4-1",
+      "desc": "",
+      "dlg": "Parçalara ayrıl!"
+    },
+    {
+      "id": "battle_react_10310_4-4",
+      "desc": "",
+      "dlg": "Varyant Sancho Sertkan Sanatları 8."
+    },
+    {
+      "id": "battle_react_10310_4-4-1",
+      "desc": "",
+      "dlg": "İkiye bölün."
+    },
+    {
+      "id": "battle_react_10310_5-2",
+      "desc": "",
+      "dlg": "Yükselmiş Sancho Sertkan Sanatları - La Sangre."
+    },
+    {
+      "id": "battle_react_10310_5-2-1",
+      "desc": "",
+      "dlg": "Buna bir son verme vakti."
+    },
+    {
+      "id": "battle_react_10310_6-4",
+      "desc": "",
+      "dlg": "Sertkan Sanatları 15."
+    },
+    {
+      "id": "battle_react_10310_6-4-1",
+      "desc": "",
+      "dlg": "Finale doğru yüksel."
+    },
+    {
+      "id": "battle_react_10310_7",
+      "desc": "",
+      "dlg": "Senin silahlarınla bu kanlı mücadelede zaferi kazanacağız."
+    },
+    {
+      "id": "battle_react_10310_8-1",
+      "desc": "",
+      "dlg": "Berber... Aileyi senin ellerine bırakıyorum."
+    },
+    {
+      "id": "battle_react_10310_8-2",
+      "desc": "",
+      "dlg": "Rahip... Aileyi senin ellerine bırakıyorum. "
+    },
+    {
+      "id": "battle_react_10310_8-3",
+      "desc": "",
+      "dlg": "Sevgili Kız Kardeşim... Biricik kız kardeşim... Aileyi senin ellerine bırakıyorum."
+    },
+    {
+      "id": "battle_react_10310_9",
+      "desc": "",
+      "dlg": "Gözlerinin önündeki ziyafete odaklan."
+    },
+    {
+      "id": "battle_add_10710_1",
+      "desc": "",
+      "dlg": "Yıkımına doğru sür, ey Dullahan!"
+    },
+    {
+      "id": "battle_add_10710_2",
+      "desc": "",
+      "dlg": "Sana huzur yüzü yok."
+    },
+    {
+      "id": "battle_add_10710_3",
+      "desc": "",
+      "dlg": "Ne büyük bir kin taşıyorsun... Feryatların fırtınaları bile bastırana dek ağıt yakıp haykır!"
+    },
+    {
+      "id": "battle_special_10613_1",
+      "desc": "",
+      "dlg": "Canavarlar! Yolumu açın!"
+    },
+    {
+      "id": "battle_turn_start_10613_1",
+      "desc": "",
+      "dlg": "Emrime itaat edin, on iki canavar kolu. Önümde nefes alan hiçbir canlı yarını görmesin."
+    },
+    {
+      "id": "battle_return_10613_1",
+      "desc": "",
+      "dlg": "Düşmanlarımı parçalayın; bana değerinizi kanıtlayın."
+    },
+    {
+      "id": "battle_order_attack_10613_1",
+      "desc": "",
+      "dlg": "Çürümüş parazitleri söküp atın!"
+    },
+    {
+      "id": "battle_turn_end_10613_1",
+      "desc": "",
+      "dlg": "Geri çekil. Hayatına başka bir yerde ihtiyaç var."
+    },
+    {
+      "id": "battle_order_defense_10613_1",
+      "desc": "",
+      "dlg": "Emre itaat et ve Hongyuan'ı savun. "
+    },
+    {
+      "id": "battle_noneready_10613_1",
+      "desc": "",
+      "dlg": "Sırtımızı nehre dayadık."
+    },
+    {
+      "id": "battle_noneready_10613_1-01",
+      "desc": "",
+      "dlg": "Geri çekilemezsin. Bu düşman yere serilene dek asla."
+    },
+    {
+      "id": "battle_nonedead_10613_1",
+      "desc": "",
+      "dlg": "Bu bayağı... lekelenmiş kanın önünde diz çökmeyi reddediyorum..."
+    },
+    {
+      "id": "battle_nonedead_10613_1-01",
+      "desc": "",
+      "dlg": "Kanı lekelense bile Efendi yok olmayacaktır."
+    },
+    {
+      "id": "battle_undead_10613_1",
+      "desc": "",
+      "dlg": "Soylu olan yok olmaz (君子不死)!"
+    },
+    {
+      "id": "battle_undead_10613_1-01",
+      "desc": "",
+      "dlg": "Ey Ölüm... Bir kez daha benden uzak dur! İrademi dünyaya duyurana dek benden uzak dur!"
+    },
+    {
+      "id": "battle_s3_10815_1_1-01",
+      "desc": "",
+      "dlg": "İblis Ateşi Omurga Yaran (鬼火腰擊)."
+    },
+    {
+      "id": "battle_s3_10815_1_1-02",
+      "desc": "",
+      "dlg": "İblis Ateşi Omurga Yaran (鬼火腰擊)."
+    },
+    {
+      "id": "battle_s3_10815_1_2-02",
+      "desc": "",
+      "dlg": "Duruş Değişimi—Üçüncü Hamle."
+    },
+    {
+      "id": "battle_s3_10815_1_2-03",
+      "desc": "",
+      "dlg": "Üçüncü Hamle."
+    },
+    {
+      "id": "battle_s3_10815_1_3-01",
+      "desc": "",
+      "dlg": "Dengeyi Eşitle (相戰)."
+    },
+    {
+      "id": "battle_s3_10815_1_3-02",
+      "desc": "",
+      "dlg": "Dengeyi Eşitle (相戰)."
+    },
+    {
+      "id": "battle_s3_10815_1_4-01",
+      "desc": "",
+      "dlg": "Berrak Dalgalanan Alev (淸潾火)!"
+    },
+    {
+      "id": "battle_s3_10815_1_4-03",
+      "desc": "",
+      "dlg": "Berrak Dalgalanan Alev (淸潾火)!"
+    },
+    {
+      "id": "battle_s3_10815_1_5",
+      "desc": "",
+      "dlg": "İblis Ateşi Bel Yaran (鬼火腰擊). Duruş Değişimi—Üçüncü Hamle."
+    },
+    {
+      "id": "battle_special_10815_1",
+      "desc": "",
+      "dlg": "Geriye bakma lüksüm yok. Sadece kılıcımı kaldırıp ileriye doğru yolu yaracağım."
+    },
+    {
+      "id": "battle_special_10815_2",
+      "desc": "",
+      "dlg": "Tahtadaki taşları izliyordum."
+    },
+    {
+      "id": "battle_special_10815_3_1",
+      "desc": "",
+      "dlg": "Etimi Feda Ediyorum!"
+    },
+    {
+      "id": "battle_special_10815_3_2",
+      "desc": "",
+      "dlg": "Kemiklerini Almak İçin!"
+    },
+    {
+      "id": "battle_s3_10615_1_1",
+      "desc": "",
+      "dlg": "Kendin için daha da zorlaştırma!"
+    },
+    {
+      "id": "battle_s3_10615_1_3-03",
+      "desc": "",
+      "dlg": "Ohra Bağları'na teslim ol!"
+    },
+    {
+      "id": "battle_select_30501_1",
+      "desc": "",
+      "dlg": "Gölge düşürmeden doğan tek bir güneş bile yoktur.\\nO halde bu gölgeyi de kabul edeceğim."
+    },
+    {
+      "id": "battle_endcommand_30501_1",
+      "desc": "",
+      "dlg": "... Yutulmadan önce... onları biçeceğim."
+    },
+    {
+      "id": "battle_s3_30501_1",
+      "desc": "",
+      "dlg": "Ayın parlaklığı ne kadar keskin olursa olsun..."
+    },
+    {
+      "id": "battle_s3_30501_2",
+      "desc": "",
+      "dlg": "Karanlık ayın doğuşuyla o titrek ışıltısı sönecektir!"
+    },
+    {
+      "id": "battle_break_30501_1",
+      "desc": "",
+      "dlg": "Gölgeli eller... bana doğru dalgalanıyor."
+    },
+    {
+      "id": "battle_kill_30501_1",
+      "desc": "",
+      "dlg": "Başı vuruldu."
+    },
+    {
+      "id": "battle_dead_30501_1",
+      "desc": "",
+      "dlg": "Bir karış ötesinde bile... bu karanlık geçit vermiyor..."
+    },
+    {
+      "id": "battle_special_10916_1",
+      "desc": "",
+      "dlg": "Ne o, isabet ettirmekte zorlanıyor musun?"
+    },
+    {
+      "id": "battle_special_10916_1_2",
+      "desc": "",
+      "dlg": "Bok gibi yavaşsın."
+    },
+    {
+      "id": "battle_special_10916_1_3",
+      "desc": "",
+      "dlg": "Bunun geleceğini ta uzaktan gördüm~"
+    },
+    {
+      "id": "battle_special_10916_1_4",
+      "desc": "",
+      "dlg": "Seni açık bir kitap gibi okuyorum."
+    },
+    {
+      "id": "battle_special_10916_1_5",
+      "desc": "",
+      "dlg": "Sana söyledim zaten. Fazlasıyla yavaşsın!"
+    },
+    {
+      "id": "battle_special_10916_2",
+      "desc": "",
+      "dlg": "... Tsk. Şimdiden hararet mi yaptı?"
+    },
+    {
+      "id": "battle_special_10916_3",
+      "desc": "",
+      "dlg": "Hah! Sıra bende, seni küçük pislik."
+    },
+    {
+      "id": "battle_special_10916_4",
+      "desc": "",
+      "dlg": "Kitabına uygun. İmkânsızı mı istiyorum?"
+    },
+    {
+      "id": "battle_special_10916_5",
+      "desc": "",
+      "dlg": "O orospu Yoshihide'den de senden de bıktım usandım! Hepinizin cehenneme kadar yolu var!"
+    },
+    {
+      "id": "battle_special_10916_5_2",
+      "desc": "",
+      "dlg": "Evet, hepinizden nefret ediyorum! O lanet Famiglia'dan da her birinizden de!"
+    },
+    {
+      "id": "battle_special_10916_6",
+      "desc": "",
+      "dlg": "Sırada kim var? Hadi... Bunun nasıl biteceğini hepimiz biliyoruz zaten."
+    },
+    {
+      "id": "battle_special_10916_7",
+      "desc": "",
+      "dlg": "Bu lanet çöplükte geberip gidecek değilim."
+    },
+    {
+      "id": "battle_special_10916_8",
+      "desc": "",
+      "dlg": "Hah. Tahmin etmiştim. Aptal... Buna bile dayanamadın..."
+    },
+    {
+      "id": "battle_special_10916_9",
+      "desc": "",
+      "dlg": "Kalbe saldır! Kalbe!"
+    },
+    {
+      "id": "battle_s2_10916_1_3",
+      "desc": "",
+      "dlg": "Dikkatin dağılırsa kendini mezarın dibinde bulursun!"
+    },
+    {
+      "id": "battle_s3_10916_1_1",
+      "desc": "",
+      "dlg": "Hahahahaha!"
+    },
+    {
+      "id": "battle_s3_10916_1_1-01",
+      "desc": "",
+      "dlg": "Ve av sona erer."
+    },
+    {
+      "id": "battle_s3_10916_1_1-02",
+      "desc": "",
+      "dlg": "Hepinizi kıyma yapacağım!"
+    },
+    {
+      "id": "battle_special_10716_1",
+      "desc": "",
+      "dlg": "Artık sadece ikimiz varız. Bir düello..."
+    },
+    {
+      "id": "battle_special_10716_2",
+      "desc": "",
+      "dlg": "... Beni geçemeyeceksin."
+    },
+    {
+      "id": "battle_special_10716_4",
+      "desc": "",
+      "dlg": "Düşman parçalandı. O numarayı bana ikinci kez yediremezsin."
+    },
+    {
+      "id": "battle_s3_10716_1_1",
+      "desc": "",
+      "dlg": "Sana açının ve hızının sonsuz derecede yakın bir tahminini göstereceğim."
+    },
+    {
+      "id": "battle_s3_10716_1_1-02",
+      "desc": "",
+      "dlg": "Il Cacciatore!"
+    },
+    {
+      "id": "battle_s3_10716_1_2",
+      "desc": "",
+      "dlg": "Palermo usulü parçalama tekniğinin gösterimine tanık ol."
+    },
+    {
+      "id": "battle_s3_10716_1_2-01",
+      "desc": "",
+      "dlg": "Sezionatura di Cervo!"
+    },
+    {
+      "id": "battle_s3_10716_1_2-02",
+      "desc": "",
+      "dlg": "Gösterildi."
+    },
+    {
+      "id": "battle_special_11009_3",
+      "desc": "",
+      "dlg": "Eğer seonbae'mi, ustamı mutlu edebilirsem... Eğer sonunda hepimiz bu sevinci birlikte paylaşacaksak... dünyadaki hiçbir korku beni kaçmaya zorlayamaz."
+    },
+    {
+      "id": "battle_special_11009_4",
+      "desc": "",
+      "dlg": "Kanatlarımı eritip beni aşağı çekse de umurumda değil... Bu gün batımı asla soğumasın; yansın, <i>yansın!</i>"
+    },
+    {
+      "id": "battle_special_11009_5",
+      "desc": "",
+      "dlg": "Bir adım daha atamadan umutsuzluk bataklığına saplanan yüz karası bir çömez olmayı reddediyorum, Seonbae. Bana inandığını biliyorum... Çünkü yapmam gereken bu...!"
+    },
+    {
+      "id": "battle_special_11009_6",
+      "desc": "",
+      "dlg": "Bu ızdıraba katlanmak zor... ama katlanacağım. Kaç kez düşersem düşeyim, yeniden ayağa kalkacağım. Söz veriyorum Usta, şafağına layık o güce ulaşacağım... böylece bir daha asla kimseyi kaybetmek zorunda kalmayacağım!"
+    },
+    {
+      "id": "battle_special_11009_7",
+      "desc": "",
+      "dlg": "... Yükseklere süzülmeliyim. Önümde duran bu kabuğu kırıp çıkacağım—onu tamamen parçalayıp daha yükseklere süzüleceğim."
+    },
+    {
+      "id": "battle_special_11009_8",
+      "desc": "",
+      "dlg": "Üzerime vuran bu ışık, bu kızıl ateş sönmesin—öfkeyle harlan, tutuş."
+    },
+    {
+      "id": "battle_special_11009_9",
+      "desc": "",
+      "dlg": "Bu parlayan kızıl ateşin ışığı yansın...! Öfkeyle harlan, tutuş!"
+    },
+    {
+      "id": "battle_special_11009_10",
+      "desc": "",
+      "dlg": "Yalnızca kederli benliğim için... Benim için parlakça haykırın, alevler!"
+    },
+    {
+      "id": "battle_special_10216_1",
+      "desc": "",
+      "dlg": "Yardım etmeme izin verin."
+    },
+    {
+      "id": "battle_special_10216_2",
+      "desc": "",
+      "dlg": "Geriye kalanların yakılması işlemine geçiliyor."
+    },
+    {
+      "id": "battle_special_10216_3",
+      "desc": "",
+      "dlg": "Aferin. Sana destek vereceğim."
+    },
+    {
+      "id": "battle_special_10216_4",
+      "desc": "",
+      "dlg": "Lütfen gerisini bana bırakın."
+    },
+    {
+      "id": "battle_special_10216_5",
+      "desc": "",
+      "dlg": "Kanatlarını açan bir kelebek gibi."
+    },
+    {
+      "id": "battle_special_10216_6",
+      "desc": "",
+      "dlg": "Tepkili fırlatma. Her hedef parçalara ayrılıyor."
+    },
+    {
+      "id": "battle_s3_10216_1_3-03",
+      "desc": "",
+      "dlg": "Kanat çırpan bir kelebek gibi."
+    },
+    {
+      "id": "battle_special_11216_2",
+      "desc": "필립 싱클레어가 탈출장치로 후퇴",
+      "dlg": "Evet, iyi karar... Bundan sağ çıkman daha iyi."
+    },
+    {
+      "id": "battle_special_11216_3",
+      "desc": "유나 파우스트의 공격에 호응하여 추가공격",
+      "dlg": "Heh... İşte Ofisimizin gururu."
+    },
+    {
+      "id": "battle_special_11216_4_4",
+      "desc": "3-2 스킬 대사",
+      "dlg": "Güneş yakında doğacak."
+    },
+    {
+      "id": "battle_special_11216_5",
+      "desc": "원호방어 발동",
+      "dlg": "Hey! Bu tür işleri kıdemlilerine bırak, anlaşıldı mı?"
+    },
+    {
+      "id": "battle_special_11216_6",
+      "desc": "유나 파우스트 사망 후 턴 시작 시",
+      "dlg": "Hizmetlerin için teşekkürler, Frau Faust. Gözün arkada kalmasın—Office'imiz iyi olacak."
+    },
+    {
+      "id": "battle_special_11216_7",
+      "desc": "필립 싱클레어 사망 후 턴 시작 시",
+      "dlg": "... Anlıyorum. Çocuk için hâlâ çok fazlaydı."
+    },
+    {
+      "id": "battle_s2_11216_1_6",
+      "desc": "2스킬 대사",
+      "dlg": "Gün batımının parıltısıyla."
+    },
+    {
+      "id": "battle_s3_11216_1_1",
+      "desc": "3스킬 대사",
+      "dlg": "... Şafak sökerken..."
+    },
+    {
+      "id": "battle_special_10116_1_1",
+      "desc": "패시브 효과로 차원 표류 버프를 소모하여 1스킬 발동시 버전1",
+      "dlg": "Yarıkların içinde gizleniş."
+    },
+    {
+      "id": "battle_special_10116_1_2",
+      "desc": "패시브 효과로 차원 표류 버프를 소모하여 1스킬 발동시 버전2",
+      "dlg": "Yeniden ayarlanan koordinatlar."
+    },
+    {
+      "id": "battle_special_10116_1_3",
+      "desc": "패시브 효과로 차원 표류 버프를 소모하여 1스킬 발동시 버전3",
+      "dlg": "Ve kusursuz bir sıçrayış."
+    },
+    {
+      "id": "battle_s2_10116_1_1",
+      "desc": "2스킬 사용시 1버전",
+      "dlg": "Geçide bahşedilen azami hızla."
+    },
+    {
+      "id": "battle_s3_10116_1_1",
+      "desc": "3스킬 사용시 1버전",
+      "dlg": "Tek bir nokta ile üç doğrunun kesişimi."
+    },
+    {
+      "id": "battle_s3_10116_1_2",
+      "desc": "3스킬 사용시 2버전",
+      "dlg": "Kesişti."
+    },
+    {
+      "id": "battle_special_10116_2",
+      "desc": "강화 3스킬 사용시",
+      "dlg": "Dört renkli yansımaların boyutları üzerine tefekkür et."
+    },
+    {
+      "id": "7SV-BV-022",
+      "desc": "리카르도 - 시험은 끝났다 스킬 장착한 턴 시작 시",
+      "dlg": "Bu kadar oyun yeter."
+    },
+    {
+      "id": "7SV-BV-023-1",
+      "desc": "리카르도 - 6스킬 사용 시(1타)",
+      "dlg": "Artık..."
+    },
+    {
+      "id": "7SV-BV-023-2",
+      "desc": "리카르도 - 6스킬 사용 시(2타)",
+      "dlg": "... SINAV YOK!"
+    },
+    {
+      "id": "7SV-BV-024-2",
+      "desc": "리카르도 - 7스킬 사용 시(2타)",
+      "dlg": "İşte geliyor..."
+    },
+    {
+      "id": "7SV-BV-024-3",
+      "desc": "리카르도 - 7스킬 사용 시(3타)",
+      "dlg": "... vadedilen ızdırap!"
+    },
+    {
+      "id": "7SV-BV-025",
+      "desc": "리카르도 - 베르너 사망(리타이어) 시",
+      "dlg": "... Gerisini bana bırak, evlat."
+    },
+    {
+      "id": "7SV-BV-026",
+      "desc": "베르너 - 본인 사망(리타이어) 시",
+      "dlg": "Özür... dilerim... Büyük Abi..."
+    },
+    {
+      "id": "7SV-BV-028_3",
+      "desc": "베르너 - 3스킬",
+      "dlg": "Hepinizi ezeceğim!"
+    },
+    {
+      "id": "7SV-BV-029_1",
+      "desc": "베르너 - 4스킬(1타)",
+      "dlg": "Hepiniz..."
+    },
+    {
+      "id": "7SV-BV-029_2",
+      "desc": "베르너 - 4스킬(2타)",
+      "dlg": "... damgalandınız..."
+    },
+    {
+      "id": "7SV-BV-029_3",
+      "desc": "베르너 - 4스킬(3타)",
+      "dlg": "... İntikam için!"
+    },
+    {
+      "id": "7SV-BV-030",
+      "desc": "베르너 - 중지 아우들 사망 시",
+      "dlg": "Hah... Hepinizin intikamını alacağım..."
+    },
+    {
+      "id": "battle_s3_10616_1_1",
+      "desc": "3스킬 대사",
+      "dlg": "Lütfen kıpırdama...! Yanlış yere vurursam ölürsün."
+    },
+    {
+      "id": "battle_s3_10816_1_2",
+      "desc": "르루즈 이스마엘 3스킬 2타",
+      "dlg": "Mıhladım!"
+    },
+    {
+      "id": "battle_s3_10816_1_2-01",
+      "desc": "르루즈 이스마엘 3스킬 2타",
+      "dlg": "Mıhladım!"
+    },
+    {
+      "id": "battle_s3_10816_1_2-02",
+      "desc": "르루즈 이스마엘 3스킬 2타",
+      "dlg": "Mıhladım!"
+    },
+    {
+      "id": "battle_s3_10816_1_3",
+      "desc": "르루즈 이스마엘 3스킬 3타",
+      "dlg": "Yere serdim!"
+    },
+    {
+      "id": "battle_s3_10816_1_3-01",
+      "desc": "르루즈 이스마엘 3스킬 3타",
+      "dlg": "Yere serdim!"
+    },
+    {
+      "id": "battle_s3_10816_1_3-02",
+      "desc": "르루즈 이스마엘 3스킬 3타",
+      "dlg": "Yere serdim!"
+    },
+    {
+      "id": "battle_s3_10816_1_4",
+      "desc": "르루즈 이스마엘 3스킬 재사용",
+      "dlg": "Ve çiviledim!"
+    },
+    {
+      "id": "battle_s3_10816_1_4-01",
+      "desc": "르루즈 이스마엘 3스킬 재사용",
+      "dlg": "Ve çiviledim!"
+    },
+    {
+      "id": "battle_s3_10416_1_1",
+      "desc": "원레그 료슈 3스킬 1타",
+      "dlg": "Attığın her adımda,"
+    },
+    {
+      "id": "battle_s3_10416_1_3",
+      "desc": "원레그 료슈 3스킬 2타",
+      "dlg": "hatırla..."
+    },
+    {
+      "id": "battle_s3_10416_1_4",
+      "desc": "원레그 료슈 3스킬 3타",
+      "dlg": "... bu acıyı!"
+    },
+    {
+      "id": "battle_special_10416_1_3",
+      "desc": "원레그 료슈 3-2스킬(강화3스킬) 3타",
+      "dlg": "Seni zevkle ayaklarımın altında ezeceğim!"
+    },
+    {
+      "id": "battle_special_10416_1_4",
+      "desc": "원레그 료슈 3-2스킬(강화3스킬) 4타",
+      "dlg": "Defedildi!"
+    },
+    {
+      "id": "battle_special_10416_2",
+      "desc": "원레그 료슈 레알리자시옹 버프를 얻고 다음 턴 시작",
+      "dlg": "Temiz bir kesik."
+    },
+    {
+      "id": "battle_special_10816_1",
+      "desc": "고치 상태 진입",
+      "dlg": "Memnuniyetle kendi içime çekiliyorum."
+    },
+    {
+      "id": "battle_special_10816_2",
+      "desc": "우화 상태 진입",
+      "dlg": "Birilerinin üzerime örttüğü yalanları sıyırıp atıyorum... Ve gerçek benliğimi kucaklıyorum!"
+    },
+    {
+      "id": "battle_s3_10315_1_1",
+      "desc": "",
+      "dlg": "Çivi dikilir..."
+    },
+    {
+      "id": "battle_s3_10315_1_3",
+      "desc": "",
+      "dlg": "... ve çekiç iner!"
+    },
+    {
+      "id": "battle_special_10315_1_1",
+      "desc": "",
+      "dlg": "Işıltı!"
+    },
+    {
+      "id": "battle_special_10315_1_2",
+      "desc": "",
+      "dlg": "Yargı!"
+    },
+    {
+      "id": "battle_special_10315_2_1",
+      "desc": "",
+      "dlg": "Sınırsızdır günahlarının ağırlığı..."
+    },
+    {
+      "id": "battle_special_10315_2_1-02",
+      "desc": "",
+      "dlg": "... İlahi ceza seni çarpacaktır!"
+    },
+    {
+      "id": "battle_special_10315_2_2",
+      "desc": "",
+      "dlg": "Her darbemle hayatını çatlatacağım..."
+    },
+    {
+      "id": "battle_special_10315_2_2-02",
+      "desc": "",
+      "dlg": "... ve sonunda, paramparça edeceğim!"
+    },
+    {
+      "id": "battle_special_10315_3",
+      "desc": "",
+      "dlg": "Vadedilen soluklanma."
+    },
+    {
+      "id": "battle_special_10315_4",
+      "desc": "",
+      "dlg": "Bakın, bu toprağı kutsal bir mabet ilan ediyorum. Işıltıyla parlayacaktır."
+    },
+    {
+      "id": "battle_special_10315_8",
+      "desc": "",
+      "dlg": "Düzenin emrettiği gibi hareket edin."
+    },
+    {
+      "id": "battle_s2_11016_1_b",
+      "desc": "아군에게 2번 스킬 사용",
+      "dlg": "Yardım edeyim."
+    },
+    {
+      "id": "battle_s3_11016_1_1",
+      "desc": "3번 스킬 사용",
+      "dlg": "Yürümeyi asla bırakma."
+    },
+    {
+      "id": "battle_s3_11016_1_2",
+      "desc": "3번 스킬 사용",
+      "dlg": "Daha ileri..."
+    },
+    {
+      "id": "battle_s3_11016_1_3",
+      "desc": "3번 스킬 사용",
+      "dlg": "Daha da ileri!"
+    },
+    {
+      "id": "battle_special_11016_1_a",
+      "desc": "양극성 - 아군 선택 시",
+      "dlg": "Yaralanma."
+    },
+    {
+      "id": "battle_special_11016_1_b",
+      "desc": "양극성 - 아군 선택 시",
+      "dlg": "İyi olacaksın."
+    },
+    {
+      "id": "battle_special_11016_2_a",
+      "desc": "1코인 추가공격",
+      "dlg": "Sapla."
+    },
+    {
+      "id": "battle_special_11016_2_b",
+      "desc": "1코인 추가공격",
+      "dlg": "Toprağa dön."
+    },
+    {
+      "id": "battle_special_11016_3",
+      "desc": "아군 흐트 해제",
+      "dlg": "Varlığın asla batmasın."
+    },
+    {
+      "id": "battle_special_11016_4_a",
+      "desc": "원호 방어 요청",
+      "dlg": "Canım acısın istemiyorum."
+    },
+    {
+      "id": "battle_special_11016_4_b",
+      "desc": "원호 방어 요청",
+      "dlg": "... Beni koruyabilir misin, lütfen?"
+    },
+    {
+      "id": "battle_special_11016_5",
+      "desc": "스테이지 시작시 르루즈 인격이 있다면",
+      "dlg": "Neden... hepiniz var olduğumu görünce bu kadar seviniyorsunuz? Henüz hiçbir şey yapmadım bile..."
+    },
+    {
+      "id": "battle_special_11016_6",
+      "desc": "르누돈키와 인격 편성후 턴 시작 시",
+      "dlg": "... Madem benden bu kadar iğreniyorsun, neden şimdi bana yardım ediyorsun? Obsidyen Tanrı mı söyledi? Yoksa..."
+    },
+    {
+      "id": "battle_special_11016_7",
+      "desc": "이스터에그-붉은신 미생",
+      "dlg": "... Henüz acıyı bilmeyen bir varlık, bir yaşam, bir Ses. ... Onu burada kesip atacağım."
+    },
+    {
+      "id": "battle_special_11016_8",
+      "desc": "이스터에그-뷔페",
+      "dlg": "Görünüşleri canavarca bir hâl almamış olsa da, özleri değişmeyi başaramamış..."
+    },
+    {
+      "id": "battle_s2_11016_2_1",
+      "desc": "2-2번 스킬(죄) 사용 - 1타",
+      "dlg": "Ahenk!"
+    },
+    {
+      "id": "battle_s2_11016_2_4",
+      "desc": "2-2번 스킬(죄) 사용 - 3타",
+      "dlg": "Dökül!"
+    },
+    {
+      "id": "battle_s3_11016_2_1",
+      "desc": "3-3번 스킬(죄) 사용",
+      "dlg": "Doyumsuzluğun kendisini, ta bu arzuyu yutacağım...!"
+    },
+    {
+      "id": "battle_s3_11016_2_2",
+      "desc": "3-3번 스킬(죄) 사용",
+      "dlg": "... ve Rouge'ları..."
+    },
+    {
+      "id": "battle_s3_11016_2_3",
+      "desc": "3-3번 스킬(죄) 사용",
+      "dlg": "... doygunluğa ulaştıracağım!"
+    },
+    {
+      "id": "battle_s3_11016_2_1-01",
+      "desc": "3-3번 스킬(죄) 사용",
+      "dlg": "Bu boşluğu oburca yutacağım...!"
+    },
+    {
+      "id": "battle_s3_11016_2_2-01",
+      "desc": "3-3번 스킬(죄) 사용",
+      "dlg": "... ve..."
+    },
+    {
+      "id": "battle_s3_11016_2_3-01",
+      "desc": "3-3번 스킬(죄) 사용",
+      "dlg": "... var olan her şeyi dolduracağım!"
+    },
+    {
+      "id": "battle_special_11016_9",
+      "desc": "라브젝트 5스택 이후, 2코인 추가공격",
+      "dlg": "Parçalayın onları! Yutun!"
+    },
+    {
+      "id": "battle_special_11016_9_b_2",
+      "desc": "라브젝트 5스택 이후, 2코인 추가공격",
+      "dlg": "Ziyafet çekelim!"
+    },
+    {
+      "id": "battle_special_11016_10_a",
+      "desc": "5코인 강화 3스",
+      "dlg": "Varoluş... Doğa... Açlık... Sorularıma kimse yanıt vermeyecekse, merakın kendisini yutup bitireceğim!"
+    },
+    {
+      "id": "battle_special_11016_10_b",
+      "desc": "5코인 강화 3스",
+      "dlg": "Beklentiler ve dilekler beni oluşturur... Pekâlâ, yanıt vereceğim! Yaşamın zevklerine sonuna kadar dalın!"
+    },
+    {
+      "id": "battle_special_11016_11",
+      "desc": "원호 방어 요청",
+      "dlg": "Huzuruma getirin."
+    },
+    {
+      "id": "battle_special_11016_12_a",
+      "desc": "턴 시작 시 미숙에서 완숙으로 변신",
+      "dlg": "İleri atılma iradesi bile yüreklerinizden silinene dek doldurun kendinizi."
+    },
+    {
+      "id": "battle_special_11016_12_b",
+      "desc": "턴 시작 시 미숙에서 완숙으로 변신",
+      "dlg": "Artık... olgunlaştım. Öyleyse daha fazla pusuda beklemenize gerek yok."
+    },
+    {
+      "id": "battle_special_11016_13",
+      "desc": "변신 후 다음턴에 만찬 전개",
+      "dlg": "Durmaksızın oburluğun o eşsiz şölenini huzura çağırıyorum."
+    },
+    {
+      "id": "battle_special_10315_7",
+      "desc": "",
+      "dlg": "Hımm... Her ne kadar son derece nahoş olsa da uyulması gerekir. Ey kâfir, şimdilik hükmünü erteliyorum."
+    },
+    {
+      "id": "battle_special_11016_14_a",
+      "desc": "르루즈 이스마엘 강화",
+      "dlg": "Giysiler yalansa, ben çıplağım demektir. Bulduğun şekliyle hakikate gel."
+    },
+    {
+      "id": "battle_special_11016_14_b",
+      "desc": "르루즈 이스마엘 강화",
+      "dlg": "Soyunmak. En hakiki yeniden doğuş."
+    },
+    {
+      "id": "battle_special_11016_15_a",
+      "desc": "르루주 히스클리프 강화",
+      "dlg": "En acımasız eleştirileri bile yut."
+    },
+    {
+      "id": "battle_special_11016_15_b",
+      "desc": "르루주 히스클리프 강화",
+      "dlg": "Çile. En gürültülü öfke."
+    },
+    {
+      "id": "battle_special_10617_1",
+      "desc": "",
+      "dlg": "Böyle buyurdu Obsidiyen Tanrı."
+    },
+    {
+      "id": "battle_special_10617_2",
+      "desc": "",
+      "dlg": "Sessizce tanıklık edeceksin, değil mi?"
+    },
+    {
+      "id": "battle_s2_10717_1_1",
+      "desc": "",
+      "dlg": "Pır! Pırıl..."
+    },
+    {
+      "id": "battle_s2_10717_1_2",
+      "desc": "",
+      "dlg": "Pı... pırıl!"
+    },
+    {
+      "id": "battle_s3_10717_1_1",
+      "desc": "",
+      "dlg": "*kıkırdar*"
+    },
+    {
+      "id": "battle_s3_10717_1_2",
+      "desc": "",
+      "dlg": "Gül...!"
+    },
+    {
+      "id": "battle_s3_10717_1_3",
+      "desc": "",
+      "dlg": "Ha...!"
+    },
+    {
+      "id": "battle_special_10717_1",
+      "desc": "",
+      "dlg": "Harika... Hayır, hayııır?! Lanet olası zırvalık...!"
+    },
+    {
+      "id": "battle_special_10717_2",
+      "desc": "",
+      "dlg": "\"Tek dikiş mi bu?!\" \"Üç iğneli reçme dikişi kullandın, değil mi?!\" \"Boydan boya dikiş çok soğuk tutuyor, değil mi?!\" AAAAAARGH...!"
+    },
+    {
+      "id": "battle_special_10717_3",
+      "desc": "",
+      "dlg": "Kralın... adına...!"
+    },
+    {
+      "id": "battle_s2_10617_2_1",
+      "desc": "",
+      "dlg": "Yankılan."
+    },
+    {
+      "id": "battle_s3_10617_1_1",
+      "desc": "",
+      "dlg": "\"İşitecek kulağı olanlar...\""
+    },
+    {
+      "id": "battle_s3_10617_1_2",
+      "desc": "",
+      "dlg": "\"... yine de dinlemeye tenezzül etmez.\""
+    },
+    {
+      "id": "battle_s3_10617_2_1",
+      "desc": "",
+      "dlg": "\"Örtün ve arındırıcı suyun olacağım.\""
+    },
+    {
+      "id": "battle_special_11116_1",
+      "desc": "",
+      "dlg": "Hepsi tanıdık yüzler. Öyleyse stratejimizi... tek tek anlatmama gerek kalmamalı."
+    },
+    {
+      "id": "battle_special_11216_4",
+      "desc": "",
+      "dlg": "Boşuna kardeş Office'ler değiliz. Neyse... Her zamanki gibi size güveniyorum."
+    },
+    {
+      "id": "battle_special_11116_2",
+      "desc": "",
+      "dlg": "Öyleyse o bitirmeden bizim işini bitirmemiz iyi olur."
+    },
+    {
+      "id": "battle_special_11116_3_1",
+      "desc": "",
+      "dlg": "Kama düzeni alın!"
+    },
+    {
+      "id": "battle_special_11116_3_2",
+      "desc": "",
+      "dlg": "Kıvılcım!"
+    },
+    {
+      "id": "battle_special_11116_4",
+      "desc": "",
+      "dlg": "Giriş rotası güvenceye alındı. Tüm birimler, çarpışma için hücuma geçin!"
+    },
+    {
+      "id": "battle_special_11116_5",
+      "desc": "",
+      "dlg": "En azından sorumluluğu üstlenebilirim."
+    },
+    {
+      "id": "battle_s3_11017_1",
+      "desc": "",
+      "dlg": "Mızrakların girdabı!"
+    },
+    {
+      "id": "battle_special_11017_1_3",
+      "desc": "",
+      "dlg": "Zincirleme saldırı!"
+    },
+    {
+      "id": "battle_special_11017_2",
+      "desc": "",
+      "dlg": "Off, ne yapacağımı söyleyip durma!"
+    },
+    {
+      "id": "battle_special_11017_3_9",
+      "desc": "",
+      "dlg": "Şişlendi!"
+    },
+    {
+      "id": "battle_special_11017_4",
+      "desc": "",
+      "dlg": "Sars ve süpür!"
+    },
+    {
+      "id": "battle_special_11017_5_9",
+      "desc": "",
+      "dlg": "İyi, bir de sen şansını denemek istiyorsun, ha?"
+    },
+    {
+      "id": "battle_special_11017_6",
+      "desc": "",
+      "dlg": "... Tek bir tanesinde kalamıyor musun?"
+    },
+    {
+      "id": "battle_special_11017_7",
+      "desc": "",
+      "dlg": "... Umursamayacağım—gerçekten umursamayacağım."
+    },
+    {
+      "id": "battle_special_11017_9",
+      "desc": "",
+      "dlg": "Bırak da yolu açayım!"
+    },
+    {
+      "id": "battle_special_11017_10",
+      "desc": "",
+      "dlg": "Kanat yarıldı!"
+    },
+    {
+      "id": "battle_special_11017_11",
+      "desc": "",
+      "dlg": "Heh. Kulağa hoş geliyor!"
+    },
+    {
+      "id": "battle_s3_10316_1",
+      "desc": "",
+      "dlg": "Mızrakların girdabı!"
+    },
+    {
+      "id": "battle_special_10316_1",
+      "desc": "",
+      "dlg": "Şişe geçirildiğini göreceğim!"
+    },
+    {
+      "id": "battle_special_10316_2_3",
+      "desc": "",
+      "dlg": "Rica ederim, şimdi arkamı kolla!"
+    },
+    {
+      "id": "battle_special_10316_3",
+      "desc": "",
+      "dlg": "Ve bir kez daha şişlendi!"
+    },
+    {
+      "id": "battle_special_10316_4_6",
+      "desc": "",
+      "dlg": "Şişle ve sars!"
+    },
+    {
+      "id": "battle_special_10316_5",
+      "desc": "",
+      "dlg": "Kamayı ben saplayacağım!"
+    },
+    {
+      "id": "battle_special_10316_6_4",
+      "desc": "",
+      "dlg": "Kesin ölüm! Kesin darbe! Kesin nişan!"
+    },
+    {
+      "id": "battle_special_10316_8",
+      "desc": "",
+      "dlg": "... Bu sefer başı bile kurtarılamayacak kadar ezilmiş..."
+    },
+    {
+      "id": "battle_special_10316_9",
+      "desc": "",
+      "dlg": "Önümüzdeki yolu açacağım!"
+    },
+    {
+      "id": "battle_special_10316_10",
+      "desc": "",
+      "dlg": "Kanat yarıldı!"
+    },
+    {
+      "id": "battle_special_10316_11",
+      "desc": "",
+      "dlg": "Kama, fırlatma!"
+    },
+    {
+      "id": "battle_special_10216_6_link_1",
+      "dlg": "Tepkisel fırlatma."
+    },
+    {
+      "id": "battle_special_10216_6_link_2",
+      "dlg": "Her hedefi parçalara ayırıyorum."
+    },
+    {
+      "id": "85SV-065_1",
+      "desc": "오티스 - 5인 합동기",
+      "dlg": "Seni delip geçecek hızlı, şaşmaz bir hamle."
+    },
+    {
+      "id": "battle_s3_11116",
+      "desc": "",
+      "dlg": "Delindi. Şimdi kıvran ve sarsıl."
+    }
+  ]
+}

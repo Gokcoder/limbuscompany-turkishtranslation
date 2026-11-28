@@ -1,0 +1,340 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "model": "싱클레어",
+      "content": "Anne babama fark ettirmeden anahtarı çaldıktan sonra, söz verdiğim gibi Kromer'i malikanemizin bodrumuna götürdüm."
+    },
+    {
+      "id": 1,
+      "model": "싱클레어",
+      "content": "Oradan beni kirli bir havalandırma kanalına yönlendirdi."
+    },
+    {
+      "id": 2,
+      "model": "싱클레어",
+      "content": "Işıksız kanalda bir süre süründükten sonra rutubetli, pis bir koku ve etrafta koşuşturan küçük haşerelerin sesleri duyularıma hücum etti."
+    },
+    {
+      "id": 3,
+      "model": "싱클레어",
+      "content": "Kıyafetlerim pislik içinde kalmıştı, boğazım kurumuştu ve içimi geri dönme isteği kaplamıştı."
+    },
+    {
+      "id": 4,
+      "model": "싱클레어",
+      "content": "Tam o sırada burnuma gelen kokunun, o ana kadarki pis kokudan farklılaştığını fark ettim."
+    },
+    {
+      "id": 5,
+      "model": "학생크로머",
+      "teller": "Kromer",
+      "title": "Öğrenci",
+      "content": "Hissedebiliyor musun?"
+    },
+    {
+      "id": 6,
+      "model": "싱클레어",
+      "content": "Kromer bana fısıldadı."
+    },
+    {
+      "id": 7,
+      "model": "학생크로머",
+      "teller": "Kromer",
+      "title": "Öğrenci",
+      "content": "İleride bir şey var…!"
+    },
+    {
+      "id": 8,
+      "model": "싱클레어",
+      "content": "Bu, geri dönmek için sahip olduğum son şans olabilirdi."
+    },
+    {
+      "id": 9,
+      "model": "싱클레어",
+      "content": "Onu türlü türlü tatlı sözlerle yatıştırıp buradan gitmeye ve daha sonra geri gelmeye ikna etmek daha iyi olabilirdi."
+    },
+    {
+      "id": 10,
+      "model": "싱클레어",
+      "content": "Boş övgülerin onda işe yaramayacağını bilsem bile."
+    },
+    {
+      "id": 11,
+      "model": "싱클레어",
+      "content": "Ama bunu deneyemeden, içimi iğrenç bir merak kapladı."
+    },
+    {
+      "id": 12,
+      "model": "싱클레어",
+      "content": "İlk kez kötülerin ait olduğu bir dünyaya adım atıyordum."
+    },
+    {
+      "id": 13,
+      "model": "싱클레어",
+      "content": "Ve nedense…"
+    },
+    {
+      "id": 14,
+      "model": "싱클레어",
+      "content": "Geri dönmekten vazgeçtim."
+    },
+    {
+      "id": 15,
+      "model": "싱클레어",
+      "content": "Hem de içten içe son şansımı harcadığımı bile bile."
+    },
+    {
+      "id": 16,
+      "model": "싱클레어",
+      "content": "Ah, tanık olmak zorunda kaldığım o tiksindirici manzara; bir kez daha görmeyi aklımdan bile geçiremeyeceğim bir şeydi."
+    },
+    {
+      "id": 17,
+      "model": "싱클레어",
+      "content": "Gördüğüm şeye “ucube” demek yerinde bir tarif olur muydu?"
+    },
+    {
+      "id": 18,
+      "model": "싱클레어",
+      "content": "Bunun için fazla bilinçli görünüyordu, ancak uzaktan yakından insan olduğunu söylemek de kesinlikle yanlış olurdu."
+    },
+    {
+      "id": 19,
+      "model": "싱클레어",
+      "content": "Hık… Öğh…"
+    },
+    {
+      "id": 20,
+      "model": "싱클레어",
+      "content": "Korkudan titreyerek bu dünyaya adım attığıma pişman olmaya başladım."
+    },
+    {
+      "id": 21,
+      "model": "싱클레어",
+      "content": "Sinclair, aptal herif, şu haline bak. Elindeki şansı harcadıktan hemen sonra bir mucize eseri yeni bir şans daha bulmayı umuyorsun."
+    },
+    {
+      "id": 22,
+      "model": "싱클레어",
+      "content": "Pişmanlığımla birlikte, o gün gördüğüm şeyi ölene kadar asla unutamayacağım hissine kapıldım."
+    },
+    {
+      "id": 23,
+      "model": "싱클레어",
+      "content": "K—Kro…mer… Ben… Geri dönmem lazım…"
+    },
+    {
+      "id": 24,
+      "model": "싱클레어",
+      "content": "Öte yandan Kromer büyülenmişti."
+    },
+    {
+      "id": 25,
+      "model": "싱클레어",
+      "content": "Manzaraya kendini kaptırmış, sanki hayatının keşfini yapmış gibi dikkatle izliyordu."
+    },
+    {
+      "id": 26,
+      "model": "학생크로머",
+      "teller": "Kromer",
+      "title": "Öğrenci",
+      "content": "……"
+    },
+    {
+      "id": 27,
+      "model": "싱클레어",
+      "content": "Kromer'i kendi başına o hayranlıkla baş başa bırakıp çıkışa doğru geri geri süründüm."
+    },
+    {
+      "id": 28,
+      "model": "싱클레어",
+      "content": "Bodrumum neden böylesine korkunç bir yere bağlanıyor?"
+    },
+    {
+      "id": 29,
+      "model": "싱클레어",
+      "content": "Kromer bunu nereden biliyordu?"
+    },
+    {
+      "id": 30,
+      "model": "싱클레어",
+      "content": "Hem neden hiç korkmuyor?"
+    },
+    {
+      "id": 31,
+      "model": "싱클레어",
+      "content": "Arkamdan esen rüzgârla birlikte Kromer'in tüyler ürpertici ıslıklarını duyar gibiydim."
+    },
+    {
+      "id": 32,
+      "model": "싱클레어",
+      "content": "Hemen ertesi gün Kromer, hiçbir şey olmamış gibi okula geldi."
+    },
+    {
+      "id": 33,
+      "model": "학생크로머",
+      "teller": "Kromer",
+      "title": "Öğrenci",
+      "content": "Sinclair, bana böylesine değerli şeyler gösterdiğin için çok teşekkür ederim."
+    },
+    {
+      "id": 34,
+      "model": "학생크로머",
+      "teller": "Kromer",
+      "title": "Öğrenci",
+      "content": "Teşekkürüm olarak bunları al."
+    },
+    {
+      "id": 35,
+      "model": "싱클레어",
+      "content": "Bana iki gizemli sikke uzattı."
+    },
+    {
+      "id": 36,
+      "model": "학생크로머",
+      "teller": "Kromer",
+      "title": "Öğrenci",
+      "content": "Bunları her zaman yanında taşı. Anladın mı?"
+    },
+    {
+      "id": 37,
+      "model": "싱클레어",
+      "content": "Tek yapabildiğim başımı sallamaktı."
+    },
+    {
+      "id": 38,
+      "model": "싱클레어",
+      "content": "O günden sonra, o havalandırma kanalında gördüklerim sürekli aklımı kurcalayıp durdu."
+    },
+    {
+      "id": 39,
+      "model": "싱클레어",
+      "content": "Ve Kromer'den bilinçli olarak kaçınmaya başladım."
+    },
+    {
+      "id": 40,
+      "model": "싱클레어",
+      "content": "Sırf ona bakarken bile elimde olmadan dehşetten titrediğimi gözümün önüne getirebiliyordum."
+    },
+    {
+      "id": 41,
+      "model": "싱클레어",
+      "content": "Ama ondan geri almam gereken bir şey vardı."
+    },
+    {
+      "id": 42,
+      "model": "싱클레어",
+      "content": "Bodrum anahtarı."
+    },
+    {
+      "id": 43,
+      "model": "싱클레어",
+      "content": "Anne babam her an fark edebilirdi. Anahtarları düzenlerken bir dakika bile sürmezdi."
+    },
+    {
+      "id": 44,
+      "model": "싱클레어",
+      "content": "İlk kez sıcak bir dünyada yaşayan anne babama ihanet etmiştim…"
+    },
+    {
+      "id": 45,
+      "model": "싱클레어",
+      "content": "Onların dünyasından sapmış olmamın inkâr edilemez bir gerçeğe dönüşmesinden korkuyordum."
+    },
+    {
+      "id": 46,
+      "model": "싱클레어",
+      "content": "Kromer… Artık geri vermeyecek misin?"
+    },
+    {
+      "id": 47,
+      "model": "학생크로머",
+      "teller": "Kromer",
+      "title": "Öğrenci",
+      "content": "Neyi geri verecek mişim?"
+    },
+    {
+      "id": 48,
+      "model": "싱클레어",
+      "content": "Bodrum… anahtarını…"
+    },
+    {
+      "id": 49,
+      "model": "학생크로머",
+      "teller": "Kromer",
+      "title": "Öğrenci",
+      "content": "…Pıh."
+    },
+    {
+      "id": 50,
+      "model": "싱클레어",
+      "content": "Bir gün cesaretimi toplayıp sordum."
+    },
+    {
+      "id": 51,
+      "model": "싱클레어",
+      "content": "Kromer, benden bunu hiç beklemiyormuş gibi kahkahalara boğuldu. Gözüm korkmuş bir halde yavaşça geri adım attım."
+    },
+    {
+      "id": 52,
+      "model": "학생크로머",
+      "teller": "Kromer",
+      "title": "Öğrenci",
+      "content": "Puhahaha!!! Ah, ben de ne söylemek için bu kadar kıvranıyorsun diye merak ediyordum…"
+    },
+    {
+      "id": 53,
+      "model": "학생크로머",
+      "teller": "Kromer",
+      "title": "Öğrenci",
+      "content": "Pekâlâ, alabilirsin Sinclair. Artık anahtara ihtiyacımız kalmadı."
+    },
+    {
+      "id": 54,
+      "model": "학생크로머",
+      "teller": "Kromer",
+      "title": "Öğrenci",
+      "content": "Hem zaten…"
+    },
+    {
+      "id": 55,
+      "model": "학생크로머",
+      "teller": "Kromer",
+      "title": "Öğrenci",
+      "content": "Kinin mutlaka meyvesini verecek, Sinclair. İşlemini yaptırmak istemiyordun, değil mi?"
+    },
+    {
+      "id": 56,
+      "model": "학생크로머",
+      "teller": "Kromer",
+      "title": "Öğrenci",
+      "content": "Sözümüzü hatırlıyorsun, değil mi? Sen benim kinimi dindirdin, bu yüzden benim de sana karşılığını vermem gayet adil olur."
+    },
+    {
+      "id": 57,
+      "model": "싱클레어",
+      "content": "Anahtarımı geri almanın verdiği rahatlamaya öylesine kapılmıştım ki Kromer'in aslında neyden bahsettiğini fark edemedim; bu cahilliğime lanet ediyorum."
+    },
+    {
+      "id": 58,
+      "model": "싱클레어",
+      "content": "Kromer'in “biz” derken aslında kimi kastettiğini."
+    },
+    {
+      "id": 59,
+      "model": "싱클레어",
+      "content": "Neden artık ihtiyaç olmadığını söylediğini ve benim kinimi nasıl dindireceğini…"
+    },
+    {
+      "id": 60,
+      "model": "싱클레어",
+      "content": "Tek bir şeyi bile sorgulamayı akıl edemedim ve bu yüzden…"
+    },
+    {
+      "id": 61,
+      "model": "싱클레어",
+      "content": "Hareketsizliğime pişmanım; aptallığıma lanet ediyorum."
+    }
+  ]
+}

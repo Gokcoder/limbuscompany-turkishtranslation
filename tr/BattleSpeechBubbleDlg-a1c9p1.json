@@ -1,0 +1,104 @@
+{
+  "dataList": [
+    {
+      "id": "9SV-BAT4-03",
+      "desc": "소지 제자 3스킬 첫 사용 턴 시작시",
+      "dlg": "Bu kılıcım asıl üslupla boy ölçüşemez belki, ancak biçimi kusursuzca taklit edilmiştir—müsaadenizle göstereyim."
+    },
+    {
+      "id": "9SV-BAT4-04",
+      "desc": "소지 제자 퇴각",
+      "dlg": "Bu aciz kul üstüne düşeni yerine getirdi. Artık geri çekiliyorum."
+    },
+    {
+      "id": "9SV-BAT16-01",
+      "desc": "약지 제자 합류",
+      "dlg": "Geç kaldığım için kusura bakmayın. Fascia biraz uykucu da."
+    },
+    {
+      "id": "9SV-BAT16-05-1",
+      "desc": "약지 제자 131904 사용시 1",
+      "dlg": "Bu malzemeyi değerlendirmem gerekecek."
+    },
+    {
+      "id": "9SV-BAT16-05-2",
+      "desc": "약지 제자 131904 사용시 2",
+      "dlg": "Bu kan damarları yeterince kalın. Hiç fena değil."
+    },
+    {
+      "id": "9SV-BAT16-06-1",
+      "desc": "약지 제자 131905 사용시 1",
+      "dlg": "O hâlâ tamamlanmadı."
+    },
+    {
+      "id": "9SV-BAT16-06-2",
+      "desc": "약지 제자 131905 사용시 2",
+      "dlg": "Çerçevesi kemiklerimden, dolgusu etimden—dış görünüşün sanatı."
+    },
+    {
+      "id": "9SV-BAT16-07",
+      "desc": "약지 제자 약화버전 131905 공격 종료시",
+      "dlg": "Non è bello. Bu kadarı yeterli değil."
+    },
+    {
+      "id": "9SV-BAT16-08",
+      "desc": "약지 제자 약화버전 131905 공격 종료 후 턴시작시 흐트러짐",
+      "dlg": "Bu böyle olmaz. İzleyicilerin karşısına böylesine kaba bir biçimde çıkmak onlara hakarettir."
+    },
+    {
+      "id": "9SV-BAT16-09",
+      "desc": "약지 제자 131907 장착 턴 시작시",
+      "dlg": "Durun... Fascia'ya dokunmak yok. O yalnızca sergilenmek için."
+    },
+    {
+      "id": "9SV-BAT7-01-1",
+      "desc": "엄지 제자 4스킬 (필살기)",
+      "dlg": "Palermitan parçalama tekniğinin bir gösterisine tanık olun. Sezionatura di Cervo!"
+    },
+    {
+      "id": "9SV-BAT7-01-2",
+      "desc": "엄지 제자 4스킬 (필살기)",
+      "dlg": "Gösteri tamamlandı."
+    },
+    {
+      "id": "9SV-BAT7-01-3",
+      "desc": "엄지 제자 4스킬 (필살기)",
+      "dlg": "Kılıcı savurduğum açıyı, hızı ve o kusursuz yayı izleyin. Bırakın hafızanızı tazelesin."
+    },
+    {
+      "id": "9SV-BAT7-02",
+      "desc": "엄지 제자 130604 스킬 합 패배 시",
+      "dlg": "Özür dilerim... Henüz tamamlanmış değilim."
+    },
+    {
+      "id": "9SV-BAT7-03",
+      "desc": "엄지 제자 타겟 지정 패턴 발동 시",
+      "dlg": "Bire bir düellolarda Palermitan Stilim avantajlıdır."
+    },
+    {
+      "id": "9SV-BAT7-03-01",
+      "desc": "엄지 제자 타겟 지정 패턴 발동 시",
+      "dlg": "Yavaş ama emin adımlarla, teker teker."
+    },
+    {
+      "id": "9SV-BAT7-04",
+      "desc": "엄지 제자 타겟 지정 패턴 - 결투 고조 버프가 가징 많이 쌓인 상대에게 합 승리 시",
+      "dlg": "Mükemmel bir teknik, ancak fazlasıyla tahmin edilebilir hâle geldi."
+    },
+    {
+      "id": "9SV-BAT7-05",
+      "desc": "약지 인형에게 인격이 사망할 시",
+      "dlg": "... Ödünç alınmış bu araçlar, beklenmedik olsa da gayet kullanışlı çıktı."
+    },
+    {
+      "id": "9SV-BAT7-06",
+      "desc": "료슈와 합 승리 시",
+      "dlg": "Hatalı. Biçimi sergileyişimi izle ve tekrar dene."
+    },
+    {
+      "id": "9SV-BAT7-07",
+      "desc": "료슈와 합 패배 시",
+      "dlg": "Mükemmel. Ancak formunun biraz daha düzeltilmeye ihtiyacı var..."
+    }
+  ]
+}
